@@ -438,7 +438,7 @@ def main() -> int:
             "status": meta.get("status"), "verzija": meta["verzija"]["zakljucno_sa"],
             "vrsta_teksta": meta["verzija"].get("vrsta_teksta"), "eli": meta.get("eli"),
             "pis_url": pis_url, "izvor_url": meta["izvor"]["url"], "preuzeto": meta["izvor"]["preuzeto"],
-            "putanja": str(meta_path.parent.relative_to(ROOT)),
+            "putanja": meta_path.parent.relative_to(ROOT).as_posix(),
         })
 
         # --- glasnici i stupanje na snagu
@@ -623,7 +623,7 @@ def main() -> int:
     if lean_ref:
         ins("lean_reference", lean_ref, list(lean_ref[0].keys()))
     sql = "\n".join(linije) + "\n"
-    (BUILD / "korpus.sql").write_text(sql, encoding="utf-8")
+    (BUILD / "korpus.sql").write_text(sql, encoding="utf-8", newline="\n")
 
     # Lokalna SQLite kopija: provera da SQL radi + merenje veličine.
     db_path = BUILD / "korpus.sqlite"
@@ -634,7 +634,7 @@ def main() -> int:
     con.execute("VACUUM")
     con.close()
 
-    with (BUILD / "stavovi.jsonl").open("w", encoding="utf-8") as f:
+    with (BUILD / "stavovi.jsonl").open("w", encoding="utf-8", newline="\n") as f:
         for s in stavovi_emb:
             f.write(json.dumps(s, ensure_ascii=False) + "\n")
 
@@ -658,7 +658,7 @@ def main() -> int:
         "uskladistenih_dimenzija": len(stavovi_emb) * EMBEDDING_DIM,
         "znakova_za_embedding": sum(len(s["tekst"]) for s in stavovi_emb),
     }
-    (BUILD / "statistika.json").write_text(json.dumps(stat, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (BUILD / "statistika.json").write_text(json.dumps(stat, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(stat, ensure_ascii=False, indent=1))
     return 0
 

@@ -13,7 +13,7 @@
     "kljuc": "node skripte/novi_kljuc.mjs",
     "test": "vitest run test/jedinicni.test.ts",
     "tipovi": "tsc --noEmit && tsc --noEmit -p test",
-    "deploy": "wrangler deploy",
+    "deploy": "wrangler deploy --env=\"\"",
     "test:lokalno": "bash skripte/test_lokalno.sh",
     "vektori": "python3 skripte/vektori_lokalno.py",
     "vektori:lazni": "python3 skripte/vektori_lokalno.py --lazni"
