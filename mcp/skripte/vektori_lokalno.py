@@ -126,10 +126,10 @@ def main() -> int:
     }
     linije += ins("vektori_meta", ["kljuc", "vrednost"], list(meta.items()), 50)
     sql = "\n".join(linije) + "\n"
-    (BUILD / "vektori.sql").write_text(sql, encoding="utf-8")
+    (BUILD / "vektori.sql").write_text(sql, encoding="utf-8", newline="\n")
 
     if args.vectorize:
-        with (BUILD / "vektori.ndjson").open("w", encoding="utf-8") as f:
+        with (BUILD / "vektori.ndjson").open("w", encoding="utf-8", newline="\n") as f:
             for s, v in zip(stavovi, V):
                 f.write(json.dumps({"id": s["id"], "values": [round(float(x), 6) for x in v],
                                     "metadata": {"akt": s["akt"], "clan": s["clan"]}}) + "\n")
@@ -139,7 +139,7 @@ def main() -> int:
         "sekundi": round(trajanje, 1), "stavova_u_sekundi": round(len(nova) / trajanje, 1) if nova and trajanje else None,
         "binarno_bajtova": int(B.nbytes), "int8_bajtova": int(Q.nbytes), "sql_bajtova": len(sql),
     }
-    (BUILD / "vektori_statistika.json").write_text(json.dumps(stat, indent=1) + "\n")
+    (BUILD / "vektori_statistika.json").write_text(json.dumps(stat, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(stat, indent=1))
     return 0
 

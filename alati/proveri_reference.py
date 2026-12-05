@@ -107,7 +107,7 @@ def extract_static_refs() -> list[dict]:
     for lean_file in sorted((ROOT / "lean").glob("**/*.lean")):
         if ".lake" in lean_file.parts:
             continue
-        rel = str(lean_file.relative_to(ROOT))
+        rel = lean_file.relative_to(ROOT).as_posix()
         cleaned = _strip_examples(_strip_comments(lean_file.read_text(encoding="utf-8")))
         for lineno, line in enumerate(cleaned.splitlines(), 1):
             where = f"{rel}:{lineno}"
@@ -322,7 +322,7 @@ def proveri_nalaze(nalazi: list[dict], zapisi: bool) -> int:
             "generisano_alatom": "lake exe izvezi-reference → alati/proveri_reference.py --lean --zapisi-nalaze",
             "nalazi": nalazi,
         }
-        NALAZI_JSON.write_text(json.dumps(sadrzaj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        NALAZI_JSON.write_text(json.dumps(sadrzaj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         print(f"Upisano nalaza: {len(nalazi)} → {NALAZI_JSON.relative_to(ROOT)}")
         return 0
     sacuvano = json.loads(NALAZI_JSON.read_text(encoding="utf-8"))["nalazi"] if NALAZI_JSON.exists() else None

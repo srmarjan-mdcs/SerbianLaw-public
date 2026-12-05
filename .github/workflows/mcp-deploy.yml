@@ -58,6 +58,6 @@ jobs:
           npx wrangler vectorize upsert serbianlaw-stavovi --file build/vektori.ndjson
       - name: Worker (serbianlaw-mcp)
         if: inputs.korak != 'samo-podaci'
-        run: npx wrangler deploy
+        run: npx wrangler deploy --env=""
       - name: Statistika
         run: cat build/statistika.json

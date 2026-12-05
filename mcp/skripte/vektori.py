@@ -62,7 +62,7 @@ def main() -> int:
 
     stavovi = [json.loads(l) for l in Path(args.ulaz).read_text(encoding="utf-8").splitlines() if l.strip()]
     znakova = 0
-    with open(args.izlaz, "w", encoding="utf-8") as out:
+    with open(args.izlaz, "w", encoding="utf-8", newline="\n") as out:
         for i in range(0, len(stavovi), args.serija):
             deo = stavovi[i:i + args.serija]
             vektori = embed(args.model, [s["tekst"] for s in deo], nalog, token)
