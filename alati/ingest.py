@@ -1,0 +1,306 @@
+#!/usr/bin/env python3
+"""Pretvara tekst propisa iz PIS-a (`izvorni.txt`) u strukturirane fajlove.
+
+Upotreba:
+    python3 alati/ingest.py <izvorni.txt> <izlazni_direktorijum>
+
+Ulaz je `izvorni.txt` koji pravi `alati/izvori/pis_tekst.py`: prečišćen tekst
+iz Pravno-informacionog sistema RS, jedan pasus po liniji, na ćirilici.
+Tekst se transliteriše u latinicu, pa se izdvajaju struktura (deo/glava/
+odeljak), članovi, stavovi i tačke, kao i „odredbe koje nisu unete u
+prečišćen tekst“ (samostalni članovi zakona o izmenama).
+
+Izlaz:
+    tekst.md     – čitljiv Markdown sa hijerarhijom (deo/glava/odeljak/član)
+    clanovi.json – mašinski čitljiva lista članova sa stavovima i tačkama
+
+Skript je deterministički: isti ulaz uvek daje isti izlaz, pa se
+promene u novoj verziji propisa vide kao čist git diff.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "izvori"))
+from pis import latinica  # noqa: E402
+
+CLAN_RE = re.compile(r"^Član (\d+(?:lj|nj|dž|[a-zčćđšž])?)\.?$")
+DEO_RE = re.compile(r"^(Prvi|Drugi|Treći|Četvrti|Peti|Šesti|Sedmi|Osmi|Deveti|Deseti) deo$", re.I)
+GLAVA_RE = re.compile(r"^([IVXLC]+[a-z]?)\.? +([A-ZČĆŠŽĐ].*)$")
+ODELJAK_RE = re.compile(r"^(\d+)\. +(\S.*)$")
+PODODELJAK_RE = re.compile(r"^([a-zа-я])\) +(\S.*)$")
+TACKA_RE = re.compile(r"^(\d+[a-z]?)[\.\)] +\S")
+PODTACKA_RE = re.compile(r"^(?:\(\d+\)|[a-zа-я]\)) +\S")
+# „ODREDBE KOJE NISU UNETE U PREČIŠĆEN TEKST ZAKONA“: naslov celog dela
+NEUNETE_RE = re.compile(r"^ODREDBE KOJE NISU UNETE U .*PREČIŠĆEN TEKST", re.I)
+# „Zakon o izmenama …: „Službeni glasnik RS“, broj 47/2026-3“: početak samostalnih članova jednog zakona
+SAMOSTALNI_RE = re.compile(r'^(?P<naziv>(?:Zakon|Zakonik|Ustavni zakon|Akt|Uredba|Pravilnik|Odluka|Poslovnik|Uputstvo|Naredba|Statut)\b[^:]*):\s*[„"]?Službeni glasnik RS[“”"]?,?\s*(?:broj|br\.)\s*(?P<broj>\d+/\d{4})')
+# zaglavlje prečišćenog teksta: „Službeni glasnik RS“, br. 98 od 10. novembra 2006, 115 od …
+GLASNIK_RE = re.compile(r'^[„"]?Službeni glasnik RS[“”"]?,?\s*(?:br\.|broj)\s*(.*)$')
+# redakcijska napomena PIS-a umesto brisane odredbe, npr. „Brisan je raniji stav 4. (vidi član 4. Zakona - 99/2011-3)“
+NAPOMENA_RE = re.compile(r"^Brisan[aoei]? (?:je|su) .*\(vidi [^)]*\)\.?$")
+GLASNIK_BROJ_RE = re.compile(r"(\d+) od \d+\.\s*\w+ (\d{4})")
+GLASNIK_KRATKO_RE = re.compile(r"\b(\d+)/(\d{4})\b")
+END_PUNCT = (".", ",", ";", ":", "!", "?", "–", "-")
+
+
+_LAT_U_CIR = str.maketrans("ABCEHKMOPTXYacejopxy", "АВСЕНКМОРТХУасејорху")
+_CIR_RE = re.compile(r"[а-шђјљњћџА-ШЂЈЉЊЋЏ]")
+_LAT_RE = re.compile(r"[A-Za-z]")
+_RIMSKI_RE = re.compile(r"^[IVXLCХ]+[a-zа]?$")
+
+
+def popravi_mesovito_pismo(text: str) -> str:
+    """PIS ponegde u ćiriličnoj reči ima latinično slovo istog izgleda
+    („Cудска“, „OСНОВНЕ“) ili ćirilično Х u rimskom broju („ХII“). Bez ispravke
+    transliteracija daje „Cudska“ umesto „Sudska“."""
+    def rec(m: re.Match) -> str:
+        w = m.group(0)
+        if not (_CIR_RE.search(w) and _LAT_RE.search(w)) and "Х" not in w:
+            return w
+        if _RIMSKI_RE.match(w):
+            return w.replace("Х", "X").replace("а", "a")
+        return w.translate(_LAT_U_CIR) if _CIR_RE.search(w) and _LAT_RE.search(w) else w
+    return re.sub(r"\w+", rec, text)
+
+
+_VELIKO = "A-ZČĆŠŽĐ"
+_DIGRAF_RE = re.compile(rf"(?<=[{_VELIKO}])(Lj|Nj|Dž)|(Lj|Nj|Dž)(?=[{_VELIKO}])")
+
+
+def u_latinicu(text: str) -> str:
+    """Ćirilica → latinica; Љ/Њ/Џ u rečima pisanim velikim slovima daju LJ/NJ/DŽ."""
+    return _DIGRAF_RE.sub(lambda m: m.group(0).upper(), latinica(popravi_mesovito_pismo(text)))
+
+
+def is_heading_candidate(block: str) -> bool:
+    return len(block) < 200 and not block.rstrip().endswith(END_PUNCT) and "\n" not in block
+
+
+def split_glasnik(s: str) -> list[str]:
+    # „14 od 7. februara 2022“, a kao rezervu i kratak oblik „14/2022“
+    nadjeni = GLASNIK_BROJ_RE.findall(s) or GLASNIK_KRATKO_RE.findall(s)
+    return [f"{broj}/{godina}" for broj, godina in nadjeni]
+
+
+def parse(text: str) -> dict:
+    # Ulaz ima jedan pasus po liniji; normalizujemo CRLF i pismo.
+    text = u_latinicu(text.replace("\r\n", "\n").replace("\r", "\n"))
+    blocks = [b.strip() for b in re.split(r"\n\s*\n|\n", text) if b.strip()]
+    # Redakcijske napomene o brisanim odredbama nisu tekst propisa: izdvajaju se
+    # (uz broj prethodnog člana), da ne bi pomerile numeraciju stavova.
+    napomene, ostalo, poslednji = [], [], None
+    for b in blocks:
+        if CLAN_RE.match(b):
+            poslednji = CLAN_RE.match(b).group(1)
+        if NAPOMENA_RE.match(b):
+            napomene.append({"posle_clana": poslednji, "tekst": b})
+        else:
+            ostalo.append(b)
+    blocks = ostalo
+
+    # Uvod: sve pre prvog člana (proglašenje, preambula, naslov, glasnik)
+    first = next(i for i, b in enumerate(blocks) if CLAN_RE.match(b))
+    uvod_end = first
+    # naslovi neposredno ispred prvog člana pripadaju strukturi, ne uvodu
+    while uvod_end > 0 and is_heading_candidate(blocks[uvod_end - 1]) and not GLASNIK_RE.search(blocks[uvod_end - 1]):
+        uvod_end -= 1
+    uvod = blocks[:uvod_end]
+    glasnik_osnovni = None
+    for b in uvod:
+        m = GLASNIK_RE.search(b)
+        if m:
+            glasnik_osnovni = split_glasnik(m.group(1))
+
+    # Podela na segmente: osnovni tekst + "samostalni članovi" izmena
+    segments: list[tuple[dict | None, list[str]]] = []
+    cur_meta: dict | None = None
+    cur: list[str] = []
+    i = uvod_end
+    while i < len(blocks):
+        b = blocks[i]
+        if NEUNETE_RE.match(b):
+            i += 1
+            continue
+        m = SAMOSTALNI_RE.match(b)
+        if m:
+            segments.append((cur_meta, cur))
+            cur_meta = {"naslov": m.group("naziv").strip(), "sluzbeni_glasnik": [m.group("broj")]}
+            cur = []
+            i += 1
+            continue
+        cur.append(b)
+        i += 1
+    segments.append((cur_meta, cur))
+
+    clanovi = []
+    struktura = {"deo": None, "glava": None, "odeljak": None, "pododeljak": None}
+    for seg_meta, seg in segments:
+        # pronađi indekse članova
+        idx = [k for k, b in enumerate(seg) if CLAN_RE.match(b)]
+        # početak: naslovi pre prvog člana segmenta
+        pre = seg[: idx[0]] if idx else seg
+        bodies = []
+        for n, k in enumerate(idx):
+            end = idx[n + 1] if n + 1 < len(idx) else len(seg)
+            bodies.append((k, seg[k + 1 : end]))
+        pending_headings = list(pre)
+        for k, body in bodies:
+            # trailing heading kandidati na kraju tela pripadaju sledećem članu
+            j = len(body)
+            if seg_meta is None:
+                while j > 0 and is_heading_candidate(body[j - 1]):
+                    j -= 1
+                # telo člana ne sme biti prazno
+                if j == 0 and body:
+                    j = 1
+            content, trailing = body[:j], body[j:]
+            naslov = None
+            hs = pending_headings
+            if hs and seg_meta is None:
+                # poslednji naslov koji nije strukturni je naslov člana
+                if not (DEO_RE.match(hs[-1]) or GLAVA_RE.match(hs[-1]) or ODELJAK_RE.match(hs[-1])
+                        or PODODELJAK_RE.match(hs[-1]) or hs[-1].isupper()):
+                    naslov = hs[-1]
+                    hs = hs[:-1]
+                h = 0
+                while h < len(hs):
+                    x = hs[h]
+                    if DEO_RE.match(x):
+                        naziv = hs[h + 1] if h + 1 < len(hs) and hs[h + 1].isupper() else None
+                        x = x.capitalize()  # „PRVI DEO“ → „Prvi deo“
+                        struktura = {"deo": f"{x}: {naziv}" if naziv else x, "glava": None, "odeljak": None, "pododeljak": None}
+                        h += 2 if naziv else 1
+                        continue
+                    if GLAVA_RE.match(x) and x.split(maxsplit=1)[1].isupper():
+                        struktura.update(glava=x, odeljak=None, pododeljak=None)
+                    elif ODELJAK_RE.match(x):
+                        struktura.update(odeljak=x, pododeljak=None)
+                    elif PODODELJAK_RE.match(x):
+                        struktura.update(pododeljak=x)
+                    elif struktura.get("odeljak") and ODELJAK_RE.match(struktura["odeljak"]):
+                        # nenumerisana podgrupa unutar numerisanog odeljka (npr. "Visoki savet sudstva")
+                        struktura.update(pododeljak=x)
+                    else:
+                        struktura.update(odeljak=x, pododeljak=None)
+                    h += 1
+            stavovi: list[dict] = []
+            for line in content:
+                if PODTACKA_RE.match(line) and stavovi and stavovi[-1]["tacke"]:
+                    last_t = stavovi[-1]["tacke"][-1]
+                    if isinstance(last_t, str):
+                        last_t = {"tekst": last_t, "podtacke": []}
+                        stavovi[-1]["tacke"][-1] = last_t
+                    last_t["podtacke"].append(line)
+                elif TACKA_RE.match(line) and stavovi:
+                    stavovi[-1]["tacke"].append(line)
+                else:
+                    stavovi.append({"tekst": line, "tacke": []})
+            broj = CLAN_RE.match(seg[k]).group(1)
+            clan = {
+                "broj": broj,
+                "naslov": naslov,
+                **{key: val for key, val in struktura.items()},
+                "stavovi": stavovi,
+            }
+            if seg_meta is not None:
+                clan = {"broj": broj, "samostalni_clan": seg_meta, "stavovi": stavovi}
+            clanovi.append(clan)
+            pending_headings = trailing
+    return {"uvod": uvod, "sluzbeni_glasnik": glasnik_osnovni, "clanovi": clanovi,
+            "napomene_redakcije": napomene}
+
+
+def anchor_id(clan: dict, stav_idx: int) -> str:
+    """Jedinstveno HTML sidro za stav (samostalni članovi dobijaju prefiks izm-<glasnik>)."""
+    if "samostalni_clan" in clan:
+        gl = (clan["samostalni_clan"]["sluzbeni_glasnik"] or ["nepoznat"])[0].replace("/", "-")
+        return f"izm-{gl}-cl{clan['broj']}-st{stav_idx}"
+    return f"cl{clan['broj']}-st{stav_idx}"
+
+
+def to_markdown(doc: dict) -> str:
+    out = []
+    for b in doc["uvod"]:
+        out.append(b)
+        out.append("")
+    last = {}
+    for c in doc["clanovi"]:
+        if "samostalni_clan" in c:
+            sm = c["samostalni_clan"]
+            key = sm["naslov"] + str(sm["sluzbeni_glasnik"])
+            if last.get("sam") != key:
+                gl = ", ".join(sm["sluzbeni_glasnik"] or [])
+                out += [f"## Odredbe koje nisu unete u prečišćen tekst: {sm['naslov']} (\"Sl. glasnik RS\", br. {gl})", ""]
+                last = {"sam": key}
+        else:
+            for lvl, key in ((1, "deo"), (2, "glava"), (3, "odeljak"), (4, "pododeljak")):
+                if c.get(key) and c.get(key) != last.get(key):
+                    out += ["#" * (lvl + 1) + " " + c[key], ""]
+                    last[key] = c[key]
+                    for k2 in ("deo", "glava", "odeljak", "pododeljak")[lvl:]:
+                        if k2 != key:
+                            last[k2] = None if not c.get(k2) else last.get(k2)
+        title = f"Član {c['broj']}" + (f" – {c['naslov']}" if c.get("naslov") else "")
+        out += [f"###### {title}", ""]
+        for n, s in enumerate(c["stavovi"], 1):
+            out.append(f"<a id=\"{anchor_id(c, n)}\"></a>{s['tekst']}")
+            out.append("")
+            for t in s["tacke"]:
+                out.append(f"- {t['tekst'] if isinstance(t, dict) else t}")
+                if isinstance(t, dict) and t.get("podtacke"):
+                    for pt in t["podtacke"]:
+                        out.append(f"  - {pt['tekst'] if isinstance(pt, dict) else pt}")
+            if s["tacke"]:
+                out.append("")
+    return "\n".join(out).rstrip() + "\n"
+
+
+def assign_ids(doc: dict, akt: str) -> None:
+    """Stabilni identifikatori: <akt>/cl-<broj>/st-<n>/t-<m>.
+
+    Samostalni članovi zakona o izmenama dobijaju prefiks izm-<broj glasnika>.
+    """
+    for c in doc["clanovi"]:
+        if "samostalni_clan" in c:
+            gl = (c["samostalni_clan"]["sluzbeni_glasnik"] or ["nepoznat"])[0].replace("/", "-")
+            base = f"{akt}/izm-{gl}/cl-{c['broj']}"
+        else:
+            base = f"{akt}/cl-{c['broj']}"
+        c["id"] = base
+        for n, st in enumerate(c["stavovi"], 1):
+            st["id"] = f"{base}/st-{n}"
+            tacke_out = []
+            for m, t in enumerate(st["tacke"], 1):
+                if isinstance(t, dict):
+                    entry = {"id": f"{base}/st-{n}/t-{m}", "tekst": t["tekst"]}
+                    if t.get("podtacke"):
+                        entry["podtacke"] = [
+                            {"id": f"{base}/st-{n}/t-{m}/pt-{p}", "tekst": pt}
+                            for p, pt in enumerate(t["podtacke"], 1)
+                        ]
+                    tacke_out.append(entry)
+                else:
+                    tacke_out.append({"id": f"{base}/st-{n}/t-{m}", "tekst": t})
+            st["tacke"] = tacke_out
+
+
+def main() -> None:
+    src, dst = Path(sys.argv[1]), Path(sys.argv[2])
+    doc = parse(src.read_text(encoding="utf-8"))
+    meta_path = dst / "meta.json"
+    if meta_path.exists():
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        assign_ids(doc, meta["id"])
+        doc = {"akt": meta["id"], "verzija": meta["verzija"]["zakljucno_sa"], **doc}
+    dst.mkdir(parents=True, exist_ok=True)
+    (dst / "clanovi.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (dst / "tekst.md").write_text(to_markdown(doc), encoding="utf-8")
+    print(f"{src}: {len(doc['clanovi'])} članova")
+
+
+if __name__ == "__main__":
+    main()

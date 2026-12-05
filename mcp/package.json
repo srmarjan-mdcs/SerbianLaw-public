@@ -1,0 +1,33 @@
+{
+  "name": "serbianlaw-mcp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Pilot MCP servera za SerbianLaw (Cloudflare Workers + D1 + Vectorize)",
+  "license": "MIT",
+  "scripts": {
+    "indeks": "python3 skripte/izgradi_indeks.py",
+    "db:lokalno": "wrangler d1 execute serbianlaw-korpus --env lokalno --local --file build/korpus.sql -y && wrangler d1 execute serbianlaw-pristup --env lokalno --local --file sql/pristup.sql -y",
+    "dev:lokalno": "wrangler dev --env lokalno",
+    "dev": "wrangler dev",
+    "kljuc": "node skripte/novi_kljuc.mjs",
+    "test": "vitest run test/jedinicni.test.ts",
+    "tipovi": "tsc --noEmit && tsc --noEmit -p test",
+    "deploy": "wrangler deploy",
+    "test:lokalno": "bash skripte/test_lokalno.sh",
+    "vektori": "python3 skripte/vektori_lokalno.py",
+    "vektori:lazni": "python3 skripte/vektori_lokalno.py --lazni"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "@types/node": "^22.20.7",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "agents": "^0.35.0",
+    "zod": "^4.6.7"
+  }
+}

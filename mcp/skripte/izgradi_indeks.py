@@ -1,0 +1,667 @@
+#!/usr/bin/env python3
+"""Gradi indeks za MCP server iz kanonskog korpusa.
+
+Ulaz (samo fajlovi iz repozitorijuma):
+  propisi/**/meta.json, propisi/**/clanovi.json   kanonski korpus
+  registar/pis/popis.jsonl                        PIS veze (GUID → URL)
+  kolizije/kandidati.json                         heuristički kandidati (korak 1)
+  kolizije/nalazi-lean.json                       nalazi iz Lean registra (korak 2)
+  lean/**/*.lean                                  Lean reference na odredbe (statički)
+  mcp/podaci/vazenje.json                         ručno uneti datumi koje tekst ne daje
+
+Izlaz (mcp/build/, ne ide u git):
+  korpus.sql       šema + podaci za D1 baza `serbianlaw-korpus`
+  korpus.sqlite    ista baza lokalno (za merenje veličine i testove)
+  stavovi.jsonl    tekst po stavu za embedding (ulaz za skripte/vektori.py)
+  statistika.json  veličina baze, broj redova i vektora
+
+Pokretanje (iz korena repozitorijuma ili iz mcp/):
+  python3 mcp/skripte/izgradi_indeks.py
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import re
+import sqlite3
+import subprocess
+import sys
+from pathlib import Path
+
+MCP = Path(__file__).resolve().parent.parent
+ROOT = MCP.parent
+sys.path.insert(0, str(MCP / "skripte"))
+sys.path.insert(0, str(ROOT / "alati"))
+
+from normalizacija import normalizuj, u_latinicu  # noqa: E402
+try:  # posle PR #9 parser je alati/ingest.py
+    from ingest import anchor_id as sidro  # noqa: E402
+except ImportError:
+    from ingest_paragraf import anchor_id as sidro  # noqa: E402
+from proveri_reference import extract_static_refs, norm_hash  # noqa: E402
+
+BUILD = MCP / "build"
+GITHUB = "https://github.com/srmarjan-mdcs/SerbianLaw-public/blob/main/"
+EMBEDDING_DIM = 1024  # @cf/baai/bge-m3
+
+# Položaj akta u hijerarhiji (samo za sortiranje i prikaz; pravi model je
+# parcijalni poredak u lean/SerbianLaw/Osnove/Akt.lean).
+POLOZAJ = {"ustav": 1, "zakon": 3, "uredba": 4, "pravilnik": 5, "odluka": 5}
+
+
+# --------------------------------------------------------------------------- šema
+
+SEMA = """
+DROP TABLE IF EXISTS meta;
+DROP TABLE IF EXISTS akti;
+DROP TABLE IF EXISTS glasnici;
+DROP TABLE IF EXISTS odredbe;
+DROP TABLE IF EXISTS verzije;
+DROP TABLE IF EXISTS odredbe_fts;
+DROP TABLE IF EXISTS upucivanja;
+DROP TABLE IF EXISTS pojmovi;
+DROP TABLE IF EXISTS nalazi;
+DROP TABLE IF EXISTS nalazi_odredbe;
+DROP TABLE IF EXISTS lean_reference;
+
+CREATE TABLE meta (kljuc TEXT PRIMARY KEY, vrednost TEXT);
+
+CREATE TABLE akti (
+  id TEXT PRIMARY KEY,
+  naziv TEXT NOT NULL,
+  naziv_norm TEXT NOT NULL,
+  skraceno TEXT,
+  vrsta TEXT NOT NULL,
+  polozaj INTEGER NOT NULL,
+  donosilac TEXT,
+  oblast TEXT,
+  status TEXT,
+  verzija TEXT,
+  vrsta_teksta TEXT,
+  eli TEXT,
+  pis_url TEXT,
+  izvor_url TEXT,
+  preuzeto TEXT,
+  putanja TEXT
+);
+
+-- Istorija objavljivanja akta; datumi su ISO (YYYY-MM-DD), NULL = nepoznato.
+CREATE TABLE glasnici (
+  akt_id TEXT NOT NULL,
+  redosled INTEGER NOT NULL,
+  broj TEXT NOT NULL,
+  opis TEXT,
+  datum_objave TEXT,
+  stupanje_na_snagu TEXT,
+  stupanje_izvor TEXT,        -- odredba ili napomena iz koje je datum izveden
+  primena_napomena TEXT,      -- odložena primena (tekst odredbe)
+  primena_odredba TEXT,
+  PRIMARY KEY (akt_id, redosled)
+);
+
+-- Član, stav i tačka; rb je stabilan samo unutar jedne izgradnje indeksa.
+CREATE TABLE odredbe (
+  rb INTEGER PRIMARY KEY,
+  id TEXT NOT NULL UNIQUE,
+  akt_id TEXT NOT NULL,
+  clan_id TEXT NOT NULL,
+  nivo TEXT NOT NULL,          -- clan | stav | tacka
+  clan TEXT NOT NULL,
+  stav INTEGER,
+  tacka INTEGER,
+  samostalni_glasnik TEXT,     -- samostalni član zakona o izmenama
+  naslov TEXT,
+  glava TEXT,
+  tekst TEXT NOT NULL,
+  sidro TEXT,                  -- HTML sidro u tekst.md
+  vektor_id TEXT
+);
+CREATE INDEX odredbe_clan ON odredbe(clan_id);
+CREATE INDEX odredbe_akt ON odredbe(akt_id, rb);
+
+-- Verzije teksta odredbe. Pilot ima samo prečišćeni tekst zaključno sa
+-- poslednjim glasnikom; vazi_od_tacno = 0 znači „najkasnije od“.
+CREATE TABLE verzije (
+  odredba_id TEXT NOT NULL,
+  verzija TEXT NOT NULL,
+  vazi_od TEXT,
+  vazi_od_tacno INTEGER NOT NULL DEFAULT 0,
+  vazi_do TEXT,
+  tekst_hash TEXT NOT NULL,
+  tekst TEXT NOT NULL,
+  PRIMARY KEY (odredba_id, verzija)
+);
+
+-- Pretraga po stavu (tekst sa tačkama) i naslovu člana, nad normalizovanim tekstom.
+CREATE VIRTUAL TABLE odredbe_fts USING fts5(
+  tekst, naslov, content='', tokenize='unicode61 remove_diacritics 2'
+);
+
+CREATE TABLE upucivanja (
+  izvor_id TEXT NOT NULL,
+  cilj_akt TEXT,
+  cilj_clan TEXT,
+  cilj_stav INTEGER,
+  cilj_tacka INTEGER,
+  cilj_id TEXT,              -- postoji u korpusu (inače NULL)
+  izraz TEXT NOT NULL,       -- tačan izraz iz teksta
+  nacin TEXT NOT NULL        -- izricito | pretpostavljeno | spoljni
+);
+CREATE INDEX upucivanja_izvor ON upucivanja(izvor_id);
+CREATE INDEX upucivanja_cilj ON upucivanja(cilj_id);
+CREATE INDEX upucivanja_cilj_clan ON upucivanja(cilj_akt, cilj_clan);
+
+CREATE TABLE pojmovi (
+  pojam TEXT NOT NULL,
+  pojam_norm TEXT NOT NULL,
+  odredba_id TEXT NOT NULL,
+  definicija TEXT NOT NULL,
+  vrsta TEXT NOT NULL        -- skracenica (u daljem tekstu) | definicija
+);
+CREATE INDEX pojmovi_norm ON pojmovi(pojam_norm);
+
+CREATE TABLE nalazi (
+  id TEXT PRIMARY KEY,
+  izvor TEXT NOT NULL,       -- lean | heuristika
+  status TEXT NOT NULL,
+  vrsta TEXT NOT NULL,       -- vertikalni | horizontalni | unutrasnji
+  tema TEXT,
+  opis TEXT NOT NULL,
+  dokaz TEXT,
+  dokaz_url TEXT
+);
+
+CREATE TABLE nalazi_odredbe (
+  nalaz_id TEXT NOT NULL,
+  odredba_id TEXT NOT NULL,
+  uloga TEXT NOT NULL,       -- visa | niza | prva | druga | odredba
+  verzija TEXT,
+  tekst_hash TEXT,
+  tekst_hash_aktuelan INTEGER  -- 1 ako se heš poklapa sa tekstom u korpusu
+);
+CREATE INDEX nalazi_odredbe_odr ON nalazi_odredbe(odredba_id);
+
+CREATE TABLE lean_reference (
+  odredba_id TEXT NOT NULL,
+  lokacija TEXT NOT NULL,
+  url TEXT NOT NULL,
+  verzija TEXT,
+  tekst_hash TEXT,
+  tekst_hash_aktuelan INTEGER
+);
+CREATE INDEX lean_reference_odr ON lean_reference(odredba_id);
+"""
+
+# --------------------------------------------------------------------------- pomoćno
+
+
+def sql_lit(v) -> str:
+    if v is None:
+        return "NULL"
+    if isinstance(v, bool):
+        return "1" if v else "0"
+    if isinstance(v, (int, float)):
+        return str(v)
+    return "'" + str(v).replace("'", "''") + "'"
+
+
+def iso_plus(datum: str | None, dana: int) -> str | None:
+    if not datum:
+        return None
+    return (dt.date.fromisoformat(datum) + dt.timedelta(days=dana)).isoformat()
+
+
+STUPANJE_RE = re.compile(
+    r"(?:Ovaj|ovaj) (?:zakon|ustav) stupa na snagu (narednog|osmog|danom|[a-zčćšžđ]+og) ?(?:dana)?"
+)
+REDNI_DAN = {"narednog": 1, "osmog": 8, "danom": 0, "petnaestog": 15, "tridesetog": 30}
+
+
+def stupanje_iz_teksta(tekst: str, datum_objave: str | None) -> tuple[str | None, str | None]:
+    """Vraća (datum, objašnjenje) iz odredbe o stupanju na snagu."""
+    m = STUPANJE_RE.search(tekst)
+    if not m:
+        return None, None
+    rec = m.group(1)
+    if rec == "danom" and "proglašenja" in tekst:
+        return None, "danom proglašenja (datum proglašenja nije u korpusu)"
+    if rec not in REDNI_DAN:
+        return None, f"nepoznat izraz: {rec}"
+    if not datum_objave:
+        return None, f"{rec} dana od objavljivanja (datum objave nije u korpusu)"
+    return iso_plus(datum_objave, REDNI_DAN[rec]), f"{rec} dana od objavljivanja ({datum_objave})"
+
+
+def tekst_stava(st: dict) -> str:
+    return "\n".join([st["tekst"]] + [t["tekst"] for t in st["tacke"]])
+
+
+def vektor_id(odredba_id: str) -> str:
+    # Vectorize: id najviše 64 bajta.
+    if len(odredba_id.encode()) <= 64:
+        return odredba_id
+    return "h:" + hashlib.sha256(odredba_id.encode()).hexdigest()[:40]
+
+
+# --------------------------------------------------------------------------- upućivanja
+
+_BROJ = r"\d+[a-zа-ш]?"
+_LISTA = rf"{_BROJ}\.?(?:\s*(?:,|i|ili|do|-|–)\s*{_BROJ}\.?)*"
+UPUC_RE = re.compile(
+    rf"\b(?P<rec>čl\.|član(?:a|u|om|ova|ovima)?)\s+(?P<clanovi>{_LISTA})"
+    rf"(?:\s*(?:stav(?:a|u|om|ova)?|st\.)\s+(?P<stavovi>{_LISTA}))?"
+    rf"(?:\s*(?:tačk(?:a|e|i|u|om)|tač\.)\s+(?P<tacke>{_LISTA})\)?)?"
+)
+POSLE_RE = re.compile(
+    r"^\s*(?:(?P<ovaj>ovog (?:zakona|ustava))|(?P<ustav>Ustava\b)|"
+    r"(?P<spoljni>(?:Zakona|zakona|Uredbe|uredbe|Pravilnika) [^,.;]{3,80}))"
+)
+
+
+def rasiri(lista: str | None) -> list[str]:
+    if not lista:
+        return []
+    out: list[str] = []
+    delovi = re.split(r"\s*(?:,|\bi\b|\bili\b)\s*", lista.replace(".", " ").strip())
+    for d in delovi:
+        d = d.strip()
+        if not d:
+            continue
+        m = re.match(rf"^({_BROJ})\s*(?:-|–|do)\s*({_BROJ})$", d)
+        if m and m.group(1).isdigit() and m.group(2).isdigit():
+            a, b = int(m.group(1)), int(m.group(2))
+            if 0 < b - a <= 50:
+                out.extend(str(x) for x in range(a, b + 1))
+                continue
+        out.extend(x for x in re.findall(_BROJ, d))
+    return out
+
+
+def nadji_akt_po_nazivu(fraza: str, akti_norm: dict[str, str]) -> str | None:
+    f = normalizuj(fraza)
+    for akt_id, naziv in akti_norm.items():
+        # „Zakona o lokalnim izborima“ ↔ „zakon o lokalnim izborima“
+        osnova = naziv.split(" ", 1)[1] if " " in naziv else naziv
+        if osnova and osnova in f:
+            return akt_id
+    return None
+
+
+STAV_OVOG_CLANA_RE = re.compile(
+    rf"\b(?:stav(?:a|u|om|ova)?|st\.)\s+(?P<stavovi>{_LISTA})"
+    rf"(?:\s*(?:tačk(?:a|e|i|u|om)|tač\.)\s+(?P<tacke>{_LISTA})\)?)?\s*ovog člana"
+)
+
+
+def izvuci_upucivanja(izvor_id: str, akt_id: str, tekst: str, akti_norm: dict[str, str]) -> list[dict]:
+    """Upućivanja iz teksta odredbe. U samostalnom članu zakona o izmenama
+    „član N“ i „ovog zakona“ označavaju taj zakon o izmenama, ne osnovni zakon."""
+    out = []
+    clan_izvora = izvor_id.split("/st-")[0]
+    izmena = re.match(r"^(?P<akt>[^/]+)/(?P<izm>izm-\d+-\d+)/", izvor_id)
+    for m in STAV_OVOG_CLANA_RE.finditer(tekst):
+        stavovi = [int(x) for x in rasiri(m.group("stavovi")) if x.isdigit()]
+        tacke = [int(x) for x in rasiri(m.group("tacke")) if x.isdigit()]
+        for st in stavovi:
+            for t in (tacke or [None]):
+                out.append({"izvor_id": izvor_id, "cilj_akt": akt_id, "cilj_clan": clan_izvora.rsplit("/cl-", 1)[1],
+                            "cilj_stav": st, "cilj_tacka": t, "izraz": m.group(0).strip(), "nacin": "izricito",
+                            "_clan_prefiks": clan_izvora.rsplit("/cl-", 1)[0]})
+    for m in UPUC_RE.finditer(tekst):
+        posle = tekst[m.end(): m.end() + 120]
+        pm = POSLE_RE.match(posle)
+        cilj_akt, nacin = akt_id, "pretpostavljeno"
+        izraz = m.group(0).strip()
+        if pm:
+            if pm.group("ovaj"):
+                nacin = "izricito"
+                izraz += " " + pm.group("ovaj")
+            elif pm.group("ustav"):
+                cilj_akt, nacin = "ustav-rs", "izricito"
+                izraz += " Ustava"
+            else:
+                fraza = pm.group("spoljni")
+                izraz += " " + fraza
+                cilj_akt = nadji_akt_po_nazivu(fraza, akti_norm)
+                nacin = "izricito" if cilj_akt else "spoljni"
+        clanovi = rasiri(m.group("clanovi"))
+        stavovi = [int(s) for s in rasiri(m.group("stavovi")) if s.isdigit()]
+        tacke = [int(t) for t in rasiri(m.group("tacke")) if t.isdigit()]
+        prefiks = None
+        if izmena and cilj_akt == akt_id:
+            # samostalni član: upućuje na članove zakona o izmenama
+            prefiks = f"{izmena.group('akt')}/{izmena.group('izm')}"
+        for c in clanovi:
+            for s in (stavovi or [None]):
+                for t in (tacke or [None]):
+                    out.append({
+                        "izvor_id": izvor_id, "cilj_akt": cilj_akt, "cilj_clan": c,
+                        "cilj_stav": s, "cilj_tacka": t, "izraz": izraz, "nacin": nacin,
+                        "_clan_prefiks": prefiks,
+                    })
+    return out
+
+
+# --------------------------------------------------------------------------- pojmovnik
+
+U_DALJEM_RE = re.compile(r"\(u daljem tekstu:\s*([^)]+)\)")
+DEFINICIJA_RE = re.compile(r"^\s*\d+[.)]\s*(?P<pojam>[^,;:]{2,80}?)\s+(?:jeste|je|su|jesu|označava|označavaju|podrazumeva)\s+(?P<def>.+)$")
+NASLOV_POJMOVI_RE = re.compile(r"(značenje|pojmov|izraz)", re.I)
+
+
+def izvuci_pojmove(st: dict, clan: dict) -> list[dict]:
+    out = []
+    tekst = tekst_stava(st)
+    for m in U_DALJEM_RE.finditer(tekst):
+        for pojam in re.split(r"\s*(?:,|\bodnosno\b|\bi\b)\s*", m.group(1)):
+            pojam = pojam.strip().strip("„“\"")
+            if 1 < len(pojam) <= 80:
+                # definicija: rečenica u kojoj je skraćenica uvedena
+                pocetak = tekst.rfind(".", 0, m.start()) + 1
+                kraj = tekst.find(".", m.end())
+                recenica = tekst[pocetak: kraj + 1 if kraj >= 0 else None].strip()
+                out.append({"pojam": pojam, "definicija": recenica, "vrsta": "skracenica", "odredba_id": st["id"]})
+    if clan.get("naslov") and NASLOV_POJMOVI_RE.search(clan["naslov"]):
+        for t in st["tacke"]:
+            m = DEFINICIJA_RE.match(t["tekst"])
+            if m:
+                out.append({"pojam": m.group("pojam").strip(), "definicija": t["tekst"].strip(),
+                            "vrsta": "definicija", "odredba_id": t["id"]})
+    return out
+
+
+# --------------------------------------------------------------------------- glavno
+
+
+def ucitaj_pis() -> dict[tuple[str, str], str]:
+    pis = {}
+    putanja = ROOT / "registar" / "pis" / "popis.jsonl"
+    if not putanja.exists():
+        return pis
+    for linija in putanja.open(encoding="utf-8"):
+        d = json.loads(linija)
+        pis.setdefault((normalizuj(d["vrsta"]), normalizuj(d["naziv"])), d["href"])
+    return pis
+
+
+def ref_u_id(r: dict) -> str:
+    if r.get("samostalniGlasnik"):
+        broj, god = r["samostalniGlasnik"].split("/")
+        osnova = f"{r['akt']}/izm-{broj}-{god}/cl-{r['clan']}"
+    else:
+        osnova = f"{r['akt']}/cl-{r['clan']}"
+    if r.get("stav"):
+        osnova += f"/st-{r['stav']}"
+        if r.get("tacka"):
+            osnova += f"/t-{r['tacka']}"
+    return osnova
+
+
+def git_commit() -> str | None:
+    try:
+        return subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True,
+                              check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+
+def main() -> int:
+    BUILD.mkdir(exist_ok=True)
+    vazenje_rucno = json.loads((MCP / "podaci" / "vazenje.json").read_text(encoding="utf-8"))
+    pis = ucitaj_pis()
+
+    akti: list[dict] = []
+    glasnici: list[dict] = []
+    odredbe: list[dict] = []
+    verzije: list[dict] = []
+    fts: list[tuple[int, str, str]] = []
+    pojmovi: list[dict] = []
+    stavovi_emb: list[dict] = []
+    tekst_po_id: dict[str, str] = {}
+    sirove_upuc: list[tuple[str, str, str]] = []
+
+    meta_fajlovi = sorted((ROOT / "propisi").glob("**/meta.json"))
+    metas = [json.loads(p.read_text(encoding="utf-8")) for p in meta_fajlovi]
+    akti_norm = {m["id"]: normalizuj(m["naziv"]) for m in metas}
+
+    rb = 0
+    for meta_path, meta in zip(meta_fajlovi, metas):
+        akt_id = meta["id"]
+        clanovi = json.loads((meta_path.parent / "clanovi.json").read_text(encoding="utf-8"))
+        vrsta = meta["vrsta"]
+        pis_url = pis.get((normalizuj(vrsta), normalizuj(meta["naziv"])))
+        akti.append({
+            "id": akt_id, "naziv": meta["naziv"], "naziv_norm": normalizuj(meta["naziv"]),
+            "skraceno": meta.get("skraceno"), "vrsta": vrsta, "polozaj": POLOZAJ.get(vrsta, 9),
+            "donosilac": meta.get("donosilac"), "oblast": ", ".join(meta.get("oblast", [])),
+            "status": meta.get("status"), "verzija": meta["verzija"]["zakljucno_sa"],
+            "vrsta_teksta": meta["verzija"].get("vrsta_teksta"), "eli": meta.get("eli"),
+            "pis_url": pis_url, "izvor_url": meta["izvor"]["url"], "preuzeto": meta["izvor"]["preuzeto"],
+            "putanja": str(meta_path.parent.relative_to(ROOT)),
+        })
+
+        # --- glasnici i stupanje na snagu
+        osnovni = [c for c in clanovi["clanovi"] if "samostalni_clan" not in c]
+        samostalni = [c for c in clanovi["clanovi"] if "samostalni_clan" in c]
+        rucno = vazenje_rucno.get("akti", {}).get(akt_id, {})
+        for i, g in enumerate(meta["sluzbeni_glasnik"]):
+            kandidati = osnovni if i == 0 else [c for c in samostalni
+                                                if g["broj"] in c["samostalni_clan"].get("sluzbeni_glasnik", [])]
+            stupanje = izvor = primena = primena_odr = None
+            for c in kandidati:
+                for st in c["stavovi"]:
+                    if STUPANJE_RE.search(st["tekst"]):
+                        stupanje, objasnjenje = stupanje_iz_teksta(st["tekst"], g.get("datum_objave"))
+                        izvor = f"{st['id']}: {objasnjenje}"
+                        if "primenjuj" in st["tekst"] or "počinje da se primenjuje" in st["tekst"]:
+                            primena, primena_odr = st["tekst"], st["id"]
+            r = rucno.get(g["broj"], {})
+            if r.get("stupanje_na_snagu"):
+                stupanje, izvor = r["stupanje_na_snagu"], r["izvor"]
+            glasnici.append({
+                "akt_id": akt_id, "redosled": i, "broj": g["broj"], "opis": g.get("opis"),
+                "datum_objave": g.get("datum_objave") or r.get("datum_objave"),
+                "stupanje_na_snagu": stupanje, "stupanje_izvor": izvor,
+                "primena_napomena": primena, "primena_odredba": primena_odr,
+            })
+        poslednji = glasnici[-1]
+        verzija = meta["verzija"]["zakljucno_sa"]
+        vazi_od = poslednji["stupanje_na_snagu"] if poslednji["broj"] == verzija else None
+
+        # --- odredbe
+        for c in clanovi["clanovi"]:
+            sam_gl = c["samostalni_clan"]["sluzbeni_glasnik"][0] if "samostalni_clan" in c else None
+            naslov = c.get("naslov") or (c["samostalni_clan"]["naslov"] if sam_gl else None)
+            clan_tekst = "\n".join(tekst_stava(st) for st in c["stavovi"])
+            rb += 1
+            odredbe.append({"rb": rb, "id": c["id"], "akt_id": akt_id, "clan_id": c["id"], "nivo": "clan",
+                            "clan": c["broj"], "stav": None, "tacka": None, "samostalni_glasnik": sam_gl,
+                            "naslov": naslov, "glava": c.get("glava"), "tekst": clan_tekst, "sidro": sidro(c, 1), "vektor_id": None})
+            tekst_po_id[c["id"]] = clan_tekst
+            for si, st in enumerate(c["stavovi"], 1):
+                rb += 1
+                tekst = tekst_stava(st)
+                vid = vektor_id(st["id"])
+                odredbe.append({"rb": rb, "id": st["id"], "akt_id": akt_id, "clan_id": c["id"], "nivo": "stav",
+                                "clan": c["broj"], "stav": si, "tacka": None, "samostalni_glasnik": sam_gl,
+                                "naslov": naslov, "glava": c.get("glava"), "tekst": tekst, "sidro": sidro(c, si), "vektor_id": vid})
+                tekst_po_id[st["id"]] = tekst
+                fts.append((rb, normalizuj(tekst), normalizuj(naslov or "")))
+                verzije.append({"odredba_id": st["id"], "verzija": verzija, "vazi_od": vazi_od,
+                                "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(tekst), "tekst": tekst})
+                pojmovi.extend(izvuci_pojmove(st, c))
+                sirove_upuc.append((st["id"], akt_id, st["tekst"]))
+                naziv_akta = meta["naziv"]
+                oznaka = f"član {c['broj']}" + (f" ({naslov})" if naslov and not sam_gl else "")
+                if sam_gl:
+                    oznaka = f"samostalni član {c['broj']} izmena {sam_gl}"
+                stavovi_emb.append({"id": vid, "odredba_id": st["id"], "akt": akt_id, "clan": c["broj"],
+                                    "tekst": f"{naziv_akta}, {oznaka}, stav {si}: {tekst}"})
+                for ti, t in enumerate(st["tacke"], 1):
+                    rb += 1
+                    odredbe.append({"rb": rb, "id": t["id"], "akt_id": akt_id, "clan_id": c["id"], "nivo": "tacka",
+                                    "clan": c["broj"], "stav": si, "tacka": ti, "samostalni_glasnik": sam_gl,
+                                    "naslov": naslov, "glava": c.get("glava"), "tekst": t["tekst"], "sidro": sidro(c, si), "vektor_id": None})
+                    tekst_po_id[t["id"]] = t["tekst"]
+                    verzije.append({"odredba_id": t["id"], "verzija": verzija, "vazi_od": vazi_od,
+                                    "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(t["tekst"]),
+                                    "tekst": t["tekst"]})
+                    sirove_upuc.append((t["id"], akt_id, t["tekst"]))
+
+    ids = set(tekst_po_id)
+    for p in pojmovi:
+        p["pojam_norm"] = normalizuj(p["pojam"])
+
+    # --- upućivanja
+    upucivanja = []
+    for izvor_id, akt_id, tekst in sirove_upuc:
+        for u in izvuci_upucivanja(izvor_id, akt_id, tekst, akti_norm):
+            cid = None
+            prefiks = u.pop("_clan_prefiks", None)
+            if u["cilj_akt"]:
+                kand = f"{prefiks or u['cilj_akt']}/cl-{u['cilj_clan']}"
+                if u["cilj_stav"]:
+                    kand += f"/st-{u['cilj_stav']}"
+                    if u["cilj_tacka"]:
+                        kand += f"/t-{u['cilj_tacka']}"
+                cid = kand if kand in ids else None
+            u["cilj_id"] = cid
+            upucivanja.append(u)
+
+    # --- Lean reference (statički, bez potrebe za instaliranim Lean-om)
+    lean_ref = []
+    for r in extract_static_refs():
+        oid = ref_u_id(r)
+        if oid not in ids:
+            continue
+        fajl, linija = r["ime"].rsplit(":", 1)
+        lean_ref.append({
+            "odredba_id": oid, "lokacija": r["ime"], "url": f"{GITHUB}{fajl}#L{linija}",
+            "verzija": r["verzija"], "tekst_hash": r.get("tekstHash"),
+            "tekst_hash_aktuelan": None if not r.get("tekstHash") else int(norm_hash(tekst_po_id[oid]) == r["tekstHash"]),
+        })
+
+    # --- nalazi: Lean registar + heuristički kandidati
+    nalazi, nalazi_odr = [], []
+    lean_nalazi = json.loads((ROOT / "kolizije" / "nalazi-lean.json").read_text(encoding="utf-8"))["nalazi"]
+    for n in lean_nalazi:
+        p = n["predmet"]
+        nalazi.append({"id": n["id"], "izvor": "lean", "status": n["status"], "vrsta": p["vrsta"], "tema": None,
+                       "opis": n["opis"], "dokaz": n["dokaz"],
+                       "dokaz_url": f"{GITHUB}lean/SerbianLaw/Kolizije/Pilot.lean"})
+        uloge = ([("visa", p["visa"]), ("niza", p["niza"])] if p["vrsta"] == "vertikalni" else
+                 [("prva", p["prva"]), ("druga", p["druga"])] if p["vrsta"] == "horizontalni" else
+                 [("odredba", r) for r in p["odredbe"]])
+        for uloga, r in uloge:
+            oid = ref_u_id(r)
+            aktuelan = None
+            if r.get("tekstHash") and oid in tekst_po_id:
+                aktuelan = int(norm_hash(tekst_po_id[oid]) == r["tekstHash"])
+            nalazi_odr.append({"nalaz_id": n["id"], "odredba_id": oid, "uloga": uloga, "verzija": r["verzija"],
+                               "tekst_hash": r.get("tekstHash"), "tekst_hash_aktuelan": aktuelan})
+    kandidati = json.loads((ROOT / "kolizije" / "kandidati.json").read_text(encoding="utf-8"))["kandidati"]
+    for i, k in enumerate(kandidati, 1):
+        nid = f"H-{i:04d}"
+        a, b = ("visa", "niza") if k["odnos"] == "vertikalni" else ("prva", "druga")
+        prvi, drugi = k.get("visa") or k.get("prva"), k.get("niza") or k.get("druga")
+        nalazi.append({"id": nid, "izvor": "heuristika", "status": "kandidat", "vrsta": k["odnos"],
+                       "tema": k["tema"],
+                       "opis": f"{k['razlog']}: {', '.join(map(str, prvi.get('vrednosti', [])))} ↔ "
+                               f"{', '.join(map(str, drugi.get('vrednosti', [])))} ({', '.join(k.get('subjekti', []))})",
+                       "dokaz": None, "dokaz_url": f"{GITHUB}alati/kandidati_kolizija.py"})
+        for uloga, x in ((a, prvi), (b, drugi)):
+            nalazi_odr.append({"nalaz_id": nid, "odredba_id": x["id"], "uloga": uloga, "verzija": x.get("verzija"),
+                               "tekst_hash": None, "tekst_hash_aktuelan": None})
+
+    # --- stanje ažurnosti (prikazuje se u svakom odgovoru servera)
+    def kljuc_gl(broj: str) -> tuple[int, int]:
+        n, god = broj.split("/")
+        return int(god), int(n)
+
+    najnoviji = max(glasnici, key=lambda g: kljuc_gl(g["broj"]))
+    meta_rows_stanje = {
+        "azurirano": max(a["preuzeto"] for a in akti),
+        "najnoviji_glasnik": najnoviji["broj"],
+        "najnoviji_glasnik_datum": najnoviji["datum_objave"],
+        "najnoviji_glasnik_akt": najnoviji["akt_id"],
+        "pracenje_glasnika": None,
+    }
+
+    # --- meta
+    meta_rows = {
+        **meta_rows_stanje,
+        "izgradjeno": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
+        "git_commit": git_commit(),
+        "embedding_model": "@cf/baai/bge-m3",
+        "embedding_dim": str(EMBEDDING_DIM),
+        "napomena": "Prečišćeni tekstovi su nezvanični; merodavan je tekst objavljen u Službenom glasniku RS.",
+    }
+
+    # --------------------------------------------------------------- SQL
+    linije = [SEMA]
+
+    def ins(tabela: str, redovi: list[dict], kolone: list[str]) -> None:
+        for i in range(0, len(redovi), 50):
+            deo = redovi[i:i + 50]
+            vrednosti = ",\n".join("(" + ",".join(sql_lit(r[k]) for k in kolone) + ")" for r in deo)
+            linije.append(f"INSERT INTO {tabela} ({','.join(kolone)}) VALUES\n{vrednosti};")
+
+    ins("meta", [{"kljuc": k, "vrednost": v} for k, v in meta_rows.items()], ["kljuc", "vrednost"])
+    ins("akti", akti, list(akti[0].keys()))
+    ins("glasnici", glasnici, list(glasnici[0].keys()))
+    ins("odredbe", odredbe, list(odredbe[0].keys()))
+    ins("verzije", verzije, list(verzije[0].keys()))
+    ins("odredbe_fts", [{"rowid": r, "tekst": t, "naslov": n} for r, t, n in fts], ["rowid", "tekst", "naslov"])
+    if upucivanja:
+        ins("upucivanja", upucivanja, ["izvor_id", "cilj_akt", "cilj_clan", "cilj_stav", "cilj_tacka", "cilj_id",
+                                       "izraz", "nacin"])
+    if pojmovi:
+        ins("pojmovi", pojmovi, ["pojam", "pojam_norm", "odredba_id", "definicija", "vrsta"])
+    ins("nalazi", nalazi, list(nalazi[0].keys()))
+    ins("nalazi_odredbe", nalazi_odr, list(nalazi_odr[0].keys()))
+    if lean_ref:
+        ins("lean_reference", lean_ref, list(lean_ref[0].keys()))
+    sql = "\n".join(linije) + "\n"
+    (BUILD / "korpus.sql").write_text(sql, encoding="utf-8")
+
+    # Lokalna SQLite kopija: provera da SQL radi + merenje veličine.
+    db_path = BUILD / "korpus.sqlite"
+    db_path.unlink(missing_ok=True)
+    con = sqlite3.connect(db_path)
+    con.executescript(sql)
+    con.commit()
+    con.execute("VACUUM")
+    con.close()
+
+    with (BUILD / "stavovi.jsonl").open("w", encoding="utf-8") as f:
+        for s in stavovi_emb:
+            f.write(json.dumps(s, ensure_ascii=False) + "\n")
+
+    nerazreseno = sum(1 for u in upucivanja if not u["cilj_id"])
+    stat = {
+        "stanje": meta_rows_stanje,
+        "akata": len(akti),
+        "clanova": sum(1 for o in odredbe if o["nivo"] == "clan"),
+        "stavova": sum(1 for o in odredbe if o["nivo"] == "stav"),
+        "tacaka": sum(1 for o in odredbe if o["nivo"] == "tacka"),
+        "upucivanja": len(upucivanja),
+        "upucivanja_nerazresena": nerazreseno,
+        "pojmova": len(pojmovi),
+        "nalaza_lean": len(lean_nalazi),
+        "nalaza_heuristika": len(kandidati),
+        "lean_referenci": len(lean_ref),
+        "d1_bajtova": db_path.stat().st_size,
+        "sql_bajtova": len(sql.encode()),
+        "vektora": len(stavovi_emb),
+        "embedding_dim": EMBEDDING_DIM,
+        "uskladistenih_dimenzija": len(stavovi_emb) * EMBEDDING_DIM,
+        "znakova_za_embedding": sum(len(s["tekst"]) for s in stavovi_emb),
+    }
+    (BUILD / "statistika.json").write_text(json.dumps(stat, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(stat, ensure_ascii=False, indent=1))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

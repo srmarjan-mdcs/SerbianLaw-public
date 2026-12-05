@@ -1,0 +1,69 @@
+// serbianlaw-mcp: Cloudflare Worker (Workers Paid, isti nalog kao whyat).
+// Svi resursi imaju prefiks serbianlaw-; ostali Workeri na nalogu se ne diraju.
+// ID-jevi D1 baza su javni identifikatori resursa (nisu tajne); account ID i
+// API token idu u CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN (GitHub Secrets).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "serbianlaw-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": { "enabled": true },
+
+  "d1_databases": [
+    {
+      // Korpus: gradi se iz repoa (skripte/izgradi_indeks.py), može se ponovo napraviti.
+      "binding": "KORPUS",
+      "database_name": "serbianlaw-korpus",
+      "database_id": "00000000-0000-0000-0000-000000000001"
+    },
+    {
+      // API ključevi i dnevna potrošnja; ne briše se pri izgradnji indeksa.
+      "binding": "PRISTUP",
+      "database_name": "serbianlaw-pristup",
+      "database_id": "00000000-0000-0000-0000-000000000002"
+    }
+  ],
+
+  // Vektor upita: @cf/baai/bge-m3 (isti model kojim se na laptopu prave vektori stavova u D1).
+  // Vectorize nije obavezan; za poređenje dodati:
+  //   "vectorize": [{ "binding": "VEKTORI", "index_name": "serbianlaw-stavovi", "remote": true }],
+  "ai": { "binding": "AI", "remote": true },
+
+  // Kratkoročni limit (po lokaciji Cloudflare-a): 60/min po ključu, 20/min po IP bez ključa.
+  "ratelimits": [
+    { "name": "RL_KLJUC", "namespace_id": "71001", "simple": { "limit": 60, "period": 60 } },
+    { "name": "RL_IP", "namespace_id": "71002", "simple": { "limit": 20, "period": 60 } }
+  ],
+
+  "vars": {
+    // Plafon za ceo server po danu (UTC): 20.000 × 30 = 600.000/mes, oko 6%
+    // od 10 M zahteva uključenih u Workers Paid, koje deli ceo nalog.
+    "GLOBALNI_DNEVNI_LIMIT": "20000",
+    "CORS_ORIGINI": "",
+    "EMBEDDING_MODEL": "@cf/baai/bge-m3",
+    // "d1": vektori sa laptopa u D1 (bez troška Vectorize-a); "vectorize": Vectorize indeks
+    "SEMANTIKA": "d1",
+    // izmereno na zlatnom skupu (skripte/oceni_lokalno.py, bge-m3 na laptopu):
+    // semanticki 12/12 (MRR 0,61), hibrid sa težinom teksta 0,15: 11/12 (0,50), tekst 6/12 (0,38)
+    "PODRAZUMEVANI_REZIM": "semanticki",
+    "TEZINA_TEKSTA": "0.15"
+  },
+
+  // Lokalni razvoj i testovi bez Cloudflare naloga: bez Vectorize/Workers AI
+  // (pretraga radi samo tekstualno). `npm run dev:lokalno`
+  "env": {
+    "lokalno": {
+      "d1_databases": [
+        { "binding": "KORPUS", "database_name": "serbianlaw-korpus", "database_id": "00000000-0000-0000-0000-000000000001" },
+        { "binding": "PRISTUP", "database_name": "serbianlaw-pristup", "database_id": "00000000-0000-0000-0000-000000000002" }
+      ],
+      "ratelimits": [
+        { "name": "RL_KLJUC", "namespace_id": "71001", "simple": { "limit": 60, "period": 60 } },
+        { "name": "RL_IP", "namespace_id": "71002", "simple": { "limit": 20, "period": 60 } }
+      ],
+      "vars": { "GLOBALNI_DNEVNI_LIMIT": "20000", "CORS_ORIGINI": "http://localhost:4321", "SEMANTIKA": "d1", "LAZNI_EMBEDDING": "1" }
+    }
+  }
+}

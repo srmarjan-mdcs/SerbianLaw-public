@@ -1,0 +1,179 @@
+// Integracioni testovi nad pokrenutim Workerom (wrangler dev --env lokalno).
+// Pokreće ih skripte/test_lokalno.sh; bez SERBIANLAW_URL se preskaču.
+import { describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
+
+const BASE = process.env.SERBIANLAW_URL;
+const KLJUC = process.env.API_KLJUC ?? "";
+const KLJUC_MALI = process.env.API_KLJUC_MALI ?? "";
+const d = BASE ? describe : describe.skip;
+
+const api = (put: string, kljuc = KLJUC) => fetch(BASE + put, { headers: { authorization: `Bearer ${kljuc}` } });
+
+async function mcp(metod: string, params: unknown = {}) {
+  const r = await fetch(BASE + "/mcp", {
+    method: "POST",
+    headers: { authorization: `Bearer ${KLJUC}`, "content-type": "application/json", accept: "application/json, text/event-stream" },
+    body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: metod, params }),
+  });
+  expect(r.status).toBe(200);
+  const t = await r.text();
+  const linija = t.split("\n").find((l) => l.startsWith("data: "));
+  return JSON.parse(linija ? linija.slice(6) : t);
+}
+
+async function alat(ime: string, args: Record<string, unknown>) {
+  const r = await mcp("tools/call", { name: ime, arguments: args });
+  return { isError: !!r.result.isError, ...JSON.parse(r.result.content[0].text) };
+}
+
+d("pristup", () => {
+  it("bez ključa: 401", async () => expect((await fetch(BASE + "/api/v1/akti")).status).toBe(401));
+  it("pogrešan ključ: 401", async () => expect((await api("/api/v1/akti", "slk_pogresan")).status).toBe(401));
+  it("početna strana je javna i nosi stanje baze", async () => {
+    const j = await (await fetch(BASE + "/")).json() as any;
+    expect(j.stanje_baze.najnoviji_glasnik).toMatch(/^\d+\/\d{4}$/);
+  });
+  it("dnevna kvota ključa", async () => {
+    const statusi = [];
+    for (let i = 0; i < 4; i++) statusi.push((await api("/api/v1/stanje", KLJUC_MALI)).status);
+    expect(statusi).toEqual([200, 200, 200, 429]); // limit 3
+  });
+});
+
+d("CORS (origin sajta iz CORS_ORIGINI)", () => {
+  const origin = "http://localhost:4321";
+  it("preflight za /mcp bez ključa", async () => {
+    const r = await fetch(BASE + "/mcp", { method: "OPTIONS", headers: { origin, "access-control-request-method": "POST" } });
+    expect(r.status).toBe(204);
+    expect(r.headers.get("access-control-allow-methods")).toContain("POST");
+  });
+  it("API izlaže zaglavlja stanja baze", async () => {
+    const r = await fetch(BASE + "/api/v1/stanje", { headers: { origin, authorization: `Bearer ${KLJUC}` } });
+    expect(r.headers.get("access-control-allow-origin")).toBe(origin);
+    expect(r.headers.get("access-control-expose-headers")).toContain("x-baza-glasnik");
+  });
+  it("MCP odgovor nosi CORS zaglavlja", async () => {
+    const r = await fetch(BASE + "/mcp", {
+      method: "POST",
+      headers: { origin, authorization: `Bearer ${KLJUC}`, "content-type": "application/json", accept: "application/json, text/event-stream" },
+      body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/list", params: {} }),
+    });
+    expect(r.status).toBe(200);
+    expect(r.headers.get("access-control-allow-origin")).toBe(origin);
+  });
+  it("tuđi origin ne dobija CORS", async () => {
+    const r = await fetch(BASE + "/", { headers: { origin: "https://primer.example" } });
+    expect(r.headers.get("access-control-allow-origin")).toBeNull();
+  });
+});
+
+d("MCP", () => {
+  it("lista alata", async () => {
+    const r = await mcp("tools/list");
+    const imena = r.result.tools.map((t: any) => t.name);
+    for (const a of ["stanje_baze", "pretrazi", "procitaj_odredbu", "istorija", "upucivanja", "vazi_li", "kolizije", "proveri_formalno", "pojmovnik"])
+      expect(imena).toContain(a);
+  });
+  it("pretraga ćirilicom nalazi Ustav čl. 52", async () => {
+    const r = await alat("pretrazi", { upit: "право да бира и буде биран", rezim: "tekst", limit: 10 });
+    expect(r.stanje_baze.azurirano).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    expect(r.rezultati.map((x: any) => x.citat.id)).toContain("ustav-rs/cl-52/st-1");
+  });
+  it("pretraga bez dijakritika", async () => {
+    const r = await alat("pretrazi", { upit: "rok za raspisivanje izbora", akt: "zinp" });
+    expect(r.rezultati.length).toBeGreaterThan(0);
+    expect(r.rezultati.every((x: any) => x.citat.akt === "zinp")).toBe(true);
+  });
+  it("procitaj_odredbu po nazivu akta", async () => {
+    const r = await alat("procitaj_odredbu", { akt: "Zakon o izboru narodnih poslanika", clan: "60", stav: 2 });
+    expect(r.tekst).toContain("45");
+    expect(r.citat.oznaka).toBe("Zakon o izboru narodnih poslanika, član 60. stav 2.");
+    expect(r.citat.glasnik).toContain("14/2022");
+  });
+  it("pre stupanja na snagu tekst se ne vraća", async () => {
+    const r = await alat("procitaj_odredbu", { id: "zli/cl-3/st-1", datum: "2020-01-01" });
+    expect(r.vazenje.status).toBe("akt_nije_bio_na_snazi");
+    expect(r.tekst).toBeNull();
+  });
+  it("vazi_li: Ustav na danas", async () => {
+    const r = await alat("vazi_li", { id: "ustav-rs/cl-52/st-1" });
+    expect(r.akt).toBe("ustav-rs");
+  });
+  it("nepostojeća odredba je greška alata, ne pad servera", async () => {
+    const r = await alat("procitaj_odredbu", { id: "zinp/cl-999" });
+    expect(r.isError).toBe(true);
+    expect(r.greska).toBe("nije_pronadjeno");
+  });
+  it("upućivanja: dolazna na Ustav čl. 28", async () => {
+    const r = await alat("upucivanja", { id: "ustav-rs/cl-28", smer: "dolazna" });
+    expect(r.dolazna.some((u: any) => u.izvor.id === "ustav-rs/cl-202/st-4")).toBe(true);
+  });
+  it("kolizije: K-0006 je anomalija sa teoremom", async () => {
+    const r = await alat("kolizije", { id: "zinp/cl-140/st-2" });
+    const k = r.nalazi.find((n: any) => n.id === "K-0006");
+    expect(k.status).toBe("anomalija");
+    expect(k.dokaz).toContain("nemonotonost_manjinskog_praga");
+  });
+  it("proveri_formalno: ZINP čl. 60 st. 2", async () => {
+    const r = await alat("proveri_formalno", { id: "zinp/cl-60/st-2" });
+    expect(r.formalizovano).toBe(true);
+    expect(r.lean_reference[0].tekst_nepromenjen).toBe(true);
+    expect(r.dokazani_nalazi.map((n: any) => n.id)).toContain("K-0004");
+  });
+  it("pojmovnik", async () => {
+    const r = await alat("pojmovnik", { pojam: "локални избори" });
+    expect(r.pogoci[0].citat.id).toBe("zli/cl-2/st-2");
+  });
+  it("istorija ZLI", async () => {
+    const r = await alat("istorija", { akt: "zli" });
+    expect(r.objavljivanja.map((o: any) => o.glasnik)).toEqual(["14/2022", "35/2024", "47/2026"]);
+  });
+});
+
+d("semantička pretraga iz D1 (test vektori)", () => {
+  // test vektori: upit identičan tekstu stava daje isti vektor, pa mora biti prvi
+  // čita se tek u testu: describe.skip i dalje izvršava telo pri prikupljanju
+  const stav = (id: string) => readFileSync(new URL("../build/stavovi.jsonl", import.meta.url), "utf8")
+    .trim().split("\n").map((l) => JSON.parse(l)).find((x: any) => x.odredba_id === id);
+  it("tačan pogodak je prvi, izvor je d1", async () => {
+    const s = stav("zinp/cl-60/st-2");
+    const r = await alat("pretrazi", { upit: s.tekst, rezim: "semanticki", limit: 5 });
+    expect(r.semantika).toBe("d1");
+    expect(r.rezultati[0].citat.id).toBe("zinp/cl-60/st-2");
+  });
+  it("filter akta (i za akt sa manje stavova od broja kandidata)", async () => {
+    const s = stav("zinp/cl-60/st-2");
+    for (const akt of ["zli", "zipr", "zjbs"]) {
+      const r = await alat("pretrazi", { upit: s.tekst, rezim: "semanticki", akt, limit: 30 });
+      expect(r.rezultati.length, akt).toBeGreaterThan(0);
+      expect(r.rezultati.every((x: any) => x.citat.akt === akt), akt).toBe(true);
+    }
+  });
+  it("API: vektori=vectorize bez Vectorize-a daje napomenu, ne grešku", async () => {
+    const j = await (await api("/api/v1/pretraga?q=izbori&vektori=vectorize")).json() as any;
+    expect(j.napomene.join(" ")).toContain("Semantička pretraga nije dostupna");
+  });
+});
+
+d("JSON API", () => {
+  it("stanje", async () => {
+    const r = await api("/api/v1/stanje");
+    expect(r.headers.get("x-baza-glasnik")).toMatch(/\d+\/\d{4}/);
+    const j = await r.json() as any;
+    expect(j.akti.length).toBeGreaterThan(0);
+  });
+  it("odredba i 404", async () => {
+    expect((await api("/api/v1/odredba?id=ustav-rs/cl-1")).status).toBe(200);
+    expect((await api("/api/v1/odredba?id=ustav-rs/cl-9999")).status).toBe(404);
+    expect((await api("/api/v1/odredba?id=ustav-rs/cl-1&datum=juce")).status).toBe(400);
+  });
+  it("pretraga, nalazi, formalno, upućivanja, istorija, pojmovi, vazi", async () => {
+    for (const p of ["pretraga?q=birački+spisak", "nalazi?status=anomalija", "formalno?id=zinp/cl-128/st-1",
+      "upucivanja?id=zjbs/cl-22d/st-7", "istorija?akt=ustav-rs", "pojmovi?q=koalicija", "vazi?akt=zinp&datum=2027-06-01"])
+      expect((await api("/api/v1/" + p)).status, p).toBe(200);
+  });
+  it("razlika traži postojeće verzije", async () => {
+    expect((await api("/api/v1/razlika?id=zinp/cl-60/st-2&od=14/2022&do=47/2026")).status).toBe(404);
+  });
+});

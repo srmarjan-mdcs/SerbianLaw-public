@@ -1,0 +1,11 @@
+name = "SerbianLaw"
+version = "0.1.0"
+defaultTargets = ["SerbianLaw"]
+
+[[lean_lib]]
+name = "SerbianLaw"
+
+[[lean_exe]]
+name = "izvezi-reference"
+root = "IzveziReference"
+supportInterpreter = true

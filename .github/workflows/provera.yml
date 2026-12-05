@@ -1,0 +1,87 @@
+name: Provera
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  korpus:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Zlatni testovi parsera
+        run: python3 -m unittest discover -s testovi -v
+      - name: Ponovna obrada izvornih tekstova (mora dati isti rezultat)
+        run: |
+          for d in $(find propisi -name izvorni.txt -printf '%h\n' | sort); do
+            python3 alati/ingest.py "$d/izvorni.txt" "$d"
+          done
+          git diff --exit-code propisi
+      - name: Integritet korpusa (SHA-256, metapodaci, jedinstveni ID-jevi i HTML sidra)
+        run: python3 alati/proveri_korpus.py
+      - name: Determinističko generisanje kandidata kolizija
+        run: |
+          python3 alati/kandidati_kolizija.py
+          git diff --exit-code kolizije/kandidati.json
+      - name: Statička provera Lean referenci prema korpusu
+        run: python3 alati/proveri_reference.py
+
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Keširaj elan toolchain
+        uses: actions/cache@v4
+        with:
+          path: ~/.elan
+          key: ${{ runner.os }}-elan-${{ hashFiles('lean/lean-toolchain') }}
+      - name: Keširaj Lake build
+        uses: actions/cache@v4
+        with:
+          path: lean/.lake/build
+          key: ${{ runner.os }}-lake-${{ hashFiles('lean/lean-toolchain', 'lean/lake-manifest.json', 'lean/lakefile.toml') }}-${{ github.sha }}
+          restore-keys: |
+            ${{ runner.os }}-lake-${{ hashFiles('lean/lean-toolchain', 'lean/lake-manifest.json', 'lean/lakefile.toml') }}-
+      - name: Instaliraj elan (ako nije u kešu)
+        run: |
+          if [ ! -x "$HOME/.elan/bin/lake" ]; then
+            curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          fi
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: lake build
+        working-directory: lean
+        run: lake build
+      - name: Provera Lean referenci, heševa, Akti.lean i registra nalaza (kolizije/nalazi-lean.json)
+        run: python3 alati/proveri_reference.py --lean
+
+  mcp:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mcp
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: mcp/package-lock.json
+      - run: npm ci
+      - run: pip install "numpy>=1.26"
+      - name: Tipovi
+        run: npm run tipovi
+      - name: Jedinični testovi
+        run: npm test
+      - name: Indeks → lokalni D1 → wrangler dev → integracioni testovi (bez Cloudflare naloga)
+        run: npm run test:lokalno
+      - name: Procena kvota
+        run: python3 skripte/proceni_kvote.py

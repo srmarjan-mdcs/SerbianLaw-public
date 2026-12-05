@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""Vektori stavova lokalno (bge-m3 na laptopu) → D1 tabele za pretragu bez Vectorize-a.
+
+Ulaz:  mcp/build/stavovi.jsonl (iz izgradi_indeks.py)
+Izlaz: mcp/build/vektori.sql          tabele vektori, vektori_blokovi, vektori_meta (D1 serbianlaw-korpus)
+       mcp/build/vektori_f32.npy      puni float32 vektori (za ocenu i Vectorize)
+       mcp/build/vektori_kes.sqlite   keš po hešu teksta: ponovna izgradnja računa samo izmenjene stavove
+       mcp/build/vektori.ndjson       (opciono, --vectorize) za `wrangler vectorize upsert`
+
+Instalacija (jednom):  pip install -r skripte/requirements-vektori.txt
+Pokretanje:            python3 skripte/vektori_lokalno.py            (bge-m3, ~2,3 GB modela pri prvom pokretanju)
+Bez modela (testovi):  python3 skripte/vektori_lokalno.py --lazni
+
+Vektori iz BAAI/bge-m3 odgovaraju upitima koje Worker pravi istim modelom
+na Workers AI (@cf/baai/bge-m3), pa se baza puni sa laptopa bez troška.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import json
+import sqlite3
+import sys
+import time
+from pathlib import Path
+
+import numpy as np
+
+MCP = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(MCP / "skripte"))
+from vektori_zajednicko import BLOK, DIM, MODEL, Model, binarno, int8  # noqa: E402
+
+BUILD = MCP / "build"
+
+SEMA = """
+DROP TABLE IF EXISTS vektori;
+DROP TABLE IF EXISTS vektori_blokovi;
+DROP TABLE IF EXISTS vektori_meta;
+-- int8 vektor po stavu (za preračunavanje kandidata); ord = redni broj u binarnom indeksu
+CREATE TABLE vektori (ord INTEGER PRIMARY KEY, odredba_id TEXT NOT NULL, akt INTEGER NOT NULL, skala REAL NOT NULL, int8 BLOB NOT NULL);
+-- binarni vektori (128 B) u blokovima od {blok}; akti: uint16 (LE) indeks akta po vektoru
+CREATE TABLE vektori_blokovi (blok INTEGER PRIMARY KEY, od_ord INTEGER NOT NULL, broj INTEGER NOT NULL, bitovi BLOB NOT NULL, akti BLOB NOT NULL);
+CREATE TABLE vektori_meta (kljuc TEXT PRIMARY KEY, vrednost TEXT);
+""".format(blok=BLOK)
+
+
+def sql_lit(v) -> str:
+    if v is None:
+        return "NULL"
+    if isinstance(v, (bytes, bytearray, memoryview)):
+        return "X'" + bytes(v).hex() + "'"
+    if isinstance(v, (int, float, np.integer, np.floating)):
+        return repr(float(v)) if isinstance(v, (float, np.floating)) else str(int(v))
+    return "'" + str(v).replace("'", "''") + "'"
+
+
+def ins(tabela: str, kolone: list[str], redovi: list[tuple], po: int) -> list[str]:
+    out = []
+    for i in range(0, len(redovi), po):
+        vred = ",\n".join("(" + ",".join(sql_lit(x) for x in r) + ")" for r in redovi[i:i + po])
+        out.append(f"INSERT INTO {tabela} ({','.join(kolone)}) VALUES\n{vred};")
+    return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--model", default=MODEL)
+    ap.add_argument("--lazni", action="store_true", help="deterministički test vektori, bez modela")
+    ap.add_argument("--uredjaj", default=None, help="cpu | cuda | mps (podrazumevano: automatski)")
+    ap.add_argument("--serija", type=int, default=32)
+    ap.add_argument("--fp16", action="store_true", help="model u fp16 (brže na GPU-u)")
+    ap.add_argument("--vectorize", action="store_true", help="napiši i build/vektori.ndjson za Vectorize")
+    args = ap.parse_args()
+
+    stavovi = [json.loads(l) for l in (BUILD / "stavovi.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    model = Model(args.model, args.uredjaj, args.lazni, args.fp16)
+
+    # --- keš po (model, tekst)
+    kes = sqlite3.connect(BUILD / "vektori_kes.sqlite")
+    kes.execute("CREATE TABLE IF NOT EXISTS kes (h TEXT PRIMARY KEY, v BLOB NOT NULL)")
+    hesevi = [hashlib.sha256((model.ime + "\0" + s["tekst"]).encode()).hexdigest() for s in stavovi]
+    poznato = {}
+    for i in range(0, len(hesevi), 500):
+        deo = hesevi[i:i + 500]
+        for h, v in kes.execute(f"SELECT h, v FROM kes WHERE h IN ({','.join('?' * len(deo))})", deo):
+            poznato[h] = np.frombuffer(v, np.float32)
+    nova = [i for i, h in enumerate(hesevi) if h not in poznato]
+    print(f"Stavova: {len(stavovi)}, iz keša: {len(stavovi) - len(nova)}, računa se: {len(nova)} ({model.ime})", file=sys.stderr)
+
+    t0 = time.time()
+    for i in range(0, len(nova), 1024):
+        deo = nova[i:i + 1024]
+        v = model.ugradi([stavovi[j]["tekst"] for j in deo], args.serija)
+        kes.executemany("INSERT OR REPLACE INTO kes VALUES (?, ?)", [(hesevi[j], v[k].tobytes()) for k, j in enumerate(deo)])
+        kes.commit()
+        for k, j in enumerate(deo):
+            poznato[hesevi[j]] = v[k]
+    trajanje = time.time() - t0
+    kes.close()
+
+    V = np.stack([poznato[h] for h in hesevi]).astype(np.float32)
+    assert V.shape[1] == DIM, f"očekivano {DIM} dimenzija, a model daje {V.shape[1]}"
+    np.save(BUILD / "vektori_f32.npy", V)
+
+    # --- kvantizacija i SQL
+    akti = sorted({s["akt"] for s in stavovi})
+    if len(akti) > 65535:
+        raise SystemExit("akt indeks je uint16 (najviše 65.535 akata)")
+    po_aktu = {a: i for i, a in enumerate(akti)}
+    akt_idx = np.array([po_aktu[s["akt"]] for s in stavovi], "<u2")  # uint16, little-endian (Uint16Array u Workeru)
+    B = binarno(V)
+    Q, S = int8(V)
+
+    linije = [SEMA]
+    linije += ins("vektori", ["ord", "odredba_id", "akt", "skala", "int8"],
+                  [(i, s["odredba_id"], int(akt_idx[i]), float(S[i]), Q[i].tobytes()) for i, s in enumerate(stavovi)], 20)
+    blokovi = [(b, b * BLOK, min(BLOK, len(stavovi) - b * BLOK), B[b * BLOK:(b + 1) * BLOK].tobytes(),
+                akt_idx[b * BLOK:(b + 1) * BLOK].tobytes()) for b in range((len(stavovi) + BLOK - 1) // BLOK)]
+    linije += ins("vektori_blokovi", ["blok", "od_ord", "broj", "bitovi", "akti"], blokovi, 1)
+    meta = {
+        "format": "2",  # 2: akti kao uint16; mora odgovarati FORMAT u src/vektori.ts
+        "model": model.ime, "workers_ai_model": "@cf/baai/bge-m3" if not args.lazni else None,
+        "dim": str(DIM), "broj": str(len(stavovi)), "blok": str(BLOK), "akti": json.dumps(akti),
+        "izgradjeno": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
+    }
+    linije += ins("vektori_meta", ["kljuc", "vrednost"], list(meta.items()), 50)
+    sql = "\n".join(linije) + "\n"
+    (BUILD / "vektori.sql").write_text(sql, encoding="utf-8")
+
+    if args.vectorize:
+        with (BUILD / "vektori.ndjson").open("w", encoding="utf-8") as f:
+            for s, v in zip(stavovi, V):
+                f.write(json.dumps({"id": s["id"], "values": [round(float(x), 6) for x in v],
+                                    "metadata": {"akt": s["akt"], "clan": s["clan"]}}) + "\n")
+
+    stat = {
+        "model": model.ime, "vektora": len(stavovi), "izracunato_sada": len(nova),
+        "sekundi": round(trajanje, 1), "stavova_u_sekundi": round(len(nova) / trajanje, 1) if nova and trajanje else None,
+        "binarno_bajtova": int(B.nbytes), "int8_bajtova": int(Q.nbytes), "sql_bajtova": len(sql),
+    }
+    (BUILD / "vektori_statistika.json").write_text(json.dumps(stat, indent=1) + "\n")
+    print(json.dumps(stat, indent=1))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

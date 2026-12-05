@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Ceo lokalni ciklus: indeks → lokalni D1 → test ključevi → wrangler dev → testovi.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export NO_PROXY="localhost,127.0.0.1${NO_PROXY:+,$NO_PROXY}" no_proxy="localhost,127.0.0.1${no_proxy:+,$no_proxy}"
+PORT=${PORT:-8799}
+
+python3 skripte/izgradi_indeks.py > /dev/null
+python3 skripte/vektori_lokalno.py --lazni > /dev/null
+rm -rf .wrangler/state
+npx wrangler d1 execute serbianlaw-korpus --env lokalno --local --file build/korpus.sql -y > /dev/null
+npx wrangler d1 execute serbianlaw-korpus --env lokalno --local --file build/vektori.sql -y > /dev/null
+npx wrangler d1 execute serbianlaw-pristup --env lokalno --local --file sql/pristup.sql -y > /dev/null
+
+kljuc() { # id limit → ispisuje ključ, upisuje heš
+  local izlaz; izlaz=$(node skripte/novi_kljuc.mjs "$1" "$2" test)
+  local k; k=$(echo "$izlaz" | sed -n 2p | tr -d ' ')
+  local sql; sql=$(echo "$izlaz" | grep -- '--local' | sed -E 's/.*--command "(.*)"$/\1/')
+  npx wrangler d1 execute serbianlaw-pristup --env lokalno --local --command "$sql" > /dev/null
+  echo "$k"
+}
+export API_KLJUC; API_KLJUC=$(kljuc test-veliki 10000)
+export API_KLJUC_MALI; API_KLJUC_MALI=$(kljuc test-mali 3)
+
+npx wrangler dev --env lokalno --port "$PORT" > /tmp/serbianlaw-dev.log 2>&1 &
+DEV=$!
+trap 'kill $DEV 2>/dev/null || true; pkill -f "workerd serve" 2>/dev/null || true' EXIT
+for _ in $(seq 60); do curl -sf "http://localhost:$PORT/" > /dev/null && break; sleep 1; done
+
+SERBIANLAW_URL="http://localhost:$PORT" npx vitest run
+
+# Kvota ključa ne sme da troši globalni plafon: test-mali je poslao 4 zahteva
+# (3 u kvoti + 1 odbijen), pa u zbiru '*' sme biti samo 3 od njega.
+UKUPNO=$(npx wrangler d1 execute serbianlaw-pristup --env lokalno --local --json \
+  --command "SELECT (SELECT broj FROM potrosnja WHERE kljuc_id='*') - (SELECT SUM(broj) FROM potrosnja WHERE kljuc_id NOT IN ('*','test-mali')) AS mali" \
+  | python3 -c "import json,sys; print(json.load(sys.stdin)[0]['results'][0]['mali'])")
+if [ "$UKUPNO" != "3" ]; then echo "GREŠKA: globalni brojač sadrži $UKUPNO zahteva ključa test-mali (očekivano 3)"; exit 1; fi
+echo "Globalni plafon: odbijeni zahtevi preko kvote ključa se ne broje (ok)."

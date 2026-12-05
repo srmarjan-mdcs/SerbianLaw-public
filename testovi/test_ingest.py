@@ -1,0 +1,130 @@
+"""Zlatni testovi za `alati/ingest.py` i `alati/izvori/pis_tekst.py`
+(član/stav/tačka/podtačka, sidra, samostalni članovi, pismo, napomene PIS-a).
+
+Pokretanje: python3 -m unittest discover -s testovi
+"""
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+KOREN = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(KOREN / "alati"))
+sys.path.insert(0, str(KOREN / "alati" / "izvori"))
+
+import ingest as ing  # noqa: E402
+import pis_tekst  # noqa: E402
+
+# Izmišljen propis u obliku koji daje pis_tekst.py (ćirilica, pasus po liniji).
+ULAZ = """ЗАКОН
+о примеру
+"Службени гласник РС", бр. 1 од 3. јануара 2020, 2 од 5. фебруара 2021.
+I. OСНОВНЕ ОДРЕДБЕ
+Предмет
+Члан 1.
+Овај закон уређује пример.
+Члан 2.
+Орган је дужан да:
+1) води евиденцију о:
+(1) лицима,
+(2) предметима;
+2) објављује извештај.
+Брисан је ранији став 2. (види члан 1. Закона - 2/2021-3)
+Овај члан примењује се сходно.
+Члан 22љ
+Cудска заштита је обезбеђена.
+ОДРЕДБЕ КОЈЕ НИСУ УНЕТЕ У "ПРЕЧИШЋЕН ТЕКСТ" ЗАКОНА
+Закон о изменама Закона о примеру: „Службени гласник РС“, број 2/2021-3
+Члан 3.
+Овај закон ступа на снагу осмог дана од дана објављивања.
+"""
+
+
+class TestIngest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.doc = ing.parse(ULAZ.replace("\n", "\r\n"))  # CRLF se normalizuje
+        ing.assign_ids(self.doc, "primer")
+
+    def test_osnovni_glasnik(self) -> None:
+        self.assertEqual(self.doc["sluzbeni_glasnik"], ["1/2020", "2/2021"])
+
+    def test_latinica_i_struktura(self) -> None:
+        cl1 = self.doc["clanovi"][0]
+        self.assertEqual(cl1["glava"], "I. OSNOVNE ODREDBE")  # latinično O u ćirilici
+        self.assertEqual(cl1["naslov"], "Predmet")
+        self.assertEqual(cl1["stavovi"][0]["tekst"], "Ovaj zakon uređuje primer.")
+
+    def test_podtacke_pod_tackom(self) -> None:
+        cl2 = self.doc["clanovi"][1]
+        st1 = cl2["stavovi"][0]
+        self.assertEqual(st1["id"], "primer/cl-2/st-1")
+        self.assertEqual([t["id"] for t in st1["tacke"]], ["primer/cl-2/st-1/t-1", "primer/cl-2/st-1/t-2"])
+        t1 = st1["tacke"][0]
+        self.assertEqual(
+            [(p["id"], p["tekst"]) for p in t1["podtacke"]],
+            [("primer/cl-2/st-1/t-1/pt-1", "(1) licima,"), ("primer/cl-2/st-1/t-1/pt-2", "(2) predmetima;")],
+        )
+        self.assertNotIn("podtacke", st1["tacke"][1])
+        # Redakcijska napomena nije stav; rečenica posle nabrajanja je stav 2.
+        self.assertEqual(cl2["stavovi"][1]["tekst"], "Ovaj član primenjuje se shodno.")
+        self.assertEqual(len(cl2["stavovi"]), 2)
+        self.assertEqual(self.doc["napomene_redakcije"][0]["posle_clana"], "2")
+
+    def test_slovna_oznaka_clana_i_mesovito_pismo(self) -> None:
+        cl = self.doc["clanovi"][2]
+        self.assertEqual(cl["broj"], "22lj")
+        self.assertEqual(cl["stavovi"][0]["tekst"], "Sudska zaštita je obezbeđena.")
+
+    def test_jedan_glasnik_broj(self) -> None:
+        doc = ing.parse("ЗАКОН\n„Службени гласник РС“, број 14 од 7. фебруара 2022.\nЧлан 1.\nТекст.\n")
+        self.assertEqual(doc["sluzbeni_glasnik"], ["14/2022"])
+        self.assertEqual(ing.split_glasnik("14/2022 i 47/2026"), ["14/2022", "47/2026"])
+
+    def test_samostalni_clan_uredbe(self) -> None:
+        doc = ing.parse("УРЕДБА\nЧлан 1.\nТекст.\n"
+                        "Уредба о изменама Уредбе о примеру: „Службени гласник РС“, број 5/2023-1\n"
+                        "Члан 2.\nОва уредба ступа на снагу.\n")
+        self.assertEqual(doc["clanovi"][1]["samostalni_clan"]["sluzbeni_glasnik"], ["5/2023"])
+
+    def test_podtacka_bez_tacke_je_stav(self) -> None:
+        doc = ing.parse("ЗАКОН\nЧлан 1.\n(1) Ово није подтачка.\n")
+        self.assertEqual(doc["clanovi"][0]["stavovi"][0]["tekst"], "(1) Ovo nije podtačka.")
+
+    def test_sidra_jedinstvena_i_samostalni_clan(self) -> None:
+        md = ing.to_markdown(self.doc)
+        self.assertIn('<a id="cl2-st1"></a>', md)
+        self.assertIn('<a id="izm-2-2021-cl3-st1"></a>', md)
+        self.assertIn("  - (1) licima,", md)
+        cl3 = self.doc["clanovi"][3]
+        self.assertEqual(cl3["samostalni_clan"],
+                         {"naslov": "Zakon o izmenama Zakona o primeru", "sluzbeni_glasnik": ["2/2021"]})
+        self.assertEqual(cl3["id"], "primer/izm-2-2021/cl-3")
+
+    def test_velika_slova_digrafi(self) -> None:
+        self.assertEqual(ing.u_latinicu("РАСПИСИВАЊЕ ИЗБОРА"), "RASPISIVANJE IZBORA")
+        self.assertEqual(ing.u_latinicu("Љубав и ЉУБАВ"), "Ljubav i LJUBAV")
+        self.assertEqual(ing.u_latinicu("ХII. ГЛАВА"), "XII. GLAVA")
+
+
+class TestPisTekst(unittest.TestCase):
+    def test_html_u_tekst(self) -> None:
+        html = (
+            '<p><span class="redakcijskipreciscentekst">Редакцијски пречишћен текст</span></p>'
+            '<p class="bold">Састав суда.</p>'
+            '<P class="clan">Члан 1.</P>'
+            '<p class="Basic-Paragraph">Први&nbsp;став\n  текста.</p>'
+            '<p><span class="hide-change">*Службени гласник РС, број 47/2026</span></p>'
+            '<p class="Basic-Paragraph"><span class="hide-change">*Службени гласник РС, број</span> 47/2026</p>'
+            '<p> </p>'
+        )
+        self.assertEqual(pis_tekst.html_u_tekst(html), "Састав суда\nЧлан 1.\nПрви став текста.\n")
+
+    def test_inline_napomena_ne_brise_stav(self) -> None:
+        html = ('<p class="Basic-Paragraph">Прави став закона.'
+                '<span class="hide-change">*Службени гласник РС, број 47/2026</span></p>')
+        self.assertEqual(pis_tekst.html_u_tekst(html), "Прави став закона.\n")
+
+
+if __name__ == "__main__":
+    unittest.main()

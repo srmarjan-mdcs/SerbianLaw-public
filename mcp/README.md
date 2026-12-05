@@ -1,0 +1,183 @@
+# SerbianLaw MCP server (pilot)
+
+Remote MCP server i JSON API nad kanonskim korpusom iz ovog repozitorijuma.
+Radi na Cloudflare Workers (Workers Paid), sa D1 (SQLite + FTS5) za tekst,
+važenje, upućivanja, pojmovnik i nalaze, i Vectorize + Workers AI (bge-m3)
+za semantičku pretragu po stavu.
+
+Server daje **činjenice sa citatima** (akt, član, stav, tačka, „Sl. glasnik
+RS“, verzija teksta, PIS/ELI veza, sidro u `tekst.md`), ne tumači propise.
+Svaki odgovor nosi **stanje baze**: datum ažuriranja i najnoviji broj
+Službenog glasnika u korpusu.
+
+Pilot: Ustav i četiri izborna zakona (5 akata, 590 članova, 1.861 stav).
+
+## Alati (MCP) i rute (JSON API)
+
+| MCP alat | API (`GET`) | Šta vraća |
+|---|---|---|
+| `stanje_baze` | `/api/v1/stanje` | datum ažuriranja, najnoviji Sl. glasnik u korpusu, stanje po aktu |
+| `akti` | `/api/v1/akti` | spisak akata sa glasnicima i verzijom teksta |
+| `pretrazi` | `/api/v1/pretraga?q=&akt=&rezim=&limit=` | hibrid FTS5 + Vectorize (RRF), ćirilica/latinica, sa/bez dijakritika |
+| `procitaj_odredbu` | `/api/v1/odredba?id=&datum=` (ili `akt`, `clan`, `stav`, `tacka`) | tekst + citat + važenje na datum |
+| `vazi_li` | `/api/v1/vazi?id=&datum=` | na snazi / akt nije bio na snazi / tekst za datum nije u korpusu / nepoznato, sa izvorima datuma i odloženom primenom |
+| `istorija` | `/api/v1/istorija?akt=` ili `?id=` | objavljivanja, stupanje na snagu (izvedeno iz teksta, sa izvorom), verzije odredbe |
+| — | `/api/v1/razlika?id=&od=&do=` | razlika dve verzije odredbe po rečima |
+| `upucivanja` | `/api/v1/upucivanja?id=&smer=` | odlazna i dolazna upućivanja (graf) |
+| `pojmovnik` | `/api/v1/pojmovi?q=` | definicije i skraćenice („u daljem tekstu“) |
+| `kolizije` | `/api/v1/nalazi?id=&akt=&status=` | Lean nalazi (sa teoremom) i heuristički kandidati |
+| `proveri_formalno` | `/api/v1/formalno?id=` | Lean reference na odredbu, dokazani nalazi i da li je dokaz vezan za aktuelni tekst |
+
+`/` je javan i vraća stanje baze; sve ostalo traži API ključ
+(`Authorization: Bearer <ključ>` ili `X-Api-Key`). API odgovori nose i
+zaglavlja `x-baza-azurirana` i `x-baza-glasnik`.
+
+MCP klijent (npr. Claude Code):
+
+```bash
+claude mcp add --transport http serbianlaw https://serbianlaw-mcp.<nalog>.workers.dev/mcp \
+  --header "Authorization: Bearer slk_..."
+```
+
+## Struktura
+
+```
+skripte/izgradi_indeks.py   korpus + Lean nalazi → build/korpus.sql (+ korpus.sqlite, stavovi.jsonl, statistika.json)
+skripte/vektori.py          stavovi → Workers AI embedding → build/vektori.ndjson (za Vectorize)
+skripte/proceni_kvote.py    procena D1/Vectorize/Workers AI za ceo korpus prema cenovniku
+skripte/oceni_pretragu.mjs  recall@10 i MRR na zlatnom skupu upita (test/zlatni_upiti.json)
+skripte/novi_kljuc.mjs      novi API ključ (u bazu ide samo SHA-256)
+skripte/test_lokalno.sh     ceo lokalni ciklus + integracioni testovi
+src/index.ts                rutiranje, CORS, /mcp i /api/v1/*
+src/mcp.ts                  MCP alati (stateless, createMcpHandler iz `agents`, bez Durable Objects)
+src/upiti.ts                zajednička logika za MCP i API
+src/pristup.ts              API ključevi, rate limit, dnevne kvote
+sql/pristup.sql             šema baze serbianlaw-pristup
+podaci/vazenje.json         datumi koje tekst ne daje sam (sa izvorom)
+```
+
+Model podataka (D1 `serbianlaw-korpus`): `akti`, `glasnici` (objava,
+stupanje na snagu, odložena primena), `odredbe` (član/stav/tačka),
+`verzije` (tekst po verziji, `vazi_od`/`vazi_do`), `odredbe_fts` (FTS5 nad
+normalizovanim tekstom), `upucivanja`, `pojmovi`, `nalazi`,
+`nalazi_odredbe`, `lean_reference`, `meta` (stanje ažurnosti).
+
+## Lokalni razvoj (bez Cloudflare naloga)
+
+```bash
+cd mcp
+npm ci
+npm run indeks           # build/korpus.sql
+npm run db:lokalno       # lokalni D1 (miniflare)
+npm run kljuc -- moj-kljuc 1000      # ispiše ključ i komandu za upis
+npm run dev:lokalno      # http://localhost:8787 (bez Vectorize/AI: pretraga samo tekstualna)
+npm run test:lokalno     # sve od nule + 20 integracionih testova
+```
+
+## Prijava, rate limit i budžet
+
+* API ključevi: `slk_…`, u bazi `serbianlaw-pristup` samo SHA-256; opoziv
+  `UPDATE kljucevi SET aktivan = 0 WHERE id = '…'`.
+* Rate limit (Workers Rate Limiting binding, bez dodatne cene): 60/min po
+  ključu, 20/min po IP-u za zahteve bez ključa ili sa pogrešnim ključem.
+* Dnevna kvota po ključu (`kljucevi.dnevni_limit`) i **globalni dnevni
+  plafon** `GLOBALNI_DNEVNI_LIMIT` = 20.000 zahteva (UTC dan). Zahtevi
+  Workera se dele sa ostalim Workerima na nalogu (whyat), a Workers Paid
+  uključuje 10 M mesečno za ceo nalog; plafon drži ovaj server na najviše
+  ~600.000 mesečno.
+* Bez tajni u repou: `CLOUDFLARE_API_TOKEN` i `CLOUDFLARE_ACCOUNT_ID` su
+  GitHub Secrets (environment `cloudflare`) ili promenljive na laptopu.
+  ID-jevi D1 baza u `wrangler.jsonc` su javni identifikatori resursa.
+
+## Merenje i kvote (Workers Paid, cene od 5. 12. 2026)
+
+`python3 skripte/proceni_kvote.py` (izmereno na pilotu, ekstrapolacija za ceo korpus):
+
+| Scenario | Stavova | D1 | Vectorize iznad kvote / mes |
+|---|---|---|---|
+| Pilot (izmereno) | 1.861 | 2,7 MB | $0 (1,9 M uskladištenih dim., ~33 M upitnih uz 30.000 upita) |
+| Svi zakoni (~1.865) | ~560.000 | ~0,8 GB | po stavu bge-m3: **$5,82**; po članu bge-m3: $1,71; po članu 768 dim.: $1,16 |
+| Ceo registar PIS (20.120 akata) | ~1,5 M | ~2,2 GB | po stavu: $15,63; po članu bge-m3: $4,82; po članu 768 dim.: $3,49 |
+
+* **D1** staje u uključenih 5 GB u svim scenarijima (najveća baza 10 GB).
+* **Vectorize** je usko grlo: uključeno je 10 M uskladištenih i 50 M upitnih
+  dimenzija mesečno, a upitne dimenzije se računaju kao *(upiti + svi
+  uskladišteni vektori) × dimenzija*, pa ceo indeks „košta“ jednom mesečno
+  čim se pretražuje. Sa 1024 dimenzije u kvotu staje ~9.700 vektora.
+* **Workers AI**: embedding svih zakona ~50.000 neurona jednokratno (~$0,44),
+  pretraga ~1 neuron po upitu (10.000 dnevno je besplatno).
+
+## Vektori sa laptopa (semantička pretraga bez Vectorize-a)
+
+Podrazumevano (`SEMANTIKA = "d1"`) semantička pretraga ne koristi Vectorize.
+Vektori stavova se prave lokalno istim modelom koji Worker koristi za upit
+(BAAI/bge-m3 = `@cf/baai/bge-m3`), kvantizuju se i upisuju u D1:
+
+* `vektori_blokovi`: binarni vektori (1 bit po dimenziji, 128 B), Worker ih
+  jednom učita u memoriju i pretražuje Hamming rastojanjem;
+* `vektori`: int8 vektori (1 KB) iz kojih se preračunava ~300 kandidata.
+
+```bash
+cd mcp
+pip install -r skripte/requirements-vektori.txt   # jednom (torch + sentence-transformers)
+python3 skripte/izgradi_indeks.py
+python3 skripte/vektori_lokalno.py                # keš po tekstu: sledeći put računa samo izmenjene stavove
+python3 skripte/oceni_lokalno.py                  # kvalitet na srpskom: tekst / tačno / kvantizovano / hibrid
+npx wrangler d1 execute serbianlaw-korpus --remote --file build/vektori.sql   # punjenje produkcije
+```
+
+`korpus.sql` ne briše tabele vektora, pa izgradnja korpusa ne briše vektore;
+novi ili izmenjeni stavovi postaju semantički pretraživi posle sledećeg
+pokretanja `vektori_lokalno.py`. Trošak: $0 mesečno (D1 i CPU u kvotama).
+Za ceo registar binarni indeks (~190 MB) treba podeliti po oblastima.
+Poređenje sa Vectorize-om: `/api/v1/pretraga?...&vektori=vectorize`.
+
+Izmereno na laptopu (Ryzen 7 4800H, GTX 1650 4 GB, bge-m3 float32, 1.849 stavova,
+12 zlatnih upita):
+
+| Režim | recall@10 | MRR |
+|---|---|---|
+| tekst (FTS5) | 6/12 | 0,38 |
+| vektori, puni float32 | 12/12 | 0,61 |
+| vektori, binarno + int8 (Worker) | 12/12 | 0,61 (99% istih rezultata kao float32) |
+| hibrid, težina teksta 1 / 0,5 / 0,3 / 0,15 | 10 / 11 / 11 / 11 od 12 | 0,46 / 0,43 / 0,43 / 0,50 |
+
+Zato je podrazumevani režim `semanticki` (`PODRAZUMEVANI_REZIM`), a hibrid
+koristi težinu teksta 0,15. Brzina: 8,5 stavova/s na GTX 1650 (pilot ~3,5 min,
+svi zakoni ~18 h jednokratno, posle toga samo izmenjeni stavovi); vektor upita
+~45 ms. `--fp16` je na GTX 1650 sporiji (4,8 stavova/s, isti rezultati) jer
+kartica nema tensor jezgra; ima smisla samo na novijim GPU-ovima.
+
+## Deploy (tek posle review-a i merge-a)
+
+Jednokratno, sa laptopa gde je `wrangler login` (ili sa tokenom):
+
+```bash
+cd mcp
+npx wrangler d1 create serbianlaw-korpus      # ID upisati u wrangler.jsonc
+npx wrangler d1 create serbianlaw-pristup     # ID upisati u wrangler.jsonc
+# samo ako se Vectorize koristi za poređenje (i otkomentarisati "vectorize" u wrangler.jsonc):
+npx wrangler vectorize create serbianlaw-stavovi --dimensions 1024 --metric cosine
+npx wrangler vectorize create-metadata-index serbianlaw-stavovi --property-name akt --type string
+```
+
+Zatim GitHub → Settings → Environments → `cloudflare` → secrets
+`CLOUDFLARE_API_TOKEN` (Workers Scripts Edit, D1 Edit, Vectorize Edit,
+Workers AI Read) i `CLOUDFLARE_ACCOUNT_ID`, pa Actions → **MCP deploy** →
+Run workflow (samo sa `main`). Prvi ključ: `npm run kljuc -- srdjan 2000` i
+komanda sa `--remote` koju skripta ispiše. Na kraju:
+`SERBIANLAW_URL=… API_KLJUC=… node skripte/oceni_pretragu.mjs` meri kvalitet
+pretrage na srpskom (tekst / semantički / hibrid).
+
+## Ograničenja pilota
+
+* Korpus ima samo prečišćeni tekst zaključno sa poslednjim glasnikom;
+  `vazi_li` zato za ranije datume kaže „tekst za datum nije u korpusu“ umesto
+  da nagađa. Istorija po odredbi dolazi sa ranijim verzijama sa PIS-a.
+* Datumi objave za 35/2024, 47/2026 i za ZJBS nisu u `meta.json`, pa ni
+  datumi stupanja na snagu tih izmena; stigne sa PIS preuzimanjem.
+* ELI oznake još nisu u korpusu (vraća se PIS veza po GUID-u iz registra).
+* Upućivanja su izvučena pravilima; nerazrešena (spoljni akti, raniji
+  članovi) su označena.
+* Kvalitet pretrage je izmeren na malom zlatnom skupu (12 upita, vidi
+  tabelu iznad); pre skaliranja skup treba proširiti upitima iz drugih oblasti.

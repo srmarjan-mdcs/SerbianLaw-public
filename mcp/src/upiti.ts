@@ -1,0 +1,763 @@
+// Zajednička logika za MCP alate i JSON API. Server vraća tekst i citate,
+// ne tumači propise.
+
+import { ftsUpit, normalizuj } from "./normalizacija";
+import { lazniVektor, normalizujVektor, pretraziVektore, vektorskiIndeks } from "./vektori";
+
+export interface KorpusEnv {
+  KORPUS: D1Database;
+  VEKTORI?: VectorizeIndex;
+  AI?: Ai;
+  /** Mora biti isti model kojim su napravljeni vektori (skripte/vektori.py --model). */
+  EMBEDDING_MODEL?: string;
+  /** Odakle semantička pretraga: "d1" (vektori sa laptopa u D1) ili "vectorize". Podrazumevano d1 ako su vektori u bazi. */
+  SEMANTIKA?: string;
+  /** Samo lokalni testovi: vektor upita bez modela (skripte/vektori_lokalno.py --lazni). */
+  LAZNI_EMBEDDING?: string;
+  /** Težina tekstualne (FTS) liste u hibridnom RRF-u; semantička ima težinu 1. */
+  TEZINA_TEKSTA?: string;
+  /** Režim pretrage kad ga upit ne navede: semanticki | hibrid | tekst. */
+  PODRAZUMEVANI_REZIM?: string;
+}
+
+export type Semantika = "d1" | "vectorize";
+
+export const EMBEDDING_MODEL = "@cf/baai/bge-m3";
+const GITHUB = "https://github.com/srmarjan-mdcs/SerbianLaw-public/blob/main/";
+
+export const NAPOMENA =
+  "Prečišćeni tekstovi su nezvanični; merodavan je tekst objavljen u Službenom glasniku RS. " +
+  "Server daje tekst i citate, ne pravno tumačenje.";
+
+export class GreskaUpita extends Error {
+  constructor(public kod: "nije_pronadjeno" | "neispravan_unos", poruka: string) {
+    super(poruka);
+  }
+}
+
+// --------------------------------------------------------------------------- tipovi redova
+
+interface AktRed {
+  id: string;
+  naziv: string;
+  vrsta: string;
+  polozaj: number;
+  donosilac: string | null;
+  status: string | null;
+  verzija: string;
+  vrsta_teksta: string | null;
+  eli: string | null;
+  pis_url: string | null;
+  izvor_url: string;
+  preuzeto: string;
+  putanja: string;
+}
+
+interface GlasnikRed {
+  akt_id: string;
+  redosled: number;
+  broj: string;
+  opis: string | null;
+  datum_objave: string | null;
+  stupanje_na_snagu: string | null;
+  stupanje_izvor: string | null;
+  primena_napomena: string | null;
+  primena_odredba: string | null;
+}
+
+interface OdredbaRed {
+  rb: number;
+  id: string;
+  akt_id: string;
+  clan_id: string;
+  nivo: "clan" | "stav" | "tacka";
+  clan: string;
+  stav: number | null;
+  tacka: number | null;
+  samostalni_glasnik: string | null;
+  naslov: string | null;
+  glava: string | null;
+  tekst: string;
+  sidro: string | null;
+  vektor_id: string | null;
+}
+
+export interface Citat {
+  id: string;
+  oznaka: string;
+  akt: string;
+  naziv_akta: string;
+  clan: string;
+  stav: number | null;
+  tacka: number | null;
+  glasnik: string;
+  verzija_teksta: string;
+  eli: string | null;
+  pis_url: string | null;
+  izvor_url: string;
+  repo_url: string;
+}
+
+// --------------------------------------------------------------------------- stanje baze
+
+export interface Stanje {
+  azurirano: string | null;
+  najnoviji_glasnik: string | null;
+  najnoviji_glasnik_datum: string | null;
+  opis: string;
+}
+
+// Keš po izolatu sa kratkim TTL-om: posle ažuriranja samo podataka (bez
+// novog deploy-a Workera) topli izolati vide novo stanje najkasnije za 5 min.
+export const KES_TTL_MS = 5 * 60_000;
+
+function kesiraj<T>(kes: WeakMap<D1Database, { do: number; vrednost: Promise<T> }>, db: D1Database, ucitaj: () => Promise<T>): Promise<T> {
+  const sada = Date.now();
+  const s = kes.get(db);
+  if (s && s.do > sada) return s.vrednost;
+  const vrednost = ucitaj();
+  kes.set(db, { do: sada + KES_TTL_MS, vrednost });
+  vrednost.catch(() => kes.delete(db));
+  return vrednost;
+}
+
+const kesStanja = new WeakMap<D1Database, { do: number; vrednost: Promise<Record<string, string | null>> }>();
+
+function metaBaze(db: D1Database): Promise<Record<string, string | null>> {
+  return kesiraj(kesStanja, db, () =>
+    db.prepare("SELECT kljuc, vrednost FROM meta").all<{ kljuc: string; vrednost: string | null }>()
+      .then((r) => Object.fromEntries(r.results.map((x) => [x.kljuc, x.vrednost]))));
+}
+
+/** Kratko stanje ažurnosti koje ide uz svaki odgovor. */
+export async function stanje(db: D1Database): Promise<Stanje> {
+  const m = await metaBaze(db);
+  return {
+    azurirano: m.azurirano ?? null,
+    najnoviji_glasnik: m.najnoviji_glasnik ?? null,
+    najnoviji_glasnik_datum: m.najnoviji_glasnik_datum ?? null,
+    opis: `Baza ažurirana ${m.azurirano ?? "?"}; najnoviji „Sl. glasnik RS“ u korpusu: br. ${m.najnoviji_glasnik ?? "?"}` +
+      (m.najnoviji_glasnik_datum ? ` (${m.najnoviji_glasnik_datum})` : "") +
+      ". Izmene objavljene posle toga nisu uključene.",
+  };
+}
+
+/** Detaljno stanje baze (alat stanje_baze, /api/v1/stanje). */
+export async function stanjeBaze(env: KorpusEnv) {
+  const db = env.KORPUS;
+  const m = await metaBaze(db);
+  const { akti, glasnici } = await aktiIGlasnici(db);
+  return {
+    ...(await stanje(db)),
+    izgradjeno: m.izgradjeno ?? null,
+    git_commit: m.git_commit ?? null,
+    pracenje_glasnika: m.pracenje_glasnika ?? null,
+    pracenje_napomena: m.pracenje_glasnika
+      ? `Službeni glasnik je pregledan zaključno sa br. ${m.pracenje_glasnika}.`
+      : "Automatsko praćenje svakog broja Službenog glasnika još nije uključeno; ažurnost je data po aktu (datum preuzimanja i poslednji glasnik akta).",
+    akti: [...akti.values()].map((a) => {
+      const g = glasnici.get(a.id) ?? [];
+      return {
+        id: a.id,
+        naziv: a.naziv,
+        tekst_zakljucno_sa_glasnikom: a.verzija,
+        datum_objave_tog_glasnika: g.find((x) => x.broj === a.verzija)?.datum_objave ?? null,
+        preuzeto: a.preuzeto,
+        izvor: a.izvor_url,
+      };
+    }),
+    embedding_model: m.embedding_model ?? null,
+    napomena: NAPOMENA,
+  };
+}
+
+// --------------------------------------------------------------------------- keš akata
+
+type AktiIGlasnici = { akti: Map<string, AktRed>; glasnici: Map<string, GlasnikRed[]> };
+const kesAkata = new WeakMap<D1Database, { do: number; vrednost: Promise<AktiIGlasnici> }>();
+
+function aktiIGlasnici(db: D1Database): Promise<AktiIGlasnici> {
+  return kesiraj(kesAkata, db, async () => {
+      const [a, g] = await db.batch([
+        db.prepare("SELECT * FROM akti ORDER BY polozaj, id"),
+        db.prepare("SELECT * FROM glasnici ORDER BY akt_id, redosled"),
+      ]);
+      const akti = new Map((a.results as unknown as AktRed[]).map((r) => [r.id, r]));
+      const glasnici = new Map<string, GlasnikRed[]>();
+      for (const r of g.results as unknown as GlasnikRed[]) {
+        if (!glasnici.has(r.akt_id)) glasnici.set(r.akt_id, []);
+        glasnici.get(r.akt_id)!.push(r);
+      }
+      return { akti, glasnici };
+  });
+}
+
+// --------------------------------------------------------------------------- citati
+
+function glasnikOznaka(gl: GlasnikRed[]): string {
+  const brojevi = gl.map((g) => g.broj);
+  if (brojevi.length === 0) return "";
+  const lista = brojevi.length === 1 ? brojevi[0] : `${brojevi.slice(0, -1).join(", ")} i ${brojevi.at(-1)}`;
+  return `„Sl. glasnik RS“, br. ${lista}`;
+}
+
+function oznakaOdredbe(akt: AktRed, o: Pick<OdredbaRed, "clan" | "stav" | "tacka" | "samostalni_glasnik">): string {
+  let s = o.samostalni_glasnik
+    ? `${akt.naziv}, samostalni član ${o.clan}. zakona o izmenama („Sl. glasnik RS“, br. ${o.samostalni_glasnik})`
+    : `${akt.naziv}, član ${o.clan}.`;
+  if (o.stav) s += ` stav ${o.stav}.`;
+  if (o.tacka) s += ` tačka ${o.tacka})`;
+  return s;
+}
+
+async function citat(db: D1Database, o: OdredbaRed): Promise<Citat> {
+  const { akti, glasnici } = await aktiIGlasnici(db);
+  const akt = akti.get(o.akt_id)!;
+  return {
+    id: o.id,
+    oznaka: oznakaOdredbe(akt, o),
+    akt: akt.id,
+    naziv_akta: akt.naziv,
+    clan: o.clan,
+    stav: o.stav,
+    tacka: o.tacka,
+    glasnik: glasnikOznaka(glasnici.get(akt.id) ?? []),
+    verzija_teksta: `${akt.vrsta_teksta ?? "tekst"} zaključno sa br. ${akt.verzija}`,
+    eli: akt.eli,
+    pis_url: akt.pis_url,
+    izvor_url: akt.izvor_url,
+    repo_url: `${GITHUB}${akt.putanja}/tekst.md${o.sidro ? "#" + o.sidro : ""}`,
+  };
+}
+
+// --------------------------------------------------------------------------- razrešavanje odredbe
+
+export interface AdresaOdredbe {
+  id?: string;
+  akt?: string;
+  clan?: string;
+  stav?: number;
+  tacka?: number;
+}
+
+export async function nadjiAkt(db: D1Database, upit: string): Promise<AktRed> {
+  const { akti } = await aktiIGlasnici(db);
+  const direktno = akti.get(upit.trim().toLowerCase());
+  if (direktno) return direktno;
+  const n = normalizuj(upit);
+  const kandidati = [...akti.values()].filter((a) => {
+    const naziv = normalizuj(a.naziv);
+    return naziv === n || naziv.includes(n) || (n === "ustav" && a.vrsta === "ustav");
+  });
+  if (kandidati.length === 1) return kandidati[0];
+  if (kandidati.length > 1) {
+    const tacno = kandidati.find((a) => normalizuj(a.naziv) === n);
+    if (tacno) return tacno;
+    throw new GreskaUpita("neispravan_unos", `Više akata odgovara nazivu „${upit}“: ${kandidati.map((a) => a.id).join(", ")}`);
+  }
+  throw new GreskaUpita("nije_pronadjeno", `Akt „${upit}“ nije u korpusu. Dostupni: ${[...akti.keys()].join(", ")}`);
+}
+
+export async function odrediId(db: D1Database, a: AdresaOdredbe): Promise<string> {
+  if (a.id) return a.id.trim();
+  if (!a.akt || !a.clan) throw new GreskaUpita("neispravan_unos", "Navedite `id` (npr. zinp/cl-60/st-2) ili `akt` i `clan`.");
+  const akt = await nadjiAkt(db, a.akt);
+  let id = `${akt.id}/cl-${a.clan.replace(/\.$/, "").trim()}`;
+  if (a.stav) id += `/st-${a.stav}`;
+  if (a.stav && a.tacka) id += `/t-${a.tacka}`;
+  return id;
+}
+
+async function odredba(db: D1Database, id: string): Promise<OdredbaRed> {
+  const r = await db.prepare("SELECT * FROM odredbe WHERE id = ?").bind(id).first<OdredbaRed>();
+  if (!r) throw new GreskaUpita("nije_pronadjeno", `Odredba ${id} nije u korpusu.`);
+  return r;
+}
+
+// --------------------------------------------------------------------------- važenje
+
+export interface Vazenje {
+  datum: string;
+  status: "na_snazi" | "akt_nije_bio_na_snazi" | "tekst_za_datum_nije_u_korpusu" | "nepoznato";
+  tekst_iz_korpusa_vazi: boolean | null;
+  obrazlozenje: string;
+  stupanje_na_snagu: { glasnik: string; datum: string | null; izvor: string | null }[];
+  odlozena_primena: { glasnik: string; odredba: string | null; tekst: string }[];
+}
+
+const ISO_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+export function danas(): string {
+  return new Date().toISOString().slice(0, 10);
+}
+
+function proveriDatum(datum: string | undefined): string {
+  const d = datum ?? danas();
+  if (!ISO_RE.test(d) || Number.isNaN(Date.parse(d))) throw new GreskaUpita("neispravan_unos", `Datum mora biti u obliku GGGG-MM-DD, a ne „${d}“.`);
+  return d;
+}
+
+async function vazenjeAkta(db: D1Database, aktId: string, datum: string): Promise<Vazenje> {
+  const { akti, glasnici } = await aktiIGlasnici(db);
+  const akt = akti.get(aktId)!;
+  const gl = glasnici.get(aktId) ?? [];
+  const prvi = gl[0];
+  const poslednji = gl.at(-1);
+  const stupanje = gl.map((g) => ({ glasnik: g.broj, datum: g.stupanje_na_snagu, izvor: g.stupanje_izvor }));
+  const odlozena = gl
+    .filter((g) => g.primena_napomena)
+    .map((g) => ({ glasnik: g.broj, odredba: g.primena_odredba, tekst: g.primena_napomena! }));
+  const osnova = { datum, stupanje_na_snagu: stupanje, odlozena_primena: odlozena };
+
+  const pocetak = prvi?.stupanje_na_snagu ?? prvi?.datum_objave ?? null;
+  if (pocetak && datum < pocetak) {
+    return {
+      ...osnova,
+      status: "akt_nije_bio_na_snazi",
+      tekst_iz_korpusa_vazi: false,
+      obrazlozenje: `${akt.naziv} (${prvi.broj}) ${prvi.stupanje_na_snagu ? "stupio je na snagu" : "objavljen je"} ${pocetak}, posle traženog datuma.`,
+    };
+  }
+  const vaziOd = poslednji?.broj === akt.verzija ? poslednji.stupanje_na_snagu : null;
+  if (vaziOd && datum >= vaziOd) {
+    const posle = datum > akt.preuzeto
+      ? ` Traženi datum je posle preuzimanja teksta (${akt.preuzeto}); kasnije izmene nisu u korpusu.`
+      : "";
+    return {
+      ...osnova,
+      status: "na_snazi",
+      tekst_iz_korpusa_vazi: true,
+      obrazlozenje: `Tekst u korpusu (zaključno sa ${akt.verzija}) važi najkasnije od ${vaziOd} (stupanje na snagu poslednje izmene).${posle}` +
+        (odlozena.length ? " Proverite i odredbe o odloženoj primeni." : ""),
+    };
+  }
+  if (vaziOd && datum < vaziOd) {
+    return {
+      ...osnova,
+      status: "tekst_za_datum_nije_u_korpusu",
+      tekst_iz_korpusa_vazi: null,
+      obrazlozenje: `Akt je bio na snazi, ali tekst u korpusu važi tek od ${vaziOd}. Ranije verzije još nisu u korpusu, pa tekst na traženi dan može biti drugačiji.`,
+    };
+  }
+  return {
+    ...osnova,
+    status: "nepoznato",
+    tekst_iz_korpusa_vazi: null,
+    obrazlozenje: `Datum stupanja na snagu poslednje izmene (${akt.verzija}) nije u korpusu, pa se ne može utvrditi da li tekst iz korpusa važi na ${datum}.`,
+  };
+}
+
+// --------------------------------------------------------------------------- alati
+
+export async function listaAkata(env: KorpusEnv) {
+  const { akti, glasnici } = await aktiIGlasnici(env.KORPUS);
+  return {
+    akti: [...akti.values()].map((a) => ({
+      id: a.id,
+      naziv: a.naziv,
+      vrsta: a.vrsta,
+      status: a.status,
+      glasnik: glasnikOznaka(glasnici.get(a.id) ?? []),
+      verzija: a.verzija,
+      pis_url: a.pis_url,
+    })),
+    napomena: NAPOMENA,
+  };
+}
+
+export interface PretragaUlaz {
+  upit: string;
+  akt?: string;
+  rezim?: "hibrid" | "tekst" | "semanticki";
+  limit?: number;
+  /** Za poređenje izvora vektora (API parametar `vektori`). */
+  semantika?: Semantika;
+}
+
+interface Pogodak {
+  odredba: OdredbaRed;
+  skor: number;
+  izvori: string[];
+}
+
+async function ftsPretraga(db: D1Database, upit: string, aktId: string | undefined, limit: number): Promise<OdredbaRed[]> {
+  const run = async (q: string) => {
+    const sql =
+      "SELECT o.* FROM odredbe_fts f JOIN odredbe o ON o.rb = f.rowid WHERE odredbe_fts MATCH ?1" +
+      (aktId ? " AND o.akt_id = ?3" : "") +
+      " ORDER BY bm25(odredbe_fts, 1.0, 1.5) LIMIT ?2";
+    const st = aktId ? db.prepare(sql).bind(q, limit, aktId) : db.prepare(sql).bind(q, limit);
+    return (await st.all<OdredbaRed>()).results;
+  };
+  const i = ftsUpit(upit, "AND");
+  if (!i) return [];
+  const rez = await run(i);
+  if (rez.length >= Math.min(3, limit)) return rez;
+  const ili = ftsUpit(upit, "OR")!;
+  const dodatno = await run(ili);
+  const vidjeno = new Set(rez.map((r) => r.id));
+  return [...rez, ...dodatno.filter((r) => !vidjeno.has(r.id))].slice(0, limit);
+}
+
+async function vektorUpita(env: KorpusEnv, upit: string): Promise<Float32Array> {
+  if (env.AI) {
+    const emb = (await env.AI.run((env.EMBEDDING_MODEL || EMBEDDING_MODEL) as any, { text: [upit] } as any)) as unknown as { data: number[][] };
+    return normalizujVektor(emb.data[0]);
+  }
+  if (env.LAZNI_EMBEDDING === "1") return lazniVektor(upit);
+  throw new Error("Workers AI nije povezan");
+}
+
+async function vektorskaPretraga(
+  env: KorpusEnv, upit: string, aktId: string | undefined, limit: number, zeljena?: Semantika,
+): Promise<{ redovi: OdredbaRed[]; semantika: Semantika }> {
+  const zeljenaSem = zeljena ?? (env.SEMANTIKA === "vectorize" ? "vectorize" : undefined);
+  const ix = zeljenaSem === "vectorize" ? null : await vektorskiIndeks(env.KORPUS);
+  const semantika: Semantika = zeljenaSem ?? (ix ? "d1" : "vectorize");
+  let ids: string[];
+  if (semantika === "d1") {
+    if (!ix) throw new Error("vektori nisu učitani u bazu (skripte/vektori_lokalno.py)");
+    // vektori stavova i vektor upita moraju biti iz istog modela
+    const modelUpita = env.AI ? env.EMBEDDING_MODEL || EMBEDDING_MODEL : env.LAZNI_EMBEDDING === "1" ? null : undefined;
+    if (modelUpita !== undefined && ix.model !== modelUpita)
+      throw new Error(`vektori u bazi su iz modela ${ix.model ?? "test (--lazni)"}, a upit iz ${modelUpita ?? "test (--lazni)"}`);
+    ids = (await pretraziVektore(env.KORPUS, ix, await vektorUpita(env, upit), Math.min(limit, 50), aktId)).map((r) => r.id);
+    if (ids.length === 0) return { redovi: [], semantika };
+    const redovi = (await env.KORPUS.prepare("SELECT * FROM odredbe WHERE id IN (SELECT value FROM json_each(?1))").bind(JSON.stringify(ids)).all<OdredbaRed>()).results;
+    const po = new Map(redovi.map((r) => [r.id, r]));
+    return { redovi: ids.map((id) => po.get(id)).filter((r): r is OdredbaRed => !!r), semantika };
+  }
+  if (!env.VEKTORI) throw new Error("Vectorize nije povezan");
+  const res = await env.VEKTORI.query(await vektorUpita(env, upit), {
+    topK: Math.min(limit, 50),
+    ...(aktId ? { filter: { akt: aktId } } : {}),
+  });
+  ids = res.matches.map((m) => m.id);
+  if (ids.length === 0) return { redovi: [], semantika };
+  const redovi = (await env.KORPUS.prepare("SELECT * FROM odredbe WHERE vektor_id IN (SELECT value FROM json_each(?1))").bind(JSON.stringify(ids)).all<OdredbaRed>()).results;
+  const po = new Map(redovi.map((r) => [r.vektor_id!, r]));
+  return { redovi: ids.map((id) => po.get(id)).filter((r): r is OdredbaRed => !!r), semantika };
+}
+
+function isecak(tekst: string, upit: string, duzina = 320): string {
+  if (tekst.length <= duzina) return tekst;
+  const reci = normalizuj(upit).split(" ").filter((r) => r.length >= 4);
+  const tn = normalizuj(tekst);
+  let poz = 0;
+  for (const r of reci) {
+    const i = tn.indexOf(r.slice(0, Math.max(4, r.length - 2)));
+    if (i >= 0) { poz = i; break; }
+  }
+  // normalizovan tekst ima približno iste pozicije (dijakritike → 1 znak, đ → 2)
+  const start = Math.max(0, Math.min(poz - 80, tekst.length - duzina));
+  return (start > 0 ? "…" : "") + tekst.slice(start, start + duzina) + (start + duzina < tekst.length ? "…" : "");
+}
+
+export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
+  const limit = Math.min(Math.max(ulaz.limit ?? 10, 1), 30);
+  // Podrazumevano semantički: na zlatnom skupu (bge-m3, laptop) vektori 12/12, MRR 0,61;
+  // hibrid sa TEZINA_TEKSTA 0,15: 11/12, MRR 0,50; samo tekst 6/12. Bez vektora pada na tekst.
+  const rezim = ulaz.rezim ?? ((env.PODRAZUMEVANI_REZIM as PretragaUlaz["rezim"]) || "semanticki");
+  const aktId = ulaz.akt ? (await nadjiAkt(env.KORPUS, ulaz.akt)).id : undefined;
+  const napomene: string[] = [];
+  const liste: [string, OdredbaRed[]][] = [];
+  let semantika: Semantika | null = null;
+
+  if (rezim !== "semanticki") liste.push(["tekst", await ftsPretraga(env.KORPUS, ulaz.upit, aktId, limit * 2)]);
+  if (rezim !== "tekst") {
+    try {
+      const v = await vektorskaPretraga(env, ulaz.upit, aktId, limit * 2, ulaz.semantika);
+      semantika = v.semantika;
+      liste.push(["semanticki", v.redovi]);
+    } catch (e) {
+      napomene.push(`Semantička pretraga nije dostupna (${(e as Error).message}); rezultati su samo iz tekstualne pretrage.`);
+      if (rezim === "semanticki") liste.push(["tekst", await ftsPretraga(env.KORPUS, ulaz.upit, aktId, limit * 2)]);
+    }
+  }
+
+  // Reciprocal Rank Fusion; tekstualna lista ima manju težinu jer na zlatnom
+  // skupu potiskuje dobre semantičke pogotke (skripte/oceni_lokalno.py).
+  const tezinaTeksta = semantika ? Number(env.TEZINA_TEKSTA ?? "0.15") : 1;
+  const sve = new Map<string, Pogodak>();
+  for (const [izvor, lista] of liste) {
+    const tezina = izvor === "tekst" ? tezinaTeksta : 1;
+    lista.forEach((o, i) => {
+      const p = sve.get(o.id) ?? { odredba: o, skor: 0, izvori: [] };
+      p.skor += tezina / (60 + i + 1);
+      if (!p.izvori.includes(izvor)) p.izvori.push(izvor);
+      sve.set(o.id, p);
+    });
+  }
+  const najbolji = [...sve.values()].sort((a, b) => b.skor - a.skor).slice(0, limit);
+  return {
+    upit: ulaz.upit,
+    rezim,
+    semantika,
+    rezultati: await Promise.all(
+      najbolji.map(async (p) => ({
+        citat: await citat(env.KORPUS, p.odredba),
+        naslov_clana: p.odredba.naslov,
+        isecak: isecak(p.odredba.tekst, ulaz.upit),
+        skor: Number(p.skor.toFixed(5)),
+        pronadjeno_preko: p.izvori,
+      })),
+    ),
+    napomene,
+    napomena: NAPOMENA,
+  };
+}
+
+export async function procitajOdredbu(env: KorpusEnv, adresa: AdresaOdredbe & { datum?: string }) {
+  const db = env.KORPUS;
+  const datum = proveriDatum(adresa.datum);
+  const id = await odrediId(db, adresa);
+  const o = await odredba(db, id);
+  const vazenje = await vazenjeAkta(db, o.akt_id, datum);
+  let delovi: unknown[] = [];
+  if (o.nivo === "clan") {
+    const stavovi = (await db.prepare("SELECT * FROM odredbe WHERE clan_id = ? AND nivo = 'stav' ORDER BY rb").bind(o.id).all<OdredbaRed>()).results;
+    delovi = stavovi.map((s) => ({ id: s.id, stav: s.stav, tekst: s.tekst }));
+  }
+  const verzija = await db.prepare("SELECT verzija, vazi_od, vazi_od_tacno, vazi_do, tekst_hash FROM verzije WHERE odredba_id = ? ORDER BY vazi_od DESC").bind(o.id).first();
+  return {
+    citat: await citat(db, o),
+    naslov_clana: o.naslov,
+    glava: o.glava,
+    tekst: vazenje.status === "akt_nije_bio_na_snazi" ? null : o.tekst,
+    stavovi: delovi.length ? delovi : undefined,
+    verzija,
+    vazenje,
+    napomena: NAPOMENA,
+  };
+}
+
+export async function vaziLi(env: KorpusEnv, adresa: AdresaOdredbe & { datum?: string }) {
+  const db = env.KORPUS;
+  const datum = proveriDatum(adresa.datum);
+  let o: OdredbaRed | null = null;
+  let aktId: string;
+  if (adresa.id || adresa.clan) {
+    o = await odredba(db, await odrediId(db, adresa));
+    aktId = o.akt_id;
+  } else if (adresa.akt) {
+    aktId = (await nadjiAkt(db, adresa.akt)).id;
+  } else {
+    throw new GreskaUpita("neispravan_unos", "Navedite odredbu (`id` ili `akt` + `clan`) ili samo `akt`.");
+  }
+  const { akti } = await aktiIGlasnici(db);
+  return {
+    akt: aktId,
+    naziv_akta: akti.get(aktId)!.naziv,
+    citat: o ? await citat(db, o) : undefined,
+    ...(await vazenjeAkta(db, aktId, datum)),
+    napomena: NAPOMENA,
+  };
+}
+
+export async function istorija(env: KorpusEnv, adresa: AdresaOdredbe) {
+  const db = env.KORPUS;
+  let aktId: string;
+  let o: OdredbaRed | null = null;
+  if (adresa.id || adresa.clan) {
+    o = await odredba(db, await odrediId(db, adresa));
+    aktId = o.akt_id;
+  } else if (adresa.akt) aktId = (await nadjiAkt(db, adresa.akt)).id;
+  else throw new GreskaUpita("neispravan_unos", "Navedite `akt` ili odredbu.");
+  const { akti, glasnici } = await aktiIGlasnici(db);
+  const verzije = o
+    ? (await db.prepare("SELECT verzija, vazi_od, vazi_od_tacno, vazi_do, tekst_hash, tekst FROM verzije WHERE odredba_id = ? ORDER BY vazi_od").bind(o.id).all()).results
+    : undefined;
+  return {
+    akt: aktId,
+    naziv_akta: akti.get(aktId)!.naziv,
+    citat: o ? await citat(db, o) : undefined,
+    objavljivanja: (glasnici.get(aktId) ?? []).map((g) => ({
+      glasnik: g.broj,
+      opis: g.opis,
+      datum_objave: g.datum_objave,
+      stupanje_na_snagu: g.stupanje_na_snagu,
+      izvor_datuma: g.stupanje_izvor,
+      odlozena_primena: g.primena_napomena ? { odredba: g.primena_odredba, tekst: g.primena_napomena } : undefined,
+    })),
+    verzije_odredbe: verzije,
+    napomene: [
+      "Korpus u pilotu sadrži samo prečišćeni tekst zaključno sa poslednjim glasnikom; istorija teksta po odredbi popunjava se kada se preuzmu ranije verzije sa PIS-a.",
+      "vazi_od_tacno = 0 znači da tekst važi najkasnije od navedenog datuma (možda i ranije, ako ga poslednja izmena nije menjala).",
+    ],
+    napomena: NAPOMENA,
+  };
+}
+
+/** Razlika dve verzije teksta po rečima (LCS). */
+export function razlikaPoRecima(a: string, b: string): { tip: "isto" | "obrisano" | "dodato"; tekst: string }[] {
+  const x = a.split(/(\s+)/).filter(Boolean);
+  const y = b.split(/(\s+)/).filter(Boolean);
+  if (x.length * y.length > 4_000_000) return [{ tip: "obrisano", tekst: a }, { tip: "dodato", tekst: b }];
+  const dp = Array.from({ length: x.length + 1 }, () => new Uint32Array(y.length + 1));
+  for (let i = x.length - 1; i >= 0; i--)
+    for (let j = y.length - 1; j >= 0; j--)
+      dp[i][j] = x[i] === y[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  const out: { tip: "isto" | "obrisano" | "dodato"; tekst: string }[] = [];
+  const dodaj = (tip: "isto" | "obrisano" | "dodato", t: string) => {
+    const zadnji = out.at(-1);
+    if (zadnji && zadnji.tip === tip) zadnji.tekst += t;
+    else out.push({ tip, tekst: t });
+  };
+  let i = 0, j = 0;
+  while (i < x.length && j < y.length) {
+    if (x[i] === y[j]) { dodaj("isto", x[i]); i++; j++; }
+    else if (dp[i + 1][j] >= dp[i][j + 1]) dodaj("obrisano", x[i++]);
+    else dodaj("dodato", y[j++]);
+  }
+  while (i < x.length) dodaj("obrisano", x[i++]);
+  while (j < y.length) dodaj("dodato", y[j++]);
+  return out;
+}
+
+export async function razlika(env: KorpusEnv, ulaz: { id: string; od: string; do: string }) {
+  const db = env.KORPUS;
+  const o = await odredba(db, ulaz.id);
+  const q = db.prepare("SELECT verzija, tekst FROM verzije WHERE odredba_id = ? AND verzija = ?");
+  const [a, b] = await Promise.all([q.bind(o.id, ulaz.od).first<{ tekst: string }>(), q.bind(o.id, ulaz.do).first<{ tekst: string }>()]);
+  if (!a || !b) {
+    const dostupne = (await db.prepare("SELECT verzija FROM verzije WHERE odredba_id = ?").bind(o.id).all<{ verzija: string }>()).results.map((r) => r.verzija);
+    throw new GreskaUpita("nije_pronadjeno", `Za ${o.id} dostupne su verzije: ${dostupne.join(", ") || "nijedna"}.`);
+  }
+  return { citat: await citat(db, o), od: ulaz.od, do: ulaz.do, razlika: razlikaPoRecima(a.tekst, b.tekst), napomena: NAPOMENA };
+}
+
+export async function upucivanja(env: KorpusEnv, adresa: AdresaOdredbe & { smer?: "odlazna" | "dolazna" | "oba" }) {
+  const db = env.KORPUS;
+  const o = await odredba(db, await odrediId(db, adresa));
+  const smer = adresa.smer ?? "oba";
+  const prefiks = o.id + "/%";
+  type U = { izvor_id: string; cilj_id: string | null; cilj_akt: string | null; cilj_clan: string; cilj_stav: number | null; cilj_tacka: number | null; izraz: string; nacin: string };
+  const odlazna = smer === "dolazna" ? [] : (await db
+    .prepare("SELECT * FROM upucivanja WHERE izvor_id = ?1 OR izvor_id LIKE ?2 LIMIT 200")
+    .bind(o.id, prefiks).all<U>()).results;
+  const [clanAkt, clanBroj] = [o.akt_id, o.clan];
+  const ceoClan = o.nivo === "clan" && !o.samostalni_glasnik;
+  const dolazna = smer === "odlazna" ? [] : (await db
+    .prepare(
+      "SELECT * FROM upucivanja WHERE cilj_id = ?1 OR cilj_id LIKE ?2" +
+      (ceoClan ? " OR (cilj_akt = ?3 AND cilj_clan = ?4 AND cilj_id IS NULL)" : "") +
+      " LIMIT 200",
+    )
+    .bind(...(ceoClan ? [o.id, prefiks, clanAkt, clanBroj] : [o.id, prefiks])).all<U>()).results;
+  const opis = async (id: string | null) => {
+    if (!id) return null;
+    const r = await db.prepare("SELECT * FROM odredbe WHERE id = ?").bind(id).first<OdredbaRed>();
+    return r ? (await citat(db, r)).oznaka : null;
+  };
+  const sredi = async (u: U) => ({
+    izvor: { id: u.izvor_id, oznaka: await opis(u.izvor_id) },
+    cilj: { id: u.cilj_id, oznaka: await opis(u.cilj_id), akt: u.cilj_akt, clan: u.cilj_clan, stav: u.cilj_stav, tacka: u.cilj_tacka },
+    izraz: u.izraz,
+    nacin: u.nacin,
+  });
+  return {
+    citat: await citat(db, o),
+    odlazna: await Promise.all(odlazna.map(sredi)),
+    dolazna: await Promise.all(dolazna.map(sredi)),
+    napomene: [
+      "Upućivanja su izvučena iz teksta pravilima (regex). nacin: izricito = akt je naveden u tekstu; pretpostavljeno = isti akt jer drugi nije naveden; spoljni = akt nije u korpusu.",
+    ],
+    napomena: NAPOMENA,
+  };
+}
+
+export async function pojmovnik(env: KorpusEnv, ulaz: { pojam: string; akt?: string }) {
+  const db = env.KORPUS;
+  const n = normalizuj(ulaz.pojam);
+  if (!n) throw new GreskaUpita("neispravan_unos", "Pojam je prazan.");
+  const aktId = ulaz.akt ? (await nadjiAkt(db, ulaz.akt)).id : undefined;
+  const redovi = (await db
+    .prepare(
+      "SELECT p.pojam, p.definicija, p.vrsta, o.* FROM pojmovi p JOIN odredbe o ON o.id = p.odredba_id " +
+      "WHERE (p.pojam_norm = ?1 OR p.pojam_norm LIKE ?2)" + (aktId ? " AND o.akt_id = ?3" : "") +
+      " ORDER BY (p.pojam_norm = ?1) DESC, o.akt_id LIMIT 30",
+    )
+    .bind(...(aktId ? [n, `%${n}%`, aktId] : [n, `%${n}%`]))
+    .all<OdredbaRed & { pojam: string; definicija: string; vrsta: string }>()).results;
+  return {
+    pojam: ulaz.pojam,
+    pogoci: await Promise.all(redovi.map(async (r) => ({ pojam: r.pojam, vrsta: r.vrsta, definicija: r.definicija, citat: await citat(db, r) }))),
+    napomena: NAPOMENA,
+  };
+}
+
+export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: string }) {
+  const db = env.KORPUS;
+  let filterId: string | undefined;
+  let aktId: string | undefined;
+  if (ulaz.id || ulaz.clan) filterId = await odrediId(db, ulaz);
+  else if (ulaz.akt) aktId = (await nadjiAkt(db, ulaz.akt)).id;
+  const uslovi: string[] = [];
+  const vez: unknown[] = [];
+  if (filterId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id = ? OR odredba_id LIKE ?)"); vez.push(filterId, filterId + "/%"); }
+  if (aktId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id LIKE ?)"); vez.push(aktId + "/%"); }
+  if (ulaz.status) { uslovi.push("n.status = ?"); vez.push(ulaz.status); }
+  const nalazi = (await db
+    .prepare(`SELECT * FROM nalazi n${uslovi.length ? " WHERE " + uslovi.join(" AND ") : ""} ORDER BY n.izvor, n.id`)
+    .bind(...vez).all<{ id: string; izvor: string; status: string; vrsta: string; tema: string | null; opis: string; dokaz: string | null; dokaz_url: string | null }>()).results;
+  const out = [];
+  for (const n of nalazi) {
+    const od = (await db.prepare("SELECT * FROM nalazi_odredbe WHERE nalaz_id = ?").bind(n.id).all<{ odredba_id: string; uloga: string; verzija: string; tekst_hash: string | null; tekst_hash_aktuelan: number | null }>()).results;
+    out.push({
+      ...n,
+      odredbe: await Promise.all(od.map(async (x) => {
+        const r = await db.prepare("SELECT * FROM odredbe WHERE id = ?").bind(x.odredba_id).first<OdredbaRed>();
+        return {
+          uloga: x.uloga,
+          citat: r ? await citat(db, r) : { id: x.odredba_id },
+          verzija_u_nalazu: x.verzija,
+          tekst_nepromenjen: x.tekst_hash_aktuelan === null ? null : x.tekst_hash_aktuelan === 1,
+        };
+      })),
+    });
+  }
+  return {
+    nalazi: out,
+    statusi: {
+      saglasno: "Lean je dokazao da je niža norma saglasna višoj",
+      razlikaDopustena: "Lean je dokazao razliku; pravna ocena: dopuštena",
+      kandidatZaOcenu: "Lean je dokazao razliku; potrebna pravna ocena",
+      kolizija: "potvrđena kolizija",
+      anomalija: "formalno dokazana anomalija unutar propisa",
+      pravnaPraznina: "formalno dokazana pravna praznina",
+      kandidat: "heuristički kandidat (korak 1), nije formalno proveren",
+    },
+    napomena: NAPOMENA,
+  };
+}
+
+export async function proveriFormalno(env: KorpusEnv, adresa: AdresaOdredbe) {
+  const db = env.KORPUS;
+  const o = await odredba(db, await odrediId(db, adresa));
+  const prefiks = o.id + "/%";
+  const reference = (await db
+    .prepare("SELECT * FROM lean_reference WHERE odredba_id = ? OR odredba_id LIKE ? ORDER BY odredba_id, lokacija")
+    .bind(o.id, prefiks).all<{ odredba_id: string; lokacija: string; url: string; verzija: string; tekst_hash: string | null; tekst_hash_aktuelan: number | null }>()).results;
+  const nalazi = (await db
+    .prepare("SELECT DISTINCT n.* FROM nalazi n JOIN nalazi_odredbe x ON x.nalaz_id = n.id WHERE n.izvor = 'lean' AND (x.odredba_id = ? OR x.odredba_id LIKE ?) ORDER BY n.id")
+    .bind(o.id, prefiks).all<{ id: string; status: string; opis: string; dokaz: string; dokaz_url: string }>()).results;
+  const zastarelo = reference.some((r) => r.tekst_hash_aktuelan === 0);
+  return {
+    citat: await citat(db, o),
+    formalizovano: reference.length > 0,
+    lean_reference: reference.map((r) => ({
+      odredba: r.odredba_id,
+      lokacija: r.lokacija,
+      url: r.url,
+      verzija: r.verzija,
+      tekst_nepromenjen: r.tekst_hash_aktuelan === null ? null : r.tekst_hash_aktuelan === 1,
+    })),
+    dokazani_nalazi: nalazi.map((n) => ({ id: n.id, status: n.status, opis: n.opis, teorema: n.dokaz, url: n.dokaz_url })),
+    zakljucak: reference.length === 0
+      ? "Odredba još nije formalizovana u Lean-u."
+      : zastarelo
+        ? "Formalizacija postoji, ali je vezana za tekst koji se od tada promenio: dokaz se odnosi na raniju verziju."
+        : "Formalizacija postoji i vezana je za tekst identičan tekstu u korpusu. Teoreme proverava CI (lake build) pri svakoj izmeni repozitorijuma; server ne pokreće Lean.",
+    napomena: NAPOMENA,
+  };
+}

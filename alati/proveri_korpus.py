@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Provera integriteta kanonskog korpusa (`propisi/`).
+
+Proverava:
+  1. `sha256_izvorni_txt` u `meta.json` odgovara stvarnom SHA-256 fajla `izvorni.txt`;
+  2. `sluzbeni_glasnik` i `verzija.zakljucno_sa` u `meta.json` su usklađeni sa `clanovi.json`;
+  3. Svi `id` identifikatori u `clanovi.json` (članovi, stavovi, tačke) su jedinstveni;
+  4. Sva HTML sidra `<a id="...">` u `tekst.md` su jedinstvena;
+  5. Nema upućivanja na nepostojeći domen `pravno-informacioni-sistem.gov.rs`.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ANCHOR_RE = re.compile(r'<a\s+id="([^"]+)"')
+
+
+def main() -> int:
+    errors: list[str] = []
+    meta_files = sorted((ROOT / "propisi").glob("**/meta.json"))
+    if not meta_files:
+        print("GREŠKA: nije pronađen nijedan propis u propisi/")
+        return 1
+
+    for meta_path in meta_files:
+        d = meta_path.parent
+        rel = str(d.relative_to(ROOT))
+        meta_raw = meta_path.read_text(encoding="utf-8")
+        meta = json.loads(meta_raw)
+
+        if "pravno-informacioni-sistem.gov.rs" in meta_raw:
+            errors.append(f"{rel}/meta.json: nepostojeći domen .gov.rs (treba .rs)")
+
+        izv_path = d / "izvorni.txt"
+        actual_sha = hashlib.sha256(izv_path.read_bytes()).hexdigest()
+        expected_sha = meta.get("izvor", {}).get("sha256_izvorni_txt")
+        if actual_sha != expected_sha:
+            errors.append(f"{rel}: sha256_izvorni_txt {expected_sha} != stvarni {actual_sha}")
+
+        cl = json.loads((d / "clanovi.json").read_text(encoding="utf-8"))
+        meta_gl = [g["broj"] for g in meta["sluzbeni_glasnik"]]
+        if cl.get("sluzbeni_glasnik") != meta_gl:
+            errors.append(f"{rel}: sluzbeni_glasnik u clanovi.json ({cl.get('sluzbeni_glasnik')}) != meta.json ({meta_gl})")
+        if not meta_gl or meta["verzija"]["zakljucno_sa"] != meta_gl[-1]:
+            errors.append(f"{rel}: verzija.zakljucno_sa ({meta['verzija']['zakljucno_sa']}) != poslednji glasnik ({meta_gl[-1] if meta_gl else None})")
+        if cl.get("verzija") != meta["verzija"]["zakljucno_sa"]:
+            errors.append(f"{rel}: verzija u clanovi.json ({cl.get('verzija')}) != meta.json ({meta['verzija']['zakljucno_sa']})")
+
+        ids: list[str] = []
+        for c in cl["clanovi"]:
+            ids.append(c["id"])
+            for st in c["stavovi"]:
+                ids.append(st["id"])
+                for t in st["tacke"]:
+                    ids.append(t["id"])
+                    for pt in t.get("podtacke", []):
+                        ids.append(pt["id"])
+        dup_ids = [k for k, v in Counter(ids).items() if v > 1]
+        if dup_ids:
+            errors.append(f"{rel}/clanovi.json: duplirani ID-jevi ({len(dup_ids)}): {dup_ids[:5]}")
+
+        md_text = (d / "tekst.md").read_text(encoding="utf-8")
+        anchors = ANCHOR_RE.findall(md_text)
+        dup_anchors = [k for k, v in Counter(anchors).items() if v > 1]
+        if dup_anchors:
+            errors.append(f"{rel}/tekst.md: duplirana HTML sidra ({len(dup_anchors)}): {dup_anchors[:5]}")
+
+    for e in errors:
+        print("GREŠKA", e)
+    print(f"Provereno propisa: {len(meta_files)}, grešaka: {len(errors)}")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

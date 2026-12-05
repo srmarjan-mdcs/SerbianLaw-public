@@ -1,0 +1,198 @@
+{
+ "generisano_alatom": "lake exe izvezi-reference → alati/proveri_reference.py --lean --zapisi-nalaze",
+ "nalazi": [
+  {
+   "status": "saglasno",
+   "predmet": {
+    "vrsta": "vertikalni",
+    "visa": {
+     "verzija": "16/2022",
+     "tekstHash": "418c5ded6460",
+     "tacka": 0,
+     "stav": 1,
+     "samostalniGlasnik": null,
+     "clan": "52",
+     "akt": "ustav-rs"
+    },
+    "niza": {
+     "verzija": "47/2026",
+     "tekstHash": "6eb7be364b39",
+     "tacka": 0,
+     "stav": 1,
+     "samostalniGlasnik": null,
+     "clan": "3",
+     "akt": "zinp"
+    }
+   },
+   "opis": "Krug birača po ZINP obuhvata sve kojima Ustav garantuje izborno pravo.",
+   "id": "K-0001",
+   "dokaz": "SerbianLaw.Izbori.zinp3_postuje_ustav52"
+  },
+  {
+   "status": "razlikaDopustena",
+   "predmet": {
+    "vrsta": "vertikalni",
+    "visa": {
+     "verzija": "16/2022",
+     "tekstHash": "418c5ded6460",
+     "tacka": 0,
+     "stav": 1,
+     "samostalniGlasnik": null,
+     "clan": "52",
+     "akt": "ustav-rs"
+    },
+    "niza": {
+     "verzija": "47/2026",
+     "tekstHash": "18ef57f0c1ea",
+     "tacka": 0,
+     "stav": 2,
+     "samostalniGlasnik": null,
+     "clan": "3",
+     "akt": "zinp"
+    }
+   },
+   "opis": "ZINP proširuje pravo na lica delimično lišena poslovne sposobnosti (šire od Ustava, ne uže).",
+   "id": "K-0002",
+   "dokaz": "SerbianLaw.Izbori.zinp3_siri_od_ustav52"
+  },
+  {
+   "status": "kandidatZaOcenu",
+   "predmet": {
+    "vrsta": "vertikalni",
+    "visa": {
+     "verzija": "16/2022",
+     "tekstHash": "418c5ded6460",
+     "tacka": 0,
+     "stav": 1,
+     "samostalniGlasnik": null,
+     "clan": "52",
+     "akt": "ustav-rs"
+    },
+    "niza": {
+     "verzija": "47/2026",
+     "tekstHash": "d69f376986ba",
+     "tacka": 0,
+     "stav": 1,
+     "samostalniGlasnik": null,
+     "clan": "3",
+     "akt": "zli"
+    }
+   },
+   "opis": "ZLI traži prebivalište u JLS; uže od teksta čl. 52 Ustava. Prima facie ograničenje svojstveno lokalnim izborima – potrebna pravna ocena.",
+   "id": "K-0003",
+   "dokaz": "SerbianLaw.Izbori.zli3_uzi_od_ustav52"
+  },
+  {
+   "status": "saglasno",
+   "predmet": {
+    "vrsta": "vertikalni",
+    "visa": {
+     "verzija": "16/2022",
+     "tekstHash": "ebaa0b4202f2",
+     "tacka": 0,
+     "stav": 1,
+     "samostalniGlasnik": null,
+     "clan": "101",
+     "akt": "ustav-rs"
+    },
+    "niza": {
+     "verzija": "47/2026",
+     "tekstHash": "beb35c5d6214",
+     "tacka": 0,
+     "stav": 2,
+     "samostalniGlasnik": null,
+     "clan": "60",
+     "akt": "zinp"
+    }
+   },
+   "opis": "Svaki dan glasanja dopušten po ZINP (45–60) je u ustavnom roku od 60 dana.",
+   "id": "K-0004",
+   "dokaz": "SerbianLaw.Izbori.Rokovi.zinp60_saglasan_ustav101"
+  },
+  {
+   "status": "kandidatZaOcenu",
+   "predmet": {
+    "vrsta": "vertikalni",
+    "visa": {
+     "verzija": "16/2022",
+     "tekstHash": "50943b7b6b4f",
+     "tacka": 0,
+     "stav": 2,
+     "samostalniGlasnik": null,
+     "clan": "114",
+     "akt": "ustav-rs"
+    },
+    "niza": {
+     "verzija": "47/2026",
+     "tekstHash": "064aa5358a3a",
+     "tacka": 0,
+     "stav": 1,
+     "samostalniGlasnik": null,
+     "clan": "22",
+     "akt": "zipr"
+    }
+   },
+   "opis": "Ako se „okončanje“ izbora tumači kao poslednje (ponovno) glasanje, ZIPR dopušta tok koji prekoračuje 60 dana (npr. prvo glasanje 60. dana, ponovno 74. dana po rokovima iz čl. 22 st. 1). Pod blažim tumačenjem saglasno.",
+   "id": "K-0005",
+   "dokaz": "SerbianLaw.Izbori.Rokovi.zipr_sa_resenjem_prekoracuje_ustav114"
+  },
+  {
+   "status": "anomalija",
+   "predmet": {
+    "vrsta": "unutrasnji",
+    "odredbe": [
+     {
+      "verzija": "47/2026",
+      "tekstHash": "496eef18a826",
+      "tacka": 0,
+      "stav": 1,
+      "samostalniGlasnik": null,
+      "clan": "128",
+      "akt": "zinp"
+     },
+     {
+      "verzija": "47/2026",
+      "tekstHash": "63db7c489691",
+      "tacka": 0,
+      "stav": 2,
+      "samostalniGlasnik": null,
+      "clan": "140",
+      "akt": "zinp"
+     }
+    ]
+   },
+   "opis": "Anomalija (nemonotonost manjinskog praga) unutar ZINP: uvećanje količnika +35% važi samo ispod 3%, pa manjinska lista prelaskom cenzusa (2.999 → 3.000 glasova na 100.000 birača) gubi 3 mandata zbog jednog glasa više.",
+   "id": "K-0006",
+   "dokaz": "SerbianLaw.Izbori.Raspodela.nemonotonost_manjinskog_praga"
+  },
+  {
+   "status": "pravnaPraznina",
+   "predmet": {
+    "vrsta": "unutrasnji",
+    "odredbe": [
+     {
+      "verzija": "47/2026",
+      "tekstHash": "08d140596f40",
+      "tacka": 0,
+      "stav": 2,
+      "samostalniGlasnik": null,
+      "clan": "129",
+      "akt": "zinp"
+     },
+     {
+      "verzija": "47/2026",
+      "tekstHash": "32b59929d99e",
+      "tacka": 0,
+      "stav": 3,
+      "samostalniGlasnik": null,
+      "clan": "129",
+      "akt": "zinp"
+     }
+    ]
+   },
+   "opis": "Pravna praznina unutar ZINP: čl. 129 st. 3 prednost pri istom količniku daje listi sa više glasova, ali ne uređuje slučaj kada su jednaki i količnik i broj glasova – kod 3 liste sa po 30.000 glasova to ostavlja poslednji (250.) mandat neodređenim. Potrebno proveriti da li RIK-ovo uputstvo za sprovođenje izbora uređuje ovaj slučaj (npr. žrebom).",
+   "id": "K-0007",
+   "dokaz": "SerbianLaw.Izbori.Raspodela.neresen_poslednji_mandat_menja_ishod"
+  }
+ ]
+}

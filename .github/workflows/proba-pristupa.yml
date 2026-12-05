@@ -1,0 +1,28 @@
+name: Proba pristupa izvorima
+
+# Samo ručno pokretanje, da izvore ne opterećujemo pri svakom push-u.
+on:
+  workflow_dispatch:
+
+jobs:
+  proba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Javna IP adresa i lokacija runnera
+        run: curl -s -m 10 https://ipinfo.io/json | grep -E '"(ip|country|org)"' || true
+      - name: Proba izvora
+        run: python3 alati/izvori/proba_pristupa.py proba
+      - name: Izveštaj
+        if: always()
+        run: cat proba/izvestaj.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: proba-pristupa
+          path: proba/
+          retention-days: 14

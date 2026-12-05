@@ -1,0 +1,84 @@
+{
+ "opis": "Zlatni skup za ocenu pretrage na srpskom (skripte/oceni_lokalno.py, skripte/oceni_pretragu.mjs). Za svaki upit: ID-jevi stavova od kojih BAR JEDAN mora biti među prvih 10 (svi navedeni su ispravni odgovori). Upiti su namerno parafraze, na ćirilici i latinici, sa i bez dijakritika.",
+ "upiti": [
+  {
+   "upit": "изборно право грађана",
+   "ocekivano": [
+    "ustav-rs/cl-52/st-1"
+   ]
+  },
+  {
+   "upit": "ko ima pravo da glasa na lokalnim izborima",
+   "ocekivano": [
+    "zli/cl-3/st-1"
+   ]
+  },
+  {
+   "upit": "koliko dana najmanje mora proci od raspisivanja do glasanja za parlament",
+   "ocekivano": [
+    "zinp/cl-60/st-2"
+   ]
+  },
+  {
+   "upit": "cenzus od tri odsto za raspodelu poslanickih mandata",
+   "ocekivano": [
+    "zinp/cl-128/st-1"
+   ]
+  },
+  {
+   "upit": "manjinske stranke dobijaju uvećanje količnika",
+   "ocekivano": [
+    "zinp/cl-140/st-2"
+   ]
+  },
+  {
+   "upit": "šta ako dve liste imaju isti količnik",
+   "ocekivano": [
+    "zinp/cl-129/st-3"
+   ]
+  },
+  {
+   "upit": "када се расписују избори за председника Републике",
+   "ocekivano": [
+    "ustav-rs/cl-114/st-2"
+   ]
+  },
+  {
+   "upit": "drugi krug predsedničkih izbora",
+   "ocekivano": [
+    "zipr/cl-22/st-1",
+    "zipr/cl-23/st-1",
+    "zipr/cl-22/st-3"
+   ]
+  },
+  {
+   "upit": "rasputanje skupstine i novi izbori",
+   "ocekivano": [
+    "ustav-rs/cl-109/st-6"
+   ]
+  },
+  {
+   "upit": "uvid gradjana u biracki spisak",
+   "ocekivano": [
+    "zjbs/cl-21/st-1"
+   ]
+  },
+  {
+   "upit": "trajanje mandata odbornika",
+   "ocekivano": [
+    "zli/cl-1/st-2",
+    "ustav-rs/cl-180/st-3"
+   ]
+  },
+  {
+   "upit": "tajnost glasanja",
+   "ocekivano": [
+    "zli/cl-2/st-2",
+    "zinp/cl-2/st-2",
+    "zipr/cl-2/st-2",
+    "ustav-rs/cl-52/st-2",
+    "zinp/cl-93/st-4"
+   ]
+  }
+ ]
+}
