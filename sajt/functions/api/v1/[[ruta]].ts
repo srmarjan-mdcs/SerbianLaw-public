@@ -13,6 +13,9 @@ interface Env {
 }
 
 const DOZVOLJENE = new Set(["stanje", "akti", "pretraga", "odredba", "vazi", "istorija", "razlika", "upucivanja", "pojmovi", "nalazi"]);
+// Samo parametri koje API čita (mcp/src/index.ts); ostali se odbacuju, pa
+// nasumični parametri ne mogu da zaobiđu keš i troše kvotu.
+const PARAMETRI = new Set(["q", "akt", "rezim", "limit", "id", "clan", "stav", "tacka", "datum", "od", "do", "smer", "status"]);
 const KES_SEKUNDI = 600;
 
 function greska(status: number, kod: string, poruka: string): Response {
@@ -30,7 +33,13 @@ export const onRequest: PagesFunction<Env> = async ({ request, env, params, wait
 
   const ulaz = new URL(request.url);
   // Kanonski upit (sortirani parametri) je ključ keša; kolačići i zaglavlja posetioca se ne prosleđuju.
-  const p = new URLSearchParams([...ulaz.searchParams].filter(([k]) => k.length < 20).sort(([a], [b]) => a.localeCompare(b)));
+  const vidjeni = new Set<string>();
+  const p = new URLSearchParams(
+    [...ulaz.searchParams]
+      .filter(([k]) => PARAMETRI.has(k) && !vidjeni.has(k) && vidjeni.add(k))
+      .map(([k, v]) => [k, v.slice(0, 500)] as [string, string])
+      .sort(([a], [b]) => a.localeCompare(b)),
+  );
   const kanonski = new URL(`${ulaz.origin}/api/v1/${ruta}?${p}`);
   const kes = (caches as unknown as { default: Cache }).default;
   const izKesa = await kes.match(kanonski.toString());

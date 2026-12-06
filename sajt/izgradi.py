@@ -138,6 +138,29 @@ class Korpus:
         self.nalazi = {n["id"]: n for n in q("SELECT * FROM nalazi ORDER BY izvor DESC, id")}
         self.nalazi_odredbe = q("SELECT * FROM nalazi_odredbe")
         self.lean = q("SELECT * FROM lean_reference")
+        # Indeksi po članu, da izgradnja bude linearna i za ceo korpus.
+        self.upuc_iz: dict[str, list[dict]] = defaultdict(list)
+        self.upuc_ka: dict[str, list[dict]] = defaultdict(list)
+        for u in self.upucivanja:
+            izvor_clan = self.clan_od(u["izvor_id"])
+            self.upuc_iz[izvor_clan].append(u)
+            if u["cilj_id"]:
+                cilj_clan = self.clan_od(u["cilj_id"])
+                if cilj_clan != izvor_clan:
+                    self.upuc_ka[cilj_clan].append(u)
+        self.nalazi_clana: dict[str, set[str]] = defaultdict(set)
+        for no in self.nalazi_odredbe:
+            self.nalazi_clana[self.clan_od(no["odredba_id"])].add(no["nalaz_id"])
+        self.lean_clana: dict[str, list[dict]] = defaultdict(list)
+        for r in self.lean:
+            self.lean_clana[self.clan_od(r["odredba_id"])].append(r)
+        self.broj_clanova: dict[str, int] = defaultdict(int)
+        self.broj_stavova: dict[str, int] = defaultdict(int)
+        for o in self.odredbe.values():
+            if o["nivo"] == "clan":
+                self.broj_clanova[o["akt_id"]] += 1
+            elif o["nivo"] == "stav":
+                self.broj_stavova[o["akt_id"]] += 1
         self.clanovi = {
             a["id"]: json.loads((ROOT / a["putanja"] / "clanovi.json").read_text(encoding="utf-8"))
             for a in self.akti.values()
@@ -336,8 +359,8 @@ merodavan je samo tekst objavljen u „Službenom glasniku Republike Srbije“. 
 
 def strana_pretraga(k: Korpus, nedelje: list[dict]) -> str:
     akti_opcije = "".join(f'<option value="{e(a["id"])}">{e(a["naziv"])}</option>' for a in k.akti.values())
-    br_cl = sum(1 for o in k.odredbe.values() if o["nivo"] == "clan")
-    br_st = sum(1 for o in k.odredbe.values() if o["nivo"] == "stav")
+    br_cl = sum(k.broj_clanova.values())
+    br_st = sum(k.broj_stavova.values())
     novo = ""
     if nedelje:
         n = nedelje[0]
@@ -401,7 +424,7 @@ def strana_propisi(k: Korpus) -> str:
     for vrsta, akti in grupe.items():
         stavke = []
         for a in akti:
-            br = sum(1 for o in k.odredbe.values() if o["akt_id"] == a["id"] and o["nivo"] == "clan")
+            br = k.broj_clanova[a["id"]]
             stavke.append(f"""<li class="kartica">
 <h3><a href="/propisi/{e(a['id'])}/">{e(a['naziv'])}</a></h3>
 <p class="mali sivo">{e(glasnik_oznaka(k.glasnici[a['id']]))} · {br} članova · tekst zaključno sa {e(a['verzija'])}</p>
@@ -412,11 +435,10 @@ def strana_propisi(k: Korpus) -> str:
 
 
 def veze_clana(k: Korpus, clan_id: str, ids: set[str]) -> str:
-    iz = [u for u in k.upucivanja if u["izvor_id"] in ids]
-    ka = [u for u in k.upucivanja if u["cilj_id"] and (u["cilj_id"] == clan_id or k.clan_od(u["cilj_id"]) == clan_id)
-          and k.clan_od(u["izvor_id"]) != clan_id]
-    nalazi = sorted({no["nalaz_id"] for no in k.nalazi_odredbe if no["odredba_id"] in ids})
-    lean = [r for r in k.lean if r["odredba_id"] in ids]
+    iz = k.upuc_iz.get(clan_id, [])
+    ka = k.upuc_ka.get(clan_id, [])
+    nalazi = sorted(k.nalazi_clana.get(clan_id, ()))
+    lean = k.lean_clana.get(clan_id, [])
     verzije = sorted({v["verzija"] for i in ids for v in k.verzije.get(i, [])}, key=kljuc_glasnika, reverse=True)
     vise_verzija = [i for i in ids if len(k.verzije.get(i, [])) > 1]
 
@@ -513,7 +535,7 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
         naslov = c.get("naslov") or (c.get("samostalni_clan") or {}).get("naslov_clana")
         # u naslovu člana samo Lean nalazi, jedna značka po statusu; svi su u „Veze“
         po_statusu: dict[str, str] = {}
-        for n in sorted({no["nalaz_id"] for no in k.nalazi_odredbe if no["odredba_id"] in ids}):
+        for n in sorted(k.nalazi_clana.get(cid, ())):
             if k.nalazi[n]["izvor"] == "lean":
                 po_statusu.setdefault(k.nalazi[n]["status"], n)
         zn = "".join(f' <a class="znacka-link" href="/nalazi/#{e(n)}">{znacka(s)}</a>' for s, n in po_statusu.items())
@@ -652,7 +674,7 @@ def rss(nedelje: list[dict]) -> str:
 def strana_o_projektu(k: Korpus) -> str:
     redovi = "".join(
         f'<tr><td><a href="/propisi/{e(a["id"])}/">{e(a["naziv"])}</a></td><td>{e(a["verzija"])}</td>'
-        f'<td>{e(datum_sr(a["preuzeto"]))}</td><td><a href="{e(a["izvor_url"])}" rel="noopener">PIS</a></td></tr>'
+        f'<td>{e(datum_sr(a["preuzeto"]))}</td><td><a href="{e(a["pis_url"] or a["izvor_url"])}" rel="noopener">PIS</a></td></tr>'
         for a in k.akti.values())
     telo = f"""<h1>O projektu</h1>
 <p>{e(NAZIV)} je otvoren, nekomercijalan projekat za sistematizaciju propisa Republike Srbije: kanonski strukturisan korpus
@@ -671,11 +693,16 @@ Izmene objavljene posle toga nisu uključene. Izgrađeno iz commit-a <code>{e((k
     return strana(k, "O projektu", telo, "o", putanja="/o-projektu/")
 
 
-def pretraga_json(k: Korpus) -> dict:
-    """Rezervna pretraga u pregledaču (kada API nije dostupan): tekst po stavu."""
+def nalazi_indeks(k: Korpus) -> dict:
+    """Mali indeks (odredba → nalazi) za značke uz rezultate pretrage."""
     nalazi = defaultdict(list)
     for no in k.nalazi_odredbe:
-        nalazi[no["odredba_id"]].append(no["nalaz_id"])
+        nalazi[no["odredba_id"]].append({"id": no["nalaz_id"], "status": k.nalazi[no["nalaz_id"]]["status"]})
+    return {"nalazi": nalazi, "statusi": {s: v[0] for s, v in STATUSI.items()}}
+
+
+def pretraga_json(k: Korpus) -> dict:
+    """Rezervna pretraga u pregledaču (kada API nije dostupan): tekst po stavu."""
     stavovi = []
     for o in k.odredbe.values():
         if o["nivo"] != "stav":
@@ -687,8 +714,6 @@ def pretraga_json(k: Korpus) -> dict:
     return {
         "akti": {a["id"]: {"naziv": a["naziv"], "verzija": a["verzija"], "pis_url": a["pis_url"] or a["izvor_url"], "eli": a["eli"]}
                  for a in k.akti.values()},
-        "nalazi": {i: [{"id": n, "status": k.nalazi[n]["status"]} for n in ns] for i, ns in nalazi.items()},
-        "statusi": {s: v[0] for s, v in STATUSI.items()},
         "stavovi": stavovi,
     }
 
@@ -730,6 +755,7 @@ def main() -> int:
         "najnoviji_glasnik_datum": k.meta.get("najnoviji_glasnik_datum"), "pracenje_glasnika": k.meta.get("pracenje_glasnika"),
         "git_commit": k.meta.get("git_commit"), "izgradjeno": k.meta.get("izgradjeno"),
     }, ensure_ascii=False, indent=1))
+    upisi("nalazi-indeks.json", json.dumps(nalazi_indeks(k), ensure_ascii=False, separators=(",", ":")))
     pj = json.dumps(pretraga_json(k), ensure_ascii=False, separators=(",", ":"))
     if len(pj.encode()) <= PRETRAGA_JSON_MAX:
         upisi("pretraga.json", pj)

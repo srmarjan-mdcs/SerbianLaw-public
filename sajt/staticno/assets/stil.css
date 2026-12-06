@@ -105,6 +105,8 @@ input[type=search], input[type=date], select { font: inherit; min-height: 44px; 
 .rezultat .naslov-clana { font-weight: 500; color: var(--sivo); font-size: 15px; }
 .rezultat p { font-family: var(--serif); font-size: 17px; line-height: 1.55; margin: 0 0 10px; }
 .rezultat .oznake { font-size: 13px; gap: 6px 10px; }
+.naslov-rezultata { margin: 0 0 12px; }
+.nije-na-snazi { opacity: .45; }
 mark { background: #FDEBB8; color: inherit; padding: 0 2px; border-radius: 2px; }
 .plocice { display: grid; grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); gap: 8px; margin: 12px 0; }
 .plocica { border-radius: 8px; padding: 10px 6px; text-align: center; text-decoration: none; background: var(--sivo-poz); color: #3F4A5A; display: flex; flex-direction: column; font-size: 12px; }

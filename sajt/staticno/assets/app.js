@@ -93,8 +93,12 @@ function pretraziLokalno(ind, upit, akt, limit = 20) {
   });
 }
 
-async function nalaziPoOdredbi() {
-  try { return (await ucitajRezervni()).nalazi; } catch { return {}; }
+// Mali indeks (odredba → nalazi, par KB) za značke uz rezultate; učitava se jednom.
+let indeksNalaza = null;
+function ucitajIndeksNalaza() {
+  indeksNalaza ??= fetch("/nalazi-indeks.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)
+    .then((d) => d ?? { nalazi: {}, statusi: {} });
+  return indeksNalaza;
 }
 
 function karticaRezultata(r, pref, nalazi, statusi) {
@@ -115,7 +119,14 @@ ${c.eli ? `<span title="European Legislation Identifier">ELI <code>${esc(c.eli)}
 </article>`;
 }
 
+let brojPretrage = 0;
+let prekidPretrage = null;
+
 async function pretrazi(forma) {
+  // Brzi uzastopni upiti: prethodni zahtev se prekida, a zakasneli odgovor se ne prikazuje.
+  const moj = ++brojPretrage;
+  prekidPretrage?.abort();
+  prekidPretrage = new AbortController();
   const izlaz = document.getElementById("rezultati");
   const p = new URLSearchParams(new FormData(forma));
   const upit = (p.get("q") ?? "").trim();
@@ -123,30 +134,32 @@ async function pretrazi(forma) {
   const rezim = p.get("rezim") || "semanticki";
   const akt = p.get("akt") || "";
   izlaz.innerHTML = `<p class="sivo">Pretražujem…</p>`;
-  let rezultati = [], napomena = "";
+  let rezultati = [], napomena = "", lokalno = false;
   try {
     const q = new URLSearchParams({ q: upit, rezim, limit: "20" });
     if (akt) q.set("akt", akt);
-    const r = await fetch(`/api/v1/pretraga?${q}`, { headers: { accept: "application/json" } });
+    const r = await fetch(`/api/v1/pretraga?${q}`, { headers: { accept: "application/json" }, signal: prekidPretrage.signal });
     if (!r.ok || !(r.headers.get("content-type") ?? "").includes("json")) throw new Error(String(r.status));
     const d = await r.json();
     rezultati = d.rezultati;
     if (d.napomene?.length) napomena = d.napomene.join(" ");
-  } catch {
+  } catch (greska) {
+    if (greska?.name === "AbortError" || moj !== brojPretrage) return;
     try {
       rezultati = pretraziLokalno(await ucitajRezervni(), upit, akt);
+      lokalno = true;
       napomena = rezim === "tekst" ? "" : "Pretraga po smislu trenutno nije dostupna, pa su prikazani rezultati pretrage po rečima.";
     } catch {
       izlaz.innerHTML = `<p class="obavestenje upozorenje">Pretraga trenutno nije dostupna. Pokušajte ponovo za nekoliko minuta ili otvorite <a href="/propisi/">spisak propisa</a>.</p>`;
       return;
     }
   }
-  const nalazi = await nalaziPoOdredbi();
-  const statusi = rezervniIndeks?.statusi ?? {};
+  const { nalazi, statusi } = await ucitajIndeksNalaza();
+  if (moj !== brojPretrage) return;
   const pref = prefiksi(upit);
-  const opis = { semanticki: "po smislu", tekst: "po rečima", hibrid: "po smislu i po rečima" }[rezim] ?? "";
+  const opis = lokalno ? "po rečima" : ({ semanticki: "po smislu", tekst: "po rečima", hibrid: "po smislu i po rečima" }[rezim] ?? "");
   izlaz.innerHTML =
-    `<h2 class="mali sivo" style="margin:0 0 12px">${rezultati.length ? `Pronađeno ${rezultati.length} stavova, ${opis}` : "Nema rezultata"}</h2>` +
+    `<h2 class="mali sivo naslov-rezultata">${rezultati.length ? `Pronađeno ${rezultati.length} stavova, ${opis}` : "Nema rezultata"}</h2>` +
     (napomena ? `<p class="obavestenje">${esc(napomena)}</p>` : "") +
     rezultati.map((r) => karticaRezultata(r, pref, nalazi, statusi)).join("");
 }
@@ -191,7 +204,7 @@ function pokreniCitate() {
   const tekst = document.getElementById("tekst-akta");
   if (!tekst) return;
   const izHasha = () => {
-    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const el = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
     if (el?.classList.contains("stav")) alatkeStava(el);
   };
   addEventListener("hashchange", izHasha);
@@ -249,7 +262,7 @@ function pokreniDatum() {
     banner.hidden = datum === danas() && v.status === "na_snazi";
     banner.className = "obavestenje" + (v.status === "na_snazi" ? "" : " upozorenje");
     banner.textContent = `Stanje na dan ${datumSr(datum)}: ${v.tekst}`;
-    tekst.style.opacity = v.status === "akt_nije_bio_na_snazi" ? "0.45" : "";
+    tekst.classList.toggle("nije-na-snazi", v.status === "akt_nije_bio_na_snazi");
     for (const [id, lista] of Object.entries(a.verzije)) {
       const el = document.getElementById(sidro(id))?.querySelector(".tekst > p");
       if (!el) continue;
@@ -259,8 +272,10 @@ function pokreniDatum() {
       el.closest(".stav").classList.toggle("izmenjen", !!ver && ver.tekst !== original.get(id));
     }
   };
-  polje.value = new URLSearchParams(location.search).get("datum") || danas();
-  polje.addEventListener("change", () => polje.value && primeni(polje.value, true));
+  const izUrl = new URLSearchParams(location.search).get("datum") ?? "";
+  polje.value = /^\d{4}-\d{2}-\d{2}$/.test(izUrl) && !Number.isNaN(Date.parse(izUrl)) ? izUrl : danas();
+  if (!polje.value) polje.value = danas();
+  polje.addEventListener("change", () => { if (polje.value) primeni(polje.value, true); });
   primeni(polje.value, false);
 }
 
