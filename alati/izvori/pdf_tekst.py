@@ -98,7 +98,10 @@ class Ocr:
         # jedna nit po procesu: paralelizam ide preko više procesa (brže od OpenMP-a u Tesseract-u)
         self.env = {**os.environ, "TESSDATA_PREFIX": str(tessdata), "OMP_THREAD_LIMIT": "1"}
         self.jezici = jezici
-        self.prioritet = getattr(subprocess, "BELOW_NORMAL_PRIORITY_CLASS", 0)
+        # nizak prioritet; CREATE_NO_WINDOW: iz pythonw.exe (zakazani zadatak) bi svaki poziv
+        # konzolnog tesseract.exe inače otvorio novi prozor terminala i oteo fokus
+        self.prioritet = (getattr(subprocess, "BELOW_NORMAL_PRIORITY_CLASS", 0)
+                          | getattr(subprocess, "CREATE_NO_WINDOW", 0))
 
     def __call__(self, png: bytes) -> str:
         with tempfile.TemporaryDirectory() as d:
