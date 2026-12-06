@@ -42,6 +42,8 @@ $Akcija = New-ScheduledTaskAction -Execute $Pythonw -Argument $Argumenti -Workin
 $Podesavanja = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -ExecutionTimeLimit ([TimeSpan]::Zero) -MultipleInstances IgnoreNew -StartWhenAvailable
 $Korisnik = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
-Register-ScheduledTask -TaskName $Ime -Action $Akcija -Settings $Podesavanja -Principal $Korisnik -Force | Out-Null
+# pokretanje i posle restarta (npr. Windows Update): posao nastavlja iz keša
+$Okidac = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"
+Register-ScheduledTask -TaskName $Ime -Action $Akcija -Trigger $Okidac -Settings $Podesavanja -Principal $Korisnik -Force | Out-Null
 Start-ScheduledTask -TaskName $Ime
 Write-Output "Pokrenuto: $Ime ($Komanda). Dnevnik: $Dnevnik"
