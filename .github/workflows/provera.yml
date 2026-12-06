@@ -28,6 +28,8 @@ jobs:
           git diff --exit-code kolizije/kandidati.json
       - name: Statička provera Lean referenci prema korpusu
         run: python3 alati/proveri_reference.py
+      - name: Stručne ocene (format, nalaz i odredbe postoje)
+        run: python3 alati/strucne_ocene.py proveri
 
   lean:
     runs-on: ubuntu-latest

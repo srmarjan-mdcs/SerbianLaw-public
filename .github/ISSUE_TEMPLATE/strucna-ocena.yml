@@ -1,0 +1,92 @@
+name: Stručna ocena nalaza
+description: Pravna ocena nalaza o (ne)usklađenosti propisa, uz ime i stručni kredencijal.
+title: "Stručna ocena: "
+labels: ["strucna-ocena"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hvala što ocenjujete nalaz. Pre popunjavanja pročitajte [uputstvo](https://github.com/srmarjan-mdcs/SerbianLaw-public/blob/main/docs/strucne-ocene.md).
+        Posle provere kredencijala ocena se objavljuje uz nalaz na sajtu, sa vašim imenom i zvanjem.
+        **Ne upisujte JMBG, adresu, broj telefona ni druge podatke koji nisu traženi.**
+  - type: input
+    id: nalaz
+    attributes:
+      label: Nalaz
+      description: Oznaka nalaza sa sajta, npr. K-0005. Za sada se ocenjuju samo nalazi potvrđeni u Lean-u (K-…), jer heuristički kandidati još nemaju stalne oznake.
+      placeholder: K-0005
+    validations:
+      required: true
+  - type: dropdown
+    id: ocena
+    attributes:
+      label: Vaša ocena
+      options:
+        - saglasno (nema neusklađenosti)
+        - dopuštena razlika (odstupanje je pravno dozvoljeno)
+        - kolizija (odredbe su u sukobu)
+        - pravna praznina
+        - ne može se oceniti bez dodatnih činjenica
+    validations:
+      required: true
+  - type: textarea
+    id: obrazlozenje
+    attributes:
+      label: Obrazloženje
+      description: Kratko i proverljivo. Pravila tumačenja (lex superior, lex specialis, lex posterior), sudska praksa ili mišljenja, sa izvorom.
+    validations:
+      required: true
+  - type: textarea
+    id: odredbe
+    attributes:
+      label: Odredbe na koje se pozivate
+      description: Po jedna u redu, kao identifikator iz korpusa (vidi „Kopiraj link“ na sajtu), npr. ustav-rs/cl-114/st-2. Za akte van korpusa napišite pun naziv, član i „Sl. glasnik RS“.
+      placeholder: |
+        ustav-rs/cl-114/st-2
+        zipr/cl-22/st-1
+    validations:
+      required: true
+  - type: input
+    id: ime
+    attributes:
+      label: Ime i prezime
+    validations:
+      required: true
+  - type: input
+    id: zvanje
+    attributes:
+      label: Zvanje i uloga
+      placeholder: advokat; vanredni profesor ustavnog prava; sudija u penziji
+    validations:
+      required: true
+  - type: input
+    id: kredencijal
+    attributes:
+      label: Stručni kredencijal
+      description: Na osnovu čega se kredencijal može proveriti, npr. advokatska komora i upis u imenik, fakultet, sud, institucija.
+      placeholder: Advokatska komora Beograda, imenik advokata
+    validations:
+      required: true
+  - type: input
+    id: provera
+    attributes:
+      label: Javni link za proveru (nije obavezno)
+      description: Stranica fakulteta ili institucije, ORCID, imenik komore i slično.
+  - type: textarea
+    id: sukob
+    attributes:
+      label: Sukob interesa
+      description: Da li zastupate stranu kojoj ishod ide u korist, učestvovali ste u izradi propisa i slično. Ako ga nema, napišite „nema“.
+    validations:
+      required: true
+  - type: checkboxes
+    id: saglasnost
+    attributes:
+      label: Izjave
+      options:
+        - label: Ja sam autor ove ocene i podaci o meni su tačni.
+          required: true
+        - label: Saglasan sam da se ocena objavi uz moje ime, zvanje i kredencijal, pod licencom CC BY 4.0. Saglasnost mogu da povučem i tada se ocena uklanja.
+          required: true
+        - label: Razumem da ocena nije pravni savet i da ne menja status nalaza.
+          required: true
