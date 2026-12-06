@@ -545,7 +545,8 @@ def main() -> int:
                                 "clan": c["broj"], "stav": si, "tacka": None, "samostalni_glasnik": sam_gl,
                                 "naslov": naslov, "glava": c.get("glava"), "tekst": tekst, "sidro": sidro(c, si), "vektor_id": vid})
                 tekst_po_id[st["id"]] = tekst
-                fts.append((rb, normalizuj(tekst), normalizuj(naslov or "")))
+                fts_naslov = f"{naslov or ''} samostalni clan {sam_gl}" if sam_gl else (naslov or "")
+                fts.append((rb, normalizuj(tekst), normalizuj(fts_naslov)))
                 verzije.append({"odredba_id": st["id"], "verzija": verzija, "vazi_od": vazi_od,
                                 "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(tekst), "tekst": tekst})
                 pojmovi.extend(izvuci_pojmove(st, c))

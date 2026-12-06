@@ -15,7 +15,7 @@ interface Env {
 const DOZVOLJENE = new Set(["stanje", "akti", "pretraga", "odredba", "vazi", "istorija", "razlika", "upucivanja", "pojmovi", "nalazi"]);
 // Samo parametri koje API čita (mcp/src/index.ts); ostali se odbacuju, pa
 // nasumični parametri ne mogu da zaobiđu keš i troše kvotu.
-const PARAMETRI = new Set(["q", "akt", "rezim", "limit", "id", "clan", "stav", "tacka", "datum", "od", "do", "smer", "status"]);
+const PARAMETRI = new Set(["q", "akt", "rezim", "limit", "id", "clan", "stav", "tacka", "datum", "od", "do", "smer", "status", "izvor"]);
 const KES_SEKUNDI = 600;
 
 function greska(status: number, kod: string, poruka: string): Response {

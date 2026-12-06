@@ -75,7 +75,13 @@ const RUTE: Record<string, (env: Env, p: URLSearchParams) => Promise<unknown>> =
     return U.upucivanja(env, { ...adresa(p), smer: smer ?? undefined });
   },
   pojmovi: (env, p) => U.pojmovnik(env, { pojam: p.get("q") ?? p.get("pojam") ?? "", akt: p.get("akt") ?? undefined }),
-  nalazi: (env, p) => U.kolizije(env, { ...adresa(p), status: p.get("status") ?? undefined }),
+  nalazi: (env, p) => {
+    const izvor = p.get("izvor") as "lean" | "heuristika" | "svi" | null;
+    if (izvor && !["lean", "heuristika", "svi"].includes(izvor)) {
+      throw new U.GreskaUpita("neispravan_unos", "izvor: lean | heuristika | svi");
+    }
+    return U.kolizije(env, { ...adresa(p), status: p.get("status") ?? undefined, izvor: izvor ?? undefined });
+  },
   formalno: (env, p) => U.proveriFormalno(env, adresa(p)),
 };
 
