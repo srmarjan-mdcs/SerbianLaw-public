@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zastitniku-gradjana",
+  "naziv": "Zakon o Zaštitniku građana",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "10. Zaštitnik građana"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f3369cb1-3940-409d-a175-8a79ca2dfc81",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f3369cb1-3940-409d-a175-8a79ca2dfc81?lawActId=432976",
+    "pis_guid": "f3369cb1-3940-409d-a175-8a79ca2dfc81",
+    "pis_id": 432976,
+    "verzija_guid": "D11551E4-089F-4ED1-BB4C-39CC7317C973",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/105/1",
+    "glasnici_u_pis": [
+      "105/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "894a64b8a9b9579cf5a466667ee028c42d183635cc30dd870346efaedc0d6711",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-kriticnoj-infrastrukturi",
+  "naziv": "Zakon o kritičnoj infrastrukturi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fac7ef0b-8204-466b-8392-47ffbf027e4a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fac7ef0b-8204-466b-8392-47ffbf027e4a?lawActId=427021",
+    "pis_guid": "fac7ef0b-8204-466b-8392-47ffbf027e4a",
+    "pis_id": 427021,
+    "verzija_guid": "2221B5CD-50A9-4782-BE2B-340CC1D9D86F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/87/8",
+    "glasnici_u_pis": [
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f502298a93296c70876dd0b4c2b5ea115f84f1708f5094beab134183ee5662ce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

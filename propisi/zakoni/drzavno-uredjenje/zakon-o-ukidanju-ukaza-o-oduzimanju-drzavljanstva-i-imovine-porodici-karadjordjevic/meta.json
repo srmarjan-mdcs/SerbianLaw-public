@@ -1,0 +1,54 @@
+{
+  "id": "zakon-o-ukidanju-ukaza-o-oduzimanju-drzavljanstva-i-imovine-porodici-karadjordjevic",
+  "naziv": "Zakon o ukidanju Ukaza o oduzimanju državljanstva i imovine porodici Karađorđević",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "3. Državljanstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-03-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8a86827b-8e9a-4a2d-80c0-e868f0fcc9c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8a86827b-8e9a-4a2d-80c0-e868f0fcc9c3?lawActId=416309",
+    "pis_guid": "8a86827b-8e9a-4a2d-80c0-e868f0fcc9c3",
+    "pis_id": 416309,
+    "verzija_guid": "7A191E3A-18AE-4508-88B6-D514E15D9F50",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2001/9/4",
+    "glasnici_u_pis": [
+      "9/2001"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c32c062a0892c924242ffd5fcf76a13a04cccb34d9d0a7a0e8a2bcf8b151b30",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 911 znakova"
+    }
+  ]
+}

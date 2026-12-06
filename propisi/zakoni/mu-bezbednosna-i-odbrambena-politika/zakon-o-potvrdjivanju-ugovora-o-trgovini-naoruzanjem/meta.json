@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-trgovini-naoruzanjem",
+  "naziv": "Zakon o potvrđivanju Ugovora o trgovini naoružanjem",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "3. Vojna oprema, naoružanje, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dd189e40-ea89-493f-9683-9144cb2c2169",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dd189e40-ea89-493f-9683-9144cb2c2169?lawActId=408949",
+    "pis_guid": "dd189e40-ea89-493f-9683-9144cb2c2169",
+    "pis_id": 408949,
+    "verzija_guid": "93E4FD84-AACA-45BF-9C7F-90EDA2D626B6",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/14/1",
+    "glasnici_u_pis": [
+      "14/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "572a9f22924f4ca69ea018d88c64d44c38472dbc171bb3ca000b6cde9bc2dc13",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

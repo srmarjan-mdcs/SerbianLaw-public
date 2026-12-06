@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-preuzimanju-obaveza-privrednog-drustva-air-serbia-a-d-beograd-prema-pravnim-i-fizi",
+  "naziv": "Zakon o preuzimanju obaveza privrednog društva Air Serbia a.d. Beograd prema pravnim i fizičkim licima po osnovu izvršenih usluga i isporučenih roba i pretvaranju tih obaveza u javni dug Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "142/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "142/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2fba24d5-de09-4924-b962-d754d98f69ec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2fba24d5-de09-4924-b962-d754d98f69ec?lawActId=419958",
+    "pis_guid": "2fba24d5-de09-4924-b962-d754d98f69ec",
+    "pis_id": 419958,
+    "verzija_guid": "5477C9AA-4461-4A88-8828-5C21EE1BDB6D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/142/11",
+    "glasnici_u_pis": [
+      "142/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "597e5c7cf55b5b65191340112258cb254e259be29ef56cb47ffdc6183bbb5db5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-presadjivanju-ljudskih-organa",
+  "naziv": "Zakon o presađivanju ljudskih organa",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "6. Transplantacije i transfuziološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-07-25"
+    },
+    {
+      "broj": "111/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-25"
+    },
+    {
+      "broj": "56/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b181540d-ea78-4fda-a395-57e6d1b71a63",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b181540d-ea78-4fda-a395-57e6d1b71a63?lawActId=440264",
+    "pis_guid": "b181540d-ea78-4fda-a395-57e6d1b71a63",
+    "pis_id": 440264,
+    "verzija_guid": "20514852-085d-4679-8984-dc73c05657c1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/57/2",
+    "glasnici_u_pis": [
+      "57/2018",
+      "111/2021",
+      "56/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "af56507fc855356f405e9276df5108fee6d9462228d7f05b9632606695633b4a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

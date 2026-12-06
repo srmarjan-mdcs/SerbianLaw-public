@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-preuzimanju-obaveza-javnog-preduzeca-putevi-srbije-prema-privrednim-drustvima-po-o",
+  "naziv": "Zakon o preuzimanju obaveza Javnog preduzeća „Putevi  Srbije” prema privrednim društvima po osnovu  neizmirenih obaveza i pretvaranju tih obaveza  u javni dug Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aeb95d2c-1eaf-47a6-b064-3277090303ee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aeb95d2c-1eaf-47a6-b064-3277090303ee?lawActId=419959",
+    "pis_guid": "aeb95d2c-1eaf-47a6-b064-3277090303ee",
+    "pis_id": 419959,
+    "verzija_guid": "3DD2978E-2373-48DC-8A44-6673D048563E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/62/3",
+    "glasnici_u_pis": [
+      "62/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "447bb60e2a928fb705000456a44ca6befe327002c257caaaa862e5544105a8ea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

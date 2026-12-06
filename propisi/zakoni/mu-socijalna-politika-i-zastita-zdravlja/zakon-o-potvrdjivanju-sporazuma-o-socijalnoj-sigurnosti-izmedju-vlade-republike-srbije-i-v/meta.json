@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-socijalnoj-sigurnosti-izmedju-vlade-republike-srbije-i-v",
+  "naziv": "Zakon o potvrđivanju Sporazuma o socijalnoj sigurnosti između Vlade Republike Srbije i Vlade Narodne Republike Kine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "3. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2527faf1-11cc-4f02-8357-41960be55004",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2527faf1-11cc-4f02-8357-41960be55004?lawActId=426705",
+    "pis_guid": "2527faf1-11cc-4f02-8357-41960be55004",
+    "pis_id": 426705,
+    "verzija_guid": "30D8F993-D5A7-4B51-BC4C-C7E3863E8E63",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/12/28",
+    "glasnici_u_pis": [
+      "12/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c5dc639ad96ef8cb7112f3a2920228ac62f18336bad403dd647ff15d0764104c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

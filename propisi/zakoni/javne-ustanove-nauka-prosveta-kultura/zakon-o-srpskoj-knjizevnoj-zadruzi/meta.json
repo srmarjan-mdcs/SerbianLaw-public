@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-srpskoj-knjizevnoj-zadruzi",
+  "naziv": "Zakon o Srpskoj književnoj zadruzi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "12. Izdavaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-05-14"
+    },
+    {
+      "broj": "10/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b625e9f4-aede-47d8-a275-5ec2e8bc149f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b625e9f4-aede-47d8-a275-5ec2e8bc149f?lawActId=427851",
+    "pis_guid": "b625e9f4-aede-47d8-a275-5ec2e8bc149f",
+    "pis_id": 427851,
+    "verzija_guid": "AD83BE1E-90BD-483B-AE08-602C0D2F19DC",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1997/20/4",
+    "glasnici_u_pis": [
+      "20/1997",
+      "10/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c5acdff363c1e1e46091dd7ffd2f4888eb8de83a35ad472bd6d373cd2b9df9c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

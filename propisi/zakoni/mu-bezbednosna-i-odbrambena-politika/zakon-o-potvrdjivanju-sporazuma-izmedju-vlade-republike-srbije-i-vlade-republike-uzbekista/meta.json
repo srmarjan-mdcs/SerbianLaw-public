@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-uzbekista",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Uzbekistan o ukidanju viza za nosioce diplomatskih i službenih pasoša",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "7. Putne isprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/db4c0591-206d-4f88-80d6-06fd3f7d9d70",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/db4c0591-206d-4f88-80d6-06fd3f7d9d70?lawActId=438755",
+    "pis_guid": "db4c0591-206d-4f88-80d6-06fd3f7d9d70",
+    "pis_id": 438755,
+    "verzija_guid": "eddc8e19-f1d6-411e-b6d9-010b4c97a1cc",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/5/6",
+    "glasnici_u_pis": [
+      "5/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2347c81fedc1a8b06c5f558a1408d563b441ba3f6cfcded7c5d671b23760e9b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

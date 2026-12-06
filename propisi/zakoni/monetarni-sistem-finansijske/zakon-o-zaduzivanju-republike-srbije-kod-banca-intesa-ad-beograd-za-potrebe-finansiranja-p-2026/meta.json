@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-banca-intesa-ad-beograd-za-potrebe-finansiranja-p-2026",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod Banca Intesa AD Beograd za potrebe finansiranja projekta izgradnje auto-puta, deonica Beograd – Zrenjanin – Novi Sad",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cb136291-abf0-41e8-8c62-86f1dc239f44",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cb136291-abf0-41e8-8c62-86f1dc239f44?lawActId=440526",
+    "pis_guid": "cb136291-abf0-41e8-8c62-86f1dc239f44",
+    "pis_id": 440526,
+    "verzija_guid": "1fbe09c2-66d9-496b-b1b8-991d658aa29f",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/80/38",
+    "glasnici_u_pis": [
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aa34ed936faa92cbcf4092a4c2f47d727956c0191721debbc106e8c822ae983c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

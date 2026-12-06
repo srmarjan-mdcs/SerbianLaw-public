@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-memoranduma-o-razumevanju-izmedju-vlade-republike-srbije-i-vlade-uje-2020",
+  "naziv": "Zakon o potvrđivanju Memoranduma o razumevanju između Vlade Republike Srbije i Vlade Ujedinjenih Arapskih Emirata o zapošljavanju izdržavanih lica članova diplomatskih i konzularnih predstavništava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f5d414ad-cb58-439a-9e90-8d5f20586e72",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f5d414ad-cb58-439a-9e90-8d5f20586e72?lawActId=430013",
+    "pis_guid": "f5d414ad-cb58-439a-9e90-8d5f20586e72",
+    "pis_id": 430013,
+    "verzija_guid": "8BB7044A-6FCB-430E-9BE3-FEFA35FFEE3E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/4/12",
+    "glasnici_u_pis": [
+      "4/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fef3f91e8106ef7b7ce0f85164b81681cfbfcbd33fa66b2aef164d62b71aeab8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

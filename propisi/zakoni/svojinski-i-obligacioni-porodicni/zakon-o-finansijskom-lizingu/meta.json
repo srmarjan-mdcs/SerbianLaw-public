@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-finansijskom-lizingu",
+  "naziv": "Zakon o finansijskom lizingu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-05-27"
+    },
+    {
+      "broj": "61/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "31/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-09"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bb9db3dc-5d40-4346-acc7-e2518d6b66a3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bb9db3dc-5d40-4346-acc7-e2518d6b66a3?lawActId=395249",
+    "pis_guid": "bb9db3dc-5d40-4346-acc7-e2518d6b66a3",
+    "pis_id": 395249,
+    "verzija_guid": "FBB67FD9-F85B-4256-87EA-6B66C41FCBA0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2003/55/1",
+    "glasnici_u_pis": [
+      "55/2003",
+      "61/2005",
+      "31/2011",
+      "99/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "40b2c266952c7a288a9476e1dba4708b06545036a4aa3f21adf0eefab4f18009",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 7 brojeva članova: 1, 2, 6, 7, 8, 10, 50"
+    }
+  ]
+}

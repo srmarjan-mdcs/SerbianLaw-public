@@ -1,0 +1,58 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-priznavanju-profesionalnih-kvalifikacija-za-doktore-medi",
+  "naziv": "Zakon o potvrđivanju Sporazuma o priznavanju profesionalnih kvalifikacija za doktore medicine, doktore stomatologije i arhitekte u kontekstu Centralno-evropskog sporazuma o slobodnoj trgovini, sa Aneksom I, Aneksom II i Aneksom III",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bc0b9295-3718-4ed7-a2d7-e96fabf99f3a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bc0b9295-3718-4ed7-a2d7-e96fabf99f3a?lawActId=435487",
+    "pis_guid": "bc0b9295-3718-4ed7-a2d7-e96fabf99f3a",
+    "pis_id": 435487,
+    "verzija_guid": "52E2A9C0-C11F-40B4-8C57-CA6F5FEFA350",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/3/5",
+    "glasnici_u_pis": [
+      "3/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "72fb04171ec95ea621f10df89be1a91f8aeac7aba06caa953f674987b31fc206",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "redosled_clanova",
+      "opis": "brojevi članova ne rastu redom"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 19 brojeva članova: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 …"
+    }
+  ]
+}

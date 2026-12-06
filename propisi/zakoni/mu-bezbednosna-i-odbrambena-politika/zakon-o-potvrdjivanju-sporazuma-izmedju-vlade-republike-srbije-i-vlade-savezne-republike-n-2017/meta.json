@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-savezne-republike-n-2017",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Savezne Republike Nemačke o saradnji u oblasti bezbednosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8b971cab-3405-4cd5-8a26-3ff0607fd8ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8b971cab-3405-4cd5-8a26-3ff0607fd8ac?lawActId=422608",
+    "pis_guid": "8b971cab-3405-4cd5-8a26-3ff0607fd8ac",
+    "pis_id": 422608,
+    "verzija_guid": "EF29432A-304D-4C2F-8452-ACDF806CC9B5",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/2/7",
+    "glasnici_u_pis": [
+      "2/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0a19b96bc8ae15e44cbf02d92f783b2c1518a0d50845157a038f1c59b778153e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

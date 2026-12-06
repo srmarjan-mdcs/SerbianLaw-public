@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zabrani-diskriminacije",
+  "naziv": "Zakon o zabrani diskriminacije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-03-30"
+    },
+    {
+      "broj": "52/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6c70fc8b-2d6e-45dc-a283-e63bcd77c3c8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6c70fc8b-2d6e-45dc-a283-e63bcd77c3c8?lawActId=432249",
+    "pis_guid": "6c70fc8b-2d6e-45dc-a283-e63bcd77c3c8",
+    "pis_id": 432249,
+    "verzija_guid": "08E1D7B7-D56F-411B-B08B-87FBBA54A454",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/22/1",
+    "glasnici_u_pis": [
+      "22/2009",
+      "52/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8395d6cbfaad15514dcb2eed2b6d3635da59daa945e4089017d4415911677502",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

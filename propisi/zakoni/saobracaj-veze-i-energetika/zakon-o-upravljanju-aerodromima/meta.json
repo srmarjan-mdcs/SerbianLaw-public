@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-upravljanju-aerodromima",
+  "naziv": "Zakon o upravljanju aerodromima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-23"
+    },
+    {
+      "broj": "31/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0bd6974e-d91a-4588-9ac2-4b817ab3a371",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0bd6974e-d91a-4588-9ac2-4b817ab3a371?lawActId=428281",
+    "pis_guid": "0bd6974e-d91a-4588-9ac2-4b817ab3a371",
+    "pis_id": 428281,
+    "verzija_guid": "AA5D5E26-C25A-4DC9-8A49-9F81CEFE2875",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/104/1",
+    "glasnici_u_pis": [
+      "104/2016",
+      "31/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "27e6a8638ebdd14f148f070d0e66682be966ab1461891dfb18fe7eb40336489d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

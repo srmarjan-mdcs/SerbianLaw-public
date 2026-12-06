@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-porezu-na-uvoz-ugljenicno-intenzivnih-proizvoda",
+  "naziv": "Zakon o porezu na uvoz ugljenično intenzivnih proizvoda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c1bfb776-b7cf-4318-b879-3fa7ca0c6d9a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c1bfb776-b7cf-4318-b879-3fa7ca0c6d9a?lawActId=440538",
+    "pis_guid": "c1bfb776-b7cf-4318-b879-3fa7ca0c6d9a",
+    "pis_id": 440538,
+    "verzija_guid": "dffc4788-1276-49a6-ad3e-8d604c1c8e99",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/12",
+    "glasnici_u_pis": [
+      "109/2025",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b1355271f8cb707140cb9def520f0d6ef9c7136790c755d91a3c527a7080f816",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

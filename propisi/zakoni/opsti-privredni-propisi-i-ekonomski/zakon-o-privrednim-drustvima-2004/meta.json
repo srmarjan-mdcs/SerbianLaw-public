@@ -1,0 +1,65 @@
+{
+  "id": "zakon-o-privrednim-drustvima-2004",
+  "naziv": "Zakon o privrednim društvima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "125/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-11-22"
+    },
+    {
+      "broj": "36/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e06b234-7eab-4c42-8106-c992c811752b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e06b234-7eab-4c42-8106-c992c811752b?lawActId=418410",
+    "pis_guid": "7e06b234-7eab-4c42-8106-c992c811752b",
+    "pis_id": 418410,
+    "verzija_guid": "1A2C8A67-1884-4B4F-B159-C8B24EC1C138",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/125/7",
+    "glasnici_u_pis": [
+      "125/2004",
+      "36/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fd30ef3ab950f693e035f78361ba0df81d2d42a3206dd4170bb339fd3dddb1a6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 455 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 949 znakova"
+    }
+  ]
+}

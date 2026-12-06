@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-pribavljanja",
+  "naziv": "Zakon o utvrđivanju javnog interesa i posebnim postupcima eksproprijacije i pribavljanja dokumentacije radi realizacije izgradnje sistema za prenos električne energije 400 kV naponskog nivoa „Transbalkanski koridor – prva faza”",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6da25b4b-7a10-4dd6-b22f-c8567f299562",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6da25b4b-7a10-4dd6-b22f-c8567f299562?lawActId=392283",
+    "pis_guid": "6da25b4b-7a10-4dd6-b22f-c8567f299562",
+    "pis_id": 392283,
+    "verzija_guid": "E4539BF0-FDD6-4AA7-85E1-4A3B4E105CE0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/115/4",
+    "glasnici_u_pis": [
+      "115/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3dd50f7b41330989e1b97363ffd9d2f775360533993d44d58c5c6f1f50b1a30e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

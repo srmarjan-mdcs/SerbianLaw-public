@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zastiti-prava-oplemenjivaca-biljnih-sorti",
+  "naziv": "Zakon o zaštiti prava oplemenjivača biljnih sorti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "88/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2041f686-c198-4359-ad10-83e1ca4a9ee4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2041f686-c198-4359-ad10-83e1ca4a9ee4?lawActId=425686",
+    "pis_guid": "2041f686-c198-4359-ad10-83e1ca4a9ee4",
+    "pis_id": 425686,
+    "verzija_guid": "A7E65A54-D41A-445B-8FAD-D174F5D6AE26",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/18",
+    "glasnici_u_pis": [
+      "41/2009",
+      "88/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6095efeddd3ca93323d16103df0e1612ecc988766a29f831ec83259bd87836e2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

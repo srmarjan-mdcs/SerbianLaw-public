@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-memorijalnom-centru-staro-sajmiste",
+  "naziv": "Zakon o Memorijalnom centru „Staro sajmište\"",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7548d206-b8c7-4e2f-9b23-7059e072741a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7548d206-b8c7-4e2f-9b23-7059e072741a?lawActId=429938",
+    "pis_guid": "7548d206-b8c7-4e2f-9b23-7059e072741a",
+    "pis_id": 429938,
+    "verzija_guid": "93223C12-6AAB-4407-AB48-F89CB69FF541",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/15/1",
+    "glasnici_u_pis": [
+      "15/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "95d101c7eecd2f41c7aee8014da1094b89cfefb3168b4d2960ae037e48ec2279",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-roditeljima-negovateljima-i-negovateljima",
+  "naziv": "Zakon o roditeljima negovateljima i negovateljima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f976e9a6-8c2b-4081-810d-0747da4bc5ae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f976e9a6-8c2b-4081-810d-0747da4bc5ae?lawActId=440335",
+    "pis_guid": "f976e9a6-8c2b-4081-810d-0747da4bc5ae",
+    "pis_id": 440335,
+    "verzija_guid": "75a9b0f0-648c-4330-b475-8ae4b8308263",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/63/5",
+    "glasnici_u_pis": [
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "256d887262ecaa3e965bb5ae5b693022a522309bc00f8ca634539ef41bc35641",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

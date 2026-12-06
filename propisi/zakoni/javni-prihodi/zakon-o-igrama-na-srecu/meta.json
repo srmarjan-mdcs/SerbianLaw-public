@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-igrama-na-srecu",
+  "naziv": "Zakon o igrama na sreću",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "7. Igre na sreću"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "18/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-03"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da75b3ec-6198-4ef4-a51f-00d16729701b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da75b3ec-6198-4ef4-a51f-00d16729701b?lawActId=437851",
+    "pis_guid": "da75b3ec-6198-4ef4-a51f-00d16729701b",
+    "pis_id": 437851,
+    "verzija_guid": "bfc802c1-6dd3-4f05-8a2f-7062efa5946a",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/95/2",
+    "glasnici_u_pis": [
+      "95/2010",
+      "18/2020",
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "40aebbb52cb253670e45f0e5ec642cc363e25a7926e4930dde20f8fe8befdf36",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[95/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 18/2020, 94/2024; registar: 95/2010, 18/2020, 94/2024"
+    }
+  ]
+}

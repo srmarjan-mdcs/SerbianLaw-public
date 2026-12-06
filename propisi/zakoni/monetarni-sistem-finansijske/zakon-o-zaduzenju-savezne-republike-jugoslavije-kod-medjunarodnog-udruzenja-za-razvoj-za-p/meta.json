@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-medjunarodnog-udruzenja-za-razvoj-za-p",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Međunarodnog udruženja za razvoj za Projekat omogućavanja finansiranja izvoza",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4a18e26-f3ff-496e-9aa4-713945a9e534",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4a18e26-f3ff-496e-9aa4-713945a9e534?lawActId=423037",
+    "pis_guid": "f4a18e26-f3ff-496e-9aa4-713945a9e534",
+    "pis_id": 423037,
+    "verzija_guid": "89A39744-9B44-4EDD-8C82-F6F220EDCA8A",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/61/1",
+    "glasnici_u_pis": [
+      "61/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "55933ba3247bc12e444326f78060e5238ed359f21ea20210c893f093914be88c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

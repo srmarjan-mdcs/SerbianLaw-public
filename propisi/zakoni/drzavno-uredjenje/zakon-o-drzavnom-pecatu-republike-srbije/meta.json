@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-drzavnom-pecatu-republike-srbije",
+  "naziv": "Zakon o državnom pečatu Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "2. Grb, zastava, himna i pečat"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-11-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6fc765f1-0672-45e5-8ede-b3f3b4a99620",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6fc765f1-0672-45e5-8ede-b3f3b4a99620?lawActId=416551",
+    "pis_guid": "6fc765f1-0672-45e5-8ede-b3f3b4a99620",
+    "pis_id": 416551,
+    "verzija_guid": "1C4AE3A3-BE69-40B3-B3A4-7ADD6077D9A8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/101/5",
+    "glasnici_u_pis": [
+      "101/2007"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "16c8a55f4d34d78b93dcf5c84f67c26bdffced2cc68aad7a93a5b8432ab82c3f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-ceku",
+  "naziv": "Zakon o čeku",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/1946",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "12/1965",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1965-03-24"
+    },
+    {
+      "broj": "50/1971",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1971-11-11"
+    },
+    {
+      "broj": "52/1973",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1973-10-04"
+    },
+    {
+      "broj": "46/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-10-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fd5fa87c-0eec-479b-afd9-4dd17a2702d9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fd5fa87c-0eec-479b-afd9-4dd17a2702d9?lawActId=342679",
+    "pis_guid": "fd5fa87c-0eec-479b-afd9-4dd17a2702d9",
+    "pis_id": 342679,
+    "verzija_guid": "288FD410-E57C-4F85-B32E-CF396797294C",
+    "eli": "/eli/rep/slfnrj/skupstina/zakon/1946/105/1",
+    "glasnici_u_pis": [
+      "105/1946",
+      "12/1965",
+      "50/1971",
+      "52/1973",
+      "46/1996"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c950864c243337117ed88343f7623121d3584f3039fdf0ed0682ad8973573f18",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[105/1946].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 12/1965, 50/1971, 52/1973, 46/1996; registar: 105/1946, 12/1965, 50/1971, 52/1973, 46/1996"
+    }
+  ]
+}

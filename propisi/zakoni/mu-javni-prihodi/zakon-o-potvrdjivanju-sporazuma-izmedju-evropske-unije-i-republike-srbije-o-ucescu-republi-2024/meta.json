@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-evropske-unije-i-republike-srbije-o-ucescu-republi-2024",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Evropske unije i Republike Srbije o učešću Republike Srbije u „Fiskalisu”, programu Unije za saradnju u oblasti oporezivanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5a0b6b10-0f67-47ca-85fb-ac31480003c4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5a0b6b10-0f67-47ca-85fb-ac31480003c4?lawActId=437442",
+    "pis_guid": "5a0b6b10-0f67-47ca-85fb-ac31480003c4",
+    "pis_id": 437442,
+    "verzija_guid": "a4b13302-9450-49d7-b933-b6d598e3ec21",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/7/13",
+    "glasnici_u_pis": [
+      "7/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "77fdf30a1b371525f7df32542e1df6beb41f9566f5efa2c4b1ce55c8e45bbdf1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-severne-makedonije-i-saveta-minist",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Severne Makedonije i Saveta ministara Republike Albanije, Saveta ministara Bosne i Hercegovine, Vlade Crne Gore, Vlade Republike Srbije i Vlade Republike Slovenije o aranžmanima zemlje domaćina u vezi sa statusom Stalne organizacije Balkanskih vojnomedicinskih snaga i njenog osoblja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "10. Vanredne situacije, civilna zaštita, elementarne i druge nepogode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c2b32acb-74e7-4947-aae3-b92298e79b27",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c2b32acb-74e7-4947-aae3-b92298e79b27?lawActId=435109",
+    "pis_guid": "c2b32acb-74e7-4947-aae3-b92298e79b27",
+    "pis_id": 435109,
+    "verzija_guid": "A2239673-8A36-42DE-884F-3284211EE328",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/1/10",
+    "glasnici_u_pis": [
+      "1/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "60912b7d48d176d5bbcf3c42d115fa90d9d8bf3b4f611a4d696ac3efce914523",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

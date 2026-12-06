@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-kreditu-izmedju-republike-srbije-kao-korisnika-kredita-i-t",
+  "naziv": "Zakon o potvrđivanju Ugovora o kreditu između Republike Srbije (kao Korisnika kredita) i T.C. Ziraat Bankasi A.S. i Denizbank A.S. (kao Davalaca kredita)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/edd751c8-2897-43ef-b5d1-9569d4e9274c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/edd751c8-2897-43ef-b5d1-9569d4e9274c?lawActId=429846",
+    "pis_guid": "edd751c8-2897-43ef-b5d1-9569d4e9274c",
+    "pis_id": 429846,
+    "verzija_guid": "EBB750FB-1419-4B42-A649-1861EB8BF8BB",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/2/5",
+    "glasnici_u_pis": [
+      "2/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3f3b816a40f4064e47c193c976934fdacb7e4c0b6cacd594a434f29bca87a46c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

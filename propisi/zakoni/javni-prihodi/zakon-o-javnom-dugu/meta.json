@@ -1,0 +1,97 @@
+{
+  "id": "zakon-o-javnom-dugu",
+  "naziv": "Zakon o javnom dugu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "107/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-23"
+    },
+    {
+      "broj": "78/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-10-19"
+    },
+    {
+      "broj": "68/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-08-04"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "91/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-24"
+    },
+    {
+      "broj": "149/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-11"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d792b7ea-1c4d-44e9-b69b-60c65c689207",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d792b7ea-1c4d-44e9-b69b-60c65c689207?lawActId=440531",
+    "pis_guid": "d792b7ea-1c4d-44e9-b69b-60c65c689207",
+    "pis_id": 440531,
+    "verzija_guid": "98f640e2-4bc1-4f2a-bcd5-a84c3bd15b69",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/61/15",
+    "glasnici_u_pis": [
+      "61/2005",
+      "107/2009",
+      "78/2011",
+      "68/2015",
+      "95/2018",
+      "91/2019",
+      "149/2020",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d7a531c97e72b9c163e274b077fe65d0648f08fce7f268efc42a808193d095f3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

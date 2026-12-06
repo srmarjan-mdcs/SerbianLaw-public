@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prevenciji-i-dijagnostici-genetckih-bolesti-geneticki-uslovljenih-anomalija-i-retk",
+  "naziv": "Zakon o prevenciji i dijagnostici genetčkih bolesti, genetički uslovljenih anomalija i retkih bolesti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "7. Zaštita genetičkog i reproduktivnog zdravlja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-01-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a6e93dd1-2baf-4a16-a219-cd29db35a0ce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a6e93dd1-2baf-4a16-a219-cd29db35a0ce?lawActId=422631",
+    "pis_guid": "a6e93dd1-2baf-4a16-a219-cd29db35a0ce",
+    "pis_id": 422631,
+    "verzija_guid": "39380938-166D-42BC-BAB1-258FE099610E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/8/1",
+    "glasnici_u_pis": [
+      "8/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e44d2e3f24b420e43a15b837146c638f1824942d6924e3e87ab522bb9ce5bfd2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

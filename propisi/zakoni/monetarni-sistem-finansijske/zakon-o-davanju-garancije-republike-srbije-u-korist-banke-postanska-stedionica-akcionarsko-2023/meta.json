@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-banke-postanska-stedionica-akcionarsko-2023",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Banke Poštanska štedionica, akcionarsko društvo, Beograd po osnovu zaduženja Akcionarskog društva za železnički prevoz robe „Srbija Kargo” Beograd",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5708a2e3-000e-4181-a3e0-e5cd814d8ea9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5708a2e3-000e-4181-a3e0-e5cd814d8ea9?lawActId=436248",
+    "pis_guid": "5708a2e3-000e-4181-a3e0-e5cd814d8ea9",
+    "pis_id": 436248,
+    "verzija_guid": "D08683D1-23A7-497E-A747-D656C8DC7F2D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/92/35",
+    "glasnici_u_pis": [
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "192c7bf971cb30a100ff8a93b9807a3127df211dc14354601632eb4960810ec2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

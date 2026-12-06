@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-komercijalne-banke-a-d-beograd-za-potrebe-kupovin",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod Komercijalne banke a.d. Beograd za potrebe kupovine zgrade Aeroinženjeringa i izvođenje neophodnih radova na objektu za potrebe smeštaja Prvog osnovnog suda u Beogradu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4f91f16c-bf00-475b-a7ad-9f6eeeec3669",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4f91f16c-bf00-475b-a7ad-9f6eeeec3669?lawActId=422941",
+    "pis_guid": "4f91f16c-bf00-475b-a7ad-9f6eeeec3669",
+    "pis_id": 422941,
+    "verzija_guid": "05B818B2-8E2D-48A5-9D3C-9ADD50AECE81",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/99/10",
+    "glasnici_u_pis": [
+      "99/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d84871e3be4eb6e7c81d677747f06918e91ded51d2660cfabf077e3723c2fe64",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

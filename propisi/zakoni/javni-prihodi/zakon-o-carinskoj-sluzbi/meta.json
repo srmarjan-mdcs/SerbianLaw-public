@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-carinskoj-sluzbi",
+  "naziv": "Zakon o carinskoj službi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "144/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-11-27"
+    },
+    {
+      "broj": "35/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/617c2af1-5464-4f22-8a35-abb920a012e1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/617c2af1-5464-4f22-8a35-abb920a012e1?lawActId=439978",
+    "pis_guid": "617c2af1-5464-4f22-8a35-abb920a012e1",
+    "pis_id": 439978,
+    "verzija_guid": "1dcf2cf4-694d-47f6-bc51-05a90d36a4af",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/95/5",
+    "glasnici_u_pis": [
+      "95/2018",
+      "144/2020",
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0fe58f1a5a28729d4375e031749bc9430753fa1c0dfd1ac013041d04be5f5914",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

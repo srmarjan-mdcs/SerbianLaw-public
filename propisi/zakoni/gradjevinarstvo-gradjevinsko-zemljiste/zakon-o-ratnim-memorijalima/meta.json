@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-ratnim-memorijalima",
+  "naziv": "Zakon o ratnim memorijalima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "5. Groblja i sahranjivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/32a46b90-2903-4f18-85ac-9cc206c637e1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/32a46b90-2903-4f18-85ac-9cc206c637e1?lawActId=426211",
+    "pis_guid": "32a46b90-2903-4f18-85ac-9cc206c637e1",
+    "pis_id": 426211,
+    "verzija_guid": "674F42AB-5295-4ACD-ADF0-5D89E73BD7B9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/50/1",
+    "glasnici_u_pis": [
+      "50/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ac83612d6e3c38c56ca34a76e8002584cfa5c88cc20cefe6260f5f65e3928655",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

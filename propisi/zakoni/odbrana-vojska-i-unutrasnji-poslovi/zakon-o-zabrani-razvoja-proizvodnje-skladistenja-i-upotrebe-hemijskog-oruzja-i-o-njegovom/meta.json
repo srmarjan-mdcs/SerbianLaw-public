@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zabrani-razvoja-proizvodnje-skladistenja-i-upotrebe-hemijskog-oruzja-i-o-njegovom",
+  "naziv": "Zakon o zabrani razvoja, proizvodnje, skladištenja i upotrebe hemijskog oružja i o njegovom uništavanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "104/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/236ffb91-e2b8-43bd-94f1-2bf797a4997a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/236ffb91-e2b8-43bd-94f1-2bf797a4997a?lawActId=419611",
+    "pis_guid": "236ffb91-e2b8-43bd-94f1-2bf797a4997a",
+    "pis_id": 419611,
+    "verzija_guid": "E1020288-52E7-4621-A03D-26CC3A4F2460",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/2",
+    "glasnici_u_pis": [
+      "36/2009",
+      "104/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "61cff7a353be00322acb3461a2bf71f9e9bc0f6e255429552742259b080002ba",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

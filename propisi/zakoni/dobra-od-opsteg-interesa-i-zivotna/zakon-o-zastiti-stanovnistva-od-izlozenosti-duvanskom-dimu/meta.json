@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zastiti-stanovnistva-od-izlozenosti-duvanskom-dimu",
+  "naziv": "Zakon o zaštiti stanovništva od izloženosti duvanskom dimu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6da30163-3f05-4da7-8db1-068f340a05ee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6da30163-3f05-4da7-8db1-068f340a05ee?lawActId=404271",
+    "pis_guid": "6da30163-3f05-4da7-8db1-068f340a05ee",
+    "pis_id": 404271,
+    "verzija_guid": "E6228D97-35E9-41B3-86F1-CBB54F43EFCC",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/30/6",
+    "glasnici_u_pis": [
+      "30/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "38509c2f86ba2194aedcd945ddb537bb74a96f70f91d2e1f3cd2ffcf728fcb8d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[30/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

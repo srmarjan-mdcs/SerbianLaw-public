@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-nacionalnoj-korporaciji-za-osiguranje-stambenih-kredita",
+  "naziv": "Zakon o Nacionalnoj korporaciji za osiguranje stambenih kredita",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ef196220-166b-4c5b-8577-656c7c666e2d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ef196220-166b-4c5b-8577-656c7c666e2d?lawActId=338920",
+    "pis_guid": "ef196220-166b-4c5b-8577-656c7c666e2d",
+    "pis_id": 338920,
+    "verzija_guid": "7498BCA9-D518-4E9F-8E29-70D204BE5284",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/55/1",
+    "glasnici_u_pis": [
+      "55/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0fc93850ff0122a820c12cde47c906a4905fcf2e29b3b709bab753e770f9a070",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

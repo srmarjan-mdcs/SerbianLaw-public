@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-slobodnim-zonama",
+  "naziv": "Zakon o slobodnim zonama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "6. Slobodne zone"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-19"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/95dc9ac9-cad2-4b8b-ac08-e0ed396f5251",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/95dc9ac9-cad2-4b8b-ac08-e0ed396f5251?lawActId=440549",
+    "pis_guid": "95dc9ac9-cad2-4b8b-ac08-e0ed396f5251",
+    "pis_id": 440549,
+    "verzija_guid": "1463801d-51a5-499d-bdc6-4dbadc825b73",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/62/10",
+    "glasnici_u_pis": [
+      "62/2006",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "373b937268170e8abfc6a1e59bc5e9273a1874459af33fdb3be0a82dd089e6af",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

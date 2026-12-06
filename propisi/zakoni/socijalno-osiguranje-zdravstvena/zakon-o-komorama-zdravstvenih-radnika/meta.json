@@ -1,0 +1,68 @@
+{
+  "id": "zakon-o-komorama-zdravstvenih-radnika",
+  "naziv": "Zakon o komorama zdravstvenih radnika",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "8. Komore zdravstvenih radnika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-02"
+    },
+    {
+      "broj": "99/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-27"
+    },
+    {
+      "broj": "70/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-07-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "70/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/02a7bc49-9035-4dac-9505-a0d4b3fcd348",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/02a7bc49-9035-4dac-9505-a0d4b3fcd348?lawActId=423447",
+    "pis_guid": "02a7bc49-9035-4dac-9505-a0d4b3fcd348",
+    "pis_id": 423447,
+    "verzija_guid": "52861761-7FEA-43F0-8ED3-A7AA86C58EDC",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/107/7",
+    "glasnici_u_pis": [
+      "107/2005",
+      "99/2010",
+      "70/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "85a42fdda1d21bd38a2d6a5e2c762654643ba2ee929e88e1db9bd56745a1e401",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 38"
+    }
+  ]
+}

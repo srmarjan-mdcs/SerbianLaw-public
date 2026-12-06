@@ -1,0 +1,117 @@
+{
+  "id": "zakon-o-vanparnicnom-postupku",
+  "naziv": "Zakon o vanparničnom postupku",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/1982",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1982-05-04"
+    },
+    {
+      "broj": "48/1988",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1988-12-24"
+    },
+    {
+      "broj": "46/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1995-11-04"
+    },
+    {
+      "broj": "18/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-02-24"
+    },
+    {
+      "broj": "85/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-08-31"
+    },
+    {
+      "broj": "45/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-05-22"
+    },
+    {
+      "broj": "55/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-05-23"
+    },
+    {
+      "broj": "6/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-22"
+    },
+    {
+      "broj": "106/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-21"
+    },
+    {
+      "broj": "14/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/92a242bd-b800-4a84-8a85-fecab3871261",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/92a242bd-b800-4a84-8a85-fecab3871261?lawActId=433526",
+    "pis_guid": "92a242bd-b800-4a84-8a85-fecab3871261",
+    "pis_id": 433526,
+    "verzija_guid": "E5E66680-52BC-4462-8AC0-136200E8455A",
+    "eli": "/eli/rep/sgsrs/skupstina/zakon/1982/25/1",
+    "glasnici_u_pis": [
+      "25/1982",
+      "48/1988",
+      "46/1995",
+      "18/2005",
+      "85/2012",
+      "45/2013",
+      "55/2014",
+      "6/2015",
+      "106/2015",
+      "14/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "acbab5a33b0eb0a5a10d2d6b1e9b6d67f8f945c370f8ced3e5c2007e54666737",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 15 brojeva članova: 45, 46, 47, 48, 49, 50, 51, 52, 53, 54 …"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-garanciji-eps-projekat-za-male-hidroelektrane-izmedju-repu",
+  "naziv": "Zakon o potvrđivanju Ugovora o garanciji (EPS Projekat za male hidroelektrane) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/00a7c9d9-7ede-46dc-9e17-595cf8eae0bb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/00a7c9d9-7ede-46dc-9e17-595cf8eae0bb?lawActId=409762",
+    "pis_guid": "00a7c9d9-7ede-46dc-9e17-595cf8eae0bb",
+    "pis_id": 409762,
+    "verzija_guid": "7F3639AA-BFED-4159-959E-B1EE9E9D863C",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/1/2",
+    "glasnici_u_pis": [
+      "1/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2a1c46752e21433231b2f8c713715ab368540ddd865e8771c58ee30f0757d712",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2012].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

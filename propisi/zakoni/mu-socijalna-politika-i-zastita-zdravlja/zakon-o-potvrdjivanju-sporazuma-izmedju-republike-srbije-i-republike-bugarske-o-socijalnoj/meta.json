@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-republike-bugarske-o-socijalnoj",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Republike Bugarske o socijalnoj sigurnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "3. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/316ec5fb-d023-4a4e-b973-66d87f7232f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/316ec5fb-d023-4a4e-b973-66d87f7232f8?lawActId=411647",
+    "pis_guid": "316ec5fb-d023-4a4e-b973-66d87f7232f8",
+    "pis_id": 411647,
+    "verzija_guid": "3D935CA1-F5ED-4E33-8A36-EB7A68D7919E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/11/7",
+    "glasnici_u_pis": [
+      "11/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "58f049ff91463d73c46b6e1daf23bef757d531ea9406914f0196fd0bfebac1c8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[11/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

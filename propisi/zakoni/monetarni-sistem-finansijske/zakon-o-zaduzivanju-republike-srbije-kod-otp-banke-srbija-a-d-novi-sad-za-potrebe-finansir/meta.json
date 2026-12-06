@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-otp-banke-srbija-a-d-novi-sad-za-potrebe-finansir",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod OTP banke Srbija a.d. Novi Sad za potrebe finansiranja Projekta izgradnje brze saobraćajnice, deonica Požarevac – Golubac (Dunavska magistrala)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/52b39b16-287d-4893-95cb-b3b87bf92e46",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/52b39b16-287d-4893-95cb-b3b87bf92e46?lawActId=438302",
+    "pis_guid": "52b39b16-287d-4893-95cb-b3b87bf92e46",
+    "pis_id": 438302,
+    "verzija_guid": "7d0c61f9-1a9f-4104-8193-a6e9a0c3130a",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/34",
+    "glasnici_u_pis": [
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d13c0f779fc5a5e8e1215b7891c453b5c4cd7dea38109fb33b8270c517dee1ec",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

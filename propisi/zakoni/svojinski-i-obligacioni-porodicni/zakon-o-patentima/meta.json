@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-patentima",
+  "naziv": "Zakon o patentima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "7. Industrijska svojina i tehnička unapređenja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "66/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-09-18"
+    },
+    {
+      "broj": "123/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "123/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/067ab0c1-73cf-4ae4-8926-b1c38d8e337a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/067ab0c1-73cf-4ae4-8926-b1c38d8e337a?lawActId=433191",
+    "pis_guid": "067ab0c1-73cf-4ae4-8926-b1c38d8e337a",
+    "pis_id": 433191,
+    "verzija_guid": "1FC53107-DE92-40B2-844D-5EC986C5C2AF",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/99/12",
+    "glasnici_u_pis": [
+      "99/2011",
+      "113/2017",
+      "95/2018",
+      "66/2019",
+      "123/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "78ff009027e61f056f272847cd48289d827015da732ff5a25bf6b28ddcd0faab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

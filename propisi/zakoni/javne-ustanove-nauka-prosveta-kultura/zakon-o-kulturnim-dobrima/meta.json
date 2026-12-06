@@ -1,0 +1,96 @@
+{
+  "id": "zakon-o-kulturnim-dobrima",
+  "naziv": "Zakon o kulturnim dobrima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-12-22"
+    },
+    {
+      "broj": "52/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-07-15"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "6/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-24"
+    },
+    {
+      "broj": "35/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-08"
+    },
+    {
+      "broj": "129/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-28"
+    },
+    {
+      "broj": "76/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/847db3f1-0915-4548-ba73-8fc19febba93",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/847db3f1-0915-4548-ba73-8fc19febba93?lawActId=435997",
+    "pis_guid": "847db3f1-0915-4548-ba73-8fc19febba93",
+    "pis_id": 435997,
+    "verzija_guid": "0CB265FC-DC25-454C-9055-2EF0CBBC403F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1994/71/1",
+    "glasnici_u_pis": [
+      "71/1994",
+      "52/2011",
+      "99/2011",
+      "6/2020",
+      "35/2021",
+      "129/2021",
+      "76/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5c27136f6bceb533bf3d7d1b546ed6026133b9c5584ad0edcb6ed69cb73d240e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 73 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    }
+  ]
+}

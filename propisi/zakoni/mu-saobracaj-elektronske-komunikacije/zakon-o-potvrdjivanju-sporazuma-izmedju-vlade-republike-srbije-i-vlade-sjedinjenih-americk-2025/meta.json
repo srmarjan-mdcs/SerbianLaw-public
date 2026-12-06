@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-sjedinjenih-americk-2025",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Sjedinjenih Američkih Država o strateškoj saradnji u oblasti energetike u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f16858c5-add8-4c05-b11b-4a56880b0ebc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f16858c5-add8-4c05-b11b-4a56880b0ebc?lawActId=438399",
+    "pis_guid": "f16858c5-add8-4c05-b11b-4a56880b0ebc",
+    "pis_id": 438399,
+    "verzija_guid": "7dbac9a2-630d-45aa-a875-dd13c710139a",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/1/15",
+    "glasnici_u_pis": [
+      "1/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5a874c02a54738e79e8804710c2901ab572b4830c93a87a725a30e0f97738e2a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

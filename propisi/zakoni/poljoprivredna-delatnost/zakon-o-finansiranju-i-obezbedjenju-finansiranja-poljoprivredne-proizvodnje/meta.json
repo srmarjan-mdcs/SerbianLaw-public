@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-finansiranju-i-obezbedjenju-finansiranja-poljoprivredne-proizvodnje",
+  "naziv": "Zakon o finansiranju i obezbeđenju finansiranja poljoprivredne proizvodnje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "128/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "128/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a3eb2337-f1e3-4fa6-93e0-8eaa727e665a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a3eb2337-f1e3-4fa6-93e0-8eaa727e665a?lawActId=425637",
+    "pis_guid": "a3eb2337-f1e3-4fa6-93e0-8eaa727e665a",
+    "pis_id": 425637,
+    "verzija_guid": "D2EA69E4-F1C9-4AF0-93D8-D48EA9AABE96",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/128/3",
+    "glasnici_u_pis": [
+      "128/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "da0df5d7d2a4a56f9ba178b8bd813047b5e1511b4a5fea31611957c5b74ae00f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-gasu",
+  "naziv": "Zakon o gasu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8651ed61-7094-4b25-9daf-cb611d9933d5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8651ed61-7094-4b25-9daf-cb611d9933d5?lawActId=439324",
+    "pis_guid": "8651ed61-7094-4b25-9daf-cb611d9933d5",
+    "pis_id": 439324,
+    "verzija_guid": "3b1fa9bd-7ade-4258-8dad-246b49139255",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/23",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aed927a623b979a21ca5b0b379a9373a0363d6756441e63baa402e4c76771fd9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

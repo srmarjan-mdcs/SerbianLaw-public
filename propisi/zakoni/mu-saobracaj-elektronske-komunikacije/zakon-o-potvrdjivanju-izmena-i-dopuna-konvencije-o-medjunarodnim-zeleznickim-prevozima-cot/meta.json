@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-izmena-i-dopuna-konvencije-o-medjunarodnim-zeleznickim-prevozima-cot",
+  "naziv": "Zakon o potvrđivanju Izmena i dopuna Konvencije o međunarodnim železničkim prevozima (COTIF)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-02-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/16503d30-e760-4d37-8136-230a9dcacec0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/16503d30-e760-4d37-8136-230a9dcacec0?lawActId=414352",
+    "pis_guid": "16503d30-e760-4d37-8136-230a9dcacec0",
+    "pis_id": 414352,
+    "verzija_guid": "8ACE6EBD-62F2-42A7-9E99-E5DFA0D115A9",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/2/1",
+    "glasnici_u_pis": [
+      "2/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3089ef8f88bde179a4955128c15e3cc6150855e15b416e62fd6b188580f3eb4b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

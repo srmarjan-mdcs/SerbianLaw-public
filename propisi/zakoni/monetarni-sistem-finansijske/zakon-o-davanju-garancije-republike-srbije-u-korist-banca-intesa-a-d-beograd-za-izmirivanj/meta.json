@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-banca-intesa-a-d-beograd-za-izmirivanj",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Banca Intesa a.d. Beograd, za izmirivanje obaveza Javnog preduzeća „Srbijagas” Novi Sad po osnovu Ugovora o kreditu za izgradnju razvodnog gasovoda Aleksandrovac – Brus – Kopaonik – Raška – Novi Pazar – Tutin (II faza)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a286ec4d-7d0a-499a-bf41-a29d50cc9174",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a286ec4d-7d0a-499a-bf41-a29d50cc9174?lawActId=427235",
+    "pis_guid": "a286ec4d-7d0a-499a-bf41-a29d50cc9174",
+    "pis_id": 427235,
+    "verzija_guid": "7C8D53F1-2F8C-4890-BBF4-26B60C56FC9C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/95/19",
+    "glasnici_u_pis": [
+      "95/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2be22a800f5b2c7c6f45acb25fda1f440fa92fae99b802a466c6c6bfe91d9796",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

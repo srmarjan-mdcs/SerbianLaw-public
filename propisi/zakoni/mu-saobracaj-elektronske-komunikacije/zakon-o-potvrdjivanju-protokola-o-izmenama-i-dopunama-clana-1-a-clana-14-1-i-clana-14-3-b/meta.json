@@ -1,0 +1,58 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-o-izmenama-i-dopunama-clana-1-a-clana-14-1-i-clana-14-3-b",
+  "naziv": "Zakon o potvrđivanju Protokola o izmenama i dopunama člana 1 (a), člana 14 (1) i člana 14 (3) (b) Evropskog sporazuma od 30. septembra 1957. godine o međunarodnom drumskom prevozu opasne robe (ADR)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d09ba45d-ffe7-4c10-bdf0-312df46ef026",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d09ba45d-ffe7-4c10-bdf0-312df46ef026?lawActId=413919",
+    "pis_guid": "d09ba45d-ffe7-4c10-bdf0-312df46ef026",
+    "pis_id": 413919,
+    "verzija_guid": "C508ADDB-6FA8-4216-AD99-7D6EF6E99E24",
+    "eli": "/eli/rep/mu/skupstina/zakon/2016/4/7",
+    "glasnici_u_pis": [
+      "4/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c99fc64c357ec72441a30ae6d0034e64a5b2fcd998ae58f6e520557adcd65152",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "redosled_clanova",
+      "opis": "brojevi članova ne rastu redom"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 3 brojeva članova: 4, 5, 6"
+    }
+  ]
+}

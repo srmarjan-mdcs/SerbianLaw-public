@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-makedonij",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Makedonije o razmeni i uzajamnoj zaštiti tajnih podataka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-09-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da9d66f2-6edf-47d4-aaf6-81478caa5319",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da9d66f2-6edf-47d4-aaf6-81478caa5319?lawActId=408864",
+    "pis_guid": "da9d66f2-6edf-47d4-aaf6-81478caa5319",
+    "pis_id": 408864,
+    "verzija_guid": "7CF79244-731B-454B-91F1-2E099A05E871",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/10/3",
+    "glasnici_u_pis": [
+      "10/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bfb7688d07be470bb8f9091c1ab782fe20f1b678efa2f921d6593713f1fc70dc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

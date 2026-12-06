@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zastiti-i-odrzivom-koriscenju-ribljeg-fonda",
+  "naziv": "Zakon o zaštiti i održivom korišćenju ribljeg fonda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "10. Ribarstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "128/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-11-26"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1116bc47-2e7e-48fc-a905-4a4c6f4fbb14",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1116bc47-2e7e-48fc-a905-4a4c6f4fbb14?lawActId=427461",
+    "pis_guid": "1116bc47-2e7e-48fc-a905-4a4c6f4fbb14",
+    "pis_id": 427461,
+    "verzija_guid": "D35D11D0-1D7A-42B9-AF51-905CBFA07839",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/128/2",
+    "glasnici_u_pis": [
+      "128/2014",
+      "95/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd59525201c1ea9dd50483c550eba7757141a34da338103ed381c6e383adca8e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

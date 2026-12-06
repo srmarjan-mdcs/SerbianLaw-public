@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-eps-zeleno-finansiranje-a-izmedju-republike-srb",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora EPS Zeleno finansiranje A između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/438465e9-e7eb-418f-9d15-da9222d47b73",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/438465e9-e7eb-418f-9d15-da9222d47b73?lawActId=438385",
+    "pis_guid": "438465e9-e7eb-418f-9d15-da9222d47b73",
+    "pis_id": 438385,
+    "verzija_guid": "de5a4cf1-af8d-44a6-96f8-7eee24611069",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/1/3",
+    "glasnici_u_pis": [
+      "1/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "82bd3ccc6e70ab40e2272eac5ec5b2afd979bfed062ba92935c53237cfa3c036",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

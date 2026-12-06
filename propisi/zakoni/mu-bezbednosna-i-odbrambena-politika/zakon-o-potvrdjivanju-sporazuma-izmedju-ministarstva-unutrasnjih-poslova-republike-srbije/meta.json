@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-ministarstva-unutrasnjih-poslova-republike-srbije",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Ministarstva unutrašnjih poslova Republike Srbije i Ministarstva za zaštitu građana Republike Grčke o uspostavljanju zajedničkih patrola radi zaštite javnog reda u odmaralištima u Republici Srbiji i Republici Grčkoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1e476b57-f5a6-4772-8f29-a4d8f87355e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1e476b57-f5a6-4772-8f29-a4d8f87355e5?lawActId=440313",
+    "pis_guid": "1e476b57-f5a6-4772-8f29-a4d8f87355e5",
+    "pis_id": 440313,
+    "verzija_guid": "9e825a0a-867e-46e7-8b87-0f42a1f30f29",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/5/10",
+    "glasnici_u_pis": [
+      "5/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1525f181ec21994f841a514f3d29efbc5e0e458e06ec94a56018c77c5eb1c676",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

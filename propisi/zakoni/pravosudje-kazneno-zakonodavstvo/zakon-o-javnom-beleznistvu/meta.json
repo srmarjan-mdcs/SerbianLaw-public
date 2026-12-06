@@ -1,0 +1,117 @@
+{
+  "id": "zakon-o-javnom-beleznistvu",
+  "naziv": "Zakon o javnom beležništvu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-09"
+    },
+    {
+      "broj": "85/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-08-31"
+    },
+    {
+      "broj": "19/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-02-27"
+    },
+    {
+      "broj": "55/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-05-23"
+    },
+    {
+      "broj": "93/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-09-01"
+    },
+    {
+      "broj": "121/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-11-05"
+    },
+    {
+      "broj": "6/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-22"
+    },
+    {
+      "broj": "106/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-21"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/21edb4de-211f-4d2f-b2c7-e6a8622227e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/21edb4de-211f-4d2f-b2c7-e6a8622227e5?lawActId=440541",
+    "pis_guid": "21edb4de-211f-4d2f-b2c7-e6a8622227e5",
+    "pis_id": 440541,
+    "verzija_guid": "f5bf474c-cc57-4c39-82b0-99b242bf4ce7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/31/2",
+    "glasnici_u_pis": [
+      "31/2011",
+      "85/2012",
+      "19/2013",
+      "55/2014",
+      "93/2014",
+      "121/2014",
+      "6/2015",
+      "106/2015",
+      "94/2024",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "75c95effb9608e19301ea2414682d62335aa9badd83ca2fa203a180b2d56e139",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 10 brojeva članova: 72, 73, 74, 75, 76, 77, 78, 79, 80, 81"
+    }
+  ]
+}

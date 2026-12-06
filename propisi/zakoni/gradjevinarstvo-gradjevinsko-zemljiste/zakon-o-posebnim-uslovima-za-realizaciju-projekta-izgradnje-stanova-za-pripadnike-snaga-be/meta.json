@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-posebnim-uslovima-za-realizaciju-projekta-izgradnje-stanova-za-pripadnike-snaga-be",
+  "naziv": "Zakon o posebnim uslovima za realizaciju projekta izgradnje stanova za pripadnike snaga bezbednosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-05-31"
+    },
+    {
+      "broj": "54/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-07-26"
+    },
+    {
+      "broj": "9/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-04"
+    },
+    {
+      "broj": "52/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-24"
+    },
+    {
+      "broj": "62/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-27"
+    },
+    {
+      "broj": "64/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4aeac62-d6aa-430f-be57-01895e73aacd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4aeac62-d6aa-430f-be57-01895e73aacd?lawActId=437408",
+    "pis_guid": "f4aeac62-d6aa-430f-be57-01895e73aacd",
+    "pis_id": 437408,
+    "verzija_guid": "de04ca5a-57d9-488c-b116-a12bd474c563",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/41/1",
+    "glasnici_u_pis": [
+      "41/2018",
+      "54/2019",
+      "9/2020",
+      "52/2021",
+      "62/2023",
+      "64/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4fca9ae9b3688cca465eef10415fd783760cfc12ebae9f07a9684a4babbc9acb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

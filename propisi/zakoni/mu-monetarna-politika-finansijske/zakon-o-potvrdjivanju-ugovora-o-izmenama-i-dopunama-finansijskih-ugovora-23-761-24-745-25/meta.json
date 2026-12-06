@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-izmenama-i-dopunama-finansijskih-ugovora-23-761-24-745-25",
+  "naziv": "Zakon o potvrđivanju Ugovora o izmenama i dopunama finansijskih ugovora 23.761, 24.745, 25.002, 25.198, 25.497, 25.610, 25.872, 81.657 i 82.640 između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-24"
+    },
+    {
+      "broj": "67/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-09-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dcdebf00-3894-4237-9d33-eb8dc5251b7d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dcdebf00-3894-4237-9d33-eb8dc5251b7d?lawActId=429060",
+    "pis_guid": "dcdebf00-3894-4237-9d33-eb8dc5251b7d",
+    "pis_id": 429060,
+    "verzija_guid": "05209C94-33AD-47BE-BFB6-0183BFA7AF08",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/11/5",
+    "glasnici_u_pis": [
+      "11/2017",
+      "67/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2bd3fba896e7ac82d618623b9d7288430e3e5818434ac9e3ed9c7d149979fa13",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-izmene-sporazuma-o-poljoprivrednim-proizvodima-izmedju-republike-srb-2021",
+  "naziv": "Zakon o potvrđivanju Izmene Sporazuma o poljoprivrednim proizvodima između Republike Srbije i Švajcarske Konfederacije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1d3abc76-4b38-4a47-b5fc-5ae7a8e43d49",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1d3abc76-4b38-4a47-b5fc-5ae7a8e43d49?lawActId=432540",
+    "pis_guid": "1d3abc76-4b38-4a47-b5fc-5ae7a8e43d49",
+    "pis_id": 432540,
+    "verzija_guid": "88DECA65-8A67-4927-AE00-0BB7C8780225",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/14/4",
+    "glasnici_u_pis": [
+      "14/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c4db60c610ffa170452dcbadac6b10039b1f47d8408a218f349be0f40e9784f1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

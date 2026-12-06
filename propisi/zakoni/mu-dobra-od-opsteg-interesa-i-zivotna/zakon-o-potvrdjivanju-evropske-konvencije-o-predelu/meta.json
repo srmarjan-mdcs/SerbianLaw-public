@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-evropske-konvencije-o-predelu",
+  "naziv": "Zakon o potvrđivanju Evropske konvencije o predelu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8c97ef44-98ab-4234-984f-7b970d8ae8ff",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8c97ef44-98ab-4234-984f-7b970d8ae8ff?lawActId=413537",
+    "pis_guid": "8c97ef44-98ab-4234-984f-7b970d8ae8ff",
+    "pis_id": 413537,
+    "verzija_guid": "A4BA791E-5E7B-4A1F-90B4-DCB587363C55",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/4/1",
+    "glasnici_u_pis": [
+      "4/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb925cfe2966199962bef9120b8cac4d1b30b60797b598caea72e986d942a06c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[4/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

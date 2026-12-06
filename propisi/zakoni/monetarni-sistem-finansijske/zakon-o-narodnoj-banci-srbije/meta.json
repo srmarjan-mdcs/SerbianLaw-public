@@ -1,0 +1,111 @@
+{
+  "id": "zakon-o-narodnoj-banci-srbije",
+  "naziv": "Zakon o Narodnoj banci Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-07-18"
+    },
+    {
+      "broj": "55/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-05-21"
+    },
+    {
+      "broj": "85/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-10-06"
+    },
+    {
+      "broj": "44/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-06-30"
+    },
+    {
+      "broj": "76/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-08-04"
+    },
+    {
+      "broj": "106/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-11-05"
+    },
+    {
+      "broj": "14/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-02-04"
+    },
+    {
+      "broj": "40/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-05-07"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/35deb636-a054-4ad6-89ed-5b6f488ae641",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/35deb636-a054-4ad6-89ed-5b6f488ae641?lawActId=438312",
+    "pis_guid": "35deb636-a054-4ad6-89ed-5b6f488ae641",
+    "pis_id": 438312,
+    "verzija_guid": "307f89b2-8d36-4d48-89a1-319e004b413c",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2003/72/2",
+    "glasnici_u_pis": [
+      "72/2003",
+      "55/2004",
+      "85/2005",
+      "44/2010",
+      "76/2012",
+      "106/2012",
+      "14/2015",
+      "40/2015",
+      "44/2018",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4dbe99d70ea721dfd8c6a9a8786b68e9413d84ed9481f9fe3443f3df7132d5d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

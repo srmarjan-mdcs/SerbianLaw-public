@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-sprecavanju-korupcije",
+  "naziv": "Zakon o sprečavanju korupcije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "16. Sprečavanje korupcije, zaštita uzbunjivača i lobiranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-21"
+    },
+    {
+      "broj": "88/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-13"
+    },
+    {
+      "broj": "11/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-02-12"
+    },
+    {
+      "broj": "94/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-09-27"
+    },
+    {
+      "broj": "14/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-07"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3906fc5c-7e2e-46d1-8af0-54c1a3850d61",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3906fc5c-7e2e-46d1-8af0-54c1a3850d61?lawActId=440542",
+    "pis_guid": "3906fc5c-7e2e-46d1-8af0-54c1a3850d61",
+    "pis_id": 440542,
+    "verzija_guid": "dd08516e-25d9-4072-8e11-c8c7669d2d30",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/35/3",
+    "glasnici_u_pis": [
+      "35/2019",
+      "88/2019",
+      "11/2021",
+      "94/2021",
+      "14/2022",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c57946af7f6751f4e687abc3541abbd3907d3eb5df9375dda8570ef5e26c7dd3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

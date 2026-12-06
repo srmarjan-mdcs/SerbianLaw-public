@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-hongkonske-medjunarodne-konvencije-o-bezbednom-i-ekoloski-prihvatlji",
+  "naziv": "Zakon o potvrđivanju Hongkonške međunarodne konvencije o bezbednom i ekološki prihvatljivom recikliranju brodova, 2009",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad89dcac-0463-42f7-a14b-566e684b69b4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad89dcac-0463-42f7-a14b-566e684b69b4?lawActId=426706",
+    "pis_guid": "ad89dcac-0463-42f7-a14b-566e684b69b4",
+    "pis_id": 426706,
+    "verzija_guid": "1E639396-4847-45AA-AA8F-F14E12FEE105",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/12/1",
+    "glasnici_u_pis": [
+      "12/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4cf93e4a473ea0688a77c20dbc1806a0a2e235a25dc39a683c974a5e72ac30ce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

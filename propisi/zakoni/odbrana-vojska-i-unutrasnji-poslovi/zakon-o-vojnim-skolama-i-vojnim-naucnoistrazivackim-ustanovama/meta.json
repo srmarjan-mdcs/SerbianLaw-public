@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-vojnim-skolama-i-vojnim-naucnoistrazivackim-ustanovama",
+  "naziv": "Zakon o vojnim školama i vojnim naučnoistraživačkim ustanovama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-11-04"
+    },
+    {
+      "broj": "85/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-12-02"
+    },
+    {
+      "broj": "74/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-12-25"
+    },
+    {
+      "broj": "44/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-10-22"
+    },
+    {
+      "broj": "36/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/53bfdbe5-7b63-492f-bc6b-f4919b8d16b6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/53bfdbe5-7b63-492f-bc6b-f4919b8d16b6?lawActId=425881",
+    "pis_guid": "53bfdbe5-7b63-492f-bc6b-f4919b8d16b6",
+    "pis_id": 425881,
+    "verzija_guid": "7C1A295D-51FA-4F52-9BF0-2DBD45A0D9FA",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1994/80/3",
+    "glasnici_u_pis": [
+      "80/1994",
+      "85/1994",
+      "74/1999",
+      "44/2005",
+      "36/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "97c363559823b0202d54c83c6b6fe7278036f7c4e03eb6de0124e580cd02b11d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 122 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    }
+  ]
+}

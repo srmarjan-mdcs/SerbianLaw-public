@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-indonezij",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Indonezije o ukidanju viza za nosioce diplomatskih i službenih pasoša",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "7. Putne isprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0bda0aef-6033-4df2-8d03-96e7a6d40f71",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0bda0aef-6033-4df2-8d03-96e7a6d40f71?lawActId=423134",
+    "pis_guid": "0bda0aef-6033-4df2-8d03-96e7a6d40f71",
+    "pis_id": 423134,
+    "verzija_guid": "A56202AB-EC0F-4918-9CE3-301CAA33FD10",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/4/14",
+    "glasnici_u_pis": [
+      "4/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b53d1b2c2f3d44a0011c272a2f65be57952a83e7bf30546cd717b24e2f82794a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

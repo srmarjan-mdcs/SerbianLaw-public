@@ -1,0 +1,108 @@
+{
+  "id": "zakon-o-sluzbenoj-upotrebi-jezika-i-pisama",
+  "naziv": "Zakon o službenoj upotrebi jezika i pisama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "5. Službena upotreba jezika i pisama"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-07-27"
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-30"
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-20"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "30/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-05-07"
+    },
+    {
+      "broj": "47/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-20"
+    },
+    {
+      "broj": "48/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/851a5795-db47-4360-87dc-70f7f514930a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/851a5795-db47-4360-87dc-70f7f514930a?lawActId=426157",
+    "pis_guid": "851a5795-db47-4360-87dc-70f7f514930a",
+    "pis_id": 426157,
+    "verzija_guid": "05F0FAC5-8176-448D-A812-D8B0697B8FDF",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1991/45/5",
+    "glasnici_u_pis": [
+      "45/1991",
+      "53/1993",
+      "67/1993",
+      "48/1994",
+      "101/2005",
+      "30/2010",
+      "47/2018",
+      "48/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2f82cfb97c8b25bedb497f7e975293d75f17b6e497e139334ec8ef40ab7487d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[53/1993].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva članova: 8, 9"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 45/1991, 67/1993, 48/1994, 101/2005, 30/2010, 47/2018, 48/2018; registar: 45/1991, 53/1993, 67/1993, 48/1994, 101/2005, 30/2010, 47/2018, 48/2018"
+    }
+  ]
+}

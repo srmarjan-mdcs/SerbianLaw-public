@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-velikog-vojvodstva",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Velikog Vojvodstva Luksemburg o razmeni i uzajamnoj zaštiti tajnih podataka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d69426a8-5391-4907-af7f-34357ed59c51",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d69426a8-5391-4907-af7f-34357ed59c51?lawActId=431617",
+    "pis_guid": "d69426a8-5391-4907-af7f-34357ed59c51",
+    "pis_id": 431617,
+    "verzija_guid": "9CD7D6AC-5400-4858-965B-3FDF36325FF6",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/1/1",
+    "glasnici_u_pis": [
+      "1/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ab4c0cbc96944b69ae64edf9ee17e8eab34570523f56fd016c1226c747177eb8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

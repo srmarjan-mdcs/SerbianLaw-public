@@ -1,0 +1,54 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-organizaciji-i-poslovanju-privrednih-jedinica-ustanova",
+  "naziv": "Zakon o prestanku važenja Zakona o organizaciji i poslovanju privrednih jedinica ustanova za izvršenje krivičnih sankcija",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "9. Izvršenje krivičnih sankcija i alternativnih sankcija i mera"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5f236c9d-f5d5-4610-b0eb-f171512b59e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5f236c9d-f5d5-4610-b0eb-f171512b59e9?lawActId=300505",
+    "pis_guid": "5f236c9d-f5d5-4610-b0eb-f171512b59e9",
+    "pis_id": 300505,
+    "verzija_guid": "1B8087B0-C47C-4665-9859-46F8FBD0D74A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/111/12",
+    "glasnici_u_pis": [
+      "111/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6e3e3633c7075c4f65cda72924c9676397058a3f5e3a0949c412151c8dede661",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 796 znakova"
+    }
+  ]
+}

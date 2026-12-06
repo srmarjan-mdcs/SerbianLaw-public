@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-velikog-vojvodstva-luksemburg-o",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Velikog Vojvodstva Luksemburg o socijalnoj sigurnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "3. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e424fa4-c950-408c-a700-4f68c2c44154",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e424fa4-c950-408c-a700-4f68c2c44154?lawActId=411641",
+    "pis_guid": "7e424fa4-c950-408c-a700-4f68c2c44154",
+    "pis_id": 411641,
+    "verzija_guid": "011F1DDD-A3A3-4B87-B15E-4FDC3CC88286",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/12/7",
+    "glasnici_u_pis": [
+      "12/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "66a24bf68a98c0b59c0a170ee0293fe0be0b23daadec9f262c4a630980409b52",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

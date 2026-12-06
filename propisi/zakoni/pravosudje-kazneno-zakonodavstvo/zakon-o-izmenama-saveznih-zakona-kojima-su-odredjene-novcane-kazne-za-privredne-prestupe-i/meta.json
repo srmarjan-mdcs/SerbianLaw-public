@@ -1,0 +1,97 @@
+{
+  "id": "zakon-o-izmenama-saveznih-zakona-kojima-su-odredjene-novcane-kazne-za-privredne-prestupe-i",
+  "naziv": "Zakon o izmenama saveznih zakona kojima su određene novčane kazne za privredne prestupe i prekršaje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "8. Privredni prestupi i prekršaji"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-06-21"
+    },
+    {
+      "broj": "33/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-07-14"
+    },
+    {
+      "broj": "41/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-09-06"
+    },
+    {
+      "broj": "46/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-10-04"
+    },
+    {
+      "broj": "12/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-03-06"
+    },
+    {
+      "broj": "24/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-05-15"
+    },
+    {
+      "broj": "59/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-12-04"
+    },
+    {
+      "broj": "60/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a5635ffe-cfcf-4c4a-a7f6-3c74e775eb73",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a5635ffe-cfcf-4c4a-a7f6-3c74e775eb73?lawActId=267799",
+    "pis_guid": "a5635ffe-cfcf-4c4a-a7f6-3c74e775eb73",
+    "pis_id": 267799,
+    "verzija_guid": "3831994D-4820-4A5D-96FB-273F712E09C5",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1996/28/6",
+    "glasnici_u_pis": [
+      "28/1996",
+      "33/1996",
+      "41/1996",
+      "46/1996",
+      "12/1998",
+      "24/1998",
+      "59/1998",
+      "60/1998"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8c56ea7ffc5583e6fe8244a0eae1b6110dea57719a34e510bf6fbe3fe578cd81",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

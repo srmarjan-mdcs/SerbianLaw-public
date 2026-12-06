@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-fondu-za-osiguranje-i-finansiranje-spoljnotrgovinskih-p",
+  "naziv": "Zakon o prestanku važenja Zakona o Fondu za osiguranje i finansiranje spoljnotrgovinskih poslova",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eae81905-45d2-4e4c-b657-a608e972b3a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eae81905-45d2-4e4c-b657-a608e972b3a2?lawActId=291939",
+    "pis_guid": "eae81905-45d2-4e4c-b657-a608e972b3a2",
+    "pis_id": 291939,
+    "verzija_guid": "4C6D85E1-CA56-4CC1-9CDB-74216E39921E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/20",
+    "glasnici_u_pis": [
+      "36/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2fb3c9f9a6ec0d2296b07c87a17f5bc005b3eefdeb9bd44456115f7958c01bfe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

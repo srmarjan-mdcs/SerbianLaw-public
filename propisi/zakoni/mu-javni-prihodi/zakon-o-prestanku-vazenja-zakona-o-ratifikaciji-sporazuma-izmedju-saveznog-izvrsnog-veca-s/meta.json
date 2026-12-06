@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-ratifikaciji-sporazuma-izmedju-saveznog-izvrsnog-veca-s",
+  "naziv": "Zakon o prestanku važenja Zakona o ratifikaciji Sporazuma između Saveznog izvršnog veća Skupštine Socijalističke Federativne Republike Jugoslavije i Vlade Malezije o izbegavanju dvostrukog oporezivanja u odnosu na poreze na dohodak, sa Protokolom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f30279c6-66fd-413a-93a1-4db9a11c8215",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f30279c6-66fd-413a-93a1-4db9a11c8215?lawActId=428038",
+    "pis_guid": "f30279c6-66fd-413a-93a1-4db9a11c8215",
+    "pis_id": 428038,
+    "verzija_guid": "2FF892D1-BECF-4E36-A515-6179BFC24735",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/3/2",
+    "glasnici_u_pis": [
+      "3/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b0a7900ad0cb7c30b6cdbe137e3cbbf764529516424b1e558d566e73a32f0f37",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[3/2019].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 2/2018; registar: 3/2019"
+    }
+  ]
+}

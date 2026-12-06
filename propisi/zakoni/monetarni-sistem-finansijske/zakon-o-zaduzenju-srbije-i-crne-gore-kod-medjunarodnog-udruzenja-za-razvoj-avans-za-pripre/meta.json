@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-avans-za-pripre",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Avans za pripremu Projekta za održivi razvoj turizma u Crnoj Gori)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-05-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e618b243-009f-4621-8f83-d4dbd9b2e499",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e618b243-009f-4621-8f83-d4dbd9b2e499?lawActId=423000",
+    "pis_guid": "e618b243-009f-4621-8f83-d4dbd9b2e499",
+    "pis_id": 423000,
+    "verzija_guid": "A4AC9347-3D77-41CF-8125-A98A899DEC3D",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2006/20/5",
+    "glasnici_u_pis": [
+      "20/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "235e704197061c0536d0c60d571f88512797a3816df8977fc5a7896642acf4fd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

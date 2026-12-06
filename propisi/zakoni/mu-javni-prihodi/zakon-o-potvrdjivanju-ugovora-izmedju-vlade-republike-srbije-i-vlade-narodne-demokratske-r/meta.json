@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-vlade-republike-srbije-i-vlade-narodne-demokratske-r",
+  "naziv": "Zakon o potvrđivanju Ugovora između Vlade Republike Srbije i Vlade Narodne Demokratske Republike Alžir o otklanjanju dvostrukog oporezivanja u odnosu na poreze na dohodak i na imovinu i sprečavanju poreske evazije i izbegavanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0922923e-2f22-4a0a-8bbd-4fa2cd0e3e2d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0922923e-2f22-4a0a-8bbd-4fa2cd0e3e2d?lawActId=440556",
+    "pis_guid": "0922923e-2f22-4a0a-8bbd-4fa2cd0e3e2d",
+    "pis_id": 440556,
+    "verzija_guid": "fa346b8f-ff0b-4895-88c2-9b26965a34bc",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/7/2",
+    "glasnici_u_pis": [
+      "7/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "676ef4a6a347f6a7e23c1d81cfd057e70b02ac70da1c6b5568dd867f7abb8af6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

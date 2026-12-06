@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-izvozu-i-uvozu-robe-dvostruke-namene",
+  "naziv": "Zakon o izvozu i uvozu robe dvostruke namene",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "3. Vojna oprema, naoružanje i roba dvostruke namene"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9c3ee4bc-5fad-4ff0-a627-cb3efd696a2d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9c3ee4bc-5fad-4ff0-a627-cb3efd696a2d?lawActId=438304",
+    "pis_guid": "9c3ee4bc-5fad-4ff0-a627-cb3efd696a2d",
+    "pis_id": 438304,
+    "verzija_guid": "18d4cdc1-60de-4b4c-9945-cf673111b68c",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/13",
+    "glasnici_u_pis": [
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "068618fcf16b9a4d5c3796dc7fc89f227bffff42db2999dc0919ee3d28cc3bae",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-doha-amandmana-na-kjoto-protokol-uz-okvirnu-konvenciju-ujedinjenih-n",
+  "naziv": "Zakon o potvrđivanju Doha Amandmana na Kjoto Protokol uz Okvirnu konvenciju Ujedinjenih nacija o promeni klime",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/225ec279-93b4-4d14-bf4a-b3f39d0d14ef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/225ec279-93b4-4d14-bf4a-b3f39d0d14ef?lawActId=422604",
+    "pis_guid": "225ec279-93b4-4d14-bf4a-b3f39d0d14ef",
+    "pis_id": 422604,
+    "verzija_guid": "46C8CEAE-80C6-4430-956B-39ABB83DF7A5",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/2/3",
+    "glasnici_u_pis": [
+      "2/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5be82270f7ec8395b9223b3124181947df422e609439f3ffa1323ab7e642bd27",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-interoperabilnosti-zeleznickog-sistema",
+  "naziv": "Zakon o interoperabilnosti železničkog sistema",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3f859425-0552-4f90-b5f6-996553b90db6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3f859425-0552-4f90-b5f6-996553b90db6?lawActId=435789",
+    "pis_guid": "3f859425-0552-4f90-b5f6-996553b90db6",
+    "pis_id": 435789,
+    "verzija_guid": "A7E75C5B-D5BF-4A91-8EF5-F039A9D0E561",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/62/8",
+    "glasnici_u_pis": [
+      "62/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d7bc0a4e78fd089fbdaccb3d4a97429b64eb96b66af7e7e7555a1b551d822500",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

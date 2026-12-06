@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-severne-m-2021",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Severne Makedonije o saradnji u oblasti borbe protiv krijumčarenja migranata",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "8. Migraciona politika, izbeglice i raseljena lica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bec58289-114e-4d17-b1d8-0fba4d8dbcb5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bec58289-114e-4d17-b1d8-0fba4d8dbcb5?lawActId=431754",
+    "pis_guid": "bec58289-114e-4d17-b1d8-0fba4d8dbcb5",
+    "pis_id": 431754,
+    "verzija_guid": "68DF765E-2163-459B-B55C-99EF693039E3",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/2/2",
+    "glasnici_u_pis": [
+      "2/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "85bc433d877b5200e6332e4f9cac61d318e272c4f1961417cd224596d8242adc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

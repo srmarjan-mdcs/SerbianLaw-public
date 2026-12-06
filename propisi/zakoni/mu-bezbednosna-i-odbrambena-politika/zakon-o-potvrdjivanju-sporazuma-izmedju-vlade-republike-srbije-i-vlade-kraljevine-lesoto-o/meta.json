@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-kraljevine-lesoto-o",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Kraljevine Lesoto o saradnji u oblasti odbrane",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2988544a-524f-40df-b777-e236f9d90e5b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2988544a-524f-40df-b777-e236f9d90e5b?lawActId=431752",
+    "pis_guid": "2988544a-524f-40df-b777-e236f9d90e5b",
+    "pis_id": 431752,
+    "verzija_guid": "EB2C0807-1309-47F8-9549-CDA080C3BF37",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/2/1",
+    "glasnici_u_pis": [
+      "2/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "94dead4b94f92c0a8b5783f3f5f725a1e62a659634893a669c91f414ed1f48f9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-budzetu-republike-srbije-za-2020-godinu",
+  "naziv": "Zakon o budžetu Republike Srbije za 2020. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-29"
+    },
+    {
+      "broj": "60/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-04-24"
+    },
+    {
+      "broj": "62/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-04-29"
+    },
+    {
+      "broj": "65/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-05-06"
+    },
+    {
+      "broj": "135/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-11-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "135/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/076d3c40-1a08-4332-9138-f8aaa529d37a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/076d3c40-1a08-4332-9138-f8aaa529d37a?lawActId=431115",
+    "pis_guid": "076d3c40-1a08-4332-9138-f8aaa529d37a",
+    "pis_id": 431115,
+    "verzija_guid": "80DEEBA0-7675-4523-8562-9774C80B2BB0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/84/1",
+    "glasnici_u_pis": [
+      "84/2019",
+      "60/2020",
+      "62/2020",
+      "65/2020",
+      "135/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "794d55703ea78796127fa751491faeab7423105ab7e55d74c6b765c9d1396a05",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 3"
+    }
+  ]
+}

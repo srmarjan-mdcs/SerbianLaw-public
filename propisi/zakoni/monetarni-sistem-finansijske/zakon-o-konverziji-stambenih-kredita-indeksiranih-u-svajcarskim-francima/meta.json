@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-konverziji-stambenih-kredita-indeksiranih-u-svajcarskim-francima",
+  "naziv": "Zakon o konverziji stambenih kredita indeksiranih u švajcarskim francima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f5d80905-18a7-469b-be68-1af8ab59b865",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f5d80905-18a7-469b-be68-1af8ab59b865?lawActId=428278",
+    "pis_guid": "f5d80905-18a7-469b-be68-1af8ab59b865",
+    "pis_id": 428278,
+    "verzija_guid": "7508E42F-56EB-45DE-A4FC-E5E4E3ADC08D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/31/1",
+    "glasnici_u_pis": [
+      "31/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7938842cff5d7115833eaf1519faec1120063e4ea465f05a21cb43523fa59a1b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-sudijama",
+  "naziv": "Zakon o sudijama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-09"
+    },
+    {
+      "broj": "9/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-01-30"
+    },
+    {
+      "broj": "56/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-25"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/277aa673-ee0e-4a51-8937-884dcea58c70",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/277aa673-ee0e-4a51-8937-884dcea58c70?lawActId=440539",
+    "pis_guid": "277aa673-ee0e-4a51-8937-884dcea58c70",
+    "pis_id": 440539,
+    "verzija_guid": "116c0ec9-a431-46aa-bbe1-abdb93a2f55b",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/10/6",
+    "glasnici_u_pis": [
+      "10/2023",
+      "9/2026",
+      "56/2026",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "91918a9e4f4b3d762bf7ebc7a0de0415dd4c1c378d6a33b7c6a7c02b9204945c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

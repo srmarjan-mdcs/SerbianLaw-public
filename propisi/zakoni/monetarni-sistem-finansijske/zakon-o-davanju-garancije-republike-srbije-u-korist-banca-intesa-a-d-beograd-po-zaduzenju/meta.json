@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-banca-intesa-a-d-beograd-po-zaduzenju",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Banca Intesa a.d. Beograd po zaduženju Akcionarskog društva za vazdušni saobraćaj „JAT Airways” a.d. Beograd",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "124/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "124/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/73343fc6-4707-4180-a9d7-3fae6486b912",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/73343fc6-4707-4180-a9d7-3fae6486b912?lawActId=422930",
+    "pis_guid": "73343fc6-4707-4180-a9d7-3fae6486b912",
+    "pis_id": 422930,
+    "verzija_guid": "06E8D8BF-4355-476D-AF86-5214CA49E1CA",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/124/7",
+    "glasnici_u_pis": [
+      "124/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d0ea5bc6ac42a650dbcf9de25870f3d55f9213babafe5d89ecacd7ae2388fc92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

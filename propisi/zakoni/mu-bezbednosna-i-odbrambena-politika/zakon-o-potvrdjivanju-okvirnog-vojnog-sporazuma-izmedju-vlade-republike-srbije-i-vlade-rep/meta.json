@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-vojnog-sporazuma-izmedju-vlade-republike-srbije-i-vlade-rep",
+  "naziv": "Zakon o potvrđivanju Okvirnog vojnog sporazuma između Vlade Republike Srbije i Vlade Republike Turske",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "2. Vojska"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a8a6ae09-1e3a-49ab-93f4-503f98190d9e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a8a6ae09-1e3a-49ab-93f4-503f98190d9e?lawActId=430008",
+    "pis_guid": "a8a6ae09-1e3a-49ab-93f4-503f98190d9e",
+    "pis_id": 430008,
+    "verzija_guid": "80C35029-B999-48AB-8600-9E4C827E93CF",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/4/7",
+    "glasnici_u_pis": [
+      "4/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "07489365366bfddac853641223766989f9b321f2c2ca9e9802717297b5fbf5bf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

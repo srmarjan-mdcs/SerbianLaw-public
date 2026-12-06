@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zdravstvenoj-zastiti-i-zdravstvenom-osiguranju-vojnih-osiguranika",
+  "naziv": "Zakon o zdravstvenoj zaštiti i zdravstvenom osiguranju vojnih osiguranika",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3b4e889d-6615-4d02-936c-af531dbf2ffb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3b4e889d-6615-4d02-936c-af531dbf2ffb?lawActId=439320",
+    "pis_guid": "3b4e889d-6615-4d02-936c-af531dbf2ffb",
+    "pis_id": 439320,
+    "verzija_guid": "f5f2d053-8e43-4f90-b50b-cc61c1a05086",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/21",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "90bb13cb5543e6e39762195d2b9d05b4f82205650200b674e9db04eaa3fd576d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

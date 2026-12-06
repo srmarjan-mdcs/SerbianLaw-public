@@ -1,0 +1,173 @@
+{
+  "id": "zakon-o-planiranju-i-izgradnji",
+  "naziv": "Zakon o planiranju i izgradnji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-09-03"
+    },
+    {
+      "broj": "81/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-10-02"
+    },
+    {
+      "broj": "64/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-09-10"
+    },
+    {
+      "broj": "24/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-04-04"
+    },
+    {
+      "broj": "121/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-12-24"
+    },
+    {
+      "broj": "42/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-05-14"
+    },
+    {
+      "broj": "50/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-06-07"
+    },
+    {
+      "broj": "98/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-08"
+    },
+    {
+      "broj": "132/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-09"
+    },
+    {
+      "broj": "145/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-29"
+    },
+    {
+      "broj": "83/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-29"
+    },
+    {
+      "broj": "31/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-04-29"
+    },
+    {
+      "broj": "37/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-05-29"
+    },
+    {
+      "broj": "9/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-04"
+    },
+    {
+      "broj": "52/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-24"
+    },
+    {
+      "broj": "62/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-27"
+    },
+    {
+      "broj": "91/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-10-23"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/59adbea5-171d-4714-a17e-0f9ae1b04fa5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/59adbea5-171d-4714-a17e-0f9ae1b04fa5?lawActId=440529",
+    "pis_guid": "59adbea5-171d-4714-a17e-0f9ae1b04fa5",
+    "pis_id": 440529,
+    "verzija_guid": "c5b683d6-1009-4881-b45e-1397e57d0dc9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/72/11",
+    "glasnici_u_pis": [
+      "72/2009",
+      "81/2009",
+      "64/2010",
+      "24/2011",
+      "121/2012",
+      "42/2013",
+      "50/2013",
+      "98/2013",
+      "132/2014",
+      "145/2014",
+      "83/2018",
+      "31/2019",
+      "37/2019",
+      "9/2020",
+      "52/2021",
+      "62/2023",
+      "91/2025",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "045a1fcdcaafd05bcf97fdea2241af0f3159bc7d7208bf9fc82efeb9f992dc4c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 33 brojeva članova: 71, 72, 73, 74, 75, 76, 77, 78, 79, 80 …"
+    }
+  ]
+}

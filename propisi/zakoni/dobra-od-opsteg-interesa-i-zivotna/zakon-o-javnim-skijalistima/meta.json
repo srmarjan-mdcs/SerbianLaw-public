@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-javnim-skijalistima",
+  "naziv": "Zakon o javnim skijalištima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "7. Skijališta i žičare"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8004b0b7-9be4-411c-a807-8f564a08396b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8004b0b7-9be4-411c-a807-8f564a08396b?lawActId=401275",
+    "pis_guid": "8004b0b7-9be4-411c-a807-8f564a08396b",
+    "pis_id": 401275,
+    "verzija_guid": "8F19A3D1-6C8A-4D6B-B0AE-5A33E540D9E9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/46/5",
+    "glasnici_u_pis": [
+      "46/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d0f3ded814e6e6677ef43986d2aa114e3c86844f238fb83899ab698aceb2d3f7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-evropske-investicione-banke-u-iznosu-od-70-milion",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Evropske investicione banke u iznosu od 70 miliona evra za finansiranje Projekta obnove energetskog sektora",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d18a6d4c-eda1-4d02-9463-e6db4527054d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d18a6d4c-eda1-4d02-9463-e6db4527054d?lawActId=423045",
+    "pis_guid": "d18a6d4c-eda1-4d02-9463-e6db4527054d",
+    "pis_id": 423045,
+    "verzija_guid": "71F39D5A-56E4-4685-B035-FAD273013BF6",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2003/26/2",
+    "glasnici_u_pis": [
+      "26/2003"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "308b40ac370b1da731526c129dd30b1584f5b24720a4b402c3c633c1c571ac33",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-maloletnim-uciniocima-krivicnih-dela-i-krivicnopravnoj-zastiti-maloletnih-lica",
+  "naziv": "Zakon o maloletnim učiniocima krivičnih dela i krivičnopravnoj zaštiti maloletnih lica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f0c128a2-f783-4152-9f3e-b45a510bcec0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f0c128a2-f783-4152-9f3e-b45a510bcec0?lawActId=422080",
+    "pis_guid": "f0c128a2-f783-4152-9f3e-b45a510bcec0",
+    "pis_id": 422080,
+    "verzija_guid": "89B641E9-0B2C-4F6A-9D4B-4410EFA13315",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/85/7",
+    "glasnici_u_pis": [
+      "85/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "76699c79c309ff02d679974c532c6a2d7f18e283c79882a061a767638dde3304",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

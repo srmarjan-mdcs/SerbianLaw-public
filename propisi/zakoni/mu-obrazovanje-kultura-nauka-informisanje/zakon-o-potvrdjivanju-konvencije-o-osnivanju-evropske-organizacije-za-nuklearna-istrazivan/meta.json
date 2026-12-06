@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-konvencije-o-osnivanju-evropske-organizacije-za-nuklearna-istrazivan",
+  "naziv": "Zakon o potvrđivanju Konvencije o osnivanju Evropske organizacije za nuklearna istraživanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.3 Akti objavljeni u periodu od 2015. do 2020."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9143334a-a570-4b5d-bb6d-bb2f6fa59d38",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9143334a-a570-4b5d-bb6d-bb2f6fa59d38?lawActId=427854",
+    "pis_guid": "9143334a-a570-4b5d-bb6d-bb2f6fa59d38",
+    "pis_id": 427854,
+    "verzija_guid": "3DAA27BF-2983-4CF3-823E-94BA03EE799D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/2/1",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5811904bbcaed2c9be65e90a97f9e134b4fabf4d3327a6e9dbc7da85e532c61b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

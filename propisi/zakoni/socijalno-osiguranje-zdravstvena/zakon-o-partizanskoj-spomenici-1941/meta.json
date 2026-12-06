@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-partizanskoj-spomenici-1941",
+  "naziv": "Zakon o „Partizanskoj spomenici 1941.\"",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/1946",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1946-05-28"
+    },
+    {
+      "broj": "99/1946",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1946-12-10"
+    },
+    {
+      "broj": "11/1951",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1951-03-01"
+    },
+    {
+      "broj": "46/1951",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1951-10-17"
+    },
+    {
+      "broj": "15/1956",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1956-04-04"
+    },
+    {
+      "broj": "44/1957",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1957-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/1957",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/06554146-1b59-4bd5-8deb-9787be27847c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/06554146-1b59-4bd5-8deb-9787be27847c?lawActId=423557",
+    "pis_guid": "06554146-1b59-4bd5-8deb-9787be27847c",
+    "pis_id": 423557,
+    "verzija_guid": "1FA47EBF-0345-4B6E-AB27-6685DBCE1E2C",
+    "eli": "/eli/rep/slfnrj/skupstina/zakon/1946/43/3",
+    "glasnici_u_pis": [
+      "43/1946",
+      "99/1946",
+      "11/1951",
+      "46/1951",
+      "15/1956",
+      "44/1957"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2bf32e43debd2eef6f413b1b56bab64829e8f19ecce2f177d134e3c33974074a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

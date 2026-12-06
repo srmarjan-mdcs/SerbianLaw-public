@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-sredstvima-solidarnosti-za-zaposlene-koji-su-privremeno",
+  "naziv": "Zakon o prestanku važenja Zakona o sredstvima solidarnosti za zaposlene koji su privremeno ostali bez posla usled ratnih dejstava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-05-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e08f567d-577d-4829-928d-5e6fbb35c347",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e08f567d-577d-4829-928d-5e6fbb35c347?lawActId=426218",
+    "pis_guid": "e08f567d-577d-4829-928d-5e6fbb35c347",
+    "pis_id": 426218,
+    "verzija_guid": "CEC5832C-729C-41E9-8161-31C8EA58000E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2001/29/4",
+    "glasnici_u_pis": [
+      "29/2001"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "18e4215cee06d2f1971d4cdc13fc450e5bebb78ebe2483d16a0bf6d469801bed",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

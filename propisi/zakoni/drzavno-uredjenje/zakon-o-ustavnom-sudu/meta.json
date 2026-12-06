@@ -1,0 +1,104 @@
+{
+  "id": "zakon-o-ustavnom-sudu",
+  "naziv": "Zakon o Ustavnom sudu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "9. Ustavni sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-11-28"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "18/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-02-26"
+    },
+    {
+      "broj": "40/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-05-07"
+    },
+    {
+      "broj": "103/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-14"
+    },
+    {
+      "broj": "10/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-09"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "47/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-05-21"
+    },
+    {
+      "broj": "63/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b17308b5-bfb5-457a-b781-110d473dbccb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b17308b5-bfb5-457a-b781-110d473dbccb?lawActId=440356",
+    "pis_guid": "b17308b5-bfb5-457a-b781-110d473dbccb",
+    "pis_id": 440356,
+    "verzija_guid": "caffeb98-c700-4afa-9036-b861379f4e98",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/109/1",
+    "glasnici_u_pis": [
+      "109/2007",
+      "99/2011",
+      "18/2013",
+      "40/2015",
+      "103/2015",
+      "10/2023",
+      "92/2023",
+      "47/2026",
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "21f1ce7251086467c6a63251faa97cc409ed5e36088ab470e5d3458dff2712df",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

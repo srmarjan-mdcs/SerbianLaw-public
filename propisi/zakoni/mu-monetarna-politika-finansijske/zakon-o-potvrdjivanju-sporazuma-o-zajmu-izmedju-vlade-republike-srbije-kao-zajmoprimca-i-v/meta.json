@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-izmedju-vlade-republike-srbije-kao-zajmoprimca-i-v",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu između Vlade Republike Srbije kao zajmoprimca i Vlade Emirata Abu Dabi (Ujedinjeni Arapski Emirati) kao zajmodavca u vezi sa zajmom u iznosu od 1.000.000.000 američkih dolara",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/88218073-d3cb-454a-b5c8-6772f273432e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/88218073-d3cb-454a-b5c8-6772f273432e?lawActId=409744",
+    "pis_guid": "88218073-d3cb-454a-b5c8-6772f273432e",
+    "pis_id": 409744,
+    "verzija_guid": "5C699F1F-ECB5-4F3E-9D15-628E98596301",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/5/1",
+    "glasnici_u_pis": [
+      "5/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "66d7e890c56533bfba1a9d0f2147acfbeb80dc7ee97dd0bc4f952e47eaa4c9e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-menici",
+  "naziv": "Zakon o menici",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/1946",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1946-12-24"
+    },
+    {
+      "broj": "16/1965",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1965-04-06"
+    },
+    {
+      "broj": "54/1970",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1970-12-03"
+    },
+    {
+      "broj": "57/1989",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1989-09-29"
+    },
+    {
+      "broj": "46/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-10-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/81b366cf-6235-426a-b5b4-e7dee572b73d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/81b366cf-6235-426a-b5b4-e7dee572b73d?lawActId=397353",
+    "pis_guid": "81b366cf-6235-426a-b5b4-e7dee572b73d",
+    "pis_id": 397353,
+    "verzija_guid": "21D8FA7E-5CC9-4462-858B-5255D194C116",
+    "eli": "/eli/rep/slfnrj/skupstina/zakon/1946/104/2",
+    "glasnici_u_pis": [
+      "104/1946",
+      "16/1965",
+      "54/1970",
+      "57/1989",
+      "46/1996"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe5da1c4531c20b55760044f0da8f2770c446487a2fdb0146b4e6144ad0b4d48",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

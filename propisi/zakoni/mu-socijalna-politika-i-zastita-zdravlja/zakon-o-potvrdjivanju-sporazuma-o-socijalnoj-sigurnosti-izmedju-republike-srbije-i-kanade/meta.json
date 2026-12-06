@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-socijalnoj-sigurnosti-izmedju-republike-srbije-i-kanade",
+  "naziv": "Zakon o potvrđivanju Sporazuma o socijalnoj sigurnosti između Republike Srbije i Kanade",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "3. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6e976167-6f16-4714-9099-ba444744da83",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6e976167-6f16-4714-9099-ba444744da83?lawActId=411643",
+    "pis_guid": "6e976167-6f16-4714-9099-ba444744da83",
+    "pis_id": 411643,
+    "verzija_guid": "BF875BEA-AF5A-4ED7-990B-557347A6263C",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/12/6",
+    "glasnici_u_pis": [
+      "12/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "90fd96aff310547c1d76de36c01f184e7f3bed012fc6e48596812abc7b3b24f9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-javnom-preduzecu-jugoimport-sdpr",
+  "naziv": "Zakon o javnom preduzeću „Jugoimport - SDPR\"",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-10-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bea802ea-7975-479e-882b-f8733dc6d380",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bea802ea-7975-479e-882b-f8733dc6d380?lawActId=425351",
+    "pis_guid": "bea802ea-7975-479e-882b-f8733dc6d380",
+    "pis_id": 425351,
+    "verzija_guid": "CA2A6836-5F84-489D-A6F8-4EFDD8B8239D",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1996/46/14",
+    "glasnici_u_pis": [
+      "46/1996"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "01c51ae4e664793bf8338483636f542dd267f2004432dfdaff84f836df7a00cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

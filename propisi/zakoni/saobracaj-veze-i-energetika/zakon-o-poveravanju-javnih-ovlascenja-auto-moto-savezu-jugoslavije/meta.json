@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-poveravanju-javnih-ovlascenja-auto-moto-savezu-jugoslavije",
+  "naziv": "Zakon o poveravanju javnih ovlašćenja Auto-moto savezu Jugoslavije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "8. Auto-moto savez"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f1b4debf-88bd-4e57-a4c4-b9b2e20fd394",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f1b4debf-88bd-4e57-a4c4-b9b2e20fd394?lawActId=304257",
+    "pis_guid": "f1b4debf-88bd-4e57-a4c4-b9b2e20fd394",
+    "pis_id": 304257,
+    "verzija_guid": "81DA4FC6-E3F9-4665-8CD9-AE2069BF56C8",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1995/26/6",
+    "glasnici_u_pis": [
+      "26/1995"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e0a26f7b13ff010007fad3976674d8b22ca607b86c1b07a721d9152a9925362e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

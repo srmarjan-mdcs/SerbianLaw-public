@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-metrou-i-gradskoj-zeleznici",
+  "naziv": "Zakon o metrou i gradskoj železnici",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f0dd03cc-6394-432f-80e8-3251abfb1450",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f0dd03cc-6394-432f-80e8-3251abfb1450?lawActId=432248",
+    "pis_guid": "f0dd03cc-6394-432f-80e8-3251abfb1450",
+    "pis_id": 432248,
+    "verzija_guid": "DCA60DF1-7408-43C8-9BE8-04557CC31AEA",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/52/9",
+    "glasnici_u_pis": [
+      "52/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7049a173ef3fe516322d02c6a23767a305132f14a6b65ad0a4a4bef72a66b45e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

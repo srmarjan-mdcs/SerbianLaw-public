@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-dijaspori-i-srbima-u-regionu",
+  "naziv": "Zakon o dijaspori i Srbima u regionu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "21. Dijaspora i Srbi u regionu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-10-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/130b0387-a062-497f-ae61-68445806fecc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/130b0387-a062-497f-ae61-68445806fecc?lawActId=425265",
+    "pis_guid": "130b0387-a062-497f-ae61-68445806fecc",
+    "pis_id": 425265,
+    "verzija_guid": "298C631A-38C4-4EC6-A020-AD6C4E1A5C88",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/88/8",
+    "glasnici_u_pis": [
+      "88/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9dec301f14f4419888e9aa5c917335e2d08b99e17a88b4814a40c9c1f966a754",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-madjarske-o-razmeni-i-uzajamnoj",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Mađarske o razmeni i uzajamnoj zaštiti tajnih podataka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fc58ff38-6bc8-41b2-9206-242d38853904",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fc58ff38-6bc8-41b2-9206-242d38853904?lawActId=439177",
+    "pis_guid": "fc58ff38-6bc8-41b2-9206-242d38853904",
+    "pis_id": 439177,
+    "verzija_guid": "ae8cc442-854e-4e5c-8807-6b6c73adf6ee",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/10/18",
+    "glasnici_u_pis": [
+      "10/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1ee34c8a84e3b8bad1b34ea3972f3ebb1b4b12d2873abfc2e14a3d4f86b2081c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

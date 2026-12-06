@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-evidenciji-o-naucnoj-tehnickoj-kulturnoj-i-prosvetnoj-saradnji-sa-inostranstvom",
+  "naziv": "Zakon o evidenciji o naučnoj, tehničkoj, kulturnoj i prosvetnoj saradnji sa inostranstvom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b8e45286-73ee-4426-bbeb-018f560aac8b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b8e45286-73ee-4426-bbeb-018f560aac8b?lawActId=427242",
+    "pis_guid": "b8e45286-73ee-4426-bbeb-018f560aac8b",
+    "pis_id": 427242,
+    "verzija_guid": "41A3AF86-3BFF-4A5D-B144-ECBD0C93FCF3",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1998/12/14",
+    "glasnici_u_pis": [
+      "12/1998"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "07ae545135b9c228a70e211e918c99c9c6a4bccce06f845a18dfbf1960232e2d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-organskoj-proizvodnji",
+  "naziv": "Zakon o organskoj proizvodnji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/39124356-89d2-4576-9360-914119ba96bd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/39124356-89d2-4576-9360-914119ba96bd?lawActId=439337",
+    "pis_guid": "39124356-89d2-4576-9360-914119ba96bd",
+    "pis_id": 439337,
+    "verzija_guid": "2e40da3e-af58-448e-add2-20f646a8585d",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/26",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "06897675f0c499d845b30d3899b98240ff904159cd9ed55f0cf290feb69ec999",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

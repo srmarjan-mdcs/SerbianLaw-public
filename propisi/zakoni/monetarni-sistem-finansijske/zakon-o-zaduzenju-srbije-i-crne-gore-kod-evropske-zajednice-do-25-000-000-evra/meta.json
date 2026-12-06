@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-evropske-zajednice-do-25-000-000-evra",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Evropske zajednice (do 25.000.000 evra)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-05-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a39ac84-15e8-4250-be44-b74889b343eb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a39ac84-15e8-4250-be44-b74889b343eb?lawActId=422997",
+    "pis_guid": "2a39ac84-15e8-4250-be44-b74889b343eb",
+    "pis_id": 422997,
+    "verzija_guid": "A5E891E7-CDD9-40E2-B59C-80E819ABB34F",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2006/20/2",
+    "glasnici_u_pis": [
+      "20/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b9018eec6b8cdabe66242ce57de889052a979e7ed800b892dd9a2f5ce3b0f92a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

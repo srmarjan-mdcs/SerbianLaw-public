@@ -1,0 +1,104 @@
+{
+  "id": "zakon-o-medjunarodnom-prevozu-u-drumskom-saobracaju",
+  "naziv": "Zakon o međunarodnom prevozu u drumskom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "60/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-12-04"
+    },
+    {
+      "broj": "5/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-01-22"
+    },
+    {
+      "broj": "44/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-06-25"
+    },
+    {
+      "broj": "74/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-12-25"
+    },
+    {
+      "broj": "4/2000",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2000-01-28"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "18/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-03-26"
+    },
+    {
+      "broj": "68/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2df1580d-083e-4113-85ab-5aa272c1b2f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2df1580d-083e-4113-85ab-5aa272c1b2f8?lawActId=421808",
+    "pis_guid": "2df1580d-083e-4113-85ab-5aa272c1b2f8",
+    "pis_id": 421808,
+    "verzija_guid": "9A3CAF77-1305-4EEA-A93D-069A6031FD06",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1998/60/1",
+    "glasnici_u_pis": [
+      "60/1998",
+      "5/1999",
+      "44/1999",
+      "74/1999",
+      "4/2000",
+      "101/2005",
+      "18/2010",
+      "68/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "07a829eb6494fd9222ed50fa428100d6aac2f9247a58081d0805956323b7b5e8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[68/2015].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 7 brojeva članova: 13, 41, 44, 45, 47, 67, 70"
+    }
+  ]
+}

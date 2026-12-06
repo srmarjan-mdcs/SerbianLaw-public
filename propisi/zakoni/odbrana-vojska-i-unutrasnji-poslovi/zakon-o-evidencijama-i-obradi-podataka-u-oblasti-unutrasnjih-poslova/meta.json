@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-evidencijama-i-obradi-podataka-u-oblasti-unutrasnjih-poslova",
+  "naziv": "Zakon o evidencijama i obradi podataka u oblasti unutrašnjih poslova",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71d62114-e047-4655-8cc3-6e15204cd47a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71d62114-e047-4655-8cc3-6e15204cd47a?lawActId=425079",
+    "pis_guid": "71d62114-e047-4655-8cc3-6e15204cd47a",
+    "pis_id": 425079,
+    "verzija_guid": "050BC2BE-97C0-44C9-A8FA-B4DE7EF6A1A0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/24/4",
+    "glasnici_u_pis": [
+      "24/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe60266dd665101513b2f903982be86e66c7cb9abcd567e9cb1c2708213992b0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

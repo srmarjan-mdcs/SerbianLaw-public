@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-o-privilegijama-i-imunitetima-evropske-organizacije-za-nuk",
+  "naziv": "Zakon o potvrđivanju Protokola o privilegijama i imunitetima Evropske organizacije za nuklearna istraživanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.3 Akti objavljeni u periodu od 2015. do 2020."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3a50910f-cfa4-453e-833f-cc4e19ab4624",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3a50910f-cfa4-453e-833f-cc4e19ab4624?lawActId=427867",
+    "pis_guid": "3a50910f-cfa4-453e-833f-cc4e19ab4624",
+    "pis_id": 427867,
+    "verzija_guid": "E688DD3F-DA39-4EAB-910B-258889EACDB0",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/2/2",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "111fedb7bb3bdca570f89918d0ff577933a0da873dcb0f37cc8616ca2b006351",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-pravobranilastvu",
+  "naziv": "Zakon o pravobranilaštvu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "3. Pravobranilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-05-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4fbebe37-6b64-41cd-9b9c-70bbac7a0f2c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4fbebe37-6b64-41cd-9b9c-70bbac7a0f2c?lawActId=397355",
+    "pis_guid": "4fbebe37-6b64-41cd-9b9c-70bbac7a0f2c",
+    "pis_id": 397355,
+    "verzija_guid": "BCE5A712-70BB-48F4-9A5C-690F49CBC242",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/55/5",
+    "glasnici_u_pis": [
+      "55/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be484521bfae8b85f0a1a825f883ce48181026cf4810d3aa82fc4dbda655a925",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

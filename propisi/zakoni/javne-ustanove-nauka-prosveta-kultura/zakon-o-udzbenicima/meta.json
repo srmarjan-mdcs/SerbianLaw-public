@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-udzbenicima",
+  "naziv": "Zakon o udžbenicima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-06"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a3606933-5e6e-4c85-991a-9472716a349a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a3606933-5e6e-4c85-991a-9472716a349a?lawActId=439336",
+    "pis_guid": "a3606933-5e6e-4c85-991a-9472716a349a",
+    "pis_id": 439336,
+    "verzija_guid": "1a57bb4d-081b-4937-9cd1-1eb7e7d71f95",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/27/2",
+    "glasnici_u_pis": [
+      "27/2018",
+      "92/2023",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eab4db337e6c8e95563f939d55ab0fe5718be1816763bd3f53d384a24ca3a82c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

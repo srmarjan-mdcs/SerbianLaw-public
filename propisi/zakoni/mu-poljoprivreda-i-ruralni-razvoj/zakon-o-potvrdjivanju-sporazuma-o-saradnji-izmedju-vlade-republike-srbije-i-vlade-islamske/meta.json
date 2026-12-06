@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-izmedju-vlade-republike-srbije-i-vlade-islamske",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji između Vlade Republike Srbije i Vlade Islamske Republike Irana u oblasti zaštite bilja i biljnog karantina",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "2. Seme, sadni materijal i zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3b56d874-5eb5-4f85-9fc9-f1d636ffbec9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3b56d874-5eb5-4f85-9fc9-f1d636ffbec9?lawActId=431622",
+    "pis_guid": "3b56d874-5eb5-4f85-9fc9-f1d636ffbec9",
+    "pis_id": 431622,
+    "verzija_guid": "A00C6E76-3E9D-4CDB-95EA-3D4A706BA26F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/1/5",
+    "glasnici_u_pis": [
+      "1/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2abadea6512e9234f8aaf333b710305b9dfef2c223f6b4d632c9dcab52c0998b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

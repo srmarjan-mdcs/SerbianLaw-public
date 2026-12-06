@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-posebnim-postupcima-radi-realizacije-medjunarodne-specijalizovane-izlozbe-expo-bel",
+  "naziv": "Zakon o posebnim postupcima radi realizacije međunarodne specijalizovane izložbe EXPO BELGRADE 2027",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "91/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0bc07b59-d4f2-422e-9afb-f97fcc110434",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0bc07b59-d4f2-422e-9afb-f97fcc110434?lawActId=439118",
+    "pis_guid": "0bc07b59-d4f2-422e-9afb-f97fcc110434",
+    "pis_id": 439118,
+    "verzija_guid": "a0adc913-b58b-4eb9-8082-4f93f083d58b",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/92/7",
+    "glasnici_u_pis": [
+      "92/2023",
+      "91/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f6abd87ea81615276f50f4ff036eca106f3c75fbf61c28470bb34d6754f86f0f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

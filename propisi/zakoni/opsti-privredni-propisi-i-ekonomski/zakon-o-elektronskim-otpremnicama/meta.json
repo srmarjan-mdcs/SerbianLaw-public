@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-elektronskim-otpremnicama",
+  "naziv": "Zakon o elektronskim otpremnicama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-11-28"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/07398553-547f-4754-99c2-97a76f0c5e36",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/07398553-547f-4754-99c2-97a76f0c5e36?lawActId=440533",
+    "pis_guid": "07398553-547f-4754-99c2-97a76f0c5e36",
+    "pis_id": 440533,
+    "verzija_guid": "07120bd2-52e7-46a3-8381-ba18a5f320b5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2024/94/26",
+    "glasnici_u_pis": [
+      "94/2024",
+      "109/2025",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "32d20d2096e8051ec5af777cbd0ac000411d094cd5711384a1457b9e3bc7f716",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

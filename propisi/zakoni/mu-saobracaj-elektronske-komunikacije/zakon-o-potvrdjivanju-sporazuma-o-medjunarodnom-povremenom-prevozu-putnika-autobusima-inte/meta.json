@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-medjunarodnom-povremenom-prevozu-putnika-autobusima-inte",
+  "naziv": "Zakon o potvrđivanju Sporazuma o međunarodnom povremenom prevozu putnika autobusima (Interbus sporazum) i Odluke br. 1/2011 Zajedničkog odbora osnovanog Interbus sporazumom o međunarodnom povremenom prevozu putnika autobusima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "6. Ugovori u saobraćaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/063327a4-a31b-433f-806c-ff78ed8c1150",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/063327a4-a31b-433f-806c-ff78ed8c1150?lawActId=432255",
+    "pis_guid": "063327a4-a31b-433f-806c-ff78ed8c1150",
+    "pis_id": 432255,
+    "verzija_guid": "E5AEE246-820D-4263-8648-1BA454EF767D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/11/1",
+    "glasnici_u_pis": [
+      "11/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b39a3047919504df265b8ff74f7c6c5e2c3bb2aec2b1928355aa1dc8dd82c91b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-kraljevine-esvatini-2023",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Kraljevine Esvatini o kulturno-prosvetnoj saradnji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.2 Akti objavljeni u periodu od 2021. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/99e39d04-4fb3-4708-9d63-19072c83c9b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/99e39d04-4fb3-4708-9d63-19072c83c9b9?lawActId=435195",
+    "pis_guid": "99e39d04-4fb3-4708-9d63-19072c83c9b9",
+    "pis_id": 435195,
+    "verzija_guid": "213A34F3-322E-4784-9466-110E3F119CA6",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/2/2",
+    "glasnici_u_pis": [
+      "2/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f788ad3e941b7a61ee9eb3e733f2eb3132f94170fb875b2461d99b5baae3051f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

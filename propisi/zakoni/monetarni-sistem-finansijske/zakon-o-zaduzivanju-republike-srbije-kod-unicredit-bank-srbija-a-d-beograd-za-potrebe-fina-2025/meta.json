@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-unicredit-bank-srbija-a-d-beograd-za-potrebe-fina-2025",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod UniCredit Bank Srbija a.d. Beograd za potrebe finansiranja Projekta Ruma–Šabac–Loznica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/be4ff733-5970-4b8c-9e4e-b58a60b32b2a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/be4ff733-5970-4b8c-9e4e-b58a60b32b2a?lawActId=438288",
+    "pis_guid": "be4ff733-5970-4b8c-9e4e-b58a60b32b2a",
+    "pis_id": 438288,
+    "verzija_guid": "e841f480-4ed7-40bc-b3c8-4f290a2139fe",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/10",
+    "glasnici_u_pis": [
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6bafe56f94f0cbe3377b42a2b33bd5c37cbbf322a9de546911f9eee093394953",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

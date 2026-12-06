@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-transportu-opasne-robe",
+  "naziv": "Zakon o transportu opasne robe",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-23"
+    },
+    {
+      "broj": "83/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-29"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "10/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-15"
+    },
+    {
+      "broj": "35/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/34280096-eff1-495a-ad9d-5de78df91f8c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/34280096-eff1-495a-ad9d-5de78df91f8c?lawActId=439981",
+    "pis_guid": "34280096-eff1-495a-ad9d-5de78df91f8c",
+    "pis_id": 439981,
+    "verzija_guid": "0f396296-3948-4960-a667-56e7fdf671b7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/104/3",
+    "glasnici_u_pis": [
+      "104/2016",
+      "83/2018",
+      "95/2018",
+      "10/2019",
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4356f047f37c62f9cba7a4f4c860115de9e04ab2aadfef6448d7b0630045e0f5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

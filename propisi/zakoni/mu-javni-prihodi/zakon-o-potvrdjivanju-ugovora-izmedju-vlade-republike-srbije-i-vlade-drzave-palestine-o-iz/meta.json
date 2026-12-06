@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-vlade-republike-srbije-i-vlade-drzave-palestine-o-iz",
+  "naziv": "Zakon o potvrđivanju Ugovora između Vlade Republike Srbije i Vlade Države Palestine o izbegavanju dvostrukog oporezivanja u odnosu na poreze na dohodak",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/303faa63-fbbb-4f45-948a-dd707af87786",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/303faa63-fbbb-4f45-948a-dd707af87786?lawActId=409498",
+    "pis_guid": "303faa63-fbbb-4f45-948a-dd707af87786",
+    "pis_id": 409498,
+    "verzija_guid": "8659A496-D242-4E28-B6F7-FE567F5BB4F7",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/5/5",
+    "glasnici_u_pis": [
+      "5/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5cf3f32c998e23004768badea2fd11a5d9bb99e736340a7a381e1f52b7b444ce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

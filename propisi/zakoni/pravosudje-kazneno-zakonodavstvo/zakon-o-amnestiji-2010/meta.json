@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-amnestiji-2010",
+  "naziv": "Zakon o amnestiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "10. Rehabilitacija, amnestija i pomilovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c6d8f3f4-cb09-40ad-abb6-e8b34466deed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c6d8f3f4-cb09-40ad-abb6-e8b34466deed?lawActId=239081",
+    "pis_guid": "c6d8f3f4-cb09-40ad-abb6-e8b34466deed",
+    "pis_id": 239081,
+    "verzija_guid": "A630AB3F-34B9-4BD4-B9C4-90F5F769DCB5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/18/13",
+    "glasnici_u_pis": [
+      "18/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f9696dcc53ad0ed7ddcf4f59ad462d5bf9cc00f5b9bdf38be7eaaccc39bc7269",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

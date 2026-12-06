@@ -1,0 +1,63 @@
+{
+  "id": "zakon-o-inspekcijskom-nadzoru",
+  "naziv": "Zakon o inspekcijskom nadzoru",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.2 Upravna inspekcija i inspekcijski nadzor"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-21"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d501d7b5-bad8-42b8-85c0-74780822654e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d501d7b5-bad8-42b8-85c0-74780822654e?lawActId=427288",
+    "pis_guid": "d501d7b5-bad8-42b8-85c0-74780822654e",
+    "pis_id": 427288,
+    "verzija_guid": "2DBFDB73-18C5-4F56-A9AE-0165948D92D4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/36/1",
+    "glasnici_u_pis": [
+      "36/2015",
+      "44/2018",
+      "95/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f041e6724c295e57921fc3c719780113ad1d3f71953c604c28717b7095fa520",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

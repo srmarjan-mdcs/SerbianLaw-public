@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-obezbedjenju-dinarskih-sredstava-za-prevremenu-otplatu-obaveza-po-inostranim-kredi",
+  "naziv": "Zakon o obezbeđenju dinarskih sredstava za prevremenu otplatu obaveza po inostranim kreditima Narodne banke Jugoslavije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1989-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/1989",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/31139762-deb8-48fb-b1ac-85521482c1a8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/31139762-deb8-48fb-b1ac-85521482c1a8?lawActId=426038",
+    "pis_guid": "31139762-deb8-48fb-b1ac-85521482c1a8",
+    "pis_id": 426038,
+    "verzija_guid": "859E7C05-5027-4EC3-B6A8-8B3398B3A40D",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1989/33/2",
+    "glasnici_u_pis": [
+      "33/1989"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e93994fcbb95b559596d4f9e087689911df8af7ac5b01e5643b4645e26f9b24a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

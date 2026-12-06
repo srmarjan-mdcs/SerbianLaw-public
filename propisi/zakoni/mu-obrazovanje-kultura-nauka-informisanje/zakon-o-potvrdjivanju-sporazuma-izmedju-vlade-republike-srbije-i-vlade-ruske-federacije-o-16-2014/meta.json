@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-ruske-federacije-o-16-2014",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Ruske Federacije o statusu srpskih vojnih memorijala na teritoriji Ruske Federacije i ruskih vojnih memorijala na teritoriji Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.4 Akti objavljeni u periodu od 2005. do 2014."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2711aaf7-1250-41e0-848d-a3fbb45ac73e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2711aaf7-1250-41e0-848d-a3fbb45ac73e?lawActId=414574",
+    "pis_guid": "2711aaf7-1250-41e0-848d-a3fbb45ac73e",
+    "pis_id": 414574,
+    "verzija_guid": "C2942CA0-46C7-4B3F-883B-E4586002C09E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/16/4",
+    "glasnici_u_pis": [
+      "16/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "512d4fa7229d7996f7453eec6e59f845f9185c01b844dd99f8ce2f9ed8268791",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

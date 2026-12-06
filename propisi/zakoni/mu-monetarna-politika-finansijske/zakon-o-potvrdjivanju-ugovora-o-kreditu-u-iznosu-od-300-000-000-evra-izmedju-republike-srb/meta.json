@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-kreditu-u-iznosu-od-300-000-000-evra-izmedju-republike-srb",
+  "naziv": "Zakon o potvrđivanju Ugovora o kreditu u iznosu od 300.000.000 evra između Republike Srbije, koju zastupa Vlada Republike Srbije, postupajući preko Ministarstva finansija, Merill Lynch International, kao Aranžera i Finansijskih institucija navedenih u Prilogu 1, kao Prvobitnih zajmodavaca i Global Loan Agency Services Limited, kao Agenta",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0eb5fbb1-65b7-4680-a3e8-6fc65883ceb9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0eb5fbb1-65b7-4680-a3e8-6fc65883ceb9?lawActId=435831",
+    "pis_guid": "0eb5fbb1-65b7-4680-a3e8-6fc65883ceb9",
+    "pis_id": 435831,
+    "verzija_guid": "492A9E18-A7A2-4DAC-9418-12A263E3B3F7",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/4/5",
+    "glasnici_u_pis": [
+      "4/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ce54853edbecd350b168d765c7bd66a641fc8e3550a31c0764b7b1af13c0a41",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

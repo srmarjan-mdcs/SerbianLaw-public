@@ -1,0 +1,110 @@
+{
+  "id": "zakon-o-radnim-odnosima-u-drzavnim-organima",
+  "naziv": "Zakon o radnim odnosima u državnim organima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "2. Radni odnosi u državnim organima, autonomnim pokrajinama i jedinicama lokalne samouprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-08-05"
+    },
+    {
+      "broj": "66/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-11-06"
+    },
+    {
+      "broj": "44/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-12-08"
+    },
+    {
+      "broj": "49/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-11-11"
+    },
+    {
+      "broj": "34/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-06-18"
+    },
+    {
+      "broj": "39/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-07-05"
+    },
+    {
+      "broj": "49/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-06-10"
+    },
+    {
+      "broj": "79/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-09-16"
+    },
+    {
+      "broj": "23/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-03-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a381f31d-246e-46cd-a0af-75b443798f60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a381f31d-246e-46cd-a0af-75b443798f60?lawActId=417859",
+    "pis_guid": "a381f31d-246e-46cd-a0af-75b443798f60",
+    "pis_id": 417859,
+    "verzija_guid": "EF5A3E5A-AC46-4424-B2BE-BA2F5F192BE2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1991/48/2",
+    "glasnici_u_pis": [
+      "48/1991",
+      "66/1991",
+      "44/1998",
+      "49/1999",
+      "34/2001",
+      "39/2002",
+      "49/2005",
+      "79/2005",
+      "23/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6048216916b0217c9f67e63e08a18dc9cba2476cdfd0416aac6be7d045d1c103",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 10 brojeva članova: 38, 39, 40, 41, 44, 45, 46, 47, 48, 49"
+    }
+  ]
+}

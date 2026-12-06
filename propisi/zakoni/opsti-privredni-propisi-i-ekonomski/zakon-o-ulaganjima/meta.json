@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-ulaganjima",
+  "naziv": "Zakon o ulaganjima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-10-27"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/127ac135-a62b-43af-8de3-8b0cd126824d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/127ac135-a62b-43af-8de3-8b0cd126824d?lawActId=427230",
+    "pis_guid": "127ac135-a62b-43af-8de3-8b0cd126824d",
+    "pis_id": 427230,
+    "verzija_guid": "370C73A9-533E-4DBF-9110-9BBFE55EC57B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/89/1",
+    "glasnici_u_pis": [
+      "89/2015",
+      "95/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b62a4ad6d262649ea9bffb95110bf69640ae734a36cc0d0ceb6a06aeabb3459c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

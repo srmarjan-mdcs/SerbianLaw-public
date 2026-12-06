@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-uzajamnom-priznavanju-i-zameni-vozackih-dozvola-izmedju",
+  "naziv": "Zakon o potvrđivanju Sporazuma o uzajamnom priznavanju i zameni vozačkih dozvola između Vlade Republike Srbije i Vlade Narodne Republike Kine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/41c516a6-5919-4197-b822-fb44f9bdca64",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/41c516a6-5919-4197-b822-fb44f9bdca64?lawActId=433040",
+    "pis_guid": "41c516a6-5919-4197-b822-fb44f9bdca64",
+    "pis_id": 433040,
+    "verzija_guid": "6D25D9D1-8376-4881-8CBA-62D8C175EA30",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/23/3",
+    "glasnici_u_pis": [
+      "23/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb9f2fad08ecfa61ce8359d6a6aa921aa31987879743c26e53e3feb795675118",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-referendumu-i-narodnoj-inicijativi",
+  "naziv": "Zakon o referendumu i narodnoj inicijativi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "13. Izbori, referendum i narodna inicijativa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-25"
+    },
+    {
+      "broj": "119/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf70ae29-99d4-4556-8091-14ef466b4d14",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf70ae29-99d4-4556-8091-14ef466b4d14?lawActId=433161",
+    "pis_guid": "cf70ae29-99d4-4556-8091-14ef466b4d14",
+    "pis_id": 433161,
+    "verzija_guid": "7B49A398-42E5-487F-9BDF-BB7A497606B0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/111/1",
+    "glasnici_u_pis": [
+      "111/2021",
+      "119/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0b670bb4cae37cd65d613bf44327e4110df8177994bd8a1bd0a91c943933fb20",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

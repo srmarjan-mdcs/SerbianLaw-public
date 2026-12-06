@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-drzavnoj-revizorskoj-instituciji",
+  "naziv": "Zakon o Državnoj revizorskoj instituciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "54/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-06-13"
+    },
+    {
+      "broj": "36/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-05-28"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9729b018-0ba6-46ab-a904-37b0626e0bfa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9729b018-0ba6-46ab-a904-37b0626e0bfa?lawActId=426078",
+    "pis_guid": "9729b018-0ba6-46ab-a904-37b0626e0bfa",
+    "pis_id": 426078,
+    "verzija_guid": "06611ABB-E912-4B5A-9315-0FADA5C13CC9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/101/10",
+    "glasnici_u_pis": [
+      "101/2005",
+      "54/2007",
+      "36/2010",
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1b16e7f6298099582daa5c3aa1e01ce8327feef089acd44a39ded51400b2b340",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

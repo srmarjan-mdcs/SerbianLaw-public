@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-izmena-i-dopuna-sektorskog-sporazuma-izmedju-vlade-republike-srbije",
+  "naziv": "Zakon o potvrđivanju Izmena i dopuna Sektorskog sporazuma između Vlade Republike Srbije i Evropske komisije o mehanizmima primene finansijske pomoći Unije Republici Srbiji u okviru Instrumenta za pretpristupnu pomoć u oblasti podrške programa ruralnog razvoja (IPARD III)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4355b7a9-0f6a-44a4-98d3-05fda678dd71",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4355b7a9-0f6a-44a4-98d3-05fda678dd71?lawActId=440296",
+    "pis_guid": "4355b7a9-0f6a-44a4-98d3-05fda678dd71",
+    "pis_id": 440296,
+    "verzija_guid": "49ac1ee3-7b9e-4448-8396-5f109f267a55",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/5/2",
+    "glasnici_u_pis": [
+      "5/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "09ad25a26daeba109e379bf6705c5dd4bba61d15c5471481abf700f9a7911251",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

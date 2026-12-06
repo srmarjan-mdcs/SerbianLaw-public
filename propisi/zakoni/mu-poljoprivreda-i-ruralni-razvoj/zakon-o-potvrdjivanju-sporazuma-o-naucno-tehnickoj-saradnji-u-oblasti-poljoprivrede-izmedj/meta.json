@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-naucno-tehnickoj-saradnji-u-oblasti-poljoprivrede-izmedj",
+  "naziv": "Zakon o potvrđivanju Sporazuma o naučno-tehničkoj saradnji u oblasti poljoprivrede između Vlade Republike Srbije i Vlade Republike Tunis",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/21c424ef-0f2f-494a-80ad-e64dabe5224d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/21c424ef-0f2f-494a-80ad-e64dabe5224d?lawActId=411396",
+    "pis_guid": "21c424ef-0f2f-494a-80ad-e64dabe5224d",
+    "pis_id": 411396,
+    "verzija_guid": "0BC9DE06-28E9-46C8-BAD9-AF4BDED690AF",
+    "eli": "/eli/rep/mu/skupstina/zakon/2010/12/23",
+    "glasnici_u_pis": [
+      "12/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "92fc5ae02fc50f2cf5245f3507b3bbad4cd4d4e6fe372deeeaf31f674f785c5e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[12/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

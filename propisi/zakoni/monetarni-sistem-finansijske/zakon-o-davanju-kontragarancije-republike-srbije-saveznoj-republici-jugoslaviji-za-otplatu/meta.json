@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-kontragarancije-republike-srbije-saveznoj-republici-jugoslaviji-za-otplatu",
+  "naziv": "Zakon o davanju kontragarancije Republike Srbije Saveznoj Republici Jugoslaviji za otplatu obaveza po zaduženju JP „Elektroprivreda Srbije” kod Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-06-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/72817acb-4fee-4f69-a377-3b66363c674a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/72817acb-4fee-4f69-a377-3b66363c674a?lawActId=422992",
+    "pis_guid": "72817acb-4fee-4f69-a377-3b66363c674a",
+    "pis_id": 422992,
+    "verzija_guid": "1460FF7D-AF4F-40CF-810F-59740C9D3132",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2002/33/3",
+    "glasnici_u_pis": [
+      "33/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "63ce74f381eda6bb20805f073ef25974438781e340e3b4904f14e8e3955739f3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

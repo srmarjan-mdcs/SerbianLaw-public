@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-izmedju-republike-srbije-i-evrodzast-a",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji između Republike Srbije i Evrodžast-a",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "1. Saradnja u oblasti pravosuđa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac4dcc42-a786-4ece-91a9-185ccdae071b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac4dcc42-a786-4ece-91a9-185ccdae071b?lawActId=429425",
+    "pis_guid": "ac4dcc42-a786-4ece-91a9-185ccdae071b",
+    "pis_id": 429425,
+    "verzija_guid": "11C7C119-F586-471E-8470-CFC484385259",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/14/1",
+    "glasnici_u_pis": [
+      "14/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8132009ba726b5035e8aa7fa156877a24fe5ae8166b36f794f7d18ef3d9b6b82",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

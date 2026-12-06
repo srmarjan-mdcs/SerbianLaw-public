@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-protokola-o-finansijskoj-i-tehnickoj-saradnji-izmedju-vlade",
+  "naziv": "Zakon o potvrđivanju Okvirnog protokola o finansijskoj i tehničkoj saradnji između Vlade Republike Srbije i Vlade Kraljevine Španije u oblasti infrastrukturnih projekata",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XII GRAĐEVINARSTVO",
+    "1. Izgradnja objekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-12"
+    },
+    {
+      "broj": "7/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/223b65ed-80ea-4bcd-a397-c25c3cbf4e7b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/223b65ed-80ea-4bcd-a397-c25c3cbf4e7b?lawActId=437441",
+    "pis_guid": "223b65ed-80ea-4bcd-a397-c25c3cbf4e7b",
+    "pis_id": 437441,
+    "verzija_guid": "ecebe15f-c526-436e-bb2b-e4605e9f9299",
+    "eli": "/eli/rep/mu/skupstina/zakon/2022/6/1",
+    "glasnici_u_pis": [
+      "6/2022",
+      "7/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "15a8f97d247ec7a78792a7a98c5779378647199257a660ba534ff91f86622e41",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

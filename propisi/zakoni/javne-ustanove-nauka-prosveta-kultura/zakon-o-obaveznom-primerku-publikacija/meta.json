@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-obaveznom-primerku-publikacija",
+  "naziv": "Zakon o obaveznom primerku publikacija",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-07-15"
+    },
+    {
+      "broj": "13/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9593d2ae-9b0c-44b8-8ad7-440609ad5933",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9593d2ae-9b0c-44b8-8ad7-440609ad5933?lawActId=417747",
+    "pis_guid": "9593d2ae-9b0c-44b8-8ad7-440609ad5933",
+    "pis_id": 417747,
+    "verzija_guid": "B90D41F7-B010-442A-A095-6E35C78E71F3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/52/3",
+    "glasnici_u_pis": [
+      "52/2011",
+      "13/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d9fc81e3a0f1dded8c707706fe3d140ef39719905dc7f08da04821c2ebdfe92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

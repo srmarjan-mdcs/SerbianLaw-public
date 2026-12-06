@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-utvrdjivanju-porekla-imovine-i-posebnom-porezu",
+  "naziv": "Zakon o utvrđivanju porekla imovine i posebnom porezu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-03"
+    },
+    {
+      "broj": "18/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0bef1cd0-bfe7-4fc6-a6cc-1f16e165090a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0bef1cd0-bfe7-4fc6-a6cc-1f16e165090a?lawActId=431800",
+    "pis_guid": "0bef1cd0-bfe7-4fc6-a6cc-1f16e165090a",
+    "pis_id": 431800,
+    "verzija_guid": "CF9456E7-7AD4-495C-AE01-5DB8988A1A36",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/18/1",
+    "glasnici_u_pis": [
+      "18/2020",
+      "18/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "653cbcbb4852144a688bd0d429c538938977200ea3ec4f06439a4d81b2b443da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

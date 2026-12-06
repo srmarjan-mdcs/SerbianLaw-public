@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-ocuvanju-populacija-slepih-miseva-u-evropi",
+  "naziv": "Zakon o potvrđivanju Sporazuma o očuvanju populacija slepih miševa u Evropi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/104da6ef-6412-458e-be4b-8461d2ff4477",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/104da6ef-6412-458e-be4b-8461d2ff4477?lawActId=426792",
+    "pis_guid": "104da6ef-6412-458e-be4b-8461d2ff4477",
+    "pis_id": 426792,
+    "verzija_guid": "517E1414-D2DF-4489-B20D-26AC6C780394",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/13/4",
+    "glasnici_u_pis": [
+      "13/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "98136a3bc2b99aefe70e3971582866a851317e9d91faed0e766c6fc531022f41",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

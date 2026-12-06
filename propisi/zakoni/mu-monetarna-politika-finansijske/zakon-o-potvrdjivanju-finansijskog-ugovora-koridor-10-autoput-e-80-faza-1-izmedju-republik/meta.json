@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-koridor-10-autoput-e-80-faza-1-izmedju-republik",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora Koridor 10 Autoput (E-80) Faza 1 između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/84764d32-3626-43d3-b001-86a7231c7913",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/84764d32-3626-43d3-b001-86a7231c7913?lawActId=409778",
+    "pis_guid": "84764d32-3626-43d3-b001-86a7231c7913",
+    "pis_id": 409778,
+    "verzija_guid": "42BEBB72-8BCF-4AAD-AC73-F39BB6B5EA34",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/3/5",
+    "glasnici_u_pis": [
+      "3/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6b44e32f6e09335310d971dc41807d8c0955a4987d5ee9b0612003036b9242fb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[3/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

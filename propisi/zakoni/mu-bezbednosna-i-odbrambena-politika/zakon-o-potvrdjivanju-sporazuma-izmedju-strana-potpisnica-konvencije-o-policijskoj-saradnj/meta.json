@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-strana-potpisnica-konvencije-o-policijskoj-saradnj",
+  "naziv": "Zakon o potvrđivanju Sporazuma između strana potpisnica Konvencije o policijskoj saradnji u jugoistočnoj Evropi o automatskoj razmeni DNK podataka, daktiloskopskih podataka i podataka o registrovanim vozilima, sa Sporazumom o sprovođenju Sporazuma između strana potpisnica Konvencije o policijskoj saradnji u jugoistočnoj Evropi o automatskoj razmeni DNK podataka, daktiloskopskih podataka i podataka o registrovanim vozilima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/27881a72-a9d9-41e8-95db-0d59fc63850b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/27881a72-a9d9-41e8-95db-0d59fc63850b?lawActId=427341",
+    "pis_guid": "27881a72-a9d9-41e8-95db-0d59fc63850b",
+    "pis_id": 427341,
+    "verzija_guid": "0AE50169-4BBD-48F4-82C6-2EBD0EC590AC",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/15/5",
+    "glasnici_u_pis": [
+      "15/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dc20ce166e1550668be7347ec258236e764b2ffd227813d540b6b97785cc5aa7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

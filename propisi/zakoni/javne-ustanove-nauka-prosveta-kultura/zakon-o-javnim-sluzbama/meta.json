@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-javnim-sluzbama",
+  "naziv": "Zakon o javnim službama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-07-18"
+    },
+    {
+      "broj": "71/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-12-22"
+    },
+    {
+      "broj": "79/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-09-16"
+    },
+    {
+      "broj": "83/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-08-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/048d3e8c-a114-4733-b10e-7cb9de082336",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/048d3e8c-a114-4733-b10e-7cb9de082336?lawActId=424493",
+    "pis_guid": "048d3e8c-a114-4733-b10e-7cb9de082336",
+    "pis_id": 424493,
+    "verzija_guid": "90E3766B-0680-46D0-AB28-7EE2E15B52E8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1991/42/3",
+    "glasnici_u_pis": [
+      "42/1991",
+      "71/1994",
+      "79/2005",
+      "83/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "26315e2f49e0ed99c42d73dc3769621382530dacbb6f8748a66bd22c1d177659",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

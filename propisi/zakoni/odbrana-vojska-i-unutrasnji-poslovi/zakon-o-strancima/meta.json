@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-strancima",
+  "naziv": "Zakon o strancima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-26"
+    },
+    {
+      "broj": "31/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-04-29"
+    },
+    {
+      "broj": "62/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d6c4257a-e0aa-4ab2-9d24-b10c9a13ca58",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d6c4257a-e0aa-4ab2-9d24-b10c9a13ca58?lawActId=435796",
+    "pis_guid": "d6c4257a-e0aa-4ab2-9d24-b10c9a13ca58",
+    "pis_id": 435796,
+    "verzija_guid": "100139E0-70FB-45D9-8D99-963C8834FDF2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/24/1",
+    "glasnici_u_pis": [
+      "24/2018",
+      "31/2019",
+      "62/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "caed0603a3a8dff3e9213ec12163550b450062a568712c67e862b45b6e9fcaa9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

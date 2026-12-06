@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-francuske-2017",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Francuske o bavljenju plaćenom delatnošću članova porodice članova zvaničnih predstavništava dve države",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7de374c1-9e21-448e-b20c-3c271b50e941",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7de374c1-9e21-448e-b20c-3c271b50e941?lawActId=423138",
+    "pis_guid": "7de374c1-9e21-448e-b20c-3c271b50e941",
+    "pis_id": 423138,
+    "verzija_guid": "FEDAD64D-7F79-4E64-80B9-38E81BF077BA",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/4/12",
+    "glasnici_u_pis": [
+      "4/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e144a9ad39497d6c5c50bc7cafa8246117d6e655bdc4efbac4f21355565ba482",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

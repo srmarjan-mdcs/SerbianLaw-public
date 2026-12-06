@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-memoranduma-izmedju-saveta-ministara-republike-albanije-i-savjeta-mi",
+  "naziv": "Zakon o potvrđivanju Memoranduma između Saveta ministara Republike Albanije i Savjeta ministara Bosne i Hercegovine, Vlade Republike Makedonije, Vlade Republike Srbije, Vlade Republike Slovenije, Vlade Republike Hrvatske i Vlade Crne Gore o regulisanju duga Republike Albanije po obračunima vezanim za robni promet između Republike Albanije i bivše Socijalističke Federativne Republike Jugoslavije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "2. Kreditni poslovi sa inostranstvom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2fca3a2d-1c6f-4f00-8277-428814950973",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2fca3a2d-1c6f-4f00-8277-428814950973?lawActId=410902",
+    "pis_guid": "2fca3a2d-1c6f-4f00-8277-428814950973",
+    "pis_id": 410902,
+    "verzija_guid": "D14F74FC-E142-457A-96F4-061E31F06FA4",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/1/3",
+    "glasnici_u_pis": [
+      "1/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "59988dc628462eb64667318407635e8c1f962c122d47abcc4d345cf1216cc78c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

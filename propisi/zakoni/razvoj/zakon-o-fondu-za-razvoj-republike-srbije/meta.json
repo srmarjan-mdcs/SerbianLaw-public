@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-fondu-za-razvoj-republike-srbije",
+  "naziv": "Zakon o Fondu za razvoj Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "88/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-11-23"
+    },
+    {
+      "broj": "119/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-12-17"
+    },
+    {
+      "broj": "5/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/53ccbff0-fa2e-48f2-bf96-faf4777a8e11",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/53ccbff0-fa2e-48f2-bf96-faf4777a8e11?lawActId=418571",
+    "pis_guid": "53ccbff0-fa2e-48f2-bf96-faf4777a8e11",
+    "pis_id": 418571,
+    "verzija_guid": "02CD44D4-7E16-4B06-8207-51CAC604BBD5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/18",
+    "glasnici_u_pis": [
+      "36/2009",
+      "88/2010",
+      "119/2012",
+      "5/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7fe991370f753b2eff2e7d677369d4e412bd9cf4cfb5ac93ccdc95303512d9cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

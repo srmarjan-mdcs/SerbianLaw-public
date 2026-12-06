@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-agencijskom-zaposljavanju",
+  "naziv": "Zakon o agencijskom zapošljavanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "86/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eaaac516-30ff-4472-8b0b-00647a0672f9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eaaac516-30ff-4472-8b0b-00647a0672f9?lawActId=429384",
+    "pis_guid": "eaaac516-30ff-4472-8b0b-00647a0672f9",
+    "pis_id": 429384,
+    "verzija_guid": "05A4102B-90A6-42DC-86D7-F8FDE87C16D1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/86/15",
+    "glasnici_u_pis": [
+      "86/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dcdc81e1e7e72f18522dbe451857dba4a8cfdb6106a31afc3ac385cca44eb9aa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

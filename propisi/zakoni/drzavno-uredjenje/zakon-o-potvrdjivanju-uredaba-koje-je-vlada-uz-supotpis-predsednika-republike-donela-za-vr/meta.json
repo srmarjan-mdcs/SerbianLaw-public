@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-uredaba-koje-je-vlada-uz-supotpis-predsednika-republike-donela-za-vr",
+  "naziv": "Zakon o potvrđivanju uredaba koje je Vlada uz supotpis predsednika Republike donela za vreme vanrednog stanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a30b1a8e-edf8-490c-aec3-640ebc1b2782",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a30b1a8e-edf8-490c-aec3-640ebc1b2782?lawActId=430332",
+    "pis_guid": "a30b1a8e-edf8-490c-aec3-640ebc1b2782",
+    "pis_id": 430332,
+    "verzija_guid": "6F546C0A-75BF-4BC7-B151-938BFB6B52CB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/62/1",
+    "glasnici_u_pis": [
+      "62/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1789d625b8c6a5b4fbcb550ed0a0689b41b1212b33568a33f5cac5b535f12d32",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

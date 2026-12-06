@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-razvoja-trzista-kapitala-izmedju-republik",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat razvoja tržišta kapitala) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b117aa2b-e20c-408b-803d-84b37814a530",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b117aa2b-e20c-408b-803d-84b37814a530?lawActId=435840",
+    "pis_guid": "b117aa2b-e20c-408b-803d-84b37814a530",
+    "pis_id": 435840,
+    "verzija_guid": "81FA5A72-2A9E-41E2-BB26-6D4A7FCDF918",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/4/8",
+    "glasnici_u_pis": [
+      "4/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7190e8ad5d59ce2ad9524a774638359cd5745f4081c1d8f1f1a6021487a8824e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

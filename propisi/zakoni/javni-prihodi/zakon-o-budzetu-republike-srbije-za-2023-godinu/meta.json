@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-budzetu-republike-srbije-za-2023-godinu",
+  "naziv": "Zakon o budžetu Republike Srbije za 2023. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "138/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-12"
+    },
+    {
+      "broj": "75/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf9f31f2-bfe9-4244-b975-f4852a45ae55",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf9f31f2-bfe9-4244-b975-f4852a45ae55?lawActId=435981",
+    "pis_guid": "cf9f31f2-bfe9-4244-b975-f4852a45ae55",
+    "pis_id": 435981,
+    "verzija_guid": "20110811-E614-4DA9-BE18-5683AA08438E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2022/138/1",
+    "glasnici_u_pis": [
+      "138/2022",
+      "75/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "81f4f7c26cfd7c19d142d1a085aa522eaad1aeb3f7e837b0f7582239aa195fbf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 7 brojeva članova: 1, 2, 3, 4, 5, 6, 8"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-garanciji-zajam-za-likvidnost-eps-a-izmedju-republike-srbi",
+  "naziv": "Zakon o potvrđivanju Ugovora o garanciji Zajam za likvidnost EPS-a između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e00192d-7bbd-4196-8070-e87951e255da",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e00192d-7bbd-4196-8070-e87951e255da?lawActId=435481",
+    "pis_guid": "7e00192d-7bbd-4196-8070-e87951e255da",
+    "pis_id": 435481,
+    "verzija_guid": "D2B003A5-B99F-4177-BC04-D58EF187F0DB",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/3/13",
+    "glasnici_u_pis": [
+      "3/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a4e050a1a1a2383dd32b4993782b3ed2827fcd33841659b48fe6fe26d14a4ca0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-policiji",
+  "naziv": "Zakon o policiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-01-28"
+    },
+    {
+      "broj": "24/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-03-26"
+    },
+    {
+      "broj": "87/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9715d359-df8d-4825-a5d1-f7e7afa9a607",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9715d359-df8d-4825-a5d1-f7e7afa9a607?lawActId=427609",
+    "pis_guid": "9715d359-df8d-4825-a5d1-f7e7afa9a607",
+    "pis_id": 427609,
+    "verzija_guid": "F361CB0F-650B-4E2A-B517-CF3EE617ABEF",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/6/1",
+    "glasnici_u_pis": [
+      "6/2016",
+      "24/2018",
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "26a87f75f96a2feed6bb00d8ec158ec24a228b3d72a3843eedbdf604364219a2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

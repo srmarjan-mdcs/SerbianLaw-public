@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-kazahstan-2011",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Kazahstan o uzajamnom podsticanju i zaštiti ulaganja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4266e7b-96d3-4e73-b260-63c21ccbf7d6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4266e7b-96d3-4e73-b260-63c21ccbf7d6?lawActId=410963",
+    "pis_guid": "f4266e7b-96d3-4e73-b260-63c21ccbf7d6",
+    "pis_id": 410963,
+    "verzija_guid": "790DE9DF-CE3C-4FFC-A441-3684E48EB3D0",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/3/3",
+    "glasnici_u_pis": [
+      "3/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd17830c2162f2b4a27db367982def4d20c2f2d1d74f591967ef028cc3094e94",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

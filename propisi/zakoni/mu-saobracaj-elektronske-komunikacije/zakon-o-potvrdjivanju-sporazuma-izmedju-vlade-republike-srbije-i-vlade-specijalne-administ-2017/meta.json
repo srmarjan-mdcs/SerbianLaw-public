@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-specijalne-administ-2017",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Specijalne administrativne Regije Hong Kong Narodne Republike Kine o vazdušnom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71b24d1b-283c-4f02-b12e-764251af46ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71b24d1b-283c-4f02-b12e-764251af46ac?lawActId=423144",
+    "pis_guid": "71b24d1b-283c-4f02-b12e-764251af46ac",
+    "pis_id": 423144,
+    "verzija_guid": "E616D407-D649-4348-B070-9373F6B87CF7",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/4/7",
+    "glasnici_u_pis": [
+      "4/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fdf4b7a27786537a436217036cd246fe1e40c38e19f8a0725c866be228a2ba47",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-odbrani-od-grada",
+  "naziv": "Zakon o odbrani od grada",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/38757159-df2e-4f30-b2b7-7c4e24f95085",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/38757159-df2e-4f30-b2b7-7c4e24f95085?lawActId=418782",
+    "pis_guid": "38757159-df2e-4f30-b2b7-7c4e24f95085",
+    "pis_id": 418782,
+    "verzija_guid": "CB1F7192-A6E7-45DD-991E-CAFC59E6A11B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/54/1",
+    "glasnici_u_pis": [
+      "54/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "93777590f3b20b70d8413ff17d9949da7285679eb990c82024d1e101daea1ed0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

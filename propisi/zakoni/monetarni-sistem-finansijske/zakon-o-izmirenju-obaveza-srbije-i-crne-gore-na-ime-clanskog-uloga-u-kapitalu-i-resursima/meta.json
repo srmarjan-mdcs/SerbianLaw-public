@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-izmirenju-obaveza-srbije-i-crne-gore-na-ime-clanskog-uloga-u-kapitalu-i-resursima",
+  "naziv": "Zakon o izmirenju obaveza Srbije i Crne Gore na ime članskog uloga u kapitalu i resursima Razvojne banke Saveta Evrope",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1592572c-8d22-4ff8-9b99-ed1fa5c6efc7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1592572c-8d22-4ff8-9b99-ed1fa5c6efc7?lawActId=423016",
+    "pis_guid": "1592572c-8d22-4ff8-9b99-ed1fa5c6efc7",
+    "pis_id": 423016,
+    "verzija_guid": "5E64797F-E1D9-4EDB-A566-96AA990BB563",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2004/14/4",
+    "glasnici_u_pis": [
+      "14/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9ad6fcabecd880f407e178ef6c0e022967b7e44c8ee5cf9a2a730fccb0500aa8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

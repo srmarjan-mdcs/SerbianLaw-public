@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-marfin-bank-a-d-beograd-po-zaduzenju-j",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist „Marfin Bank” a.d. Beograd po zaduženju JP „Putevi Srbije”",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-07-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c2fcefad-76f1-4522-b649-8f1fdb661178",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c2fcefad-76f1-4522-b649-8f1fdb661178?lawActId=422958",
+    "pis_guid": "c2fcefad-76f1-4522-b649-8f1fdb661178",
+    "pis_id": 422958,
+    "verzija_guid": "D427337D-F515-45F9-8E88-E7646C16CD1D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/54/3",
+    "glasnici_u_pis": [
+      "54/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe5e484575de97d833f716593cf66f854e96d4c3e86e07596fd02ce4ca587af2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "zakon-o-osiguranju-2004",
+  "naziv": "Zakon o osiguranju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-05-21"
+    },
+    {
+      "broj": "70/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-06-18"
+    },
+    {
+      "broj": "61/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "85/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-10-06"
+    },
+    {
+      "broj": "101/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-11-06"
+    },
+    {
+      "broj": "63/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-08-07"
+    },
+    {
+      "broj": "107/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-23"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "119/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-12-17"
+    },
+    {
+      "broj": "116/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-26"
+    },
+    {
+      "broj": "139/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "139/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71ff2a89-e2a4-489d-ba15-e2da5604719e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71ff2a89-e2a4-489d-ba15-e2da5604719e?lawActId=362548",
+    "pis_guid": "71ff2a89-e2a4-489d-ba15-e2da5604719e",
+    "pis_id": 362548,
+    "verzija_guid": "F81A846D-29A8-4E2D-A391-E88EAE0B6BF3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/55/2",
+    "glasnici_u_pis": [
+      "55/2004",
+      "70/2004",
+      "61/2005",
+      "85/2005",
+      "101/2007",
+      "63/2009",
+      "107/2009",
+      "99/2011",
+      "119/2012",
+      "116/2013",
+      "139/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2c947fb8f7630ea639ce4f8ea0b8cefb22a8805af5671c2667f80f29def6a23e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 240 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 55/2004, 70/2004, 61/2005, 61/2005, 85/2005, 101/2007, 63/2009, 107/2009, 99/2011, 119/2012, 116/2013, 139/2014; registar: 55/2004, 70/2004, 61/2005, 85/2005, 101/2007, 63/2009, 107/2009, 99/2011, 119/2012, 116/2013, 139/2014"
+    }
+  ]
+}

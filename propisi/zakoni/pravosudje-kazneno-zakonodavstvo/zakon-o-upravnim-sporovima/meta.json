@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-upravnim-sporovima",
+  "naziv": "Zakon o upravnim sporovima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f5414c91-f244-4888-8b7a-07fcc6f6caa2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f5414c91-f244-4888-8b7a-07fcc6f6caa2?lawActId=422234",
+    "pis_guid": "f5414c91-f244-4888-8b7a-07fcc6f6caa2",
+    "pis_id": 422234,
+    "verzija_guid": "9FCC0A7A-337C-4289-9F73-480F40699A32",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/111/6",
+    "glasnici_u_pis": [
+      "111/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d0354a51537dff94c42382311bf4566a7faf6bd250628063d4ee676a8027cb7e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

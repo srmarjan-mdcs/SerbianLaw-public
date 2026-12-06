@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-uslovnom-otpisu-kamata-i-mirovanju-poreskog-duga",
+  "naziv": "Zakon o uslovnom otpisu kamata i mirovanju poreskog duga",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/88c9bf7d-6ffb-478c-8b42-df1235054066",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/88c9bf7d-6ffb-478c-8b42-df1235054066?lawActId=342342",
+    "pis_guid": "88c9bf7d-6ffb-478c-8b42-df1235054066",
+    "pis_id": 342342,
+    "verzija_guid": "0BC372EA-0BB4-4D5A-B7ED-40AE8979B738",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/119/4",
+    "glasnici_u_pis": [
+      "119/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d5a1c4423579a5411b0edd2235f1c7009f86f494d80cc650a0d17469663f4ce6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

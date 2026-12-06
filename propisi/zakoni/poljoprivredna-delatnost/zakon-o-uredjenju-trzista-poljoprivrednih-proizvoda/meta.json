@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-uredjenju-trzista-poljoprivrednih-proizvoda",
+  "naziv": "Zakon o uređenju tržišta poljoprivrednih proizvoda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0a7e8cac-2bb5-406f-8138-bdba68832b46",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0a7e8cac-2bb5-406f-8138-bdba68832b46?lawActId=432453",
+    "pis_guid": "0a7e8cac-2bb5-406f-8138-bdba68832b46",
+    "pis_id": 432453,
+    "verzija_guid": "F01A6F44-3747-41D1-92B8-9CA5727ACFDF",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/67/3",
+    "glasnici_u_pis": [
+      "67/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d55a9e5ec06df5ab7713a78723ab86c1a76d69ef13515ce98bb405b1623a3964",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

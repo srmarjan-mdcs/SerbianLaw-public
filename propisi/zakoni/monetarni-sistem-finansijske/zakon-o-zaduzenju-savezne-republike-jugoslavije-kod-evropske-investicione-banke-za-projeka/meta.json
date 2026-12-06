@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-evropske-investicione-banke-za-projeka",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Evropske investicione banke za projekat hitne sanacije saobraćaja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-04-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/92ce99cb-6f61-469a-8097-b422a948a07c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/92ce99cb-6f61-469a-8097-b422a948a07c?lawActId=423030",
+    "pis_guid": "92ce99cb-6f61-469a-8097-b422a948a07c",
+    "pis_id": 423030,
+    "verzija_guid": "D4090DF3-BFA7-4CCE-9247-33D76AD38A4B",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/23/1",
+    "glasnici_u_pis": [
+      "23/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "349cbc44e81f0ce9dfdead2531b62cd73b26bcdafe8a2146b7530439810cee11",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

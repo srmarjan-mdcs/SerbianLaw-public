@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-radi-realizacije-projekta-izgra",
+  "naziv": "Zakon o utvrđivanju javnog interesa i posebnim postupcima radi realizacije projekta izgradnje infrastrukturnog koridora auto-puta E-761, deonica Pojate–Preljina i krak, deonica Kraljevo–Novi Pazar, sa vezom Raška–Jarinje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-08"
+    },
+    {
+      "broj": "56/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3d5f8271-fe50-4afd-9476-f55e3b0060c5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3d5f8271-fe50-4afd-9476-f55e3b0060c5?lawActId=440266",
+    "pis_guid": "3d5f8271-fe50-4afd-9476-f55e3b0060c5",
+    "pis_id": 440266,
+    "verzija_guid": "9d5ccdc4-c17f-4f5e-8d71-dcfc03c719b7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/49/2",
+    "glasnici_u_pis": [
+      "49/2019",
+      "56/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c9ca9efbf3559d0bb8b21a80a0657cee0ee352614047a3b950a0d7759315f6e0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

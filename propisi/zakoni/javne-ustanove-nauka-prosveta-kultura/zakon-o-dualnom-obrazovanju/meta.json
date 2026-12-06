@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-dualnom-obrazovanju",
+  "naziv": "Zakon o dualnom obrazovanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "6. Srednje obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-10"
+    },
+    {
+      "broj": "6/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-24"
+    },
+    {
+      "broj": "76/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b312dca7-6030-4352-aef5-e2a772a56d28",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b312dca7-6030-4352-aef5-e2a772a56d28?lawActId=435995",
+    "pis_guid": "b312dca7-6030-4352-aef5-e2a772a56d28",
+    "pis_id": 435995,
+    "verzija_guid": "D12CF24B-CCD7-49EB-8EF0-DB5A22F2B7EE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2017/101/1",
+    "glasnici_u_pis": [
+      "101/2017",
+      "6/2020",
+      "76/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6b6d1f884d17f9ae7c649351963b6ac066cbeb26a5c32b0c90d32f8ae45a04a1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-posebnim-ovlascenjima-radi-efikasne-zastite-prava-intelektualne-svojine",
+  "naziv": "Zakon o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "7. Industrijska svojina i tehnička unapređenja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-02"
+    },
+    {
+      "broj": "104/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "129/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "129/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13fc6a08-19c5-47f3-bd55-63066d741e13",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13fc6a08-19c5-47f3-bd55-63066d741e13?lawActId=433282",
+    "pis_guid": "13fc6a08-19c5-47f3-bd55-63066d741e13",
+    "pis_id": 433282,
+    "verzija_guid": "328F0BDE-D052-4755-8C56-CA14B48E8010",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/46/10",
+    "glasnici_u_pis": [
+      "46/2006",
+      "104/2009",
+      "129/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a8c0d211be6bcd503900c20cf103c4381a1411a5cbc744a51321556758fae33f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

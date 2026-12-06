@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-javnom-zdravlju",
+  "naziv": "Zakon o javnom zdravlju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8350b32f-f925-4ed1-9ec5-f0e76929cd85",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8350b32f-f925-4ed1-9ec5-f0e76929cd85?lawActId=417748",
+    "pis_guid": "8350b32f-f925-4ed1-9ec5-f0e76929cd85",
+    "pis_id": 417748,
+    "verzija_guid": "E6F4FF06-EB7E-4677-B3AD-1A3980FFC728",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/15/7",
+    "glasnici_u_pis": [
+      "15/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d1a9107d479b8b7b0f55bc96ef4e4d6d65623556933b4421f19c83ac234e7b7a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

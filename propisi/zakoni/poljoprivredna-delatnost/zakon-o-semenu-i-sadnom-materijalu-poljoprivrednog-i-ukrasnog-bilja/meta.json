@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-semenu-i-sadnom-materijalu-poljoprivrednog-i-ukrasnog-bilja",
+  "naziv": "Zakon o semenu i sadnom materijalu poljoprivrednog i ukrasnog bilja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/28cd6005-5975-4342-b58f-3e5be2da1cdc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/28cd6005-5975-4342-b58f-3e5be2da1cdc?lawActId=439117",
+    "pis_guid": "28cd6005-5975-4342-b58f-3e5be2da1cdc",
+    "pis_id": 439117,
+    "verzija_guid": "b0674301-d2c0-400a-8f2f-4cba8020bfac",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/91/8",
+    "glasnici_u_pis": [
+      "91/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "722a16beb41860328334b770012a5f8433733e0c6bbb2f7f474f8c794eaf5cad",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

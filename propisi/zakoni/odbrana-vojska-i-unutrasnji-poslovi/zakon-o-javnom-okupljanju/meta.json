@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-javnom-okupljanju",
+  "naziv": "Zakon o javnom okupljanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-01-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2c229766-d86a-4dd3-83e0-346453dde179",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2c229766-d86a-4dd3-83e0-346453dde179?lawActId=416633",
+    "pis_guid": "2c229766-d86a-4dd3-83e0-346453dde179",
+    "pis_id": 416633,
+    "verzija_guid": "6D5972FB-35C7-4B83-8132-F034293A8D37",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/6/3",
+    "glasnici_u_pis": [
+      "6/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "751fb70aec8fa214b41a709aa2e53ea1c991c1b133979df715826be8942a13e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

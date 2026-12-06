@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-zdravstvenoj-zastiti",
+  "naziv": "Zakon o zdravstvenoj zaštiti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-03"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "29/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/700e4b89-d6d0-40e7-97ad-45994460ef77",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/700e4b89-d6d0-40e7-97ad-45994460ef77?lawActId=438506",
+    "pis_guid": "700e4b89-d6d0-40e7-97ad-45994460ef77",
+    "pis_id": 438506,
+    "verzija_guid": "443e16b6-b840-4fca-a9aa-ef80f782d11a",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/25/2",
+    "glasnici_u_pis": [
+      "25/2019",
+      "92/2023",
+      "29/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8d2663e47e3903698574de250450065bbd752b46909440ce4b3ece2179a3e3b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

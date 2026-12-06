@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prijavljivanju-i-evidentiranju-zakupaca-na-neodredjeno-vreme-u-stanovima-u-svojini",
+  "naziv": "Zakon o prijavljivanju i evidentiranju zakupaca na neodređeno vreme u stanovima u svojini građana, zadužbina i fondacija",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1537d86e-283b-430f-aecc-3a40770593ed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1537d86e-283b-430f-aecc-3a40770593ed?lawActId=419559",
+    "pis_guid": "1537d86e-283b-430f-aecc-3a40770593ed",
+    "pis_id": 419559,
+    "verzija_guid": "EF077610-EC88-4F8A-81D4-3AF5AB86BDF0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/96/3",
+    "glasnici_u_pis": [
+      "96/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6d8e3aae9438b6794f9ecd076eeac20a87143f2a7ce627c735230ee6128dc404",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

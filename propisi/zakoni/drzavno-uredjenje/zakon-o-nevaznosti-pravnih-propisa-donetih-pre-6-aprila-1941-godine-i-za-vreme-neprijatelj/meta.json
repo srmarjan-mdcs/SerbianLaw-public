@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-nevaznosti-pravnih-propisa-donetih-pre-6-aprila-1941-godine-i-za-vreme-neprijatelj",
+  "naziv": "Zakon o nevažnosti pravnih propisa donetih pre 6. aprila 1941. godine i za vreme neprijateljske okupacije (sa Građanskim zakonikom za Knjaževstvo Srbiju)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "6. Narodna skupština"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "86/1946",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1946-10-25"
+    },
+    {
+      "broj": "105/1946",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1946-12-27"
+    },
+    {
+      "broj": "96/1947",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1947-11-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/1947",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f0ba3857-314c-4877-8469-7942be5b352d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f0ba3857-314c-4877-8469-7942be5b352d?lawActId=422166",
+    "pis_guid": "f0ba3857-314c-4877-8469-7942be5b352d",
+    "pis_id": 422166,
+    "verzija_guid": "F393323C-30D8-4AE2-B61B-C8CD42BE5C4B",
+    "eli": "/eli/rep/slfnrj/skupstina/zakon/1946/86/4",
+    "glasnici_u_pis": [
+      "86/1946",
+      "105/1946",
+      "96/1947"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "39fe4cc3dddf96fb6d1493bd03741c31b438ff9308d7c7545df8a7b8ba0200a1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

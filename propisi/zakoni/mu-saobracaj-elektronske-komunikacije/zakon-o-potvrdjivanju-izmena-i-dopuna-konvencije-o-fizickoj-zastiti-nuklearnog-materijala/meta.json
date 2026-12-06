@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-izmena-i-dopuna-konvencije-o-fizickoj-zastiti-nuklearnog-materijala",
+  "naziv": "Zakon o potvrđivanju izmena i dopuna Konvencije o fizičkoj zaštiti nuklearnog materijala",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/306a2a64-242f-4709-90b8-070d8f8a9263",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/306a2a64-242f-4709-90b8-070d8f8a9263?lawActId=414508",
+    "pis_guid": "306a2a64-242f-4709-90b8-070d8f8a9263",
+    "pis_id": 414508,
+    "verzija_guid": "08E62E29-3B51-4C03-B472-DA73684B4BD4",
+    "eli": "/eli/rep/mu/skupstina/zakon/2016/4/2",
+    "glasnici_u_pis": [
+      "4/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0c4ba53745dc32a726a79f4de396b3347cecb38e6b8bee02f0be0a93cbcd63e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

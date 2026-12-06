@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-sporazuma-o-zajmu-ld-2070-2020-izmedju-banke-za-razvoj-save",
+  "naziv": "Zakon o potvrđivanju Okvirnog sporazuma o zajmu LD 2070 (2020) između Banke za razvoj Saveta Evrope i Republike Srbije za projektni zajam – Studentsko stanovanje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e9701b60-de89-4d99-8fb8-98b3b6946bad",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e9701b60-de89-4d99-8fb8-98b3b6946bad?lawActId=432731",
+    "pis_guid": "e9701b60-de89-4d99-8fb8-98b3b6946bad",
+    "pis_id": 432731,
+    "verzija_guid": "77751C74-29A1-4B00-8DC7-1D055EAF1E58",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/17/3",
+    "glasnici_u_pis": [
+      "17/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "19eb8744d1bb16936aae631067d9bc31dd8a5a6695b951fb41cde0f05d62f1ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

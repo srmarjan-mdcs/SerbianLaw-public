@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-ispitivanju-zigosanju-i-obelezavanju-oruzja-naprava-i-municije",
+  "naziv": "Zakon o ispitivanju, žigosanju i obeležavanju oružja, naprava i municije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-13"
+    },
+    {
+      "broj": "63/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4ab94d29-91ad-47e3-9334-dc8671e3a3d7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4ab94d29-91ad-47e3-9334-dc8671e3a3d7?lawActId=440350",
+    "pis_guid": "4ab94d29-91ad-47e3-9334-dc8671e3a3d7",
+    "pis_id": 440350,
+    "verzija_guid": "1f7db4dd-f490-4661-a965-b615a6837ab4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/87/9",
+    "glasnici_u_pis": [
+      "87/2018",
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f1db12118a6cfb0ca923f338eb09ec8ac782240b13eb0b3e9f82bb7d88af6ede",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

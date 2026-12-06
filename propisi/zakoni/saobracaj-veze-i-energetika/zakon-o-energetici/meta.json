@@ -1,0 +1,96 @@
+{
+  "id": "zakon-o-energetici",
+  "naziv": "Zakon o energetici",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "145/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-29"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "40/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-22"
+    },
+    {
+      "broj": "35/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-04-29"
+    },
+    {
+      "broj": "62/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-27"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bef328e1-5f99-4aad-a71d-113618be680b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bef328e1-5f99-4aad-a71d-113618be680b?lawActId=439333",
+    "pis_guid": "bef328e1-5f99-4aad-a71d-113618be680b",
+    "pis_id": 439333,
+    "verzija_guid": "23bbec4e-d2a7-4cc9-8afc-622b55e0ca75",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/145/1",
+    "glasnici_u_pis": [
+      "145/2014",
+      "95/2018",
+      "40/2021",
+      "35/2023",
+      "62/2023",
+      "94/2024",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "13bf20010ea6ce108ecc457b1a80ba18b11101b5ccec4dd43e412ea99c07f8b7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 165 brojeva članova: 28, 29, 65, 66, 67, 68, 69, 70, 71, 72 …"
+    }
+  ]
+}

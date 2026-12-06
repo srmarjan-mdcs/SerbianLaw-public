@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-uredjenju-sudova",
+  "naziv": "Zakon o uređenju sudova",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/383452d3-7466-483f-ab55-b4e39eda2b9c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/383452d3-7466-483f-ab55-b4e39eda2b9c?lawActId=435067",
+    "pis_guid": "383452d3-7466-483f-ab55-b4e39eda2b9c",
+    "pis_id": 435067,
+    "verzija_guid": "B4B76941-7DD1-481D-B128-C702D93780E4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/10/7",
+    "glasnici_u_pis": [
+      "10/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fc8cae2bb743b6f489e3f9e1aa49a763347235af7daf3b6de59479ad56debfa1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

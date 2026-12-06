@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-odgovornosti-pravnih-lica-za-krivicna-dela",
+  "naziv": "Zakon o odgovornosti pravnih lica za krivična dela",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0111c4f6-de37-45ac-802b-8d941a9c6d81",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0111c4f6-de37-45ac-802b-8d941a9c6d81?lawActId=241509",
+    "pis_guid": "0111c4f6-de37-45ac-802b-8d941a9c6d81",
+    "pis_id": 241509,
+    "verzija_guid": "FA8D31D2-90DA-4BBF-945D-3CCF5459BBB4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2008/97/3",
+    "glasnici_u_pis": [
+      "97/2008"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c632411a3fce3f5ef11108b7e0af01d15b8cf046a232ebf29a2034edfc5a1a1b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

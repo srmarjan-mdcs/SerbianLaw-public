@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-saveta-ministara-bosne-i-2015",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Saveta ministara Bosne i Hercegovine o izgradnji međudržavnog mosta preko reke Drine sa pratećim putnim objektima na lokaciji Ljubovija–Bratunac",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ede7a17c-c532-4b5d-b410-c524455c6ec9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ede7a17c-c532-4b5d-b410-c524455c6ec9?lawActId=413892",
+    "pis_guid": "ede7a17c-c532-4b5d-b410-c524455c6ec9",
+    "pis_id": 413892,
+    "verzija_guid": "FD8FBD3A-2ECA-4266-A460-B8B3A85E02D2",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/21/3",
+    "glasnici_u_pis": [
+      "21/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "13fe0652a5af71e70dabedc2842ecef44e1fbed2948da694c4efba23741ccdb9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

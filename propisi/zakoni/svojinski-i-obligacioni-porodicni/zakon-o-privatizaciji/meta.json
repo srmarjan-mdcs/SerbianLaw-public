@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-privatizaciji",
+  "naziv": "Zakon o privatizaciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "2. Privatizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "83/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-08-05"
+    },
+    {
+      "broj": "46/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-05-28"
+    },
+    {
+      "broj": "112/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-30"
+    },
+    {
+      "broj": "20/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-03-03"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ecf30ba1-b300-4097-ba8f-435b7402e628",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ecf30ba1-b300-4097-ba8f-435b7402e628?lawActId=438298",
+    "pis_guid": "ecf30ba1-b300-4097-ba8f-435b7402e628",
+    "pis_id": 438298,
+    "verzija_guid": "5475233f-eae1-472c-926d-bba7169041a9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/83/1",
+    "glasnici_u_pis": [
+      "83/2014",
+      "46/2015",
+      "112/2015",
+      "20/2016",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e4a3446b5394c8b568ff296f916680132eaf04f97d5d2ec7a55b2807dcdba78d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 56"
+    }
+  ]
+}

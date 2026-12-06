@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-posebnim-merama-za-sprecavanje-vrsenja-krivicnih-dela-protiv-polne-slobode-prema-m",
+  "naziv": "Zakon o posebnim merama za sprečavanje vršenja krivičnih dela protiv polne slobode prema maloletnim licima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-04-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56ce650f-c6a7-45a5-8663-13289dd9d222",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56ce650f-c6a7-45a5-8663-13289dd9d222?lawActId=255143",
+    "pis_guid": "56ce650f-c6a7-45a5-8663-13289dd9d222",
+    "pis_id": 255143,
+    "verzija_guid": "B6FA6EEE-7ADF-419C-BB25-1DC450ED4C9C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/32/1",
+    "glasnici_u_pis": [
+      "32/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "64a3557c38e0321c8493c857a7f2ae42f50aca186f89c1575928851ea5db07d6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

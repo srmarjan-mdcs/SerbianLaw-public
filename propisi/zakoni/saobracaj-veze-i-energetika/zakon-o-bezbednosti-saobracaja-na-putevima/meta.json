@@ -1,0 +1,149 @@
+{
+  "id": "zakon-o-bezbednosti-saobracaja-na-putevima",
+  "naziv": "Zakon o bezbednosti saobraćaja na putevima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "53/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-07-29"
+    },
+    {
+      "broj": "101/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-30"
+    },
+    {
+      "broj": "32/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-04-08"
+    },
+    {
+      "broj": "55/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-05-23"
+    },
+    {
+      "broj": "96/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-11-26"
+    },
+    {
+      "broj": "9/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-05"
+    },
+    {
+      "broj": "24/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-03-26"
+    },
+    {
+      "broj": "41/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-31"
+    },
+    {
+      "broj": "87/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-13"
+    },
+    {
+      "broj": "23/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-29"
+    },
+    {
+      "broj": "128/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-10-26"
+    },
+    {
+      "broj": "76/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-07"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8b57d1e9-9b34-4fa0-9693-7ceb6da65486",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8b57d1e9-9b34-4fa0-9693-7ceb6da65486?lawActId=438311",
+    "pis_guid": "8b57d1e9-9b34-4fa0-9693-7ceb6da65486",
+    "pis_id": 438311,
+    "verzija_guid": "4993ac12-c3cd-4ef1-a80f-4545f8288e41",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/1",
+    "glasnici_u_pis": [
+      "41/2009",
+      "53/2010",
+      "101/2011",
+      "32/2013",
+      "55/2014",
+      "96/2015",
+      "9/2016",
+      "24/2018",
+      "41/2018",
+      "87/2018",
+      "23/2019",
+      "128/2020",
+      "76/2023",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ab0b418137e7ee5e3915ce38773f3041c9f140e5344d75cee41f8ebcfea7f6f0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva članova: 312, 313"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 41/2009, 53/2010, 101/2011, 32/2013, 55/2014, 96/2015, 9/2016, 24/2018, 41/2018, 41/2018, 87/2018, 23/2019, 128/2020, 76/2023, 19/2025; registar: 41/2009, 53/2010, 101/2011, 32/2013, 55/2014, 96/2015, 9/2016, 24/2018, 41/2018, 87/2018, 23/2019, 128/2020, 76/2023, 19/2025"
+    }
+  ]
+}

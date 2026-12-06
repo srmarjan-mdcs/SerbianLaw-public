@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-projekat-reform",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Projekat reforme obrazovanja u Crnoj Gori)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-07-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6feabbf6-c90d-44f7-bc68-d75cbb33488d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6feabbf6-c90d-44f7-bc68-d75cbb33488d?lawActId=423010",
+    "pis_guid": "6feabbf6-c90d-44f7-bc68-d75cbb33488d",
+    "pis_id": 423010,
+    "verzija_guid": "F48D2FB3-CF85-4829-BF0F-138D7ACA6EC7",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2005/27/1",
+    "glasnici_u_pis": [
+      "27/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5d0a24997a7fb0ef691b2664701c3f89ebe8709d199d8f3dc7066364f4cf32c3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

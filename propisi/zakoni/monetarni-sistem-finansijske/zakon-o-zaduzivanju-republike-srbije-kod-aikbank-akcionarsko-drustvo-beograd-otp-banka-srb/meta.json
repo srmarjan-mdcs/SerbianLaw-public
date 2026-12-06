@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-aikbank-akcionarsko-drustvo-beograd-otp-banka-srb",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod AikBank akcionarsko društvo Beograd, OTP Banka Srbija akcionarsko društvo Novi Sad, Banca Intesa a.d. Beograd i UniCredit bank Srbija a.d. Beograd za potrebe finansiranja Projekta izgradnja brze saobraćajnice, deonica Bački Breg – Sombor – Kikinda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f2e7590e-65f7-481c-9702-a98abf1a90f2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f2e7590e-65f7-481c-9702-a98abf1a90f2?lawActId=440524",
+    "pis_guid": "f2e7590e-65f7-481c-9702-a98abf1a90f2",
+    "pis_id": 440524,
+    "verzija_guid": "0b714c3d-6824-48d0-b658-f5100bc90538",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/80/36",
+    "glasnici_u_pis": [
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a96f630d85608d2b7b7652efa7a08548772a87d45f899243b7a89b701a133156",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "zakon-o-potvrdjivanju-izmena-i-dopuna-24-25-26-27-28-29-30-31-32-33-34-i-35-carinske-konve",
+  "naziv": "Zakon o potvrđivanju izmena i dopuna 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34 i 35 Carinske konvencije o međunarodnom prevozu robe na osnovu isprave za MDP (karneta TIR) (konvencija TIR, 1975)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/50549e37-4402-4233-a620-3d5526e1c096",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/50549e37-4402-4233-a620-3d5526e1c096?lawActId=432541",
+    "pis_guid": "50549e37-4402-4233-a620-3d5526e1c096",
+    "pis_id": 432541,
+    "verzija_guid": "28C4FCF6-BAE1-465D-8687-F9E09DAE7184",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/14/5",
+    "glasnici_u_pis": [
+      "14/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "48c299e07f8cec9ce1041565b4e3e9eb911ae3eaa9ce516e3938d73b5e9c9544",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "redosled_clanova",
+      "opis": "brojevi članova ne rastu redom"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 55 brojeva članova: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 …"
+    }
+  ]
+}

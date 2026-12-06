@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-o-merodavnom-pravu-za-obaveze-izdrzavanja",
+  "naziv": "Zakon o potvrđivanju Protokola o merodavnom pravu za obaveze izdržavanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VI IMOVINSKI, BRAČNI I PORODIČNI ODNOSI, PRAVO INTELEKTUALNE SVOJINE I NASLEĐIVANjE",
+    "5. Brak i porodica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/953441e2-98e5-4ae0-9b62-c1b338327819",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/953441e2-98e5-4ae0-9b62-c1b338327819?lawActId=410471",
+    "pis_guid": "953441e2-98e5-4ae0-9b62-c1b338327819",
+    "pis_id": 410471,
+    "verzija_guid": "11826951-4785-4B0D-A1A3-54B62B4EC3F5",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/1/9",
+    "glasnici_u_pis": [
+      "1/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "71b00aec389bc2ca72e997a83ea1bf5674a1429c9f3d7056373cbe1c0b4c115c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

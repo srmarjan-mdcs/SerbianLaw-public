@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-narodne-republike-k-2021",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Narodne Republike Kine o uzajamnom priznavanju Programa AEO Uprave carina Ministarstva finansija Republike Srbije i Programa za upravljanje kreditima preduzeća Generalne carinske administracije Narodne Republike Kine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/11f22a03-97f4-4947-a927-8d125c94d92b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/11f22a03-97f4-4947-a927-8d125c94d92b?lawActId=432128",
+    "pis_guid": "11f22a03-97f4-4947-a927-8d125c94d92b",
+    "pis_id": 432128,
+    "verzija_guid": "BF740A0D-8570-4402-B4FD-7F873607CFCB",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/8/1",
+    "glasnici_u_pis": [
+      "8/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "95b89a8a4eb49b34f3a1695453f3767280830d4d802cba71e7ec1a7800b6a02c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

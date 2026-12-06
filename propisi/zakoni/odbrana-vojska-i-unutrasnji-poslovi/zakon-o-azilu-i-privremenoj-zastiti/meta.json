@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-azilu-i-privremenoj-zastiti",
+  "naziv": "Zakon o azilu i privremenoj zaštiti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "9. Boravak stranaca"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8a58f049-7ff7-4848-bcb3-883a6b94848c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8a58f049-7ff7-4848-bcb3-883a6b94848c?lawActId=425068",
+    "pis_guid": "8a58f049-7ff7-4848-bcb3-883a6b94848c",
+    "pis_id": 425068,
+    "verzija_guid": "A3CC7039-66D4-4F25-8F0D-5F136D856378",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/24/2",
+    "glasnici_u_pis": [
+      "24/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "df93684a2f13e39982625f8a66d49fd6abed752c3668b9251ca4752f9e3a4627",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

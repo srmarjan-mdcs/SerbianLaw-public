@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-madjarske-o-granicn",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Mađarske o graničnoj kontroli u drumskom, železničkom i vodnom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "5. Prelazak državne granice"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/64023649-ab56-4789-aa48-e290711e794f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/64023649-ab56-4789-aa48-e290711e794f?lawActId=439692",
+    "pis_guid": "64023649-ab56-4789-aa48-e290711e794f",
+    "pis_id": 439692,
+    "verzija_guid": "bce9df7e-ce2e-4f56-9c07-7c842d5602da",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/1/2",
+    "glasnici_u_pis": [
+      "1/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7507dc37747950e6856978adc207645891e83302ded43c9b10ba765e29737546",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

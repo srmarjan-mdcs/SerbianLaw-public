@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-privremenom-registru-majki-i-drugih-lica-kojima-se-uplacuje-novcana-pomoc",
+  "naziv": "Zakon o Privremenom registru majki i drugih lica kojima se uplaćuje novčana pomoć",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/67903fa4-ff40-475e-be7b-1aa57243dbec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/67903fa4-ff40-475e-be7b-1aa57243dbec?lawActId=435786",
+    "pis_guid": "67903fa4-ff40-475e-be7b-1aa57243dbec",
+    "pis_id": 435786,
+    "verzija_guid": "A53843D8-D3AE-4A65-85FF-37B941B03172",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/62/2",
+    "glasnici_u_pis": [
+      "62/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1ae3fe958c8c803d393616d7d400b5b75a626eef83d0ea3a5d860b2a648b0307",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

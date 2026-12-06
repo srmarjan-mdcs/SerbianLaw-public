@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-jermenije-2015",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Jermenije o ekonomskoj, naučnoj i tehničkoj saradnji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.3 Akti objavljeni u periodu od 2005. do 2015."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/44789d81-0008-4498-a9ed-791dd458fc39",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/44789d81-0008-4498-a9ed-791dd458fc39?lawActId=411038",
+    "pis_guid": "44789d81-0008-4498-a9ed-791dd458fc39",
+    "pis_id": 411038,
+    "verzija_guid": "1FDE7314-F669-4F25-8888-88461C403A0A",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/8/2",
+    "glasnici_u_pis": [
+      "8/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "27b8a4812bef29f7867b948d24f4292759a133f82cede885c96628dbb6a65161",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

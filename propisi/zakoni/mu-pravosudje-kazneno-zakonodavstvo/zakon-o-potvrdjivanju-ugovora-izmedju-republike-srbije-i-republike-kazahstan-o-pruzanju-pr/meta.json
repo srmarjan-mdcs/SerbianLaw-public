@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-republike-srbije-i-republike-kazahstan-o-pruzanju-pr",
+  "naziv": "Zakon o potvrđivanju Ugovora između Republike Srbije i Republike Kazahstan o pružanju pravne pomoći u krivičnim stvarima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "3. Međunarodna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/15c22482-b268-4b9d-a7c5-e8de7527e125",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/15c22482-b268-4b9d-a7c5-e8de7527e125?lawActId=426712",
+    "pis_guid": "15c22482-b268-4b9d-a7c5-e8de7527e125",
+    "pis_id": 426712,
+    "verzija_guid": "6ABD14FC-58C0-437D-8D06-F6974DA03A0F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/12/14",
+    "glasnici_u_pis": [
+      "12/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "300e22985b581f0518b80ed7710c32e72b51a394bad3ba4b4bb8e4ccc6f9f999",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "zakon-o-finansiranju-lokalne-samouprave",
+  "naziv": "Zakon o finansiranju lokalne samouprave",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "17. Teritorijalna organizacija i lokalna samouprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-19"
+    },
+    {
+      "broj": "47/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-06-29"
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "83/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-10-10"
+    },
+    {
+      "broj": "104/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-23"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "111/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/183208d5-4b5a-465f-8492-9937169eab43",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/183208d5-4b5a-465f-8492-9937169eab43?lawActId=440854",
+    "pis_guid": "183208d5-4b5a-465f-8492-9937169eab43",
+    "pis_id": 440854,
+    "verzija_guid": "a45f6881-efd0-419d-800d-e579abda9399",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/62/9",
+    "glasnici_u_pis": [
+      "62/2006",
+      "47/2011",
+      "93/2012",
+      "83/2016",
+      "104/2016",
+      "95/2018",
+      "111/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "790405bde2611f6200acca77259665bbf7d051c20aab71bc116eaa2fa166cbe0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

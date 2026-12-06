@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-trgovini",
+  "naziv": "Zakon o trgovini",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-22"
+    },
+    {
+      "broj": "35/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ae9a5bc3-dfd1-428b-9c3b-c9232579399c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ae9a5bc3-dfd1-428b-9c3b-c9232579399c?lawActId=439979",
+    "pis_guid": "ae9a5bc3-dfd1-428b-9c3b-c9232579399c",
+    "pis_id": 439979,
+    "verzija_guid": "22464de8-9aee-4645-97c8-aac49367e036",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/52/2",
+    "glasnici_u_pis": [
+      "52/2019",
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca5e471e3a1e63e4d15b2420e63675c3db6809bf9da1d0fae4c757e9050c5387",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

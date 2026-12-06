@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-matici-srpskoj",
+  "naziv": "Zakon o Matici srpskoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-07-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/48efd60f-97d7-44e2-9acc-93dd376aab03",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/48efd60f-97d7-44e2-9acc-93dd376aab03?lawActId=288134",
+    "pis_guid": "48efd60f-97d7-44e2-9acc-93dd376aab03",
+    "pis_id": 288134,
+    "verzija_guid": "5BB94B58-12EE-4DC5-83E6-B713830149D6",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1992/49/7",
+    "glasnici_u_pis": [
+      "49/1992"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5a8892f3a8a11659829577077e7402c9f1a386d0b4bcb716f7ec9b647446b88d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

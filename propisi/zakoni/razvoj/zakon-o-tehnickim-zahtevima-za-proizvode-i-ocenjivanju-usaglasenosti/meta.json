@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-tehnickim-zahtevima-za-proizvode-i-ocenjivanju-usaglasenosti",
+  "naziv": "Zakon o tehničkim zahtevima za proizvode i ocenjivanju usaglašenosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "2. Tehnički zahtevi za proizvode i ocenjivanje usaglašenosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a767245a-84df-4a1a-883f-de190c5f799a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a767245a-84df-4a1a-883f-de190c5f799a?lawActId=432184",
+    "pis_guid": "a767245a-84df-4a1a-883f-de190c5f799a",
+    "pis_id": 432184,
+    "verzija_guid": "8B29B6BC-E087-4316-98EE-A2A790653C4F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/49/2",
+    "glasnici_u_pis": [
+      "49/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "905e485d99bb94c8b3fc384cf1a9a501de8e57badb8c91301ba0af50a1deae69",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

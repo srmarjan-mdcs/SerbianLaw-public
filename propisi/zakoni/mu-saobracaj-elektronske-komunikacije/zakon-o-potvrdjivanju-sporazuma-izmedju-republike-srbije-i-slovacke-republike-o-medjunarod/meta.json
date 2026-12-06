@@ -1,0 +1,58 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-slovacke-republike-o-medjunarod",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Slovačke Republike o međunarodnom drumskom prevozu putnika i stvari",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6b1a1030-9051-4a68-a76d-db435dd3d130",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6b1a1030-9051-4a68-a76d-db435dd3d130?lawActId=413907",
+    "pis_guid": "6b1a1030-9051-4a68-a76d-db435dd3d130",
+    "pis_id": 413907,
+    "verzija_guid": "A127B865-BB6E-444C-9FEE-8EA3F361FE52",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/13/17",
+    "glasnici_u_pis": [
+      "13/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "470e8259c97315eae8985fd8405e2cc1151be7f504cd1ec193b2e83ccf58277e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "redosled_clanova",
+      "opis": "brojevi članova ne rastu redom"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 5"
+    }
+  ]
+}

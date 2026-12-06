@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-radnom-vremenu-posade-vozila-u-drumskom-prevozu-i-tahografima",
+  "naziv": "Zakon o radnom vremenu posade vozila u drumskom prevozu i tahografima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-26"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "96/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-11-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/942f4f45-c55d-4dad-afbe-8e816a13dcf6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/942f4f45-c55d-4dad-afbe-8e816a13dcf6?lawActId=439209",
+    "pis_guid": "942f4f45-c55d-4dad-afbe-8e816a13dcf6",
+    "pis_id": 439209,
+    "verzija_guid": "c4ff3c61-9d47-459d-8b61-f069fba82f81",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/96/5",
+    "glasnici_u_pis": [
+      "96/2015",
+      "95/2018",
+      "96/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "739af4518276c041b9ac592410bd5f16b2745a1608dd05406846ed02ceefeb72",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

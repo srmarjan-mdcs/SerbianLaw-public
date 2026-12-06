@@ -1,0 +1,90 @@
+{
+  "id": "zakon-o-kulturi",
+  "naziv": "Zakon o kulturi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-09-03"
+    },
+    {
+      "broj": "13/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-19"
+    },
+    {
+      "broj": "30/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-03-23"
+    },
+    {
+      "broj": "6/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-24"
+    },
+    {
+      "broj": "47/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-10"
+    },
+    {
+      "broj": "78/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-08-03"
+    },
+    {
+      "broj": "76/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a254ffdd-07bc-4afd-a20c-6f463cfbd7e3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a254ffdd-07bc-4afd-a20c-6f463cfbd7e3?lawActId=435985",
+    "pis_guid": "a254ffdd-07bc-4afd-a20c-6f463cfbd7e3",
+    "pis_id": 435985,
+    "verzija_guid": "419D21F1-23DC-40D3-BFD3-539FB4E354F6",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/72/1",
+    "glasnici_u_pis": [
+      "72/2009",
+      "13/2016",
+      "30/2016",
+      "6/2020",
+      "47/2021",
+      "78/2021",
+      "76/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bee69d37309949087f86c6d21eff254a7cbe53837ee7c18b300b5d7f2d144453",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

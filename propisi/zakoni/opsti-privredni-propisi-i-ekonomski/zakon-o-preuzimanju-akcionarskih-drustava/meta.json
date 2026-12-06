@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-preuzimanju-akcionarskih-drustava",
+  "naziv": "Zakon o preuzimanju akcionarskih društava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-02"
+    },
+    {
+      "broj": "107/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-23"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "108/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4f97918-5759-4818-84c7-81ecf45b8466",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4f97918-5759-4818-84c7-81ecf45b8466?lawActId=419927",
+    "pis_guid": "c4f97918-5759-4818-84c7-81ecf45b8466",
+    "pis_id": 419927,
+    "verzija_guid": "8D57B650-DE35-463D-B350-5CFCF389F8D1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/46/3",
+    "glasnici_u_pis": [
+      "46/2006",
+      "107/2009",
+      "99/2011",
+      "108/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5619418684c3252b2536ac16528650d2824362c3b3a678cbfa0510a9d129c7b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

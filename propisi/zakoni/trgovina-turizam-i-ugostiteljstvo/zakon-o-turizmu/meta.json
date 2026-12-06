@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-turizmu",
+  "naziv": "Zakon o turizmu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "2. Turizam i ugostiteljstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-03-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b87887d1-f150-406a-a55f-3444283931da",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b87887d1-f150-406a-a55f-3444283931da?lawActId=428006",
+    "pis_guid": "b87887d1-f150-406a-a55f-3444283931da",
+    "pis_id": 428006,
+    "verzija_guid": "FAC70365-F9FC-4393-98FA-3CEA031E8A91",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/17/7",
+    "glasnici_u_pis": [
+      "17/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "16b0e48c3155c2136699137121caefba39a2dad5662defba2439c197e801b8d7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

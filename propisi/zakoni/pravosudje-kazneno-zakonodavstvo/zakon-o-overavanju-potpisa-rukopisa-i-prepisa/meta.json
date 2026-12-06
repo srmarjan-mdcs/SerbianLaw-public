@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-overavanju-potpisa-rukopisa-i-prepisa",
+  "naziv": "Zakon o overavanju potpisa, rukopisa i prepisa",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "12. Overavanje potpisa, rukopisa, prepisa i overavanje isprava u međunarodnom prometu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-09-01"
+    },
+    {
+      "broj": "22/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-02-27"
+    },
+    {
+      "broj": "87/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8d74f3df-2f03-44bb-847c-080e561c339d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8d74f3df-2f03-44bb-847c-080e561c339d?lawActId=427016",
+    "pis_guid": "8d74f3df-2f03-44bb-847c-080e561c339d",
+    "pis_id": 427016,
+    "verzija_guid": "13A458E6-3A23-4B38-97A6-F0B994E97280",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/93/1",
+    "glasnici_u_pis": [
+      "93/2014",
+      "22/2015",
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a424bb3c689769305d082b070a0bd7ec1155a37961be09e82c2869ae814856a0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

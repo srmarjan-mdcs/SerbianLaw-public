@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-elektroprivredi",
+  "naziv": "Zakon o prestanku važenja Zakona o elektroprivredi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dad4edef-976b-4a8d-b330-1835ec6ac1c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dad4edef-976b-4a8d-b330-1835ec6ac1c3?lawActId=386670",
+    "pis_guid": "dad4edef-976b-4a8d-b330-1835ec6ac1c3",
+    "pis_id": 386670,
+    "verzija_guid": "DC81CCED-3C31-4289-96AC-E88004F76F04",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/45/8",
+    "glasnici_u_pis": [
+      "45/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "76cbaf592390c58d3b6d889c9c10e98c603132ac0531cde2c190926b748a83fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

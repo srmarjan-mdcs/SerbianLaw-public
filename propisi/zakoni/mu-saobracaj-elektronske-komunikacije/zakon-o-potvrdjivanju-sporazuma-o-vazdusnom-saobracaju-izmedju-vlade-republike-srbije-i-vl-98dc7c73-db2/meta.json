@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-vazdusnom-saobracaju-izmedju-vlade-republike-srbije-i-vl-98dc7c73-db2",
+  "naziv": "Zakon o potvrđivanju Sporazuma o vazdušnom saobraćaju između Vlade Republike Srbije i Vlade Demokratske Socijalističke Republike Šri Lanke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/98dc7c73-db27-4e25-ad56-b62cca469004",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/98dc7c73-db27-4e25-ad56-b62cca469004?lawActId=427864",
+    "pis_guid": "98dc7c73-db27-4e25-ad56-b62cca469004",
+    "pis_id": 427864,
+    "verzija_guid": "4926CC2B-7114-439E-9B28-DE27B529DD5D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/2/18",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8f8ba92edbe8772c4038759edc0e6b5072f8b8f97f6c7049492d31ca9b28d941",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

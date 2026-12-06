@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-rehabilitaciji",
+  "naziv": "Zakon o rehabilitaciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "10. Rehabilitacija, amnestija i pomilovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fbd3d1cc-f37c-47d6-8430-083c57c96804",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fbd3d1cc-f37c-47d6-8430-083c57c96804?lawActId=333502",
+    "pis_guid": "fbd3d1cc-f37c-47d6-8430-083c57c96804",
+    "pis_id": 333502,
+    "verzija_guid": "82F8B433-9A55-479B-8E53-D67C99EE397B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/92/1",
+    "glasnici_u_pis": [
+      "92/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a657d987dbe0d99fd996835b3f8072b7965136332c5e5a798182113a6a8c1e37",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

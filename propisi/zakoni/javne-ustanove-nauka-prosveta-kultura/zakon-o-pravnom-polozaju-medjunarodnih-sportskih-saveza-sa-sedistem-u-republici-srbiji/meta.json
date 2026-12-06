@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-pravnom-polozaju-medjunarodnih-sportskih-saveza-sa-sedistem-u-republici-srbiji",
+  "naziv": "Zakon o pravnom položaju međunarodnih sportskih saveza sa sedištem u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "15. Sport"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f82a1c48-416e-4aa9-8de6-4c3d381e494c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f82a1c48-416e-4aa9-8de6-4c3d381e494c?lawActId=440336",
+    "pis_guid": "f82a1c48-416e-4aa9-8de6-4c3d381e494c",
+    "pis_id": 440336,
+    "verzija_guid": "4285e66c-a402-4e71-bb1a-06b6f509c7e4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/63/3",
+    "glasnici_u_pis": [
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "862ac0a221e15ea9342bacada1eb6ac27c1c79c88f343e9f604adc3aeaaf3b8a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

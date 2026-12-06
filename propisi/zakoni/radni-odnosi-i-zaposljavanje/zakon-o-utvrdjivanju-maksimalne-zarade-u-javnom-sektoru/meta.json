@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-utvrdjivanju-maksimalne-zarade-u-javnom-sektoru",
+  "naziv": "Zakon o utvrđivanju maksimalne zarade u javnom sektoru",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "4. Zarade, plate, naknade i druga primanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e2984bb4-ab10-475e-976b-de4bc32bceeb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e2984bb4-ab10-475e-976b-de4bc32bceeb?lawActId=424528",
+    "pis_guid": "e2984bb4-ab10-475e-976b-de4bc32bceeb",
+    "pis_id": 424528,
+    "verzija_guid": "849E7A1B-C813-4137-B130-919A0303C8B3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/93/28",
+    "glasnici_u_pis": [
+      "93/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d1030d3aba292ebe67b319def5d21d0bfcf061f0d3b5cc9a356211d938db161",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-kraljevine-spanije-po-programu-finansijske-saradn",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Kraljevine Španije po Programu finansijske saradnje između Saveta ministara Srbije i Crne Gore i Vlade Španije, potpisanom 13. juna 2005. godine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c482e66c-a56e-4d8f-9f05-a811db7c0536",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c482e66c-a56e-4d8f-9f05-a811db7c0536?lawActId=423007",
+    "pis_guid": "c482e66c-a56e-4d8f-9f05-a811db7c0536",
+    "pis_id": 423007,
+    "verzija_guid": "1501F38A-DCC7-4C47-A126-BC3C82020769",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2005/44/13",
+    "glasnici_u_pis": [
+      "44/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f9348f5504dbc02f9fa9272f845b4f0a66daa812692cbe6c710c4a5b131dfbb6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-obrazovanju-odraslih",
+  "naziv": "Zakon o obrazovanju odraslih",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-06-25"
+    },
+    {
+      "broj": "88/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-09-29"
+    },
+    {
+      "broj": "27/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-06"
+    },
+    {
+      "broj": "6/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/545dd8b3-0dae-46ed-b0d3-358b46ea90e0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/545dd8b3-0dae-46ed-b0d3-358b46ea90e0?lawActId=429763",
+    "pis_guid": "545dd8b3-0dae-46ed-b0d3-358b46ea90e0",
+    "pis_id": 429763,
+    "verzija_guid": "162BADA9-A742-46E1-AB1A-2D21D48FCA8D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/55/3",
+    "glasnici_u_pis": [
+      "55/2013",
+      "88/2017",
+      "27/2018",
+      "6/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cdfb287333907da74f627c67bc249b9624b52df0d11d38d1e01f55d8f4456236",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

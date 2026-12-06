@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-lobiranju",
+  "naziv": "Zakon o lobiranju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "16. Sprečavanje korupcije, zaštita uzbunjivača i lobiranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "86/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-06"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/575756e8-6c03-4609-9a90-18a9f1a64612",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/575756e8-6c03-4609-9a90-18a9f1a64612?lawActId=440544",
+    "pis_guid": "575756e8-6c03-4609-9a90-18a9f1a64612",
+    "pis_id": 440544,
+    "verzija_guid": "176c1dab-878e-44d6-8cf7-4c9bfac6fefe",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/87/16",
+    "glasnici_u_pis": [
+      "87/2018",
+      "86/2019",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd91d871301f8bab15e481f7e6ecea634bcf1e6d4f21c6c143278f283a60e52f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[87/2018].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 86/2018, 86/2019, 80/2026; registar: 87/2018, 86/2019, 80/2026"
+    }
+  ]
+}

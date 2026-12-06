@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-ujedinjenih-nacija-o-cent",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Ujedinjenih nacija o Centralnoj kancelariji Projekta Trans-evropske železnice",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cd416248-b9b6-4a40-8841-5cc9b71b9830",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cd416248-b9b6-4a40-8841-5cc9b71b9830?lawActId=419890",
+    "pis_guid": "cd416248-b9b6-4a40-8841-5cc9b71b9830",
+    "pis_id": 419890,
+    "verzija_guid": "A0EF1B53-2A6C-4F67-9DFC-52A4579FBB83",
+    "eli": null,
+    "glasnici_u_pis": [
+      "11/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3d371a541652b043f599d8c7184296f88a12df0ab835a230145c223d17026f8b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "zakon-o-putnim-ispravama",
+  "naziv": "Zakon o putnim ispravama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "8. Putne isprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-10-01"
+    },
+    {
+      "broj": "116/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-12-22"
+    },
+    {
+      "broj": "104/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "76/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-10-22"
+    },
+    {
+      "broj": "62/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-06-13"
+    },
+    {
+      "broj": "81/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8cb68f7e-8572-4fa6-814d-1ceba4ebbf13",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8cb68f7e-8572-4fa6-814d-1ceba4ebbf13?lawActId=429303",
+    "pis_guid": "8cb68f7e-8572-4fa6-814d-1ceba4ebbf13",
+    "pis_id": 429303,
+    "verzija_guid": "349B5031-DC04-4E88-B834-FA27F4A6A60C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/90/3",
+    "glasnici_u_pis": [
+      "90/2007",
+      "116/2008",
+      "104/2009",
+      "76/2010",
+      "62/2014",
+      "81/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "753e9b965f72f6b4f5f0923eab131baaa72974d93641f84cae0597ced365d338",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 4 brojeva članova: 46, 47, 48, 49"
+    }
+  ]
+}

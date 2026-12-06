@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-prosvetnoj-kulturnoj-i-sportskoj-saradnji-izmedju-vlade",
+  "naziv": "Zakon o potvrđivanju Sporazuma o prosvetnoj, kulturnoj i sportskoj saradnji između Vlade Republike Srbije i Vlade Sjedinjenih Meksičkih Država",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.2 Akti objavljeni u periodu od 2021. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fe7e460f-a7ef-4081-a4c1-fdc3a8ab580a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fe7e460f-a7ef-4081-a4c1-fdc3a8ab580a?lawActId=431805",
+    "pis_guid": "fe7e460f-a7ef-4081-a4c1-fdc3a8ab580a",
+    "pis_id": 431805,
+    "verzija_guid": "24D06514-8691-4BE4-8ECF-031EB6194179",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/3/2",
+    "glasnici_u_pis": [
+      "3/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "58b1dba1ad68363fb074229089fac8c02fd30262f55e7358117b7ac4e461f415",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

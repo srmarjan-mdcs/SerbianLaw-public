@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-projekat-revita",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Projekat revitalizacije sistema za navodnjavanje i odvodnjavanje Srbije)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-22"
+    },
+    {
+      "broj": "53/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/85be9c0f-d448-477d-b9ee-215d5a9c3feb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/85be9c0f-d448-477d-b9ee-215d5a9c3feb?lawActId=423004",
+    "pis_guid": "85be9c0f-d448-477d-b9ee-215d5a9c3feb",
+    "pis_id": 423004,
+    "verzija_guid": "BF173C76-36AA-4611-BEBD-38EABB3F735E",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2005/44/10",
+    "glasnici_u_pis": [
+      "44/2005",
+      "53/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a0e65c6c7a0933cbba8e9f5cff654eb18a1bb79c2bda52152810f9b94e9cc238",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

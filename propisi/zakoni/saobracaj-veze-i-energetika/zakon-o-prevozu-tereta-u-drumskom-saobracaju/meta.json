@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-prevozu-tereta-u-drumskom-saobracaju",
+  "naziv": "Zakon o prevozu tereta u drumskom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-08-04"
+    },
+    {
+      "broj": "41/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2d56d056-28d9-42e8-9dee-6b07eda1fa0e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2d56d056-28d9-42e8-9dee-6b07eda1fa0e?lawActId=426001",
+    "pis_guid": "2d56d056-28d9-42e8-9dee-6b07eda1fa0e",
+    "pis_id": 426001,
+    "verzija_guid": "A97A2917-FE0B-42E4-8566-650763963FA6",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/68/7",
+    "glasnici_u_pis": [
+      "68/2015",
+      "41/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1b511963c2f8b168747f1610b94b66acd3439c75ce79e980b5474bdb6f5c14fb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

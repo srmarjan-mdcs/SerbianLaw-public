@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-republike-srbije-i-republike-argentine-o-izrucenju",
+  "naziv": "Zakon o potvrđivanju Ugovora između Republike Srbije i Republike Argentine o izručenju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "6. Postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f778ac69-26ea-4a12-99c6-08d25d65e3d9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f778ac69-26ea-4a12-99c6-08d25d65e3d9?lawActId=432209",
+    "pis_guid": "f778ac69-26ea-4a12-99c6-08d25d65e3d9",
+    "pis_id": 432209,
+    "verzija_guid": "6DE9EFE1-CAEE-406D-BAC7-31E5AB931566",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/10/2",
+    "glasnici_u_pis": [
+      "10/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "81e8c1c6f8d9f37808ca4223c39bd407c58c7357e6b5e51babd4fbfbd3dcd288",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

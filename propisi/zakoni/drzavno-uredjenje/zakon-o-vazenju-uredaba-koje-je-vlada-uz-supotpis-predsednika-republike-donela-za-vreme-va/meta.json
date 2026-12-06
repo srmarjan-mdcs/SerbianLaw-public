@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-vazenju-uredaba-koje-je-vlada-uz-supotpis-predsednika-republike-donela-za-vreme-va",
+  "naziv": "Zakon o važenju uredaba koje je Vlada uz supotpis predsednika Republike donela za vreme vanrednog stanja i koje je Narodna skupština potvrdila",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-05-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ef0c242a-2a45-44b2-b3ce-62f2fac33ae1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ef0c242a-2a45-44b2-b3ce-62f2fac33ae1?lawActId=430358",
+    "pis_guid": "ef0c242a-2a45-44b2-b3ce-62f2fac33ae1",
+    "pis_id": 430358,
+    "verzija_guid": "8A5530C0-AFF8-442A-93CD-B5297489C9D5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/65/1",
+    "glasnici_u_pis": [
+      "65/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be6723e3625cf0716d6f2dff0c0eafc81bb3a7b52fa704ab39c9cc1c9f084fad",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

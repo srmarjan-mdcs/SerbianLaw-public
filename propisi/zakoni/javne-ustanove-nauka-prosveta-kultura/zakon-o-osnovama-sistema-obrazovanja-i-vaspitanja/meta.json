@@ -1,0 +1,90 @@
+{
+  "id": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja",
+  "naziv": "Zakon o osnovama sistema obrazovanja i vaspitanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-09-29"
+    },
+    {
+      "broj": "27/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-06"
+    },
+    {
+      "broj": "10/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-15"
+    },
+    {
+      "broj": "6/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-24"
+    },
+    {
+      "broj": "129/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-28"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bbff7041-64e4-402c-9c6c-af48c6ad3458",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bbff7041-64e4-402c-9c6c-af48c6ad3458?lawActId=438314",
+    "pis_guid": "bbff7041-64e4-402c-9c6c-af48c6ad3458",
+    "pis_id": 438314,
+    "verzija_guid": "78729716-09d8-4ff5-8adf-5fc245b218ce",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2017/88/1",
+    "glasnici_u_pis": [
+      "88/2017",
+      "27/2018",
+      "10/2019",
+      "6/2020",
+      "129/2021",
+      "92/2023",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "246d02762f433e780bac1dc0327cc8a4449d48b9ff965aaf03dd4c8ad73460ee",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-slobodnoj-trgovini-izmedju-vlade-republike-srbije-i-vlad-2023",
+  "naziv": "Zakon o potvrđivanju Sporazuma o slobodnoj trgovini između Vlade Republike Srbije i Vlade Narodne Republike Kine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e1a973bc-3ccd-4fa7-8e30-1d1dc37b34fb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e1a973bc-3ccd-4fa7-8e30-1d1dc37b34fb?lawActId=436406",
+    "pis_guid": "e1a973bc-3ccd-4fa7-8e30-1d1dc37b34fb",
+    "pis_id": 436406,
+    "verzija_guid": "64A0174F-3FE6-4FB1-9F5D-D997A9FF9547",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/6/1",
+    "glasnici_u_pis": [
+      "6/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "98bc2e21cbaf0d7737abbeb8a522a7d7284df696fe5c9190bc92e5df866233d7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

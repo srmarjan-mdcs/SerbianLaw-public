@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-konvencije-o-nuklearnoj-sigurnosti",
+  "naziv": "Zakon o potvrđivanju Konvencije o nuklearnoj sigurnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b12c6a1e-4ef5-4bd0-a730-377f2a438d13",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b12c6a1e-4ef5-4bd0-a730-377f2a438d13?lawActId=424309",
+    "pis_guid": "b12c6a1e-4ef5-4bd0-a730-377f2a438d13",
+    "pis_id": 424309,
+    "verzija_guid": "BB04EB33-55AE-4EB3-936E-4AAB9C769F2F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/10/2",
+    "glasnici_u_pis": [
+      "10/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aef1e8650f7bbca68a8c98aecb3e488f0bc31825677d9baf697b71cd14de0ddf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

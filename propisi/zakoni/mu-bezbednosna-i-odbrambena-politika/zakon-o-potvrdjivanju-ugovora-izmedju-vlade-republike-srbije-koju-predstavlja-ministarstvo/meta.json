@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-vlade-republike-srbije-koju-predstavlja-ministarstvo",
+  "naziv": "Zakon o potvrđivanju Ugovora između Vlade Republike Srbije koju predstavlja Ministarstvo odbrane i Grupe nacionalnih direktora NATO za kodifikaciju – Saveznički odbor 135 (AS/135) o usvajanju NATO kodifikacionog sistema",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/39cad67e-9390-431a-97a5-6524bced7cd8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/39cad67e-9390-431a-97a5-6524bced7cd8?lawActId=408905",
+    "pis_guid": "39cad67e-9390-431a-97a5-6524bced7cd8",
+    "pis_id": 408905,
+    "verzija_guid": "AAA0EF1E-FCBE-456F-AFF1-22262E3483B3",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/3/1",
+    "glasnici_u_pis": [
+      "3/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f0cc68f1cccc32142457fb0eeb4981f39b5262ad2cdcb18941961f2b54d2d932",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

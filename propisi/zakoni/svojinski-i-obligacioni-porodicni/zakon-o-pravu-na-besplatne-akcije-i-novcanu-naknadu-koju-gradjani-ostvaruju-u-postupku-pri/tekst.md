@@ -1,0 +1,501 @@
+Redakcijski prečišćen tekst
+
+ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u postupku privatizacije
+
+„Službeni glasnik RS”, br. 123 od 26. decembra 2007, 30 od 7. maja 2010, 115 od 24. oktobra 2014, 112 od 30. decembra 2015, 19 od 6. marta 2025.
+
+### I. OSNOVNE ODREDBE
+
+###### Član 1 – Predmet Zakona
+
+<a id="cl1-st1"></a>Ovim zakonom uređuje se ostvarivanje prava građana na novčanu naknadu po osnovu prodaje akcija ili udela (u daljem tekstu: novčana naknada) evidentiranih u Privatizacionom registru ** i prenos bez naknade akcija preduzeća i privrednih društava koja su određena ovim zakonom (u daljem tekstu: prenos akcija).
+
+<a id="cl1-st2"></a>Ovim zakonom uređuje se i ostvarivanje prava zaposlenih i bivših zaposlenih u preduzećima i privrednim društvima iz stava 1. ovog člana na prenos bez naknade akcija tih preduzeća i privrednih društava.
+
+#### **Službeni glasnik RS, broj 115/2014
+
+###### Član 2 – Nosioci prava
+
+<a id="cl2-st1"></a>Prava u skladu sa ovim zakonom ostvaruju lica koja ispunjavaju sledeće uslove:
+
+- 1) da su navršila 18 godina života zaključno sa 31. decembrom 2007. godine i da su na dan sticanja statusa nosioca prava bila upisana u birački spisak nadležnih opštinskih organa;
+- 2) da su na dan stupanja na snagu ovog zakona državljani Republike Srbije;
+- 3) da su na dan 30. juna 2007. godine imala prebivalište na teritoriji Republike Srbije, odnosno status privremeno raseljenog lica sa Kosova i Metohije;
+- 4) da pravo na akcije bez naknade nisu na bilo koji način ostvarili, u celosti ili delimično, u skladu sa Zakonom o svojinskoj transformaciji („Službeni glasnik RS”, br. 32/97 i 10/01) ili Zakonom o privatizaciji i
+- 5) da su upisani u evidenciju nosilaca prava koju vodi ministarstvo nadležno za poslove privatizacije*, u skladu sa ovim zakonom.
+
+<a id="cl2-st2"></a>Lica iz stava 1. ovog člana stiču status nosioca prava danom upisa u evidenciju nosilaca prava, u skladu sa ovim zakonom.
+
+<a id="cl2-st3"></a>Danom sticanja statusa nosioca prava lica iz stava 1. ovog člana gube pravo na sticanje kapitala bez naknade koje imaju zaposleni u subjektu privatizacije u skladu sa Zakonom o privatizaciji.
+
+###### Član 3 – Jednakost u ostvarivanju prava
+
+<a id="cl3-st1"></a>Lica iz člana 2. ovog zakona (u daljem tekstu: nosioci prava) stiču pravo na jednaki iznos novčane naknade i na jednaki broj akcija svakog od preduzeća, odnosno privrednih društava, određenih ovim zakonom.
+
+###### Član 4 – Neprenosivosti prava
+
+<a id="cl4-st1"></a>Pravo na sticanje statusa nosioca prava nije prenosivo i ne može biti predmet nasleđivanja.
+
+<a id="cl4-st2"></a>Pravo na novčanu naknadu i pravo na prenos akcija od dana upisa u evidenciju nosilaca prava do dana prijema novčane naknade, odnosno upisa nosioca prava kao zakonitog imaoca akcija koje su predmet prenosa bez naknade u Centralni registar, depo i kliring hartija od vrednosti (u daljem tekstu: Centralni registar) nije prenosivo, niti može biti predmet bilo kakvog raspolaganja, uključujući i zalaganje radi obezbeđenja potraživanja i druge pravne poslove sa istim ili sličnim dejstvom.
+
+<a id="cl4-st3"></a>U slučaju smrti lica koje je podnelo prijavu za upis u evidenciju nosilaca prava u skladu sa ovim zakonom, odnosno u slučaju smrti lica koje je steklo status nosioca prava, naslednici tog lica stiču odnosno ostvaruju pravo na novčanu naknadu i pravo na prenos akcija pod uslovima i na način na koji bi ta prava steklo odnosno ostvarilo lice čiji su oni naslednici.
+
+<a id="cl4-st4"></a>Svako raspolaganje suprotno odredbama st. 1-3. ovog člana smatraće se ništavim.
+
+### II. POSTUPAK EVIDENTIRANJA NOSILACA PRAVA
+
+###### Član 5 – Evidencija nosilaca prava
+
+<a id="cl5-st1"></a>Evidenciju nosilaca prava vodi ministarstvo nadležno za poslove privatizacije* kao javnu i elektronsku bazu podataka (u daljem tekstu: evidencija nosilaca prava).
+
+###### Član 6 – Prijava za upis u evidenciju nosilaca prava
+
+<a id="cl6-st1"></a>Prijava za upis u evidenciju nosilaca prava podnosi se u skladu sa javnim pozivom koji objavljuje Agencija (u daljem tekstu: javni poziv).
+
+<a id="cl6-st2"></a>Rok za podnošenje prijave iz stava 1. ovog člana odrediće se javnim pozivom, s tim da ne može biti kraći od 6 meseci od dana objave javnog poziva.
+
+<a id="cl6-st3"></a>Lica iz člana 2. ovog zakona koja ne podnesu prijavu iz stava 1. ovog člana do isteka roka iz javnog poziva ne stiču status nosilaca prava i ne ostvaruju pravo na novčanu naknadu odnosno na prenos akcija.
+
+###### Član 7 – Upis u evidenciju nosilaca prava
+
+<a id="cl7-st1"></a>U evidenciju nosilaca prava ministarstvo nadležno za poslove privatizacije* upisuje lice koje je podnelo prijavu u roku iz javnog poziva i koje ispunjava uslove iz člana 2. stav 1. tač. 1)–4) ovog zakona.
+
+###### Član 8 – Odbacivanje prijave
+
+<a id="cl8-st1"></a>Pokretanje upravnog spora*
+
+#### Protiv odluka iz stava 1. ovog člana može se pokrenuti upravni spor, u roku od 30 dana od dana dostavljanja odluke.*
+
+###### Član 10 – Bliže uređivanje postupka i načina evidencije nosilaca prava
+
+<a id="cl10-st1"></a>Vlada bliže uređuje postupak i način evidencije nosilaca prava.
+
+<a id="cl10-st2"></a>IIa OSNIVANJE FONDA, SREDSTVA ZA OSNIVANJE I RAD, IMOVINA, OBAVLJANJE POSLOVA I ORGAN FONDA*
+
+<a id="cl10-st3"></a>Osnivanje, pravni status, sedište i forma*
+
+<a id="cl10-st4"></a>Član 10a*
+
+<a id="cl10-st5"></a>Osniva se Akcionarski fond (u daljem tekstu: Fond).*
+
+<a id="cl10-st6"></a>Fond ima prava i obaveze utvrđene ovim zakonom.*
+
+<a id="cl10-st7"></a>Fond ima svojstvo pravnog lica.*
+
+<a id="cl10-st8"></a>Sedište Fonda je u Beogradu.*
+
+<a id="cl10-st9"></a>Fond se osniva kao zatvoreno akcionarsko društvo i na poslovanje Fonda shodno se primenjuju propisi kojima se uređuje položaj privrednih društava.*
+
+<a id="cl10-st10"></a>Delatnost Fonda je:*
+
+<a id="cl10-st11"></a>65232 – Finansijsko posredovanje.*
+
+<a id="cl10-st12"></a>Sredstva za osnivanje Fonda*
+
+<a id="cl10-st13"></a>Član 10b*
+
+<a id="cl10-st14"></a>Republika Srbija, kao osnivač Fonda, unosi novčani ulog od 50.000 evra, u dinarskoj protivvrednosti po srednjem kursu Narodne banke Srbije na dan uplate.*
+
+<a id="cl10-st15"></a>Sredstva za osnivanje Fonda obezbeđuju se u budžetu Republike Srbije.*
+
+<a id="cl10-st16"></a>Nenovčani ulog Fonda čine akcije i udeli:*
+
+- 1) evidentirani u Privatizacionom registru;*
+- 2) koje Akcijski fond prenosi Fondu, u skladu sa zakonom.*
+
+<a id="cl10-st17"></a>Novčani ulog Republike Srbije ne prenosi se nosiocima prava.*
+
+<a id="cl10-st18"></a>Imovina Fonda i akcije Fonda*
+
+<a id="cl10-st19"></a>Član 10v*
+
+<a id="cl10-st20"></a>Imovinu Fonda čini pravo svojine koju Fond ima na nenovčanom ulogu i to:*
+
+- 1) na akcijama i udelima evidentiranim u Privatizacionom registru;*
+- 2) na akcijama i udelima koje je Akcijski fond preneo Fondu, u skladu sa zakonom.*
+
+<a id="cl10-st21"></a>Imovina Fonda povećava se unosom:*
+
+- 1) akcija i udela subjekata privatizacije prenetih na Fond u skladu sa propisima kojima se uređuje privatizacija;**
+
+<a id="cl10-st22"></a>2)* kapitala** javnih komunalnih preduzeća koja budu privatizovana u skladu sa propisima kojima se uređuje privatizacija;*
+
+- 3) dividende po osnovu akcija, odnosno raspodeljene dobiti po osnovu udela, u vlasništvu Fonda.*
+
+<a id="cl10-st23"></a>Imovina Fonda može se povećati i unosom kapitala drugih pravnih lica u javnoj svojini, u skladu sa aktom koji donosi Vlada.*
+
+<a id="cl10-st24"></a>Ukupna imovina Fonda iz st. 1. i 2. ovog člana iskazuje se u akcijama Fonda koje se bez naknade prenose nosiocima prava.*
+
+<a id="cl10-st25"></a>**Službeni glasnik RS, broj 115/2014
+
+<a id="cl10-st26"></a>Član 10g*
+
+<a id="cl10-st27"></a>Vrednost imovine Fonda iz člana 10v stav 1. ovog zakona utvrđuje se na osnovu tržišne, odnosno nominalne, vrednosti akcija ili računovodstvene vrednosti akcija kada su izdate bez nominalne vrednosti i računovodstvene vrednosti udela koje su unete u Fond.*
+
+<a id="cl10-st28"></a>Imovina Fonda ne može biti predmet zaloge, ne može se uključiti u likvidacionu ili stečajnu masu niti može biti predmet prinudne naplate u cilju namirivanja potraživanja.*
+
+<a id="cl10-st29"></a>Obavljanje poslova Fonda*
+
+<a id="cl10-st30"></a>Član 10d*
+
+<a id="cl10-st31"></a>Ministarstvo nadležno za poslove privatizacije obavlja poslove Fonda u ime i za račun Fonda.*
+
+<a id="cl10-st32"></a>U obavljanju poslova iz stava 1. ovog člana ministarstvo nadležno za poslove privatizacije:*
+
+- 1) se stara o akcijama odnosno udelima koji čine imovinu Fonda i novčanim sredstvima Fonda;*
+- 2) prenosi bez naknade akcije Fonda na lica koja su stekla status nosilaca prava u skladu sa ovim zakonom;*
+- 3) prodaje akcije odnosno udele koji čine imovinu Fonda;*
+- 4) koristi pravo glasa po osnovu akcija, odnosno udela u vlasništvu Fonda, u skladu sa zakonom;*
+- 5) koristi pravo nesaglasnog akcionara u skladu sa zakonom kojim se uređuje pravni položaj privrednih društava;*
+- 6) vodi poslovne knjige Fonda i sastavlja finansijske izveštaje Fonda;*
+- 7) priprema šestomesečne izveštaje o poslovanju Fonda, koje nakon usvajanja od strane Saveta Fonda dostavlja Vladi;*
+- 8) vodi evidenciju akcija i udela Fonda;*
+- 9) vrši i druge poslove za potrebe Fonda u skladu sa zakonom i aktima Fonda.*
+
+<a id="cl10-st33"></a>Ministar bliže uređuje uslove i način obavljanja poslova u ime i za račun Fonda.*
+
+<a id="cl10-st34"></a>Organ Fonda*
+
+<a id="cl10-st35"></a>Član 10đ*
+
+<a id="cl10-st36"></a>Organ Fonda je Savet Fonda (u daljem tekstu: Savet).*
+
+<a id="cl10-st37"></a>Savet ima predsednika i četiri člana, koje imenuje i razrešava Vlada, na predlog ministra.*
+
+<a id="cl10-st38"></a>Predsednik Saveta zastupa Fond.*
+
+<a id="cl10-st39"></a>Mandat predsednika i članova Saveta traje pet godina, sa pravom ponovnog izbora.*
+
+<a id="cl10-st40"></a>Za predsednika i člana Saveta može biti izabrano lice koje je stručnjak u jednoj ili više oblasti iz delokruga Fonda, koje ima visoko obrazovanje na studijama drugog stepena (diplomske akademske studije – master, specijalističke akademske studije, specijalističke strukovne studije), odnosno na osnovnim studijama u trajanju od najmanje četiri godine,*,** koje imenovanjem za predsednika ili člana Saveta ne bi bilo u sukobu javnog i privatnog interesa, koje nije pravnosnažno osuđivano za krivična dela iz oblasti radnih odnosa, privrede, imovine, pravosuđa, javnog reda i pravnog saobraćaja, službene dužnosti, mita i korupcije ili za krivična dela i privredne prestupe utvrđene zakonima kojima se uređuje tržište hartija od vrednosti, privatizacija, delatnost osiguranja, banaka i drugih finansijskih organizacija.*
+
+<a id="cl10-st41"></a>Za predsednika i člana Saveta ne može biti birano lice koje je istovremeno akcionar ili član privrednog društva sa udelom većim od 5% u osnovnom kapitalu društva u kojem Fond ima akcije odnosno udeo, odnosno član uprave, nadzornog odbora ili izvršnog odbora direktora privrednog društva u kome Fond ima akcije odnosno udeo.*
+
+<a id="cl10-st42"></a>Predsednik i član Saveta za svoj rad u Savetu primaju naknadu, čiju visinu propisuje ministar.*
+
+<a id="cl10-st43"></a>Savet:**
+
+- 1) usvaja Program Fonda za svaku kalendarsku godinu, donosi poslovnik o svom radu i druge akte značajne za rad Fonda;**
+- 2) utvrđuje broj i nominalnu vrednost akcija koje izdaje Fond;**
+- 3) donosi odluke o izdavanju akcija Fonda;**
+- 4) donosi odluku o prodaji akcija van tržišta hartija od vrednosti metodom javnog prikupljanja ponuda sa javnim nadmetanjem i prihvatom ponude za preuzimanje, osim u slučaju kada se prodaja sprovodi u skladu sa odredbama zakona kojim se uređuje privatizacija;**
+- 5) usvaja šestomesečni izveštaj o poslovanju Fonda i godišnji finansijski izveštaj Fonda;**
+- 6) angažuje spoljnog revizora radi sačinjavanja izveštaja o godišnjoj reviziji finansijskih izveštaja Fonda, koji se dostavlja Vladi;**
+- 7) radi zastupanja Fonda u postupcima pred sudovima, arbitražama, organima uprave i drugim nadležnim organima, daje punomoćje Državnom pravobranilaštvu ili advokatima sa kojima se zaključuje ugovor o pružanju advokatskih usluga;**
+
+### III. PRODAJA AKCIJA I UDELA IZ FONDA*
+
+###### Član 11 – Pravo na novčanu naknadu
+
+<a id="cl11-st1"></a>Nosilac prava ostvaruje pravo na novčanu naknadu iz sredstava koja se ostvare prodajom akcija odnosno udela evidentiranih u Privatizacionom registru (u daljem tekstu: akcije i udeli), odnosno prenetih Fondu.*
+
+<a id="cl11-st2"></a>Prodaja akcija i udela prenetih Fondu*
+
+<a id="cl11-st3"></a>Član 12.*
+
+<a id="cl11-st4"></a>Akcije odnosno udeli iz člana 10v ovog zakona koji su preneti Fondu, prodaju se u skladu sa Programom Fonda.**
+
+<a id="cl11-st5"></a>Akcije iz stava 1. ovog člana prodaju se na tržištu hartija od vrednosti u skladu sa odredbama zakona kojim se uređuje tržište hartija od vrednosti.*
+
+<a id="cl11-st6"></a>Akcije Fonda mogu se prodavati i van tržišta hartija od vrednosti metodom javnog prikupljanja ponuda sa javnim nadmetanjem u skladu sa propisima kojima se uređuje privatizacija i prihvatom ponude za preuzimanje u skladu sa zakonom kojim se uređuje preuzimanje akcionarskih društava, kao i korišćenjem instituta za prodaju akcija, odnosno udela u skladu sa zakonom kojim se uređuje pravni položaj privrednih društava.*
+
+<a id="cl11-st7"></a>Istovremeno sa ponudom za prodaju akcija/udela metodom javnog prikupljanja ponuda sa javnim nadmetanjem, mogu se nuditi na prodaju i akcije/udeli pojedinačnih akcionara/udeličara pravnog lica čije se akcije/udeli nude na prodaju, radi prodaje većinskog paketa akcija/udela.*
+
+<a id="cl11-st8"></a>U postupku prodaje akcija odnosno udela iz stava 1. ovog člana poštuju se principi javnosti i nediskriminacije.**
+
+<a id="cl11-st9"></a>Vlada bliže uređuje postupak i način prodaje udela i akcija u akcionarskim društvima čije akcije nisu uključene u trgovanje na regulisanom tržištu, odnosno multilateralnoj trgovačkoj platformi u smislu zakona kojim se uređuje tržište kapitala, u vlasništvu Fonda, kao i u vlasništvu Fonda za razvoj Republike Srbije i Republičkog fonda za penzijsko i invalidsko osiguranje*,**.*
+
+<a id="cl11-st10"></a>Član 12a*
+
+<a id="cl11-st11"></a>Ministarstvo nadležno za poslove privatizacije koristi pravo glasa po osnovu akcija čiji je zakoniti imalac Fond, prilikom donošenja odluke o: smanjenju, odnosno povećanju kapitala akcionarskog društva; reorganizaciji akcionarskog društva; zalaganju stvari, uspostavljanju hipoteke i u drugim slučajevima opterećivanja imovine; davanju ili uzimanju imovine u dugoročni zakup; poravnanju sa poveriocima; sticanju, odnosno raspolaganju nepokretnom imovinom i imovinom velike vrednosti; pokretanju stečajnog postupka po predlogu tog ministarstva u skladu sa zakonom kojim se uređuje privatizacija; povlačenju jedne ili više klasa akcija sa regulisanog tržišta, odnosno multilateralne trgovačke platforme u smislu zakona kojim se uređuje tržište kapitala, kao i svih drugih odluka za koje je predviđena mogućnost korišćenja prava nesaglasnih akcionara u skladu sa zakonom kojim se uređuje pravni položaj privrednih društava; imenovanju predstavnika Fonda u organ upravljanja u akcionarskom društvu u kome Fond ima najmanje 25% akcija ukupnog kapitala društva.*
+
+<a id="cl11-st12"></a>Akcionarsko društvo je dužno da zatraži od ministarstva nadležnog za poslove privatizacije izjašnjenje o korišćenju prava glasa na sednici skupštine akcionara na kojoj se donosi odluka iz stava 1. ovog člana najkasnije 15 dana pre donošenja te odluke.*
+
+<a id="cl11-st13"></a>Ako se ministarstvo nadležno za poslove privatizacije ne izjasni o odluci iz stava 1. ovog člana do dana donošenja odluke, smatraće se da je prisustvovalo sednici skupštine akcionara i glasalo protiv donošenja te odluke.*
+
+<a id="cl11-st14"></a>Odluka doneta suprotno stavu 2. ovog člana, ništava je.*
+
+<a id="cl11-st15"></a>Način izjašnjenja ministarstva nadležnog za poslove privatizacije po osnovu prenetih akcija čiji je zakoniti imalac Fond bliže propisuje ministar.*
+
+<a id="cl11-st16"></a>Predstavnik Fonda u organu upravljanja, izabran od strane skupštine akcionara društva, dužan je da poverenu funkciju obavlja samostalno i sa pažnjom dobrog privrednika, u skladu sa zakonom.*
+
+<a id="cl11-st17"></a>Odredbe ovog člana shodno se primenjuju i na udele.*
+
+<a id="cl11-st18"></a>Privredna društva u kojima Fond ima akcije dužna su da na zahtev ministarstva nadležnog za poslove privatizacije u roku od sedam dana od dana prijema zahteva dostave prospekt tržištu hartija od vrednosti i zaključe ugovor sa tržištem hartija od vrednosti o uključenju hartija od vrednosti na regulisano tržište, odnosno obezbede uslove za trgovanje akcijama na tržištu hartija od vrednosti.*
+
+<a id="cl11-st19"></a>Ako privredno društvo ne postupi po zahtevu ministarstva nadležnog za poslove privatizacije iz stava 8. ovog člana ili po pisanoj inicijativi akcionara koji imaju najmanje jednu desetinu osnovnog kapitala izdavaoca, to ministarstvo će poslati nalog Beogradskoj berzi da uključi akcije na tržište Beogradske berze. Beogradska berza će po nalogu ministarstva bez naknade uključiti akcije privrednog društva na tržište.*
+
+###### Član 13
+
+<a id="cl13-st1"></a>Brisan je (vidi član 5. Zakona – 30/2010-9) Uslovi pretvaranja javnih akcionarskih društava u akcionarska društva čije akcije nisu uključene u trgovanje na regulisanom tržištu, odnosno multilateralnoj trgovačkoj platformi u smislu zakona kojim se uređuje tržište kapitala i promena pravne forme akcionarskog društva u društvo sa ograničenom odgovornošću*
+
+<a id="cl13-st2"></a>Javno akcionarsko društvo ne može promeniti pravnu formu u društvo s ograničenom odgovornošću niti javno akcionarsko društvo može povući jednu ili više klasa akcija sa regulisanog tržišta, odnosno multilateralne trgovačke platforme u smislu zakona kojim se uređuje tržište kapitala, do ispunjenja jednog od sledećih uslova:*
+
+#### **Službeni glasnik RS, broj 112/2015
+
+###### Član 15 – Dividenda
+
+<a id="cl15-st1"></a>Dividenda po osnovu akcija, odnosno dobit po osnovu udela, evidentiranih u Fondu* isplaćuje se Fondu* do okončanja postupka prodaje akcija, odnosno udela, u skladu sa ovim zakonom.
+
+<a id="cl15-st2"></a>Po osnovu akcija i udela ne može se ostvarivati pravo na upravljanje do njihove prodaje u skladu sa ovim zakonom.
+
+###### Član 16 – Isplata novčane naknade
+
+<a id="cl16-st1"></a>Prodaja akcija i udela ** ne podleže plaćanju poreza na promet apsolutnih prava.
+
+<a id="cl16-st2"></a>Sredstva ostvarena prodajom akcija i udela, po odbitku troškova prodaje, prenose se na poseban račun Fonda* otvoren za te namene.
+
+<a id="cl16-st3"></a>Sredstva iz stava 2. ovog člana koriste se isključivo za isplatu novčane naknade u skladu sa ovim zakonom i ne mogu biti predmet prinudnog izvršenja ili namirenja poverilaca.
+
+<a id="cl16-st4"></a>Novčana naknada isplaćuje se nosiocima prava na način i u rokovima propisanim aktom Vlade.
+
+###### Član 17 – **Službeni glasnik RS, broj 112/2015
+
+<a id="cl17-st1"></a>IV. PRENOS AKCIJA BEZ NAKNADE GRAĐANIMA
+
+<a id="cl17-st2"></a>Pravo na akcije bez naknade
+
+<a id="cl17-st3"></a>Član 18.*
+
+<a id="cl17-st4"></a>Fond izdaje akcije (u daljem tekstu: akcije Fonda) koje se bez naknade prenose licima koja su upisana u evidenciju nosilaca prava, koju vodi* ministarstvo nadležno za poslove privatizacije** kao javnu i elektronsku bazu podataka.*
+
+<a id="cl17-st5"></a>**Službeni glasnik RS, broj 112/2015
+
+<a id="cl17-st6"></a>Član 18a*
+
+<a id="cl17-st7"></a>Pored akcija Fonda iz člana 18. ovog zakona, nosioci prava ostvaruju pravo i na podelu akcija bez naknade u sledećim javnim preduzećima i privrednim društvima sa učešćem državnog kapitala odnosno privrednim društvima koja obavljaju delatnost od opšteg interesa:*
+
+- 1) 15% ukupnog broja akcija Javnog preduzeća „Elektroprivreda Srbije” Beograd;*
+- 2) 15% akcija Republike Srbije u Preduzeću za telekomunikacije „Telekom” a.d. Beograd;*
+- 3) 15% ukupnog broja akcija Javnog preduzeća Aerodrom „Nikola Tesla”, Beograd.*
+
+<a id="cl17-st8"></a>Odredbe ovog člana primenjivaće se i na pravne sledbenike preduzeća iz stava 1. ovog člana koji nastanu statusnim promenama tih preduzeća izvršenim posle stupanja na snagu ovog zakona.*
+
+<a id="cl17-st9"></a>Vlada bliže propisuje postupak i način prenosa akcija iz stava 1. ovog člana nosiocima prava.*
+
+<a id="cl17-st10"></a>Vlada može odlučiti, ako proceni da je to od opšteg interesa i za građane i za javna preduzeća iz stava 1. ovog člana, da imovinu Fonda uveća unosom akcija tih preduzeća u visini procenta koji je naveden u stavu 1. ovog člana i da na osnovu tog povećanja vrednosti imovine Fonda, izda nosiocima prava akcije Fonda.*
+
+<a id="cl17-st11"></a>Podela besplatnih akcija
+
+<a id="cl17-st12"></a>Član 19.*
+
+<a id="cl17-st13"></a>Akcije bez naknade preduzeća iz člana 18a ovog zakona prenose se nosiocima prava posle promene oblika organizovanja preduzeća u akcionarsko društvo, a pre pokretanja postupka privatizacije.*
+
+<a id="cl17-st14"></a>Član 19a*
+
+<a id="cl17-st15"></a>Nosioci prava stiču pravo na jednak broj akcija Fonda.*
+
+<a id="cl17-st16"></a>Akcije Fonda koje se prenose nosiocima prava su obične akcije, iste nominalne vrednosti, glase na ime i imaju pravo glasa, koje ostvaruje Republika Srbija preko* ministarstva nadležnog za poslove privatizacije**.*
+
+#### Vlada bliže uređuje postupak i način na koji zakoniti imalac akcije Fonda daje nalog brokeru da sprovede prvu prodaju akcija*,**.*
+
+###### Član 19g – **Službeni glasnik RS, broj 115/2014
+
+<a id="cl19g-st1"></a>Poreski tretman sticanja i prve prodaje besplatnih akcija
+
+###### Član 20
+
+<a id="cl20-st1"></a>Sticanje besplatnih akcija od strane nosilaca prava *, kao i prva prodaja besplatnih akcija od strane nosilaca prava, ne podleže plaćanju poreza na prihod građana po bilo kom osnovu, kao ni plaćanju poreza na prenos apsolutnih prava.
+
+###### Član 21 – Izbor brokera
+
+<a id="cl21-st1"></a>Vlada će sprovesti postupak javne nabavke za izbor brokersko-dilerskih društava i ovlašćenih banaka (u daljem tekstu: brokeri) koje će po nalogu nosilaca prava sprovoditi prvu prodaju besplatnih akcija za one nosioce prava koji se opredele da takvu prodaju sprovedu preko brokera.
+
+<a id="cl21-st2"></a>Troškovi brokerskih usluga iz stava 1. ovog člana padaju na teret budžeta Republike Srbije za besplatne akcije čiju prvu prodaju nosilac prava izvrši do 31. decembra 2012. godine*.
+
+###### Član 22 – Otvaranje vlasničkih računa u Centralnom registru
+
+<a id="cl22-st1"></a>Centralni registar će po službenoj dužnosti i bez plaćanja naknade izvršiti otvaranje vlasničkih računa svih nosilaca prava po spisku nosilaca prava koji će mu dostaviti ministarstvo nadležno za poslove privatizacije**, u roku od 90 dana od dana prijema tog spiska.
+
+<a id="cl22-st2"></a>Beogradska berza neće obračunavati i naplaćivati naknadu za prvu prodaju besplatnih akcija koja se izvrši do 31. decembra 2012. godine*.
+
+<a id="cl22-st3"></a>Centralni registar ne obračunava i ne naplaćuje naknadu za saldiranje prve prodaje besplatnih akcija koja se izvrši do 31. decembra 2012. godine*.
+
+### V. PRAVA ZAPOSLENIH I BIVŠIH ZAPOSLENIH
+
+###### Član 23 – Prava zaposlenih i bivših zaposlenih
+
+<a id="cl23-st1"></a>Zaposleni i bivši zaposleni u preduzeću pre sprovedene privatizacije* ostvaruju pravo na prenos bez naknade akcija tog preduzeća u visini od 200 evra po punoj godini radnog staža u tom preduzeću obračunato prema procenjenoj tržišnoj vrednosti ukupnog kapitala preduzeća pre sprovedene privatizacije, računato u dinarskoj protivvrednosti po srednjem kursu Narodne banke Srbije na dan vršenja procene, a najviše za 35 godina radnog staža.
+
+<a id="cl23-st2"></a>Kapital iskazan u akcijama koje se u skladu sa stavom 1. ovog člana prenose bez naknade zaposlenima i bivšim zaposlenima ne predstavlja deo kapitala za sticanje besplatnih akcija koji se prenosi građanima u skladu sa članom 18a ovog zakona*.
+
+<a id="cl23-st3"></a>Pravo iz stava 1. ovog člana zaposleni i bivši zaposleni ostvaruju srazmerno godinama radnog staža u tom preduzeću i pravnim prethodnicima tog preduzeća, osim za godine radnog staža po osnovu kojih su pravo na prenos kapitala bez naknade ostvarili u skladu sa Zakonom o privatizaciji, a najviše za 35 godina radnog staža po oba osnova.
+
+<a id="cl23-st4"></a>Zaposleni i bivši zaposleni u Akcionarskom društvu „Galenika” za proizvodnju lekova, dentala, antibiotika, farmaceutskih sirovina, parafarmaceutike, veterinarskih proizvoda i aditiva Beograd i Javnom preduzeću za vazdušni saobraćaj „JAT Airwaus” Novi Beograd, ostvaruju pravo na prenos bez naknade akcija tih preduzeća u iznosu do 15% kapitala koji se privatizuje, pre sprovedenog postupka privatizacije.*
+
+###### Član 24
+
+<a id="cl24-st1"></a>Zaposleni i bivši zaposleni
+
+###### Član 25
+
+<a id="cl25-st1"></a>Zaposlenima i bivšim zaposlenima u smislu člana 23. stav 1. ovog zakona smatraju se lica koja su zaposlena ili su ranije bila zaposlena u preduzećima i njihovim pravnim prethodnicima, osim bivših zaposlenih koji su na dan stupanja na snagu ovog zakona zaposleni u drugim privrednim subjektima u kojima je pokrenut postupak privatizacije i koja ispunjavaju sledeće uslove:
+
+- 1) da su navršila 18 godina života zaključno sa 31. decembrom 2007. godine i da su na dan evidentiranja bila upisana u birački spisak nadležnih opštinskih organa;
+- 2) da su na dan stupanja na snagu ovog zakona državljani Republike Srbije;
+- 3) da su na dan 30. juna 2007. godine imala prebivalište na teritoriji Republike Srbije, odnosno status privremeno raseljenog lica sa Kosova i Metohije;
+- 4) da pravo na akcije bez naknade nisu na bilo koji način ostvarili u skladu sa Zakonom o svojinskoj transformaciji;
+- 5) da pravo na sticanje kapitala bez naknade nisu u celosti ostvarili u skladu sa Zakonom o privatizaciji.
+
+<a id="cl25-st2"></a>Bivšim zaposlenim u smislu stava 1. ovog člana smatra se i penzioner.
+
+<a id="cl25-st3"></a>Zaposlenima i bivšim zaposlenima u smislu stava 1. ovog člana smatraju se:
+
+- 1) za NIS zaposleni i bivši zaposleni u tom preduzeću, zaposleni i bivši zaposleni u Javnom preduzeću Transnafta Pančevo i zaposleni i bivši zaposleni u Javnom preduzeću Srbijagas Novi Sad, kao i njihovim pravnim prethodnicima;
+- 2) za Telekom Srbija zaposleni i bivši zaposleni u tom preduzeću i zaposleni i bivši zaposleni u Javnom preduzeću PTT saobraćaja Srbija Beograd, kao i njihovim pravnim prethodnicima;
+- 3) za EPS zaposleni i bivši zaposleni u tom preduzeću i zaposleni i bivši zaposleni u Javnom preduzeću Elektromreža Srbije Beograd, Javnom preduzeću za podzemnu eksploataciju uglja Resavica, Javnom preduzeću Kopovi Kosova, Javnom preduzeću Termoelektrane Kosovo i Javnom preduzeću Elektrokosmet, kao i njihovim pravnim prethodnicima;*
+- 3a) za Javno preduzeće Aerodrom „Nikola Tesla” Beograd zaposleni i bivši zaposleni u tom preduzeću kao i zaposleni i bivši zaposleni u njegovim pravnim prethodnicima.*
+
+<a id="cl25-st4"></a>Vlada propisuje način i rokove za prenos akcija bez naknade zaposlenima i bivšim zaposlenima javnih preduzeća iz stava 3. tač. 3) i 3a) ovog člana, kao i rok u kome su ta javna preduzeća dužna da dostave prospekt finansijskoj berzi i zaključe ugovor sa finansijskom berzom o listingu i kotaciji, odnosno obezbede uslove za trgovanje akcijama na finansijskoj berzi.*
+
+#### Aktom Vlade iz stava 4. ovog člana propisuje se i način i rokovi za prenos akcija bez naknade nosiocima prava.*
+
+###### Član 26 – Nemogućnost ostvarivanja prava po dva osnova
+
+<a id="cl26-st1"></a>Zaposleni i bivši zaposleni nemaju pravo iz člana 23. stav 1. ovog zakona ako su stekli status nosioca prava u skladu sa ovim zakonom.
+
+<a id="cl26-st2"></a>Zaposleni i bivši zaposleni nemaju pravo na sticanje kapitala bez naknade po osnovu Zakona o privatizaciji za godine radnog staža po osnovu kojih su pravo na prenos akcija bez naknade ostvarili u skladu sa ovim zakonom.
+
+###### Član 27 – Shodna primena odredbi o ograničenjima prava i oslobođenjima od poreza
+
+<a id="cl27-st1"></a>Ograničenja prenosa prava iz člana 4. ovog zakona shodno se primenjuju na zaposlene i bivše zaposlene *.
+
+#### Odredbe člana 9. ovog zakona shodno se primenjuju na zaposlene i bivše zaposlene.*
+
+###### Član 28 – Ostvarivanje prava putem novčane naknade
+
+<a id="cl28-st1"></a>Ako je procenjena tržišna vrednost osnovnog kapitala preduzeća manja od 300* miliona evra, Vlada može odlučiti da se nosiocima prava i zaposlenima i bivšim zaposlenima umesto prenosa akcija bez naknade isplati novčanu naknadu u visini procenjene tržišne vrednosti takvih akcija.
+
+<a id="cl28-st2"></a>Akt iz stava 1. ovog člana Vlada može doneti i ako bi prenosom akcija bez naknade nosiocima prava, odnosno zaposlenima i bivšim zaposlenima nastala ili bi mogla nastati znatna šteta za preduzeće ili ako bi takav prenos onemogućio ili znatno otežao sprovođenje privatizacije u tom preduzeću.
+
+###### Član 29 – Ovlašćenje za donošenje propisa
+
+<a id="cl29-st1"></a>Vlada bliže uređuje postupak evidencije zaposlenih i bivših zaposlenih, kao i način određivanja procenjene tržišne vrednosti akcija i postupak prenosa akcija iz člana 23. stav 1. ovog zakona.
+
+###### Član 30
+
+<a id="cl30-st1"></a>VII. KAZNENE ODREDBE
+
+###### Član 31 – Krivično delo
+
+<a id="cl31-st1"></a>Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist dovođenjem nosioca prava odnosno zaposlenog ili bivšeg zaposlenog u zabludu ili ga održava u zabludi lažnim prikazivanjem ili prikrivanjem činjenica i time ga navede da zaključi ugovor ili drugi pravni posao o prenosu prava na novčanu naknadu ili prava na prenos akcija, kazniće se novčanom kaznom ili zatvorom do tri godine.
+
+<a id="cl31-st2"></a>Ko u nameri da sebi ili drugom pribavi protivpravnu imovinsku korist, nudi usluge posredovanja između nosilaca prava odnosno zaposlenih ili bivših zaposlenih i organa nadležnih za sprovođenje ovog zakona u postupku upisa u evidenciju nosilaca prava odnosno evidenciju zaposlenih ili bivših zaposlenih, ili ko neovlašćeno nudi usluge upisa u takve evidencije, kazniće se novčanom kaznom ili zatvorom do tri godine.
+
+###### Član 32 – Privredni prestup
+
+<a id="cl32-st1"></a>Novčanom kaznom od 1.000.000 do 3.000.000 dinara* kazniće se za privredni prestup privredno društvo koje nudi usluge posredovanja između nosilaca prava odnosno zaposlenih ili bivših zaposlenih i organa nadležnih za sprovođenje ovog zakona u postupku upisa u evidenciju nosilaca prava odnosno evidenciju zaposlenih ili bivših zaposlenih, kao i privredno društvo koje neovlašćeno nudi usluge upisa u takvu evidenciju.
+
+<a id="cl32-st2"></a>Novčanom kaznom iz stava 1. ovog člana kazniće se za privredni prestup i privredno društvo koje sa nosiocem prava odnosno zaposlenim ili bivšim zaposlenim zaključi ugovor ili drugi pravni posao o prenosu prava na novčanu naknadu ili prava na sticanje akcija bez naknade.
+
+<a id="cl32-st3"></a>Novčanom kaznom od 50.000 do 200.000 dinara kazniće se za privredni prestup i odgovorno lice u privrednom društvu iz st. 1. i 2.* ovog člana.
+
+<a id="cl32-st4"></a>Član 32a*
+
+<a id="cl32-st5"></a>Novčanom kaznom u visini petostrukog iznosa bruto zarade direktora odnosno predsednika upravnog odbora javnog preduzeća ili privrednog društva za mesec koji prethodi mesecu u kojem je učinjen privredni prestup, kazniće se za privredni prestup privredno društvo ako ne poštuje rokove iz člana 14. ovog zakona.*
+
+<a id="cl32-st6"></a>Novčanom kaznom u visini petostrukog iznosa bruto zarade direktora odnosno predsednika upravnog odbora javnog preduzeća ili privrednog društva za mesec koji prethodi mesecu u kojem je učinjen privredni prestup, kazniće se za privredni prestup direktor, predsednik upravnog odbora kao i članovi upravnog odbora ili drugog izvršnog organa, ako ne poštuju rokove iz člana 14. ovog zakona.*
+
+###### Član 33 – Prekršaj
+
+<a id="cl33-st1"></a>Novčanom kaznom od 5.000 do 50.000 dinara kazniće se lice koje zaključi ugovor ili drugi pravni posao, kao i lice koje na bilo koji drugi način raspolaže pravom na novčanu naknadu ili pravom na sticanje akcija bez naknade, u suprotnosti sa članom 4. ovog zakona.
+
+### VIII. PRELAZNE I ZAVRŠNE ODREDBE
+
+###### Član 34 – Rokovi za donošenje propisa za sprovođenje zakona
+
+<a id="cl34-st1"></a>Vlada i ministar će doneti propise za sprovođenje ovog zakona u roku od 6 meseci od dana njegovog stupanja na snagu.
+
+###### Član 35 – Prestanak važenja odredbi drugih zakona
+
+<a id="cl35-st1"></a>Danom stupanja na snagu ovog zakona prestaju da važe odredbe člana 52. stav 3. i čl. 53. i 54. Zakona o privatizaciji.
+
+<a id="cl35-st2"></a>Danom stupanja na snagu ovog zakona prestaju da važe odredbe člana 9a Zakona o javnim preduzećima i obavljanju delatnosti od opšteg interesa („Službeni glasnik RS”, br. 25/00, 25/02, 107/05 i 108/05 – ispravka).
+
+###### Član 36 – Stupanje na snagu
+
+<a id="cl36-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Odredbe koje nisu unete u prečišćen tekst: Zakon o izmenama i dopunama Zakona o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u postupku privatizacije ("Sl. glasnik RS", br. 30/2010)
+
+###### Član 24
+
+<a id="izm-30-2010-cl24-st1"></a>Akcijski fond na Fond prenosi akcije odnosno udele iz portfelja Akcijskog fonda, osim akcija i udela koji su Akcijskom fondu preneti po osnovu raskinutih ugovora o prodaji kapitala odnosno imovine do dana stupanja na snagu ovog zakona.
+
+<a id="izm-30-2010-cl24-st2"></a>Centralni registar će po službenoj dužnosti izvršiti prenos akcija sa vlasničkog računa Akcijskog fonda na vlasnički račun Fonda.
+
+<a id="izm-30-2010-cl24-st3"></a>Agencija nadležna za poslove registracije privrednih subjekata po službenoj dužnosti će izvršiti promenu vlasnika udela sa Akcijskog fonda na Fond.
+
+###### Član 25
+
+<a id="izm-30-2010-cl25-st1"></a>Danom upisa u registar privrednih subjekata stiču se uslovi za početak rada Fonda.
+
+###### Član 26
+
+<a id="izm-30-2010-cl26-st1"></a>Vlada će u roku od 30 dana od dana stupanja na snagu ovog zakona imenovati Savet.
+
+<a id="izm-30-2010-cl26-st2"></a>Predsednik Saveta podnosi prijavu za upis Fonda u registar privrednih subjekata i preduzima sve potrebne pravne i faktičke radnje za otpočinjanje rada Fonda.
+
+###### Član 27
+
+<a id="izm-30-2010-cl27-st1"></a>Osnivač Javnog preduzeća Aerodrom „Nikola Tesla” Beograd i Javnog preduzeća „Elektroprivreda Srbije” Beograd dužan je da obezbedi da ova preduzeća promene pravnu formu i svoj osnovni kapital iskažu u akcijama određene nominalne vrednosti na osnovu korigovane knjigovodstvene vrednosti kapitala i to:
+
+- 1) Javno preduzeće Aerodrom „Nikola Tesla” Beograd do 30. juna 2010. godine;
+- 2) Javno preduzeće „Elektroprivreda Srbije” Beograd do 31. decembra 2010. godine.
+
+<a id="izm-30-2010-cl27-st2"></a>Akcionarsko društvo „Naftna industrija Srbije” a.d. Novi Sad dužno je da se pretvori u otvoreno akcionarsko društvo do 30. juna 2010. godine.
+
+###### Član 28
+
+<a id="izm-30-2010-cl28-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Odredbe koje nisu unete u prečišćen tekst: Zakon o izmenama i dopunama Zakona o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u postupku privatizacije ("Sl. glasnik RS", br. 115/2014)
+
+###### Član 13
+
+<a id="izm-115-2014-cl13-st1"></a>Stupanjem na snagu ovog zakona Fond nastavlja sa radom u formi akcionarskog društva čijim akcijama se ne trguje na regulisanom tržištu hartija od vrednosti i na poslovanje Fonda shodno se primenjuju propisi kojima se uređuje pravni položaj privrednih društava.
+
+###### Član 14
+
+<a id="izm-115-2014-cl14-st1"></a>Stupanjem na snagu ovog zakona prestaje da važi Uredba o postupku i načinu prodaje akcija i udela u vlasništvu Akcionarskog fonda metodom javne aukcije („Službeni glasnik RS”, broj 72/10).
+
+###### Član 15
+
+<a id="izm-115-2014-cl15-st1"></a>Troškovi brokerskih usluga padaju na teret budžeta Republike Srbije za besplatne akcije čiju prvu prodaju nosilac prava izvrši do 31. decembra 2016. godine.
+
+###### Član 16
+
+<a id="izm-115-2014-cl16-st1"></a>Beogradska berza ne obračunava i ne naplaćuje naknadu za prvu prodaju besplatnih akcija koja se izvrši do 31. decembra 2016. godine.
+
+<a id="izm-115-2014-cl16-st2"></a>Centralni registar ne obračunava i ne naplaćuje naknadu za saldiranje prve prodaje besplatnih akcija koja se izvrši do 31. decembra 2016. godine.
+
+###### Član 17
+
+<a id="izm-115-2014-cl17-st1"></a>Osnivač Javnog preduzeća „Elektroprivreda Srbije” Beograd dužan je da obezbedi da ovo preduzeće promeni pravnu formu i svoj osnovni kapital iskaže u akcijama određene nominalne vrednosti na osnovu korigovane knjigovodstvene vrednosti kapitala do 31. decembra 2016. godine.
+
+###### Član 18
+
+<a id="izm-115-2014-cl18-st1"></a>Podzakonski akt za sprovođenje ovog zakona doneće se u roku od 90 dana od dana stupanja na snagu ovog zakona.
+
+###### Član 19
+
+<a id="izm-115-2014-cl19-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Odredbe koje nisu unete u prečišćen tekst: Zakon o izmenama i dopunama Zakona o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u postupku privatizacije ("Sl. glasnik RS", br. 112/2015)
+
+###### Član 11
+
+<a id="izm-112-2015-cl11-st1"></a>Postupci započeti do dana početka primene ovog zakona, nastaviće se po odredbama ovog zakona.
+
+<a id="izm-112-2015-cl11-st2"></a>Postupci odlučivanja po prigovorima i žalbama po kojima ministarstvo nadležno za poslove privatizacije nije odlučilo do dana početka primene ovog zakona, okončaće se po odredbama ovog zakona.
+
+###### Član 12
+
+<a id="izm-112-2015-cl12-st1"></a>Ministarstvo nadležno za poslove privatizacije preuzima evidenciju nosilaca prava od Agencije za privatizaciju sa stanjem na dan početka primene ovog zakona.
+
+###### Član 13
+
+<a id="izm-112-2015-cl13-st1"></a>Podzakonski akti, doneti na osnovu ovlašćenja iz Zakona o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u postupku privatizacije („Službeni glasnik RS”, br. 123/07, 30/10 i 115/14), uskladiće se sa odredbama ovog zakona u roku od 30 dana od dana stupanja na snagu ovog zakona.
+
+###### Član 14
+
+<a id="izm-112-2015-cl14-st1"></a>Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjivaće se od 1. februara 2016. godine.

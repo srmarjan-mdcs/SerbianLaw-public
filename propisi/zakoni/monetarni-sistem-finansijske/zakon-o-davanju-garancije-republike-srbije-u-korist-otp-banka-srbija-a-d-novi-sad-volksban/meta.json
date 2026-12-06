@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-otp-banka-srbija-a-d-novi-sad-volksban",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist OTP banka Srbija a.d. Novi Sad, „Volksbank” a.d. Beograd, Vojvođanske banke a.d. Novi Sad, Societe Generale Banka Srbija a.d. Beograd, Unicredit Bank Srbija a.d. Beograd, Amsterdam Trade Bank Netherlands i Deutsche bank AG London po zaduženju Javnog preduzeća „Srbijagas” Novi Sad",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-11-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d0988270-1b8f-4c67-b371-3feca5955beb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d0988270-1b8f-4c67-b371-3feca5955beb?lawActId=422935",
+    "pis_guid": "d0988270-1b8f-4c67-b371-3feca5955beb",
+    "pis_id": 422935,
+    "verzija_guid": "A89BF889-4922-44C4-9419-6B3F65D92A28",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/107/5",
+    "glasnici_u_pis": [
+      "107/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "143a40e452aa8010eada47390d10c65be9f9dc6b37cceeb2a9ec82d7fd727c92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zastiti-topografija-poluprovodnickih-proizvoda",
+  "naziv": "Zakon o zaštiti topografija poluprovodničkih proizvoda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "7. Industrijska svojina i tehnička unapređenja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-06-25"
+    },
+    {
+      "broj": "66/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c95672f3-7a54-4d38-954e-114f832843da",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c95672f3-7a54-4d38-954e-114f832843da?lawActId=429049",
+    "pis_guid": "c95672f3-7a54-4d38-954e-114f832843da",
+    "pis_id": 429049,
+    "verzija_guid": "AE403751-8DB7-45C6-83EB-CA57B2251452",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/55/8",
+    "glasnici_u_pis": [
+      "55/2013",
+      "66/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "68fe3ad47960c49cfdc7b0e4608afe2d90fea33c3b39eaf5f94996a41738eece",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

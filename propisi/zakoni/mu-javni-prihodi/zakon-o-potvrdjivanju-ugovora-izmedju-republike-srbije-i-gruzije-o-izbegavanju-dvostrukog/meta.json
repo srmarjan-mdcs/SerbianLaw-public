@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-republike-srbije-i-gruzije-o-izbegavanju-dvostrukog",
+  "naziv": "Zakon o potvrđivanju Ugovora između Republike Srbije i Gruzije o izbegavanju dvostrukog oporezivanja u odnosu na poreze na dohodak i na imovinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6ef54bfd-6215-4553-8f1b-f2a58e1183f4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6ef54bfd-6215-4553-8f1b-f2a58e1183f4?lawActId=409497",
+    "pis_guid": "6ef54bfd-6215-4553-8f1b-f2a58e1183f4",
+    "pis_id": 409497,
+    "verzija_guid": "4DA86FFC-E032-48EC-ACB4-BD2D628AE60F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/6/8",
+    "glasnici_u_pis": [
+      "6/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "24ed2aa7ad5f26a4a3ca8444827ee2ec60a34008297ce4db378514de745c1af5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

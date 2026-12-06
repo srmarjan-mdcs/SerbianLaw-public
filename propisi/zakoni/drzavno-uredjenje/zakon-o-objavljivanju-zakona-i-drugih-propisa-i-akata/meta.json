@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-objavljivanju-zakona-i-drugih-propisa-i-akata",
+  "naziv": "Zakon o objavljivanju zakona i drugih propisa i akata",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "18. Objavljivanje propisa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-22"
+    },
+    {
+      "broj": "10/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/59655c11-ca51-416a-ad1b-ce06782954da",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/59655c11-ca51-416a-ad1b-ce06782954da?lawActId=435066",
+    "pis_guid": "59655c11-ca51-416a-ad1b-ce06782954da",
+    "pis_id": 435066,
+    "verzija_guid": "4EA32BD2-BA19-421D-9857-7F443CE4C25F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/45/4",
+    "glasnici_u_pis": [
+      "45/2013",
+      "10/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b974b07957ee3611aa5eb9e30fc142e22a47df6c8cb148369aaad02b18c857a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

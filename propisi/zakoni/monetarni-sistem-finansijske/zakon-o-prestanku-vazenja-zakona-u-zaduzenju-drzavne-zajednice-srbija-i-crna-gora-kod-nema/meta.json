@@ -1,0 +1,54 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-u-zaduzenju-drzavne-zajednice-srbija-i-crna-gora-kod-nema",
+  "naziv": "Zakon o prestanku važenja Zakona u zaduženju državne zajednice Srbija i Crna Gora kod nemačke finansijske institucije KFW po Ugovoru o zajmu i finansiranju između JP „Elektroprivreda Srbije“, Beograd, i KFW, Frankfurt na Majni, zaključenog 24. decembra 2003. godine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7d44a31c-ab06-4002-a419-404057ba7edf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7d44a31c-ab06-4002-a419-404057ba7edf?lawActId=423006",
+    "pis_guid": "7d44a31c-ab06-4002-a419-404057ba7edf",
+    "pis_id": 423006,
+    "verzija_guid": "1D8FADB8-51C4-413C-B0E2-BDD466EECA01",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2005/44/12",
+    "glasnici_u_pis": [
+      "44/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5612bb3f49b6d6a79c6275f614f3347f52d19939d1a38899a308f9211a67ec5c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 702 znakova"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-preuzimanju-obaveza-javnog-preduzeca-srbijagas-novi-sad-prema-privrednom-drustvu-n",
+  "naziv": "Zakon o preuzimanju obaveza Javnog preduzeća „Srbijagas” Novi Sad prema privrednom društvu „Naftna industrija Srbije” a.d. Novi Sad i pretvaranju tih obaveza u javni dug Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4c461bea-43d3-41f4-8115-06942a6aed51",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4c461bea-43d3-41f4-8115-06942a6aed51?lawActId=419957",
+    "pis_guid": "4c461bea-43d3-41f4-8115-06942a6aed51",
+    "pis_id": 419957,
+    "verzija_guid": "195950E4-2A59-4397-9382-A4EF18547D2C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/112/8",
+    "glasnici_u_pis": [
+      "112/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "14d430226fccca9fcbafdd6ca9fa2334d96f76ca7c921ae91b2e7509949ca406",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

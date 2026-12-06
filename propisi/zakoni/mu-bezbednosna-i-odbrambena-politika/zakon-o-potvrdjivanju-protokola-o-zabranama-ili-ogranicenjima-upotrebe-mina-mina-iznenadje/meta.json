@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-o-zabranama-ili-ogranicenjima-upotrebe-mina-mina-iznenadje",
+  "naziv": "Zakon o potvrđivanju Protokola o zabranama ili ograničenjima upotrebe mina, mina iznenađenja i drugih naprava, izmenjen i dopunjen 3. maja 1996. godine (Protokol II izmenjen i dopunjen 3. maja 1996. godine) koji je prilog Konvenciji o zabranama ili ograničenjima u pogledu upotrebe određenih vrsta konvencionalnog oružja za koja se može smatrati da imaju prekomerne traumatske efekte ili da deluju bez razlike u pogledu ciljeva",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "3. Vojna oprema, naoružanje, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1c5b34a5-0ecc-436b-b454-9a46abd474cc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1c5b34a5-0ecc-436b-b454-9a46abd474cc?lawActId=408965",
+    "pis_guid": "1c5b34a5-0ecc-436b-b454-9a46abd474cc",
+    "pis_id": 408965,
+    "verzija_guid": "543033DE-5471-4246-AB2D-220CC3F33726",
+    "eli": "/eli/rep/mu/skupstina/zakon/2010/12/1",
+    "glasnici_u_pis": [
+      "12/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b8128dba4e0587efc71e6e4221c874afd1a24b030612f3bd246a834dd7bdceb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[12/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

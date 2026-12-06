@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-privremenom-registru-drzavljana-republike-srbije-od-16-do-29-godina-kojima-se-upla-2022",
+  "naziv": "Zakon o Privremenom registru državljana Republike Srbije od 16 do 29 godina kojima se uplaćuje novčana pomoć za ublažavanje posledica pandemije bolesti COVID-19 izazvane virusom SARS-CoV-2",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-01-12"
+    },
+    {
+      "broj": "20/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2bb16b87-d941-4f7c-8ad8-7cd7d81aefab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2bb16b87-d941-4f7c-8ad8-7cd7d81aefab?lawActId=433613",
+    "pis_guid": "2bb16b87-d941-4f7c-8ad8-7cd7d81aefab",
+    "pis_id": 433613,
+    "verzija_guid": "4A57F95F-177C-4FDD-AA32-091A9D0FA466",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2022/3/1",
+    "glasnici_u_pis": [
+      "3/2022",
+      "20/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7f5783e551c9fdcf6516f62645c37aedc33aec788b66ea40282d0e70677d84e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

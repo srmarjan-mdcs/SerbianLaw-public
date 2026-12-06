@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-pretvaranju-kratkorocnih-potrazivanja-iz-primarne-emisije-u-dugorocne-kredite",
+  "naziv": "Zakon o pretvaranju kratkoročnih potraživanja iz primarne emisije u dugoročne kredite",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/277da157-b18f-43bc-9473-6036f2f631c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/277da157-b18f-43bc-9473-6036f2f631c3?lawActId=419997",
+    "pis_guid": "277da157-b18f-43bc-9473-6036f2f631c3",
+    "pis_id": 419997,
+    "verzija_guid": "252D2AC4-9D31-4CAD-8241-C8F1E0B1E3F1",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1998/12/20",
+    "glasnici_u_pis": [
+      "12/1998"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dd438165f8aaedc8c0c21c6bff691ccfb7c20a750efba9854c4d2eca5e735d5d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

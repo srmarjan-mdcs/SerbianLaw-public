@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-strajku",
+  "naziv": "Zakon o štrajku",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "5. Štrajk"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-06-26"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "103/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-10-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a2fd2ae2-92bd-4841-ae63-e71113cb471f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a2fd2ae2-92bd-4841-ae63-e71113cb471f?lawActId=321935",
+    "pis_guid": "a2fd2ae2-92bd-4841-ae63-e71113cb471f",
+    "pis_id": 321935,
+    "verzija_guid": "1BD17713-CC9E-4DFC-B502-2E4EDC8CFFFD",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1996/29/8",
+    "glasnici_u_pis": [
+      "29/1996",
+      "101/2005",
+      "103/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ddcccb8a557dafc1b912b46186843303219d58d9f5979d8f7cd9697f68973cf6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

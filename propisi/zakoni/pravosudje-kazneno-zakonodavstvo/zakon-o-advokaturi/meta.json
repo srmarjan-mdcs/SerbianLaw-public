@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-advokaturi",
+  "naziv": "Zakon o advokaturi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-09"
+    },
+    {
+      "broj": "24/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-03-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/20efd0ba-5c1c-4ea6-8212-828a43008e67",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/20efd0ba-5c1c-4ea6-8212-828a43008e67?lawActId=420372",
+    "pis_guid": "20efd0ba-5c1c-4ea6-8212-828a43008e67",
+    "pis_id": 420372,
+    "verzija_guid": "DD6CCD26-AF63-4D15-BAC7-8BD091BA5231",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/31/1",
+    "glasnici_u_pis": [
+      "31/2011",
+      "24/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d65702cc7fd5c8392bd5c85187f75cb8392d71c992dbd39c898e1192ff737ad0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

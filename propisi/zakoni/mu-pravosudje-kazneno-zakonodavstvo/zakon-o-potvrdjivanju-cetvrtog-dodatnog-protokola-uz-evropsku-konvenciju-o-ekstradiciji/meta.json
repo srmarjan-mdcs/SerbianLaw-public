@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-cetvrtog-dodatnog-protokola-uz-evropsku-konvenciju-o-ekstradiciji",
+  "naziv": "Zakon o potvrđivanju Četvrtog dodatnog protokola uz Evropsku konvenciju o ekstradiciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "6. Postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4718f298-49bd-4178-b56a-c85c1410d739",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4718f298-49bd-4178-b56a-c85c1410d739?lawActId=409364",
+    "pis_guid": "4718f298-49bd-4178-b56a-c85c1410d739",
+    "pis_id": 409364,
+    "verzija_guid": "D058475B-809E-4005-B8F5-3C399576D309",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/13/4",
+    "glasnici_u_pis": [
+      "13/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1124140056b73c0b19bd1350c2ddefe769e591b6f1d7acf3b04de884492d76c5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

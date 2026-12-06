@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-banca-intesa-ad-beograd-i-banke-postan",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Banca Intesa AD Beograd i Banke Poštanska Štedionica akcionarsko društvo Beograd za izmirivanje obaveza Javnog preduzeća \"Srbijagas\" Novi Sad, po osnovu Ugovora o kreditu radi izgradnje razvodnog gasovoda Leskovac–Vranje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/27e572da-5e0b-48e2-b07f-79a408d2c848",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/27e572da-5e0b-48e2-b07f-79a408d2c848?lawActId=438292",
+    "pis_guid": "27e572da-5e0b-48e2-b07f-79a408d2c848",
+    "pis_id": 438292,
+    "verzija_guid": "12eb1128-1b82-40a0-a7b3-05ee8c147683",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/18",
+    "glasnici_u_pis": [
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a0acfd59b1550be3bd0947593097636a0f83b689f924d7862bdd41dd472707f6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

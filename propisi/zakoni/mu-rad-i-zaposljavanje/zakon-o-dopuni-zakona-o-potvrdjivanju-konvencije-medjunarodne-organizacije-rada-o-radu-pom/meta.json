@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-dopuni-zakona-o-potvrdjivanju-konvencije-medjunarodne-organizacije-rada-o-radu-pom",
+  "naziv": "Zakon o dopuni Zakona o potvrđivanju Konvencije Međunarodne organizacije rada o radu pomoraca, 2006",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "2. Akti Međunarodne organizacije rada (MOR)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/027eee9f-5bf7-446c-bc9b-ddb0ac8baf06",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/027eee9f-5bf7-446c-bc9b-ddb0ac8baf06?lawActId=410521",
+    "pis_guid": "027eee9f-5bf7-446c-bc9b-ddb0ac8baf06",
+    "pis_id": 410521,
+    "verzija_guid": "BB050AAE-F7DE-4F2F-A5E0-AA6B243A5197",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/1/10",
+    "glasnici_u_pis": [
+      "1/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b51dd704cb006c5dbfe140b08e017a8c10913440c5ffe9e8284dbdce99c4fcaa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

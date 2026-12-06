@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-banca-intesa-ad-beograd-za-potrebe-finansiranja-p-2023",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod Banca Intesa AD Beograd za potrebe finansiranja projekta izgradnja saobraćajnice Ruma–Šabac–Loznica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7a9b53bd-f3e1-45db-9c3d-62b59410a2e1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7a9b53bd-f3e1-45db-9c3d-62b59410a2e1?lawActId=435792",
+    "pis_guid": "7a9b53bd-f3e1-45db-9c3d-62b59410a2e1",
+    "pis_id": 435792,
+    "verzija_guid": "0176CA5D-DD7D-4EC0-986E-D7CDF3255EBB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/62/13",
+    "glasnici_u_pis": [
+      "62/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "086641de397366392799c73811087a7ba01db24f1da237109ea2dee891582aa8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

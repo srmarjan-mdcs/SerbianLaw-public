@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-amandmana-na-cl-1-i-18-sporazuma-o-osnivanju-evropske-banke-za-obnov",
+  "naziv": "Zakon o potvrđivanju amandmana na čl. 1. i 18. Sporazuma o osnivanju Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8ee326dc-1eb7-4195-b32b-6bd3594d0e5e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8ee326dc-1eb7-4195-b32b-6bd3594d0e5e?lawActId=409646",
+    "pis_guid": "8ee326dc-1eb7-4195-b32b-6bd3594d0e5e",
+    "pis_id": 409646,
+    "verzija_guid": "194A7ECD-0ED6-4D17-863C-46689681C0A6",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/1/13",
+    "glasnici_u_pis": [
+      "1/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9af790fad2333595a4580c949fb0a5ab4e199987e9cc86a8623f1ba47203a550",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2012].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

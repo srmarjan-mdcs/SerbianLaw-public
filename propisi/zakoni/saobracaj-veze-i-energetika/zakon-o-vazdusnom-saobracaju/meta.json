@@ -1,0 +1,111 @@
+{
+  "id": "zakon-o-vazdusnom-saobracaju",
+  "naziv": "Zakon o vazdušnom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-12"
+    },
+    {
+      "broj": "57/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-08-01"
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "45/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-05-22"
+    },
+    {
+      "broj": "66/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-08-04"
+    },
+    {
+      "broj": "83/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-29"
+    },
+    {
+      "broj": "9/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-04"
+    },
+    {
+      "broj": "62/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-27"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    },
+    {
+      "broj": "63/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/09640a63-d3e2-4e91-b445-b1307757c5f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/09640a63-d3e2-4e91-b445-b1307757c5f8?lawActId=440357",
+    "pis_guid": "09640a63-d3e2-4e91-b445-b1307757c5f8",
+    "pis_id": 440357,
+    "verzija_guid": "ea6b9f78-99e0-48bd-a2f1-faf9c1ebddba",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/73/4",
+    "glasnici_u_pis": [
+      "73/2010",
+      "57/2011",
+      "93/2012",
+      "45/2015",
+      "66/2015",
+      "83/2018",
+      "9/2020",
+      "62/2023",
+      "19/2025",
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4e54c67fb2d83e0133d0833cc8390138799e1fca07c0192be24179df0fa00988",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

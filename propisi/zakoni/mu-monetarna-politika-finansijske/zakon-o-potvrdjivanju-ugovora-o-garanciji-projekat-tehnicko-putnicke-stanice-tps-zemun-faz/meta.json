@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-garanciji-projekat-tehnicko-putnicke-stanice-tps-zemun-faz",
+  "naziv": "Zakon o potvrđivanju Ugovora o garanciji (Projekat tehničko-putničke stanice (TPS) Zemun – faza 2) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/77e37a35-d0b4-4e23-9ebf-c535a55c74e8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/77e37a35-d0b4-4e23-9ebf-c535a55c74e8?lawActId=427348",
+    "pis_guid": "77e37a35-d0b4-4e23-9ebf-c535a55c74e8",
+    "pis_id": 427348,
+    "verzija_guid": "0CF80E88-38BA-42C5-8056-A64B41BCEB2D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/15/1",
+    "glasnici_u_pis": [
+      "15/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7752a48aff85a7a9e7ca4443e5164d40898f519d669a7e08efb91bc97ccb54f2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

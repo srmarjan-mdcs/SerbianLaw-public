@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-upotrebi-vojske-srbije-i-drugih-snaga-odbrane-u-multinacionalinim-operacijama-van",
+  "naziv": "Zakon o upotrebi Vojske Srbije i drugih snaga odbrane u multinacionalinim operacijama van granica Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-10-28"
+    },
+    {
+      "broj": "36/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7b220007-3264-4b77-b876-d7b4cbd8a721",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7b220007-3264-4b77-b876-d7b4cbd8a721?lawActId=425858",
+    "pis_guid": "7b220007-3264-4b77-b876-d7b4cbd8a721",
+    "pis_id": 425858,
+    "verzija_guid": "66626447-7C20-4243-BEAB-E01B8BD5DC80",
+    "eli": null,
+    "glasnici_u_pis": [
+      "88/2009",
+      "36/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bfba456ca3edf50d5a4ddb63fcaeaa62f688dff7c365f8c1722248c4099c1f4d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

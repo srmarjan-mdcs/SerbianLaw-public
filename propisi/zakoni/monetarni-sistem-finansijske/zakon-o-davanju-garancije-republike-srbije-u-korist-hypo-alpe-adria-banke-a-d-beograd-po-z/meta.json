@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-hypo-alpe-adria-banke-a-d-beograd-po-z",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Hypo Alpe – Adria – Banke a.d. Beograd po zaduženju opština Kosovska Mitrovica, Zvečan i Zubin Potok",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56321160-2213-4642-9812-28dcb650aa6f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56321160-2213-4642-9812-28dcb650aa6f?lawActId=422946",
+    "pis_guid": "56321160-2213-4642-9812-28dcb650aa6f",
+    "pis_id": 422946,
+    "verzija_guid": "F681E259-D3C9-4635-8CF2-2295F8657817",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/24/8",
+    "glasnici_u_pis": [
+      "24/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "137f712efe9182839b680cb55286055029da5652d95b63eb249db7e5a73e9566",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

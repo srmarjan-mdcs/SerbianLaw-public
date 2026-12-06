@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-evropske-organizacije-za-nuklea",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Evropske organizacije za nuklearna istraživanja (CERN) u vezi sa davanjem statusa pridruženog članstva kao etape koja prethodi članstvu u CERN-u",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.4 Akti objavljeni u periodu od 2005. do 2014."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e9a1d5f1-4c9c-4085-9b59-6f32a9611000",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e9a1d5f1-4c9c-4085-9b59-6f32a9611000?lawActId=414586",
+    "pis_guid": "e9a1d5f1-4c9c-4085-9b59-6f32a9611000",
+    "pis_id": 414586,
+    "verzija_guid": "4B3905FD-9DAC-431F-A9F1-DB90B3DA201B",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/1/10",
+    "glasnici_u_pis": [
+      "1/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cc17f9ccf9ecda9a324e75cd86dfcda84734164851c7c110cb0e315fa981f7ea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2012].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

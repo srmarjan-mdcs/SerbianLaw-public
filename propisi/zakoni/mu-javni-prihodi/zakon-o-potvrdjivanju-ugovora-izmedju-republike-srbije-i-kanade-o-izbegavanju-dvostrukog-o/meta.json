@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-republike-srbije-i-kanade-o-izbegavanju-dvostrukog-o",
+  "naziv": "Zakon o potvrđivanju Ugovora između Republike Srbije i Kanade o izbegavanju dvostrukog oporezivanja u odnosu na poreze na dohodak i na imovinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/018f74ce-6254-413a-8ba7-66152175b98c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/018f74ce-6254-413a-8ba7-66152175b98c?lawActId=409493",
+    "pis_guid": "018f74ce-6254-413a-8ba7-66152175b98c",
+    "pis_id": 409493,
+    "verzija_guid": "2FD8DF39-B6C7-4C55-9AAE-74CFD46BDDB0",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/6/10",
+    "glasnici_u_pis": [
+      "6/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "34de1cb5e219964ccef63ab52bdf942d4bd77e2c2952f7df9d76ed8d65bbb78e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

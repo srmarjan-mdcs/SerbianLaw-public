@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zastiti-podataka-o-licnosti",
+  "naziv": "Zakon o zaštiti podataka o ličnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/611b2ebf-189d-4421-bf11-b8906ed7ff54",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/611b2ebf-189d-4421-bf11-b8906ed7ff54?lawActId=427034",
+    "pis_guid": "611b2ebf-189d-4421-bf11-b8906ed7ff54",
+    "pis_id": 427034,
+    "verzija_guid": "B88F4E44-43F3-446E-9BC1-AC207C353B3B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/87/13",
+    "glasnici_u_pis": [
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd3e593cf287254972450dde2fa4354b6cdade5a58265758777b2fe657f8a23a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

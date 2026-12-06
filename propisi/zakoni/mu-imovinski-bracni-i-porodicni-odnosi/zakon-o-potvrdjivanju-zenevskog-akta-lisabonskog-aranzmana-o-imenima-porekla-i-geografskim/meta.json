@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-zenevskog-akta-lisabonskog-aranzmana-o-imenima-porekla-i-geografskim",
+  "naziv": "Zakon o potvrđivanju Ženevskog akta Lisabonskog aranžmana o imenima porekla i geografskim oznakama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VI IMOVINSKI, BRAČNI I PORODIČNI ODNOSI, PRAVO INTELEKTUALNE SVOJINE I NASLEĐIVANjE",
+    "3. Prava intelektualne svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/49e6685e-4f3c-4190-a158-9c197036a44b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/49e6685e-4f3c-4190-a158-9c197036a44b?lawActId=440309",
+    "pis_guid": "49e6685e-4f3c-4190-a158-9c197036a44b",
+    "pis_id": 440309,
+    "verzija_guid": "6244db58-afdc-48d0-95a0-c97c96a36c0e",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/5/9",
+    "glasnici_u_pis": [
+      "5/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b54e45a890c5220be7385552fa43a4f191fff13c68df985c7ad0c9f6588a48b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-bugarske-2019",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Bugarske o saradnji u oblasti zaštite od prirodnih i izazvanih katastrofa",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "10. Vanredne situacije, civilna zaštita, elementarne i druge nepogode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eddc4868-0c8e-4f8d-9c0a-f76aac0a9640",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eddc4868-0c8e-4f8d-9c0a-f76aac0a9640?lawActId=429323",
+    "pis_guid": "eddc4868-0c8e-4f8d-9c0a-f76aac0a9640",
+    "pis_id": 429323,
+    "verzija_guid": "A4FCAC61-CB8A-46FC-B495-4D68D77033AC",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/13/5",
+    "glasnici_u_pis": [
+      "13/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "184f75101eae47c2bc1c5e5bea0844c2e85b560a628b63a7607b99307f0f421b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

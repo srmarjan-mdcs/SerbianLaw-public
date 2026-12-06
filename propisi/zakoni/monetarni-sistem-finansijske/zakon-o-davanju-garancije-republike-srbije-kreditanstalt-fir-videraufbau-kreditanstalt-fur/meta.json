@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-kreditanstalt-fir-videraufbau-kreditanstalt-fur",
+  "naziv": "Zakon o davanju garancije Republike Srbije Kreditanštalt fir Videraufbau (Kreditanstalt fur wiederaufbau) za zaduženje Javnog preduzeća „Elektroprivreda Srbije”",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-02-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f6b87307-5003-4f9f-9d6a-1f62d80182ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f6b87307-5003-4f9f-9d6a-1f62d80182ab?lawActId=422994",
+    "pis_guid": "f6b87307-5003-4f9f-9d6a-1f62d80182ab",
+    "pis_id": 422994,
+    "verzija_guid": "CB71934A-0E64-4FD6-9975-742C4E34C12F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2002/8/1",
+    "glasnici_u_pis": [
+      "8/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c40ea2799d5f4098eec67b8ec027ef210d988a04aa9ded5ed7591e376f01ad2a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

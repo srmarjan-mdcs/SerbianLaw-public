@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-preuzimanju-obaveza-zdravstvenih-ustanova-prema-veledrogerijama-po-osnovu-nabavke",
+  "naziv": "Zakon o preuzimanju obaveza zdravstvenih ustanova prema veledrogerijama po osnovu nabavke lekova i medicinskog materijala i pretvaranju tih obaveza u javni dug Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-17"
+    },
+    {
+      "broj": "62/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-07-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/55eafa77-457b-4965-b7ae-c3da699ab92f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/55eafa77-457b-4965-b7ae-c3da699ab92f?lawActId=419960",
+    "pis_guid": "55eafa77-457b-4965-b7ae-c3da699ab92f",
+    "pis_id": 419960,
+    "verzija_guid": "3D747BA3-FCF9-4DF5-829B-850586A08F31",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/119/12",
+    "glasnici_u_pis": [
+      "119/2012",
+      "62/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2b57ee790f23a7557c5a4b2bf227126a5b9f27aff22f784fb2cae26993626590",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

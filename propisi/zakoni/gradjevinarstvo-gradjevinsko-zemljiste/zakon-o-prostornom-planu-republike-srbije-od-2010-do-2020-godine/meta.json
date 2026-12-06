@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prostornom-planu-republike-srbije-od-2010-do-2020-godine",
+  "naziv": "Zakon o Prostornom planu Republike Srbije od 2010. do 2020. godine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-11-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da3cc798-8c68-449b-b7f2-b3d7d05354ba",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da3cc798-8c68-449b-b7f2-b3d7d05354ba?lawActId=426902",
+    "pis_guid": "da3cc798-8c68-449b-b7f2-b3d7d05354ba",
+    "pis_id": 426902,
+    "verzija_guid": "958AFEEB-C3F2-4EDA-844D-4B05000D2BFD",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/88/2",
+    "glasnici_u_pis": [
+      "88/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4d8d9be1fb69e4cb69bab8017fee82e5d87de390fdd244432aa378bc16c5b933",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

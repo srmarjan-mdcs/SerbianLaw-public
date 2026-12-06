@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-saveta-ministara-bosne-i-7-2021",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Saveta ministara Bosne i Hercegovine o održavanju i rekonstrukciji putnih međudržavnih mostova između Republike Srbije i Bosne i Hercegovine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e82d6341-51d0-4dd1-a4b8-f739dc21b081",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e82d6341-51d0-4dd1-a4b8-f739dc21b081?lawActId=432017",
+    "pis_guid": "e82d6341-51d0-4dd1-a4b8-f739dc21b081",
+    "pis_id": 432017,
+    "verzija_guid": "B9CCFA8F-03D3-40EF-931D-AAB563D842D1",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/7/1",
+    "glasnici_u_pis": [
+      "7/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b2b7b66fa8e124e4e85e252be0c72646e1834bc1d14057149016556aaffc8d3f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

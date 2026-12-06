@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-izmeni-sporazuma-o-operativnoj-i-strateskoj-saradnji-izm",
+  "naziv": "Zakon o potvrđivanju Sporazuma o izmeni Sporazuma o operativnoj i strateškoj saradnji između Republike Srbije i Evropske policijske kancelarije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f4a88fc8-6956-4430-8039-59f778138e9b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f4a88fc8-6956-4430-8039-59f778138e9b?lawActId=429316",
+    "pis_guid": "f4a88fc8-6956-4430-8039-59f778138e9b",
+    "pis_id": 429316,
+    "verzija_guid": "0FDF8E18-4E53-4E26-83C8-412103ED75E5",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/13/1",
+    "glasnici_u_pis": [
+      "13/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "852355bed48cc4eea7a3e3433bcaabee225357ef12488823623b14a1647d1c0b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

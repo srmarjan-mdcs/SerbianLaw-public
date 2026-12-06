@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-dopuni-zakona-o-ratifikaciji-opcionog-protokola-uz-konvenciju-protiv-torture-i-dru",
+  "naziv": "Zakon o dopuni Zakona o ratifikaciji Opcionog protokola uz Konvenciju protiv torture i drugih surovih, neljudskih ili ponižavajućih kazni i postupaka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "1. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina",
+    "1.2 Dostojanstvo, nepovredivost fizičkog i psihičkog integriteta"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2350a96d-72c7-4d9a-906f-62fe0bb20441",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2350a96d-72c7-4d9a-906f-62fe0bb20441?lawActId=408428",
+    "pis_guid": "2350a96d-72c7-4d9a-906f-62fe0bb20441",
+    "pis_id": 408428,
+    "verzija_guid": "85D89B0F-C5B8-4E9A-A69A-CCBB5CEAEEC6",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/7/1",
+    "glasnici_u_pis": [
+      "7/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e0ec4c93520399c10a361fe66c235a709ca7857ab571a7def5dc8bb0915d3878",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

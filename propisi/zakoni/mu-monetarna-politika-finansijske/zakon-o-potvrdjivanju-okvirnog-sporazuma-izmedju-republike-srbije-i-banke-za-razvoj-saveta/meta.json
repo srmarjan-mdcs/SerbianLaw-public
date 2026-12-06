@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-sporazuma-izmedju-republike-srbije-i-banke-za-razvoj-saveta",
+  "naziv": "Zakon o potvrđivanju Okvirnog sporazuma između Republike Srbije i Banke za razvoj Saveta Evrope o finansiranju projekta ,,Obrazovanje za socijalnu inkluziju”",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e47abbdf-62af-4c25-b642-62804dc2e0c9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e47abbdf-62af-4c25-b642-62804dc2e0c9?lawActId=409754",
+    "pis_guid": "e47abbdf-62af-4c25-b642-62804dc2e0c9",
+    "pis_id": 409754,
+    "verzija_guid": "03E57473-C4BA-4E36-8583-DFEEAC9E8948",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/1/11",
+    "glasnici_u_pis": [
+      "1/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ed49b6ea4db794238560d727136b1c682c267a24f815273154a719d69506c08c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2012].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

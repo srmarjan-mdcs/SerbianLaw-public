@@ -1,0 +1,91 @@
+{
+  "id": "zakon-o-hemikalijama",
+  "naziv": "Zakon o hemikalijama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "88/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "92/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "25/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ae790f8a-79a9-4575-9158-9b97a6debe8e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ae790f8a-79a9-4575-9158-9b97a6debe8e?lawActId=420422",
+    "pis_guid": "ae790f8a-79a9-4575-9158-9b97a6debe8e",
+    "pis_id": 420422,
+    "verzija_guid": "F9EA63D1-C516-42CE-9BB6-4A3C59C6A642",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/5",
+    "glasnici_u_pis": [
+      "36/2009",
+      "88/2010",
+      "92/2011",
+      "93/2012",
+      "25/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2cdd32ffe42c0a639ca766662abe4d7d80a65b9cf3a36c27129e1d5cbf96970a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[36/2009].datum_objave",
+      "sluzbeni_glasnik[88/2010].datum_objave",
+      "sluzbeni_glasnik[92/2011].datum_objave",
+      "sluzbeni_glasnik[93/2012].datum_objave",
+      "sluzbeni_glasnik[25/2015].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 60 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

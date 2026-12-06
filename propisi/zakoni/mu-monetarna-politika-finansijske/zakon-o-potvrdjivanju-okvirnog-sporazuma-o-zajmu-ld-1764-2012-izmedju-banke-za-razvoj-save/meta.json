@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-sporazuma-o-zajmu-ld-1764-2012-izmedju-banke-za-razvoj-save",
+  "naziv": "Zakon o potvrđivanju Okvirnog sporazuma o zajmu LD 1764 (2012) između Banke za razvoj Saveta Evrope i Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/384770b1-b350-4764-91ce-68ba04992e60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/384770b1-b350-4764-91ce-68ba04992e60?lawActId=409724",
+    "pis_guid": "384770b1-b350-4764-91ce-68ba04992e60",
+    "pis_id": 409724,
+    "verzija_guid": "53864954-2617-49E3-9D60-07CAF126BE78",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/18/1",
+    "glasnici_u_pis": [
+      "18/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b4c82372f5c6f380e4805e189769d780c3340b28e9c8f644232fb10a7ef7fbd0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[18/2015].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 13/2015; registar: 18/2015"
+    }
+  ]
+}

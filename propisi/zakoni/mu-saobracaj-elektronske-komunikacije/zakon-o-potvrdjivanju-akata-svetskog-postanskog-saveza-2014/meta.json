@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-akata-svetskog-postanskog-saveza-2014",
+  "naziv": "Zakon o potvrđivanju akata Svetskog poštanskog saveza",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "5. Elektronske komunikacije i poštanski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-09-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9f2c4dc7-ce76-4ca1-a1f5-d36e17a9fa6d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9f2c4dc7-ce76-4ca1-a1f5-d36e17a9fa6d?lawActId=414383",
+    "pis_guid": "9f2c4dc7-ce76-4ca1-a1f5-d36e17a9fa6d",
+    "pis_id": 414383,
+    "verzija_guid": "ABC8650D-7488-4209-A0B6-03A796BABF37",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/10/8",
+    "glasnici_u_pis": [
+      "10/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5496c72212367209db5aaff6ff583b1de13a897af1b9ebc40a652f901b08aea8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

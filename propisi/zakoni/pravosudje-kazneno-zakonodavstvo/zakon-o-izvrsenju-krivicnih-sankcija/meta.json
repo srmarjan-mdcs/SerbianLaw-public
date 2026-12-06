@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-izvrsenju-krivicnih-sankcija",
+  "naziv": "Zakon o izvršenju krivičnih sankcija",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "9. Izvršenje krivičnih sankcija i alternativnih sankcija i mera"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-05-23"
+    },
+    {
+      "broj": "35/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/427954d8-d642-4ad2-a556-6f43632715e4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/427954d8-d642-4ad2-a556-6f43632715e4?lawActId=428396",
+    "pis_guid": "427954d8-d642-4ad2-a556-6f43632715e4",
+    "pis_id": 428396,
+    "verzija_guid": "4A957421-AD63-46E8-873A-C12611FC129E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/55/2",
+    "glasnici_u_pis": [
+      "55/2014",
+      "35/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b4eff132352a98abe66f3dc91c99ab9901fcf7fa56bedf18fc6ea22e54f3748e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

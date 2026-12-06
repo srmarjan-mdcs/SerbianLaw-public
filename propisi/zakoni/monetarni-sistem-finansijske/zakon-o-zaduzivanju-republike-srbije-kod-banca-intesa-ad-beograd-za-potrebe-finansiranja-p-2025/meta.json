@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-banca-intesa-ad-beograd-za-potrebe-finansiranja-p-2025",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod Banca Intesa AD Beograd za potrebe finansiranja Projekta Ruma–Šabac–Loznica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/49a017dd-39d9-4cfa-a1e5-1eccab9e9ecc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/49a017dd-39d9-4cfa-a1e5-1eccab9e9ecc?lawActId=438286",
+    "pis_guid": "49a017dd-39d9-4cfa-a1e5-1eccab9e9ecc",
+    "pis_id": 438286,
+    "verzija_guid": "c416ea27-a433-4a58-9008-8c80e913a502",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/9",
+    "glasnici_u_pis": [
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0e952bafcc0e58cd5fece1a569a2ba7e5d0b7644845a19fcfd6215e7f4018baa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

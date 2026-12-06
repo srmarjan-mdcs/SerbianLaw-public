@@ -1,0 +1,61 @@
+{
+  "id": "zakon-o-javnom-dugu-republike-srbije-po-osnovu-preuzimanja-obaveza-republickog-fonda-za-pe",
+  "naziv": "Zakon o javnom dugu Republike Srbije po osnovu preuzimanja obaveza Republičkog fonda za penzijsko i invalidsko osiguranje zaposlenih nastalih po osnovu neisplaćenih penzija i novčanih naknada",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-06"
+    },
+    {
+      "broj": "115/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ef4473de-fe20-421d-821c-3ed2ecaa9f4a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ef4473de-fe20-421d-821c-3ed2ecaa9f4a?lawActId=426741",
+    "pis_guid": "ef4473de-fe20-421d-821c-3ed2ecaa9f4a",
+    "pis_id": 426741,
+    "verzija_guid": "0E5D508C-0094-4F62-9C9E-6C353B9739DC",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/85/4",
+    "glasnici_u_pis": [
+      "85/2005",
+      "115/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c47e69fa100da0bbb6c077c9075772e75e592d856715a1d072cc21d0c159f50d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 6 brojeva članova: 4, 6, 7, 9, 10, 11"
+    }
+  ]
+}

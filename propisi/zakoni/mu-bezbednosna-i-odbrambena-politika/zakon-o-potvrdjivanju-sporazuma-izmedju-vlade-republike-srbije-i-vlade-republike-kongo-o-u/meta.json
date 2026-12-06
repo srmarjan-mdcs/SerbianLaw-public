@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-kongo-o-u",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Kongo o uzajamnom ukidanju viza za nosioce diplomatskih, službenih i servisnih pasoša",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "7. Putne isprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8ebde42a-321b-4ce8-a783-1801be92bb01",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8ebde42a-321b-4ce8-a783-1801be92bb01?lawActId=438758",
+    "pis_guid": "8ebde42a-321b-4ce8-a783-1801be92bb01",
+    "pis_id": 438758,
+    "verzija_guid": "eecd457e-bb0e-4df2-b458-4082cd705fbd",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/5/9",
+    "glasnici_u_pis": [
+      "5/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aac36518bbf82c8f59ebb9d1f056c23675656ff2695468f20dff0ac2392f0a98",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

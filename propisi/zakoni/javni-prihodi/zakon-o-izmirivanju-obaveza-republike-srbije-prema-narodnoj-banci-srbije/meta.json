@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-izmirivanju-obaveza-republike-srbije-prema-narodnoj-banci-srbije",
+  "naziv": "Zakon o izmirivanju obaveza Republike Srbije prema Narodnoj banci Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "135/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "135/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0e4dc665-523a-4155-8354-bf1a1f37e864",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0e4dc665-523a-4155-8354-bf1a1f37e864?lawActId=419967",
+    "pis_guid": "0e4dc665-523a-4155-8354-bf1a1f37e864",
+    "pis_id": 419967,
+    "verzija_guid": "F7C1DA67-3C6C-4634-B09B-C090897B9294",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/135/14",
+    "glasnici_u_pis": [
+      "135/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "da64fe526a11a0eda460e2c831b5a1e169873f0ffd03a2558a73d7d82d71a789",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

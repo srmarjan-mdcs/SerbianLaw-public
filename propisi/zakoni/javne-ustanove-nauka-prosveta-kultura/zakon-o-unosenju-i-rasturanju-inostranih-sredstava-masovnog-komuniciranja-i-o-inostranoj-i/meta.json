@@ -1,0 +1,104 @@
+{
+  "id": "zakon-o-unosenju-i-rasturanju-inostranih-sredstava-masovnog-komuniciranja-i-o-inostranoj-i",
+  "naziv": "Zakon o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostranoj informativnoj delatnosti u Jugoslaviji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "39/1974",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1974-08-02"
+    },
+    {
+      "broj": "74/1987",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1987-11-14"
+    },
+    {
+      "broj": "16/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-04-07"
+    },
+    {
+      "broj": "31/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-06-18"
+    },
+    {
+      "broj": "41/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-23"
+    },
+    {
+      "broj": "50/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-26"
+    },
+    {
+      "broj": "24/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-03-18"
+    },
+    {
+      "broj": "28/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-06-21"
+    },
+    {
+      "broj": "43/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-04-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/247198c7-4057-431c-9cd7-414f79914ad0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/247198c7-4057-431c-9cd7-414f79914ad0?lawActId=400761",
+    "pis_guid": "247198c7-4057-431c-9cd7-414f79914ad0",
+    "pis_id": 400761,
+    "verzija_guid": "AB209C7A-C96D-4291-90DC-F6174957ACA2",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1974/39/5",
+    "glasnici_u_pis": [
+      "39/1974",
+      "74/1987",
+      "16/1993",
+      "31/1993",
+      "41/1993",
+      "50/1993",
+      "24/1994",
+      "28/1996",
+      "43/2003"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b0bd2b80657e30d274736fcc0f97781d5cfc437100e5d1d65c5e84e3fbe63212",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

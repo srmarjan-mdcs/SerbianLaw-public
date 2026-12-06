@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-budzetu-republike-srbije-za-2018-godinu",
+  "naziv": "Zakon o budžetu Republike Srbije za 2018. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ded96d6f-19d2-471c-b66b-a4fa7545e190",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ded96d6f-19d2-471c-b66b-a4fa7545e190?lawActId=424495",
+    "pis_guid": "ded96d6f-19d2-471c-b66b-a4fa7545e190",
+    "pis_id": 424495,
+    "verzija_guid": "4E9ED7F9-8763-43BE-852E-5DD0DCD67563",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2017/113/3",
+    "glasnici_u_pis": [
+      "113/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f0b6d94944ddd3a3ad1fc19e5021987fcb93140494ba370122a84f39d6f38e3e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

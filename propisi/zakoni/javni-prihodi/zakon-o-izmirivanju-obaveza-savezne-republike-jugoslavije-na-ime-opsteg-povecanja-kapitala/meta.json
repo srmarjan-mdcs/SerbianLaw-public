@@ -1,0 +1,63 @@
+{
+  "id": "zakon-o-izmirivanju-obaveza-savezne-republike-jugoslavije-na-ime-opsteg-povecanja-kapitala",
+  "naziv": "Zakon o izmirivanju obaveza Savezne Republike Jugoslavije na ime opšteg povećanja kapitala Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "3/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-01-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/edee2703-1791-47ea-b96e-c65cbb851967",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/edee2703-1791-47ea-b96e-c65cbb851967?lawActId=419213",
+    "pis_guid": "edee2703-1791-47ea-b96e-c65cbb851967",
+    "pis_id": 419213,
+    "verzija_guid": "19C75BDB-B119-4649-8D82-5BA0A6754BCA",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2000/73/8",
+    "glasnici_u_pis": [
+      "73/2000",
+      "3/2001"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8fe44c410dfd0f2a08115929926259ded6202d14a9b2bdf819f0b7116fca8835",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[73/2000].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 3/2001; registar: 73/2000, 3/2001"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-unapredjenja-zemljisne-administracije-u-s",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat unapređenja zemljišne administracije u Srbiji) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3b9bc2ee-b666-46ec-a4e3-d80d87e8538f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3b9bc2ee-b666-46ec-a4e3-d80d87e8538f?lawActId=409726",
+    "pis_guid": "3b9bc2ee-b666-46ec-a4e3-d80d87e8538f",
+    "pis_id": 409726,
+    "verzija_guid": "33BEB451-8216-4F64-92C1-01D2060391D6",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/13/3",
+    "glasnici_u_pis": [
+      "13/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f04095f0c3697eebfdb7f86dd5fd6864a113e6ad3613916f0e664010f018386b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

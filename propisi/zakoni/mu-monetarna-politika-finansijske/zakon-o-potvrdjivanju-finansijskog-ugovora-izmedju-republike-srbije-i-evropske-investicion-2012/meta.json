@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-izmedju-republike-srbije-i-evropske-investicion-2012",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora između Republike Srbije i Evropske investicione banke i Narodne banke Srbije „Apeks zajam za mala i srednja preduzeća i preduzeća srednje tržišne kapitalizacije II/C”",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1c7cb084-68fc-4019-bfa8-ab801d739a42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1c7cb084-68fc-4019-bfa8-ab801d739a42?lawActId=409758",
+    "pis_guid": "1c7cb084-68fc-4019-bfa8-ab801d739a42",
+    "pis_id": 409758,
+    "verzija_guid": "DF9F65DA-5569-46E0-AC2B-CE89B15601B4",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/1/6",
+    "glasnici_u_pis": [
+      "1/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2d5652a8f03a5422d245a632149d2ac225228be041cf42d8bf0639f6583a47fb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2012].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

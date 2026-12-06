@@ -1,0 +1,114 @@
+{
+  "id": "zakon-o-visokom-obrazovanju",
+  "naziv": "Zakon o visokom obrazovanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-09-29"
+    },
+    {
+      "broj": "27/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-06"
+    },
+    {
+      "broj": "73/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-09-29"
+    },
+    {
+      "broj": "67/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-09-20"
+    },
+    {
+      "broj": "6/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-24"
+    },
+    {
+      "broj": "11/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-02-12"
+    },
+    {
+      "broj": "67/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-02"
+    },
+    {
+      "broj": "76/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-07"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/32b4430f-f103-4e2a-9ab4-6c5749d04549",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/32b4430f-f103-4e2a-9ab4-6c5749d04549?lawActId=438309",
+    "pis_guid": "32b4430f-f103-4e2a-9ab4-6c5749d04549",
+    "pis_id": 438309,
+    "verzija_guid": "e631a875-3585-4300-a505-f0b103487ed4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2017/88/2",
+    "glasnici_u_pis": [
+      "88/2017",
+      "27/2018",
+      "73/2018",
+      "67/2019",
+      "6/2020",
+      "11/2021",
+      "67/2021",
+      "76/2023",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "29e6cd4126036dfdf09f487be1b481d5644535b81beb0238530ce4b2b5480e22",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 8 brojeva članova: 114, 115, 116, 117, 119, 120, 121, 122"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 88/2017, 27/2018, 73/2018, 67/2019, 6/2020, 11/2021, 67/2021, 67/2021, 76/2023, 19/2025; registar: 88/2017, 27/2018, 73/2018, 67/2019, 6/2020, 11/2021, 67/2021, 76/2023, 19/2025"
+    }
+  ]
+}

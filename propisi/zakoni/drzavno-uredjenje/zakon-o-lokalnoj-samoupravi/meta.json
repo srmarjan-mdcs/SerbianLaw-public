@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-lokalnoj-samoupravi",
+  "naziv": "Zakon o lokalnoj samoupravi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "17. Teritorijalna organizacija i lokalna samouprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-12-29"
+    },
+    {
+      "broj": "83/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-08-05"
+    },
+    {
+      "broj": "101/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-16"
+    },
+    {
+      "broj": "47/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-20"
+    },
+    {
+      "broj": "111/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2e5d965c-289e-4c70-af35-79af41aaf916",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2e5d965c-289e-4c70-af35-79af41aaf916?lawActId=433058",
+    "pis_guid": "2e5d965c-289e-4c70-af35-79af41aaf916",
+    "pis_id": 433058,
+    "verzija_guid": "E4CD0754-43DF-4241-AD77-EA488B8CD03D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/129/2",
+    "glasnici_u_pis": [
+      "129/2007",
+      "83/2014",
+      "101/2016",
+      "47/2018",
+      "111/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ddb88e5434c7347bf9bbd86e7293649f4d606be48278ea122938f17b9338bc69",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

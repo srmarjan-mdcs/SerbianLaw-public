@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-u-borbi-protiv-organizovanog-kriminala-medjunar",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji u borbi protiv organizovanog kriminala, međunarodne ilegalne trgovine drogama i međunarodnog terorizma između Vlade Republike Srbije i Saveta ministara Republike Albanije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "4. Krivična dela"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7816084a-4db4-4257-85f1-6f09edab8360",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7816084a-4db4-4257-85f1-6f09edab8360?lawActId=409299",
+    "pis_guid": "7816084a-4db4-4257-85f1-6f09edab8360",
+    "pis_id": 409299,
+    "verzija_guid": "81CBC0DE-9E76-48BA-B400-CAF0D12E0060",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/11/6",
+    "glasnici_u_pis": [
+      "11/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d48c0ee9d371651915190096fedd4dfcb2a5412ff4727380551220542e671971",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

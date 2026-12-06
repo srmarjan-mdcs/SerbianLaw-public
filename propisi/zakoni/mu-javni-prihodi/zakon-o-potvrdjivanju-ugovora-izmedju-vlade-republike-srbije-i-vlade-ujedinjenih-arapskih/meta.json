@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-vlade-republike-srbije-i-vlade-ujedinjenih-arapskih",
+  "naziv": "Zakon o potvrđivanju Ugovora između Vlade Republike Srbije i Vlade Ujedinjenih Arapskih Emirata o izbegavanju dvostrukog oporezivanja u odnosu na poreze na dohodak",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0b0807d0-7403-49c2-ba64-2a8c5bdd9cd7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0b0807d0-7403-49c2-ba64-2a8c5bdd9cd7?lawActId=409491",
+    "pis_guid": "0b0807d0-7403-49c2-ba64-2a8c5bdd9cd7",
+    "pis_id": 409491,
+    "verzija_guid": "A2E3921E-4A31-41F6-BE26-DDF5EA3A97FA",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/3/6",
+    "glasnici_u_pis": [
+      "3/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "03deb0fee729c68721184e2a0d3c5496139b07f018c0627434b699f570aac971",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

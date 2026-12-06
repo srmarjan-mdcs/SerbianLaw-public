@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-nacinu-i-uslovima-priznavanja-prava-i-vracanju-zemljista-koje-je-preslo-u-drustven",
+  "naziv": "Zakon o načinu i uslovima priznavanja prava i vraćanju zemljišta koje je prešlo u društvenu svojinu po osnovu poljoprivrednog zemljišnog fonda i konfiskacijom zbog neizvršenih obaveza iz obaveznog otkupa poljoprivrednih proizvoda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "5. Povraćaj i dodeljivanje zemljišta"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-03-26"
+    },
+    {
+      "broj": "20/1992",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1992-04-10"
+    },
+    {
+      "broj": "42/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-11-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/232a4c1f-1bda-45de-b6ed-b2de62fa9070",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/232a4c1f-1bda-45de-b6ed-b2de62fa9070?lawActId=417740",
+    "pis_guid": "232a4c1f-1bda-45de-b6ed-b2de62fa9070",
+    "pis_id": 417740,
+    "verzija_guid": "DD6C1BA2-7433-4A05-86C6-EDA59B35C61B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1991/18/1",
+    "glasnici_u_pis": [
+      "18/1991",
+      "20/1992",
+      "42/1998"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "26bf412c243aa68c6b4a42df4b67618949597acde432b45d5f547a59cc9bdc64",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

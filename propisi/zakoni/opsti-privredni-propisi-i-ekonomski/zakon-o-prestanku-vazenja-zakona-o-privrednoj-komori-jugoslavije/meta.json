@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-privrednoj-komori-jugoslavije",
+  "naziv": "Zakon o prestanku važenja Zakona o Privrednoj komori Jugoslavije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "5. Privredne komore"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-05-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a59c7cbf-073d-4ac5-93a2-bdab39a34791",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a59c7cbf-073d-4ac5-93a2-bdab39a34791?lawActId=420196",
+    "pis_guid": "a59c7cbf-073d-4ac5-93a2-bdab39a34791",
+    "pis_id": 420196,
+    "verzija_guid": "75288563-D580-4902-B63D-D59A8B87BC83",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2003/55/4",
+    "glasnici_u_pis": [
+      "55/2003"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb8a9d5c7e3f7148e5df359c3127f57b80426a3f3d5b78e8e601f68351061c27",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-evropske-investicione-banke-projekat-za-poboljsan",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Evropske investicione banke (Projekat za poboljšanje stanja škola – Srbija i Crna Gora)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bad9df17-9696-4ac0-91e4-87132d991504",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bad9df17-9696-4ac0-91e4-87132d991504?lawActId=423002",
+    "pis_guid": "bad9df17-9696-4ac0-91e4-87132d991504",
+    "pis_id": 423002,
+    "verzija_guid": "9AE3DBD9-217A-4975-B7EA-CE0219AD30AD",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2005/44/8",
+    "glasnici_u_pis": [
+      "44/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "229914340ece8925b356effcb628f768ec2ad1eaadc81dc48a8f9e9a14de4f4f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

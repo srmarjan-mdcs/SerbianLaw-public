@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-evropske-unije-o-uspostavljanju",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Evropske unije o uspostavljanju okvira za učešće Republike Srbije u operacijama Evropske unije za upravljanje krizama, sa izjavama Republike Srbije i država članica Evropske unije o odricanju od tužbi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bcdf3bbd-2812-45ef-9ed8-09ebb09732f6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bcdf3bbd-2812-45ef-9ed8-09ebb09732f6?lawActId=408892",
+    "pis_guid": "bcdf3bbd-2812-45ef-9ed8-09ebb09732f6",
+    "pis_id": 408892,
+    "verzija_guid": "C020321A-840B-473A-9978-84510CFEE0E9",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/1/18",
+    "glasnici_u_pis": [
+      "1/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8c9cd435edc7c98574caa1d7f9f46f2125abad1eaf82ec8b90117774651a500a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2012].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

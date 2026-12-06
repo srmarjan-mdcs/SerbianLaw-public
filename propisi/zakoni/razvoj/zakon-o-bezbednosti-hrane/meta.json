@@ -1,0 +1,61 @@
+{
+  "id": "zakon-o-bezbednosti-hrane",
+  "naziv": "Zakon o bezbednosti hrane",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "17/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/489cb506-9489-457d-927c-1d620dbeabd8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/489cb506-9489-457d-927c-1d620dbeabd8?lawActId=427999",
+    "pis_guid": "489cb506-9489-457d-927c-1d620dbeabd8",
+    "pis_id": 427999,
+    "verzija_guid": "9E1DB202-918D-4B7E-A476-924B52A23DF8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/5",
+    "glasnici_u_pis": [
+      "41/2009",
+      "17/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b1b8ad3676ede6e436fd194e79a175257c5386eb3d0947006e8ef4a1cac2ba14",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva članova: 75, 76"
+    }
+  ]
+}

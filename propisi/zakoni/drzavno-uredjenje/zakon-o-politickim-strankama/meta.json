@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-politickim-strankama",
+  "naziv": "Zakon o političkim strankama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "14. Udruženja, političke stranke, crkve, verske zajednice i druge organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "61/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c556eb68-15a2-41da-ac99-a19a3e3b9cf2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c556eb68-15a2-41da-ac99-a19a3e3b9cf2?lawActId=374829",
+    "pis_guid": "c556eb68-15a2-41da-ac99-a19a3e3b9cf2",
+    "pis_id": 374829,
+    "verzija_guid": "7FC72210-1A43-45B5-A796-6BDDB8A6F691",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/17",
+    "glasnici_u_pis": [
+      "36/2009",
+      "61/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4f63e418d4ee45bf3585f7592a9c4aec5610b01084ce53896eb2a6d963956e56",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

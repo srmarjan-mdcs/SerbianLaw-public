@@ -1,0 +1,90 @@
+{
+  "id": "zakon-o-primanjima-narodnih-poslanika-u-narodnoj-skupstini-republike-srbije",
+  "naziv": "Zakon o primanjima narodnih poslanika u Narodnoj skupštini Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "4. Zarade, plate, naknade i druga primanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-02-05"
+    },
+    {
+      "broj": "22/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-04-18"
+    },
+    {
+      "broj": "28/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-05-24"
+    },
+    {
+      "broj": "48/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-08-05"
+    },
+    {
+      "broj": "68/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-11-09"
+    },
+    {
+      "broj": "44/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-12-08"
+    },
+    {
+      "broj": "34/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-06-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/25600ff4-b171-4275-a85b-98767c44e989",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/25600ff4-b171-4275-a85b-98767c44e989?lawActId=424531",
+    "pis_guid": "25600ff4-b171-4275-a85b-98767c44e989",
+    "pis_id": 424531,
+    "verzija_guid": "DC7C9F9F-E62D-4D19-99FD-EA1D19480ECE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1991/7/2",
+    "glasnici_u_pis": [
+      "7/1991",
+      "22/1991",
+      "28/1991",
+      "48/1991",
+      "68/1991",
+      "44/1998",
+      "34/2001"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b8cd70e8cd7206cae5e17beeb33e8ed90eb730ceffde74506cdb55361637d278",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

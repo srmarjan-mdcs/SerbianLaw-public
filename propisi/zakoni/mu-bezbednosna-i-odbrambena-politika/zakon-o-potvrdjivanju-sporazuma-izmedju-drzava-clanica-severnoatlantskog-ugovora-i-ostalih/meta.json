@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-drzava-clanica-severnoatlantskog-ugovora-i-ostalih",
+  "naziv": "Zakon o potvrđivanju Sporazuma između država članica Severnoatlantskog ugovora i ostalih država učesnica u Partnerstvu za mir o statusu njihovih snaga, sa Dodatnim protokolom Sporazuma između država članica Severnoatlantskog ugovora i ostalih država učesnica u Partnerstvu za mir o statusu njihovih snaga i Narednim dodatnim protokolom Sporazuma između država članica Severnoatlantskog ugovora i ostalih država učesnica u Partnerstvu za mir o statusu njihovih snaga",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "2. Vojska"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4cfbcb52-02b0-41e0-93c9-c356a4b2f287",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4cfbcb52-02b0-41e0-93c9-c356a4b2f287?lawActId=408929",
+    "pis_guid": "4cfbcb52-02b0-41e0-93c9-c356a4b2f287",
+    "pis_id": 408929,
+    "verzija_guid": "84E65FE4-780F-44E3-9AA5-B5CF70B6CBBC",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/14/2",
+    "glasnici_u_pis": [
+      "14/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d7d03dda8ce2a5a7a8ad39bc510f51f5702f13f7ec28064c63dff833f9adaaa8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[14/2015].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 14/2015"
+    }
+  ]
+}

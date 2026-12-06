@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-popisu-poljoprivrede-2023",
+  "naziv": "Zakon o Popisu poljoprivrede 2023.",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "2. Statistika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/455bb974-d764-4d57-a053-b53edcac569b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/455bb974-d764-4d57-a053-b53edcac569b?lawActId=432585",
+    "pis_guid": "455bb974-d764-4d57-a053-b53edcac569b",
+    "pis_id": 432585,
+    "verzija_guid": "757EB682-EEE9-46C1-94B0-E76EAB114E85",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/76/3",
+    "glasnici_u_pis": [
+      "76/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ef02e90de6b20702261f8a54cbbcc5bdbe8b53b6f17cce8381375e1fc3b3191",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

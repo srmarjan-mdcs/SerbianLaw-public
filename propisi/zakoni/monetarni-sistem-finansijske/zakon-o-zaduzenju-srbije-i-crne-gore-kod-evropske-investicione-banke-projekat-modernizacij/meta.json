@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-evropske-investicione-banke-projekat-modernizacij",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Evropske investicione banke (Projekat modernizacije aerodroma Crne Gore)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bf4d2ea7-e5ec-4349-96d4-75ad0453da40",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bf4d2ea7-e5ec-4349-96d4-75ad0453da40?lawActId=423013",
+    "pis_guid": "bf4d2ea7-e5ec-4349-96d4-75ad0453da40",
+    "pis_id": 423013,
+    "verzija_guid": "1C1A2AA8-977D-4AB7-AB15-469CF8D2A130",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2004/14/1",
+    "glasnici_u_pis": [
+      "14/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1e11570809f64934b400d450eecad2fa80907aadb43175b34846a9224c4eec67",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

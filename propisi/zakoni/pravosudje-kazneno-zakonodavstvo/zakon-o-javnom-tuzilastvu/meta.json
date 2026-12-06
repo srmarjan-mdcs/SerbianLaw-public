@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-javnom-tuzilastvu",
+  "naziv": "Zakon o javnom tužilaštvu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "2. Tužilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-09"
+    },
+    {
+      "broj": "9/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-01-30"
+    },
+    {
+      "broj": "56/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-25"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/071c4ce9-57bd-41f9-b2a2-6713b9a80b8f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/071c4ce9-57bd-41f9-b2a2-6713b9a80b8f?lawActId=440543",
+    "pis_guid": "071c4ce9-57bd-41f9-b2a2-6713b9a80b8f",
+    "pis_id": 440543,
+    "verzija_guid": "6528c94e-95c5-4b2d-a9cf-a55a5041d854",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/10/9",
+    "glasnici_u_pis": [
+      "10/2023",
+      "9/2026",
+      "56/2026",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a48a8b0af5cadd0464274200935a9764ca48396e6cce97db7ca38603ca74fb19",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

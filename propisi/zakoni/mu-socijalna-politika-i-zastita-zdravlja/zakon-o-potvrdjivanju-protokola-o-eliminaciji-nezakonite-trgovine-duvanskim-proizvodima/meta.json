@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-o-eliminaciji-nezakonite-trgovine-duvanskim-proizvodima",
+  "naziv": "Zakon o potvrđivanju Protokola o eliminaciji nezakonite trgovine duvanskim proizvodima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "1. Zdravstvo, socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c279ba5f-4850-4c77-ba15-eb9fd4c75484",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c279ba5f-4850-4c77-ba15-eb9fd4c75484?lawActId=422607",
+    "pis_guid": "c279ba5f-4850-4c77-ba15-eb9fd4c75484",
+    "pis_id": 422607,
+    "verzija_guid": "E270EE4E-A254-4CED-A0E9-21931C4DF8C1",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/2/2",
+    "glasnici_u_pis": [
+      "2/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "16d127af30a33c5291e516bd127c4c536f69a1b94c2fb359cc81ffcf73998c51",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

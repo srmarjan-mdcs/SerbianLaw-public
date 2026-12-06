@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-posredovanju-u-prometu-i-zakupu-nepokretnosti",
+  "naziv": "Zakon o posredovanju u prometu i zakupu nepokretnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "13. Promet nepokretnosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-10-31"
+    },
+    {
+      "broj": "41/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-31"
+    },
+    {
+      "broj": "91/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5a82b255-6ffc-45c8-8b34-e6e7868b4924",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5a82b255-6ffc-45c8-8b34-e6e7868b4924?lawActId=429537",
+    "pis_guid": "5a82b255-6ffc-45c8-8b34-e6e7868b4924",
+    "pis_id": 429537,
+    "verzija_guid": "624CABAA-F8F1-4C9E-9CA7-FE5678543602",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/95/2",
+    "glasnici_u_pis": [
+      "95/2013",
+      "41/2018",
+      "91/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "14406d2c4e8a27fa43d79d0313211b2b9b4b0df2703926855836b736baa9a470",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

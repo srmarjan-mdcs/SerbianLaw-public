@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-izmenama-sporazuma-izmedju-vlade-republike-srbije-i-vlad",
+  "naziv": "Zakon o potvrđivanju Sporazuma o izmenama Sporazuma između Vlade Republike Srbije i Vlade Ruske Federacije o međunarodnom drumskom saobraćaju, zaključenog razmenom nota",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d6a93fe2-7ce3-49f8-88f7-21cf4112e988",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d6a93fe2-7ce3-49f8-88f7-21cf4112e988?lawActId=423142",
+    "pis_guid": "d6a93fe2-7ce3-49f8-88f7-21cf4112e988",
+    "pis_id": 423142,
+    "verzija_guid": "8CEFE810-E469-4013-8BBE-4451FC44A5FE",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/4/6",
+    "glasnici_u_pis": [
+      "4/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "641d5451ca71f21e79a372e45cfd916c349ceed16aafc6a4a61e7fc58641359a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-razvoj-recne-transportne-infrastrukture-u-srbij-2019",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora Razvoj rečne transportne infrastrukture u Srbiji između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8a969807-b61d-4a6f-8185-c68cbb8ed90d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8a969807-b61d-4a6f-8185-c68cbb8ed90d?lawActId=427871",
+    "pis_guid": "8a969807-b61d-4a6f-8185-c68cbb8ed90d",
+    "pis_id": 427871,
+    "verzija_guid": "E5052F01-6F5F-481F-A84F-38F762A6A913",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/2/22",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d353c58c3e3dedb09ea7c6b2f83da4235ed901dc1a2239fe8cdbdea0ef14e43",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

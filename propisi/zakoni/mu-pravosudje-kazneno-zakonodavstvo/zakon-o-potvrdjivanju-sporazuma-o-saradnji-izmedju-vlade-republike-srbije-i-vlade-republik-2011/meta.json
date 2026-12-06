@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-izmedju-vlade-republike-srbije-i-vlade-republik-2011",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji između Vlade Republike Srbije i Vlade Republike Turske u borbi protiv teških krivičnih dela, naročito terorizma i organizovanog kriminala",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "4. Krivična dela"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3b1cafa6-460e-42be-ba8d-4ef4fb46ee0f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3b1cafa6-460e-42be-ba8d-4ef4fb46ee0f?lawActId=409301",
+    "pis_guid": "3b1cafa6-460e-42be-ba8d-4ef4fb46ee0f",
+    "pis_id": 409301,
+    "verzija_guid": "78D8A1A1-9FC9-4D8B-B5F9-3CD6E8802490",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/11/4",
+    "glasnici_u_pis": [
+      "11/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5394640f3d87deb8d124bc621f903ed5dccbe1b3f0c3e85b8b0c6245e845e028",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

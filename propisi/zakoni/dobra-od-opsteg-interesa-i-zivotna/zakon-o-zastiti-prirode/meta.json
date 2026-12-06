@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-zastiti-prirode",
+  "naziv": "Zakon o zaštiti prirode",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "12. Zaštita prirode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "88/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-11-23"
+    },
+    {
+      "broj": "91/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-03"
+    },
+    {
+      "broj": "14/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-22"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "71/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0f804ffa-215a-4fbf-9f9d-620659452306",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0f804ffa-215a-4fbf-9f9d-620659452306?lawActId=432528",
+    "pis_guid": "0f804ffa-215a-4fbf-9f9d-620659452306",
+    "pis_id": 432528,
+    "verzija_guid": "4232D238-31E0-451E-8785-97AF63D7FC1D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/9",
+    "glasnici_u_pis": [
+      "36/2009",
+      "88/2010",
+      "91/2010",
+      "14/2016",
+      "95/2018",
+      "71/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ab0240b9384492589c50644eedb86d36d6183f410cceaa0e7b8035db00593da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "zakon-o-finansiranju-politickih-aktivnosti",
+  "naziv": "Zakon o finansiranju političkih aktivnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "14. Udruženja, političke stranke, crkve, verske zajednice i druge organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-07"
+    },
+    {
+      "broj": "63/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d1cb8bcc-b5b8-4d2a-8f59-b44166082932",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d1cb8bcc-b5b8-4d2a-8f59-b44166082932?lawActId=440359",
+    "pis_guid": "d1cb8bcc-b5b8-4d2a-8f59-b44166082932",
+    "pis_id": 440359,
+    "verzija_guid": "172dd5da-d13d-4e8b-8b5f-f8fb212d8e7a",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2022/14/4",
+    "glasnici_u_pis": [
+      "14/2022",
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "634963a180b6c993e7520e4d7992270845d04a051f28af4e599cc50094729de9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva članova: 44, 49"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-racunanju-vremena",
+  "naziv": "Zakon o računanju vremena",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "6. Računanje vremena"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-05-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8dd08df3-0475-48af-9033-2194851fe3f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8dd08df3-0475-48af-9033-2194851fe3f3?lawActId=291942",
+    "pis_guid": "8dd08df3-0475-48af-9033-2194851fe3f3",
+    "pis_id": 291942,
+    "verzija_guid": "2F9F07A0-ABFE-49B6-BE7A-B3EA3DC389DB",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2006/20/8",
+    "glasnici_u_pis": [
+      "20/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e0bae7af00c4e5484aa596aef7d5aac825ce9cd1babac0df8c40f09cf08525bb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

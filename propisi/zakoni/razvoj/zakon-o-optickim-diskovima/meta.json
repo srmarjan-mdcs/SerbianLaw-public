@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-optickim-diskovima",
+  "naziv": "Zakon o optičkim diskovima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "3. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-07-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bc045bca-4a91-4114-8f5b-bbd735c34077",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bc045bca-4a91-4114-8f5b-bbd735c34077?lawActId=424147",
+    "pis_guid": "bc045bca-4a91-4114-8f5b-bbd735c34077",
+    "pis_id": 424147,
+    "verzija_guid": "A0618F95-B7CD-410D-B7CC-DDE762A29EC9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/52/4",
+    "glasnici_u_pis": [
+      "52/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9780e40a042f1102f9945290c31c8615b6f5516428b8edbe2e97af3014254530",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

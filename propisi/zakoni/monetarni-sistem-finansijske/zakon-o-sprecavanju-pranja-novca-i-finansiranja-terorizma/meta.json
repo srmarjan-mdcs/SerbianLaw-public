@@ -1,0 +1,89 @@
+{
+  "id": "zakon-o-sprecavanju-pranja-novca-i-finansiranja-terorizma",
+  "naziv": "Zakon o sprečavanju pranja novca i finansiranja terorizma",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "5. Sprečavanje pranja novca i finansiranja terorizma i ograničavanje raspolaganja imovinom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "91/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-24"
+    },
+    {
+      "broj": "153/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-21"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8c2573cc-dd4f-41d2-aaf8-724d44607fbb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8c2573cc-dd4f-41d2-aaf8-724d44607fbb?lawActId=438318",
+    "pis_guid": "8c2573cc-dd4f-41d2-aaf8-724d44607fbb",
+    "pis_id": 438318,
+    "verzija_guid": "9fc79268-ef7b-4bf3-b914-2174d958104b",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2017/113/11",
+    "glasnici_u_pis": [
+      "113/2017",
+      "91/2019",
+      "153/2020",
+      "92/2023",
+      "94/2024",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb4c780dcf62af9e6e7dcebc024f49e0f7a0f2c9b9d6bd40c3c61019de8ff569",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 5 brojeva članova: 63, 64, 65, 66, 67"
+    }
+  ]
+}

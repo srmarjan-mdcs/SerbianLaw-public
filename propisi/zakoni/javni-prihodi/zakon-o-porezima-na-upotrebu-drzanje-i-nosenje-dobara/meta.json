@@ -1,0 +1,124 @@
+{
+  "id": "zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara",
+  "naziv": "Zakon o porezima na upotrebu, držanje i nošenje dobara",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-04-20"
+    },
+    {
+      "broj": "80/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-11-26"
+    },
+    {
+      "broj": "43/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-04-20"
+    },
+    {
+      "broj": "31/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-04-30"
+    },
+    {
+      "broj": "101/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-29"
+    },
+    {
+      "broj": "24/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-04-04"
+    },
+    {
+      "broj": "68/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-07-03"
+    },
+    {
+      "broj": "112/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-30"
+    },
+    {
+      "broj": "86/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-06"
+    },
+    {
+      "broj": "118/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-09"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/16e7ec07-f06f-4ca0-9b13-5bb0084bce77",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/16e7ec07-f06f-4ca0-9b13-5bb0084bce77?lawActId=439523",
+    "pis_guid": "16e7ec07-f06f-4ca0-9b13-5bb0084bce77",
+    "pis_id": 439523,
+    "verzija_guid": "e38d4acd-1bfd-4e65-b1ec-7a177188c390",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2001/26/2",
+    "glasnici_u_pis": [
+      "26/2001",
+      "80/2002",
+      "43/2004",
+      "31/2009",
+      "101/2010",
+      "24/2011",
+      "68/2014",
+      "112/2015",
+      "86/2019",
+      "118/2021",
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2749325d64b502bf265004212364fbf89b1478b0806f84e7259f450880bd743c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 6 brojeva članova: 7, 8, 9, 10, 11, 12"
+    }
+  ]
+}

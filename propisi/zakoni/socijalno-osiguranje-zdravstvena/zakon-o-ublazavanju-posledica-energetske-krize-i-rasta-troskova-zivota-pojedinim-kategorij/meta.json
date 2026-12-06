@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-ublazavanju-posledica-energetske-krize-i-rasta-troskova-zivota-pojedinim-kategorij",
+  "naziv": "Zakon o ublažavanju posledica energetske krize i rasta troškova života pojedinim kategorijama stanovništva kroz jednokratnu finansijsku podršku i jednokratnu novčanu naknadu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/41572b02-6b59-4892-988c-acd21433a92c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/41572b02-6b59-4892-988c-acd21433a92c?lawActId=440521",
+    "pis_guid": "41572b02-6b59-4892-988c-acd21433a92c",
+    "pis_id": 440521,
+    "verzija_guid": "b0b1c2bf-21b3-4443-a313-9a5113dfaf91",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/80/2",
+    "glasnici_u_pis": [
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7922dbf995d0ac58cbec0a7d2e0af548b4f926283faded4584f657eee721b878",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

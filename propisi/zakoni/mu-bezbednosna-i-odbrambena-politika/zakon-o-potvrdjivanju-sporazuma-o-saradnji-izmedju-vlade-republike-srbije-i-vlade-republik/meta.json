@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-izmedju-vlade-republike-srbije-i-vlade-republik",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji između Vlade Republike Srbije i Vlade Republike Angole u oblasti bezbednosti i javnog reda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b8ec0d41-a2c4-4414-985b-136f73ef2d43",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b8ec0d41-a2c4-4414-985b-136f73ef2d43?lawActId=435101",
+    "pis_guid": "b8ec0d41-a2c4-4414-985b-136f73ef2d43",
+    "pis_id": 435101,
+    "verzija_guid": "FEBBF2B2-9DD9-47ED-BB95-14304E4724D7",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/1/6",
+    "glasnici_u_pis": [
+      "1/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6483dd9461910109eede197d562baf6e96931a76f7805bbb65316c06d9453aeb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

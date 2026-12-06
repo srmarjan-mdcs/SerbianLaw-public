@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-konvencije-o-osnivanju-medjunarodne-organizacije-za-medijaciju",
+  "naziv": "Zakon o potvrđivanju Konvencije o osnivanju Međunarodne organizacije za medijaciju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "1. Saradnja u oblasti pravosuđa"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e39d22cb-f1de-461a-bba4-d7122da3ef17",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e39d22cb-f1de-461a-bba4-d7122da3ef17?lawActId=440027",
+    "pis_guid": "e39d22cb-f1de-461a-bba4-d7122da3ef17",
+    "pis_id": 440027,
+    "verzija_guid": "457c4ec6-c820-41b1-8fdc-a1893ff03d0b",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/3/15",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ec3289a3ea3a854d6a9f75f2b1652968af2162c3402e52063dcc42fe752d1591",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

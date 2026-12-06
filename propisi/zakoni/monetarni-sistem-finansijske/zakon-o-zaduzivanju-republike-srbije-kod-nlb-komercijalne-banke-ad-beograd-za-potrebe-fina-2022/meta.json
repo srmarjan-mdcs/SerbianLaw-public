@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-nlb-komercijalne-banke-ad-beograd-za-potrebe-fina-2022",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod NLB Komercijalne banke AD Beograd za potrebe finansiranja Projekta izgradnje državnog puta IB reda, deonica brze saobraćajnice",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "138/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "138/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3fec30ba-84c5-44a8-a2cb-a089ef5de401",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3fec30ba-84c5-44a8-a2cb-a089ef5de401?lawActId=434769",
+    "pis_guid": "3fec30ba-84c5-44a8-a2cb-a089ef5de401",
+    "pis_id": 434769,
+    "verzija_guid": "59851593-6180-4D6F-874D-084DFE906CFB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2022/138/15",
+    "glasnici_u_pis": [
+      "138/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "da8ffc6cf9f360c87e08c7e9457280511930a1e40387f06033bbfe1fc74d61d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

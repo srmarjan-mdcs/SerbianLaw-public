@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-utvrdjivanju-nadleznosti-autonomne-pokrajine-vojvodine",
+  "naziv": "Zakon o utvrđivanju nadležnosti Autonomne pokrajine Vojvodine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "17. Teritorijalna organizacija i lokalna samouprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-01"
+    },
+    {
+      "broj": "67/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-07-13"
+    },
+    {
+      "broj": "18/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-03"
+    },
+    {
+      "broj": "111/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56373192-fe71-4140-8422-88deb7930fc6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56373192-fe71-4140-8422-88deb7930fc6?lawActId=433054",
+    "pis_guid": "56373192-fe71-4140-8422-88deb7930fc6",
+    "pis_id": 433054,
+    "verzija_guid": "680664BB-0853-4191-8351-F9C172F2FCE8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/99/1",
+    "glasnici_u_pis": [
+      "99/2009",
+      "67/2012",
+      "18/2020",
+      "111/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "32a8df14e293fa32dc619428e51bb95be5c981bbe144ecd89af583773ea9f668",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

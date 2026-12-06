@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-veterinarstvu",
+  "naziv": "Zakon o veterinarstvu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-25"
+    },
+    {
+      "broj": "30/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-05-07"
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "17/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-14"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/356a1ad3-2019-4c11-934c-00035e0b636c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/356a1ad3-2019-4c11-934c-00035e0b636c?lawActId=439343",
+    "pis_guid": "356a1ad3-2019-4c11-934c-00035e0b636c",
+    "pis_id": 439343,
+    "verzija_guid": "18bb2e72-05d3-47a1-b478-6cc0ec6837eb",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/91/1",
+    "glasnici_u_pis": [
+      "91/2005",
+      "30/2010",
+      "93/2012",
+      "17/2019",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "61c74d36cc609d7be3b90f8f7ca1af037afb94ea1ae391f4fabdc7d9c1be32f0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 4 brojeva članova: 11, 12, 13, 14"
+    }
+  ]
+}

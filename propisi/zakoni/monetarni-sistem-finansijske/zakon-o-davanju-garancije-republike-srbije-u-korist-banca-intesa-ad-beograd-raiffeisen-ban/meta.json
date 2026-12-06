@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-banca-intesa-ad-beograd-raiffeisen-ban",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Banca Intesa AD Beograd, Raiffeisen Banka AD Beograd, Komercijalna banka AD Beograd, Sberbank Srbija AD Beograd, OTP Banka Srbija akcionarsko drustvo Novi Sad i Nova Ljubljanska banka DD Ljubljana po zaduženju Javnog preduzeća „Srbijagas”, Novi Sad",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bc5ea9d8-e070-46a7-a8c6-64b53e313a8a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bc5ea9d8-e070-46a7-a8c6-64b53e313a8a?lawActId=433537",
+    "pis_guid": "bc5ea9d8-e070-46a7-a8c6-64b53e313a8a",
+    "pis_id": 433537,
+    "verzija_guid": "FF5D0925-ED52-4CFA-950C-4D766E159449",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2022/14/11",
+    "glasnici_u_pis": [
+      "14/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3deadee9aefe1ffde06173fb16763eb3b8cc50ed6ba244b41df281d0f860424d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

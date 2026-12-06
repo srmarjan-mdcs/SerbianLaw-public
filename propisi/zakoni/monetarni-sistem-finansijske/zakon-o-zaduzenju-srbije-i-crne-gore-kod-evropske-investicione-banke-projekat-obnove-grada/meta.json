@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-evropske-investicione-banke-projekat-obnove-grada",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Evropske investicione banke (Projekat obnove Grada Beograda – 90 miliona evra)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b449381b-f2da-41b4-98a8-c71c9763db99",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b449381b-f2da-41b4-98a8-c71c9763db99?lawActId=423015",
+    "pis_guid": "b449381b-f2da-41b4-98a8-c71c9763db99",
+    "pis_id": 423015,
+    "verzija_guid": "7837AB37-B10D-45CA-8A72-FE7BB7644722",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2004/14/3",
+    "glasnici_u_pis": [
+      "14/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e80898c46ccfa6343345e594ce374d8d2caeff3331bf274d7ae517c12916c985",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

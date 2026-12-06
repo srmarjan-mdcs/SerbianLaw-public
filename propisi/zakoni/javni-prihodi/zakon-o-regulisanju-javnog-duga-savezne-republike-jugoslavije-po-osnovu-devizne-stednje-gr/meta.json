@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-regulisanju-javnog-duga-savezne-republike-jugoslavije-po-osnovu-devizne-stednje-gr",
+  "naziv": "Zakon o regulisanju javnog duga Savezne Republike Jugoslavije po osnovu devizne štednje građana",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-07-03"
+    },
+    {
+      "broj": "80/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-07-16"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "108/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/03db851c-60ce-4605-b09d-b1e38578f87c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/03db851c-60ce-4605-b09d-b1e38578f87c?lawActId=419924",
+    "pis_guid": "03db851c-60ce-4605-b09d-b1e38578f87c",
+    "pis_id": 419924,
+    "verzija_guid": "69F6C47D-B4DC-4FAA-9C93-12CDDE136C29",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/36/6",
+    "glasnici_u_pis": [
+      "36/2002",
+      "80/2004",
+      "101/2005",
+      "108/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "792f39f50dff197c9d55c3aa37ee72309708120729fa0ae89b67aab0fb9eca86",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-proizvodnji-i-prometu-naoruzanja-i-vojne-opreme-1996",
+  "naziv": "Zakon o proizvodnji i prometu naoružanja i vojne opreme",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "3. Vojna oprema, naoružanje i roba dvostruke namene"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-09-06"
+    },
+    {
+      "broj": "7/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-02-18"
+    },
+    {
+      "broj": "85/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-10-06"
+    },
+    {
+      "broj": "36/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/395e57ca-66ee-4c03-b55d-8f4477c70174",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/395e57ca-66ee-4c03-b55d-8f4477c70174?lawActId=425882",
+    "pis_guid": "395e57ca-66ee-4c03-b55d-8f4477c70174",
+    "pis_id": 425882,
+    "verzija_guid": "F0266031-09CA-4B22-9558-B4BA4E873092",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1996/41/4",
+    "glasnici_u_pis": [
+      "41/1996",
+      "7/2005",
+      "85/2005",
+      "36/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ef694a7476ae257c2f50482285be07e848de0728a79b64c7810850958ae40f02",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 7 brojeva članova: 1, 2, 3, 4, 5, 6, 7"
+    }
+  ]
+}

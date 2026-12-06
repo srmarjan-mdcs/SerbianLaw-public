@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-saveta-ministara-bosne-i-hercegovine-vlade-republi",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Saveta ministara Bosne i Hercegovine, Vlade Republike Bugarske, Vlade Republike Hrvatske, Vlade Mađarske, Vlade Republike Severne Makedonije, Vlade Crne Gore, Vlade Republike Srbije, Vlade Slovačke Republike i Vlade Republike Slovenije o saradnji i koordinaciji u traganju i spasavanju u vazduhoplovstvu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a41d6953-138d-4e8c-8567-fe663772be2e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a41d6953-138d-4e8c-8567-fe663772be2e?lawActId=439176",
+    "pis_guid": "a41d6953-138d-4e8c-8567-fe663772be2e",
+    "pis_id": 439176,
+    "verzija_guid": "f55357f0-a982-46b0-aaef-4ee3c4bf6d25",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/10/16",
+    "glasnici_u_pis": [
+      "10/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "de3a2b8432203bb5d7adf3a4d5022f61642f42fd7dcac4061c6a262f7f018632",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-evropske-unije-i-republike-srbije-o-ucescu-republi",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Evropske unije i Republike Srbije o učešću Republike Srbije u programu Evropske unije „Carina” o saradnji u oblasti carina",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ac08c875-011e-45b4-8e7f-8b2f2c2b89d1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ac08c875-011e-45b4-8e7f-8b2f2c2b89d1?lawActId=436447",
+    "pis_guid": "ac08c875-011e-45b4-8e7f-8b2f2c2b89d1",
+    "pis_id": 436447,
+    "verzija_guid": "C334EED1-4AC2-42EF-84E5-A57AEED8F265",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/6/17",
+    "glasnici_u_pis": [
+      "6/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd10fb439fef26347b9615e7762f5c5af8660ee17b272345180349141e0eb3f8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

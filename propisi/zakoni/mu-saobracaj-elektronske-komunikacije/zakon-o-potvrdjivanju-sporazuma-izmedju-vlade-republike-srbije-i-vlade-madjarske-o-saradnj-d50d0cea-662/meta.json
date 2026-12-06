@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-madjarske-o-saradnj-d50d0cea-662",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Mađarske o saradnji na izgradnji, upravljanju, održavanju, rekonstrukciji i sanaciji gasovoda za transport prirodnog gasa koji prelazi preko državne granice",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d50d0cea-662f-4a90-85d1-86019b8f5d6f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d50d0cea-662f-4a90-85d1-86019b8f5d6f?lawActId=430023",
+    "pis_guid": "d50d0cea-662f-4a90-85d1-86019b8f5d6f",
+    "pis_id": 430023,
+    "verzija_guid": "79AE9493-AFD9-4BB6-A2B1-5B8E4AF17088",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/4/22",
+    "glasnici_u_pis": [
+      "4/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dbba0cd4303cc295b9d4df8b4c38923263308fbece8b2ae35b7b8bd10202f006",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

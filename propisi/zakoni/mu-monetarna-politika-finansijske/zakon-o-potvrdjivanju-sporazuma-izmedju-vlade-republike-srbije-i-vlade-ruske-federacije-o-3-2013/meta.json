@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-ruske-federacije-o-3-2013",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Ruske Federacije o odobrenju državnog izvoznog kredita Vladi Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5feb2331-1d08-4eea-8374-d7cf4581e744",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5feb2331-1d08-4eea-8374-d7cf4581e744?lawActId=409751",
+    "pis_guid": "5feb2331-1d08-4eea-8374-d7cf4581e744",
+    "pis_id": 409751,
+    "verzija_guid": "489ACEE4-5D23-4E13-AA64-1BCF6D2D3D73",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/3/2",
+    "glasnici_u_pis": [
+      "3/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c510c730ea007f8538de299c657036a1b41cadd9153bcaa4a55dad856f1a4981",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

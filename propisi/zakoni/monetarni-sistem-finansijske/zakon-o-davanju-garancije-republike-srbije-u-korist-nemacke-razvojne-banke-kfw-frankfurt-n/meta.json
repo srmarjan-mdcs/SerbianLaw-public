@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-nemacke-razvojne-banke-kfw-frankfurt-n",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Nemačke razvojne banke KfW, Frankfurt na Majni, po zaduženju Akcionarskog društva \"Elektroprivreda Srbije\", Beograd (projekat obnovljivih izvora energije Kostolac – Vetropark)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/432d7a7f-9e8a-43a6-829a-7ea37735de29",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/432d7a7f-9e8a-43a6-829a-7ea37735de29?lawActId=438299",
+    "pis_guid": "432d7a7f-9e8a-43a6-829a-7ea37735de29",
+    "pis_id": 438299,
+    "verzija_guid": "63595dc4-8b7e-454a-9ad4-8426f6f110b1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/32",
+    "glasnici_u_pis": [
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a64b039cdc848baf28d4d9ef5e64499b4a446e1526ea22d1aa1d69bd2575d505",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

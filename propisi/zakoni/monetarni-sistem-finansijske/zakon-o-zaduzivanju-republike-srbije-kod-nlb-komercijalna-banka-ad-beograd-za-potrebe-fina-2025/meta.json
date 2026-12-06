@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-nlb-komercijalna-banka-ad-beograd-za-potrebe-fina-2025",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod NLB KOMERCIJALNA BANKA AD BEOGRAD za potrebe finansiranja Projekta izgradnje auto-puta, deonica Beograd – Zrenjanin – Novi Sad",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf9a78dc-6af7-4b40-9977-b083e950aba6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf9a78dc-6af7-4b40-9977-b083e950aba6?lawActId=438728",
+    "pis_guid": "cf9a78dc-6af7-4b40-9977-b083e950aba6",
+    "pis_id": 438728,
+    "verzija_guid": "7deba9b7-0f9f-4b98-bf38-824b8dd88ebf",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/51/8",
+    "glasnici_u_pis": [
+      "51/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0a367fe75d9270a43f6463449113606e19c7b5ff171e73459a58beaa61b0a04b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

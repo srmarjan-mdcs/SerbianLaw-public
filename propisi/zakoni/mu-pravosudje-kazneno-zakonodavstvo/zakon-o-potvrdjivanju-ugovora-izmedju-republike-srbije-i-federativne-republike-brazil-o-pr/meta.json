@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-republike-srbije-i-federativne-republike-brazil-o-pr",
+  "naziv": "Zakon o potvrđivanju Ugovora između Republike Srbije i Federativne Republike Brazil o pravnoj pomoći u građanskim stvarima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "3. Međunarodna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a94783eb-319d-461b-a5fa-66626a8bba53",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a94783eb-319d-461b-a5fa-66626a8bba53?lawActId=434885",
+    "pis_guid": "a94783eb-319d-461b-a5fa-66626a8bba53",
+    "pis_id": 434885,
+    "verzija_guid": "A354DF09-8670-4B28-8A1F-C6920196675C",
+    "eli": "/eli/rep/mu/skupstina/zakon/2022/7/5",
+    "glasnici_u_pis": [
+      "7/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5713666f8f068a1acca4630e0b0e57d87b4b5991406645a7b007abd7bdf1ff9e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

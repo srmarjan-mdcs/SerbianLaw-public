@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-memoranduma-o-razumevanju-izmedju-vlade-republike-srbije-i-ujedinjen-2014",
+  "naziv": "Zakon o potvrđivanju Memoranduma o razumevanju između Vlade Republike Srbije i Ujedinjenih nacija koji obezbeđuje resurse prelaznim snagama Ujedinjenih nacija u Libanu (UNIFIL)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "2. Vojska"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1a7237ae-5433-4bb1-b655-2f1940824347",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1a7237ae-5433-4bb1-b655-2f1940824347?lawActId=408933",
+    "pis_guid": "1a7237ae-5433-4bb1-b655-2f1940824347",
+    "pis_id": 408933,
+    "verzija_guid": "FF8C253C-8813-4FE5-915E-837A6F20B525",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/7/9",
+    "glasnici_u_pis": [
+      "7/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3b719cf2deb908cdf1c193c39931dfb3225ca96c013843b5975e604fb8f74961",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-republickom-seizmoloskom-zavodu",
+  "naziv": "Zakon o Republičkom seizmološkom zavodu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "71/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-12-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5239f22f-49df-46f9-8240-112a4c06163f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5239f22f-49df-46f9-8240-112a4c06163f?lawActId=424134",
+    "pis_guid": "5239f22f-49df-46f9-8240-112a4c06163f",
+    "pis_id": 424134,
+    "verzija_guid": "2E1D6095-B4E1-4649-AA88-3D76361F9D8C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1994/71/3",
+    "glasnici_u_pis": [
+      "71/1994"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6148f8f0446a997ce74f8a3440b287ec8f9c27fe66b0a3bee5491c7af3fbd2e6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

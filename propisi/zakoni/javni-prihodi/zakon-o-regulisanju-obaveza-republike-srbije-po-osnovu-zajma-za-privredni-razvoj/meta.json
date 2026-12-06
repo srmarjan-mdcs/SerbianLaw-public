@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-regulisanju-obaveza-republike-srbije-po-osnovu-zajma-za-privredni-razvoj",
+  "naziv": "Zakon o regulisanju obaveza Republike Srbije po osnovu zajma za privredni razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-04-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da010442-3ddf-42f9-8458-1162f5107fe0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da010442-3ddf-42f9-8458-1162f5107fe0?lawActId=419962",
+    "pis_guid": "da010442-3ddf-42f9-8458-1162f5107fe0",
+    "pis_id": 419962,
+    "verzija_guid": "F23A184D-B2F7-413D-96C8-70F1C455661B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/43/2",
+    "glasnici_u_pis": [
+      "43/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6fdd04eee5de99432a55022eef7f9c13155c15483f622a76b01ed42413b44177",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

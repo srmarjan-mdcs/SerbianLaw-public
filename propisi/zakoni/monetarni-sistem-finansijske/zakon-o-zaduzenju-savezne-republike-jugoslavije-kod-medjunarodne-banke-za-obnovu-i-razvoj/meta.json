@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-medjunarodne-banke-za-obnovu-i-razvoj",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "69/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-12-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "69/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1be8a901-a183-4af3-95ee-8fadf1d116c4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1be8a901-a183-4af3-95ee-8fadf1d116c4?lawActId=423026",
+    "pis_guid": "1be8a901-a183-4af3-95ee-8fadf1d116c4",
+    "pis_id": 423026,
+    "verzija_guid": "EB17CE21-5503-43B7-8677-5069EC2FB373",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2001/69/2",
+    "glasnici_u_pis": [
+      "69/2001"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e28c1ad6e48ab7a7529a879a493be798037c394c901759067db5d8939e811fac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

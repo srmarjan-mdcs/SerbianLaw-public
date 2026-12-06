@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-metrologiji",
+  "naziv": "Zakon o metrologiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "3. Metrologija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c3ae40e1-df4f-43b6-a281-cda266690800",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c3ae40e1-df4f-43b6-a281-cda266690800?lawActId=416818",
+    "pis_guid": "c3ae40e1-df4f-43b6-a281-cda266690800",
+    "pis_id": 416818,
+    "verzija_guid": "02EE3EE1-31E6-4FFE-9F90-DA105E067471",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/15/2",
+    "glasnici_u_pis": [
+      "15/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4bc52e33deaca29c30d909bc1dcb3ec0249ee0f82a47d7931fdc2a2970e84f00",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

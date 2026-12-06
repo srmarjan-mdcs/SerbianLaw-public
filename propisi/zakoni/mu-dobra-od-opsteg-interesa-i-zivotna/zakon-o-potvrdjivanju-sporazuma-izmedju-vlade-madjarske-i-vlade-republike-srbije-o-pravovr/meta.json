@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-madjarske-i-vlade-republike-srbije-o-pravovr",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Mađarske i Vlade Republike Srbije o pravovremenoj razmeni informacija u slučaju radiološke opasnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-10-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/12c67da1-7d03-4bd5-9ddc-5f376883e492",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/12c67da1-7d03-4bd5-9ddc-5f376883e492?lawActId=413533",
+    "pis_guid": "12c67da1-7d03-4bd5-9ddc-5f376883e492",
+    "pis_id": 413533,
+    "verzija_guid": "FEC98A92-4862-452C-AE33-AC195FF53D6D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/19/7",
+    "glasnici_u_pis": [
+      "19/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c961b52d30700a3d1167c152ad966bb58377ab332adc06dd93a6527432460ae4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-putevima",
+  "naziv": "Zakon o putevima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "6. Putevi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-05-31"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/209490d7-95ef-4a33-9821-53d597282773",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/209490d7-95ef-4a33-9821-53d597282773?lawActId=436416",
+    "pis_guid": "209490d7-95ef-4a33-9821-53d597282773",
+    "pis_id": 436416,
+    "verzija_guid": "54C58A50-9FE9-4F02-AF56-1B1F436EA758",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/41/6",
+    "glasnici_u_pis": [
+      "41/2018",
+      "95/2018",
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "80db77b8864a191eee12ab6596d78e1465eaa33e7ba250ff8780ba96c1124906",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

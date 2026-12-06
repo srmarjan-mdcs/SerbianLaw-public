@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-izdavanju-publikacija",
+  "naziv": "Zakon o izdavanju publikacija",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "12. Izdavaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-06-22"
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-16"
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-30"
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-20"
+    },
+    {
+      "broj": "135/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-12-21"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d93f439-98c4-4e8d-9fe5-de271a74b11f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d93f439-98c4-4e8d-9fe5-de271a74b11f?lawActId=291957",
+    "pis_guid": "9d93f439-98c4-4e8d-9fe5-de271a74b11f",
+    "pis_id": 291957,
+    "verzija_guid": "B39A924C-35D7-4FD4-BB25-C69395836DB8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1991/37/3",
+    "glasnici_u_pis": [
+      "37/1991",
+      "53/1993",
+      "67/1993",
+      "48/1994",
+      "135/2004",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d68a91c0070c72b3721719b892422b86161b96ba1ea0b26441bb44254086b961",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

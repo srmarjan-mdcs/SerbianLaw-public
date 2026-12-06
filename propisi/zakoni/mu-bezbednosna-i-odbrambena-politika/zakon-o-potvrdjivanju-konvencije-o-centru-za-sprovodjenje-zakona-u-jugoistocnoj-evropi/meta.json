@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-konvencije-o-centru-za-sprovodjenje-zakona-u-jugoistocnoj-evropi",
+  "naziv": "Zakon o potvrđivanju Konvencije o Centru za sprovođenje zakona u jugoistočnoj Evropi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa4e69ec-729a-4d30-bd73-67ed658af70b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa4e69ec-729a-4d30-bd73-67ed658af70b?lawActId=408995",
+    "pis_guid": "fa4e69ec-729a-4d30-bd73-67ed658af70b",
+    "pis_id": 408995,
+    "verzija_guid": "D76ABBB7-53FA-4603-9E55-30347EDC76C3",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/8/16",
+    "glasnici_u_pis": [
+      "8/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b3d7b4114d6781ea816fa81fd11dd71325ee69efe6aebd607e1cc70476b6a888",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[8/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

@@ -1,0 +1,916 @@
+{
+ "akt": "zakon-o-osiguranju-depozita",
+ "verzija": "94/2024",
+ "uvod": [
+  "ZAKON",
+  "o osiguranju depozita",
+  "\"Službeni glasnik RS\", br. 14 od 4. februara 2015, 51 od 25. maja 2017, 73 od 11. oktobra 2019, 94 od 28. novembra 2024."
+ ],
+ "sluzbeni_glasnik": [
+  "14/2015",
+  "51/2017",
+  "73/2019",
+  "94/2024"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom uređuje se obavezno osiguranje depozita fizičkih lica, preduzetnika, mikro, malih i srednjih pravnih lica kod banaka, radi zaštite depozita tih lica u slučaju stečaja ili likvidacije banke i restrukturiranja banke i očuvanja stabilnosti finansijskog sistema.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-1/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi, u smislu ovog zakona, imaju sledeća značenja:",
+     "tacke": [
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-1",
+       "tekst": "1) Agencija je Agencija za osiguranje depozita osnovana zakonom kojim se uređuje Agencija za osiguranje depozita;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-2",
+       "tekst": "2) banka ima značenje utvrđeno u zakonu kojim se uređuju banke;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-3",
+       "tekst": "3) depozit je dinarsko ili devizno novčano potraživanje od banke koje proizlazi iz novčanog depozita, uloga na štednju, bankarskog tekućeg računa ili drugog novčanog računa, kao i bilo koje druge privremene situacije koja nastaje usled obavljanja redovnih bankarskih poslova, a na osnovu kog nastaje zakonska ili ugovorna obaveza banke na povraćaj sredstava;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-4",
+       "tekst": "4) fond za osiguranje depozita je poseban fond osnovan u skladu sa Zakonom o osiguranju depozita („Službeni glasnik RS”, br. 61/05, 116/08 i 91/10) radi obezbeđenja sredstava za osiguranje depozita i isplate osiguranih iznosa i drugih troškova nastalih u vezi sa obezbeđenjem sredstava za osiguranje depozita i isplate osiguranih iznosa;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-5",
+       "tekst": "5) preduzetnik, mikro, malo i srednje pravno lice imaju značenje utvrđeno u zakonu kojim se uređuje računovodstvo;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-6",
+       "tekst": "6) osigurani depozit je depozit fizičkog lica, preduzetnika, mikro, malog i srednjeg pravnog lica, koji osigurava Agencija, a koji ne obuhvata depozite:",
+       "podtacke": [
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-6/pt-1",
+         "tekst": "(1) pravnih ili fizičkih lica povezanih sa bankom, u smislu zakona kojim se uređuju banke,"
+        },
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-6/pt-2",
+         "tekst": "(2) koji glase na šifru ili na donosioca,"
+        },
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-6/pt-3",
+         "tekst": "(3) nastale kao posledica pranja novca ili finansiranja terorizma, u skladu sa zakonom kojim se uređuje sprečavanje pranja novca i finansiranja terorizma,"
+        },
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-6/pt-4",
+         "tekst": "(4) velikih pravnih lica, u smislu zakona kojim se uređuje računovodstvo,"
+        },
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-6/pt-5",
+         "tekst": "(5) državnih organa i organizacija, organa autonomne pokrajine ili organa jedinice lokalne samouprave,"
+        },
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-6/pt-6",
+         "tekst": "(6) investitora, čija su sredstva zaštićena u skladu sa zakonom kojim se uređuje tržište kapitala,"
+        },
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-6/pt-7",
+         "tekst": "(7) koji predstavljaju ugovoreno sredstvo obezbeđenja, ako je iznos potraživanja banke prema deponentu koje je obezbeđeno ovim depozitom veće ili jednako iznosu tog depozita,"
+        },
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-6/pt-8",
+         "tekst": "(8) stečajnih i likvidacionih masa;"
+        }
+       ]
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-7",
+       "tekst": "7) osigurani iznos je iznos osiguranog depozita do 50.000 evra po deponentu u banci, i to po osnovu sledećih depozita:",
+       "podtacke": [
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-7/pt-1",
+         "tekst": "(1) osiguranih dinarskih depozita – u dinarskoj protivvrednosti po zvaničnom srednjem kursu dinara prema evru koji važi na dan pokretanja postupka stečaja, odnosno likvidacije nad bankom,"
+        },
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-7/pt-2",
+         "tekst": "(2) osiguranih deviznih depozita položenih u evrima,"
+        },
+        {
+         "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-7/pt-3",
+         "tekst": "(3) osiguranih deviznih depozita položenih u ostalim valutama (različitim od evra) – preračunatih u evre, po kursu evra prema svakoj pojedinačnoj valuti u kojoj su ti depoziti položeni, izračunatom na osnovu zvaničnog srednjeg kursa dinara prema evru i zvaničnog srednjeg kursa dinara prema toj valuti, koji važe na dan pokretanja postupka stečaja, odnosno likvidacije nad bankom;"
+        }
+       ]
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-8",
+       "tekst": "8) banka isplatilac je banka koja u ime i za račun Agencije vrši isplatu osiguranih iznosa deponentima banke nad kojom je pokrenut postupak stečaja, odnosno likvidacije;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-9",
+       "tekst": "9) metodologija je metodologija za obračun premije osiguranja depozita na osnovu nivoa rizika u poslovanju banaka koju donosi Upravni odbor Agencije uz prethodnu saglasnost Narodne banke Srbije;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-2/st-1/t-10",
+       "tekst": "10) ciljni iznos fonda predstavlja iznos finansijskih sredstava na računu fonda, umanjen za iznos pozajmljenih sredstava, koji se mora dostići u određenom vremenskom periodu, izražen kao procenat ukupnih osiguranih iznosa depozita u bankarskom sistemu."
+      }
+     ],
+     "id": "zakon-o-osiguranju-depozita/cl-2/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija osigurava depozite fizičkih lica, preduzetnika, mikro, malih i srednjih pravnih lica u bankama.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-3/st-1"
+    },
+    {
+     "tekst": "Banka je dužna da sve depozite fizičkih lica, preduzetnika, mikro, malih i srednjih pravnih lica osigura kod Agencije.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-3/st-2"
+    },
+    {
+     "tekst": "Filijala domaće banke u inostranstvu dužna je da, na osnovu odluke Narodne banke Srbije, depozite fizičkih lica, preduzetnika, mikro, malih i srednjih pravnih lica osigura kod Agencije u slučaju:",
+     "tacke": [
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-3/st-3/t-1",
+       "tekst": "1) kada u zemlji u kojoj obavlja delatnost nije osigurala depozite;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-3/st-3/t-2",
+       "tekst": "2) kada je u zemlji u kojoj obavlja delatnost osigurala depozite, a Narodna banka Srbije utvrdi i objavi na svojoj internet prezentaciji da je taj sistem nepovoljniji za deponenta od sistema osiguranja depozita utvrđenog ovim zakonom."
+      }
+     ],
+     "id": "zakon-o-osiguranju-depozita/cl-3/st-3"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija osigurava depozite do visine osiguranog iznosa.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-4/st-1"
+    },
+    {
+     "tekst": "Za obaveze iz stava 1. ovog člana jemči Republika Srbija.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-4/st-2"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija i Narodna banka Srbije zaključuju sporazum o saradnji kojim se uređuju saradnja i razmena informacija i podataka u vezi s bankama i osiguranjem depozita.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-5/st-1"
+    },
+    {
+     "tekst": "Saradnja iz stava 1. ovog člana obuhvata naročito razmenu podataka i mišljenja u vezi s mogućnošću da se nad određenom bankom pokrene postupak restrukturiranja u skladu sa zakonom kojim se uređuju banke.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-5/st-2"
+    },
+    {
+     "tekst": "Narodna banka Srbije dužna je da blagovremeno obavesti Agenciju o merama u postupku kontrole boniteta i zakonitosti poslovanja banaka preduzetim usled pogoršanja finansijskog stanja banke, kao i da joj dostavi na mišljenje nacrt izveštaja o testu najmanjih troškova, u skladu sa zakonom kojim se uređuju banke, a Agencija je dužna da Narodnoj banci Srbije blagovremeno dostavi sve informacije i podatke potrebne za procenu mogućnosti restrukturiranja banaka i izradu nacrta izveštaja o testu najmanjih troškova.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-5/st-3"
+    },
+    {
+     "tekst": "Agencija i Narodna banka Srbije dužne su da čuvaju pribavljene informacije, odnosno podatke iz ovog člana, kao i da ih koriste samo u svrhe za koje su pribavljeni, u skladu sa odredbama zakona kojima se uređuje tajnost, odnosno poverljivost tih informacija i podataka, kao i u skladu sa odredbama zakona kojim se uređuje zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-5/st-4"
+    },
+    {
+     "tekst": "Agencija je dužna da najmanje jednom kvartalno dostavlja ministarstvu nadležnom za poslove finansija izveštaj o stanju fonda za osiguranje depozita, kao i projekciju stanja tog fonda za narednih dvanaest meseci.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-5/st-5"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. FOND ZA OSIGURANJE DEPOZITA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi obezbeđenja sredstava za osiguranje depozita Agencija upravlja fondom za osiguranje depozita.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-6/st-1"
+    },
+    {
+     "tekst": "Fond za osiguranje depozita sastoji se od:",
+     "tacke": [
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-2/t-1",
+       "tekst": "1) premija koje plaćaju banke;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-2/t-2",
+       "tekst": "2) prihoda od ulaganja sredstava fonda za osiguranje depozita;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-2/t-3",
+       "tekst": "3) sredstava ostvarenih naplatom potraživanja Agencije iz stečajne, odnosno likvidacione mase banke po osnovu isplate osiguranih iznosa depozita sa pripadajućim troškovima u vezi sa obezbeđenjem, upravljanjem i isplatom sredstava fonda (troškovi usluga, kamata, naknada i poreza, kao i svi drugi stvarni troškovi koje je Agencija imala pri pribavljanju sredstava radi isplate osiguranih iznosa depozita, sprovođenja te isplate i naplate sredstava iz stečajne odnosno likvidacione mase banke), odnosno ostvarenih u postupku restrukturiranja banke u skladu sa zakonom kojim se uređuju banke;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-2/t-4",
+       "tekst": "4) sredstava obezbeđenih zaduživanjem;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-2/t-5",
+       "tekst": "5) sredstava iz budžeta Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-2/t-6",
+       "tekst": "6) donacija; i"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-2/t-7",
+       "tekst": "7) drugih sredstava, u skladu sa zakonom."
+      }
+     ],
+     "id": "zakon-o-osiguranju-depozita/cl-6/st-2"
+    },
+    {
+     "tekst": "Sredstva fonda za osiguranje depozita koriste se za:",
+     "tacke": [
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-3/t-1",
+       "tekst": "1) isplatu osiguranih iznosa depozita sa pripadajućim troškovima isplate u slučaju stečaja ili likvidacije banke (troškovi usluga, kamata, naknada i poreza, kao i svi drugi stvarni troškovi koje je Agencija imala pri pribavljanju sredstava radi isplate osiguranih iznosa depozita, sprovođenja te isplate i naplate sredstava iz stečajne, odnosno likvidacione mase banke);"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-3/t-2",
+       "tekst": "2) finansiranje postupka restrukturiranja banke, u obimu i pod uslovima utvrđenim zakonom kojim se uređuju banke;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-3/t-3",
+       "tekst": "3) finansiranje troškova upravljanja sredstvima fonda za osiguranje depozita i pokrivanje operativnih troškova Agencije do iznosa utvrđenog zakonom kojim se uređuje Agencija;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-3/t-4",
+       "tekst": "4) povraćaj pozajmljenih sredstava upotrebljenih za namene iz ovog stava (povraćaj glavnice i svih pripadajućih obaveza po osnovu kamata, naknada, poreza i drugih troškova);"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-6/st-3/t-5",
+       "tekst": "5) finansiranje ulaganja Agencije u osnovna sredstva i nematerijalnu imovinu u punom iznosu utvrđenih ulaganja."
+      }
+     ],
+     "id": "zakon-o-osiguranju-depozita/cl-6/st-3"
+    },
+    {
+     "tekst": "Direktor Agencije utvrđuje kriterijume za raspoređivanje ulaganja iz stava 3. tačka 5) ovog člana i za razdvajanje ovih ulaganja od ulaganja radi obavljanja drugih poslova Agencije.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-6/st-4"
+    },
+    {
+     "tekst": "Sredstva fonda za osiguranje depozita ne mogu biti predmet izvršenja, prinudne naplate niti se na njima može uspostaviti zaloga.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-6/st-5"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "**Službeni glasnik RS, broj 94/2024",
+   "deo": null,
+   "glava": "II. FOND ZA OSIGURANJE DEPOZITA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija je dužna da sredstva fonda za osiguranje depozita drži na posebnim depozitnim računima otvorenim kod Narodne banke Srbije.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-7/st-1"
+    },
+    {
+     "tekst": "Dinarska i devizna sredstva iz stava 1. ovog člana Agencija ulaže u dužničke hartije od vrednosti koje izdaju Republika Srbija, Narodna banka Srbije, autonomna pokrajina ili jedinice lokalne samouprave u Republici Srbiji.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-7/st-2"
+    },
+    {
+     "tekst": "Na osnovu odluke Upravnog odbora Agencije i ugovora zaključenog sa Agencijom, i po nalogu Agencije, Narodna banka Srbije, u svoje ime, a za račun Agencije, devizna sredstva fonda za osiguranje depozita može ulagati i u strane hartije od vrednosti ili ih polaže kao depozit kod stranih banaka, u skladu sa politikom upravljanja deviznim rezervama.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-7/st-3"
+    },
+    {
+     "tekst": "Sredstva fonda za osiguranje depozita ulažu se na način kojim se umanjuje rizik, održava likvidnost ovog fonda i ostvaruju odgovarajući prihodi.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-7/st-4"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PREMIJE OSIGURANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Banka je dužna da Agenciji plaća premiju za osiguranje depozita (u daljem tekstu: premija), na način i u rokovima koje propiše Agencija.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-8/st-1"
+    },
+    {
+     "tekst": "Agencija može utvrditi iznos premije na osnovu nivoa rizika u poslovanju banaka primenom metodologije.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-8/st-2"
+    },
+    {
+     "tekst": "Narodna banka Srbije, u skladu sa sporazumom iz člana 5. stav 1. ovog zakona, dostavlja Agenciji podatke neophodne za utvrđivanje nivoa rizika u poslovanju svake pojedinačne banke neophodne za utvrđivanje faktora rizika pri obračunu premije iz stava 2. ovog člana. Agencija je dužna da obezbedi tajnost tih podataka u skladu sa ovim zakonom, zakonom kojim se uređuje Agencija i sporazumom iz člana 5. stav 1. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-8/st-3"
+    },
+    {
+     "tekst": "Banka je dužna da Agenciji dostavlja mesečne izveštaje o ukupnim i osiguranim depozitima, osiguranim iznosima, kao i druge podatke koji Agenciji mogu biti potrebni za obavljanje njenih zakonom utvrđenih poslova, na način i u rokovima koje propiše Agencija.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-8/st-4"
+    },
+    {
+     "tekst": "Banka je dužna da u svakom trenutku Agenciji ili licu koje postupa u ime i za račun Agencije dostavi ili na drugi način učini dostupnim podatke o deponentima i njihovim depozitima. Podaci o deponentima koji su fizička lica i njihovim depozitima, u smislu člana 2. tačka 3) ovog zakona, koje je banka dužna da dostavi Agenciji su: jedinstveni matični broj građana, odnosno drugi identifikacioni broj ukoliko deponent nije rezident, adresa stanovanja i adresa prebivališta, broj identifikacione isprave i datum i mesto njenog izdavanja, visina depozita, datum deponovanja sredstava, valuta u kojoj je depozit položen, podaci o promenama stanja depozita, datum ugovaranja (ili na drugi način regulisanja odnosa banke i deponenta u vezi sa depozitom) i odredbe ugovora o depozitu zaključenog između banke i deponenta, odnosno drugog akta kojim se reguliše odnos banke i deponenta (uključujući i podatke u vezi sa izmenama i dopunama tog ugovora, odnosno akta).",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-8/st-5"
+    },
+    {
+     "tekst": "Agencija ili lice koje postupa u ime i za račun Agencije može izvršiti neposredni uvid u dokumentaciju banke radi provere tačnosti dostavljenih izveštaja i podataka iz stava 4. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-8/st-6"
+    },
+    {
+     "tekst": "Banka je dužna da ovlašćenim licima iz stava 6. ovog člana omogući uvid u dokumentaciju za koju Agencija oceni da je relevantna za proveru tačnosti dostavljenih izveštaja i podataka iz stava 4. ovog člana, i da sarađuje s njima.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-8/st-7"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PREMIJE OSIGURANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Banka je dužna da plaća premiju od dana upisa u Registar privrednih subjekata do dana donošenja rešenja Narodne banke Srbije o oduzimanju dozvole za rad toj banci.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-9/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PREMIJE OSIGURANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Banka je dužna da plaća početnu premiju, redovnu premiju i vanrednu premiju.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-10/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PREMIJE OSIGURANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Banka je dužna da početnu premiju plati jednokratno u roku od 45 dana od dana upisa u Registar privrednih subjekata.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-11/st-1"
+    },
+    {
+     "tekst": "Početna premija iznosi 0,3% novčanog dela minimalnog osnivačkog kapitala banke.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-11/st-2"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PREMIJE OSIGURANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija utvrđuje stopu redovne premije za narednu godinu najkasnije do 30. septembra tekuće godine, uzimajući u obzir stanje u bankarskom i ukupnom finansijskom sistemu Republike Srbije, stepen rizika kome je izložen, kao i odnos ukupne visine raspoloživih sredstava fonda za osiguranje depozita i procenjenog iznosa potrebnog za isplatu osiguranih iznosa u slučaju istovremenog stečaja ili likvidacije tri banke srednje veličine.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-12/st-1"
+    },
+    {
+     "tekst": "Stopa redovne premije iznosi najviše 0,2% kvartalno u odnosu na ukupne osigurane iznose depozita banaka.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-12/st-2"
+    },
+    {
+     "tekst": "Osnovica za obračun premije izračunava se kao prosečno stanje ukupnih osiguranih iznosa depozita u banci u prethodnom tromesečju koje se utvrđuje na osnovu izveštaja banke o ukupnim, osiguranim depozitima i osiguranim iznosima depozita iz člana 8. stav 4. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-12/st-3"
+    },
+    {
+     "tekst": "Redovnu premiju Agencija obračunava i naplaćuje tromesečno kao proizvod osnovice za obračun premije i utvrđene stope redovne premije iz stava 1. ovog člana, na način i u rokovima koje propiše Agencija saglasno članu 8. stav 1. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-12/st-4"
+    },
+    {
+     "tekst": "U slučaju primene obračuna premije na osnovu nivoa rizika u poslovanju banaka, redovna premija se izračunava kao proizvod osnovice za obračun premije, stope redovne premije iz stava 1. ovog člana i procenjenog faktora rizika u poslovanju svake pojedinačne banke koji Agencija utvrđuje u skladu sa metodologijom.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-12/st-5"
+    },
+    {
+     "tekst": "Agencija redovnu premiju za dinarske depozite obračunava i naplaćuje u dinarima. Za devizne depozite položene u evrima i devizne depozite položene u ostalim valutama (različitim od evra), redovna premija obračunava se i naplaćuje u evrima. Pri utvrđivanju osnovice iz stava 3. ovog člana za obračun redovne premije za depozite položene u evrima i depozite položene u ostalim valutama (različitim od evra) primenjuje se kurs evra prema određenoj valuti, izračunat na osnovu zvaničnog srednjeg kursa dinara prema evru i zvaničnog srednjeg kursa dinara prema toj valuti koji važe na poslednji dan svakog meseca u tromesečju.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-12/st-6"
+    },
+    {
+     "tekst": "Agencija može obustaviti obračun i naplatu redovne premije ako sredstva fonda za osiguranje depozita dostignu ciljni iznos fonda definisan članom 23. ovog zakona, osim za iznos neophodan za pokriće:",
+     "tacke": [
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-12/st-7/t-1",
+       "tekst": "1) stvarno utvrđenih operativnih troškova Agencije do nivoa sredstava izdvojenih iz fonda za pokriće operativnih troškova u prethodnoj kalendarskoj godini;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-12/st-7/t-2",
+       "tekst": "2) ulaganja Agencije u osnovna sredstva i nematerijalnu imovinu;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-12/st-7/t-3",
+       "tekst": "3) troškova otplate pozajmljenih sredstava fonda."
+      }
+     ],
+     "id": "zakon-o-osiguranju-depozita/cl-12/st-7"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "**Službeni glasnik RS, broj 94/2024",
+   "deo": null,
+   "glava": "III. PREMIJE OSIGURANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako sredstva fonda za osiguranje depozita nisu dovoljna za isplatu osiguranih iznosa ili za druge namene utvrđene u članu 6. ovog zakona, dopunska sredstva obezbeđuju se naplatom vanredne premije, na osnovu odluke Agencije.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-13/st-1"
+    },
+    {
+     "tekst": "Zbir stopa vanrednih premija u toku jedne kalendarske godine iznosi najviše 0,5%.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-13/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, Agencija može doneti odluku o višoj stopi vanredne premije, uz prethodnu saglasnost Narodne banke Srbije, tako da zbir stopa vanrednih premija u toku jedne kalendarske godine iznosi najviše do 1%.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-13/st-3"
+    },
+    {
+     "tekst": "Agencija vanrednu premiju obračunava i naplaćuje na osnovu poslednjeg utvrđenog prosečnog stanja ukupnih osiguranih iznosa depozita iz člana 12. stav 3. ovog zakona, na način utvrđen odlukom Agencije iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-13/st-4"
+    },
+    {
+     "tekst": "Narodna banka Srbije može, delimično ili u celosti, odložiti plaćanje vanredne premije pojedinačne banke na period do šest meseci ako bi plaćanje vanredne premije ugrozilo likvidnost ili solventnost banke.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-13/st-5"
+    },
+    {
+     "tekst": "Odluku iz stava 5. ovog člana Narodna banka Srbije donosi na zahtev banke, na period ne duži od šest meseci, uz mogućnost da se taj zahtev ponovo podnese.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-13/st-6"
+    },
+    {
+     "tekst": "Ako je plaćanje vanredne premije odloženo na osnovu odluke iz stava 5. ovog člana, banka je dužna da po isteku perioda na koji je to plaćanje odloženo plati iznos odložene vanredne premije.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-13/st-7"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. PREMIJE OSIGURANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako Agencija proceni da sredstva fonda neće biti dovoljna za isplatu osiguranih iznosa ili za druge namene utvrđene u članu 6. ovog zakona, dopunska sredstva Agencija obezbeđuje:",
+     "tacke": [
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-14/st-1/t-1",
+       "tekst": "1) iz budžeta Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-14/st-1/t-2",
+       "tekst": "2) zaduživanjem Agencije u zemlji i inostranstvu uz garanciju Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-14/st-1/t-3",
+       "tekst": "3) izdavanjem dužničkih hartija od vrednosti uz garanciju Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-14/st-1/t-4",
+       "tekst": "4) iz drugih izvora sredstava koje je za ovu namenu obezbedila Republika Srbija."
+      }
+     ],
+     "id": "zakon-o-osiguranju-depozita/cl-14/st-1"
+    },
+    {
+     "tekst": "Odluku o obezbeđenju sredstava iz stava 1. ovog člana donosi Vlada, na zahtev Agencije, uz prethodno pribavljeno pozitivno mišljenje ministarstva nadležnog za poslove finansija.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-14/st-2"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ISPLATA OSIGURANIH IZNOSA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija je dužna da izvrši isplatu osiguranog iznosa u slučaju pokretanja postupka stečaja ili likvidacije banke, koji je regulisan zakonom kojim se uređuje stečaj i likvidacija banaka.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-15/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ISPLATA OSIGURANIH IZNOSA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na osnovu podataka iz člana 8. stav 5. ovog zakona, Agencija utvrđuje visinu osiguranog iznosa po deponentu, i to na osnovu salda (stanja) svih osiguranih depozita tog deponenta u banci na dan pokretanja postupka stečaja, odnosno likvidacije nad bankom, uključujući i pripadajuću ugovorenu kamatu obračunatu do tog dana.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-16/st-1"
+    },
+    {
+     "tekst": "Kod obračuna osiguranog iznosa za depozit koji predstavlja ugovoreno sredstvo obezbeđenja, isplata se vrši ukoliko je potraživanje deponenta veće od iznosa njegove obaveze prema banci po tom ugovoru, a do visine osiguranog iznosa.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-16/st-2"
+    },
+    {
+     "tekst": "U slučaju spajanja ili pripajanja banaka, deponent ima pravo na isplatu onog osiguranog iznosa koji bi mu pripao u skladu sa ovim zakonom u slučaju da nije došlo do spajanja, odnosno pripajanja banaka, u roku od šest meseci od dana spajanja, odnosno pripajanja.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-16/st-3"
+    },
+    {
+     "tekst": "Najkasnije 30 dana pre dana isteka roka iz stava 3. ovog člana, banka kod koje se nalaze osigurani depoziti deponenata spojenih ili pripojenih banaka obaveštava deponente o danu isteka prava na zasebno pokriće u skladu sa stavom 3. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-16/st-4"
+    },
+    {
+     "tekst": "U periodu iz stava 3. ovog člana banka je dužna da dostavlja podatke o visini osiguranih iznosa depozita u skladu sa članom 8. stav 4. ovog zakona tako da uzima u obzir zasebno pokriće depozita predviđeno stavom 3. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-16/st-5"
+    },
+    {
+     "tekst": "Agencija u najkraćem roku, na osnovu javnog tendera sprovedenog u skladu sa aktom Upravnog odbora Agencije, donosi odluku o tome koja će banka, kao banka isplatilac, u ime i za račun Agencije isplaćivati osigurane iznose i s tom bankom zaključuje ugovor.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-16/st-6"
+    },
+    {
+     "tekst": "Na postupak izbora banke iz stava 6. ovog člana ne primenjuje se zakon kojim se uređuju javne nabavke.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-16/st-7"
+    },
+    {
+     "tekst": "Agencija je dužna da u roku od tri radna dana od dana donošenja rešenja nadležnog suda o pokretanju postupka stečaja ili likvidacije banke, preko sredstava javnog informisanja i na svojoj internet prezentaciji, obavesti deponente o njihovim pravima i obavezama, datumu započinjanja isplate osiguranih iznosa, banci isplatiocu iz stava 6. ovog člana i mestu isplate osiguranih iznosa i da omogući deponentima da raspolažu sredstvima depozita do osiguranog iznosa u roku od sedam radnih dana od dana donošenja rešenja iz ovog stava.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-16/st-8"
+    },
+    {
+     "tekst": "Obaveza banke isplatioca i Agencije na isplatu sredstava depozita do osiguranog iznosa prestaje istekom roka od tri godine od dana donošenja rešenja nadležnog suda o pokretanju postupka stečaja ili likvidacije nad bankom.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-16/st-9"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ISPLATA OSIGURANIH IZNOSA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija, preko banke isplatioca, osigurani iznos za dinarske depozite isplaćuje u dinarima. Za devizne depozite u evrima i devizne depozite u ostalim valutama (različitim od evra), osigurani iznos se isplaćuje u evrima. Osigurani iznos za depozite u ostalim valutama (različitim od evra), obračunava se po kursu evra prema određenoj valuti, izračunatom na osnovu zvaničnog srednjeg kursa dinara prema evru i zvaničnog srednjeg kursa dinara prema toj valuti koji važe na dan pokretanja postupka stečaja, odnosno likvidacije nad bankom.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-17/st-1"
+    },
+    {
+     "tekst": "Ako deponent ima depozite i u dinarima i u devizama, Agencija, preko banke isplatioca, isplaćuje osigurani iznos proporcionalno prema valutnoj strukturi osiguranih depozita deponenta u banci u dinarima i u devizama.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-17/st-2"
+    },
+    {
+     "tekst": "Deponent koji nije saglasan sa obračunom visine osiguranog iznosa, može se obratiti Agenciji pisanim zahtevom za preispitivanje utvrđenog osiguranog iznosa.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-17/st-3"
+    },
+    {
+     "tekst": "Agencija bliže uređuje način i rok podnošenja zahteva iz stava 3. ovog člana i postupanje Agencije po tom zahtevu, kao i postupak isplate osiguranog iznosa.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-17/st-4"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ISPLATA OSIGURANIH IZNOSA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potraživanja deponenata po osnovu osiguranih iznosa depozita prenose se na Agenciju.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-18/st-1"
+    },
+    {
+     "tekst": "Potraživanja iz stava 1. ovog člana Agencija namiruje iz stečajne, odnosno likvidacione mase, u skladu sa zakonom kojim se uređuje stečaj, odnosno likvidacija banaka.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-18/st-2"
+    },
+    {
+     "tekst": "Deponenti čija potraživanja od banke premašuju osigurani iznos, razliku između potraživanja i tog iznosa namiruju u stečajnom, odnosno likvidacionom postupku.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-18/st-3"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. ISPLATA OSIGURANIH IZNOSA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Banka je dužna da deponentima i zainteresovanim licima pruži informacije o osiguranju depozita utvrđene ovim zakonom, a posebno informacije o visini i načinu isplate osiguranog iznosa.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-19/st-1"
+    },
+    {
+     "tekst": "Informacije iz stava 1. ovog člana moraju biti razumljive i dostupne u pisanoj formi.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-19/st-2"
+    },
+    {
+     "tekst": "Informacije iz stava 1. ovog člana banka ne može upotrebljavati u reklamne svrhe, niti na način koji ugrožava stabilnost bankarskog sistema i poverenje deponenata.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-19/st-3"
+    },
+    {
+     "tekst": "Način pružanja i sadržinu informacija iz stava 1. ovog člana Agencija uređuje posebnim propisom.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-19/st-4"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. IZVEŠTAJI AGENCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija je dužna da vodi odvojene poslovne knjige i finansijske izveštaje fonda za osiguranje depozita i da ove podatke učini dostupnim internim i nezavisnim revizorima angažovanim od strane Agencije.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-20/st-1"
+    },
+    {
+     "tekst": "Agencija je dužna da u okviru revizije svog godišnjeg računa obezbedi i reviziju izveštaja iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-20/st-2"
+    },
+    {
+     "tekst": "Izveštaj o radu Agencije za prethodnu godinu sadrži i detaljan izveštaj koji se odnosi na fond za osiguranje depozita.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-20/st-3"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. IZVEŠTAJI AGENCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako banka blagovremeno ne ispuni obaveze koje su propisane ovim zakonom ili aktom Agencije donetim na osnovu ovog zakona, Agencija o tome obaveštava Narodnu banku Srbije, koja preduzima odgovarajuće mere, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-21/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 100.000 do 2.000.000 dinara kazniće se za prekršaj banka:",
+     "tacke": [
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-22/st-1/t-1",
+       "tekst": "1) ako ne plaća premiju na način i u rokovima koje propiše Agencija (član 8. stav 1);"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-22/st-1/t-2",
+       "tekst": "2) ako ne dostavlja mesečne izveštaje o ukupnim i osiguranim depozitima ili druge podatke koji Agenciji mogu biti potrebni za obavljanje njenih zakonom utvrđenih poslova, na način i u rokovima koje propiše Agencija (član 8. stav 4);"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-22/st-1/t-3",
+       "tekst": "3) ako ovlašćenim licima Agencije ne omogući neposredan uvid u dokumentaciju banke, radi provere tačnosti dostavljenih izveštaja i podataka iz člana 8. stav 4. ovog zakona ili ne sarađuje s tim licima (član 8. stav 6);"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-22/st-1/t-4",
+       "tekst": "4) ako deponentima i zainteresovanim licima ne pruži informacije o osiguranju depozita utvrđene ovim zakonom, u skladu s propisom Agencije (član 19. stav 1);"
+      },
+      {
+       "id": "zakon-o-osiguranju-depozita/cl-22/st-1/t-5",
+       "tekst": "5) ako informacije o osiguranju depozita utvrđene ovim zakonom upotrebljava u reklamne svrhe na način koji ugrožava stabilnost bankarskog sistema i poverenje deponenata (član 19. stav 3)."
+      }
+     ],
+     "id": "zakon-o-osiguranju-depozita/cl-22/st-1"
+    },
+    {
+     "tekst": "Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u banci novčanom kaznom od 50.000 do 500.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-22/st-2"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Agencija je dužna da obezbedi da se zaključno sa 1. januarom 2030. godine dostigne ciljni iznos fonda od 7,5% osiguranih iznosa depozita u bankarskom sistemu i da, shodno tome, određuje stopu redovne premije.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-23/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog zakona prestaje da važi Zakon o osiguranju depozita („Službeni glasnik RS”, br. 61/05, 116/08 i 91/10).",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-24/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. aprila 2015. godine.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/cl-25/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/cl-25"
+  },
+  {
+   "broj": "13",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o osiguranju depozita",
+    "sluzbeni_glasnik": [
+     "73/2019"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Agencija za osiguranje depozita je dužna da metodologiju iz člana 2. ovog zakona donese u roku od godinu dana od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/izm-73-2019/cl-13/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/izm-73-2019/cl-13"
+  },
+  {
+   "broj": "14",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o osiguranju depozita",
+    "sluzbeni_glasnik": [
+     "73/2019"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije.”",
+     "tacke": [],
+     "id": "zakon-o-osiguranju-depozita/izm-73-2019/cl-14/st-1"
+    }
+   ],
+   "id": "zakon-o-osiguranju-depozita/izm-73-2019/cl-14"
+  }
+ ],
+ "napomene_redakcije": []
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti",
+  "naziv": "Zakon o zaštiti stanovništva od zaraznih bolesti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-25"
+    },
+    {
+      "broj": "68/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-05-10"
+    },
+    {
+      "broj": "136/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "136/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dc12c33b-7620-4736-95b5-69682c5b7d69",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dc12c33b-7620-4736-95b5-69682c5b7d69?lawActId=431116",
+    "pis_guid": "dc12c33b-7620-4736-95b5-69682c5b7d69",
+    "pis_id": 431116,
+    "verzija_guid": "76ECCDD3-6C7F-4024-83CE-226065A0F4A1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/15/8",
+    "glasnici_u_pis": [
+      "15/2016",
+      "68/2020",
+      "136/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "124806028a4c97f9c1541aa30ec7366d4c3de826eae83d119bc30c1763816a7c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

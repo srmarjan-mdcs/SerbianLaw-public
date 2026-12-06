@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-osnivanju-muzeja-zrtava-genocida",
+  "naziv": "Zakon o osnivanju Muzeja žrtava genocida",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-07-21"
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-16"
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-30"
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-20"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "49/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/48857035-abc6-4a96-8b9f-5fe992874f6b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/48857035-abc6-4a96-8b9f-5fe992874f6b?lawActId=432198",
+    "pis_guid": "48857035-abc6-4a96-8b9f-5fe992874f6b",
+    "pis_id": 432198,
+    "verzija_guid": "BF9B1762-B4A4-4417-98B2-477DF7F8F4DC",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1992/49/2",
+    "glasnici_u_pis": [
+      "49/1992",
+      "53/1993",
+      "67/1993",
+      "48/1994",
+      "101/2005",
+      "49/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ecbdbb84aac59241e886a4f4257a43cbb890b9c379198492812ed364d07db42b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

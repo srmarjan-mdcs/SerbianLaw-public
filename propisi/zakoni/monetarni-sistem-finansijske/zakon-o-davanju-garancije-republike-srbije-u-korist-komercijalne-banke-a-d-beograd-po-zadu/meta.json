@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-komercijalne-banke-a-d-beograd-po-zadu",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Komercijalne banke a.d. Beograd po zaduženju Akcionarskog društva za vazdušni saobraćaj „JAT Airways” a.d. Beograd",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b55fea8d-8e31-4013-b411-f7ce5a01c52e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b55fea8d-8e31-4013-b411-f7ce5a01c52e?lawActId=422939",
+    "pis_guid": "b55fea8d-8e31-4013-b411-f7ce5a01c52e",
+    "pis_id": 422939,
+    "verzija_guid": "B5CC1837-3E6F-426D-B297-0F36A989990A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/15/2",
+    "glasnici_u_pis": [
+      "15/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dba49a0723fa6a42d479e4bc7739442eb8a6ace117ee119e6b6977664798c781",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-evropske-investicione-banke-projekat-evropskih-pu",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Evropske investicione banke (Projekat evropskih puteva A – Srbija i Crna Gora)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-07-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3076b5ae-d0ff-42ab-90f0-c3c762e05d34",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3076b5ae-d0ff-42ab-90f0-c3c762e05d34?lawActId=423019",
+    "pis_guid": "3076b5ae-d0ff-42ab-90f0-c3c762e05d34",
+    "pis_id": 423019,
+    "verzija_guid": "A44F5544-EFA3-45A0-8B18-E2B850AE6A2B",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2004/31/2",
+    "glasnici_u_pis": [
+      "31/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d35160f833cada4de0cadd3a95ff26f303e28c3a4ac8fb023d85894baf0bdcb1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

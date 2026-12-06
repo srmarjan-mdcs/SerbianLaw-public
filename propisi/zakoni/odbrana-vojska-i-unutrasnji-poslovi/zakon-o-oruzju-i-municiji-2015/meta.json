@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-oruzju-i-municiji-2015",
+  "naziv": "Zakon o oružju i municiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-02-24"
+    },
+    {
+      "broj": "10/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-15"
+    },
+    {
+      "broj": "20/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-04"
+    },
+    {
+      "broj": "20/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-04"
+    },
+    {
+      "broj": "14/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/79a7869a-4d56-4e71-97dd-6795ca0eba4e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/79a7869a-4d56-4e71-97dd-6795ca0eba4e?lawActId=433535",
+    "pis_guid": "79a7869a-4d56-4e71-97dd-6795ca0eba4e",
+    "pis_id": 433535,
+    "verzija_guid": "71AB9734-69D5-4500-B1EC-A558905BF404",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/20/1",
+    "glasnici_u_pis": [
+      "20/2015",
+      "10/2019",
+      "20/2020",
+      "20/2020",
+      "14/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ec0364ea421079f0df1c827e13fef35fbdf516d61228e1349fff2d83bd4844aa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 20/2015, 10/2019, 20/2020, 14/2022; registar: 20/2015, 10/2019, 20/2020, 20/2020, 14/2022"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "zakon-o-sprecavanju-nasilja-i-nedolicnog-ponasanja-na-sportskim-priredbama",
+  "naziv": "Zakon o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "15. Sport"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-07-01"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "90/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-10-01"
+    },
+    {
+      "broj": "72/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-09-03"
+    },
+    {
+      "broj": "111/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-29"
+    },
+    {
+      "broj": "104/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-27"
+    },
+    {
+      "broj": "87/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/44bbc9a0-7404-433a-ac32-58aa27f604e6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/44bbc9a0-7404-433a-ac32-58aa27f604e6?lawActId=427022",
+    "pis_guid": "44bbc9a0-7404-433a-ac32-58aa27f604e6",
+    "pis_id": 427022,
+    "verzija_guid": "9B2E1448-46AF-49F4-80CC-B7FD2268D77B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2003/67/3",
+    "glasnici_u_pis": [
+      "67/2003",
+      "101/2005",
+      "90/2007",
+      "72/2009",
+      "111/2009",
+      "104/2013",
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cba125aa91eb3bb60e5a11000bba62455b85382f7ca6f3271e49bad108d6379d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

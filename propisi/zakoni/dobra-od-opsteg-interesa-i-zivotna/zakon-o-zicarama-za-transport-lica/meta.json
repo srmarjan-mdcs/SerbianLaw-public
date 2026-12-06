@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-zicarama-za-transport-lica",
+  "naziv": "Zakon o žičarama za transport lica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "7. Skijališta i žičare"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-29"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "31/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13c49790-a537-44a9-bf37-3fee3940a32e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13c49790-a537-44a9-bf37-3fee3940a32e?lawActId=428286",
+    "pis_guid": "13c49790-a537-44a9-bf37-3fee3940a32e",
+    "pis_id": 428286,
+    "verzija_guid": "6BAEB116-3CB7-4454-B46E-4CD8D6D12612",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/38/1",
+    "glasnici_u_pis": [
+      "38/2015",
+      "113/2017",
+      "31/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ee2de1fdb22241daf6c984263fa6d684a072ec41cde5c21b86e28523129b4609",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[113/2017].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 38/2015, 113/2013, 31/2019; registar: 38/2015, 113/2017, 31/2019"
+    }
+  ]
+}
