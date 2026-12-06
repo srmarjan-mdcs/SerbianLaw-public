@@ -340,7 +340,7 @@ def strana(k: Korpus, naslov: str, telo: str, aktivno: str = "", opis: str = "",
 <strong>Baza ažurirana: {e(datum_sr(m.get('azurirano')))}</strong>
 <strong>Poslednji obrađeni broj: „Sl. glasnik RS“ {e(m.get('najnoviji_glasnik') or '?')}</strong>
 {pracenje}
-<a href="/o-projektu/#stanje">Stanje po aktu</a>
+<a href="/stanje/">Stanje po aktu</a>
 </div>
 </div>
 <main id="sadrzaj" class="okvir">
@@ -704,11 +704,26 @@ def rss(nedelje: list[dict]) -> str:
 """
 
 
-def strana_o_projektu(k: Korpus) -> str:
+def strana_stanje(k: Korpus) -> str:
+    akti = sorted(k.akti.values(), key=lambda a: (a["naziv"] or "").casefold())
     redovi = "".join(
         f'<tr><td><a href="/propisi/{e(a["id"])}/">{e(a["naziv"])}</a></td><td>{e(a["verzija"])}</td>'
         f'<td>{e(datum_sr(a["preuzeto"]))}</td><td><a href="{e(a["pis_url"] or a["izvor_url"])}" rel="noopener">PIS</a></td></tr>'
-        for a in k.akti.values())
+        for a in akti)
+    m = k.meta
+    telo = f"""<h1>Stanje baze</h1>
+<p>Baza ažurirana {e(datum_sr(m.get('azurirano')))}; najnoviji obrađeni broj „Sl. glasnika RS“ je {e(m.get('najnoviji_glasnik') or '?')}.
+Izmene objavljene posle toga nisu uključene. Izgrađeno iz commit-a <code>{e((m.get('git_commit') or '?')[:10])}</code>.
+Isto stanje je i mašinski čitljivo: <a href="/stanje.json">stanje.json</a>.</p>
+<p>Za svaki akt: do kog broja Službenog glasnika je tekst prečišćen, kada je preuzet i veza na izvor.</p>
+<label class="polje-filtera" for="filter-akata">Pronađi akt
+<input id="filter-akata" type="search" placeholder="npr. izbor narodnih poslanika" autocomplete="off"></label>
+<p class="mali sivo">Prikazano akata: <span id="broj-akata">{len(akti)}</span> od {len(akti)}</p>
+<div class="tabela"><table id="tabela-stanja"><thead><tr><th>Akt</th><th>Tekst zaključno sa</th><th>Preuzeto</th><th>Izvor</th></tr></thead><tbody>{redovi}</tbody></table></div>"""
+    return strana(k, "Stanje baze", telo, "o", opis="Do kog broja Službenog glasnika je ažuran svaki propis u bazi.", putanja="/stanje/")
+
+
+def strana_o_projektu(k: Korpus) -> str:
     telo = f"""<h1>O sajtu</h1>
 <nav class="sadrzaj-strane" aria-label="Sadržaj strane"><ul>
 <li><a href="#sta-je">Šta je {e(NAZIV)}</a></li>
@@ -760,8 +775,8 @@ su citati, obrazloženje i dokaz.</li>
 
 <h2 id="stanje">Stanje baze</h2>
 <p>Baza ažurirana {e(datum_sr(k.meta.get('azurirano')))}; najnoviji obrađeni broj „Sl. glasnika RS“ je {e(k.meta.get('najnoviji_glasnik') or '?')}.
-Izmene objavljene posle toga nisu uključene. Izgrađeno iz commit-a <code>{e((k.meta.get('git_commit') or '?')[:10])}</code>.</p>
-<div class="tabela"><table><thead><tr><th>Akt</th><th>Tekst zaključno sa</th><th>Preuzeto</th><th>Izvor</th></tr></thead><tbody>{redovi}</tbody></table></div>
+U bazi je {len(k.akti)} {'akt' if len(k.akti) % 10 == 1 and len(k.akti) % 100 != 11 else 'akata'}. Stanje za svaki akt je na strani
+<a href="/stanje/">Stanje baze</a>.</p>
 <h2 id="citiranje">Citiranje i linkovi</h2>
 <p>Svaki član, stav i tačka imaju stalan link, npr. <code>/propisi/zinp/#cl-60-st-2</code>, isti kao identifikator u korpusu
 (<code>zinp/cl-60/st-2</code>). Dugme „Kopiraj citat“ daje oznaku odredbe sa brojevima Službenog glasnika.</p>
@@ -895,6 +910,7 @@ def main() -> int:
     upisi("novo/rss.xml", rss(nedelje))
     upisi("o-projektu/index.html", strana_o_projektu(k))
     upisi("mcp/index.html", strana_mcp(k))
+    upisi("stanje/index.html", strana_stanje(k))
     upisi("404.html", strana(k, "Stranica nije pronađena",
                              '<h1>Stranica nije pronađena</h1><p><a href="/">Pretraga</a> · <a href="/propisi/">Propisi</a></p>'))
     upisi("stanje.json", json.dumps({

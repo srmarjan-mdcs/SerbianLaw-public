@@ -54,6 +54,11 @@ class TestSajt(unittest.TestCase):
         for sidro in ("sta-je", "prednosti", "kako", "stanje"):
             self.assertIn(f'id="{sidro}"', o)
         self.assertIn('href="/mcp/"', o)
+        self.assertIn('href="/stanje/"', o)
+        self.assertNotIn("<table", o)  # spisak akata je na /stanje/, ne na „O sajtu“
+        stanje = (DIST / "stanje" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('id="filter-akata"', stanje)
+        self.assertIn('id="tabela-stanja"', stanje)
         mcp = (DIST / "mcp" / "index.html").read_text(encoding="utf-8")
         for deo in ("claude mcp add", "mcpServers", "Add custom connector", "pretrazi", "procitaj_odredbu"):
             self.assertIn(deo, mcp)
