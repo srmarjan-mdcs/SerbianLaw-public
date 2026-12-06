@@ -3,7 +3,8 @@
 
 Proverava:
   1. `sha256_izvorni_txt` u `meta.json` odgovara stvarnom SHA-256 fajla `izvorni.txt`;
-  2. `sluzbeni_glasnik` i `verzija.zakljucno_sa` u `meta.json` su usklađeni sa `clanovi.json`;
+  2. `sluzbeni_glasnik` i `verzija.zakljucno_sa` u `meta.json` su usklađeni sa `clanovi.json`
+     (osim ako je neslaganje označeno u `meta.json` → `problem`, tada je upozorenje);
   3. Svi `id` identifikatori u `clanovi.json` (članovi, stavovi, tačke) su jedinstveni;
   4. Sva HTML sidra `<a id="...">` u `tekst.md` su jedinstvena;
   5. Nema upućivanja na nepostojeći domen `pravno-informacioni-sistem.gov.rs`.
@@ -19,10 +20,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ANCHOR_RE = re.compile(r'<a\s+id="([^"]+)"')
+# akti uvezeni sa ovom oznakom u meta.json („problem“) imaju glasnike iz registra, ne iz zaglavlja teksta
+GLASNIK_OZNAKE = {"glasnik_nije_u_zaglavlju", "glasnik_razlika"}
 
 
 def main() -> int:
     errors: list[str] = []
+    warnings: list[str] = []
     meta_files = sorted((ROOT / "propisi").glob("**/meta.json"))
     if not meta_files:
         print("GREŠKA: nije pronađen nijedan propis u propisi/")
@@ -38,14 +42,18 @@ def main() -> int:
             errors.append(f"{rel}/meta.json: nepostojeći domen .gov.rs (treba .rs)")
 
         izv_path = d / "izvorni.txt"
-        actual_sha = hashlib.sha256(izv_path.read_bytes()).hexdigest()
+        # git na Windows-u (core.autocrlf) menja LF u CRLF pri checkout-u; heš je nad LF tekstom
+        actual_sha = hashlib.sha256(izv_path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
         expected_sha = meta.get("izvor", {}).get("sha256_izvorni_txt")
         if actual_sha != expected_sha:
             errors.append(f"{rel}: sha256_izvorni_txt {expected_sha} != stvarni {actual_sha}")
 
         cl = json.loads((d / "clanovi.json").read_text(encoding="utf-8"))
         meta_gl = [g["broj"] for g in meta["sluzbeni_glasnik"]]
-        if cl.get("sluzbeni_glasnik") != meta_gl:
+        oznaceno = {p.get("kod") for p in meta.get("problem", [])} & GLASNIK_OZNAKE
+        if cl.get("sluzbeni_glasnik") != meta_gl and oznaceno:
+            warnings.append(f"{rel}: {', '.join(sorted(oznaceno))} (označeno u meta.json)")
+        elif cl.get("sluzbeni_glasnik") != meta_gl:
             errors.append(f"{rel}: sluzbeni_glasnik u clanovi.json ({cl.get('sluzbeni_glasnik')}) != meta.json ({meta_gl})")
         if not meta_gl or meta["verzija"]["zakljucno_sa"] != meta_gl[-1]:
             errors.append(f"{rel}: verzija.zakljucno_sa ({meta['verzija']['zakljucno_sa']}) != poslednji glasnik ({meta_gl[-1] if meta_gl else None})")
@@ -73,6 +81,8 @@ def main() -> int:
 
     for e in errors:
         print("GREŠKA", e)
+    if warnings:
+        print(f"Upozorenja (označeni problemi glasnika): {len(warnings)}")
     print(f"Provereno propisa: {len(meta_files)}, grešaka: {len(errors)}")
     return 1 if errors else 0
 

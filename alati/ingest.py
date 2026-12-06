@@ -39,10 +39,12 @@ NEUNETE_RE = re.compile(r"^ODREDBE KOJE NISU UNETE U .*PREČIŠĆEN TEKST", re.I
 # „Zakon o izmenama …: „Službeni glasnik RS“, broj 47/2026-3“: početak samostalnih članova jednog zakona
 SAMOSTALNI_RE = re.compile(r'^(?P<naziv>(?:Zakon|Zakonik|Ustavni zakon|Akt|Uredba|Pravilnik|Odluka|Poslovnik|Uputstvo|Naredba|Statut)\b[^:]*):\s*[„"]?Službeni glasnik RS[“”"]?,?\s*(?:broj|br\.)\s*(?P<broj>\d+/\d{4})')
 # zaglavlje prečišćenog teksta: „Službeni glasnik RS“, br. 98 od 10. novembra 2006, 115 od …
-GLASNIK_RE = re.compile(r'^[„"]?Službeni glasnik RS[“”"]?,?\s*(?:br\.|broj)\s*(.*)$')
+# Ostala glasila: „Službeni glasnik RS – Međunarodni ugovori“, „Službeni list SRJ/SCG/SFRJ/FNRJ“, „Službeni glasnik SRS“.
+GLASNIK_RE = re.compile(r'^[„"“*]?Službeni (?:glasnik (?:RS(?:\s*[–-]\s*Međunarodni ugovori)?|SRS)|list (?:SRJ|SCG|SFRJ|FNRJ))'
+                        r'[“”"]?,?\s*(?:(?:br\.|broj)\s*)?(.*)$')
 # redakcijska napomena PIS-a umesto brisane odredbe, npr. „Brisan je raniji stav 4. (vidi član 4. Zakona - 99/2011-3)“
 NAPOMENA_RE = re.compile(r"^Brisan[aoei]? (?:je|su) .*\(vidi [^)]*\)\.?$")
-GLASNIK_BROJ_RE = re.compile(r"(\d+) od \d+\.\s*\w+ (\d{4})")
+GLASNIK_BROJ_RE = re.compile(r"(\d+) od \d+\.?\s*\w+ (\d{4})")  # tačka posle dana ponekad izostaje
 GLASNIK_KRATKO_RE = re.compile(r"\b(\d+)/(\d{4})\b")
 END_PUNCT = (".", ",", ";", ":", "!", "?", "–", "-")
 
@@ -290,6 +292,12 @@ def assign_ids(doc: dict, akt: str) -> None:
 
 def main() -> None:
     src, dst = Path(sys.argv[1]), Path(sys.argv[2])
+    doc = obradi(src, dst)
+    print(f"{src}: {len(doc['clanovi'])} članova")
+
+
+def obradi(src: Path, dst: Path) -> dict:
+    """izvorni.txt (+ meta.json u dst) → dst/clanovi.json i dst/tekst.md; vraća razloženi akt."""
     doc = parse(src.read_text(encoding="utf-8"))
     meta_path = dst / "meta.json"
     if meta_path.exists():
@@ -299,7 +307,7 @@ def main() -> None:
     dst.mkdir(parents=True, exist_ok=True)
     (dst / "clanovi.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (dst / "tekst.md").write_text(to_markdown(doc), encoding="utf-8")
-    print(f"{src}: {len(doc['clanovi'])} članova")
+    return doc
 
 
 if __name__ == "__main__":
