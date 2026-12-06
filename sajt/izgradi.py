@@ -45,7 +45,7 @@ MCP_ADRESA = os.environ.get("MCP_ADRESA") or "https://serbianlaw-mcp.<nalog>.wor
 NAZIV = os.environ.get("NAZIV_SAJTA") or "Lawgika"
 PODNASLOV = "propisi Srbije, član po član"
 # Javna adresa sajta (za RSS i kanonske linkove); bez kose crte na kraju.
-ADRESA = os.environ.get("ADRESA_SAJTA", "https://serbianlaw.pages.dev").rstrip("/")
+ADRESA = os.environ.get("ADRESA_SAJTA", "https://lawgika.pages.dev").rstrip("/")
 
 # Rezervna pretraga u pregledaču pravi se samo dok je korpus mali.
 PRETRAGA_JSON_MAX = 4_000_000
