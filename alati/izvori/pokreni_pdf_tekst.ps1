@@ -17,6 +17,7 @@ if ($Zaustavi -or $Ukloni) {
 }
 $Pythonw = (Get-Command pythonw.exe -ErrorAction SilentlyContinue).Source
 if (-not $Pythonw) { $Pythonw = Join-Path $env:LOCALAPPDATA "Programs\Python\Python313\pythonw.exe" }
+if (-not (Test-Path $Pythonw)) { throw "Nije pronađen pythonw.exe (ni u PATH-u ni u $Pythonw)." }
 $Dnevnik = Join-Path $Kes "pis\dnevnik-pdf-tekst.txt"
 $Argumenti = "`"$Repo\alati\izvori\pdf_tekst.py`" --prati --radnika $Radnika --kes `"$Kes`" --log `"$Dnevnik`""
 $Akcija = New-ScheduledTaskAction -Execute $Pythonw -Argument $Argumenti -WorkingDirectory $Repo

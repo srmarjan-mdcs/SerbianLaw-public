@@ -87,12 +87,15 @@ def nadji_naslov(norm: str, kljuc: str, duzina: int = 14, korak: int = 7) -> lis
     """Mesta u normalizovanom tekstu gde počinje naslov (približno: delovi naslova
     glasaju za početak, pa greške OCR-a u pojedinim slovima ne smetaju)."""
     kljuc = kljuc[:120]
+    if len(kljuc) < 4:  # prazan naziv (ili samo dodatak u zagradi): nema šta da se traži
+        return []
     delovi = [(o, kljuc[o:o + duzina]) for o in range(0, max(1, len(kljuc) - duzina + 1), korak)]
     glasovi: dict[int, set[int]] = {}
     for o, d in delovi:
         k = norm.find(d)
         while k != -1:
-            glasovi.setdefault((k - o) // 20, set()).add(o)
+            # naslov pri samom početku teksta (ili OCR ispustio prva slova): ne pre znaka 0
+            glasovi.setdefault(max(0, k - o) // 20, set()).add(o)
             k = norm.find(d, k + 1)
     rezultat = []
     for kanta, ofseti in glasovi.items():
@@ -166,7 +169,16 @@ def izdvoji(tekst: str, naziv: str) -> tuple[str, float] | None:
         while start > 0 and redovi[start - 1].strip() and len(redovi[start - 1]) < 60:
             start -= 1
     # napred do početka sledećeg akta; preskače ukaz i naslov ovog akta
-    clan1 = next((j for j in range(r0, len(redovi)) if CLAN_RE.match(redovi[j].strip())), r0)
+    # (prvi član prepoznaje i OCR varijante, i ne traži se dalje od početka sledećeg akta,
+    # da se dva akta ne spoje kad prvi nema prepoznatljiv „Član 1.“)
+    clan1 = r0
+    for j in range(r0 + 1, len(redovi)):
+        red = redovi[j].strip()
+        if CLAN_OCR_RE.match(red):
+            clan1 = j
+            break
+        if _pocetak_akta(redovi, j) or KRAJ_BROJA_RE.match(red):
+            break
     kraj = len(redovi)
     for j in range(max(clan1, r0 + 1), len(redovi)):
         if _pocetak_akta(redovi, j) or KRAJ_BROJA_RE.match(redovi[j].strip()):

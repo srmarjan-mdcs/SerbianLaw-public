@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """Tekst iz PDF-ova PIS-a (akti koji postoje samo kao PDF).
 
 PIS za ove akte daje ceo broj službenog glasila (SFRJ, SRJ, SCG, RS …), pa više
@@ -41,7 +41,7 @@ from pis import PODRAZUMEVANI_KES, REGISTAR, log, ucitaj_jsonl, upisi_atomicno  
 import budan  # noqa: E402
 import pis  # noqa: E402
 
-VERZIJA = 2  # povećati kad se promeni izvlačenje, da se PDF-ovi obrade ponovo (OCR strane se ne ponavljaju)
+VERZIJA = 3  # povećati kad se promeni izvlačenje, da se PDF-ovi obrade ponovo (OCR strane se ne ponavljaju)
 
 # Latin-1 znaci u starim fontovima Službenog lista → slova (latinica)
 _SL = {"æ": "ž", "Æ": "Ž", "ç": "nj", "Ç": "NJ", "å": "č", "Å": "Č", "ñ": "ć", "Ñ": "Ć",
@@ -58,7 +58,7 @@ FONT_SL_RE = re.compile(r"^S[Ll]\w*(Cir|Lat)", re.I)
 FONT_RUS_RE = re.compile(r"^S[Ll]TimesRus", re.I)
 FONT_YU_CIR_RE = re.compile(r"^(Cir|MyriadCir)")
 FONT_YU_LAT_RE = re.compile(r"^L(Dutch|Helvetika)")
-YU_LAT_ZNAK_RE = re.compile(r"(?<=[A-Za-z])[|\\{\[~^}\]`@]|[|\\{\[~^}\]`@](?=[a-z])")
+YU_LAT_ZNAK_RE = re.compile(r"(?<=[A-Za-z])[|\\{\[~^}\]`@]|[|\\{\[~^}\]`@](?=[A-Za-z])")
 PODSKUP_RE = re.compile(r"^[A-Z]{6}\+")
 MIN_ZNAKOVA = 30  # strana sa manje teksta (a sa slikom) ide na OCR
 
@@ -103,12 +103,15 @@ class Ocr:
         self.prioritet = (getattr(subprocess, "BELOW_NORMAL_PRIORITY_CLASS", 0)
                           | getattr(subprocess, "CREATE_NO_WINDOW", 0))
 
+    TIMEOUT = 180  # s po strani: zaglavljena strana ne sme da blokira ceo posao
+
     def __call__(self, png: bytes) -> str:
         with tempfile.TemporaryDirectory() as d:
             f = Path(d) / "s.png"
             f.write_bytes(png)
             r = subprocess.run([self.exe, str(f), "stdout", "-l", self.jezici, "--psm", "3"],
-                               capture_output=True, env=self.env, creationflags=self.prioritet)
+                               capture_output=True, env=self.env, creationflags=self.prioritet,
+                               timeout=self.TIMEOUT)
             if r.returncode != 0:
                 raise RuntimeError(r.stderr.decode("utf-8", "replace")[-300:])
             return r.stdout.decode("utf-8", "replace").strip()
@@ -116,7 +119,19 @@ class Ocr:
 
 def obradi_pdf(putanja: Path, ocr: Ocr, radnika: int, ranije: dict | None = None) -> dict:
     import pymupdf
-    doc = pymupdf.open(putanja)
+    with pymupdf.open(putanja) as doc:
+        return _obradi(doc, pymupdf, ocr, radnika, ranije)
+
+
+def _ocr_strane(ocr: Ocr, png: bytes) -> str | None:
+    try:
+        return ocr(png)
+    except (subprocess.TimeoutExpired, RuntimeError, OSError) as e:
+        log(f"  ! OCR strane: {e!r}"[:300])
+        return None
+
+
+def _obradi(doc, pymupdf, ocr: Ocr, radnika: int, ranije: dict | None) -> dict:
     strane, za_ocr = [], []
     for i, s in enumerate(doc):
         t, popr = tekst_strane(s)
@@ -132,13 +147,19 @@ def obradi_pdf(putanja: Path, ocr: Ocr, radnika: int, ranije: dict | None = None
             if st.get("metod") == "ocr" and st.get("tekst") is not None:
                 strane[i]["tekst"] = st["tekst"]
                 za_ocr.remove(i)
-    if za_ocr:
-        slike = [doc[i].get_pixmap(dpi=300, colorspace=pymupdf.csGRAY).tobytes("png") for i in za_ocr]
-        with ThreadPoolExecutor(max_workers=radnika) as ex:
-            for i, t in zip(za_ocr, ex.map(ocr, slike)):
+    # u paketima: u memoriji je najviše 2 × radnika slika od 300 dpi, ne ceo broj glasila
+    # (renderovanje ostaje u ovoj niti, pymupdf dokument nije bezbedan za više niti)
+    paket = max(1, radnika * 2)
+    with ThreadPoolExecutor(max_workers=radnika) as ex:
+        for p in range(0, len(za_ocr), paket):
+            deo = za_ocr[p:p + paket]
+            slike = [doc[i].get_pixmap(dpi=300, colorspace=pymupdf.csGRAY).tobytes("png") for i in deo]
+            for i, t in zip(deo, ex.map(lambda png: _ocr_strane(ocr, png), slike)):
                 strane[i]["tekst"] = t
+                if t is None:  # neuspeo OCR: sledeća VERZIJA ga pokušava ponovo
+                    strane[i]["metod"] = "ocr-greska"
     return {"verzija": VERZIJA, "strana": len(doc),
-            "ocr_strana": sum(1 for s in strane if s["metod"] == "ocr"), "strane": strane}
+            "ocr_strana": sum(1 for s in strane if s["metod"].startswith("ocr")), "strane": strane}
 
 
 def main(argv=None):
@@ -172,7 +193,7 @@ def preuzimanje_pdf_traje(kes: Path) -> bool:
     """Da li ima PDF-ova iz popisa koji još nisu preuzeti (niti su završili kao greška)."""
     ocekivani = {a["reg_id"] for a in pis.pdf_akti(pis.ucitaj_popis())}
     neuspeli = {g["reg_id"] for g in ucitaj_jsonl(REGISTAR / "pis" / "greske-pdf.jsonl")}
-    preuzeti = {int(f.stem) for f in (kes / "pis" / "pdf").glob("*.pdf")}
+    preuzeti = {int(f.stem) for f in (kes / "pis" / "pdf").glob("*.pdf") if f.stem.isdigit()}
     return bool(ocekivani - preuzeti - neuspeli)
 
 
@@ -184,15 +205,16 @@ def prolaz(a, ocr: Ocr, izlaz: Path) -> int:
         f = a.kes / "pis" / "pdf" / f"{rid}.pdf"
         if f.exists() and f not in vidjeni:
             vidjeni.add(f)
-            redosled.append(f)
+            redosled.append((f, u["izvori"]["pis"].get("sha256")))
     if a.ogranicenje:
         redosled = redosled[:a.ogranicenje]
 
     gotovo = ocr_ukupno = 0
     t0 = time.time()
     shas_vidjeni = set()
-    for n, f in enumerate(redosled, 1):
-        sha = hashlib.sha256(f.read_bytes()).hexdigest()
+    for n, (f, sha) in enumerate(redosled, 1):
+        # SHA-256 iz pdf.jsonl: bez ponovnog čitanja ~9 GB PDF-ova na svakom prolazu
+        sha = sha or hashlib.sha256(f.read_bytes()).hexdigest()
         cilj = izlaz / f"{sha}.json"
         if sha in shas_vidjeni:
             continue

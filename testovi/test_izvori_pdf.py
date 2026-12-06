@@ -10,14 +10,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "alati" / "izvori"))
 
-try:
-    import pdf_tekst
-except ImportError:  # pymupdf se uvozi tek u obradi, ali da test ne pukne bez zavisnosti
-    pdf_tekst = None
 import pdf_akt  # noqa: E402
+import pdf_tekst  # noqa: E402  (pymupdf se uvozi tek u obradi)
 
 
-@unittest.skipIf(pdf_tekst is None, "nema pdf_tekst")
 class StariFontovi(unittest.TestCase):
     def test_sluzbeni_list(self):
         self.assertEqual(pdf_tekst.popravi_font("Jovana Ristiña, Æiro - raåun", "ABCDEF+SLTimesCir-Regular"),
@@ -33,6 +29,7 @@ class StariFontovi(unittest.TestCase):
     def test_yu_latinica_samo_uz_slova(self):
         self.assertEqual(pdf_tekst.popravi_font("preduze}e „@eleznice [1] law", "LDutchBeli"),
                          "preduzeće „Železnice [1] law")
+        self.assertEqual(pdf_tekst.popravi_font("^LAN 1. @ELEZNICE", "LDutchCrni"), "ČLAN 1. ŽELEZNICE")
 
     def test_ostali_fontovi_netaknuti(self):
         self.assertEqual(pdf_tekst.popravi_font("e-mail: a@b.rs {x}", "MyriadPro-Regular"), "e-mail: a@b.rs {x}")
@@ -77,6 +74,20 @@ Potvrđuje se Sporazum.
 """
 
 
+class PraćenjePreuzimanja(unittest.TestCase):
+    def test_nenumericki_pdf_ne_rusi(self):
+        import tempfile
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            kes = Path(d)
+            (kes / "pis" / "pdf").mkdir(parents=True)
+            (kes / "pis" / "pdf" / "12.pdf").write_bytes(b"x")
+            (kes / "pis" / "pdf" / "privremeni.pdf").write_bytes(b"x")
+            with mock.patch.object(pdf_tekst.pis, "ucitaj_popis", return_value=[]), \
+                 mock.patch.object(pdf_tekst.pis, "pdf_akti", return_value=[{"reg_id": 12}]):
+                self.assertFalse(pdf_tekst.preuzimanje_pdf_traje(kes))
+
+
 class IzdvajanjeAkta(unittest.TestCase):
     def test_prvi_akt_bez_sadrzaja_i_do_sledeceg(self):
         deo, sigurnost = pdf_akt.izdvoji(BROJ, "Zakon o potvrđivanju Konvencije o zaštiti ptica (sa tekstom Konvencije)")
@@ -91,6 +102,26 @@ class IzdvajanjeAkta(unittest.TestCase):
         self.assertGreaterEqual(sigurnost, 0.6)
         self.assertIn("Potvrđuje se Sporazum.", deo)
         self.assertNotIn("ptica", deo)
+
+    def test_akt_bez_prepoznatog_clana_ne_guta_sledeci(self):
+        # prvi akt ima samo OCR varijante („Clan ]“, „Clan 2“), sledeći ima pravi „Član 1.“
+        broj = (BROJ.replace("Član 1.\nPotvrđuje se Konvencija", "Clan ]\nPotvrđuje se Konvencija")
+                .replace("Član 2.", "Clan 2")
+                .replace("Clan ]\nPotvrđuje se Sporazum", "Član 1.\nPotvrđuje se Sporazum"))
+        deo, _ = pdf_akt.izdvoji(broj, "Zakon o potvrđivanju Konvencije o zaštiti ptica")
+        self.assertIn("osmog dana", deo)
+        self.assertNotIn("SARADNJI", deo)
+
+    def test_prazan_i_kratak_naziv(self):
+        self.assertIsNone(pdf_akt.izdvoji(BROJ, ""))
+        self.assertIsNone(pdf_akt.izdvoji(BROJ, "(prilog)"))
+
+    def test_naslov_na_pocetku_teksta(self):
+        # OCR ispustio prva slova naslova: kanta ne sme biti negativna
+        mesta = pdf_akt.nadji_naslov("onopotvrdjivanjukonvencijeozastitiptica" + "x" * 50,
+                                     pdf_akt.kljuc_naslova("Zakon o potvrdjivanju Konvencije o zaštiti ptica"))
+        self.assertTrue(mesta)
+        self.assertTrue(all(p >= 0 for p, _ in mesta))
 
     def test_nema_akta(self):
         self.assertIsNone(pdf_akt.izdvoji(BROJ, "Zakon o rudarstvu i geološkim istraživanjima"))
