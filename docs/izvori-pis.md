@@ -144,7 +144,25 @@ metapodataka. `pis.py pdf` (deo komande `sve`, posle zakona) preuzima
 9 GB) u `<keš>/pis/pdf/{regId}.pdf`, jedan zahtev po aktu, prvo zakone.
 Spisak sa SHA-256 ide u `registar/pis/pdf.jsonl`, a zakoni i u
 `registar/akti.jsonl` sa `pokrivenost: pdf` i ključem `pdf:{regId}`.
-Tekst iz PDF-a (OCR gde treba) je poseban korak.
+Tekst iz PDF-a (OCR gde treba) je poseban korak, potpuno lokalan (bez mreže
+i AI servisa):
+
+1. `alati/izvori/pdf_tekst.py --prati` (u pozadini:
+   `alati/izvori/pokreni_pdf_tekst.ps1`) izvlači tekst jednom po jedinstvenom
+   PDF-u u `<keš>/pis/pdf-tekst/<sha256>.json`, strana po strana. Tekstualni
+   sloj ide direktno, uz dekodiranje starih fontova (Službeni list:
+   `SLTimesCir` itd., Latin-1 znaci za naša slova; Službeni glasnik RS:
+   `CirDutchBeli`, `MyriadCir`… sa 7-bitnim „YU“ kodom `potvr|ivawu`);
+   skenirane strane idu na Tesseract (`srp+srp_latn`, tessdata_fast, 300 dpi,
+   više strana paralelno, nizak prioritet). Kad se izvlačenje promeni
+   (`VERZIJA`), PDF se obrađuje ponovo, ali se OCR strane ne ponavljaju.
+   Potrebno: `pip install pymupdf`, Tesseract 5 i traineddata u
+   `<keš>/tessdata-fast`.
+2. `alati/izvori/pdf_akt.py` iz teksta broja izdvaja konkretan akt: naslov
+   iz registra se traži približno (otporno na greške OCR-a), sadržaj broja se
+   preskače, akt traje do početka sledećeg akta. Rezultat je
+   `<keš>/pis/pdf-akti/<id>/izvorni.txt` (jedan pasus po liniji, ulaz za
+   `alati/ingest.py`) i `izvestaj.jsonl` sa ishodom i sigurnošću nalaženja.
 
 ## Sledeći korak
 
