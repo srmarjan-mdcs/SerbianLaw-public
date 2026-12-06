@@ -21,15 +21,45 @@ export function normalizuj(tekst: string): string {
   return s.replace(/[^0-9a-z]+/g, " ").trim().replace(/\s+/g, " ");
 }
 
+import SINONIMI from "../podaci/sinonimi.json";
+
+interface GrupaSinonima { koreni: string[]; izrazi: string[] }
+const GRUPE: GrupaSinonima[] = SINONIMI.grupe;
+const ZANEMARI = new Set<string>(SINONIMI.zanemari_u_i_upitu);
+
+/** Zamenski izrazi za reč upita (podaci/sinonimi.json), npr. „potpisa“ → „izjava podrzava“. */
+export function sinonimiReci(rec: string): string[] {
+  return GRUPE.filter((g) => g.koreni.some((k) => rec.startsWith(k))).flatMap((g) => g.izrazi);
+}
+
+/** Svi zamenski izrazi za upit (za semantičku pretragu i izbor tačke u isečku). */
+export function sinonimiUpita(upit: string): string[] {
+  return [...new Set(normalizuj(upit).split(" ").flatMap(sinonimiReci))];
+}
+
+function fraza(r: string): string {
+  if (/^\d+$/.test(r)) return `"${r}"`;
+  if (r.length >= 5) return `"${r.slice(0, Math.max(4, r.length - 2))}"*`;
+  return `"${r}"`;
+}
+
 /** FTS5 upit: reči normalizovane, duže reči kao prefiks (gruba zamena za
- * srpske padeže: „skupštine“ → „skupsti*“). */
+ * srpske padeže: „skupštine“ → „skupsti*“). Reč sa sinonimom postaje
+ * („reč“ ILI svi delovi izraza). Izostavljaju se upitne i
+ * pomoćne reči („koliko“, „broj“, „za“…) ako ostane bar jedna druga. */
 export function ftsUpit(upit: string, operator: "AND" | "OR" = "AND"): string | null {
-  const reci = normalizuj(upit).split(" ").filter((r) => r.length > 1);
+  let reci = normalizuj(upit).split(" ").filter((r) => r.length > 1);
   if (reci.length === 0) return null;
+  const bitne = reci.filter((r) => !ZANEMARI.has(r));
+  if (bitne.length) reci = bitne;
   const delovi = reci.slice(0, 12).map((r) => {
-    if (/^\d+$/.test(r)) return `"${r}"`;
-    if (r.length >= 5) return `"${r.slice(0, Math.max(4, r.length - 2))}"*`;
-    return `"${r}"`;
+    const izrazi = sinonimiReci(r);
+    if (!izrazi.length) return fraza(r);
+    const alt = izrazi.map((iz) => {
+      const d = iz.split(" ").map(fraza);
+      return d.length > 1 ? `(${d.join(" AND ")})` : d[0];
+    });
+    return `(${[fraza(r), ...alt].join(" OR ")})`;
   });
   return delovi.join(` ${operator} `);
 }

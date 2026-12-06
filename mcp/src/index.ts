@@ -59,6 +59,7 @@ const RUTE: Record<string, (env: Env, p: URLSearchParams) => Promise<unknown>> =
     return U.pretrazi(env, {
       upit: upit.slice(0, 500), akt: p.get("akt") ?? undefined, rezim: rezim ?? undefined, limit: broj(p.get("limit")),
       semantika: (vektori as U.Semantika | null) ?? undefined,
+      ceo_tekst: broj(p.get("ceo_tekst")), vazenje: p.get("vazenje") === "1", datum: p.get("datum") ?? undefined,
     });
   },
   odredba: (env, p) => U.procitajOdredbu(env, { ...adresa(p), datum: p.get("datum") ?? undefined }),

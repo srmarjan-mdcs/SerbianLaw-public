@@ -1,7 +1,7 @@
 // Zajednička logika za MCP alate i JSON API. Server vraća tekst i citate,
 // ne tumači propise.
 
-import { ftsUpit, normalizuj } from "./normalizacija";
+import { ftsUpit, normalizuj, sinonimiUpita } from "./normalizacija";
 import { lazniVektor, normalizujVektor, pretraziVektore, vektorskiIndeks } from "./vektori";
 
 export interface KorpusEnv {
@@ -280,6 +280,8 @@ export interface Vazenje {
   datum: string;
   status: "na_snazi" | "akt_nije_bio_na_snazi" | "tekst_za_datum_nije_u_korpusu" | "nepoznato";
   tekst_iz_korpusa_vazi: boolean | null;
+  /** Od kog dana važi tekst iz korpusa (stupanje na snagu poslednje izmene), ako je poznato. */
+  tekst_vazi_od: string | null;
   obrazlozenje: string;
   stupanje_na_snagu: { glasnik: string; datum: string | null; izvor: string | null }[];
   odlozena_primena: { glasnik: string; odredba: string | null; tekst: string }[];
@@ -307,7 +309,8 @@ async function vazenjeAkta(db: D1Database, aktId: string, datum: string): Promis
   const odlozena = gl
     .filter((g) => g.primena_napomena)
     .map((g) => ({ glasnik: g.broj, odredba: g.primena_odredba, tekst: g.primena_napomena! }));
-  const osnova = { datum, stupanje_na_snagu: stupanje, odlozena_primena: odlozena };
+  const vaziOd = poslednji?.broj === akt.verzija ? poslednji.stupanje_na_snagu : null;
+  const osnova = { datum, tekst_vazi_od: vaziOd, stupanje_na_snagu: stupanje, odlozena_primena: odlozena };
 
   const pocetak = prvi?.stupanje_na_snagu ?? prvi?.datum_objave ?? null;
   if (pocetak && datum < pocetak) {
@@ -318,7 +321,6 @@ async function vazenjeAkta(db: D1Database, aktId: string, datum: string): Promis
       obrazlozenje: `${akt.naziv} (${prvi.broj}) ${prvi.stupanje_na_snagu ? "stupio je na snagu" : "objavljen je"} ${pocetak}, posle traženog datuma.`,
     };
   }
-  const vaziOd = poslednji?.broj === akt.verzija ? poslednji.stupanje_na_snagu : null;
   if (vaziOd && datum >= vaziOd) {
     const posle = datum > akt.preuzeto
       ? ` Traženi datum je posle preuzimanja teksta (${akt.preuzeto}); kasnije izmene nisu u korpusu.`
@@ -328,7 +330,7 @@ async function vazenjeAkta(db: D1Database, aktId: string, datum: string): Promis
       status: "na_snazi",
       tekst_iz_korpusa_vazi: true,
       obrazlozenje: `Tekst u korpusu (zaključno sa ${akt.verzija}) važi najkasnije od ${vaziOd} (stupanje na snagu poslednje izmene).${posle}` +
-        (odlozena.length ? " Proverite i odredbe o odloženoj primeni." : ""),
+        odlozenaNaDatum(odlozena, datum),
     };
   }
   if (vaziOd && datum < vaziOd) {
@@ -345,6 +347,35 @@ async function vazenjeAkta(db: D1Database, aktId: string, datum: string): Promis
     tekst_iz_korpusa_vazi: null,
     obrazlozenje: `Datum stupanja na snagu poslednje izmene (${akt.verzija}) nije u korpusu, pa se ne može utvrditi da li tekst iz korpusa važi na ${datum}.`,
   };
+}
+
+const MESECI: Record<string, string> = { // genitiv: „od 1. januara 2028.“
+  januara: "01", februara: "02", marta: "03", aprila: "04", maja: "05", juna: "06",
+  jula: "07", avgusta: "08", septembra: "09", oktobra: "10", novembra: "11", decembra: "12",
+};
+
+/** Datumi „od 1. januara 2028. godine“ iz odredbe o odloženoj primeni. */
+export function datumiPrimene(tekst: string): string[] {
+  const out: string[] = [];
+  for (const m of tekst.matchAll(/od (\d{1,2})\. ([a-z]+) (\d{4})\./g)) {
+    const mesec = MESECI[m[2]];
+    if (mesec) out.push(`${m[3]}-${mesec}-${m[1].padStart(2, "0")}`);
+  }
+  return out;
+}
+
+function odlozenaNaDatum(odlozena: Vazenje["odlozena_primena"], datum: string): string {
+  const buduce = odlozena.filter((o) => datumiPrimene(o.tekst).some((d) => d > datum));
+  if (buduce.length)
+    return ` Pažnja: deo izmena se primenjuje kasnije (${buduce.map((o) => `${o.odredba ?? o.glasnik}: ${o.tekst}`).join(" ")}); ` +
+      "tekst tih odredbi u korpusu je novi, a do tog dana se primenjuje raniji tekst.";
+  return odlozena.length ? " Odložena primena delova izmena je već počela." : "";
+}
+
+/** Kratak opis važenja akta za pretragu (bez spiska svih glasnika). */
+async function vazenjeUkratko(db: D1Database, aktId: string, datum: string) {
+  const v = await vazenjeAkta(db, aktId, datum);
+  return { status: v.status, tekst_vazi_od: v.tekst_vazi_od, obrazlozenje: v.obrazlozenje };
 }
 
 // --------------------------------------------------------------------------- alati
@@ -372,6 +403,11 @@ export interface PretragaUlaz {
   limit?: number;
   /** Za poređenje izvora vektora (API parametar `vektori`). */
   semantika?: Semantika;
+  /** Za prvih N rezultata vrati ceo tekst stava umesto isečka (podrazumevano 0). */
+  ceo_tekst?: number;
+  /** Dodaj važenje svakog akta iz rezultata na dati datum (podrazumevano ne). */
+  vazenje?: boolean;
+  datum?: string;
 }
 
 interface Pogodak {
@@ -453,6 +489,31 @@ function isecak(tekst: string, upit: string, duzina = 320): string {
   return (start > 0 ? "…" : "") + tekst.slice(start, start + duzina) + (start + duzina < tekst.length ? "…" : "");
 }
 
+/** Koliko korena reči upita (i sinonima) se javlja u tekstu. */
+function poklapanje(tekst: string, koreni: string[]): number {
+  const tn = " " + normalizuj(tekst);
+  return koreni.reduce((s, k) => s + (tn.includes(" " + k) ? 1 : 0), 0);
+}
+
+function koreniUpita(upit: string): string[] {
+  const reci = [normalizuj(upit), ...sinonimiUpita(upit)].join(" ").split(" ").filter((r) => r.length >= 4);
+  return [...new Set(reci.map((r) => (/^\d+$/.test(r) ? r : r.slice(0, Math.max(4, r.length - 2)))))];
+}
+
+const KOLICINA_RE = /\b(koliko|broj|najmanje|najvise|rok|procen|odsto|dana)/;
+
+/** Tačka stava koja najviše odgovara upitu (za stav sa tačkama). Na pitanje
+ * o broju ili roku prednost ima tačka koja sadrži broj. */
+function najboljaTacka(tacke: OdredbaRed[], koreni: string[], kolicina: boolean): OdredbaRed | null {
+  let naj: OdredbaRed | null = null;
+  let max = 0;
+  for (const t of tacke) {
+    const p = poklapanje(t.tekst, koreni) + (kolicina && /\d/.test(t.tekst.replace(/^\d+\)\s*/, "")) ? 1.5 : 0);
+    if (p > max) { max = p; naj = t; }
+  }
+  return naj;
+}
+
 export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
   const limit = Math.min(Math.max(ulaz.limit ?? 10, 1), 30);
   // Podrazumevano semantički: na zlatnom skupu (bge-m3, laptop) vektori 12/12, MRR 0,61;
@@ -466,7 +527,10 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
   if (rezim !== "semanticki") liste.push(["tekst", await ftsPretraga(env.KORPUS, ulaz.upit, aktId, limit * 2)]);
   if (rezim !== "tekst") {
     try {
-      const v = await vektorskaPretraga(env, ulaz.upit, aktId, limit * 2, ulaz.semantika);
+      // izrazi iz propisa za reči kojih u propisima nema („potpisi“ → „izjave birača“)
+      const sin = sinonimiUpita(ulaz.upit);
+      const upitV = sin.length ? `${ulaz.upit} (${sin.join("; ")})` : ulaz.upit;
+      const v = await vektorskaPretraga(env, upitV, aktId, limit * 2, ulaz.semantika);
       semantika = v.semantika;
       liste.push(["semanticki", v.redovi]);
     } catch (e) {
@@ -489,19 +553,62 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
     });
   }
   const najbolji = [...sve.values()].sort((a, b) => b.skor - a.skor).slice(0, limit);
+  const ceo = Math.min(Math.max(ulaz.ceo_tekst ?? 0, 0), limit);
+
+  // tačke stavova iz rezultata (jednim upitom), da isečak pokaže tačku koja odgovara upitu
+  const stavIds = najbolji.filter((p) => p.odredba.nivo === "stav").map((p) => p.odredba.id);
+  const tackePoStavu = new Map<string, OdredbaRed[]>();
+  if (stavIds.length) {
+    const t = (await env.KORPUS.prepare(
+      "SELECT * FROM odredbe WHERE nivo = 'tacka' AND substr(id, 1, instr(id, '/t-') - 1) IN (SELECT value FROM json_each(?1)) ORDER BY rb",
+    ).bind(JSON.stringify(stavIds)).all<OdredbaRed>()).results;
+    for (const r of t) {
+      const sid = r.id.slice(0, r.id.lastIndexOf("/t-"));
+      if (!tackePoStavu.has(sid)) tackePoStavu.set(sid, []);
+      tackePoStavu.get(sid)!.push(r);
+    }
+  }
+  const koreni = koreniUpita(ulaz.upit);
+  const kolicina = KOLICINA_RE.test(normalizuj(ulaz.upit));
+
+  const rezultati = await Promise.all(
+    najbolji.map(async (p, i) => {
+      const o = p.odredba;
+      const tacka = najboljaTacka(tackePoStavu.get(o.id) ?? [], koreni, kolicina);
+      const pun = i < ceo;
+      let isecakTekst: string | undefined;
+      if (!pun) {
+        if (tacka) {
+          const uvod = o.tekst.split("\n")[0];
+          isecakTekst = (uvod.length > 160 ? uvod.slice(0, 160) + "…" : uvod) + " … " + tacka.tekst;
+        } else isecakTekst = isecak(o.tekst, ulaz.upit);
+      }
+      return {
+        citat: await citat(env.KORPUS, o),
+        naslov_clana: o.naslov,
+        ...(pun ? { tekst: o.tekst } : { isecak: isecakTekst }),
+        tacka: tacka ? { id: tacka.id, oznaka: oznakaOdredbe((await aktiIGlasnici(env.KORPUS)).akti.get(o.akt_id)!, tacka) } : undefined,
+        skor: Number(p.skor.toFixed(5)),
+        pronadjeno_preko: p.izvori,
+      };
+    }),
+  );
+
+  let vazenje: Record<string, Awaited<ReturnType<typeof vazenjeUkratko>>> | undefined;
+  if (ulaz.vazenje) {
+    const datum = proveriDatum(ulaz.datum);
+    vazenje = {};
+    // važenje akata čiji je tekst vraćen ceo (ili prvog rezultata)
+    const akti = new Set(najbolji.slice(0, Math.max(ceo, 1)).map((p) => p.odredba.akt_id));
+    for (const a of akti) vazenje[a] = await vazenjeUkratko(env.KORPUS, a, datum);
+  }
+
   return {
     upit: ulaz.upit,
     rezim,
     semantika,
-    rezultati: await Promise.all(
-      najbolji.map(async (p) => ({
-        citat: await citat(env.KORPUS, p.odredba),
-        naslov_clana: p.odredba.naslov,
-        isecak: isecak(p.odredba.tekst, ulaz.upit),
-        skor: Number(p.skor.toFixed(5)),
-        pronadjeno_preko: p.izvori,
-      })),
-    ),
+    rezultati,
+    vazenje_akata: vazenje,
     napomene,
     napomena: NAPOMENA,
   };

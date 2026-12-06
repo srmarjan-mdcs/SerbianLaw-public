@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { ftsUpit, normalizuj } from "../src/normalizacija";
-import { razlikaPoRecima } from "../src/upiti";
+import { ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
+import { datumiPrimene, NAPOMENA, razlikaPoRecima } from "../src/upiti";
+import { sazmi } from "../src/sazmi";
 
 describe("normalizacija (isti primeri kao skripte/normalizacija.py)", () => {
   const primeri: [string, string][] = JSON.parse(readFileSync(new URL("./normalizacija.json", import.meta.url), "utf8"));
@@ -18,6 +19,33 @@ describe("FTS upit", () => {
   it("prazan upit", () => expect(ftsUpit(" ,. ")).toBeNull());
   it("navodnici i operatori iz upita ne prolaze u FTS sintaksu", () => {
     expect(ftsUpit('"NEAR( OR *')).toBe('"near" AND "or"');
+  });
+});
+
+describe("FTS upit: sinonimi i pomoćne reči", () => {
+  it("upitne i pomoćne reči se izostavljaju, ako ostane nešto drugo", () => {
+    expect(ftsUpit("koliko traje mandat")).toBe('"traj"* AND "mand"*');
+    expect(ftsUpit("koliko je")).toBe('"koli"* AND "je"');
+  });
+  it("sinonim: potpis → izjave birača", () => {
+    expect(ftsUpit("broj potpisa")).toBe('("potpi"* OR ("izja"* AND "podrza"*) OR ("izja"* AND "bira"*))');
+    expect(sinonimiUpita("потписи подршке")).toEqual(["izjava podrzava", "izjave biraca"]);
+  });
+});
+
+describe("odložena primena", () => {
+  it("datumi iz odredbe", () => {
+    expect(datumiPrimene("Ovaj zakon stupa na snagu osmog dana, osim čl. 3. i 4. koji se primenjuju od 1. januara 2028. godine.")).toEqual(["2028-01-01"]);
+    expect(datumiPrimene("primenjuje se od 15. septembra 2027. godine")).toEqual(["2027-09-15"]);
+  });
+});
+
+describe("sažet MCP odgovor", () => {
+  it("kratak citat, bez ponovljene napomene i skora", () => {
+    const c = { id: "a/cl-1", akt: "a", oznaka: "A, član 1.", glasnik: "br. 1/2020", pis_url: "https://p", izvor_url: "https://i", repo_url: "https://g", eli: "/eli" };
+    expect(sazmi({ rezultati: [{ citat: c, skor: 1, tekst: null }], napomena: NAPOMENA })).toEqual({
+      rezultati: [{ citat: { id: "a/cl-1", akt: "a", oznaka: "A, član 1.", glasnik: "br. 1/2020", url: "https://p" }, tekst: null }],
+    });
   });
 });
 

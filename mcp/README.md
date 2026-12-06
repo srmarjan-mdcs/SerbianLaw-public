@@ -18,7 +18,7 @@ Pilot: Ustav i četiri izborna zakona (5 akata, 590 članova, 1.861 stav).
 |---|---|---|
 | `stanje_baze` | `/api/v1/stanje` | datum ažuriranja, najnoviji Sl. glasnik u korpusu, stanje po aktu |
 | `akti` | `/api/v1/akti` | spisak akata sa glasnicima i verzijom teksta |
-| `pretrazi` | `/api/v1/pretraga?q=&akt=&rezim=&limit=` | hibrid FTS5 + Vectorize (RRF), ćirilica/latinica, sa/bez dijakritika |
+| `pretrazi` | `/api/v1/pretraga?q=&akt=&rezim=&limit=&ceo_tekst=&vazenje=1&datum=` | semantički / FTS5 / hibrid (RRF), ćirilica/latinica, sa/bez dijakritika; ceo tekst prvih stavova, tačka koja odgovara upitu, važenje akata (MCP podrazumevano: 8 rezultata, ceo tekst za 3, sa važenjem) |
 | `procitaj_odredbu` | `/api/v1/odredba?id=&datum=` (ili `akt`, `clan`, `stav`, `tacka`) | tekst + citat + važenje na datum |
 | `vazi_li` | `/api/v1/vazi?id=&datum=` | na snazi / akt nije bio na snazi / tekst za datum nije u korpusu / nepoznato, sa izvorima datuma i odloženom primenom |
 | `istorija` | `/api/v1/istorija?akt=` ili `?id=` | objavljivanja, stupanje na snagu (izvedeno iz teksta, sa izvorom), verzije odredbe |
@@ -54,6 +54,8 @@ src/upiti.ts                zajednička logika za MCP i API
 src/pristup.ts              API ključevi, rate limit, dnevne kvote
 sql/pristup.sql             šema baze serbianlaw-pristup
 podaci/vazenje.json         datumi koje tekst ne daje sam (sa izvorom)
+podaci/sinonimi.json        izrazi kojima se pita, a kojih nema u propisima („potpis“ → „izjave birača“)
+src/sazmi.ts                sažimanje MCP odgovora (kratak citat, bez ponovljenih napomena)
 ```
 
 Model podataka (D1 `serbianlaw-korpus`): `akti`, `glasnici` (objava,
@@ -169,13 +171,32 @@ komanda sa `--remote` koju skripta ispiše. Na kraju:
 `SERBIANLAW_URL=… API_KLJUC=… node skripte/oceni_pretragu.mjs` meri kvalitet
 pretrage na srpskom (tekst / semantički / hibrid).
 
+## Potrošnja tokena (MCP)
+
+A/B merenje 6. 12. 2026. (Opus, Claude Code, 24 upita): sa MCP-om 24/24
+tačnih, bez 14/24, ali upit sa MCP-om ~2,7× skuplji. Svaki potez modela
+ponovo čita ceo kontekst (sistemski prompt, opise alata, sve dosadašnje
+odgovore alata), pa cenu određuje **broj poteza × veličina odgovora**. Zato:
+
+* `pretrazi` u jednom pozivu vraća ceo tekst najboljih stavova, tačku koja
+  odgovara upitu i važenje akta, da ne trebaju `procitaj_odredbu` i `istorija`;
+* MCP odgovori su sažeti (`src/sazmi.ts`): kratak citat (id, oznaka, glasnik,
+  PIS veza), bez ponovljene napomene i skora, JSON bez uvlačenja; puni oblik
+  i dalje daje JSON API;
+* opisi alata i uputstvo su kraći.
+
 ## Ograničenja pilota
 
 * Korpus ima samo prečišćeni tekst zaključno sa poslednjim glasnikom;
   `vazi_li` zato za ranije datume kaže „tekst za datum nije u korpusu“ umesto
   da nagađa. Istorija po odredbi dolazi sa ranijim verzijama sa PIS-a.
-* Datumi objave za 35/2024, 47/2026 i za ZJBS nisu u `meta.json`, pa ni
-  datumi stupanja na snagu tih izmena; stigne sa PIS preuzimanjem.
+* Datumi objave za 35/2024, 47/2026 i za ZJBS nisu u `meta.json`. Kad tekst
+  ne daje datum stupanja na snagu, indeks uzima datum od kog PIS primenjuje
+  verziju teksta sa tom izmenom (`registar/akti.jsonl`, polje `verzije`) i to
+  navodi kao izvor. Gde se datum iz teksta i PIS razlikuju (osnovni tekstovi
+  izbornih zakona: 5. 2. prema tekstu, 8. 2. 2022. prema PIS-u), izvor navodi oba.
+* Odložena primena se prepoznaje iz odredbe o stupanju na snagu; dok ne
+  počne, `vazi_li` upozorava da je u korpusu već novi tekst tih odredbi.
 * ELI oznake još nisu u korpusu (vraća se PIS veza po GUID-u iz registra).
 * Upućivanja su izvučena pravilima; nerazrešena (spoljni akti, raniji
   članovi) su označena.
