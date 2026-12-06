@@ -198,3 +198,12 @@ th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--li
   body { background: #fff; padding: 0; }
   .tekst-akta { border: 0; padding: 0; }
 }
+
+/* O sajtu i uputstvo za MCP */
+pre { background: var(--povrsina); border: 1px solid var(--linija); border-radius: var(--radijus); padding: 12px 14px; overflow-x: auto; font-size: 14px; line-height: 1.45; }
+pre code { overflow-wrap: normal; white-space: pre; }
+main h3 { font-size: 17px; margin: 20px 0 6px; }
+.sadrzaj-strane ul { margin: 0 0 8px; padding-left: 20px; }
+.alati td:first-child code { white-space: nowrap; }
+.polje-filtera { display: flex; flex-direction: column; gap: 6px; margin: 12px 0 4px; font-weight: 600; }
+.polje-filtera input { font-weight: 400; }

@@ -51,8 +51,9 @@ cd sajt
 npx wrangler pages dev dist --binding API_URL=http://localhost:8787 --binding SAJT_KLJUC=slk_...
 ```
 
-Ime sajta je promenljiva `NAZIV_SAJTA` pri izgradnji (npr. `NAZIV_SAJTA=Lawgika`),
-a javna adresa `ADRESA_SAJTA` (za RSS i kanonske linkove).
+Ime sajta je promenljiva `NAZIV_SAJTA` pri izgradnji (podrazumevano `Lawgika`, npr. `NAZIV_SAJTA=SerbianLaw`),
+a javna adresa `ADRESA_SAJTA` (za RSS i kanonske linkove). Adresa MCP servera za
+uputstvo na `/mcp/` je repo promenljiva `MCP_ADRESA` (npr. `https://serbianlaw-mcp.<nalog>.workers.dev/mcp`).
 
 ## Deploy (jednokratno, pa automatski)
 

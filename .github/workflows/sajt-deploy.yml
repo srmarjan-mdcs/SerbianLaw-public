@@ -26,8 +26,9 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       # Ime i adresa sajta (vidi sajt/README.md); menjaju se ovde, bez izmene koda.
-      NAZIV_SAJTA: ${{ vars.NAZIV_SAJTA || 'SerbianLaw' }}
+      NAZIV_SAJTA: ${{ vars.NAZIV_SAJTA || 'Lawgika' }}
       ADRESA_SAJTA: ${{ vars.ADRESA_SAJTA || 'https://serbianlaw.pages.dev' }}
+      MCP_ADRESA: ${{ vars.MCP_ADRESA }}
     steps:
       - uses: actions/checkout@v4
         with:

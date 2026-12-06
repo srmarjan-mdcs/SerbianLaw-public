@@ -39,9 +39,10 @@ ROOT = SAJT.parent
 MCP = ROOT / "mcp"
 DIST = SAJT / "dist"
 GITHUB = "https://github.com/srmarjan-mdcs/SerbianLaw-public"
+MCP_ADRESA = os.environ.get("MCP_ADRESA") or "https://serbianlaw-mcp.<nalog>.workers.dev/mcp"
 
 # Ime sajta je samo ovde (i u NAZIV_SAJTA pri izgradnji): „Lawgika“ ili drugo.
-NAZIV = os.environ.get("NAZIV_SAJTA", "SerbianLaw")
+NAZIV = os.environ.get("NAZIV_SAJTA") or "Lawgika"
 PODNASLOV = "propisi Srbije, član po član"
 # Javna adresa sajta (za RSS i kanonske linkove); bez kose crte na kraju.
 ADRESA = os.environ.get("ADRESA_SAJTA", "https://serbianlaw.pages.dev").rstrip("/")
@@ -331,7 +332,7 @@ def strana(k: Korpus, naslov: str, telo: str, aktivno: str = "", opis: str = "",
 <header class="zaglavlje">
 <div class="okvir red">
 {logo()}
-<nav class="meni" aria-label="Glavni meni">{meni}<a href="/o-projektu/"{' aria-current="page"' if aktivno == "o" else ""}>O projektu</a></nav>
+<nav class="meni" aria-label="Glavni meni">{meni}<a href="/o-projektu/"{' aria-current="page"' if aktivno == "o" else ""}>O sajtu</a></nav>
 </div>
 </header>
 <div class="stanje" role="status">
@@ -339,7 +340,7 @@ def strana(k: Korpus, naslov: str, telo: str, aktivno: str = "", opis: str = "",
 <strong>Baza ažurirana: {e(datum_sr(m.get('azurirano')))}</strong>
 <strong>Poslednji obrađeni broj: „Sl. glasnik RS“ {e(m.get('najnoviji_glasnik') or '?')}</strong>
 {pracenje}
-<a href="/o-projektu/#stanje">Stanje po aktu</a>
+<a href="/stanje/">Stanje po aktu</a>
 </div>
 </div>
 <main id="sadrzaj" class="okvir">
@@ -349,7 +350,7 @@ def strana(k: Korpus, naslov: str, telo: str, aktivno: str = "", opis: str = "",
 <div class="okvir">
 <p><strong>Ovo nije pravni savet.</strong> Tekstovi su redakcijski prečišćeni iz Pravno-informacionog sistema RS (nezvanični);
 merodavan je samo tekst objavljen u „Službenom glasniku Republike Srbije“. Sajt prikazuje tekst i citate, ne tumači propise.</p>
-<p><a href="{GITHUB}">Izvorni kod i podaci</a> · <a href="/novo/rss.xml">RSS</a> · <a href="/o-projektu/">O projektu</a></p>
+<p><a href="{GITHUB}">Izvorni kod i podaci</a> · <a href="/novo/rss.xml">RSS</a> · <a href="/o-projektu/">O sajtu</a> · <a href="/mcp/">MCP server</a></p>
 </div>
 </footer>
 <nav class="donji-meni" aria-label="Glavni meni (mobilni)">{donji}</nav>
@@ -703,26 +704,161 @@ def rss(nedelje: list[dict]) -> str:
 """
 
 
-def strana_o_projektu(k: Korpus) -> str:
+def rec_akt(n: int) -> str:
+    """Srpska množina: 1 akt, 2–4 akta, 5–20 akata (21 akt, 32 akta, 111–114 akata)."""
+    if n % 100 in (11, 12, 13, 14):
+        return "akata"
+    return {1: "akt", 2: "akta", 3: "akta", 4: "akta"}.get(n % 10, "akata")
+
+
+def strana_stanje(k: Korpus) -> str:
+    akti = sorted(k.akti.values(), key=lambda a: (a["naziv"] or "").casefold())
     redovi = "".join(
         f'<tr><td><a href="/propisi/{e(a["id"])}/">{e(a["naziv"])}</a></td><td>{e(a["verzija"])}</td>'
         f'<td>{e(datum_sr(a["preuzeto"]))}</td><td><a href="{e(a["pis_url"] or a["izvor_url"])}" rel="noopener">PIS</a></td></tr>'
-        for a in k.akti.values())
-    telo = f"""<h1>O projektu</h1>
-<p>{e(NAZIV)} je otvoren, nekomercijalan projekat za sistematizaciju propisa Republike Srbije: kanonski strukturisan korpus
-(član, stav, tačka) sa verzijama po Službenom glasniku, selektivna formalizacija u Lean 4 i automatska provera usklađenosti propisa.</p>
+        for a in akti)
+    m = k.meta
+    telo = f"""<h1>Stanje baze</h1>
+<p>Baza ažurirana {e(datum_sr(m.get('azurirano')))}; najnoviji obrađeni broj „Sl. glasnika RS“ je {e(m.get('najnoviji_glasnik') or '?')}.
+Izmene objavljene posle toga nisu uključene. Izgrađeno iz commit-a <code>{e((m.get('git_commit') or '?')[:10])}</code>.
+Isto stanje je i mašinski čitljivo: <a href="/stanje.json">stanje.json</a>.</p>
+<p>Za svaki akt: do kog broja Službenog glasnika je tekst prečišćen, kada je preuzet i veza na izvor.</p>
+<label class="polje-filtera" for="filter-akata">Pronađi akt
+<input id="filter-akata" type="search" placeholder="npr. izbor narodnih poslanika" autocomplete="off"></label>
+<p class="mali sivo">Prikazano akata: <span id="broj-akata">{len(akti)}</span> od {len(akti)}</p>
+<div class="tabela"><table id="tabela-stanja"><thead><tr><th>Akt</th><th>Tekst zaključno sa</th><th>Preuzeto</th><th>Izvor</th></tr></thead><tbody>{redovi}</tbody></table></div>"""
+    return strana(k, "Stanje baze", telo, "o", opis="Do kog broja Službenog glasnika je ažuran svaki propis u bazi.", putanja="/stanje/")
+
+
+def strana_o_projektu(k: Korpus) -> str:
+    telo = f"""<h1>O sajtu</h1>
+<nav class="sadrzaj-strane" aria-label="Sadržaj strane"><ul>
+<li><a href="#sta-je">Šta je {e(NAZIV)}</a></li>
+<li><a href="#prednosti">Po čemu se razlikuje</a></li>
+<li><a href="#kako">Kako ga najbolje koristiti</a></li>
+<li><a href="#stanje">Stanje baze</a></li>
+<li><a href="#citiranje">Citiranje i linkovi</a></li>
+<li><a href="/mcp/">Uputstvo za MCP server i API</a></li>
+</ul></nav>
+<h2 id="sta-je">Šta je {e(NAZIV)}</h2>
+<p>{e(NAZIV)} je otvoren, nekomercijalan projekat za sistematizaciju propisa Republike Srbije. Propisi su razloženi na član, stav
+i tačku, svaka odredba ima stalnu adresu i zna iz kog broja „Službenog glasnika RS“ potiče. Pojedine odredbe su formalizovane
+u Lean 4, pa se usklađenost propisa proverava mašinski, a ne samo čitanjem.</p>
+<p>Sajt prikazuje tekst, citate, verzije i nalaze. Ne tumači propise i ne daje pravne savete.</p>
 <p><strong>Ovo nije pravni savet.</strong> Sadržaj može biti nepotpun, zastareo ili pogrešan. Merodavan je samo tekst objavljen
 u „Službenom glasniku Republike Srbije“.</p>
+
+<h2 id="prednosti">Po čemu se razlikuje</h2>
+<ul>
+<li><strong>Pretraga po smislu, ne samo po rečima.</strong> Pitajte svojim rečima („koliko potpisa treba za kandidaturu“), na ćirilici
+ili latinici, sa ili bez kvačica. Rezultat je stav, ne ceo zakon.</li>
+<li><strong>Stalan link na svaki član, stav i tačku</strong>, pogodan za podneske, mejlove i beleške. Dugme „Kopiraj citat“ daje
+oznaku odredbe sa brojevima Službenog glasnika.</li>
+<li><strong>Tekst na dan i poređenje verzija.</strong> Vidite koji je tekst važio na određeni datum i šta se tačno promenilo
+između dve verzije, reč po reč.</li>
+<li><strong>Upućivanja u oba smera.</strong> Uz svaki član su odredbe na koje upućuje i odredbe koje upućuju na njega.</li>
+<li><strong>Nalazi usklađenosti.</strong> Kolizije i praznine između propisa, sa citatima obe strane i, gde postoji, Lean dokazom
+koji svako može ponovo da proveri. Stručnjaci mogu da ostave potpisanu ocenu nalaza.</li>
+<li><strong>Jasno stanje ažurnosti.</strong> Na vrhu svake strane piše kada je baza ažurirana i koji je poslednji obrađeni broj
+Službenog glasnika, a „Šta je novo“ (i RSS) prati izmene nedeljno.</li>
+<li><strong>Otvoreni podaci.</strong> Korpus, alati i dokazi su javni na <a href="{GITHUB}">GitHub-u</a>; isti podaci su dostupni
+AI asistentima preko <a href="/mcp/">MCP servera</a>.</li>
+</ul>
+
+<h2 id="kako">Kako ga najbolje koristiti</h2>
+<ol>
+<li><strong>Počnite od pitanja.</strong> Na strani <a href="/">Pretraga</a> opišite situaciju u jednoj rečenici. Ako tražite tačan
+izraz, izaberite pretragu po rečima. Za poznatu odredbu je najbrže <a href="/propisi/">Propisi</a> → akt → član.</li>
+<li><strong>Proverite datum.</strong> Ako vas zanima stanje u prošlosti (npr. dan raspisivanja izbora), uz propis izaberite
+„Tekst na dan“. Odredbe koje tada nisu važile su označene.</li>
+<li><strong>Pratite veze.</strong> Otvorite „Veze“ ispod člana da vidite na šta upućuje i šta upućuje na njega; definicije pojmova
+su često u drugom članu.</li>
+<li><strong>Pogledajte nalaze.</strong> Značka uz odredbu znači da postoji nalaz usklađenosti. Na strani <a href="/nalazi/">Nalazi</a>
+su citati, obrazloženje i dokaz.</li>
+<li><strong>Citirajte tačno.</strong> „Kopiraj citat“ ili „Kopiraj link“ uz stav; link vodi tačno na taj stav.</li>
+<li><strong>Uvek proverite izvor.</strong> Uz svaki propis je veza na Pravno-informacioni sistem (PIS) i ELI identifikator.</li>
+<li><strong>Pratite izmene.</strong> Pretplatite se na <a href="/novo/rss.xml">RSS</a> strane <a href="/novo/">Šta je novo</a>.</li>
+</ol>
+
 <h2 id="stanje">Stanje baze</h2>
 <p>Baza ažurirana {e(datum_sr(k.meta.get('azurirano')))}; najnoviji obrađeni broj „Sl. glasnika RS“ je {e(k.meta.get('najnoviji_glasnik') or '?')}.
-Izmene objavljene posle toga nisu uključene. Izgrađeno iz commit-a <code>{e((k.meta.get('git_commit') or '?')[:10])}</code>.</p>
-<div class="tabela"><table><thead><tr><th>Akt</th><th>Tekst zaključno sa</th><th>Preuzeto</th><th>Izvor</th></tr></thead><tbody>{redovi}</tbody></table></div>
-<h2>Citiranje i linkovi</h2>
+U bazi je {len(k.akti)} {rec_akt(len(k.akti))}. Stanje za svaki akt je na strani
+<a href="/stanje/">Stanje baze</a>.</p>
+<h2 id="citiranje">Citiranje i linkovi</h2>
 <p>Svaki član, stav i tačka imaju stalan link, npr. <code>/propisi/zinp/#cl-60-st-2</code>, isti kao identifikator u korpusu
 (<code>zinp/cl-60/st-2</code>). Dugme „Kopiraj citat“ daje oznaku odredbe sa brojevima Službenog glasnika.</p>
-<h2>Za programere</h2>
-<p>Isti podaci su dostupni preko MCP servera i JSON API-ja; izvorni kod, korpus i Lean dokazi su na <a href="{GITHUB}">GitHub-u</a>.</p>"""
-    return strana(k, "O projektu", telo, "o", putanja="/o-projektu/")
+<h2>Za programere i AI asistente</h2>
+<p>Isti podaci su dostupni preko MCP servera i JSON API-ja: <a href="/mcp/">uputstvo za MCP server i API</a>. Izvorni kod, korpus
+i Lean dokazi su na <a href="{GITHUB}">GitHub-u</a>.</p>"""
+    return strana(k, "O sajtu", telo, "o", opis=f"Šta je {NAZIV}, po čemu se razlikuje i kako ga najbolje koristiti.",
+                  putanja="/o-projektu/")
+
+
+MCP_ALATI = [
+    ("pretrazi", "Pretraga po smislu i po rečima; vraća ceo tekst najboljih stavova, citat i važenje akta.",
+     "Koliko potpisa birača treba za proglašenje izborne liste?"),
+    ("procitaj_odredbu", "Tekst člana, stava ili tačke sa citatom i važenjem na datum.", "Pročitaj član 60 stav 2 ZINP."),
+    ("vazi_li", "Da li akt i tekst iz korpusa važe na datum, sa izvorima datuma.", "Da li je ta odredba važila 1. 3. 2024?"),
+    ("istorija", "Objavljivanja u Sl. glasniku, stupanje na snagu i verzije odredbe.", "Kada je menjan Zakon o izboru narodnih poslanika?"),
+    ("upucivanja", "Odlazna i dolazna upućivanja odredbe.", "Koje odredbe upućuju na član 60?"),
+    ("pojmovnik", "Gde je pojam definisan ili uveden skraćenicom („u daljem tekstu“).", "Šta se smatra „izbornom listom“?"),
+    ("kolizije", "Nalazi usklađenosti (Lean i heuristički kandidati).", "Ima li kolizija u izbornim zakonima?"),
+    ("proveri_formalno", "Lean formalizacija odredbe i da li je dokaz vezan za aktuelni tekst.", "Da li je rok iz člana 60 ZINP formalizovan?"),
+    ("stanje_baze", "Do kog datuma i do kog broja Sl. glasnika je baza ažurna.", "Koliko je baza ažurna?"),
+    ("akti", "Spisak propisa u korpusu sa glasnicima.", "Koji su propisi u bazi?"),
+]
+
+
+def strana_mcp(k: Korpus) -> str:
+    adresa = e(MCP_ADRESA)
+    alati = "".join(f"<tr><td><code>{e(a)}</code></td><td>{e(o)}</td><td>{e(p)}</td></tr>" for a, o, p in MCP_ALATI)
+    telo = f"""<h1>Uputstvo za MCP server i API</h1>
+<p>MCP (Model Context Protocol) je otvoren standard kojim AI asistenti (Claude, ChatGPT, Cursor, VS Code i drugi) koriste
+spoljne izvore podataka. Kada povežete {e(NAZIV)} MCP server, asistent na pitanja o propisima odgovara iz ovog korpusa:
+navodi tačan član, stav i tačku, broj Službenog glasnika, PIS vezu i ELI, umesto da odgovara iz sećanja.</p>
+<p>U našem merenju (24 pitanja o izbornim propisima) asistent je sa MCP serverom tačno odgovorio na 24, a bez njega na 14.</p>
+
+<h2 id="povezivanje">1. Povežite asistenta</h2>
+<p>Adresa servera (Streamable HTTP): <code>{adresa}</code>. Server je javan i radi bez prijave.</p>
+<h3>Claude (claude.ai, Claude Desktop, mobilna aplikacija)</h3>
+<p>Settings → Connectors → Add custom connector, upišite ime (npr. {e(NAZIV)}) i gornju adresu, pa sačuvajte. Konektor zatim
+uključite u razgovoru (dugme „+“ → Connectors).</p>
+<h3>Claude Code</h3>
+<pre><code>claude mcp add --transport http serbianlaw {adresa}</code></pre>
+<h3>Cursor, VS Code i drugi klijenti</h3>
+<p>U podešavanjima MCP servera dodajte server tipa HTTP (Streamable HTTP) sa gornjom adresom. Klijenti koji podržavaju samo
+lokalne (stdio) servere mogu da koriste most <code>mcp-remote</code>:</p>
+<pre><code>{{
+  "mcpServers": {{
+    "serbianlaw": {{ "command": "npx", "args": ["-y", "mcp-remote", "{adresa}"] }}
+  }}
+}}</code></pre>
+
+<h2 id="kljuc">2. Ograničenja i lični ključ</h2>
+<p>Bez ključa važi 20 zahteva u minuti po IP adresi i zajednički dnevni plafon za sve anonimne korisnike. Za veći obim
+(aplikacije, istraživanje) zatražite lični API ključ otvaranjem
+<a href="{GITHUB}/issues/new?title=Zahtev+za+MCP+klju%C4%8D" rel="noopener">zahteva na GitHub-u</a>, uz opis namene. Ključ se
+šalje privatno, nikada u javnom komentaru, i daje 60 zahteva u minuti i sopstvenu dnevnu kvotu. Šalje se u zaglavlju
+<code>Authorization: Bearer slk_…</code>, npr. u Claude Code-u dodavanjem
+<code>--header "Authorization: Bearer slk_VAŠ_KLJUČ"</code>.</p>
+
+<h2 id="koriscenje">3. Kako pitati</h2>
+<ul>
+<li>Pitajte prirodno, na srpskom, ćirilicom ili latinicom. Asistent sam bira alat.</li>
+<li>Tražite citate: „odgovori sa citatom člana i stava i brojem Službenog glasnika“.</li>
+<li>Ako je bitan datum, navedite ga: „po tekstu koji je važio 15. 3. 2024“.</li>
+<li>Proverite citirane odredbe klikom na link ka ovom sajtu ili PIS-u. Server daje činjenice i citate, a tumačenje je odgovornost asistenta i vaša.</li>
+</ul>
+<div class="tabela"><table class="alati"><thead><tr><th>Alat</th><th>Šta radi</th><th>Primer pitanja</th></tr></thead><tbody>{alati}</tbody></table></div>
+
+<h2 id="api">JSON API</h2>
+<p>Isti podaci su dostupni i kao JSON API (<code>GET /api/v1/…</code> na istoj adresi, bez <code>/mcp</code>), uz ista ograničenja:
+<code>stanje</code>, <code>akti</code>, <code>pretraga</code>, <code>odredba</code>, <code>vazi</code>, <code>istorija</code>,
+<code>razlika</code>, <code>upucivanja</code>, <code>pojmovi</code>, <code>nalazi</code>, <code>formalno</code>. Parametri i
+primeri su u <a href="{GITHUB}/blob/main/mcp/README.md" rel="noopener">dokumentaciji servera</a>.</p>
+<p>Svaki odgovor nosi stanje baze (datum ažuriranja i poslednji broj Službenog glasnika), pa uvek znate koliko je odgovor ažuran.</p>"""
+    return strana(k, "Uputstvo za MCP server", telo, "o", opis=f"Kako povezati AI asistenta sa {NAZIV} MCP serverom.",
+                  putanja="/mcp/")
 
 
 def nalazi_indeks(k: Korpus) -> dict:
@@ -780,6 +916,8 @@ def main() -> int:
     upisi("novo/index.html", strana_novo(k, nedelje))
     upisi("novo/rss.xml", rss(nedelje))
     upisi("o-projektu/index.html", strana_o_projektu(k))
+    upisi("mcp/index.html", strana_mcp(k))
+    upisi("stanje/index.html", strana_stanje(k))
     upisi("404.html", strana(k, "Stranica nije pronađena",
                              '<h1>Stranica nije pronađena</h1><p><a href="/">Pretraga</a> · <a href="/propisi/">Propisi</a></p>'))
     upisi("stanje.json", json.dumps({

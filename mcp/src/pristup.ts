@@ -3,6 +3,10 @@
 // Zahtevi Workera dele se sa ostalim Workerima na nalogu (whyat), pa server
 // ima i globalni dnevni plafon (GLOBALNI_DNEVNI_LIMIT) da ne potroši
 // zajedničku mesečnu kvotu Workers Paid plana.
+//
+// Bez ključa server je javan: limit po IP-u (RL_IP) i poseban dnevni plafon za
+// sve anonimne zajedno (ANONIMNI_DNEVNI_LIMIT), manji od globalnog, tako da
+// anonimni saobraćaj ne može da potroši kvotu sajta i ličnih ključeva.
 
 export interface PristupEnv {
   PRISTUP: D1Database;
@@ -11,6 +15,8 @@ export interface PristupEnv {
   /** Limit po posetiocu sajta (ključ sajta + IP iz x-sajt-ip). */
   RL_SAJT?: RateLimit;
   GLOBALNI_DNEVNI_LIMIT?: string;
+  /** Dnevni plafon za sve zahteve bez ključa zajedno; "0" isključuje anonimni pristup. */
+  ANONIMNI_DNEVNI_LIMIT?: string;
   /** id ključa kojim Pages funkcija sajta zove API (podrazumevano "sajt"). */
   SAJT_KLJUC_ID?: string;
 }
@@ -45,15 +51,27 @@ export async function proveriPristup(req: Request, env: PristupEnv): Promise<Rez
   const ip = req.headers.get("cf-connecting-ip") ?? "lokalno";
   const token = izvuciKljuc(req);
   if (!token) {
+    const anonimni = Number(env.ANONIMNI_DNEVNI_LIMIT ?? "10000");
     if (env.RL_IP && !(await env.RL_IP.limit({ key: ip })).success) {
-      return { ok: false, odgovor: greska(429, "previse_zahteva", "Previše zahteva bez ključa.", { "retry-after": "60" }) };
+      return { ok: false, odgovor: greska(429, "previse_zahteva", "Previše zahteva bez ključa u minuti; pokušajte ponovo za minut ili koristite lični ključ.", { "retry-after": "60" }) };
     }
-    return {
-      ok: false,
-      odgovor: greska(401, "potreban_kljuc", "Potreban je API ključ: zaglavlje `Authorization: Bearer <ključ>` ili `X-Api-Key`.", {
-        "www-authenticate": 'Bearer realm="serbianlaw"',
-      }),
-    };
+    if (!(anonimni > 0)) {
+      return {
+        ok: false,
+        odgovor: greska(401, "potreban_kljuc", "Potreban je API ključ: zaglavlje `Authorization: Bearer <ključ>` ili `X-Api-Key`.", {
+          "www-authenticate": 'Bearer realm="serbianlaw"',
+        }),
+      };
+    }
+    // Kad je anonimna kvota za današnji UTC dan potrošena, odbij bez upisa u D1
+    // (keš po izolatu; posle ponoći UTC dan se menja i keš više ne važi).
+    if (anonimnaKvotaPotrosenaDana === new Date().toISOString().slice(0, 10)) {
+      return { ok: false, odgovor: greska(429, "dnevna_kvota", PORUKA_ANONIMNI, { "retry-after": "3600" }) };
+    }
+    const r = await dnevnaKvota(env, { id: ANONIMNI_ID, opis: "pristup bez ključa", dnevni_limit: anonimni },
+      PORUKA_ANONIMNI);
+    if (!r.ok && r.odgovor.status === 429) anonimnaKvotaPotrosenaDana = new Date().toISOString().slice(0, 10);
+    return r;
   }
   const kljuc = await env.PRISTUP
     .prepare("SELECT id, opis, dnevni_limit FROM kljucevi WHERE hash = ? AND aktivan = 1")
@@ -75,16 +93,27 @@ export async function proveriPristup(req: Request, env: PristupEnv): Promise<Rez
     const poruka = jeSajt ? "Previše zahteva u minuti; pokušajte ponovo za minut." : "Prekoračen broj zahteva u minuti za ovaj ključ.";
     return { ok: false, odgovor: greska(429, "previse_zahteva", poruka, { "retry-after": "60" }) };
   }
+  return dnevnaKvota(env, kljuc, `Dnevna kvota ključa (${kljuc.dnevni_limit}) je potrošena.`);
+}
+
+const PORUKA_ANONIMNI = "Dnevna kvota za pristup bez ključa je potrošena; pokušajte sutra (UTC) ili koristite lični ključ.";
+/** UTC dan za koji je ovaj izolat video potrošenu anonimnu kvotu (izbegava D1 upise za odbijene). */
+let anonimnaKvotaPotrosenaDana = "";
+
+/** id pod kojim se broje svi zahtevi bez ključa (nije pravi ključ u bazi). */
+export const ANONIMNI_ID = "~anonimni";
+
+async function dnevnaKvota(env: PristupEnv, kljuc: Kljuc, porukaKvote: string): Promise<RezultatPristupa> {
   const dan = new Date().toISOString().slice(0, 10);
   const upis = env.PRISTUP.prepare(
     "INSERT INTO potrosnja (dan, kljuc_id, broj) VALUES (?1, ?2, 1) " +
       "ON CONFLICT (dan, kljuc_id) DO UPDATE SET broj = broj + 1 RETURNING broj",
   );
-  // Prvo kvota ključa: zahtevi odbijeni zbog kvote ključa ne troše globalni
-  // plafon, pa jedan ključ ne može da obori server ostalima.
+  // Prvo kvota ključa (ili svih anonimnih): zahtevi odbijeni zbog nje ne troše
+  // globalni plafon, pa jedan ključ ne može da obori server ostalima.
   const brojKljuc = (await upis.bind(dan, kljuc.id).first<{ broj: number }>())?.broj ?? 0;
   if (brojKljuc > kljuc.dnevni_limit) {
-    return { ok: false, odgovor: greska(429, "dnevna_kvota", `Dnevna kvota ključa (${kljuc.dnevni_limit}) je potrošena.`, { "retry-after": "3600" }) };
+    return { ok: false, odgovor: greska(429, "dnevna_kvota", porukaKvote, { "retry-after": "3600" }) };
   }
   const brojUkupno = (await upis.bind(dan, "*").first<{ broj: number }>())?.broj ?? 0;
   const globalni = Number(env.GLOBALNI_DNEVNI_LIMIT ?? "20000");

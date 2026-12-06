@@ -49,6 +49,27 @@ class TestSajt(unittest.TestCase):
         self.assertIsNotNone(kanal)
         self.assertTrue(kanal.findall("item"), "RSS nema stavki")
 
+    def test_o_sajtu_i_uputstvo_za_mcp(self):
+        o = (DIST / "o-projektu" / "index.html").read_text(encoding="utf-8")
+        for sidro in ("sta-je", "prednosti", "kako", "stanje"):
+            self.assertIn(f'id="{sidro}"', o)
+        self.assertIn('href="/mcp/"', o)
+        self.assertIn('href="/stanje/"', o)
+        self.assertNotIn("<table", o)  # spisak akata je na /stanje/, ne na „O sajtu“
+        stanje = (DIST / "stanje" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('id="filter-akata"', stanje)
+        self.assertIn('id="tabela-stanja"', stanje)
+        mcp = (DIST / "mcp" / "index.html").read_text(encoding="utf-8")
+        for deo in ("claude mcp add", "mcpServers", "Add custom connector", "pretrazi", "procitaj_odredbu"):
+            self.assertIn(deo, mcp)
+
+    def test_mnozina_akata(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sajt"))
+        from izgradi import rec_akt
+        for n, ocekivano in [(1, "akt"), (2, "akta"), (4, "akta"), (5, "akata"), (11, "akata"), (12, "akata"),
+                             (21, "akt"), (32, "akta"), (111, "akata"), (114, "akata"), (1865, "akata"), (1862, "akta")]:
+            self.assertEqual(rec_akt(n), ocekivano, n)
+
     def test_interni_linkovi(self):
         for p, html in self.strane.items():
             for href in re.findall(r'href="(/[^"#?]*)', html):

@@ -28,7 +28,12 @@ async function alat(ime: string, args: Record<string, unknown>) {
 }
 
 d("pristup", () => {
-  it("bez ključa: 401", async () => expect((await fetch(BASE + "/api/v1/akti")).status).toBe(401));
+  it("bez ključa: javno do dnevnog plafona za anonimne", async () => {
+    // lokalno ANONIMNI_DNEVNI_LIMIT = 5 (wrangler.jsonc, env.lokalno)
+    const statusi = [];
+    for (let i = 0; i < 6; i++) statusi.push((await fetch(BASE + "/api/v1/stanje")).status);
+    expect(statusi).toEqual([200, 200, 200, 200, 200, 429]);
+  });
   it("pogrešan ključ: 401", async () => expect((await api("/api/v1/akti", "slk_pogresan")).status).toBe(401));
   it("početna strana je javna i nosi stanje baze", async () => {
     const j = await (await fetch(BASE + "/")).json() as any;

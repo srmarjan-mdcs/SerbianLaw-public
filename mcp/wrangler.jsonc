@@ -43,6 +43,8 @@
     // Plafon za ceo server po danu (UTC): 20.000 × 30 = 600.000/mes, oko 6%
     // od 10 M zahteva uključenih u Workers Paid, koje deli ceo nalog.
     "GLOBALNI_DNEVNI_LIMIT": "20000",
+    // svi zahtevi bez ključa zajedno (uz RL_IP 20/min po IP-u); "0" = samo sa ključem
+    "ANONIMNI_DNEVNI_LIMIT": "10000",
     // id ključa kojim sajt (Pages funkcija) zove API; limit mu je po posetiocu (RL_SAJT)
     "SAJT_KLJUC_ID": "sajt",
     "CORS_ORIGINI": "",
@@ -68,7 +70,7 @@
         { "name": "RL_IP", "namespace_id": "71002", "simple": { "limit": 20, "period": 60 } },
         { "name": "RL_SAJT", "namespace_id": "71003", "simple": { "limit": 30, "period": 60 } }
       ],
-      "vars": { "GLOBALNI_DNEVNI_LIMIT": "20000", "SAJT_KLJUC_ID": "sajt", "CORS_ORIGINI": "http://localhost:4321", "SEMANTIKA": "d1", "LAZNI_EMBEDDING": "1" }
+      "vars": { "GLOBALNI_DNEVNI_LIMIT": "20000", "ANONIMNI_DNEVNI_LIMIT": "5", "SAJT_KLJUC_ID": "sajt", "CORS_ORIGINI": "http://localhost:4321", "SEMANTIKA": "d1", "LAZNI_EMBEDDING": "1" }
     }
   }
 }

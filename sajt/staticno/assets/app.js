@@ -328,6 +328,24 @@ function uporedi(dugme) {
   crtaj();
 }
 
+// Filter tabele „Stanje baze“ (hiljade akata): po nazivu, ćirilica/latinica, sa/bez dijakritika.
+function pokreniFilterAkata() {
+  const polje = document.getElementById("filter-akata");
+  if (!polje) return;
+  const redovi = [...document.querySelectorAll("#tabela-stanja tbody tr")].map((tr) => [tr, normalizuj(tr.textContent)]);
+  const broj = document.getElementById("broj-akata");
+  polje.addEventListener("input", () => {
+    const q = normalizuj(polje.value).trim();
+    let vidljivo = 0;
+    for (const [tr, t] of redovi) {
+      const ok = !q || t.includes(q);
+      tr.hidden = !ok;
+      if (ok) vidljivo++;
+    }
+    if (broj) broj.textContent = String(vidljivo);
+  });
+}
+
 // ------------------------------------------------------------------ start
 
 // Sadržaj akta je na mobilnom sklopljen (inače stoji ispred teksta), na desktopu otvoren sa strane.
@@ -337,3 +355,4 @@ if (sadrzajAkta && matchMedia("(min-width: 1000px)").matches) sadrzajAkta.open =
 pokreniPretragu();
 pokreniCitate();
 pokreniDatum();
+pokreniFilterAkata();
