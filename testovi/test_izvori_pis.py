@@ -91,6 +91,13 @@ class IzborISlug(unittest.TestCase):
         self.assertEqual(len(izbor), 2)
         self.assertEqual([o["id"] for o in izbor[0]["oblasti"]], [215, 999])
 
+    def test_izbor_sve_vrste_zakoni_prvi(self):
+        redovi = [{**r, "oblast_id": 215, "oblast_put": ["РЕПУБЛИЧКИ ПРОПИСИ"]}
+                  for r in pis.parsiraj_oblast(UZORAK)]
+        izbor = pis.izaberi(redovi, ["sve"])
+        self.assertEqual(len(izbor), 5)
+        self.assertEqual([r["vrsta"] for r in izbor[:2]], ["Закон", "Закон"])
+
     def test_slug(self):
         self.assertEqual(pis.latinica("Закон о држављанству"), "Zakon o državljanstvu")
         self.assertEqual(pis.slug("Закон о избору председника Републике"), "zakon-o-izboru-predsednika-republike")
