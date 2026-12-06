@@ -65,6 +65,19 @@ class TestSajt(unittest.TestCase):
             html = (DIST / "propisi" / akt / "index.html").read_text(encoding="utf-8")
             self.assertIn(f'id="{sidro}"', html, f"nalaz vodi na nepostojeće sidro {akt}#{sidro}")
 
+    def test_bez_inline_stilova_zbog_csp(self):
+        # _headers ima style-src 'self' bez 'unsafe-inline'
+        for p, html in self.strane.items():
+            self.assertNotIn(' style="', html, p)
+        js = (DIST / "assets" / "app.js").read_text(encoding="utf-8")
+        self.assertNotIn("style=", js)
+        self.assertNotIn(".style.", js)
+
+    def test_mali_indeks_nalaza(self):
+        ind = json.loads((DIST / "nalazi-indeks.json").read_text(encoding="utf-8"))
+        self.assertIn("zinp/cl-60/st-2", ind["nalazi"])
+        self.assertLess((DIST / "nalazi-indeks.json").stat().st_size, 200_000)
+
     def test_pis_i_eli_u_rezervnoj_pretrazi(self):
         p = json.loads((DIST / "pretraga.json").read_text(encoding="utf-8"))
         for akt in p["akti"].values():

@@ -38,10 +38,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+          cache: npm
+          cache-dependency-path: mcp/package-lock.json
+      # wrangler, typescript i tipovi iz mcp/package-lock.json (ista verzija kao za Worker)
+      - run: npm ci
+        working-directory: mcp
+      - name: Tipovi Pages funkcije
+        run: mcp/node_modules/.bin/tsc --noEmit -p sajt/tsconfig.json
       - name: Testovi sajta
         run: python3 -m unittest testovi.test_sajt -v
       - name: Izgradi sajt
         run: python3 sajt/izgradi.py
       - name: Pages deploy
         working-directory: sajt
-        run: npx --yes wrangler@4 pages deploy --project-name serbianlaw --branch main
+        run: ../mcp/node_modules/.bin/wrangler pages deploy --project-name serbianlaw --branch main
