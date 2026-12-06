@@ -299,6 +299,22 @@ class Klijent(unittest.TestCase):
                 k.get("https://x.rs/1")  # brojač je po sajtu: odmah posle jedne nove greške
         self.assertEqual(sum(1 for p in m.pozivi if p.endswith("/1")), 1)
 
+    def test_prekinut_prenos_se_ponavlja(self):
+        import http.client
+        stanje = {"n": 0}
+
+        def prvi_put_prekid():
+            stanje["n"] += 1
+            if stanje["n"] == 1:
+                raise http.client.IncompleteRead(b"x" * 10, 5)
+            return 200, b"%PDF-ok"
+
+        m = LaznaMreza({"https://x.rs/robots.txt": (404, b""), "https://x.rs/a.pdf": (prvi_put_prekid, None)})
+        with mock.patch("urllib.request.urlopen", m):
+            o = self.klijent().get("https://x.rs/a.pdf", kes=False)
+        self.assertEqual((o.status, o.telo), (200, b"%PDF-ok"))
+        self.assertEqual(m.pozivi.count("https://x.rs/a.pdf"), 2)
+
     def test_dnevni_budzet(self):
         m = LaznaMreza({"https://x.rs/robots.txt": (404, b""), "https://x.rs/a": (200, b"1"),
                         "https://x.rs/b": (200, b"2")})

@@ -516,6 +516,8 @@ def main(argv=None):
     ap.add_argument("komanda", choices=["popis", "detalji", "pdf", "sve", "stanje"])
     ap.add_argument("--kes", type=Path, default=Path(os.environ.get("SERBIANLAW_KES", PODRAZUMEVANI_KES)))
     ap.add_argument("--vrste", default="ustav,zakon,zakonik")
+    ap.add_argument("--ponovi", type=int, default=5,
+                    help="koliko puta ponoviti ceo posao posle neočekivane greške (ne posle blokade)")
     ap.add_argument("--treca-faza", default="sve",
                     help="kod `sve`: vrste za fazu posle PDF-ova (podrazumevano `sve`: svi akti sa "
                          "tekstom, tj. i podzakonski); prazno = bez treće faze")
@@ -538,6 +540,21 @@ def main(argv=None):
     k = Klijent(a.kes, pauza_s=max(a.pauza, 5.0), dnevni_budzet=a.dnevni_budzet, log=log)
     vrste = [v.strip() for v in a.vrste.split(",") if v.strip()]
     try:
+        for pokusaj in range(1, a.ponovi + 2):
+            kod = _pokreni(a, k, vrste)
+            if kod != 1 or pokusaj > a.ponovi:
+                return kod
+            # neočekivana greška (npr. prekinut prenos): posle pauze ispočetka;
+            # urađeno se čita iz keša, pa ponavljanje ne opterećuje sajt
+            log(f"ponovni pokušaj {pokusaj}/{a.ponovi} za 10 min")
+            time.sleep(600)
+        return 1
+    finally:
+        budan.pusti()
+
+
+def _pokreni(a, k: Klijent, vrste: list[str]) -> int:
+    try:
         if a.komanda in ("popis", "sve"):
             redovi = popis(k, a.ogranicenje if a.komanda == "popis" else None)
         else:
@@ -558,8 +575,6 @@ def main(argv=None):
         import traceback
         log("GREŠKA:\n" + traceback.format_exc())
         return 1
-    finally:
-        budan.pusti()
     return 0
 
 
