@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Tekst iz PDF-ova PIS-a (akti koji postoje samo kao PDF).
 
 PIS za ove akte daje ceo broj službenog glasila (SFRJ, SRJ, SCG, RS …), pa više
