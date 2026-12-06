@@ -436,7 +436,7 @@ def main() -> int:
             "skraceno": meta.get("skraceno"), "vrsta": vrsta, "polozaj": POLOZAJ.get(vrsta, 9),
             "donosilac": meta.get("donosilac"), "oblast": ", ".join(meta.get("oblast", [])),
             "status": meta.get("status"), "verzija": meta["verzija"]["zakljucno_sa"],
-            "vrsta_teksta": meta["verzija"].get("vrsta_teksta"), "eli": meta.get("eli"),
+            "vrsta_teksta": meta["verzija"].get("vrsta_teksta"), "eli": meta.get("eli") or meta["izvor"].get("eli"),
             "pis_url": pis_url, "izvor_url": meta["izvor"]["url"], "preuzeto": meta["izvor"]["preuzeto"],
             "putanja": meta_path.parent.relative_to(ROOT).as_posix(),
         })

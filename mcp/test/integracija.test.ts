@@ -164,7 +164,12 @@ d("JSON API", () => {
     expect(j.akti.length).toBeGreaterThan(0);
   });
   it("odredba i 404", async () => {
-    expect((await api("/api/v1/odredba?id=ustav-rs/cl-1")).status).toBe(200);
+    const r = await api("/api/v1/odredba?id=ustav-rs/cl-1");
+    expect(r.status).toBe(200);
+    const j = await r.json() as any;
+    const citat = j.citat ?? j.odredba?.citat ?? j;
+    expect(citat.pis_url).toMatch(/^https:\/\/pravno-informacioni-sistem\.rs\/viewAct\//);
+    expect(citat.eli).toMatch(/^\/eli\/rep\/sgrs\//);
     expect((await api("/api/v1/odredba?id=ustav-rs/cl-9999")).status).toBe(404);
     expect((await api("/api/v1/odredba?id=ustav-rs/cl-1&datum=juce")).status).toBe(400);
   });
