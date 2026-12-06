@@ -1,0 +1,85 @@
+name: Stručne ocene
+
+# Kada održavalac posle provere kredencijala doda oznaku „prihvaceno“ na issue
+# sa oznakom „strucna-ocena“, ocena se pretvara u fajl kolizije/ocene/... i
+# otvara se PR. Telo issue-a se čita samo iz event JSON-a u Python-u (nikad
+# se ne umeće u shell komande).
+# Jednokratno: Settings → Actions → General → „Allow GitHub Actions to create
+# and approve pull requests“, i oznake „strucna-ocena“ i „prihvaceno“.
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  ocena:
+    if: github.event.label.name == 'prihvaceno' && contains(github.event.issue.labels.*.name, 'strucna-ocena')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ocena iz formulara
+        id: ocena
+        run: |
+          set +e
+          izlaz=$(python3 alati/strucne_ocene.py iz-issue "$GITHUB_EVENT_PATH")
+          kod=$?
+          echo "$izlaz"
+          # nasumičan graničnik: tekst iz issue-a ne može da zatvori blok i doda izlaze
+          kraj="KRAJ_$(openssl rand -hex 16)"
+          {
+            echo "kod=$kod"
+            echo "poruka<<$kraj"
+            echo "$izlaz"
+            echo "$kraj"
+          } >> "$GITHUB_OUTPUT"
+          exit 0
+      - name: Provera svih ocena
+        id: provera
+        if: steps.ocena.outputs.kod == '0'
+        run: python3 alati/strucne_ocene.py proveri
+      - name: PR sa ocenom
+        id: pr
+        if: steps.ocena.outputs.kod == '0'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: strucna-ocena/issue-${{ github.event.issue.number }}
+          commit-message: "Stručna ocena iz issue-a #${{ github.event.issue.number }}"
+          title: "Stručna ocena iz issue-a #${{ github.event.issue.number }}"
+          # engleska ključna reč: GitHub zatvara issue pri spajanju samo uz nju
+          body: "Ocena iz formulara, posle provere kredencijala. Closes #${{ github.event.issue.number }}"
+          add-paths: kolizije/ocene/**
+      - name: Javi u issue-u
+        if: always()
+        uses: actions/github-script@v7
+        env:
+          KOD: ${{ steps.ocena.outputs.kod }}
+          PORUKA: ${{ steps.ocena.outputs.poruka }}
+          PROVERA: ${{ steps.provera.outcome }}
+          PR: ${{ steps.pr.outputs.pull-request-url }}
+          PR_RADNJA: ${{ steps.pr.outputs.pull-request-operation }}
+          PR_ISHOD: ${{ steps.pr.outcome }}
+        with:
+          script: |
+            const { KOD, PORUKA, PROVERA, PR, PR_RADNJA, PR_ISHOD } = process.env;
+            const ok = KOD === '0' && PROVERA === 'success' && !!PR;
+            let body;
+            if (ok) {
+              body = `Hvala! Ocena je pripremljena za objavu: ${PR}${PR_RADNJA === 'updated' ? ' (ažuriran postojeći PR)' : ''}. Pojaviće se uz nalaz na sajtu posle spajanja.`;
+            } else if (KOD === '0' && PROVERA === 'success' && PR_ISHOD === 'success') {
+              body = 'Ocena je ista kao već pripremljena, pa novi PR nije otvoren.';
+            } else if (KOD === '0' && PROVERA === 'success') {
+              body = 'Ocena je obrađena, ali PR nije mogao da se otvori. Održavalac treba da pogleda log ovog pokretanja.';
+            } else if (KOD === '0') {
+              body = 'Ocena je obrađena, ali provera svih ocena nije prošla. Održavalac treba da pogleda log ovog pokretanja.';
+            } else {
+              body = `Ocena nije mogla da se obradi:\n\n\`\`\`\n${PORUKA || 'nepoznata greška (vidi log pokretanja)'}\n\`\`\`\n\nIspravite telo issue-a (Edit), pa održavalac ponovo dodaje oznaku „prihvaceno“.`;
+            }
+            await github.rest.issues.createComment({ ...context.repo, issue_number: context.issue.number, body });
+            if (!ok && !(KOD === '0' && PROVERA === 'success')) await github.rest.issues.removeLabel({ ...context.repo, issue_number: context.issue.number, name: 'prihvaceno' }).catch(() => {});

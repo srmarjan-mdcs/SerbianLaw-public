@@ -35,3 +35,8 @@ Doprinosom pristaješ da se kod objavi pod MIT, a podaci i dokumentacija pod
 CC0 1.0 (vidi `README.md`).
 
 Ništa u ovom repozitorijumu nije pravni savet.
+
+## Stručne ocene nalaza
+
+Pravnici mogu da ocene nalaze o neusklađenosti formularom na GitHub-u, uz ime
+i stručni kredencijal. Uputstvo: [docs/strucne-ocene.md](docs/strucne-ocene.md).
