@@ -566,7 +566,8 @@ def _pokreni(a, k: Klijent, vrste: list[str]) -> int:
             n = preuzmi_pdf(k, redovi, vrste, a.kes, a.ogranicenje)
             log(f"gotovo: {n} PDF-ova u registar/pis/pdf.jsonl, {k.broj_mreznih} mrežnih zahteva")
         if a.komanda == "sve" and a.treca_faza.strip():
-            n = detalji(k, redovi, [v.strip() for v in a.treca_faza.split(",") if v.strip()], a.kes)
+            n = detalji(k, redovi, [v.strip() for v in a.treca_faza.split(",") if v.strip()], a.kes,
+                        a.ogranicenje)
             log(f"gotovo (treća faza): {n} akata u registar/akti.jsonl, {k.broj_mreznih} mrežnih zahteva")
     except SajtNedostupan as e:
         log(f"STOP: {e}. Pokreni ponovo kasnije; nastavlja se iz keša.")
