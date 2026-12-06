@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import contextlib
 import hashlib
+import http.client
 import json
 import os
 import random
@@ -282,9 +283,14 @@ class Klijent:
                     with urllib.request.urlopen(req, timeout=60, context=self.ctx) as r:
                         o = Odgovor(r.geturl(), r.status, dict(r.headers), r.read(), False)
                 except urllib.error.HTTPError as e:
-                    o = Odgovor(url, e.code, dict(e.headers or {}), e.read() or b"", False)
+                    try:
+                        telo_greske = e.read() or b""
+                    except (http.client.HTTPException, OSError):
+                        telo_greske = b""
+                    o = Odgovor(url, e.code, dict(e.headers or {}), telo_greske, False)
                     retry_after = (e.headers or {}).get("Retry-After")
-                except (urllib.error.URLError, TimeoutError, ConnectionError, ssl.SSLError) as e:
+                except (urllib.error.URLError, http.client.HTTPException, TimeoutError,
+                        ConnectionError, ssl.SSLError) as e:  # npr. IncompleteRead: prekinut prenos
                     o = None
                     self.log(f"  ! {s}: {e!r}")
                 finally:

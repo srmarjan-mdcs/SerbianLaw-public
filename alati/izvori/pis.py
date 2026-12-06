@@ -16,7 +16,8 @@ Komande:
     pdf       akti koje PIS nudi samo kao PDF (bez HTML teksta): PDF u
               <keš>/pis/pdf/, spisak u registar/pis/pdf.jsonl, a izabrane
               vrste (zakoni) i u registar/akti.jsonl sa pokrivenošću `pdf`
-    sve       popis, detalji pa pdf (za pokretanje u pozadini)
+    sve       popis, detalji (zakoni), pdf, pa detalji za sve ostale akte sa
+              tekstom, tj. podzakonske (`--treca-faza`); za rad u pozadini
     stanje    kratak izveštaj o napretku
 
 Upotreba:
@@ -212,9 +213,10 @@ def izaberi(redovi: list[dict], vrste: list[str]) -> list[dict]:
     """Jedan unos po aktu; ako se akt javlja u više oblasti, sve se čuvaju
     u `oblasti` (prva je glavna)."""
     dozvoljene = {v for x in vrste for v in VRSTE.get(x, (x,))}
+    sve_vrste = "sve" in vrste  # svi akti sa HTML tekstom, i podzakonski
     po_guidu: dict[str, dict] = {}
     for r in redovi:
-        if not r["guid"] or r["vrsta"] not in dozvoljene:
+        if not r["guid"] or not (sve_vrste or r["vrsta"] in dozvoljene):
             continue
         o = {"id": r["oblast_id"], "put": r["oblast_put"]}
         if r["guid"] in po_guidu:
@@ -223,8 +225,9 @@ def izaberi(redovi: list[dict], vrste: list[str]) -> list[dict]:
         else:
             po_guidu[r["guid"]] = {**r, "oblasti": [o]}
     izbor = list(po_guidu.values())
-    # međunarodni ugovori (zakoni o potvrđivanju) na kraj
-    izbor.sort(key=lambda r: r["oblast_put"][0].startswith("МЕЂУНАРОДНИ"))
+    # zakoni pre podzakonskih (kod `sve` su zakoni već u kešu), međunarodni ugovori na kraj
+    izbor.sort(key=lambda r: (r["vrsta"] not in ("Устав", "Закон", "Законик"),
+                              r["oblast_put"][0].startswith("МЕЂУНАРОДНИ")))
     return izbor
 
 
@@ -360,8 +363,10 @@ def detalji(k: Klijent, redovi: list[dict], vrste: list[str], kes: Path, ogranic
                   "procena_preostalo_h": round(preostalo, 1)}
             upisi_atomicno(stanje_fajl, json.dumps(st, ensure_ascii=False, indent=1))
             log(f"  {i}/{len(izbor)} akata, grešaka {len(greske)}, preostalo najviše oko {preostalo:.1f} h")
-    if greske:
-        upisi_atomicno(REGISTAR / "pis" / "greske.jsonl", jsonl(greske))
+    if greske:  # dopuna, da treća faza ne obriše greške iz prve
+        nove = {g["guid"] for g in greske}
+        stare = [g for g in ucitaj_jsonl(REGISTAR / "pis" / "greske.jsonl") if g["guid"] not in nove]
+        upisi_atomicno(REGISTAR / "pis" / "greske.jsonl", jsonl(stare + greske))
     return len(izbor) - len(greske)
 
 
@@ -511,6 +516,11 @@ def main(argv=None):
     ap.add_argument("komanda", choices=["popis", "detalji", "pdf", "sve", "stanje"])
     ap.add_argument("--kes", type=Path, default=Path(os.environ.get("SERBIANLAW_KES", PODRAZUMEVANI_KES)))
     ap.add_argument("--vrste", default="ustav,zakon,zakonik")
+    ap.add_argument("--ponovi", type=int, default=5,
+                    help="koliko puta ponoviti ceo posao posle neočekivane greške (ne posle blokade)")
+    ap.add_argument("--treca-faza", default="sve",
+                    help="kod `sve`: vrste za fazu posle PDF-ova (podrazumevano `sve`: svi akti sa "
+                         "tekstom, tj. i podzakonski); prazno = bez treće faze")
     ap.add_argument("--ogranicenje", type=int, help="samo prvih N oblasti/akata (za test)")
     ap.add_argument("--pauza", type=float, default=5.0, help="sekundi između zahteva istom sajtu (min. 5)")
     ap.add_argument("--dnevni-budzet", type=int, help="najviše zahteva po sajtu dnevno (plan 3.6)")
@@ -530,6 +540,21 @@ def main(argv=None):
     k = Klijent(a.kes, pauza_s=max(a.pauza, 5.0), dnevni_budzet=a.dnevni_budzet, log=log)
     vrste = [v.strip() for v in a.vrste.split(",") if v.strip()]
     try:
+        for pokusaj in range(1, a.ponovi + 2):
+            kod = _pokreni(a, k, vrste)
+            if kod != 1 or pokusaj > a.ponovi:
+                return kod
+            # neočekivana greška (npr. prekinut prenos): posle pauze ispočetka;
+            # urađeno se čita iz keša, pa ponavljanje ne opterećuje sajt
+            log(f"ponovni pokušaj {pokusaj}/{a.ponovi} za 10 min")
+            time.sleep(600)
+        return 1
+    finally:
+        budan.pusti()
+
+
+def _pokreni(a, k: Klijent, vrste: list[str]) -> int:
+    try:
         if a.komanda in ("popis", "sve"):
             redovi = popis(k, a.ogranicenje if a.komanda == "popis" else None)
         else:
@@ -540,6 +565,10 @@ def main(argv=None):
         if a.komanda in ("pdf", "sve"):
             n = preuzmi_pdf(k, redovi, vrste, a.kes, a.ogranicenje)
             log(f"gotovo: {n} PDF-ova u registar/pis/pdf.jsonl, {k.broj_mreznih} mrežnih zahteva")
+        if a.komanda == "sve" and a.treca_faza.strip():
+            n = detalji(k, redovi, [v.strip() for v in a.treca_faza.split(",") if v.strip()], a.kes,
+                        a.ogranicenje)
+            log(f"gotovo (treća faza): {n} akata u registar/akti.jsonl, {k.broj_mreznih} mrežnih zahteva")
     except SajtNedostupan as e:
         log(f"STOP: {e}. Pokreni ponovo kasnije; nastavlja se iz keša.")
         return 2
@@ -547,8 +576,6 @@ def main(argv=None):
         import traceback
         log("GREŠKA:\n" + traceback.format_exc())
         return 1
-    finally:
-        budan.pusti()
     return 0
 
 
