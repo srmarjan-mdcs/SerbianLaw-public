@@ -1,7 +1,7 @@
 # Stručne ocene nalaza
 
-Ocene pravnika o nalazima iz `kolizije/nalazi-lean.json` i heurističkim
-kandidatima. Jedan fajl je jedna ocena: `kolizije/ocene/<nalaz>/<datum>-<autor>.json`.
+Ocene pravnika o nalazima iz `kolizije/nalazi-lean.json`.
+Jedan fajl je jedna ocena: `kolizije/ocene/<nalaz>/<datum>-<autor>-<issue>.json`.
 Fajlove pravi workflow **Stručne ocene** iz prihvaćenog issue-a (vidi
 [docs/strucne-ocene.md](../../docs/strucne-ocene.md)); ručno se samo uklanjaju
 na zahtev autora.
