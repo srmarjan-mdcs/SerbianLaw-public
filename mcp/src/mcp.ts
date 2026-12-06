@@ -4,39 +4,39 @@
 import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
 import * as U from "./upiti";
+import { sazmi } from "./sazmi";
 
-const UPUTSTVO = `SerbianLaw: strukturisan korpus propisa Republike Srbije (pilot: Ustav i izborni zakoni).
-Alati vraćaju tekst odredbi sa citatima (akt, član, stav, tačka, Službeni glasnik, verzija teksta, PIS/ELI veza) i formalne nalaze iz Lean-a.
-Server ne tumači propise: odgovor korisniku zasnuj na vraćenim odredbama i uvek navedi citat (polje citat.oznaka i glasnik).
-Identifikatori odredbi: <akt>/cl-<član>/st-<stav>/t-<tačka>, npr. zinp/cl-60/st-2; samostalni članovi zakona o izmenama: zinp/izm-47-2026/cl-17.
-Akti: ustav-rs, zinp (Zakon o izboru narodnih poslanika), zli (Zakon o lokalnim izborima), zipr (Zakon o izboru predsednika Republike), zjbs (Zakon o jedinstvenom biračkom spisku).
-Pretraga prihvata ćirilicu i latinicu, sa ili bez dijakritika. Datumi su u obliku GGGG-MM-DD.
-Svaki odgovor ima polje stanje_baze (datum ažuriranja i najnoviji Službeni glasnik u korpusu): kada odgovaraš o važećem pravu, navedi korisniku i to stanje.
+const UPUTSTVO = `SerbianLaw: propisi Republike Srbije (pilot: Ustav i izborni zakoni) sa citatima do člana/stava/tačke.
+Odgovor zasnuj na vraćenim odredbama i navedi citat (oznaka i glasnik). Server ne tumači propise.
+Obično je dovoljan jedan poziv: pretrazi vraća ceo tekst najboljih stavova, tačku koja odgovara upitu i važenje akata. procitaj_odredbu koristi samo za ceo član ili odredbu koje nema u rezultatima.
+ID odredbe: <akt>/cl-<član>/st-<stav>/t-<tačka> (npr. zinp/cl-60/st-2); član zakona o izmenama: zinp/izm-47-2026/cl-17.
+Akti: ustav-rs, zinp (izbor narodnih poslanika), zli (lokalni izbori), zipr (izbor predsednika Republike), zjbs (jedinstveni birački spisak).
+Datumi GGGG-MM-DD. Polje stanje kaže dokle je baza ažurna; pomeni ga kad odgovaraš o važećem pravu.
 ${U.NAPOMENA}`;
 
 const adresa = {
-  id: z.string().optional().describe("ID odredbe, npr. zinp/cl-60/st-2 ili ustav-rs/cl-52"),
-  akt: z.string().optional().describe("ID ili naziv akta (ako nema `id`), npr. zli ili „Zakon o lokalnim izborima“"),
-  clan: z.string().optional().describe("Broj člana, npr. 60 ili 22g"),
-  stav: z.number().int().positive().optional(),
-  tacka: z.number().int().positive().optional(),
+  id: z.string().optional().describe("ID odredbe, npr. zipr/cl-14/st-1"),
+  akt: z.string().optional().describe("ID ili naziv akta, ako nema id"),
+  clan: z.string().optional(),
+  stav: z.number().int().min(1).max(999).optional(),
+  tacka: z.number().int().min(1).max(999).optional(),
 };
-const datum = z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe("Datum GGGG-MM-DD (podrazumevano danas)");
+const datum = z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe("podrazumevano danas");
 
 function odgovor(podaci: unknown) {
-  return { content: [{ type: "text" as const, text: JSON.stringify(podaci, null, 1) }] };
+  return { content: [{ type: "text" as const, text: JSON.stringify(podaci) }] };
 }
 
 const samoCitanje = { readOnlyHint: true, openWorldHint: false } as const;
 
 export function napraviServer(env: U.KorpusEnv): McpServer {
   // Svaki odgovor nosi stanje ažurnosti baze (datum i poslednji Sl. glasnik).
-  async function bezbedno(fn: () => Promise<unknown>) {
-    const stanje = await U.stanje(env.KORPUS);
+  async function bezbedno(fn: () => Promise<unknown>, izostavi?: ReadonlySet<string>) {
+    const stanje = (await U.stanje(env.KORPUS)).opis;
     try {
-      return odgovor({ stanje_baze: stanje, ...(await fn() as object) });
+      return odgovor({ stanje, ...(sazmi(await fn(), izostavi) as object) });
     } catch (e) {
-      if (e instanceof U.GreskaUpita) return { ...odgovor({ stanje_baze: stanje, greska: e.kod, poruka: e.message }), isError: true };
+      if (e instanceof U.GreskaUpita) return { ...odgovor({ stanje, greska: e.kod, poruka: e.message }), isError: true };
       throw e;
     }
   }
@@ -65,34 +65,42 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
     {
       title: "Pretraga propisa",
       description:
-        "Pretraga stavova po značenju (bge-m3, podrazumevano), po tekstu (FTS, za tačne izraze i brojeve) ili spojeno (hibrid). Vraća citate i isečke; ceo tekst daje procitaj_odredbu.",
+        "Pretraga stavova po značenju (podrazumevano), po tekstu (rezim=tekst, za tačne izraze i brojeve) ili hibrid. " +
+        "Za prva 3 rezultata vraća ceo tekst stava, za ostale isečak; uz stav sa tačkama i tačku koja odgovara upitu; uz to važenje svakog akta na datum.",
       inputSchema: z.object({
-        upit: z.string().min(2).max(500).describe("Pitanje ili ključne reči, ćirilicom ili latinicom"),
-        akt: z.string().optional().describe("Ograniči na jedan akt (ID ili naziv)"),
+        upit: z.string().min(2).max(500).describe("Pitanje ili ključne reči"),
+        akt: z.string().optional().describe("Samo jedan akt"),
         rezim: z.enum(["hibrid", "tekst", "semanticki"]).optional(),
-        limit: z.number().int().min(1).max(30).optional(),
+        limit: z.number().int().min(1).max(30).optional().describe("podrazumevano 8"),
+        ceo_tekst: z.number().int().min(0).max(10).optional().describe("Za koliko prvih rezultata ceo tekst (podrazumevano 3)"),
+        datum,
       }),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.pretrazi(env, a)),
+    async (a) => bezbedno(() => U.pretrazi(env, { limit: 8, ceo_tekst: 3, ...a, vazenje: true })),
   );
 
   server.registerTool(
     "procitaj_odredbu",
     {
       title: "Pročitaj odredbu",
-      description: "Tekst člana, stava ili tačke sa citatom i podatkom da li tekst iz korpusa važi na dati datum.",
+      description: "Tekst člana, stava ili tačke sa citatom i važenjem na datum.",
       inputSchema: z.object({ ...adresa, datum }),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.procitajOdredbu(env, a)),
+    // spisak svih objavljivanja daju istorija i vazi_li
+    async (a) => bezbedno(async () => {
+      const r = await U.procitajOdredbu(env, a);
+      // za član je tekst isti kao spoj stavova: ne šalji ga dvaput
+      return r.stavovi?.length ? { ...r, tekst: undefined } : r;
+    }, new Set(["stupanje_na_snagu", "glava"])),
   );
 
   server.registerTool(
     "istorija",
     {
       title: "Istorija propisa",
-      description: "Objavljivanja akta u Službenom glasniku, stupanje na snagu, odložena primena i poznate verzije teksta odredbe.",
+      description: "Objavljivanja akta u Sl. glasniku, stupanje na snagu, odložena primena, verzije teksta odredbe.",
       inputSchema: z.object(adresa),
       annotations: samoCitanje,
     },
@@ -103,7 +111,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
     "upucivanja",
     {
       title: "Upućivanja",
-      description: "Na koje odredbe ova odredba upućuje (odlazna) i koje odredbe upućuju na nju (dolazna).",
+      description: "Odlazna i dolazna upućivanja odredbe.",
       inputSchema: z.object({ ...adresa, smer: z.enum(["odlazna", "dolazna", "oba"]).optional() }),
       annotations: samoCitanje,
     },
@@ -114,7 +122,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
     "vazi_li",
     {
       title: "Važi li na datum",
-      description: "Da li je akt bio na snazi na dati datum i da li tekst iz korpusa važi tog dana (uz odloženu primenu i izvore datuma).",
+      description: "Da li akt i tekst iz korpusa važe na datum, sa izvorima datuma i odloženom primenom.",
       inputSchema: z.object({ ...adresa, datum }),
       annotations: samoCitanje,
     },
@@ -125,7 +133,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
     "pojmovnik",
     {
       title: "Pojmovnik",
-      description: "Gde je pojam definisan ili uveden kao skraćenica („u daljem tekstu“), sa citatom.",
+      description: "Gde je pojam definisan ili uveden skraćenicom („u daljem tekstu“).",
       inputSchema: z.object({ pojam: z.string().min(2).max(100), akt: z.string().optional() }),
       annotations: samoCitanje,
     },
@@ -136,8 +144,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
     "kolizije",
     {
       title: "Kolizije i nalazi",
-      description:
-        "Nalazi kompatibilnosti: Lean nalazi (saglasno, razlika, anomalija, praznina, sa teoremom) i heuristički kandidati. Filtrira po odredbi, aktu ili statusu.",
+      description: "Nalazi kompatibilnosti propisa (Lean: saglasno, razlika, anomalija, praznina; heuristički kandidati), po odredbi, aktu ili statusu.",
       inputSchema: z.object({ ...adresa, status: z.string().optional() }),
       annotations: samoCitanje,
     },
@@ -148,8 +155,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
     "proveri_formalno",
     {
       title: "Formalna provera",
-      description:
-        "Da li je odredba formalizovana u Lean-u, koje teoreme se na nju odnose i da li je dokaz vezan za tekst identičan tekstu u korpusu.",
+      description: "Lean formalizacija odredbe: teoreme i da li je dokaz vezan za aktuelni tekst.",
       inputSchema: z.object(adresa),
       annotations: samoCitanje,
     },

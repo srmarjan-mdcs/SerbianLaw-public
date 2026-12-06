@@ -1,0 +1,9 @@
+{
+ "opis": "Pravni izrazi kojima korisnici pitaju, a kojih nema u tekstu propisa. Reč upita koja počinje korenom dobija i zamenske izraze (FTS: koren ILI svi delovi izraza; semantička pretraga: izrazi se dodaju upitu; isečak: tačka sa izrazom). Koreni su normalizovani (latinica, bez dijakritika); izrazi su prirodan srpski tekst (za embedding), a za FTS se normalizuju. `akti`: grupa važi samo kad je pretraga ograničena na te akte ili nije ograničena na akt (kad korpus obuhvati i druge oblasti, grupe treba ograničiti po oblasti). Ista pravila: src/normalizacija.ts i skripte/oceni_lokalno.py.",
+ "grupe": [
+  {"koreni": ["potpis"], "izrazi": ["izjava birača da podržava", "izjave birača"], "akti": ["zipr", "zinp", "zli", "zjbs"]},
+  {"koreni": ["parlament"], "izrazi": ["Narodna skupština"]},
+  {"koreni": ["kandidatur"], "izrazi": ["predlog kandidata"]}
+ ],
+ "zanemari_u_i_upitu": ["koliko", "koji", "koja", "koje", "kojim", "ko", "sta", "kada", "kad", "gde", "kako", "li", "da", "je", "se", "su", "za", "od", "na", "u", "i", "o", "po", "sa", "broj", "mora", "treba", "potrebno", "potreban", "potrebna", "ima", "imaju"]
+}

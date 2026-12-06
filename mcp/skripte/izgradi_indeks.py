@@ -385,6 +385,49 @@ def ucitaj_pis() -> dict[tuple[str, str], str]:
     return pis
 
 
+GLASNIK_RE = re.compile(r"\b(\d{1,3}/\d{4})(?:-\d+)?")
+
+
+def ucitaj_pis_verzije() -> dict[str, dict[str, str]]:
+    """Registar PIS (registar/akti.jsonl): od kog dana se primenjuje svaka verzija
+    prečišćenog teksta, po glasniku kojim se ta verzija završava.
+
+    Ključ je ELI akta (ili normalizovan latinični naziv). Za verziju iz
+    `prethodne_verzije` glasnik je poslednji broj u njenom nazivu
+    („…: 104/2009-57, 99/2011-3“ → 99/2011); tekuća verzija (pis_id iz
+    `izvori.pis.id`) se završava poslednjim glasnikom akta. Ostale verzije
+    se preskaču.
+    """
+    out: dict[str, dict[str, str]] = {}
+    putanja = ROOT / "registar" / "akti.jsonl"
+    if not putanja.exists():
+        return out
+    with putanja.open(encoding="utf-8") as f:
+        redovi = [json.loads(linija) for linija in f if linija.strip()]
+    for d in redovi:
+        prethodne = {str(p.get("pis_id")): p.get("naziv") or "" for p in d.get("prethodne_verzije") or []}
+        tekuci = str(((d.get("izvori") or {}).get("pis") or {}).get("id") or "")
+        po_glasniku: dict[str, str] = {}
+        for v in d.get("verzije") or []:
+            pid = str(v.get("pis_id"))
+            if not v.get("primena_od"):
+                continue
+            if pid in prethodne:
+                brojevi = GLASNIK_RE.findall(prethodne[pid].split(":")[-1])
+                glasnik = brojevi[-1] if brojevi else None
+            elif pid == tekuci:
+                glasnik = (d.get("glasnik") or [{}])[-1].get("broj")
+            else:
+                glasnik = None  # verzija koja nije ni tekuća ni među prethodnim: ne nagađamo
+            if glasnik:
+                po_glasniku[glasnik] = v["primena_od"]
+        if po_glasniku:
+            for kljuc in (d.get("eli"), normalizuj(d.get("naziv_lat") or d.get("naziv") or "")):
+                if kljuc:
+                    out.setdefault(kljuc, po_glasniku)
+    return out
+
+
 def ref_u_id(r: dict) -> str:
     if r.get("samostalniGlasnik"):
         broj, god = r["samostalniGlasnik"].split("/")
@@ -410,6 +453,7 @@ def main() -> int:
     BUILD.mkdir(exist_ok=True)
     vazenje_rucno = json.loads((MCP / "podaci" / "vazenje.json").read_text(encoding="utf-8"))
     pis = ucitaj_pis()
+    pis_verzije = ucitaj_pis_verzije()
 
     akti: list[dict] = []
     glasnici: list[dict] = []
@@ -445,23 +489,37 @@ def main() -> int:
         osnovni = [c for c in clanovi["clanovi"] if "samostalni_clan" not in c]
         samostalni = [c for c in clanovi["clanovi"] if "samostalni_clan" in c]
         rucno = vazenje_rucno.get("akti", {}).get(akt_id, {})
+        eli_akta = meta.get("eli") or meta["izvor"].get("eli")
+        pis_od = pis_verzije.get(eli_akta) or pis_verzije.get(normalizuj(meta["naziv"])) or {}
         for i, g in enumerate(meta["sluzbeni_glasnik"]):
             kandidati = osnovni if i == 0 else [c for c in samostalni
                                                 if g["broj"] in c["samostalni_clan"].get("sluzbeni_glasnik", [])]
+            r = rucno.get(g["broj"], {})
+            datum_objave = g.get("datum_objave") or r.get("datum_objave")
             stupanje = izvor = primena = primena_odr = None
             for c in kandidati:
                 for st in c["stavovi"]:
                     if STUPANJE_RE.search(st["tekst"]):
-                        stupanje, objasnjenje = stupanje_iz_teksta(st["tekst"], g.get("datum_objave"))
+                        stupanje, objasnjenje = stupanje_iz_teksta(st["tekst"], datum_objave)
                         izvor = f"{st['id']}: {objasnjenje}"
                         if "primenjuj" in st["tekst"] or "počinje da se primenjuje" in st["tekst"]:
                             primena, primena_odr = st["tekst"], st["id"]
-            r = rucno.get(g["broj"], {})
             if r.get("stupanje_na_snagu"):
                 stupanje, izvor = r["stupanje_na_snagu"], r["izvor"]
+            elif "izvor" in r and not stupanje:
+                izvor = r["izvor"]  # npr. objava koja sama ne stupa na snagu
+            pis_datum = pis_od.get(g["broj"])
+            if pis_datum and not stupanje and "izvor" not in r:
+                # Tekst ne daje datum (nema datuma objave ili je „danom proglašenja“):
+                # PIS beleži od kog dana se primenjuje verzija teksta sa ovom izmenom.
+                stupanje = pis_datum
+                izvor = (f"PIS: prečišćeni tekst zaključno sa {g['broj']} primenjuje se od {pis_datum}"
+                         + (f"; {izvor}" if izvor else ""))
+            elif pis_datum and stupanje and pis_datum != stupanje:
+                izvor = f"{izvor}; PIS beleži primenu tog teksta od {pis_datum}"
             glasnici.append({
                 "akt_id": akt_id, "redosled": i, "broj": g["broj"], "opis": g.get("opis"),
-                "datum_objave": g.get("datum_objave") or r.get("datum_objave"),
+                "datum_objave": datum_objave,
                 "stupanje_na_snagu": stupanje, "stupanje_izvor": izvor,
                 "primena_napomena": primena, "primena_odredba": primena_odr,
             })

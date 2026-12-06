@@ -30,19 +30,37 @@ from vektori_zajednicko import MODEL, Model, binarno, int8, pretrazi_kvantizovan
 BUILD = MCP / "build"
 
 
+SINONIMI = json.loads((MCP / "podaci" / "sinonimi.json").read_text(encoding="utf-8"))
+ZANEMARI = set(SINONIMI["zanemari_u_i_upitu"])
+
+
+def _fraza(r: str) -> str:
+    if r.isdigit():
+        return f'"{r}"'
+    if len(r) >= 5:
+        return f'"{r[:max(4, len(r) - 2)]}"*'
+    return f'"{r}"'
+
+
 def fts_upit(upit: str, operator: str) -> str | None:
-    """Ista pravila kao ftsUpit u src/normalizacija.ts."""
-    reci = [r for r in normalizuj(upit).split(" ") if len(r) > 1][:12]
+    """Ista pravila kao ftsUpit u src/normalizacija.ts (sa podaci/sinonimi.json)."""
+    reci = [r for r in normalizuj(upit).split(" ") if len(r) > 1]
     if not reci:
         return None
+    bitne = [r for r in reci if r not in ZANEMARI]
+    reci = (bitne or reci)[:12]
     delovi = []
     for r in reci:
-        if r.isdigit():
-            delovi.append(f'"{r}"')
-        elif len(r) >= 5:
-            delovi.append(f'"{r[:max(4, len(r) - 2)]}"*')
-        else:
-            delovi.append(f'"{r}"')
+        # pretraga bez filtera akta: važe sve grupe (kao ftsUpit bez aktId)
+        izrazi = [iz for g in SINONIMI["grupe"] if any(r.startswith(k) for k in g["koreni"]) for iz in g["izrazi"]]
+        if not izrazi:
+            delovi.append(_fraza(r))
+            continue
+        alt = []
+        for iz in izrazi:
+            d = [_fraza(x) for x in normalizuj(iz).split(" ") if len(x) > 1 and x not in ZANEMARI]
+            alt.append(f"({' AND '.join(d)})" if len(d) > 1 else d[0])
+        delovi.append(f"({' OR '.join([_fraza(r)] + alt)})")
     return f" {operator} ".join(delovi)
 
 

@@ -77,8 +77,45 @@ d("MCP", () => {
   });
   it("pretraga ćirilicom nalazi Ustav čl. 52", async () => {
     const r = await alat("pretrazi", { upit: "право да бира и буде биран", rezim: "tekst", limit: 10 });
-    expect(r.stanje_baze.azurirano).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    expect(r.stanje).toMatch(/^Baza ažurirana \d{4}-\d{2}-\d{2}/);
     expect(r.rezultati.map((x: any) => x.citat.id)).toContain("ustav-rs/cl-52/st-1");
+  });
+  it("pretraga u jednom pozivu: broj potpisa za kandidata za predsednika", async () => {
+    // reči „potpis“ nema u ZIPR čl. 14; sinonim „izjave birača“ ga nalazi
+    const r = await alat("pretrazi", { upit: "broj potpisa za kandidata za predsednika", rezim: "tekst" });
+    const prvi = r.rezultati[0];
+    expect(prvi.citat.id).toBe("zipr/cl-14/st-1");
+    expect(prvi.tekst).toContain("najmanje 10.000");
+    expect(prvi.tacka.id).toBe("zipr/cl-14/st-1/t-3");
+    expect(prvi.tacka.oznaka).toBe("Zakon o izboru predsednika Republike, član 14. stav 1. tačka 3)");
+    expect(r.vazenje_akata.zipr.status).toBe("na_snazi");
+    expect(r.napomena).toBeUndefined();
+    expect(prvi.citat.repo_url).toBeUndefined();
+  });
+  it("isečak stava sa tačkama pokazuje tačku koja odgovara upitu", async () => {
+    const r = await alat("pretrazi", { upit: "izjave birača koje podržavaju kandidata za predsednika", rezim: "tekst", ceo_tekst: 0 });
+    const x = r.rezultati.find((y: any) => y.citat.id === "zipr/cl-14/st-1");
+    expect(x.isecak).toContain("10.000");
+    expect(x.tekst).toBeUndefined();
+  });
+  it("vazi_li: Ustav posle izmene 16/2022 je na snazi", async () => {
+    const r = await alat("vazi_li", { akt: "ustav-rs", datum: "2026-12-06" });
+    expect(r.status).toBe("na_snazi");
+    expect(r.tekst_vazi_od).toBe("2022-02-09");
+  });
+  it("vazi_li: ZINP posle 47/2026 je na snazi, uz upozorenje o odloženoj primeni", async () => {
+    const r = await alat("vazi_li", { akt: "zinp", datum: "2026-12-06" });
+    expect(r.status).toBe("na_snazi");
+    expect(r.tekst_vazi_od).toBe("2026-05-29");
+    expect(r.obrazlozenje).toContain("1. januara 2028");
+    const kasnije = await alat("vazi_li", { akt: "zinp", datum: "2028-02-01" });
+    expect(kasnije.obrazlozenje).not.toContain("Pažnja");
+  });
+  it("procitaj_odredbu za ceo član ne ponavlja tekst", async () => {
+    const r = await alat("procitaj_odredbu", { id: "ustav-rs/cl-52" });
+    expect(r.tekst).toBeUndefined();
+    expect(r.stavovi.length).toBeGreaterThan(1);
+    expect(r.vazenje.stupanje_na_snagu).toBeUndefined();
   });
   it("pretraga bez dijakritika", async () => {
     const r = await alat("pretrazi", { upit: "rok za raspisivanje izbora", akt: "zinp" });
