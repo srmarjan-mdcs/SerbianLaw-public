@@ -8,7 +8,11 @@ export interface PristupEnv {
   PRISTUP: D1Database;
   RL_KLJUC?: RateLimit;
   RL_IP?: RateLimit;
+  /** Limit po posetiocu sajta (ključ sajta + IP iz x-sajt-ip). */
+  RL_SAJT?: RateLimit;
   GLOBALNI_DNEVNI_LIMIT?: string;
+  /** id ključa kojim Pages funkcija sajta zove API (podrazumevano "sajt"). */
+  SAJT_KLJUC_ID?: string;
 }
 
 export interface Kljuc {
@@ -61,8 +65,15 @@ export async function proveriPristup(req: Request, env: PristupEnv): Promise<Rez
     }
     return { ok: false, odgovor: greska(401, "neispravan_kljuc", "API ključ nije ispravan ili je opozvan.") };
   }
-  if (env.RL_KLJUC && !(await env.RL_KLJUC.limit({ key: kljuc.id })).success) {
-    return { ok: false, odgovor: greska(429, "previse_zahteva", "Prekoračen broj zahteva u minuti za ovaj ključ.", { "retry-after": "60" }) };
+  // Ključ sajta dele svi posetioci, pa se kratkoročni limit računa po posetiocu
+  // (IP koji prosleđuje Pages funkcija). Zaglavlju se veruje samo uz ključ sajta,
+  // koji je tajna na Cloudflare-u i nikad ne ide u pregledač.
+  const jeSajt = kljuc.id === (env.SAJT_KLJUC_ID ?? "sajt");
+  const limiter = jeSajt ? env.RL_SAJT ?? env.RL_IP : env.RL_KLJUC;
+  const rlKljuc = jeSajt ? `sajt:${req.headers.get("x-sajt-ip") ?? ip}` : kljuc.id;
+  if (limiter && !(await limiter.limit({ key: rlKljuc })).success) {
+    const poruka = jeSajt ? "Previše zahteva u minuti; pokušajte ponovo za minut." : "Prekoračen broj zahteva u minuti za ovaj ključ.";
+    return { ok: false, odgovor: greska(429, "previse_zahteva", poruka, { "retry-after": "60" }) };
   }
   const dan = new Date().toISOString().slice(0, 10);
   const upis = env.PRISTUP.prepare(

@@ -1,0 +1,47 @@
+name: Sajt deploy
+
+# Cloudflare Pages projekat "serbianlaw": statika iz sajt/izgradi.py + Pages funkcija
+# /api/v1/* (service binding na Worker serbianlaw-mcp; ključ je tajna SAJT_KLJUC na Pages-u).
+# Pokreće se ručno ili posle izmene korpusa/sajta na main grani.
+# Potrebni GitHub Secrets (environment cloudflare): CLOUDFLARE_API_TOKEN (+ Pages Edit), CLOUDFLARE_ACCOUNT_ID.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "propisi/**"
+      - "kolizije/**"
+      - "sajt/**"
+      - "mcp/skripte/izgradi_indeks.py"
+      - "mcp/podaci/**"
+
+concurrency: sajt-deploy
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: cloudflare
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # Ime i adresa sajta (vidi sajt/README.md); menjaju se ovde, bez izmene koda.
+      NAZIV_SAJTA: ${{ vars.NAZIV_SAJTA || 'SerbianLaw' }}
+      ADRESA_SAJTA: ${{ vars.ADRESA_SAJTA || 'https://serbianlaw.pages.dev' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # „Šta je novo“ se pravi iz git istorije
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Testovi sajta
+        run: python3 -m unittest testovi.test_sajt -v
+      - name: Izgradi sajt
+        run: python3 sajt/izgradi.py
+      - name: Pages deploy
+        working-directory: sajt
+        run: npx --yes wrangler@4 pages deploy --project-name serbianlaw --branch main
