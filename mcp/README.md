@@ -80,6 +80,10 @@ npm run test:lokalno     # sve od nule + 20 integracionih testova
   `UPDATE kljucevi SET aktivan = 0 WHERE id = '…'`.
 * Rate limit (Workers Rate Limiting binding, bez dodatne cene): 60/min po
   ključu, 20/min po IP-u za zahteve bez ključa ili sa pogrešnim ključem.
+* Sajt (`sajt/`) zove API ključem sa id-jem `sajt` (`SAJT_KLJUC_ID`) preko
+  Pages funkcije; za taj ključ limit je 30/min po posetiocu (`RL_SAJT`, IP iz
+  zaglavlja `x-sajt-ip`), jer ga dele svi posetioci. Ključ je tajna na Pages-u
+  i ne ide u pregledač.
 * Dnevna kvota po ključu (`kljucevi.dnevni_limit`) i **globalni dnevni
   plafon** `GLOBALNI_DNEVNI_LIMIT` = 20.000 zahteva (UTC dan). Zahtevi
   Workera se dele sa ostalim Workerima na nalogu (whyat), a Workers Paid
