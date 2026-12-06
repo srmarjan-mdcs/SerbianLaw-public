@@ -28,15 +28,17 @@ Pilot: Ustav i četiri izborna zakona (5 akata, 590 članova, 1.861 stav).
 | `kolizije` | `/api/v1/nalazi?id=&akt=&status=` | Lean nalazi (sa teoremom) i heuristički kandidati |
 | `proveri_formalno` | `/api/v1/formalno?id=` | Lean reference na odredbu, dokazani nalazi i da li je dokaz vezan za aktuelni tekst |
 
-`/` je javan i vraća stanje baze; sve ostalo traži API ključ
-(`Authorization: Bearer <ključ>` ili `X-Api-Key`). API odgovori nose i
+`/` vraća stanje baze. MCP i API su javni: bez ključa važi 20/min po IP-u
+(`RL_IP`) i zajednički dnevni plafon za sve anonimne (`ANONIMNI_DNEVNI_LIMIT`,
+10.000; `"0"` vraća obavezan ključ). Lični API ključ
+(`Authorization: Bearer <ključ>` ili `X-Api-Key`) daje 60/min i sopstvenu kvotu. API odgovori nose i
 zaglavlja `x-baza-azurirana` i `x-baza-glasnik`.
 
 MCP klijent (npr. Claude Code):
 
 ```bash
-claude mcp add --transport http serbianlaw https://serbianlaw-mcp.<nalog>.workers.dev/mcp \
-  --header "Authorization: Bearer slk_..."
+claude mcp add --transport http serbianlaw https://serbianlaw-mcp.<nalog>.workers.dev/mcp
+# sa ličnim ključem dodati: --header "Authorization: Bearer slk_..."
 ```
 
 ## Struktura
@@ -82,6 +84,9 @@ npm run test:lokalno     # sve od nule + 20 integracionih testova
   `UPDATE kljucevi SET aktivan = 0 WHERE id = '…'`.
 * Rate limit (Workers Rate Limiting binding, bez dodatne cene): 60/min po
   ključu, 20/min po IP-u za zahteve bez ključa ili sa pogrešnim ključem.
+* Pristup bez ključa: svi anonimni zahtevi se broje pod `~anonimni` u
+  `potrosnja`; plafon `ANONIMNI_DNEVNI_LIMIT` je manji od globalnog, pa
+  anonimni saobraćaj ne može da potroši kvotu sajta i ličnih ključeva.
 * Sajt (`sajt/`) zove API ključem sa id-jem `sajt` (`SAJT_KLJUC_ID`) preko
   Pages funkcije; za taj ključ limit je 30/min po posetiocu (`RL_SAJT`, IP iz
   zaglavlja `x-sajt-ip`), jer ga dele svi posetioci. Ključ je tajna na Pages-u

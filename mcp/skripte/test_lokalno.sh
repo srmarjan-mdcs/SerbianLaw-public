@@ -30,9 +30,10 @@ for _ in $(seq 60); do curl -sf "http://localhost:$PORT/" > /dev/null && break; 
 SERBIANLAW_URL="http://localhost:$PORT" npx vitest run
 
 # Kvota ključa ne sme da troši globalni plafon: test-mali je poslao 4 zahteva
-# (3 u kvoti + 1 odbijen), pa u zbiru '*' sme biti samo 3 od njega.
+# (3 u kvoti + 1 odbijen), pa u zbiru '*' sme biti samo 3 od njega. Isto važi za
+# anonimne (lokalni plafon 5): odbijeni preko plafona se ne broje.
 UKUPNO=$(npx wrangler d1 execute serbianlaw-pristup --env lokalno --local --json \
-  --command "SELECT (SELECT broj FROM potrosnja WHERE kljuc_id='*') - (SELECT SUM(broj) FROM potrosnja WHERE kljuc_id NOT IN ('*','test-mali')) AS mali" \
+  --command "SELECT (SELECT broj FROM potrosnja WHERE kljuc_id='*') - (SELECT SUM(CASE WHEN kljuc_id = '~anonimni' THEN MIN(broj, 5) ELSE broj END) FROM potrosnja WHERE kljuc_id NOT IN ('*','test-mali')) AS mali" \
   | python3 -c "import json,sys; print(json.load(sys.stdin)[0]['results'][0]['mali'])")
 if [ "$UKUPNO" != "3" ]; then echo "GREŠKA: globalni brojač sadrži $UKUPNO zahteva ključa test-mali (očekivano 3)"; exit 1; fi
 echo "Globalni plafon: odbijeni zahtevi preko kvote ključa se ne broje (ok)."

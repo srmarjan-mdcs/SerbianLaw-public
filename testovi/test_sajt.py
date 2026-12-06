@@ -55,7 +55,7 @@ class TestSajt(unittest.TestCase):
             self.assertIn(f'id="{sidro}"', o)
         self.assertIn('href="/mcp/"', o)
         mcp = (DIST / "mcp" / "index.html").read_text(encoding="utf-8")
-        for deo in ("claude mcp add", "mcpServers", "Authorization: Bearer", "pretrazi", "procitaj_odredbu"):
+        for deo in ("claude mcp add", "mcpServers", "Add custom connector", "pretrazi", "procitaj_odredbu"):
             self.assertIn(deo, mcp)
 
     def test_interni_linkovi(self):

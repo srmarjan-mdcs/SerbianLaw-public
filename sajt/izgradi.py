@@ -42,7 +42,7 @@ GITHUB = "https://github.com/srmarjan-mdcs/SerbianLaw-public"
 MCP_ADRESA = os.environ.get("MCP_ADRESA") or "https://serbianlaw-mcp.<nalog>.workers.dev/mcp"
 
 # Ime sajta je samo ovde (i u NAZIV_SAJTA pri izgradnji): „Lawgika“ ili drugo.
-NAZIV = os.environ.get("NAZIV_SAJTA", "SerbianLaw")
+NAZIV = os.environ.get("NAZIV_SAJTA") or "Lawgika"
 PODNASLOV = "propisi Srbije, član po član"
 # Javna adresa sajta (za RSS i kanonske linkove); bez kose crte na kraju.
 ADRESA = os.environ.get("ADRESA_SAJTA", "https://serbianlaw.pages.dev").rstrip("/")
@@ -796,32 +796,29 @@ spoljne izvore podataka. Kada povežete {e(NAZIV)} MCP server, asistent na pitan
 navodi tačan član, stav i tačku, broj Službenog glasnika, PIS vezu i ELI, umesto da odgovara iz sećanja.</p>
 <p>U našem merenju (24 pitanja o izbornim propisima) asistent je sa MCP serverom tačno odgovorio na 24, a bez njega na 14.</p>
 
-<h2 id="kljuc">1. Nabavite API ključ</h2>
-<p>Server traži lični API ključ (oblika <code>slk_…</code>). Zatražite ga otvaranjem
-<a href="{GITHUB}/issues/new?title=Zahtev+za+MCP+klju%C4%8D" rel="noopener">zahteva na GitHub-u</a>: napišite za šta ćete ga
-koristiti. Ključ se šalje privatno, nikada u javnom komentaru. Ključ čuvajte kao lozinku; ako procuri, javite da ga opozovemo.</p>
-<p>Ograničenja: 60 zahteva u minutu i dnevna kvota po ključu.</p>
-
-<h2 id="povezivanje">2. Povežite asistenta</h2>
-<p>Adresa servera (Streamable HTTP): <code>{adresa}</code>. Ključ se šalje u zaglavlju <code>Authorization: Bearer &lt;ključ&gt;</code>.</p>
+<h2 id="povezivanje">1. Povežite asistenta</h2>
+<p>Adresa servera (Streamable HTTP): <code>{adresa}</code>. Server je javan i radi bez prijave.</p>
+<h3>Claude (claude.ai, Claude Desktop, mobilna aplikacija)</h3>
+<p>Settings → Connectors → Add custom connector, upišite ime (npr. {e(NAZIV)}) i gornju adresu, pa sačuvajte. Konektor zatim
+uključite u razgovoru (dugme „+“ → Connectors).</p>
 <h3>Claude Code</h3>
-<pre><code>claude mcp add --transport http serbianlaw {adresa} \
-  --header "Authorization: Bearer slk_VAŠ_KLJUČ"</code></pre>
-<h3>Claude Desktop</h3>
-<p>Settings → Developer → Edit Config, pa u <code>claude_desktop_config.json</code> dodajte (potreban je Node.js):</p>
+<pre><code>claude mcp add --transport http serbianlaw {adresa}</code></pre>
+<h3>Cursor, VS Code i drugi klijenti</h3>
+<p>U podešavanjima MCP servera dodajte server tipa HTTP (Streamable HTTP) sa gornjom adresom. Klijenti koji podržavaju samo
+lokalne (stdio) servere mogu da koriste most <code>mcp-remote</code>:</p>
 <pre><code>{{
   "mcpServers": {{
-    "serbianlaw": {{
-      "command": "npx",
-      "args": ["-y", "mcp-remote", "{adresa}",
-               "--header", "Authorization: Bearer slk_VAŠ_KLJUČ"]
-    }}
+    "serbianlaw": {{ "command": "npx", "args": ["-y", "mcp-remote", "{adresa}"] }}
   }}
 }}</code></pre>
-<p>Posle izmene ponovo pokrenite Claude Desktop.</p>
-<h3>Cursor, VS Code i drugi klijenti</h3>
-<p>U podešavanjima MCP servera dodajte server tipa HTTP sa gornjom adresom i zaglavljem <code>Authorization</code>. Klijenti koji
-ne podržavaju zaglavlja mogu da koriste <code>mcp-remote</code> kao u primeru za Claude Desktop.</p>
+
+<h2 id="kljuc">2. Ograničenja i lični ključ</h2>
+<p>Bez ključa važi 20 zahteva u minuti po IP adresi i zajednički dnevni plafon za sve anonimne korisnike. Za veći obim
+(aplikacije, istraživanje) zatražite lični API ključ otvaranjem
+<a href="{GITHUB}/issues/new?title=Zahtev+za+MCP+klju%C4%8D" rel="noopener">zahteva na GitHub-u</a>, uz opis namene. Ključ se
+šalje privatno, nikada u javnom komentaru, i daje 60 zahteva u minuti i sopstvenu dnevnu kvotu. Šalje se u zaglavlju
+<code>Authorization: Bearer slk_…</code>, npr. u Claude Code-u dodavanjem
+<code>--header "Authorization: Bearer slk_VAŠ_KLJUČ"</code>.</p>
 
 <h2 id="koriscenje">3. Kako pitati</h2>
 <ul>
@@ -833,7 +830,7 @@ ne podržavaju zaglavlja mogu da koriste <code>mcp-remote</code> kao u primeru z
 <div class="tabela"><table class="alati"><thead><tr><th>Alat</th><th>Šta radi</th><th>Primer pitanja</th></tr></thead><tbody>{alati}</tbody></table></div>
 
 <h2 id="api">JSON API</h2>
-<p>Isti podaci su dostupni i kao JSON API (<code>GET /api/v1/…</code> na istoj adresi, bez <code>/mcp</code>), sa istim ključem:
+<p>Isti podaci su dostupni i kao JSON API (<code>GET /api/v1/…</code> na istoj adresi, bez <code>/mcp</code>), uz ista ograničenja:
 <code>stanje</code>, <code>akti</code>, <code>pretraga</code>, <code>odredba</code>, <code>vazi</code>, <code>istorija</code>,
 <code>razlika</code>, <code>upucivanja</code>, <code>pojmovi</code>, <code>nalazi</code>, <code>formalno</code>. Parametri i
 primeri su u <a href="{GITHUB}/blob/main/mcp/README.md" rel="noopener">dokumentaciji servera</a>.</p>
