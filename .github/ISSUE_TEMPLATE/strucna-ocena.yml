@@ -13,7 +13,7 @@ body:
     id: nalaz
     attributes:
       label: Nalaz
-      description: Oznaka nalaza sa sajta, npr. K-0005 ili H-0001.
+      description: Oznaka nalaza sa sajta, npr. K-0005. Za sada se ocenjuju samo nalazi potvrđeni u Lean-u (K-…), jer heuristički kandidati još nemaju stalne oznake.
       placeholder: K-0005
     validations:
       required: true

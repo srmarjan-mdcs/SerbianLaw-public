@@ -1,7 +1,10 @@
 # Stručne ocene nalaza: uputstvo za pravnike
 
 Sistem automatski pronalazi moguće neusklađenosti između propisa (nalazi
-`K-…` potvrđeni u Lean-u i heuristički kandidati `H-…`). Mašina može da
+`K-…` potvrđeni u Lean-u i heuristički kandidati `H-…`). Za sada se ocenjuju
+samo `K-…` nalazi: oznake heurističkih kandidata zavise od redosleda u
+`kolizije/kandidati.json` i menjaju se kada se korpus proširi, pa bi se
+potpisana ocena mogla tiho premestiti na drugi par odredbi. Mašina može da
 dokaže šta tekst kaže, ali ne može da presudi kako ga treba tumačiti. Zato uz
 svaki nalaz objavljujemo ocene pravnika, sa imenom i proverenim kredencijalom.
 

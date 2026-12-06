@@ -13,6 +13,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 OCENE = ROOT / "kolizije" / "ocene"
@@ -30,7 +31,13 @@ POLJA = {  # naslov polja u telu issue-a → ključ
     "Stručni kredencijal": "kredencijal", "Javni link za proveru (nije obavezno)": "provera",
     "Sukob interesa": "sukob_interesa", "Izjave": "izjave",
 }
-OBAVEZNA = ["nalaz", "ocena", "obrazlozenje", "odredbe", "autor", "sukob_interesa", "datum", "izvor", "licenca"]
+OBAVEZNA = ["nalaz", "ocena", "obrazlozenje", "autor", "sukob_interesa", "datum", "izvor", "licenca"]
+# Ista transliteracija kao mcp/skripte/normalizacija.py (za ime fajla).
+CIR_LAT = {
+    "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "ђ": "dj", "е": "e", "ж": "z", "з": "z", "и": "i",
+    "ј": "j", "к": "k", "л": "l", "љ": "lj", "м": "m", "н": "n", "њ": "nj", "о": "o", "п": "p", "р": "r",
+    "с": "s", "т": "t", "ћ": "c", "у": "u", "ф": "f", "х": "h", "ц": "c", "ч": "c", "џ": "dz", "ш": "s",
+}
 
 
 class Greska(Exception):
@@ -38,11 +45,17 @@ class Greska(Exception):
 
 
 def postojeci_nalazi() -> set[str]:
-    ids = {n["id"] for n in json.loads((ROOT / "kolizije" / "nalazi-lean.json").read_text(encoding="utf-8"))["nalazi"]}
-    kandidati = json.loads((ROOT / "kolizije" / "kandidati.json").read_text(encoding="utf-8"))["kandidati"]
-    # H-oznake dodeljuje mcp/skripte/izgradi_indeks.py redom kandidata
-    ids |= {f"H-{i:04d}" for i in range(1, len(kandidati) + 1)}
-    return ids
+    """Samo nalazi sa stalnim oznakama (K-… iz Lean registra). Heuristički
+    kandidati (H-…) dobijaju oznaku po redosledu u kandidati.json, koji se menja
+    sa korpusom, pa se potpisana ocena ne sme vezati za njih."""
+    return {n["id"] for n in json.loads((ROOT / "kolizije" / "nalazi-lean.json").read_text(encoding="utf-8"))["nalazi"]}
+
+
+def ispravan_https(url: str | None) -> bool:
+    if not url or any(c.isspace() for c in url):
+        return False
+    u = urlparse(url)
+    return u.scheme == "https" and bool(u.netloc) and "." in u.netloc
 
 
 def postojece_odredbe() -> set[str]:
@@ -56,20 +69,25 @@ def postojece_odredbe() -> set[str]:
     return ids
 
 
+_NASLOVI = re.compile(r"^### (" + "|".join(re.escape(n) for n in POLJA) + r")[ \t]*$", re.M)
+
+
 def polja_iz_tela(telo: str) -> dict[str, str]:
-    """Telo issue formulara: „### Naslov“ pa vrednost do sledećeg naslova."""
+    """Telo issue formulara: „### Naslov“ pa vrednost do sledećeg naslova.
+    Deli se samo na naslovima polja formulara, pa „### …“ u obrazloženju ostaje tekst."""
     out: dict[str, str] = {}
-    for blok in re.split(r"^### ", telo.replace("\r\n", "\n"), flags=re.M)[1:]:
-        naslov, _, vrednost = blok.partition("\n")
-        kljuc = POLJA.get(naslov.strip())
-        if kljuc:
-            v = vrednost.strip()
-            out[kljuc] = "" if v == "_No response_" else v
+    telo = telo.replace("\r\n", "\n")
+    naslovi = list(_NASLOVI.finditer(telo))
+    for i, m in enumerate(naslovi):
+        kraj = naslovi[i + 1].start() if i + 1 < len(naslovi) else len(telo)
+        v = telo[m.end():kraj].strip()
+        out.setdefault(POLJA[m.group(1)], "" if v == "_No response_" else v)
     return out
 
 
 def slug(tekst: str) -> str:
-    t = unicodedata.normalize("NFKD", tekst.replace("đ", "dj").replace("Đ", "Dj")).encode("ascii", "ignore").decode()
+    t = "".join(CIR_LAT.get(ch, ch) for ch in tekst.lower()).replace("đ", "dj")
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:40] or "autor"
 
 
@@ -90,12 +108,14 @@ def ocena_iz_issue(issue: dict) -> dict:
         if not red:
             continue
         (odredbe if red in korpus else spoljne).append(red)
+    if not odredbe and not spoljne:
+        raise Greska("Navedite bar jednu odredbu (iz korpusa ili van njega).")
     for kljuc in ("obrazlozenje", "ime", "zvanje", "kredencijal", "sukob_interesa"):
         if not p.get(kljuc):
             raise Greska(f"Polje „{kljuc}“ je prazno.")
     provera = p.get("provera") or None
-    if provera and not provera.startswith("https://"):
-        raise Greska("Link za proveru mora počinjati sa https://.")
+    if provera and not ispravan_https(provera):
+        raise Greska("Link za proveru mora biti ispravna https:// adresa.")
     return {
         "nalaz": nalaz,
         "ocena": ocena,
@@ -110,16 +130,16 @@ def ocena_iz_issue(issue: dict) -> dict:
     }
 
 
-def proveri() -> list[str]:
+def proveri(direktorijum: Path = OCENE) -> list[str]:
     greske = []
     nalazi, korpus = postojeci_nalazi(), postojece_odredbe()
-    for f in sorted(OCENE.glob("*/*.json")):
+    for f in sorted(direktorijum.glob("*/*.json")):
         try:
             o = json.loads(f.read_text(encoding="utf-8"))
         except json.JSONDecodeError as ex:
             greske.append(f"{f}: neispravan JSON ({ex})")
             continue
-        rel = f.relative_to(ROOT)
+        rel = f.relative_to(direktorijum.parent.parent) if direktorijum == OCENE else f
         for k in OBAVEZNA:
             if not o.get(k):
                 greske.append(f"{rel}: nedostaje „{k}“")
@@ -129,9 +149,17 @@ def proveri() -> list[str]:
             greske.append(f"{rel}: nalaz {o.get('nalaz')} ne postoji")
         if o.get("ocena") not in OCENE_VREDNOSTI.values():
             greske.append(f"{rel}: nepoznata ocena {o.get('ocena')}")
+        if not o.get("odredbe") and not o.get("spoljne_odredbe"):
+            greske.append(f"{rel}: nema nijedne odredbe")
         for i in o.get("odredbe", []):
             if i not in korpus:
                 greske.append(f"{rel}: odredba {i} nije u korpusu")
+        # linkovi idu u href na sajtu: samo ispravne https adrese
+        if not ispravan_https(o.get("izvor")):
+            greske.append(f"{rel}: izvor mora biti https:// adresa")
+        url = (o.get("autor") or {}).get("provera_url")
+        if url is not None and not ispravan_https(url):
+            greske.append(f"{rel}: provera_url mora biti https:// adresa")
         for k in ("ime", "zvanje", "kredencijal"):
             if not (o.get("autor") or {}).get(k):
                 greske.append(f"{rel}: autor bez „{k}“")

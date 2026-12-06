@@ -586,6 +586,17 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
                   putanja=f"/propisi/{akt_id}/")
 
 
+def odredbe_ocene(k: Korpus, o: dict) -> str:
+    """Odredbe na koje se ocena poziva: iz korpusa sa linkom, ostale kao tekst."""
+    stavke = []
+    for i in o.get("odredbe", []):
+        od = k.odredbe.get(i)
+        tekst = oznaka(k.akti[od["akt_id"]], od) if od else i
+        stavke.append(f'<li><a href="{e(url_odredbe(i))}">{e(tekst)}</a></li>')
+    stavke += [f"<li>{e(s)} <span class=\"sivo\">(van korpusa)</span></li>" for s in o.get("spoljne_odredbe", [])]
+    return f'<div class="mali">Poziva se na:<ul>{"".join(stavke)}</ul></div>' if stavke else ""
+
+
 def strana_nalazi(k: Korpus) -> str:
     po_nalazu: dict[str, list[dict]] = defaultdict(list)
     for no in k.nalazi_odredbe:
@@ -620,12 +631,15 @@ def strana_nalazi(k: Korpus) -> str:
 <div class="red">{znacka(o['ocena'])}<b>{e(o['autor']['ime'])}</b><span class="sivo mali">{e(o['autor']['zvanje'])} · {e(o['autor']['kredencijal'])}</span>
 {f'<a class="mali" href="{e(o["autor"]["provera_url"])}" rel="noopener nofollow">provera</a>' if o['autor'].get('provera_url') else ''}</div>
 <p class="obrazlozenje">{e(o['obrazlozenje'])}</p>
+{odredbe_ocene(k, o)}
 <p class="mali sivo">Sukob interesa: {e(o['sukob_interesa'])} · {e(datum_sr(o['datum']))} · <a href="{e(o['izvor'] or GITHUB)}">izvor</a> · CC BY 4.0</p>
 </li>""" for o in ocene)
-        ocene_html = (f'<details class="ocene"><summary>Stručne ocene ({len(ocene)})</summary>'
+        dugme = (f'<p><a class="dugme malo" href="{e(nova)}" rel="noopener">Dodaj stručnu ocenu</a> '
+                 f'<a class="mali" href="{GITHUB}/blob/main/docs/strucne-ocene.md">Uputstvo</a></p>'
+                 if n["izvor"] == "lean" else "")
+        ocene_html = "" if not ocene and not dugme else (f'<details class="ocene"><summary>Stručne ocene ({len(ocene)})</summary>'
                       f'<p class="mali sivo">Lično mišljenje autora sa proverenim kredencijalom; ne menja status nalaza i nije pravni savet.</p>'
-                      f'<ul>{stavke}</ul><p><a class="dugme malo" href="{e(nova)}" rel="noopener">Dodaj stručnu ocenu</a> '
-                      f'<a class="mali" href="{GITHUB}/blob/main/docs/strucne-ocene.md">Uputstvo</a></p></details>')
+                      f'<ul>{stavke}</ul>{dugme}</details>')
         opis = n["opis"] if "↔  ()" not in n["opis"] else "Različito formulisani uslovi; potrebno uporediti tekstove."
         return f"""<article class="kartica nalaz" id="{e(n['id'])}">
 <div class="red">{znacka(n['status'])}<span class="mali sivo">{e(n['vrsta'])}{tema}</span></div>
