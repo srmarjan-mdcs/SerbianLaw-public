@@ -502,8 +502,8 @@ function poklapanje(tekst: string, koreni: string[]): number {
   return koreni.reduce((s, k) => s + (tn.includes(" " + k) ? 1 : 0), 0);
 }
 
-function koreniUpita(upit: string): string[] {
-  const reci = normalizuj([upit, ...sinonimiUpita(upit)].join(" ")).split(" ").filter((r) => r.length >= 4);
+function koreniUpita(upit: string, aktId?: string): string[] {
+  const reci = normalizuj([upit, ...sinonimiUpita(upit, aktId)].join(" ")).split(" ").filter((r) => r.length >= 4);
   return [...new Set(reci.map((r) => (/^\d+$/.test(r) ? r : r.slice(0, Math.max(4, r.length - 2)))))];
 }
 
@@ -578,7 +578,7 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
       tackePoStavu.get(sid)!.push(r);
     }
   }
-  const koreni = koreniUpita(ulaz.upit);
+  const koreni = koreniUpita(ulaz.upit, aktId);
   const kolicina = KOLICINA_RE.test(normalizuj(ulaz.upit));
 
   const rezultati = await Promise.all(
