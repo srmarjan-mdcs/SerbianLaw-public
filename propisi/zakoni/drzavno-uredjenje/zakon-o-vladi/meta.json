@@ -1,0 +1,119 @@
+{
+  "id": "zakon-o-vladi",
+  "naziv": "Zakon o Vladi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "8. Vlada i radna tela Vlade",
+    "8.1 Vlada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-06-27"
+    },
+    {
+      "broj": "71/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-08-19"
+    },
+    {
+      "broj": "101/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-11-06"
+    },
+    {
+      "broj": "65/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-07-05"
+    },
+    {
+      "broj": "16/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-03-11"
+    },
+    {
+      "broj": "68/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-07-18"
+    },
+    {
+      "broj": "72/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-07-26"
+    },
+    {
+      "broj": "74/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-07-31"
+    },
+    {
+      "broj": "7/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-01-28"
+    },
+    {
+      "broj": "44/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-04-26"
+    },
+    {
+      "broj": "30/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/46a6d096-a424-4a72-b416-2d73228398ca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/46a6d096-a424-4a72-b416-2d73228398ca?lawActId=425568",
+    "pis_guid": "46a6d096-a424-4a72-b416-2d73228398ca",
+    "pis_id": 425568,
+    "verzija_guid": "A43EB757-C927-4F65-BFE8-C12B22F6E98E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/55/1",
+    "glasnici_u_pis": [
+      "55/2005",
+      "71/2005",
+      "101/2007",
+      "65/2008",
+      "16/2011",
+      "68/2012",
+      "72/2012",
+      "74/2012",
+      "7/2014",
+      "44/2014",
+      "30/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "988f70a3731b541921c6c1ad098b4080a70a03981c2a64c33776caa11e7ddef1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

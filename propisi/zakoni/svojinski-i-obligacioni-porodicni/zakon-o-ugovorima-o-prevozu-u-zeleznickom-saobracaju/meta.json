@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-ugovorima-o-prevozu-u-zeleznickom-saobracaju",
+  "naziv": "Zakon o ugovorima o prevozu u železničkom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "12. Obligacioni odnosi u saobraćaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-29"
+    },
+    {
+      "broj": "49/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1875ea9d-7c23-450c-8981-8e86b4ca169d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1875ea9d-7c23-450c-8981-8e86b4ca169d?lawActId=432207",
+    "pis_guid": "1875ea9d-7c23-450c-8981-8e86b4ca169d",
+    "pis_id": 432207,
+    "verzija_guid": "DFCB12A7-9CDC-4F7F-A81F-C4DD469B7D91",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/38/2",
+    "glasnici_u_pis": [
+      "38/2015",
+      "49/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1955a685869889c68c41b5713b9b019b6e0787fbe267224291ecf020eddeb693",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

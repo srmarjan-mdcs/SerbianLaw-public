@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-naknadama-za-koriscenje-javnih-dobara",
+  "naziv": "Zakon o naknadama za korišćenje javnih dobara",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "49/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-07-08"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    },
+    {
+      "broj": "35/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8301fae0-6c3f-46d0-94c7-03d64234dca1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8301fae0-6c3f-46d0-94c7-03d64234dca1?lawActId=439983",
+    "pis_guid": "8301fae0-6c3f-46d0-94c7-03d64234dca1",
+    "pis_id": 439983,
+    "verzija_guid": "d6020128-0bd1-4467-81ec-c1fb3ea9c421",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/95/17",
+    "glasnici_u_pis": [
+      "95/2018",
+      "49/2019",
+      "92/2023",
+      "109/2025",
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bd26771a6a0b3766fc4192a9a89a42ab081add947f08ae21c67e8c7838ec742d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "zakon-o-drzavnim-sluzbenicima",
+  "naziv": "Zakon o državnim službenicima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "79/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-09-16"
+    },
+    {
+      "broj": "81/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-09-23"
+    },
+    {
+      "broj": "83/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-09-30"
+    },
+    {
+      "broj": "64/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-07-13"
+    },
+    {
+      "broj": "67/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-07-20"
+    },
+    {
+      "broj": "116/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-12-22"
+    },
+    {
+      "broj": "104/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "99/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-09-11"
+    },
+    {
+      "broj": "94/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-10-19"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "157/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-28"
+    },
+    {
+      "broj": "142/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-27"
+    },
+    {
+      "broj": "13/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-02-14"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    },
+    {
+      "broj": "9/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-01-30"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/caf30702-afec-4662-87ef-35bcd16de55a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/caf30702-afec-4662-87ef-35bcd16de55a?lawActId=440520",
+    "pis_guid": "caf30702-afec-4662-87ef-35bcd16de55a",
+    "pis_id": 440520,
+    "verzija_guid": "eb5bc05b-d1f2-46c1-a2d2-73e086856284",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/79/2",
+    "glasnici_u_pis": [
+      "79/2005",
+      "81/2005",
+      "83/2005",
+      "64/2007",
+      "67/2007",
+      "116/2008",
+      "104/2009",
+      "99/2014",
+      "94/2017",
+      "95/2018",
+      "157/2020",
+      "142/2022",
+      "13/2025",
+      "19/2025",
+      "109/2025",
+      "9/2026",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "949de555574fee6fc512af7c81b8d15fa5b09c46b11a2bd0b8f883fbaa524636",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[80/2026].datum_objave"
+    ]
+  }
+}

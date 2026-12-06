@@ -1,0 +1,79 @@
+{
+  "id": "zakon-o-osnovama-svojinskopravnih-odnosa",
+  "naziv": "Zakon o osnovama svojinskopravnih odnosa",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "1. Oblici svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/1980",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1980-02-08"
+    },
+    {
+      "broj": "36/1990",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1990-06-29"
+    },
+    {
+      "broj": "29/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-06-26"
+    },
+    {
+      "broj": "115/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c993c999-d54c-4781-bdcd-46b506c096fe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c993c999-d54c-4781-bdcd-46b506c096fe?lawActId=421888",
+    "pis_guid": "c993c999-d54c-4781-bdcd-46b506c096fe",
+    "pis_id": 421888,
+    "verzija_guid": "E7843A40-0F60-4B27-935F-4B2C033E0BD7",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1980/6/1",
+    "glasnici_u_pis": [
+      "6/1980",
+      "36/1990",
+      "29/1996",
+      "115/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6e5519a18edc40bf0f3a506b05e355c9e91a94eda575cbb640ff53943b9902ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 11 brojeva članova: 10, 11, 12, 63, 64, 65, 66, 67, 68, 69 …"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 29/1996; registar: 6/1980, 36/1990, 29/1996, 115/2005"
+    }
+  ]
+}
