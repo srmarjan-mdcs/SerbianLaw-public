@@ -37,7 +37,11 @@ PODTACKA_RE = re.compile(r"^(?:\(\d+\)|[a-zа-я]\)) +\S")
 # „ODREDBE KOJE NISU UNETE U PREČIŠĆEN TEKST ZAKONA“: naslov celog dela
 NEUNETE_RE = re.compile(r"^ODREDBE KOJE NISU UNETE U .*PREČIŠĆEN TEKST", re.I)
 # „Zakon o izmenama …: „Službeni glasnik RS“, broj 47/2026-3“: početak samostalnih članova jednog zakona
-SAMOSTALNI_RE = re.compile(r'^(?P<naziv>(?:Zakon|Zakonik|Ustavni zakon|Akt|Uredba|Pravilnik|Odluka|Poslovnik|Uputstvo|Naredba|Statut)\b[^:]*):\s*[„"]?Službeni glasnik RS[“”"]?,?\s*(?:broj|br\.)\s*(?P<broj>\d+/\d{4})')
+# (i „Zakona o …“, navodnik “, „Službeni list SFRJ“/„Službeni glasnik SRS“ i bez „broj“, npr. „…: „Službeni glasnik RS”, 62/2023-29“)
+SAMOSTALNI_RE = re.compile(r'^(?P<naziv>(?:Zakon|Zakona|Zakonik|Ustavni zakon|Akt|Uredba|Pravilnik|Odluka|Poslovnik|Uputstvo|Naredba|Statut)\b[^:]*):'
+                           r'\s*[„"“]?Službeni (?:glasnik (?:RS|SRS)|list (?:SRJ|SCG|SFRJ|FNRJ))[“”"]?,?\s*(?:(?:broj|br\.)\s*)?(?P<broj>\d+/\d{4})')
+# ostatak linije posle naslova „ODREDBE KOJE NISU UNETE …“ (naslov i prvi zakon ponekad su u istom pasusu)
+NEUNETE_OSTATAK_RE = re.compile(r'^[\s"“”„]*(?:[A-ZČĆŠŽĐ]+[\s"“”„]+)*')
 # zaglavlje prečišćenog teksta: „Službeni glasnik RS“, br. 98 od 10. novembra 2006, 115 od …
 # Ostala glasila: „Službeni glasnik RS – Međunarodni ugovori“, „Službeni list SRJ/SCG/SFRJ/FNRJ“, „Službeni glasnik SRS“.
 GLASNIK_RE = re.compile(r'^[„"“*]?Službeni (?:glasnik (?:RS(?:\s*[–-]\s*Međunarodni ugovori)?|SRS)|list (?:SRJ|SCG|SFRJ|FNRJ))'
@@ -124,7 +128,12 @@ def parse(text: str) -> dict:
     i = uvod_end
     while i < len(blocks):
         b = blocks[i]
-        if NEUNETE_RE.match(b):
+        m = NEUNETE_RE.match(b)
+        if m:
+            ostatak = NEUNETE_OSTATAK_RE.sub("", b[m.end():], count=1).strip()
+            if SAMOSTALNI_RE.match(ostatak):
+                blocks[i] = ostatak  # obradi ga kao početak samostalnih članova
+                continue
             i += 1
             continue
         m = SAMOSTALNI_RE.match(b)
