@@ -63,8 +63,15 @@ export async function proveriPristup(req: Request, env: PristupEnv): Promise<Rez
         }),
       };
     }
-    return dnevnaKvota(env, { id: ANONIMNI_ID, opis: "pristup bez ključa", dnevni_limit: anonimni },
-      "Dnevna kvota za pristup bez ključa je potrošena; pokušajte sutra (UTC) ili koristite lični ključ.");
+    // Kad je anonimna kvota za današnji UTC dan potrošena, odbij bez upisa u D1
+    // (keš po izolatu; posle ponoći UTC dan se menja i keš više ne važi).
+    if (anonimnaKvotaPotrosenaDana === new Date().toISOString().slice(0, 10)) {
+      return { ok: false, odgovor: greska(429, "dnevna_kvota", PORUKA_ANONIMNI, { "retry-after": "3600" }) };
+    }
+    const r = await dnevnaKvota(env, { id: ANONIMNI_ID, opis: "pristup bez ključa", dnevni_limit: anonimni },
+      PORUKA_ANONIMNI);
+    if (!r.ok && r.odgovor.status === 429) anonimnaKvotaPotrosenaDana = new Date().toISOString().slice(0, 10);
+    return r;
   }
   const kljuc = await env.PRISTUP
     .prepare("SELECT id, opis, dnevni_limit FROM kljucevi WHERE hash = ? AND aktivan = 1")
@@ -88,6 +95,10 @@ export async function proveriPristup(req: Request, env: PristupEnv): Promise<Rez
   }
   return dnevnaKvota(env, kljuc, `Dnevna kvota ključa (${kljuc.dnevni_limit}) je potrošena.`);
 }
+
+const PORUKA_ANONIMNI = "Dnevna kvota za pristup bez ključa je potrošena; pokušajte sutra (UTC) ili koristite lični ključ.";
+/** UTC dan za koji je ovaj izolat video potrošenu anonimnu kvotu (izbegava D1 upise za odbijene). */
+let anonimnaKvotaPotrosenaDana = "";
 
 /** id pod kojim se broje svi zahtevi bez ključa (nije pravi ključ u bazi). */
 export const ANONIMNI_ID = "~anonimni";

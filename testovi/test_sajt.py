@@ -63,6 +63,13 @@ class TestSajt(unittest.TestCase):
         for deo in ("claude mcp add", "mcpServers", "Add custom connector", "pretrazi", "procitaj_odredbu"):
             self.assertIn(deo, mcp)
 
+    def test_mnozina_akata(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sajt"))
+        from izgradi import rec_akt
+        for n, ocekivano in [(1, "akt"), (2, "akta"), (4, "akta"), (5, "akata"), (11, "akata"), (12, "akata"),
+                             (21, "akt"), (32, "akta"), (111, "akata"), (114, "akata"), (1865, "akata"), (1862, "akta")]:
+            self.assertEqual(rec_akt(n), ocekivano, n)
+
     def test_interni_linkovi(self):
         for p, html in self.strane.items():
             for href in re.findall(r'href="(/[^"#?]*)', html):

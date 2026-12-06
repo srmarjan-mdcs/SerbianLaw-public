@@ -704,6 +704,13 @@ def rss(nedelje: list[dict]) -> str:
 """
 
 
+def rec_akt(n: int) -> str:
+    """Srpska množina: 1 akt, 2–4 akta, 5–20 akata (21 akt, 32 akta, 111–114 akata)."""
+    if n % 100 in (11, 12, 13, 14):
+        return "akata"
+    return {1: "akt", 2: "akta", 3: "akta", 4: "akta"}.get(n % 10, "akata")
+
+
 def strana_stanje(k: Korpus) -> str:
     akti = sorted(k.akti.values(), key=lambda a: (a["naziv"] or "").casefold())
     redovi = "".join(
@@ -761,7 +768,7 @@ AI asistentima preko <a href="/mcp/">MCP servera</a>.</li>
 <h2 id="kako">Kako ga najbolje koristiti</h2>
 <ol>
 <li><strong>Počnite od pitanja.</strong> Na strani <a href="/">Pretraga</a> opišite situaciju u jednoj rečenici. Ako tražite tačan
-izraz, stavite ga u navodnike ili izaberite pretragu po rečima. Za poznatu odredbu je najbrže <a href="/propisi/">Propisi</a> → akt → član.</li>
+izraz, izaberite pretragu po rečima. Za poznatu odredbu je najbrže <a href="/propisi/">Propisi</a> → akt → član.</li>
 <li><strong>Proverite datum.</strong> Ako vas zanima stanje u prošlosti (npr. dan raspisivanja izbora), uz propis izaberite
 „Tekst na dan“. Odredbe koje tada nisu važile su označene.</li>
 <li><strong>Pratite veze.</strong> Otvorite „Veze“ ispod člana da vidite na šta upućuje i šta upućuje na njega; definicije pojmova
@@ -775,7 +782,7 @@ su citati, obrazloženje i dokaz.</li>
 
 <h2 id="stanje">Stanje baze</h2>
 <p>Baza ažurirana {e(datum_sr(k.meta.get('azurirano')))}; najnoviji obrađeni broj „Sl. glasnika RS“ je {e(k.meta.get('najnoviji_glasnik') or '?')}.
-U bazi je {len(k.akti)} {'akt' if len(k.akti) % 10 == 1 and len(k.akti) % 100 != 11 else 'akata'}. Stanje za svaki akt je na strani
+U bazi je {len(k.akti)} {rec_akt(len(k.akti))}. Stanje za svaki akt je na strani
 <a href="/stanje/">Stanje baze</a>.</p>
 <h2 id="citiranje">Citiranje i linkovi</h2>
 <p>Svaki član, stav i tačka imaju stalan link, npr. <code>/propisi/zinp/#cl-60-st-2</code>, isti kao identifikator u korpusu
@@ -796,7 +803,7 @@ MCP_ALATI = [
     ("upucivanja", "Odlazna i dolazna upućivanja odredbe.", "Koje odredbe upućuju na član 60?"),
     ("pojmovnik", "Gde je pojam definisan ili uveden skraćenicom („u daljem tekstu“).", "Šta se smatra „izbornom listom“?"),
     ("kolizije", "Nalazi usklađenosti (Lean i heuristički kandidati).", "Ima li kolizija u izbornim zakonima?"),
-    ("proveri_formalno", "Lean formalizacija odredbe i da li je dokaz vezan za aktuelni tekst.", "Da li je rok iz člana 70 formalizovan?"),
+    ("proveri_formalno", "Lean formalizacija odredbe i da li je dokaz vezan za aktuelni tekst.", "Da li je rok iz člana 60 ZINP formalizovan?"),
     ("stanje_baze", "Do kog datuma i do kog broja Sl. glasnika je baza ažurna.", "Koliko je baza ažurna?"),
     ("akti", "Spisak propisa u korpusu sa glasnicima.", "Koji su propisi u bazi?"),
 ]
