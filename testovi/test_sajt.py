@@ -49,6 +49,15 @@ class TestSajt(unittest.TestCase):
         self.assertIsNotNone(kanal)
         self.assertTrue(kanal.findall("item"), "RSS nema stavki")
 
+    def test_o_sajtu_i_uputstvo_za_mcp(self):
+        o = (DIST / "o-projektu" / "index.html").read_text(encoding="utf-8")
+        for sidro in ("sta-je", "prednosti", "kako", "stanje"):
+            self.assertIn(f'id="{sidro}"', o)
+        self.assertIn('href="/mcp/"', o)
+        mcp = (DIST / "mcp" / "index.html").read_text(encoding="utf-8")
+        for deo in ("claude mcp add", "mcpServers", "Authorization: Bearer", "pretrazi", "procitaj_odredbu"):
+            self.assertIn(deo, mcp)
+
     def test_interni_linkovi(self):
         for p, html in self.strane.items():
             for href in re.findall(r'href="(/[^"#?]*)', html):

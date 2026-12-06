@@ -28,6 +28,7 @@ jobs:
       # Ime i adresa sajta (vidi sajt/README.md); menjaju se ovde, bez izmene koda.
       NAZIV_SAJTA: ${{ vars.NAZIV_SAJTA || 'SerbianLaw' }}
       ADRESA_SAJTA: ${{ vars.ADRESA_SAJTA || 'https://serbianlaw.pages.dev' }}
+      MCP_ADRESA: ${{ vars.MCP_ADRESA }}
     steps:
       - uses: actions/checkout@v4
         with:
