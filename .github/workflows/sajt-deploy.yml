@@ -1,6 +1,6 @@
 name: Sajt deploy
 
-# Cloudflare Pages projekat "serbianlaw": statika iz sajt/izgradi.py + Pages funkcija
+# Cloudflare Pages projekat "lawgika": statika iz sajt/izgradi.py + Pages funkcija
 # /api/v1/* (service binding na Worker serbianlaw-mcp; ključ je tajna SAJT_KLJUC na Pages-u).
 # Pokreće se ručno ili posle izmene korpusa/sajta na main grani.
 # Potrebni GitHub Secrets (environment cloudflare): CLOUDFLARE_API_TOKEN (+ Pages Edit), CLOUDFLARE_ACCOUNT_ID.
@@ -27,7 +27,7 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       # Ime i adresa sajta (vidi sajt/README.md); menjaju se ovde, bez izmene koda.
       NAZIV_SAJTA: ${{ vars.NAZIV_SAJTA || 'Lawgika' }}
-      ADRESA_SAJTA: ${{ vars.ADRESA_SAJTA || 'https://serbianlaw.pages.dev' }}
+      ADRESA_SAJTA: ${{ vars.ADRESA_SAJTA || 'https://lawgika.pages.dev' }}
       MCP_ADRESA: ${{ vars.MCP_ADRESA }}
     steps:
       - uses: actions/checkout@v4
@@ -52,4 +52,4 @@ jobs:
         run: python3 sajt/izgradi.py
       - name: Pages deploy
         working-directory: sajt
-        run: ../mcp/node_modules/.bin/wrangler pages deploy --project-name serbianlaw --branch main
+        run: ../mcp/node_modules/.bin/wrangler pages deploy --project-name lawgika --branch main

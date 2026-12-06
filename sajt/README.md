@@ -60,7 +60,7 @@ uputstvo na `/mcp/` je repo promenljiva `MCP_ADRESA` (npr. `https://serbianlaw-m
 ```bash
 cd mcp && npm run kljuc -- sajt 20000              # ključ sajta; izvršiti ispisanu komandu sa --remote
 npx wrangler pages project create serbianlaw --production-branch main
-cd ../sajt && npx wrangler pages secret put SAJT_KLJUC --project-name serbianlaw
+cd ../sajt && npx wrangler pages secret put SAJT_KLJUC --project-name lawgika
 ```
 
 Zatim Worker ponovo deploy-ovati (novi limit `RL_SAJT`), a sajt se objavljuje
