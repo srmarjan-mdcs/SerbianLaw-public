@@ -57,6 +57,7 @@ STATUSI = {
     "pravnaPraznina": ("Pravna praznina", "zuto"),
     "kolizija": ("Kolizija", "crveno"),
     "kandidat": ("Heuristički kandidat", "sivo"),
+    "neMozeSeOceniti": ("Ne može se oceniti", "sivo"),
 }
 ULOGE = {"visa": "Viša norma", "niza": "Niža norma", "prva": "Prva odredba", "druga": "Druga odredba", "odredba": "Odredba"}
 VRSTE_AKATA = {"ustav": "Ustav", "zakon": "Zakoni", "uredba": "Uredbe", "pravilnik": "Pravilnici", "odluka": "Odluke"}
@@ -138,6 +139,9 @@ class Korpus:
         self.nalazi = {n["id"]: n for n in q("SELECT * FROM nalazi ORDER BY izvor DESC, id")}
         self.nalazi_odredbe = q("SELECT * FROM nalazi_odredbe")
         self.lean = q("SELECT * FROM lean_reference")
+        self.ocene: dict[str, list[dict]] = defaultdict(list)
+        for f in sorted((ROOT / "kolizije" / "ocene").glob("*/*.json")):
+            self.ocene[f.parent.name].append(json.loads(f.read_text(encoding="utf-8")))
         self.clanovi = {
             a["id"]: json.loads((ROOT / a["putanja"] / "clanovi.json").read_text(encoding="utf-8"))
             for a in self.akti.values()
@@ -587,6 +591,19 @@ def strana_nalazi(k: Korpus) -> str:
         elif n["dokaz_url"]:
             dokaz = f'<p class="mali sivo">Pronađeno alatom: <a href="{e(n["dokaz_url"])}">{e(n["dokaz_url"].rsplit("/", 1)[-1])}</a></p>'
         tema = f' · {e(n["tema"])}' if n["tema"] else ""
+        ocene = k.ocene.get(n["id"], [])
+        nova = (f'{GITHUB}/issues/new?template=strucna-ocena.yml&nalaz={n["id"]}'
+                f'&title=Stru%C4%8Dna+ocena%3A+{n["id"]}')
+        stavke = "".join(f"""<li class="ocena">
+<div class="red">{znacka(o['ocena'])}<b>{e(o['autor']['ime'])}</b><span class="sivo mali">{e(o['autor']['zvanje'])} · {e(o['autor']['kredencijal'])}</span>
+{f'<a class="mali" href="{e(o["autor"]["provera_url"])}" rel="noopener nofollow">provera</a>' if o['autor'].get('provera_url') else ''}</div>
+<p class="obrazlozenje">{e(o['obrazlozenje'])}</p>
+<p class="mali sivo">Sukob interesa: {e(o['sukob_interesa'])} · {e(datum_sr(o['datum']))} · <a href="{e(o['izvor'] or GITHUB)}">izvor</a> · CC BY 4.0</p>
+</li>""" for o in ocene)
+        ocene_html = (f'<details class="ocene"><summary>Stručne ocene ({len(ocene)})</summary>'
+                      f'<p class="mali sivo">Lično mišljenje autora sa proverenim kredencijalom; ne menja status nalaza i nije pravni savet.</p>'
+                      f'<ul>{stavke}</ul><p><a class="dugme malo" href="{e(nova)}" rel="noopener">Dodaj stručnu ocenu</a> '
+                      f'<a class="mali" href="{GITHUB}/blob/main/docs/strucne-ocene.md">Uputstvo</a></p></details>')
         opis = n["opis"] if "↔  ()" not in n["opis"] else "Različito formulisani uslovi; potrebno uporediti tekstove."
         return f"""<article class="kartica nalaz" id="{e(n['id'])}">
 <div class="red">{znacka(n['status'])}<span class="mali sivo">{e(n['vrsta'])}{tema}</span></div>
@@ -594,6 +611,7 @@ def strana_nalazi(k: Korpus) -> str:
 <p>{e(opis)}</p>
 <div class="citati">{''.join(citati)}</div>
 {dokaz}
+{ocene_html}
 </article>"""
 
     lean = [kartica(n) for n in k.nalazi.values() if n["izvor"] == "lean"]
