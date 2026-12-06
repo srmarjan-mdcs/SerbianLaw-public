@@ -23,18 +23,21 @@ export function normalizuj(tekst: string): string {
 
 import SINONIMI from "../podaci/sinonimi.json";
 
-interface GrupaSinonima { koreni: string[]; izrazi: string[] }
+interface GrupaSinonima { koreni: string[]; izrazi: string[]; akti?: string[] }
 const GRUPE: GrupaSinonima[] = SINONIMI.grupe;
 const ZANEMARI = new Set<string>(SINONIMI.zanemari_u_i_upitu);
 
-/** Zamenski izrazi za reč upita (podaci/sinonimi.json), npr. „potpisa“ → „izjava podrzava“. */
-export function sinonimiReci(rec: string): string[] {
-  return GRUPE.filter((g) => g.koreni.some((k) => rec.startsWith(k))).flatMap((g) => g.izrazi);
+/** Zamenski izrazi za normalizovanu reč upita (podaci/sinonimi.json), npr.
+ * „potpisa“ → „izjave birača“. Grupa sa `akti` važi samo za pretragu bez
+ * filtera akta ili sa jednim od tih akata. */
+export function sinonimiReci(rec: string, aktId?: string): string[] {
+  return GRUPE.filter((g) => (!aktId || !g.akti || g.akti.includes(aktId)) && g.koreni.some((k) => rec.startsWith(k)))
+    .flatMap((g) => g.izrazi);
 }
 
-/** Svi zamenski izrazi za upit (za semantičku pretragu i izbor tačke u isečku). */
-export function sinonimiUpita(upit: string): string[] {
-  return [...new Set(normalizuj(upit).split(" ").flatMap(sinonimiReci))];
+/** Svi zamenski izrazi za upit, prirodnim tekstom (za embedding upita i izbor tačke). */
+export function sinonimiUpita(upit: string, aktId?: string): string[] {
+  return [...new Set(normalizuj(upit).split(" ").flatMap((r) => sinonimiReci(r, aktId)))];
 }
 
 function fraza(r: string): string {
@@ -47,16 +50,16 @@ function fraza(r: string): string {
  * srpske padeže: „skupštine“ → „skupsti*“). Reč sa sinonimom postaje
  * („reč“ ILI svi delovi izraza). Izostavljaju se upitne i
  * pomoćne reči („koliko“, „broj“, „za“…) ako ostane bar jedna druga. */
-export function ftsUpit(upit: string, operator: "AND" | "OR" = "AND"): string | null {
+export function ftsUpit(upit: string, operator: "AND" | "OR" = "AND", aktId?: string): string | null {
   let reci = normalizuj(upit).split(" ").filter((r) => r.length > 1);
   if (reci.length === 0) return null;
   const bitne = reci.filter((r) => !ZANEMARI.has(r));
   if (bitne.length) reci = bitne;
   const delovi = reci.slice(0, 12).map((r) => {
-    const izrazi = sinonimiReci(r);
+    const izrazi = sinonimiReci(r, aktId);
     if (!izrazi.length) return fraza(r);
     const alt = izrazi.map((iz) => {
-      const d = iz.split(" ").map(fraza);
+      const d = normalizuj(iz).split(" ").filter((x) => x.length > 1 && !ZANEMARI.has(x)).map(fraza);
       return d.length > 1 ? `(${d.join(" AND ")})` : d[0];
     });
     return `(${[fraza(r), ...alt].join(" OR ")})`;

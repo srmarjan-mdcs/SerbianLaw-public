@@ -51,13 +51,14 @@ def fts_upit(upit: str, operator: str) -> str | None:
     reci = (bitne or reci)[:12]
     delovi = []
     for r in reci:
+        # pretraga bez filtera akta: važe sve grupe (kao ftsUpit bez aktId)
         izrazi = [iz for g in SINONIMI["grupe"] if any(r.startswith(k) for k in g["koreni"]) for iz in g["izrazi"]]
         if not izrazi:
             delovi.append(_fraza(r))
             continue
         alt = []
         for iz in izrazi:
-            d = [_fraza(x) for x in iz.split(" ")]
+            d = [_fraza(x) for x in normalizuj(iz).split(" ") if len(x) > 1 and x not in ZANEMARI]
             alt.append(f"({' AND '.join(d)})" if len(d) > 1 else d[0])
         delovi.append(f"({' OR '.join([_fraza(r)] + alt)})")
     return f" {operator} ".join(delovi)

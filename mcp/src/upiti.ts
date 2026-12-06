@@ -364,12 +364,19 @@ export function datumiPrimene(tekst: string): string[] {
   return out;
 }
 
-function odlozenaNaDatum(odlozena: Vazenje["odlozena_primena"], datum: string): string {
+export function odlozenaNaDatum(odlozena: Vazenje["odlozena_primena"], datum: string): string {
+  const opis = (l: Vazenje["odlozena_primena"]) => l.map((o) => `${o.odredba ?? o.glasnik}: ${o.tekst}`).join(" ");
   const buduce = odlozena.filter((o) => datumiPrimene(o.tekst).some((d) => d > datum));
+  // bez kalendarskog datuma (npr. „po isteku šest meseci“, „od raspisivanja narednih izbora“)
+  const nepoznate = odlozena.filter((o) => datumiPrimene(o.tekst).length === 0);
+  let s = "";
   if (buduce.length)
-    return ` Pažnja: deo izmena se primenjuje kasnije (${buduce.map((o) => `${o.odredba ?? o.glasnik}: ${o.tekst}`).join(" ")}); ` +
+    s += ` Pažnja: deo izmena se primenjuje kasnije (${opis(buduce)}); ` +
       "tekst tih odredbi u korpusu je novi, a do tog dana se primenjuje raniji tekst.";
-  return odlozena.length ? " Odložena primena delova izmena je već počela." : "";
+  if (nepoznate.length)
+    s += ` Proverite odredbe o odloženoj primeni; datum početka nije kalendarski određen (${opis(nepoznate)}).`;
+  if (!s && odlozena.length) s = " Odložena primena delova izmena je već počela.";
+  return s;
 }
 
 /** Kratak opis važenja akta za pretragu (bez spiska svih glasnika). */
@@ -425,11 +432,11 @@ async function ftsPretraga(db: D1Database, upit: string, aktId: string | undefin
     const st = aktId ? db.prepare(sql).bind(q, limit, aktId) : db.prepare(sql).bind(q, limit);
     return (await st.all<OdredbaRed>()).results;
   };
-  const i = ftsUpit(upit, "AND");
+  const i = ftsUpit(upit, "AND", aktId);
   if (!i) return [];
   const rez = await run(i);
   if (rez.length >= Math.min(3, limit)) return rez;
-  const ili = ftsUpit(upit, "OR")!;
+  const ili = ftsUpit(upit, "OR", aktId)!;
   const dodatno = await run(ili);
   const vidjeno = new Set(rez.map((r) => r.id));
   return [...rez, ...dodatno.filter((r) => !vidjeno.has(r.id))].slice(0, limit);
@@ -496,7 +503,7 @@ function poklapanje(tekst: string, koreni: string[]): number {
 }
 
 function koreniUpita(upit: string): string[] {
-  const reci = [normalizuj(upit), ...sinonimiUpita(upit)].join(" ").split(" ").filter((r) => r.length >= 4);
+  const reci = normalizuj([upit, ...sinonimiUpita(upit)].join(" ")).split(" ").filter((r) => r.length >= 4);
   return [...new Set(reci.map((r) => (/^\d+$/.test(r) ? r : r.slice(0, Math.max(4, r.length - 2)))))];
 }
 
@@ -528,7 +535,7 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
   if (rezim !== "tekst") {
     try {
       // izrazi iz propisa za reči kojih u propisima nema („potpisi“ → „izjave birača“)
-      const sin = sinonimiUpita(ulaz.upit);
+      const sin = sinonimiUpita(ulaz.upit, aktId);
       const upitV = sin.length ? `${ulaz.upit} (${sin.join("; ")})` : ulaz.upit;
       const v = await vektorskaPretraga(env, upitV, aktId, limit * 2, ulaz.semantika);
       semantika = v.semantika;
@@ -556,14 +563,17 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
   const ceo = Math.min(Math.max(ulaz.ceo_tekst ?? 0, 0), limit);
 
   // tačke stavova iz rezultata (jednim upitom), da isečak pokaže tačku koja odgovara upitu
-  const stavIds = najbolji.filter((p) => p.odredba.nivo === "stav").map((p) => p.odredba.id);
+  const stavovi = najbolji.filter((p) => p.odredba.nivo === "stav").map((p) => p.odredba);
+  const stavIds = new Set(stavovi.map((o) => o.id));
   const tackePoStavu = new Map<string, OdredbaRed[]>();
-  if (stavIds.length) {
+  if (stavovi.length) {
+    // po indeksu odredbe_clan: čitaju se samo tačke članova iz rezultata
     const t = (await env.KORPUS.prepare(
-      "SELECT * FROM odredbe WHERE nivo = 'tacka' AND substr(id, 1, instr(id, '/t-') - 1) IN (SELECT value FROM json_each(?1)) ORDER BY rb",
-    ).bind(JSON.stringify(stavIds)).all<OdredbaRed>()).results;
+      "SELECT * FROM odredbe WHERE clan_id IN (SELECT value FROM json_each(?1)) AND nivo = 'tacka' ORDER BY rb",
+    ).bind(JSON.stringify([...new Set(stavovi.map((o) => o.clan_id))])).all<OdredbaRed>()).results;
     for (const r of t) {
       const sid = r.id.slice(0, r.id.lastIndexOf("/t-"));
+      if (!stavIds.has(sid)) continue;
       if (!tackePoStavu.has(sid)) tackePoStavu.set(sid, []);
       tackePoStavu.get(sid)!.push(r);
     }
@@ -598,9 +608,8 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
   if (ulaz.vazenje) {
     const datum = proveriDatum(ulaz.datum);
     vazenje = {};
-    // važenje akata čiji je tekst vraćen ceo (ili prvog rezultata)
-    const akti = new Set(najbolji.slice(0, Math.max(ceo, 1)).map((p) => p.odredba.akt_id));
-    for (const a of akti) vazenje[a] = await vazenjeUkratko(env.KORPUS, a, datum);
+    // aktiIGlasnici je keširan, pa je važenje svih akata iz rezultata jeftino
+    for (const a of new Set(najbolji.map((p) => p.odredba.akt_id))) vazenje[a] = await vazenjeUkratko(env.KORPUS, a, datum);
   }
 
   return {

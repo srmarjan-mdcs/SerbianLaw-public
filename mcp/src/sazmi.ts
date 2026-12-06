@@ -12,7 +12,7 @@ export function sazmi(x: Json, izostavi: ReadonlySet<string> = new Set()): Json 
   if (Array.isArray(x)) return x.map((y) => sazmi(y, izostavi));
   if (!x || typeof x !== "object") return x;
   const o = x as Record<string, unknown>;
-  if (jeCitat(o)) return { id: o.id, akt: o.akt, oznaka: o.oznaka, glasnik: o.glasnik, url: o.pis_url ?? o.izvor_url };
+  if (jeCitat(o)) return { id: o.id, akt: o.akt, oznaka: o.oznaka, glasnik: o.glasnik, eli: o.eli ?? undefined, url: o.pis_url ?? o.izvor_url };
   const out: Record<string, unknown> = {};
   for (const [k, v] of Object.entries(o)) {
     if (v === undefined || izostavi.has(k) || SUVISNO.has(k)) continue;

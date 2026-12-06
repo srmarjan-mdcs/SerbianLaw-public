@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import { ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
-import { datumiPrimene, NAPOMENA, razlikaPoRecima } from "../src/upiti";
+import { datumiPrimene, NAPOMENA, odlozenaNaDatum, razlikaPoRecima } from "../src/upiti";
 import { sazmi } from "../src/sazmi";
 
 describe("normalizacija (isti primeri kao skripte/normalizacija.py)", () => {
@@ -28,8 +28,13 @@ describe("FTS upit: sinonimi i pomoćne reči", () => {
     expect(ftsUpit("koliko je")).toBe('"koli"* AND "je"');
   });
   it("sinonim: potpis → izjave birača", () => {
-    expect(ftsUpit("broj potpisa")).toBe('("potpi"* OR ("izja"* AND "podrza"*) OR ("izja"* AND "bira"*))');
-    expect(sinonimiUpita("потписи подршке")).toEqual(["izjava podrzava", "izjave biraca"]);
+    expect(ftsUpit("broj potpisa")).toBe('("potpi"* OR ("izja"* AND "bira"* AND "podrza"*) OR ("izja"* AND "bira"*))');
+    expect(sinonimiUpita("потписи подршке")).toEqual(["izjava birača da podržava", "izjave birača"]);
+  });
+  it("sinonim ograničen na akte ne važi za pretragu drugog akta", () => {
+    expect(ftsUpit("elektronski potpis", "AND", "zoo")).toBe('"elektrons"* AND "potp"*');
+    expect(sinonimiUpita("potpis", "zoo")).toEqual([]);
+    expect(sinonimiUpita("potpis", "zipr").length).toBe(2);
   });
 });
 
@@ -40,11 +45,24 @@ describe("odložena primena", () => {
   });
 });
 
+describe("poruka o odloženoj primeni", () => {
+  const o = (tekst: string) => ({ glasnik: "1/2026", odredba: "x/cl-9/st-1", tekst });
+  it("budući kalendarski datum: upozorenje", () =>
+    expect(odlozenaNaDatum([o("primenjuje se od 1. januara 2028. godine")], "2026-12-06")).toContain("Pažnja"));
+  it("prošao datum: primena počela", () =>
+    expect(odlozenaNaDatum([o("primenjuje se od 1. januara 2028. godine")], "2028-02-01")).toContain("već počela"));
+  it("bez kalendarskog datuma: ne tvrdi da je počela", () => {
+    const s = odlozenaNaDatum([o("primenjuje se po isteku šest meseci od dana stupanja na snagu")], "2026-12-06");
+    expect(s).not.toContain("već počela");
+    expect(s).toContain("nije kalendarski određen");
+  });
+});
+
 describe("sažet MCP odgovor", () => {
   it("kratak citat, bez ponovljene napomene i skora", () => {
     const c = { id: "a/cl-1", akt: "a", oznaka: "A, član 1.", glasnik: "br. 1/2020", pis_url: "https://p", izvor_url: "https://i", repo_url: "https://g", eli: "/eli" };
     expect(sazmi({ rezultati: [{ citat: c, skor: 1, tekst: null }], napomena: NAPOMENA })).toEqual({
-      rezultati: [{ citat: { id: "a/cl-1", akt: "a", oznaka: "A, član 1.", glasnik: "br. 1/2020", url: "https://p" }, tekst: null }],
+      rezultati: [{ citat: { id: "a/cl-1", akt: "a", oznaka: "A, član 1.", glasnik: "br. 1/2020", eli: "/eli", url: "https://p" }, tekst: null }],
     });
   });
 });

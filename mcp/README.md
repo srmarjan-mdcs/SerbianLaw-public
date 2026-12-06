@@ -181,7 +181,7 @@ odgovore alata), pa cenu određuje **broj poteza × veličina odgovora**. Zato:
 * `pretrazi` u jednom pozivu vraća ceo tekst najboljih stavova, tačku koja
   odgovara upitu i važenje akta, da ne trebaju `procitaj_odredbu` i `istorija`;
 * MCP odgovori su sažeti (`src/sazmi.ts`): kratak citat (id, oznaka, glasnik,
-  PIS veza), bez ponovljene napomene i skora, JSON bez uvlačenja; puni oblik
+  ELI, PIS veza), bez ponovljene napomene i skora, JSON bez uvlačenja; puni oblik
   i dalje daje JSON API;
 * opisi alata i uputstvo su kraći.
 
@@ -197,7 +197,6 @@ odgovore alata), pa cenu određuje **broj poteza × veličina odgovora**. Zato:
   izbornih zakona: 5. 2. prema tekstu, 8. 2. 2022. prema PIS-u), izvor navodi oba.
 * Odložena primena se prepoznaje iz odredbe o stupanju na snagu; dok ne
   počne, `vazi_li` upozorava da je u korpusu već novi tekst tih odredbi.
-* ELI oznake još nisu u korpusu (vraća se PIS veza po GUID-u iz registra).
 * Upućivanja su izvučena pravilima; nerazrešena (spoljni akti, raniji
   članovi) su označena.
 * Kvalitet pretrage je izmeren na malom zlatnom skupu (12 upita, vidi

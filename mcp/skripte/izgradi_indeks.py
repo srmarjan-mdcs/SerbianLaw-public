@@ -394,26 +394,31 @@ def ucitaj_pis_verzije() -> dict[str, dict[str, str]]:
 
     Ključ je ELI akta (ili normalizovan latinični naziv). Za verziju iz
     `prethodne_verzije` glasnik je poslednji broj u njenom nazivu
-    („…: 104/2009-57, 99/2011-3“ → 99/2011); tekuća verzija se završava
-    poslednjim glasnikom akta.
+    („…: 104/2009-57, 99/2011-3“ → 99/2011); tekuća verzija (pis_id iz
+    `izvori.pis.id`) se završava poslednjim glasnikom akta. Ostale verzije
+    se preskaču.
     """
     out: dict[str, dict[str, str]] = {}
     putanja = ROOT / "registar" / "akti.jsonl"
     if not putanja.exists():
         return out
-    for linija in putanja.open(encoding="utf-8"):
-        d = json.loads(linija)
+    with putanja.open(encoding="utf-8") as f:
+        redovi = [json.loads(linija) for linija in f if linija.strip()]
+    for d in redovi:
         prethodne = {str(p.get("pis_id")): p.get("naziv") or "" for p in d.get("prethodne_verzije") or []}
+        tekuci = str(((d.get("izvori") or {}).get("pis") or {}).get("id") or "")
         po_glasniku: dict[str, str] = {}
         for v in d.get("verzije") or []:
+            pid = str(v.get("pis_id"))
             if not v.get("primena_od"):
                 continue
-            naziv = prethodne.get(str(v.get("pis_id")))
-            if naziv is not None:
-                brojevi = GLASNIK_RE.findall(naziv.split(":")[-1])
+            if pid in prethodne:
+                brojevi = GLASNIK_RE.findall(prethodne[pid].split(":")[-1])
                 glasnik = brojevi[-1] if brojevi else None
-            else:
+            elif pid == tekuci:
                 glasnik = (d.get("glasnik") or [{}])[-1].get("broj")
+            else:
+                glasnik = None  # verzija koja nije ni tekuća ni među prethodnim: ne nagađamo
             if glasnik:
                 po_glasniku[glasnik] = v["primena_od"]
         if po_glasniku:

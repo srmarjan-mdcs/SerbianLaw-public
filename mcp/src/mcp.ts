@@ -92,7 +92,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
     async (a) => bezbedno(async () => {
       const r = await U.procitajOdredbu(env, a);
       // za član je tekst isti kao spoj stavova: ne šalji ga dvaput
-      return r.stavovi ? { ...r, tekst: undefined } : r;
+      return r.stavovi?.length ? { ...r, tekst: undefined } : r;
     }, new Set(["stupanje_na_snagu", "glava"])),
   );
 
