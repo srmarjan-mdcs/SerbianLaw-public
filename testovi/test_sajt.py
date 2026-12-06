@@ -1,0 +1,90 @@
+"""Statički sajt (sajt/izgradi.py): sve odredbe imaju sidra, stanje baze je na
+svakoj strani, RSS je ispravan XML, a interni linkovi vode na postojeće strane."""
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+import sys
+import unittest
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DIST = ROOT / "sajt" / "dist"
+
+
+class TestSajt(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        subprocess.run([sys.executable, str(ROOT / "sajt" / "izgradi.py")], check=True, stdout=subprocess.DEVNULL)
+        cls.strane = {p: p.read_text(encoding="utf-8") for p in DIST.rglob("*.html")}
+
+    def test_svaka_odredba_ima_sidro(self):
+        for meta in sorted((ROOT / "propisi").glob("**/meta.json")):
+            akt = json.loads(meta.read_text(encoding="utf-8"))["id"]
+            clanovi = json.loads((meta.parent / "clanovi.json").read_text(encoding="utf-8"))
+            html = (DIST / "propisi" / akt / "index.html").read_text(encoding="utf-8")
+            ids = set(re.findall(r'\bid="([^"]+)"', html))
+            for c in clanovi["clanovi"]:
+                for o in [c] + c["stavovi"]:
+                    sidro = o["id"].split("/", 1)[1].replace("/", "-")
+                    self.assertIn(sidro, ids, f"{o['id']} nema sidro na stranici akta")
+
+    def test_jedinstveni_id_na_strani(self):
+        for p, html in self.strane.items():
+            ids = re.findall(r'\bid="([^"]+)"', html)
+            dupli = {i for i in ids if ids.count(i) > 1}
+            self.assertFalse(dupli, f"{p}: dupli id {sorted(dupli)[:5]}")
+
+    def test_stanje_baze_na_svakoj_strani(self):
+        stanje = json.loads((DIST / "stanje.json").read_text(encoding="utf-8"))
+        self.assertTrue(stanje["azurirano"] and stanje["najnoviji_glasnik"])
+        for p, html in self.strane.items():
+            self.assertIn("Baza ažurirana:", html, p)
+            self.assertIn(f"„Sl. glasnik RS“ {stanje['najnoviji_glasnik']}", html, p)
+
+    def test_rss(self):
+        kanal = ET.parse(DIST / "novo" / "rss.xml").getroot().find("channel")
+        self.assertIsNotNone(kanal)
+        self.assertTrue(kanal.findall("item"), "RSS nema stavki")
+
+    def test_interni_linkovi(self):
+        for p, html in self.strane.items():
+            for href in re.findall(r'href="(/[^"#?]*)', html):
+                if href.startswith("/api/"):
+                    continue
+                cilj = DIST / href.lstrip("/")
+                if href.endswith("/") or cilj.is_dir():
+                    cilj = cilj / "index.html"
+                self.assertTrue(cilj.exists(), f"{p}: link {href} ne postoji")
+
+    def test_linkovi_na_odredbe_iz_nalaza(self):
+        nalazi = (DIST / "nalazi" / "index.html").read_text(encoding="utf-8")
+        for akt, sidro in re.findall(r'href="/propisi/([^/]+)/#([^"]+)"', nalazi):
+            html = (DIST / "propisi" / akt / "index.html").read_text(encoding="utf-8")
+            self.assertIn(f'id="{sidro}"', html, f"nalaz vodi na nepostojeće sidro {akt}#{sidro}")
+
+    def test_bez_inline_stilova_zbog_csp(self):
+        # _headers ima style-src 'self' bez 'unsafe-inline'
+        for p, html in self.strane.items():
+            self.assertNotIn(' style="', html, p)
+        js = (DIST / "assets" / "app.js").read_text(encoding="utf-8")
+        self.assertNotIn("style=", js)
+        self.assertNotIn(".style.", js)
+
+    def test_mali_indeks_nalaza(self):
+        ind = json.loads((DIST / "nalazi-indeks.json").read_text(encoding="utf-8"))
+        self.assertIn("zinp/cl-60/st-2", ind["nalazi"])
+        self.assertLess((DIST / "nalazi-indeks.json").stat().st_size, 200_000)
+
+    def test_pis_i_eli_u_rezervnoj_pretrazi(self):
+        p = json.loads((DIST / "pretraga.json").read_text(encoding="utf-8"))
+        for akt in p["akti"].values():
+            self.assertTrue(akt["pis_url"].startswith("https://"))
+            self.assertIn("eli", akt)
+        self.assertTrue(p["stavovi"])
+
+
+if __name__ == "__main__":
+    unittest.main()

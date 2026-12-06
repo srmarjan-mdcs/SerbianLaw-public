@@ -31,16 +31,20 @@
   //   "vectorize": [{ "binding": "VEKTORI", "index_name": "serbianlaw-stavovi", "remote": true }],
   "ai": { "binding": "AI", "remote": true },
 
-  // Kratkoročni limit (po lokaciji Cloudflare-a): 60/min po ključu, 20/min po IP bez ključa.
+  // Kratkoročni limit (po lokaciji Cloudflare-a): 60/min po ključu, 20/min po IP bez ključa,
+  // 30/min po posetiocu sajta (ključ "sajt" + IP koji prosleđuje Pages funkcija, vidi sajt/).
   "ratelimits": [
     { "name": "RL_KLJUC", "namespace_id": "71001", "simple": { "limit": 60, "period": 60 } },
-    { "name": "RL_IP", "namespace_id": "71002", "simple": { "limit": 20, "period": 60 } }
+    { "name": "RL_IP", "namespace_id": "71002", "simple": { "limit": 20, "period": 60 } },
+    { "name": "RL_SAJT", "namespace_id": "71003", "simple": { "limit": 30, "period": 60 } }
   ],
 
   "vars": {
     // Plafon za ceo server po danu (UTC): 20.000 × 30 = 600.000/mes, oko 6%
     // od 10 M zahteva uključenih u Workers Paid, koje deli ceo nalog.
     "GLOBALNI_DNEVNI_LIMIT": "20000",
+    // id ključa kojim sajt (Pages funkcija) zove API; limit mu je po posetiocu (RL_SAJT)
+    "SAJT_KLJUC_ID": "sajt",
     "CORS_ORIGINI": "",
     "EMBEDDING_MODEL": "@cf/baai/bge-m3",
     // "d1": vektori sa laptopa u D1 (bez troška Vectorize-a); "vectorize": Vectorize indeks
@@ -61,9 +65,10 @@
       ],
       "ratelimits": [
         { "name": "RL_KLJUC", "namespace_id": "71001", "simple": { "limit": 60, "period": 60 } },
-        { "name": "RL_IP", "namespace_id": "71002", "simple": { "limit": 20, "period": 60 } }
+        { "name": "RL_IP", "namespace_id": "71002", "simple": { "limit": 20, "period": 60 } },
+        { "name": "RL_SAJT", "namespace_id": "71003", "simple": { "limit": 30, "period": 60 } }
       ],
-      "vars": { "GLOBALNI_DNEVNI_LIMIT": "20000", "CORS_ORIGINI": "http://localhost:4321", "SEMANTIKA": "d1", "LAZNI_EMBEDDING": "1" }
+      "vars": { "GLOBALNI_DNEVNI_LIMIT": "20000", "SAJT_KLJUC_ID": "sajt", "CORS_ORIGINI": "http://localhost:4321", "SEMANTIKA": "d1", "LAZNI_EMBEDDING": "1" }
     }
   }
 }

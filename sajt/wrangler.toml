@@ -1,0 +1,13 @@
+# Cloudflare Pages projekat za sajt (pregled propisa).
+# Statika: sajt/dist (python3 sajt/izgradi.py); funkcije: sajt/functions.
+name = "serbianlaw"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+# Interni poziv Worker-a serbianlaw-mcp (bez javnog interneta i bez ključa u pregledaču).
+[[services]]
+binding = "API"
+service = "serbianlaw-mcp"
+
+# Tajna SAJT_KLJUC (API ključ sa id-jem "sajt") se ne upisuje ovde:
+#   npx wrangler pages secret put SAJT_KLJUC --project-name serbianlaw
