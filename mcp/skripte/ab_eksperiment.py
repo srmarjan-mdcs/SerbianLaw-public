@@ -42,7 +42,7 @@ from pathlib import Path
 PODRAZUMEVANI_MCP = "https://serbianlaw-mcp.gmsrki.workers.dev/mcp"
 ZABRANJENI_DOMENI_B = ("serbianlaw-mcp", "lawgika.pages.dev", "srmarjan-mdcs/SerbianLaw")
 
-# Runda 1: pitanja iz merenja 6. 12. 2026. (neutralne formulacije, bez navođenja na pod-odredbe)
+# Runda 1: pitanja runde 1, preformulisana u odnosu na merenje od 6. 12. (ne porediti direktno sa tim brojevima)
 RUNDA_1 = [
     ("P1", "Ko prema Ustavu Republike Srbije ima pravo da bira i da bude biran? Navedi tačan citat."),
     ("P2", "Koliko potpisa birača je potrebno za predlaganje kandidata za predsednika Republike? Navedi tačan citat."),
