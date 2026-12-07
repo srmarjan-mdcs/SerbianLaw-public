@@ -171,6 +171,41 @@ d("MCP", () => {
     const r = await alat("istorija", { akt: "zli" });
     expect(r.objavljivanja.map((o: any) => o.glasnik)).toEqual(["14/2022", "35/2024", "47/2026"]);
   });
+  it("pretrazi: samostalni članovi se nalaze po broju glasnika (47/2026)", async () => {
+    const r = await alat("pretrazi", { upit: "47/2026", akt: "zinp", rezim: "tekst" });
+    expect(r.rezultati.map((x: any) => x.citat.id)).toContain("zinp/izm-47-2026/cl-17/st-1");
+  });
+  it("procitaj_odredbu: grupno čitanje preko ids, verzija i koercija stav", async () => {
+    const r = await alat("procitaj_odredbu", { ids: ["ustav-rs/cl-52/st-1", "ustav-rs/cl-109/st-6", "zinp/cl-999"] });
+    expect(r.odredbe.length).toBe(3);
+    expect(r.odredbe[0].tekst).toContain("punoletan");
+    expect(r.odredbe[0].verzija.verzija).toBe("16/2022");
+    expect(r.odredbe[1].tekst).toContain("60 dana");
+    expect(r.odredbe[2].greska).toBe("nije_pronadjeno");
+    expect(r.vazenje_akata["ustav-rs"].status).toBe("na_snazi");
+    const s = await alat("procitaj_odredbu", { akt: "zinp", clan: "60", stav: "2" });
+    expect(s.tekst).toContain("45");
+  });
+  it("kolizije: MCP podrazumevano vraća samo Lean nalaze, a izvor=svi i heurističke", async () => {
+    const lean = await alat("kolizije", { akt: "zinp" });
+    expect(lean.nalazi.length).toBeGreaterThan(0);
+    expect(lean.nalazi.every((n: any) => n.izvor === "lean")).toBe(true);
+    const svi = await alat("kolizije", { akt: "zinp", izvor: "svi" });
+    expect(svi.nalazi.some((n: any) => n.izvor === "heuristika")).toBe(true);
+  });
+  it("proveri_formalno: radi i na nivou celog akta", async () => {
+    const r = await alat("proveri_formalno", { akt: "zinp" });
+    expect(r.akt).toBe("zinp");
+    expect(r.formalizovano).toBe(true);
+    expect(r.dokazani_nalazi.map((n: any) => n.id)).toContain("K-0006");
+  });
+  it("pretrazi: iscrpna tekstualna pretraga sa limit=50 i ceo_tekst=0 (uz ceo_tekst>0 plafon 30)", async () => {
+    const r = await alat("pretrazi", { upit: "shodno", rezim: "tekst", limit: 50, ceo_tekst: 0 });
+    expect(r.rezultati.length).toBeGreaterThan(5);
+    expect(r.rezultati.every((x: any) => x.tekst === undefined && typeof x.isecak === "string")).toBe(true);
+    const r30 = await alat("pretrazi", { upit: "izbori", rezim: "tekst", limit: 50, ceo_tekst: 1 });
+    expect(r30.rezultati.length).toBeLessThanOrEqual(30);
+  });
 });
 
 d("semantička pretraga iz D1 (test vektori)", () => {

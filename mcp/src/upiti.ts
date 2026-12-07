@@ -522,7 +522,8 @@ function najboljaTacka(tacke: OdredbaRed[], koreni: string[], kolicina: boolean)
 }
 
 export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
-  const limit = Math.min(Math.max(ulaz.limit ?? 10, 1), 30);
+  const maxLimit = (ulaz.ceo_tekst ?? 0) === 0 ? 50 : 30;
+  const limit = Math.min(Math.max(ulaz.limit ?? 10, 1), maxLimit);
   // Podrazumevano semantički: na zlatnom skupu (bge-m3, laptop) vektori 12/12, MRR 0,61;
   // hibrid sa TEZINA_TEKSTA 0,15: 11/12, MRR 0,50; samo tekst 6/12. Bez vektora pada na tekst.
   const rezim = ulaz.rezim ?? ((env.PODRAZUMEVANI_REZIM as PretragaUlaz["rezim"]) || "semanticki");
@@ -645,6 +646,66 @@ export async function procitajOdredbu(env: KorpusEnv, adresa: AdresaOdredbe & { 
     vazenje,
     napomena: NAPOMENA,
   };
+}
+
+/** Grupno čitanje do 15 odredbi u jednom pozivu (3 grupna D1 upita + zajedničko važenje po aktu). */
+export async function procitajOdredbe(env: KorpusEnv, ulaz: { ids: string[]; datum?: string }) {
+  const db = env.KORPUS;
+  const datum = proveriDatum(ulaz.datum);
+  const jedinstveni = [...new Set(ulaz.ids.map((x) => x.trim()).filter(Boolean))].slice(0, 15);
+  if (!jedinstveni.length) throw new GreskaUpita("neispravan_unos", "Lista `ids` je prazna.");
+  const idsJson = JSON.stringify(jedinstveni);
+
+  const [odredbeRedovi, verzijeRedovi] = await Promise.all([
+    db.prepare("SELECT * FROM odredbe WHERE id IN (SELECT value FROM json_each(?1))").bind(idsJson).all<OdredbaRed>(),
+    db.prepare(
+      "SELECT odredba_id, verzija, vazi_od, vazi_od_tacno, vazi_do, tekst_hash FROM verzije " +
+      "WHERE odredba_id IN (SELECT value FROM json_each(?1)) ORDER BY odredba_id, vazi_od DESC",
+    ).bind(idsJson).all<{ odredba_id: string; verzija: string; vazi_od: string | null; vazi_od_tacno: number; vazi_do: string | null; tekst_hash: string }>(),
+  ]);
+
+  const poId = new Map(odredbeRedovi.results.map((o) => [o.id, o]));
+  const clanIds = [...poId.values()].filter((o) => o.nivo === "clan").map((o) => o.id);
+  const stavoviPoClanu = new Map<string, { id: string; stav: number | null; tekst: string }[]>();
+  if (clanIds.length) {
+    const st = (await db.prepare(
+      "SELECT id, clan_id, stav, tekst FROM odredbe WHERE clan_id IN (SELECT value FROM json_each(?1)) AND nivo = 'stav' ORDER BY rb",
+    ).bind(JSON.stringify(clanIds)).all<OdredbaRed>()).results;
+    for (const s of st) {
+      if (!stavoviPoClanu.has(s.clan_id)) stavoviPoClanu.set(s.clan_id, []);
+      stavoviPoClanu.get(s.clan_id)!.push({ id: s.id, stav: s.stav, tekst: s.tekst });
+    }
+  }
+
+  const verzijaPoId = new Map<string, { verzija: string; vazi_od: string | null; vazi_od_tacno: number; vazi_do: string | null; tekst_hash: string }>();
+  for (const v of verzijeRedovi.results) {
+    if (!verzijaPoId.has(v.odredba_id)) {
+      const { odredba_id: _, ...ostatak } = v;
+      verzijaPoId.set(v.odredba_id, ostatak);
+    }
+  }
+
+  const vazenje: Record<string, Awaited<ReturnType<typeof vazenjeUkratko>>> = {};
+  for (const aktId of new Set([...poId.values()].map((o) => o.akt_id))) {
+    vazenje[aktId] = await vazenjeUkratko(db, aktId, datum);
+  }
+
+  const odredbe = await Promise.all(
+    jedinstveni.map(async (id) => {
+      const o = poId.get(id);
+      if (!o) return { id, greska: "nije_pronadjeno" };
+      const nijeNaSnazi = vazenje[o.akt_id]?.status === "akt_nije_bio_na_snazi";
+      const delovi = o.nivo === "clan" ? (stavoviPoClanu.get(o.id) ?? []) : [];
+      return {
+        citat: await citat(db, o),
+        naslov_clana: o.naslov,
+        tekst: nijeNaSnazi ? null : delovi.length ? undefined : o.tekst,
+        stavovi: nijeNaSnazi || !delovi.length ? undefined : delovi,
+        verzija: verzijaPoId.get(o.id) ?? null,
+      };
+    }),
+  );
+  return { odredbe, vazenje_akata: vazenje, napomena: NAPOMENA };
 }
 
 export async function vaziLi(env: KorpusEnv, adresa: AdresaOdredbe & { datum?: string }) {
@@ -802,7 +863,7 @@ export async function pojmovnik(env: KorpusEnv, ulaz: { pojam: string; akt?: str
   };
 }
 
-export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: string }) {
+export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: string; izvor?: "lean" | "heuristika" | "svi" }) {
   const db = env.KORPUS;
   let filterId: string | undefined;
   let aktId: string | undefined;
@@ -813,6 +874,7 @@ export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: 
   if (filterId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id = ? OR odredba_id LIKE ?)"); vez.push(filterId, filterId + "/%"); }
   if (aktId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id LIKE ?)"); vez.push(aktId + "/%"); }
   if (ulaz.status) { uslovi.push("n.status = ?"); vez.push(ulaz.status); }
+  if (ulaz.izvor && ulaz.izvor !== "svi") { uslovi.push("n.izvor = ?"); vez.push(ulaz.izvor); }
   const nalazi = (await db
     .prepare(`SELECT * FROM nalazi n${uslovi.length ? " WHERE " + uslovi.join(" AND ") : ""} ORDER BY n.izvor, n.id`)
     .bind(...vez).all<{ id: string; izvor: string; status: string; vrsta: string; tema: string | null; opis: string; dokaz: string | null; dokaz_url: string | null }>()).results;
@@ -849,17 +911,31 @@ export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: 
 
 export async function proveriFormalno(env: KorpusEnv, adresa: AdresaOdredbe) {
   const db = env.KORPUS;
-  const o = await odredba(db, await odrediId(db, adresa));
-  const prefiks = o.id + "/%";
+  let o: OdredbaRed | null = null;
+  let akt: AktRed | null = null;
+  let prefiks: string;
+  if (adresa.id || adresa.clan) {
+    o = await odredba(db, await odrediId(db, adresa));
+    prefiks = o.id + "/%";
+  } else if (adresa.akt) {
+    akt = await nadjiAkt(db, adresa.akt);
+    prefiks = akt.id + "/%";
+  } else {
+    throw new GreskaUpita("neispravan_unos", "Navedite odredbu (`id` ili `akt` + `clan`) ili `akt`.");
+  }
+  const exactId = o ? o.id : akt!.id;
   const reference = (await db
     .prepare("SELECT * FROM lean_reference WHERE odredba_id = ? OR odredba_id LIKE ? ORDER BY odredba_id, lokacija")
-    .bind(o.id, prefiks).all<{ odredba_id: string; lokacija: string; url: string; verzija: string; tekst_hash: string | null; tekst_hash_aktuelan: number | null }>()).results;
+    .bind(exactId, prefiks).all<{ odredba_id: string; lokacija: string; url: string; verzija: string; tekst_hash: string | null; tekst_hash_aktuelan: number | null }>()).results;
   const nalazi = (await db
     .prepare("SELECT DISTINCT n.* FROM nalazi n JOIN nalazi_odredbe x ON x.nalaz_id = n.id WHERE n.izvor = 'lean' AND (x.odredba_id = ? OR x.odredba_id LIKE ?) ORDER BY n.id")
-    .bind(o.id, prefiks).all<{ id: string; status: string; opis: string; dokaz: string; dokaz_url: string }>()).results;
+    .bind(exactId, prefiks).all<{ id: string; status: string; opis: string; dokaz: string; dokaz_url: string }>()).results;
   const zastarelo = reference.some((r) => r.tekst_hash_aktuelan === 0);
+  const predmet = o ? "Odredba" : "Akt";
   return {
-    citat: await citat(db, o),
+    citat: o ? await citat(db, o) : undefined,
+    akt: akt?.id,
+    naziv_akta: akt?.naziv,
     formalizovano: reference.length > 0,
     lean_reference: reference.map((r) => ({
       odredba: r.odredba_id,
@@ -870,7 +946,7 @@ export async function proveriFormalno(env: KorpusEnv, adresa: AdresaOdredbe) {
     })),
     dokazani_nalazi: nalazi.map((n) => ({ id: n.id, status: n.status, opis: n.opis, teorema: n.dokaz, url: n.dokaz_url })),
     zakljucak: reference.length === 0
-      ? "Odredba još nije formalizovana u Lean-u."
+      ? `${predmet} još nije formalizovan u Lean-u.`
       : zastarelo
         ? "Formalizacija postoji, ali je vezana za tekst koji se od tada promenio: dokaz se odnosi na raniju verziju."
         : "Formalizacija postoji i vezana je za tekst identičan tekstu u korpusu. Teoreme proverava CI (lake build) pri svakoj izmeni repozitorijuma; server ne pokreće Lean.",
