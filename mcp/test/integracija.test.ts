@@ -175,10 +175,11 @@ d("MCP", () => {
     const r = await alat("pretrazi", { upit: "47/2026", akt: "zinp", rezim: "tekst" });
     expect(r.rezultati.map((x: any) => x.citat.id)).toContain("zinp/izm-47-2026/cl-17/st-1");
   });
-  it("procitaj_odredbu: grupno čitanje preko ids i koercija stav", async () => {
+  it("procitaj_odredbu: grupno čitanje preko ids, verzija i koercija stav", async () => {
     const r = await alat("procitaj_odredbu", { ids: ["ustav-rs/cl-52/st-1", "ustav-rs/cl-109/st-6", "zinp/cl-999"] });
     expect(r.odredbe.length).toBe(3);
     expect(r.odredbe[0].tekst).toContain("punoletan");
+    expect(r.odredbe[0].verzija.verzija).toBe("16/2022");
     expect(r.odredbe[1].tekst).toContain("60 dana");
     expect(r.odredbe[2].greska).toBe("nije_pronadjeno");
     expect(r.vazenje_akata["ustav-rs"].status).toBe("na_snazi");
@@ -198,10 +199,12 @@ d("MCP", () => {
     expect(r.formalizovano).toBe(true);
     expect(r.dokazani_nalazi.map((n: any) => n.id)).toContain("K-0006");
   });
-  it("pretrazi: iscrpna tekstualna pretraga sa limit=50 i ceo_tekst=0", async () => {
+  it("pretrazi: iscrpna tekstualna pretraga sa limit=50 i ceo_tekst=0 (uz ceo_tekst>0 plafon 30)", async () => {
     const r = await alat("pretrazi", { upit: "shodno", rezim: "tekst", limit: 50, ceo_tekst: 0 });
     expect(r.rezultati.length).toBeGreaterThan(5);
     expect(r.rezultati.every((x: any) => x.tekst === undefined && typeof x.isecak === "string")).toBe(true);
+    const r30 = await alat("pretrazi", { upit: "izbori", rezim: "tekst", limit: 50, ceo_tekst: 1 });
+    expect(r30.rezultati.length).toBeLessThanOrEqual(30);
   });
 });
 

@@ -1,20 +1,29 @@
 #!/usr/bin/env python3
-"""A/B eksperiment efikasnosti SerbianLaw MCP servera preko `claude -p`.
+r"""A/B eksperiment efikasnosti SerbianLaw MCP servera preko `claude -p`.
 
 Pokreće svako pitanje u praznom privremenom folderu, u novoj sesiji, sa
-naizmeničnim redosledom varijanti (A = samo MCP, B = WebSearch/WebFetch bez MCP,
-B0 = bez alata), beleži cenu ($), tokene, broj poteza i trajanje iz JSON izlaza
-i pravi šifrovane odgovore (O01..ON) za slepo ocenjivanje.
+naizmeničnim redosledom varijanti:
+  A  = samo MCP (`--allowedTools mcp__serbianlaw`, `--tools ""`)
+  B  = WebSearch/WebFetch bez MCP (`--allowedTools WebSearch,WebFetch`)
+  B0 = bez alata (`--tools ""`)
+
+Koristi `--output-format stream-json --verbose` da bi zabeležio stvarne pozive
+alata (`tool_use`), cenu ($), tokene, broj poteza i trajanje, i automatski
+označava nevažeća pokretanja (npr. A bez ijednog MCP poziva, ili B koji je
+otvarao `serbianlaw-mcp` / `lawgika`).
+
+API ključ se čita iz promenljive okruženja `SERBIANLAW_API_KLJUC` ili iz fajla
+`--api-kljuc-fajl` (nikad preko argumenta komandne linije).
 
 Primeri:
-  # Runda 2 (K1-K4), A vs B, 3 ponavljanja:
-  python3 mcp/skripte/ab_eksperiment.py --runda 2 --varijante A,B --ponavljanja 3
+  # Runda 2 (K1-K4) + holdout Runda 3 (N1-N3), A vs B, 3 ponavljanja:
+  python mcp/skripte/ab_eksperiment.py --runda 2 --varijante A,B --ponavljanja 3 --api-kljuc-fajl C:\src\serbianlaw-kljuc.txt
 
-  # Runda 1 (P1-P4), A vs B0, sa ličnim API ključem (bez 20/min anonimnog limita):
-  python3 mcp/skripte/ab_eksperiment.py --runda 1 --varijante A,B0 --api-kljuc slk_...
+  # Holdout pitanja (nisu korišćena pri optimizaciji MCP-a):
+  python mcp/skripte/ab_eksperiment.py --runda 3 --varijante A,B --ponavljanja 3
 
-  # Brza proba (1 ponavljanje, bez pozivanja Claude-a):
-  python3 mcp/skripte/ab_eksperiment.py --runda 2 --ponavljanja 1 --suvo
+  # Brza proba (bez pozivanja Claude-a):
+  python mcp/skripte/ab_eksperiment.py --runda 2 --ponavljanja 1 --suvo
 """
 from __future__ import annotations
 
@@ -27,23 +36,33 @@ import subprocess
 import sys
 import tempfile
 import time
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 PODRAZUMEVANI_MCP = "https://serbianlaw-mcp.gmsrki.workers.dev/mcp"
+ZABRANJENI_DOMENI_B = ("serbianlaw-mcp", "lawgika.pages.dev", "srmarjan-mdcs/SerbianLaw")
 
+# Runda 1: pitanja iz merenja 6. 12. 2026. (neutralne formulacije, bez navođenja na pod-odredbe)
 RUNDA_1 = [
-    ("P1", "Ko prema Ustavu Republike Srbije ima pravo da bira i da bude biran? Navedi tačan citat i da li odredba trenutno važi."),
-    ("P2", "Koliko potpisa birača je potrebno za predlaganje kandidata za predsednika Republike? Navedi tačan citat (zakon, član, stav, tačka)."),
-    ("P3", "Kada stupaju na snagu i kada počinju da se primenjuju izmene Zakona o izboru narodnih poslanika iz „Sl. glasnika RS“, br. 47/2026? Navedi tačne citate i rok za RIK-ovo uputstvo."),
+    ("P1", "Ko prema Ustavu Republike Srbije ima pravo da bira i da bude biran? Navedi tačan citat."),
+    ("P2", "Koliko potpisa birača je potrebno za predlaganje kandidata za predsednika Republike? Navedi tačan citat."),
+    ("P3", "Kada stupaju na snagu i kada počinju da se primenjuju izmene Zakona o izboru narodnih poslanika iz „Sl. glasnika RS“, br. 47/2026? Navedi tačne citate."),
     ("P4", "Kako se raspušta Narodna skupština i u kom roku moraju da se okončaju izbori nakon raspuštanja? Navedi tačne citate iz Ustava."),
 ]
 
+# Runda 2: složena pitanja (mcp-ab-runda2-pitanja.md)
 RUNDA_2 = [
     ("K1", "Navedi sve odredbe Zakona o izboru narodnih poslanika, Zakona o izboru predsednika Republike, Zakona o lokalnim izborima i Zakona o jedinstvenom biračkom spisku koje propisuju shodnu primenu drugog zakona ili akta, i za koja pitanja."),
     ("K2", "Ustav zahteva da se izbori za predsednika Republike okončaju u roku od 60 dana od raspisivanja. Da li Zakon o izboru predsednika Republike, uključujući ponovno glasanje, uvek omogućava da se taj rok poštuje? Izračunaj najnepovoljniji slučaj i citiraj odredbe."),
     ("K3", "Može li izborna lista nacionalne manjine na izborima za narodne poslanike da dobije manje mandata zato što je dobila više glasova? Objasni na brojčanom primeru i citiraj odredbe."),
     ("K4", "Kako se po Zakonu o izboru narodnih poslanika dodeljuje poslednji mandat ako dve ili više lista imaju isti količnik i isti broj glasova?"),
+]
+
+# Runda 3 (holdout): nova složena pitanja istog tipa koja nisu korišćena pri optimizaciji MCP-a
+RUNDA_3 = [
+    ("N1", "Na koje se odredbe Zakona o jedinstvenom biračkom spisku i za koja pitanja poziva Zakon o lokalnim izborima? Navedi tačne citate."),
+    ("N2", "Uporedi rokove za podnošenje prigovora i odlučivanje po prigovoru (i rok za žalbu sudu) u Zakonu o izboru narodnih poslanika, Zakonu o izboru predsednika Republike i Zakonu o lokalnim izborima. Citiraj odredbe."),
+    ("N3", "Koje su razlike u uslovima za predlaganje i proglašenje izborne liste (broj potpisa, rok podnošenja, ko može biti predlagač) između Zakona o izboru narodnih poslanika i Zakona o lokalnim izborima? Citiraj odredbe."),
 ]
 
 UPUTSTVO_A = (
@@ -78,6 +97,12 @@ def nadji_claude(putanja: str | None) -> str:
     sys.exit("Nije pronađen `claude` CLI. Dodaj ga u PATH ili prosledi `--claude PUTANJA`.")
 
 
+def ucitaj_kljuc(fajl: Path | None) -> str | None:
+    if fajl:
+        return fajl.read_text(encoding="utf-8").strip() or None
+    return os.environ.get("SERBIANLAW_API_KLJUC", "").strip() or None
+
+
 def napravi_mcp_config(putanja: Path, url: str, api_kljuc: str | None) -> Path:
     srv: dict = {"type": "http", "url": url}
     if api_kljuc:
@@ -102,16 +127,52 @@ def napravi_raspored(pitanja: list[tuple[str, str]], varijante: list[str], ponav
     return plan
 
 
+def parsiraj_stream_json(stdout: str) -> tuple[dict | None, dict[str, int], list[str]]:
+    """Čita NDJSON iz `--output-format stream-json --verbose`: poslednji `result`
+    događaj, broj `tool_use` poziva po imenu alata i URL-ove iz WebFetch/WebSearch."""
+    rezultat = None
+    alati: Counter[str] = Counter()
+    web_urlovi: list[str] = []
+    for linija in stdout.splitlines():
+        linija = linija.strip()
+        if not linija:
+            continue
+        try:
+            ev = json.loads(linija)
+        except json.JSONDecodeError:
+            continue
+        if ev.get("type") == "result":
+            rezultat = ev
+        msg = ev.get("message") if isinstance(ev.get("message"), dict) else None
+        if msg and isinstance(msg.get("content"), list):
+            for blok in msg["content"]:
+                if isinstance(blok, dict) and blok.get("type") == "tool_use":
+                    ime = str(blok.get("name") or "")
+                    alati[ime] += 1
+                    inp = blok.get("input") or {}
+                    if isinstance(inp, dict):
+                        for k in ("url", "query"):
+                            if inp.get(k):
+                                web_urlovi.append(str(inp[k]))
+    return rezultat, dict(alati), web_urlovi
+
+
 def pokreni_jedan(stavka: dict, args: argparse.Namespace, mcp_cfg: Path, claude_exe: str) -> dict:
     v = stavka["varijanta"]
-    cmd = [claude_exe, "-p", stavka["pitanje"], "--output-format", "json", "--no-session-persistence"]
+    cmd = [
+        claude_exe, "-p", stavka["pitanje"],
+        "--output-format", "stream-json", "--verbose",
+        "--no-session-persistence",
+    ]
     if args.model:
         cmd += ["--model", args.model]
     if v == "A":
         cmd += ["--tools", "", "--strict-mcp-config", "--mcp-config", str(mcp_cfg),
+                "--allowedTools", "mcp__serbianlaw",
                 "--append-system-prompt", UPUTSTVO_A]
     elif v == "B":
         cmd += ["--tools", "WebSearch,WebFetch", "--strict-mcp-config",
+                "--allowedTools", "WebSearch,WebFetch",
                 "--append-system-prompt", UPUTSTVO_B]
     elif v == "B0":
         cmd += ["--tools", "", "--strict-mcp-config",
@@ -120,16 +181,28 @@ def pokreni_jedan(stavka: dict, args: argparse.Namespace, mcp_cfg: Path, claude_
         raise ValueError(f"Nepoznata varijanta: {v}")
 
     t0 = time.monotonic()
-    with tempfile.TemporaryDirectory(prefix="ab_prazan_") as prazan:
-        p = subprocess.run(cmd, cwd=prazan, capture_output=True, text=True, encoding="utf-8", timeout=args.timeout)
+    try:
+        with tempfile.TemporaryDirectory(prefix="ab_prazan_") as prazan:
+            p = subprocess.run(cmd, cwd=prazan, capture_output=True, text=True, encoding="utf-8", timeout=args.timeout)
+    except subprocess.TimeoutExpired:
+        return {**stavka, "greska": f"Timeout ({args.timeout}s)", "trajanje_s": round(time.monotonic() - t0, 2)}
     trajanje_s = round(time.monotonic() - t0, 2)
     if p.returncode != 0:
         return {**stavka, "greska": (p.stderr or p.stdout)[-500:], "trajanje_s": trajanje_s}
 
-    try:
-        data = json.loads(p.stdout)
-    except json.JSONDecodeError as ex:
-        return {**stavka, "greska": f"Neispravan JSON: {ex}", "trajanje_s": trajanje_s}
+    data, alati, web_urlovi = parsiraj_stream_json(p.stdout)
+    if not data:
+        return {**stavka, "greska": "Nema `result` događaja u stream-json izlazu", "trajanje_s": trajanje_s}
+
+    # Provera validnosti varijante na osnovu stvarnih poziva alata
+    nevazece_razlog = None
+    mcp_poziva = sum(c for k, c in alati.items() if k.startswith("mcp__serbianlaw"))
+    if v == "A" and mcp_poziva == 0:
+        nevazece_razlog = "Varijanta A nema nijedan MCP poziv"
+    elif v == "B" and any(z in u.lower() for u in web_urlovi for z in ZABRANJENI_DOMENI_B):
+        nevazece_razlog = "Varijanta B je pristupila zabranjenom domenu (serbianlaw/lawgika)"
+    elif v == "B0" and sum(alati.values()) > 0:
+        nevazece_razlog = f"Varijanta B0 je pozvala alate: {alati}"
 
     usage = data.get("usage") or {}
     in_tok = (usage.get("input_tokens", 0)
@@ -142,6 +215,9 @@ def pokreni_jedan(stavka: dict, args: argparse.Namespace, mcp_cfg: Path, claude_
         "cena_usd": data.get("total_cost_usd"),
         "trajanje_s": round((data.get("duration_ms") or trajanje_s * 1000) / 1000, 2),
         "potezi": data.get("num_turns"),
+        "alati": alati,
+        "poziva_alata": sum(alati.values()),
+        "nevazece": nevazece_razlog,
         "ulazni_tok": in_tok,
         "izlazni_tok": out_tok,
         "ukupni_tok": in_tok + out_tok,
@@ -162,61 +238,78 @@ def sacuvaj_izvestaje(izlaz_dir: Path, rezultati: list[dict], seme: int) -> None
     indeksi = list(range(len(rezultati)))
     rng.shuffle(indeksi)
     mapa = {}
-    slepo_linije = ["# Odgovori za slepo ocenjivanje\n\nPopuni `Ocena:` za svaku šifru pre otvaranja `mapa_tajna.json`.\n"]
+    slepo_linije = [
+        "# Odgovori za slepo ocenjivanje\n",
+        "Popuni `Ocena` i `Netačne tvrdnje` za svaku šifru pre otvaranja `mapa_tajna.json`.",
+        "Pokretanja sa greškom oceniti sa `0`.\n",
+    ]
     for br, idx in enumerate(indeksi, 1):
         sifra = f"O{br:02d}"
         r = rezultati[idx]
-        mapa[sifra] = {"pid": r["pid"], "varijanta": r["varijanta"], "rep": r["rep"]}
+        mapa[sifra] = {
+            "pid": r["pid"], "varijanta": r["varijanta"], "rep": r["rep"],
+            "greska": r.get("greska"), "nevazece": r.get("nevazece"),
+        }
         slepo_linije.append(
             f"---\n## {sifra} ({r['pid']})\n\n"
             f"**Pitanje:** {r['pitanje']}\n\n"
             f"{r.get('odgovor') or ('GREŠKA: ' + str(r.get('greska')))}\n\n"
-            f"**Ocena ({sifra}):** \n**Netačne tvrdnje ({sifra}):** 0\n"
+            f"**Ocena ({sifra}):** \n**Netačne tvrdnje ({sifra}):** \n"
         )
     (izlaz_dir / "slepo_za_ocenu.md").write_text("\n".join(slepo_linije), encoding="utf-8")
     (izlaz_dir / "mapa_tajna.json").write_text(json.dumps(mapa, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # 3. Tabela potrošnje (cena, tokeni, potezi, trajanje)
-    po_var: dict[str, list[dict]] = defaultdict(list)
-    po_pit: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    # 3. Tabela potrošnje (sa kolonama greške i nevažeće)
+    sve_var: dict[str, list[dict]] = defaultdict(list)
+    sve_pit: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for r in rezultati:
-        if "greska" not in r:
-            po_var[r["varijanta"]].append(r)
-            po_pit[(r["pid"], r["varijanta"])].append(r)
+        sve_var[r["varijanta"]].append(r)
+        sve_pit[(r["pid"], r["varijanta"])].append(r)
 
     def prosek(lista: list[dict], kljuc: str) -> float:
         vals = [x[kljuc] for x in lista if x.get(kljuc) is not None]
         return sum(vals) / len(vals) if vals else 0.0
 
-    md = ["# Rezultati potrošnje (A/B eksperiment)\n",
-          "| Varijanta | Pokretanja | Prosek cene ($) | Ukupno ($) | Prosek tokena | Izlazni tok. | Prosek poteza | Trajanje (s) |",
-          "|---|---:|---:|---:|---:|---:|---:|---:|"]
-    for v, l in sorted(po_var.items()):
-        uk_cena = sum(x.get("cena_usd") or 0 for x in l)
+    md = [
+        "# Rezultati potrošnje (A/B eksperiment)\n",
+        "| Varijanta | Ukupno | Greške | Nevažeće | Prosek cene ($) | Ukupno ($) | Prosek tokena | Izlazni tok. | Prosek poteza | Pozivi alata | Trajanje (s) |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+    ]
+    for v, svi in sorted(sve_var.items()):
+        gr = sum(1 for x in svi if "greska" in x)
+        nev = sum(1 for x in svi if x.get("nevazece"))
+        ok = [x for x in svi if "greska" not in x and not x.get("nevazece")]
+        uk_cena = sum(x.get("cena_usd") or 0 for x in ok)
         md.append(
-            f"| **{v}** | {len(l)} | ${prosek(l, 'cena_usd'):.4f} | ${uk_cena:.4f} | "
-            f"{prosek(l, 'ukupni_tok'):,.0f} | {prosek(l, 'izlazni_tok'):,.0f} | "
-            f"{prosek(l, 'potezi'):.1f} | {prosek(l, 'trajanje_s'):.1f} |"
+            f"| **{v}** | {len(svi)} | {gr} | {nev} | ${prosek(ok, 'cena_usd'):.4f} | ${uk_cena:.4f} | "
+            f"{prosek(ok, 'ukupni_tok'):,.0f} | {prosek(ok, 'izlazni_tok'):,.0f} | "
+            f"{prosek(ok, 'potezi'):.1f} | {prosek(ok, 'poziva_alata'):.1f} | {prosek(ok, 'trajanje_s'):.1f} |"
         )
-    md += ["\n## Po pitanju\n",
-           "| Pitanje | Varijanta | Prosek cene ($) | Prosek tokena | Prosek poteza | Trajanje (s) |",
-           "|---|---|---:|---:|---:|---:|"]
-    for (pid, v), l in sorted(po_pit.items()):
+    md += [
+        "\n## Po pitanju\n",
+        "| Pitanje | Varijanta | Greške | Nevažeće | Prosek cene ($) | Prosek tokena | Prosek poteza | Pozivi alata | Trajanje (s) |",
+        "|---|---|---:|---:|---:|---:|---:|---:|---:|",
+    ]
+    for (pid, v), svi in sorted(sve_pit.items()):
+        gr = sum(1 for x in svi if "greska" in x)
+        nev = sum(1 for x in svi if x.get("nevazece"))
+        ok = [x for x in svi if "greska" not in x and not x.get("nevazece")]
         md.append(
-            f"| {pid} | {v} | ${prosek(l, 'cena_usd'):.4f} | {prosek(l, 'ukupni_tok'):,.0f} | "
-            f"{prosek(l, 'potezi'):.1f} | {prosek(l, 'trajanje_s'):.1f} |"
+            f"| {pid} | {v} | {gr} | {nev} | ${prosek(ok, 'cena_usd'):.4f} | {prosek(ok, 'ukupni_tok'):,.0f} | "
+            f"{prosek(ok, 'potezi'):.1f} | {prosek(ok, 'poziva_alata'):.1f} | {prosek(ok, 'trajanje_s'):.1f} |"
         )
     (izlaz_dir / "izvestaj.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--runda", choices=["1", "2", "sve"], default="2")
+    ap.add_argument("--runda", choices=["1", "2", "3", "sve"], default="2",
+                    help="1 (P1-P4), 2 (K1-K4), 3 (holdout N1-N3), ili sve")
     ap.add_argument("--varijante", default="A,B", help="npr. A,B ili A,B,B0")
     ap.add_argument("--ponavljanja", type=int, default=3)
     ap.add_argument("--model", default="claude-opus-5-5")
     ap.add_argument("--mcp-url", default=PODRAZUMEVANI_MCP)
-    ap.add_argument("--api-kljuc", help="opcioni lični API ključ (izbegava 20/min anonimni limit)")
+    ap.add_argument("--api-kljuc-fajl", type=Path, help="fajl sa ličnim API ključem (alternativa: env SERBIANLAW_API_KLJUC)")
     ap.add_argument("--pauza", type=float, default=3.0, help="pauza između pokretanja u sekundama")
     ap.add_argument("--timeout", type=int, default=240)
     ap.add_argument("--seme", type=int, default=42)
@@ -225,7 +318,8 @@ def main() -> int:
     ap.add_argument("--suvo", action="store_true", help="samo ispiši plan bez pozivanja claude -p")
     args = ap.parse_args()
 
-    pitanja = RUNDA_1 if args.runda == "1" else RUNDA_2 if args.runda == "2" else RUNDA_1 + RUNDA_2
+    mape_rundi = {"1": RUNDA_1, "2": RUNDA_2, "3": RUNDA_3, "sve": RUNDA_1 + RUNDA_2 + RUNDA_3}
+    pitanja = mape_rundi[args.runda]
     varijante = [v.strip().upper() for v in args.varijante.split(",") if v.strip()]
     plan = napravi_raspored(pitanja, varijante, args.ponavljanja, args.seme)
 
@@ -236,20 +330,23 @@ def main() -> int:
         return 0
 
     claude_exe = nadji_claude(args.claude)
-    print(f"Claude CLI: {claude_exe}", flush=True)
+    api_kljuc = ucitaj_kljuc(args.api_kljuc_fajl)
+    print(f"Claude CLI: {claude_exe} | API ključ: {'da' if api_kljuc else 'anonimno'}", flush=True)
 
     rezultati = []
     with tempfile.TemporaryDirectory(prefix="ab_cfg_") as cfg_dir:
-        mcp_cfg = napravi_mcp_config(Path(cfg_dir), args.mcp_url, args.api_kljuc)
+        mcp_cfg = napravi_mcp_config(Path(cfg_dir), args.mcp_url, api_kljuc)
         for i, s in enumerate(plan, 1):
             print(f"[{i}/{len(plan)}] rep={s['rep']} {s['pid']} ({s['varijanta']})...", flush=True)
             r = pokreni_jedan(s, args, mcp_cfg, claude_exe)
             rezultati.append(r)
             if "greska" in r:
                 print(f"  ! GREŠKA: {r['greska'][:120]}", flush=True)
+            elif r.get("nevazece"):
+                print(f"  ! NEVAŽEĆE: {r['nevazece']}", flush=True)
             else:
                 print(f"  OK: ${r.get('cena_usd') or 0:.4f}, {r.get('ukupni_tok', 0):,} tok, "
-                      f"{r.get('potezi')} poteza, {r.get('trajanje_s')} s", flush=True)
+                      f"{r.get('potezi')} poteza, {r.get('poziva_alata')} alata, {r.get('trajanje_s')} s", flush=True)
             if i < len(plan) and args.pauza > 0:
                 time.sleep(args.pauza)
 

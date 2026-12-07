@@ -157,7 +157,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       }),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.kolizije(env, { izvor: "lean", ...a })),
+    async (a) => bezbedno(() => U.kolizije(env, { ...a, izvor: a.izvor ?? "lean" })),
   );
 
   server.registerTool(

@@ -18,15 +18,15 @@ Pilot: Ustav i četiri izborna zakona (5 akata, 590 članova, 1.861 stav).
 |---|---|---|
 | `stanje_baze` | `/api/v1/stanje` | datum ažuriranja, najnoviji Sl. glasnik u korpusu, stanje po aktu |
 | `akti` | `/api/v1/akti` | spisak akata sa glasnicima i verzijom teksta |
-| `pretrazi` | `/api/v1/pretraga?q=&akt=&rezim=&limit=&ceo_tekst=&vazenje=1&datum=` | semantički / FTS5 / hibrid (RRF), ćirilica/latinica, sa/bez dijakritika; ceo tekst prvih stavova, tačka koja odgovara upitu, važenje akata (MCP podrazumevano: 8 rezultata, ceo tekst za 3, sa važenjem) |
-| `procitaj_odredbu` | `/api/v1/odredba?id=&datum=` (ili `akt`, `clan`, `stav`, `tacka`) | tekst + citat + važenje na datum |
+| `pretrazi` | `/api/v1/pretraga?q=&akt=&rezim=&limit=&ceo_tekst=&vazenje=1&datum=` | semantički / FTS5 / hibrid (RRF), ćirilica/latinica, sa/bez dijakritika; ceo tekst prvih stavova, tačka koja odgovara upitu, važenje akata (MCP: 8 rezultata, ceo tekst 3; `limit` do 50 uz `ceo_tekst=0`) |
+| `procitaj_odredbu` | `/api/v1/odredba?id=&datum=` (ili `akt`, `clan`, `stav`, `tacka`) | tekst + citat + važenje na datum (MCP podržava i grupno `ids` do 15 odredbi) |
 | `vazi_li` | `/api/v1/vazi?id=&datum=` | na snazi / akt nije bio na snazi / tekst za datum nije u korpusu / nepoznato, sa izvorima datuma i odloženom primenom |
 | `istorija` | `/api/v1/istorija?akt=` ili `?id=` | objavljivanja, stupanje na snagu (izvedeno iz teksta, sa izvorom), verzije odredbe |
 | — | `/api/v1/razlika?id=&od=&do=` | razlika dve verzije odredbe po rečima |
 | `upucivanja` | `/api/v1/upucivanja?id=&smer=` | odlazna i dolazna upućivanja (graf) |
 | `pojmovnik` | `/api/v1/pojmovi?q=` | definicije i skraćenice („u daljem tekstu“) |
-| `kolizije` | `/api/v1/nalazi?id=&akt=&status=` | Lean nalazi (sa teoremom) i heuristički kandidati |
-| `proveri_formalno` | `/api/v1/formalno?id=` | Lean reference na odredbu, dokazani nalazi i da li je dokaz vezan za aktuelni tekst |
+| `kolizije` | `/api/v1/nalazi?id=&akt=&status=&izvor=` | Lean nalazi (sa teoremom) i heuristički kandidati (MCP podrazumevano `izvor=lean`, JSON API podrazumevano `svi`) |
+| `proveri_formalno` | `/api/v1/formalno?id=` (ili `?akt=`) | Lean reference na odredbu ili ceo akt, dokazani nalazi i da li je dokaz vezan za aktuelni tekst |
 
 `/` vraća stanje baze. MCP i API su javni: bez ključa važi 20/min po IP-u
 (`RL_IP`) i zajednički dnevni plafon za sve anonimne (`ANONIMNI_DNEVNI_LIMIT`,
