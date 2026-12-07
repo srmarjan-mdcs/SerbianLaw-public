@@ -44,6 +44,9 @@ lean/                          Lean 4 projekat (bez spoljnih zavisnosti)
   SerbianLaw/Izbori/           izborno pravo, rokovi, raspodela mandata (D'Hondt + invarijante)
   SerbianLaw/Kolizije/Pilot.lean   registar nalaza: odredbe + status + teorema
 docs/
+  arhitektura.md               načela, identifikatori i struktura korpusa
+  plan-pokrivanja-korpusa.md   otkrivanje i talasi pokrivanja propisa
+  skaliranje-mcp-pretrage.md   dizajn skaliranja MCP servera i pretrage na hiljade propisa
 ```
 
 ## Identifikatori
