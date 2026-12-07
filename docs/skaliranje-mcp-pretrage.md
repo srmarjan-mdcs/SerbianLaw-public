@@ -19,7 +19,7 @@ u kanonskom korpusu (`propisi/`).
 
 ---
 
-## 1. Semantička pretraga i RAM ograničenje Workera
+## 1. Semantička pretraga i ograničenja Workera i D1
 
 ### Problem na velikom korpusu
 Trenutni podrazumevani režim (`SEMANTIKA = "d1"`) čuva binarne vektore
@@ -34,10 +34,16 @@ vektora (1 KB po stavu).
 | Svi zakoni (~1.865) | ~560.000 | ~150.000 | **~72 MB** | ~19 MB |
 | Ceo registar (~20.120) | ~1,5 M | ~400.000 | **~192 MB** (prelazi limit) | ~51 MB |
 
-Limit memorije jednog Cloudflare Worker izolata je **128 MB**. Već iznad
-~50.000–100.000 stavova pun sken binarnih vektora u RAM-u postaje usko grlo
-(cold-start učitavanje iz D1 + CPU vreme po upitu), a na celom registru prelazi
-limit memorije.
+Pored **RAM limita jednog Worker izolata (128 MB)**, još dva praktična
+ograničenja dolaze pre ili zajedno sa njim:
+- **Hladni start (cold start):** pri ~72 MB binarnih vektora svaki novi izolat
+  mora da pročita ~2.200 blokova od po 32 KB iz D1 pre prvog odgovora (reda
+  nekoliko sekundi), a izolati se recikliraju često. Ovo je praktična granica
+  koja se udara i pre memorijskog limita.
+- **Limit veličine jedne D1 baze (10 GB na Workers Paid planu):** ceo registar
+  sa tekstom, FTS5 indeksom, `int8` vektorima (~1,5 GB samo za vektore stavova)
+  i istorijskim verzijama verovatno će tražiti podelu na više D1 baza (npr.
+  posebna baza za tekst/FTS i posebna za vektore ili podela po oblasti).
 
 ### Opcije za diskusiju
 
@@ -48,25 +54,42 @@ limit memorije.
    - *Rizik:* dugi članovi (npr. 10+ stavova) imaju „razvodnjen“ vektor.
 
 2. **Opcija B — Dvostepena pretraga (O(1) RAM bez obzira na broj zakona):**
-   - **Korak 1 (D1, <5 ms):** FTS5/BM25 (sa srpskim skraćivanjem) i/ili
-     pretraga nad *indeksom akata* (1 vektor po aktu: 20.120 × 128 B = 2,5 MB)
-     sužava prostor na top 10–20 akata ili top 200 kandidata stavova.
-   - **Korak 2 (Worker):** re-ranking samo tih kandidata po `int8` `bge-m3`
+   - **Korak 1 (D1, <5 ms):** FTS5/BM25 (sa srpskim skraćivanjem) nad tekstom i
+     naslovima akata/glava/članova i/ili pretraga nad **indeksom glava** (jedan
+     vektor po glavi / tematskoj celini: ~10× više vektora nego akata, ~25 MB
+     za ceo registar, ali tematski mnogo uži signal od prosečnog vektora celog
+     zakona poput ZOO ili Zakona o radu).
+   - **Korak 2 (Worker):** re-ranking samo top 200 kandidata po `int8` `bge-m3`
      vektorima iz D1.
-   - *Prednost:* konstantna potrošnja memorije i na 20.000 akata, bez troška
-     Vectorize-a.
+   - *Prednost:* konstantna potrošnja memorije i brz hladni start i na 20.000
+     akata, bez troška Vectorize-a.
    - *Rizik:* ako korisnik pita potpuno drugim rečima koje promaše FTS5 i
-     vektor naslova akta, korak 1 može propustiti odredbu.
+     vektor glave, korak 1 može propustiti odredbu.
 
-3. **Opcija C — Hibrid po obimu:**
-   - Do ~50.000 vektora (Talas 1 + prvi deo Talasa 2): postojeći D1 binarni
-     sken radi bez promena.
-   - Iznad toga: prelazak na Opciju A ili B (ili Vectorize po članu 768 dim.,
-     ~$1,16/mes za sve zakone prema `proceni_kvote.py`).
+3. **Opcija C — Hibrid po obimu / Vectorize:**
+   - Do ~50.000 vektora (Talas 1 + početak Talasa 2): postojeći D1 binarni sken
+     radi bez promena.
+   - Iznad toga: prelazak na Opciju A, B ili D — ili Cloudflare Vectorize.
+     Prema `proceni_kvote.py` (uz pretpostavku **30.000 upita/mes**), Vectorize
+     za sve zakone košta ~\$1,71/mes po članu sa `bge-m3` (1.024 dim.), odnosno
+     ~\$1,16/mes sa 768 dim. — **ali 768 dim. podrazumeva drugi model**
+     (`embeddinggemma`, neizmeren na srpskom, što bi tražilo ponovno računanje
+     svih vektora). Takođe, trošak Vectorize-a raste sa saobraćajem sajta
+     (`upitne dimenzije = (upiti + uskladišteni vektori) × dimenzija`).
+
+4. **Opcija D — Podela binarnog indeksa po oblasti na više Durable Object-a (DO):**
+   - Svaki DO drži binarni indeks jedne oblasti (ili grupe oblasti) u memoriji.
+     Upit bez filtera ide paralelno na sve delove, a sa filterom oblasti/akta
+     samo na jedan.
+   - *Prednost:* memorija po izolatu i hladni start ostaju mali, a kvalitet
+     pretrage je identičan današnjem punom `bge-m3` skenu.
+   - *Trgovina:* uvodi Durable Objects (koje server trenutno namerno izbegava
+     radi jednostavnosti i dodatne cene za DO trajanje/zahteve), pa cenu treba
+     uporediti sa Opcijom B i Vectorize-om.
 
 **Otvoreno pitanje 1:** Da li za Talas 1 ostajemo na vektorima po stavu (uz
-dodavanje `oblast` i `glava` u kontekst za embedding), a dvostepenu pretragu
-(Opcija B) pripremimo pre Talasa 2 (~1.865 zakona)?
+dodavanje `oblast` i `glava` u kontekst za embedding), a pre Talasa 2 (~1.865
+zakona) izmerimo Opciju B (glave + FTS) naspram Opcije D (DO po oblasti)?
 
 ---
 
@@ -88,15 +111,17 @@ koristan za pilot, ali ručno pisanje sinonima po zakonu ne skalira i uvodi šum
    zameniti grubo odsecanje poslednja 2 znaka (`len - 2`) pravilima za srpske
    padežne i glagolske nastavke (ili lakim determinističkim stemmer-om za
    srpski jezik) i uporediti `MRR` na zlatnom skupu u `oceni_lokalno.py`.
-4. **Podrazumevani režim `hibrid` (RRF: FTS5 + `bge-m3`):**
-   A/B eksperiment je pokazao da čisto `semanticki` bez filtera akta i dalje
-   zna da stavi sličan stav iz drugog zakona ispred tačnog pogotka (P2:
-   `zinp/cl-72/st-1` ispred `zipr/cl-14/st-1`). Kada korpus poraste, `hibrid`
-   bolje balansira značenje i tačne termine.
+4. **Hipoteza za merenje — `hibrid` naspram `semanticki` na većem korpusu:**
+   dosadašnje merenje na malom zlatnom skupu (12 upita, `bge-m3`) daje prednost
+   čisto semantičkom režimu (`semanticki`: 12/12, MRR 0,61; `hibrid` sa
+   `TEZINA_TEKSTA=0,15`: 11/12, MRR 0,50). Na većem korpusu (gde više zakona
+   deli sličnu terminologiju) `hibrid` bi mogao bolje da skalira — ali promenu
+   podrazumevanog režima treba vezati isključivo za merenje na proširenom
+   zlatnom skupu iz tačke 4, a ne za pojedinačni primer iz P2.
 
-**Otvoreno pitanje 2:** Da li prebaciti podrazumevani `PODRAZUMEVANI_REZIM` na
-`hibrid` čim se izmeri `oceni_pretragu.mjs` sa pravim `bge-m3` vektorima posle
-PR #7/#11?
+**Otvoreno pitanje 2:** Da li pre promene podrazumevanog režima prvo proširiti
+zlatni skup na Talas 1 i izmeriti `semanticki` vs `hibrid` sa različitim
+težinama teksta?
 
 ---
 
@@ -117,10 +142,13 @@ sistemsko uputstvo, a `akti()` bez filtera bi vratio stotine KB JSON-a.
    `naziv_akta`, `glasnik`, `eli` i `url` uz svaki rezultat, izdvojiti mapu
    `akti: { <id>: { naziv, glasnik, eli, url } }` na vrhu odgovora (~30–40%
    manji JSON).
-3. **Smanjenje broja MCP alata (10 → 7–8):**
-   svaki alat nosi svoju JSON šemu u *svakom* potezu modela. Razmotriti
-   spajanje retko pozivanih alata (npr. `stanje_baze` + `akti`, ili
-   `proveri_formalno` unutar `kolizije`).
+3. **Broj MCP alata (oprezno — meriti pre spajanja):**
+   opisi alata se keširaju (`cache_read` je ~10% cene ulaznih tokena posle
+   prvog poteza), pa smanjenje **veličine odgovora alata** (tačka 3.2 i budžet
+   iz tačke 4) i broja poteza verovatno donosi mnogo više od spajanja alata,
+   dok preterano spajanje čini alate manje jasnim za model. Eventualno spajanje
+   (npr. `stanje_baze` + `akti`) raditi tek posle direktnog merenja
+   `cache_creation` / `cache_read` udela.
 
 **Otvoreno pitanje 3:** Da li je prihvatljivo da se u MCP odgovorima `pretrazi`
 metapodaci akta deduplikuju u gornju mapu `akti` (uz zadržavanje punog oblika
@@ -146,10 +174,36 @@ CI-ju (`provera.yml`):
 
 ## 5. Uticaj na postojeće podatke i obradu
 
-| Sloj | Potrebna ponovna obrada? | Napomena |
+| Sloj | Ponovna obrada podataka? | Izmene koda / napomena |
 |---|---|---|
 | Preuzimanje sa PIS-a i PDF OCR (`<keš>/pis/`) | **Ne** | Potpuno nezavisno od indeksa i MCP-a |
 | Kanonski korpus (`propisi/*/clanovi.json`, `meta.json`) | **Ne** | Svi metapodaci su već tu |
 | D1 / FTS5 indeks (`mcp/skripte/izgradi_indeks.py`) | **Da (automatski)** | Gradi se za par sekundi u CI / `MCP deploy` |
-| Vektori (`mcp/skripte/vektori_lokalno.py`) | **Samo ako se menja tekst za embedding ili jedinica (stav → član)** | Zato odluku za tačke 1 i 2.2 doneti pre vektorizacije Talasa 2 |
-| Worker kod (`mcp/src/*.ts`) | **Ne** | Samo deploy |
+| Vektori (`mcp/skripte/vektori_lokalno.py`) | **Samo ako se menja tekst za embedding ili jedinica (stav → član/glava)** | Odluku za tačke 1 i 2.2 doneti pre vektorizacije Talasa 2 |
+| Worker (`mcp/src/*.ts`) | **Ne (podaci se ne obrađuju ponovo)** | **Da, izmene koda** za 1.B/1.D i 3.x (samo deploy) |
+
+---
+
+## 6. Skaliranje vremenske dimenzije i grafa upućivanja
+
+Pored same pretrage, sa korpusom rastu još dve tabele u D1:
+
+1. **Vremenska dimenzija (`verzije`, `istorija`, `vazi_li`):**
+   - Kada se preuzmu istorijske verzije propisa sa PIS-a (Talas 5), svaki često
+     menjan zakon može imati 10–30 verzija, što umnožava tabelu `verzije`
+     (potencijalno više GB teksta).
+   - **Mere:** (a) čuvati samo **izmenjene** odredbe po verziji (ne kopirati
+     nepromenjene stavove za svaki novi glasnik), (b) obavezni indeks na
+     `verzije(odredba_id, vazi_od)`, (c) `odredbe_fts` i vektori ostaju samo
+     nad **važećim** tekstom (istorijske verzije se čitaju po `id` + `datum` u
+     `procitaj_odredbu` / `istorija` / `razlika`), (d) razdvojiti istorijske
+     verzije u zasebnu D1 bazu ako se približi limitu od 10 GB.
+
+2. **Graf upućivanja (`upucivanja`):**
+   - Na hiljadama zakona broj veza raste superlinearno, a opšti zakoni (ZUP,
+     ZOO, Ustav) imaće hiljade dolaznih upućivanja.
+   - **Mere:** (a) zadržati postojeće indekse (`upucivanja_izvor`,
+     `upucivanja_cilj`, `upucivanja_cilj_clan`), (b) dodati paginaciju /
+     grupisanje po aktu za dolazna upućivanja na „kičmene“ članove umesto
+     slanja svih 200 redova odjednom, (c) u `upucivanja()` zameniti N+1 upite
+     za `opis(id)` jednim grupnim `WHERE id IN (...)` upitom.
