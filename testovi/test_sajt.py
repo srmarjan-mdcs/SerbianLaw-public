@@ -62,6 +62,10 @@ class TestSajt(unittest.TestCase):
         mcp = (DIST / "mcp" / "index.html").read_text(encoding="utf-8")
         for deo in ("claude mcp add", "mcpServers", "Add custom connector", "pretrazi", "procitaj_odredbu"):
             self.assertIn(deo, mcp)
+        self.assertIn('href="/provera-predloga/"', o)
+        predlog = (DIST / "provera-predloga" / "index.html").read_text(encoding="utf-8")
+        for deo in ("sablon-predlog", "lake build", "#print axioms", "/mcp/", "K-0005"):
+            self.assertIn(deo, predlog)
 
     def test_mnozina_akata(self):
         sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sajt"))
