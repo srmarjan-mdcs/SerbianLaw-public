@@ -28,7 +28,7 @@ jobs:
       # Ime i adresa sajta (vidi sajt/README.md); menjaju se ovde, bez izmene koda.
       NAZIV_SAJTA: ${{ vars.NAZIV_SAJTA || 'Lawgika' }}
       ADRESA_SAJTA: ${{ vars.ADRESA_SAJTA || 'https://lawgika.pages.dev' }}
-      MCP_ADRESA: ${{ vars.MCP_ADRESA || 'https://serbianlaw-mcp.gmsrki.workers.dev/mcp' }}
+      MCP_ADRESA: ${{ vars.MCP_ADRESA || 'https://serbianlaw-mcp.lawgika.workers.dev/mcp' }}
     steps:
       - uses: actions/checkout@v4
         with:

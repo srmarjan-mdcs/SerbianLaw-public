@@ -39,7 +39,7 @@ import time
 from collections import Counter, defaultdict
 from pathlib import Path
 
-PODRAZUMEVANI_MCP = "https://serbianlaw-mcp.gmsrki.workers.dev/mcp"
+PODRAZUMEVANI_MCP = "https://serbianlaw-mcp.lawgika.workers.dev/mcp"
 ZABRANJENI_DOMENI_B = ("serbianlaw-mcp", "lawgika.pages.dev", "srmarjan-mdcs/SerbianLaw")
 
 # Runda 1: pitanja runde 1, preformulisana u odnosu na merenje od 6. 12. (ne porediti direktno sa tim brojevima)

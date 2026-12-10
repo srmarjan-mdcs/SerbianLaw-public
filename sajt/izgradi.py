@@ -39,7 +39,7 @@ ROOT = SAJT.parent
 MCP = ROOT / "mcp"
 DIST = SAJT / "dist"
 GITHUB = "https://github.com/srmarjan-mdcs/SerbianLaw-public"
-MCP_ADRESA = os.environ.get("MCP_ADRESA") or "https://serbianlaw-mcp.<nalog>.workers.dev/mcp"
+MCP_ADRESA = os.environ.get("MCP_ADRESA") or "https://serbianlaw-mcp.lawgika.workers.dev/mcp"
 
 # Ime sajta je samo ovde (i u NAZIV_SAJTA pri izgradnji): „Lawgika“ ili drugo.
 NAZIV = os.environ.get("NAZIV_SAJTA") or "Lawgika"
