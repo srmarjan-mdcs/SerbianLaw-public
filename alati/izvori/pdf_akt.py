@@ -20,6 +20,8 @@ Upotreba:
 from __future__ import annotations
 
 import argparse
+import bisect
+import functools
 import json
 import os
 import re
@@ -137,19 +139,25 @@ def _pocetak_akta(redovi: list[str], i: int) -> bool:
     return False
 
 
-def izdvoji(tekst: str, naziv: str) -> tuple[str, float] | None:
-    """Deo teksta broja koji pripada aktu: od preambule/ukaza ispred naslova
-    do početka sledećeg akta. Drugi podatak je sigurnost nalaženja naslova."""
+@functools.lru_cache(maxsize=4)
+def _priprema(tekst: str):
+    """Normalizovan tekst i redovi broja, jednom po broju (više akata deli isti broj)."""
     norm, poz = _norm(tekst)
-    nadjeno = nadji_naslov(norm, kljuc_naslova(naziv))
-    if not nadjeno:
-        return None
     redovi = tekst.splitlines()
     pocetak_reda, k = [], 0
     for r in redovi:
         pocetak_reda.append(k)
         k += len(r) + 1
-    import bisect
+    return norm, poz, redovi, pocetak_reda
+
+
+def izdvoji(tekst: str, naziv: str) -> tuple[str, float] | None:
+    """Deo teksta broja koji pripada aktu: od preambule/ukaza ispred naslova
+    do početka sledećeg akta. Drugi podatak je sigurnost nalaženja naslova."""
+    norm, poz, redovi, pocetak_reda = _priprema(tekst)
+    nadjeno = nadji_naslov(norm, kljuc_naslova(naziv))
+    if not nadjeno:
+        return None
     def red_od(znak: int) -> int:
         return bisect.bisect_right(pocetak_reda, znak) - 1
     # prvo pojavljivanje naslova van sadržaja broja (to je ukaz ili sam naslov akta)
