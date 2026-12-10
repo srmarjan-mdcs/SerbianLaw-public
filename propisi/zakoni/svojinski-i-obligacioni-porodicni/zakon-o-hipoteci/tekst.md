@@ -130,17 +130,13 @@ o hipoteci
 
 <a id="cl13-st3"></a>Ništava je odredba ugovora o hipoteci na osnovu koje vlasnik ne može da otuđi predmet hipoteke ili da ga optereti hipotekom u korist docnijeg poverioca.
 
-<a id="cl13-st4"></a>Glava druga
+#### JEDNOSTRANA HIPOTEKA
 
-<a id="cl13-st5"></a>JEDNOSTRANA HIPOTEKA
+###### Član 14 – Pojam i nastanak
 
-<a id="cl13-st6"></a>Pojam i nastanak
+<a id="cl14-st1"></a>Jednostrana hipoteka nastaje na osnovu izjave volje vlasnika nepokretnosti – založne izjave.*
 
-<a id="cl13-st7"></a>Član 14.*
-
-<a id="cl13-st8"></a>Jednostrana hipoteka nastaje na osnovu izjave volje vlasnika nepokretnosti – založne izjave.*
-
-<a id="cl13-st9"></a>Založna izjava iz stava 1. ovog člana je isprava sačinjena od strane vlasnika nepokretnosti, kojom se on jednostrano obavezuje da u korist poverioca zasnuje hipoteku radi namirenja obezbeđenog potraživanja na način propisan zakonom.*
+<a id="cl14-st2"></a>Založna izjava iz stava 1. ovog člana je isprava sačinjena od strane vlasnika nepokretnosti, kojom se on jednostrano obavezuje da u korist poverioca zasnuje hipoteku radi namirenja obezbeđenog potraživanja na način propisan zakonom.*
 
 #### IZVRŠNA ISPRAVA
 
@@ -179,17 +175,13 @@ o hipoteci
 
 <a id="cl17-st5"></a>Vlasnik, zakupac i svaki drugi neposredni držalac nepokretnosti dužan je da sarađuje sa poveriocem u postupku prodaje, a naročito da omogući pristup predmetu hipoteke (ulazak u stan i sl.), ako je hipoteka zasnovana u skladu sa odredbama člana 15. ovog zakona ili ako je takvo pravo izričito utvrđeno u ugovoru o hipoteci, odnosno založnoj izjavi.
 
-<a id="cl17-st6"></a>Glava druga
+#### PRAVA I OBAVEZE POVERIOCA
 
-<a id="cl17-st7"></a>PRAVA I OBAVEZE POVERIOCA
+###### Član 18 – Dodatno obezbeđenje
 
-<a id="cl17-st8"></a>Dodatno obezbeđenje
+<a id="cl18-st1"></a>Poverilac ima pravo da zahteva da mu dužnik pruži dodatno obezbeđenje sličnog stepena sigurnosti ako je zbog ponašanja, odnosno radnji vlasnika, odnosno neposrednog držaoca, vrednost predmeta hipoteke smanjena.*
 
-<a id="cl17-st9"></a>Član 18.*
-
-<a id="cl17-st10"></a>Poverilac ima pravo da zahteva da mu dužnik pruži dodatno obezbeđenje sličnog stepena sigurnosti ako je zbog ponašanja, odnosno radnji vlasnika, odnosno neposrednog držaoca, vrednost predmeta hipoteke smanjena.*
-
-<a id="cl17-st11"></a>U slučaju iz stava 1. ovog člana, ako dužnik ne pruži dodatno obezbeđenje, poverilac ima pravo da zahteva naplatu celog potraživanja iz vrednosti nepokretnosti bez odlaganja, u skladu sa ovim zakonom.*
+<a id="cl18-st2"></a>U slučaju iz stava 1. ovog člana, ako dužnik ne pruži dodatno obezbeđenje, poverilac ima pravo da zahteva naplatu celog potraživanja iz vrednosti nepokretnosti bez odlaganja, u skladu sa ovim zakonom.*
 
 #### Smanjenje vrednosti predmeta hipoteke utvrđuje sud u vanparničnom postupku, predviđenom za obezbeđenje dokaza, na zahtev poverioca.*
 
@@ -328,46 +320,44 @@ o hipoteci
 - 9) ime i neophodne podatke o predstavniku poverioca (kontakt podatke)* kome se dužnik može obratiti radi održavanja sastanka;
 - 10) druge informacije za koje poverilac smatra da su od značaja.
 
-<a id="cl30-st2"></a>Zabeležba hipotekarne prodaje
+###### Član 31 – Zabeležba hipotekarne prodaje
 
-<a id="cl30-st3"></a>Član 31.*
-
-<a id="cl30-st4"></a>Po isteku roka iz člana 30. stav 1. ovog zakona, hipotekarni poverilac će poslati registru nepokretnosti zahtev da se izvrši zabeležba hipotekarne prodaje u njegovu korist, zajedno sa:*
+<a id="cl31-st1"></a>Po isteku roka iz člana 30. stav 1. ovog zakona, hipotekarni poverilac će poslati registru nepokretnosti zahtev da se izvrši zabeležba hipotekarne prodaje u njegovu korist, zajedno sa:*
 
 - 1) kopijom opomene o prodaji nepokretnosti;*
 - 2) kopijom ugovora o hipoteci;*
 - 3) izjavom da dužnik do tog dana nije ispunio dug;*
 - 4) dokazima da su prva opomena i opomena o prodaji poslate dužniku, vlasniku nepokretnosti i ostalim hipotekarnim poveriocima.*
 
-<a id="cl30-st5"></a>Registar nepokretnosti će, u roku od sedam dana od dana prijema zahteva za zabeležbu, izvršiti zabeležbu hipotekarne prodaje u korist hipotekarnog poverioca i dostaviti rešenje o zabeležbi hipotekarne prodaje hipotekarnom poveriocu, dužniku i vlasniku nepokretnosti, kao i ostalim hipotekarnim poveriocima čije je potraživanje obezbeđeno hipotekom na predmetnoj nepokretnosti.*
+<a id="cl31-st2"></a>Registar nepokretnosti će, u roku od sedam dana od dana prijema zahteva za zabeležbu, izvršiti zabeležbu hipotekarne prodaje u korist hipotekarnog poverioca i dostaviti rešenje o zabeležbi hipotekarne prodaje hipotekarnom poveriocu, dužniku i vlasniku nepokretnosti, kao i ostalim hipotekarnim poveriocima čije je potraživanje obezbeđeno hipotekom na predmetnoj nepokretnosti.*
 
-<a id="cl30-st6"></a>Zahtev za upis zabeležbe hipotekarne prodaje može podneti svaki hipotekarni poverilac, bez obzira na red prvenstva.*
+<a id="cl31-st3"></a>Zahtev za upis zabeležbe hipotekarne prodaje može podneti svaki hipotekarni poverilac, bez obzira na red prvenstva.*
 
-<a id="cl30-st7"></a>Ako je pre podnošenja zahteva za zabeležbu hipotekarne prodaje primio više zahteva za upis prava na istoj nepokretnosti, u smislu zakona kojim se uređuje upis prava na nepokretnostima, registar nepokretnosti će odlučiti o svim zahtevima po redosledu prijema u roku iz stava 2. ovog člana.*
+<a id="cl31-st4"></a>Ako je pre podnošenja zahteva za zabeležbu hipotekarne prodaje primio više zahteva za upis prava na istoj nepokretnosti, u smislu zakona kojim se uređuje upis prava na nepokretnostima, registar nepokretnosti će odlučiti o svim zahtevima po redosledu prijema u roku iz stava 2. ovog člana.*
 
-<a id="cl30-st8"></a>Zabeležba hipotekarne prodaje i rešenje hipotekarne prodaje sadrži:*
+<a id="cl31-st5"></a>Zabeležba hipotekarne prodaje i rešenje hipotekarne prodaje sadrži:*
 
 - 1) izričito ovlašćenje da hipotekarni poverilac, kada rešenje postane* konačno**, ali ne pre isteka roka od 30 dana od dana izdavanja rešenja, može u svojstvu zakonskog zastupnika vlasnika hipotekovane nepokretnosti, istu prodati, u skladu sa odredbama ovog zakona;*
 - 2) zabranu otuđenja i bilo koje vrste pravnog raspolaganja hipotekovanom nepokretnosti od strane vlasnika.*
 
-<a id="cl30-st9"></a>Vlasnik, dužnik i poverilac koji je podneo zahtev za donošenje rešenja o hipotekarnoj prodaji, imaju pravo žalbe nadležnom organu na rešenje o zabeležbi hipotekarne prodaje u roku od 15 dana od dana prijema rešenja.*
+<a id="cl31-st6"></a>Vlasnik, dužnik i poverilac koji je podneo zahtev za donošenje rešenja o hipotekarnoj prodaji, imaju pravo žalbe nadležnom organu na rešenje o zabeležbi hipotekarne prodaje u roku od 15 dana od dana prijema rešenja.*
 
-<a id="cl30-st10"></a>Nadležni organ mora doneti drugostepeno rešenje u roku od 15 dana od dana podnošenja žalbe.*
+<a id="cl31-st7"></a>Nadležni organ mora doneti drugostepeno rešenje u roku od 15 dana od dana podnošenja žalbe.*
 
-<a id="cl30-st11"></a>Žalba će biti uvažena ako dužnik ili vlasnik hipotekovane nepokretnosti, uz žalbu dostavi pismene dokaze da:*
+<a id="cl31-st8"></a>Žalba će biti uvažena ako dužnik ili vlasnik hipotekovane nepokretnosti, uz žalbu dostavi pismene dokaze da:*
 
 - 1) potraživanje ne postoji;*
 - 2) hipoteka ne postoji;*
 - 3) potraživanje nije dospelo za naplatu; ili*
 - 4) je dug isplaćen.*
 
-<a id="cl30-st12"></a>Drugostepeno rešenje iz stava 7. ovog člana,* konačno je i izvršno ** .*
+<a id="cl31-st9"></a>Drugostepeno rešenje iz stava 7. ovog člana,* konačno je i izvršno ** .*
 
-<a id="cl30-st13"></a>Akt o otuđenju, odnosno drugom pravnom raspolaganju hipotekovanom nepokretnosti suprotno zabrani iz stava 5. tačka 2) ovog člana, ništav je.*
+<a id="cl31-st10"></a>Akt o otuđenju, odnosno drugom pravnom raspolaganju hipotekovanom nepokretnosti suprotno zabrani iz stava 5. tačka 2) ovog člana, ništav je.*
 
-<a id="cl30-st14"></a>**Službeni glasnik RS, broj 83/2015
+<a id="cl31-st11"></a>**Službeni glasnik RS, broj 83/2015
 
-<a id="cl30-st15"></a>NAPOMENA IZDAVAČA: Odlukom Ustavnog suda broj IUz-799/2012 ("Službeni glasnik RS", broj 63/2015) utvrđeno je da odredba člana 31. stav 7. Zakona o hipoteci ("Službeni glasnik RS", broj 115/2005), u delu koji glasi: „i protiv njega nije dozvoljena tužba ili pravni lek”, nije u saglasnosti sa Ustavom (vidi Odluku US - 63/2015-300).
+<a id="cl31-st12"></a>NAPOMENA IZDAVAČA: Odlukom Ustavnog suda broj IUz-799/2012 ("Službeni glasnik RS", broj 63/2015) utvrđeno je da odredba člana 31. stav 7. Zakona o hipoteci ("Službeni glasnik RS", broj 115/2005), u delu koji glasi: „i protiv njega nije dozvoljena tužba ili pravni lek”, nije u saglasnosti sa Ustavom (vidi Odluku US - 63/2015-300).
 
 ###### Član 32 – Pravo na sastanak
 
@@ -385,23 +375,21 @@ o hipoteci
 
 <a id="cl33-st2"></a>U smislu ovog zakona, pismeno se smatra uručenim poveriocu ako je poslato preporučenom poštom na adresu poverioca iz ugovora o hipoteci ili na adresu iz poveriočeve opomene u kojoj se zahteva odgovor dužnika.
 
-<a id="cl33-st3"></a>Pravo prodaje*
+###### Član 34 – Pravo prodaje*
 
-<a id="cl33-st4"></a>Član 34.*
+<a id="cl34-st1"></a>Ako dužnik ne isplati dug do dana* konačnosti** rešenja o zabeležbi hipotekarne prodaje, a od dana izdavanja tog rešenja prođe rok od 30 dana, poverilac na osnovu rešenja može pristupiti prodaji hipotekovane nepokretnosti putem aukcije ili neposredne pogodbe.*
 
-<a id="cl33-st5"></a>Ako dužnik ne isplati dug do dana* konačnosti** rešenja o zabeležbi hipotekarne prodaje, a od dana izdavanja tog rešenja prođe rok od 30 dana, poverilac na osnovu rešenja može pristupiti prodaji hipotekovane nepokretnosti putem aukcije ili neposredne pogodbe.*
+<a id="cl34-st2"></a>Izbor jednog načina prodaje ne isključuje mogućnost primene drugog načina prodaje.*
 
-<a id="cl33-st6"></a>Izbor jednog načina prodaje ne isključuje mogućnost primene drugog načina prodaje.*
+<a id="cl34-st3"></a>Nakon* konačnosti** rešenja o zabeležbi hipotekarne prodaje, a pre pristupanja aukcijskoj prodaji, poverilac je dužan da izvrši procenu tržišne vrednosti nepokretnosti angažovanjem ovlašćenog sudskog veštaka, odnosno drugog lica ovlašćenog zakonom za obavljanje poslova procene (u daljem tekstu: procenjena vrednost).*
 
-<a id="cl33-st7"></a>Nakon* konačnosti** rešenja o zabeležbi hipotekarne prodaje, a pre pristupanja aukcijskoj prodaji, poverilac je dužan da izvrši procenu tržišne vrednosti nepokretnosti angažovanjem ovlašćenog sudskog veštaka, odnosno drugog lica ovlašćenog zakonom za obavljanje poslova procene (u daljem tekstu: procenjena vrednost).*
+<a id="cl34-st4"></a>Prodaja neposrednom pogodbom do momenta oglašavanja aukcijske prodaje moguća je po ceni koja ne može biti niža od 90% od procenjene vrednosti iz stava 3. ovog člana.*
 
-<a id="cl33-st8"></a>Prodaja neposrednom pogodbom do momenta oglašavanja aukcijske prodaje moguća je po ceni koja ne može biti niža od 90% od procenjene vrednosti iz stava 3. ovog člana.*
+<a id="cl34-st5"></a>U slučaju da nepokretnost na prvoj javnoj aukciji ostane neprodata, poverilac može nastaviti prodaju neposrednom pogodbom, ali po ceni ne nižoj od 60% od procenjene vrednosti, ili zakazati drugu aukcijsku prodaju koja se mora održati najkasnije u roku od 120 dana od dana okončanja neuspešne aukcije.*
 
-<a id="cl33-st9"></a>U slučaju da nepokretnost na prvoj javnoj aukciji ostane neprodata, poverilac može nastaviti prodaju neposrednom pogodbom, ali po ceni ne nižoj od 60% od procenjene vrednosti, ili zakazati drugu aukcijsku prodaju koja se mora održati najkasnije u roku od 120 dana od dana okončanja neuspešne aukcije.*
+<a id="cl34-st6"></a>Ako u roku od 18 meseci od dana* konačnosti** rešenja o zabeležbi hipotekarne prodaje, hipotekovana nepokretnost ostane neprodata u vansudskom postupku namirenja, registar nepokretnosti će doneti rešenje o brisanju zabeležbe po službenoj dužnosti.*
 
-<a id="cl33-st10"></a>Ako u roku od 18 meseci od dana* konačnosti** rešenja o zabeležbi hipotekarne prodaje, hipotekovana nepokretnost ostane neprodata u vansudskom postupku namirenja, registar nepokretnosti će doneti rešenje o brisanju zabeležbe po službenoj dužnosti.*
-
-<a id="cl33-st11"></a>Istovremeno sa donošenjem rešenja iz stava 6. ovog člana, registar nepokretnosti će upisati zabeležbu zabrane vansudske prodaje hipotekovane nepokretnosti od strane hipotekarnog poverioca u čiju korist je bila upisana zabeležba hipotekarne prodaje, koji se od tog momenta može namiriti isključivo u postupku sudske prodaje.*
+<a id="cl34-st7"></a>Istovremeno sa donošenjem rešenja iz stava 6. ovog člana, registar nepokretnosti će upisati zabeležbu zabrane vansudske prodaje hipotekovane nepokretnosti od strane hipotekarnog poverioca u čiju korist je bila upisana zabeležba hipotekarne prodaje, koji se od tog momenta može namiriti isključivo u postupku sudske prodaje.*
 
 #### **Službeni glasnik RS, broj 83/2015
 
@@ -433,21 +421,17 @@ o hipoteci
 
 <a id="cl35-st8"></a>Poverilac može dati sopstvenu ponudu na aukciji.
 
-<a id="cl35-st9"></a>**Službeni glasnik RS, broj 83/2015
+###### Član 36 – Prodaja neposrednom pogodbom
 
-<a id="cl35-st10"></a>Prodaja neposrednom pogodbom
+<a id="cl36-st1"></a>Poverilac, na osnovu* konačnog** rešenja o zabeležbi hipotekarne prodaje, a po isteku roka od 30 dana od dana izdavanja rešenja, može kao zakonski zastupnik vlasnika hipotekovane nepokretnosti, prodati nepokretnost neposrednom pogodbom, po ceni iz člana 34. st. 4. i 5. ovog zakona.*
 
-<a id="cl35-st11"></a>Član 36.*
+<a id="cl36-st2"></a>Poverilac i hipotekarni dužnik, odnosno vlasnik hipotekovane nepokretnosti, kada to nije isto lice, se tokom celog postupka vansudske prodaje mogu sporazumeti o prodaji neposrednom pogodbom i uslovima takve prodaje, u skladu sa članom 34. st. 4. i 5. ovog zakona.*
 
-<a id="cl35-st12"></a>Poverilac, na osnovu* konačnog** rešenja o zabeležbi hipotekarne prodaje, a po isteku roka od 30 dana od dana izdavanja rešenja, može kao zakonski zastupnik vlasnika hipotekovane nepokretnosti, prodati nepokretnost neposrednom pogodbom, po ceni iz člana 34. st. 4. i 5. ovog zakona.*
+<a id="cl36-st3"></a>Poverilac može prodavati nepokretnost samostalno ili uz angažovanje lica koja se bave prometom nepokretnosti, u skladu sa zakonom.*
 
-<a id="cl35-st13"></a>Poverilac i hipotekarni dužnik, odnosno vlasnik hipotekovane nepokretnosti, kada to nije isto lice, se tokom celog postupka vansudske prodaje mogu sporazumeti o prodaji neposrednom pogodbom i uslovima takve prodaje, u skladu sa članom 34. st. 4. i 5. ovog zakona.*
+<a id="cl36-st4"></a>Ako se prodaja vrši preko lica iz stava 3. ovog člana, uobičajena provizija može biti uključena u prodajnu cenu.*
 
-<a id="cl35-st14"></a>Poverilac može prodavati nepokretnost samostalno ili uz angažovanje lica koja se bave prometom nepokretnosti, u skladu sa zakonom.*
-
-<a id="cl35-st15"></a>Ako se prodaja vrši preko lica iz stava 3. ovog člana, uobičajena provizija može biti uključena u prodajnu cenu.*
-
-<a id="cl35-st16"></a>Najkasnije u roku od 15 dana pre zaključenja ugovora o prodaji nepokretnosti, poverilac će o prodaji obavestiti dužnika, vlasnika nepokretnosti i lica koja imaju druga prava na nepokretnosti, obaveštenjem koje sadrži:*
+<a id="cl36-st5"></a>Najkasnije u roku od 15 dana pre zaključenja ugovora o prodaji nepokretnosti, poverilac će o prodaji obavestiti dužnika, vlasnika nepokretnosti i lica koja imaju druga prava na nepokretnosti, obaveštenjem koje sadrži:*
 
 ###### Član 37 – Ometanje vansudskog postupka namirenja
 
@@ -481,23 +465,21 @@ o hipoteci
 
 <a id="cl40-st1"></a>Kad je jedan predmet hipoteke založen nekolicini hipotekarnih poverilaca, redosled po kome se isplaćuju njihova potraživanja iz cene dobijene prodajom predmeta hipoteke određuje se prema danu, času i minutu nastanka hipoteke, računajući od prijema zahteva za upis prve hipoteke*.
 
-<a id="cl40-st2"></a>Raspodela sredstava dobijenih vansudskom prodajom nepokretnosti
+###### Član 41 – Raspodela sredstava dobijenih vansudskom prodajom nepokretnosti
 
-<a id="cl40-st3"></a>Član 41.*
-
-<a id="cl40-st4"></a>Hipotekarni poverilac koji sprovodi prodaju hipotekovane nepokretnosti će u ugovor o njenoj prodaji, pored kupoprodajne cene, uneti i odredbu, odnosno prilog ugovoru kojim se utvrđuje raspodela sredstava dobijenih od prodaje, po sledećem redosledu:*
+<a id="cl41-st1"></a>Hipotekarni poverilac koji sprovodi prodaju hipotekovane nepokretnosti će u ugovor o njenoj prodaji, pored kupoprodajne cene, uneti i odredbu, odnosno prilog ugovoru kojim se utvrđuje raspodela sredstava dobijenih od prodaje, po sledećem redosledu:*
 
 - 1) troškovi prodaje, uključujući troškove i honorare trećih lica;*
 - 2) potraživanja hipotekarnih poverilaca prema redosledu upisa iz člana 40. ovog zakona;*
 - 3) iznos koji preostane od sredstava ostvarenih prodajom, a nakon namirenja hipotekarnih poverilaca, pripada dužniku, odnosno vlasniku hipotekovane nepokretnosti, kada to nije isto lice.*
 
-<a id="cl40-st5"></a>U ugovor iz stava 1. ovog člana, obavezno se unosi instrukcija u pogledu načina plaćanja kupoprodajne cene na poverenički ili drugi podoban račun (escrow račun, namenski račun, javnobeležnički račun i sl.) koji ne podleže prinudnoj naplati, sa koga će lica iz stava 1. ovog člana biti namirena prema utvrđenoj raspodeli.*
+<a id="cl41-st2"></a>U ugovor iz stava 1. ovog člana, obavezno se unosi instrukcija u pogledu načina plaćanja kupoprodajne cene na poverenički ili drugi podoban račun (escrow račun, namenski račun, javnobeležnički račun i sl.) koji ne podleže prinudnoj naplati, sa koga će lica iz stava 1. ovog člana biti namirena prema utvrđenoj raspodeli.*
 
-<a id="cl40-st6"></a>Poverilac će dužniku, odnosno vlasniku hipotekovane nepokretnosti, ostalim hipotekarnim poveriocima, svim trećim licima koja imaju prava na nepokretnosti, kao i banci kod koje je otvoren račun iz stava 2. ovog člana, u roku od sedam dana od dana zaključenja ugovora iz stava 1. ovog člana, dostaviti po kopiju ugovora, na osnovu kojeg će povlačiti pripadajuća sredstva sa računa iz stava 2. ovog člana bez naknadne saglasnosti ostalih lica obuhvaćenih raspodelom, što je banka kod koje je otvoren račun dužna da dozvoli, bez prava da zahteva dodatna dokumenta, osim dokumenata kojima se dokazuje svojstvo lica iz ovog člana koje je obuhvaćeno raspodelom.*
+<a id="cl41-st3"></a>Poverilac će dužniku, odnosno vlasniku hipotekovane nepokretnosti, ostalim hipotekarnim poveriocima, svim trećim licima koja imaju prava na nepokretnosti, kao i banci kod koje je otvoren račun iz stava 2. ovog člana, u roku od sedam dana od dana zaključenja ugovora iz stava 1. ovog člana, dostaviti po kopiju ugovora, na osnovu kojeg će povlačiti pripadajuća sredstva sa računa iz stava 2. ovog člana bez naknadne saglasnosti ostalih lica obuhvaćenih raspodelom, što je banka kod koje je otvoren račun dužna da dozvoli, bez prava da zahteva dodatna dokumenta, osim dokumenata kojima se dokazuje svojstvo lica iz ovog člana koje je obuhvaćeno raspodelom.*
 
-<a id="cl40-st7"></a>Lica iz stava 1. ovog člana snose troškove otvaranja i vođenja računa iz stava 2. ovog člana, srazmerno iznosima predviđenih raspodelom u odnosu na postignutu kupoprodajnu cenu.*
+<a id="cl41-st4"></a>Lica iz stava 1. ovog člana snose troškove otvaranja i vođenja računa iz stava 2. ovog člana, srazmerno iznosima predviđenih raspodelom u odnosu na postignutu kupoprodajnu cenu.*
 
-<a id="cl40-st8"></a>Način raspodele sredstava ostvarenih prodajom hipotekovane nepokretnosti predviđen ovim članom, shodno se primenjuje i na raspodelu sredstava ostvarenih prodajom neposrednom pogodbom, u skladu sa ovim zakonom.*
+<a id="cl41-st5"></a>Način raspodele sredstava ostvarenih prodajom hipotekovane nepokretnosti predviđen ovim članom, shodno se primenjuje i na raspodelu sredstava ostvarenih prodajom neposrednom pogodbom, u skladu sa ovim zakonom.*
 
 ###### Član 42 – Stečaj
 
@@ -558,13 +540,11 @@ o hipoteci
 
 <a id="cl48-st2"></a>U slučaju iz stava 1. ovog člana, ispis se vrši na osnovu pravnosnažne sudske odluke o namirenju hipotekarnih poverilaca.
 
-<a id="cl48-st3"></a>Vansudska prodaja*
+###### Član 49 – Vansudska prodaja*
 
-<a id="cl48-st4"></a>Član 49.*
+<a id="cl49-st1"></a>Hipoteka prestaje i kad je, na osnovu izvršne isprave, u skladu sa ovim zakonom, predmet hipoteke prodat vansudskim putem, kad je poverilac namiren na osnovu ugovora o prodaji neposrednom pogodbom ili na osnovu naknadnog ugovora, u skladu sa ovim zakonom.*
 
-<a id="cl48-st5"></a>Hipoteka prestaje i kad je, na osnovu izvršne isprave, u skladu sa ovim zakonom, predmet hipoteke prodat vansudskim putem, kad je poverilac namiren na osnovu ugovora o prodaji neposrednom pogodbom ili na osnovu naknadnog ugovora, u skladu sa ovim zakonom.*
-
-<a id="cl48-st6"></a>U slučaju iz stava 1. ovog člana:*
+<a id="cl49-st2"></a>U slučaju iz stava 1. ovog člana:*
 
 - 1) ispis se vrši na zahtev kupca predmeta hipoteke, hipotekarnog poverioca, hipotekarnog dužnika ili vlasnika hipotekovane nepokretnosti, kada to nije isto lice, na osnovu naknadnog ugovora, kupoprodajnog ugovora, odnosno ugovora o prodaji neposrednom pogodbom i dokazom o isplaćenoj kupoprodajnoj ceni;*
 - 2) sve upisane hipoteke, kao i drugi tereti (upisani u registar posle hipoteke radi čijeg namirenja je izvršena prodaja, odnosno zaključen naknadni ugovor) prestaju po sili zakona i nadležni registar nepokretnosti vrši brisanje po službenoj dužnosti, bez obzira da li je potraživanje namireno u celosti, delimično ili je ostalo nenamireno.*
@@ -580,11 +560,9 @@ o hipoteci
 
 <a id="cl50-st2"></a>U slučaju iz stava 1. ovog člana, ispis se vrši na zahtev vlasnika, dužnika ili poverioca.
 
-<a id="cl50-st3"></a>Odricanje od hipoteke
+###### Član 51 – Odricanje od hipoteke
 
-<a id="cl50-st4"></a>Član 51.*
-
-<a id="cl50-st5"></a>Hipoteka prestaje i na osnovu jednostrane pismene izjave volje hipotekarnog poverioca, datoj u formi iz člana 10. stav 1. ovog zakona, na njegov zahtev, odnosno na zahtev vlasnika hipotekovane nepokretnosti koji sadrži u prilogu izjavu poverioca.*
+<a id="cl51-st1"></a>Hipoteka prestaje i na osnovu jednostrane pismene izjave volje hipotekarnog poverioca, datoj u formi iz člana 10. stav 1. ovog zakona, na njegov zahtev, odnosno na zahtev vlasnika hipotekovane nepokretnosti koji sadrži u prilogu izjavu poverioca.*
 
 ###### Član 52 – Amortizacija obezbeđenog potraživanja
 

@@ -18,55 +18,47 @@ Sadržina zakona*
 
 *Službeni list SRJ, broj 31/1993
 
-Član 1.*
+###### Član 1
 
-Ovim zakonom uređuju se obligacioni odnosi koji nastaju iz ugovora, prouzrokovanja štete, sticanja bez osnova, poslovodstva bez naloga, jednostrane izjave volje i drugih zakonom utvrđenih činjenica.*
+<a id="cl1-st1"></a>Ovim zakonom uređuju se obligacioni odnosi koji nastaju iz ugovora, prouzrokovanja štete, sticanja bez osnova, poslovodstva bez naloga, jednostrane izjave volje i drugih zakonom utvrđenih činjenica.*
 
-*Službeni list SRJ, broj 31/1993
+#### Strane u obligacionim odnosima*
 
-Strane u obligacionim odnosima*
+###### Član 2 – *Službeni list SRJ, broj 31/1993
 
-*Službeni list SRJ, broj 31/1993
+<a id="cl2-st1"></a>Strane u obligacionim odnosima mogu biti fizička i pravna lica.*
 
-Član 2.*
+<a id="cl2-st2"></a>*Službeni list SRJ, broj 31/1993
 
-Strane u obligacionim odnosima mogu biti fizička i pravna lica.*
+<a id="cl2-st3"></a>Čl. 3–9.
 
-*Službeni list SRJ, broj 31/1993
+#### Autonomija volje*
 
-Čl. 3–9.
+###### Član 10 – *Službeni list SRJ, broj 31/1993
 
-Autonomija volje*
+<a id="cl10-st1"></a>Strane u obligacionim odnosima su slobodne, u granicama prinudnih propisa, javnog poretka i dobrih običaja, da svoje odnose urede po svojoj volji.*
 
-*Službeni list SRJ, broj 31/1993
+#### Ravnopravnost strana*
 
-Član 10.*
+###### Član 11 – *Službeni list SRJ, broj 31/1993
 
-Strane u obligacionim odnosima su slobodne, u granicama prinudnih propisa, javnog poretka i dobrih običaja, da svoje odnose urede po svojoj volji.*
+<a id="cl11-st1"></a>Strane u obligacionom odnosu su ravnopravne.*
 
-*Službeni list SRJ, broj 31/1993
-
-Ravnopravnost strana*
-
-*Službeni list SRJ, broj 31/1993
-
-Član 11.*
-
-Strane u obligacionom odnosu su ravnopravne.*
-
-*Službeni list SRJ, broj 31/1993
+#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 12 – Načelo savesnosti i poštenja
 
 <a id="cl12-st1"></a>U zasnivanju obligacionih odnosa i ostvarivanju prava i obaveza iz tih odnosa strane su dužne* da se pridržavaju načela savesnosti i poštenja.
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 13 – Zabrana zloupotrebe prava
 
 <a id="cl13-st1"></a>(1) Zabranjeno je vršenje prava iz obligacionih odnosa protivno cilju zbog koga je ono zakonom ustanovljeno ili priznato.
 
 <a id="cl13-st2"></a>(2) Brisan je (vidi član 7. Zakona – 31/1993-681).
+
+###### Član 14 – Zabrana stvaranja i iskorišćavanja monopolskog položaja
+
+<a id="cl14-st1"></a>U zasnivanju obligacionih odnosa strane ne mogu ustanovljavati prava i obaveze kojima se za bilo koga stvara ili iskorišćava monopolski položaj na tržištu.*
 
 ###### Član 15 – Načelo jednake vrednosti davanja
 
@@ -636,13 +628,11 @@ Strane u obligacionom odnosu su ravnopravne.*
 
 <a id="cl89-st3"></a>(3) Punomoćnik može biti i pravno lice.
 
-<a id="cl89-st4"></a>Posebna forma punomoćja
+###### Član 90 – Posebna forma punomoćja
 
-<a id="cl89-st5"></a>Član 90.*
+<a id="cl90-st1"></a>(1) Forma propisana zakonom za neki ugovor ili koji drugi pravni posao važi i za punomoćje za zaključenje tog ugovora, odnosno za preduzimanje tog posla.*
 
-<a id="cl89-st6"></a>(1) Forma propisana zakonom za neki ugovor ili koji drugi pravni posao važi i za punomoćje za zaključenje tog ugovora, odnosno za preduzimanje tog posla.*
-
-<a id="cl89-st7"></a>(2) Ali, kad se punomoćje daje za zaključenje ugovora ili preduzimanje kojeg drugog pravnog posla za koji je propisan oblik javno potvrđene (solemnizovane) isprave ili javnobeležničkog zapisa, dovoljno je da potpis vlastodavca bude overen.*
+<a id="cl90-st2"></a>(2) Ali, kad se punomoćje daje za zaključenje ugovora ili preduzimanje kojeg drugog pravnog posla za koji je propisan oblik javno potvrđene (solemnizovane) isprave ili javnobeležničkog zapisa, dovoljno je da potpis vlastodavca bude overen.*
 
 ###### Član 91 – Obim ovlašćenja
 
@@ -2856,7 +2846,9 @@ Strane u obligacionom odnosu su ravnopravne.*
 
 <a id="cl394-st1"></a>Kad obaveza ima za predmet svotu novca, dužnik je dužan isplatiti onaj broj novčanih jedinica na koji obaveza glasi, izuzev kad zakon određuje što drugo.
 
-#### Ako novčana obaveza glasi na plaćanje u nekoj stranoj valuti ili zlatu, njeno ispunjenje se može zahtevati u domaćem novcu prema kursu koji važi u trenutku ispunjenja obaveze.*
+###### Član 395 – Valuta obaveze
+
+<a id="cl395-st1"></a>Ako novčana obaveza glasi na plaćanje u nekoj stranoj valuti ili zlatu, njeno ispunjenje se može zahtevati u domaćem novcu prema kursu koji važi u trenutku ispunjenja obaveze.*
 
 ###### Član 396 – *Službeni list SRJ, broj 31/1993
 
@@ -3286,7 +3278,17 @@ Strane u obligacionom odnosu su ravnopravne.*
 
 <a id="cl453-st8"></a>ODELJAK 1.
 
-#### Ugovor o prodaji nepokretnih stvari mora biti zaključen u formi propisanoj posebnim zakonom koji uređuje promet nepokretnosti, pod pretnjom ništavosti.*
+#### Opšte odredbe
+
+###### Član 454 – Pojam
+
+<a id="cl454-st1"></a>(1) Ugovorom o prodaji obavezuje se prodavac da prenese na kupca pravo svojine na prodatu stvar i da mu je u tu svrhu preda, a kupac se obavezuje da plati cenu u novcu i preuzme stvar.*
+
+#### *Službeni list SRJ, broj 31/1993
+
+###### Član 455 – Forma prodaje nepokretnosti
+
+<a id="cl455-st1"></a>Ugovor o prodaji nepokretnih stvari mora biti zaključen u formi propisanoj posebnim zakonom koji uređuje promet nepokretnosti, pod pretnjom ništavosti.*
 
 ###### Član 456 – Rizik
 
@@ -3969,13 +3971,11 @@ Strane u obligacionom odnosu su ravnopravne.*
 
 <a id="cl556-st5"></a>ODELJAK 1.
 
-<a id="cl556-st6"></a>Opšte odredbe
+#### Opšte odredbe
 
-<a id="cl556-st7"></a>Pojam
+###### Član 557 – Pojam
 
-<a id="cl556-st8"></a>Član 557.*
-
-<a id="cl556-st9"></a>Ugovorom o zajmu obavezuje se zajmodavac da preda u svojinu zajmoprimcu određenu količinu novca ili kojih drugih zamenljivih stvari, a zajmoprimac se obavezuje da mu vrati posle izvesnog vremena istu količinu novca, odnosno istu količinu stvari iste vrste i istog kvaliteta.*
+<a id="cl557-st1"></a>Ugovorom o zajmu obavezuje se zajmodavac da preda u svojinu zajmoprimcu određenu količinu novca ili kojih drugih zamenljivih stvari, a zajmoprimac se obavezuje da mu vrati posle izvesnog vremena istu količinu novca, odnosno istu količinu stvari iste vrste i istog kvaliteta.*
 
 #### *Službeni list SRJ, broj 31/1993
 

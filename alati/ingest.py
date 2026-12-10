@@ -28,6 +28,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "izvori"))
 from pis import latinica  # noqa: E402
 
 CLAN_RE = re.compile(r"^Član (\d+(?:lj|nj|dž|[a-zčćđšž])?)\.?$")
+# PIS izmenjene članove označava zvezdicom („Član 28.*“); zvezdica nije deo broja
+CLAN_ZVEZDICA_RE = re.compile(r"^(Član \d+(?:lj|nj|dž|[a-zčćđšž])?\.?)\*+$")
+# zaglavlje spojeno sa prvim stavom („Član 63. Stavljanje u promet …“); deli se samo kad je
+# broj tačno sledeći, da se upućivanje („Član 5. Zakona o …“) ne bi uzelo za zaglavlje
+CLAN_SPOJEN_RE = re.compile(
+    r"^Član (\d+)\. +((?!(?:Zakon|Ustav|Uredb|Pravilnik|Odluk|Konvencij|Sporazum|Ugovor|Protokol|Statut)\w*)[A-ZČĆŠŽĐ].*)$")
 DEO_RE = re.compile(r"^(Prvi|Drugi|Treći|Četvrti|Peti|Šesti|Sedmi|Osmi|Deveti|Deseti) deo$", re.I)
 GLAVA_RE = re.compile(r"^([IVXLC]+[a-z]?)\.? +([A-ZČĆŠŽĐ].*)$")
 ODELJAK_RE = re.compile(r"^(\d+)\. +(\S.*)$")
@@ -92,10 +98,42 @@ def split_glasnik(s: str) -> list[str]:
     return [f"{broj}/{godina}" for broj, godina in nadjeni]
 
 
+def popravi_zaglavlja(blocks: list[str]) -> list[str]:
+    """„Član N.*“ → „Član N.“; „Član N. Tekst…“ → „Član N.“ + „Tekst…“ kad je N sledeći broj člana."""
+    out: list[str] = []
+    poslednji = 0
+    prilog = False  # u tekstu člana počela je numeracija ispočetka (ugovor, konvencija): ne deli
+    for b in blocks:
+        m = CLAN_ZVEZDICA_RE.match(b)
+        if m and CLAN_RE.match(m.group(1)).group(1) != str(poslednji):
+            # „Član 8*“ odmah posle „Član 8.“ je oznaka fusnote u izvoru, ne novi član: ostaje tekst
+            b = m.group(1)
+        m = CLAN_SPOJEN_RE.match(b)
+        if m and not prilog:
+            n = int(m.group(1))
+            # sledeći broj (dozvoljen preskok brisanih članova, a prvi član samo kao „Član 1.“);
+            # posle broja mora biti stav (rečenica), ne naslov člana ugovora („Član 2. Definicije“)
+            sledeci = (n == 1) if poslednji == 0 else (poslednji < n <= poslednji + 5)
+            if sledeci and len(m.group(2)) > 60 and m.group(2).rstrip().rstrip("*").endswith((".", ";", ":", ")")):
+                out += [f"Član {m.group(1)}.", m.group(2)]
+                poslednji = n
+                continue
+            if n <= poslednji:
+                prilog = True
+        m = CLAN_RE.match(b)
+        if m:
+            cifre = re.match(r"\d+", m.group(1)).group(0)
+            if m.group(1) == cifre:  # „Član 5a.“ ne pomera redosled
+                poslednji = int(cifre)
+                prilog = False
+        out.append(b)
+    return out
+
+
 def parse(text: str) -> dict:
     # Ulaz ima jedan pasus po liniji; normalizujemo CRLF i pismo.
     text = u_latinicu(text.replace("\r\n", "\n").replace("\r", "\n"))
-    blocks = [b.strip() for b in re.split(r"\n\s*\n|\n", text) if b.strip()]
+    blocks = popravi_zaglavlja([b.strip() for b in re.split(r"\n\s*\n|\n", text) if b.strip()])
     # Redakcijske napomene o brisanim odredbama nisu tekst propisa: izdvajaju se
     # (uz broj prethodnog člana), da ne bi pomerile numeraciju stavova.
     napomene, ostalo, poslednji = [], [], None

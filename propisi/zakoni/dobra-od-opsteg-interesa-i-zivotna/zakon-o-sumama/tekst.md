@@ -210,15 +210,13 @@ o šumama
 
 <a id="cl14-st4"></a>Šumom za koju je utvrđena prioritetna opštekorisna funkcija šuma gazduje korisnik, odnosno sopstvenik šuma koji je tom šumom gazdovao do utvrđivanja prioritetne funkcije šuma.
 
-<a id="cl14-st5"></a>Praćenje uticaja prekograničnog aerozagađenja*
+###### Član 15 – Praćenje uticaja prekograničnog aerozagađenja*
 
-<a id="cl14-st6"></a>Član 15.*
+<a id="cl15-st1"></a>Praćenje uticaja prekograničnog aerozagađenja jeste sistem stalnog praćenja i analize ukupnog stanja šumskih ekosistema izazvanog uticajem prekograničnog aerozagađenja, u skladu sa međunarodno prihvaćenom metodologijom.*
 
-<a id="cl14-st7"></a>Praćenje uticaja prekograničnog aerozagađenja jeste sistem stalnog praćenja i analize ukupnog stanja šumskih ekosistema izazvanog uticajem prekograničnog aerozagađenja, u skladu sa međunarodno prihvaćenom metodologijom.*
+<a id="cl15-st2"></a>Poslove iz stava 1. ovog člana vrši Ministarstvo.*
 
-<a id="cl14-st8"></a>Poslove iz stava 1. ovog člana vrši Ministarstvo.*
-
-<a id="cl14-st9"></a>Poslove iz stava 1. ovog člana Ministarstvo može da poveri organizaciji koja je registrovana za obavljanje naučnoistraživačke delatnosti u oblasti šumarstva u odgovarajućem registru, u skladu sa propisima kojima se uređuje naučnoistraživačka delatnost.*
+<a id="cl15-st3"></a>Poslove iz stava 1. ovog člana Ministarstvo može da poveri organizaciji koja je registrovana za obavljanje naučnoistraživačke delatnosti u oblasti šumarstva u odgovarajućem registru, u skladu sa propisima kojima se uređuje naučnoistraživačka delatnost.*
 
 #### Poslovi iz stava 1. ovog člana finansiraju se iz budžeta Republike Srbije.*
 
@@ -351,6 +349,12 @@ o šumama
 
 <a id="cl25-st5"></a>Ako se u toku sprovođenja osnova, odnosno programa, izmene okolnosti ili utvrde bitni nedostaci na kojima su zasnovani, izvršiće se njihova izmena i dopuna u roku od godinu dana od dana utvrđivanja izmenjenih okolnosti, odnosno bitnih nedostataka, na način i po postupku utvrđenom za njihovo donošenje.*
 
+##### Ministar rešenjem nalaže izradu izmena i dopuna osnova iz stava 5. ovog člana.*
+
+###### Član 26 – Izrada plana razvoja, osnove i programa*
+
+<a id="cl26-st1"></a>Plan razvoja može da izrađuje pravno lice koje je stručno i tehnički osposobljeno za obavljanje tih poslova i ispunjava uslove utvrđene ovim zakonom i propisima donetim na osnovu ovog zakona.*
+
 ##### Osnovu i program može da izrađuje pravno lice, odnosno preduzetnik koji ima zaposleno stručno lice koje poseduje odgovarajuću licencu.*
 
 ###### Član 27 – Važenje osnove i programa
@@ -447,11 +451,11 @@ o šumama
 
 <a id="cl37-st1"></a>Planovi gazdovanja šumama čuvaju se trajno, u skladu s propisom kojim se uređuje arhivska građa.
 
-- 3. Nacionalna inventura šuma
+#### 3. Nacionalna inventura šuma
 
-<a id="cl37-st2"></a>Član 38.*
+###### Član 38
 
-<a id="cl37-st3"></a>Nacionalna inventura šuma obavlja se radi utvrđivanja stanja šuma za potrebe strateškog planiranja, drugih državnih organa, drugih privrednih grana, odbrane zemlje, naučnoistraživačke delatnosti, po pravilu svakih deset godina.*
+<a id="cl38-st1"></a>Nacionalna inventura šuma obavlja se radi utvrđivanja stanja šuma za potrebe strateškog planiranja, drugih državnih organa, drugih privrednih grana, odbrane zemlje, naučnoistraživačke delatnosti, po pravilu svakih deset godina.*
 
 ### IV. GAZDOVANJE ŠUMAMA
 
@@ -664,38 +668,36 @@ o šumama
 
 <a id="cl59-st3"></a>Seča šume* može da se izvodi na način i pod uslovima kojima se obezbeđuje zaštita ljudi i šume.
 
-<a id="cl59-st4"></a>Promet posečenog drveta*
+###### Član 60 – Promet posečenog drveta*
 
-<a id="cl59-st5"></a>Član 60.*
+<a id="cl60-st1"></a>Zabranjeno je da se posečeno drvo iz šume i šumsko drveće koje potiče sa površine koja se u smislu ovog zakona ne smatra šumom, stavlja u promet (kupuje, prodaje, poklanja, skladišti i prevozi saobraćajnim sredstvima), dok se ne žigoše šumskim žigom i izda propratnica, odnosno otpremnica, koja prati drvo u prometu.*
 
-<a id="cl59-st6"></a>Zabranjeno je da se posečeno drvo iz šume i šumsko drveće koje potiče sa površine koja se u smislu ovog zakona ne smatra šumom, stavlja u promet (kupuje, prodaje, poklanja, skladišti i prevozi saobraćajnim sredstvima), dok se ne žigoše šumskim žigom i izda propratnica, odnosno otpremnica, koja prati drvo u prometu.*
+<a id="cl60-st2"></a>Žigosanje posečenog drveta i izdavanje propratnice, odnosno otpremnice vrši korisnik šuma, sopstvenik koji šumom gazduje u skladu sa osnovom, odnosno pravno lice iz člana 72. stav 2. ovog zakona.*
 
-<a id="cl59-st7"></a>Žigosanje posečenog drveta i izdavanje propratnice, odnosno otpremnice vrši korisnik šuma, sopstvenik koji šumom gazduje u skladu sa osnovom, odnosno pravno lice iz člana 72. stav 2. ovog zakona.*
+<a id="cl60-st3"></a>Žigosanje posečenog drveta iz šume sopstvenika – fizičkog lica i izdavanje propratnice, vrši pravno lice iz člana 70. stav 1. ovog zakona.*
 
-<a id="cl59-st8"></a>Žigosanje posečenog drveta iz šume sopstvenika – fizičkog lica i izdavanje propratnice, vrši pravno lice iz člana 70. stav 1. ovog zakona.*
+<a id="cl60-st4"></a>Žigosanje posečenog drveta i izdavanje propratnice, odnosno otpremnice za šumsko drveće koje potiče sa površine koja se u smislu ovog zakona ne smatra šumom, vrši pravno lice iz člana 70. stav 1. ovog zakona, uz nadoknadu troškova koje snosi podnosilac zahteva.*
 
-<a id="cl59-st9"></a>Žigosanje posečenog drveta i izdavanje propratnice, odnosno otpremnice za šumsko drveće koje potiče sa površine koja se u smislu ovog zakona ne smatra šumom, vrši pravno lice iz člana 70. stav 1. ovog zakona, uz nadoknadu troškova koje snosi podnosilac zahteva.*
+<a id="cl60-st5"></a>Pravo na žig ima lice zaposleno kod korisnika šuma, sopstvenika šuma koji gazduje šumom u skladu sa osnovom, pravnog lica iz člana 70. stav 1. i člana 72. stav 2. ovog zakona, a koje ima najmanje srednju stručnu spremu (IV stepena obrazovanja) šumarskog smera – šumarski tehničar.*
 
-<a id="cl59-st10"></a>Pravo na žig ima lice zaposleno kod korisnika šuma, sopstvenika šuma koji gazduje šumom u skladu sa osnovom, pravnog lica iz člana 70. stav 1. i člana 72. stav 2. ovog zakona, a koje ima najmanje srednju stručnu spremu (IV stepena obrazovanja) šumarskog smera – šumarski tehničar.*
+<a id="cl60-st6"></a>Žigosanje bespravno posečenog drveta za koje je u odgovarajućem postupku nadležni organ utvrdio da su prestali razlozi zbog kojih je drvo privremeno oduzeto, vrši korisnik, odnosno sopstvenik šume, a bespravno posečeno drvo koje je nadležni organ u propisanom postupku oduzeo, žigoše stručno lice zaposleno kod pravnog lica iz člana 70. stav 1. ovog zakona.*
 
-<a id="cl59-st11"></a>Žigosanje bespravno posečenog drveta za koje je u odgovarajućem postupku nadležni organ utvrdio da su prestali razlozi zbog kojih je drvo privremeno oduzeto, vrši korisnik, odnosno sopstvenik šume, a bespravno posečeno drvo koje je nadležni organ u propisanom postupku oduzeo, žigoše stručno lice zaposleno kod pravnog lica iz člana 70. stav 1. ovog zakona.*
+<a id="cl60-st7"></a>Zabranjeno je vršiti preradu i skladištenje drveta ako drvo nije žigosano šumskim žigom i ako za isto nije izdata otpremnica, odnosno propratnica na način propisan ovim zakonom.*
 
-<a id="cl59-st12"></a>Zabranjeno je vršiti preradu i skladištenje drveta ako drvo nije žigosano šumskim žigom i ako za isto nije izdata otpremnica, odnosno propratnica na način propisan ovim zakonom.*
+<a id="cl60-st8"></a>Ministarstvo dodeljuje broj žiga za žigosanje posečenog drveta korisniku, sopstveniku šuma koji gazduje šumom u skladu sa osnovom, pravnom licu iz člana 70. stav 1. ovog zakona.*
 
-<a id="cl59-st13"></a>Ministarstvo dodeljuje broj žiga za žigosanje posečenog drveta korisniku, sopstveniku šuma koji gazduje šumom u skladu sa osnovom, pravnom licu iz člana 70. stav 1. ovog zakona.*
+<a id="cl60-st9"></a>Lice koje stavlja drvo u promet, osim fizičkog lica koje stavlja u promet drvo za sopstvene potrebe, dužno je da o tome vodi evidenciju na propisan način.*
 
-<a id="cl59-st14"></a>Lice koje stavlja drvo u promet, osim fizičkog lica koje stavlja u promet drvo za sopstvene potrebe, dužno je da o tome vodi evidenciju na propisan način.*
+<a id="cl60-st10"></a>Zabranjena je seča stabala i delova stabala za novogodišnje i druge praznike.*
 
-<a id="cl59-st15"></a>Zabranjena je seča stabala i delova stabala za novogodišnje i druge praznike.*
-
-<a id="cl59-st16"></a>Izuzetno od odredbe stava 10. ovog člana, seča može da se vrši:*
+<a id="cl60-st11"></a>Izuzetno od odredbe stava 10. ovog člana, seča može da se vrši:*
 
 - 1) kada se vrši čišćenje i proreda u podmlađenim šumama predviđena osnovom ili programom;*
 - 2) kada su stabla iz stava 10. ovog člana namenski uzgajana u šumskim rasadnicima, šumskim čistinama ili na zemljištu ispod vodova (elektro i PTT).*
 
-<a id="cl59-st17"></a>Odredbe stava 10. ovog člana ne odnose se na vrhove četinarskih stabala posečenih putem redovnih seča obnavljanja i prorednih seča predviđenih osnovom ili programom.*
+<a id="cl60-st12"></a>Odredbe stava 10. ovog člana ne odnose se na vrhove četinarskih stabala posečenih putem redovnih seča obnavljanja i prorednih seča predviđenih osnovom ili programom.*
 
-<a id="cl59-st18"></a>U slučajevima iz st. 11. i 12. ovog člana, četinarska stabla mogu da se stavljaju u promet ako su na mestu seče žigosana, odnosno obeležena na propisani način i ako je izdata propratnica, odnosno otpremnica.*
+<a id="cl60-st13"></a>U slučajevima iz st. 11. i 12. ovog člana, četinarska stabla mogu da se stavljaju u promet ako su na mestu seče žigosana, odnosno obeležena na propisani način i ako je izdata propratnica, odnosno otpremnica.*
 
 ##### Ministar bliže propisuje način žigosanja, odnosno obeležavanja četinarskih stabala, kao i izgled i sadržinu propratnice, odnosno otpremnice iz stava 13. ovog člana.*
 
@@ -794,13 +796,11 @@ o šumama
 
 <a id="cl70-st4"></a>Zaštitnim pojasevima drveća i šuma koje su nastale pošumljavanjem neobraslih površina posle stupanja na snagu ovog zakona, može da gazduje javno preduzeće ili privredno društvo čiji je osnivač Republika Srbija, autonomna pokrajina, odnosno jedinica lokalne samouprave, a koja ispunjava uslove utvrđene ovim zakonom i posebnim propisima.*
 
-- 3. Gazdovanje šumama sopstvenika
+#### 3. Gazdovanje šumama sopstvenika
 
-<a id="cl70-st5"></a>Poslovi u šumama sopstvenika za koje se donosi program
+###### Član 71 – Poslovi u šumama sopstvenika za koje se donosi program
 
-<a id="cl70-st6"></a>Član 71.*
-
-<a id="cl70-st7"></a>Pravno lice iz člana 70. stav 1. ovog zakona pruža sopstvenicima šuma za koje se donosi program stručnu i savetodavnu podršku i vrši sledeće poslove:*
+<a id="cl71-st1"></a>Pravno lice iz člana 70. stav 1. ovog zakona pruža sopstvenicima šuma za koje se donosi program stručnu i savetodavnu podršku i vrši sledeće poslove:*
 
 - 1) izradu godišnjeg plana gazdovanja šumama;*
 - 2) izradu programa podizanja novih šuma i unapređenja stanja postojećih šuma;*
@@ -813,11 +813,11 @@ o šumama
 - 9) obaveštava nadležni organ o bespravnim radnjama;*
 - 10) vrši i druge stručno-savetodavne poslove.*
 
-<a id="cl70-st8"></a>Poslove iz stava 1. ovog člana može da vrši i udruženje sopstvenika šuma iz člana 73. ovog zakona, ako ima zaposleno stručno lice.*
+<a id="cl71-st2"></a>Poslove iz stava 1. ovog člana može da vrši i udruženje sopstvenika šuma iz člana 73. ovog zakona, ako ima zaposleno stručno lice.*
 
-<a id="cl70-st9"></a>Poslovi iz stava 1. ovog člana obavljaju se kao povereni.*
+<a id="cl71-st3"></a>Poslovi iz stava 1. ovog člana obavljaju se kao povereni.*
 
-<a id="cl70-st10"></a>Poslovi iz stava 1. ovog člana u šumama sopstvenika za koje se donosi program finansiraju se iz sredstava budžeta Republike Srbije, a za teritoriju autonomne pokrajine iz budžeta autonomne pokrajine.*
+<a id="cl71-st4"></a>Poslovi iz stava 1. ovog člana u šumama sopstvenika za koje se donosi program finansiraju se iz sredstava budžeta Republike Srbije, a za teritoriju autonomne pokrajine iz budžeta autonomne pokrajine.*
 
 ###### Član 72 – Poslovi u šumama sopstvenika za koje se donosi osnova
 
@@ -895,11 +895,11 @@ o šumama
 
 <a id="cl79-st1"></a>Korisnik šuma dužan je da obračuna i evidentira sredstva iz člana 77. ovog zakona, kao i da evidentira njihovo korišćenje.
 
-- 2. Sredstva iz budžeta Republike Srbije, autonomne pokrajine i jedinice lokalne samouprave*
+#### 2. Sredstva iz budžeta Republike Srbije, autonomne pokrajine i jedinice lokalne samouprave*
 
-<a id="cl79-st2"></a>Član 80.*
+###### Član 80
 
-<a id="cl79-st3"></a>U budžetu Republike Srbije, odnosno budžetu autonomne pokrajine, obezbeđuju se sredstva za realizaciju mera iz programa razvoja iz člana 19. ovog zakona, i to za:*
+<a id="cl80-st1"></a>U budžetu Republike Srbije, odnosno budžetu autonomne pokrajine, obezbeđuju se sredstva za realizaciju mera iz programa razvoja iz člana 19. ovog zakona, i to za:*
 
 - 1) podizanje stepena šumovitosti pošumljavanjem;*
 - 2) unapređivanje stanja šumskih zasada;*
@@ -912,11 +912,11 @@ o šumama
 - 9) sanaciju površina oštećenih dejstvom prirodne nepogode;*
 - 10) izradu i realizaciju razvojnih planova u šumarstvu.*
 
-<a id="cl79-st4"></a>Sredstva iz stava 1. ovog člana koriste se u skladu sa godišnjim programom raspodele sredstava koji donosi Vlada, odnosno izvršni organ autonomne pokrajine.*
+<a id="cl80-st2"></a>Sredstva iz stava 1. ovog člana koriste se u skladu sa godišnjim programom raspodele sredstava koji donosi Vlada, odnosno izvršni organ autonomne pokrajine.*
 
-<a id="cl79-st5"></a>Sredstva iz stava 1. ovog člana dodeljuju se na osnovu sprovedenog javnog konkursa.*
+<a id="cl80-st3"></a>Sredstva iz stava 1. ovog člana dodeljuju se na osnovu sprovedenog javnog konkursa.*
 
-<a id="cl79-st6"></a>Iz budžeta jedinice lokalne samouprave mogu se finansirati aktivnosti na unapređenju opštekorisnih funkcija šuma od značaja za lokalnu samoupravu (komunalne, sportsko-rekreativne i druge aktivnosti i objekti), u skladu sa programom koji donosi nadležni organ lokalne samouprave.*
+<a id="cl80-st4"></a>Iz budžeta jedinice lokalne samouprave mogu se finansirati aktivnosti na unapređenju opštekorisnih funkcija šuma od značaja za lokalnu samoupravu (komunalne, sportsko-rekreativne i druge aktivnosti i objekti), u skladu sa programom koji donosi nadležni organ lokalne samouprave.*
 
 #### 3. Budžetski fond i Budžetski pokrajinski fond
 
@@ -1109,6 +1109,10 @@ o šumama
 
 <a id="cl99-st2"></a>Šumsko zemljište u državnoj svojini može da se da u zakup do njegovog privođenja nameni utvrđenoj planovima gazdovanja šumama.
 
+###### Član 99a – Šumskom zemljištu iz stava 2. ovog člana koje se daje u zakup ne može se menjati namena za vreme trajanja zakupa.*
+
+<a id="cl99a-st1"></a>Vlada na predlog Ministarstva dodeljuje pravo korišćenja šuma u državnoj svojini.*
+
 ##### Do okončanja postupka iz stava 1. ovog člana, čuvanje i zaštitu šuma vrši pravno lice iz člana 70. ovog zakona, koga odredi Ministarstvo.*
 
 ###### Član 100 – Pravo preče kupovine
@@ -1165,11 +1169,9 @@ o šumama
 
 <a id="cl104-st2"></a>Autonomnoj pokrajini poverava se, kao povereni posao državne uprave, vršenje inspekcijskog nadzora nad primenom odredaba ovog zakona za šumska područja na teritoriji autonomne pokrajine.
 
-<a id="cl104-st3"></a>Uslovi koje mora da ispunjava šumarski inspektor
+###### Član 105 – Uslovi koje mora da ispunjava šumarski inspektor
 
-<a id="cl104-st4"></a>Član 105.*
-
-<a id="cl104-st5"></a>Poslove šumarskog inspektora može da vrši lice koje ima stečeno visoko obrazovanje iz naučne oblasti biotehničke nauke na osnovnim akademskim studijama u obimu od najmanje 240 ESPB bodova, master akademskim studijama, specijalističkim akademskim studijama, specijalističkim strukovnim studijama (dipl. inženjer šumarstva, master inženjer šumarstva, specijalista inženjer šumarstva, specijalista strukovni inženjer šumarstva), odnosno na osnovnim studijama u trajanju od najmanje četiri godine ili specijalističkim studijama na fakultetu i najmanje tri godine radnog iskustva u struci.*
+<a id="cl105-st1"></a>Poslove šumarskog inspektora može da vrši lice koje ima stečeno visoko obrazovanje iz naučne oblasti biotehničke nauke na osnovnim akademskim studijama u obimu od najmanje 240 ESPB bodova, master akademskim studijama, specijalističkim akademskim studijama, specijalističkim strukovnim studijama (dipl. inženjer šumarstva, master inženjer šumarstva, specijalista inženjer šumarstva, specijalista strukovni inženjer šumarstva), odnosno na osnovnim studijama u trajanju od najmanje četiri godine ili specijalističkim studijama na fakultetu i najmanje tri godine radnog iskustva u struci.*
 
 ###### Član 106 – Službena legitimacija i službeno odelo
 
@@ -1182,6 +1184,10 @@ o šumama
 ###### Član 107 – Obaveza lica nad kojima se vrši inspekcijski nadzor
 
 <a id="cl107-st1"></a>Fizičko, odnosno pravno lice dužno je da šumarskom inspektoru omogući vršenje inspekcijskog nadzora, da mu bez odlaganja stavi na uvid i raspolaganje sve dokaze i da da izjavu o činjenicama koje su značajne za utvrđivanje nepravilnosti u primeni propisa.
+
+###### Član 108 – Prava i dužnosti šumarskog inspektora
+
+<a id="cl108-st1"></a>U vršenju poslova šumarske inspekcije šumarski inspektor ima pravo i dužnost da utvrđuje i proverava:*
 
 #### 22) da li se sprovode i druge odredbe propisane ovim zakonom.*
 
@@ -1210,13 +1216,11 @@ o šumama
 
 <a id="cl110-st4"></a>Rešenje ministra iz stava 2. ovog člana je konačno i protiv njega može se pokrenuti upravni spor.
 
-<a id="cl110-st5"></a>XIII. KAZNENE ODREDBE
+### XIII. KAZNENE ODREDBE
 
-<a id="cl110-st6"></a>Privredni prestup
+###### Član 111 – Privredni prestup
 
-<a id="cl110-st7"></a>Član 111.*
-
-<a id="cl110-st8"></a>Novčanom kaznom od 300.000 do 3.000.000 dinara kazniće se za privredni prestup pravno lice ako:*
+<a id="cl111-st1"></a>Novčanom kaznom od 300.000 do 3.000.000 dinara kazniće se za privredni prestup pravno lice ako:*
 
 - 1) vrši ili dozvoli pustošenje i krčenje šuma (član 9. stav 1. tačka 1);*
 - 2) vrši ili dozvoli čistu seču šuma koja nije planirana kao redovan vid obnavljanja šuma (član 9. stav 1. tačka 2);*
@@ -1231,38 +1235,12 @@ o šumama
 - 11) ne vrši sanaciju oštećenih šuma u skladu sa sanacionim planom (član 16. stav 3);*
 - 12) ne donese sanacioni plan u skladu sa odredbama člana 16. stav 6. ovog zakona;*
 - 13) ne izvrši rekultivaciju zemljišta na kojem se nalazi odlagalište jalovine, pepela, šljake i drugih opasnih i štetnih materija pod uslovima i na način propisan odredbom člana 16. stav 8. ovog zakona;*
-- 14) ne donese osnovu, odnosno program u skladu sa članom 25. ovog zakona;*
-- 15) ne izvrši izmene i dopune osnove, odnosno programa (član 25. stav 5);*
-- 16) ne donese osnovu u skladu sa članom 27. stav 2. ovog zakona;*
-- 17) vrši seču šuma posle isticanja roka važenja osnove, odnosno programa (član 27. stav 3);*
-- 18) ne sprovodi mere zaštite šuma u skladu sa odredbama člana 27. stav 4. ovog zakona;*
-- 19) ne sprovodi planove gazdovanja šumama u skladu sa odredbom člana 29. ovog zakona;*
-- 20) ne donese godišnji plan u skladu sa odredbama člana 30. ovog zakona;*
-- 21) ne donese izvođački projekat u skladu sa odredbama člana 31. ovog zakona;*
-- 22) ne vrši poslove čuvanja šuma u skladu sa članom 39. stav 1. ovog zakona;*
-- 23) ne organizuje službu čuvanja šuma u skladu sa članom 39. stav 2. ovog zakona;*
-- 24) ne prati uticaj biotičkih i abiotičkih činilaca na zdravstveno stanje šuma i ne preduzima blagovremeno mere za zaštitu šuma i šumskog zemljišta (član 42. stav 1);*
-- 25) ne izgradi i održava protivpožarnu infrastrukturu u skladu sa odredbama člana 46. stav 10. ovog zakona;*
-- 26) vrši ili dozvoli seču šume suprotno odredbi člana 57. ovog zakona;*
-- 27) vrši seču šume suprotno odredbi člana 59. ovog zakona;*
-- 28) vrši ili dozvoli izgradnju objekata u šumama suprotno članu 63. ovog zakona;*
-- 29) planiranje, gradnju, održavanje i korišćenje tehničke infrastrukture vrši suprotno članu 64. ovog zakona;*
-- 30) ne izdvaja sredstva za reprodukciju šuma, odnosno sredstva za amortizaciju intenzivnih šumskih zasada u skladu sa osnovom (član 77. stav 2. i član 78);*
-- 31) koristi sredstva za obnovu – reprodukciju šuma suprotno odredbi člana 77. stav 3. ovog zakona;*
-- 32) ne vrši obračun i evidenciju sredstava iz člana 77. ovog zakona, odnosno ne vodi evidenciju korišćenja tih sredstava (član 79);*
-- 33) prestala je da važi (vidi član 278. Zakona - 95/2018-267)
-- 34) koristi sredstva budžetskog fonda, odnosno budžetskog pokrajinskog fonda suprotno članu 88. ovog zakona;*
-- 35) vrši otuđivanje šume i šumskog zemljišta u državnoj svojini suprotno odredbi člana 98. stav 1. ovog zakona;*
-- 36) vrši zamenu šume ili šumskog zemljišta u državnoj svojini suprotno odredbi člana 98. stav 2. ovog zakona;*
-- 37) daje u zakup šumu i šumsko zemljište suprotno odredbama člana 99. ovog zakona.*
 
-<a id="cl110-st9"></a>Za privredni prestup iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu novčanom kaznom od 100.000 do 200.000 dinara.*
+#### Za privredni prestup iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu novčanom kaznom od 100.000 do 200.000 dinara.*
 
-<a id="cl110-st10"></a>Prekršaj pravnog lica
+###### Član 112 – Prekršaj pravnog lica
 
-<a id="cl110-st11"></a>Član 112.*
-
-<a id="cl110-st12"></a>Novčanom kaznom od 100.000 do 1.000.000 dinara kazniće se za prekršaj pravno lice ako:*
+<a id="cl112-st1"></a>Novčanom kaznom od 100.000 do 1.000.000 dinara kazniće se za prekršaj pravno lice ako:*
 
 - 1) vrši ili dozvoli pašu, brst stoke, kao i žirenje u šumi (član 9. stav 1. tačka 6);*
 - 2) vrši ili dozvoli sakupljanje ostalih šumskih proizvoda (gljive, plodovi, lekovito bilje, puževi i drugo) iz člana 9. stav 1. tačka 7) ovog zakona;*
@@ -1316,19 +1294,17 @@ o šumama
 - 50) ne postupi po rešenju šumarskog inspektora u skladu sa ovim zakonom;*
 - 51) onemogući šumarskom inspektoru vršenje radnji iz člana 107. ovog zakona.*
 
-<a id="cl110-st13"></a>Za prekršaj iz stava 1. ovog člana kazniće se novčanom kaznom od 25.000 do 50.000 dinara i odgovorno lice u pravnom licu.*
+<a id="cl112-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se novčanom kaznom od 25.000 do 50.000 dinara i odgovorno lice u pravnom licu.*
 
-<a id="cl110-st14"></a>Za prekršaj iz stava 1. tač. 2), 3), 30), 31), 32), 33), 34), 35) i 37) ovog člana pored novčane kazne izriče se i zaštitna mera oduzimanja proizvoda koji su pribavljeni izvršenjem prekršaja.*
+<a id="cl112-st3"></a>Za prekršaj iz stava 1. tač. 2), 3), 30), 31), 32), 33), 34), 35) i 37) ovog člana pored novčane kazne izriče se i zaštitna mera oduzimanja proizvoda koji su pribavljeni izvršenjem prekršaja.*
 
-<a id="cl110-st15"></a>Oduzeti proizvodi iz stava 3. ovog člana daju se na raspolaganje pravnom licu iz člana 70. stav 1. radi prodaje javnom licitacijom u skladu sa zakonom kojim se uređuje poreski postupak i poreska administracija.*
+<a id="cl112-st4"></a>Oduzeti proizvodi iz stava 3. ovog člana daju se na raspolaganje pravnom licu iz člana 70. stav 1. radi prodaje javnom licitacijom u skladu sa zakonom kojim se uređuje poreski postupak i poreska administracija.*
 
-<a id="cl110-st16"></a>Sredstva ostvarena od prodaje proizvoda iz stava 4. ovog člana prihod su budžeta Republike Srbije, umanjena za troškove manipulacije i skladištenja.*
+#### Sredstva ostvarena od prodaje proizvoda iz stava 4. ovog člana prihod su budžeta Republike Srbije, umanjena za troškove manipulacije i skladištenja.*
 
-<a id="cl110-st17"></a>Prekršaj preduzetnika*
+###### Član 112a – Prekršaj preduzetnika*
 
-<a id="cl110-st18"></a>Član 112a*
-
-<a id="cl110-st19"></a>Novčanom kaznom od 100.000 do 500.000 dinara kazniće se za prekršaj preduzetnik ako:*
+<a id="cl112a-st1"></a>Novčanom kaznom od 100.000 do 500.000 dinara kazniće se za prekršaj preduzetnik ako:*
 
 - 1) vrši seču stabala suprotno odredbi člana 57. ovog zakona;*
 - 2) vrši ili dozvoli promet, kupovinu, prodaju, poklanjanje, skladištenje i prevoz saobraćajnim sredstvima drveta posečenog u šumi i drveta iz člana 5. stav 3. ovog zakona, koje nije žigosano jasno vidljivim šumskim žigom i za koje nije izdata otpremnica, odnosno propratnica koja prati drvo u prometu (član 60. stav 1);*
@@ -1341,21 +1317,19 @@ o šumama
 - 9) vrši seču četinarskih stabala za novogodišnje i druge praznike suprotno odredbama člana 60. st. 10. i 11. ovog zakona;*
 - 10) vrši promet četinarskih stabala za novogodišnje i druge praznike suprotno odredbama člana 60. stav 13. ovog zakona.*
 
-<a id="cl110-st20"></a>Za prekršaj iz stava 1. tač. 1), 2), 3), 6), 9) i 10) ovog člana, pored novčane kazne izriče se i zaštitna mera oduzimanja proizvoda koji su pribavljeni izvršenjem prekršaja.*
+<a id="cl112a-st2"></a>Za prekršaj iz stava 1. tač. 1), 2), 3), 6), 9) i 10) ovog člana, pored novčane kazne izriče se i zaštitna mera oduzimanja proizvoda koji su pribavljeni izvršenjem prekršaja.*
 
-<a id="cl110-st21"></a>Oduzeti proizvodi iz stava 2. ovog člana daju se na raspolaganje pravnom licu iz člana 70. stav 1. ovog zakona radi prodaje javnom licitacijom u skladu sa zakonom kojim se uređuje poreski postupak i poreska administracija.*
+<a id="cl112a-st3"></a>Oduzeti proizvodi iz stava 2. ovog člana daju se na raspolaganje pravnom licu iz člana 70. stav 1. ovog zakona radi prodaje javnom licitacijom u skladu sa zakonom kojim se uređuje poreski postupak i poreska administracija.*
 
-<a id="cl110-st22"></a>Sredstva ostvarena od prodaje proizvoda iz stava 3. ovog člana prihod su budžeta Republike Srbije, umanjena za troškove manipulacije i skladištenja.*
+#### Sredstva ostvarena od prodaje proizvoda iz stava 3. ovog člana prihod su budžeta Republike Srbije, umanjena za troškove manipulacije i skladištenja.*
 
-<a id="cl110-st23"></a>Prekršaj fizičkog lica
+###### Član 113 – Prekršaj fizičkog lica
 
-<a id="cl110-st24"></a>Član 113.*
+<a id="cl113-st1"></a>Novčanom kaznom od 10.000 do 100.000 dinara kazniće se za prekršaj fizičko lice ako onemogući izvršenje radnji iz čl. 41. i 107. i dozvoli ili izvrši radnje iz člana 111. stav 1. tač. 2), 3), 4), 5), 6), 9), 10), 11), 22), 26), 27), 28) i 33) i člana 112. stav 1. tač. 1), 2), 3), 4), 5), 6), 13),14), 15), 16) 17) 18), 19),20), 21), 22), 30), 32), 33), 34), 35), 36), 37), 38), 45), 46) i 50) ovog zakona.*
 
-<a id="cl110-st25"></a>Novčanom kaznom od 10.000 do 100.000 dinara kazniće se za prekršaj fizičko lice ako onemogući izvršenje radnji iz čl. 41. i 107. i dozvoli ili izvrši radnje iz člana 111. stav 1. tač. 2), 3), 4), 5), 6), 9), 10), 11), 22), 26), 27), 28) i 33) i člana 112. stav 1. tač. 1), 2), 3), 4), 5), 6), 13),14), 15), 16) 17) 18), 19),20), 21), 22), 30), 32), 33), 34), 35), 36), 37), 38), 45), 46) i 50) ovog zakona.*
+<a id="cl113-st2"></a>Za prekršaj iz člana 111. stav 1. tač. 2), 3),4), 5), 6), 9), 26) i 27) i člana 112. stav 1. tač. 2), 3), 30), 32) i 35) ovog zakona, pored novčane kazne, izriče se i zaštitna mera oduzimanja proizvoda koji su pribavljeni izvršenjem prekršaja.*
 
-<a id="cl110-st26"></a>Za prekršaj iz člana 111. stav 1. tač. 2), 3),4), 5), 6), 9), 26) i 27) i člana 112. stav 1. tač. 2), 3), 30), 32) i 35) ovog zakona, pored novčane kazne, izriče se i zaštitna mera oduzimanja proizvoda koji su pribavljeni izvršenjem prekršaja.*
-
-<a id="cl110-st27"></a>Oduzeti proizvodi iz stava 2. ovog člana daju se na raspolaganje pravnom licu iz člana 70. stav 1. ovog zakona radi prodaje javnom licitacijom u skladu sa zakonom kojim se uređuje poreski postupak i poreska administracija.*
+<a id="cl113-st3"></a>Oduzeti proizvodi iz stava 2. ovog člana daju se na raspolaganje pravnom licu iz člana 70. stav 1. ovog zakona radi prodaje javnom licitacijom u skladu sa zakonom kojim se uređuje poreski postupak i poreska administracija.*
 
 ### XIV. PRELAZNE I ZAVRŠNE ODREDBE
 

@@ -94,11 +94,11 @@ Zakon o privrednim društvima („Službeni glasnik RS“, broj 125/2004) presta
 
 <a id="cl398-st3"></a>(3) Na nadzorni odbor društvenog preduzeća shodno se primenjuju odredbe ovog zakona o nadzornom odboru akcionarskog društva.
 
-<a id="cl398-st4"></a>Član 398a.*
+###### Član 398a
 
-<a id="cl398-st5"></a>(1) Preduzeće koje posluje većinskim društvenim kapitalom ne može, bez prethodne saglasnosti agencije republike članice nadležne za poslove privatizacije donositi odluke o: smanjenju ili povećanju kapitala; reorganizaciji ili restrukturiranju; investicionom ulaganju; prodaji dela imovine; opterećivanju imovine; zalaganjem stvari ili uspostavljanjem hipoteke; dugoročnom zakupu; poravnanju sa poveriocima; uzimanju ili odobravanju kredita ili izdavanju garancija, van toka redovnog poslovanja.
+<a id="cl398a-st1"></a>(1) Preduzeće koje posluje većinskim društvenim kapitalom ne može, bez prethodne saglasnosti agencije republike članice nadležne za poslove privatizacije donositi odluke o: smanjenju ili povećanju kapitala; reorganizaciji ili restrukturiranju; investicionom ulaganju; prodaji dela imovine; opterećivanju imovine; zalaganjem stvari ili uspostavljanjem hipoteke; dugoročnom zakupu; poravnanju sa poveriocima; uzimanju ili odobravanju kredita ili izdavanju garancija, van toka redovnog poslovanja.
 
-<a id="cl398-st6"></a>(2) Odluke donete suprotno odredbi stava 1. ovog člana poništiće agencija republike članice nadležna za poslove privatizacije.
+<a id="cl398a-st2"></a>(2) Odluke donete suprotno odredbi stava 1. ovog člana poništiće agencija republike članice nadležna za poslove privatizacije.
 
 #### 3. Sadržina statuta
 
@@ -123,56 +123,44 @@ Zakon o privrednim društvima („Službeni glasnik RS“, broj 125/2004) presta
 
 <a id="cl400-st1"></a>IIIa. POSEBNE ODREDBE O UPRAVLJANJU PREDUZEĆEM U POSTUPKU PRIVATIZACIJE*
 
-<a id="cl400-st2"></a>*Službeni list SRJ, broj 36/2002
+###### Član 400a – *Službeni list SRJ, broj 36/2002
 
-<a id="cl400-st3"></a>Član 400a.*
+<a id="cl400a-st1"></a>(1) U preduzeću koje posluje društvenim ili državnim kapitalom vlada republike članice imenuje predstavnike društvenog ili državnog kapitala u skupštini i upravnom odboru od lica iz preduzeća ili izvan preduzeća, kad organ nadležan za sprovođenje postupka privatizacije utvrdi da je organ preduzeća doneo odluku kojom se sprečava ili otežava sprovođenje postupka privatizacije, kao i kad ovaj organ propusti da donese odluku, zaključi ugovor ili preduzme druge mere u postupku privatizacije .
 
-<a id="cl400-st4"></a>(1) U preduzeću koje posluje društvenim ili državnim kapitalom vlada republike članice imenuje predstavnike društvenog ili državnog kapitala u skupštini i upravnom odboru od lica iz preduzeća ili izvan preduzeća, kad organ nadležan za sprovođenje postupka privatizacije utvrdi da je organ preduzeća doneo odluku kojom se sprečava ili otežava sprovođenje postupka privatizacije, kao i kad ovaj organ propusti da donese odluku, zaključi ugovor ili preduzme druge mere u postupku privatizacije .
+<a id="cl400a-st2"></a>(2) Odluka kojom se sprečava ili otežava postupak privatizacije ništava je.
 
-<a id="cl400-st5"></a>(2) Odluka kojom se sprečava ili otežava postupak privatizacije ništava je.
+<a id="cl400a-st3"></a>(3) U preduzeću koje posluje društvenim kapitalom, društveni kapital iskazuje se u akcijama ili udelima određene nominalne vrednosti koji nemaju status sopstvenih akcija, odnosno udela, u smislu ovog zakona.
 
-<a id="cl400-st6"></a>(3) U preduzeću koje posluje društvenim kapitalom, društveni kapital iskazuje se u akcijama ili udelima određene nominalne vrednosti koji nemaju status sopstvenih akcija, odnosno udela, u smislu ovog zakona.
+###### Član 400b – *Službeni list SRJ, broj 36/2002
 
-<a id="cl400-st7"></a>*Službeni list SRJ, broj 36/2002
+<a id="cl400b-st1"></a>(1) Kupac društvenog, odnosno državnog kapitala ili imovine stiče pravo svojine nad tim kapitalom ili imovinom isplatom prodajne cene. Isplatom prodajne cene smatra se i uplata prodajne cene na devizni račun sa posebnom namenom. Izuzetno, kada se prodajna cena plaća u ratama, kupac stiče pravo svojine nad kapitalom uplatom u visini od 45% od prodajne cene.
 
-<a id="cl400-st8"></a>Član 400b.*
+<a id="cl400b-st2"></a>(2) Kupcu kapitala ili imovine iz stava 1. ovog člana izdaje se potvrda o akcijama ili udelima, u skladu sa saveznim zakonom, koja se može zameniti za akcije ili udele.
 
-<a id="cl400-st9"></a>(1) Kupac društvenog, odnosno državnog kapitala ili imovine stiče pravo svojine nad tim kapitalom ili imovinom isplatom prodajne cene. Isplatom prodajne cene smatra se i uplata prodajne cene na devizni račun sa posebnom namenom. Izuzetno, kada se prodajna cena plaća u ratama, kupac stiče pravo svojine nad kapitalom uplatom u visini od 45% od prodajne cene.
+<a id="cl400b-st3"></a>(3) Odredba stava 1. ovog člana ne odnosi se na ugovore o kupovini akcija ili udela društvenog, odnosno državnog kapitala zaključene do dana stupanja na snagu ovog zakona.
 
-<a id="cl400-st10"></a>(2) Kupcu kapitala ili imovine iz stava 1. ovog člana izdaje se potvrda o akcijama ili udelima, u skladu sa saveznim zakonom, koja se može zameniti za akcije ili udele.
+###### Član 400v – *Službeni list SRJ, broj 36/2002
 
-<a id="cl400-st11"></a>(3) Odredba stava 1. ovog člana ne odnosi se na ugovore o kupovini akcija ili udela društvenog, odnosno državnog kapitala zaključene do dana stupanja na snagu ovog zakona.
+<a id="cl400v-st1"></a>(1) Zavisno preduzeće može, radi sprovođenja postupka privatizacije, da donese odluku o istupanju iz holdinga, odnosno matičnog preduzeća u slučajevima organizovanja prenosom kapitala bez naknade, podele imovine, sticanja kapitala u drugom preduzeću, investiranja kapitala u nova preduzeća, kao i u drugim slučajevima.*
 
-<a id="cl400-st12"></a>*Službeni list SRJ, broj 36/2002
+<a id="cl400v-st2"></a>(2) Pravo na istupanje iz holdinga, odnosno matičnog preduzeća ne može se statutom isključiti, odnosno ograničiti.*
 
-<a id="cl400-st13"></a>Član 400v.*
+<a id="cl400v-st3"></a>(3) U slučaju iz stava 1. ovog člana holding, odnosno matično preduzeće obavezno je da, bez naknade, prenese na zavisno društvo akcije ili udele koje poseduje u njemu, odnosno akcije ili udele koje poseduje po osnovu dela društvenog, odnosno državnog kapitala.*
 
-<a id="cl400-st14"></a>(1) Zavisno preduzeće može, radi sprovođenja postupka privatizacije, da donese odluku o istupanju iz holdinga, odnosno matičnog preduzeća u slučajevima organizovanja prenosom kapitala bez naknade, podele imovine, sticanja kapitala u drugom preduzeću, investiranja kapitala u nova preduzeća, kao i u drugim slučajevima.*
+<a id="cl400v-st4"></a>(4) Zavisno preduzeće koje istupi iz holdinga, odnosno matičnog preduzeća odgovara neograničeno solidarno sa holdingom, odnosno matičnim preduzećem za obaveze zavisnog preduzeća nastale do dana istupanja.*
 
-<a id="cl400-st15"></a>(2) Pravo na istupanje iz holdinga, odnosno matičnog preduzeća ne može se statutom isključiti, odnosno ograničiti.*
+<a id="cl400v-st5"></a>*Službeni list SRJ, broj 36/2002
 
-<a id="cl400-st16"></a>(3) U slučaju iz stava 1. ovog člana holding, odnosno matično preduzeće obavezno je da, bez naknade, prenese na zavisno društvo akcije ili udele koje poseduje u njemu, odnosno akcije ili udele koje poseduje po osnovu dela društvenog, odnosno državnog kapitala.*
+<a id="cl400v-st6"></a>Čl. 401. do 421.
 
-<a id="cl400-st17"></a>(4) Zavisno preduzeće koje istupi iz holdinga, odnosno matičnog preduzeća odgovara neograničeno solidarno sa holdingom, odnosno matičnim preduzećem za obaveze zavisnog preduzeća nastale do dana istupanja.*
+#### 1. Opšta pravila
 
-<a id="cl400-st18"></a>*Službeni list SRJ, broj 36/2002
+###### Član 421a
 
-<a id="cl400-st19"></a>Čl. 401. do 421.
+<a id="cl421a-st1"></a>(1) Odluke o statusnim promenama i promenama oblika preduzeća koje posluje većinskim društvenim kapitalom ne mogu se donositi bez prethodne saglasnosti vlade republike članice.*
 
-<a id="cl400-st20"></a>Prestali su da važe (vidi član 456. Zakona - 125/2004-79)
+<a id="cl421a-st2"></a>(2) Odluke donete suprotno odredbe člana 1. ovog člana ništave su.*
 
-<a id="cl400-st21"></a>Deo Četvrti
+<a id="cl421a-st3"></a>*Službeni list SRJ, broj 36/2002
 
-<a id="cl400-st22"></a>STATUSNE PROMENE I PROMENE OBLIKA PREDUZEĆA
-
-- 1. Opšta pravila
-
-<a id="cl400-st23"></a>Član 421a.*
-
-<a id="cl400-st24"></a>(1) Odluke o statusnim promenama i promenama oblika preduzeća koje posluje većinskim društvenim kapitalom ne mogu se donositi bez prethodne saglasnosti vlade republike članice.*
-
-<a id="cl400-st25"></a>(2) Odluke donete suprotno odredbe člana 1. ovog člana ništave su.*
-
-<a id="cl400-st26"></a>*Službeni list SRJ, broj 36/2002
-
-<a id="cl400-st27"></a>Čl. 422. do 450.
+<a id="cl421a-st4"></a>Čl. 422. do 450.

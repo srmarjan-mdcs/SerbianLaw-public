@@ -218,9 +218,9 @@ o profesionalnoj rehabilitaciji i zapošljavanju osoba sa invaliditetom
 
 <a id="cl25-st1"></a>Novoosnovani poslodavac nema obavezu zapošljavanja iz člana 24. ovog zakona, u trajanju od 24 meseca od dana osnivanja.
 
-<a id="cl25-st2"></a>Član 26.*
+###### Član 26
 
-<a id="cl25-st3"></a>Poslodavac koji ne zaposli osobe sa invaliditetom u skladu sa članom 24. ovog zakona dužan je da uplati iznos od 50% prosečne zarade po zaposlenom u Republici Srbiji prema poslednjem objavljenom podatku republičkog organa nadležnog za poslove statistike za svaku osobu sa invaliditetom koju nije zaposlio.*
+<a id="cl26-st1"></a>Poslodavac koji ne zaposli osobe sa invaliditetom u skladu sa članom 24. ovog zakona dužan je da uplati iznos od 50% prosečne zarade po zaposlenom u Republici Srbiji prema poslednjem objavljenom podatku republičkog organa nadležnog za poslove statistike za svaku osobu sa invaliditetom koju nije zaposlio.*
 
 ###### Član 27 – Uplatom sredstava iz stava 1. ovog člana, poslodavac ispunjava obavezu zapošljavanja.*
 
@@ -321,9 +321,9 @@ o profesionalnoj rehabilitaciji i zapošljavanju osoba sa invaliditetom
 - 2) za učenike srednjih škola koji stiču obrazovanje po programima za učenike sa smetnjama u razvoju;
 - 3) za osobe sa invaliditetom koje su uključene u mere i aktivnosti profesionalne rehabilitacije.
 
-<a id="cl39-st2"></a>Član 40.*
+###### Član 40
 
-<a id="cl39-st3"></a>Preduzeće za profesionalnu rehabilitaciju i zapošljavanje osoba sa invaliditetom ima pravo na mesečnu subvenciju zarade za svaku zaposlenu osobu sa invaliditetom u visini do 75% ukupnih troškova zarade sa pripadajućim doprinosima za obavezno socijalno osiguranje, ali ne više od 50% prosečne zarade po zaposlenom u Republici Srbiji prema poslednjem objavljenom podatku republičkog organa nadležnog za poslove statistike, u skladu sa propisima o državnoj pomoći za zapošljavanje osoba sa invaliditetom i drugim propisima o državnoj pomoći koji su potrebni za primenu propisa o državnoj pomoći za zapošljavanje osoba sa invaliditetom.*
+<a id="cl40-st1"></a>Preduzeće za profesionalnu rehabilitaciju i zapošljavanje osoba sa invaliditetom ima pravo na mesečnu subvenciju zarade za svaku zaposlenu osobu sa invaliditetom u visini do 75% ukupnih troškova zarade sa pripadajućim doprinosima za obavezno socijalno osiguranje, ali ne više od 50% prosečne zarade po zaposlenom u Republici Srbiji prema poslednjem objavljenom podatku republičkog organa nadležnog za poslove statistike, u skladu sa propisima o državnoj pomoći za zapošljavanje osoba sa invaliditetom i drugim propisima o državnoj pomoći koji su potrebni za primenu propisa o državnoj pomoći za zapošljavanje osoba sa invaliditetom.*
 
 ###### Član 41
 

@@ -16,9 +16,9 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 
 <a id="cl1-st1"></a>Ovim zakonom uređuju se republičke administrativne takse (u daljem tekstu: taksa).
 
-<a id="cl1-st2"></a>Član 1a*
+###### Član 1a
 
-<a id="cl1-st3"></a>Pojedini izrazi upotrebljeni u ovom zakonu, u smislu ovog zakona imaju sledeće značenje:*
+<a id="cl1a-st1"></a>Pojedini izrazi upotrebljeni u ovom zakonu, u smislu ovog zakona imaju sledeće značenje:*
 
 - 1) „zahtev“ jeste predlog, prijava, molba i drugi podnesak, uključujući i podneske podnete na obrascu, odnosno saopštenje koje se upućuje organu, kao i usmeno obraćanje organu, kojim se pokreće postupak kod organa;*
 - 2) „DKP“ jeste diplomatsko-konzularno predstavništvo Republike Srbije u inostranstvu;*
@@ -41,23 +41,21 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 
 <a id="cl3-st2"></a>Ako za propisanu taksu postoji više obveznika, njihova obaveza je solidarna.
 
-<a id="cl3-st3"></a>**Službeni glasnik RS, broj 113/2017
+###### Član 4 – **Službeni glasnik RS, broj 113/2017
 
-<a id="cl3-st4"></a>Član 4.*
+<a id="cl4-st1"></a>Obveznik koji kod DKP podnese zahtev nadležnom organu u Republici Srbiji za pokretanje postupka za izdavanje spisa, odnosno za izvršenje radnje, za koje je u Odeljku A Tarife propisana taksa, taksu za spise i radnje organa u Republici Srbiji, u propisanom iznosu preračunatom u devize, uplaćuje u devizama, odnosno efektivnom stranom novcu koji se kupuje i prodaje na deviznom tržištu u skladu sa propisom Narodne banke Srbije (u daljem tekstu: devize), na devizni račun DKP u zemlji u kojoj je zahtev podnet.**
 
-<a id="cl3-st5"></a>Obveznik koji kod DKP podnese zahtev nadležnom organu u Republici Srbiji za pokretanje postupka za izdavanje spisa, odnosno za izvršenje radnje, za koje je u Odeljku A Tarife propisana taksa, taksu za spise i radnje organa u Republici Srbiji, u propisanom iznosu preračunatom u devize, uplaćuje u devizama, odnosno efektivnom stranom novcu koji se kupuje i prodaje na deviznom tržištu u skladu sa propisom Narodne banke Srbije (u daljem tekstu: devize), na devizni račun DKP u zemlji u kojoj je zahtev podnet.**
+<a id="cl4-st2"></a>Vlada **, na predlog ministarstva nadležnog za poslove finansija, jednom godišnje* odlukom utvrđuje i** objavljuje vrste deviza u kojima se taksa plaća i visinu zvaničnog srednjeg kursa dinara na dan 30. aprila tekuće godine, koji služi za preračunavanje propisanih dinarskih iznosa taksi u devize u smislu stava 1. ovog člana.*
 
-<a id="cl3-st6"></a>Vlada **, na predlog ministarstva nadležnog za poslove finansija, jednom godišnje* odlukom utvrđuje i** objavljuje vrste deviza u kojima se taksa plaća i visinu zvaničnog srednjeg kursa dinara na dan 30. aprila tekuće godine, koji služi za preračunavanje propisanih dinarskih iznosa taksi u devize u smislu stava 1. ovog člana.*
+<a id="cl4-st3"></a>Preračunavanje propisanih dinarskih iznosa taksi u devize vrši se na osnovu objavljenih podataka iz stava 2. ovog člana koji važe u vreme podnošenja zahteva ili podneska, pri čemu se zaokruživanje vrši tako što se iznos u devizama do 0,50 ne uzima u obzir, a iznos u devizama preko 0,50 zaokružuje na 1,00.*
 
-<a id="cl3-st7"></a>Preračunavanje propisanih dinarskih iznosa taksi u devize vrši se na osnovu objavljenih podataka iz stava 2. ovog člana koji važe u vreme podnošenja zahteva ili podneska, pri čemu se zaokruživanje vrši tako što se iznos u devizama do 0,50 ne uzima u obzir, a iznos u devizama preko 0,50 zaokružuje na 1,00.*
+<a id="cl4-st4"></a>Odluka iz stava 2. ovog člana primenjivaće se od prvog dana narednog meseca od dana objavljivanja u „Službenom glasniku Republike Srbije”.**
 
-<a id="cl3-st8"></a>Odluka iz stava 2. ovog člana primenjivaće se od prvog dana narednog meseca od dana objavljivanja u „Službenom glasniku Republike Srbije”.**
+<a id="cl4-st5"></a>Na zahtev obveznika, DKP daje obaveštenje o preračunatom iznosu takse i računu na koji se taksa plaća, a primljeni* zahtev, sa dokazom o uplati propisanog iznosa takse, u smislu stava 1.** ovog člana, dostavlja nadležnom organu u Republici, koji po sprovedenom postupku, odnosno izvršenoj radnji doneto rešenje ili drugu ispravu dostavlja DKP radi uručenja stranci.*
 
-<a id="cl3-st9"></a>Na zahtev obveznika, DKP daje obaveštenje o preračunatom iznosu takse i računu na koji se taksa plaća, a primljeni* zahtev, sa dokazom o uplati propisanog iznosa takse, u smislu stava 1.** ovog člana, dostavlja nadležnom organu u Republici, koji po sprovedenom postupku, odnosno izvršenoj radnji doneto rešenje ili drugu ispravu dostavlja DKP radi uručenja stranci.*
+<a id="cl4-st6"></a>Po zahtevima ** obveznika iz stava 1. ovog člana uz koje nije priložen dokaz o uplati ** propisane takse, nadležni organ u Republici* Srbiji** neće postupati dok taj dokaz ne primi.*
 
-<a id="cl3-st10"></a>Po zahtevima ** obveznika iz stava 1. ovog člana uz koje nije priložen dokaz o uplati ** propisane takse, nadležni organ u Republici* Srbiji** neće postupati dok taj dokaz ne primi.*
-
-<a id="cl3-st11"></a>Izuzetno, taksa iz stava 1. ovog člana može se uplatiti u gotovom novcu samo u sledećim slučajevima:***
+<a id="cl4-st7"></a>Izuzetno, taksa iz stava 1. ovog člana može se uplatiti u gotovom novcu samo u sledećim slučajevima:***
 
 - 1) kada se zahtev podnosi na dan u kome banke ne rade, odnosno u vreme u koje nijedna banka u tom mestu ne radi;***
 - 2) kada zbog svoje poslovne politike banke, koje imaju istovetno sedište kao i DKP, ne mogu da izvrše transfer sredstava podnosioca zahteva sa računa druge finansijske institucije na devizni račun DKP;***
@@ -65,19 +63,13 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 - 4) kada državljani Republike Srbije u inostranstvu borave privremeno (turistički, sezonski rad, razmena studenata i sl.), odnosno imaju status nerezidenta, pa im propis odnosne države, zbog neposedovanja odgovarajućih ličnih dokumenata države u kojoj borave, ne dozvoljava otvaranje računa kod finansijskih institucija;***
 - 5) kada postoje drugi razlozi koji u pojedinim zemljama onemogućavaju uplatu takse na devizni račun DKP, a zahtevano izdavanje spisa ili izvršenje radnje opravdano je sa stanovišta zaštite interesa državljana Republike Srbije.***
 
-<a id="cl3-st12"></a>U slučajevima iz stava 7. ovog člana DKP je dužan da uplatiocu takse izda potvrdu o uplati i da za primljeni novac uplati na svoj devizni račun u roku od 48 sati od dana uplate.
+<a id="cl4-st8"></a>U slučajevima iz stava 7. ovog člana DKP je dužan da uplatiocu takse izda potvrdu o uplati i da za primljeni novac uplati na svoj devizni račun u roku od 48 sati od dana uplate.
 
-<a id="cl3-st13"></a>DKP je dužan da drugi primerak (kopiju) potvrde iz stava ** 8***. ovog člana mehanički spoji sa zahtevom.**
+#### **Službeni glasnik RS, broj 5/2009
 
-<a id="cl3-st14"></a>DKP je dužan da o naplaćenoj taksi u gotovom novcu i o izdatim potvrdama iz stava ** 8***. ovog člana vodi evidenciju.**
+###### Član 4a – ***Službeni glasnik RS, broj 50/2011
 
-<a id="cl3-st15"></a>**Službeni glasnik RS, broj 5/2009
-
-<a id="cl3-st16"></a>***Službeni glasnik RS, broj 50/2011
-
-<a id="cl3-st17"></a>Član 4a*
-
-<a id="cl3-st18"></a>Obveznik koji kod DKP podnese zahtev za pokretanje postupka za izdavanje spisa, odnosno za izvršenje radnje, za koje se, po odredbama ovog zakona, plaća konzularna taksa, taksu za spise i radnje uplaćuje u propisanom iznosu, na devizni račun DKP u zemlji u kojoj je zahtev podnet, osim u slučaju iz člana 16. stav 2. ovog zakona.*
+<a id="cl4a-st1"></a>Obveznik koji kod DKP podnese zahtev za pokretanje postupka za izdavanje spisa, odnosno za izvršenje radnje, za koje se, po odredbama ovog zakona, plaća konzularna taksa, taksu za spise i radnje uplaćuje u propisanom iznosu, na devizni račun DKP u zemlji u kojoj je zahtev podnet, osim u slučaju iz člana 16. stav 2. ovog zakona.*
 
 ### III. NASTANAK TAKSENE OBAVEZE
 

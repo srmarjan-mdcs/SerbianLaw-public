@@ -85,28 +85,17 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl4-st10"></a>Podaci iz stava 3. ovog člana ne mogu se precrtavati ili ispravljati.
 
-<a id="cl4-st11"></a>*Službeni list SRJ, broj 74/1999
+#### *Službeni list SRJ, broj 74/1999
 
-<a id="cl4-st12"></a>**Službeni glasnik RS, broj 18/2010
+###### Član 4a – **Službeni glasnik RS, broj 18/2010
 
-<a id="cl4-st13"></a>Član 4a*
+<a id="cl4a-st1"></a>Pri obavljanju međunarodnog javnog prevoza stvari na osnovu CEMT dozvole, u toj dozvoli moraju biti neizbrisivo upisani sledeći podaci:*
 
-<a id="cl4-st14"></a>Pri obavljanju međunarodnog javnog prevoza stvari na osnovu CEMT dozvole, u toj dozvoli moraju biti neizbrisivo upisani sledeći podaci:*
+#### 2) uz dozvolu nije priložen uredno popunjen dnevnik putovanja ili*
 
-- 1) naziv i adresa prevoznika koji dozvolu koristi;*
-- 2) potpis ovlašćenog lica i pečat organa koji je dozvolu izdao;*
-- 3) datum početka i prestanka važenja dozvole;*
-- 4) datum izdavanja dozvole.*
+###### Član 4b – 3) uz dozvolu nema odgovarajuću važeću potvrdu za vozilo.*
 
-<a id="cl4-st15"></a>Smatra se da strani prevoznik koji obavlja međunarodni javni prevoz stvari nema CEMT dozvolu ako:*
-
-- 1) u dozvoli nije neizbrisivo upisan neki od podataka iz stava 1. ovog člana ili*
-- 2) uz dozvolu nije priložen uredno popunjen dnevnik putovanja ili*
-- 3) uz dozvolu nema odgovarajuću važeću potvrdu za vozilo.*
-
-<a id="cl4-st16"></a>Član 4b*
-
-<a id="cl4-st17"></a>Pri obavljanju međunarodnog javnog prevoza stvari na osnovu CEMT dozvole između mesta utovara i mesta istovara u toku celokupnog prevoznog puta natovarenog ili praznog vozila, u vozilu stranog prevoznika mora se nalaziti:*
+<a id="cl4b-st1"></a>Pri obavljanju međunarodnog javnog prevoza stvari na osnovu CEMT dozvole između mesta utovara i mesta istovara u toku celokupnog prevoznog puta natovarenog ili praznog vozila, u vozilu stranog prevoznika mora se nalaziti:*
 
 - 1) CEMT dozvola izdata na ime prevoznika, važeća u zemlji utovara i istovara stvari;*
 - 2) dnevnik putovanja izdat na ime prevoznika i popunjen na propisan način;*
@@ -114,55 +103,55 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 4) ugovor o radu vozača, odnosno overena fotokopija ugovora o radu, sa prevodom na engleski, francuski, ruski ili nemački jezik;*
 - 5) međunarodni tovarni list (CMR) popunjen i overen pečatom prevoznika.*
 
-<a id="cl4-st18"></a>U vozilu uzetom u zakup ili lizing, kojim strani prevoznik obavlja međunarodni javni prevoz stvari na osnovu CEMT dozvole, mora se nalaziti ugovor o zakupu vozila ili o lizingu, odnosno overena fotokopija ugovora o zakupu vozila ili o lizingu, sa prevodom na engleski, francuski, ruski ili nemački jezik.*
+<a id="cl4b-st2"></a>U vozilu uzetom u zakup ili lizing, kojim strani prevoznik obavlja međunarodni javni prevoz stvari na osnovu CEMT dozvole, mora se nalaziti ugovor o zakupu vozila ili o lizingu, odnosno overena fotokopija ugovora o zakupu vozila ili o lizingu, sa prevodom na engleski, francuski, ruski ili nemački jezik.*
 
-<a id="cl4-st19"></a>Član 4v*
+###### Član 4v
 
-<a id="cl4-st20"></a>CEMT dozvolu i dnevnik putovanja za obavljanje međunarodnog javnog prevoza stvari izdaje nadležni organ zemlje članice CEMT prevoznicima registrovanim u zemlji članici u skladu sa nacionalnim zakonodavstvom.*
+<a id="cl4v-st1"></a>CEMT dozvolu i dnevnik putovanja za obavljanje međunarodnog javnog prevoza stvari izdaje nadležni organ zemlje članice CEMT prevoznicima registrovanim u zemlji članici u skladu sa nacionalnim zakonodavstvom.*
 
-<a id="cl4-st21"></a>CEMT dozvola se štampa dvojezično, na francuskom i engleskom jeziku.*
+<a id="cl4v-st2"></a>CEMT dozvola se štampa dvojezično, na francuskom i engleskom jeziku.*
 
-<a id="cl4-st22"></a>CEMT dozvolu prilikom obavljanja međunarodnog javnog prevoza stvari može koristiti samo jedno vozilo u toku prevoznog puta, od mesta utovara do mesta istovara ili u toku vožnje praznim vozilom (prazna vožnja).*
+<a id="cl4v-st3"></a>CEMT dozvolu prilikom obavljanja međunarodnog javnog prevoza stvari može koristiti samo jedno vozilo u toku prevoznog puta, od mesta utovara do mesta istovara ili u toku vožnje praznim vozilom (prazna vožnja).*
 
-<a id="cl4-st23"></a>CEMT dozvola ne može se koristiti za kabotažu.*
+<a id="cl4v-st4"></a>CEMT dozvola ne može se koristiti za kabotažu.*
 
-<a id="cl4-st24"></a>CEMT dozvola ne može se koristiti za obavljanje međunarodnog javnog prevoza stvari između države članice i treće države koja nije članica CEMT.*
+<a id="cl4v-st5"></a>CEMT dozvola ne može se koristiti za obavljanje međunarodnog javnog prevoza stvari između države članice i treće države koja nije članica CEMT.*
 
-<a id="cl4-st25"></a>CEMT dozvola, dnevnik putovanja i odgovarajuće potvrde ne smeju se plastificirati, odnosno oblagati zaštitnim filmom.*
+<a id="cl4v-st6"></a>CEMT dozvola, dnevnik putovanja i odgovarajuće potvrde ne smeju se plastificirati, odnosno oblagati zaštitnim filmom.*
 
-<a id="cl4-st26"></a>U slučaju kada prevoz otpočinje sa jednom kratkoročnom ili godišnjom CEMT dozvolom, a nastavlja se sa drugom CEMT dozvolom, izdatom za prvi naredni period, obe dozvole moraju se nalaziti u vozilu u toku celog prevoza.*
+<a id="cl4v-st7"></a>U slučaju kada prevoz otpočinje sa jednom kratkoročnom ili godišnjom CEMT dozvolom, a nastavlja se sa drugom CEMT dozvolom, izdatom za prvi naredni period, obe dozvole moraju se nalaziti u vozilu u toku celog prevoza.*
 
-<a id="cl4-st27"></a>Ako se međunarodni javni prevoz stvari obavlja preko teritorije države za koju važi ograničenje korišćenja CEMT dozvole, tranzitni prevoz preko teritorije te države može se obavljati na osnovu pojedinačne dozvole, odnosno drugih odgovarajućih javnih isprava (kombinovani prevoz), pri čemu se CEMT dozvola mora nalaziti u vozilu u toku prevoznog puta, od mesta utovara do mesta istovara ili u toku vožnje praznim vozilom (prazna vožnja).*
+<a id="cl4v-st8"></a>Ako se međunarodni javni prevoz stvari obavlja preko teritorije države za koju važi ograničenje korišćenja CEMT dozvole, tranzitni prevoz preko teritorije te države može se obavljati na osnovu pojedinačne dozvole, odnosno drugih odgovarajućih javnih isprava (kombinovani prevoz), pri čemu se CEMT dozvola mora nalaziti u vozilu u toku prevoznog puta, od mesta utovara do mesta istovara ili u toku vožnje praznim vozilom (prazna vožnja).*
 
-<a id="cl4-st28"></a>Za obavljanje vanrednog ili prevoza specifičnih vrsta stvari, pored CEMT dozvole potrebno je pribaviti i dozvole za obavljanje tih vrsta prevoza.*
+<a id="cl4v-st9"></a>Za obavljanje vanrednog ili prevoza specifičnih vrsta stvari, pored CEMT dozvole potrebno je pribaviti i dozvole za obavljanje tih vrsta prevoza.*
 
-<a id="cl4-st29"></a>CEMT dozvolu za međunarodni prevoz selidbenih stvari izdaje država članica CEMT za obavljanje međunarodnog prevoza selidbenih stvari između država upisanih u dozvoli, pri čemu natovareno ili nenatovareno teretno motorno vozilo, vozilo sa ili bez priključnog vozila, može da se kreće preko teritorija država članica CEMT.*
+<a id="cl4v-st10"></a>CEMT dozvolu za međunarodni prevoz selidbenih stvari izdaje država članica CEMT za obavljanje međunarodnog prevoza selidbenih stvari između država upisanih u dozvoli, pri čemu natovareno ili nenatovareno teretno motorno vozilo, vozilo sa ili bez priključnog vozila, može da se kreće preko teritorija država članica CEMT.*
 
-<a id="cl4-st30"></a>Član 4g*
+###### Član 4g
 
-<a id="cl4-st31"></a>Vlada uredbom propisuje način korišćenja i obrazac multilateralne CEMT dozvole i dnevnika putovanja, kao i izgled pečata koji se stavlja na CEMT dozvolu.*
+<a id="cl4g-st1"></a>Vlada uredbom propisuje način korišćenja i obrazac multilateralne CEMT dozvole i dnevnika putovanja, kao i izgled pečata koji se stavlja na CEMT dozvolu.*
 
-<a id="cl4-st32"></a>Član 4d*
+###### Član 4d
 
-<a id="cl4-st33"></a>Sastavni deo CEMT dozvole je dnevnik putovanja, koji izdaje država članica CEMT na ime prevoznika i neprenosiv je.*
+<a id="cl4d-st1"></a>Sastavni deo CEMT dozvole je dnevnik putovanja, koji izdaje država članica CEMT na ime prevoznika i neprenosiv je.*
 
-<a id="cl4-st34"></a>Države članice CEMT dnevnik putovanja štampaju na svom zvaničnom jeziku.*
+<a id="cl4d-st2"></a>Države članice CEMT dnevnik putovanja štampaju na svom zvaničnom jeziku.*
 
-<a id="cl4-st35"></a>Prevoznik koji obavlja međunarodni javni prevoz stvari na osnovu CEMT dozvole dužan je da vodi dnevnik putovanja.*
+<a id="cl4d-st3"></a>Prevoznik koji obavlja međunarodni javni prevoz stvari na osnovu CEMT dozvole dužan je da vodi dnevnik putovanja.*
 
-<a id="cl4-st36"></a>Dnevnik putovanja popunjava se čitko, hronološkim redom za svaku vožnju, za svaki deo prevoznog puta na kome je obavljena vožnja vozilom sa stvarima od mesta utovara do mesta istovara, kao i za svaku vožnju obavljenu vozilom bez stvari, sa ili bez prelaska državne granice.*
+<a id="cl4d-st4"></a>Dnevnik putovanja popunjava se čitko, hronološkim redom za svaku vožnju, za svaki deo prevoznog puta na kome je obavljena vožnja vozilom sa stvarima od mesta utovara do mesta istovara, kao i za svaku vožnju obavljenu vozilom bez stvari, sa ili bez prelaska državne granice.*
 
-<a id="cl4-st37"></a>Uz CEMT dozvolu izdaje se jedan dnevnik putovanja, pod istim brojem pod kojim je izdata dozvola. Naredni dnevnik putovanja izdaje se kada je prethodni popunjen.*
+<a id="cl4d-st5"></a>Uz CEMT dozvolu izdaje se jedan dnevnik putovanja, pod istim brojem pod kojim je izdata dozvola. Naredni dnevnik putovanja izdaje se kada je prethodni popunjen.*
 
-<a id="cl4-st38"></a>Dnevnik putovanja mora biti popunjen pre otpočinjanja vožnje koja se obavlja vozilom sa stvarima, između mesta utovara i istovara, kao i za svaku vožnju koja se obavlja vozilom bez stvari.*
+<a id="cl4d-st6"></a>Dnevnik putovanja mora biti popunjen pre otpočinjanja vožnje koja se obavlja vozilom sa stvarima, između mesta utovara i istovara, kao i za svaku vožnju koja se obavlja vozilom bez stvari.*
 
-<a id="cl4-st39"></a>Ispravke u dnevniku putovanja moraju se izvršiti na način da prethodno upisani podaci ostanu čitljivi.*
+<a id="cl4d-st7"></a>Ispravke u dnevniku putovanja moraju se izvršiti na način da prethodno upisani podaci ostanu čitljivi.*
 
-<a id="cl4-st40"></a>Prilikom kontrole isprava na osnovu kojih se obavlja međunarodni prevoz stvari, organi koji vrše kontrolu ne mogu zahtevati da u dnevniku putovanja budu stavljeni pečati svake države preko čije teritorije se obavlja prevoz.*
+<a id="cl4d-st8"></a>Prilikom kontrole isprava na osnovu kojih se obavlja međunarodni prevoz stvari, organi koji vrše kontrolu ne mogu zahtevati da u dnevniku putovanja budu stavljeni pečati svake države preko čije teritorije se obavlja prevoz.*
 
-<a id="cl4-st41"></a>Član 4đ*
+###### Član 4đ
 
-<a id="cl4-st42"></a>Međunarodni javni prevoz stvari na osnovu CEMT dozvole obavlja se u skladu sa pravilima CEMT dozvola koje propisuje Međunarodni transportni forum – ITF, odredbama ovog zakona i podzakonskih akata donetih na osnovu ovog zakona.*
+<a id="cl4đ-st1"></a>Međunarodni javni prevoz stvari na osnovu CEMT dozvole obavlja se u skladu sa pravilima CEMT dozvola koje propisuje Međunarodni transportni forum – ITF, odredbama ovog zakona i podzakonskih akata donetih na osnovu ovog zakona.*
 
 ###### Član 5
 
@@ -180,17 +169,21 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl6-st5"></a>Podaci iz stava 4. ovog člana ne mogu se precrtavati ili ispravljati.
 
-<a id="cl6-st6"></a>Domaći prevoznik dužan je da putni list sa spiskom putnika čuva dve godine, računajući od dana njegovog popunjavanja.*
+###### Član 6a – Domaći prevoznik dužan je da putni list sa spiskom putnika čuva dve godine, računajući od dana njegovog popunjavanja.*
 
-<a id="cl6-st7"></a>Član 6a*
+<a id="cl6a-st1"></a>U vozilu kojim domaći prevoznik ili domaće pravno lice ili preduzetnik obavlja međunarodni prevoz mora se nalaziti putni nalog čitko popunjen na propisan način, overen i potpisan od strane ovlašćenog lica.*
 
-<a id="cl6-st8"></a>U vozilu kojim domaći prevoznik ili domaće pravno lice ili preduzetnik obavlja međunarodni prevoz mora se nalaziti putni nalog čitko popunjen na propisan način, overen i potpisan od strane ovlašćenog lica.*
+<a id="cl6a-st2"></a>U pogledu sadržine, izdavanja i vođenja putnih naloga, kao i evidencije o izdatim putnim nalozima primenjuju se odredbe zakona kojim se uređuje prevoz u drumskom saobraćaju i propisa donetih na osnovu tog zakona, koje se odnose na sadržinu, izdavanje i vođenje putnih naloga i evidenciju o izdatim putnim nalozima.*
 
-<a id="cl6-st9"></a>U pogledu sadržine, izdavanja i vođenja putnih naloga, kao i evidencije o izdatim putnim nalozima primenjuju se odredbe zakona kojim se uređuje prevoz u drumskom saobraćaju i propisa donetih na osnovu tog zakona, koje se odnose na sadržinu, izdavanje i vođenje putnih naloga i evidenciju o izdatim putnim nalozima.*
+###### Član 6b
 
-#### Član 6v*
+<a id="cl6b-st1"></a>Zabranjeno je domaćem prevozniku obavljanje međunarodnog javnog linijskog ili vanlinijskog prevoza putnika drugim vozilom osim autobusom.*
 
-###### Član 7 – Zabranjeno je stranom prevozniku, stranom pravnom ili fizičkom licu, obavljanje međunarodnog javnog linijskog ili vanlinijskog prevoza putnika drugim vozilom osim autobusom.*
+###### Član 6v
+
+<a id="cl6v-st1"></a>Zabranjeno je stranom prevozniku, stranom pravnom ili fizičkom licu, obavljanje međunarodnog javnog linijskog ili vanlinijskog prevoza putnika drugim vozilom osim autobusom.*
+
+###### Član 7
 
 <a id="cl7-st1"></a>Strani prevoznik može da obavlja kabotažu na osnovu dozvole za obavljanje kabotaže.
 
@@ -242,37 +235,31 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl12-st2"></a>U uverenju iz stava 1. ovog člana izdatom jednom domaćem prevozniku ne mogu biti iste registarske oznake autobusa i teretnih vozila koje se nalaze u uverenju izdatom drugom domaćem prevozniku.
 
-<a id="cl12-st3"></a>Član 13.*
+###### Član 13
 
-<a id="cl12-st4"></a>Domaće preduzeće ispunjava uslove u pogledu stručne osposobljenosti ako direktor ili lice odgovorno za poslove upravljanja prevozom (u daljem tekstu: odgovorno lice), ima:*
+<a id="cl13-st1"></a>Domaće preduzeće ispunjava uslove u pogledu stručne osposobljenosti ako direktor ili lice odgovorno za poslove upravljanja prevozom (u daljem tekstu: odgovorno lice), ima:*
 
 - 1) direktor završenu srednju školu u četvorogodišnjem trajanju za područje rada saobraćaja, mašinstva, odnosno elektrotehnike, odnosno stečeno visoko obrazovanje na studijama drugog stepena (diplomske akademske studije – master, specijalističke akademske studije, specijalističke strukovne studije), odnosno na osnovnim studijama u trajanju od najmanje četiri godine u oblasti saobraćajnog, mašinskog ili elektrotehničkog inženjerstva i posedovanje licence direktora ili odgovornog lica;*
 - 2) odgovorno lice stečeno visoko obrazovanje na studijama drugog stepena (diplomske akademske studije – master, specijalističke akademske studije, specijalističke strukovne studije), odnosno na osnovnim studijama u trajanju od najmanje četiri godine u oblasti pravnih nauka ili saobraćajnog inženjerstva i posedovanje licence direktora ili odgovornog lica.*
 
-<a id="cl12-st5"></a>Odgovorno lice za poslove upravljanja prevozom sa stečenim visokim obrazovanjem u oblasti pravnih nauka mora da ima i najmanje tri godine radnog iskustva na poslovima upravljanja prevozom.*
+###### Član 13a – Odgovorno lice za poslove upravljanja prevozom sa stečenim visokim obrazovanjem u oblasti pravnih nauka mora da ima i najmanje tri godine radnog iskustva na poslovima upravljanja prevozom.*
 
-<a id="cl12-st6"></a>Član 13a*
+<a id="cl13a-st1"></a>Za licencu direktora ili odgovornog lica, ta lica polažu odgovarajući stručni ispit.*
 
-<a id="cl12-st7"></a>Za licencu direktora ili odgovornog lica, ta lica polažu odgovarajući stručni ispit.*
+#### Program, način i visinu troškova polaganja, uslove za oslobađanje od polaganja stručnog ispita ili dela stručnog ispita iz stava 1. ovog člana propisuje ministar nadležan za poslove saobraćaja.*
 
-<a id="cl12-st8"></a>Stručni ispit iz stava 1. ovog člana polaže se pred komisijom koju obrazuje ministar nadležan za poslove saobraćaja.*
+###### Član 13b – Sredstva ostvarena od naplaćenih troškova za polaganje stručnog ispita iz stava 1. ovog člana prihod su budžeta Republike Srbije.*
 
-<a id="cl12-st9"></a>Program, način i visinu troškova polaganja, uslove za oslobađanje od polaganja stručnog ispita ili dela stručnog ispita iz stava 1. ovog člana propisuje ministar nadležan za poslove saobraćaja.*
+<a id="cl13b-st1"></a>Pre polaganja stručnog ispita kandidati za licencu direktora ili odgovornog lica mogu pohađati stručnu obuku.*
 
-<a id="cl12-st10"></a>Sredstva ostvarena od naplaćenih troškova za polaganje stručnog ispita iz stava 1. ovog člana prihod su budžeta Republike Srbije.*
+<a id="cl13b-st2"></a>Stručnu obuku kandidata za licencu direktora ili odgovornog lica vrše privredna društva i druga pravna lica na osnovu licence za stručnu obuku.*
 
-<a id="cl12-st11"></a>Član 13b*
-
-<a id="cl12-st12"></a>Pre polaganja stručnog ispita kandidati za licencu direktora ili odgovornog lica mogu pohađati stručnu obuku.*
-
-<a id="cl12-st13"></a>Stručnu obuku kandidata za licencu direktora ili odgovornog lica vrše privredna društva i druga pravna lica na osnovu licence za stručnu obuku.*
-
-<a id="cl12-st14"></a>Ministarstvo nadležno za poslove saobraćaja izdaje licencu za stručnu obuku privrednom društvu, odnosno drugom pravnom licu ako to lice:*
+<a id="cl13b-st3"></a>Ministarstvo nadležno za poslove saobraćaja izdaje licencu za stručnu obuku privrednom društvu, odnosno drugom pravnom licu ako to lice:*
 
 - 1) poseduje saglasnost ministarstva nadležnog za poslove saobraćaja na plan i program obuke;*
 - 2) ispunjava uslove u pogledu predavača, prostora za obuku, opreme i sredstava za obuku.*
 
-<a id="cl12-st15"></a>Ministarstvo nadležno za poslove saobraćaja propisuje bliže uslove koje moraju ispunjavati privredno društvo, odnosno drugo pravno lice za izdavanje licence za stručnu obuku, kao i obrazac te licence. *
+<a id="cl13b-st4"></a>Ministarstvo nadležno za poslove saobraćaja propisuje bliže uslove koje moraju ispunjavati privredno društvo, odnosno drugo pravno lice za izdavanje licence za stručnu obuku, kao i obrazac te licence. *
 
 ###### Član 14 – Na osnovu sprovedene stručne obuke privredno društvo i drugo pravno lice iz stava 2. ovog člana izdaje potvrdu o stručnoj obučenosti.*
 
@@ -296,7 +283,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 4) dokaz da ispunjava uslov u pogledu obavljanja određene vrste unutrašnjeg odnosno međunarodnog* prevoza u drumskom saobraćaju;
 - 5) predlog akta o organizaciji i radu i broju zaposlenih.
 
-#### Domaći prevoznik dužan je da saveznom organu nadležnom za poslove saobraćaja prijavi svaku promenu u pogledu ispunjavanja uslova iz čl. 10, 11, 13. i 14. ovog zakona.*
+###### Član 15a – * Službeni list SRJ, broj 44/1999
+
+<a id="cl15a-st1"></a>Domaći prevoznik dužan je da saveznom organu nadležnom za poslove saobraćaja prijavi svaku promenu u pogledu ispunjavanja uslova iz čl. 10, 11, 13. i 14. ovog zakona.*
 
 ###### Član 16 – * Službeni list SRJ, broj 44/1999
 
@@ -505,11 +494,11 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl40-st2"></a>Savezni organ nadležan za poslove saobraćaja ukinuće rešenje iz stava 1. ovog člana kad nadležni organ zemlje na čijoj teritoriji se nalazi sedište prevoznika izda dozvolu jugoslovenskom prevozniku.
 
-<a id="cl40-st3"></a>IV. AUTOBUSKE STANICE ZA MEĐUNARODNI JAVNI PREVOZ PUTNIKA
+### IV. AUTOBUSKE STANICE ZA MEĐUNARODNI JAVNI PREVOZ PUTNIKA
 
-<a id="cl40-st4"></a>Član 41.*
+###### Član 41
 
-<a id="cl40-st5"></a>Međunarodni javni linijski prevoz putnika može da se obavlja samo sa autobuskih stanica koje imaju rešenje o ispunjenosti uslova za rad autobuskih stanica, doneto u skladu sa uslovima propisanim zakonom kojim se uređuje prevoz u drumskom saobraćaju i propisima donetim na osnovu tog zakona.*
+<a id="cl41-st1"></a>Međunarodni javni linijski prevoz putnika može da se obavlja samo sa autobuskih stanica koje imaju rešenje o ispunjenosti uslova za rad autobuskih stanica, doneto u skladu sa uslovima propisanim zakonom kojim se uređuje prevoz u drumskom saobraćaju i propisima donetim na osnovu tog zakona.*
 
 ### V. MEĐUNARODNI JAVNI PREVOZ STVARI
 
@@ -527,29 +516,27 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl43-st2"></a>Zahtev za izdavanje dozvole iz stava 1. ovog člana mora se podneti najmanje pet dana pre dolaska teretnog vozila na granični prelaz.
 
-<a id="cl43-st3"></a>Član 44.*
+###### Član 44
 
-<a id="cl43-st4"></a>Ministarstvo nadležno za poslove saobraćaja utvrđuje i razmenjuje potreban broj i rok važenja pojedinačnih i vremenskih dozvola za narednu godinu sa organima nadležnim za poslove saobraćaja drugih država na osnovu međunarodnih bilateralnih ugovora, odnosno preuzima određen broj CEMT dozvola na osnovu međunarodnih mutilateralnih ugovora (u daljem tekstu: godišnji kontigenti dozvola).*
+<a id="cl44-st1"></a>Ministarstvo nadležno za poslove saobraćaja utvrđuje i razmenjuje potreban broj i rok važenja pojedinačnih i vremenskih dozvola za narednu godinu sa organima nadležnim za poslove saobraćaja drugih država na osnovu međunarodnih bilateralnih ugovora, odnosno preuzima određen broj CEMT dozvola na osnovu međunarodnih mutilateralnih ugovora (u daljem tekstu: godišnji kontigenti dozvola).*
 
-<a id="cl43-st5"></a>Godišnji kontigenti dozvola raspodeljuju se prevoznicima na osnovu godišnjeg plana raspodele dozvola koji se utvrđuje jednom godišnje shodno propisanim kriterijumima.
+<a id="cl44-st2"></a>Godišnji kontigenti dozvola raspodeljuju se prevoznicima na osnovu godišnjeg plana raspodele dozvola koji se utvrđuje jednom godišnje shodno propisanim kriterijumima.
 
-<a id="cl43-st6"></a>Godišnji plan raspodele dozvola utvrđuje, na osnovu iskazanih potreba prevoznika, ministarstvo nadležno za poslove saobraćaja.*
+<a id="cl44-st3"></a>Godišnji plan raspodele dozvola utvrđuje, na osnovu iskazanih potreba prevoznika, ministarstvo nadležno za poslove saobraćaja.*
 
-<a id="cl43-st7"></a>Kriterijume iz stava 2. ovog člana, kao i način raspodele stranih dozvola za međunarodni javni prevoz stvari domaćim prevoznicima propisuje Vlada uredbom.
+<a id="cl44-st4"></a>Kriterijume iz stava 2. ovog člana, kao i način raspodele stranih dozvola za međunarodni javni prevoz stvari domaćim prevoznicima propisuje Vlada uredbom.
 
-<a id="cl43-st8"></a>Ministarstvo nadležno za poslove saobraćaja preuzima i dodeljuje pojedinačne dozvole koje su stečene na osnovu obavljenog kombinovanog prevoza domaćih prevoznika u drugim državama.*
+###### Član 45 – Ministarstvo nadležno za poslove saobraćaja preuzima i dodeljuje pojedinačne dozvole koje su stečene na osnovu obavljenog kombinovanog prevoza domaćih prevoznika u drugim državama.*
 
-<a id="cl43-st9"></a>Član 45.*
-
-<a id="cl43-st10"></a>Ministarstvo nadležno za poslove saobraćaja, na osnovu zahteva domaćeg prevoznika, donosi rešenje o dodeli stranih dozvola za međunarodni javni prevoz stvari domaćem prevozniku u skladu sa godišnjim planom raspodele dozvola ili donosi rešenje o odbijanju zahteva prevoznika.*
+<a id="cl45-st1"></a>Ministarstvo nadležno za poslove saobraćaja, na osnovu zahteva domaćeg prevoznika, donosi rešenje o dodeli stranih dozvola za međunarodni javni prevoz stvari domaćem prevozniku u skladu sa godišnjim planom raspodele dozvola ili donosi rešenje o odbijanju zahteva prevoznika.*
 
 ###### Član 46 – Rešenje o dodeli stranih dozvola za međunarodni javni prevoz stvari domaćem prevozniku i rešenje o odbijanju zahteva prevoznika je konačno.*
 
 <a id="cl46-st1"></a>Ako priključna vozila, u skupu vozila koji čine strano vučno vozilo i priključna vozila, imaju registarske oznake različitih zemalja, međunarodni javni prevoz stvari obavlja se na osnovu dozvole za međunarodni javni prevoz stvari izdate za vučno vozilo.*
 
-<a id="cl46-st2"></a>Član 47.*
+###### Član 47
 
-<a id="cl46-st3"></a>Ako je strani prevoznik iz zemlje s kojom nije zaključen ugovor o međunarodnom javnom prevozu stvari ili iz zemlje sa kojom nisu razmenjeni godišnji kontingenti dozvola, ministarstvo nadležno za poslove saobraćaja može doneti odluku da tom prevozniku nadležni carinski organ izda posebnu dozvolu za prevoz stvari za bilateralni ili tranzitni prevoz, pod uslovom uzajamnosti.*
+<a id="cl47-st1"></a>Ako je strani prevoznik iz zemlje s kojom nije zaključen ugovor o međunarodnom javnom prevozu stvari ili iz zemlje sa kojom nisu razmenjeni godišnji kontingenti dozvola, ministarstvo nadležno za poslove saobraćaja može doneti odluku da tom prevozniku nadležni carinski organ izda posebnu dozvolu za prevoz stvari za bilateralni ili tranzitni prevoz, pod uslovom uzajamnosti.*
 
 ###### Član 48
 
@@ -612,6 +599,10 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl55-st2"></a>Poslove nadzora saveznog inspektorata nadležnog za poslove saobraćajne inspekcije vrši savezni inspektor za međunarodni prevoz u drumskom saobraćaju (u daljem tekstu: inspektor za međunarodni prevoz), koji je samostalan u svom radu.
 
+###### Član 55a
+
+<a id="cl55a-st1"></a>Inspektor za međunarodni prevoz, radi obavljanja pregleda, ima pravo da na putevima zaustavlja vozila, osim vozila Vojske Jugoslavije, vozila hitne pomoći i vozila organa unutrašnjih poslova.*
+
 #### Vozila iz stava 1. ovog člana zaustavljaju se isticanjem saobraćajnog znaka „zabranjen saobraćaj svim vozilima u oba smera” na kome je upisano „STOP”.*
 
 ###### Član 56 – *Službeni list SRJ, broj 74/1999
@@ -648,13 +639,11 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl59-st3"></a>Izuzetno od stava 1. ovog člana, ako je to u interesu obavljanja prevoza, savezni organ nadležan za poslove saobraćaja može izreći opomenu domaćem, odnosno stranom prevozniku i vratiti privremeno oduzetu dozvolu.
 
-<a id="cl59-st4"></a>Rešenje o oduzimanju uverenja, oduzimanju licence, odnosno oduzimanju dozvole iz stava 2. ovog člana je konačno.*
+###### Član 59a – Rešenje o oduzimanju uverenja, oduzimanju licence, odnosno oduzimanju dozvole iz stava 2. ovog člana je konačno.*
 
-<a id="cl59-st5"></a>Član 59a*
+<a id="cl59a-st1"></a>Zabranjeno je, za vreme trajanja isključenja, koristiti vozilo koje je u vršenju inspekcijskog nadzora isključeno iz saobraćaja.*
 
-<a id="cl59-st6"></a>Zabranjeno je, za vreme trajanja isključenja, koristiti vozilo koje je u vršenju inspekcijskog nadzora isključeno iz saobraćaja.*
-
-<a id="cl59-st7"></a>Strani prevoznik ili domaći prevoznik, privredno društvo, drugo pravno lice, odnosno preduzetnik, kome je u vršenju međunarodnog javnog prevoza ili međunarodnog prevoza za sopstvene potrebe isključeno vozilo, dužan je da na mestu parkiranja koje mu je određeno obezbedi vozilo.*
+<a id="cl59a-st2"></a>Strani prevoznik ili domaći prevoznik, privredno društvo, drugo pravno lice, odnosno preduzetnik, kome je u vršenju međunarodnog javnog prevoza ili međunarodnog prevoza za sopstvene potrebe isključeno vozilo, dužan je da na mestu parkiranja koje mu je određeno obezbedi vozilo.*
 
 ###### Član 60
 
@@ -749,15 +738,11 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl69-st3"></a>Kaznom iz stava 2. ovog člana kazniće se za prekršaj i vozač stranog prevoznika.
 
-<a id="cl69-st4"></a>*Službeni list SRJ, broj 74/1999
+#### **Službeni glasnik RS, broj 101/2005
 
-<a id="cl69-st5"></a>**Službeni glasnik RS, broj 101/2005
+###### Član 70 – ***Službeni glasnik RS, broj 18/2010
 
-<a id="cl69-st6"></a>***Službeni glasnik RS, broj 18/2010
-
-<a id="cl69-st7"></a>Član 70.*
-
-<a id="cl69-st8"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj pravno lice – privredno društvo koje upravlja autobuskom stanicom, ako ne obezbedi prijem i otpremu autobusa i ukrcavanje i iskrcavanje putnika u skladu sa odobrenim redovima vožnje (član 41. stav 2).*
+<a id="cl70-st1"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj pravno lice – privredno društvo koje upravlja autobuskom stanicom, ako ne obezbedi prijem i otpremu autobusa i ukrcavanje i iskrcavanje putnika u skladu sa odobrenim redovima vožnje (član 41. stav 2).*
 
 ###### Član 71 – Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice kod privrednog društva koje upravlja autobuskom stanicom novčanom kaznom od 15.000 do 30.000 dinara.*
 
@@ -808,23 +793,15 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl74-st2"></a>Izuzetno od odredbe stava 1. ovog člana novčanom kaznom od 5.000 dinara** kazniće se na licu mesta vozač autobusa, odnosno teretnog vozila za prekršaj iz člana 68. * stav 1.***, člana 69. * tač. 1a, 1b i 3,***, člana 71, člana 72. * tač. 1, 2, 2a, 2v, 4, 6. i 8.*** i člana 73.*
 
-<a id="cl74-st3"></a>*Službeni list SRJ, broj 74/1999
+###### Član 74a – ***Službeni glasnik RS, broj 18/2010
 
-<a id="cl74-st4"></a>**Službeni glasnik RS, broj 101/2005
+<a id="cl74a-st1"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj domaći prevoznik ili domaće pravno lice, ako se u vozilu kojim se obavlja međunarodni prevoz ne nalazi putni nalog čitko popunjen na propisan način, koji je ovlašćeno lice overilo i potpisalo (član 6a stav 1).*
 
-<a id="cl74-st5"></a>***Službeni glasnik RS, broj 18/2010
+#### Novčanom kaznom od 10.000 do 30.000 dinara kazniće se i odgovorno lice u domaćem prevozniku ili domaćem pravnom licu za prekršaj iz stava 1. ovog člana.*
 
-<a id="cl74-st6"></a>Član 74a*
+###### Član 74b – Novčanom kaznom od 50.000 do 150.000 dinara kazniće se i preduzetnik za prekršaj iz stava 1. ovog člana.*
 
-<a id="cl74-st7"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj domaći prevoznik ili domaće pravno lice, ako se u vozilu kojim se obavlja međunarodni prevoz ne nalazi putni nalog čitko popunjen na propisan način, koji je ovlašćeno lice overilo i potpisalo (član 6a stav 1).*
-
-<a id="cl74-st8"></a>Novčanom kaznom od 10.000 do 30.000 dinara kazniće se i odgovorno lice u domaćem prevozniku ili domaćem pravnom licu za prekršaj iz stava 1. ovog člana.*
-
-<a id="cl74-st9"></a>Novčanom kaznom od 50.000 do 150.000 dinara kazniće se i preduzetnik za prekršaj iz stava 1. ovog člana.*
-
-<a id="cl74-st10"></a>Član 74b*
-
-<a id="cl74-st11"></a>Novčanom kaznom od 500.000 do 1.000.000 dinara kazniće se za prekršaj strani prevoznik ili strano pravno lice, ako obavlja međunarodni javni linijski ili vanlinijski prevoz putnika drugim vozilom osim autobusom (član 6v).*
+<a id="cl74b-st1"></a>Novčanom kaznom od 500.000 do 1.000.000 dinara kazniće se za prekršaj strani prevoznik ili strano pravno lice, ako obavlja međunarodni javni linijski ili vanlinijski prevoz putnika drugim vozilom osim autobusom (član 6v).*
 
 ### XI. PRELAZNE I ZAVRŠNE ODREDBE
 
@@ -836,9 +813,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl76-st1"></a>Dozvole za međunarodni javni prevoz izdate do dana stupanja na snagu ovog zakona ostaju na snazi i važe do isteka roka utvrđenog tim dozvolama.
 
-<a id="cl76-st2"></a>Član 76a.*
+###### Član 76a
 
-<a id="cl76-st3"></a>Domaćem prevozniku prilikom izdavanja rešenja o dodeli stranih dozvola za međunarodni javni prevoz stvari i stranih dozvola za vanlinijski prevoz putnika, u roku od 90 dana od dana stupanja na snagu ovog zakona, neće se zahtevati uverenje o osposobljenosti za obavljanje međunarodnog javnog prevoza.*
+<a id="cl76a-st1"></a>Domaćem prevozniku prilikom izdavanja rešenja o dodeli stranih dozvola za međunarodni javni prevoz stvari i stranih dozvola za vanlinijski prevoz putnika, u roku od 90 dana od dana stupanja na snagu ovog zakona, neće se zahtevati uverenje o osposobljenosti za obavljanje međunarodnog javnog prevoza.*
 
 ###### Član 77 – * Službeni list SRJ, broj 44/1999
 

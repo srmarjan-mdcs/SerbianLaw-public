@@ -27,15 +27,17 @@ o spoljnotrgovinskom poslovanju
 - 1) direktno ulaganje je osnivanje privrednog društva, ogranka, predstavništva, kupovina udela ili akcija u kapitalu privrednog društva, dokapitalizacija privrednog društva i svaki drugi oblik ulaganja stranog lica u Republici Srbiji, odnosno domaćeg lica u drugoj državi ili carinskoj teritoriji.
 - 2) investicioni radovi su projektovanje, građevinski i zanatski radovi, inženjerski radovi i svi ostali radovi i usluge na objektima koje vrši, odnosno pruža strano lice u Republici Srbiji, odnosno domaće lice u drugoj državi ili carinskoj teritoriji.
 
-<a id="cl2-st4"></a>Lica u spoljnotrgovinskom poslovanju
+###### Član 3 – Lica u spoljnotrgovinskom poslovanju
 
-<a id="cl2-st5"></a>Član 3.*
-
-<a id="cl2-st6"></a>Domaće lice, u smislu ovog zakona je, pravno lice, ogranak domaćeg i stranog pravnog lica i preduzetnik koji imaju sedište, odnosno koji su registrovani u Republici Srbiji, kao i fizičko lice koje ima prebivalište u Republici Srbiji, osim fizičkog lica koje ima prebivalište, odnosno boravište van Republike Srbije duže od godinu dana.*
+<a id="cl3-st1"></a>Domaće lice, u smislu ovog zakona je, pravno lice, ogranak domaćeg i stranog pravnog lica i preduzetnik koji imaju sedište, odnosno koji su registrovani u Republici Srbiji, kao i fizičko lice koje ima prebivalište u Republici Srbiji, osim fizičkog lica koje ima prebivalište, odnosno boravište van Republike Srbije duže od godinu dana.*
 
 ###### Član 4 – Strano lice, u smislu ovog zakona, je svako lice koje nije navedeno u stavu 1. ovog člana.*
 
 <a id="cl4-st1"></a>II. PRINCIPI SPOLJNOTRGOVINSKOG POSLOVANJA
+
+###### Član 5 – Sloboda spoljnotrgovinskog prometa robom*
+
+<a id="cl5-st1"></a>Spoljnotrgovinski promet robom je slobodan i može se ograničiti samo u skladu sa odredbama ovog zakona.*
 
 #### Državni organi, verske, sportske, humanitarne i ostale organizacije spoljnotrgovinski promet robom obavljaju isključivo za sopstvene potrebe.*
 
@@ -73,11 +75,9 @@ o spoljnotrgovinskom poslovanju
 
 <a id="cl10-st1"></a>Informacije pribavljene u skladu sa ovim zakonom smatraju se poverljivim i ne mogu se objaviti, niti dostaviti trećim licima bez pismene saglasnosti lica na koje se odnose, osim kada je nadležni organ obavezan da to učini u skladu sa zakonom.
 
-<a id="cl10-st2"></a>Izuzeci od principa spoljnotrgovinskog poslovanja
+###### Član 11 – Izuzeci od principa spoljnotrgovinskog poslovanja
 
-<a id="cl10-st3"></a>Član 11.*
-
-<a id="cl10-st4"></a>Odredbe ovog zakona neće se tumačiti tako da sprečavaju uvođenje ili primenu mera koje utiču na spoljnotrgovinski promet robom, ukoliko se ove mere ne primenjuju tako da čine proizvoljnu ili neopravdanu diskriminaciju među državama, odnosno carinskim teritorijama gde su na snazi isti uslovi ili kao prikriveno ograničavanje međunarodne trgovine i ako se ove mere:*
+<a id="cl11-st1"></a>Odredbe ovog zakona neće se tumačiti tako da sprečavaju uvođenje ili primenu mera koje utiču na spoljnotrgovinski promet robom, ukoliko se ove mere ne primenjuju tako da čine proizvoljnu ili neopravdanu diskriminaciju među državama, odnosno carinskim teritorijama gde su na snazi isti uslovi ili kao prikriveno ograničavanje međunarodne trgovine i ako se ove mere:*
 
 - 1) uvode ili primenjuju u cilju neophodne zaštite javnog morala,*
 - 2) uvode ili primenjuju u cilju neophodne zaštite života i zdravlja ljudi, životinja ili biljaka,*
@@ -143,6 +143,10 @@ o spoljnotrgovinskom poslovanju
 <a id="cl18-st1"></a>Kvantitativno ograničenje je najveći ukupan obim pojedine robe određen po vrednosti ili po količini koji može da se izveze ili uveze u propisanom roku.
 
 <a id="cl18-st2"></a>Kvantitativno ograničenje raspodeljuje se na kvote, osim ako nije drugačije propisano.
+
+###### Član 19 – Uslovi za uvođenje kvantitativnog ograničenja
+
+<a id="cl19-st1"></a>Kvantitativno ograničenje uvoza može da se uvede radi:*
 
 #### Vlada, na predlog ministarstva, uvodi kvantitativna ograničenja iz st. 1. i 2. ovog člana, a na predlog ministarstva ili drugog nadležnog organa – kvantitativna ograničenja iz stava 3. ovog člana.*
 
@@ -300,28 +304,19 @@ o spoljnotrgovinskom poslovanju
 
 <a id="cl34-st3"></a>Vlada propisuje bliže uslove za primenu mera za zaštitu od prekomernog uvoza.
 
-- 4) Mere za zaštitu ravnoteže platnog bilansa
+###### Član 35 – 4) Mere za zaštitu ravnoteže platnog bilansa
 
-<a id="cl34-st4"></a>Član 35.*
+<a id="cl35-st1"></a>Mera za zaštitu ravnoteže platnog bilansa može da se uvede ako je neophodno da se:*
 
-<a id="cl34-st5"></a>Mera za zaštitu ravnoteže platnog bilansa može da se uvede ako je neophodno da se:*
+#### Radi zaštite ravnoteže platnog bilansa mogu se uvesti mere zasnovane na ceni, u skladu sa zakonom.*
 
-- 1) zaustavi znatno opadanje deviznih rezervi ili spreči neposredna opasnost od znatnijeg opadanja deviznih rezervi, ili*
-- 2) uvećaju veoma niske devizne rezerve.*
+###### Član 36 – Mere zasnovane na ceni obuhvataju uvozne dažbine, zahteve za polaganjem uvoznog depozita i druge trgovinske mere koje utiču na cenu uvezene robe.*
 
-<a id="cl34-st6"></a>Radi zaštite ravnoteže platnog bilansa mogu se uvesti mere zasnovane na ceni, u skladu sa zakonom.*
+<a id="cl36-st1"></a>Izuzetno od člana 35. ovog zakona, Vlada, na predlog ministarstva i na osnovu podataka i mišljenja dobijenih od Narodne banke Srbije, može da ograniči količinu i vrednost uvoza radi zaštite platnog bilansa, ako mere zasnovane na ceni ne mogu da zaustave naglo pogoršanje platnog bilansa.*
 
-<a id="cl34-st7"></a>Mere zasnovane na ceni obuhvataju uvozne dažbine, zahteve za polaganjem uvoznog depozita i druge trgovinske mere koje utiču na cenu uvezene robe.*
+###### Član 36a – Predlog iz stava 1. ovog člana mora da sadrži obrazloženje razloga zbog kojih mere zasnovane na ceni ne rešavaju platnobilansnu situaciju.*
 
-<a id="cl34-st8"></a>Član 36.*
-
-<a id="cl34-st9"></a>Izuzetno od člana 35. ovog zakona, Vlada, na predlog ministarstva i na osnovu podataka i mišljenja dobijenih od Narodne banke Srbije, može da ograniči količinu i vrednost uvoza radi zaštite platnog bilansa, ako mere zasnovane na ceni ne mogu da zaustave naglo pogoršanje platnog bilansa.*
-
-<a id="cl34-st10"></a>Predlog iz stava 1. ovog člana mora da sadrži obrazloženje razloga zbog kojih mere zasnovane na ceni ne rešavaju platnobilansnu situaciju.*
-
-<a id="cl34-st11"></a>Član 36a*
-
-<a id="cl34-st12"></a>Mere za zaštitu ravnoteže platnog bilansa primenjuju se samo u meri koja je opravdana pod uslovima navedenim u članu 35. ovog zakona, a stepen mera će se postepeno smanjivati sa poboljšavanjem platnog bilansa.*
+<a id="cl36a-st1"></a>Mere za zaštitu ravnoteže platnog bilansa primenjuju se samo u meri koja je opravdana pod uslovima navedenim u članu 35. ovog zakona, a stepen mera će se postepeno smanjivati sa poboljšavanjem platnog bilansa.*
 
 ### VII. OSTALI REŽIMI I MERE
 
@@ -369,6 +364,10 @@ o spoljnotrgovinskom poslovanju
 <a id="cl48-st1"></a>Novčanom kaznom od 100.000 do 1.000.000 dinara* dinara kazniće se za prekršaj pravno lice koje krši propisane uslove za korišćenje dozvole izdate* u skladu sa članom 22. ovog zakona.
 
 <a id="cl48-st2"></a>Novčanom kaznom od 10.000 do 100.000 dinara* kazniće se za prekršaj iz stava 1. ovog člana preduzetnik, fizičko lice, odnosno* odgovorno lice u pravnom licu.
+
+###### Član 48a
+
+<a id="cl48a-st1"></a>Novčanom kaznom od 100.000 do 1.000.000 dinara kazniće se za prekršaj pravno lice ako u zahtevu, odnosno dokumentaciji iz člana 23. ovog zakona da netačne podatke.*
 
 #### Novčanom kaznom od 10.000 do 100.000 dinara kazniće se za prekršaj iz stava 1. ovog člana preduzetnik, fizičko lice, odnosno odgovorno lice u pravnom licu.*
 

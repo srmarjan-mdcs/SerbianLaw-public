@@ -83,6 +83,10 @@ o radnim odnosima u državnim organima
 
 <a id="cl10-st3"></a>Posle donošenja konačne odluke o izboru funkcioner koji rukovodi državnim organom donosi rešenje o prijemu u radni odnos.
 
+###### Član 10a
+
+<a id="cl10a-st1"></a>Prestao je da važi raniji stav 1. (vidi Odluku US - 23/2013-39)
+
 ### III. PRIPRAVNICI
 
 ###### Član 11
@@ -224,11 +228,11 @@ o radnim odnosima u državnim organima
 - 3) zvanje višeg stručnog saradnika može steći zaposleni u državnom organu sa visokom školskom spremom koji ima najmanje tri godine* radnog staža a osposobljen je da samostalno i analitički i u saradnji sa zaposlenim višeg zvanja obavlja upravno-nadzorne poslove i poslove vezane za izradu svih vrsta propisa, izradu akata u pravosudnim organima, složenijih analitičkih materijala, da proučava stanje i stručno obrađuje najsloženija pitanja iz odgovarajuće oblasti;
 - 4) zvanje stručnog saradnika može steći zaposleni u državnom organu koji ima visoku školsku spremu, najmanje godinu dana radnog staža i položen pripravnički odnosno pravosudni ispit, a osposobljen je da radi na manje složenim upravno-nadzornim poslovima i poslovima izrade akata u državnim organima kao i da radi u pojedinim fazama na izradi analitičkih materijala uz detaljna uputstva zaposlenih s višim zvanjima.
 
-<a id="cl28-st2"></a>Član 28a*
+###### Član 28a
 
-<a id="cl28-st3"></a>Zvanje višeg savetnika može steći zaposleni u državnom organu koji ima visoku školsku spremu, najmanje devet godina radnog staža, osposobljen je da posebno stručno i kreativno obavlja najsloženije poslove iz delokruga organa i ostvario je značajne rezultate u jednoj ili više oblasti iz delokruga organa.*
+<a id="cl28a-st1"></a>Zvanje višeg savetnika može steći zaposleni u državnom organu koji ima visoku školsku spremu, najmanje devet godina radnog staža, osposobljen je da posebno stručno i kreativno obavlja najsloženije poslove iz delokruga organa i ostvario je značajne rezultate u jednoj ili više oblasti iz delokruga organa.*
 
-<a id="cl28-st4"></a>Zvanje višeg savetnika može steći do 5% zaposlenih s visokom školskom spremom u državnom organu. U državnom organu koji ima manje od dvadeset zaposlenih s visokom školskom spremom to zvanje može steći jedan zaposleni.*
+<a id="cl28a-st2"></a>Zvanje višeg savetnika može steći do 5% zaposlenih s visokom školskom spremom u državnom organu. U državnom organu koji ima manje od dvadeset zaposlenih s visokom školskom spremom to zvanje može steći jedan zaposleni.*
 
 ###### Član 29 – Izuzetno, uz prethodnu saglasnost odbora Vlade nadležnog za državne organe, zvanje višeg savetnika može se utvrditi za još najviše 5% zaposlenih.*
 
@@ -238,16 +242,16 @@ o radnim odnosima u državnim organima
 
 <a id="cl29-st3"></a>Republičkog savetnika postavlja Vlada.
 
-<a id="cl29-st4"></a>Član 29a*
+###### Član 29a
 
-<a id="cl29-st5"></a>Zvanja u okviru više školske spreme stiču se pod sledećim uslovima:*
+<a id="cl29a-st1"></a>Zvanja u okviru više školske spreme stiču se pod sledećim uslovima:*
 
 - 1) zvanje višeg saradnika može steći zaposleni koji ima najmanje tri godine radnog staža, a osposobljen je da samostalno obavlja manje složene stručne poslove iz jedne ili više povezanih oblasti iz delokruga državnog organa;*
 - 2) zvanje saradnika može steći zaposleni koji ima najmanje jednu godinu radnog staža i položen pripravnički ispit, a osposobljen je da obavlja manje složene stručne poslove uz uputstva zaposlenih sa višim zvanjima.*
 
-<a id="cl29-st6"></a>Član 29b*
+###### Član 29b
 
-<a id="cl29-st7"></a>Zvanja u okviru srednje školske spreme stiču se pod sledećim uslovima:*
+<a id="cl29b-st1"></a>Zvanja u okviru srednje školske spreme stiču se pod sledećim uslovima:*
 
 - 1) zvanje višeg referenta može steći zaposleni koji ima najmanje tri godine radnog staža, a osposobljen je da samostalno obavlja manje složene stručno-operativne, administrativne i njima slične poslove;*
 - 2) zvanje referenta može steći zaposleni koji ima najmanje šest meseci radnog staža i položen pripravnički ispit, a osposobljen je da obavlja manje složene stručno-operativne, administrativne i njima slične poslove, uz uputstva zaposlenih sa višim zvanjima.*
@@ -305,6 +309,18 @@ o radnim odnosima u državnim organima
 <a id="cl36-st4"></a>Prilikom prelaska iz jednog državnog organa u drugi, odnosno promene radnog mesta, radni list se dostavlja državnom organu u koji radnik prelazi.
 
 <a id="cl36-st5"></a>Sadržinu radnog lista propisuje ministarstvo nadležno za poslove koji se odnose na oblast uprave.
+
+### VIIa. RADNO VREME, ODMORI I ODSUSTVA*
+
+###### Član 36a
+
+<a id="cl36a-st1"></a>Radno vreme u državnom organu traje četrdeset časova u radnoj nedelji.*
+
+#### Raspored radnog vremena u službama predsednika Republike, Narodne skupštine i Ustavnog suda određuju lica ili tela određena aktima tih organa.*
+
+###### Član 36b – Raspored radnog vremena u sudovima određuje predsednik Vrhovnog suda Srbije, a u javnim tužilaštvima - Republički javni tužilac.*
+
+<a id="cl36b-st1"></a>Za svaku kalendarsku godinu zaposleni ima pravo na godišnji odmor u trajanju od najmanje 18 a najviše 25 radnih dana.*
 
 ### VIII. PLATE
 
@@ -438,31 +454,23 @@ o radnim odnosima u državnim organima
 
 <a id="cl62-st3"></a>Svaki zaposleni u državnom organu i svako izabrano, odnosno postavljeno lice ima pravo na inicijativu za pokretanje disciplinskog postupka koja mora biti obrazložena.
 
-<a id="cl62-st4"></a>Član 62a*
+###### Član 62a
 
-<a id="cl62-st5"></a>Disciplinski postupak je javan, s tim što se javnost može isključiti ako to zahteva potreba čuvanja državne ili druge propisane tajne.*
+<a id="cl62a-st1"></a>Disciplinski postupak je javan, s tim što se javnost može isključiti ako to zahteva potreba čuvanja državne ili druge propisane tajne.*
 
-<a id="cl62-st6"></a>Zaposleni čija se disciplinska odgovornost utvrđuje mora biti saslušan u disciplinskom postupku i mora mu se omogućiti odbrana.*
+#### O saslušanju zaposlenog i sprovođenju drugih dokaza u postupku vodi se zapisnik.*
 
-<a id="cl62-st7"></a>O saslušanju zaposlenog i sprovođenju drugih dokaza u postupku vodi se zapisnik.*
+###### Član 62b – U disciplinskom postupku shodno se primenjuju pravila upravnog postupka o usmenoj raspravi, dokazivanju, zapisniku i dostavljanju.*
 
-<a id="cl62-st8"></a>U disciplinskom postupku shodno se primenjuju pravila upravnog postupka o usmenoj raspravi, dokazivanju, zapisniku i dostavljanju.*
+<a id="cl62b-st1"></a>Po sprovedenom disciplinskom postupku donosi se rešenje kojim se zaposleni oglašava krivim i izriče mu se disciplinska mera, oslobađa se od odgovornosti ili se postupak obustavlja.*
 
-<a id="cl62-st9"></a>Član 62b*
+###### Član 62v – Rešenje mora biti obrazloženo.*
 
-<a id="cl62-st10"></a>Po sprovedenom disciplinskom postupku donosi se rešenje kojim se zaposleni oglašava krivim i izriče mu se disciplinska mera, oslobađa se od odgovornosti ili se postupak obustavlja.*
+<a id="cl62v-st1"></a>Pokretanje i vođenje disciplinskog postupka zastareva u roku od šest meseci od dana izvršene povrede.*
 
-<a id="cl62-st11"></a>Rešenje mora biti obrazloženo.*
+###### Član 62g – Rok iz stava 1. ovog člana ne teče za vreme odsustvovanja sa rada zbog bolovanja ili godišnjeg odmora.*
 
-<a id="cl62-st12"></a>Član 62v*
-
-<a id="cl62-st13"></a>Pokretanje i vođenje disciplinskog postupka zastareva u roku od šest meseci od dana izvršene povrede.*
-
-<a id="cl62-st14"></a>Rok iz stava 1. ovog člana ne teče za vreme odsustvovanja sa rada zbog bolovanja ili godišnjeg odmora.*
-
-<a id="cl62-st15"></a>Član 62g*
-
-<a id="cl62-st16"></a>Zaposleni protiv koga je pokrenut disciplinski postupak za težu povredu radne dužnosti može da bude udaljen sa rada do okončanja disciplinskog postupka, ako bi njegovo ostajanje na radu moglo da šteti interesima državnog organa.*
+<a id="cl62g-st1"></a>Zaposleni protiv koga je pokrenut disciplinski postupak za težu povredu radne dužnosti može da bude udaljen sa rada do okončanja disciplinskog postupka, ako bi njegovo ostajanje na radu moglo da šteti interesima državnog organa.*
 
 ###### Član 63
 
@@ -474,13 +482,17 @@ o radnim odnosima u državnim organima
 
 <a id="cl64-st1"></a>Radni odnos zaposlenih u državnim organima i izabranih odnosno postavljenih lica prestaje pod uslovima i na način utvrđen ovim zakonom i drugim zakonima.
 
-<a id="cl64-st2"></a>Član 64a*
+###### Član 64a
 
-<a id="cl64-st3"></a>Radni odnos prestaje na osnovu pismenog otkaza zaposlenog ili postavljenog lica koji se dostavlja funkcioneru koji rukovodi državnim organom, odnosno organu ili telu nadležnom za postavljenje, najmanje 15 dana pre dana označenog kao dan prestanka radnog odnosa.*
+<a id="cl64a-st1"></a>Radni odnos prestaje na osnovu pismenog otkaza zaposlenog ili postavljenog lica koji se dostavlja funkcioneru koji rukovodi državnim organom, odnosno organu ili telu nadležnom za postavljenje, najmanje 15 dana pre dana označenog kao dan prestanka radnog odnosa.*
 
-#### Član 64b*
+#### 6) kada usled promena u organizaciji stekne status neraspoređenog, a ne može mu se obezbediti radno mesto u istom ili u drugom državnom organu.*
 
-###### Član 65 – Zaposlenom i postavljenom licu kome je izrečena disciplinska mera prestanak radnog odnosa, radni odnos prestaje danom konačnosti rešenja o izricanju mere.*
+###### Član 64b – Odredba stava 2. tačka 6) primenjuje se i na postavljena lica.*
+
+<a id="cl64b-st1"></a>Zaposlenom i postavljenom licu kome je izrečena disciplinska mera prestanak radnog odnosa, radni odnos prestaje danom konačnosti rešenja o izricanju mere.*
+
+###### Član 65
 
 <a id="cl65-st1"></a>Ako je u državnom organu došlo do smanjenja broja zaposlenih, odnosno postavljenih lica, usled promena u organizaciji i metodu rada, odnosno usled smanjenja obima i ukidanja poslova, zaposleni i postavljena lica raspoređuju se na radna mesta u istom ili drugom državnom organu koja odgovaraju njihovoj stručnoj spremi.
 
@@ -512,9 +524,9 @@ o radnim odnosima u državnim organima
 
 <a id="cl68-st2"></a>U skladu sa potrebama organa, funkcioner koji rukovodi državnim organom donosi rešenje o raspoređivanju zaposlenih koji imaju status neraspoređenih, a rešenja o raspoređivanju postavljenih lica koja imaju status neraspoređenih donosi organ koji ih je postavio.
 
-<a id="cl68-st3"></a>Član 68a*
+###### Član 68a
 
-<a id="cl68-st4"></a>U slučaju preuzimanja poslova iz nadležnosti saveznog organa, državni organ u čiji delokrug prelaze ti poslovi preuzeće, u skladu sa potrebama organa, i potreban broj zaposlenih i postavljenih lica za obavljanje preuzetih poslova.*
+<a id="cl68a-st1"></a>U slučaju preuzimanja poslova iz nadležnosti saveznog organa, državni organ u čiji delokrug prelaze ti poslovi preuzeće, u skladu sa potrebama organa, i potreban broj zaposlenih i postavljenih lica za obavljanje preuzetih poslova.*
 
 ###### Član 69
 

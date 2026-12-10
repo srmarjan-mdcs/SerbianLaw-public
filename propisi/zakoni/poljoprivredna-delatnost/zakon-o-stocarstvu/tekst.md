@@ -395,27 +395,25 @@ o stočarstvu
 
 <a id="cl26-st7"></a>Ministar propisuje uslove za ispunjavanje punog ili nepotpunog porekla kvalitetnih priplodnih domaćih životinja iz st. 5. i 6. ovog člana, kao i metode i način za utvrđivanje i proveru porekla.
 
-<a id="cl26-st8"></a>Vrste, upis i sadržina matične evidencije i registra
+###### Član 27 – Vrste, upis i sadržina matične evidencije i registra
 
-<a id="cl26-st9"></a>Član 27.*
-
-<a id="cl26-st10"></a>Domaće životinje mogu da se upišu u matičnu evidenciju, odnosno u registar, i to:*
+<a id="cl27-st1"></a>Domaće životinje mogu da se upišu u matičnu evidenciju, odnosno u registar, i to:*
 
 - 1) glavnu matičnu evidenciju domaćih životinja;*
 - 2) matičnu evidenciju autohtonih rasa domaćih životinja o poreklu rase;*
 - 3) registar matičnih jata živine;*
 - 4) registar matica pčela poznatog porekla.*
 
-<a id="cl26-st11"></a>Matična evidencija, odnosno registar sadrži naročito podatke o:*
+<a id="cl27-st2"></a>Matična evidencija, odnosno registar sadrži naročito podatke o:*
 
 - 1) vrsti, rasi i poreklu domaćih životinja;*
 - 2) identifikaciji grla;*
 - 3) datumu rođenja domaćih životinja;*
 - 4) imenu i prezimenu, odnosno nazivu odgajivača i adresi, odnosno sedištu odgajivača.*
 
-<a id="cl26-st12"></a>Matičnu evidenciju, odnosno registar iz stava 1. ovog člana vodi glavna odgajivačka organizacija.*
+<a id="cl27-st3"></a>Matičnu evidenciju, odnosno registar iz stava 1. ovog člana vodi glavna odgajivačka organizacija.*
 
-<a id="cl26-st13"></a>Ministar bliže propisuje uslove za upis domaćih životinja u matičnu evidenciju, odnosno u registar, sadržinu i način vođenja matične evidencije, odnosno registra, kao i uslove koje treba ispuniti prilikom vođenja matične evidencije, odnosno registra.*
+<a id="cl27-st4"></a>Ministar bliže propisuje uslove za upis domaćih životinja u matičnu evidenciju, odnosno u registar, sadržinu i način vođenja matične evidencije, odnosno registra, kao i uslove koje treba ispuniti prilikom vođenja matične evidencije, odnosno registra.*
 
 ###### Član 28 – Kontrola proizvodnih sposobnosti i procena priplodne vrednosti domaćih životinja
 
@@ -459,62 +457,46 @@ o stočarstvu
 
 <a id="cl33-st2"></a>Izvođač veštačkog osemenjavanja, odnosno odgajivač* dužan je da vodi evidenciju o veštačkom osmenjavanju, odnosno prirodnom parenju i da izdaje potvrdu o veštačkom osemenjavanju, odnosno o prirodnom parenju.
 
-<a id="cl33-st3"></a>Ministar bliže propisuje način vođenja evidencije o veštačkom osemenjavanju, odnosno prirodnom parenju, kao i sadržinu potvrde iz stava 2. ovog člana.*
+#### Ministar bliže propisuje način vođenja evidencije o veštačkom osemenjavanju, odnosno prirodnom parenju, kao i sadržinu potvrde iz stava 2. ovog člana.*
 
-<a id="cl33-st4"></a>Parenje u srodstvu*
+###### Član 34 – Parenje u srodstvu*
 
-<a id="cl33-st5"></a>Član 34.*
+<a id="cl34-st1"></a>Parenje u srodstvu vrši se tako da se poštuje najveći dozvoljeni koeficijent srodstva koji je određen glavnim odgajivačkim programom za svaku vrstu i rasu domaćih životinja kako bi se sprečilo smanjenje vitalnosti, sposobnosti preživljavanja, plodnosti i drugih osobina domaćih životinja u uzastopnim generacijama.*
 
-<a id="cl33-st6"></a>Parenje u srodstvu vrši se tako da se poštuje najveći dozvoljeni koeficijent srodstva koji je određen glavnim odgajivačkim programom za svaku vrstu i rasu domaćih životinja kako bi se sprečilo smanjenje vitalnosti, sposobnosti preživljavanja, plodnosti i drugih osobina domaćih životinja u uzastopnim generacijama.*
+###### Član 35 – Priplodnjaci za prirodno parenje
 
-<a id="cl33-st7"></a>Priplodnjaci za prirodno parenje
+<a id="cl35-st1"></a>Priplodnjaci za prirodno parenje moraju da ispunjavaju uslove iz člana 25. stav 2. tačka 2) ovog zakona.*
 
-<a id="cl33-st8"></a>Član 35.*
+<a id="cl35-st2"></a>Odgajivač može da koristi priplodnjaka za prirodno parenje ako ima matični list priplodnjaka, pedigre i dozvolu za njegovo korišćenje izdatu od glavne odgajivačke organizacije, ako je priplodnjak upisan u glavnu matičnu evidenciju domaćih životinja i ako se za priplodnjaka vodi propisni spisak.*
 
-<a id="cl33-st9"></a>Priplodnjaci za prirodno parenje moraju da ispunjavaju uslove iz člana 25. stav 2. tačka 2) ovog zakona.*
+#### Zabranjeno je korišćenje za priplod muških grla koja nisu odabrana za priplod, kao i muških grla u tovu.*
 
-<a id="cl33-st10"></a>Odgajivač može da koristi priplodnjaka za prirodno parenje ako ima matični list priplodnjaka, pedigre i dozvolu za njegovo korišćenje izdatu od glavne odgajivačke organizacije, ako je priplodnjak upisan u glavnu matičnu evidenciju domaćih životinja i ako se za priplodnjaka vodi propisni spisak.*
+###### Član 36 – Priplodnjaci za proizvodnju semena za veštačko osemenjavanje*
 
-<a id="cl33-st11"></a>Izuzetno od st. 1. i 2. ovog člana, kada ne postoji dovoljan broj kvalitetnih priplodnih domaćih životinja, ministar može da dozvoli korišćenje priplodnjaka i kada nisu ispunjeni propisani uslovi.*
+<a id="cl36-st1"></a>Priplodnjaci za proizvodnju semena za veštačko osemenjavanje moraju da ispunjavaju uslove iz člana 25. stav 2. tačka 2) ovog zakona.*
 
-<a id="cl33-st12"></a>Glavnim odgajivačkim programom utvrđuju se uslovi i način korišćenja priplodnjaka, kao i period važenja dozvole za korišćenje priplodnjaka za prirodno parenje.*
+<a id="cl36-st2"></a>Izuzetno od stava 1. ovog člana, kada je ugroženo razmnožavanje domaćih životinja, ministar može da dozvoli korišćenje priplodnjaka za proizvodnju semena za veštačko osemenjavanje i kada nisu ispunjeni propisani uslovi.*
 
-<a id="cl33-st13"></a>Zabranjeno je korišćenje za priplod muških grla koja nisu odabrana za priplod, kao i muških grla u tovu.*
+<a id="cl36-st3"></a>Centar za reprodukciju životinja i veštačko osemenjavanje može da koristi za proizvodnju semena za veštačko osemenjavanje odabrane priplodnjake ako ima matični list priplodnjaka, pedigre, ako je priplodnjak upisan u glavnu matičnu evidenciju domaćih životinja i ako ima dozvolu za njegovo korišćenje izdatu od strane ministra, na predlog komisije za godišnji pregled centara za reprodukciju životinja i veštačko osemenjavanje koju obrazuje ministar.*
 
-<a id="cl33-st14"></a>Priplodnjaci za proizvodnju semena za veštačko osemenjavanje*
+#### Zabranjeno je korišćenje priplodnjaka koji nisu odabrani za korišćenje u priplodu za proizvodnju semena za veštačko osemenjavanje.*
 
-<a id="cl33-st15"></a>Član 36.*
+###### Član 37 – Seme za veštačko osemenjavanje*
 
-<a id="cl33-st16"></a>Priplodnjaci za proizvodnju semena za veštačko osemenjavanje moraju da ispunjavaju uslove iz člana 25. stav 2. tačka 2) ovog zakona.*
-
-<a id="cl33-st17"></a>Izuzetno od stava 1. ovog člana, kada je ugroženo razmnožavanje domaćih životinja, ministar može da dozvoli korišćenje priplodnjaka za proizvodnju semena za veštačko osemenjavanje i kada nisu ispunjeni propisani uslovi.*
-
-<a id="cl33-st18"></a>Centar za reprodukciju životinja i veštačko osemenjavanje može da koristi za proizvodnju semena za veštačko osemenjavanje odabrane priplodnjake ako ima matični list priplodnjaka, pedigre, ako je priplodnjak upisan u glavnu matičnu evidenciju domaćih životinja i ako ima dozvolu za njegovo korišćenje izdatu od strane ministra, na predlog komisije za godišnji pregled centara za reprodukciju životinja i veštačko osemenjavanje koju obrazuje ministar.*
-
-<a id="cl33-st19"></a>Glavnim odgajivačkim programom određuju se uslovi i način korišćenja priplodnjaka za proizvodnju semena za veštačko osemenjavanje.*
-
-<a id="cl33-st20"></a>Odabiranje priplodnjaka za proizvodnju semena za veštačko osemenjavanje vrši se po potrebi, a najmanje jedanput godišnje.*
-
-<a id="cl33-st21"></a>Zabranjeno je korišćenje priplodnjaka koji nisu odabrani za korišćenje u priplodu za proizvodnju semena za veštačko osemenjavanje.*
-
-<a id="cl33-st22"></a>Seme za veštačko osemenjavanje*
-
-<a id="cl33-st23"></a>Član 37.*
-
-<a id="cl33-st24"></a>Seme za veštačko osemenjavanje domaćih životinja može se koristiti i staviti u promet ako:*
+<a id="cl37-st1"></a>Seme za veštačko osemenjavanje domaćih životinja može se koristiti i staviti u promet ako:*
 
 - 1) je dobijeno i uskladišteno u centru za reprodukciju životinja i veštačko osemenjavanje;*
 - 2) je dobijeno od priplodnjaka koji imaju zootehnička dokumenta iz člana 36. stav 3. ovog zakona;*
 - 3) je obeleženo na propisan način, da se za njega vodi evidencija o proizvodnji i da ga prati propisana dokumentacija;*
 - 4) ispunjava uslove o kvalitetu propisane ovim zakonom i uslove o zdravstvenoj ispravnosti u skladu sa propisima kojima se uređuje zdravstvena zaštita životinja.*
 
-<a id="cl33-st25"></a>Izuzetno od stava 1. ovog člana odgajivač može proizvoditi i koristiti seme za veštačko osemenjavanje koje ispunjava uslove iz stava 1. tač. 2) i 4) ako služi za sopstvene potrebe na poljoprivrednom gazdinstvu.*
+<a id="cl37-st2"></a>Izuzetno od stava 1. ovog člana odgajivač može proizvoditi i koristiti seme za veštačko osemenjavanje koje ispunjava uslove iz stava 1. tač. 2) i 4) ako služi za sopstvene potrebe na poljoprivrednom gazdinstvu.*
 
-<a id="cl33-st26"></a>Centar za reprodukciju životinja i veštačko osemenjavanje ne sme ometati promet semenom za veštačko osemenjavanje koje je dobijeno u drugom centru za reprodukciju životinja i veštačko osemenjavanje, ako to seme za veštačko osemenjavanje ispunjava propisane uslove.*
+<a id="cl37-st3"></a>Centar za reprodukciju životinja i veštačko osemenjavanje ne sme ometati promet semenom za veštačko osemenjavanje koje je dobijeno u drugom centru za reprodukciju životinja i veštačko osemenjavanje, ako to seme za veštačko osemenjavanje ispunjava propisane uslove.*
 
-<a id="cl33-st27"></a>Odredba stava 1. ovog člana ne odnosi se na seme za veštačko osemenjavanje živine, krznašica, kunića i pčela.*
+<a id="cl37-st4"></a>Odredba stava 1. ovog člana ne odnosi se na seme za veštačko osemenjavanje živine, krznašica, kunića i pčela.*
 
-<a id="cl33-st28"></a>Ministar propisuje način obeležavanja semena za veštačko osemenjavanje, način vođenja evidencije o proizvodnji semena za veštačko osemenjavanje, kao i uslove koje mora da ispunjava seme za veštačko osemenjavanje u pogledu kvaliteta.*
+<a id="cl37-st5"></a>Ministar propisuje način obeležavanja semena za veštačko osemenjavanje, način vođenja evidencije o proizvodnji semena za veštačko osemenjavanje, kao i uslove koje mora da ispunjava seme za veštačko osemenjavanje u pogledu kvaliteta.*
 
 ###### Član 38 – Veštačko osemenjavanje i upis u Registar izvođača veštačkog osemenjavanja
 
@@ -692,7 +674,9 @@ o stočarstvu
 
 <a id="cl54-st3"></a>Zabranjeno je davanje hormonalnih preparata da bi se podsticao rast, proizvodnja mleka, mesa, jaja ili iz drugih razloga domaćim životinjama koje se koriste u proizvodne i sportske svrhe.
 
-#### Produkti metabolizma domaćih životinja (feces i mokraća papkara) mogu se upotrebljavati kao đubrivo.*
+###### Član 55 – Produkti metabolizma domaćih životinja i đubrenje*
+
+<a id="cl55-st1"></a>Produkti metabolizma domaćih životinja (feces i mokraća papkara) mogu se upotrebljavati kao đubrivo.*
 
 ###### Član 56 – Objekti za životinjske otpatke
 
@@ -793,45 +777,33 @@ o stočarstvu
 - 1) zatvaranje leta košnice;
 - 2) privremeno preseljavanje.
 
-<a id="cl63-st7"></a>VIII. GAJENJE DIVLJAČI
+### VIII. GAJENJE DIVLJAČI
 
-<a id="cl63-st8"></a>Uslovi za gajenje divljači
+###### Član 64 – Uslovi za gajenje divljači
 
-<a id="cl63-st9"></a>Član 64.*
+<a id="cl64-st1"></a>Intenzivno gajenje divljači iz klase sisara i ptica može da se obavlja samo na farmi divljači.*
 
-<a id="cl63-st10"></a>Intenzivno gajenje divljači iz klase sisara i ptica može da se obavlja samo na farmi divljači.*
+#### Ministar bliže propisuje uslove u pogledu objekata, odgovarajuće opreme i stručnog kadra iz stava 2. ovog člana.*
 
-<a id="cl63-st11"></a>Odgajivač koji se bavi farmskim gajenjem divljači mora da ispunjava uslove u pogledu objekata za gajenje divljači, odgovarajuće opreme za gajenje određene vrste divljači i stručnog kadra.*
+###### Član 64a – Unošenje divljači koje nema na teritoriji Republike Srbije*
 
-<a id="cl63-st12"></a>Odgajivač koji se bavi farmskim gajenjem divljači može uneti divljač na farmu divljači ako ima uverenje o njenom zdravstvenom stanju, u skladu sa propisima kojima se uređuje veterinarstvo.*
+<a id="cl64a-st1"></a>Unošenje divljači koje nema na teritoriji Republike Srbije na farmu divljači vrši se na osnovu dozvole ministra nadležnog za poslove zaštite životne sredine.*
 
-<a id="cl63-st13"></a>Odgajivač koji se bavi farmskim gajenjem divljači mora da vodi evidenciju o proizvodnji za pojedine proizvodne faze.*
+### IX. AKVAKULTURA
 
-<a id="cl63-st14"></a>Ministar bliže propisuje uslove u pogledu objekata, odgovarajuće opreme i stručnog kadra iz stava 2. ovog člana.*
+###### Član 65 – Uslovi za obavljanje akvakulture
 
-<a id="cl63-st15"></a>Unošenje divljači koje nema na teritoriji Republike Srbije*
+<a id="cl65-st1"></a>Akvakultura može da se obavlja samo u objektima za akvakulturu.*
 
-<a id="cl63-st16"></a>Član 64a*
+<a id="cl65-st2"></a>Objekti za akvakulturu, u smislu ovog zakona, su ribnjak, poluribnjak, kavez, ograđeni ili pregrađeni delovi ribolovne vode i drugi objekti koji služe za gajenje riba.*
 
-<a id="cl63-st17"></a>Unošenje divljači koje nema na teritoriji Republike Srbije na farmu divljači vrši se na osnovu dozvole ministra nadležnog za poslove zaštite životne sredine.*
+<a id="cl65-st3"></a>Ribnjak je ograničena, od prirodnih tokova odvojena vodena površina u kojoj se gaji riba, a koji se može puniti vodom, odnosno potpuno isprazniti.*
 
-<a id="cl63-st18"></a>IX. AKVAKULTURA
+<a id="cl65-st4"></a>Poluribnjak je ograničena, od prirodnih tokova odvojena vodena površina u kojoj se gaji riba, a koji se ne može potpuno isprazniti.*
 
-<a id="cl63-st19"></a>Uslovi za obavljanje akvakulture
+<a id="cl65-st5"></a>Kavez je ograđeni prostor postavljen u vodi za potrebe gajenja riba.*
 
-<a id="cl63-st20"></a>Član 65.*
-
-<a id="cl63-st21"></a>Akvakultura može da se obavlja samo u objektima za akvakulturu.*
-
-<a id="cl63-st22"></a>Objekti za akvakulturu, u smislu ovog zakona, su ribnjak, poluribnjak, kavez, ograđeni ili pregrađeni delovi ribolovne vode i drugi objekti koji služe za gajenje riba.*
-
-<a id="cl63-st23"></a>Ribnjak je ograničena, od prirodnih tokova odvojena vodena površina u kojoj se gaji riba, a koji se može puniti vodom, odnosno potpuno isprazniti.*
-
-<a id="cl63-st24"></a>Poluribnjak je ograničena, od prirodnih tokova odvojena vodena površina u kojoj se gaji riba, a koji se ne može potpuno isprazniti.*
-
-<a id="cl63-st25"></a>Kavez je ograđeni prostor postavljen u vodi za potrebe gajenja riba.*
-
-<a id="cl63-st26"></a>Ograđeni ili pregrađeni delovi ribolovne vode su ograđeni ili pregrađeni prirodni (potoci, reke, rukavci) ili veštački tokovi (kanali), jezera, bare, veštačke akumulacije, drugi antropogeni vodeni ekosistemi, odnosno drugi sistemi koji služe za gajenje riba.*
+<a id="cl65-st6"></a>Ograđeni ili pregrađeni delovi ribolovne vode su ograđeni ili pregrađeni prirodni (potoci, reke, rukavci) ili veštački tokovi (kanali), jezera, bare, veštačke akumulacije, drugi antropogeni vodeni ekosistemi, odnosno drugi sistemi koji služe za gajenje riba.*
 
 #### Ministar bliže propisuje uslove u pogledu objekata, opreme i stručnog kadra iz stava 10. ovog člana.*
 
@@ -839,30 +811,26 @@ o stočarstvu
 
 <a id="cl66-st1"></a>Unošenje riba i ostalih vodenih organizama stranog porekla u objekat za akvakulturu može se vršiti na osnovu dozvole ministra nadležnog za zaštitu životne sredine.
 
-<a id="cl66-st2"></a>Posebni uslovi za lov ribe*
+###### Član 66a – Posebni uslovi za lov ribe*
 
-<a id="cl66-st3"></a>Član 66a*
+<a id="cl66a-st1"></a>U objektima za akvakulturu mogu da se love ribe koje imaju veličinu manju od veličine propisane u skladu sa zakonom kojim se uređuje zaštita i održivo korišćenje ribljeg fonda, kao i za vreme lovostaja.*
 
-<a id="cl66-st4"></a>U objektima za akvakulturu mogu da se love ribe koje imaju veličinu manju od veličine propisane u skladu sa zakonom kojim se uređuje zaštita i održivo korišćenje ribljeg fonda, kao i za vreme lovostaja.*
+### IXa PROIZVODI RIBARSTVA*
 
-<a id="cl66-st5"></a>IXa PROIZVODI RIBARSTVA*
+###### Član 66b – Međunarodna potvrda (sertifikat)*
 
-<a id="cl66-st6"></a>Međunarodna potvrda (sertifikat)*
+<a id="cl66b-st1"></a>Proizvodi ribarstva mogu se uvoziti, izvoziti i biti u tranzitu ako ih, pored uslova propisanih zakonom kojim se uređuje veterinarstvo, prati i međunarodna potvrda (sertifikat) o ulovu, koja mora da bude originalna i izdata od strane nadležnog organa zemlje porekla.*
 
-<a id="cl66-st7"></a>Član 66b*
-
-<a id="cl66-st8"></a>Proizvodi ribarstva mogu se uvoziti, izvoziti i biti u tranzitu ako ih, pored uslova propisanih zakonom kojim se uređuje veterinarstvo, prati i međunarodna potvrda (sertifikat) o ulovu, koja mora da bude originalna i izdata od strane nadležnog organa zemlje porekla.*
-
-<a id="cl66-st9"></a>Proizvode ribarstva koji se izvoze, pored dokumenata iz stava 1. ovog člana, prati i:*
+<a id="cl66b-st2"></a>Proizvode ribarstva koji se izvoze, pored dokumenata iz stava 1. ovog člana, prati i:*
 
 - 1) međunarodna potvrda za reeksport (sertifikat za reeksport) izdata od strane nadležnog organa zemlje koja nije zemlja porekla, a na čijoj teritoriji je proizvod ribarstva uvezen, skladišten, prerađen, odnosno podeljen;*
 - 2) potvrda da proizvodi ribarstva potiču od ulova za koji je izdata međunarodna potvrda (sertifikat) o ulovu, koju izdaje nadležni veterinarski inspektor.*
 
-<a id="cl66-st10"></a>Izuzetno od st. 1. i 2. ovog člana, za određene proizvode ribarstva nisu potrebne potvrde iz st. 1. i 2. ovog člana.*
+<a id="cl66b-st3"></a>Izuzetno od st. 1. i 2. ovog člana, za određene proizvode ribarstva nisu potrebne potvrde iz st. 1. i 2. ovog člana.*
 
-<a id="cl66-st11"></a>Ministarstvo vodi evidenciju o potvrdama iz st. 1. i 2. ovog člana.*
+<a id="cl66b-st4"></a>Ministarstvo vodi evidenciju o potvrdama iz st. 1. i 2. ovog člana.*
 
-<a id="cl66-st12"></a>Ministar bliže propisuje obrazac međunarodne potvrde (sertifikata) o ulovu, obrazac međunarodne potvrde za reeksport (sertifikat za reeksport) i obrazac potvrde da su proizvodi ribarstva u skladu sa međunarodnom potvrdom (sertifikatom) o ulovu, način vođenja evidencije iz stava 4. ovog člana, kao i listu proizvoda ribarstva za koje nisu potrebne potvrde iz st. 1. i 2. ovog člana.*
+<a id="cl66b-st5"></a>Ministar bliže propisuje obrazac međunarodne potvrde (sertifikata) o ulovu, obrazac međunarodne potvrde za reeksport (sertifikat za reeksport) i obrazac potvrde da su proizvodi ribarstva u skladu sa međunarodnom potvrdom (sertifikatom) o ulovu, način vođenja evidencije iz stava 4. ovog člana, kao i listu proizvoda ribarstva za koje nisu potrebne potvrde iz st. 1. i 2. ovog člana.*
 
 ### X. OČUVANJE GENETSKIH REZERVI DOMAĆIH ŽIVOTINJA I BIOLOŠKE RAZNOVRSNOSTI U STOČARSTVU
 
@@ -920,15 +888,13 @@ o stočarstvu
 - 1) zabrana prometa domaćih životinja;
 - 2) zabrana klanja domaćih životinja.
 
-<a id="cl71-st2"></a>XI. PRIMARNA PROIZVODNJA HRANE ZA DOMAĆE ŽIVOTINJE I PROIZVODI ŽIVOTINJSKOG POREKLA*
+### XI. PRIMARNA PROIZVODNJA HRANE ZA DOMAĆE ŽIVOTINJE I PROIZVODI ŽIVOTINJSKOG POREKLA*
 
-<a id="cl71-st3"></a>Primarna proizvodnja hrane za domaće životinje*
+###### Član 72 – Primarna proizvodnja hrane za domaće životinje*
 
-<a id="cl71-st4"></a>Član 72.*
+<a id="cl72-st1"></a>Primarna proizvodnja hrane za domaće životinje obavlja se u skladu sa zakonom kojim se uređuje bezbednost hrane i propisima donetim na osnovu tog zakona.*
 
-<a id="cl71-st5"></a>Primarna proizvodnja hrane za domaće životinje obavlja se u skladu sa zakonom kojim se uređuje bezbednost hrane i propisima donetim na osnovu tog zakona.*
-
-<a id="cl71-st6"></a>Čl. 73. i 74.
+<a id="cl72-st2"></a>Čl. 73. i 74.
 
 ###### Član 75 – Proizvodi životinjskog porekla
 
@@ -1021,15 +987,13 @@ o stočarstvu
 
 <a id="cl82-st3"></a>Visinu takse* iz stava 2. ovog člana utvrđuje Vlada.
 
-<a id="cl82-st4"></a>XV. NADZOR
+### XV. NADZOR
 
-<a id="cl82-st5"></a>Inspekcijski nadzor
+###### Član 83 – Inspekcijski nadzor
 
-<a id="cl82-st6"></a>Član 83.*
+<a id="cl83-st1"></a>Inspekcijski nadzor nad sprovođenjem odredaba ovog zakona i propisa donetih na osnovu ovog zakona vrši Ministarstvo preko poljoprivrednog, odnosno graničnog veterinarskog inspektora.*
 
-<a id="cl82-st7"></a>Inspekcijski nadzor nad sprovođenjem odredaba ovog zakona i propisa donetih na osnovu ovog zakona vrši Ministarstvo preko poljoprivrednog, odnosno graničnog veterinarskog inspektora.*
-
-<a id="cl82-st8"></a>Poslove poljoprivrednog inspektora može da obavlja lice koje ima stečeno visoko obrazovanje na studijama drugog stepena (master akademske studije, specijalističke akademske studije, specijalističke strukovne studije), odnosno koje je steklo obrazovanje na osnovnim studijama u trajanju od najmanje četiri godine iz oblasti stočarstva ili zootehnike sa položenim državnim stručnim ispitom i sa najmanje tri godine radnog iskustva.*
+<a id="cl83-st2"></a>Poslove poljoprivrednog inspektora može da obavlja lice koje ima stečeno visoko obrazovanje na studijama drugog stepena (master akademske studije, specijalističke akademske studije, specijalističke strukovne studije), odnosno koje je steklo obrazovanje na osnovnim studijama u trajanju od najmanje četiri godine iz oblasti stočarstva ili zootehnike sa položenim državnim stručnim ispitom i sa najmanje tri godine radnog iskustva.*
 
 #### Poslove graničnog veterinarskog inspektora može da obavlja lice koje ispunjava uslove u skladu sa zakonom kojim se uređuje veterinarstvo.*
 
@@ -1222,11 +1186,9 @@ o stočarstvu
 
 <a id="cl90-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se novčanom kaznom od 10.000 do 50.000 dinara i odgovorno lice u pravnom licu.
 
-<a id="cl90-st3"></a>Prekršaj preduzetnika
+###### Član 91 – Prekršaj preduzetnika
 
-<a id="cl90-st4"></a>Član 91.*
-
-<a id="cl90-st5"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj preduzetnik ako učini radnje iz člana 89. stav 1. tačka 5) i člana 90. stav 1. tač. 3), 11), 12), 13), 13a), 16), 17), 20), 22), 26), 27), 28), 29), 30), 31), 32), 33), 34), 36), 37), 37a), 38), 39), 40), 41), 42), 43), 48), 49), 51), 52) i 53) ovog zakona.*
+<a id="cl91-st1"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj preduzetnik ako učini radnje iz člana 89. stav 1. tačka 5) i člana 90. stav 1. tač. 3), 11), 12), 13), 13a), 16), 17), 20), 22), 26), 27), 28), 29), 30), 31), 32), 33), 34), 36), 37), 37a), 38), 39), 40), 41), 42), 43), 48), 49), 51), 52) i 53) ovog zakona.*
 
 ###### Član 92 – Prekršaj fizičkog lica
 

@@ -26,33 +26,29 @@ o prometu nepokretnosti
 
 <a id="cl3-st3"></a>Prenosom prava svojine na zgradi izgrađenoj na zemljištu na kome vlasnik zgrade nema pravo svojine, već samo pravo korišćenja ili pravo zakupa, prenosi se i pravo korišćenja ili pravo zakupa na zemljištu na kome se zgrada nalazi, kao i na zemljištu koje služi za redovnu upotrebu zgrade.
 
-<a id="cl3-st4"></a>Član 4.*
+###### Član 4
 
-<a id="cl3-st5"></a>Ugovor o prometu nepokretnosti zaključuje se u obliku javnobeležnički potvrđene (solemnizovane) isprave.*
+<a id="cl4-st1"></a>Ugovor o prometu nepokretnosti zaključuje se u obliku javnobeležnički potvrđene (solemnizovane) isprave.*
 
-<a id="cl3-st6"></a>Za posao iz stava 1. ovog člana isključivo je nadležan javni beležnik na čijem se području nalazi nepokretnost koja je predmet ugovora.*
+#### Ako se nepokretnosti koje su predmet ugovora nalaze na području više javnih beleženika, nadležan je svaki od tih javnih beležnika.*
 
-<a id="cl3-st7"></a>Ako se nepokretnosti koje su predmet ugovora nalaze na području više javnih beleženika, nadležan je svaki od tih javnih beležnika.*
+###### Član 4a – Ugovor koji nije zaključen na način iz st. 1. do 3. ovog člana, ne proizvodi pravno dejstvo.*
 
-<a id="cl3-st8"></a>Ugovor koji nije zaključen na način iz st. 1. do 3. ovog člana, ne proizvodi pravno dejstvo.*
+<a id="cl4a-st1"></a>Ako javni beležnik, na osnovu izvršenog uvida u registar nepokretnosti ili na drugi način, utvrdi da je predmet ugovora o prometu nepokretnosti objekat ili poseban deo zgrade za koji nije izdata upotrebna dozvola ili u pogledu koga je u toku postupak legalizacije, dužan je da o tome upozori ugovornike i da o tome unese upozorenje u skladu sa pravilima kojima je uređena javnobeležnička delatnost, a ako se ugovornici protive unošenju upozorenja, javni beležnik odbija da preduzme traženu službenu radnju.*
 
-<a id="cl3-st9"></a>Član 4a*
+###### Član 4b
 
-<a id="cl3-st10"></a>Ako javni beležnik, na osnovu izvršenog uvida u registar nepokretnosti ili na drugi način, utvrdi da je predmet ugovora o prometu nepokretnosti objekat ili poseban deo zgrade za koji nije izdata upotrebna dozvola ili u pogledu koga je u toku postupak legalizacije, dužan je da o tome upozori ugovornike i da o tome unese upozorenje u skladu sa pravilima kojima je uređena javnobeležnička delatnost, a ako se ugovornici protive unošenju upozorenja, javni beležnik odbija da preduzme traženu službenu radnju.*
+<a id="cl4b-st1"></a>Ako javni beležnik na osnovu izvršenog uvida u posebnu evidenciju o ugovorima o prometu nepokretnosti, utvrdi da su u sudu već overeni potpisi na ugovoru o prometu iste nepokretnosti, da je kod javnog beležnika ili u sudu sačinjen javnobeležnički zapis o prometu iste nepokretnosti, odnosno da je kod javnog beležnika potvrđen (solemnizovan) ugovor o prometu iste nepokretnosti, a prodavac je isto lice, javni beležnik je dužan da o tome upozori ugovornike i da o tome unese upozorenje u skladu sa pravilima kojima je uređena javnobeležnička delatnost, a ako se ugovornici protive unošenju upozorenja, javni beležnik odbija da preduzme traženu službenu radnju.*
 
-<a id="cl3-st11"></a>Član 4b*
+###### Član 4v
 
-<a id="cl3-st12"></a>Ako javni beležnik na osnovu izvršenog uvida u posebnu evidenciju o ugovorima o prometu nepokretnosti, utvrdi da su u sudu već overeni potpisi na ugovoru o prometu iste nepokretnosti, da je kod javnog beležnika ili u sudu sačinjen javnobeležnički zapis o prometu iste nepokretnosti, odnosno da je kod javnog beležnika potvrđen (solemnizovan) ugovor o prometu iste nepokretnosti, a prodavac je isto lice, javni beležnik je dužan da o tome upozori ugovornike i da o tome unese upozorenje u skladu sa pravilima kojima je uređena javnobeležnička delatnost, a ako se ugovornici protive unošenju upozorenja, javni beležnik odbija da preduzme traženu službenu radnju.*
+<a id="cl4v-st1"></a>Javni beležnik koji je potvrdio (solemnizovao) ugovor o prometu nepokretnosti dužan je da overen prepis tog ugovora odmah dostavi sudu koji je nadležan za vođenje posebne evidencije ugovora o prometu nepokretnosti.*
 
-<a id="cl3-st13"></a>Član 4v*
+<a id="cl4v-st2"></a>Javni beležnik koji je potvrdio (solemnizovao) ugovor o prometu nepokretnosti dužan je da overen prepis tog ugovora dostavi organu nadležnom za utvrđivanje i naplatu javnih prihoda, u roku od deset dana od dana zaključenja ugovora.*
 
-<a id="cl3-st14"></a>Javni beležnik koji je potvrdio (solemnizovao) ugovor o prometu nepokretnosti dužan je da overen prepis tog ugovora odmah dostavi sudu koji je nadležan za vođenje posebne evidencije ugovora o prometu nepokretnosti.*
+###### Član 4g
 
-<a id="cl3-st15"></a>Javni beležnik koji je potvrdio (solemnizovao) ugovor o prometu nepokretnosti dužan je da overen prepis tog ugovora dostavi organu nadležnom za utvrđivanje i naplatu javnih prihoda, u roku od deset dana od dana zaključenja ugovora.*
-
-<a id="cl3-st16"></a>Član 4g*
-
-<a id="cl3-st17"></a>Osnovni sud vodi posebnu evidenciju ugovora o prometu nepokretnosti koje se nalaze na njegovom području. Posebna evidencija sadrži: podatke o ugovornicima, podatke o nepokretnosti i podatke o javnobeležničkom zapisu o ugovoru o prometu nepokretnosti ili podatke o ugovorima o prometu nepokretnosti koje su potvrdili (solemnizovali) javni beležnici. Pravo uvida u posebnu evidenciju imaju svi javni beležnici.*
+<a id="cl4g-st1"></a>Osnovni sud vodi posebnu evidenciju ugovora o prometu nepokretnosti koje se nalaze na njegovom području. Posebna evidencija sadrži: podatke o ugovornicima, podatke o nepokretnosti i podatke o javnobeležničkom zapisu o ugovoru o prometu nepokretnosti ili podatke o ugovorima o prometu nepokretnosti koje su potvrdili (solemnizovali) javni beležnici. Pravo uvida u posebnu evidenciju imaju svi javni beležnici.*
 
 ### II. PRAVO PREČE KUPOVINE
 
@@ -124,17 +120,17 @@ o prometu nepokretnosti
 
 <a id="cl13-st4"></a>Javni beležnik će potpisanu izjavu, zajedno sa priloženim ispravama, u roku od 15 dana dostaviti Republičkoj direkciji za imovinu Republike Srbije, odnosno nadležnom organu autonomne pokrajine ili jedinice lokalne samouprave, radi pokretanja postupka za upis prava i određivanje načina korišćenja predmetne nepokretnosti.
 
-<a id="cl13-st5"></a>Član 14.*
+###### Član 14
 
-<a id="cl13-st6"></a>Javni beležnik koji potvrđuje (solemnizuje) ugovor o otuđenju nepokretnosti iz javne svojine, dužan je da primerak ugovora dostavi nadležnom pravobraniocu, u roku od 15 dana od dana potvrđivanja ugovora.*
+<a id="cl14-st1"></a>Javni beležnik koji potvrđuje (solemnizuje) ugovor o otuđenju nepokretnosti iz javne svojine, dužan je da primerak ugovora dostavi nadležnom pravobraniocu, u roku od 15 dana od dana potvrđivanja ugovora.*
 
-<a id="cl13-st7"></a>Ako je ugovor o prometu nepokretnosti zaključen suprotno odredbama ovog zakona, zakona kojim se uređuje javna svojina ili drugog zakona, nadležni pravobranilac je dužan da podnese tužbu za poništaj ugovora, u roku od šest meseci od dana dostavljanja ugovora, a najkasnije u roku od tri godine od dana potvrđivanja (solemnizacije) ugovora.*
+<a id="cl14-st2"></a>Ako je ugovor o prometu nepokretnosti zaključen suprotno odredbama ovog zakona, zakona kojim se uređuje javna svojina ili drugog zakona, nadležni pravobranilac je dužan da podnese tužbu za poništaj ugovora, u roku od šest meseci od dana dostavljanja ugovora, a najkasnije u roku od tri godine od dana potvrđivanja (solemnizacije) ugovora.*
 
-<a id="cl13-st8"></a>IV. KAZNENE ODREDBE
+### IV. KAZNENE ODREDBE
 
-<a id="cl13-st9"></a>Član 15.*
+###### Član 15
 
-<a id="cl13-st10"></a>Novčanom kaznom od 50.000 do 150.000 dinara kazniće se za prekršaj javni beležnik koji:*
+<a id="cl15-st1"></a>Novčanom kaznom od 50.000 do 150.000 dinara kazniće se za prekršaj javni beležnik koji:*
 
 - 1) ne dostavi nadležnom organu overen prepis ugovora o prometu nepokretnosti u skladu sa članom 4v ovog zakona;*
 - 2) ne dostavi potpisanu izjavu sa priloženim ispravama Republičkoj direkciji za imovinu Republike Srbije, odnosno nadležnom organu autonomne pokrajine ili jedinice lokalne samouprave u skladu sa članom 13. stav 4. ovog zakona;*

@@ -73,17 +73,17 @@ o posebnim postupcima radi realizacije projekta revitalizacije i razvoja lokacij
 
 <a id="cl8-st1"></a>Stručna kontrola i reviziona komisija iz člana 131. Zakona o planiranju i izgradnji mogu, prilikom ocene ispunjenosti uslova utvrđenih posebnim propisima, standardima i drugim aktima, prihvatiti dokazivanje ispunjenosti zahteva i prema međunarodnim standardima, kao i prema priznatim metodama proračuna i modelima ukoliko su tim propisima predviđeni, u cilju ispunjavanja osnovnih zahteva za objekat, kao i zahteva za njegovo projektovanje, izvođenje i održavanje.
 
-<a id="cl8-st2"></a>Član 9.*
+###### Član 9
 
-<a id="cl8-st3"></a>U okviru Projekta biće podignut odgovarajući memorijal (spomen-obeležje) koji bi na delotvorniji način obezbedio očuvanje kulturnog nasleđa.
+<a id="cl9-st1"></a>U okviru Projekta biće podignut odgovarajući memorijal (spomen-obeležje) koji bi na delotvorniji način obezbedio očuvanje kulturnog nasleđa.
 
-<a id="cl8-st4"></a>Odluku o podizanju memorijala (spomen-obeležja) iz stava 1. ovog člana donosi Vlada na predlog ministarstva nadležnog za poslove zaštite spomen-obeležja.
+<a id="cl9-st2"></a>Odluku o podizanju memorijala (spomen-obeležja) iz stava 1. ovog člana donosi Vlada na predlog ministarstva nadležnog za poslove zaštite spomen-obeležja.
 
-<a id="cl8-st5"></a>Odluka o utvrđivanju zgrada Generalštaba Vojske Srbije i Crne Gore i Ministarstva odbrane u Beogradu za spomenik kulture („Službeni glasnik RS”, broj 115/05) oglašava se ništavom i smatra se da objekti na lokaciji nisu stekli svojstvo niti imaju status kulturnog dobra.
+<a id="cl9-st3"></a>Odluka o utvrđivanju zgrada Generalštaba Vojske Srbije i Crne Gore i Ministarstva odbrane u Beogradu za spomenik kulture („Službeni glasnik RS”, broj 115/05) oglašava se ništavom i smatra se da objekti na lokaciji nisu stekli svojstvo niti imaju status kulturnog dobra.
 
-<a id="cl8-st6"></a>Republički geodetski zavod i nadležna centralna ustanova zaštite i očuvanja kulturnog nasleđa će na osnovu ovog zakona izvršiti brisanje objekata na lokaciji iz registara koje vode u roku od 15 dana od dana stupanja na snagu ovog zakona.
+<a id="cl9-st4"></a>Republički geodetski zavod i nadležna centralna ustanova zaštite i očuvanja kulturnog nasleđa će na osnovu ovog zakona izvršiti brisanje objekata na lokaciji iz registara koje vode u roku od 15 dana od dana stupanja na snagu ovog zakona.
 
-<a id="cl8-st7"></a>Memorijal (spomen-obeležje) iz stava 1. ovog člana obezbediće trajno sećanje na žrtve bombardovanja NATO avijacije iz 1999. godine i na prvobitni izgled objekata na lokaciji.
+<a id="cl9-st5"></a>Memorijal (spomen-obeležje) iz stava 1. ovog člana obezbediće trajno sećanje na žrtve bombardovanja NATO avijacije iz 1999. godine i na prvobitni izgled objekata na lokaciji.
 
 ###### Član 10 – *vidi Autentično tumačenje - 108/2025-201
 

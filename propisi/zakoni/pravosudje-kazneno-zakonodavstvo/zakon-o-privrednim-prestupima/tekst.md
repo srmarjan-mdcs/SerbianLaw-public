@@ -18,11 +18,11 @@ Glava I.
 
 <a id="cl1-st1"></a>Radi zaštite zakonitosti u oblasti privrednog i finansijskog poslovanja, ovim zakonom uređuju se opšti uslovi i načela za izricanje sankcija za privredne prestupe, sistem sankcija, kao i postupak u kome se utvrđuje odgovornost i izriču sankcije učiniocima privrednih prestupa.
 
-<a id="cl1-st2"></a>Član 2.*
+###### Član 2
 
-<a id="cl1-st3"></a>(1) Privredni prestup je društveno štetna povreda propisa o privrednom ili finansijskom poslovanju koja je prouzrokovala ili je mogla prouzrokovati teže posledice i koja je propisom nadležnog organa određena kao privredni prestup.*
+<a id="cl2-st1"></a>(1) Privredni prestup je društveno štetna povreda propisa o privrednom ili finansijskom poslovanju koja je prouzrokovala ili je mogla prouzrokovati teže posledice i koja je propisom nadležnog organa određena kao privredni prestup.*
 
-<a id="cl1-st4"></a>(2) Nije privredni prestup ona povreda propisa o privrednom ili finansijskom poslovanju koja, iako sadrži obeležja privrednog prestupa određena propisom, predstavlja neznatnu društvenu štetnost zbog malog značaja i zbog neznatnosti ili odsutnosti štetnih posledica.*
+<a id="cl2-st2"></a>(2) Nije privredni prestup ona povreda propisa o privrednom ili finansijskom poslovanju koja, iako sadrži obeležja privrednog prestupa određena propisom, predstavlja neznatnu društvenu štetnost zbog malog značaja i zbog neznatnosti ili odsutnosti štetnih posledica.*
 
 ###### Član 3 – *Službeni list SFRJ, broj 14/1985
 
@@ -50,9 +50,9 @@ Glava I.
 
 <a id="cl6-st4"></a>(4) Ako je propisom kojim se određuje privredni prestup predviđeno da za privredni prestup odgovara odgovorno lice u državnom organu, lica na službi u oružanim snagama SFRJ koja učine takav privredni prestup u svojstvu odgovornog lica u vojnoj jedinici, odnosno vojnoj ustanovi, odgovaraju za disciplinske prestupe po zakonu kojim je uređena služba u oružanim snagama SFRJ.
 
-<a id="cl6-st5"></a>Član 6a*
+###### Član 6a
 
-<a id="cl6-st6"></a>(1) Strano pravno lice i odgovorno lice u stranom pravnom licu odgovorni su za privredni prestup ako strano pravno lice ima predstavništvo na teritoriji Socijalističke Federativne Republike Jugoslavije, ili ako je privredni prestup učinjen njegovim prevoznim sredstvom, ako propisom kojim je određen privredni prestup nije šta drugo određeno.*
+<a id="cl6a-st1"></a>(1) Strano pravno lice i odgovorno lice u stranom pravnom licu odgovorni su za privredni prestup ako strano pravno lice ima predstavništvo na teritoriji Socijalističke Federativne Republike Jugoslavije, ili ako je privredni prestup učinjen njegovim prevoznim sredstvom, ako propisom kojim je određen privredni prestup nije šta drugo određeno.*
 
 #### (2) Pojam teritorije Socijalističke Federativne Republike Jugoslavije određuje se u smislu člana 113. stav 1. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
 
@@ -154,6 +154,10 @@ Glava I.
 
 <a id="cl23-st3"></a>(3) Ako je organ samoupravne radničke kontrole ili drugi organ u pravnom licu otkrio i prijavio privredni prestup, ili su privredni prestup otkrili i prijavili radnici u tom pravnom licu, sud može pravnom licu ublažiti kaznu, a može ga i osloboditi od kazne.
 
+###### Član 23a
+
+<a id="cl23a-st1"></a>(1) U presudi se određuje rok plaćanja novčane kazne koji ne može biti kraći od 15 dana niti duži od tri meseca.*
+
 ##### (3) Posle smrti osuđenog odgovornog lica novčana kazna neće se izvršiti.*
 
 ###### Član 24 – *Službeni list SFRJ, broj 14/1985
@@ -175,6 +179,10 @@ Glava I.
 <a id="cl26-st3"></a>(3) Ako je za jedne privredne prestupe u sticaju sud odmerio kaznu po stavu 1. ovog člana a za druge po članu 18. stav 2. ovog zakona, jedinstvenu kaznu za sve te privredne prestupe predstavlja zbir tako odmerenih kazni.
 
 <a id="cl26-st4"></a>(4) Zaštitne mere sud će izreći ako ih utvrdi ma i za jedan privredni prestup u sticaju.
+
+###### Član 26a
+
+<a id="cl26a-st1"></a>Novčana kazna koju je osuđeno pravno lice ili odgovorno lice platilo za prekršaj uračunava se u kaznu izrečenu za privredni prestup čija obeležja obuhvataju i obeležja prekršaja.*
 
 #### 2. Uslovna osuda
 
@@ -259,39 +267,25 @@ Glava I.
 
 <a id="cl36-st3"></a>(3) Uslovna osuda ne povlači pravne posledice osude.
 
-<a id="cl36-st4"></a>*Službeni list SFRJ, broj 14/1985
+###### Član 36a – *Službeni list SFRJ, broj 14/1985
 
-<a id="cl36-st5"></a>Član 36a*
+<a id="cl36a-st1"></a>Po isteku jedne godine od dana izvršene ili zastarele kazne, sud može, na molbu osuđenog odgovornog lica, odrediti da prestane pravna posledica osude ako nađe da je osuđeno odgovorno lice to svojim vladanjem zaslužilo.*
 
-<a id="cl36-st6"></a>Po isteku jedne godine od dana izvršene ili zastarele kazne, sud može, na molbu osuđenog odgovornog lica, odrediti da prestane pravna posledica osude ako nađe da je osuđeno odgovorno lice to svojim vladanjem zaslužilo.*
+##### ODUZIMANJE IMOVINSKE KORISTI PRIBAVLJENE IZVRŠENJEM PRIVREDNOG PRESTUPA*
 
-<a id="cl36-st7"></a>*Službeni list SFRJ, broj 14/1985
+###### Član 36b – *Službeni list SFRJ, broj 14/1985
 
-<a id="cl36-st8"></a>Glava IIIa*
+<a id="cl36b-st1"></a>(1) Pravno lice ne može zadržati imovinsku korist pribavljenu privrednim prestupom.*
 
-<a id="cl36-st9"></a>*Službeni list SFRJ, broj 14/1985
+<a id="cl36b-st2"></a>(2) Imovinska korist oduzeće se sudskom odlukom kojom je utvrđeno izvršenje privrednog prestupa.*
 
-<a id="cl36-st10"></a>ODUZIMANJE IMOVINSKE KORISTI PRIBAVLJENE IZVRŠENJEM PRIVREDNOG PRESTUPA*
+<a id="cl36b-st3"></a>(3) Ako je pravno lice kome je izrečeno oduzimanje imovinske koristi posle pravnosnažnosti presude prestalo da postoji, imovinska korist oduzeće se od pravnog lica koje je preuzelo imovinu kojom je ono raspolagalo – do visine te imovine.*
 
-<a id="cl36-st11"></a>*Službeni list SFRJ, broj 14/1985
+##### (5) Ako je saveznim zakonom kojim je određen privredni prestup to propisano, može se umesto oduzimanja imovinske koristi oduzeti razlika u ceni.*
 
-<a id="cl36-st12"></a>Član 36b*
+###### Član 36v – *Službeni list SFRJ, broj 14/1985
 
-<a id="cl36-st13"></a>(1) Pravno lice ne može zadržati imovinsku korist pribavljenu privrednim prestupom.*
-
-<a id="cl36-st14"></a>(2) Imovinska korist oduzeće se sudskom odlukom kojom je utvrđeno izvršenje privrednog prestupa.*
-
-<a id="cl36-st15"></a>(3) Ako je pravno lice kome je izrečeno oduzimanje imovinske koristi posle pravnosnažnosti presude prestalo da postoji, imovinska korist oduzeće se od pravnog lica koje je preuzelo imovinu kojom je ono raspolagalo – do visine te imovine.*
-
-<a id="cl36-st16"></a>(4) U pogledu oduzimanja imovinske koristi i zaštite oštećenog shodno će se primenjivati odredbe čl. 85. i 86. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
-
-<a id="cl36-st17"></a>(5) Ako je saveznim zakonom kojim je određen privredni prestup to propisano, može se umesto oduzimanja imovinske koristi oduzeti razlika u ceni.*
-
-<a id="cl36-st18"></a>*Službeni list SFRJ, broj 14/1985
-
-<a id="cl36-st19"></a>Član 36v*
-
-<a id="cl36-st20"></a>(1) Oduzeta imovinska korist pribavljena izvršenjem privrednog prestupa pripada društveno-političkoj zajednici saglasno propisu republike, odnosno autonomne pokrajine na čijoj se teritoriji nalazi sedište osuđenog pravnog lica.*
+<a id="cl36v-st1"></a>(1) Oduzeta imovinska korist pribavljena izvršenjem privrednog prestupa pripada društveno-političkoj zajednici saglasno propisu republike, odnosno autonomne pokrajine na čijoj se teritoriji nalazi sedište osuđenog pravnog lica.*
 
 ##### ZASTARELOST
 
@@ -395,11 +389,11 @@ Glava I.
 
 <a id="cl50-st2"></a>(2) Ako javni tužilac ne pokrene postupak, odnosno u toku postupka odustane od gonjenja, oštećeni može pokrenuti, odnosno nastaviti postupak za privredni prestup ako je podneo predlog za ostvarivanje imovinsko-pravnog zahteva.
 
-<a id="cl50-st3"></a>Član 51.*
+###### Član 51
 
-<a id="cl50-st4"></a>(1) Za privredni prestup pravnog lica i odgovornog lica pokreće se i sprovodi jedinstveni postupak.*
+<a id="cl51-st1"></a>(1) Za privredni prestup pravnog lica i odgovornog lica pokreće se i sprovodi jedinstveni postupak.*
 
-<a id="cl50-st5"></a>(2) Pokretanje i sprovođenje postupka samo protiv pravnog lica ili samo protiv odgovornog lica moguće je ako postoje zakonski razlozi za gonjenje samo jednog od njih, ili ako se protiv odgovornog lica vodi postupak za krivično delo koje ima obeležja privrednog prestupa.*
+<a id="cl51-st2"></a>(2) Pokretanje i sprovođenje postupka samo protiv pravnog lica ili samo protiv odgovornog lica moguće je ako postoje zakonski razlozi za gonjenje samo jednog od njih, ili ako se protiv odgovornog lica vodi postupak za krivično delo koje ima obeležja privrednog prestupa.*
 
 ###### Član 52 – *Službeni list SFRJ, broj 14/1985
 
@@ -740,7 +734,9 @@ Glava I.
 
 <a id="cl98-st4"></a>(4) Ovlašćeni organ inspekcije može oduzeti predmete navedene u stavu 1. ovog člana kad postupa po čl. 87. i 88. ovog zakona ili kad izvršava nalog suda.
 
-##### O žalbi protiv rešenja o novčanoj kazni iz člana 97. stav 1. i člana 98. stav 3. ovog zakona odlučuje nadležni sud u veću (član 59. stav 4).*
+###### Član 98a – **Službeni list SRJ, broj 64/2001
+
+<a id="cl98a-st1"></a>O žalbi protiv rešenja o novčanoj kazni iz člana 97. stav 1. i člana 98. stav 3. ovog zakona odlučuje nadležni sud u veću (član 59. stav 4).*
 
 ###### Član 99 – *Službeni list SFRJ, broj 14/1985
 
@@ -1002,6 +998,12 @@ Glava I.
 
 <a id="cl136-st1"></a>U skraćenom postupku može se odlučiti i o imovinskopravnom zahtevu, ako zahtev ne prelazi 10.000** dinara*.
 
+##### *Službeni list SRJ, broj 24/1994
+
+###### Član 137 – **Službeni list SRJ, broj 64/2001
+
+<a id="cl137-st1"></a>(1) Protiv rešenja o privrednom prestupu donetog u skraćenom postupku ovlašćena lica mogu izjaviti žalbu u roku od osam dana od dana dostavljanja prepisa rešenja.*
+
 ##### (3) Ako drugostepeni sud, odlučujući o žalbi, ukine rešenje o privrednom prestupu doneto u skraćenom postupku, odrediće da se sprovede redovan postupak.*
 
 ###### Član 138 – *Službeni list SFRJ, broj 14/1985
@@ -1025,6 +1027,10 @@ Glava I.
 ###### Član 141
 
 <a id="cl141-st1"></a>Pravno lice ili odgovorno lice koje je u postupku po privrednom prestupu neopravdano osuđeno ima pravo na naknadu štete.
+
+###### Član 142
+
+<a id="cl142-st1"></a>U postupku za naknadu štete zbog neopravdane osude shodno će se primenjivati odredbe čl. 541. do 549. Zakona o krivičnom postupku.*
 
 #### 3. Postupak za brisanje osude, za prestanak zaštitne mere ili pravne posledice osude
 

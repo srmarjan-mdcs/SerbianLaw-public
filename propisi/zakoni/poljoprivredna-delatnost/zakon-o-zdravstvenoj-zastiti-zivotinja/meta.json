@@ -1,0 +1,131 @@
+{
+  "id": "zakon-o-zdravstvenoj-zastiti-zivotinja",
+  "naziv": "Zakon o zdravstvenoj zaštiti životinja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "2. Zdravstvena zaštita životinja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-06-22"
+    },
+    {
+      "broj": "50/1992",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1992-07-25"
+    },
+    {
+      "broj": "33/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-05-04"
+    },
+    {
+      "broj": "52/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-13"
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-16"
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-30"
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-20"
+    },
+    {
+      "broj": "53/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1995-07-16"
+    },
+    {
+      "broj": "52/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-12-17"
+    },
+    {
+      "broj": "25/2000",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2000-07-17"
+    },
+    {
+      "broj": "91/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-10-25"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/90db9542-bb2b-4db7-adcf-ad25d38eae86",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/90db9542-bb2b-4db7-adcf-ad25d38eae86?lawActId=298416",
+    "pis_guid": "90db9542-bb2b-4db7-adcf-ad25d38eae86",
+    "pis_id": 298416,
+    "verzija_guid": "C86D7762-3F37-42AB-8AD2-55EB98180990",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1991/37/1",
+    "glasnici_u_pis": [
+      "37/1991",
+      "50/1992",
+      "33/1993",
+      "52/1993",
+      "53/1993",
+      "67/1993",
+      "48/1994",
+      "53/1995",
+      "52/1996",
+      "25/2000",
+      "91/2005",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "625785fe90d4c6f4ca8f8f5f24d47e6f871846b3106baa9928da0a4e3601870e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 48 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    }
+  ]
+}

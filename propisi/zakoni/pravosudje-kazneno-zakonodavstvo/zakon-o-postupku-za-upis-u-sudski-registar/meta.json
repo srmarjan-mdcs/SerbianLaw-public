@@ -1,0 +1,67 @@
+{
+  "id": "zakon-o-postupku-za-upis-u-sudski-registar",
+  "naziv": "Zakon o postupku za upis u sudski registar",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "55/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/382eff0d-d01b-4971-8017-adddf3e4a770",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/382eff0d-d01b-4971-8017-adddf3e4a770?lawActId=382425",
+    "pis_guid": "382eff0d-d01b-4971-8017-adddf3e4a770",
+    "pis_id": 382425,
+    "verzija_guid": "B3D0016F-50CF-4243-B2E5-F739905113A2",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1994/80/4",
+    "glasnici_u_pis": [
+      "80/1994",
+      "55/2004"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6eaec4d636d0a63aeabc338ec2670834748e6f263bbc01c74ee30f4c33af3494",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[80/1994].datum_objave",
+      "sluzbeni_glasnik[55/2004].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 3 brojeva članova: 49, 50, 63"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

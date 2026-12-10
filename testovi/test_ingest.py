@@ -152,5 +152,29 @@ class TestPisTekst(unittest.TestCase):
         self.assertEqual(pis_tekst.html_u_tekst(html), "Прави став закона.\n")
 
 
+
+class ZaglavljaTest(unittest.TestCase):
+    def test_zvezdica_i_spojeno(self):
+        popravi_zaglavlja = ing.popravi_zaglavlja
+        ulaz = ["Član 27.", "Prvi stav.", "Član 28.*", "Drugi stav.", "Član 29. Stavljanje u promet određenih opasnih hemikalija mogu da obavljaju samo pravna lica.",
+                "Član 5. Zakona o radu primenjuje se.", "Član 31. Nije sledeći broj."]
+        self.assertEqual(popravi_zaglavlja(ulaz), ["Član 27.", "Prvi stav.", "Član 28.", "Drugi stav.", "Član 29.",
+                                          "Stavljanje u promet određenih opasnih hemikalija mogu da obavljaju samo pravna lica.", "Član 5. Zakona o radu primenjuje se.",
+                                          "Član 31. Nije sledeći broj."])
+
+    def test_ceo_akt_sa_spojenim_zaglavljima(self):
+        recenica = "Ovim zakonom uređuje se integrisano upravljanje hemikalijama i druga pitanja."
+        ulaz = [f"Član 1. {recenica}", f"Član 2. {recenica}", f"Član 4. {recenica}*"]
+        self.assertEqual(ing.popravi_zaglavlja(ulaz), ["Član 1.", recenica, "Član 2.", recenica, "Član 4.", recenica + "*"])
+
+    def test_zvezdica_posle_istog_broja_ostaje_tekst(self):
+        ulaz = ["Član 8.", "Ukupni rashodi.", "Član 8*", "Član 9.", "Osnovica."]
+        self.assertEqual(ing.popravi_zaglavlja(ulaz), ulaz)
+
+    def test_ugovor_u_clanu_se_ne_deli(self):
+        ulaz = ["Član 2.", "Tekst Sporazuma glasi:", "Član 1. Definicije", "Član 3. Obaveze strana", "Član 3.", "Kraj.",
+                "Član 4. Definicije"]
+        self.assertEqual(ing.popravi_zaglavlja(ulaz), ulaz)
+
 if __name__ == "__main__":
     unittest.main()

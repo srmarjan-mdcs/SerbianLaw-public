@@ -16,11 +16,9 @@ o standardizaciji
 
 <a id="cl2-st2"></a>Ovaj zakon se ne primenjuje na granske i interne standarde i srodne dokumente za proizvode, procese i usluge u oblasti odbrane zemlje, železničkog, vazdušnog, vodnog saobraćaja, računovodstvenih usluga i u drugim oblastima, koje za svoje potrebe mogu donositi organi državne uprave, privredna društva i druga pravna lica.*
 
-<a id="cl2-st3"></a>Posebnim zakonima i drugim propisima, uređuju se donošenje, označavanje i primena standarda i srodnih dokumenata i druga pitanja od značaja za standardizaciju u oblastima iz stava 2. ovog člana.*
+###### Član 3 – Posebnim zakonima i drugim propisima, uređuju se donošenje, označavanje i primena standarda i srodnih dokumenata i druga pitanja od značaja za standardizaciju u oblastima iz stava 2. ovog člana.*
 
-<a id="cl2-st4"></a>Član 3.*
-
-<a id="cl2-st5"></a>Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeće značenje:*
+<a id="cl3-st1"></a>Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeće značenje:*
 
 - 1) standardizacija je skup koordiniranih aktivnosti na donošenju standarda i srodnih dokumenata;*
 - 2) standard je tehnička specifikacija koju je donelo nacionalno telo za standardizaciju za višekratnu ili stalnu upotrebu sa kojom usaglašenost proizvoda, procesa i usluga nije obavezna;*
@@ -33,13 +31,13 @@ o standardizaciji
 - 9) nacrt standarda je tehnička specifikacija o određenom predmetu standardizacije, koji se razmatra radi donošenja i koji se, u skladu sa postupkom za donošenje standarda, nakon faza pripreme, stavlja na javnu raspravu ili razmatranje;*
 - 10) tehnička specifikacija je dokument koji utvrđuje tehničke zahteve koje treba da ispuni proizvod, proces ili usluga i kojim se utvrđuje najmanje jedan od sledećih elemenata:*
 
-<a id="cl2-st6"></a>– potrebne karakteristike proizvoda koje se odnose na nivo kvaliteta, performanse, interoperabilnost, zaštitu životne sredine, zaštitu zdravlja i bezbednosti, kao i dimenzije, uključujući zahteve koji se odnose na naziv pod kojim se proizvod prodaje, terminologiju, simbole, ispitivanja i metode ispitivanja, pakovanje, označavanje ili obeležavanje, postupke ocenjivanja usaglašenosti i druge slične elemente;*
+<a id="cl3-st2"></a>– potrebne karakteristike proizvoda koje se odnose na nivo kvaliteta, performanse, interoperabilnost, zaštitu životne sredine, zaštitu zdravlja i bezbednosti, kao i dimenzije, uključujući zahteve koji se odnose na naziv pod kojim se proizvod prodaje, terminologiju, simbole, ispitivanja i metode ispitivanja, pakovanje, označavanje ili obeležavanje, postupke ocenjivanja usaglašenosti i druge slične elemente;*
 
-<a id="cl2-st7"></a>– metode proizvodnje i procesi koji se koriste za poljoprivredne proizvode, proizvode namenjene za ishranu ljudi ili životinja i medicinske proizvode, kao i metode proizvodnje i procesi koji se odnose na druge proizvode kada oni utiču na karakteristike proizvoda;*
+<a id="cl3-st3"></a>– metode proizvodnje i procesi koji se koriste za poljoprivredne proizvode, proizvode namenjene za ishranu ljudi ili životinja i medicinske proizvode, kao i metode proizvodnje i procesi koji se odnose na druge proizvode kada oni utiču na karakteristike proizvoda;*
 
-<a id="cl2-st8"></a>– potrebne karakteristike za usluge, kao što su nivo kvaliteta, performanse, interoperabilnost, zaštita životne sredine, zaštita zdravlja i bezbednosti, uključujući zahteve primenjive na pružaoca usluge koji se odnose na podatke koje treba staviti na raspolaganje primaocu;*
+<a id="cl3-st4"></a>– potrebne karakteristike za usluge, kao što su nivo kvaliteta, performanse, interoperabilnost, zaštita životne sredine, zaštita zdravlja i bezbednosti, uključujući zahteve primenjive na pružaoca usluge koji se odnose na podatke koje treba staviti na raspolaganje primaocu;*
 
-<a id="cl2-st9"></a>– metode i kriterijumi za ocenjivanje performansi građevinskih proizvoda;*
+<a id="cl3-st5"></a>– metode i kriterijumi za ocenjivanje performansi građevinskih proizvoda;*
 
 - 11) zainteresovana strana je organ državne uprave, organ pokrajinske, odnosno opštinske uprave, privredno društvo, preduzetnik, organizacija potrošača, kao i drugo pravno ili fizičko lice koje pokazuje interes za standardizaciju;*
 - 12) konsenzus je načelna saglasnost o bilo kom značajnom pitanju, postignuta tako da se uzmu u obzir stanovišta svih zainteresovanih strana i da se usaglase svi suprotstavljeni stavovi, pri čemu se pod konsenzusom ne podrazumeva jednoglasnost u donošenju standarda;*
@@ -48,19 +46,19 @@ o standardizaciji
 - 15) nacionalni znak usaglašenosti je oznaka kojom se, u skladu sa pravilima nacionalnog tela za standardizaciju u Republici Srbiji, potvrđuje usaglašenost proizvoda, procesa i usluga sa srpskim standardom;*
 - 16) međunarodne organizacije za standardizaciju su:*
 
-<a id="cl2-st10"></a>– Međunarodna organizacija za standardizaciju (ISO);*
+<a id="cl3-st6"></a>– Međunarodna organizacija za standardizaciju (ISO);*
 
-<a id="cl2-st11"></a>– Međunarodna elektrotehnička komisija (IEC);*
+<a id="cl3-st7"></a>– Međunarodna elektrotehnička komisija (IEC);*
 
-<a id="cl2-st12"></a>– Međunarodna unija za telekomunikacije (ITU);*
+<a id="cl3-st8"></a>– Međunarodna unija za telekomunikacije (ITU);*
 
 - 17) evropske organizacije za standardizaciju su:*
 
-<a id="cl2-st13"></a>– Evropski komitet za standardizaciju (CEN);*
+<a id="cl3-st9"></a>– Evropski komitet za standardizaciju (CEN);*
 
-<a id="cl2-st14"></a>– Evropski komitet za standardizaciju u oblasti elektrotehnike (CENELEC);*
+<a id="cl3-st10"></a>– Evropski komitet za standardizaciju u oblasti elektrotehnike (CENELEC);*
 
-<a id="cl2-st15"></a>– Evropski institut za standarde iz oblasti telekomunikacija (ETSI);*
+<a id="cl3-st11"></a>– Evropski institut za standarde iz oblasti telekomunikacija (ETSI);*
 
 - 18) nacionalno telo za standardizaciju je organizacija za standardizaciju koja je priznata od strane države, a koje može biti član odgovarajuće međunarodne ili evropske organizacije za standardizaciju.*
 
@@ -188,35 +186,33 @@ o standardizaciji
 
 <a id="cl11-st4"></a>Oblasti standardizacije za koje se obrazuju stručni saveti, način obrazovanja stručnih saveta i komisija, kao i druga pitanja od značaja za njihov rad, uređuju se odlukom o osnivanju i statutom Instituta.
 
-<a id="cl11-st5"></a>III. DONOŠENJE, OBJAVLJIVANJE, POVLAČENJE I OZNAČAVANJE SRPSKIH STANDARDA*
+### III. DONOŠENJE, OBJAVLJIVANJE, POVLAČENJE I OZNAČAVANJE SRPSKIH STANDARDA*
 
-<a id="cl11-st6"></a>Član 12.*
+###### Član 12
 
-<a id="cl11-st7"></a>Srpski standardi se donose, povlače i objavljuju u skladu sa ovim zakonom i pravilima Instituta koja su usklađena sa pravilima međunarodnih i evropskih organizacija za standardizaciju i Kodeksom dobre prakse za izradu, donošenje i primenu standarda iz Sporazuma o tehničkim preprekama trgovini Svetske trgovinske organizacije.*
+<a id="cl12-st1"></a>Srpski standardi se donose, povlače i objavljuju u skladu sa ovim zakonom i pravilima Instituta koja su usklađena sa pravilima međunarodnih i evropskih organizacija za standardizaciju i Kodeksom dobre prakse za izradu, donošenje i primenu standarda iz Sporazuma o tehničkim preprekama trgovini Svetske trgovinske organizacije.*
 
-<a id="cl11-st8"></a>Srpski standardi donose se na osnovu plana donošenja srpskih standarda koji se utvrđuje najmanje jedanput godišnje i koji je javno dostupan na internet stranici Instituta.*
+<a id="cl12-st2"></a>Srpski standardi donose se na osnovu plana donošenja srpskih standarda koji se utvrđuje najmanje jedanput godišnje i koji je javno dostupan na internet stranici Instituta.*
 
-<a id="cl11-st9"></a>Plan donošenja srpskih standarda sadrži informaciju o standardima i srodnim dokumentima koje Institut namerava da donese ili menja, koje je doneo ili izmenio na osnovu prethodnog plana donošenja srpskih standarda i na kojima trenutno radi, a koji nisu nastali identičnim ili ekvivalentnim preuzimanjem međunarodnih ili evropskih standarda.*
+<a id="cl12-st3"></a>Plan donošenja srpskih standarda sadrži informaciju o standardima i srodnim dokumentima koje Institut namerava da donese ili menja, koje je doneo ili izmenio na osnovu prethodnog plana donošenja srpskih standarda i na kojima trenutno radi, a koji nisu nastali identičnim ili ekvivalentnim preuzimanjem međunarodnih ili evropskih standarda.*
 
-<a id="cl11-st10"></a>Plan donošenja srpskih standarda sadrži i informaciju o broju međunarodnih i evropskih standarda za koje se na osnovu dostupnih podataka međunarodnih i evropskih organizacija za standardizaciju očekuje da će ih Institut preuzeti u sistem nacionalne standardizacije.*
+<a id="cl12-st4"></a>Plan donošenja srpskih standarda sadrži i informaciju o broju međunarodnih i evropskih standarda za koje se na osnovu dostupnih podataka međunarodnih i evropskih organizacija za standardizaciju očekuje da će ih Institut preuzeti u sistem nacionalne standardizacije.*
 
-<a id="cl11-st11"></a>Sadržina plana iz stava 2. ovog člana, bliže se uređuje odlukom o osnivanju.*
+<a id="cl12-st5"></a>Sadržina plana iz stava 2. ovog člana, bliže se uređuje odlukom o osnivanju.*
 
-<a id="cl11-st12"></a>Kao osnova za donošenje srpskih standarda koriste se po pravilu međunarodni, odnosno evropski standardi i srodni dokumenti. U slučaju da u određenoj oblasti ne postoji međunarodni odnosno evropski standard i srodni dokument ili je važeći međunarodni odnosno evropski standard neodgovarajući, kao osnova se mogu koristiti nacionalni standardi i srodni dokumenti drugih država ili se mogu donositi izvorni srpski standardi i srodni dokumenti.*
+<a id="cl12-st6"></a>Kao osnova za donošenje srpskih standarda koriste se po pravilu međunarodni, odnosno evropski standardi i srodni dokumenti. U slučaju da u određenoj oblasti ne postoji međunarodni odnosno evropski standard i srodni dokument ili je važeći međunarodni odnosno evropski standard neodgovarajući, kao osnova se mogu koristiti nacionalni standardi i srodni dokumenti drugih država ili se mogu donositi izvorni srpski standardi i srodni dokumenti.*
 
-<a id="cl11-st13"></a>Obaveštenje o pokretanju postupka za donošenje srpskog standarda, a kada je to neophodno i za donošenje srodnog dokumenta, kao i obaveštenje o stavljanju nacrta srpskog standarda ili srodnog dokumenta na javnu raspravu, Institut objavljuje u svom glasilu i na svojoj internet strani i obezbeđuje svim zainteresovanim stranama pristup tim nacrtima srpskih standarda i srodnih dokumenata.*
+<a id="cl12-st7"></a>Obaveštenje o pokretanju postupka za donošenje srpskog standarda, a kada je to neophodno i za donošenje srodnog dokumenta, kao i obaveštenje o stavljanju nacrta srpskog standarda ili srodnog dokumenta na javnu raspravu, Institut objavljuje u svom glasilu i na svojoj internet strani i obezbeđuje svim zainteresovanim stranama pristup tim nacrtima srpskih standarda i srodnih dokumenata.*
 
-<a id="cl11-st14"></a>Institut omogućava učešće svim zainteresovanim stranama u postupku donošenja srpskih standarda i srodnih dokumenata, kao i pristup donetim srpskim standardima i srodnim dokumentima.*
+<a id="cl12-st8"></a>Institut omogućava učešće svim zainteresovanim stranama u postupku donošenja srpskih standarda i srodnih dokumenata, kao i pristup donetim srpskim standardima i srodnim dokumentima.*
 
-<a id="cl11-st15"></a>Način učešća svih zainteresovanih strana u postupku donošenja srpskih standarda i srodnih dokumenata i pristup donetim srpskim standardima i srodnim dokumentima, kao i podsticaji i olakšice za mala i srednja privredna društva i preduzetnike, udruženja potrošača i nevladine organizacije, bliže se uređuje opštim aktom Instituta.*
+<a id="cl12-st9"></a>Način učešća svih zainteresovanih strana u postupku donošenja srpskih standarda i srodnih dokumenata i pristup donetim srpskim standardima i srodnim dokumentima, kao i podsticaji i olakšice za mala i srednja privredna društva i preduzetnike, udruženja potrošača i nevladine organizacije, bliže se uređuje opštim aktom Instituta.*
 
-<a id="cl11-st16"></a>Institut razmenjuje najbolje prakse sa ciljem podsticanja učešća malih i srednjih privrednih društava u aktivnostima standardizacije.*
+###### Član 13 – Institut razmenjuje najbolje prakse sa ciljem podsticanja učešća malih i srednjih privrednih društava u aktivnostima standardizacije.*
 
-<a id="cl11-st17"></a>Član 13.*
+<a id="cl13-st1"></a>Akt kojim se proglašava da je srpski standard ili srodni dokument donet, kao i akt o povlačenju srpskog standarda ili srodnog dokumenta donosi direktor Instituta.*
 
-<a id="cl11-st18"></a>Akt kojim se proglašava da je srpski standard ili srodni dokument donet, kao i akt o povlačenju srpskog standarda ili srodnog dokumenta donosi direktor Instituta.*
-
-<a id="cl11-st19"></a>Akt iz stava 1. ovog člana, kao i informacija o donošenju i povlačenju srpskih standarda i srodnih dokumenata sa datumom donošenja i brojem akta iz stava 1. ovog člana, objavljuje se u glasilu Instituta i na internet stranici Instituta.*
+<a id="cl13-st2"></a>Akt iz stava 1. ovog člana, kao i informacija o donošenju i povlačenju srpskih standarda i srodnih dokumenata sa datumom donošenja i brojem akta iz stava 1. ovog člana, objavljuje se u glasilu Instituta i na internet stranici Instituta.*
 
 ###### Član 14
 

@@ -20,19 +20,17 @@ o javnom dugu Republike Srbije po osnovu preuzimanja obaveza Republičkog fonda 
 
 <a id="cl3-st1"></a>Sredstva za izmirivanje obaveza iz člana 1. ovog zakona obezbeđuju se u budžetu Republike Srbije.
 
-<a id="cl3-st2"></a>Način i dinamika izmirivanja obaveza
+###### Član 4 – Način i dinamika izmirivanja obaveza
 
-<a id="cl3-st3"></a>Član 4.*
+<a id="cl4-st1"></a>Obaveze po osnovu duga prema licima koja ostvaruju prava u skladu sa ovim zakonom po osnovu neisplaćenih penzija i novčanih naknada iz člana 1. ovog zakona (u daljem tekstu: korisinici prava), Republika će isplaćivati do iznosa iz člana 2. st. 1. i 2. ovog zakona, u visini i prema sledećoj dinamici:*
 
-<a id="cl3-st4"></a>Obaveze po osnovu duga prema licima koja ostvaruju prava u skladu sa ovim zakonom po osnovu neisplaćenih penzija i novčanih naknada iz člana 1. ovog zakona (u daljem tekstu: korisinici prava), Republika će isplaćivati do iznosa iz člana 2. st. 1. i 2. ovog zakona, u visini i prema sledećoj dinamici:*
+<a id="cl4-st2"></a>– u 2007. godini – u visini 1/4 ukupnog iznosa obaveze utvrđene za korisnika prava uvećanog za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od 1. januara 2006. godine do dana prve isplate u 2007. godini;*
 
-<a id="cl3-st5"></a>– u 2007. godini – u visini 1/4 ukupnog iznosa obaveze utvrđene za korisnika prava uvećanog za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od 1. januara 2006. godine do dana prve isplate u 2007. godini;*
+<a id="cl4-st3"></a>– u 2008. godini – u visini 1/4 ukupnog iznosa obaveze utvrđene za korisnika prava uvećanog za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od 1. januara 2006. godine do dana isplate u 2008. godini;*
 
-<a id="cl3-st6"></a>– u 2008. godini – u visini 1/4 ukupnog iznosa obaveze utvrđene za korisnika prava uvećanog za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od 1. januara 2006. godine do dana isplate u 2008. godini;*
+<a id="cl4-st4"></a>– u 2009. godini – u visini 1/4 ukupnog iznosa obaveze utvrđene za korisnika prava uvećanog za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od 1. januara 2006. godine do dana isplate u 2009. godini;*
 
-<a id="cl3-st7"></a>– u 2009. godini – u visini 1/4 ukupnog iznosa obaveze utvrđene za korisnika prava uvećanog za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od 1. januara 2006. godine do dana isplate u 2009. godini;*
-
-<a id="cl3-st8"></a>– u 2010. godini – u visini 1/4 ukupnog iznosa obaveze utvrđene za korisnika prava uvećanog za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od 1. januara 2006. godine do dana konačne isplate u 2010. godini.*
+<a id="cl4-st5"></a>– u 2010. godini – u visini 1/4 ukupnog iznosa obaveze utvrđene za korisnika prava uvećanog za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od 1. januara 2006. godine do dana konačne isplate u 2010. godini.*
 
 #### Vlada će svojim aktima odrediti datume izmirivanja obaveza korisnicima prava, odnosno datume isplate, u skladu sa dinamikom iz stava 1. ovog člana.*
 

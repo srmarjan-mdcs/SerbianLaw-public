@@ -271,9 +271,9 @@ o sprečavanju diskriminacije osoba sa invaliditetom
 
 <a id="cl34-st3"></a>Isprave koje predstavljaju formu ugovora ili nekog drugog pravnog posla ne mogu se potpisivati u skladu sa stavom 2. ovog člana, već u skladu sa propisima koji uređuju overu potpisa i potvrđivanje isprave.*
 
-<a id="cl34-st4"></a>Član 34a*
+###### Član 34a
 
-<a id="cl34-st5"></a>Pravna i fizička lica iz člana 13. ovog zakona dužna su da osobi sa invaliditetom koja ima trajne posledice telesnog ili senzornog oštećenja ili bolesti omoguće korišćenje usluga potpisivanjem, kada je to potrebno, uz pomoć pečata koji sadrži podatke o ličnom identitetu ili uz pomoć pečata sa ugraviranim potpisom.*
+<a id="cl34a-st1"></a>Pravna i fizička lica iz člana 13. ovog zakona dužna su da osobi sa invaliditetom koja ima trajne posledice telesnog ili senzornog oštećenja ili bolesti omoguće korišćenje usluga potpisivanjem, kada je to potrebno, uz pomoć pečata koji sadrži podatke o ličnom identitetu ili uz pomoć pečata sa ugraviranim potpisom.*
 
 ###### Član 35 – Mere za obezbeđivanje pristupa informacijama
 
@@ -392,9 +392,9 @@ o sprečavanju diskriminacije osoba sa invaliditetom
 
 <a id="cl52-st1"></a>Novčanom kaznom od 5.000 do 50.000 dinara kazniće se za prekršaj vozno osoblje koje stalno ili učestano uznemirava, vređa i omalovažava putnika sa invaliditetom u toku putovanja zbog njegove invalidnosti (član 29).
 
-<a id="cl52-st2"></a>Član 52a*
+###### Član 52a
 
-<a id="cl52-st3"></a>Novčanom kaznom od 10.000 do 100.000 dinara kazniće se za prekršaj pravno lice ako odbije da omogući korišćenje usluga potpisivanjem uz pomoć pečata koji sadrži podatke o ličnom identitetu ili uz pomoć pečata sa ugraviranim potpisom osobi sa invaliditetom koja ima trajne posledice telesnog ili senzornog oštećenja ili bolesti (član 34a).*
+<a id="cl52a-st1"></a>Novčanom kaznom od 10.000 do 100.000 dinara kazniće se za prekršaj pravno lice ako odbije da omogući korišćenje usluga potpisivanjem uz pomoć pečata koji sadrži podatke o ličnom identitetu ili uz pomoć pečata sa ugraviranim potpisom osobi sa invaliditetom koja ima trajne posledice telesnog ili senzornog oštećenja ili bolesti (član 34a).*
 
 ## Sedmi deo: ZAVRŠNA ODREDBA
 

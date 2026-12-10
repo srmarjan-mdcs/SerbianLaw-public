@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-regionalnom-razvoju",
+  "naziv": "Zakon o regionalnom razvoju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "30/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "89/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e0add582-cce8-438c-9d19-c11009fff8db",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e0add582-cce8-438c-9d19-c11009fff8db?lawActId=422268",
+    "pis_guid": "e0add582-cce8-438c-9d19-c11009fff8db",
+    "pis_id": 422268,
+    "verzija_guid": "4E1D9DF2-6C70-4622-A6A1-6F20B88BFE15",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/51/1",
+    "glasnici_u_pis": [
+      "51/2009",
+      "30/2010",
+      "89/2015"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f2b33e0deb94b20f9dbeaff8115a4d4fdd51c5181c083b54954e4dfeffe87607",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[51/2009].datum_objave",
+      "sluzbeni_glasnik[30/2010].datum_objave",
+      "sluzbeni_glasnik[89/2015].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 14 brojeva članova: 9, 10, 19, 22, 27, 28, 29, 30, 32, 34 …"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

@@ -91,11 +91,11 @@ o platnom prometu
 
 <a id="cl47-st3"></a>Povraćaj sredstava utvrđen u članu 31. ovog zakona ima prioritet u odnosu na naplatu na osnovu naloga iz stava 1. ovog člana.
 
-<a id="cl47-st4"></a>Član 47a*
+###### Član 47a
 
-<a id="cl47-st5"></a>Prinudna naplata iz člana 47. stav 1. tačka 3) ovog zakona može se vršiti na osnovu menica ili ovlašćenja iz te tačke samo ako su i menice i ovlašćenja evidentirani u registru menica i ovlašćenja koji vodi Narodna banka Srbije (u daljem tekstu: registar menica i ovlašćenja).*
+<a id="cl47a-st1"></a>Prinudna naplata iz člana 47. stav 1. tačka 3) ovog zakona može se vršiti na osnovu menica ili ovlašćenja iz te tačke samo ako su i menice i ovlašćenja evidentirani u registru menica i ovlašćenja koji vodi Narodna banka Srbije (u daljem tekstu: registar menica i ovlašćenja).*
 
-<a id="cl47-st6"></a>Registar menica i ovlašćenja sadrži sledeće podatke:*
+<a id="cl47a-st2"></a>Registar menica i ovlašćenja sadrži sledeće podatke:*
 
 - 1) serijski broj menice/ovlašćenja;*
 - 2) matični broj dužnika, odnosno jemca ili avaliste;*
@@ -104,39 +104,33 @@ o platnom prometu
 - 5) iznos na menici/ovlašćenju, a ako je reč o blanko menici - podatke o osnovu izdavanja (npr. ugovor o kreditu i sl.) i iznos iz osnova izdavanja;*
 - 6) datum i vreme registrovanja menice/ovlašćenja.*
 
-<a id="cl47-st7"></a>Zahtev za registraciju menice ili ovlašćenja iz stava 1. ovog člana dužnik podnosi svojoj banci, koja izdaje potvrdu o registrovanim menicama ili ovlašćenjima.*
+<a id="cl47a-st3"></a>Zahtev za registraciju menice ili ovlašćenja iz stava 1. ovog člana dužnik podnosi svojoj banci, koja izdaje potvrdu o registrovanim menicama ili ovlašćenjima.*
 
-<a id="cl47-st8"></a>Registar menica i ovlašćenja je javna knjiga i vodi se u elektronskom obliku, a podaci iz ovog registra dostupni su na internet strani Narodne banke Srbije.*
+<a id="cl47a-st4"></a>Registar menica i ovlašćenja je javna knjiga i vodi se u elektronskom obliku, a podaci iz ovog registra dostupni su na internet strani Narodne banke Srbije.*
 
-<a id="cl47-st9"></a>Kao datum i vreme registrovanja menica i ovlašćenja smatra se datum i vreme kada su na internet strani Narodne banke Srbije objavljeni podaci iz stava 2. ovog člana, za čiju tačnost i verodostojnost odgovara banka.*
+<a id="cl47a-st5"></a>Kao datum i vreme registrovanja menica i ovlašćenja smatra se datum i vreme kada su na internet strani Narodne banke Srbije objavljeni podaci iz stava 2. ovog člana, za čiju tačnost i verodostojnost odgovara banka.*
 
-<a id="cl47-st10"></a>Narodna banka Srbije propisuje bliže uslove, sadržinu i način vođenja registra menica i ovlašćenja, kao i način brisanja podataka iz registra.*
+###### Član 48 – Narodna banka Srbije propisuje bliže uslove, sadržinu i način vođenja registra menica i ovlašćenja, kao i način brisanja podataka iz registra.*
 
-<a id="cl47-st11"></a>Član 48.*
+<a id="cl48-st1"></a>Prinudnu naplatu vrši Narodna banka Srbije.*
 
-<a id="cl47-st12"></a>Prinudnu naplatu vrši Narodna banka Srbije.*
+<a id="cl48-st2"></a>Narodna banka Srbije osnove za prinudnu naplatu iz člana 47. stav 1. tač. 1) i 2) ovog zakona prima od njihovih izdavalaca i odmah posle tog prijema svim bankama nalaže da blokiraju sve dinarske i devizne račune ovog dužnika, da mu ne otvaraju nove račune i da joj bez odlaganja dostave podatke o stanju sredstava na tim računima.*
 
-<a id="cl47-st13"></a>Narodna banka Srbije osnove za prinudnu naplatu iz člana 47. stav 1. tač. 1) i 2) ovog zakona prima od njihovih izdavalaca i odmah posle tog prijema svim bankama nalaže da blokiraju sve dinarske i devizne račune ovog dužnika, da mu ne otvaraju nove račune i da joj bez odlaganja dostave podatke o stanju sredstava na tim računima.*
+<a id="cl48-st3"></a>Kad primi obaveštenje od banaka o stanju sredstava na računima iz stava 2. ovog člana, Narodna banka Srbije nalaže banci kod koje dužnik ima najviši iznos sredstava na otvorenom dinarskom računu da se nalog za prinudnu naplatu izvrši s tog računa, a ako na njemu nema dovoljno sredstava – izvršenje se nalaže i drugim bankama kod kojih dužnik ima otvorene dinarske račune, i to redom, prema visini sredstava na tim računima, do potpunog izvršenja naloga za prinudnu naplatu.*
 
-<a id="cl47-st14"></a>Kad primi obaveštenje od banaka o stanju sredstava na računima iz stava 2. ovog člana, Narodna banka Srbije nalaže banci kod koje dužnik ima najviši iznos sredstava na otvorenom dinarskom računu da se nalog za prinudnu naplatu izvrši s tog računa, a ako na njemu nema dovoljno sredstava – izvršenje se nalaže i drugim bankama kod kojih dužnik ima otvorene dinarske račune, i to redom, prema visini sredstava na tim računima, do potpunog izvršenja naloga za prinudnu naplatu.*
+<a id="cl48-st4"></a>Ako na dinarskim računima nema sredstava za izvršenje naloga za prinudnu naplatu ili ih nema dovoljno – izvršenje se nalaže bankama kod kojih dužnik ima otvorene devizne račune, i to redom, prema visini sredstava na tim računima, do potpunog izvršenja naloga za prinudnu naplatu.*
 
-<a id="cl47-st15"></a>Ako na dinarskim računima nema sredstava za izvršenje naloga za prinudnu naplatu ili ih nema dovoljno – izvršenje se nalaže bankama kod kojih dužnik ima otvorene devizne račune, i to redom, prema visini sredstava na tim računima, do potpunog izvršenja naloga za prinudnu naplatu.*
+<a id="cl48-st5"></a>Pod sredstvima za izvršenje naloga za prinudnu naplatu podrazumevaju se dinarska sredstva koja se vode na dinarskim računima kod banke, kao i dinarska protivvrednost deviznih sredstava kod banke, osim sredstava čije je izvršenje izuzeto zakonom, aktom Vlade, propisom Narodne banke Srbije, sudskom odlukom ili odlukom poreskog, odnosno carinskog organa i sredstava donacija i humanitarne pomoći, životnog osiguranja, prihoda od privatizacije, sredstava za formiranje robnih rezervi, sredstava samodoprinosa, sudskih depozita, sredstava određenih za isplatu po osnovu akreditiva, sredstava depozita za obezbeđenje kredita, sredstava budžeta za isplatu premija, subvencija i regresa, sredstava obezbeđenja po ugovorima propisanih zakonom i drugim propisom, kao i tuđih sredstava na računima dužnika.*
 
-<a id="cl47-st16"></a>Pod sredstvima za izvršenje naloga za prinudnu naplatu podrazumevaju se dinarska sredstva koja se vode na dinarskim računima kod banke, kao i dinarska protivvrednost deviznih sredstava kod banke, osim sredstava čije je izvršenje izuzeto zakonom, aktom Vlade, propisom Narodne banke Srbije, sudskom odlukom ili odlukom poreskog, odnosno carinskog organa i sredstava donacija i humanitarne pomoći, životnog osiguranja, prihoda od privatizacije, sredstava za formiranje robnih rezervi, sredstava samodoprinosa, sudskih depozita, sredstava određenih za isplatu po osnovu akreditiva, sredstava depozita za obezbeđenje kredita, sredstava budžeta za isplatu premija, subvencija i regresa, sredstava obezbeđenja po ugovorima propisanih zakonom i drugim propisom, kao i tuđih sredstava na računima dužnika.*
+<a id="cl48-st6"></a>Ako dužnik ima oročena sredstva kod banke, banka je dužna da, posle isteka ugovorenog roka na koji su ta sredstva oročena, i ta sredstva koristi za izvršavanje naloga za prinudnu naplatu u kom slučaju ne može produžavati ugovor na osnovu koga su ta sredstva oročena.*
 
-<a id="cl47-st17"></a>Ako dužnik ima oročena sredstva kod banke, banka je dužna da, posle isteka ugovorenog roka na koji su ta sredstva oročena, i ta sredstva koristi za izvršavanje naloga za prinudnu naplatu u kom slučaju ne može produžavati ugovor na osnovu koga su ta sredstva oročena.*
+#### Nakon potpunog izvršenja naloga za prinudnu naplatu, Narodna banka Srbije bez odlaganja obaveštava banke o tom izvršenju, radi deblokade sredstava dužnika na njegovim računima kod tih banaka.*
 
-<a id="cl47-st18"></a>Sredstva dužnika na računu kod banke blokirana na osnovu naloga za prinudnu naplatu ne mogu se koristiti za druga plaćanja tog dužnika.*
+###### Član 49 – Osnovi i nalozi za prinudnu naplatu evidentiraju se i izvršavaju prema vremenu prijema kod Narodne banke Srbije.*
 
-<a id="cl47-st19"></a>Nakon potpunog izvršenja naloga za prinudnu naplatu, Narodna banka Srbije bez odlaganja obaveštava banke o tom izvršenju, radi deblokade sredstava dužnika na njegovim računima kod tih banaka.*
+<a id="cl49-st1"></a>Nalozi iz člana 47. stav 1. tačka 3) ovog zakona izvršavaju se sa računa dužnika kod banke navedene u tim nalozima.*
 
-<a id="cl47-st20"></a>Osnovi i nalozi za prinudnu naplatu evidentiraju se i izvršavaju prema vremenu prijema kod Narodne banke Srbije.*
-
-<a id="cl47-st21"></a>Član 49.*
-
-<a id="cl47-st22"></a>Nalozi iz člana 47. stav 1. tačka 3) ovog zakona izvršavaju se sa računa dužnika kod banke navedene u tim nalozima.*
-
-<a id="cl47-st23"></a>Ako na računu iz stava 1. ovog člana nema sredstava za izvršavanje naloga iz tog stava ili ih nema dovoljno - banka navedena u ovim nalozima podatke iz tih naloga odmah dostavlja Narodnoj banci Srbije, radi izvršenja prinudne naplate s računa dužnika kod banaka na kojima ima sredstava, na način utvrđen u članu 48. ovog zakona.**
+<a id="cl49-st2"></a>Ako na računu iz stava 1. ovog člana nema sredstava za izvršavanje naloga iz tog stava ili ih nema dovoljno - banka navedena u ovim nalozima podatke iz tih naloga odmah dostavlja Narodnoj banci Srbije, radi izvršenja prinudne naplate s računa dužnika kod banaka na kojima ima sredstava, na način utvrđen u članu 48. ovog zakona.**
 
 #### Čl. 49a-49v
 

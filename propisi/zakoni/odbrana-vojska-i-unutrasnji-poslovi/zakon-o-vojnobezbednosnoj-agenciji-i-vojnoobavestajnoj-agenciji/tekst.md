@@ -100,17 +100,17 @@ o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji
 
 <a id="cl8-st3"></a>Ovlašćeno službeno lice VBA dužno je da, pre prikupljanja podataka od fizičkog lica, tom licu pokaže službenu legitimaciju sa značkom i upozori ga da je dužno da čuva kao tajnu sva saznanja o predmetu interesovanja VBA.
 
-<a id="cl8-st4"></a>Član 8a*
+###### Član 8a
 
-<a id="cl8-st5"></a>VBA može prikupljati podatke od lica sa kojima je uspostavljena tajna saradnja.*
+<a id="cl8a-st1"></a>VBA može prikupljati podatke od lica sa kojima je uspostavljena tajna saradnja.*
 
-<a id="cl8-st6"></a>Član 8b*
+###### Član 8b
 
-<a id="cl8-st7"></a>VBA i Vojska Srbije međusobno sarađuju i razmenjuju podatke.*
+<a id="cl8b-st1"></a>VBA i Vojska Srbije međusobno sarađuju i razmenjuju podatke.*
 
-<a id="cl8-st8"></a>Član 8v*
+###### Član 8v
 
-<a id="cl8-st9"></a>VBA prikuplja obaveštenja, radi obavljanja poslova iz svoje nadležnosti, od zaposlenih u Ministarstvu odbrane i pripadnika Vojske Srbije i ostvaruje uvid u dokumentaciju i podatke Ministarstva odbrane i Vojske Srbije.*
+<a id="cl8v-st1"></a>VBA prikuplja obaveštenja, radi obavljanja poslova iz svoje nadležnosti, od zaposlenih u Ministarstvu odbrane i pripadnika Vojske Srbije i ostvaruje uvid u dokumentaciju i podatke Ministarstva odbrane i Vojske Srbije.*
 
 ###### Član 9
 
@@ -151,65 +151,61 @@ o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji
 
 <a id="cl12-st3"></a>Ako se mišljenje iz stava 2. ovog člana ne dostavi u roku od 30 dana od dana prijema podnetog zahteva, smatraće se da je mišljenje pozitivno.
 
-<a id="cl12-st4"></a>Član 13.*
+###### Član 13
 
-<a id="cl12-st5"></a>Posebni postupci i mere iz člana 12. tač. 1) do 4) ovog zakona preduzimaju se na osnovu pisanog i obrazloženog naloga direktora VBA ili ovlašćenog službenog lica VBA koje on ovlasti.*
+<a id="cl13-st1"></a>Posebni postupci i mere iz člana 12. tač. 1) do 4) ovog zakona preduzimaju se na osnovu pisanog i obrazloženog naloga direktora VBA ili ovlašćenog službenog lica VBA koje on ovlasti.*
 
-<a id="cl12-st6"></a>O izdatim nalozima iz stava 1. ovog člana vodi se evidencija.*
+###### Član 13a – O izdatim nalozima iz stava 1. ovog člana vodi se evidencija.*
 
-<a id="cl12-st7"></a>Član 13a*
+<a id="cl13a-st1"></a>Poseban postupak i mera iz člana 12. stav 1. tačka 5) ovog zakona preduzima se na osnovu obrazložene odluke nadležnog višeg suda.*
 
-<a id="cl12-st8"></a>Poseban postupak i mera iz člana 12. stav 1. tačka 5) ovog zakona preduzima se na osnovu obrazložene odluke nadležnog višeg suda.*
+<a id="cl13a-st2"></a>Za donošenje odluke iz stava 1. ovog člana nadležan je viši sud u sedištu apelacionog suda za područje apelacionog suda na čijem području se priprema ili je preduzeta radnja čije je otkrivanje, praćenje i onemogućavanje u nadležnosti VBA.*
 
-<a id="cl12-st9"></a>Za donošenje odluke iz stava 1. ovog člana nadležan je viši sud u sedištu apelacionog suda za područje apelacionog suda na čijem području se priprema ili je preduzeta radnja čije je otkrivanje, praćenje i onemogućavanje u nadležnosti VBA.*
+<a id="cl13a-st3"></a>Predsednik Višeg suda određuje sudije ovlašćene za donošenje odluke iz stava 1. ovog člana.*
 
-<a id="cl12-st10"></a>Predsednik Višeg suda određuje sudije ovlašćene za donošenje odluke iz stava 1. ovog člana.*
+<a id="cl13a-st4"></a>Pisani predlog za primenu posebnog postupka i mere iz člana 12. stav 1. tačka 5) ovog zakona direktor VBA ili ovlašćeno službeno lice VBA koje on ovlasti podnosi nadležnom Višem sudu.*
 
-<a id="cl12-st11"></a>Pisani predlog za primenu posebnog postupka i mere iz člana 12. stav 1. tačka 5) ovog zakona direktor VBA ili ovlašćeno službeno lice VBA koje on ovlasti podnosi nadležnom Višem sudu.*
+<a id="cl13a-st5"></a>Sudija iz stava 3. ovog člana bez odlaganja, a najkasnije u roku od osam sati, donosi odluku za primenu posebnog postupka i mere iz člana 12. stav 1. tačka 5) ovog zakona i dostavlja je VBA.*
 
-<a id="cl12-st12"></a>Sudija iz stava 3. ovog člana bez odlaganja, a najkasnije u roku od osam sati, donosi odluku za primenu posebnog postupka i mere iz člana 12. stav 1. tačka 5) ovog zakona i dostavlja je VBA.*
+<a id="cl13a-st6"></a>Predlog iz stava 4. ovog člana, odnosno odluka iz stava 1. ovog člana sadrži naziv posebnog postupka i mere iz člana 12. stav 1. tačka 5) ovog zakona, podatke o licu, grupi i organizaciji prema kojima će se primenjivati poseban postupak i mera, razloge zbog kojih se poseban postupak i mera sprovodi, kao i mesto i rok trajanja primene.*
 
-<a id="cl12-st13"></a>Predlog iz stava 4. ovog člana, odnosno odluka iz stava 1. ovog člana sadrži naziv posebnog postupka i mere iz člana 12. stav 1. tačka 5) ovog zakona, podatke o licu, grupi i organizaciji prema kojima će se primenjivati poseban postupak i mera, razloge zbog kojih se poseban postupak i mera sprovodi, kao i mesto i rok trajanja primene.*
+<a id="cl13a-st7"></a>Nakon dobijanja odluke suda, direktor VBA ili ovlašćeno službeno lice VBA koje on ovlasti izdaje nalog za primenu posebnog postupka i mere.*
 
-<a id="cl12-st14"></a>Nakon dobijanja odluke suda, direktor VBA ili ovlašćeno službeno lice VBA koje on ovlasti izdaje nalog za primenu posebnog postupka i mere.*
+<a id="cl13a-st8"></a>Predlog, odluka i nalog za primenu posebnog postupka i mere predstavljaju tajnu. Službena i druga lica koja učestvuju u postupku odlučivanja i preduzimanja posebnog postupka i mere dužna su da čuvaju kao tajnu sve podatke koje su pri tome saznala.*
 
-<a id="cl12-st15"></a>Predlog, odluka i nalog za primenu posebnog postupka i mere predstavljaju tajnu. Službena i druga lica koja učestvuju u postupku odlučivanja i preduzimanja posebnog postupka i mere dužna su da čuvaju kao tajnu sve podatke koje su pri tome saznala.*
+###### Član 14
 
-<a id="cl12-st16"></a>Član 14.*
+<a id="cl14-st1"></a>Posebni postupci i mere iz člana 12. tač. 6) do 8) ovog zakona preduzimaju se na osnovu pisane i obrazložene odluke Vrhovnog kasacionog suda.*
 
-<a id="cl12-st17"></a>Posebni postupci i mere iz člana 12. tač. 6) do 8) ovog zakona preduzimaju se na osnovu pisane i obrazložene odluke Vrhovnog kasacionog suda.*
+<a id="cl14-st2"></a>Predsednik Vrhovnog kasacionog suda određuje sudije ovlašćene za donošenje odluke iz stava 1. ovog člana.*
 
-<a id="cl12-st18"></a>Predsednik Vrhovnog kasacionog suda određuje sudije ovlašćene za donošenje odluke iz stava 1. ovog člana.*
+<a id="cl14-st3"></a>Pisani predlog za primenu posebnih postupaka i mera iz člana 12. tač. 6) do 8) ovog zakona direktor VBA podnosi Vrhovnom kasacionom sudu.*
 
-<a id="cl12-st19"></a>Pisani predlog za primenu posebnih postupaka i mera iz člana 12. tač. 6) do 8) ovog zakona direktor VBA podnosi Vrhovnom kasacionom sudu.*
+<a id="cl14-st4"></a>Sudija iz stava 2. ovog člana bez odlaganja, a najkasnije u roku od 24 sata od prijema pisanog predloga, donosi odluku povodom predloga za primenu posebnih postupaka i mera i dostavlja je VBA.*
 
-<a id="cl12-st20"></a>Sudija iz stava 2. ovog člana bez odlaganja, a najkasnije u roku od 24 sata od prijema pisanog predloga, donosi odluku povodom predloga za primenu posebnih postupaka i mera i dostavlja je VBA.*
+<a id="cl14-st5"></a>Nakon dobijanja odluke suda o primeni posebnog postupka i mere, direktor VBA izdaje nalog za primenu posebnog postupka i mere.*
 
-<a id="cl12-st21"></a>Nakon dobijanja odluke suda o primeni posebnog postupka i mere, direktor VBA izdaje nalog za primenu posebnog postupka i mere.*
+<a id="cl14-st6"></a>Odluka iz stava 1, predlog iz stava 3. i nalog iz stava 5. ovog člana, sadrže naziv posebnog postupka i mere koje će se primenjivati, podatke o licu, grupi i organizaciji prema kojima će se primenjivati poseban postupak i mera, razloge zbog kojih se poseban postupak i mera sprovode, kao i mesto i rok trajanja primene.*
 
-<a id="cl12-st22"></a>Odluka iz stava 1, predlog iz stava 3. i nalog iz stava 5. ovog člana, sadrže naziv posebnog postupka i mere koje će se primenjivati, podatke o licu, grupi i organizaciji prema kojima će se primenjivati poseban postupak i mera, razloge zbog kojih se poseban postupak i mera sprovode, kao i mesto i rok trajanja primene.*
+<a id="cl14-st7"></a>Predlog, odluka i nalog za primenu posebnog postupka i mere iz stava 6. ovog člana predstavljaju tajnu. Službena i druga lica koja učestvuju u postupku odlučivanja i preduzimanja posebnog postupka i mere dužna su da čuvaju kao tajnu sve podatke koje su pri tome saznala.*
 
-<a id="cl12-st23"></a>Predlog, odluka i nalog za primenu posebnog postupka i mere iz stava 6. ovog člana predstavljaju tajnu. Službena i druga lica koja učestvuju u postupku odlučivanja i preduzimanja posebnog postupka i mere dužna su da čuvaju kao tajnu sve podatke koje su pri tome saznala.*
+###### Član 15
 
-<a id="cl12-st24"></a>Član 15.*
+<a id="cl15-st1"></a>Kada razlozi hitnosti to zahtevaju, a posebno u slučajevima unutrašnjeg i međunarodnog terorizma, direktor VBA može da naloži početak primene posebnog postupka i mere iz člana 12. tačka 5) ovog zakona uz prethodno pribavljenu saglasnost nadležnog sudije iz člana 13a stav 3. ovog zakona i posebnih postupaka i mera iz člana 12. tač. 6) do 8) ovog zakona uz prethodno pribavljenu saglasnost nadležnog sudije iz člana 14. stav 2. ovog zakona.*
 
-<a id="cl12-st25"></a>Kada razlozi hitnosti to zahtevaju, a posebno u slučajevima unutrašnjeg i međunarodnog terorizma, direktor VBA može da naloži početak primene posebnog postupka i mere iz člana 12. tačka 5) ovog zakona uz prethodno pribavljenu saglasnost nadležnog sudije iz člana 13a stav 3. ovog zakona i posebnih postupaka i mera iz člana 12. tač. 6) do 8) ovog zakona uz prethodno pribavljenu saglasnost nadležnog sudije iz člana 14. stav 2. ovog zakona.*
+<a id="cl15-st2"></a>Sudija iz stava 1. ovog člana, na osnovu podnetog predloga za primenu posebnih postupaka i mera, donosi odluku o nastavku primene odgovarajućih mera, odnosno njihovoj obustavi u roku od 24 sata od početka njihove primene.*
 
-<a id="cl12-st26"></a>Sudija iz stava 1. ovog člana, na osnovu podnetog predloga za primenu posebnih postupaka i mera, donosi odluku o nastavku primene odgovarajućih mera, odnosno njihovoj obustavi u roku od 24 sata od početka njihove primene.*
-
-<a id="cl12-st27"></a>Ako nadležni sudija ne odobri primenu posebnih postupaka i mera u roku od 24 sata u skladu sa stavom 2. ovog člana, direktor VBA je dužan da odmah prekine njihovu primenu i naloži komisijsko uništavanje prikupljenih podataka, a zapisnik o tome dostavi nadležnom sudu iz člana 13a stav 1. i člana 14. stav 1. ovog zakona.*
+<a id="cl15-st3"></a>Ako nadležni sudija ne odobri primenu posebnih postupaka i mera u roku od 24 sata u skladu sa stavom 2. ovog člana, direktor VBA je dužan da odmah prekine njihovu primenu i naloži komisijsko uništavanje prikupljenih podataka, a zapisnik o tome dostavi nadležnom sudu iz člana 13a stav 1. i člana 14. stav 1. ovog zakona.*
 
 ###### Član 16
 
 <a id="cl16-st1"></a>Poštanska, telegrafska i druga javna preduzeća, privredna društva i lica registrovana za poslove telekomunikacionih operatora, druge načine prenošenja informacija i poslove dostave poštanskih pošiljki dužni su da obezbede uslove i da omoguće VBA primenu mera tajnog prikupljanja podataka i izvršenja posebnih postupaka i mera iz člana 12. ovog zakona i mera iz člana 18. stav 3. ovog zakona.
 
-<a id="cl16-st2"></a>Prestao je da važi raniji stav 2. (vidi Odluku US - 55/2012-183)
+###### Član 17 – Prestao je da važi raniji stav 2. (vidi Odluku US - 55/2012-183)
 
-<a id="cl16-st3"></a>Član 17.*
+<a id="cl17-st1"></a>Posebni postupci i mere tajnog prikupljanja podataka iz člana 12. tač. 1) do 4) ovog zakona primenjivaće se sve dok postoje razlozi za njihovu primenu.*
 
-<a id="cl16-st4"></a>Posebni postupci i mere tajnog prikupljanja podataka iz člana 12. tač. 1) do 4) ovog zakona primenjivaće se sve dok postoje razlozi za njihovu primenu.*
-
-<a id="cl16-st5"></a>Posebni postupci i mere tajnog prikupljanja podataka iz člana 12. tač. 5) do 8) ovog zakona, po odluci nadležnog sudije iz člana 13a stav 3. i člana 14. stav 2. ovog zakona, mogu se primenjivati šest meseci, a na osnovu novog predloga mogu se produžiti još jedanput, najduže na šest meseci.*
+<a id="cl17-st2"></a>Posebni postupci i mere tajnog prikupljanja podataka iz člana 12. tač. 5) do 8) ovog zakona, po odluci nadležnog sudije iz člana 13a stav 3. i člana 14. stav 2. ovog zakona, mogu se primenjivati šest meseci, a na osnovu novog predloga mogu se produžiti još jedanput, najduže na šest meseci.*
 
 ###### Član 18 – O primeni posebnih postupaka i mera iz člana 12. tač. 5) do 8) ovog zakona, izrađuje se i dostavlja obaveštenje o okončanju primene mere nadležnom sudiji iz stava 2. ovog člana.*
 
@@ -341,17 +337,17 @@ o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji
 
 <a id="cl30-st2"></a>Stepen tajnosti podataka iz stava 1. ovog člana određuje se u skladu sa zakonom kojim se uređuje tajnost podataka*.
 
-<a id="cl30-st3"></a>IV. EVIDENTIRANJE PODATAKA I NJIHOVO KORIŠĆENJE
+### IV. EVIDENTIRANJE PODATAKA I NJIHOVO KORIŠĆENJE
 
-<a id="cl30-st4"></a>Član 31.*
+###### Član 31
 
-<a id="cl30-st5"></a>VBA ustanovljava i vodi zbirke i registre ličnih i drugih podataka, kao i dokumenta o tim podacima.*
+<a id="cl31-st1"></a>VBA ustanovljava i vodi zbirke i registre ličnih i drugih podataka, kao i dokumenta o tim podacima.*
 
-<a id="cl30-st6"></a>VOA ustanovljava i vodi zbirke i registre podataka iz svoje nadležnosti.*
+<a id="cl31-st2"></a>VOA ustanovljava i vodi zbirke i registre podataka iz svoje nadležnosti.*
 
-<a id="cl30-st7"></a>Zbirke i registri podataka, kao i dokumenta iz st. 1. i 2. ovog člana predstavljaju tajne podatke, u skladu sa zakonom kojim se uređuje tajnost podataka.*
+<a id="cl31-st3"></a>Zbirke i registri podataka, kao i dokumenta iz st. 1. i 2. ovog člana predstavljaju tajne podatke, u skladu sa zakonom kojim se uređuje tajnost podataka.*
 
-<a id="cl30-st8"></a>Ako VBA ili VOA dođe u posed podataka i informacija iz nadležnosti drugih službi bezbednosti ili policije, te podatke i informacije dostaviće drugim službama bezbednosti ako su od značaja za nacionalnu bezbednost, a policiji ako se odnose na krivična dela na koja se, u skladu sa odredbama Zakonika o krivičnom postupku, primenjuju posebne dokazne radnje.*
+<a id="cl31-st4"></a>Ako VBA ili VOA dođe u posed podataka i informacija iz nadležnosti drugih službi bezbednosti ili policije, te podatke i informacije dostaviće drugim službama bezbednosti ako su od značaja za nacionalnu bezbednost, a policiji ako se odnose na krivična dela na koja se, u skladu sa odredbama Zakonika o krivičnom postupku, primenjuju posebne dokazne radnje.*
 
 ###### Član 32 – Ako podaci i informacije nisu iz nadležnosti organa iz stava 4. ovog člana, VBA ili VOA je dužna da ih neodložno uništi u roku od 30 dana, o čemu će komisija sačiniti zapisnik.*
 
@@ -593,6 +589,10 @@ o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji
 - 4) ako ne postupa u skladu sa Ustavom, zakonom i drugim propisom, prema pravilima struke, nepristrasno i politički neutralno.
 
 <a id="cl55-st4"></a>Postupak za razrešenje generalnog inspektora može pokrenuti Vlada ili ministar odbrane.
+
+###### Član 56
+
+<a id="cl56-st1"></a>Način izvršavanja poslova i zadataka iz člana 54. ovog zakona uređuje ministar odbrane, uz pribavljeno mišljenje nadležnog odbora Narodne skupštine.*
 
 #### 4. Unutrašnja kontrola
 

@@ -98,11 +98,15 @@ o načinu i uslovima priznavanja prava i vraćanju zemljišta koje je prešlo u 
 
 <a id="cl12-st3"></a>U slučaju kad organizacija nije u mogućnosti da isplati novčanu naknadu iz st. 1. i 2. ovog člana, obavezu isplate te naknade izvršiće opština, a ako i ona to nije u mogućnosti, ovu obavezu izvršiće Republika Srbija.
 
-<a id="cl12-st4"></a>Član 12a*
+###### Član 12a
 
-<a id="cl12-st5"></a>Novčana naknada određena sporazumom iz člana 7. stav 2. ovog zakona isplaćuje se na način i u rokovima utvrđenim tim sporazumom, s tim što sporazum obavezuje samo organizaciju koja preuzima obavezu plaćanja novčane naknade.*
+<a id="cl12a-st1"></a>Novčana naknada određena sporazumom iz člana 7. stav 2. ovog zakona isplaćuje se na način i u rokovima utvrđenim tim sporazumom, s tim što sporazum obavezuje samo organizaciju koja preuzima obavezu plaćanja novčane naknade.*
 
-<a id="cl12-st6"></a>Ako organizacija iz stava 1. ovog člana nije u mogućnosti da plati naknadu određenu sporazumom, organ će sve spise predmeta dostaviti mesno nadležnom opštinskom sudu, koji će u vanparničnom postupku odlučiti o novčanoj naknadi.*
+<a id="cl12a-st2"></a>Ako organizacija iz stava 1. ovog člana nije u mogućnosti da plati naknadu određenu sporazumom, organ će sve spise predmeta dostaviti mesno nadležnom opštinskom sudu, koji će u vanparničnom postupku odlučiti o novčanoj naknadi.*
+
+###### Član 12b
+
+<a id="cl12b-st1"></a>U slučaju kad je visinu novčane naknade utvrdio nadležni sud, naknada se plaća u jednakim tromesečnim ratama, u roku od 10 godina, počev od isteka godine dana od dana pravosnažnosti sudske odluke.*
 
 #### Izuzetno, pravo na naknadu za neizgrađeno gradsko građevinsko zemljište ostvaruje se na način, u rokovima i postupku utvrđenim zakonom kojim se uređuje građevinsko zemljište.*
 

@@ -4,19 +4,15 @@ o finansijskom lizingu
 
 „Službeni glasnik RS”, br. 55 od 27. maja 2003, 61 od 18. jula 2005, 31 od 9. maja 2011, 99 od 27. decembra 2011 - dr. zakoni
 
-Glava I
+#### OSNOVNE ODREDBE
 
-OSNOVNE ODREDBE
+###### Član 1 – Predmet zakona*
 
-Predmet zakona*
+<a id="cl1-st1"></a>Ovim zakonom uređuje se posao finansijskog lizinga, ugovor o finansijskom lizingu, prava i obaveze subjekata u poslu finansijskog lizinga, uslovi pod kojima se mogu obavljati poslovi finansijskog lizinga, nadzor nad poslovanjem davalaca lizinga i Registar finansijskog lizinga.*
 
-Član 1.*
+###### Član 2
 
-Ovim zakonom uređuje se posao finansijskog lizinga, ugovor o finansijskom lizingu, prava i obaveze subjekata u poslu finansijskog lizinga, uslovi pod kojima se mogu obavljati poslovi finansijskog lizinga, nadzor nad poslovanjem davalaca lizinga i Registar finansijskog lizinga.*
-
-Član 2.*
-
-Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja davalac lizinga i koji podrazumeva da davalac lizinga, zadržavajući pravo svojine nad predmetom lizinga, na primaoca lizinga prenosi, na određeni vremenski period, ovlašćenje držanja i korišćenja predmeta lizinga, sa svim rizicima i svim koristima povezanim sa pravom svojine, a primalac mu za to plaća lizing naknadu, ukoliko je ispunjen najmanje jedan od sledećih uslova:*
+<a id="cl2-st1"></a>Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja davalac lizinga i koji podrazumeva da davalac lizinga, zadržavajući pravo svojine nad predmetom lizinga, na primaoca lizinga prenosi, na određeni vremenski period, ovlašćenje držanja i korišćenja predmeta lizinga, sa svim rizicima i svim koristima povezanim sa pravom svojine, a primalac mu za to plaća lizing naknadu, ukoliko je ispunjen najmanje jedan od sledećih uslova:*
 
 #### 4) primalac lizinga ima pravo da produži rok trajanja ugovora o lizingu;*
 
@@ -34,39 +30,37 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 
 <a id="cl5-st2"></a>Obaveštenje iz stava 1. ovog člana mora biti učinjeno najkasnije do trenutka zaključenja ugovora o isporuci.
 
-<a id="cl5-st3"></a>Ugovor o lizingu i ugovor o isporuci*
+###### Član 6 – Ugovor o lizingu i ugovor o isporuci*
 
-<a id="cl5-st4"></a>Član 6.*
+<a id="cl6-st1"></a>Ugovor o lizingu je ugovor zaključen između davaoca lizinga i primaoca lizinga, kojim se davalac lizinga obavezuje da na primaoca lizinga prenese ovlašćenje držanja i korišćenja predmeta lizinga, na određeno vreme, u kome primalac lizinga uživa sve koristi i snosi sve rizike u vezi sa vlasništvom, a primalac lizinga se obavezuje da mu za to plaća ugovorenu naknadu, u ugovorenim rokovima.*
 
-<a id="cl5-st5"></a>Ugovor o lizingu je ugovor zaključen između davaoca lizinga i primaoca lizinga, kojim se davalac lizinga obavezuje da na primaoca lizinga prenese ovlašćenje držanja i korišćenja predmeta lizinga, na određeno vreme, u kome primalac lizinga uživa sve koristi i snosi sve rizike u vezi sa vlasništvom, a primalac lizinga se obavezuje da mu za to plaća ugovorenu naknadu, u ugovorenim rokovima.*
+<a id="cl6-st2"></a>Ugovor o lizingu obavezno sadrži nabavnu vrednost predmeta lizinga, ukupan iznos lizing naknade koju plaća primalac lizinga, iznos pojedinačnih rata lizing naknade i njihovu strukturu, njihov broj i vreme plaćanja, rok na koji je ugovor zaključen, mesto, rok, način i uslove isporuke predmeta lizinga, način i uslove prenosa svojine nad predmetom lizinga, odnosno način i uslove produženja roka trajanja ugovora.*
 
-<a id="cl5-st6"></a>Ugovor o lizingu obavezno sadrži nabavnu vrednost predmeta lizinga, ukupan iznos lizing naknade koju plaća primalac lizinga, iznos pojedinačnih rata lizing naknade i njihovu strukturu, njihov broj i vreme plaćanja, rok na koji je ugovor zaključen, mesto, rok, način i uslove isporuke predmeta lizinga, način i uslove prenosa svojine nad predmetom lizinga, odnosno način i uslove produženja roka trajanja ugovora.*
+<a id="cl6-st3"></a>Narodna banka Srbije može propisati i druge elemente ugovora o lizingu, kao i način iskazivanja elemenata tog ugovora.*
 
-<a id="cl5-st7"></a>Narodna banka Srbije može propisati i druge elemente ugovora o lizingu, kao i način iskazivanja elemenata tog ugovora.*
+<a id="cl6-st4"></a>Ugovor o lizingu mora biti zaključen u pisanoj formi. *
 
-<a id="cl5-st8"></a>Ugovor o lizingu mora biti zaključen u pisanoj formi. *
+<a id="cl6-st5"></a>Ugovor koji nije imenovan kao ugovor o lizingu, a koji ima obeležje ugovora o lizingu iz posla finansijskog lizinga, u smislu ovog zakona, ili predviđa ona prava i obaveze za ugovorne strane koja su ovim zakonom određeni kao prava i obaveze ugovornih strana iz ugovora o lizingu, smatraće se simulovanim ugovorom.*
 
-<a id="cl5-st9"></a>Ugovor koji nije imenovan kao ugovor o lizingu, a koji ima obeležje ugovora o lizingu iz posla finansijskog lizinga, u smislu ovog zakona, ili predviđa ona prava i obaveze za ugovorne strane koja su ovim zakonom određeni kao prava i obaveze ugovornih strana iz ugovora o lizingu, smatraće se simulovanim ugovorom.*
+<a id="cl6-st6"></a>Ugovor o isporuci je ugovor zaključen između isporučioca predmeta lizinga i davaoca lizinga, kojim davalac lizinga stiče svojinu nad predmetom lizinga, određenom od strane primaoca lizinga, u cilju davanja tog predmeta lizinga primaocu lizinga u finansijski lizing. *
 
-<a id="cl5-st10"></a>Ugovor o isporuci je ugovor zaključen između isporučioca predmeta lizinga i davaoca lizinga, kojim davalac lizinga stiče svojinu nad predmetom lizinga, određenom od strane primaoca lizinga, u cilju davanja tog predmeta lizinga primaocu lizinga u finansijski lizing. *
+<a id="cl6-st7"></a>Isporučioca predmeta lizinga bira primalac lizinga, a može ga izabrati i davalac lizinga.*
 
-<a id="cl5-st11"></a>Isporučioca predmeta lizinga bira primalac lizinga, a može ga izabrati i davalac lizinga.*
+<a id="cl6-st8"></a>Davalac lizinga na osnovu zaključenog ugovora o isporuci, a po izvršenoj isporuci predmeta lizinga u skladu sa tim ugovorom, postaje nosilac prava svojine na predmetu lizinga.*
 
-<a id="cl5-st12"></a>Davalac lizinga na osnovu zaključenog ugovora o isporuci, a po izvršenoj isporuci predmeta lizinga u skladu sa tim ugovorom, postaje nosilac prava svojine na predmetu lizinga.*
+<a id="cl6-st9"></a>Ugovor o isporuci obavezno sadrži: precizno određenje predmeta isporuke, cenu, mesto, način i rok isporuke, obaveštenje o tome da se predmet pribavlja radi izvršenja ugovora o lizingu, kao i označenje lica koje u tom ugovoru ima svojstvo primaoca lizinga.*
 
-<a id="cl5-st13"></a>Ugovor o isporuci obavezno sadrži: precizno određenje predmeta isporuke, cenu, mesto, način i rok isporuke, obaveštenje o tome da se predmet pribavlja radi izvršenja ugovora o lizingu, kao i označenje lica koje u tom ugovoru ima svojstvo primaoca lizinga.*
+#### Ugovor o isporuci mora biti zaključen u pisanoj formi.*
 
-<a id="cl5-st14"></a>Primalac lizinga odobrava ugovor o isporuci, u delu koji se odnosi na određenje predmeta lizinga, cenu, mesto, rok i način isporuke tog predmeta, potpisivanjem ugovora o isporuci.*
+###### Član 7 – Lizing naknada
 
-<a id="cl5-st15"></a>Ugovor o isporuci mora biti zaključen u pisanoj formi.*
+<a id="cl7-st1"></a>Lizing naknada je naknada koju primalac lizinga plaća davaocu lizinga za korišćenje predmeta lizinga (u daljem tekstu: lizing naknada).*
 
-<a id="cl5-st16"></a>Lizing naknada
+<a id="cl7-st2"></a>Lizing naknada se utvrđuje na osnovu iznosa koji je davalac lizinga platio za sticanje svojine na predmetu lizinga, uvećanog za kamatu i druge troškove koje, u skladu sa ugovorom o lizingu, primalac lizinga plaća davaocu lizinga.*
 
-<a id="cl5-st17"></a>Član 7.*
+###### Član 8 – Shodna primena*
 
-<a id="cl5-st18"></a>Lizing naknada je naknada koju primalac lizinga plaća davaocu lizinga za korišćenje predmeta lizinga (u daljem tekstu: lizing naknada).*
-
-<a id="cl5-st19"></a>Lizing naknada se utvrđuje na osnovu iznosa koji je davalac lizinga platio za sticanje svojine na predmetu lizinga, uvećanog za kamatu i druge troškove koje, u skladu sa ugovorom o lizingu, primalac lizinga plaća davaocu lizinga.*
+<a id="cl8-st1"></a>Odredbe zakona kojim se uređuju privredna društva shodno se primenjuju na davaoce lizinga, osim ako ovim zakonom nije drukčije određeno.*
 
 #### SUBJEKTI U POSLU FINANSIJSKOG LIZINGA
 
@@ -74,57 +68,41 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 
 <a id="cl9-st1"></a>Subjekti u poslu finansijskog lizinga su: davalac lizinga, primalac lizinga i isporučilac predmeta lizinga.
 
-<a id="cl9-st2"></a>Pojam i delatnost davaoca lizinga*
+###### Član 10 – Pojam i delatnost davaoca lizinga*
 
-<a id="cl9-st3"></a>Član 10.*
+<a id="cl10-st1"></a>Davalac lizinga je društvo s ograničenom odgovornošću ili akcionarsko društvo sa sedištem u Republici Srbiji, koje ima dozvolu Narodne banke Srbije za obavljanje poslova finansijskog lizinga u skladu sa ovim zakonom.*
 
-<a id="cl9-st4"></a>Davalac lizinga je društvo s ograničenom odgovornošću ili akcionarsko društvo sa sedištem u Republici Srbiji, koje ima dozvolu Narodne banke Srbije za obavljanje poslova finansijskog lizinga u skladu sa ovim zakonom.*
+<a id="cl10-st2"></a>Davalac lizinga obavlja delatnost finansijskog lizinga kao pretežnu delatnost, u smislu propisa kojima se uređuje klasifikacija delatnosti.*
 
-<a id="cl9-st5"></a>Davalac lizinga obavlja delatnost finansijskog lizinga kao pretežnu delatnost, u smislu propisa kojima se uređuje klasifikacija delatnosti.*
+<a id="cl10-st3"></a>Pored delatnosti iz stava 2. ovog člana, davalac lizinga može obavljati delatnost davanja u zakup vraćenih predmeta lizinga, kao i delatnosti koje se uobičajeno obavljaju uz delatnost finansijskog lizinga (usluge obuke primaoca lizinga u vezi sa korišćenjem predmeta lizinga, usluge montaže, demontaže, usluge servisiranja predmeta lizinga, nabavka rezervnih delova i sl.). *
 
-<a id="cl9-st6"></a>Pored delatnosti iz stava 2. ovog člana, davalac lizinga može obavljati delatnost davanja u zakup vraćenih predmeta lizinga, kao i delatnosti koje se uobičajeno obavljaju uz delatnost finansijskog lizinga (usluge obuke primaoca lizinga u vezi sa korišćenjem predmeta lizinga, usluge montaže, demontaže, usluge servisiranja predmeta lizinga, nabavka rezervnih delova i sl.). *
+#### Posao finansijskog lizinga može obavljati samo privredno društvo koje ispunjava uslove iz stava 1. ovog člana.*
 
-<a id="cl9-st7"></a>Davalac lizinga može, uz naknadu, otuđivati predmete lizinga koji su mu vraćeni u državinu, po prestanku ugovora o lizingu, odnosno ugovora o zakupu.*
+###### Član 10a – Osnivački i osnovni kapital*
 
-<a id="cl9-st8"></a>Davalac lizinga ne može odobravati novčane zajmove.*
+<a id="cl10a-st1"></a>Osnivački kapital davaoca lizinga obezbeđuju osnivači iz sopstvenih sredstava, koja mogu biti u novčanom i nenovčanom obliku.*
 
-<a id="cl9-st9"></a>Posao finansijskog lizinga može obavljati samo privredno društvo koje ispunjava uslove iz stava 1. ovog člana.*
+<a id="cl10a-st2"></a>Sredstva u nenovčanom obliku iz stava 1. ovog člana mogu biti stvari i prava koja su u funkciji poslovanja davaoca lizinga.*
 
-<a id="cl9-st10"></a>Osnivački i osnovni kapital*
+<a id="cl10a-st3"></a>Za obavljanje poslova finansijskog lizinga čiji je predmet pokretna stvar, novčani deo osnivačkog kapitala davaoca lizinga ne može biti manji od 500.000 evra u dinarskoj protivvrednosti, prema zvaničnom srednjem kursu dinara na dan uplate.*
 
-<a id="cl9-st11"></a>Član 10a*
+<a id="cl10a-st4"></a>Za obavljanje poslova finansijskog lizinga čiji je predmet nepokretna stvar novčani deo osnivačkog kapitala davaoca lizinga ne može biti manji od 5.000.000 evra u dinarskoj protivvrednosti, prema zvaničnom srednjem kursu dinara na dan uplate.*
 
-<a id="cl9-st12"></a>Osnivački kapital davaoca lizinga obezbeđuju osnivači iz sopstvenih sredstava, koja mogu biti u novčanom i nenovčanom obliku.*
+<a id="cl10a-st5"></a>Sopstvena sredstva osnivača iz stava 1. ovog člana su sredstva koja ne potiču iz zajmova niti kredita.*
 
-<a id="cl9-st13"></a>Sredstva u nenovčanom obliku iz stava 1. ovog člana mogu biti stvari i prava koja su u funkciji poslovanja davaoca lizinga.*
+<a id="cl10a-st6"></a>Davalac lizinga je dužan da u svom poslovanju obezbedi da mu novčani deo osnovnog kapitala uvek bude u iznosu koji nije manji od iznosa iz st. 3. i 4. ovog člana, prema zvaničnom srednjem kursu dinara na dan obračuna.*
 
-<a id="cl9-st14"></a>Za obavljanje poslova finansijskog lizinga čiji je predmet pokretna stvar, novčani deo osnivačkog kapitala davaoca lizinga ne može biti manji od 500.000 evra u dinarskoj protivvrednosti, prema zvaničnom srednjem kursu dinara na dan uplate.*
+#### Narodna banka Srbije može propisati kriterijume za utvrđivanje elemenata i visine kapitala iz stava 6. ovog člana.*
 
-<a id="cl9-st15"></a>Za obavljanje poslova finansijskog lizinga čiji je predmet nepokretna stvar novčani deo osnivačkog kapitala davaoca lizinga ne može biti manji od 5.000.000 evra u dinarskoj protivvrednosti, prema zvaničnom srednjem kursu dinara na dan uplate.*
+###### Član 10b – Organi*
 
-<a id="cl9-st16"></a>Sopstvena sredstva osnivača iz stava 1. ovog člana su sredstva koja ne potiču iz zajmova niti kredita.*
+<a id="cl10b-st1"></a>Organi davaoca lizinga su:*
 
-<a id="cl9-st17"></a>Davalac lizinga je dužan da u svom poslovanju obezbedi da mu novčani deo osnovnog kapitala uvek bude u iznosu koji nije manji od iznosa iz st. 3. i 4. ovog člana, prema zvaničnom srednjem kursu dinara na dan obračuna.*
+#### Davalac lizinga može imati i druge organe.*
 
-<a id="cl9-st18"></a>Narodna banka Srbije može propisati kriterijume za utvrđivanje elemenata i visine kapitala iz stava 6. ovog člana.*
+###### Član 10v – Skupština*
 
-<a id="cl9-st19"></a>Organi*
-
-<a id="cl9-st20"></a>Član 10b*
-
-<a id="cl9-st21"></a>Organi davaoca lizinga su:*
-
-- 1) skupština;*
-- 2) upravni odbor;*
-- 3) izvršni odbor.*
-
-<a id="cl9-st22"></a>Davalac lizinga može imati i druge organe.*
-
-<a id="cl9-st23"></a>Skupština*
-
-<a id="cl9-st24"></a>Član 10v*
-
-<a id="cl9-st25"></a>Skupština davaoca lizinga:*
+<a id="cl10v-st1"></a>Skupština davaoca lizinga:*
 
 - 1) usvaja poslovnu politiku davaoca lizinga;*
 - 2) usvaja Statut, donosi Poslovnik o svom radu, kao i izmene i dopune osnivačkog akta i Statuta;*
@@ -137,79 +115,57 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 - 9) odlučuje o sticanju stečajne, odnosno likvidacione mase davaoca lizinga u stečaju, odnosno likvidaciji;*
 - 10) imenuje i razrešava eksternog revizora.*
 
-<a id="cl9-st26"></a>Statutom davaoca lizinga se mogu utvrditi i druga prava i obaveze skupštine davaoca lizinga.*
+<a id="cl10v-st2"></a>Statutom davaoca lizinga se mogu utvrditi i druga prava i obaveze skupštine davaoca lizinga.*
 
-<a id="cl9-st27"></a>Skupština ne može donošenje odluka iz stava 1. ovog člana preneti na drugi organ davaoca lizinga.*
+<a id="cl10v-st3"></a>Skupština ne može donošenje odluka iz stava 1. ovog člana preneti na drugi organ davaoca lizinga.*
 
-<a id="cl9-st28"></a>Sednice skupštine se održavaju najmanje jednom godišnje.*
+<a id="cl10v-st4"></a>Sednice skupštine se održavaju najmanje jednom godišnje.*
 
-<a id="cl9-st29"></a>Odredbe zakona kojim se uređuju privredna društva o sazivanju i održavanju sednica skupštine društva s ograničenom odgovornošću, odnosno akcionarskog društva, shodno se primenjuju i na davaoca lizinga, osim ako ovim zakonom nije drukčije određeno.*
+<a id="cl10v-st5"></a>Odredbe zakona kojim se uređuju privredna društva o sazivanju i održavanju sednica skupštine društva s ograničenom odgovornošću, odnosno akcionarskog društva, shodno se primenjuju i na davaoca lizinga, osim ako ovim zakonom nije drukčije određeno.*
 
-<a id="cl9-st30"></a>Organi upravljanja*
+###### Član 10g – Organi upravljanja*
 
-<a id="cl9-st31"></a>Član 10g*
+<a id="cl10g-st1"></a>Organi upravljanja davaoca lizinga su upravni odbor i izvršni odbor.*
 
-<a id="cl9-st32"></a>Organi upravljanja davaoca lizinga su upravni odbor i izvršni odbor.*
+#### Organi upravljanja davaoca lizinga su odgovorni za zakonitost poslovanja davaoca lizinga.*
 
-<a id="cl9-st33"></a>Organi upravljanja davaoca lizinga su odgovorni za zakonitost poslovanja davaoca lizinga.*
+###### Član 10d – Sastav Upravnog odbora*
 
-<a id="cl9-st34"></a>Sastav Upravnog odbora*
+<a id="cl10d-st1"></a>Upravni odbor davaoca lizinga čine najmanje tri člana, uključujući i predsednika.*
 
-<a id="cl9-st35"></a>Član 10d*
+<a id="cl10d-st2"></a>Najmanje jednu trećinu članova upravnog odbora čine lica nezavisna od davaoca lizinga.*
 
-<a id="cl9-st36"></a>Upravni odbor davaoca lizinga čine najmanje tri člana, uključujući i predsednika.*
+<a id="cl10d-st3"></a>Nezavisnim od davaoca lizinga smatra se lice koje nema direktno ili indirektno vlasništvo ni u davaocu lizinga, ni u članu grupe društava u kojoj je taj davalac lizinga.*
 
-<a id="cl9-st37"></a>Najmanje jednu trećinu članova upravnog odbora čine lica nezavisna od davaoca lizinga.*
+<a id="cl10d-st4"></a>Indirektno vlasništvo označava mogućnost efektivnog ostvarivanja vlasničkih prava u davaocu lizinga od strane lica koje nema direktno vlasništvo u tom davaocu lizinga, a koje koristi vlasništvo koje drugo lice direktno ima u tom davaocu lizinga.*
 
-<a id="cl9-st38"></a>Nezavisnim od davaoca lizinga smatra se lice koje nema direktno ili indirektno vlasništvo ni u davaocu lizinga, ni u članu grupe društava u kojoj je taj davalac lizinga.*
+#### Član upravnog odbora davaoca lizinga mora imati dobru poslovnu reputaciju i odgovarajuće kvalifikacije, propisane ovim zakonom i aktom Narodne banke Srbije.*
 
-<a id="cl9-st39"></a>Indirektno vlasništvo označava mogućnost efektivnog ostvarivanja vlasničkih prava u davaocu lizinga od strane lica koje nema direktno vlasništvo u tom davaocu lizinga, a koje koristi vlasništvo koje drugo lice direktno ima u tom davaocu lizinga.*
+###### Član 10đ – Delokrug Upravnog odbora*
 
-<a id="cl9-st40"></a>Član upravnog odbora može biti zaposlen u davaocu lizinga, i to samo u svojstvu člana upravnog odbora.*
+<a id="cl10đ-st1"></a>Upravni odbor davaoca lizinga odgovoran je za upravljanje rizicima u davaocu lizinga.*
 
-<a id="cl9-st41"></a>Član upravnog odbora davaoca lizinga mora imati dobru poslovnu reputaciju i odgovarajuće kvalifikacije, propisane ovim zakonom i aktom Narodne banke Srbije.*
+#### 15) obavlja druge poslove u skladu sa statutom.*
 
-<a id="cl9-st42"></a>Delokrug Upravnog odbora*
+###### Član 10e – Sednice Upravnog odbora*
 
-<a id="cl9-st43"></a>Član 10đ*
+<a id="cl10e-st1"></a>Sednice upravnog odbora davaoca lizinga održavaju se najmanje jednom u tri meseca.*
 
-<a id="cl9-st44"></a>Upravni odbor davaoca lizinga odgovoran je za upravljanje rizicima u davaocu lizinga.*
+<a id="cl10e-st2"></a>Odredbe zakona kojim se uređuju privredna društva o sazivanju i održavanju sednica upravnog odbora shodno se primenjuju na upravni odbor davaoca lizinga, osim ako ovim zakonom nije drukčije određeno.*
 
-<a id="cl9-st45"></a>Upravni odbor davaoca lizinga:*
+###### Član 10ž – Sastav izvršnog odbora*
 
-- 1) saziva sednice skupštine;*
-- 2) priprema predlog odluka za skupštinu davaoca lizinga i odgovoran je za sprovođenje tih odluka;*
-- 3) predlaže skupštini usvajanje i sprovođenje poslovne politike;*
-- 4) imenuje i razrešava predsednika i članove izvršnog odbora;*
-- 5) nadzire rad izvršnog odbora;*
-- 6) usvaja tromesečne i godišnje izveštaje izvršnog odbora o poslovanju i podnosi skupštini usvojeni godišnji izveštaj na konačno usvajanje;*
-- 7) obaveštava Narodnu banku Srbije i druge nadležne organe o utvrđenim nepravilnostima;*
-- 8) usvaja organizacionu strukturu;*
-- 9) utvrđuje iznose do kojih izvršni odbor može odlučivati o plasmanima i zaduživanju i odlučuje o plasmanima i zaduživanju preko tih iznosa;*
-- 10) usvaja program i plan interne revizije;*
-- 11) uspostavlja sistem unutrašnjih kontrola;*
-- 12) utvrđuje sistem za upravljanje rizicima;*
-- 13) donosi odluke o poveravanju poslova iz člana 13i stav 6. i člana 13j stav 5. ovog zakona;*
-- 14) predlaže skupštini eksternog revizora i razmatra izveštaje eksterne i interne revizije;*
-- 15) obavlja druge poslove u skladu sa statutom.*
+<a id="cl10ž-st1"></a>Izvršni odbor davaoca lizinga čine najmanje dva člana, uključujući i predsednika.*
 
-<a id="cl9-st46"></a>Sednice Upravnog odbora*
+<a id="cl10ž-st2"></a>Predsednik izvršnog odbora davaoca lizinga predstavlja i zastupa davaoca lizinga.*
 
-<a id="cl9-st47"></a>Član 10e*
+<a id="cl10ž-st3"></a>U zaključenju pravnih poslova i pri preduzimanju drugih pravnih radnji u ime i za račun davaoca lizinga, predsednik izvršnog odbora davaoca lizinga dužan je da obezbedi potpis jednog člana tog odbora.*
 
-<a id="cl9-st48"></a>Sednice upravnog odbora davaoca lizinga održavaju se najmanje jednom u tri meseca.*
+#### Član upravnog odbora davaoca lizinga ne može biti član izvršnog odbora davaoca lizinga.*
 
-<a id="cl9-st49"></a>Odredbe zakona kojim se uređuju privredna društva o sazivanju i održavanju sednica upravnog odbora shodno se primenjuju na upravni odbor davaoca lizinga, osim ako ovim zakonom nije drukčije određeno.*
+###### Član 10z – Delokrug Izvršnog odbora*
 
-<a id="cl9-st50"></a>Sastav izvršnog odbora*
-
-<a id="cl9-st51"></a>Član 10ž*
-
-<a id="cl9-st52"></a>Izvršni odbor davaoca lizinga čine najmanje dva člana, uključujući i predsednika.*
-
-<a id="cl9-st53"></a>Predsednik izvršnog odbora davaoca lizinga predstavlja i zastupa davaoca lizinga.*
-
-<a id="cl9-st54"></a>U zaključenju pravnih poslova i pri preduzimanju drugih pravnih radnji u ime i za račun davaoca lizinga, predsednik izvršnog odbora davaoca lizinga dužan je da obezbedi potpis jednog člana tog odbora.*
+<a id="cl10z-st1"></a>Izvršni odbor davaoca lizinga:*
 
 #### Poveravanjem poslova iz stava 2. ovog člana, izvršni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*
 
@@ -225,15 +181,13 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 
 <a id="cl13-st1"></a>Glava IIA*
 
-<a id="cl13-st2"></a>DOZVOLA ZA OBAVLJANJE POSLOVA FINANSIJSKOG LIZINGA I NADZOR NAD OBAVLJANJEM TIH POSLOVA*
+#### DOZVOLA ZA OBAVLJANJE POSLOVA FINANSIJSKOG LIZINGA I NADZOR NAD OBAVLJANJEM TIH POSLOVA*
 
-<a id="cl13-st3"></a>Dozvola za obavljanje poslova finansijskog lizinga*
+###### Član 13a – Dozvola za obavljanje poslova finansijskog lizinga*
 
-<a id="cl13-st4"></a>Član 13a*
+<a id="cl13a-st1"></a>Narodna banka Srbije, na zahtev osnivača davaoca lizinga, izdaje dozvolu za obavljanje poslova finansijskog lizinga.*
 
-<a id="cl13-st5"></a>Narodna banka Srbije, na zahtev osnivača davaoca lizinga, izdaje dozvolu za obavljanje poslova finansijskog lizinga.*
-
-<a id="cl13-st6"></a>Uz zahtev iz stava 1. ovog člana podnosi se:*
+<a id="cl13a-st2"></a>Uz zahtev iz stava 1. ovog člana podnosi se:*
 
 - 1) osnivački akt davaoca lizinga;*
 - 2) podaci o osnivačima davaoca lizinga i visini njihovih uloga/akcija, kao i podaci o grupi društava kojima osnivači pripadaju;*
@@ -242,13 +196,13 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 - 5) program rada davaoca lizinga za period od tri godine;*
 - 6) podaci o licima imenovanim za članove upravnog, odnosno izvršnog odbora, kao i dokumentacija kojom se dokazuju poslovna reputacija i stručne kvalifikacije tih lica.*
 
-<a id="cl13-st7"></a>Izuzetno od stava 2. ovog člana, u slučaju kada je osnivač davaoca lizinga banka koja ima dozvolu za rad Narodna banke Srbije, uz zahtev za izdavanje dozvole za obavljanje poslova finansijskog lizinga ne podnosi se dokumentacija propisana u stavu 2. tač. 2) i 3) ovog člana.*
+<a id="cl13a-st3"></a>Izuzetno od stava 2. ovog člana, u slučaju kada je osnivač davaoca lizinga banka koja ima dozvolu za rad Narodna banke Srbije, uz zahtev za izdavanje dozvole za obavljanje poslova finansijskog lizinga ne podnosi se dokumentacija propisana u stavu 2. tač. 2) i 3) ovog člana.*
 
-<a id="cl13-st8"></a>Narodna banka Srbije, pored dokumentacije iz stava 2. ovog člana, od osnivača davaoca lizinga može zahtevati da podnese i dodatnu dokumentaciju.*
+<a id="cl13a-st4"></a>Narodna banka Srbije, pored dokumentacije iz stava 2. ovog člana, od osnivača davaoca lizinga može zahtevati da podnese i dodatnu dokumentaciju.*
 
-<a id="cl13-st9"></a>Pri razmatranju zahteva i dokumentacije iz st. 1. i 2. ovog člana, Narodna banka Srbije ocenjuje ispunjenost uslova za izdavanje dozvole za obavljanje poslova finansijskog lizinga, poslovnu reputaciju osnivača davaoca lizinga (izuzev u slučaju kada je osnivač banka koja poseduje dozvolu za rad Narodne banke Srbije), kvalifikacije i poslovnu reputaciju lica imenovanih za članove upravnog odbora, odnosno članove izvršnog odbora davaoca lizinga.*
+<a id="cl13a-st5"></a>Pri razmatranju zahteva i dokumentacije iz st. 1. i 2. ovog člana, Narodna banka Srbije ocenjuje ispunjenost uslova za izdavanje dozvole za obavljanje poslova finansijskog lizinga, poslovnu reputaciju osnivača davaoca lizinga (izuzev u slučaju kada je osnivač banka koja poseduje dozvolu za rad Narodne banke Srbije), kvalifikacije i poslovnu reputaciju lica imenovanih za članove upravnog odbora, odnosno članove izvršnog odbora davaoca lizinga.*
 
-<a id="cl13-st10"></a>Narodna banka Srbije će odbiti zahtev iz stava 1. ovog člana ako:*
+<a id="cl13a-st6"></a>Narodna banka Srbije će odbiti zahtev iz stava 1. ovog člana ako:*
 
 - 1) osnivački akt davaoca lizinga nije propisano sačinjen;*
 - 2) novčani deo osnivačkog kapitala je niži od propisanog ili novčani deo tog kapitala ne potiče iz sopstvenih sredstava osnivača, odnosno osnivači nisu dostavili adekvatan dokaz o poreklu tih sredstava;*
@@ -258,183 +212,160 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 - 6) poslovna reputacija osnivača nije pozitivno ocenjena;*
 - 7) lice predloženo za člana upravnog odbora, odnosno člana izvršnog odbora nema odgovarajuće stručne kvalifikacije, niti profesionalne kvalitete, odnosno adekvatnu poslovnu reputaciju.*
 
-<a id="cl13-st11"></a>Narodna banka Srbije propisuje bliže uslove za izdavanje dozvole za obavljanje poslova finansijskog lizinga, kriterijume za ocenu poslovne reputacije i finansijskog stanja osnivača, kriterijume za ocenu kvalifikacija i poslovne reputacije lica koje je predloženo za člana upravnog, odnosno člana izvršnog odbora davaoca lizinga.*
+<a id="cl13a-st7"></a>Narodna banka Srbije propisuje bliže uslove za izdavanje dozvole za obavljanje poslova finansijskog lizinga, kriterijume za ocenu poslovne reputacije i finansijskog stanja osnivača, kriterijume za ocenu kvalifikacija i poslovne reputacije lica koje je predloženo za člana upravnog, odnosno člana izvršnog odbora davaoca lizinga.*
 
-<a id="cl13-st12"></a>Postupak odlučivanja Narodne banke Srbije po zahtevu iz stava 1. ovog člana ne može trajati duže od 60 dana od dana prijema zahteva, a okončava se donošenjem rešenja.*
+<a id="cl13a-st8"></a>Postupak odlučivanja Narodne banke Srbije po zahtevu iz stava 1. ovog člana ne može trajati duže od 60 dana od dana prijema zahteva, a okončava se donošenjem rešenja.*
 
-<a id="cl13-st13"></a>Osnivači davaoca lizinga dužni su da prijavu za registraciju u Registar privrednih subjekata, sa rešenjem kojim se izdaje dozvola za obavljanje poslova finansijskog lizinga, podnesu Agenciji za privredne registre u roku od sedam dana od dana prijema tog rešenja.*
+<a id="cl13a-st9"></a>Osnivači davaoca lizinga dužni su da prijavu za registraciju u Registar privrednih subjekata, sa rešenjem kojim se izdaje dozvola za obavljanje poslova finansijskog lizinga, podnesu Agenciji za privredne registre u roku od sedam dana od dana prijema tog rešenja.*
 
-<a id="cl13-st14"></a>Ako Narodna banka Srbije odbije zahtev iz stava 1. ovog člana, lice koje je podnelo taj zahtev ne može podneti novi zahtev za izdavanje dozvole za obavljanje poslova finansijskog lizinga u roku od godinu dana od dana odbijanja zahteva.*
+<a id="cl13a-st10"></a>Ako Narodna banka Srbije odbije zahtev iz stava 1. ovog člana, lice koje je podnelo taj zahtev ne može podneti novi zahtev za izdavanje dozvole za obavljanje poslova finansijskog lizinga u roku od godinu dana od dana odbijanja zahteva.*
 
-<a id="cl13-st15"></a>Narodna banka Srbije može ukinuti rešenje kojim je izdala dozvolu za obavljanje poslova finansijskog lizinga, ako utvrdi da više nisu ispunjeni uslovi na osnovu kojih je doneto to rešenje.*
+#### Narodna banka Srbije može ukinuti rešenje kojim je izdala dozvolu za obavljanje poslova finansijskog lizinga, ako utvrdi da više nisu ispunjeni uslovi na osnovu kojih je doneto to rešenje.*
 
-<a id="cl13-st16"></a>Saglasnost za sticanje vlasništva nad udelima/akcijama davaoca lizinga*
+###### Član 13b – Saglasnost za sticanje vlasništva nad udelima/akcijama davaoca lizinga*
 
-<a id="cl13-st17"></a>Član 13b*
+<a id="cl13b-st1"></a>Nijedno pravno niti fizičko lice ne može bez saglasnosti Narodne banke Srbije steći direktno ili indirektno vlasništvo nad udelima/akcijama davaoca lizinga koje vlasniku tih udela/akcija omogućava 10% i više upravljačkih prava u tom davaocu lizinga.*
 
-<a id="cl13-st18"></a>Nijedno pravno niti fizičko lice ne može bez saglasnosti Narodne banke Srbije steći direktno ili indirektno vlasništvo nad udelima/akcijama davaoca lizinga koje vlasniku tih udela/akcija omogućava 10% i više upravljačkih prava u tom davaocu lizinga.*
+<a id="cl13b-st2"></a>Narodna banka Srbije, odlučuje o zahtevu za sticanje direktnog ili indirektnog vlasništva nad udelima/akcijama davaoca lizinga koje vlasniku tih udela/akcija omogućava 10% i više upravljačkih prava u tom davaocu lizinga.*
 
-<a id="cl13-st19"></a>Narodna banka Srbije, odlučuje o zahtevu za sticanje direktnog ili indirektnog vlasništva nad udelima/akcijama davaoca lizinga koje vlasniku tih udela/akcija omogućava 10% i više upravljačkih prava u tom davaocu lizinga.*
-
-<a id="cl13-st20"></a>Narodna banka Srbije će odbiti zahtev iz stava 1. ovog člana ako:*
+<a id="cl13b-st3"></a>Narodna banka Srbije će odbiti zahtev iz stava 1. ovog člana ako:*
 
 - 1) finansijsko stanje podnosioca zahteva nije odgovarajuće u smislu obezbeđivanja adekvatne podrške poslovanju davaoca lizinga;*
 - 2) podnosilac zahteva, odnosno lice koje mu obezbeđuje sredstva za kupovinu udela/akcija nema dobru poslovnu reputaciju;*
 - 3) struktura grupe kojoj pripada podnosilac zahteva, na osnovu dostavljenih podataka, ne može biti ocenjena kao transparentna;*
 - 4) nije moguće utvrditi izvor sredstava kojima podnosilac zahteva namerava da kupi udeo/akcije davaoca lizinga.*
 
-<a id="cl13-st21"></a>Narodna banka Srbije propisuje bliže uslove za davanje saglasnosti za sticanje direktnog ili indirektnog vlasništva nad udelima/akcijama davaoca lizinga koje mu omogućava 10% i više upravljačkih prava.*
+<a id="cl13b-st4"></a>Narodna banka Srbije propisuje bliže uslove za davanje saglasnosti za sticanje direktnog ili indirektnog vlasništva nad udelima/akcijama davaoca lizinga koje mu omogućava 10% i više upravljačkih prava.*
 
-<a id="cl13-st22"></a>Postupak odlučivanja Narodne banke Srbije po zahtevu iz stava 2. ovog člana ne može trajati duže od 60 dana od dana prijema zahteva, a okončava se donošenjem rešenja.*
+<a id="cl13b-st5"></a>Postupak odlučivanja Narodne banke Srbije po zahtevu iz stava 2. ovog člana ne može trajati duže od 60 dana od dana prijema zahteva, a okončava se donošenjem rešenja.*
 
-<a id="cl13-st23"></a>Licu koje je, bez saglasnosti Narodne banke Srbije steklo direktnu ili indirektnu svojinu nad udelima/akcijama koje mu omogućavaju 10% i više upravljačkih prava u davaocu lizinga, Narodna banka Srbije će rešenjem naložiti da tu svojinu otuđi u roku određenom tim rešenjem i zabraniće mu da u davaocu lizinga ostvaruje glasačka prava i utiče na upravljanje i poslovnu politiku davaoca lizinga. *
+<a id="cl13b-st6"></a>Licu koje je, bez saglasnosti Narodne banke Srbije steklo direktnu ili indirektnu svojinu nad udelima/akcijama koje mu omogućavaju 10% i više upravljačkih prava u davaocu lizinga, Narodna banka Srbije će rešenjem naložiti da tu svojinu otuđi u roku određenom tim rešenjem i zabraniće mu da u davaocu lizinga ostvaruje glasačka prava i utiče na upravljanje i poslovnu politiku davaoca lizinga. *
 
-<a id="cl13-st24"></a>Ako Narodna banka Srbije rešenjem odbije zahtev iz stava 2. ovog člana, lice koje je podnelo taj zahtev ne može podneti novi zahtev za davanje saglasnosti za sticanje prava svojine na udelima/akcijama davaoca lizinga u roku od godinu dana od dana odbijanja tog zahteva.*
+<a id="cl13b-st7"></a>Ako Narodna banka Srbije rešenjem odbije zahtev iz stava 2. ovog člana, lice koje je podnelo taj zahtev ne može podneti novi zahtev za davanje saglasnosti za sticanje prava svojine na udelima/akcijama davaoca lizinga u roku od godinu dana od dana odbijanja tog zahteva.*
 
-<a id="cl13-st25"></a>Davalac lizinga je dužan da prijavu za upis vlasnika udela/akcija u Registar privrednih subjekata, sa rešenjem kojim se daje saglasnost za sticanje udela/akcija u davaocu lizing, podnese Agenciji za privredne registre u roku od sedam dana od dana prijema tog rešenja.*
+<a id="cl13b-st8"></a>Davalac lizinga je dužan da prijavu za upis vlasnika udela/akcija u Registar privrednih subjekata, sa rešenjem kojim se daje saglasnost za sticanje udela/akcija u davaocu lizing, podnese Agenciji za privredne registre u roku od sedam dana od dana prijema tog rešenja.*
 
-<a id="cl13-st26"></a>Saglasnost na imenovanje članova upravnog odbora, odnosno članova izvršnog odbora*
+###### Član 13v – Saglasnost na imenovanje članova upravnog odbora, odnosno članova izvršnog odbora*
 
-<a id="cl13-st27"></a>Član 13v*
+<a id="cl13v-st1"></a>Davalac lizinga je dužan da Narodnoj banci Srbije podnese zahtev za davanje saglasnosti na imenovanje članova upravnog odbora, odnosno članova izvršnog odbora davaoca lizinga.*
 
-<a id="cl13-st28"></a>Davalac lizinga je dužan da Narodnoj banci Srbije podnese zahtev za davanje saglasnosti na imenovanje članova upravnog odbora, odnosno članova izvršnog odbora davaoca lizinga.*
-
-<a id="cl13-st29"></a>Uz zahtev iz stava 1. ovog člana davalac lizinga podnosi dokumentaciju kojom se dokazuje da lice na koje se odnosi zahtev za davanje saglasnosti:*
+<a id="cl13v-st2"></a>Uz zahtev iz stava 1. ovog člana davalac lizinga podnosi dokumentaciju kojom se dokazuje da lice na koje se odnosi zahtev za davanje saglasnosti:*
 
 - 1) ima potrebne stručne kvalifikacije;*
 - 2) ima najmanje dve godine radnog iskustva na rukovodećem položaju u finansijskom sektoru ili tri godine radnog iskustva na rukovodećem položaju u privrednom društvu, odnosno četiri godine iskustva u oblasti finansija;*
 - 3) nije osuđivano za krivična dela koja ga čine nepodobnim za obavljanje funkcije člana upravnog, odnosno izvršnog odbora i da mu nije izrečena zaštitna mera, odnosno mera bezbednosti zabrane obavljanja funkcije, delatnosti, profesije ili poziva.*
 
-<a id="cl13-st30"></a>Narodna banka Srbije propisuje bliže uslove iz stava 2. ovog člana, način njihovog dokazivanja i način davanja saglasnosti iz stava 1. ovog člana.*
+<a id="cl13v-st3"></a>Narodna banka Srbije propisuje bliže uslove iz stava 2. ovog člana, način njihovog dokazivanja i način davanja saglasnosti iz stava 1. ovog člana.*
 
-<a id="cl13-st31"></a>Narodna banka Srbije će odbiti zahtev iz stava 1. ovog člana u sledećim slučajevima:*
+<a id="cl13v-st4"></a>Narodna banka Srbije će odbiti zahtev iz stava 1. ovog člana u sledećim slučajevima:*
 
 - 1) ako predloženo lice ne ispunjava uslove u pogledu stručnih kvalifikacija i propisanog iskustva na rukovodećoj funkciji iz stava 2. ovog člana;*
 - 2) predloženo lice je na dan pokretanja stečajnog postupka, odnosno oduzimanja dozvole za rad ili šest meseci pre tog dana bilo ovlašćeno za predstavljanje i zastupanje, odnosno član organa upravljanja i/ili nadzora privrednog društva čija je pretežna delatnost finansijsko posredovanje, u smislu propisa kojima se uređuje klasifikacija delatnosti, a protiv koga je pokrenut stečajni postupak ili kome je oduzeta dozvola za rad – ako od oduzimanja dozvole za rad do podnošenja zahteva nije prošlo više od tri godine;*
 - 3) predloženo lice je pravnosnažno osuđeno za krivično delo na bezuslovnu kaznu zatvora ili pravnosnažno osuđeno za krivično delo protiv prava po osnovu rada, imovine, privrede, ustavnog uređenja i bezbednosti Republike Srbije, državnih organa, pravosuđa, pravnog saobraćaja i službene dužnosti, odnosno drugo kažnjivo delo koje ga čini nepodobnim za obavljanje te funkcije.*
 
-<a id="cl13-st32"></a>Postupak odlučivanja Narodne banke Srbije po zahtevu iz stava 1. ovog člana ne može trajati duže od 30 dana od dana prijema zahteva, a okončava se donošenjem rešenja. *
+<a id="cl13v-st5"></a>Postupak odlučivanja Narodne banke Srbije po zahtevu iz stava 1. ovog člana ne može trajati duže od 30 dana od dana prijema zahteva, a okončava se donošenjem rešenja. *
 
-<a id="cl13-st33"></a>Odluka o imenovanju članova upravnog odbora, odnosno članova izvršnog odbora davaoca lizinga, na koje Narodna banka Srbije nije dala saglasnost, ništava je.*
+<a id="cl13v-st6"></a>Odluka o imenovanju članova upravnog odbora, odnosno članova izvršnog odbora davaoca lizinga, na koje Narodna banka Srbije nije dala saglasnost, ništava je.*
 
-<a id="cl13-st34"></a>Davalac lizinga je dužan da Narodnoj banci Srbije dostavi odluku o imenovanju članova upravnog odbora, odnosno članova izvršnog odbora, u roku od sedam dana od dana donošenja te odluke.*
+<a id="cl13v-st7"></a>Davalac lizinga je dužan da Narodnoj banci Srbije dostavi odluku o imenovanju članova upravnog odbora, odnosno članova izvršnog odbora, u roku od sedam dana od dana donošenja te odluke.*
 
-<a id="cl13-st35"></a>Davalac lizinga je dužan da obavesti Narodnu banku Srbije o razrešenju ili ostavci člana upravnog, odnosno člana izvršnog odbora, u roku od sedam dana od dana razrešenja ili ostavke, navodeći razloge za to.*
+<a id="cl13v-st8"></a>Davalac lizinga je dužan da obavesti Narodnu banku Srbije o razrešenju ili ostavci člana upravnog, odnosno člana izvršnog odbora, u roku od sedam dana od dana razrešenja ili ostavke, navodeći razloge za to.*
 
-<a id="cl13-st36"></a>Izuzetno od stava 1. ovog člana, Narodna banka Srbije, rešenjem kojim se usvaja zahtev za izdavanje dozvole za obavljanje poslova finansijskog lizinga iz člana 13a ovog zakona, daje i saglasnost na imenovanje prvih članova upravnog odbora davaoca lizinga.*
+<a id="cl13v-st9"></a>Izuzetno od stava 1. ovog člana, Narodna banka Srbije, rešenjem kojim se usvaja zahtev za izdavanje dozvole za obavljanje poslova finansijskog lizinga iz člana 13a ovog zakona, daje i saglasnost na imenovanje prvih članova upravnog odbora davaoca lizinga.*
 
-<a id="cl13-st37"></a>Obaveza obaveštavanja Narodne banke Srbije*
+###### Član 13g – Obaveza obaveštavanja Narodne banke Srbije*
 
-<a id="cl13-st38"></a>Član 13g*
+<a id="cl13g-st1"></a>Davalac lizinga je dužan da Narodnoj banci Srbije dostavlja:*
 
-<a id="cl13-st39"></a>Davalac lizinga je dužan da Narodnoj banci Srbije dostavlja:*
+#### Narodna banka Srbije propisuje sadržinu i oblik izveštaja, kao i način njihovog dostavljanja i rokove iz stava 1. tač. 3) i 4) ovog člana.*
 
-- 1) godišnje finansijske izveštaje o poslovanju, sa izveštajem ovlašćenog eksternog revizora – u roku od 120 dana od završetka kalendarske godine za koju se dostavlja izveštaj;*
-- 2) obaveštenje o statusnim i drugim promenama koje se registruju u Registru privrednih subjekata – u roku od deset radnih dana od dana nastanka te promene;*
-- 3) druge podatke propisane ovim zakonom i podzakonskim aktima donetim na osnovu ovog zakona – u propisanim rokovima;*
-- 4) druge podatke na zahtev Narodne banke Srbije – u roku određenom u zahtevu Narodne banke Srbije.*
+###### Član 13d – Eksterni revizor*
 
-<a id="cl13-st40"></a>Narodna banka Srbije propisuje sadržinu i oblik izveštaja, kao i način njihovog dostavljanja i rokove iz stava 1. tač. 3) i 4) ovog člana.*
+<a id="cl13d-st1"></a>Radi obavljanja revizije godišnjih finansijskih izveštaja, davalac lizinga angažuje eksternog revizora.*
 
-<a id="cl13-st41"></a>Eksterni revizor*
+<a id="cl13d-st2"></a>Eksterni revizor iz stava 1. ovog člana je revizor koji u skladu sa zakonom kojim se uređuje računovodstvo i revizija ispunjava uslove za obavljanje revizije velikih lica.*
 
-<a id="cl13-st42"></a>Član 13d*
+<a id="cl13d-st3"></a>Eksterni revizor može kod davaoca lizinga obavljati najviše pet uzastopnih revizija godišnjih finansijskih izveštaja.*
 
-<a id="cl13-st43"></a>Radi obavljanja revizije godišnjih finansijskih izveštaja, davalac lizinga angažuje eksternog revizora.*
+<a id="cl13d-st4"></a>Eksterni revizor ne može u istoj godini obavljati i reviziju finansijskih izveštaja davaoca lizinga i pružati mu konsultantske usluge, niti reviziju može vršiti za poslovnu godinu u kojoj joj je pružao te usluge.*
 
-<a id="cl13-st44"></a>Eksterni revizor iz stava 1. ovog člana je revizor koji u skladu sa zakonom kojim se uređuje računovodstvo i revizija ispunjava uslove za obavljanje revizije velikih lica.*
+<a id="cl13d-st5"></a>Ako reviziju izvrši eksterni revizor koji ne ispunjava uslove iz stava 2. ovog člana, odnosno ako je revizija izvršena suprotno odredbama ovog zakona i drugih propisa, Narodna banka Srbije neće prihvatiti izveštaj o reviziji.*
 
-<a id="cl13-st45"></a>Eksterni revizor može kod davaoca lizinga obavljati najviše pet uzastopnih revizija godišnjih finansijskih izveštaja.*
+###### Član 13đ – Sredstva rezerve*
 
-<a id="cl13-st46"></a>Eksterni revizor ne može u istoj godini obavljati i reviziju finansijskih izveštaja davaoca lizinga i pružati mu konsultantske usluge, niti reviziju može vršiti za poslovnu godinu u kojoj joj je pružao te usluge.*
+<a id="cl13đ-st1"></a>Narodna banka Srbije može propisati osnove po kojima za davaoca lizinga nastaje obaveza da na posebno otvorenom računu kod banke drži sredstva rezerve.*
 
-<a id="cl13-st47"></a>Ako reviziju izvrši eksterni revizor koji ne ispunjava uslove iz stava 2. ovog člana, odnosno ako je revizija izvršena suprotno odredbama ovog zakona i drugih propisa, Narodna banka Srbije neće prihvatiti izveštaj o reviziji.*
+<a id="cl13đ-st2"></a>Propisom iz stava 1. ovog člana, Narodna banka Srbije će propisati i način utvrđivanja osnovice za obračun sredstava rezerve, visinu stope po kojoj se obračunavaju sredstva rezerve, rokove u kojima se vrši obračun i izdvajanje tih sredstava, kao i način i rokove za dostavljanje izveštaja Narodnoj banci Srbije o obračunatim i izdvojenim sredstvima rezerve.*
 
-<a id="cl13-st48"></a>Sredstva rezerve*
+#### Sredstva rezerve iz stava 1. ovog člana ne mogu biti predmet prinudne naplate.*
 
-<a id="cl13-st49"></a>Član 13đ*
+###### Član 13e – Minimalni uslovi za zaključenje ugovora o lizingu*
 
-<a id="cl13-st50"></a>Narodna banka Srbije može propisati osnove po kojima za davaoca lizinga nastaje obaveza da na posebno otvorenom računu kod banke drži sredstva rezerve.*
+<a id="cl13e-st1"></a>Ako je predmet ugovora o lizingu nepokretna stvar, davalac lizinga ne može zahtevati uplatu učešća od primaoca lizinga – fizičkog lica.**
 
-<a id="cl13-st51"></a>Propisom iz stava 1. ovog člana, Narodna banka Srbije će propisati i način utvrđivanja osnovice za obračun sredstava rezerve, visinu stope po kojoj se obračunavaju sredstva rezerve, rokove u kojima se vrši obračun i izdvajanje tih sredstava, kao i način i rokove za dostavljanje izveštaja Narodnoj banci Srbije o obračunatim i izdvojenim sredstvima rezerve.*
+<a id="cl13e-st2"></a>U slučaju iz stava 1. ovog člana, ugovor o lizingu mora sadržati klauzulu da se pravo svojine nad predmetom lizinga prenosi sa davaoca na primaoca lizinga istekom roka na koji je zaključen ugovor i po izvršenoj isplati ukupno ugovorenog iznosa lizing naknade.**
 
-<a id="cl13-st52"></a>Sredstva rezerve iz stava 1. ovog člana ne mogu biti predmet prinudne naplate.*
+<a id="cl13e-st3"></a>Narodna banka Srbije propisuje minimalne uslove na osnovu kojih davalac lizinga zaključuje ugovore o lizingu u skladu sa ovim zakonom, kao i način iskazivanja lizing naknade i drugih troškova koji nastaju zaključenjem ugovora o lizingu.*
 
-<a id="cl13-st53"></a>Minimalni uslovi za zaključenje ugovora o lizingu*
+#### **Službeni glasnik RS, broj 31/2011
 
-<a id="cl13-st54"></a>Član 13e*
+###### Član 13ž – Nadzor nad obavljanjem poslova davaoca lizinga*
 
-<a id="cl13-st55"></a>Ako je predmet ugovora o lizingu nepokretna stvar, davalac lizinga ne može zahtevati uplatu učešća od primaoca lizinga – fizičkog lica.**
+<a id="cl13ž-st1"></a>Nadzor nad obavljanjem poslova davaoca lizinga vrši Narodna banka Srbije.*
 
-<a id="cl13-st56"></a>U slučaju iz stava 1. ovog člana, ugovor o lizingu mora sadržati klauzulu da se pravo svojine nad predmetom lizinga prenosi sa davaoca na primaoca lizinga istekom roka na koji je zaključen ugovor i po izvršenoj isplati ukupno ugovorenog iznosa lizing naknade.**
-
-<a id="cl13-st57"></a>Narodna banka Srbije propisuje minimalne uslove na osnovu kojih davalac lizinga zaključuje ugovore o lizingu u skladu sa ovim zakonom, kao i način iskazivanja lizing naknade i drugih troškova koji nastaju zaključenjem ugovora o lizingu.*
-
-<a id="cl13-st58"></a>**Službeni glasnik RS, broj 31/2011
-
-<a id="cl13-st59"></a>Nadzor nad obavljanjem poslova davaoca lizinga*
-
-<a id="cl13-st60"></a>Član 13ž*
-
-<a id="cl13-st61"></a>Nadzor nad obavljanjem poslova davaoca lizinga vrši Narodna banka Srbije.*
-
-<a id="cl13-st62"></a>Nadzor iz stava 1. ovog člana obavlja se:*
+<a id="cl13ž-st2"></a>Nadzor iz stava 1. ovog člana obavlja se:*
 
 - 1) posrednim nadzorom: izveštaja, druge dokumentacije i podataka koje davalac lizinga dostavlja Narodnoj banci Srbije saglasno propisima ili na zahtev Narodne banke Srbije, kao i podataka kojima Narodna banka Srbije raspolaže;*
 - 2) neposrednim nadzorom, uvidom u poslovne knjige i dokumentaciju davaoca lizinga, kao i drugu dokumentaciju.*
 
-<a id="cl13-st63"></a>Ako su u postupku nadzora utvrđene nezakonitosti i nepravilnosti, Narodna banka Srbije će davaocu lizinga izreći jednu od sledećih mera:*
+<a id="cl13ž-st3"></a>Ako su u postupku nadzora utvrđene nezakonitosti i nepravilnosti, Narodna banka Srbije će davaocu lizinga izreći jednu od sledećih mera:*
 
 - 1) upućivanje pismene opomene;*
 - 2) upućivanje nalogodavnog pisma;*
 - 3) izdavanje naloga za otklanjanje utvrđenih nepravilnosti;*
 - 4) oduzimanje dozvole za obavljanje poslova finansijskog lizinga.*
 
-<a id="cl13-st64"></a>Mere iz stava 3. ovog člana Narodna banka Srbije donosi u formi rešenja.*
+<a id="cl13ž-st4"></a>Mere iz stava 3. ovog člana Narodna banka Srbije donosi u formi rešenja.*
 
-<a id="cl13-st65"></a>Rešenjem iz stava 4. ovog člana Narodna banka Srbije može izreći i novčanu kaznu davaocu lizinga i odgovornom licu u davaocu lizinga.*
+<a id="cl13ž-st5"></a>Rešenjem iz stava 4. ovog člana Narodna banka Srbije može izreći i novčanu kaznu davaocu lizinga i odgovornom licu u davaocu lizinga.*
 
-<a id="cl13-st66"></a>Novčana kazna iz stava 5. ovog člana, za davaoca lizinga, ne može biti manja od 3% ni veća od 20% minimalnog iznosa novčanog dela osnivačkog kapitala iz člana 10a st. 3. i 4. ovog zakona.*
+<a id="cl13ž-st6"></a>Novčana kazna iz stava 5. ovog člana, za davaoca lizinga, ne može biti manja od 3% ni veća od 20% minimalnog iznosa novčanog dela osnivačkog kapitala iz člana 10a st. 3. i 4. ovog zakona.*
 
-<a id="cl13-st67"></a>Novčana kazna iz stava 5. ovog člana licu koje obavlja funkciju člana upravnog, odnosno člana izvršnog odbora davaoca lizinga, ne može biti manja od zarade koja je tom licu isplaćena u prethodnom mesecu, ni veća od zbira zarada isplaćenih tom licu u prethodnih šest meseci.*
+<a id="cl13ž-st7"></a>Novčana kazna iz stava 5. ovog člana licu koje obavlja funkciju člana upravnog, odnosno člana izvršnog odbora davaoca lizinga, ne može biti manja od zarade koja je tom licu isplaćena u prethodnom mesecu, ni veća od zbira zarada isplaćenih tom licu u prethodnih šest meseci.*
 
-<a id="cl13-st68"></a>Narodna banka Srbije propisuje bliže uslove i način vršenja nadzora nad obavljanjem poslova davaoca lizinga i izricanja mera određenih ovim članom.*
+#### Narodna banka Srbije propisuje bliže uslove i način vršenja nadzora nad obavljanjem poslova davaoca lizinga i izricanja mera određenih ovim članom.*
 
-<a id="cl13-st69"></a>Oduzimanje dozvole za obavljanje poslova finansijskog lizinga*
+###### Član 13z – Oduzimanje dozvole za obavljanje poslova finansijskog lizinga*
 
-<a id="cl13-st70"></a>Član 13z*
-
-<a id="cl13-st71"></a>Narodna banka Srbije oduzima dozvolu za obavljanje poslova finansijskog lizinga, ako:*
+<a id="cl13z-st1"></a>Narodna banka Srbije oduzima dozvolu za obavljanje poslova finansijskog lizinga, ako:*
 
 - 1) je dozvola izdata na osnovu neistinitih i netačnih podataka osnivača davaoca lizinga;*
 - 2) davalac lizinga prestane da ispunjava uslove potrebne za izdavanje te dozvole;*
 - 3) davalac lizinga ne omogući vršenje nadzora nad njegovim poslovanjem;*
 - 4) se utvrdi da je novčani deo kapitala davaoca lizinga manji od onog koji je određen ovim zakonom.*
 
-<a id="cl13-st72"></a>Narodna banka Srbije može doneti rešenje o oduzimanju dozvole za obavljanje poslova finansijskog lizinga, ako:*
+<a id="cl13z-st2"></a>Narodna banka Srbije može doneti rešenje o oduzimanju dozvole za obavljanje poslova finansijskog lizinga, ako:*
 
 - 1) davalac lizinga ne dostavlja propisane izveštaje, dokumentaciju i druge podatke o svom poslovanju na propisani način i u propisanim rokovima;*
 - 2) u ostavljenom roku davalac lizinga nije sproveo mere koje mu je naložila Narodna banka Srbije navedene u rešenju kojim su naložene te mere.*
 
-<a id="cl13-st73"></a>Rešenje iz st. 1. i 2. ovog člana Narodna banka Srbije dostavlja davaocu lizinga i Registru privrednih subjekata.*
+<a id="cl13z-st3"></a>Rešenje iz st. 1. i 2. ovog člana Narodna banka Srbije dostavlja davaocu lizinga i Registru privrednih subjekata.*
 
-<a id="cl13-st74"></a>Kad Narodna banka Srbije davaocu lizinga oduzme dozvolu za obavljanje poslova finansijskog lizinga, odmah donosi rešenje o ispunjenosti uslova za pokretanje stečajnog postupka, odnosno rešenje o likvidaciji u skladu sa zakonom, koje se dostavlja nadležnom sudu i Agenciji za osiguranje depozita osnovanoj posebnim zakonom (u daljem tekstu: Agencija za osiguranje depozita).*
+<a id="cl13z-st4"></a>Kad Narodna banka Srbije davaocu lizinga oduzme dozvolu za obavljanje poslova finansijskog lizinga, odmah donosi rešenje o ispunjenosti uslova za pokretanje stečajnog postupka, odnosno rešenje o likvidaciji u skladu sa zakonom, koje se dostavlja nadležnom sudu i Agenciji za osiguranje depozita osnovanoj posebnim zakonom (u daljem tekstu: Agencija za osiguranje depozita).*
 
-<a id="cl13-st75"></a>Rešenje o ispunjenosti uslova za pokretanje stečajnog postupka nad davaocem lizinga donosi se samo kada su obaveze tog davaoca lizinga veće od njegove imovine.*
+<a id="cl13z-st5"></a>Rešenje o ispunjenosti uslova za pokretanje stečajnog postupka nad davaocem lizinga donosi se samo kada su obaveze tog davaoca lizinga veće od njegove imovine.*
 
-<a id="cl13-st76"></a>Danom donošenja rešenja o oduzimanju dozvole za obavljanje poslova finansijskog lizinga, Narodna banka Srbije istovremeno izriče meru zabrane raspolaganja imovinom do otvaranja postupka stečaja, odnosno likvidacije.*
+<a id="cl13z-st6"></a>Danom donošenja rešenja o oduzimanju dozvole za obavljanje poslova finansijskog lizinga, Narodna banka Srbije istovremeno izriče meru zabrane raspolaganja imovinom do otvaranja postupka stečaja, odnosno likvidacije.*
 
-<a id="cl13-st77"></a>Od dana upisa rešenja iz st. 1. i 2. ovog člana u Registar privrednih subjekata, davalac lizinga kome je oduzeta dozvola za obavljanje poslova finansijskog lizinga ne može zaključivati nove ugovore o lizingu, a prava i obaveze iz ugovora o lizingu zaključenih do dana tog upisa, ostaju nepromenjeni.*
+<a id="cl13z-st7"></a>Od dana upisa rešenja iz st. 1. i 2. ovog člana u Registar privrednih subjekata, davalac lizinga kome je oduzeta dozvola za obavljanje poslova finansijskog lizinga ne može zaključivati nove ugovore o lizingu, a prava i obaveze iz ugovora o lizingu zaključenih do dana tog upisa, ostaju nepromenjeni.*
 
-<a id="cl13-st78"></a>Pravni poslovi koji su u ime i za račun davaoca lizinga, kome je oduzeta dozvola za obavljanje poslova finansijskog lizinga, zaključeni u periodu od donošenja rešenja o oduzimanju te dozvole do otvaranja postupka stečaja, odnosno likvidacije, ništavi su.*
+<a id="cl13z-st8"></a>Pravni poslovi koji su u ime i za račun davaoca lizinga, kome je oduzeta dozvola za obavljanje poslova finansijskog lizinga, zaključeni u periodu od donošenja rešenja o oduzimanju te dozvole do otvaranja postupka stečaja, odnosno likvidacije, ništavi su.*
 
-<a id="cl13-st79"></a>Praćenje i merenje rizika, upravljanje rizicima, sistem i poslovi unutrašnje kontrole*
+###### Član 13i – Praćenje i merenje rizika, upravljanje rizicima, sistem i poslovi unutrašnje kontrole*
 
-<a id="cl13-st80"></a>Član 13i*
+<a id="cl13i-st1"></a>Davalac lizinga je dužan da sistem unutrašnjih kontrola uredi i sprovodi na način koji omogućava kontinuiranu identifikaciju, merenje i procenu rizika koji mogu negativno uticati na njegovo poslovanje.*
 
-<a id="cl13-st81"></a>Davalac lizinga je dužan da sistem unutrašnjih kontrola uredi i sprovodi na način koji omogućava kontinuiranu identifikaciju, merenje i procenu rizika koji mogu negativno uticati na njegovo poslovanje.*
-
-<a id="cl13-st82"></a>Rizici iz stava 1. ovog člana su naročito:*
+<a id="cl13i-st2"></a>Rizici iz stava 1. ovog člana su naročito:*
 
 - 1) kreditni rizik – rizik od nastanka negativnih efekata na finansijski rezultat i kapital davaoca lizinga, usled neizmirenja obaveza primalaca lizinga prema davaocu lizinga;*
 - 2) operativni rizik – rizik od nastanka negativnih efekata na finansijski rezultat i kapital davaoca lizinga, usled namernih i nenamernih propusta u radu zaposlenih, neadekvatnih unutrašnjih procedura i procesa, neadekvatnog upravljanja informacionim i drugim sistemima u davaocu lizinga, kao i usled nastupanja nepredvidivih eksternih događaja;*
@@ -443,59 +374,36 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 - 5) tržišni rizik – rizik od nastanka negativnih efekata na finansijski rezultat i kapital davaoca lizinga usled promena kamatnih stopa, deviznog kursa i drugih tržišnih rizika;*
 - 6) rizik izloženosti (koncentracije) – rizik od nastanka negativnih efekata na finansijski rezultat i kapital davaoca lizinga usled neadekvatne diversifikacije dužnika, ili finansiranja nabavke predmeta lizinga nižeg stepena utrživosti.*
 
-<a id="cl13-st83"></a>Davalac lizinga svojim aktima propisuje procedure za identifikovanje, merenje i procenu rizika, kao i upravljanje rizicima, u skladu s propisima, standardima i pravilima struke.*
+<a id="cl13i-st3"></a>Davalac lizinga svojim aktima propisuje procedure za identifikovanje, merenje i procenu rizika, kao i upravljanje rizicima, u skladu s propisima, standardima i pravilima struke.*
 
-<a id="cl13-st84"></a>Akti iz stava 3. ovog člana sadrže:*
+<a id="cl13i-st4"></a>Akti iz stava 3. ovog člana sadrže:*
 
 - 1) procedure za identifikovanje, merenje i procenu rizika;*
 - 2) procedure za upravljanje rizicima;*
 - 3) procedure kojima se obezbeđuje kontrola i dosledna primena svih unutrašnjih procedura davaoca lizinga u vezi sa upravljanjem rizicima;*
 - 4) procedure za redovno izveštavanje nadležnih organa i Narodne banke Srbije o upravljanju rizicima.*
 
-<a id="cl13-st85"></a>Narodna banka Srbije može da propiše bliže kriterijume za identifikaciju, merenje i procenu rizika kojima je izložen davalac lizinga u svom poslovanju, uključujući i način izračunavanja pojedinih pokazatelja poslovanja davaoca lizinga u vezi sa upravljanjem rizicima i ograničenja koja se odnose na te rizike.*
+<a id="cl13i-st5"></a>Narodna banka Srbije može da propiše bliže kriterijume za identifikaciju, merenje i procenu rizika kojima je izložen davalac lizinga u svom poslovanju, uključujući i način izračunavanja pojedinih pokazatelja poslovanja davaoca lizinga u vezi sa upravljanjem rizicima i ograničenja koja se odnose na te rizike.*
 
-<a id="cl13-st86"></a>Poslove identifikovanja, merenja, procene i upravljanje rizicima, davalac lizinga može poveriti drugom licu u finansijskom sektoru čije je sedište na teritoriji Republike Srbije.*
+#### Poveravanjem poslova iz stava 6. ovog člana, upravni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*
 
-<a id="cl13-st87"></a>Lice u finansijskom sektoru, u smislu stava 6. ovog člana, ima značenje utvrđeno zakonom kojim se uređuje poslovanje banaka.*
+###### Član 13j – Interna revizija*
 
-<a id="cl13-st88"></a>Poveravanjem poslova iz stava 6. ovog člana, upravni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*
+<a id="cl13j-st1"></a>U davaocu lizinga obavljaju se poslovi interne revizije.*
 
-<a id="cl13-st89"></a>Interna revizija*
+#### Poveravanjem poslova iz stava 5. ovog člana, upravni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*
 
-<a id="cl13-st90"></a>Član 13j*
+###### Član 13k – Stečaj i likvidacija davaoca lizinga*
 
-<a id="cl13-st91"></a>U davaocu lizinga obavljaju se poslovi interne revizije.*
+<a id="cl13k-st1"></a>Agencija za osiguranje depozita vrši funkciju stečajnog, odnosno likvidacionog upravnika davaoca lizinga, u skladu sa zakonom.*
 
-<a id="cl13-st92"></a>Poslovi interne revizije obuhvataju naročito:*
+<a id="cl13k-st2"></a>U postupku stečaja, odnosno likvidacije davaoca lizinga, stečajnu, odnosno likvidacionu masu ne čine nepokretne stvari koje su predmet ugovora o lizingu.*
 
-- 1) ocenu adekvatnosti i pouzdanosti sistema unutrašnje kontrole davaoca lizinga;*
-- 2) predlaganje uslova pod kojima se rizici na odgovarajući način identifikuju i kontrolišu;*
-- 3) utvrđivanje slabosti u poslovanju davaoca lizinga i zaposlenih;*
-- 4) kontrolu tačnosti prikaza politika upravljanja rizicima i sistema unutrašnjih kontrola koji se dostavljaju Narodnoj banci Srbije.*
+<a id="cl13k-st3"></a>Na postupak stečaja, odnosno likvidacije davaoca lizinga, ako ovim zakonom nije drukčije određeno, shodno se primenjuju odredbe zakona kojim se uređuje postupak stečaja i likvidacije društava za osiguranje.*
 
-<a id="cl13-st93"></a>Davalac lizinga je dužan da obezbedi internu reviziju sa zadatkom da ispituje, ocenjuje i prati adekvatnost i efikasnost sistema internih kontrola, u skladu sa ovim zakonom.*
+<a id="cl13k-st4"></a>U postupku stečaja davaoca lizinga, na redosled namirenja poverilaca, primenjuju se odredbe zakona kojim se uređuje postupak stečaja privrednih društava.*
 
-<a id="cl13-st94"></a>Narodna banka Srbije može da propiše bliže uslove i način vršenja interne revizije.*
-
-<a id="cl13-st95"></a>Poslove interne revizije, davalac lizinga može poveriti drugom licu u finansijskom sektoru čije je sedište na teritoriji Republike Srbije.*
-
-<a id="cl13-st96"></a>Lice u finansijskom sektoru, u smislu stava 5. ovog člana, ima značenje utvrđeno zakonom kojim se uređuje poslovanje banaka.*
-
-<a id="cl13-st97"></a>Poveravanjem poslova iz stava 5. ovog člana, upravni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*
-
-<a id="cl13-st98"></a>Stečaj i likvidacija davaoca lizinga*
-
-<a id="cl13-st99"></a>Član 13k*
-
-<a id="cl13-st100"></a>Agencija za osiguranje depozita vrši funkciju stečajnog, odnosno likvidacionog upravnika davaoca lizinga, u skladu sa zakonom.*
-
-<a id="cl13-st101"></a>U postupku stečaja, odnosno likvidacije davaoca lizinga, stečajnu, odnosno likvidacionu masu ne čine nepokretne stvari koje su predmet ugovora o lizingu.*
-
-<a id="cl13-st102"></a>Na postupak stečaja, odnosno likvidacije davaoca lizinga, ako ovim zakonom nije drukčije određeno, shodno se primenjuju odredbe zakona kojim se uređuje postupak stečaja i likvidacije društava za osiguranje.*
-
-<a id="cl13-st103"></a>U postupku stečaja davaoca lizinga, na redosled namirenja poverilaca, primenjuju se odredbe zakona kojim se uređuje postupak stečaja privrednih društava.*
-
-<a id="cl13-st104"></a>Postupak dobrovoljne likvidacije sprovodi se, uz saglasnost Narodne banke Srbije, nad davaocem lizinga, čija je skupština donela odluku o prestanku rada tog lica. Na postupak dobrovoljne likvidacije davaoca lizinga shodno se primenjuju odredbe zakona kojim se uređuje postupak dobrovoljne likvidacije društava za osiguranje.*
+<a id="cl13k-st5"></a>Postupak dobrovoljne likvidacije sprovodi se, uz saglasnost Narodne banke Srbije, nad davaocem lizinga, čija je skupština donela odluku o prestanku rada tog lica. Na postupak dobrovoljne likvidacije davaoca lizinga shodno se primenjuju odredbe zakona kojim se uređuje postupak dobrovoljne likvidacije društava za osiguranje.*
 
 #### PRAVA I OBAVEZE DAVAOCA LIZINGA
 
@@ -707,15 +615,13 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 
 <a id="cl42-st3"></a>Primalac lizinga je dužan da davaoca lizinga obavesti o svojoj odluci da otkupi predmet lizinga ili da produži ugovor o lizingu, najkasnije mesec dana pre isteka roka na koji je ugovor zaključen.
 
-<a id="cl42-st4"></a>Glava VIA*
+#### PRIMENA ZAKONA KOJI UREĐUJE SPREČAVANJE PRANJA NOVCA I FINANSIRANJE TERORIZMA*
 
-<a id="cl42-st5"></a>PRIMENA ZAKONA KOJI UREĐUJE SPREČAVANJE PRANJA NOVCA I FINANSIRANJE TERORIZMA*
+###### Član 42a
 
-<a id="cl42-st6"></a>Član 42a*
+<a id="cl42a-st1"></a>Davalac finansijskog lizinga je dužan da, prilikom zaključenja ugovora o lizingu i ugovora o isporuci, kao i u toku trajanja prava i obaveza iz tih ugovora, preduzima radnje i mere za sprečavanje i otkrivanje pranja novca i finansiranja terorizma, propisane odredbama zakona kojim se uređuje sprečavanje pranja novca i finansiranje terorizma.*
 
-<a id="cl42-st7"></a>Davalac finansijskog lizinga je dužan da, prilikom zaključenja ugovora o lizingu i ugovora o isporuci, kao i u toku trajanja prava i obaveza iz tih ugovora, preduzima radnje i mere za sprečavanje i otkrivanje pranja novca i finansiranja terorizma, propisane odredbama zakona kojim se uređuje sprečavanje pranja novca i finansiranje terorizma.*
-
-<a id="cl42-st8"></a>Narodna banka Srbije može propisati bliže uslove i način na koji davalac lizinga utvrđuje i proverava identitet stranke i preduzima druge radnje u svojstvu obveznika iz zakona kojim se uređuje sprečavanje pranja novca i finansiranje terorizma.*
+<a id="cl42a-st2"></a>Narodna banka Srbije može propisati bliže uslove i način na koji davalac lizinga utvrđuje i proverava identitet stranke i preduzima druge radnje u svojstvu obveznika iz zakona kojim se uređuje sprečavanje pranja novca i finansiranje terorizma.*
 
 #### REGISTAR FINANSIJSKOG LIZINGA
 
@@ -767,13 +673,11 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 
 <a id="cl49-st3"></a>Za štetu koju treće savesno lice pretrpi usled neispunjenja obaveze upisa iz stava 1. ovog člana, odgovara davalac lizinga, a sa njim solidarno i primalac lizinga ako je ugovorom o finansijskom lizingu određeno da i on može da podnese zahtev za upis u Registar.*
 
-<a id="cl49-st4"></a>Zahtev za upis zabeležbe spora radi zaštite prava i interesa u vezi sa predmetom finansijskog lizinga ili ugovorom o finansijskom lizingu može podneti svako zainteresovano lice.*
+#### Zahtev za upis zabeležbe spora radi zaštite prava i interesa u vezi sa predmetom finansijskog lizinga ili ugovorom o finansijskom lizingu može podneti svako zainteresovano lice.*
 
-<a id="cl49-st5"></a>Podaci sadržani u Registru*
+###### Član 50 – Podaci sadržani u Registru*
 
-<a id="cl49-st6"></a>Član 50.*
-
-<a id="cl49-st7"></a>Registar sadrži:*
+<a id="cl50-st1"></a>Registar sadrži:*
 
 - 1) podatke o davaocu lizinga i o primaocu lizinga, a podatke o isporučiocu predmeta lizinga samo ako to traži podnosilac zahteva;*
 - 2) podatke kojima se bliže određuje predmet lizinga;*
@@ -782,9 +686,9 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 - 5) podatke o prestanku ugovora o finansijskom lizingu;*
 - 6) druge podatke u skladu sa zakonom.*
 
-<a id="cl49-st8"></a>Ako je subjekt u poslu finansijskog lizinga domaće fizičko lice, podaci iz stava 1. tačka 1. ovog člana odnose se na ime, prezime, matični broj i mesto u kome to lice ima prebivalište, a ako je subjekt u poslu finansijskog lizinga strano fizičko lice podaci iz stava 1. tačka 1. ovog člana odnose se na ime, prezime, broj pasoša i zemlju izdavanja.*
+<a id="cl50-st2"></a>Ako je subjekt u poslu finansijskog lizinga domaće fizičko lice, podaci iz stava 1. tačka 1. ovog člana odnose se na ime, prezime, matični broj i mesto u kome to lice ima prebivalište, a ako je subjekt u poslu finansijskog lizinga strano fizičko lice podaci iz stava 1. tačka 1. ovog člana odnose se na ime, prezime, broj pasoša i zemlju izdavanja.*
 
-<a id="cl49-st9"></a>Ako je subjekt u poslu finansijskog lizinga domaće pravno lice, podaci iz stava 1. tačka 1. ovog člana odnose se na poslovno ime i matični broj, a ako je subjekt u poslu finansijskog lizinga strano pravno lice podaci iz stava 1. tačka 1. ovog člana odnose se na poslovno ime, oznaku pod kojom se vodi u stranom registru privrednih subjekata, naziv tog registra i naziv države u kojoj se nalazi njegovo sedište.*
+<a id="cl50-st3"></a>Ako je subjekt u poslu finansijskog lizinga domaće pravno lice, podaci iz stava 1. tačka 1. ovog člana odnose se na poslovno ime i matični broj, a ako je subjekt u poslu finansijskog lizinga strano pravno lice podaci iz stava 1. tačka 1. ovog člana odnose se na poslovno ime, oznaku pod kojom se vodi u stranom registru privrednih subjekata, naziv tog registra i naziv države u kojoj se nalazi njegovo sedište.*
 
 #### U Registar se upisuju i sve promene podataka iz stava 1. ovog člana.*
 
@@ -818,18 +722,20 @@ Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja daval
 
 <a id="cl51đ-st1"></a>Prestao je da važi član 51đ koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)
 
-<a id="cl51đ-st2"></a>Glava VIIA*
+#### KAZNENE ODREDBE*
 
-<a id="cl51đ-st3"></a>KAZNENE ODREDBE*
+###### Član 51e – Privredni prestupi*
 
-<a id="cl51đ-st4"></a>Privredni prestupi*
-
-<a id="cl51đ-st5"></a>Član 51e*
-
-<a id="cl51đ-st6"></a>Novčanom kaznom od 300.000 do 3.000.000 dinara kazniće se za privredni prestup:*
+<a id="cl51e-st1"></a>Novčanom kaznom od 300.000 do 3.000.000 dinara kazniće se za privredni prestup:*
 
 - 1) pravno lice ako se bavi poslovima finansijskog lizinga, a ne ispunjava uslove iz člana 10. ovog zakona (član 10);*
 - 2) pravno ili fizičko lice ako je bez saglasnosti Narodne banke Srbije steklo direktno ili indirektno vlasništvo nad udelima/akcijama davaoca lizinga koje mu omogućava 10% i više upravljačkih prava (član 13b stav 1).*
+
+#### Za privredni prestup iz stava 1. ovog člana, pravnom licu sud može, uz kaznu, izreći i zaštitnu meru zabrane obavljanja delatnosti u trajanju od šest meseci do 10 godina.*
+
+###### Član 51ž – Prekršaji*
+
+<a id="cl51ž-st1"></a>Novčanom kaznom od 100.000 do 1.000.000 dinara kazniće se za prekršaj davalac lizinga ako:*
 
 #### PRELAZNE I ZAVRŠNE ODREDBE
 

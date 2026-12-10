@@ -314,6 +314,10 @@ o Pravosudnoj akademiji
 
 <a id="cl19-st7"></a>Prava i obaveze mentora i povremenih predavača uređuju se ugovorom između njih i Akademije.
 
+###### Član 20 – Plate i naknade mentora i predavača
+
+<a id="cl20-st1"></a>Mentori na programu početne obuke i mentori na programu obuke sudijskih, odnosno tužilačkih pomoćnika i pripravnika imaju pravo na naknadu za mentorski rad u iznosu od 10% svoje osnovne plate.*
+
 #### Povremeni predavači imaju pravo na naknadu za rad i na naknadu troškova u vezi sa pripremom i sprovođenjem obuke u skladu sa aktom Upravnog odbora.*
 
 ###### Član 21 – Stručna i tehnička služba

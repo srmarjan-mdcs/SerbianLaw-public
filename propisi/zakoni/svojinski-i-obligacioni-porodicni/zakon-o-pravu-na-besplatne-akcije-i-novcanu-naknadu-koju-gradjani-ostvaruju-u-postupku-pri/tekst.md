@@ -64,115 +64,65 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl8-st1"></a>Pokretanje upravnog spora*
 
+###### Član 9
+
+<a id="cl9-st1"></a>Odluke donete u skladu sa ovim zakonom su konačne.*
+
 #### Protiv odluka iz stava 1. ovog člana može se pokrenuti upravni spor, u roku od 30 dana od dana dostavljanja odluke.*
 
 ###### Član 10 – Bliže uređivanje postupka i načina evidencije nosilaca prava
 
 <a id="cl10-st1"></a>Vlada bliže uređuje postupak i način evidencije nosilaca prava.
 
-<a id="cl10-st2"></a>IIa OSNIVANJE FONDA, SREDSTVA ZA OSNIVANJE I RAD, IMOVINA, OBAVLJANJE POSLOVA I ORGAN FONDA*
+### IIa OSNIVANJE FONDA, SREDSTVA ZA OSNIVANJE I RAD, IMOVINA, OBAVLJANJE POSLOVA I ORGAN FONDA*
 
-<a id="cl10-st3"></a>Osnivanje, pravni status, sedište i forma*
+###### Član 10a – Osnivanje, pravni status, sedište i forma*
 
-<a id="cl10-st4"></a>Član 10a*
+<a id="cl10a-st1"></a>Osniva se Akcionarski fond (u daljem tekstu: Fond).*
 
-<a id="cl10-st5"></a>Osniva se Akcionarski fond (u daljem tekstu: Fond).*
+#### 65232 – Finansijsko posredovanje.*
 
-<a id="cl10-st6"></a>Fond ima prava i obaveze utvrđene ovim zakonom.*
+###### Član 10b – Sredstva za osnivanje Fonda*
 
-<a id="cl10-st7"></a>Fond ima svojstvo pravnog lica.*
+<a id="cl10b-st1"></a>Republika Srbija, kao osnivač Fonda, unosi novčani ulog od 50.000 evra, u dinarskoj protivvrednosti po srednjem kursu Narodne banke Srbije na dan uplate.*
 
-<a id="cl10-st8"></a>Sedište Fonda je u Beogradu.*
+#### Novčani ulog Republike Srbije ne prenosi se nosiocima prava.*
 
-<a id="cl10-st9"></a>Fond se osniva kao zatvoreno akcionarsko društvo i na poslovanje Fonda shodno se primenjuju propisi kojima se uređuje položaj privrednih društava.*
+###### Član 10v – Imovina Fonda i akcije Fonda*
 
-<a id="cl10-st10"></a>Delatnost Fonda je:*
+<a id="cl10v-st1"></a>Imovinu Fonda čini pravo svojine koju Fond ima na nenovčanom ulogu i to:*
 
-<a id="cl10-st11"></a>65232 – Finansijsko posredovanje.*
+#### Ukupna imovina Fonda iz st. 1. i 2. ovog člana iskazuje se u akcijama Fonda koje se bez naknade prenose nosiocima prava.*
 
-<a id="cl10-st12"></a>Sredstva za osnivanje Fonda*
+###### Član 10g – **Službeni glasnik RS, broj 115/2014
 
-<a id="cl10-st13"></a>Član 10b*
+<a id="cl10g-st1"></a>Vrednost imovine Fonda iz člana 10v stav 1. ovog zakona utvrđuje se na osnovu tržišne, odnosno nominalne, vrednosti akcija ili računovodstvene vrednosti akcija kada su izdate bez nominalne vrednosti i računovodstvene vrednosti udela koje su unete u Fond.*
 
-<a id="cl10-st14"></a>Republika Srbija, kao osnivač Fonda, unosi novčani ulog od 50.000 evra, u dinarskoj protivvrednosti po srednjem kursu Narodne banke Srbije na dan uplate.*
+#### Imovina Fonda ne može biti predmet zaloge, ne može se uključiti u likvidacionu ili stečajnu masu niti može biti predmet prinudne naplate u cilju namirivanja potraživanja.*
 
-<a id="cl10-st15"></a>Sredstva za osnivanje Fonda obezbeđuju se u budžetu Republike Srbije.*
+###### Član 10d – Obavljanje poslova Fonda*
 
-<a id="cl10-st16"></a>Nenovčani ulog Fonda čine akcije i udeli:*
+<a id="cl10d-st1"></a>Ministarstvo nadležno za poslove privatizacije obavlja poslove Fonda u ime i za račun Fonda.*
 
-- 1) evidentirani u Privatizacionom registru;*
-- 2) koje Akcijski fond prenosi Fondu, u skladu sa zakonom.*
+#### Ministar bliže uređuje uslove i način obavljanja poslova u ime i za račun Fonda.*
 
-<a id="cl10-st17"></a>Novčani ulog Republike Srbije ne prenosi se nosiocima prava.*
+###### Član 10đ – Organ Fonda*
 
-<a id="cl10-st18"></a>Imovina Fonda i akcije Fonda*
+<a id="cl10đ-st1"></a>Organ Fonda je Savet Fonda (u daljem tekstu: Savet).*
 
-<a id="cl10-st19"></a>Član 10v*
+<a id="cl10đ-st2"></a>Savet ima predsednika i četiri člana, koje imenuje i razrešava Vlada, na predlog ministra.*
 
-<a id="cl10-st20"></a>Imovinu Fonda čini pravo svojine koju Fond ima na nenovčanom ulogu i to:*
+<a id="cl10đ-st3"></a>Predsednik Saveta zastupa Fond.*
 
-- 1) na akcijama i udelima evidentiranim u Privatizacionom registru;*
-- 2) na akcijama i udelima koje je Akcijski fond preneo Fondu, u skladu sa zakonom.*
+<a id="cl10đ-st4"></a>Mandat predsednika i članova Saveta traje pet godina, sa pravom ponovnog izbora.*
 
-<a id="cl10-st21"></a>Imovina Fonda povećava se unosom:*
+<a id="cl10đ-st5"></a>Za predsednika i člana Saveta može biti izabrano lice koje je stručnjak u jednoj ili više oblasti iz delokruga Fonda, koje ima visoko obrazovanje na studijama drugog stepena (diplomske akademske studije – master, specijalističke akademske studije, specijalističke strukovne studije), odnosno na osnovnim studijama u trajanju od najmanje četiri godine,*,** koje imenovanjem za predsednika ili člana Saveta ne bi bilo u sukobu javnog i privatnog interesa, koje nije pravnosnažno osuđivano za krivična dela iz oblasti radnih odnosa, privrede, imovine, pravosuđa, javnog reda i pravnog saobraćaja, službene dužnosti, mita i korupcije ili za krivična dela i privredne prestupe utvrđene zakonima kojima se uređuje tržište hartija od vrednosti, privatizacija, delatnost osiguranja, banaka i drugih finansijskih organizacija.*
 
-- 1) akcija i udela subjekata privatizacije prenetih na Fond u skladu sa propisima kojima se uređuje privatizacija;**
+<a id="cl10đ-st6"></a>Za predsednika i člana Saveta ne može biti birano lice koje je istovremeno akcionar ili član privrednog društva sa udelom većim od 5% u osnovnom kapitalu društva u kojem Fond ima akcije odnosno udeo, odnosno član uprave, nadzornog odbora ili izvršnog odbora direktora privrednog društva u kome Fond ima akcije odnosno udeo.*
 
-<a id="cl10-st22"></a>2)* kapitala** javnih komunalnih preduzeća koja budu privatizovana u skladu sa propisima kojima se uređuje privatizacija;*
+<a id="cl10đ-st7"></a>Predsednik i član Saveta za svoj rad u Savetu primaju naknadu, čiju visinu propisuje ministar.*
 
-- 3) dividende po osnovu akcija, odnosno raspodeljene dobiti po osnovu udela, u vlasništvu Fonda.*
-
-<a id="cl10-st23"></a>Imovina Fonda može se povećati i unosom kapitala drugih pravnih lica u javnoj svojini, u skladu sa aktom koji donosi Vlada.*
-
-<a id="cl10-st24"></a>Ukupna imovina Fonda iz st. 1. i 2. ovog člana iskazuje se u akcijama Fonda koje se bez naknade prenose nosiocima prava.*
-
-<a id="cl10-st25"></a>**Službeni glasnik RS, broj 115/2014
-
-<a id="cl10-st26"></a>Član 10g*
-
-<a id="cl10-st27"></a>Vrednost imovine Fonda iz člana 10v stav 1. ovog zakona utvrđuje se na osnovu tržišne, odnosno nominalne, vrednosti akcija ili računovodstvene vrednosti akcija kada su izdate bez nominalne vrednosti i računovodstvene vrednosti udela koje su unete u Fond.*
-
-<a id="cl10-st28"></a>Imovina Fonda ne može biti predmet zaloge, ne može se uključiti u likvidacionu ili stečajnu masu niti može biti predmet prinudne naplate u cilju namirivanja potraživanja.*
-
-<a id="cl10-st29"></a>Obavljanje poslova Fonda*
-
-<a id="cl10-st30"></a>Član 10d*
-
-<a id="cl10-st31"></a>Ministarstvo nadležno za poslove privatizacije obavlja poslove Fonda u ime i za račun Fonda.*
-
-<a id="cl10-st32"></a>U obavljanju poslova iz stava 1. ovog člana ministarstvo nadležno za poslove privatizacije:*
-
-- 1) se stara o akcijama odnosno udelima koji čine imovinu Fonda i novčanim sredstvima Fonda;*
-- 2) prenosi bez naknade akcije Fonda na lica koja su stekla status nosilaca prava u skladu sa ovim zakonom;*
-- 3) prodaje akcije odnosno udele koji čine imovinu Fonda;*
-- 4) koristi pravo glasa po osnovu akcija, odnosno udela u vlasništvu Fonda, u skladu sa zakonom;*
-- 5) koristi pravo nesaglasnog akcionara u skladu sa zakonom kojim se uređuje pravni položaj privrednih društava;*
-- 6) vodi poslovne knjige Fonda i sastavlja finansijske izveštaje Fonda;*
-- 7) priprema šestomesečne izveštaje o poslovanju Fonda, koje nakon usvajanja od strane Saveta Fonda dostavlja Vladi;*
-- 8) vodi evidenciju akcija i udela Fonda;*
-- 9) vrši i druge poslove za potrebe Fonda u skladu sa zakonom i aktima Fonda.*
-
-<a id="cl10-st33"></a>Ministar bliže uređuje uslove i način obavljanja poslova u ime i za račun Fonda.*
-
-<a id="cl10-st34"></a>Organ Fonda*
-
-<a id="cl10-st35"></a>Član 10đ*
-
-<a id="cl10-st36"></a>Organ Fonda je Savet Fonda (u daljem tekstu: Savet).*
-
-<a id="cl10-st37"></a>Savet ima predsednika i četiri člana, koje imenuje i razrešava Vlada, na predlog ministra.*
-
-<a id="cl10-st38"></a>Predsednik Saveta zastupa Fond.*
-
-<a id="cl10-st39"></a>Mandat predsednika i članova Saveta traje pet godina, sa pravom ponovnog izbora.*
-
-<a id="cl10-st40"></a>Za predsednika i člana Saveta može biti izabrano lice koje je stručnjak u jednoj ili više oblasti iz delokruga Fonda, koje ima visoko obrazovanje na studijama drugog stepena (diplomske akademske studije – master, specijalističke akademske studije, specijalističke strukovne studije), odnosno na osnovnim studijama u trajanju od najmanje četiri godine,*,** koje imenovanjem za predsednika ili člana Saveta ne bi bilo u sukobu javnog i privatnog interesa, koje nije pravnosnažno osuđivano za krivična dela iz oblasti radnih odnosa, privrede, imovine, pravosuđa, javnog reda i pravnog saobraćaja, službene dužnosti, mita i korupcije ili za krivična dela i privredne prestupe utvrđene zakonima kojima se uređuje tržište hartija od vrednosti, privatizacija, delatnost osiguranja, banaka i drugih finansijskih organizacija.*
-
-<a id="cl10-st41"></a>Za predsednika i člana Saveta ne može biti birano lice koje je istovremeno akcionar ili član privrednog društva sa udelom većim od 5% u osnovnom kapitalu društva u kojem Fond ima akcije odnosno udeo, odnosno član uprave, nadzornog odbora ili izvršnog odbora direktora privrednog društva u kome Fond ima akcije odnosno udeo.*
-
-<a id="cl10-st42"></a>Predsednik i član Saveta za svoj rad u Savetu primaju naknadu, čiju visinu propisuje ministar.*
-
-<a id="cl10-st43"></a>Savet:**
+<a id="cl10đ-st8"></a>Savet:**
 
 - 1) usvaja Program Fonda za svaku kalendarsku godinu, donosi poslovnik o svom radu i druge akte značajne za rad Fonda;**
 - 2) utvrđuje broj i nominalnu vrednost akcija koje izdaje Fond;**
@@ -182,47 +132,51 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 - 6) angažuje spoljnog revizora radi sačinjavanja izveštaja o godišnjoj reviziji finansijskih izveštaja Fonda, koji se dostavlja Vladi;**
 - 7) radi zastupanja Fonda u postupcima pred sudovima, arbitražama, organima uprave i drugim nadležnim organima, daje punomoćje Državnom pravobranilaštvu ili advokatima sa kojima se zaključuje ugovor o pružanju advokatskih usluga;**
 
+#### **Službeni glasnik RS, broj 112/2015
+
+###### Član 10e – Program Fonda*
+
+<a id="cl10e-st1"></a>Programom Fonda uređuje se:*
+
 ### III. PRODAJA AKCIJA I UDELA IZ FONDA*
 
 ###### Član 11 – Pravo na novčanu naknadu
 
 <a id="cl11-st1"></a>Nosilac prava ostvaruje pravo na novčanu naknadu iz sredstava koja se ostvare prodajom akcija odnosno udela evidentiranih u Privatizacionom registru (u daljem tekstu: akcije i udeli), odnosno prenetih Fondu.*
 
-<a id="cl11-st2"></a>Prodaja akcija i udela prenetih Fondu*
+###### Član 12 – Prodaja akcija i udela prenetih Fondu*
 
-<a id="cl11-st3"></a>Član 12.*
+<a id="cl12-st1"></a>Akcije odnosno udeli iz člana 10v ovog zakona koji su preneti Fondu, prodaju se u skladu sa Programom Fonda.**
 
-<a id="cl11-st4"></a>Akcije odnosno udeli iz člana 10v ovog zakona koji su preneti Fondu, prodaju se u skladu sa Programom Fonda.**
+<a id="cl12-st2"></a>Akcije iz stava 1. ovog člana prodaju se na tržištu hartija od vrednosti u skladu sa odredbama zakona kojim se uređuje tržište hartija od vrednosti.*
 
-<a id="cl11-st5"></a>Akcije iz stava 1. ovog člana prodaju se na tržištu hartija od vrednosti u skladu sa odredbama zakona kojim se uređuje tržište hartija od vrednosti.*
+<a id="cl12-st3"></a>Akcije Fonda mogu se prodavati i van tržišta hartija od vrednosti metodom javnog prikupljanja ponuda sa javnim nadmetanjem u skladu sa propisima kojima se uređuje privatizacija i prihvatom ponude za preuzimanje u skladu sa zakonom kojim se uređuje preuzimanje akcionarskih društava, kao i korišćenjem instituta za prodaju akcija, odnosno udela u skladu sa zakonom kojim se uređuje pravni položaj privrednih društava.*
 
-<a id="cl11-st6"></a>Akcije Fonda mogu se prodavati i van tržišta hartija od vrednosti metodom javnog prikupljanja ponuda sa javnim nadmetanjem u skladu sa propisima kojima se uređuje privatizacija i prihvatom ponude za preuzimanje u skladu sa zakonom kojim se uređuje preuzimanje akcionarskih društava, kao i korišćenjem instituta za prodaju akcija, odnosno udela u skladu sa zakonom kojim se uređuje pravni položaj privrednih društava.*
+<a id="cl12-st4"></a>Istovremeno sa ponudom za prodaju akcija/udela metodom javnog prikupljanja ponuda sa javnim nadmetanjem, mogu se nuditi na prodaju i akcije/udeli pojedinačnih akcionara/udeličara pravnog lica čije se akcije/udeli nude na prodaju, radi prodaje većinskog paketa akcija/udela.*
 
-<a id="cl11-st7"></a>Istovremeno sa ponudom za prodaju akcija/udela metodom javnog prikupljanja ponuda sa javnim nadmetanjem, mogu se nuditi na prodaju i akcije/udeli pojedinačnih akcionara/udeličara pravnog lica čije se akcije/udeli nude na prodaju, radi prodaje većinskog paketa akcija/udela.*
+<a id="cl12-st5"></a>U postupku prodaje akcija odnosno udela iz stava 1. ovog člana poštuju se principi javnosti i nediskriminacije.**
 
-<a id="cl11-st8"></a>U postupku prodaje akcija odnosno udela iz stava 1. ovog člana poštuju se principi javnosti i nediskriminacije.**
+<a id="cl12-st6"></a>Vlada bliže uređuje postupak i način prodaje udela i akcija u akcionarskim društvima čije akcije nisu uključene u trgovanje na regulisanom tržištu, odnosno multilateralnoj trgovačkoj platformi u smislu zakona kojim se uređuje tržište kapitala, u vlasništvu Fonda, kao i u vlasništvu Fonda za razvoj Republike Srbije i Republičkog fonda za penzijsko i invalidsko osiguranje*,**.*
 
-<a id="cl11-st9"></a>Vlada bliže uređuje postupak i način prodaje udela i akcija u akcionarskim društvima čije akcije nisu uključene u trgovanje na regulisanom tržištu, odnosno multilateralnoj trgovačkoj platformi u smislu zakona kojim se uređuje tržište kapitala, u vlasništvu Fonda, kao i u vlasništvu Fonda za razvoj Republike Srbije i Republičkog fonda za penzijsko i invalidsko osiguranje*,**.*
+###### Član 12a
 
-<a id="cl11-st10"></a>Član 12a*
+<a id="cl12a-st1"></a>Ministarstvo nadležno za poslove privatizacije koristi pravo glasa po osnovu akcija čiji je zakoniti imalac Fond, prilikom donošenja odluke o: smanjenju, odnosno povećanju kapitala akcionarskog društva; reorganizaciji akcionarskog društva; zalaganju stvari, uspostavljanju hipoteke i u drugim slučajevima opterećivanja imovine; davanju ili uzimanju imovine u dugoročni zakup; poravnanju sa poveriocima; sticanju, odnosno raspolaganju nepokretnom imovinom i imovinom velike vrednosti; pokretanju stečajnog postupka po predlogu tog ministarstva u skladu sa zakonom kojim se uređuje privatizacija; povlačenju jedne ili više klasa akcija sa regulisanog tržišta, odnosno multilateralne trgovačke platforme u smislu zakona kojim se uređuje tržište kapitala, kao i svih drugih odluka za koje je predviđena mogućnost korišćenja prava nesaglasnih akcionara u skladu sa zakonom kojim se uređuje pravni položaj privrednih društava; imenovanju predstavnika Fonda u organ upravljanja u akcionarskom društvu u kome Fond ima najmanje 25% akcija ukupnog kapitala društva.*
 
-<a id="cl11-st11"></a>Ministarstvo nadležno za poslove privatizacije koristi pravo glasa po osnovu akcija čiji je zakoniti imalac Fond, prilikom donošenja odluke o: smanjenju, odnosno povećanju kapitala akcionarskog društva; reorganizaciji akcionarskog društva; zalaganju stvari, uspostavljanju hipoteke i u drugim slučajevima opterećivanja imovine; davanju ili uzimanju imovine u dugoročni zakup; poravnanju sa poveriocima; sticanju, odnosno raspolaganju nepokretnom imovinom i imovinom velike vrednosti; pokretanju stečajnog postupka po predlogu tog ministarstva u skladu sa zakonom kojim se uređuje privatizacija; povlačenju jedne ili više klasa akcija sa regulisanog tržišta, odnosno multilateralne trgovačke platforme u smislu zakona kojim se uređuje tržište kapitala, kao i svih drugih odluka za koje je predviđena mogućnost korišćenja prava nesaglasnih akcionara u skladu sa zakonom kojim se uređuje pravni položaj privrednih društava; imenovanju predstavnika Fonda u organ upravljanja u akcionarskom društvu u kome Fond ima najmanje 25% akcija ukupnog kapitala društva.*
+<a id="cl12a-st2"></a>Akcionarsko društvo je dužno da zatraži od ministarstva nadležnog za poslove privatizacije izjašnjenje o korišćenju prava glasa na sednici skupštine akcionara na kojoj se donosi odluka iz stava 1. ovog člana najkasnije 15 dana pre donošenja te odluke.*
 
-<a id="cl11-st12"></a>Akcionarsko društvo je dužno da zatraži od ministarstva nadležnog za poslove privatizacije izjašnjenje o korišćenju prava glasa na sednici skupštine akcionara na kojoj se donosi odluka iz stava 1. ovog člana najkasnije 15 dana pre donošenja te odluke.*
+<a id="cl12a-st3"></a>Ako se ministarstvo nadležno za poslove privatizacije ne izjasni o odluci iz stava 1. ovog člana do dana donošenja odluke, smatraće se da je prisustvovalo sednici skupštine akcionara i glasalo protiv donošenja te odluke.*
 
-<a id="cl11-st13"></a>Ako se ministarstvo nadležno za poslove privatizacije ne izjasni o odluci iz stava 1. ovog člana do dana donošenja odluke, smatraće se da je prisustvovalo sednici skupštine akcionara i glasalo protiv donošenja te odluke.*
+<a id="cl12a-st4"></a>Odluka doneta suprotno stavu 2. ovog člana, ništava je.*
 
-<a id="cl11-st14"></a>Odluka doneta suprotno stavu 2. ovog člana, ništava je.*
+<a id="cl12a-st5"></a>Način izjašnjenja ministarstva nadležnog za poslove privatizacije po osnovu prenetih akcija čiji je zakoniti imalac Fond bliže propisuje ministar.*
 
-<a id="cl11-st15"></a>Način izjašnjenja ministarstva nadležnog za poslove privatizacije po osnovu prenetih akcija čiji je zakoniti imalac Fond bliže propisuje ministar.*
+<a id="cl12a-st6"></a>Predstavnik Fonda u organu upravljanja, izabran od strane skupštine akcionara društva, dužan je da poverenu funkciju obavlja samostalno i sa pažnjom dobrog privrednika, u skladu sa zakonom.*
 
-<a id="cl11-st16"></a>Predstavnik Fonda u organu upravljanja, izabran od strane skupštine akcionara društva, dužan je da poverenu funkciju obavlja samostalno i sa pažnjom dobrog privrednika, u skladu sa zakonom.*
+<a id="cl12a-st7"></a>Odredbe ovog člana shodno se primenjuju i na udele.*
 
-<a id="cl11-st17"></a>Odredbe ovog člana shodno se primenjuju i na udele.*
+<a id="cl12a-st8"></a>Privredna društva u kojima Fond ima akcije dužna su da na zahtev ministarstva nadležnog za poslove privatizacije u roku od sedam dana od dana prijema zahteva dostave prospekt tržištu hartija od vrednosti i zaključe ugovor sa tržištem hartija od vrednosti o uključenju hartija od vrednosti na regulisano tržište, odnosno obezbede uslove za trgovanje akcijama na tržištu hartija od vrednosti.*
 
-<a id="cl11-st18"></a>Privredna društva u kojima Fond ima akcije dužna su da na zahtev ministarstva nadležnog za poslove privatizacije u roku od sedam dana od dana prijema zahteva dostave prospekt tržištu hartija od vrednosti i zaključe ugovor sa tržištem hartija od vrednosti o uključenju hartija od vrednosti na regulisano tržište, odnosno obezbede uslove za trgovanje akcijama na tržištu hartija od vrednosti.*
-
-<a id="cl11-st19"></a>Ako privredno društvo ne postupi po zahtevu ministarstva nadležnog za poslove privatizacije iz stava 8. ovog člana ili po pisanoj inicijativi akcionara koji imaju najmanje jednu desetinu osnovnog kapitala izdavaoca, to ministarstvo će poslati nalog Beogradskoj berzi da uključi akcije na tržište Beogradske berze. Beogradska berza će po nalogu ministarstva bez naknade uključiti akcije privrednog društva na tržište.*
+<a id="cl12a-st9"></a>Ako privredno društvo ne postupi po zahtevu ministarstva nadležnog za poslove privatizacije iz stava 8. ovog člana ili po pisanoj inicijativi akcionara koji imaju najmanje jednu desetinu osnovnog kapitala izdavaoca, to ministarstvo će poslati nalog Beogradskoj berzi da uključi akcije na tržište Beogradske berze. Beogradska berza će po nalogu ministarstva bez naknade uključiti akcije privrednog društva na tržište.*
 
 ###### Član 13
 
@@ -252,39 +206,43 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl17-st1"></a>IV. PRENOS AKCIJA BEZ NAKNADE GRAĐANIMA
 
-<a id="cl17-st2"></a>Pravo na akcije bez naknade
+###### Član 18 – Pravo na akcije bez naknade
 
-<a id="cl17-st3"></a>Član 18.*
+<a id="cl18-st1"></a>Fond izdaje akcije (u daljem tekstu: akcije Fonda) koje se bez naknade prenose licima koja su upisana u evidenciju nosilaca prava, koju vodi* ministarstvo nadležno za poslove privatizacije** kao javnu i elektronsku bazu podataka.*
 
-<a id="cl17-st4"></a>Fond izdaje akcije (u daljem tekstu: akcije Fonda) koje se bez naknade prenose licima koja su upisana u evidenciju nosilaca prava, koju vodi* ministarstvo nadležno za poslove privatizacije** kao javnu i elektronsku bazu podataka.*
+###### Član 18a – **Službeni glasnik RS, broj 112/2015
 
-<a id="cl17-st5"></a>**Službeni glasnik RS, broj 112/2015
-
-<a id="cl17-st6"></a>Član 18a*
-
-<a id="cl17-st7"></a>Pored akcija Fonda iz člana 18. ovog zakona, nosioci prava ostvaruju pravo i na podelu akcija bez naknade u sledećim javnim preduzećima i privrednim društvima sa učešćem državnog kapitala odnosno privrednim društvima koja obavljaju delatnost od opšteg interesa:*
+<a id="cl18a-st1"></a>Pored akcija Fonda iz člana 18. ovog zakona, nosioci prava ostvaruju pravo i na podelu akcija bez naknade u sledećim javnim preduzećima i privrednim društvima sa učešćem državnog kapitala odnosno privrednim društvima koja obavljaju delatnost od opšteg interesa:*
 
 - 1) 15% ukupnog broja akcija Javnog preduzeća „Elektroprivreda Srbije” Beograd;*
 - 2) 15% akcija Republike Srbije u Preduzeću za telekomunikacije „Telekom” a.d. Beograd;*
 - 3) 15% ukupnog broja akcija Javnog preduzeća Aerodrom „Nikola Tesla”, Beograd.*
 
-<a id="cl17-st8"></a>Odredbe ovog člana primenjivaće se i na pravne sledbenike preduzeća iz stava 1. ovog člana koji nastanu statusnim promenama tih preduzeća izvršenim posle stupanja na snagu ovog zakona.*
+<a id="cl18a-st2"></a>Odredbe ovog člana primenjivaće se i na pravne sledbenike preduzeća iz stava 1. ovog člana koji nastanu statusnim promenama tih preduzeća izvršenim posle stupanja na snagu ovog zakona.*
 
-<a id="cl17-st9"></a>Vlada bliže propisuje postupak i način prenosa akcija iz stava 1. ovog člana nosiocima prava.*
+<a id="cl18a-st3"></a>Vlada bliže propisuje postupak i način prenosa akcija iz stava 1. ovog člana nosiocima prava.*
 
-<a id="cl17-st10"></a>Vlada može odlučiti, ako proceni da je to od opšteg interesa i za građane i za javna preduzeća iz stava 1. ovog člana, da imovinu Fonda uveća unosom akcija tih preduzeća u visini procenta koji je naveden u stavu 1. ovog člana i da na osnovu tog povećanja vrednosti imovine Fonda, izda nosiocima prava akcije Fonda.*
+<a id="cl18a-st4"></a>Vlada može odlučiti, ako proceni da je to od opšteg interesa i za građane i za javna preduzeća iz stava 1. ovog člana, da imovinu Fonda uveća unosom akcija tih preduzeća u visini procenta koji je naveden u stavu 1. ovog člana i da na osnovu tog povećanja vrednosti imovine Fonda, izda nosiocima prava akcije Fonda.*
 
-<a id="cl17-st11"></a>Podela besplatnih akcija
+###### Član 19 – Podela besplatnih akcija
 
-<a id="cl17-st12"></a>Član 19.*
+<a id="cl19-st1"></a>Akcije bez naknade preduzeća iz člana 18a ovog zakona prenose se nosiocima prava posle promene oblika organizovanja preduzeća u akcionarsko društvo, a pre pokretanja postupka privatizacije.*
 
-<a id="cl17-st13"></a>Akcije bez naknade preduzeća iz člana 18a ovog zakona prenose se nosiocima prava posle promene oblika organizovanja preduzeća u akcionarsko društvo, a pre pokretanja postupka privatizacije.*
+###### Član 19a
 
-<a id="cl17-st14"></a>Član 19a*
+<a id="cl19a-st1"></a>Nosioci prava stiču pravo na jednak broj akcija Fonda.*
 
-<a id="cl17-st15"></a>Nosioci prava stiču pravo na jednak broj akcija Fonda.*
+<a id="cl19a-st2"></a>Akcije Fonda koje se prenose nosiocima prava su obične akcije, iste nominalne vrednosti, glase na ime i imaju pravo glasa, koje ostvaruje Republika Srbija preko* ministarstva nadležnog za poslove privatizacije**.*
 
-<a id="cl17-st16"></a>Akcije Fonda koje se prenose nosiocima prava su obične akcije, iste nominalne vrednosti, glase na ime i imaju pravo glasa, koje ostvaruje Republika Srbija preko* ministarstva nadležnog za poslove privatizacije**.*
+###### Član 19b – **Službeni glasnik RS, broj 112/2015
+
+<a id="cl19b-st1"></a>Kada se imovina Fonda poveća novim akcijama odnosno udelima, Fond izdaje novu emisiju običnih akcija.*
+
+#### Pravo na akcije iz stava 2. ovog člana imaju samo nosioci prava.*
+
+###### Član 19v – Odluke iz stava 2. ovog člana donosi Savet.*
+
+<a id="cl19v-st1"></a>Zakoniti imalac akcija Fonda koji trguje na tržištu hartija od vrednosti daje nalog brokeru za prvu prodaju besplatnih akcija*,**.*
 
 #### Vlada bliže uređuje postupak i način na koji zakoniti imalac akcije Fonda daje nalog brokeru da sprovede prvu prodaju akcija*,**.*
 
@@ -389,11 +347,11 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl32-st3"></a>Novčanom kaznom od 50.000 do 200.000 dinara kazniće se za privredni prestup i odgovorno lice u privrednom društvu iz st. 1. i 2.* ovog člana.
 
-<a id="cl32-st4"></a>Član 32a*
+###### Član 32a
 
-<a id="cl32-st5"></a>Novčanom kaznom u visini petostrukog iznosa bruto zarade direktora odnosno predsednika upravnog odbora javnog preduzeća ili privrednog društva za mesec koji prethodi mesecu u kojem je učinjen privredni prestup, kazniće se za privredni prestup privredno društvo ako ne poštuje rokove iz člana 14. ovog zakona.*
+<a id="cl32a-st1"></a>Novčanom kaznom u visini petostrukog iznosa bruto zarade direktora odnosno predsednika upravnog odbora javnog preduzeća ili privrednog društva za mesec koji prethodi mesecu u kojem je učinjen privredni prestup, kazniće se za privredni prestup privredno društvo ako ne poštuje rokove iz člana 14. ovog zakona.*
 
-<a id="cl32-st6"></a>Novčanom kaznom u visini petostrukog iznosa bruto zarade direktora odnosno predsednika upravnog odbora javnog preduzeća ili privrednog društva za mesec koji prethodi mesecu u kojem je učinjen privredni prestup, kazniće se za privredni prestup direktor, predsednik upravnog odbora kao i članovi upravnog odbora ili drugog izvršnog organa, ako ne poštuju rokove iz člana 14. ovog zakona.*
+<a id="cl32a-st2"></a>Novčanom kaznom u visini petostrukog iznosa bruto zarade direktora odnosno predsednika upravnog odbora javnog preduzeća ili privrednog društva za mesec koji prethodi mesecu u kojem je učinjen privredni prestup, kazniće se za privredni prestup direktor, predsednik upravnog odbora kao i članovi upravnog odbora ili drugog izvršnog organa, ako ne poštuju rokove iz člana 14. ovog zakona.*
 
 ###### Član 33 – Prekršaj
 

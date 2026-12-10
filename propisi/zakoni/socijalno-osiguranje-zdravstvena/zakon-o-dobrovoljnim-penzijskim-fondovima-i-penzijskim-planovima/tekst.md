@@ -326,17 +326,15 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl20-st8"></a>Narodna banka Srbije bliže uređuje način i uslove pripajanja dobrovoljnih penzijskih fondova.
 
-<a id="cl20-st9"></a>Spajanje dobrovoljnih penzijskih fondova*
+###### Član 20a – Spajanje dobrovoljnih penzijskih fondova*
 
-<a id="cl20-st10"></a>Član 20a*
+<a id="cl20a-st1"></a>Društvo za upravljanje može spojiti više dobrovoljnih penzijskih fondova kojima upravlja.*
 
-<a id="cl20-st11"></a>Društvo za upravljanje može spojiti više dobrovoljnih penzijskih fondova kojima upravlja.*
+<a id="cl20a-st2"></a>Spajanje dobrovoljnih penzijskih fondova može se vršiti spajanjem uz pripajanje i spajanjem uz organizovanje.*
 
-<a id="cl20-st12"></a>Spajanje dobrovoljnih penzijskih fondova može se vršiti spajanjem uz pripajanje i spajanjem uz organizovanje.*
+<a id="cl20a-st3"></a>Spajanjem dobrovoljnog penzijskog fonda uz pripajanje – dobrovoljni penzijski fond prestaje da postoji bez raspuštanja i pri tom drugom dobrovoljnom penzijskom fondu prenosi celu svoju imovinu i obaveze.*
 
-<a id="cl20-st13"></a>Spajanjem dobrovoljnog penzijskog fonda uz pripajanje – dobrovoljni penzijski fond prestaje da postoji bez raspuštanja i pri tom drugom dobrovoljnom penzijskom fondu prenosi celu svoju imovinu i obaveze.*
-
-<a id="cl20-st14"></a>Spajanjem dobrovoljnog penzijskog fonda uz organizovanje – dva ili više dobrovoljnih penzijskih fondova prestaju da postoje bez raspuštanja i pri tom celu svoju imovinu i obaveze prenose na novi dobrovoljni penzijski fond.*
+<a id="cl20a-st4"></a>Spajanjem dobrovoljnog penzijskog fonda uz organizovanje – dva ili više dobrovoljnih penzijskih fondova prestaju da postoje bez raspuštanja i pri tom celu svoju imovinu i obaveze prenose na novi dobrovoljni penzijski fond.*
 
 #### Narodna banka Srbije izdaje dozvolu za spajanje dobrovoljnih penzijskih fondova i bliže uređuje način i uslove tog spajanja.*
 
@@ -363,23 +361,21 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 - 10) mere za sprečavanje zloupotrebe privilegovanih informacija;
 - 11) druga pitanja od značaja za rad društva.
 
-<a id="cl21-st3"></a>Izmene i dopune akata društva za upravljanje*
+###### Član 22 – Izmene i dopune akata društva za upravljanje*
 
-<a id="cl21-st4"></a>Član 22.*
+<a id="cl22-st1"></a>Društvo za upravljanje je dužno da Narodnu banku Srbije obavesti o izmenama i dopunama akata iz člana 21. stav 1. ovog zakona, u skladu sa aktom Narodne banke Srbije kojim se uređuje način dostavljanja tih akata.*
 
-<a id="cl21-st5"></a>Društvo za upravljanje je dužno da Narodnu banku Srbije obavesti o izmenama i dopunama akata iz člana 21. stav 1. ovog zakona, u skladu sa aktom Narodne banke Srbije kojim se uređuje način dostavljanja tih akata.*
+<a id="cl22-st2"></a>Društvo za upravljanje je dužno da Narodnu banku Srbije obavesti o izmenama i dopunama pravila poslovanja najmanje 30 dana pre početka njihove primene.*
 
-<a id="cl21-st6"></a>Društvo za upravljanje je dužno da Narodnu banku Srbije obavesti o izmenama i dopunama pravila poslovanja najmanje 30 dana pre početka njihove primene.*
+<a id="cl22-st3"></a>Prilikom dostavljanja obaveštenja iz stava 2. ovog člana, društvo za upravljanje se izjašnjava da li izmene i dopune pravila poslovanja dostavlja svim članovima dobrovoljnog penzijskog fonda, odnosno obveznicima uplate na koje se ona odnose.*
 
-<a id="cl21-st7"></a>Prilikom dostavljanja obaveštenja iz stava 2. ovog člana, društvo za upravljanje se izjašnjava da li izmene i dopune pravila poslovanja dostavlja svim članovima dobrovoljnog penzijskog fonda, odnosno obveznicima uplate na koje se ona odnose.*
+<a id="cl22-st4"></a>Društvo za upravljanje je obavezno da dostavi izmene i dopune pravila poslovanja licima iz stava 3. ovog člana, kada se vrši izmena pravila poslovanja u delovima propisanim članom 21. stav 2. tač. 2) do 4) ovog zakona, odnosno ukoliko izmene i dopune mogu uticati na jasnu predstavu člana o fondu i na donošenje celishodne odluke o članstvu.*
 
-<a id="cl21-st8"></a>Društvo za upravljanje je obavezno da dostavi izmene i dopune pravila poslovanja licima iz stava 3. ovog člana, kada se vrši izmena pravila poslovanja u delovima propisanim članom 21. stav 2. tač. 2) do 4) ovog zakona, odnosno ukoliko izmene i dopune mogu uticati na jasnu predstavu člana o fondu i na donošenje celishodne odluke o članstvu.*
+<a id="cl22-st5"></a>Narodna banka Srbije može od društva za upravljanje zahtevati da izmeni i dopuni pravila poslovanja kad utvrdi da ona dovoljno ne obezbeđuju interese članova dobrovoljnog penzijskog fonda.*
 
-<a id="cl21-st9"></a>Narodna banka Srbije može od društva za upravljanje zahtevati da izmeni i dopuni pravila poslovanja kad utvrdi da ona dovoljno ne obezbeđuju interese članova dobrovoljnog penzijskog fonda.*
+<a id="cl22-st6"></a>Društvo za upravljanje je dužno da izmene i dopune pravila poslovanja objavi na svojoj internet stranici i oglasnoj tabli, najkasnije 30 dana pre početka njihove primene.*
 
-<a id="cl21-st10"></a>Društvo za upravljanje je dužno da izmene i dopune pravila poslovanja objavi na svojoj internet stranici i oglasnoj tabli, najkasnije 30 dana pre početka njihove primene.*
-
-<a id="cl21-st11"></a>Narodna banka Srbije može od društva za upravljanje zahtevati da izmene i dopune pravila poslovanja dostavi svim članovima dobrovoljnog penzijskog fonda, odnosno obveznicima uplate na koje se ona odnose, ako oceni da je to u njihovom najboljem interesu, i to najkasnije 20 dana pre početka njihove primene.*
+<a id="cl22-st7"></a>Narodna banka Srbije može od društva za upravljanje zahtevati da izmene i dopune pravila poslovanja dostavi svim članovima dobrovoljnog penzijskog fonda, odnosno obveznicima uplate na koje se ona odnose, ako oceni da je to u njihovom najboljem interesu, i to najkasnije 20 dana pre početka njihove primene.*
 
 ###### Član 23 – Naknade društva za upravljanje
 
@@ -448,42 +444,40 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl27-st7"></a>Društvo za upravljanje je dužno da trajno čuva dokumentaciju i podatke zabeležene na elektronskim medijima koji se odnose na članove dobrovoljnog penzijskog fonda.
 
-<a id="cl27-st8"></a>Društvo za upravljanje dužno je da, na zahtev Narodne banke Srbije, dostavlja i druge izveštaje, informacije i podatke.*
+#### Društvo za upravljanje dužno je da, na zahtev Narodne banke Srbije, dostavlja i druge izveštaje, informacije i podatke.*
 
-<a id="cl27-st9"></a>Eksterna revizija finansijskih izveštaja*
+###### Član 27a – Eksterna revizija finansijskih izveštaja*
 
-<a id="cl27-st10"></a>Član 27a*
+<a id="cl27a-st1"></a>Društvo za upravljanje obaveštava Narodnu banku Srbije o izboru eksternog revizora u roku od sedam dana od dana izbora i dostavlja joj podatke na osnovu kojih je donelo odluku o izboru.*
 
-<a id="cl27-st11"></a>Društvo za upravljanje obaveštava Narodnu banku Srbije o izboru eksternog revizora u roku od sedam dana od dana izbora i dostavlja joj podatke na osnovu kojih je donelo odluku o izboru.*
+<a id="cl27a-st2"></a>U roku od 15 dana od dana prijema obaveštenja iz stava 1. ovog člana, Narodna banka Srbije može zahtevati od društva za upravljanje promenu eksternog revizora, ukoliko na osnovu istinitosti i objektivnosti ranije datih izveštaja i drugih informacija kojima Narodna banka Srbije raspolaže, proceni da ne postoji dovoljan nivo sigurnosti da će obavljena revizija biti u skladu sa zakonom kojim se uređuje revizija finansijskih izveštaja i s međunarodnim standardima revizije.*
 
-<a id="cl27-st12"></a>U roku od 15 dana od dana prijema obaveštenja iz stava 1. ovog člana, Narodna banka Srbije može zahtevati od društva za upravljanje promenu eksternog revizora, ukoliko na osnovu istinitosti i objektivnosti ranije datih izveštaja i drugih informacija kojima Narodna banka Srbije raspolaže, proceni da ne postoji dovoljan nivo sigurnosti da će obavljena revizija biti u skladu sa zakonom kojim se uređuje revizija finansijskih izveštaja i s međunarodnim standardima revizije.*
+<a id="cl27a-st3"></a>Eksterni revizor može obavljati najviše tri uzastopne revizije godišnjih finansijskih izveštaja za društvo za upravljanje i dobrovoljni penzijski fond.*
 
-<a id="cl27-st13"></a>Eksterni revizor može obavljati najviše tri uzastopne revizije godišnjih finansijskih izveštaja za društvo za upravljanje i dobrovoljni penzijski fond.*
+<a id="cl27a-st4"></a>Eksterni revizor ne može u istoj godini obavljati i reviziju finansijskih izveštaja društva za upravljanje ili dobrovoljnog penzijskog fonda i pružati društvu za upravljanje druge usluge, niti može vršiti reviziju za poslovnu godinu u kojoj je društvu za upravljanje pružao te usluge.*
 
-<a id="cl27-st14"></a>Eksterni revizor ne može u istoj godini obavljati i reviziju finansijskih izveštaja društva za upravljanje ili dobrovoljnog penzijskog fonda i pružati društvu za upravljanje druge usluge, niti može vršiti reviziju za poslovnu godinu u kojoj je društvu za upravljanje pružao te usluge.*
+<a id="cl27a-st5"></a>Narodna banka Srbije utvrđuje osnovnu sadržinu izveštaja eksternog revizora i uslove obavljanja eksterne revizije.*
 
-<a id="cl27-st15"></a>Narodna banka Srbije utvrđuje osnovnu sadržinu izveštaja eksternog revizora i uslove obavljanja eksterne revizije.*
+<a id="cl27a-st6"></a>Narodna banka Srbije kad utvrdi da revizija finansijskih izveštaja društva za upravljanje ili dobrovoljnog penzijskog fonda nije obavljena u skladu sa zakonom kojim se uređuje revizija finansijskih izveštaja i međunarodnim standardima revizije, zahteva od društva za upravljanje da, u roku koji ona odredi, angažuje drugog eksternog revizora, koji će ponovo obaviti reviziju o trošku društva za upravljanje.*
 
-<a id="cl27-st16"></a>Narodna banka Srbije kad utvrdi da revizija finansijskih izveštaja društva za upravljanje ili dobrovoljnog penzijskog fonda nije obavljena u skladu sa zakonom kojim se uređuje revizija finansijskih izveštaja i međunarodnim standardima revizije, zahteva od društva za upravljanje da, u roku koji ona odredi, angažuje drugog eksternog revizora, koji će ponovo obaviti reviziju o trošku društva za upravljanje.*
-
-<a id="cl27-st17"></a>Eksterni revizor dužan je da upravu društva za upravljanje, kao i Narodnu banku Srbije, obavesti, i to odmah nakon što za njih sazna, o svakoj činjenici koja predstavlja:*
+<a id="cl27a-st7"></a>Eksterni revizor dužan je da upravu društva za upravljanje, kao i Narodnu banku Srbije, obavesti, i to odmah nakon što za njih sazna, o svakoj činjenici koja predstavlja:*
 
 - 1) povredu zakona i akata Narodne banke Srbije;*
 - 2) materijalno značajnu promenu finansijskog rezultata iskazanog u nerevidiranim godišnjim finansijskim izveštajima;*
 - 3) povredu unutrašnjih procedura ili akata društva za upravljanje;*
 - 4) okolnost koja bi mogla dovesti do materijalnog gubitka za društvo za upravljanje ili bi mogla ugroziti kontinuitet njegovog poslovanja.*
 
-<a id="cl27-st18"></a>Obaveštenje iz stava 7. ovog člana ne smatra se povredom tajnosti podataka društva za upravljanje ili poverljivih informacija i eksterni revizor zbog njega ne može snositi odgovornost.*
+<a id="cl27a-st8"></a>Obaveštenje iz stava 7. ovog člana ne smatra se povredom tajnosti podataka društva za upravljanje ili poverljivih informacija i eksterni revizor zbog njega ne može snositi odgovornost.*
 
-<a id="cl27-st19"></a>Narodna banka Srbije može propisati bliže uslove i način davanja obaveštenja iz stava 7. ovog člana.*
+<a id="cl27a-st9"></a>Narodna banka Srbije može propisati bliže uslove i način davanja obaveštenja iz stava 7. ovog člana.*
 
-<a id="cl27-st20"></a>Narodna banka Srbije može od eksternih revizora zahtevati i dodatna obaveštenja u vezi sa izvršenom revizijom.*
+<a id="cl27a-st10"></a>Narodna banka Srbije može od eksternih revizora zahtevati i dodatna obaveštenja u vezi sa izvršenom revizijom.*
 
-<a id="cl27-st21"></a>Kad su nepravilnosti u poslovanju društva za upravljanje utvrđene u izveštaju eksternog revizora, društvo za upravljanje je dužno da te nepravilnosti otkloni i da o tome obavesti Narodnu banku Srbije.*
+<a id="cl27a-st11"></a>Kad su nepravilnosti u poslovanju društva za upravljanje utvrđene u izveštaju eksternog revizora, društvo za upravljanje je dužno da te nepravilnosti otkloni i da o tome obavesti Narodnu banku Srbije.*
 
-<a id="cl27-st22"></a>Ako društvo za upravljanje ne otkloni nepravilnosti iz stava 11. ovog člana, Narodna banka Srbije prema tom društvu za upravljanje preduzima mere propisane zakonom.*
+<a id="cl27a-st12"></a>Ako društvo za upravljanje ne otkloni nepravilnosti iz stava 11. ovog člana, Narodna banka Srbije prema tom društvu za upravljanje preduzima mere propisane zakonom.*
 
-<a id="cl27-st23"></a>Društvo za upravljanje dostavlja Narodnoj banci Srbije pismeno obaveštenje o raskidu ugovora sa eksternim revizorom, sa izjavom o razlozima za raskid najkasnije u roku od 15 dana od dana raskida ovog ugovora.*
+<a id="cl27a-st13"></a>Društvo za upravljanje dostavlja Narodnoj banci Srbije pismeno obaveštenje o raskidu ugovora sa eksternim revizorom, sa izjavom o razlozima za raskid najkasnije u roku od 15 dana od dana raskida ovog ugovora.*
 
 ### III. DOBROVOLJNI PENZIJSKI FONDOVI
 
@@ -705,21 +699,15 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl42-st3"></a>Bližu sadržinu i standardizovani format ugovora o članstvu propisuje Narodna banka Srbije.
 
-<a id="cl42-st4"></a>Odnos društva za upravljanje s klijentima*
+###### Član 42a – Odnos društva za upravljanje s klijentima*
 
-<a id="cl42-st5"></a>Član 42a*
+<a id="cl42a-st1"></a>Klijent društva za upravljanje, u smislu ovog zakona, je lice koje koristi ili je koristilo usluge društva za upravljanje ili lice koje se obratilo društvu za upravljanje radi korišćenja usluga i koje je društvo za upravljanje kao takvo identifikovalo.*
 
-<a id="cl42-st6"></a>Klijent društva za upravljanje, u smislu ovog zakona, je lice koje koristi ili je koristilo usluge društva za upravljanje ili lice koje se obratilo društvu za upravljanje radi korišćenja usluga i koje je društvo za upravljanje kao takvo identifikovalo.*
+#### Narodna banka Srbije propisuje bliže uslove i način ostvarivanja prava iz stava 2. ovog člana.*
 
-<a id="cl42-st7"></a>Klijent društva za upravljanje ima pravo pristupa svim podacima i uslugama koji mu prema zakonu moraju biti dostupni, a društvo za upravljanje je dužno da mu na zahtev obezbedi ovaj pristup.*
+###### Član 42b – Prigovori*
 
-<a id="cl42-st8"></a>Narodna banka Srbije propisuje bliže uslove i način ostvarivanja prava iz stava 2. ovog člana.*
-
-<a id="cl42-st9"></a>Prigovori*
-
-<a id="cl42-st10"></a>Član 42b*
-
-<a id="cl42-st11"></a>Ako član dobrovoljnog penzijskog fonda, odnosno obveznik uplate iz člana 41. ovog zakona, smatra da se društvo za upravljanje ne pridržava obaveza iz zaključenog ugovora, može uputiti prigovor nadležnom organu društva za upravljanje.*
+<a id="cl42b-st1"></a>Ako član dobrovoljnog penzijskog fonda, odnosno obveznik uplate iz člana 41. ovog zakona, smatra da se društvo za upravljanje ne pridržava obaveza iz zaključenog ugovora, može uputiti prigovor nadležnom organu društva za upravljanje.*
 
 #### Narodna banka Srbije propisuje način zaštite prava i interesa lica iz stava 1. ovog člana.*
 
@@ -735,18 +723,22 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl43-st3"></a>Postupak otvaranja i vođenja individualnih računa, kao i način davanja izvoda sa tih računa, vođenja evidencije o investicionim jedinicama članova fonda i davanja podataka iz tih evidencija bliže propisuje Narodna banka Srbije.
 
-<a id="cl43-st4"></a>Prenos sredstava sa individualnog računa*
+###### Član 44 – Prenos sredstava sa individualnog računa*
 
-<a id="cl43-st5"></a>Član 44.*
+<a id="cl44-st1"></a>Član dobrovoljnog penzijskog fonda koji namerava da sredstva s individualnog računa prenese u drugi fond dužan je da zahtev za prenos tih sredstava podnese društvu za upravljanje koje upravlja fondom u kome je to lice član (u daljem tekstu: postojeći dobrovoljni penzijski fond).*
 
-<a id="cl43-st6"></a>Član dobrovoljnog penzijskog fonda koji namerava da sredstva s individualnog računa prenese u drugi fond dužan je da zahtev za prenos tih sredstava podnese društvu za upravljanje koje upravlja fondom u kome je to lice član (u daljem tekstu: postojeći dobrovoljni penzijski fond).*
-
-<a id="cl43-st7"></a>Društvo za upravljanje je dužno da, u roku od 15 dana od dana prijema zahteva iz stava 1. ovog člana:*
+<a id="cl44-st2"></a>Društvo za upravljanje je dužno da, u roku od 15 dana od dana prijema zahteva iz stava 1. ovog člana:*
 
 - 1) prenese ukupna sredstva, odnosno naznačeni deo sredstava sa individualnog računa u skladu s tim zahtevom kad isto društvo organizuje i upravlja postojećim i drugim dobrovoljnim penzijskim fondom;*
 - 2) zaključi s drugim društvom za upravljanje ugovor o prenosu ukupnih sredstava, odnosno naznačenog dela sredstava sa individualnog računa.*
 
-<a id="cl43-st8"></a>Prilikom prenosa sredstava sa individualnog računa, član fonda raskida ugovor o članstvu u postojećem dobrovoljnom penzijskom fondu i zaključuje ugovor o članstvu u drugom dobrovoljnom penzijskom fondu, osim u slučaju prenosa dela sredstava.*
+<a id="cl44-st3"></a>Prilikom prenosa sredstava sa individualnog računa, član fonda raskida ugovor o članstvu u postojećem dobrovoljnom penzijskom fondu i zaključuje ugovor o članstvu u drugom dobrovoljnom penzijskom fondu, osim u slučaju prenosa dela sredstava.*
+
+#### Narodna banka Srbije bliže uređuje način prenosa sredstava sa individualnog računa iz postojećeg dobrovoljnog penzijskog fonda u drugi dobrovoljni penzijski fond.*
+
+###### Član 45 – Dužnosti društva za upravljanje prilikom prenosa sredstava sa individualnog računa*
+
+<a id="cl45-st1"></a>Društvo za upravljanje koje upravlja postojećim dobrovoljnim penzijskim fondom dužno je da:*
 
 #### 2) u roku od osam dana od dana zaključenja ugovora iz člana 44. stav 2. tačka 2) ovog zakona, dostavi kastodi banci nalog za prenos sredstava sa individualnog računa.*
 
@@ -852,25 +844,23 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl52-st2"></a>Društvo za upravljanje je dužno da članu dobrovoljnog penzijskog fonda, na njegov zahtev, dostavi obaveštenje iz stava 1. ovog člana, u roku od tri dana od dana podnošenja zahteva.
 
-<a id="cl52-st3"></a>Prenos prava upravljanja dobrovoljnim penzijskim fondom*
+###### Član 52a – Prenos prava upravljanja dobrovoljnim penzijskim fondom*
 
-<a id="cl52-st4"></a>Član 52a*
+<a id="cl52a-st1"></a>Društvo za upravljanje može svoje pravo upravljanja dobrovoljnim penzijskim fondom ugovorom preneti na drugo društvo za upravljanje, uz prethodnu saglasnost Narodne banke Srbije.*
 
-<a id="cl52-st5"></a>Društvo za upravljanje može svoje pravo upravljanja dobrovoljnim penzijskim fondom ugovorom preneti na drugo društvo za upravljanje, uz prethodnu saglasnost Narodne banke Srbije.*
+<a id="cl52a-st2"></a>Društvo za upravljanje na koje se prenosi pravo upravljanja iz stava 1. ovog člana dužno je da Narodnoj banci Srbije, u roku od 15 dana od davanja saglasnosti iz tog stava, podnese zahtev za izdavanje dozvole za upravljanje dobrovoljnim penzijskim fondom, uz koji podnosi dokumentaciju iz člana 10. stav 2. ovog zakona, kao i drugu dokumentaciju u skladu s propisom Narodne banke Srbije.*
 
-<a id="cl52-st6"></a>Društvo za upravljanje na koje se prenosi pravo upravljanja iz stava 1. ovog člana dužno je da Narodnoj banci Srbije, u roku od 15 dana od davanja saglasnosti iz tog stava, podnese zahtev za izdavanje dozvole za upravljanje dobrovoljnim penzijskim fondom, uz koji podnosi dokumentaciju iz člana 10. stav 2. ovog zakona, kao i drugu dokumentaciju u skladu s propisom Narodne banke Srbije.*
+<a id="cl52a-st3"></a>Narodna banka Srbije izdaje društvu za upravljanje iz stava 2. ovog člana dozvolu za upravljanje dobrovoljnim penzijskim fondom iz tog stava u roku od 30 dana od dana podnošenja zahteva za izdavanje ove dozvole.*
 
-<a id="cl52-st7"></a>Narodna banka Srbije izdaje društvu za upravljanje iz stava 2. ovog člana dozvolu za upravljanje dobrovoljnim penzijskim fondom iz tog stava u roku od 30 dana od dana podnošenja zahteva za izdavanje ove dozvole.*
+<a id="cl52a-st4"></a>Istovremeno sa izdavanjem dozvole iz stava 3. ovog člana, Narodna banka Srbije oduzima društvu za upravljanje koje prenosi pravo upravljanja dobrovoljnim penzijskim fondom dozvolu za upravljanje tim fondom, odnosno oduzima mu dozvolu za rad ako ovo društvo ne upravlja nijednim drugim dobrovoljnim penzijskim fondom, u kom slučaju to društvo pokreće postupak dobrovoljne likvidacije u smislu člana 53. ovog zakona.*
 
-<a id="cl52-st8"></a>Istovremeno sa izdavanjem dozvole iz stava 3. ovog člana, Narodna banka Srbije oduzima društvu za upravljanje koje prenosi pravo upravljanja dobrovoljnim penzijskim fondom dozvolu za upravljanje tim fondom, odnosno oduzima mu dozvolu za rad ako ovo društvo ne upravlja nijednim drugim dobrovoljnim penzijskim fondom, u kom slučaju to društvo pokreće postupak dobrovoljne likvidacije u smislu člana 53. ovog zakona.*
+<a id="cl52a-st5"></a>Za prenos prava upravljanja dobrovoljnim penzijskim fondom nije potrebna saglasnost članova tog fonda, organizatora penzijskih planova i obveznika uplate.*
 
-<a id="cl52-st9"></a>Za prenos prava upravljanja dobrovoljnim penzijskim fondom nije potrebna saglasnost članova tog fonda, organizatora penzijskih planova i obveznika uplate.*
+<a id="cl52a-st6"></a>Danom izdavanja dozvole iz stava 3. ovog člana – pravo upravljanja dobrovoljnim penzijskim fondom prenosi se na društvo za upravljanje kome je izdata ta dozvola.*
 
-<a id="cl52-st10"></a>Danom izdavanja dozvole iz stava 3. ovog člana – pravo upravljanja dobrovoljnim penzijskim fondom prenosi se na društvo za upravljanje kome je izdata ta dozvola.*
+<a id="cl52a-st7"></a>Društvo za upravljanje na koje je preneto pravo upravljanja dobrovoljnim penzijskim fondom drugog društva za upravljanje, u roku od osam dana od dana prijema rešenja o izdavanju dozvole iz stava 3. ovog člana, obaveštava članove tog fonda o njihovom pravu da, ako više ne žele da budu članovi ovog fonda, svoj račun prenesu u fond kojim upravlja drugo društvo za upravljanje – u roku od 60 dana od dana prijema tog obaveštenja, pri čemu troškove ovog prenosa snosi društvo za upravljanje na koje je preneto ovo pravo.*
 
-<a id="cl52-st11"></a>Društvo za upravljanje na koje je preneto pravo upravljanja dobrovoljnim penzijskim fondom drugog društva za upravljanje, u roku od osam dana od dana prijema rešenja o izdavanju dozvole iz stava 3. ovog člana, obaveštava članove tog fonda o njihovom pravu da, ako više ne žele da budu članovi ovog fonda, svoj račun prenesu u fond kojim upravlja drugo društvo za upravljanje – u roku od 60 dana od dana prijema tog obaveštenja, pri čemu troškove ovog prenosa snosi društvo za upravljanje na koje je preneto ovo pravo.*
-
-<a id="cl52-st12"></a>Danom donošenja rešenja o izdavanju dozvole iz stava 3. ovog člana, društvo za upravljanje kome je izdata ta dozvola postaje ugovorna strana u ugovorima o članstvu u fondu, odnosno o penzijskom planu koji su mu prenosom prava upravljanja dobrovoljnim penzijskim fondom ustupljeni i preuzima sva prava i obaveze iz tih ugovora.*
+<a id="cl52a-st8"></a>Danom donošenja rešenja o izdavanju dozvole iz stava 3. ovog člana, društvo za upravljanje kome je izdata ta dozvola postaje ugovorna strana u ugovorima o članstvu u fondu, odnosno o penzijskom planu koji su mu prenosom prava upravljanja dobrovoljnim penzijskim fondom ustupljeni i preuzima sva prava i obaveze iz tih ugovora.*
 
 #### Narodna banka Srbije bliže uređuje postupak prenosa prava upravljanja iz ovog člana.*
 
@@ -1072,25 +1062,15 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl69-st2"></a>Odluku o merama iz stava 1. ovog člana, Narodna banka Srbije donosi na osnovu ocene težine utvrđenih nepravilnosti, odnosno stepena ugrožavanja interesa članova dobrovoljnog penzijskog fonda, pri čemu naročito procenjuje:*
 
-- 1) finansijski položaj društva za upravljanje i fonda;*
-- 2) stepen izloženosti društva za upravljanje i fonda rizicima;*
-- 3) broj utvrđenih nepravilnosti i njihovu međusobnu povezanost;*
-- 4) trajanje i učestalost učinjenih nepravilnosti;*
-- 5) efekte učinjenih nepravilnosti na interese članova fonda i na društvo za upravljanje;*
-- 6) spremnost i sposobnost uprave društva za upravljanje da otkloni utvrđene nepravilnosti;*
-- 7) stepen kojim društvo za upravljanje ugrožava nesmetano funkcionisanje sistema dobrovoljnih penzijskih fondova.*
+#### 7) stepen kojim društvo za upravljanje ugrožava nesmetano funkcionisanje sistema dobrovoljnih penzijskih fondova.*
 
-<a id="cl69-st3"></a>Narodna banka Srbije propisuje način vršenja nadzora, postupak izdavanja naloga i preduzimanja mera iz ovog člana, kao i rokove za izvršavanje naloga i trajanje mera.*
+###### Član 69a – Narodna banka Srbije propisuje način vršenja nadzora, postupak izdavanja naloga i preduzimanja mera iz ovog člana, kao i rokove za izvršavanje naloga i trajanje mera.*
 
-<a id="cl69-st4"></a>Član 69a*
+<a id="cl69a-st1"></a>Izuzetno od odredaba člana 68. ovog zakona, ako u toku vršenja neposredne kontrole ili na osnovu izveštaja pribavljenih posrednom kontrolom oceni da je društvo za upravljanje učinilo teže nepravilnosti, odnosno da se njegovo finansijsko stanje ili finansijsko stanje dobrovoljnog penzijskog fonda znatno pogoršalo, kao i da postoji ta mogućnost i mogućnost znatnog pogoršanja njihove likvidnosti, odnosno kada proceni da je to neophodno radi zaštite imovine članova dobrovoljnog penzijskog fonda – Narodna banka Srbije rešenjem o privremenoj meri nalaže društvu za upravljanje da preduzme jednu ili više aktivnosti iz člana 70a stav 2. tač. 11) do 15) ovog zakona.*
 
-<a id="cl69-st5"></a>Izuzetno od odredaba člana 68. ovog zakona, ako u toku vršenja neposredne kontrole ili na osnovu izveštaja pribavljenih posrednom kontrolom oceni da je društvo za upravljanje učinilo teže nepravilnosti, odnosno da se njegovo finansijsko stanje ili finansijsko stanje dobrovoljnog penzijskog fonda znatno pogoršalo, kao i da postoji ta mogućnost i mogućnost znatnog pogoršanja njihove likvidnosti, odnosno kada proceni da je to neophodno radi zaštite imovine članova dobrovoljnog penzijskog fonda – Narodna banka Srbije rešenjem o privremenoj meri nalaže društvu za upravljanje da preduzme jednu ili više aktivnosti iz člana 70a stav 2. tač. 11) do 15) ovog zakona.*
+###### Član 69b – Novčana kazna*
 
-<a id="cl69-st6"></a>Novčana kazna*
-
-<a id="cl69-st7"></a>Član 69b*
-
-<a id="cl69-st8"></a>Narodna banka Srbije, nezavisno od druge preduzete mere iz člana 69. stav 1. ovog zakona, društvu za upravljanje, kao i članu uprave društva za upravljanje, može rešenjem izreći novčanu kaznu, koja ne može biti manja od 1‰ ni veća od 5% propisanog novčanog dela osnivačkog kapitala društva za upravljanje, odnosno ne može biti manja od jedne zarade ni veća od zbira 12 zarada koje je član uprave društva za upravljanje primio u periodu od 12 meseci pre dana donošenja ovog rešenja.*
+<a id="cl69b-st1"></a>Narodna banka Srbije, nezavisno od druge preduzete mere iz člana 69. stav 1. ovog zakona, društvu za upravljanje, kao i članu uprave društva za upravljanje, može rešenjem izreći novčanu kaznu, koja ne može biti manja od 1‰ ni veća od 5% propisanog novčanog dela osnivačkog kapitala društva za upravljanje, odnosno ne može biti manja od jedne zarade ni veća od zbira 12 zarada koje je član uprave društva za upravljanje primio u periodu od 12 meseci pre dana donošenja ovog rešenja.*
 
 #### Rešenje o izricanju novčane kazne iz stava 1. ovog člana, nakon dostavljanja licu iz tog stava, predstavlja izvršnu ispravu.*
 
@@ -1100,13 +1080,11 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl70-st2"></a>Pismena opomena može da* sadrži nalog i rok do kojeg je društvo za upravljanje dužno da Narodnu banku Srbije obavesti o aktivnostima koje je preduzelo radi otklanjanja nepravilnosti iz stava 1. ovog člana.
 
-<a id="cl70-st3"></a>Nalog za otklanjanje nepravilnosti*
+###### Član 70a – Nalog za otklanjanje nepravilnosti*
 
-<a id="cl70-st4"></a>Član 70a*
+<a id="cl70a-st1"></a>Nalog za otklanjanje nepravilnosti upućuje se društvu za upravljanje u čijem su poslovanju nadzorom utvrđene značajne nepravilnosti, odnosno nepridržavanje pravila o upravljanju rizicima.*
 
-<a id="cl70-st5"></a>Nalog za otklanjanje nepravilnosti upućuje se društvu za upravljanje u čijem su poslovanju nadzorom utvrđene značajne nepravilnosti, odnosno nepridržavanje pravila o upravljanju rizicima.*
-
-<a id="cl70-st6"></a>Nalogom iz stava 1. ovog člana, koji se izriče rešenjem, Narodna banka Srbije društvu za upravljanje nalaže da u određenom roku sprovede jednu ili više aktivnosti, i to da:*
+<a id="cl70a-st2"></a>Nalogom iz stava 1. ovog člana, koji se izriče rešenjem, Narodna banka Srbije društvu za upravljanje nalaže da u određenom roku sprovede jednu ili više aktivnosti, i to da:*
 
 - 1) svoje poslovanje uskladi s propisima;*
 - 2) unapredi sistem upravljanja rizicima, odnosno sistem unutrašnjih kontrola;*
@@ -1125,7 +1103,7 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 - 15) obustavi prijem novih uplata po osnovu već zaključenih ugovora;*
 - 16) preduzme, odnosno obustavi druge aktivnosti u skladu s propisom Narodne banke Srbije kojim se određuju aktivnosti koje društvo za upravljanje treba da sprovede za otklanjanje utvrđenih nepravilnosti.*
 
-<a id="cl70-st7"></a>Nalogom iz stava 1. ovog člana utvrđuju se i rokovi u kojima će društvo za upravljanje otkloniti utvrđene nepravilnosti i o tome obavestiti Narodnu banku Srbije, a može se utvrditi i način otklanjanja tih nepravilnosti.*
+<a id="cl70a-st3"></a>Nalogom iz stava 1. ovog člana utvrđuju se i rokovi u kojima će društvo za upravljanje otkloniti utvrđene nepravilnosti i o tome obavestiti Narodnu banku Srbije, a može se utvrditi i način otklanjanja tih nepravilnosti.*
 
 ###### Član 71 – Oduzimanje dozvole za rad društvu za upravljanje
 
@@ -1147,9 +1125,9 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl71-st3"></a>Donošenjem rešenja iz st. 1. i 2.* ovog člana prestaju da važe sve izdate dozvole za upravljanje doborovoljnim penzijskim fondovima.
 
-<a id="cl71-st4"></a>Član 71a*
+###### Član 71a
 
-<a id="cl71-st5"></a>Narodna banka Srbije rešenjem odlučuje o izdavanju, odnosno oduzimanju dozvole, izdavanju, odnosno oduzimanju saglasnosti, o merama koje se izriču u postupku vršenja nadzora i o drugim pitanjima iz svoje nadležnosti.*
+<a id="cl71a-st1"></a>Narodna banka Srbije rešenjem odlučuje o izdavanju, odnosno oduzimanju dozvole, izdavanju, odnosno oduzimanju saglasnosti, o merama koje se izriču u postupku vršenja nadzora i o drugim pitanjima iz svoje nadležnosti.*
 
 ### VIII. KAZNENE ODREDBE
 
@@ -1161,11 +1139,9 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl72-st2"></a>Ko, u nameri obmanjivanja javnosti, ne objavi dopunu prospekta ili izveštaj o bitnim događajima koji mogu bitnije uticati na odluku o učlanjenju, kazniće se kaznom zatvora do tri godine.
 
-<a id="cl72-st3"></a>Nedozvoljeno obavljanje delatnosti društva za upravljanje i nedozvoljeno poslovanje*
+###### Član 72a – Nedozvoljeno obavljanje delatnosti društva za upravljanje i nedozvoljeno poslovanje*
 
-<a id="cl72-st4"></a>Član 72a*
-
-<a id="cl72-st5"></a>Odgovorno lice u pravnom licu koje obavlja delatnost društva za upravljanje ili posluje kao dobrovoljni penzijski fond, a nema dozvolu za rad, niti je registrovano na osnovu zakona, kazniće se kaznom zatvora do tri godine.*
+<a id="cl72a-st1"></a>Odgovorno lice u pravnom licu koje obavlja delatnost društva za upravljanje ili posluje kao dobrovoljni penzijski fond, a nema dozvolu za rad, niti je registrovano na osnovu zakona, kazniće se kaznom zatvora do tri godine.*
 
 #### 2. Privredni prestupi društva za upravljanje i drugih pravnih lica
 
@@ -1186,6 +1162,10 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl73-st2"></a>Za radnje iz stava 1. ovog člana kazniće se za privredni prestup i odgovorno lice društva za upravljanje, odnosno drugog pravnog lica novčanom kaznom od 50.000 do 200.000 dinara.
 
+###### Član 73a – 2a Prekršaji pravnog lica – društva za upravljanje*
+
+<a id="cl73a-st1"></a>Novčanom kaznom od 300.000 do 1.000.000 dinara kazniće se za prekršaj društvo za upravljanje ako:*
+
 #### 3. Prekršaji pravnog lica -* kastodi banke
 
 ###### Član 74
@@ -1202,11 +1182,11 @@ o dobrovoljnim penzijskim fondovima i penzijskim planovima
 
 <a id="cl74-st2"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj* i odgovorno lice kastodi banke novčanom kaznom od 10.000 do 150.000* dinara.
 
-- 4. Prekršaji organizatora penzijskog plana*
+#### 4. Prekršaji organizatora penzijskog plana*
 
-<a id="cl74-st3"></a>Član 75.*
+###### Član 75
 
-<a id="cl74-st4"></a>Novčanom kaznom od 300.000 do 1.000.000 dinara kazniće se za prekršaj pravno lice organizator penzijskog plana ako zaposlenima ne obezbedi ravnopravne uslove za članstvo u penzijskom planu u skladu sa odredbom člana 61. stav 1. ovog zakona.*
+<a id="cl75-st1"></a>Novčanom kaznom od 300.000 do 1.000.000 dinara kazniće se za prekršaj pravno lice organizator penzijskog plana ako zaposlenima ne obezbedi ravnopravne uslove za članstvo u penzijskom planu u skladu sa odredbom člana 61. stav 1. ovog zakona.*
 
 ### IX. PRELAZNE I ZAVRŠNE ODREDBE
 

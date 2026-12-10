@@ -630,7 +630,9 @@ o nasleđivanju
 
 <a id="cl94-st2"></a>Međunarodno zaveštanje može biti sačinjeno na bilo kom jeziku, rukom ili na neki drugi način.
 
-##### Ovlašćena lica za postupanje pri sačinjavanju međunarodnog zaveštanja su lica određena prema odredbama čl. 87, 88, 91, 108, 109. i 111a ovog zakona.*
+###### Član 95 – Nadležnost za sačinjavanje međunarodnog zaveštanja
+
+<a id="cl95-st1"></a>Ovlašćena lica za postupanje pri sačinjavanju međunarodnog zaveštanja su lica određena prema odredbama čl. 87, 88, 91, 108, 109. i 111a ovog zakona.*
 
 ###### Član 96 – Izjava zaveštaoca
 
@@ -721,6 +723,12 @@ o nasleđivanju
 <a id="cl111-st1"></a>Svedoci pred kojima je zaveštalac usmeno izrekao svoju poslednju volju dužni su da bez odlaganja napismeno sastave zaveštaočevu izjavu i da je što pre predaju sudu, ili da je usmeno ponove pred sudom iznoseći pri tom kada je, gde i u kojim prilikama zaveštalac izrekao svoju poslednju volju.
 
 <a id="cl111-st2"></a>Izvršenje te dužnosti nije uslov punovažnosti usmenog zaveštanja.
+
+##### z) Javnobeležničko zaveštanje*
+
+###### Član 111a
+
+<a id="cl111a-st1"></a>Javnobeležničko zaveštanje sačinjava javni beležnik u obliku javnobeležničkog zapisa.*
 
 #### 2. Pravila o zaveštajnim svedocima
 
@@ -1186,13 +1194,11 @@ o nasleđivanju
 
 <a id="cl183-st3"></a>Ugovor je punovažan i ako potomak koji nije dao saglasnost umre pre ustupioca ili se odrekne nasleđa ili je nedostojan a ne ostavi potomstvo.
 
-<a id="cl183-st4"></a>Oblik
+###### Član 184 – Oblik
 
-<a id="cl183-st5"></a>Član 184.*
+<a id="cl184-st1"></a>Ugovor mora biti zaključen u obliku javnobeležnički potvrđene (solemnizovane) isprave.*
 
-<a id="cl183-st6"></a>Ugovor mora biti zaključen u obliku javnobeležnički potvrđene (solemnizovane) isprave.*
-
-<a id="cl183-st7"></a>Prilikom potvrđivanja (solemnizacije) ugovora javni beležnik je dužan da ugovornike naročito upozori na to da ustupljena imovina ne ulazi u ustupiočevu zaostavštinu i da se njome ne mogu namiriti njegovi nužni naslednici, o čemu stavlja napomenu u klauzuli o potvrđivanju.*
+<a id="cl184-st2"></a>Prilikom potvrđivanja (solemnizacije) ugovora javni beležnik je dužan da ugovornike naročito upozori na to da ustupljena imovina ne ulazi u ustupiočevu zaostavštinu i da se njome ne mogu namiriti njegovi nužni naslednici, o čemu stavlja napomenu u klauzuli o potvrđivanju.*
 
 #### U suprotnom, ugovor je ništav.*
 
@@ -1258,13 +1264,11 @@ o nasleđivanju
 
 <a id="cl194-st3"></a>Ako što drugo nije ugovoreno, obaveza izdržavanja naročito obuhvata obezbeđivanje stanovanja, hrane, odeće i obuće, odgovarajuću negu u bolesti i starosti, troškove lečenja i davanja za svakodnevne uobičajene potrebe.
 
-<a id="cl194-st4"></a>Oblik
+###### Član 195 – Oblik
 
-<a id="cl194-st5"></a>Član 195.*
+<a id="cl195-st1"></a>Ugovor o doživotnom izdržavanju mora biti zaključen u obliku javnobeležnički potvrđene (solemnizovane) isprave.*
 
-<a id="cl194-st6"></a>Ugovor o doživotnom izdržavanju mora biti zaključen u obliku javnobeležnički potvrđene (solemnizovane) isprave.*
-
-<a id="cl194-st7"></a>Prilikom potvrđivanja (solemnizacije) ugovora javni beležnik je dužan da ugovornike naročito upozori na to da imovina koja je predmet ugovora ne ulazi u zaostavštinu primaoca izdržavanja i da se njome ne mogu namiriti njegovi nužni naslednici, o čemu stavlja napomenu u klauzuli o potvrđivanju.*
+<a id="cl195-st2"></a>Prilikom potvrđivanja (solemnizacije) ugovora javni beležnik je dužan da ugovornike naročito upozori na to da imovina koja je predmet ugovora ne ulazi u zaostavštinu primaoca izdržavanja i da se njome ne mogu namiriti njegovi nužni naslednici, o čemu stavlja napomenu u klauzuli o potvrđivanju.*
 
 #### U suprotnom, ugovor je ništav.*
 

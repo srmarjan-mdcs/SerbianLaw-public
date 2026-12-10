@@ -210,7 +210,11 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl22-st2"></a>Preduzeća* i druga pravna lica** iz stava 1. ovog člana dužni su da po završetku radova uklone sa javnog puta ostatke materijala, sredstva rada, saobraćajne znakove, branike i druge predmete koje su postavili prilikom izvođenja radova.
 
-#### Naplata naknade za korišćenje auto-puteva, njihovih delova ili pojedinih objekata (mostovi, tuneli i dr.) mora se organizovati tako da se obezbedi protok vozila bez zastoja.*
+#### *Službeni list SFRJ, broj 29/1990
+
+###### Član 22a – **Službeni list SFRJ, broj 11/1991
+
+<a id="cl22a-st1"></a>Naplata naknade za korišćenje auto-puteva, njihovih delova ili pojedinih objekata (mostovi, tuneli i dr.) mora se organizovati tako da se obezbedi protok vozila bez zastoja.*
 
 ###### Član 23 – *Službeni list SFRJ, broj 11/1991
 

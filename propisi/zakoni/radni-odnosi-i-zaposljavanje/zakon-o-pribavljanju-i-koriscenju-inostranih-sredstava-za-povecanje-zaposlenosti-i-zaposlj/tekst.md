@@ -60,17 +60,19 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl9-st1"></a>Bliže uslove* za davanje kredita iz sredstava Fonda utvrđuje Upravni odbor Fonda.
 
-<a id="cl9-st2"></a>*Službeni list SFRJ, broj 54/1986
+###### Član 10 – *Službeni list SFRJ, broj 54/1986
 
-<a id="cl9-st3"></a>Član 10.*
-
-<a id="cl9-st4"></a>Krediti iz sredstava Fonda mogu se odobravati investitorima samo uz garanciju ovlašćene banke. Ti krediti se mogu odobravati ako su ispunjeni uslovi iz saveznog zakona kojim se uređuju kreditni odnosi sa inostranstvom.*
+<a id="cl10-st1"></a>Krediti iz sredstava Fonda mogu se odobravati investitorima samo uz garanciju ovlašćene banke. Ti krediti se mogu odobravati ako su ispunjeni uslovi iz saveznog zakona kojim se uređuju kreditni odnosi sa inostranstvom.*
 
 ###### Član 11 – *Službeni list SFRJ, broj 54/1986
 
 ###### Član 12
 
 <a id="cl12-st1"></a>Sredstava Fonda koriste se na osnovu godišnjeg plana (u daljem tekstu: plan)* upotrebe sredstava Fonda.
+
+###### Član 12a
+
+<a id="cl12a-st1"></a>Plan upotrebe sredstava Fonda sadrži:*
 
 #### 4) visinu sredstava potrebnih za poslovanje Fonda.*
 
@@ -98,11 +100,19 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl15-st1"></a>Fond ima pravo uvida u korišćenje sredstava datih korisnicima sredstava Fonda. Korisnici sredstava Fonda dužni su da Fondu, na njegov zahtev, daju podatke i omoguće uvid u dokumentaciju radi utvrđivanja da li se sredstva Fonda koriste u skladu sa uslovima utvrđenim ugovorima koji su zaključeni između Fonda i korisnika sredstava Fonda.
 
+###### Član 16
+
+<a id="cl16-st1"></a>Fondom upravlja Upravni odbor Fonda.*
+
 #### Savezno izvršno veće i nadležni organi republika i nadležni organi autonomnih pokrajina imaju po jednog člana i zamenika člana Upravnog odbora fonda.*
 
 ###### Član 17 – *Službeni list SFRJ, broj 54/1986
 
 <a id="cl17-st1"></a>Mandat članova Upravnog odbora Fonda traje četiri godine.
+
+###### Član 18
+
+<a id="cl18-st1"></a>Upravni odbor Fonda:*
 
 #### Ako Upravni odbor fonda ne donese odluku o davanju kredita zbog toga što se pri odlučivanju ne može da postigne potrebna većina glasova, odluku će doneti Savezno izvršno veće.*
 

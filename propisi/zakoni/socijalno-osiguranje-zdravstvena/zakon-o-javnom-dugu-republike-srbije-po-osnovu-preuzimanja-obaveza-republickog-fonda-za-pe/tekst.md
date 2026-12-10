@@ -20,23 +20,21 @@ o javnom dugu Republike Srbije po osnovu preuzimanja obaveza Republičkog fonda 
 
 <a id="cl3-st1"></a>Sredstva za izmirivanje obaveza iz člana 2. ovog zakona obezbeđuju se u budžetu Republike.
 
-<a id="cl3-st2"></a>Način i dinamika izmirivanja obaveza
+###### Član 4 – Način i dinamika izmirivanja obaveza
 
-<a id="cl3-st3"></a>Član 4.*
+<a id="cl4-st1"></a>Obaveze po osnovu duga prema licima koja ostvaruju prava u skladu sa ovim zakonom po osnovu neisplaćenih penzija i novčanih naknada iz člana 1. ovog zakona (u daljem tekstu: korisinici prava), Republika će isplaćivati do iznosa iz člana 2. st. 1. i 2. ovog zakona, u visini i prema sledećoj dinamici:*
 
-<a id="cl3-st4"></a>Obaveze po osnovu duga prema licima koja ostvaruju prava u skladu sa ovim zakonom po osnovu neisplaćenih penzija i novčanih naknada iz člana 1. ovog zakona (u daljem tekstu: korisinici prava), Republika će isplaćivati do iznosa iz člana 2. st. 1. i 2. ovog zakona, u visini i prema sledećoj dinamici:*
+<a id="cl4-st2"></a>– u decembru 2005. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava;*
 
-<a id="cl3-st5"></a>– u decembru 2005. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava;*
+<a id="cl4-st3"></a>– u julu 2006. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana isplate u julu 2006. godine;*
 
-<a id="cl3-st6"></a>– u julu 2006. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana isplate u julu 2006. godine;*
+<a id="cl4-st4"></a>– u februaru 2007. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana isplate u februaru 2007. godine;*
 
-<a id="cl3-st7"></a>– u februaru 2007. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana isplate u februaru 2007. godine;*
+<a id="cl4-st5"></a>– u julu 2007. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana isplate u julu 2007. godine;*
 
-<a id="cl3-st8"></a>– u julu 2007. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana isplate u julu 2007. godine;*
+<a id="cl4-st6"></a>– u februaru 2008. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana isplate u februaru 2008. godine;*
 
-<a id="cl3-st9"></a>– u februaru 2008. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana isplate u februaru 2008. godine;*
-
-<a id="cl3-st10"></a>– u julu 2008. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana konačne isplate u julu 2008. godine.*
+<a id="cl4-st7"></a>– u julu 2008. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana konačne isplate u julu 2008. godine.*
 
 #### Vlada će svojim aktima odrediti datume izmirivanja obaveza korisnicima prava, odnosno datume isplate, u skladu sa dinamikom iz stava 1. ovog člana.*
 

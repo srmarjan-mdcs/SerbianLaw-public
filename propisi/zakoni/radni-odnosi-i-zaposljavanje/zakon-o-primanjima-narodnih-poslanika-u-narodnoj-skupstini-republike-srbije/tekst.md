@@ -34,9 +34,9 @@ o primanjima narodnih poslanika u Narodnoj skupštini Republike Srbije*
 
 <a id="cl4-st2"></a>Narodni poslanik ostvaruje pravo na nagradu u Skupštini do isteka mandata, ukoliko ne zatraži da mu u toku trajanja mandata to pravo prestane.
 
-<a id="cl4-st3"></a>Član 4a*
+###### Član 4a
 
-<a id="cl4-st4"></a>Narodnom poslaniku za koga Narodna skupština odluči da bude na stalnom radu u Narodnoj skupštini, miruje radni odnos, odnosno penzija, do kraja mandata, ukoliko narodni poslanik drugačije ne odluči.
+<a id="cl4a-st1"></a>Narodnom poslaniku za koga Narodna skupština odluči da bude na stalnom radu u Narodnoj skupštini, miruje radni odnos, odnosno penzija, do kraja mandata, ukoliko narodni poslanik drugačije ne odluči.
 
 ###### Član 5
 

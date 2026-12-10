@@ -460,21 +460,19 @@ o izvršenju i obezbeđenju
 
 <a id="cl47a-st2"></a>Odredba stava 1. ovog člana shodno se primenjuje i na javnog izvršitelja kada je on nadležan za donošenje rešenja o izvršenju na osnovu izvršne isprave.
 
-<a id="cl47a-st3"></a>Prelaz i prenos potraživanja i obaveze
+###### Član 48 – Prelaz i prenos potraživanja i obaveze
 
-<a id="cl47a-st4"></a>Član 48.*
+<a id="cl48-st1"></a>Izvršni postupak vodi se i na predlog i u korist lica koje kao izvršni poverilac nije označeno u izvršnoj ili verodostojnoj ispravi, ako javnom ili po zakonu overenom ispravom dokaže da je potraživanje iz izvršne ili verodostojne isprave prešlo ili preneto na njega, a ako takav dokaz nije moguć – ako prelaz ili prenos potraživanja dokaže pravnosnažnom ili konačnom odlukom donetom u parničnom, prekršajnom ili upravnom postupku.
 
-<a id="cl47a-st5"></a>Izvršni postupak vodi se i na predlog i u korist lica koje kao izvršni poverilac nije označeno u izvršnoj ili verodostojnoj ispravi, ako javnom ili po zakonu overenom ispravom dokaže da je potraživanje iz izvršne ili verodostojne isprave prešlo ili preneto na njega, a ako takav dokaz nije moguć – ako prelaz ili prenos potraživanja dokaže pravnosnažnom ili konačnom odlukom donetom u parničnom, prekršajnom ili upravnom postupku.
+<a id="cl48-st2"></a>Kad posle donošenja rešenja o izvršenju na osnovu izvršne ili verodostojne isprave potraživanje pređe ili bude preneto sa izvršnog poverioca na drugo lice, na predlog sticaoca, rešenjem protiv kog je dozvoljen prigovor utvrđuje se da je on stupio na mesto izvršnog poverioca, ako prelaz ili prenos dokaže javnom ili po zakonu overenom ispravom.
 
-<a id="cl47a-st6"></a>Kad posle donošenja rešenja o izvršenju na osnovu izvršne ili verodostojne isprave potraživanje pređe ili bude preneto sa izvršnog poverioca na drugo lice, na predlog sticaoca, rešenjem protiv kog je dozvoljen prigovor utvrđuje se da je on stupio na mesto izvršnog poverioca, ako prelaz ili prenos dokaže javnom ili po zakonu overenom ispravom.
+<a id="cl48-st3"></a>Odredbe st. 1. i 2. ovog člana shodno se primenjuju i kad se izvršni postupak vodi prema licu koje u izvršnoj ili verodostojnoj ispravi nije označeno kao dužnik, kao i kada posle donošenja rešenja o izvršenju na osnovu izvršne ili verodostojne isprave obaveza izvršnog dužnika pređe ili bude preneta na drugo lice, kao sticaoca obaveze.
 
-<a id="cl47a-st7"></a>Odredbe st. 1. i 2. ovog člana shodno se primenjuju i kad se izvršni postupak vodi prema licu koje u izvršnoj ili verodostojnoj ispravi nije označeno kao dužnik, kao i kada posle donošenja rešenja o izvršenju na osnovu izvršne ili verodostojne isprave obaveza izvršnog dužnika pređe ili bude preneta na drugo lice, kao sticaoca obaveze.
+<a id="cl48-st4"></a>Odredbe st. 1. i 2. ovog člana shodno se primenjuju i u slučaju prelaza ili prenosa predmeta izvršenja sa izvršnog dužnika na treće lice nakon donošenja rešenja o izvršenju.
 
-<a id="cl47a-st8"></a>Odredbe st. 1. i 2. ovog člana shodno se primenjuju i u slučaju prelaza ili prenosa predmeta izvršenja sa izvršnog dužnika na treće lice nakon donošenja rešenja o izvršenju.
+<a id="cl48-st5"></a>Sticalac stupa u izvršni postupak u stanju u kome se nalazi u času stupanja.
 
-<a id="cl47a-st9"></a>Sticalac stupa u izvršni postupak u stanju u kome se nalazi u času stupanja.
-
-<a id="cl47a-st10"></a>Kada izvršnog poverioca u izvršnom postupku zastupa advokat, naplata dosuđenih sudskih troškova i troškova izvršenja izvršiće se na račun advokata i bez ugovora o prenosu potraživanja, na osnovu po zakonu overenog punomoćja kojim ga je izvršni poverilac ovlastio da naplatu troškova postupka zahteva i primi na svoj račun. ***
+<a id="cl48-st6"></a>Kada izvršnog poverioca u izvršnom postupku zastupa advokat, naplata dosuđenih sudskih troškova i troškova izvršenja izvršiće se na račun advokata i bez ugovora o prenosu potraživanja, na osnovu po zakonu overenog punomoćja kojim ga je izvršni poverilac ovlastio da naplatu troškova postupka zahteva i primi na svoj račun. ***
 
 ##### ***vidi Autentično tumačenje 9/2020-164
 
