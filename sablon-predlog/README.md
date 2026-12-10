@@ -18,8 +18,8 @@ tekst nacrta ne napušta vaš računar.
 ## Kako koristiti sa AI asistentom i Lawgika MCP serverom
 
 1. Povežite svog AI asistenta (Claude Code, Cursor, VS Code, ChatGPT…) na
-   javni Lawgika MCP server (`https://serbianlaw-mcp.gmsrki.workers.dev/mcp`,
-   vidi uputstvo na sajtu `/mcp/`).
+   javni Lawgika MCP server — tačna adresa i podešavanje po klijentu nalaze se
+   na strani [lawgika.pages.dev/mcp/](https://lawgika.pages.dev/mcp/).
 2. Zamolite asistenta da preko MCP alata (`pretrazi`, `upucivanja`,
    `proveri_formalno`, `kolizije`) pronađe relevantne odredbe Ustava i važećih
    zakona i njihove postojeće Lean definicije.

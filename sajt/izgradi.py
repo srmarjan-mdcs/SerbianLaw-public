@@ -881,7 +881,7 @@ kompajlira se za nekoliko sekundi):
 name = "SerbianLaw"
 git = "{GITHUB}"
 subDir = "lean"
-rev = "main"</code></pre></li>
+rev = "&lt;commit-ili-tag&gt;"  # fiksirana verzija iz sablon-predlog/lakefile.toml</code></pre></li>
 <li>Povežite svog AI asistenta na javni <a href="/mcp/">MCP server</a> da brzo pronađe relevantne odredbe Ustava i važećih zakona
 i njihove postojeće Lean definicije (<code>proveri_formalno</code>, <code>kolizije</code>, <code>upucivanja</code>).</li>
 <li>Formalizujte numeričke i logičke odredbe predloga (rokove, pragove, uslove, raspodelu) u <code>Predlog.lean</code> i pokrenite:
@@ -895,9 +895,10 @@ Proverite izlaz <code>#print axioms</code> — dokaz je valjan samo ako ne sadr�
 <p>U bazi je trenutno formalizovano <strong>{br_ref}</strong> odredbi i potvrđeno <strong>{br_lean}</strong> formalnih nalaza
 (<a href="/nalazi/#lean">svi Lean nalazi</a>).</p>
 <ul>
-<li><strong>Šta možete proveriti:</strong> da predloženi rokovi ne probijaju ustavne granice (kao u nalazu
+<li><strong>Šta proverava Lean:</strong> da predloženi rokovi ne probijaju ustavne granice (kao u nalazu
 <a href="/nalazi/#K-0005">K-0005</a>), da pragovi i formule nemaju matematičke anomalije (<a href="/nalazi/#K-0006">K-0006</a>)
-ili pravne praznine (<a href="/nalazi/#K-0007">K-0007</a>), kao i da sva upućivanja vode na postojeće važeće odredbe.</li>
+ili pravne praznine (<a href="/nalazi/#K-0007">K-0007</a>). Postojanje i važenje citiranih odredbi proveravaju
+<a href="/mcp/">MCP server</a> i skripta <code>alati/proveri_reference.py</code>.</li>
 <li><strong>Formalizovanost nije mera „kvaliteta zakona“:</strong> dobar zakon namerno sadrži pravne standarde
 („opravdan razlog“, „savesnost i poštenje“, „razuman rok“) koje tumači sud. U tipičnom zakonu samo oko 5–10% stavova je
 pogodno za formalizaciju; procenat formalizovanog teksta meri pokrivenost baze, a ne kvalitet propisa.</li>

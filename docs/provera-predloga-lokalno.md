@@ -46,11 +46,12 @@ Provera spaja dva otvorena dela ovog projekta:
 Važno je jasno razgraničiti **tehničku konzistentnost** od **opšteg kvaliteta
 zakona**:
 
-- **Šta se može proveriti:** odsustvo kolizija sa Ustavom i višim zakonima u
+- **Šta proverava Lean:** odsustvo kolizija sa Ustavom i višim zakonima u
   formalizovanim domenima (rokovi, pragovi, nadležnosti), odsustvo matematičkih
   anomalija (npr. nemonotonost u raspodeli mandata) i pravnih praznina u
-  algoritmima (npr. nerešen poslednji mandat pri izjednačenom broju glasova),
-  kao i postojanje svih citiranih odredbi.
+  algoritmima (npr. nerešen poslednji mandat pri izjednačenom broju glasova).
+  Postojanje i važenje citiranih odredbi proveravaju **MCP server** (alati
+  `procitaj`, `upucivanja`) i skripta `alati/proveri_reference.py`, ne sam Lean.
 - **Zašto „procenat Lean-kompatibilnosti“ NIJE ocena kvaliteta zakona:**
   dobar zakon namerno koristi pravne standarde (*„opravdan razlog“*,
   *„savesnost i poštenje“*, *„u razumnom roku“*, *„srazmernost“*) koji sudu
