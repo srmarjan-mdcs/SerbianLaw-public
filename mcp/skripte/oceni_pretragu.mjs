@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Ocena kvaliteta pretrage na srpskom nad pokrenutim serverom:
 // recall@10 i MRR za režime tekst / semanticki / hibrid.
-//   SERBIANLAW_URL=https://serbianlaw-mcp.<nalog>.workers.dev API_KLJUC=slk_... node skripte/oceni_pretragu.mjs
+//   SERBIANLAW_URL=https://serbianlaw-mcp.lawgika.workers.dev API_KLJUC=slk_... node skripte/oceni_pretragu.mjs
 import { readFileSync } from "node:fs";
 
 const BASE = process.env.SERBIANLAW_URL ?? "http://localhost:8787";

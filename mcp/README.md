@@ -37,7 +37,7 @@ zaglavlja `x-baza-azurirana` i `x-baza-glasnik`.
 MCP klijent (npr. Claude Code):
 
 ```bash
-claude mcp add --transport http serbianlaw https://serbianlaw-mcp.<nalog>.workers.dev/mcp
+claude mcp add --transport http serbianlaw https://serbianlaw-mcp.lawgika.workers.dev/mcp
 # sa ličnim ključem dodati: --header "Authorization: Bearer slk_..."
 ```
 
