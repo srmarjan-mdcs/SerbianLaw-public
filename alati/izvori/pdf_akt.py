@@ -139,16 +139,17 @@ def _pocetak_akta(redovi: list[str], i: int) -> bool:
     return False
 
 
-@functools.lru_cache(maxsize=4)
-def _priprema(tekst: str):
-    """Normalizovan tekst i redovi broja, jednom po broju (više akata deli isti broj)."""
+@functools.lru_cache(maxsize=1)  # main() obrađuje akte grupisane po broju glasila
+def _priprema(tekst: str) -> tuple[str, tuple[int, ...], tuple[str, ...], tuple[int, ...]]:
+    """Normalizovan tekst i redovi broja, jednom po broju (više akata deli isti broj).
+    Vraća torke, jer je rezultat keširan i deli se između poziva."""
     norm, poz = _norm(tekst)
     redovi = tekst.splitlines()
     pocetak_reda, k = [], 0
     for r in redovi:
         pocetak_reda.append(k)
         k += len(r) + 1
-    return norm, poz, redovi, pocetak_reda
+    return norm, tuple(poz), tuple(redovi), tuple(pocetak_reda)
 
 
 def izdvoji(tekst: str, naziv: str) -> tuple[str, float] | None:
@@ -240,12 +241,16 @@ def main(argv=None):
     a = ap.parse_args(argv)
     izlaz = a.kes / "pis" / "pdf-akti"
     izlaz.mkdir(parents=True, exist_ok=True)
-    tekstovi: dict[str, str] = {}
     izvestaj, brojac = [], {}
     akti = ucitaj_jsonl(REGISTAR / "pis" / "pdf.jsonl")
     if a.ogranicenje:
         akti = akti[:a.ogranicenje]
-    for akt in akti:
+    # grupisano po broju glasila: tekst broja se čita i priprema jednom i odmah pušta
+    # (u memoriji je samo jedan broj); izveštaj ostaje u redosledu iz pdf.jsonl
+    redosled = sorted(range(len(akti)), key=lambda i: akti[i]["izvori"]["pis"].get("sha256") or "")
+    tekst_sha, tekst = None, ""
+    for i in redosled:
+        akt = akti[i]
         pis = akt["izvori"]["pis"]
         sha = pis.get("sha256")
         f = a.kes / "pis" / "pdf-tekst" / f"{sha}.json"
@@ -253,9 +258,9 @@ def main(argv=None):
         if not sha or not f.exists():
             unos["ishod"] = "nema-teksta"
         else:
-            if sha not in tekstovi:
-                tekstovi[sha] = tekst_broja(json.loads(f.read_text("utf-8")))
-            r = izdvoji(tekstovi[sha], akt.get("naziv_lat") or akt.get("naziv") or "")
+            if sha != tekst_sha:
+                tekst_sha, tekst = sha, tekst_broja(json.loads(f.read_text("utf-8")))
+            r = izdvoji(tekst, akt.get("naziv_lat") or akt.get("naziv") or "")
             if r is None:
                 unos["ishod"] = "nije-nadjen"
             else:
@@ -268,9 +273,10 @@ def main(argv=None):
                 d.mkdir(exist_ok=True)
                 upisi_atomicno(d / "izvorni.txt", pasusi)
         brojac[unos["ishod"]] = brojac.get(unos["ishod"], 0) + 1
-        izvestaj.append(unos)
+        izvestaj.append((i, unos))
+    izvestaj.sort(key=lambda x: x[0])
     upisi_atomicno(izlaz / "izvestaj.jsonl",
-                   "".join(json.dumps(u, ensure_ascii=False) + "\n" for u in izvestaj))
+                   "".join(json.dumps(u, ensure_ascii=False) + "\n" for _, u in izvestaj))
     log("pdf-akti: " + ", ".join(f"{k} {v}" for k, v in sorted(brojac.items())))
     return 0
 
