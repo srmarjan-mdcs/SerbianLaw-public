@@ -12,19 +12,32 @@ import numpy as np
 MODEL = "BAAI/bge-m3"          # isti model kao @cf/baai/bge-m3 na Workers AI
 DIM = 1024
 BLOK = 256                     # vektora po redu u vektori_blokovi (32 KB, ispod 100 KB po SQL naredbi u D1)
+# bge-m3 prima do 8.192 tokena, ali stavovi duži od ~1.000 tokena (prilozi i tabele ugovora,
+# 0,1% stavova) na GPU-u od 4 GB traju satima; za pretragu je dovoljan početak stava
+MAX_TOKENA = 1024
+# Binarni indeks u memoriji Workera: PCA projekcija na PROJ_BITOVA bitova (32 B po stavu
+# umesto 128 B), Hamming → KANDIDATA1, pa pun binarni (1.024 b iz D1) → KANDIDATA, pa int8.
+# Meri se sa skripte/oceni_projekciju.py.
+PROJ_BITOVA = 256
+KANDIDATA1 = 2000
 KANDIDATA = 300                # koliko kandidata iz binarne pretrage ide na int8 preračunavanje
 
 
 # --------------------------------------------------------------------------- model
 
 class Model:
-    def __init__(self, ime: str = MODEL, uredjaj: str | None = None, lazni: bool = False, fp16: bool = False):
+    def __init__(self, ime: str = MODEL, uredjaj: str | None = None, lazni: bool = False, fp16: bool = False,
+                 max_tokena: int | None = None):
         self.lazni = lazni
-        # Keš je po imenu modela: fp16 vektori se ne mešaju sa float32.
-        self.ime = "lazni-fnv-xorshift" if lazni else ime + ("@fp16" if fp16 else "")
+        max_tokena = MAX_TOKENA if max_tokena is None else max_tokena
+        # Keš je po imenu modela: fp16 i skraćeni vektori se ne mešaju sa punim float32.
+        self.ime = ("lazni-fnv-xorshift" if lazni else ime + ("@fp16" if fp16 else "")
+                    + (f"@max{max_tokena}" if max_tokena else ""))
         if not lazni:
             from sentence_transformers import SentenceTransformer  # teška zavisnost, samo kad treba
             self.m = SentenceTransformer(ime, device=uredjaj)
+            if max_tokena:
+                self.m.max_seq_length = max_tokena
             if fp16:
                 self.m.half()
 
@@ -64,6 +77,22 @@ def binarno(v: np.ndarray) -> np.ndarray:
     return np.packbits(v > 0, axis=-1, bitorder="little")
 
 
+def pca_projekcija(v: np.ndarray, bitova: int, uzorak: int = 50_000, seed: int = 0) -> tuple[np.ndarray, np.ndarray]:
+    """(srednja vrednost (DIM,), komponente (bitova, DIM)) iz uzorka vektora."""
+    rng = np.random.default_rng(seed)
+    s = v[rng.choice(len(v), min(uzorak, len(v)), replace=False)].astype(np.float64)
+    mu = s.mean(axis=0)
+    _, _, wt = np.linalg.svd(s - mu, full_matrices=False)
+    w = np.zeros((bitova, v.shape[1]), np.float64)
+    w[:min(bitova, len(wt))] = wt[:bitova]  # (malo vektora: ostatak nule, bit uvek 0)
+    return mu.astype(np.float32), w.astype(np.float32)
+
+
+def binarno_proj(v: np.ndarray, mu: np.ndarray, w: np.ndarray) -> np.ndarray:
+    """(n, DIM) float → (n, bitova/8) uint8: znak projekcije (v - mu) · w."""
+    return np.packbits((v - mu) @ w.T > 0, axis=-1, bitorder="little")
+
+
 def int8(v: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     m = np.abs(v).max(axis=-1, keepdims=True)
     m[m == 0] = 1
@@ -75,10 +104,24 @@ _POPCOUNT = np.array([bin(i).count("1") for i in range(256)], np.uint8)
 
 
 def pretrazi_kvantizovano(upit: np.ndarray, bitovi: np.ndarray, q8: np.ndarray, skale: np.ndarray,
-                          k: int = 10, kandidata: int = KANDIDATA, maska: np.ndarray | None = None) -> list[int]:
-    """Ista logika kao Worker: Hamming nad binarnim vektorima, pa int8 preračunavanje."""
-    ub = binarno(upit[None, :])[0]
-    hamming = _POPCOUNT[np.bitwise_xor(bitovi, ub)].sum(axis=1).astype(np.int32)
+                          k: int = 10, kandidata: int = KANDIDATA, maska: np.ndarray | None = None,
+                          proj: tuple[np.ndarray, np.ndarray] | None = None,
+                          bitovi_pun: np.ndarray | None = None) -> list[int]:
+    """Ista logika kao Worker: Hamming nad binarnim vektorima, pa int8 preračunavanje.
+    Sa `proj` su `bitovi` projekcija (prvi korak, KANDIDATA1), a `bitovi_pun` pun binarni vektor."""
+    if proj is not None:
+        ub = binarno_proj(upit[None, :], *proj)[0]
+        h1 = _POPCOUNT[np.bitwise_xor(bitovi, ub)].sum(axis=1).astype(np.int32)
+        if maska is not None:
+            h1 = np.where(maska, h1, 10_000)
+        n1 = min(KANDIDATA1, len(h1))
+        k1 = np.argpartition(h1, n1 - 1)[:n1] if n1 < len(h1) else np.arange(len(h1))
+        h2 = _POPCOUNT[np.bitwise_xor(bitovi_pun[k1], binarno(upit[None, :])[0])].sum(axis=1).astype(np.int32)
+        hamming = np.full(len(bitovi), 10_000, np.int32)
+        hamming[k1] = h2
+    else:
+        ub = binarno(upit[None, :])[0]
+        hamming = _POPCOUNT[np.bitwise_xor(bitovi, ub)].sum(axis=1).astype(np.int32)
     if maska is not None:
         hamming = np.where(maska, hamming, 10_000)
     n = min(kandidata, len(hamming))

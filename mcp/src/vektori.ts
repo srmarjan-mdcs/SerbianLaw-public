@@ -1,11 +1,15 @@
-// Semantička pretraga bez Vectorize-a: binarni vektori (128 B) u memoriji
-// izolata za brzu Hamming pretragu, pa int8 preračunavanje kandidata iz D1.
+// Semantička pretraga bez Vectorize-a, tri koraka:
+//   1. u memoriji izolata: PCA projekcija na proj_bitova bitova (32 B po stavu), Hamming → KANDIDATA1
+//   2. pun binarni vektor (128 B) tih kandidata iz D1, Hamming → KANDIDATA
+//   3. int8 preračunavanje iz D1 → top k
+// Format bez projekcije (proj_bitova = 0): u memoriji je pun binarni vektor, korak 2 se preskače.
 // Format pravi skripte/vektori_lokalno.py (vidi skripte/vektori_zajednicko.py).
 
 export const DIM = 1024;
-const RECI = DIM / 32;               // uint32 reči po binarnom vektoru
+const RECI = DIM / 32;               // uint32 reči po punom binarnom vektoru
 export const KANDIDATA = 300;
-export const FORMAT = "2";           // verzija formata tabela (skripte/vektori_lokalno.py)
+export const KANDIDATA1 = 2000;      // iz projekcije (skripte/oceni_projekciju.py)
+export const FORMAT = "3";           // verzija formata tabela (skripte/vektori_lokalno.py)
 const PROVERA_MS = 5 * 60_000;       // koliko često se proverava da li je indeks u bazi promenjen
 const PROVERA_PRAZNO_MS = 15_000;   // kad vektora nema u bazi
 const BLOKOVA_PO_UPITU = 100;
@@ -14,7 +18,10 @@ export interface VektorskiIndeks {
   izgradjeno: string;
   model: string | null;
   broj: number;
-  bitovi: Uint32Array;   // broj × RECI
+  reci: number;          // uint32 reči po vektoru u memoriji (RECI ili proj_bitova / 32)
+  bitovi: Uint32Array;   // broj × reci
+  /** PCA projekcija (null: u memoriji je pun binarni vektor). */
+  proj: { mu: Float32Array; w: Float32Array } | null;
   akti: Uint16Array;     // indeks akta po vektoru
   aktiImena: string[];
 }
@@ -46,7 +53,22 @@ async function ucitaj(db: D1Database, meta: Record<string, string>): Promise<Vek
     throw new Error(`vektori u bazi su formata ${meta.format ?? "1"}, a Worker očekuje ${FORMAT}; ponovo pokrenuti skripte/vektori_lokalno.py`);
   const broj = Number(meta.broj);
   if (Number(meta.dim) !== DIM) throw new Error(`vektori imaju ${meta.dim} dimenzija, očekivano ${DIM}`);
-  const bitovi = new Uint32Array(broj * RECI);
+  const projBitova = Number(meta.proj_bitova ?? 0);
+  const reci = projBitova ? projBitova / 32 : RECI;
+  let proj: VektorskiIndeks["proj"] = null;
+  if (projBitova) {
+    const r = (await db.prepare("SELECT red, w FROM vektori_projekcija ORDER BY red").all<{ red: number; w: unknown }>()).results;
+    const mu = new Float32Array(DIM);
+    const w = new Float32Array(projBitova * DIM);
+    for (const x of r) {
+      const b = uBajtove(x.w);
+      const f = new Float32Array(b.slice().buffer); // float32 LE
+      if (x.red < 0) mu.set(f); else w.set(f, x.red * DIM);
+    }
+    if (r.length !== projBitova + 1) throw new Error(`vektori_projekcija ima ${r.length} redova, očekivano ${projBitova + 1}`);
+    proj = { mu, w };
+  }
+  const bitovi = new Uint32Array(broj * reci);
   const bajtovi = new Uint8Array(bitovi.buffer);
   const akti = new Uint16Array(broj);
   const aktiBajtovi = new Uint8Array(akti.buffer);
@@ -57,11 +79,11 @@ async function ucitaj(db: D1Database, meta: Record<string, string>): Promise<Vek
       .all<{ od_ord: number; broj: number; bitovi: unknown; akti: unknown }>();
     if (r.results.length === 0) break;
     for (const b of r.results) {
-      bajtovi.set(uBajtove(b.bitovi), b.od_ord * (DIM / 8));
+      bajtovi.set(uBajtove(b.bitovi), b.od_ord * reci * 4);
       aktiBajtovi.set(uBajtove(b.akti), b.od_ord * 2); // uint16, little-endian
     }
   }
-  return { izgradjeno: meta.izgradjeno, model: meta.workers_ai_model ?? null, broj, bitovi, akti, aktiImena: JSON.parse(meta.akti) };
+  return { izgradjeno: meta.izgradjeno, model: meta.workers_ai_model ?? null, broj, reci, bitovi, proj, akti, aktiImena: JSON.parse(meta.akti) };
 }
 
 /** Indeks iz D1 (null ako vektori nisu učitani u bazu). Ponovo se čita samo kad se promeni u bazi. */
@@ -109,39 +131,82 @@ export function uBinarno(v: ArrayLike<number>): Uint32Array {
   return out;
 }
 
-/** Redni brojevi `n` vektora najbližih upitu po Hamming rastojanju (opciono samo za jedan akt). */
-export function hammingKandidati(ix: VektorskiIndeks, upit: ArrayLike<number>, n: number, akt?: number): number[] {
-  const q = uBinarno(upit);
-  const rast = new Uint16Array(ix.broj);
-  const hist = new Uint32Array(DIM + 2);
-  for (let i = 0, o = 0; i < ix.broj; i++, o += RECI) {
-    if (akt !== undefined && ix.akti[i] !== akt) { rast[i] = DIM + 1; continue; }
-    let d = 0;
-    for (let w = 0; w < RECI; w++) d += popcount(ix.bitovi[o + w] ^ q[w]);
-    rast[i] = d;
-    hist[d]++;
+/** Bitovi PCA projekcije upita: bit i = 1 ako je (v - mu) · w_i > 0 (kao binarno_proj u Pythonu). */
+export function uBinarnoProj(v: ArrayLike<number>, mu: Float32Array, w: Float32Array): Uint32Array {
+  const bitova = w.length / DIM;
+  const out = new Uint32Array(bitova / 32);
+  const b = new Uint8Array(out.buffer);
+  const c = new Float64Array(DIM);
+  for (let j = 0; j < DIM; j++) c[j] = v[j] - mu[j];
+  for (let i = 0; i < bitova; i++) {
+    let s = 0;
+    for (let j = 0, o = i * DIM; j < DIM; j++) s += c[j] * w[o + j];
+    if (s > 0) b[i >> 3] |= 1 << (i & 7);
   }
-  // prag: najmanje rastojanje do kog ima bar n kandidata (brojanjem, bez sortiranja svih).
-  // Ograničen na DIM, pa vektori drugih akata (rast = DIM + 1) nikad ne ulaze.
+  return out;
+}
+
+function hammingRec(a: Uint32Array, o: number, q: Uint32Array): number {
+  let d = 0;
+  for (let w = 0; w < q.length; w++) d += popcount(a[o + w] ^ q[w]);
+  return d;
+}
+
+/** `n` najmanjih po rastojanju `rast` (rastojanja > max se ne biraju), bez sortiranja svih. */
+function najblizi(rast: Uint16Array, max: number, n: number): number[] {
+  const hist = new Uint32Array(max + 2);
+  for (let i = 0; i < rast.length; i++) if (rast[i] <= max) hist[rast[i]]++;
+  // prag: najmanje rastojanje do kog ima bar n kandidata
   let prag = 0;
-  for (let zbir = 0; prag <= DIM; prag++) { zbir += hist[prag]; if (zbir >= n) break; }
-  if (prag > DIM) prag = DIM;
+  for (let zbir = 0; prag <= max; prag++) { zbir += hist[prag]; if (zbir >= n) break; }
+  if (prag > max) prag = max;
   // dva prolaza: svi strogo bliži od praga, pa na samom pragu do n
   const out: number[] = [];
-  for (let i = 0; i < ix.broj; i++) if (rast[i] < prag) out.push(i);
-  for (let i = 0; i < ix.broj && out.length < n; i++) if (rast[i] === prag) out.push(i);
+  for (let i = 0; i < rast.length; i++) if (rast[i] < prag) out.push(i);
+  for (let i = 0; i < rast.length && out.length < n; i++) if (rast[i] === prag) out.push(i);
   out.sort((a, b) => rast[a] - rast[b]);
   return out;
 }
 
-/** Pun postupak: Hamming kandidati, pa int8 preračunavanje iz D1. Vraća ID-jeve odredbi. */
+/** Redni brojevi `n` vektora najbližih upitu po Hamming rastojanju nad indeksom u memoriji
+ *  (projekcija ili pun binarni vektor; opciono samo za jedan akt). */
+export function hammingKandidati(ix: VektorskiIndeks, upit: ArrayLike<number>, n: number, akt?: number): number[] {
+  const q = ix.proj ? uBinarnoProj(upit, ix.proj.mu, ix.proj.w) : uBinarno(upit);
+  const max = ix.reci * 32;
+  const rast = new Uint16Array(ix.broj);
+  for (let i = 0, o = 0; i < ix.broj; i++, o += ix.reci) {
+    // vektori drugih akata dobijaju rastojanje max + 1 i nikad ne ulaze
+    rast[i] = akt !== undefined && ix.akti[i] !== akt ? max + 1 : hammingRec(ix.bitovi, o, q);
+  }
+  return najblizi(rast, max, n);
+}
+
+/** Drugi korak (samo uz projekciju): pun binarni vektor kandidata iz D1 → `n` najbližih. */
+async function suziPunimBinarnim(db: D1Database, upit: ArrayLike<number>, kand: number[], n: number): Promise<number[]> {
+  if (kand.length <= n) return kand;
+  const q = uBinarno(upit);
+  const r = (await db
+    .prepare("SELECT ord, bitovi FROM vektori WHERE ord IN (SELECT value FROM json_each(?1))")
+    .bind(JSON.stringify(kand))
+    .all<{ ord: number; bitovi: unknown }>()).results;
+  const ord = r.map((x) => x.ord);
+  const rast = Uint16Array.from(r, (x) => {
+    const b = uBajtove(x.bitovi);
+    return hammingRec(new Uint32Array(b.slice().buffer), 0, q);
+  });
+  return najblizi(rast, DIM, n).map((i) => ord[i]);
+}
+
+/** Pun postupak: Hamming kandidati (uz projekciju u dva koraka), pa int8 preračunavanje iz D1. Vraća ID-jeve odredbi. */
 export async function pretraziVektore(db: D1Database, ix: VektorskiIndeks, upit: ArrayLike<number>, k: number, aktId?: string): Promise<{ id: string; skor: number }[]> {
   let akt: number | undefined;
   if (aktId !== undefined) {
     akt = ix.aktiImena.indexOf(aktId);
     if (akt < 0) return [];
   }
-  const kand = hammingKandidati(ix, upit, Math.max(KANDIDATA, k * 10), akt);
+  const n = Math.max(KANDIDATA, k * 10);
+  let kand = hammingKandidati(ix, upit, ix.proj ? Math.max(KANDIDATA1, n) : n, akt);
+  if (ix.proj) kand = await suziPunimBinarnim(db, upit, kand, n);
   if (kand.length === 0) return [];
   const redovi = (await db
     .prepare("SELECT ord, odredba_id, skala, int8 FROM vektori WHERE ord IN (SELECT value FROM json_each(?1))")
