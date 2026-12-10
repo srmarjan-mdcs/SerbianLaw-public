@@ -350,7 +350,7 @@ def strana(k: Korpus, naslov: str, telo: str, aktivno: str = "", opis: str = "",
 <div class="okvir">
 <p><strong>Ovo nije pravni savet.</strong> Tekstovi su redakcijski prečišćeni iz Pravno-informacionog sistema RS (nezvanični);
 merodavan je samo tekst objavljen u „Službenom glasniku Republike Srbije“. Sajt prikazuje tekst i citate, ne tumači propise.</p>
-<p><a href="{GITHUB}">Izvorni kod i podaci</a> · <a href="/novo/rss.xml">RSS</a> · <a href="/o-projektu/">O sajtu</a> · <a href="/mcp/">MCP server</a></p>
+<p><a href="{GITHUB}">Izvorni kod i podaci</a> · <a href="/novo/rss.xml">RSS</a> · <a href="/o-projektu/">O sajtu</a> · <a href="/mcp/">MCP server</a> · <a href="/provera-predloga/">Provera predloga</a></p>
 </div>
 </footer>
 <nav class="donji-meni" aria-label="Glavni meni (mobilni)">{donji}</nav>
@@ -739,6 +739,7 @@ def strana_o_projektu(k: Korpus) -> str:
 <li><a href="#stanje">Stanje baze</a></li>
 <li><a href="#citiranje">Citiranje i linkovi</a></li>
 <li><a href="/mcp/">Uputstvo za MCP server i API</a></li>
+<li><a href="/provera-predloga/">Provera predloga zakona (Lean 4)</a></li>
 </ul></nav>
 <h2 id="sta-je">Šta je {e(NAZIV)}</h2>
 <p>{e(NAZIV)} je otvoren, nekomercijalan projekat za sistematizaciju propisa Republike Srbije. Propisi su razloženi na član, stav
@@ -787,9 +788,10 @@ U bazi je {len(k.akti)} {rec_akt(len(k.akti))}. Stanje za svaki akt je na strani
 <h2 id="citiranje">Citiranje i linkovi</h2>
 <p>Svaki član, stav i tačka imaju stalan link, npr. <code>/propisi/zinp/#cl-60-st-2</code>, isti kao identifikator u korpusu
 (<code>zinp/cl-60/st-2</code>). Dugme „Kopiraj citat“ daje oznaku odredbe sa brojevima Službenog glasnika.</p>
-<h2>Za programere i AI asistente</h2>
-<p>Isti podaci su dostupni preko MCP servera i JSON API-ja: <a href="/mcp/">uputstvo za MCP server i API</a>. Izvorni kod, korpus
-i Lean dokazi su na <a href="{GITHUB}">GitHub-u</a>.</p>"""
+<h2>Za predlagače zakona, programere i AI asistente</h2>
+<p>Isti podaci su dostupni preko MCP servera i JSON API-ja: <a href="/mcp/">uputstvo za MCP server i API</a>. Predlagači zakona
+mogu lokalno da provere nacrt propisa protiv naše Lean biblioteke: <a href="/provera-predloga/">provera predloga zakona</a>.
+Izvorni kod, korpus i Lean dokazi su na <a href="{GITHUB}">GitHub-u</a>.</p>"""
     return strana(k, "O sajtu", telo, "o", opis=f"Šta je {NAZIV}, po čemu se razlikuje i kako ga najbolje koristiti.",
                   putanja="/o-projektu/")
 
@@ -861,6 +863,53 @@ primeri su u <a href="{GITHUB}/blob/main/mcp/README.md" rel="noopener">dokumenta
                   putanja="/mcp/")
 
 
+def strana_provera_predloga(k: Korpus) -> str:
+    br_ref = len({r["odredba_id"] for r in k.lean})
+    br_lean = sum(1 for n in k.nalazi.values() if n["izvor"] == "lean")
+    telo = f"""<h1>Provera predloga zakona (Lean 4)</h1>
+<p>Ako pišete predlog zakona, amandman ili podzakonski akt, njegovu tehničku usklađenost sa Ustavom i važećim zakonima iz
+{e(NAZIV)} baze možete proveriti <strong>potpuno lokalno na svom računaru</strong> — tekst neobjavljenog nacrta nikad ne
+napušta vaš računar.</p>
+
+<h2 id="kako-radi">1. Kako funkcioniše</h2>
+<ol>
+<li><strong>Preuzmite šablon</strong> <a href="{GITHUB}/tree/main/sablon-predlog" rel="noopener"><code>sablon-predlog/</code></a>
+sa GitHub-a i instalirajte Lean 4 (<a href="https://github.com/leanprover/elan" rel="noopener">elan</a>).</li>
+<li>U vašem <code>lakefile.toml</code> biblioteka <code>SerbianLaw</code> se uvozi direktno kao zavisnost (bez spoljnih paketa,
+kompajlira se za nekoliko sekundi):
+<pre><code>[[require]]
+name = "SerbianLaw"
+git = "{GITHUB}"
+subDir = "lean"
+rev = "&lt;commit-ili-tag&gt;"  # fiksirana verzija iz sablon-predlog/lakefile.toml</code></pre></li>
+<li>Povežite svog AI asistenta na javni <a href="/mcp/">MCP server</a> da brzo pronađe relevantne odredbe Ustava i važećih zakona
+i njihove postojeće Lean definicije (<code>proveri_formalno</code>, <code>kolizije</code>, <code>upucivanja</code>).</li>
+<li>Formalizujte numeričke i logičke odredbe predloga (rokove, pragove, uslove, raspodelu) u <code>Predlog.lean</code> i pokrenite:
+<pre><code>lake build</code></pre>
+Proverite izlaz <code>#print axioms</code> — dokaz je valjan samo ako ne sadrži <code>sorryAx</code> ni skrivene aksiome.</li>
+</ol>
+<p>Detaljno uputstvo sa primerom dokaza saglasnosti i kontraprimera je u
+<a href="{GITHUB}/blob/main/docs/provera-predloga-lokalno.md" rel="noopener">dokumentaciji na GitHub-u</a>.</p>
+
+<h2 id="sta-se-meri">2. Šta Lean proverava, a šta ne meri</h2>
+<p>U bazi je trenutno formalizovano <strong>{br_ref}</strong> odredbi i potvrđeno <strong>{br_lean}</strong> formalnih nalaza
+(<a href="/nalazi/#lean">svi Lean nalazi</a>).</p>
+<ul>
+<li><strong>Šta proverava Lean:</strong> da predloženi rokovi ne probijaju ustavne granice (kao u nalazu
+<a href="/nalazi/#K-0005">K-0005</a>), da pragovi i formule nemaju matematičke anomalije (<a href="/nalazi/#K-0006">K-0006</a>)
+ili pravne praznine (<a href="/nalazi/#K-0007">K-0007</a>). Postojanje i važenje citiranih odredbi proveravaju
+<a href="/mcp/">MCP server</a> i skripta <code>alati/proveri_reference.py</code>.</li>
+<li><strong>Formalizovanost nije mera „kvaliteta zakona“:</strong> dobar zakon namerno sadrži pravne standarde
+(„opravdan razlog“, „savesnost i poštenje“, „razuman rok“) koje tumači sud. U tipičnom zakonu samo oko 5–10% stavova je
+pogodno za formalizaciju; procenat formalizovanog teksta meri pokrivenost baze, a ne kvalitet propisa.</li>
+<li><strong>Vernost prevoda:</strong> Lean dokazuje da je formalni model konzistentan, ali pravnik mora da proveri da li
+napisani Lean kod zaista verno opisuje tekst predloga.</li>
+</ul>"""
+    return strana(k, "Provera predloga zakona", telo, "o",
+                  opis=f"Kako lokalno proveriti predlog zakona u Lean 4 protiv {NAZIV} baze i MCP servera.",
+                  putanja="/provera-predloga/")
+
+
 def nalazi_indeks(k: Korpus) -> dict:
     """Mali indeks (odredba → nalazi) za značke uz rezultate pretrage."""
     nalazi = defaultdict(list)
@@ -917,6 +966,7 @@ def main() -> int:
     upisi("novo/rss.xml", rss(nedelje))
     upisi("o-projektu/index.html", strana_o_projektu(k))
     upisi("mcp/index.html", strana_mcp(k))
+    upisi("provera-predloga/index.html", strana_provera_predloga(k))
     upisi("stanje/index.html", strana_stanje(k))
     upisi("404.html", strana(k, "Stranica nije pronađena",
                              '<h1>Stranica nije pronađena</h1><p><a href="/">Pretraga</a> · <a href="/propisi/">Propisi</a></p>'))

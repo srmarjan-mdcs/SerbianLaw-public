@@ -59,6 +59,32 @@ jobs:
       - name: lake build
         working-directory: lean
         run: lake build
+      - name: Provera šablona predloga (sablon-predlog sa lokalnom putanjom do lean/)
+        run: |
+          diff -u lean/lean-toolchain sablon-predlog/lean-toolchain
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          cp -r sablon-predlog/* "$tmp/"
+          python3 - "$tmp/lakefile.toml" "$(pwd)/lean" <<'PY'
+          from pathlib import Path
+          import re, sys
+          p = Path(sys.argv[1])
+          lean_dir = sys.argv[2]
+          t = p.read_text("utf-8")
+          t, n = re.subn(
+              r"(?m)^git\s*=.*\n(?:(?:#.*|(?:subDir|rev)\s*=.*)\n)+",
+              f'path = "{lean_dir}"\n',
+              t,
+          )
+          assert n == 1, f"Neočekivan lakefile.toml:\n{t}"
+          p.write_text(t, "utf-8")
+          PY
+          izlaz=$(cd "$tmp" && lake build 2>&1)
+          printf '%s\n' "$izlaz"
+          if printf '%s\n' "$izlaz" | grep -q "sorryAx"; then
+            echo "Greška: sablon-predlog koristi sorryAx" >&2
+            exit 1
+          fi
       - name: Provera Lean referenci, heševa, Akti.lean i registra nalaza (kolizije/nalazi-lean.json)
         run: python3 alati/proveri_reference.py --lean
 

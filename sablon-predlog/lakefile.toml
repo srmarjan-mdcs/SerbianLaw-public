@@ -1,0 +1,13 @@
+name = "PredlogZakona"
+version = "0.1.0"
+defaultTargets = ["Predlog"]
+
+[[require]]
+name = "SerbianLaw"
+git = "https://github.com/srmarjan-mdcs/SerbianLaw-public"
+subDir = "lean"
+# Fiksirani commit radi ponovljivosti; po potrebi zamenite novijim commit-om ili tagom.
+rev = "40e4d7cd7e2ace240d573a7ba1f5bcdc386b0eb2"
+
+[[lean_lib]]
+name = "Predlog"
