@@ -51,7 +51,7 @@ zakona**:
   anomalija (npr. nemonotonost u raspodeli mandata) i pravnih praznina u
   algoritmima (npr. nerešen poslednji mandat pri izjednačenom broju glasova).
   Postojanje i važenje citiranih odredbi proveravaju **MCP server** (alati
-  `procitaj`, `upucivanja`) i skripta `alati/proveri_reference.py`, ne sam Lean.
+  `procitaj_odredbu`, `upucivanja`) i skripta `alati/proveri_reference.py`, ne sam Lean.
 - **Zašto „procenat Lean-kompatibilnosti“ NIJE ocena kvaliteta zakona:**
   dobar zakon namerno koristi pravne standarde (*„opravdan razlog“*,
   *„savesnost i poštenje“*, *„u razumnom roku“*, *„srazmernost“*) koji sudu
