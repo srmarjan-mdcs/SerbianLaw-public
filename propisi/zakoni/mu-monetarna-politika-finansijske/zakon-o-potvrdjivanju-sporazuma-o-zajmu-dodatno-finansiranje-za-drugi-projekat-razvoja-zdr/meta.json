@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-dodatno-finansiranje-za-drugi-projekat-razvoja-zdr",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Dodatno finansiranje za Drugi projekat razvoja zdravstva Srbije) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf1498ef-e660-4961-b8b6-dcf007fff0b7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf1498ef-e660-4961-b8b6-dcf007fff0b7?lawActId=426085",
+    "pis_guid": "cf1498ef-e660-4961-b8b6-dcf007fff0b7",
+    "pis_id": 426085,
+    "verzija_guid": "484C48E5-4A5C-410A-9875-0D607C0A7536",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/6/3",
+    "glasnici_u_pis": [
+      "6/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dcae319f3ef5daddb542f20ef3acc786bcc1541d9b9d10583a7488a73a6499c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-medjunarodnog-sporazuma-izmedju-evropske-unije-i-republike-srbije-o",
+  "naziv": "Zakon o potvrđivanju Međunarodnog sporazuma između Evropske unije i Republike Srbije o učešću Republike Srbije u programu Evropske unije Program Digitalna Evropa za period 2021–2027",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VIII RAZVOJ I INFORMACIONE TEHNOLOGIJE",
+    "2. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a9783e9a-cade-47b9-b973-b5d613d499c9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a9783e9a-cade-47b9-b973-b5d613d499c9?lawActId=437443",
+    "pis_guid": "a9783e9a-cade-47b9-b973-b5d613d499c9",
+    "pis_id": 437443,
+    "verzija_guid": "201b1f5d-5542-45aa-b7b7-107bb7f67792",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/7/19",
+    "glasnici_u_pis": [
+      "7/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "65f9f4fd3a92a80c25586c24e0390e7248edebc9d7f2e75cfb07bb734f6bd131",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

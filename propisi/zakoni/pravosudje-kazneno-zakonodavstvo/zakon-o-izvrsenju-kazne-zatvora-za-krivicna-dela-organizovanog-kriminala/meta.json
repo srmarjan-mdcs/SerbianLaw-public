@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-izvrsenju-kazne-zatvora-za-krivicna-dela-organizovanog-kriminala",
+  "naziv": "Zakon o izvršenju kazne zatvora za krivična dela organizovanog kriminala",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "9. Izvršenje krivičnih sankcija i alternativnih sankcija i mera"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-09-03"
+    },
+    {
+      "broj": "101/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/43c38138-e615-4977-ad36-f47f3e2523bf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/43c38138-e615-4977-ad36-f47f3e2523bf?lawActId=421701",
+    "pis_guid": "43c38138-e615-4977-ad36-f47f3e2523bf",
+    "pis_id": 421701,
+    "verzija_guid": "60B3D575-294A-440A-8169-F837F7C44E7D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/72/5",
+    "glasnici_u_pis": [
+      "72/2009",
+      "101/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7ae5f5f0ec01ba0581626870ddef035bb6b1982c594745ca1e7b9f5d2e303ea4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

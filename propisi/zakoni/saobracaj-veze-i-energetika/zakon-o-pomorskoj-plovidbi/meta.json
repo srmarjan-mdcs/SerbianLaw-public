@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-pomorskoj-plovidbi",
+  "naziv": "Zakon o pomorskoj plovidbi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-21"
+    },
+    {
+      "broj": "104/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-27"
+    },
+    {
+      "broj": "18/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-02-13"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "83/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0c06566b-4af4-4297-8cdb-2e3603d90ee8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0c06566b-4af4-4297-8cdb-2e3603d90ee8?lawActId=426912",
+    "pis_guid": "0c06566b-4af4-4297-8cdb-2e3603d90ee8",
+    "pis_id": 426912,
+    "verzija_guid": "339E5328-75BC-423A-9DB9-5944FD517A88",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/87/4",
+    "glasnici_u_pis": [
+      "87/2011",
+      "104/2013",
+      "18/2015",
+      "113/2017",
+      "83/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "49dabdf1fc4d8123f8dd270a550ff35f570c51509cd29b4d261a549fe94c2d23",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

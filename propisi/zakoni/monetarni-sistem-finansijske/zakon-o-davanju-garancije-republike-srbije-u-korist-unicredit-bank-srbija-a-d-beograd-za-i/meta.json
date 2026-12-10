@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-unicredit-bank-srbija-a-d-beograd-za-i",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist UniCredit Bank Srbija a.d. Beograd za izmirivanje obaveza Javnog preduzeća „Srbijagas” Novi Sad, po osnovu ugovora o dugoročnom investicionom kreditu radi izgradnje razvodnog gasovoda Beograd–Valjevo–Loznica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad95fb1a-fb27-4c62-9e20-b0a26bda7ce8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad95fb1a-fb27-4c62-9e20-b0a26bda7ce8?lawActId=440270",
+    "pis_guid": "ad95fb1a-fb27-4c62-9e20-b0a26bda7ce8",
+    "pis_id": 440270,
+    "verzija_guid": "d2a7b5f2-2407-4fc6-9649-d2a4d6145f15",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/56/13",
+    "glasnici_u_pis": [
+      "56/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "548de93ecbb4f22b5668194dde6b0ac773b905b4c0c2e6753277b8ba1ef388c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

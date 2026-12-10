@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-kanade-o-vazdusnom",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Kanade o vazdušnom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3436cf57-9c1f-433a-b4a0-98b6aa893895",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3436cf57-9c1f-433a-b4a0-98b6aa893895?lawActId=427865",
+    "pis_guid": "3436cf57-9c1f-433a-b4a0-98b6aa893895",
+    "pis_id": 427865,
+    "verzija_guid": "1E6AE202-9DFB-4BBA-AFEF-89A059BD6AA4",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/2/19",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a76b4adc0ea773643c855e595c4cc8d168f223f4a30db7390598473746b3d2d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

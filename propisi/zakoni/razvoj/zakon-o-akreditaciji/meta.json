@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-akreditaciji",
+  "naziv": "Zakon o akreditaciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "4. Kontrola predmeta od dragocenih metala i akreditacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-12"
+    },
+    {
+      "broj": "47/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/deca60d6-4b41-42fa-bc77-d4d11732e9f2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/deca60d6-4b41-42fa-bc77-d4d11732e9f2?lawActId=432162",
+    "pis_guid": "deca60d6-4b41-42fa-bc77-d4d11732e9f2",
+    "pis_id": 432162,
+    "verzija_guid": "3FC7C1B6-EEA5-4D92-AA33-9AF398ABAF09",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/73/2",
+    "glasnici_u_pis": [
+      "73/2010",
+      "47/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ac44a28ed95d816063b07507aa93c660d7661b88b3151455dc6aee8bea422212",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

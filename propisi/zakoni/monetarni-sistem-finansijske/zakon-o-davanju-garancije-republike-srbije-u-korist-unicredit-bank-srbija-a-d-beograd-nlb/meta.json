@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-unicredit-bank-srbija-a-d-beograd-nlb",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist UniCredit Bank Srbija a.d. Beograd, NLB Komercijalna Banka a.d. Beograd i AIK Banka a.d. Beograd po zaduženju Javnog preduzeća „Srbijagas” Novi Sad",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bc898a03-30d5-42bb-9515-301e49af80ef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bc898a03-30d5-42bb-9515-301e49af80ef?lawActId=435078",
+    "pis_guid": "bc898a03-30d5-42bb-9515-301e49af80ef",
+    "pis_id": 435078,
+    "verzija_guid": "82275D5A-8FC4-45FA-9106-8F205477E741",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/10/12",
+    "glasnici_u_pis": [
+      "10/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a54f040b2efe9060f7e3f025cad5011e47ef0f3f39c897f0f471bfef3ee43ab4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

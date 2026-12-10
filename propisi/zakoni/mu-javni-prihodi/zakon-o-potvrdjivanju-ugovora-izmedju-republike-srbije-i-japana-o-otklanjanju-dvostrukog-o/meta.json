@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-republike-srbije-i-japana-o-otklanjanju-dvostrukog-o",
+  "naziv": "Zakon o potvrđivanju Ugovora između Republike Srbije i Japana o otklanjanju dvostrukog oporezivanja u odnosu na poreze na dohodak i sprečavanju poreske evazije i izbegavanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c5d740f4-bcff-4ac5-9569-8c021c2d562c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c5d740f4-bcff-4ac5-9569-8c021c2d562c?lawActId=431493",
+    "pis_guid": "c5d740f4-bcff-4ac5-9569-8c021c2d562c",
+    "pis_id": 431493,
+    "verzija_guid": "AA9C2A1C-9CFC-4852-8F2E-2F38E16F6C13",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/8/2",
+    "glasnici_u_pis": [
+      "8/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "598eb6d672855d68649b38c3b61fcd212fbdd75a7473b6cd9b1f1d147b49f3d3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

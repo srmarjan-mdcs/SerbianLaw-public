@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-u-oblasti-odbrane-izmedju-vlade-republike-srbij",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji u oblasti odbrane između Vlade Republike Srbije i Vlade Demokratske Republike Kongo",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bc950481-2499-4864-9ec5-241c5d23290d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bc950481-2499-4864-9ec5-241c5d23290d?lawActId=439162",
+    "pis_guid": "bc950481-2499-4864-9ec5-241c5d23290d",
+    "pis_id": 439162,
+    "verzija_guid": "ef104328-0632-4f7f-8db5-1a1a47402976",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/10/24",
+    "glasnici_u_pis": [
+      "10/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4215bf8ee175a4808b4f807acc4553aee3ca50628d1f9a2240eeaeb577176a88",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

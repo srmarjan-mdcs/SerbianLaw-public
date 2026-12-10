@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-racviac-centru-za-saradnju-u-oblasti-bezbednosti",
+  "naziv": "Zakon o potvrđivanju Sporazuma o RACVIAC – Centru za saradnju u oblasti bezbednosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7dfa57ec-f615-42f9-9dd3-b3cf513f4ce9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7dfa57ec-f615-42f9-9dd3-b3cf513f4ce9?lawActId=408900",
+    "pis_guid": "7dfa57ec-f615-42f9-9dd3-b3cf513f4ce9",
+    "pis_id": 408900,
+    "verzija_guid": "20457226-3E05-4E33-8A49-61AA272BF90D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/8/14",
+    "glasnici_u_pis": [
+      "8/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "404a7f4e22f603fa1b8d9ea2e6e0bdc1e3908657a3a32db164313f9e52f51eec",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[8/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

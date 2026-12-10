@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zastiti-lica-sa-mentalnim-smetnjama",
+  "naziv": "Zakon o zaštiti lica sa mentalnim smetnjama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-22"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/93bca79d-5fef-4f93-8134-891039b82b9a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/93bca79d-5fef-4f93-8134-891039b82b9a?lawActId=440574",
+    "pis_guid": "93bca79d-5fef-4f93-8134-891039b82b9a",
+    "pis_id": 440574,
+    "verzija_guid": "505c3899-59ef-4d4a-95bb-2104721bd9bd",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/45/3",
+    "glasnici_u_pis": [
+      "45/2013",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "687c22cb07c59407cf4f211d97fdd7c52582700f2bb92093f0666745fc292bab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

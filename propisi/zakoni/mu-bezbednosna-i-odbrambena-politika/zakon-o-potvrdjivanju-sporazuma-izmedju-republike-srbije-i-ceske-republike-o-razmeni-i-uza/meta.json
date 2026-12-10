@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-ceske-republike-o-razmeni-i-uza",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Češke Republike o razmeni i uzajamnoj zaštiti tajnih podataka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-09-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8780d9d3-0012-4d15-b188-a8ff518d2ec2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8780d9d3-0012-4d15-b188-a8ff518d2ec2?lawActId=408862",
+    "pis_guid": "8780d9d3-0012-4d15-b188-a8ff518d2ec2",
+    "pis_id": 408862,
+    "verzija_guid": "86A3B02E-F4FC-4E49-BE62-FA9FCE48DA15",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/10/4",
+    "glasnici_u_pis": [
+      "10/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6cdb05da85f7b4cbbb70f1f16d0240f353931d97be2d5fe349abcac2444eafb2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-francuske-2020",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Francuske o saradnji u oblasti sprovođenja prioritetnih projekata u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VIII RAZVOJ I INFORMACIONE TEHNOLOGIJE",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b2341cdb-faaa-4ac4-bf52-e0e7533cf24a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b2341cdb-faaa-4ac4-bf52-e0e7533cf24a?lawActId=431407",
+    "pis_guid": "b2341cdb-faaa-4ac4-bf52-e0e7533cf24a",
+    "pis_id": 431407,
+    "verzija_guid": "D95D7345-3971-4EA6-9E68-0E5D580EE184",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/7/5",
+    "glasnici_u_pis": [
+      "7/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d50b26e3926a1f03e3c10f4d35069d7e9a852b92321259a440a0441b9fe006d6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

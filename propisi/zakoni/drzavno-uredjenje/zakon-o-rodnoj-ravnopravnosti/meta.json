@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-rodnoj-ravnopravnosti",
+  "naziv": "Zakon o rodnoj ravnopravnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2e048c03-1d89-4969-9693-33b17d6c3ca2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2e048c03-1d89-4969-9693-33b17d6c3ca2?lawActId=432247",
+    "pis_guid": "2e048c03-1d89-4969-9693-33b17d6c3ca2",
+    "pis_id": 432247,
+    "verzija_guid": "85036A60-131F-4EE2-8CD1-87D8E014C8A0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/52/3",
+    "glasnici_u_pis": [
+      "52/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4d567465a6d0268d5a116def13fa314529749fdfaf47ae30a419abe8112bff8b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

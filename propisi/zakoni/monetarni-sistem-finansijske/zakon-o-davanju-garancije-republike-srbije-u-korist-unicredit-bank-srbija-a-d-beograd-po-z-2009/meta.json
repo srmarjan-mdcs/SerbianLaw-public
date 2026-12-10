@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-unicredit-bank-srbija-a-d-beograd-po-z-2009",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Unicredit Bank Srbija a.d. Beograd po zaduženju Javnog preduzeća „Putevi Srbije“",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f98db705-9673-4048-a4e9-8e6bfcba299b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f98db705-9673-4048-a4e9-8e6bfcba299b?lawActId=422960",
+    "pis_guid": "f98db705-9673-4048-a4e9-8e6bfcba299b",
+    "pis_id": 422960,
+    "verzija_guid": "720EB2FA-4164-4A93-9E46-036F4CD818E7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/44/2",
+    "glasnici_u_pis": [
+      "44/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "09fb2bdc2bd7a0b70ce2c0e61c11dd2d7e42aa6654f744d5507e04c57312dfc6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

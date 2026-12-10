@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-odrzivo-unapredjenje-putne-mreze-izmedju-republ",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora Održivo unapređenje putne mreže između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fcc83b6c-fc09-4478-aacb-14f2889ad9cd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fcc83b6c-fc09-4478-aacb-14f2889ad9cd?lawActId=440034",
+    "pis_guid": "fcc83b6c-fc09-4478-aacb-14f2889ad9cd",
+    "pis_id": 440034,
+    "verzija_guid": "111cc223-e591-4309-8854-f07310997bca",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/3/13",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce697971c42bc8cd7067cf1b771ff17b2e77b99e3ec9c1f42d8edaf88dd5ae14",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

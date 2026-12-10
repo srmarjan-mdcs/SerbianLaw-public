@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-i-finansiranju-izmedju-kfw-frankfurt-na-majni-i-repu",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu i finansiranju između KfW, Frankfurt na Majni i Republike Srbije, u iznosu do 25.000.000 evra, za „Program vodosnabdevanja i kanalizacije u opštinama srednje veličine u Srbiji II – faza 2”",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/05385096-37bc-46f5-b8dc-3b187a839724",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/05385096-37bc-46f5-b8dc-3b187a839724?lawActId=409764",
+    "pis_guid": "05385096-37bc-46f5-b8dc-3b187a839724",
+    "pis_id": 409764,
+    "verzija_guid": "34005950-4F8D-47EE-8652-65AE3F36FCBA",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/11/2",
+    "glasnici_u_pis": [
+      "11/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "344609cec0231a4ba5b50539a113888941e6174f069031aee5c61e8f7b8fb8e8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[11/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

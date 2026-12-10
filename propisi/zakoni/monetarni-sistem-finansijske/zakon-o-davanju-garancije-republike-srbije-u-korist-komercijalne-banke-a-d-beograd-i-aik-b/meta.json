@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-komercijalne-banke-a-d-beograd-i-aik-b",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Komercijalne banke a.d. Beograd i AIK banke a.d. Niš po zaduženju Galenike a.d. Beograd",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "124/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "124/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/72531df3-fad1-400c-9fd1-f037b21de69f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/72531df3-fad1-400c-9fd1-f037b21de69f?lawActId=422931",
+    "pis_guid": "72531df3-fad1-400c-9fd1-f037b21de69f",
+    "pis_id": 422931,
+    "verzija_guid": "12A7AA26-3421-496A-88CB-66AFC2687EC0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/124/6",
+    "glasnici_u_pis": [
+      "124/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c8bdfca6adf8f58d057d3ce0ebdb3b1dec7dc88388bdbe56aa04450663e2bf0d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

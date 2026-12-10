@@ -1,0 +1,115 @@
+{
+  "id": "zakon-o-preduzecima",
+  "naziv": "Zakon o preduzećima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "33/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-07-19"
+    },
+    {
+      "broj": "29/1997",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1997-06-27"
+    },
+    {
+      "broj": "59/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-12-04"
+    },
+    {
+      "broj": "74/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-12-25"
+    },
+    {
+      "broj": "9/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-03-02"
+    },
+    {
+      "broj": "36/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-07-03"
+    },
+    {
+      "broj": "125/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-11-22"
+    },
+    {
+      "broj": "36/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/134ef48e-9103-415e-ac05-86132828e6f6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/134ef48e-9103-415e-ac05-86132828e6f6?lawActId=418412",
+    "pis_guid": "134ef48e-9103-415e-ac05-86132828e6f6",
+    "pis_id": 418412,
+    "verzija_guid": "F7B22E10-001F-4FC4-B3A8-E1D41DD092D6",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1996/29/1",
+    "glasnici_u_pis": [
+      "29/1996",
+      "33/1996",
+      "29/1997",
+      "59/1998",
+      "74/1999",
+      "9/2001",
+      "36/2002",
+      "125/2004",
+      "36/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1e61b4689c6ff3b411c0ff7629c1f0624c9cff38ad7d5153851c8944e2881f5d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[29/1996].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 391 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 33/1996, 29/1997, 59/1998, 74/1999, 9/2001, 36/2002, 125/2004, 36/2011; registar: 29/1996, 33/1996, 29/1997, 59/1998, 74/1999, 9/2001, 36/2002, 125/2004, 36/2011"
+    }
+  ]
+}

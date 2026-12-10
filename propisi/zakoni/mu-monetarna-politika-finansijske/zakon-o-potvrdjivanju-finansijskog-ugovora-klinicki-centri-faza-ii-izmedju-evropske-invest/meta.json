@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-klinicki-centri-faza-ii-izmedju-evropske-invest",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora Klinički centri faza II između Evropske investicione banke i Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7bf4db84-85f2-41af-9743-25c67448bc87",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7bf4db84-85f2-41af-9743-25c67448bc87?lawActId=439389",
+    "pis_guid": "7bf4db84-85f2-41af-9743-25c67448bc87",
+    "pis_id": 439389,
+    "verzija_guid": "43717d2d-374d-4d91-9044-22a43b518361",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/12/3",
+    "glasnici_u_pis": [
+      "12/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f235e732543a42fdba12687732258efce519833e2ac4cee2345e56a52174261a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

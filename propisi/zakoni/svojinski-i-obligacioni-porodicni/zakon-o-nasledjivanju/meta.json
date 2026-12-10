@@ -1,0 +1,68 @@
+{
+  "id": "zakon-o-nasledjivanju",
+  "naziv": "Zakon o nasleđivanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "10. Nasleđivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-11-04"
+    },
+    {
+      "broj": "101/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-10-17"
+    },
+    {
+      "broj": "6/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a6e688af-af55-40de-9df8-e376bbc53c91",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a6e688af-af55-40de-9df8-e376bbc53c91?lawActId=401956",
+    "pis_guid": "a6e688af-af55-40de-9df8-e376bbc53c91",
+    "pis_id": 401956,
+    "verzija_guid": "2C00B441-4171-49B9-A962-E3E8A5B90CDF",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1995/46/1",
+    "glasnici_u_pis": [
+      "46/1995",
+      "101/2003",
+      "6/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b0442538940a5ee420b28ca79bbcfcf2fb24e0a880817df90861e9755c631833",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 3 brojeva članova: 95, 184, 195"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-sporazuma-izmedju-vlade-republike-srbije-i-vlade-narodne-re",
+  "naziv": "Zakon o potvrđivanju Okvirnog sporazuma između Vlade Republike Srbije i Vlade Narodne Republike Kine o obezbeđenju Republici Srbiji koncesionalnog zajma Narodne Republike Kine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e32bfa1f-42dc-498c-ad38-7c30a6cdffec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e32bfa1f-42dc-498c-ad38-7c30a6cdffec?lawActId=427346",
+    "pis_guid": "e32bfa1f-42dc-498c-ad38-7c30a6cdffec",
+    "pis_id": 427346,
+    "verzija_guid": "3EFEC0EC-9763-425C-BC0A-C0F55CE36C12",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/15/3",
+    "glasnici_u_pis": [
+      "15/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2150ebcc5e783293c4891fd9a6ba868150ea1931d1f069c0ebc90804cb6bad09",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

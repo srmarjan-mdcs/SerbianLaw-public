@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-izmedju-vlade-republike-srbije-i-vlade-republik-2020",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji između Vlade Republike Srbije i Vlade Republike Turske o industriji i tehnologiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.2 Akti objavljeni u periodu od 2016. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c6932667-9412-4744-aa1d-b2c8a959c22a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c6932667-9412-4744-aa1d-b2c8a959c22a?lawActId=430009",
+    "pis_guid": "c6932667-9412-4744-aa1d-b2c8a959c22a",
+    "pis_id": 430009,
+    "verzija_guid": "CA10E2FB-AD8C-4634-8014-228FB7B538E3",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/4/8",
+    "glasnici_u_pis": [
+      "4/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a80039b53f047b62937e4b0b7841233952e36590c34ee5e5fa3032a96b4e5553",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

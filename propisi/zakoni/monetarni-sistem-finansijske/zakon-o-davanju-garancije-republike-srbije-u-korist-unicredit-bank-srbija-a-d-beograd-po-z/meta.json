@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-unicredit-bank-srbija-a-d-beograd-po-z",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist UniCredit bank Srbija a.d. Beograd po zaduženju Javnog preduzeća „Skijališta Srbije” Beograd, po osnovu Ugovora o dugoročnom investicionom kreditu za izgradnju gondole Brzeće – Mali Karaman",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "149/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "149/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2d28dd8a-c369-4c23-bb1a-bef426c6be0c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2d28dd8a-c369-4c23-bb1a-bef426c6be0c?lawActId=431236",
+    "pis_guid": "2d28dd8a-c369-4c23-bb1a-bef426c6be0c",
+    "pis_id": 431236,
+    "verzija_guid": "2D11AE39-67BB-4BDA-82F2-728B78C6F056",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/149/5",
+    "glasnici_u_pis": [
+      "149/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6271fe9ffa04ec3c464053d43ac1a5e6415886e576a69434511ba437f18ea020",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

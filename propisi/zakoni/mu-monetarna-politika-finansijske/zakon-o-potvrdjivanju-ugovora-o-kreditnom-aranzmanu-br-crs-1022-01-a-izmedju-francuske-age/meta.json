@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-kreditnom-aranzmanu-br-crs-1022-01-a-izmedju-francuske-age",
+  "naziv": "Zakon o potvrđivanju Ugovora o kreditnom aranžmanu br. CRS 1022 01 A između Francuske agencije za razvoj, kao Zajmodavca i Republike Srbije, kao Zajmoprimca, za realizaciju Programa čvrstog otpada u Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/92501e3a-16fd-4b06-b3f4-f2ad8a595875",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/92501e3a-16fd-4b06-b3f4-f2ad8a595875?lawActId=433556",
+    "pis_guid": "92501e3a-16fd-4b06-b3f4-f2ad8a595875",
+    "pis_id": 433556,
+    "verzija_guid": "69733786-F240-4285-831B-52C1D5F123C2",
+    "eli": "/eli/rep/mu/skupstina/zakon/2022/1/6",
+    "glasnici_u_pis": [
+      "1/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd555e77aa29686ba9329bc92007369408f75d38c4e60d4cdcae0792cb1f3130",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

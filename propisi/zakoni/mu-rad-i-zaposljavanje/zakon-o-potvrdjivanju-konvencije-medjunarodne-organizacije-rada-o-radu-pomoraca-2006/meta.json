@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-konvencije-medjunarodne-organizacije-rada-o-radu-pomoraca-2006",
+  "naziv": "Zakon o potvrđivanju Konvencije Međunarodne organizacije rada o radu pomoraca, 2006",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "2. Akti Međunarodne organizacije rada (MOR)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-10-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/63e5804f-b3b1-4497-84f1-93a992db76a7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/63e5804f-b3b1-4497-84f1-93a992db76a7?lawActId=410520",
+    "pis_guid": "63e5804f-b3b1-4497-84f1-93a992db76a7",
+    "pis_id": 410520,
+    "verzija_guid": "CC62F943-635A-456D-ABA2-480797668827",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/8/30",
+    "glasnici_u_pis": [
+      "8/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d99d5533c4559d3cf317c3933362a537d920fb5555ad8bf1efbc3477309799fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

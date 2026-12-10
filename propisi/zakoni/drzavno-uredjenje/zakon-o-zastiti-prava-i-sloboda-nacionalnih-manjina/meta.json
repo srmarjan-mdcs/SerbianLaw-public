@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-zastiti-prava-i-sloboda-nacionalnih-manjina",
+  "naziv": "Zakon o zaštiti prava i sloboda nacionalnih manjina",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-02-27"
+    },
+    {
+      "broj": "72/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-09-03"
+    },
+    {
+      "broj": "97/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-06"
+    },
+    {
+      "broj": "47/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c5b88aa2-2bab-40d5-a3ca-bf739f19777b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c5b88aa2-2bab-40d5-a3ca-bf739f19777b?lawActId=426162",
+    "pis_guid": "c5b88aa2-2bab-40d5-a3ca-bf739f19777b",
+    "pis_id": 426162,
+    "verzija_guid": "84284CC2-5AE0-488B-88E1-51A79E1205B1",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/11/2",
+    "glasnici_u_pis": [
+      "11/2002",
+      "72/2009",
+      "97/2013",
+      "47/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b5fbc8d072ba409f4b21aae923c14d609db02e4821d11a05e7cd6b7d16ba2317",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva članova: 21, 23"
+    }
+  ]
+}

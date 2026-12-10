@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-sluzbi-za-platni-promet-i-finansijski-nadzor",
+  "naziv": "Zakon o prestanku važenja Zakona o Službi za platni promet i finansijski nadzor",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/108d2799-1069-43d2-a235-0835c15e0087",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/108d2799-1069-43d2-a235-0835c15e0087?lawActId=426054",
+    "pis_guid": "108d2799-1069-43d2-a235-0835c15e0087",
+    "pis_id": 426054,
+    "verzija_guid": "3E178E7A-3977-4DEC-A22A-F6E6CD6616C0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1994/45/5",
+    "glasnici_u_pis": [
+      "45/1994"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bbac8cb9d4f3d7af9bd247d3bceab2ccfd96255e1ff1057a8f82604c73f22816",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

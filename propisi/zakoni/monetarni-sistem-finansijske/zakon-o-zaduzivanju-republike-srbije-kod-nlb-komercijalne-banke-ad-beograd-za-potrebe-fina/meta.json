@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-nlb-komercijalne-banke-ad-beograd-za-potrebe-fina",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod NLB KOMERCIJALNE BANKE AD BEOGRAD za potrebe finansiranja Projekta izgradnje obilaznice oko Kragujevca",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/511a20ae-ce0e-431e-b535-4b7526a60c04",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/511a20ae-ce0e-431e-b535-4b7526a60c04?lawActId=436243",
+    "pis_guid": "511a20ae-ce0e-431e-b535-4b7526a60c04",
+    "pis_id": 436243,
+    "verzija_guid": "112EC9C1-5C96-4238-8409-9C076CAAFC6F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/92/32",
+    "glasnici_u_pis": [
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ad4a01598f3bb71380a333d0df8025f9edad2c3f221dc8f049b8f6757480bf91",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

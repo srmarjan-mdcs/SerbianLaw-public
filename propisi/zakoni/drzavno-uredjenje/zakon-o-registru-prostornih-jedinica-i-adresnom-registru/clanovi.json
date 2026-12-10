@@ -1,0 +1,1126 @@
+{
+ "akt": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru",
+ "verzija": "9/2020",
+ "uvod": [
+  "ZAKON",
+  "o Registru prostornih jedinica i Adresnom registru",
+  "\"Službeni glasnik RS\", broj 9 od 4. februara 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "9/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom uređuje se nadležnost, sadržaj, način i postupak vođenja Registra prostornih jedinica i Adresnog registra, kao i način prikupljanja, upravljanja, čuvanja, razmene, korišćenja, održavanja i upotrebe podataka, utvrđivanje i označavanje naziva ulica, objekata i katastarskih parcela kućnim brojevima i druga pitanja od značaja za vođenje Registra prostornih jedinica i Adresnog registra u elektronskom obliku.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-1/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Primena",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom propisuju se ovlašćenja, dužnosti i odgovornosti državnih organa i organizacija, organa i organizacija pokrajinske autonomije, organa i organizacija jedinica lokalne samouprave, ustanova, javnih preduzeća, posebnih organa preko kojih se ostvaruje regulatorna funkcija i pravnih i fizičkih lica kojima su poverena javna ovlašćenja (u daljem tekstu: organi) kada koriste podatke iz Registra prostornih jedinica i Adresnog registra.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-2/st-1"
+    },
+    {
+     "tekst": "Za sve što nije ovim zakonom propisano primenjuju se odredbe drugih zakona, a naročito zakona kojim se uređuje državni premer i katastar, zakona kojim se uređuje postupak upisa u katastar nepokretnosti, kao i zakona kojim se uređuje opšti upravni postupak.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-2/st-2"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Pojmovi",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini pojmovi upotrebljeni u ovom zakonu imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-3/st-1/t-1",
+       "tekst": "1) „adresa” je strukturirani skup geoprostornih podataka koji jedinstveno određuju lokaciju i identifikaciju nepokretnosti na koju se odnose;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-3/st-1/t-2",
+       "tekst": "2) „izvorni podaci u AR” jesu podaci o ulicama i kućnim brojevima;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-3/st-1/t-3",
+       "tekst": "3) „preuzeti podaci u AR” jesu podaci koji se preuzimaju iz drugih evidencija (Registra prostornih jedinica i baze podataka katastra nepokretnosti i vodova i digitalnog katastarskog plana);"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-3/st-1/t-4",
+       "tekst": "4) „matični broj ulice” je jedinstveni identifikator (ID) ulice;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-3/st-1/t-5",
+       "tekst": "5) „ulica” je deo naseljenog mesta u kome su izgrađeni stambeni ili poslovni objekti;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-3/st-1/t-6",
+       "tekst": "6) „kućni broj” je oznaka nepokretnosti koja uvek ima prostornu komponentu (x,y);"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-3/st-1/t-7",
+       "tekst": "7) „jedinstveni adresni kod” je jedinstveni identifikator adrese."
+      }
+     ],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-3/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Nadležnost",
+   "deo": null,
+   "glava": "II. REGISTAR PROSTORNIH JEDINICA I ADRESNI REGISTAR",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Republički geodetski zavod (u daljem tekstu: Zavod) vodi i održava Registar prostornih jedinica (u daljem tekstu: RPJ) i Adresni registar (u daljem tekstu: AR).",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-4/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Podaci u RPJ i AR",
+   "deo": null,
+   "glava": "II. REGISTAR PROSTORNIH JEDINICA I ADRESNI REGISTAR",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci RPJ i AR su javni i deo su Nacionalne infrastrukture geoprostornih podataka i vode se u okviru katastra nepokretnosti i vodova, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-5/st-1"
+    },
+    {
+     "tekst": "Evidentiranje, prikupljanje, iskazivanje, razmena i povezivanje različitih vrsta prostornih, statističkih podataka i podataka o adresi vrši se na osnovu podataka iz RPJ i AR.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-5/st-2"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Obaveznost i način korišćenja podataka",
+   "deo": null,
+   "glava": "II. REGISTAR PROSTORNIH JEDINICA I ADRESNI REGISTAR",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci iz RPJ i AR koriste se u skladu sa propisima kojima se uređuje elektronska uprava, odnosno u okviru softverskog rešenja koje omogućava korišćenje elektronskih servisa dostupnih na Servisnoj magistrali organa preko Jedinstvene informaciono-komunikacione mreže elektronske uprave.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-6/st-1"
+    },
+    {
+     "tekst": "Ako organ nema tehničkih uslova za preuzimanje podataka na način iz stava 1. ovog člana, preuzimanje podataka vrši se preko Sistema za razmenu podataka.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-6/st-2"
+    },
+    {
+     "tekst": "Preuzimanje podataka na način iz stava 1. ovog člana, odnosno izvršen uvid na način propisan stavom 2. ovog člana ima dokaznu snagu javne isprave.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-6/st-3"
+    },
+    {
+     "tekst": "Organ je dužan da u obavljanju svojih poslova koristi podatke iz RPJ i AR.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-6/st-4"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. REGISTAR PROSTORNIH JEDINICA I ADRESNI REGISTAR",
+   "odeljak": "RPJ",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "RPJ je javna evidencija koja sadrži alfanumeričke i geoprostorne podatke o prostornim jedinicama.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-7/st-1"
+    },
+    {
+     "tekst": "RPJ naročito sadrži podatke o:",
+     "tacke": [
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-7/st-2/t-1",
+       "tekst": "1) nazivu prostorne jedinice;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-7/st-2/t-2",
+       "tekst": "2) matičnom broju odnosno šifri prostorne jedinice;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-7/st-2/t-3",
+       "tekst": "3) vrsti prostorne jedinice;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-7/st-2/t-4",
+       "tekst": "4) hijerarhijskoj vezi sa nadređenim i podređenim prostornim jedinicama;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-7/st-2/t-5",
+       "tekst": "5) geoprostornim podacima;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-7/st-2/t-6",
+       "tekst": "6) istorijatu promene."
+      }
+     ],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-7/st-2"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Vrste prostornih jedinica",
+   "deo": null,
+   "glava": "II. REGISTAR PROSTORNIH JEDINICA I ADRESNI REGISTAR",
+   "odeljak": "RPJ",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrste prostornih jedinica su: Republika Srbija, autonomna pokrajina, upravni okrug, jedinica lokalne samouprave (grad Beograd, grad, opština), gradska opština, katastarski srez, katastarska opština, naseljeno mesto, mesna zajednica, statistički krug, popisni krug i područje biračkog mesta.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-8/st-1"
+    },
+    {
+     "tekst": "Pored prostornih jedinica iz stava 1. ovog člana, u RPJ vode se i prostorne jedinice definisane nomenklaturom statističkih teritorijalnih jedinica (NSTJ): Srbija-sever i Srbija-jug (NSTJ1), regioni (NSTJ2) i oblasti (NSTJ3).",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-8/st-2"
+    },
+    {
+     "tekst": "Izuzetno od člana 7. stav 1. tačka 1) ovog zakona statistički i popisni krug i područje biračkog mesta ne sadrže naziv prostorne jedinice.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-8/st-3"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Osnov za upis i promenu podataka u RPJ",
+   "deo": null,
+   "glava": "II. REGISTAR PROSTORNIH JEDINICA I ADRESNI REGISTAR",
+   "odeljak": "RPJ",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U zavisnosti od vrste prostorne jedinice, podaci o prostornim jedinicama, unose se u RPJ na osnovu ustava, zakona, uredbe ili akta nadležnog organa.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-9/st-1"
+    },
+    {
+     "tekst": "Akt iz stava 1. ovog člana nadležni organ bez odlaganja dostavlja Zavodu elektronskim putem, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-9/st-2"
+    },
+    {
+     "tekst": "Zavod unosi podatke u RPJ i bez odlaganja iste objavljuje na veb prezentaciji Zavoda.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-9/st-3"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Izmena granice prostorne jedinice",
+   "deo": null,
+   "glava": "II. REGISTAR PROSTORNIH JEDINICA I ADRESNI REGISTAR",
+   "odeljak": "RPJ",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Granice prostornih jedinica prate granice katastarskih parcela.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-10/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana granica statističkog kruga, popisnog kruga i područja biračkog mesta ne mora da prati granicu katastarske parcele.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-10/st-2"
+    },
+    {
+     "tekst": "U slučaju da promena granice prostorne jedinice utiče na promenu oblika i površine katastarske parcele obavezna je izrada elaborata geodetskih radova koji se izrađuje u skladu sa zakonom kojim se uređuje državni premer i katastar.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-10/st-3"
+    },
+    {
+     "tekst": "Akt o promeni prostorne jedinice iz stava 1. ovog člana sadrži spisak katastarskih parcela koje čine područje prostorne jedinice.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-10/st-4"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. REGISTAR PROSTORNIH JEDINICA I ADRESNI REGISTAR",
+   "odeljak": "AR",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "AR je osnovni i javni registar koji sadrži podatke o ulicama utvrđenim odlukama jedinice lokalne samouprave (u daljem tekstu: JLS) i kućnim brojevima.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-11/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Sadržaj AR",
+   "deo": null,
+   "glava": "II. REGISTAR PROSTORNIH JEDINICA I ADRESNI REGISTAR",
+   "odeljak": "AR",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "AR sadrži izvorne i preuzete podatke.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-12/st-1"
+    },
+    {
+     "tekst": "Izvorni podaci su: naziv ulice, matični broj ulice, vrsta ulice, kućni broj, jedinstveni adresni kod, kao i geoprostorni i istorijski podaci ulica i kućnih brojeva.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-12/st-2"
+    },
+    {
+     "tekst": "Preuzeti podaci u AR su:",
+     "tacke": [
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-12/st-3/t-1",
+       "tekst": "1) naziv i matični broj opštine;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-12/st-3/t-2",
+       "tekst": "2) naziv i matični broj naseljenog mesta;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-12/st-3/t-3",
+       "tekst": "3) naziv i matični broj katastarske opštine;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-12/st-3/t-4",
+       "tekst": "4) broj katastarske parcele;"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-12/st-3/t-5",
+       "tekst": "5) broj dela katastarske parcele pod objektom za objekte koji su upisani u bazu podataka katastra nepokretnosti."
+      }
+     ],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-12/st-3"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Nadležnost za odlučivanje o nazivima ulica",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Skupština JLS odlučuje o nazivima ulica u skladu za zakonom kojim se uređuje lokalna samouprava.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-13/st-1"
+    },
+    {
+     "tekst": "JLS je obavezna da u svakom delu naseljenog mesta u kome su izgrađeni stambeni ili poslovni objekti imenuje ulicu.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-13/st-2"
+    },
+    {
+     "tekst": "JLS je obavezna da održava ulični sistem u naseljenom mestu na način da se svakom stambenom ili poslovnom objektu može utvrditi kućni broj.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-13/st-3"
+    },
+    {
+     "tekst": "JLS je obavezna da vodi evidenciju svih naziva ulica po naseljenim mestima sa opisom položaja ulice, kao i da bez odlaganja obavesti Zavod o objavljivanju odluke kojom se vrši promena podataka koji se vode u AR.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-13/st-4"
+    },
+    {
+     "tekst": "Kad nadležni organ JLS utvrdi, izmeni ili ugasi naziv ulice dužan je da bez odlaganja dostavi odluku Zavodu elektronskim putem, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-13/st-5"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Utvrđivanje naziva novoformiranih ulica",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "JLS je u obavezi da istovremeno sa usvajanjem planskog dokumenata utvrdi nazive ulica predviđene planom.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-14/st-1"
+    },
+    {
+     "tekst": "Za ulicu za koju nije utvrđen naziv, a koja je formirana na terenu izgradnjom više od deset objekata na parnoj ili neparnoj strani, Zavod je dužan da se obrati JLS zahtevom da se utvrdi naziv ulice.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-14/st-2"
+    },
+    {
+     "tekst": "Uz zahtev iz stava 2. ovog člana Zavod dostavlja i Elaborat uličnog sistema.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-14/st-3"
+    },
+    {
+     "tekst": "Ako JLS ne utvrdi naziv ulice u roku od 60 dana, Zavod će o tome obavestiti ministarstvo koje vrši nadzor nad primenom ovog zakona, koje će u roku od pet radnih dana formirati komisiju u čijem sastavu će učestvovati i predstavnici ministarstva nadležnog za poslove lokalne samouprave, odnosno za teritoriju autonomne pokrajine nadležni organ autonomne pokrajine.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-14/st-4"
+    },
+    {
+     "tekst": "Komisija iz stava 4. ovog člana utvrđuje naziv ulice u roku od 30 dana od dana obrazovanja komisije i po donetoj odluci o nazivu obaveštava Zavod i JLS na čijoj teritoriji se nalazi ulica.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-14/st-5"
+    },
+    {
+     "tekst": "Odluka iz stava 5. ovog člana objavljuje se u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-14/st-6"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Ulica koja se prostire granicom dva susedna naseljena mesta",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju kada se ulica prostire granicom dva susedna naseljena mesta u kojima kućni brojevi na parnoj strani pripadaju jednom naseljenom mestu, a kućni brojevi na neparnoj strani drugom naseljenom mestu, naziv ulice mora biti isti u oba naseljena mesta.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-15/st-1"
+    },
+    {
+     "tekst": "Ako ulica iz stava 1. ovog člana ima različite nazive, Zavod je dužan da nadležnim JLS dostavi dopis sa primedbom da postoji greška u nazivu ulice koju treba ispraviti.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-15/st-2"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Obaveštavanje o imenovanju ulice",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po imenovanju ulice, JLS je dužna da obavesti stanovnike naseljenog mesta o donetoj odluci putem sredstava javnog informisanja, kao i u jednom lokalnom listu i na veb prezentaciji JLS.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-16/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Utvrđivanje kućnih brojeva po odluci JLS",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po dostavljenoj odluci u skladu sa članom 13. stav 5. ovog zakona od strane JLS, Zavod rešenjem utvrđuje kućne brojeve u predmetnoj ulici.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-17/st-1"
+    },
+    {
+     "tekst": "Rešenje iz stava 1. ovog člana objavljuje se na veb prezentaciji Zavoda.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-17/st-2"
+    },
+    {
+     "tekst": "Rešenje iz stava 1. ovog člana je konačno. Protiv rešenja iz stava 1. ovog člana može se pokrenuti upravni spor u roku od 30 dana od dana objavljivanja ne veb prezentaciji Zavoda.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-17/st-3"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Matični broj ulice",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zavod dodeljuje matični broj ulici.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-18/st-1"
+    },
+    {
+     "tekst": "Kod promene naziva ulice matični broj ulice se ne menja.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-18/st-2"
+    },
+    {
+     "tekst": "Kod deobe ulice, kada jedan deo ulice zadržava postojeći naziv, a drugi deo ulice dobija nov naziv, deo ulice koji zadržava naziv, zadržava i matični broj ulice, a deo ulice kome je promenjen naziv postaje nova ulica u AR koja dobija nov matični broj.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-18/st-3"
+    },
+    {
+     "tekst": "Kod spajanja dve postojeće ulice u jednu, tako da nova ulica zadržava naziv jedne od postojećih, nova ulica zadržava matični broj ulice koja nije promenila naziv, dok se druga ulica gasi.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-18/st-4"
+    },
+    {
+     "tekst": "Kod spajanja dve postojeće ulice u jednu, tako da nova ulica dobija nov naziv, ta ulica dobija i nov matični broj.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-18/st-5"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Održavanje AR",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Održavanje AR jeste provođenje promena u bazi podataka AR koje se odnose na ulice i kućne brojeve.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-19/st-1"
+    },
+    {
+     "tekst": "Održavanje AR vrši se po zahtevu stranke ili po službenoj dužnosti.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-19/st-2"
+    },
+    {
+     "tekst": "Zavod utvrđuje kućni broj rešenjem.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-19/st-3"
+    },
+    {
+     "tekst": "Protiv rešenja iz stava 3. ovog člana može se izjaviti žalba drugostepenom organu Zavoda u roku od osam dana od dana prijema rešenja.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-19/st-4"
+    },
+    {
+     "tekst": "Ako je za utvrđivanje kućnog broja neophodno izvršiti uviđaj na terenu, uviđaj obavlja zaposleno lice u Zavodu, o čemu sačinjava zapisnik.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-19/st-5"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Nepokretnosti za koje se utvrđuju kućni brojevi",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kućni broj se utvrđuje za sve stambene i poslovne objekte, za zgrade za privremeno stanovanje, za objekte u izgradnji čiji je postupak izgradnje započet u skladu sa zakonom kojim se uređuje izgradnja objekata, za neizgrađene katastarske parcele koje su urbanističkim planom predviđene za izgradnju, za poseban deo stambenog ili poslovnog objekta, ako taj poseban deo ima neposredan ulaz sa ulice.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-20/st-1"
+    },
+    {
+     "tekst": "Kućni broj se ne utvrđuje za pomoćne objekte koji su u funkciji glavnog objekta i izgrađeni su na istoj katastarskoj parceli na kojoj je izgrađen glavni objekat.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-20/st-2"
+    },
+    {
+     "tekst": "Kućni broj se ne utvrđuje za: ambare, silose, štale, ribnjake, žičare, mostove, vijadukte, tunele, heliodrome, parkinge, stadione, bazene, relejne stanice i TV tornjeve, osim ako u njima postoji poseban deo namenjen za stanovanje ili obavljanje delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-20/st-3"
+    },
+    {
+     "tekst": "Vlasnik, korisnik, odnosno zakupac katastarske parcele može i pre izgradnje zgrade da podnese zahtev za utvrđivanje kućnog broja za neizgrađenu katastarsku parcelu.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-20/st-4"
+    },
+    {
+     "tekst": "Uz zahtev iz stava 4. ovog člana, kao dokaz da je katastarska parcela predviđena za izgradnju, dostavlja se informacija o lokaciji izdata od nadležnog organa JLS.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-20/st-5"
+    },
+    {
+     "tekst": "Utvrđivanje kućnog broja nije uslovljeno pravnim statusom objekta, niti upisom objekta u bazu podataka katastra nepokretnosti.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-20/st-6"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Način utvrđivanja kućnih brojeva",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Utvrđivanje kućnih brojeva vrši se posebno za svaku ulicu u naseljenom mestu, pri čemu objekti, odnosno katastarske parcele sa leve strane ulice, odakle počinje utvrđivanje, dobijaju neparne kućne brojeve, počevši od broja jedan, a objekti, odnosno katastarske parcele sa desne strane ulice, dobijaju parne brojeve, počevši od broja dva.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-21/st-1"
+    },
+    {
+     "tekst": "Utvrđivanje kućnih brojeva u ulici, kao i na keju, vrši se sa kraja ulice koji je bliži glavnom delu, odnosno centru naseljenog mesta i nastavlja se u pravcu periferije.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-21/st-2"
+    },
+    {
+     "tekst": "Utvrđivanje kućnih brojeva na trgu vrši se u kontinuitetu u smeru kretanja kazaljke na satu, počev od ugla glavne ulice i od broja jedan.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-21/st-3"
+    },
+    {
+     "tekst": "Utvrđivanje kućnih brojeva u zaseoku vrši se u kontinuitetu u smeru kretanja kazaljke na satu, počev od broja jedan, onim redom koji je najpovoljniji i najkraći prilaz od jedne ka drugoj zgradi.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-21/st-4"
+    },
+    {
+     "tekst": "Utvrđivanje kućnih brojeva u naseljenim mestima razbijenog tipa, odnosno u mestima u kojima ne postoje ulice, vrši se od ulaska u naselje iz pravca administrativnog centra JLS, u kontinuitetu počev od broja jedan, onim redom koji je najpovoljniji i najkraći prilaz od jedne ka drugoj zgradi.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-21/st-5"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Način utvrđivanja kućnih brojeva u posebnim situacijama",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako objekat ima više zasebnih ulaza ili se nalazi na raskrsnici ulica, svakom ulazu utvrđuje se poseban kućni broj u odnosu na pripadajuću ulicu.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-22/st-1"
+    },
+    {
+     "tekst": "Kućni brojevi za objekat sa više ulaza utvrđuju se jednim postupkom za sve ulaze u taj objekat.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-22/st-2"
+    },
+    {
+     "tekst": "Ako utvrđivanje dodatnog kućnog broja za ulaz u objekat izaziva potrebu promene ostalih kućnih brojeva na objektu, za sve ulaze u objekat utvrdiće se isti kućni broj kome se dodaju slovne oznake po azbučnom redu sa narednom slovnom oznakom.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-22/st-3"
+    },
+    {
+     "tekst": "Za dvorišne objekte utvrđuje se kućni broj objekta kome se dodaje slovna oznaka po azbučnom redu sa narednom slovnom oznakom, a ako ulični objekat ima više ulaza sa kućnim brojem utvrđenim slovnim oznakama, dvorišnom objektu se utvrđuje kućni broj uličnog objekta sa narednom slovnom oznakom.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-22/st-4"
+    },
+    {
+     "tekst": "Objektu sagrađenom između dva postojeća objekta, posle izvršenog utvrđivanja kućnih brojeva, utvrđuje se kućni broj prvog susednog objekta manjeg kućnog broja, kojem se dodaje slovna oznaka po azbučnom redu sa narednom slovnom oznakom.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-22/st-5"
+    },
+    {
+     "tekst": "Slovnu oznaku iz st. 3–5. ovog člana čini jedno veliko slovo azbuke.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-22/st-6"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Podnošenje zahteva za utvrđivanje kućnog broja",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za objekte za koje nije utvrđen kućni broj, stambena zajednica, odnosno vlasnik objekta, odnosno zakupac na građevinskom zemljištu u javnoj svojini na kojem je izgrađen objekat, odnosno investitor, odnosno podnosilac zahteva za ozakonjenje objekta dužan je da Zavodu podnese zahtev za utvrđivanje kućnog broja.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-23/st-1"
+    },
+    {
+     "tekst": "Uz zahtev iz stava 1. ovog člana dostavlja se i dokaz o aktivnoj stranačkoj legitimaciji za pokretanje i vođenje postupka.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-23/st-2"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Prenumeracija kućnih brojeva",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zavod će prenumerisati kućne brojeve, ukoliko je odlukom nadležnog organa promenjen naziv dela ulice ili ako kućni broj nije utvrđen u skladu sa ovim zakonom, odnosno ako je ranije utvrđen kućni broj „bb”.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-24/st-1"
+    },
+    {
+     "tekst": "Prenumeracija kućnih brojeva vrši se na osnovu elaborata kućnih brojeva.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-24/st-2"
+    },
+    {
+     "tekst": "Na osnovu elaborata kućnih brojeva iz stava 2. ovog člana, Zavod po službenoj dužnosti donosi rešenje o utvrđivanju kućnog broja.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-24/st-3"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Prenumeracija neovlašćeno ili pogrešno utvrđenih kućnih brojeva",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za dva ili više objekta u istoj ulici ne može se utvrditi isti kućni broj.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-25/st-1"
+    },
+    {
+     "tekst": "Kada su u jednoj ulici dva ili više objekta obeležena istim kućnim brojem, Zavod će postupiti u skladu sa članom 19. stav 5. ovog zakona i svim licima koja su podnela zahtev iz člana 23. stav 1. ovog zakona, čiji su objekti obeleženi istim kućnim brojem, dostaviti poziv za usmenu raspravu na kojoj će se, na osnovu priloženih dokaza, utvrditi koji od objekata zadržava kućni broj, a sa kojih objekata treba skinuti neovlašćeno postavljenu tablicu sa kućnim brojem.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-25/st-2"
+    },
+    {
+     "tekst": "Lica iz stava 2. ovog člana dužna su da u roku od tri dana postupe po nalogu Zavoda po kome treba skinuti neovlašćeno postavljenu tablicu sa kućnim brojem.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-25/st-3"
+    },
+    {
+     "tekst": "Za objekte koji su bili neovlašćeno obeleženi donosi se rešenje kojim se utvrđuje kućni broj uz obavezu plaćanja takse.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-25/st-4"
+    },
+    {
+     "tekst": "Za objekte za koje je rešenjem JLS utvrđen duplirani kućni broj ili numeracija objekata ne odgovara parnosti strane ulice, donosi se rešenje kojim se utvrđuje kućni broj bez naplate takse.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-25/st-5"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Ažuriranje podataka o adresi u AR",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zavod je dužan da po službenoj dužnosti ažurira podatke o adresi objekta u AR u odnosu na faktičko stanje sa terenu.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-26/st-1"
+    },
+    {
+     "tekst": "Podaci o adresi objekta ažuriraju se u bazi podataka katastra nepokretnosti prema podacima AR po službenoj dužnosti, bez donošenja rešenja.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-26/st-2"
+    },
+    {
+     "tekst": "U postupku održavanja baze AR, Zavod je dužan da po službenoj dužnosti ispravi grešku nastalu u AR, kao i da usaglašava podatke o adresi objekta iz baze podataka AR, baze podataka katastra nepokretnosti i faktičkog stanja sa terena.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-26/st-3"
+    },
+    {
+     "tekst": "U postupku ispravke greške, prenumeracija kućnih brojeva vršiće se samo za objekte koji nisu numerisani u skladu sa odredbama ovog zakona, i to umetanjem slovnih oznaka, dok ostali objekti zadržavaju postojeću numeraciju.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-26/st-4"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Brisanje kućnog broja",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kućni broj se po službenoj dužnosti briše iz AR prijavom promene nastale uklanjanjem objekta na osnovu elaborata geodetskih radova ili na osnovu uviđaja na terenu, uz zapisnik o izvršenom uviđaju.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-27/st-1"
+    },
+    {
+     "tekst": "Postupak brisanja kućnog broja sprovodi se bez naplate takse.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-27/st-2"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Način označavanja naziva ulica i objekata",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Označavanje naziva ulica i označavanje kućnih brojeva vrši se prema podacima AR.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-28/st-1"
+    },
+    {
+     "tekst": "Nazivi ulica ispisuju se u skladu sa zakonom kojim se uređuje službena upotreba jezika i pisma i zakonom kojim se uređuju zaštita prava i sloboda nacionalnih manjina, u delu kojim se uređuje službena upotreba jezika i pisma.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-28/st-2"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Obaveza označavanja naziva ulica i objekata",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "JLS je u obavezi da izvrši označavanje naziva ulice u roku od 15 dana od dana donošenja odluke o imenovanju ili promeni naziva ulice.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-29/st-1"
+    },
+    {
+     "tekst": "Kada odluka o imenovanju ili promeni naziva ulice prouzrokuje i prenumeraciju kućnih brojeva, JLS je dužna da istovremeno sa označavanjem naziva ulice, izvrši i označavanje objekta kućnim brojem prema podacima AR.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-29/st-2"
+    },
+    {
+     "tekst": "Ne može se vršiti označavanje objekta kućnim brojem u novoj ulici bez prethodno označenog naziva ulice.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-29/st-3"
+    },
+    {
+     "tekst": "Lice iz člana 23. stav 1. ovog zakona je u obavezi da označi objekat, odnosno katastarsku parcelu kućnim brojem u roku od 15 dana od dana utvrđivanja kućnog broja.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-29/st-4"
+    },
+    {
+     "tekst": "Zabranjeno je neovlašćeno označavanje, postavljanje ili skidanje tabli sa nazivima ulica i tablica sa kućnim brojevima, kao i uništavanje, oštećivanje ili narušavanje izgleda tabli, odnosno tablica.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-29/st-5"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Troškovi označavanja",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Troškove označavanja ulica snosi JLS.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-30/st-1"
+    },
+    {
+     "tekst": "Troškove označavanja objekata i katastarskih parcela kućnim brojevima snose lica iz člana 23. stav 1. i člana 25. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-30/st-2"
+    },
+    {
+     "tekst": "Izuzetno, troškove označavanja objekata i katastarskih parcela kućnim brojevima u postupku numeracije ili prenumeracije kućnih brojeva izazvane donošenjem novih ili promenom postojećih naziva ulica, snosi JLS.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-30/st-3"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Kontrola nad označavanjem",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrolu nad označavanjem ulica vrši JLS.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-31/st-1"
+    },
+    {
+     "tekst": "Kontrolu nad označavanjem objekata vrši Zavod.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-31/st-2"
+    },
+    {
+     "tekst": "Organi su dužni da prijave nepravilnosti i nedostatke uočene na terenu organu nadležnom za kontrolu iz st. 1. i 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-31/st-3"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Označavanje naziva ulica i objekata od strane JLS",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučajevima iz člana 25. i člana 29. st. 1. i 2. ovog zakona stambena zajednica, odnosno vlasnik objekta, odnosno zakupac na građevinskom zemljištu u javnoj svojini na kojem je izgrađen objekat, odnosno investitor, odnosno podnosilac zahteva za ozakonjenje objekta dužni su da omoguće JLS označavanje naziva ulice i/ili označavanje objekta ili građevinskog zemljišta unutar katastarske parcele kućnim brojem.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-32/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Table sa nazivima ulica i tablice sa kućnim brojevima",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Table sa nazivima ulica izrađuju se u skladu sa Knjigom grafičkih standarda koju donosi direktor Zavoda ili u skladu sa odlukom JLS za teritoriju te lokalne samouprave.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-33/st-1"
+    },
+    {
+     "tekst": "Tablice sa kućnim brojem izrađuju se u skladu sa Knjigom grafičkih standarda koju donosi direktor Zavoda ili u skladu sa izgledom, namenom objekta ili materijalom od koga je zgrada izgrađena.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-33/st-2"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Nadzor nad primenom zakona",
+   "deo": null,
+   "glava": "III. UTVRĐIVANJE I OZNAČAVANJE NAZIVA ULICA, OBJEKATA I KATASTARSKIH PARCELA KUĆNIM BROJEVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadzor nad primenom ovog zakona vrši ministarstvo nadležno za poslove građevinarstva.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-34/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 10.000 do 50.000 dinara kazniće se za prekršaj fizičko lice, ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-35/st-1/t-1",
+       "tekst": "1) ne podnese zahtev za utvrđivanje kućnog broja (član 23.);"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-35/st-1/t-2",
+       "tekst": "2) u roku od tri dana ne postupi po nalogu Zavoda po kome treba skinuti neovlašćeno postavljenu tablicu sa kućnim brojem (član 25. stav 3.);"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-35/st-1/t-3",
+       "tekst": "3) ne označi objekat kućnim brojem (član 29. stav 4.);"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-35/st-1/t-4",
+       "tekst": "4) neovlašćeno označi, skine, uništi, ošteti ili naruši izgled table sa nazivom ulice ili tablice sa kućnim brojem (član 29. stav 5.);"
+      },
+      {
+       "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-35/st-1/t-5",
+       "tekst": "5) ne omogući da se tabla sa nazivom ulice i tablica sa kućnim brojem postavi na njegovom objektu, odnosno katastarskoj parceli (član 32.)."
+      }
+     ],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-35/st-1"
+    },
+    {
+     "tekst": "Novčanom kaznom od 100.000 do 150.000 dinara kazniće se za prekršaj iz stava 1. ovog člana pravno lice.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-35/st-2"
+    },
+    {
+     "tekst": "Novčanom kaznom od 50.000 do 100.000 dinara kazniće se za prekršaj iz stava 1. ovog člana i odgovorno lice u pravnom licu.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-35/st-3"
+    },
+    {
+     "tekst": "Novčanom kaznom od 50.000 do 100.000 dinara kazniće se za prekršaj iz stava 1. ovog člana preduzetnik.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-35/st-4"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Donošenje podzakonskog akta",
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo nadležno za poslove građevinarstva će u roku od šest meseci od dana stupanja na snagu ovog zakona doneti podzakonski akt kojim se bliže uređuje način vođenja RPJ i AR.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-36/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "Prestanak važenja propisa",
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog zakona prestaje da važi Zakon o registru prostornih jedinica („Službeni glasnik SRS”, broj 19/89), Zakon o jedinstvenoj evidenciji prostornih jedinica („Službeni list SFRJ”, broj 18/88), član 111. st. 4. i 5. i član 181. stav 1. Zakona o državnom premeru i katastru („Službeni glasnik RS”, br. 72/09, 18/10, 65/13, 15/15 – US, 96/15, 47/17 – autentično tumačenje, 113/17 – dr. zakon, 27/18 – dr. zakon i 41/18 – dr. zakon), član 10. Zakona o teritorijalnoj organizaciji Republike Srbije („Službeni glasnik RS”, br. 129/07, 18/16 i 47/18) u delu: „ulica, trgova i zgrada, kao i vođenje registra kućnih brojeva, ulica i trgova” i Uredba o adresnom registru („Službeni glasnik RS”, broj 63/17).",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-37/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": "Istorijski podaci o prostornim jedinicama",
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zavod će započeti registraciju, vođenje i izdavanje istorijskih podataka o prostornim jedinicama, početkom primene novog informacionog sistema u Zavodu.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-38/st-1"
+    },
+    {
+     "tekst": "Zavod se obavezuje da će informacioni sistem iz stava 1. ovog člana biti uspostavljen u roku od godinu dana od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-38/st-2"
+    },
+    {
+     "tekst": "Republički zavod za statistiku nadležan je za izdavanje istorijskih podataka o prostornim jedinicama nastalih pre početka vođenja i održavanja RPJ u Zavodu, odnosno nastalih do uspostavljanja novog informacionog sistema iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-38/st-3"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": "Obaveza dostavljanja podataka za definisanje područja biračkog mesta",
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni organ za vođenje biračkog spiska dužan je da Zavodu dostavi sve neophodne podatke za definisanje područja biračkog mesta u roku od 90 dana od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-39/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "V. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-40/st-1"
+    }
+   ],
+   "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru/cl-40"
+  }
+ ],
+ "napomene_redakcije": []
+}

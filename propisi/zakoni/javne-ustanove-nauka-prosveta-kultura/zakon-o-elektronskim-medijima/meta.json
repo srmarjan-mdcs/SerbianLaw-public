@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-elektronskim-medijima",
+  "naziv": "Zakon o elektronskim medijima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "51/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-17"
+    },
+    {
+      "broj": "63/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0fb0aef5-d6b9-4a2f-be0d-87e9f7958f36",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0fb0aef5-d6b9-4a2f-be0d-87e9f7958f36?lawActId=440358",
+    "pis_guid": "0fb0aef5-d6b9-4a2f-be0d-87e9f7958f36",
+    "pis_id": 440358,
+    "verzija_guid": "0bf374cd-bd6f-46fb-831b-f7dabc699e61",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/92/3",
+    "glasnici_u_pis": [
+      "92/2023",
+      "51/2025",
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "663474b7edebf2fce3cf11f7793cf7292e809c22abf1e0041a8cf723812957fd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

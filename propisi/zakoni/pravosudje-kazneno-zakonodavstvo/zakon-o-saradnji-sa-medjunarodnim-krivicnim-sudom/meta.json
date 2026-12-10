@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-saradnji-sa-medjunarodnim-krivicnim-sudom",
+  "naziv": "Zakon o saradnji sa Međunarodnim krivičnim sudom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-09-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cf9ab915-1bbe-412e-bcd3-36e6de1222de",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cf9ab915-1bbe-412e-bcd3-36e6de1222de?lawActId=326075",
+    "pis_guid": "cf9ab915-1bbe-412e-bcd3-36e6de1222de",
+    "pis_id": 326075,
+    "verzija_guid": "8345AA66-FBA9-48F2-9ED3-AD3EF48FBBDB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/72/2",
+    "glasnici_u_pis": [
+      "72/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7787cdfea45b0f827297ddc242d6ddbd35f8fcbb1b028b0463f322fd60c3f2ab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

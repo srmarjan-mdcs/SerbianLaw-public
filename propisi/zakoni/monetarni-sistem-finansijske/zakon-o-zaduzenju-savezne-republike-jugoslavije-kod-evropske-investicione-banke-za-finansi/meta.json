@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-evropske-investicione-banke-za-finansi",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Evropske investicione banke za finansiranje projekata malih i srednjih preduzeća i infrastrukturnih projekata na opštinskom i gradskom nivou",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6308cc5b-0710-4a93-8ceb-bcf92357df74",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6308cc5b-0710-4a93-8ceb-bcf92357df74?lawActId=423039",
+    "pis_guid": "6308cc5b-0710-4a93-8ceb-bcf92357df74",
+    "pis_id": 423039,
+    "verzija_guid": "47807D45-344A-4AF8-ABB2-BE166C7AEA48",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/63/2",
+    "glasnici_u_pis": [
+      "63/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7f8b0c3bf87357e2795985e53d13185458080bb526d4e7b45e817c2c784658b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

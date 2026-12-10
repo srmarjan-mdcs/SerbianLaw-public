@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-amnestiji-9-2001",
+  "naziv": "Zakon o amnestiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "10. Rehabilitacija, amnestija i pomilovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-03-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fc726eca-753f-4109-bb12-1b8fecab04cf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fc726eca-753f-4109-bb12-1b8fecab04cf?lawActId=241582",
+    "pis_guid": "fc726eca-753f-4109-bb12-1b8fecab04cf",
+    "pis_id": 241582,
+    "verzija_guid": "29841E68-37DD-40B3-9C98-79344A93F323",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2001/9/1",
+    "glasnici_u_pis": [
+      "9/2001"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "280f7953d53e1e1e8cdc57209144d54a8deb68b4d49386bd84525ad629ca6751",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-zavrsnom-racunu-budzeta-republike-srbije-za-2025-godinu",
+  "naziv": "Zakon o završnom računu budžeta Republike Srbije za 2025. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "2. Završni računi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b30f6f70-bd90-4153-9a07-84384b6ada8b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b30f6f70-bd90-4153-9a07-84384b6ada8b?lawActId=440548",
+    "pis_guid": "b30f6f70-bd90-4153-9a07-84384b6ada8b",
+    "pis_id": 440548,
+    "verzija_guid": "8a2c9822-ad7b-4c62-9ef0-c692d6ca2a4d",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/80/19",
+    "glasnici_u_pis": [
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "62a6dfcb35221b321c596f6ebf021a1fa13dc3ba8dae5103b9bce8de10c30db0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

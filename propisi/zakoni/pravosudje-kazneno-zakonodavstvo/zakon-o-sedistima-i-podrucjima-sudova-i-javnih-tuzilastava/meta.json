@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-sedistima-i-podrucjima-sudova-i-javnih-tuzilastava",
+  "naziv": "Zakon o sedištima i područjima sudova i javnih tužilaštava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-20"
+    },
+    {
+      "broj": "9/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-01-30"
+    },
+    {
+      "broj": "56/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f2d47680-3867-4d88-b830-fbbf70ab8a7f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f2d47680-3867-4d88-b830-fbbf70ab8a7f?lawActId=440261",
+    "pis_guid": "f2d47680-3867-4d88-b830-fbbf70ab8a7f",
+    "pis_id": 440261,
+    "verzija_guid": "ad6871ae-c085-4ec9-ad7b-15500cd07be4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/101/1",
+    "glasnici_u_pis": [
+      "101/2013",
+      "9/2026",
+      "56/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "505bf6886a5811ebe9a138661a1df1319077d274bf874e29fb5f609db2cb2744",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

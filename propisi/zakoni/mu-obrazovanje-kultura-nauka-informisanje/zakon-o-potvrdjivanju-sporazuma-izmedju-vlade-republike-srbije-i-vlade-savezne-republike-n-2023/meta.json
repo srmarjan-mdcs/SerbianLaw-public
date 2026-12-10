@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-savezne-republike-n-2023",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Savezne Republike Nemačke o saradnji u oblasti kulture, obrazovanja i nauke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.2 Akti objavljeni u periodu od 2021. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/313b6548-e062-4517-a682-db11afa8ffad",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/313b6548-e062-4517-a682-db11afa8ffad?lawActId=435462",
+    "pis_guid": "313b6548-e062-4517-a682-db11afa8ffad",
+    "pis_id": 435462,
+    "verzija_guid": "AFEB544C-9497-4C3A-9C22-C6CCD7C0C65A",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/3/4",
+    "glasnici_u_pis": [
+      "3/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7af61e1f48baf36296e57ebae779709c6138d9cd6eedba7a0ae3f5e0976c158a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-banke-postanska-stedionica-akcionarsko-56-2026",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Banke Poštanska Štedionica akcionarsko društvo Beograd za izmirivanje obaveza Javnog preduzeća „Srbijagas” Novi Sad, po osnovu ugovora o dugoročnom kreditu radi gasifikacije Zlatiborskog okruga",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/896cf49b-9ae9-4e59-bdb5-d66145796447",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/896cf49b-9ae9-4e59-bdb5-d66145796447?lawActId=440267",
+    "pis_guid": "896cf49b-9ae9-4e59-bdb5-d66145796447",
+    "pis_id": 440267,
+    "verzija_guid": "71b84263-8a67-454e-bf02-ec7fd8acc892",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/56/10",
+    "glasnici_u_pis": [
+      "56/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "46da1e5861029011e57850461f5eadae5315a7f7a29560b39ddd4efc9a8ad5db",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

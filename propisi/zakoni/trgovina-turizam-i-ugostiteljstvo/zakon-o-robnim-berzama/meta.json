@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-robnim-berzama",
+  "naziv": "Zakon o robnim berzama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "52/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/414e4323-8cdd-4eea-bb4f-c3ee077ad99a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/414e4323-8cdd-4eea-bb4f-c3ee077ad99a?lawActId=428789",
+    "pis_guid": "414e4323-8cdd-4eea-bb4f-c3ee077ad99a",
+    "pis_id": 428789,
+    "verzija_guid": "71887747-A99A-45E7-A4A4-DD09A8240DE5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/52/4",
+    "glasnici_u_pis": [
+      "52/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b0fa9348aa536dd197b7b7aa7bc4dde088c08c4d58552fc8065a3037d56a090b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

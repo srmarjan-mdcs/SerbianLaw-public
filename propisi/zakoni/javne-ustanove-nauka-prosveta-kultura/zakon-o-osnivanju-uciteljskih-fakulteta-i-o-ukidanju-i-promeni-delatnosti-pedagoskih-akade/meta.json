@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-osnivanju-uciteljskih-fakulteta-i-o-ukidanju-i-promeni-delatnosti-pedagoskih-akade",
+  "naziv": "Zakon o osnivanju učiteljskih fakulteta i o ukidanju i promeni delatnosti pedagoških akademija i viših škola",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1993",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1993-07-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1993",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/931bb77e-294b-4bdc-985e-d74909fea833",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/931bb77e-294b-4bdc-985e-d74909fea833?lawActId=423932",
+    "pis_guid": "931bb77e-294b-4bdc-985e-d74909fea833",
+    "pis_id": 423932,
+    "verzija_guid": "6C452A3F-4168-40A5-B0F6-46FA1AEB42F3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1993/49/3",
+    "glasnici_u_pis": [
+      "49/1993"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "522d9b22babe2bf240c0fae2de01ae51e9f4a01496f9996f71d2818f9a8f887f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

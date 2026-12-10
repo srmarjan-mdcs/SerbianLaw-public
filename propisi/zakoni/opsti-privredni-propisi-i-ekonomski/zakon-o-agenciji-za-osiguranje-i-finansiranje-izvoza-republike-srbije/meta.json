@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-agenciji-za-osiguranje-i-finansiranje-izvoza-republike-srbije",
+  "naziv": "Zakon o Agenciji za osiguranje i finansiranje izvoza Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "88/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-11-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b6082c4d-f971-4bfe-9054-7b69ba2df00c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b6082c4d-f971-4bfe-9054-7b69ba2df00c?lawActId=338921",
+    "pis_guid": "b6082c4d-f971-4bfe-9054-7b69ba2df00c",
+    "pis_id": 338921,
+    "verzija_guid": "1B4295BB-2FB4-457A-8892-3DF82DFD5647",
+    "eli": null,
+    "glasnici_u_pis": [
+      "61/2005",
+      "88/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c45f09e2372e48b0339bb89f6186fc86d5e36e70631238f018f10d6e619a7cd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

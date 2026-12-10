@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-pravima-boraca-vojnih-invalida-civilnih-invalida-rata-i-clanova-njihovih-porodica",
+  "naziv": "Zakon o pravima boraca, vojnih invalida, civilnih invalida rata i članova njihovih porodica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "11. Boračka zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/59f04a7f-b4ef-4122-9e3d-423b50741b9e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/59f04a7f-b4ef-4122-9e3d-423b50741b9e?lawActId=429977",
+    "pis_guid": "59f04a7f-b4ef-4122-9e3d-423b50741b9e",
+    "pis_id": 429977,
+    "verzija_guid": "3E7F042A-18CD-4F33-A861-A2F090922EDE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/18/4",
+    "glasnici_u_pis": [
+      "18/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0f62ee37658fcd231510b5255390b3c4517426bfbb7c529fd5e544de45f19b26",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

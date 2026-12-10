@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-republike-grcke-o-socijalnom-os",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Republike Grčke o socijalnom osiguranju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "2. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-07-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a86aeed2-eb72-49e7-b647-ec58ba4f1d49",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a86aeed2-eb72-49e7-b647-ec58ba4f1d49?lawActId=426257",
+    "pis_guid": "a86aeed2-eb72-49e7-b647-ec58ba4f1d49",
+    "pis_id": 426257,
+    "verzija_guid": "B96BD76D-4747-4B72-B031-680656FE340A",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/9/3",
+    "glasnici_u_pis": [
+      "9/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6fadb0c03cf2cf2056b60a9959ef8a1e43fbe95468f50dd2b534d34424c7aadf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

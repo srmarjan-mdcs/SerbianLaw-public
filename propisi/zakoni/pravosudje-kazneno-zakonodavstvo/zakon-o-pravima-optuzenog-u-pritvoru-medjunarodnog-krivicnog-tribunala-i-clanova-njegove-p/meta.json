@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-pravima-optuzenog-u-pritvoru-medjunarodnog-krivicnog-tribunala-i-clanova-njegove-p",
+  "naziv": "Zakon o pravima optuženog u pritvoru Međunarodnog krivičnog tribunala i članova njegove porodice",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-03-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fded0e95-bc10-4df0-beb0-a4cc931e7ee8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fded0e95-bc10-4df0-beb0-a4cc931e7ee8?lawActId=418721",
+    "pis_guid": "fded0e95-bc10-4df0-beb0-a4cc931e7ee8",
+    "pis_id": 418721,
+    "verzija_guid": "A0AB3257-19FF-4D2E-A662-880E8745AE36",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/35/1",
+    "glasnici_u_pis": [
+      "35/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9dabd0fed3e852500e9e52d83f5c12aa5d0cb8194f305bee88d3c4d6f3629dc1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

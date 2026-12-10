@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-nacionalnom-spoljnotrgovinskom-jednosalterskom-sistemu",
+  "naziv": "Zakon o Nacionalnom spoljnotrgovinskom jednošalterskom sistemu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5159b66d-bbaf-4638-b5f1-834fd6cddf14",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5159b66d-bbaf-4638-b5f1-834fd6cddf14?lawActId=439327",
+    "pis_guid": "5159b66d-bbaf-4638-b5f1-834fd6cddf14",
+    "pis_id": 439327,
+    "verzija_guid": "cc358a23-f258-4d84-a65f-37a82c975050",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/4",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d3e05ff236fbb82c0258255514649f983ef7cbdfb32c0ef24d79604d8e0374a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

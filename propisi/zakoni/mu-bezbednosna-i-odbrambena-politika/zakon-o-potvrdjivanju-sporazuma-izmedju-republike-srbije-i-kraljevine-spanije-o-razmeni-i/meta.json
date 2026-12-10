@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-kraljevine-spanije-o-razmeni-i",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Kraljevine Španije o razmeni i uzajamnoj zaštiti tajnih podataka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/290a5ce5-a451-45a1-8b60-94479a52ca77",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/290a5ce5-a451-45a1-8b60-94479a52ca77?lawActId=408857",
+    "pis_guid": "290a5ce5-a451-45a1-8b60-94479a52ca77",
+    "pis_id": 408857,
+    "verzija_guid": "3F643B27-33F3-4C9C-9623-4B70467100B1",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/14/2",
+    "glasnici_u_pis": [
+      "14/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c1a3390d74e9ac4a2a80dc6474c1f9b4749f19db2a6364e02a9fa3fa70fbfa95",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

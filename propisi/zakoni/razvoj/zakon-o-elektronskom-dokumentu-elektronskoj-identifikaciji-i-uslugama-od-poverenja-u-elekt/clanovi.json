@@ -1,0 +1,3068 @@
+{
+ "akt": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt",
+ "verzija": "52/2021",
+ "uvod": [
+  "ZAKON",
+  "o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju",
+  "\"Službeni glasnik RS\", br. 94 od 19. oktobra 2017, 52 od 24. maja 2021."
+ ],
+ "sluzbeni_glasnik": [
+  "94/2017",
+  "52/2021"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom uređuju se elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-1/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi, u smislu ovog zakona, imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-1",
+       "tekst": "1) elektronsko poslovanje je upotreba podataka u elektronskom obliku, sredstava elektronske komunikacije i elektronske obrade podataka u obavljanju poslova fizičkih i pravnih lica;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-2",
+       "tekst": "2) elektronski oblik podataka je digitalni zapis podataka pogodan za elektronsku obradu i prenos putem sredstava elektronske komunikacije;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-3",
+       "tekst": "3) elektronska transakcija je poslovna aktivnost između dve ili više strana koja se obavlja elektronskim putem;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-4",
+       "tekst": "4) elektronski dokument je skup podataka sastavljen od slova, brojeva, simbola, grafičkih, zvučnih i video materijala, u elektronskom obliku;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-5",
+       "tekst": "5) proizvod je hardver, softver odnosno hardver sa pripadajućim softverom, ili njihove odgovarajuće komponente, namenjen elektronskoj obradi, elektronskom prenosu odnosno čuvanju podataka;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-6",
+       "tekst": "6) interoperabilnost je sposobnost dva ili više sistema ili njihovih komponenti da razmenjuju podatke i omoguće zajedničku upotrebu podataka i znanja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-7",
+       "tekst": "7) organ javne vlasti je državni organ, organ autonomne pokrajine, organ jedinice lokalne samouprave, preduzeća, ustanove, organizacije i pojedinci kojima su povereni poslovi iz nadležnosti Republike Srbije, odnosno javna ovlašćenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-8",
+       "tekst": "8) fizičko lice u svojstvu registrovanog subjekta je fizičko lice koje je registrovano za obavljanje određene delatnosti u skladu sa zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-9",
+       "tekst": "9) autentikacija je proces provere identiteta pravnog lica, fizičkog lica ili fizičkog lica u svojstvu registrovanog subjekta uključujući proveru integriteta i porekla podataka za koje se pretpostavlja da ih je to lice stvorilo, odnosno poslalo;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-10",
+       "tekst": "10) identifikacioni podaci predstavljaju skup podataka na osnovu kojih je moguće jednoznačno utvrditi identitet pravnog lica, fizičkog lica ili fizičkog lica u svojstvu registrovanog subjekta;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-11",
+       "tekst": "11) elektronska identifikacija je postupak korišćenja ličnih identifikacionih podataka u elektronskom obliku koji jednoznačno određuju pravno lice, fizičko lice ili fizičko lice u svojstvu registrovanog subjekta;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-12",
+       "tekst": "12) sredstvo elektronske identifikacije je materijalno odnosno nematerijalno sredstvo koje sadrži identifikacione podatke i kojim se dokazuje identitet prilikom autentikacije;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-13",
+       "tekst": "13) šema elektronske identifikacije je sistem izdavanja sredstva elektronske identifikacije pravnom licu, fizičkom licu ili fizičkom licu u svojstvu registrovanog subjekta;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-14",
+       "tekst": "14) usluga elektronske identifikacije je usluga koja omogućava korišćenje određene šeme elektronske identifikacije u elektronskim transakcijama pri čemu se u okviru te usluge pružaju garancije da identifikacioni podaci iz sredstva elektronske identifikacije odgovaraju licu kome je sredstvo izdato;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-15",
+       "tekst": "14a) čvor (eng. node) predstavlja mesto priključenja koji je deo strukture interoperabilnosti elektronske identifikacije i omogućava prekograničnu autentikaciju lica i ima funkciju prepoznavanja i obrade, odnosno prosleđivanja prenosa podataka na druge čvorove tako što obezbeđuje da se infrastruktura elektronske identifikacije jedne države poveže sa infrastrukturom elektronske identifikacije druge države;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-16",
+       "tekst": "15) usluga od poverenja je elektronska usluga koja olakšava poslovnu aktivnost između dve ili više strana pri čemu se zasniva na tome da pružalac usluge stranama garantuje verodostojnost pojedinih podataka, a koja je kao takva određena ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-17",
+       "tekst": "16) pružalac usluga od poverenja je pravno lice ili fizičko lice u svojstvu registrovanog subjekta koje pruža jednu ili više usluga od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-18",
+       "tekst": "17) pouzdajuća strana je pravno ili fizičko lice koje se pouzdaje u uslugu elektronske identifikacije odnosno uslugu od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-19",
+       "tekst": "18) kvalifikovana usluga od poverenja je usluga od poverenja koja ispunjava uslove utvrđene ovim zakonom za kvalifikovanu uslugu od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-20",
+       "tekst": "19) pružalac kvalifikovane usluge od poverenja je pravno lice ili fizičko lice u svojstvu registrovanog subjekta koje pruža jednu ili više kvalifikovanih usluga od poverenja, u skladu sa ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-21",
+       "tekst": "20) elektronski potpis je skup podataka u elektronskom obliku koji su pridruženi ili logički povezani sa drugim (potpisanim) podacima u elektronskim obliku tako da se elektronskim potpisom potvrđuje integritet tih podataka i identitet potpisnika;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-22",
+       "tekst": "21) elektronski pečat je skup podataka u elektronskom obliku koji su pridruženi ili logički povezani sa drugim (pečatiranim) podacima u elektronskom obliku tako da se elektronskim pečatom potvrđuje integritet tih podataka i identitet pečatioca;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-23",
+       "tekst": "22) podaci za kreiranje elektronskog potpisa odnosno pečata su jedinstveni podaci koje koristi potpisnik odnosno pečatilac za kreiranje elektronskog potpisa odnosno pečata i koji su logički povezani sa odgovarajućim podacima za validaciju elektronskog potpisa odnosno pečata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-24",
+       "tekst": "23) podaci za validaciju elektronskog potpisa odnosno pečata su podaci na osnovu kojih se proverava da li elektronski potpis odnosno pečat odgovara podacima koji su potpisani odnosno pečatirani;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-25",
+       "tekst": "24) sertifikat za elektronski potpis odnosno pečat je elektronska potvrda kojom se potvrđuje veza između podataka za validaciju elektronskog potpisa odnosno pečata i identiteta potpisnika odnosno pečatioca;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-26",
+       "tekst": "25) potpisnik je fizičko lice koje je kreiralo elektronski potpis i čiji su identifikacioni podaci navedeni u sertifikatu na osnovu koga je kreiran taj elektronski potpis, to jest sertifikatu kojim se potvrđuje veza između identiteta tog potpisnika i podataka za validaciju elektronskog potpisa koji odgovaraju podacima za kreiranje elektronskog potpisa koje je potpisnik koristio pri kreiranju tog elektronskog potpisa;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-27",
+       "tekst": "26) pečatilac je pravno lice, fizičko lice u svojstvu registrovanog subjekta, fizičko lice kome je povereno vršenje javnih ovlašćenja ili fizičko lice koje u obavljanju delatnosti u skladu sa posebnim propisima ima pravo na korišćenje pečata (npr. lica koja imaju licencu za vršenje poslova ili obavljanje delatnosti), u čije ime se kreira elektronski pečat i čiji su identifikacioni podaci navedeni u sertifikatu na osnovu koga je kreiran taj elektronski pečat, odnosno u sertifikatu kojim se potvrđuje veza između identiteta tog pečatioca i podataka za validaciju elektronskog pečata koji odgovaraju podacima za kreiranje elektronskog pečata koji su po ovlašćenju pečatioca korišćeni pri kreiranju tog elektronskog pečata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-28",
+       "tekst": "27) sredstvo za kreiranje elektronskog potpisa odnosno pečata je tehničko sredstvo (softver odnosno hardver) koje se koristi za kreiranje elektronskog potpisa odnosno pečata uz korišćenje podataka za kreiranje elektronskog potpisa odnosno pečata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-29",
+       "tekst": "28) validacija je postupak provere i potvrđivanja ispravnosti elektronskog potpisa odnosno elektronskog pečata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-30",
+       "tekst": "29) napredni elektronski potpis je elektronski potpis koji ispunjava dodatne uslove za obezbeđivanje višeg nivoa pouzdanosti potvrđivanja integriteta podataka i identiteta potpisnika u skladu sa ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-31",
+       "tekst": "30) kvalifikovani elektronski potpis je napredni elektronski potpis koji je kreiran kvalifikovanim sredstvom za kreiranje elektronskog potpisa i koji se zasniva na kvalifikovanom sertifikatu za elektronski potpis i koji je izdat od strane pružaoca kvalifikovane usluge od poverenja u skladu sa ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-32",
+       "tekst": "31) kvalifikovano sredstvo za kreiranje elektronskog potpisa je sredstvo koje ispunjava uslove propisane ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-33",
+       "tekst": "32) kvalifikovani sertifikat za elektronski potpis je sertifikat za elektronski potpis koji izdaje pružalac kvalifikovane usluge od poverenja i koji ispunjava uslove predviđene ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-34",
+       "tekst": "33) napredni elektronski pečat je elektronski pečat koji ispunjava dodatne uslove za obezbeđivanje višeg nivoa pouzdanosti potvrđivanja integriteta podataka i identiteta pečatioca u skladu sa ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-35",
+       "tekst": "34) kvalifikovani elektronski pečat je napredni elektronski pečat koji je kreiran kvalifikovanim sredstvom za kreiranje elektronskog pečata i koji je zasnovan na kvalifikovanom sertifikatu za elektronski pečat;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-36",
+       "tekst": "35) kvalifikovano sredstvo za kreiranje elektronskog pečata je sredstvo koje ispunjava uslove propisane ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-37",
+       "tekst": "36) kvalifikovani sertifikat za elektronski pečat je sertifikat za elektronski pečat koji izdaje pružalac kvalifikovane usluge od poverenja i ispunjava uslove predviđene ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-38",
+       "tekst": "36a) usluga upravljanja kvalifikovanim sredstvom za kreiranje elektronskog potpisa na daljinu je usluga izrade kvalifikovanog elektronskog potpisa na daljinu putem sredstva za kreiranje elektronskog potpisa kojim u ime potpisnika upravlja pružalac kvalifikovane usluge od poverenja i garantuje da se podaci za izradu elektronskog potpisa koriste pod isključivom kontrolom potpisnika, u skladu sa ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-39",
+       "tekst": "36b) usluga upravljanja kvalifikovanim sredstvom za kreiranje elektronskog pečata na daljinu je usluga izrade kvalifikovanog elektronskog pečata na daljinu putem sredstva za kreiranje elektronskog pečata kojim u ime pečatioca upravlja pružalac kvalifikovane usluge od poverenja i garantuje da se podaci za izradu elektronskog pečata koriste pod isključivom kontrolom pečatioca, u skladu sa ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-40",
+       "tekst": "37) sertifikat za autentikaciju veb sajta je potvrda pomoću koje je moguće izvršiti autentikaciju veb sajta i kojom se veb sajt povezuje sa identitetom fizičkog ili pravnog lica kome je sertifikat izdat;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-41",
+       "tekst": "38) kvalifikovani sertifikat za autentikaciju veb sajta je sertifikat za autentikaciju veb sajta koju izdaje pružalac kvalifikovane usluge od poverenja i ispunjava uslove predviđene ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-42",
+       "tekst": "39) elektronski vremenski žig je zvanično vreme pridruženo podacima u elektronskom obliku kojim se potvrđuje da su ti podaci postojali u tom vremenskom trenutku;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-43",
+       "tekst": "40) kvalifikovani elektronski vremenski žig je elektronski vremenski žig koji ispunjava uslove utvrđene ovim zakonom za kvalifikovani elektronski vremenski žig i izdat je od strane pružaoca kvalifikovane usluge od poverenja u skladu sa ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-44",
+       "tekst": "41) usluga elektronske dostave je usluga prenosa podataka elektronskim putem u okviru koje pružalac usluge obezbeđuje dokaze o postupanju sa prenesenim podacima, uključujući dokaz slanja i prijema podataka, čime se preneseni podaci štite od rizika gubitka, krađe, oštećenja odnosno bilo kojih neovlašćenih promena;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-45",
+       "tekst": "42) konverzija je prevođenje dokumenta iz jednog oblika u drugi tako da je očuvan sadržaj dokumenta;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-46",
+       "tekst": "43) digitalizacija je konverzija dokumenta iz oblika koji nije elektronski u elektronski oblik;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-47",
+       "tekst": "44) digitalizovani dokument je dokument koji je nastao digitalizacijom izvornog dokumenata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1/t-48",
+       "tekst": "45) telo za ocenjivanje usaglašenosti je telo ovlašćeno za sprovođenje ocenjivanja usaglašenosti pružaoca kvalifikovane usluge od poverenja i kvalifikovane usluge od poverenja koju on pruža sa uslovima za pružanje kvalifikovanih usluga od poverenja."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-1"
+    },
+    {
+     "tekst": "Svi pojmovi koji se koriste u ovom zakonu u muškom rodu, obuhvataju iste pojmove u ženskom rodu.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Primena",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluga od poverenja pruža usluge od poverenja u skladu sa ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-3/st-1"
+    },
+    {
+     "tekst": "Odredbe ovog zakona ne primenjuju se na usluge od poverenja koje se pružaju isključivo u okviru zatvorenog sistema, odnosno ograničenog kruga učesnika, koji može biti određen sporazumom, internim aktom ili propisom, i koje nemaju uticaj na treće strane, odnosno ne obavezuju treća lica van tog sistema.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-3/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Obrada i zaštita podataka",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluga od poverenja odnosno usluge elektronske identifikacije prilikom obrade podataka o ličnosti postupa u skladu sa zakonom kojim se uređuje zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-4/st-1"
+    },
+    {
+     "tekst": "U okviru elektronske transakcije strane se mogu predstavljati pseudonimom ako propisom, ugovorom ili na drugi obavezujući način nije drugačije određeno.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-4/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Pristanak na identifikaciju i autentikaciju",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak elektronske identifikacije i autentikacije može biti pokrenut samo na zahtev pravnog ili fizičkog lica koje je predmet identifikacije, osim ako je propisom drugačije određeno.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-5/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Dostupnost i pristup osobama sa invaliditetom",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usluge od poverenja, usluge elektronske identifikacije i proizvodi koji se koriste za pružanje tih usluga jednako su dostupni i osobama s invaliditetom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-6/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Punovažnost i dokazna snaga elektronskog dokumenta",
+   "deo": null,
+   "glava": "II. ELEKTRONSKI DOKUMENT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronskom dokumentu ne može se osporiti punovažnost, dokazna snaga, kao ni pisana forma samo zato što je u elektronskom obliku.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-7/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Izrada elektronskog dokumenta",
+   "deo": null,
+   "glava": "II. ELEKTRONSKI DOKUMENT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronski dokument se izrađuje primenom jedne od dostupnih i upotrebljivih informaciono komunikacionih tehnologija, ako zakonom nije drugačije određeno.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-8/st-1"
+    },
+    {
+     "tekst": "Elektronski dokument koji predstavlja arhivsku građu izrađuje se u formi koja zadovoljava uslove propisane ovim zakonom za pouzdanu pripremu za elektronsko čuvanje.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-8/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Forma prikaza elektronskog dokumenta",
+   "deo": null,
+   "glava": "II. ELEKTRONSKI DOKUMENT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronski dokument sadrži unutrašnju i spoljnu formu prikaza.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-9/st-1"
+    },
+    {
+     "tekst": "Unutrašnja forma prikaza sastoji se od tehničko-programske forme zapisivanja sadržine elektronskog dokumenta.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-9/st-2"
+    },
+    {
+     "tekst": "Spoljna forma prikaza sastoji se od vizuelnog ili drugog razumljivog prikaza sadržine elektronskog dokumenta.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-9/st-3"
+    },
+    {
+     "tekst": "Ako dokument sadrži elektronski potpis ili elektronski pečat, ta činjenica treba da bude jasno iskazana u spoljnoj formi elektronskog dokumenta.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-9/st-4"
+    },
+    {
+     "tekst": "Ukoliko elektronski dokument sadrži elektronski potpis ili pečat fizičkog lica ili ovlašćenog lica pravnog subjekta, svaka druga forma potpisa ili pečata istog fizičkog lica ili ovlašćenog lica pravnog subjekta je izlišna.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-9/st-5"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Original i kopija",
+   "deo": null,
+   "glava": "II. ELEKTRONSKI DOKUMENT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronski dokument koji je izvorno nastao u elektronskom obliku smatra se originalom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-10/st-1"
+    },
+    {
+     "tekst": "Elektronski dokument koji ima istovetan digitalni zapis originalnom elektronskom dokumentu smatra se originalom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-10/st-2"
+    },
+    {
+     "tekst": "Kopija elektronskog dokumenta na papiru izrađuje se štampanjem spoljne forme elektronskog dokumenta.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-10/st-3"
+    },
+    {
+     "tekst": "Elektronski dokument koji je nastao digitalizacijom izvornog dokumenta čija forma nije elektronska, smatra se kopijom izvornog dokumenta.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-10/st-4"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Overa digitalizovanog akta",
+   "deo": null,
+   "glava": "II. ELEKTRONSKI DOKUMENT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Akt koji je digitalizovan ima istu dokaznu snagu kao originalni akt ako su kumulativno ispunjeni sledeći uslovi i to:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-11/st-1/t-1",
+       "tekst": "1) da je digitalizacija akta obavljena na jedan od sledećih načina, odnosno pod nadzorom:",
+       "podtacke": [
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-11/st-1/t-1/pt-1",
+         "tekst": "(1) fizičkog odnosno ovlašćenog lica fizičkog lica u svojstvu registrovanog subjekta ili ovlašćenog lica pravnog lica čiji je to akt, ili"
+        },
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-11/st-1/t-1/pt-2",
+         "tekst": "(2) lica koje je ovlašćeno za overu potpisa, rukopisa i prepisa u skladu sa zakonom koji uređuje overu potpisa, rukopisa i prepisa, ili"
+        },
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-11/st-1/t-1/pt-3",
+         "tekst": "(3) lica koje je posebnim zakonom ovlašćeno za overu digitalizovanog akta;"
+        }
+       ]
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-11/st-1/t-2",
+       "tekst": "2) da je istovetnost digitalizovanog akta sa originalom potvrđena kvalifikovanim elektronskim pečatom ili kvalifikovanim elektronskim potpisom lica iz podtač. (1)–(3) ovog stava ili lica na koga su prenete nadležnosti na osnovu kojih je akt donet."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-11/st-1"
+    },
+    {
+     "tekst": "Ovlašćeno lice organa javne vlasti može u postupcima koji se sprovode u vršenju javnih ovlašćenja digitalizovati akt i overiti digitalizovani akt kvalifikovanim elektronskim pečatom organa ili svojim kvalifikovanim elektronskim potpisom, čime se potvrđuje istovetnost digitalizovanog akta sa originalnom ispravom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-11/st-2"
+    },
+    {
+     "tekst": "Digitalizovani akt koji je overen od strane organa iz stava 2. ovog člana ima istu dokaznu snagu kao original u okviru sprovođenja tog postupka.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-11/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Overa odštampanog primerka elektronskog dokumenta",
+   "deo": null,
+   "glava": "II. ELEKTRONSKI DOKUMENT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odštampani primerak elektronskog dokumenta ima istu dokaznu snagu kao originalni akt, ako su kumulativno ispunjeni sledeći uslovi i to:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12/st-1/t-1",
+       "tekst": "1) da je štampanje elektronskog dokumenta izvršeno pod nadzorom:",
+       "podtacke": [
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12/st-1/t-1/pt-1",
+         "tekst": "(1) fizičkog lica, ovlašćenog lica fizičkog lica u svojstvu registrovanog subjekta, odnosno ovlašćenog lica pravnog lica čiji je to akt, ili"
+        },
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12/st-1/t-1/pt-2",
+         "tekst": "(2) lica koje je ovlašćeno za overu potpisa, rukopisa i prepisa u skladu sa zakonom koji uređuje overu potpisa, rukopisa i prepisa;"
+        }
+       ]
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12/st-1/t-2",
+       "tekst": "2) da je istovetnost odštampanog primerka elektronskog dokumenta sa originalom potvrđena, uz naznaku da je reč o odštampanom primerku elektronskog dokumenta:",
+       "podtacke": [
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12/st-1/t-2/pt-1",
+         "tekst": "(1) svojeručnim potpisom fizičkog lica, ili"
+        },
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12/st-1/t-2/pt-2",
+         "tekst": "(2) svojeručnim potpisom ovlašćenog lica fizičkog lica u svojstvu registrovanog subjekta, odnosno ovlašćenog lica pravnog lica, kao i pečatom fizičkog lica u svojstvu registrovanog subjekta, odnosno pravnog lica, ako postoji zakonska obaveza da akt sadrži pečat, ili"
+        },
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12/st-1/t-2/pt-3",
+         "tekst": "(3) od strane lica koje je ovlašćeno za overu potpisa, rukopisa i prepisa u skladu sa zakonom koji uređuje overu potpisa, rukopisa i prepisa."
+        }
+       ]
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12/st-1"
+    },
+    {
+     "tekst": "Ovlašćeno lice organa javne vlasti može u postupcima koji se sprovode u vršenju javnih ovlašćenja odštampati elektronski dokument na papiru i overiti odštampani primerak elektronskog dokumenta na način iz stava 1. tačka 2) podtačka (2) ovog člana, pri čemu odštampani primerak elektronskog dokumenta obavezno sadrži pečat utvrđen zakonom kojim se uređuje pečat državnih i drugih organa.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12/st-2"
+    },
+    {
+     "tekst": "Odštampani primerak elektronskog dokumenta koji je overen od strane organa iz stava 2. ovog člana ima istu dokaznu snagu kao original u okviru sprovođenja tog postupka.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Potvrda o prijemu elektronskog dokumenta",
+   "deo": null,
+   "glava": "II. ELEKTRONSKI DOKUMENT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Potvrda o prijemu elektronskog dokumenta je dokaz da je taj dokument primljen od strane primaoca.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-13/st-1"
+    },
+    {
+     "tekst": "Potvrdu o prijemu elektronskog dokumenta izdaje primalac elektronskog dokumenta ili pružalac usluge elektronske dostave.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-13/st-2"
+    },
+    {
+     "tekst": "Obaveza izdavanja potvrde o prijemu elektronskog dokumenta i elementi sadržaja potvrde uređuju se propisima ili voljom stranaka, ako zakonom nije drugačije određeno.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-13/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Dupliranje elektronskih dokumenata",
+   "deo": null,
+   "glava": "II. ELEKTRONSKI DOKUMENT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svaki primljeni elektronski dokument smatra se posebnim dokumentom, osim ako je više puta primljen istovetan dokument i primalac je znao ili je morao znati da je reč o istovetnom dokumentu.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-14/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Elektronsko opštenje i elektronsko dostavljanje između organa javne vlasti i stranaka",
+   "deo": null,
+   "glava": "II. ELEKTRONSKI DOKUMENT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronsko opštenje i elektronsko dostavljanje između organa javne vlasti i stranaka vrši se u skladu sa zakonom kojim se uređuje opšti upravni postupak, zakonom kojim se uređuje elektronska uprava i drugim propisima, kao i putem usluge kvalifikovane elektronske dostave.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-15/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Dostavljanje elektronskih dokumenata između organa javne vlasti",
+   "deo": null,
+   "glava": "II. ELEKTRONSKI DOKUMENT",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dostavljanje elektronskih dokumenata između organa javne vlasti obavlja se putem elektronske pošte, servisne magistrale organa, usluge kvalifikovane elektronske dostave ili drugim elektronskim putem, u skladu sa propisom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-16/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Uslovi koje mora da ispunjava šema elektronske identifikacije",
+   "deo": null,
+   "glava": "III. ELEKTRONSKA IDENTIFIKACIJA",
+   "odeljak": "1. Šeme elektronske identifikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Šema elektronske identifikacije mora:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-17/st-1/t-1",
+       "tekst": "1) da sadrži podatke za identifikaciju lica na izdatim sredstvima za identifikaciju, koji jedinstveno određuju pravno ili fizičko lice;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-17/st-1/t-2",
+       "tekst": "2) da obezbedi da pružalac usluge elektronske identifikacije obezbedi identifikacione podatke u okviru sredstva elektronske identifikacije koji odgovaraju licu kome je sredstvo izdato;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-17/st-1/t-3",
+       "tekst": "3) da jasno definiše tehničke i druge uslove koji omogućavaju pouzdajućoj strani proveru identiteta;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-17/st-1/t-4",
+       "tekst": "4) da ispunjava uslove za nivo pouzdanosti u koji se razvrstava, iz člana 18. ovog zakona."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-17/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Nivoi pouzdanosti šema elektronske identifikacije",
+   "deo": null,
+   "glava": "III. ELEKTRONSKA IDENTIFIKACIJA",
+   "odeljak": "1. Šeme elektronske identifikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Šeme elektronske identifikacije razvrstavaju se prema nivou pouzdanosti na:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-1/t-1",
+       "tekst": "1) šeme osnovnog nivoa pouzdanosti, koje obezbeđuju ograničeno poverenje u identitet kojim se lice predstavlja i koriste sredstva i procedure čija svrha je da smanje rizik zloupotrebe odnosno neistinitog predstavljanja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-1/t-2",
+       "tekst": "2) šeme srednjeg nivoa pouzdanosti, koje obezbeđuju značajno poverenje u identitet kojim se lice predstavlja i koriste sredstva i procedure čija svrha je da značajno smanje rizik zloupotrebe odnosno neistinitog predstavljanja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-1/t-3",
+       "tekst": "3) šeme visokog nivoa pouzdanosti, koje obezbeđuju visoko poverenje u identitet kojim se lice predstavlja i koriste sredstva i procedure čija svrha je da onemoguće zloupotrebu odnosno neistinito predstavljanje."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-1"
+    },
+    {
+     "tekst": "Vlada, na predlog ministarstva nadležnog za poslove informacionog društva (u daljem tekstu: Ministarstvo), uređuje bliže uslove koje moraju da ispune šeme elektronske identifikacije za određene nivoe pouzdanosti, a naročito:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-2/t-1",
+       "tekst": "1) način dokazivanja i provere identiteta fizičkog odnosno pravnog lica koje zahteva izdavanje sredstava elektronske identifikacije;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-2/t-2",
+       "tekst": "2) način izdavanja sredstava elektronske identifikacije;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-2/t-3",
+       "tekst": "3) mehanizam autentikacije, putem koga fizičko odnosno pravno lice korišćenjem sredstava identifikacije potvrđuje svoj identitet drugoj strani u elektronskoj transakciji;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-2/t-4",
+       "tekst": "4) uslove koje treba da ispuni pružalac usluge elektronske identifikacije;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-2/t-5",
+       "tekst": "4a) uslove koji se odnose na podatke koji se koriste u procesu prekogranične saradnje za fizička i pravna lica prilikom korišćenja registrovanih šema elektronske identifikacije, a koji od podataka o ličnosti sadrže ime i prezime, datum rođenja, adresu stanovanja i pol a u svrhu pouzdane provere identiteta lica;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-2/t-6",
+       "tekst": "5) uslove koje treba da ispune drugi učesnici koji su uključeni u postupak izdavanja sredstava elektronske identifikacije;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-2/t-7",
+       "tekst": "6) tehničke i bezbednosne karakteristike sredstava elektronske identifikacije koja se izdaju;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-2/t-8",
+       "tekst": "7) minimalne tehničke i organizacione uslove u cilju obezbeđivanja interoperabilnosti šema elektronske identifikacije u skladu sa domaćim i međunarodnim standardima iz ove oblasti."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Upis u Registar pružalaca usluga elektronske identifikacije i šema elektronske identifikacije",
+   "deo": null,
+   "glava": "III. ELEKTRONSKA IDENTIFIKACIJA",
+   "odeljak": "1. Šeme elektronske identifikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registar pružalaca usluga elektronske identifikacije i šema elektronske identifikacije predstavlja skup podataka o pružaocima usluge elektronske identifikacije i o šemama elektronske identifikacije, koji vodi Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-19/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge elektronske identifikacije podnosi Ministarstvu zahtev i potrebnu dokumentaciju za upis u Registar pružalaca usluga elektronske identifikacije i šema elektronske identifikacije.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-19/st-2"
+    },
+    {
+     "tekst": "Registar iz stava 1. ovog člana od podataka o ličnosti sadrži podatke o odgovornim licima, i to: ime, prezime, funkciju i kontakt podatke kao što su službena adresa, broj službenog telefona i službena adresa elektronske pošte u svrhu dostupnosti podataka korisnicima usluge o pružaocu usluge elektronske identifikacije.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-19/st-3"
+    },
+    {
+     "tekst": "Sastavni deo Registra iz stava 1. ovog člana su i šeme elektronske identifikacije sa liste koju, u skladu sa članom 9. Uredbe eIDAS, objavljuje Evropska komisija.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-19/st-4"
+    },
+    {
+     "tekst": "Ministarstvo propisuje sadržaj i način vođenja Registra iz stava 1. ovog člana, kao i način podnošenja zahteva za upis u taj registar, u skladu sa zakonom koji uređuje opšti upravni postupak, potrebnu dokumentaciju uz zahtev, obrazac zahteva i način objavljivanja podataka iz tog registra.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-19/st-5"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Korišćenje šema elektronske identifikacije u elektronskom poslovanju i u opštenju sa organom javne vlasti",
+   "deo": null,
+   "glava": "III. ELEKTRONSKA IDENTIFIKACIJA",
+   "odeljak": "1. Šeme elektronske identifikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za utvrđivanje identiteta u elektronskom poslovanju mogu se koristiti šeme elektronske identifikacije koje su upisane u registar iz člana 19. ovog zakona, kao i šeme elektronske identifikacije koje nisu upisane u registar.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-20/st-1"
+    },
+    {
+     "tekst": "Iskaz volje ne može se osporiti samo zato što su, umesto potpisa, korišćene šeme elektronske identifikacije iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-20/st-2"
+    },
+    {
+     "tekst": "Šema elektronske identifikacije koja je upisana u registar iz člana 19. ovog zakona (u daljem tekstu: registrovana šema elektronske identifikacije) može se koristiti za utvrđivanje identiteta stranke u opštenju sa organom javne vlasti.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-20/st-3"
+    },
+    {
+     "tekst": "U opštenju stranke sa organima javne vlasti identitet stranke utvrđen na osnovu registrovane šeme elektronske identifikacije visokog nivoa pouzdanosti zamenjuje potpis stranke na podnesku.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-20/st-4"
+    },
+    {
+     "tekst": "Propisom može biti određeno da se u slučaju iz stava 4. ovog člana može koristiti šema elektronske identifikacije srednjeg ili osnovnog nivoa pouzdanosti, ako su rizik od zloupotrebe i moguća šteta od zloupotrebe takvi da nije neophodno koristiti šemu visokog nivoa pouzdanosti.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-20/st-5"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Odgovornost pri elektronskoj identifikaciji",
+   "deo": null,
+   "glava": "III. ELEKTRONSKA IDENTIFIKACIJA",
+   "odeljak": "1. Šeme elektronske identifikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izdavalac sredstava elektronske identifikacije odgovoran je za štetu koja je nastala zbog toga što sredstvo za identifikaciju nije izdato u skladu sa šemom elektronske identifikacije koja ispunjava uslove iz člana 17. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-21/st-1"
+    },
+    {
+     "tekst": "Za štetu nastalu usled neispravno sprovedenog postupka autentikacije odgovorna je strana koja sprovodi taj postupak, ako je štetu prouzrokovala namerno ili nepažnjom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-21/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Bezbednosni uslovi koje treba da ispunjavaju pružaoci usluga elektronske identifikacije",
+   "deo": null,
+   "glava": "III. ELEKTRONSKA IDENTIFIKACIJA",
+   "odeljak": "1. Šeme elektronske identifikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružaoci usluga elektronske identifikacije preduzimaju potrebne tehničke, fizičke i organizacione mere za upravljanje rizicima koji ugrožavaju pouzdano i bezbedno pružanje tih usluga.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-22/st-1"
+    },
+    {
+     "tekst": "Tehničkim i organizacionim merama osigurava se da nivo bezbednosti odgovara stepenu rizika i predviđenom nivou pouzdanosti šeme elektronske identifikacije, uzimajući u obzir najnovija dostupna tehnološka rešenja, a posebno se preduzimaju mere za sprečavanje bezbednosnih incidenata i ograničavanje štetnih posledica eventualnih incidenata, kao i za obaveštavanje zainteresovanih strana o neželjenim efektima bezbednosnih incidenata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-22/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Interoperabilnost tehničkih sistema",
+   "deo": null,
+   "glava": "III. ELEKTRONSKA IDENTIFIKACIJA",
+   "odeljak": "2. Prekogranična saradnja u oblasti elektronske identifikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo sarađuje sa nadležnim međunarodnim telima po pitanjima prekogranične interoperabilnosti šema elektronske identifikacije i preduzima mere iz svoje nadležnosti kako bi se uspostavio što viši nivo interoperabilnosti šema elektronske identifikacije na nacionalnom nivou.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-1"
+    },
+    {
+     "tekst": "Prekogranična interoperabilnost registrovanih šema elektronske identifikacije se ostvaruje putem uspostavljanja čvora koji omogućava prekograničnu autentikaciju lica, čime se obezbeđuje da se infrastruktura elektronske identifikacije jedne države poveže sa infrastrukturom elektronske identifikacije druge države.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-2"
+    },
+    {
+     "tekst": "Čvor uspostavlja i njime upravlja služba Vlade nadležna za projektovanje, razvoj, izgradnju, održavanje i unapređenje računarske mreže republičkih organa.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-3"
+    },
+    {
+     "tekst": "U procesu upravljanja čvorom organ iz stava 3. ovog člana dužan je da:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-4/t-1",
+       "tekst": "1) obezbedi povezivanje sa čvorovima drugih država čije su šeme elektronske identifikacije sastavni deo Registra iz člana 19. ovog zakona, odnosno koje su priznate na osnovu međunarodnog sporazuma;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-4/t-2",
+       "tekst": "2) primeni mere zaštite radi sprečavanja neovlašćenog pristupa podacima koji se razmenjuju i obezbedi integritet podatka, koji se prenose između čvorova upotrebom odgovarajućih tehničkih rešenja i prakse;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-4/t-3",
+       "tekst": "3) obezbedi da se podaci o ličnosti ne čuvaju u čvoru;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-4/t-4",
+       "tekst": "4) koristi tehnička rešenja koja obezbeđuju integritet i autentičnost podataka, a koja se koriste prilikom prekograničnog povezivanja čvorova;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-4/t-5",
+       "tekst": "5) obezbedi da čvor ispunjava propisane uslove koji se odnose na format poruka;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-4/t-6",
+       "tekst": "6) omogući dostavljanje metapodataka o upravljanju čvorom u standardnom obliku koji je pogodan za automatsku obradu podataka, na bezbedan i pouzdan način;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-4/t-7",
+       "tekst": "7) obezbedi automatsku obradu parametara koji se odnose na bezbednost;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-4/t-8",
+       "tekst": "8) čuva podatke koji bi u slučaju incidenta omogućavali utvrđivanje mesta i vrste incidenta u zakonskom roku."
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-4/t-9",
+       "tekst": "9) obezbedi prenos podataka koji obezbeđuju pouzdano predstavljanje fizičkog ili pravnog lica, na osnovu upotrebe registrovane šeme elektronske identifikacije prilikom prekogranične saradnje u skladu sa zakonom."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-4"
+    },
+    {
+     "tekst": "Propisom Vlade iz člana 18. stav 2. ovog zakona bliže se uređuju uslovi iz stava 4. tač. 5), 8) i 9) ovog člana koji se odnose na čvor.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23/st-5"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Prijavljivanje",
+   "deo": null,
+   "glava": "III. ELEKTRONSKA IDENTIFIKACIJA",
+   "odeljak": "2. Prekogranična saradnja u oblasti elektronske identifikacije",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo Evropskoj komisiji može prijavljivati registrovane šeme elektronskog identiteta koje ispunjavaju uslove iz Uredbe EU br. 910/2014 Evropskog parlamenta i Saveta (u daljem tekstu: Uredba eIDAS).",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-24/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Odgovornost pružaoca usluga od poverenja i teret dokazivanja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "1. Opšte odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge od poverenja odgovoran je za štetu nastalu usled toga što nije postupio u skladu sa ovim zakonom ukoliko je štetu prouzrokovao namerno ili nepažnjom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-25/st-1"
+    },
+    {
+     "tekst": "Teret dokazivanja namere ili nepažnje pružaoca usluga od poverenja je na fizičkom ili pravnom licu koje zahteva naknadu štete iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-25/st-2"
+    },
+    {
+     "tekst": "Teret dokazivanja da šteta nije nastala usled namere ili nepažnje kvalifikovanog pružaoca usluga od poverenja iz stava 1. ovog člana je na tom pružaocu usluga.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-25/st-3"
+    },
+    {
+     "tekst": "Pružalac usluga od poverenja nije odgovoran za štetu nastalu zbog korišćenja usluge kojom je prekoračeno naznačeno ograničenje, ako je korisnik usluge od poverenja o takvom ograničenju unapred obavešten.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-25/st-4"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Odgovornost korisnika usluga od poverenja za čuvanje sredstava i podataka za formiranje elektronskog potpisa odnosno pečata",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "1. Opšte odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik usluge od poverenja dužan je da čuva sredstva i podatke za formiranje elektronskog potpisa odnosno pečata od neovlašćenog pristupa i upotrebe, i da iste koristi u skladu sa odredbama ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-26/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Bezbednosni uslovi koje treba da ispunjavaju pružaoci usluga od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "1. Opšte odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružaoci usluga od poverenja, uključujući pružaoce kvalifikovanih usluga od poverenja, preduzimaju potrebne tehničke i organizacione mere za upravljanje rizicima koji ugrožavaju pouzdano i bezbedno pružanje tih usluga od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-27/st-1"
+    },
+    {
+     "tekst": "Tehničkim i organizacionim merama osigurava se da nivo bezbednosti odgovara stepenu rizika, uzimajući u obzir najnovija dostupna tehnološka rešenja, a posebno se preduzimaju mere za sprečavanje bezbednosnih incidenata i ograničavanje štetnih posledica eventualnih incidenata, kao i za obaveštavanje zainteresovanih strana o neželjenim efektima bezbednosnih incidenata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-27/st-2"
+    },
+    {
+     "tekst": "Pružaoci usluga od poverenja, uključujući pružaoce kvalifikovanih usluga od poverenja, bez odlaganja, a najkasnije u roku od 24 sata od saznanja, obaveštavaju Ministarstvo o svakom narušavanju bezbednosti ili gubitku integriteta usluge koji imaju značajan uticaj na pružanje usluga od poverenja .",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-27/st-3"
+    },
+    {
+     "tekst": "Ako bi ugrožavanje bezbednosti ili gubitak integriteta usluge od poverenja mogli nepovoljno uticati na korisnike usluga od poverenja, pružalac usluga od poverenja o povredi bezbednosti ili gubitku integriteta usluge, bez odlaganja, obaveštava korisnika usluga od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-27/st-4"
+    },
+    {
+     "tekst": "Ministarstvo obaveštava javnost ili zahteva od pružaoca usluga od poverenja da to učini, ako utvrdi da je objavljivanje podataka o povredi bezbednosti ili gubitka integriteta usluge u javnom interesu.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-27/st-5"
+    },
+    {
+     "tekst": "Ministarstvo će ostvariti saradnju sa odgovarajućim institucijama drugih država po pitanju razmene podataka o narušavanju bezbednosti i integriteta, u skladu sa odgovarajućim potvrđenim međunarodnim sporazumima.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-27/st-6"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Nadležnost Ministarstva",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "1. Opšte odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo vrši sledeće poslove:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-28/st-1/t-1",
+       "tekst": "1) vodi registar pružaoca kvalifikovanih usluga od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-28/st-1/t-2",
+       "tekst": "2) razmatra izveštaje o proveri ispunjenosti uslova za pružanje kvalifikovanih usluga od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-28/st-1/t-3",
+       "tekst": "3) vrši inspekcijski nadzor nad radom pružaoca usluga od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-28/st-1/t-4",
+       "tekst": "4) nalaže vanrednu proveru ispunjenosti uslova za pružanje kvalifikovanih usluga od poverenja, u skladu sa zakonom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-28/st-1/t-5",
+       "tekst": "5) sarađuje sa nadležnim organom za zaštitu podataka o ličnosti, i obaveštava ga bez odlaganja ukoliko dođe do saznanja da pružaoci kvalifikovanih usluga od poverenja ne postupaju u skladu sa propisima o zaštiti podataka o ličnosti;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-28/st-1/t-6",
+       "tekst": "6) proverava postojanje i pravilnu primenu odredaba o planovima prekida aktivnosti u slučajevima kada pružalac kvalifikovane usluge od poverenja prekine svoje aktivnosti, uključujući način na koji se održava dostupnost informacija koje izdaje i prima pružalac kvalifikovane usluge od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-28/st-1/t-7",
+       "tekst": "7) sarađuje sa nadzornim telima iz člana 17. Uredbe eIDAS;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-28/st-1/t-8",
+       "tekst": "8) obaveštava javnost o ugrožavanju bezbednosti ili gubitku celovitosti usluga od poverenja koji imaju značajan uticaj na pruženu uslugu od poverenja ili u njoj sadržane lične podatke."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-28/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Nadležnosti Ministarstva u okviru prekogranične saradnje u oblasti usluga od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "1. Opšte odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo obavlja i poslove:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-29/st-1/t-1",
+       "tekst": "1) obaveštava nadležna tela stranih država o ugrožavanju bezbednosti ili gubitku celovitosti koji imaju značajan uticaj na pruženu uslugu od poverenja ili u njoj sadržane lične podatke;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-29/st-1/t-2",
+       "tekst": "2) izveštava Evropsku komisiju o svojim aktivnostima u skladu sa Uredbom eIDAS, počev od dana stupanja Republike Srbije u članstvo u Evropskoj uniji."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-29/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Uspostavljanje odnosa između pružaoca i korisnika kvalifikovane usluge od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "O pružanju kvalifikovane usluge od poverenja zaključuje se ugovor između pružaoca i korisnika kvalifikovane usluge od poverenja, na zahtev korisnika.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-30/st-1"
+    },
+    {
+     "tekst": "Pružalac kvalifikovane usluge od poverenja dužan je da, pre zaključivanja ugovora iz stava 1. ovog člana, obavesti lice koje je podnelo zahtev za pružanje kvalifikovane usluge od poverenja o svim važnim okolnostima korišćenja usluge, a naročito o:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-30/st-2/t-1",
+       "tekst": "1) propisima i pravilima koji se odnose na korišćenje kvalifikovane usluge od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-30/st-2/t-2",
+       "tekst": "2) eventualnim ograničenjima u korišćenju kvalifikovane usluge od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-30/st-2/t-3",
+       "tekst": "3) merama koje treba da realizuju korisnici kvalifikovane usluge od poverenja i o potrebnoj tehnologiji za bezbedno korišćenje kvalifikovane usluge od poverenja."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-30/st-2"
+    },
+    {
+     "tekst": "Korisnik kvalifikovane usluge od poverenja može koristiti usluge od poverenja jednog ili više pružalaca usluga od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-30/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Uslovi za pružanje kvalifikovanih usluga od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac kvalifikovanih usluga od poverenja mora:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-1",
+       "tekst": "1) imati zaposlene koji poseduju neophodnu stručnost, iskustvo i kvalifikacije za primenu administrativnih i upravljačkih procedura koje odgovaraju domaćim i međunarodnim standardima i koji su prošli odgovarajuću obuku u oblasti informacione bezbednosti i zaštite podataka o ličnosti;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-2",
+       "tekst": "2) biti osiguran od odgovornosti za štetu nastalu vršenjem kvalifikovane usluge od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-3",
+       "tekst": "3) koristiti sigurne uređaje i proizvode koji su zaštićeni od neovlašćene promene i garantuju tehničku bezbednost i pouzdanost procesa koje podržavaju;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-4",
+       "tekst": "4) koristiti sigurne sisteme za čuvanje podataka koji su mu povereni tako:",
+       "podtacke": [
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-4/pt-1",
+         "tekst": "(1) da su javno raspoloživi samo kada je dobijena saglasnost lica čiji su to podaci,"
+        },
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-4/pt-2",
+         "tekst": "(2) da samo ovlašćena lica mogu unositi podatke i vršiti izmene,"
+        },
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-4/pt-3",
+         "tekst": "(3) da se može proveravati autentičnost podataka;"
+        }
+       ]
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-5",
+       "tekst": "5) sprovoditi mere protiv falsifikovanja i krađe podataka;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-6",
+       "tekst": "6) čuvati u odgovarajućem vremenskom periodu sve relevantne informacije koje se odnose na podatke koji su kreirani ili primljeni od strane pružaoca kvalifikovanih usluga od poverenja, a posebno za svrhu pružanja dokaza u pravnim postupcima. Čuvanje se može vršiti elektronskim putem;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-7",
+       "tekst": "7) voditi ažurnu, tačnu i bezbednim merama zaštićenu bazu podataka izdatih elektronskih sertifikata u slučaju kada pruža uslugu izdavanja kvalifikovanih elektronskih sertifikata, kao i bazu podataka koji su kreirani ili primljeni od strane pružaoca kvalifikovanih usluga od poverenja u okviru pružanja kvalifikovanih usluga od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-8",
+       "tekst": "8) imati ažuran plan završetka rada koji osigurava kontinuitet kvalifikovanih usluga od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1/t-9",
+       "tekst": "9) osigurati obradu ličnih podataka u skladu sa zakonima Republike Srbije."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-1"
+    },
+    {
+     "tekst": "Pružalac kvalifikovane usluge od poverenja dužan je da donese akta kojima određuje:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-2/t-1",
+       "tekst": "1) opšte uslove za pružanje usluge koji su javno dostupni;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-2/t-2",
+       "tekst": "2) politike pružanja usluga i praktična pravila za pružanje usluga koje pružalac kvalifikovane usluge od poverenja koristi kako bi obezbedio pružanje usluge u skladu sa propisima i opštim uslovima iz tačke 1) ovog stava;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-2/t-3",
+       "tekst": "3) informacionu bezbednost."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-2"
+    },
+    {
+     "tekst": "Pružaoci usluga od poverenja koji izdaju kvalifikovane elektronske sertifikate dužni su da dostavljaju Ministarstvu podatke o broju sertifikata izdatih od početka pružanja usluge do 31. decembra kalendarske godine i podatke o broju važećih sertifikata na dan 31. decembar kalendarske godine.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-3"
+    },
+    {
+     "tekst": "Ažurni podaci iz stava 3. ovog člana dostavljaju se redovno, najkasnije do 15. januara za prethodnu godinu, kao i po potrebi, vanredno, na zahtev Ministarstva.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-4"
+    },
+    {
+     "tekst": "Vlada, na predlog Ministarstva, bliže uređuje uslove za pružanje kvalifikovane usluge od poverenja iz stava 1. ovog člana i sadržaj akata iz stava 2. ovog člana, uključujući određivanje međunarodnih standarda koji se primenjuju.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31/st-5"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Osiguranje od profesionalne odgovornosti",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo propisuje najniži iznos osiguranja od rizika odgovornosti za štetu nastalu vršenjem usluge kvalifikovane usluge od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-32/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Provera identiteta korisnika kvalifikovane usluge od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pri izdavanju kvalifikovanog sertifikata za usluge od poverenja pružalac kvalifikovane usluge od poverenja proverava podatke o identitetu fizičkog odnosno pravnog lica koji su sadržani u kvalifikovanom sertifikatu, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-33/st-1"
+    },
+    {
+     "tekst": "Proveru podataka iz stava 1. ovog člana pružalac kvalifikovane usluge od poverenja vrši:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-33/st-2/t-1",
+       "tekst": "1) uz fizičko prisustvo fizičkog lica ili ovlašćenog predstavnika pravnog lica ili"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-33/st-2/t-2",
+       "tekst": "2) putem javne isprave koja služi kao sredstvo identifikacije na daljinu, u skladu sa zakonom, ili"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-33/st-2/t-3",
+       "tekst": "3) putem identifikacije na daljinu u skladu sa zakonom."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-33/st-2"
+    },
+    {
+     "tekst": "Provera podataka iz stava 2. ovog člana vrši se na način uređen propisom iz člana 31. ovog zakona koji bliže uređuje uslove za pružanje kvalifikovane usluge od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-33/st-3"
+    },
+    {
+     "tekst": "O promeni podataka iz stava 1. ovog člana, fizičko odnosno pravno lice dužno je da, bez odlaganja, obavesti pružaoca kvalifikovane usluge od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-33/st-4"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Ocenjivanje ispunjenosti uslova za pružanje kvalifikovanih usluga od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ocenjivanje ispunjenosti uslova za pružanje kvalifikovanih usluga od poverenja (u daljem tekstu: ocenjivanje ispunjenosti uslova) obavlja telo za ocenjivanje usaglašenosti koje je, u skladu sa zakonom kojim se uređuje akreditacija, akreditovano za ocenjivanje usaglašenosti pružaoca kvalifikovanih usluga od poverenja i kvalifikovanih usluga od poverenja koje oni pružaju.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-34/st-1"
+    },
+    {
+     "tekst": "Nakon sprovedenog ocenjivanja ispunjenosti uslova telo za ocenjivanje usaglašenosti sačinjava izveštaj o ocenjivanju usaglašenosti.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-34/st-2"
+    },
+    {
+     "tekst": "Ocenjivanje ispunjenosti uslova vrši se pre početka pružanja kvalifikovanih usluga od poverenja i najmanje jednom u 24 meseca.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-34/st-3"
+    },
+    {
+     "tekst": "Nakon završenog ocenjivanja ispunjenosti uslova pružalac usluge od poverenja dostavlja Ministarstvu izveštaj o ocenjivanju usaglašenosti, u roku od tri radna dana od dana kada ga je primio.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-34/st-4"
+    },
+    {
+     "tekst": "Ministarstvo može naložiti vanredno ocenjivanje ispunjenosti uslova ako se utvrde nepravilnosti u pružanju kvalifikovanih usluga od poverenja ili ako nastupi incident koji je u značajnoj meri ugrozio ili narušio informacionu bezbednost.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-34/st-5"
+    },
+    {
+     "tekst": "Vanredno ocenjivanje ispunjenosti uslova vrši telo za ocenjivanje usaglašenosti koje nije povezano sa vršenjem prethodnog ocenjivanja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-34/st-6"
+    },
+    {
+     "tekst": "Troškove ocenjivanja ispunjenosti uslova, uključujući vanredna ocenjivanja, snosi pružalac kvalifikovane usluge od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-34/st-7"
+    },
+    {
+     "tekst": "Ministarstvo utvrđuje listu standarda koje mora da ispuni telo za ocenjivanje usaglašenosti, obaveznu sadržinu izveštaja o ocenjivanju usaglašenosti i postupak ocenjivanja ispunjenosti uslova odnosno ocenjivanja usaglašenosti kvalifikovanih usluga od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-34/st-8"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Upis u Registar pružalaca kvalifikovanih usluga od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registar pružalaca kvalifikovanih usluga od poverenja predstavlja skup podataka o pružaocima kvalifikovanih usluga od poverenja i o kvalifikovanim uslugama od poverenja koji vodi Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-35/st-1"
+    },
+    {
+     "tekst": "Pružalac kvalifikovanih usluga od poverenja podnosi Ministarstvu zahtev za upis u Registar pružalaca kvalifikovanih usluga od poverenja .",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-35/st-2"
+    },
+    {
+     "tekst": "Pružalac kvalifikovanih usluga od poverenja mora biti upisan u registar iz stava 1. ovog člana pre otpočinjanja pružanja kvalifikovanih usluga od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-35/st-3"
+    },
+    {
+     "tekst": "Uz zahtev iz stava 1. ovog člana prilažu se dokazi o činjenicama iskazanim u zahtevu uključujući izveštaj o ocenjivanju usaglašenosti iz člana 34. stav 4. ovog zakona kojim je ocenjeno da podnosilac zahteva i kvalifikovane usluge od poverenja koje on namerava da pruža ispunjavaju uslove iz ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-35/st-4"
+    },
+    {
+     "tekst": "Ministarstvo rešava o upisu pružaoca kvalifikovanih usluga od poverenja u registar iz stava 1. ovog člana u roku od 60 dana od dana podnošenja urednog zahteva.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-35/st-5"
+    },
+    {
+     "tekst": "U postupku rešavanja iz stava 4. ovog člana Ministarstvo može zahtevati prilaganje dodatnih dokaza, kao i dodatnu proveru tehničkih i bezbednosnih komponenti i operativnog rada.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-35/st-6"
+    },
+    {
+     "tekst": "Ako pružalac usluga prestane da ispunjava uslove propisane ovim zakonom Ministarstvo donosi rešenje o njegovom brisanju iz registra iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-35/st-7"
+    },
+    {
+     "tekst": "Registar iz stava 1. ovog člana od podataka o ličnosti sadrži podatke o odgovornim licima, i to: ime, prezime, funkciju i kontakt podatke kao što su službena adresa, službeni broj telefona i službena adresa elektronske pošte u svrhu dostupnosti podataka o pružaocu kvalifikovane usluge od poverenja sa kojim se zaključuje ugovor o pružanju usluge.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-35/st-8"
+    },
+    {
+     "tekst": "Ministarstvo propisuje sadržaj i način vođenja registra iz stava 1. ovog člana, način podnošenja zahteva za upis u registar iz stava 1. ovog člana u skladu sa propisima koji uređuju opšti upravni postupak, potrebnu dokumentaciju uz zahtev, obrazac zahteva i način provere ispunjenosti uslova za pružanje kvalifikovane usluge od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-35/st-9"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Prestanak pružanja usluge izdavanja kvalifikovanih elektronskih sertifikata",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izdavalac kvalifikovanih elektronskih sertifikata koji namerava da prestane sa obavljanjem delatnosti dužan je da o nameri raskida ugovora obavesti svakog korisnika kvalifikovane usluge od poverenja i Ministarstvo, najmanje tri meseca pre nastanka nameravanog prestanka obavljanja delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-36/st-1"
+    },
+    {
+     "tekst": "Izdavalac kvalifikovanih elektronskih sertifikata koji prestaje sa obavljanjem poslova dužan je da obezbedi kod drugog pružaoca usluga od poverenja nastavak obavljanja usluge za korisnike kvalifikovane usluge od poverenja kojima je izdao sertifikat, a ako za to nema mogućnosti, dužan je da opozove sve izdate sertifikate i o preduzetim merama odmah obavesti Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-36/st-2"
+    },
+    {
+     "tekst": "Izdavalac kvalifikovanih elektronskih sertifikata dužan je da dostavi svu dokumentaciju i neophodna tehnička sredstva u vezi sa obavljanjem usluga od poverenja drugom izdavaocu na koga prenosi obaveze obavljanja jedne ili više usluga od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-36/st-3"
+    },
+    {
+     "tekst": "Ako izdavalac kvalifikovanih elektronskih sertifikata ne postupi u skladu sa stavom 3. ovog člana, dužan je da dostavi svu dokumentaciju Ministarstvu koje će izvršiti opoziv svih sertifikata, bez odlaganja, a na trošak izdavaoca kvalifikovanih elektronskih sertifikata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-36/st-4"
+    },
+    {
+     "tekst": "U slučaju privremene zabrane vršenja usluga, sertifikati izdati do dana nastanka uzroka zbog kojih je izrečena mera zabrane, ostaju u važnosti.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-36/st-5"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-36"
+  },
+  {
+   "broj": "36a",
+   "naslov": "Upotreba kvalifikovanih elektronskih sertifikata i kvalifikovanih elektronskih vremenskih žigova u softverskim rešenjima organa javne vlasti",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ javne vlasti dužan je da u pružanju usluga elektronske uprave u smislu zakona kojim se uređuje elektronska uprava u softverskim rešenjima omogući upotrebu kvalifikovanih elektronskih sertifikata i kvalifikovanih elektronskih vremenskih žigova izdatih od svih pružalaca kvalifikovanih usluga od poverenja upisanih u Registar iz člana 35. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-36a/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-36a"
+  },
+  {
+   "broj": "37",
+   "naslov": "Državni organ kao pružalac kvalifikovanih usluga od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Državni organ može pružati kvalifikovane usluge od poverenja ukoliko ispunjava uslove za pružanje usluga predviđene ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-37/st-1"
+    },
+    {
+     "tekst": "Ocenjivanje ispunjenosti uslova državnog organa za pružanje usluge od poverenja vrši ministarstvo, odnosno inspektor za elektronsku identifikaciju i usluge od poverenja, nakon podnetog zahteva.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-37/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana ocenjivanje ispunjenosti uslova vrši se na osnovu interne kontrole u saradnji sa nadležnim ministarstvom samo u slučaju kada je pružalac kvalifikovane usluge od poverenja ministarstvo nadležno za poslove odbrane, uz obavezu dostavljanja izveštaja o izvršenoj internoj kontroli nadležnom ministarstvu.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-37/st-3"
+    },
+    {
+     "tekst": "Nakon provere ispunjenosti uslova Vlada uredbom utvrđuje da državni organ može da obavlja kvalifikovanu uslugu od poverenja koja je bila predmet ocenjivanja iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-37/st-4"
+    },
+    {
+     "tekst": "Ministarstvo vrši upis državnog organa u registar iz člana 35. ovog zakona, na osnovu uredbe iz stava 4. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-37/st-5"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": "Javna lista kvalifikovanih usluga od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Javna lista kvalifikovanih usluga od poverenja na automatizujući način pouzdajućim stranama obezbeđuje pouzdanu informaciju o statusu pružaoca kvalifikovanih usluga od poverenja i njihovih kvalifikovanih usluga u skladu sa podacima upisanim u registar iz člana 35. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-38/st-1"
+    },
+    {
+     "tekst": "Javna lista kvalifikovanih usluga od poverenja sadrži informaciju o relevantnim proteklim događajima u vezi sa statusom sadašnjih i bivših pružalaca i njihovih usluga tokom vremena, uključujući informaciju o početku pružanja, gubitku celovitosti usluge od poverenja, privremenoj zabrani, prestanku pružanja usluge, brisanju iz registra i drugim događajima zabeleženim u okviru poslova vođenja registra, inspekcijskog nadzora ili događajima prijavljenim od strane pružaoca, a koji utiču na prihvatljivost kvalifikovane usluge od poverenja i postupak utvrđivanja njenog statusa u određenom vremenskom trenutku.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-38/st-2"
+    },
+    {
+     "tekst": "U Javnu listu kvalifikovanih usluga od poverenja upisuju se podaci iz st. 1. i 2. ovog člana kao i drugi podaci utvrđeni propisom Ministarstva iz stava 6. ovog člana i odgovarajućim standardima.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-38/st-3"
+    },
+    {
+     "tekst": "Pružaoci kvalifikovanih usluga od poverenja dužni su da, na zahtev Ministarstva, u roku od sedam dana, dostave podatke iz stava 3. ovog člana, kao i da o svakoj promeni podataka iz stava 3. ovog člana obaveste Ministarstvo bez odlaganja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-38/st-4"
+    },
+    {
+     "tekst": "Podaci o sertifikatu kojim je podržan potpis Javne liste kvalifikovanih usluga od poverenja, uključujući sha-256 otisak objavljuju se u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-38/st-5"
+    },
+    {
+     "tekst": "Ministarstvo propisuje tehničke uslove, formu i način objavljivanja javne liste kvalifikovanih usluga od poverenja i uslove koje ministarstvo nadležno za objavljivanje javne liste kvalifikovanih usluga od poverenja mora da obezbedi pri njenom formiranju, potpisivanju i objavljivanju.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-38/st-6"
+    },
+    {
+     "tekst": "Forma i način objavljivanja javne liste kvalifikovanih usluga od poverenja iz stava 6. ovog člana treba da budu usklađeni sa tehničkim uslovima za liste od poverenja iz člana 22. Uredbe eIDAS.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-38/st-7"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": "Znak pouzdanosti za kvalifikovane usluge od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Znak pouzdanosti za kvalifikovane usluge od poverenja (u daljem tekstu: Znak pouzdanosti) je znak kojim se na jednostavan, prepoznatljiv i jasan način označava kvalifikovana usluga od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-39/st-1"
+    },
+    {
+     "tekst": "Registrovani pružaoci kvalifikovanih usluga od poverenja imaju pravo da koriste Znak pouzdanosti za kvalifikovane usluge od poverenja koje pružaju.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-39/st-2"
+    },
+    {
+     "tekst": "Znak pouzdanosti iz stava 1. koristi se do stupanja Republike Srbije u članstvo u Evropskoj uniji.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-39/st-3"
+    },
+    {
+     "tekst": "Ministarstvo propisuje izgled, sastav, veličinu i dizajn Znaka pouzdanosti za kvalifikovane usluge od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-39/st-4"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": "Prekogranično priznavanje kvalifikovanih usluga od poverenja",
+   "deo": null,
+   "glava": "IV. USLUGE OD POVERENJA",
+   "odeljak": "2. Opšte odredbe za kvalifikovane usluge od poverenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovana usluga od poverenja koju pruža strani pružalac usluge od poverenja u reciprocitetu je sa domaćom uslugom od poverenja u zemlji stranog pružaoca usluge, što je regulisano potvrđenim međunarodnim sporazumom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-40/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": "Vrste usluga",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usluge od poverenja se pružaju u oblastima:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-1/t-1",
+       "tekst": "1) elektronskog potpisa i elektronskog pečata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-1/t-2",
+       "tekst": "2) elektronskog vremenskog žiga;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-1/t-3",
+       "tekst": "3) elektronske dostave;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-1/t-4",
+       "tekst": "4) autentikacije veb sajtova;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-1/t-5",
+       "tekst": "5) elektronskog čuvanja dokumenata."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-1"
+    },
+    {
+     "tekst": "Kvalifikovane usluge od poverenja su:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2/t-1",
+       "tekst": "1) izdavanje kvalifikovanih sertifikata za elektronski potpis;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2/t-2",
+       "tekst": "2) usluga upravljanja kvalifikovanim sredstvom za kreiranje elektronskog potpisa na daljinu;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2/t-3",
+       "tekst": "3) usluga validacije kvalifikovanog elektronskog potpisa;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2/t-4",
+       "tekst": "4) izdavanje kvalifikovanih sertifikata za elektronski pečat;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2/t-5",
+       "tekst": "5) usluga upravljanja kvalifikovanim sredstvom za kreiranje elektronskog pečata na daljinu;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2/t-6",
+       "tekst": "6) usluga validacije kvalifikovanog elektronskog pečata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2/t-7",
+       "tekst": "7) izdavanje kvalifikovanih elektronskih vremenskih žigova;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2/t-8",
+       "tekst": "8) usluga kvalifikovane elektronske dostave;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2/t-9",
+       "tekst": "9) usluga izdavanja kvalifikovanih sertifikata za autentikaciju veb sajtova;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2/t-10",
+       "tekst": "10) usluga kvalifikovanog elektronskog čuvanja dokumenata."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-2"
+    },
+    {
+     "tekst": "Pružalac usluga od poverenja odnosno kvalifikovanih usluga od poverenja može pružati jednu ili više usluga iz st. 1. i 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": "Napredni elektronski potpis i napredni elektronski pečat",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "1. Elektronski potpis i elektronski pečat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Napredni elektronski potpis odnosno napredni elektronski pečat mora:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-42/st-1/t-1",
+       "tekst": "1) na nedvosmislen način da bude povezan sa potpisnikom odnosno pečatiocem;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-42/st-1/t-2",
+       "tekst": "2) da omogućava utvrđivanje identiteta potpisnika, odnosno pečatioca;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-42/st-1/t-3",
+       "tekst": "3) da bude izrađen korišćenjem podataka za izradu elektronskog potpisa odnosno elektronskog pečata koje potpisnik odnosno pečatilac može, uz visok nivo pouzdanosti, koristiti pod svojom isključivom kontrolom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-42/st-1/t-4",
+       "tekst": "4) da bude povezan sa elektronski potpisanim odnosno elektronski pečatiranim podacima, na način da se može utvrditi bilo koja naknadna izmena tih podataka."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-42/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": "Sadržaj kvalifikovanog elektronskog sertifikata",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "1. Elektronski potpis i elektronski pečat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski sertifikat mora da sadrži:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-1/t-1",
+       "tekst": "1) oznaku, u formi pogodnoj za automatsku obradu, da se elektronski sertifikat koristi kao kvalifikovani sertifikat za elektronski potpis, odnosno pečat;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-1/t-2",
+       "tekst": "2) skup podataka koji jedinstveno identifikuju kvalifikovanog pružaoca usluge od poverenja za izdavanje kvalifikovanog elektronskog sertifikata uključujući, najmanje, zemlju porekla pružaoca i naziv pružaoca;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-1/t-3",
+       "tekst": "3) skup podataka koji jedinstveno identifikuju potpisnika odnosno pečatioca uključujući najmanje:",
+       "podtacke": [
+        {
+         "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-1/t-3/pt-1",
+         "tekst": "(1) za potpisnika:"
+        }
+       ]
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-1"
+    },
+    {
+     "tekst": "– ime i prezime ili pseudonim, a ukoliko je upotrebljen pseudonim to mora biti jasno obeleženo u okviru kvalifikovanog elektronskog sertifikata;",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-2"
+    },
+    {
+     "tekst": "– JMBG, ukoliko je u zahtevu za izdavanje sertifikata potpisnik zahtevao da sertifikat sadrži JMBG;",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-3"
+    },
+    {
+     "tekst": "(2) za pečatioca: naziv, država i matični broj odnosno jedinstvena identifikaciona oznaka u skladu sa pravnom regulativom te države, ukoliko postoji;",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-4/t-1",
+       "tekst": "4) podatke za proveru elektronskog potpisa odnosno elektronskog pečata, koji odgovaraju podacima za kreiranje tog elektronskog potpisa odnosno elektronskog pečata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-4/t-2",
+       "tekst": "5) podatke o početku i kraju važenja kvalifikovanog elektronskog sertifikata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-4/t-3",
+       "tekst": "6) serijski broj kvalifikovanog elektronskog sertifikata, koji mora biti jedinstven u okviru izdavaoca kvalifikovanog elektronskog sertifikata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-4/t-4",
+       "tekst": "7) napredni elektronski potpis ili napredni elektronski pečat izdavaoca kvalifikovanog elektronskog sertifikata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-4/t-5",
+       "tekst": "8) lokaciju na kojoj je, bez naknade, dostupan sertifikat naprednog elektronskog potpisa odnosno naprednog elektronskog pečata iz tačke 7) ovog stava;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-4/t-6",
+       "tekst": "9) lokaciju usluge putem koje se proverava status validnosti kvalifikovanog elektronskog sertifikata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-4/t-7",
+       "tekst": "10) oznaku da su podaci za kreiranje elektronskog potpisa odnosno pečata, koji odgovaraju podacima za proveru elektronskog potpisa odnosno pečata iz kvalifikovanog elektronskog sertifikata, sadržani u kvalifikovanom sredstvu za kreiranje elektronskog potpisa odnosno pečata, ukoliko je taj uslov ispunjen."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-4"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski sertifikati, pored obeležja iz stava 1. ovog člana, mogu uključivati dodatna obeležja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-5"
+    },
+    {
+     "tekst": "Ministarstvo bliže propisuje uslove koje moraju da ispunjavaju kvalifikovani elektronski sertifikati iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43/st-6"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": "Opoziv i suspenzija kvalifikovanog elektronskog sertifikata",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "1. Elektronski potpis i elektronski pečat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izdavalac kvalifikovanih sertifikata dužan je da izvrši opoziv izdatih sertifikata, kada:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-1/t-1",
+       "tekst": "1) opoziv sertifikata zahteva vlasnik sertifikata ili njegov punomoćnik;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-1/t-2",
+       "tekst": "2) vlasnik sertifikata izgubi poslovnu sposobnost, ili je prestao da postoji ili su se promenile okolnosti koje bitno utiču na važenje sertifikata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-1/t-3",
+       "tekst": "3) utvrdi da je podatak u sertifikatu pogrešan;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-1/t-4",
+       "tekst": "4) utvrdi da su podaci za proveru kvalifikovanog elektronskog potpisa odnosno pečata ili sistem pružaoca kvalifikovanih usluga od poverenja ugroženi na način koji utiče na bezbednost i pouzdanost sertifikata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-1/t-5",
+       "tekst": "5) utvrdi da su podaci za elektronsko potpisivanje odnosno pečatiranje ili sistem vlasnika sertifikata ugroženi na način koji utiče na pouzdanost i bezbednost elektronskog potpisa;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-1/t-6",
+       "tekst": "6) prestaje sa radom ili mu je rad zabranjen."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-1"
+    },
+    {
+     "tekst": "Izdavalac kvalifikovanih sertifikata dužan je da obavesti korisnika kvalifikovane usluge od poverenja o opozivu sertifikata u roku od 24 časa od primljenog obaveštenja, odnosno nastanka okolnosti zbog kojih se sertifikat opoziva.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-2"
+    },
+    {
+     "tekst": "Korisnik kvalifikovane usluge od poverenja dužan je da odmah zatraži opoziv svog kvalifikovanog elektronskog sertifikata u slučaju gubitka ili oštećenja uređaja ili podataka za kreiranje sertifikata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-3"
+    },
+    {
+     "tekst": "U slučaju opoziva kvalifikovani elektronski sertifikat trajno prestaje da važi od trenutka opoziva.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-4"
+    },
+    {
+     "tekst": "U slučaju suspenzije kvalifikovani elektronski sertifikat gubi važnost tokom perioda trajanja suspenzije.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-5"
+    },
+    {
+     "tekst": "Podaci o suspenziji i periodu trajanja suspenzije kvalifikovanog elektronskog sertifikata upisuju se u bazu podataka izdatih sertifikata koju vodi izdavalac kvalifikovanih elektronskih sertifikata i moraju biti vidljivi tokom trajanja suspenzije u okviru usluga kojima se pružaju informacije o statusu sertifikata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44/st-6"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": "Čuvanje dokumentacije o izdatim i opozvanim kvalifikovanim sertifikatima",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "1. Elektronski potpis i elektronski pečat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izdavalac kvalifikovanih elektronskih sertifikata dužan je da čuva kompletnu dokumentaciju o izdatim i opozvanim kvalifikovanim elektronskim sertifikatima, kao sredstvo za dokazivanje i verifikaciju u upravnim, sudskim i drugim postupcima, najmanje deset godina po prestanku važenja sertifikata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-45/st-1"
+    },
+    {
+     "tekst": "Podaci iz stava 1. ovog člana mogu se čuvati u elektronskoj formi.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-45/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": "Kvalifikovana sredstva za kreiranje elektronskog potpisa i pečata",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "1. Elektronski potpis i elektronski pečat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovano sredstvo za kreiranje elektronskog potpisa odnosno pečata mora da, pomoću odgovarajućih tehničkih rešenja i postupaka, obezbedi:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-1/t-1",
+       "tekst": "1) poverljivost podataka za kreiranje elektronskog potpisa odnosno pečata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-1/t-2",
+       "tekst": "2) da se podaci za kreiranje elektronskog potpisa, odnosno pečata pojavljuju samo jednom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-1/t-3",
+       "tekst": "3) da se podaci za kreiranje elektronskog potpisa, odnosno pečata ne mogu dobiti izvan sredstva za kreiranje elektronskog potpisa, odnosno pečata upotrebom dostupne tehnologije u razumnom vremenu;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-1/t-4",
+       "tekst": "4) da je elektronski potpis, odnosno pečat pouzdano zaštićen od falsifikovanja upotrebom dostupne tehnologije;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-1/t-5",
+       "tekst": "5) mogućnost pouzdane zaštite podataka za kreiranje elektronskog potpisa, odnosno pečata od neovlašćenog korišćenja."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-1"
+    },
+    {
+     "tekst": "Sredstva za kreiranje kvalifikovanog elektronskog potpisa, odnosno pečata, prilikom kreiranja elektronskog potpisa odnosno pečata, ne smeju promeniti podatke koji se potpisuju odnosno pečatiraju ili onemogućiti potpisniku, odnosno pečatiocu uvid u te podatke pre procesa kreiranja kvalifikovanog elektronskog potpisa odnosno pečata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-2"
+    },
+    {
+     "tekst": "Kvalifikovano sredstvo za kreiranje elektronskog potpisa, odnosno pečata na daljinu (u daljem tekstu: usluga upravljanja kvalifikovanim sredstvom na daljinu) korisnik kvalifikovane usluge od poverenja može koristiti putem usluge upravljanja kvalifikovanim sredstvom za kreiranje elektronskog potpisa, odnosno pečata, što takođe predstavlja kvalifikovanu uslugu od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-3"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, kvalifikovani pružalac usluga od poverenja iz stava 3. ovog člana može izraditi kopiju podataka za izradu elektronskog potpisa, odnosno pečata u svrhu zaštite od gubitka podataka ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-4/t-1",
+       "tekst": "1) izrada i čuvanje kopija podataka za kreiranje kvalifikovanog elektronskog potpisa odnosno pečata ne umanjuju propisani nivo zaštite tih podataka;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-4/t-2",
+       "tekst": "2) broj izrađenih kopija podataka za kreiranje elektronskog potpisa odnosno pečata nije veći nego što je to neophodno za obezbeđivanje kontinuiteta pružanja usluge."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-4"
+    },
+    {
+     "tekst": "Ministarstvo bliže propisuje uslove koje mora da ispunjava sredstvo za kreiranje kvalifikovanog elektronskog potpisa odnosno pečata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46/st-5"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": "Sertifikacija kvalifikovanih sredstava za kreiranje elektronskog potpisa odnosno pečata i upis u Registar kvalifikovanih sredstava za kreiranje elektronskih potpisa i elektronskih pečata",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "1. Elektronski potpis i elektronski pečat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U skladu sa zakonom kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti, Ministarstvo imenuje telo za ocenu usaglašenosti sredstava za kreiranje kvalifikovanog elektronskog potpisa odnosno pečata (u daljem tekstu: imenovano telo) koje vrši ocenu usaglašenosti u skladu sa propisom iz člana 46. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-47/st-1"
+    },
+    {
+     "tekst": "Propisom iz člana 46. ovog zakona bliže se uređuju uslovi koje mora da ispunjava imenovano telo.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-47/st-2"
+    },
+    {
+     "tekst": "Registar kvalifikovanih sredstava za kreiranje elektronskih potpisa i elektronskih pečata predstavlja skup podataka o kvalifikovanim sredstvima za kreiranje elektronskih potpisa i elektronskih pečata, koji vodi Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-47/st-3"
+    },
+    {
+     "tekst": "Zahtev za upis u Registar iz stava 3. ovog zakona podnosi se Ministarstvu, na osnovu izveštaja koje dobija od imenovanih tela.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-47/st-4"
+    },
+    {
+     "tekst": "Imenovano telo bez odlaganja, a najkasnije u roku od sedam dana od nastale promene, obaveštava Ministarstvo o izdatim i povučenim potvrdama o usaglašenosti sredstava za kreiranje elektronskih potpisa odnosno pečata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-47/st-5"
+    },
+    {
+     "tekst": "Sastavni deo Registra iz stava 3. ovog člana su i kvalifikovana sredstva za kreiranje elektronskog potpisa i elektronskog pečata sa liste koju, u skladu sa članom 31. Uredbe eIDAS, objavljuje Evropska komisija.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-47/st-6"
+    },
+    {
+     "tekst": "Za kvalifikovana sredstva za kreiranje elektronskih potpisa i elektronskih pečata iz stava 6. ovog člana ne podnosi se zahtev za upis u Registar kvalifikovanih sredstava za kreiranje elektronskih potpisa i elektronskih pečata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-47/st-7"
+    },
+    {
+     "tekst": "Ministarstvo propisuje sadržaj i način vođenja Registra iz stava 3. ovog člana, način podnošenja zahteva za upis u taj registar u skladu sa propisima koji uređuju opšti upravni postupak, potrebnu dokumentaciju uz zahtev i obrazac zahteva.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-47/st-8"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": "Postupak validacije kvalifikovanog elektronskog potpisa i kvalifikovanog elektronskog pečata",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "1. Elektronski potpis i elektronski pečat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupkom validacije utvrđuje se da elektronski potpis predstavlja ispravan kvalifikovani elektronski potpis kada:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-1/t-1",
+       "tekst": "1) je utvrđeno da je sertifikat koji prati elektronski potpis u trenutku potpisivanja predstavljao kvalifikovani elektronski sertifikat;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-1/t-2",
+       "tekst": "2) je utvrđeno da je kvalifikovani elektronski sertifikat izdat od strane pružaoca usluge izdavanja kvalifikovanih sertifikata za elektronski potpis i da je važio u trenutku potpisivanja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-1/t-3",
+       "tekst": "3) je utvrđeno da podaci za validaciju elektronskog potpisa iz kvalifikovanog elektronskog sertifikata odgovaraju kombinaciji elektronskog potpisa i podataka koji su potpisani elektronskim potpisom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-1/t-4",
+       "tekst": "4) je pouzdajućoj strani tačno prikazan skup podataka iz kvalifikovanog elektronskog sertifikata koji jedinstveno identifikuju potpisnika;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-1/t-5",
+       "tekst": "5) su pouzdajućoj strani tačno prikazani podaci koji su potpisani elektronskim potpisom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-1/t-6",
+       "tekst": "6) je korišćenje pseudonima jasno naznačeno pouzdajućoj strani, u slučaju da je prilikom elektronskog potpisivanja korišćen pseudonim;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-1/t-7",
+       "tekst": "7) je utvrđeno da je elektronski potpis kreiran korišćenjem kvalifikovanog sredstva za kreiranje elektronskog potpisa;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-1/t-8",
+       "tekst": "8) je utvrđeno da nije narušen integritet podataka koji su potpisani elektronskim potpisom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-1/t-9",
+       "tekst": "9) je utvrđeno da elektronski potpis ispunjava uslove za napredni elektronski potpis iz ovog zakona."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-1"
+    },
+    {
+     "tekst": "Sistem koji se koristi za validaciju kvalifikovanog elektronskog potpisa obezbeđuje tačan rezultat postupka validacije pouzdajućoj strani i omogućava joj identifikovanje bilo kog problema od značaja za pouzdanost.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-2"
+    },
+    {
+     "tekst": "Odredbe st. 1. i 2. ovog člana shodno se primenjuju na elektronski pečat.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-3"
+    },
+    {
+     "tekst": "Ministarstvo bliže propisuje uslove za postupak validacije kvalifikovanog elektronskog potpisa i kvalifikovanog elektronskog pečata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48/st-4"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": "Usluga kvalifikovane validacije kvalifikovanih elektronskih potpisa i kvalifikovanih elektronskih pečata",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "1. Elektronski potpis i elektronski pečat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge kvalifikovane validacije kvalifikovanih elektronskih potpisa odnosno pečata obezbeđuje:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-49/st-1/t-1",
+       "tekst": "1) validaciju kvalifikovanog elektronskog potpisa odnosno pečata u skladu sa članom 48. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-49/st-1/t-2",
+       "tekst": "2) da pouzdajuća strana koja koristi uslugu dobije rezultat postupka validacije elektronskim putem na automatizovan način, koji je pouzdan i efikasan;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-49/st-1/t-3",
+       "tekst": "3) da je rezultat postupka validacije iz tačke 2) ovog stava pečatiran naprednim elektronskim pečatom ili potpisan naprednim elektronskim potpisom pružaoca usluge."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-49/st-1"
+    },
+    {
+     "tekst": "Ministarstvo bliže propisuje uslove za pružanje usluge kvalifikovane validacije kvalifikovanih elektronskih potpisa i kvalifikovanih elektronskih pečata.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-49/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": "Pravno dejstvo elektronskog potpisa",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "1. Elektronski potpis i elektronski pečat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronskom potpisu ne može se osporiti punovažnost ili dokazna snaga samo zbog toga što je u elektronskom obliku ili što ne ispunjava uslove za kvalifikovani elektronski potpis.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-50/st-1"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski potpis ima isto pravno dejstvo kao i svojeručni potpis.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-50/st-2"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski potpis može da zameni overu svojeručnog potpisa, ako je to propisano posebnim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-50/st-3"
+    },
+    {
+     "tekst": "Odredbe st. 1. i 2. ovog člana ne primenjuju se na pravne poslove za koje je posebnim zakonom predviđeno da se ne mogu preduzeti u elektronskoj formi.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-50/st-4"
+    },
+    {
+     "tekst": "Ugovori i drugi pravni poslovi za koje je posebnim zakonom predviđeno da se sačinjavaju u formi overe potpisa, javno potvrđene (solemnizovane) isprave, ili u formi javnobeležničkog zapisa ne mogu se sačiniti u skladu sa st. 1. i 2. ovog člana već u skladu sa propisima kojima se uređuje overa potpisa, potvrđivanje i sačinjavanje isprava o pravnim poslovima.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-50/st-5"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": "Pravno dejstvo elektronskog pečata",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "1. Elektronski potpis i elektronski pečat",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronskom pečatu ne može se osporiti punovažnost ili dokazna snaga samo zbog toga što je u elektronskom obliku ili što ne ispunjava uslove za kvalifikovani elektronski pečat.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-51/st-1"
+    },
+    {
+     "tekst": "Za kvalifikovani elektronski pečat važi pravna pretpostavka očuvanosti integriteta i tačnosti porekla podataka za koje je vezan.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-51/st-2"
+    },
+    {
+     "tekst": "Akt organa javne vlasti koji se donosi u vršenju javnih ovlašćenja u obliku elektronskog dokumenta umesto pečata odnosno potpisa službenog lica i pečata sadrži kvalifikovani elektronski pečat tog organa ili kvalifikovani elektronski potpis ovlašćenog lica organa javne vlasti.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-51/st-3"
+    },
+    {
+     "tekst": "Kvalifikovani elektronski pečat na podnesku u postupku koji organi javne vlasti sprovode u vršenju javnih ovlašćenja u obliku elektronskog dokumenta ima isto pravno dejstvo kao i svojeručni potpis, odnosno pečat.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-51/st-4"
+    },
+    {
+     "tekst": "Odredbe st. 1–4. ovog člana ne primenjuju se na pravne poslove za koje je posebnim zakonom predviđeno da se ne mogu preduzeti u elektronskoj formi.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-51/st-5"
+    },
+    {
+     "tekst": "Ugovori i drugi pravni poslovi za koje je posebnim zakonom predviđeno da se sačinjavaju u formi overe potpisa, javno potvrđene (solemnizovane) isprave, ili u formi javnobeležničkog zapisa ne mogu se sačiniti u skladu sa st. 1–4. ovog člana već u skladu sa propisima kojima se uređuje overa potpisa, potvrđivanje i sačinjavanje isprava o pravnim poslovima.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-51/st-6"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": "Uslovi za kvalifikovane elektronske vremenske žigove",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "2. Elektronski vremenski žig",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani elektronski vremenski žig mora:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-52/st-1/t-1",
+       "tekst": "1) da je povezan sa koordiniranim univerzalnim vremenom (UTC) tako da se sprečava svaka mogućnost promene podataka koja se ne može otkriti;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-52/st-1/t-2",
+       "tekst": "2) da je zasnovan na preciznom vremenskom izvoru;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-52/st-1/t-3",
+       "tekst": "3) da je izdat od strane pružaoca usluge izdavanja kvalifikovanog vremenskog žiga;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-52/st-1/t-4",
+       "tekst": "4) da je potpisan, odnosno pečatiran od strane pružaoca usluge izdavanja kvalifikovanog vremenskog žiga pomoću naprednog elektronskog potpisa ili naprednog elektronskog pečata."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-52/st-1"
+    },
+    {
+     "tekst": "Ministarstvo propisuje bliže uslove za kvalifikovane elektronske vremenske žigove.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-52/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": "Pravno dejstvo elektronskog vremenskog žiga",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "2. Elektronski vremenski žig",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronskom vremenskom žigu ne može se osporiti punovažnost ili dokazna snaga samo zbog toga što je u elektronskom obliku ili što ne ispunjava uslove za kvalifikovan vremenski žig.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-53/st-1"
+    },
+    {
+     "tekst": "Za kvalifikovani elektronski vremenski žig i podatke kojima je taj vremenski žig pridružen važi pravna pretpostavka tačnosti datuma i vremena iskazanog u vremenskom žigu i očuvanosti integriteta tih podataka u odnosu na taj vremenski trenutak.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-53/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": "Uslovi za usluge kvalifikovane elektronske dostave",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "3. Elektronska dostava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usluga kvalifikovane elektronske dostave mora:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-54/st-1/t-1",
+       "tekst": "1) da je pružana od strane jednog ili više pružaoca kvalifikovanih usluga od poverenja;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-54/st-1/t-2",
+       "tekst": "2) da, uz visok nivo pouzdanosti, obezbeđuje identifikaciju pošiljaoca;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-54/st-1/t-3",
+       "tekst": "3) da obezbeđuje identifikaciju primaoca prilikom dostave podataka;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-54/st-1/t-4",
+       "tekst": "4) u procesu slanja i prijema elektronske poruke, da koristi napredni elektronski potpis ili napredni elektronski pečat pružaoca usluge kvalifikovane elektronske dostave u svrhu sprečavanja neprimećene promene podataka;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-54/st-1/t-5",
+       "tekst": "5) da obezbedi da izmena podataka izvršena u svrhu slanja ili prijema podataka mora biti jasno naznačena pošiljaocu i primaocu;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-54/st-1/t-6",
+       "tekst": "6) da obezbedi da vreme i datum slanja, prijema i eventualne izmene podataka moraju biti naznačeni kvalifikovanim elektronskim vremenskim žigom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-54/st-1/t-7",
+       "tekst": "7) da, u slučaju da se podaci prenose između dva ili više pružalaca usluge kvalifikovane elektronske dostave, obezbedi da se uslovi iz ovog stava primenjuju na svakog od njih."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-54/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": "Potvrda o elektronskoj dostavi",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "3. Elektronska dostava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružalac usluge je u obavezi da prilikom pružanja usluge kvalifikovane elektronske dostave izda dve potvrde pošiljaocu, i to:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-1/t-1",
+       "tekst": "1) potvrdu da je primio elektronsku poruku pošiljaoca i prosledio je primaocu;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-1/t-2",
+       "tekst": "2) potvrdu da je primalac preuzeo dostavljenu elektronsku poruku."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-1"
+    },
+    {
+     "tekst": "Potvrde iz stava 1. ovog člana pružalac usluge dostavlja automatski u elektronskom obliku potpisane naprednim elektronskim pečatom, a na zahtev ih može izdati u elektronskom ili papirnom obliku.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-2"
+    },
+    {
+     "tekst": "Potvrda iz stava 1. tač. 1) i 2) ovog člana sadrži:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-3/t-1",
+       "tekst": "1) identifikacionu oznaku elektronske poruke koju je dodelio pružalac usluge;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-3/t-2",
+       "tekst": "2) podatke o pošiljaocu i primaocu, koji od podataka o ličnosti mogu da sadrže podatke iz člana 43. stav 1. tačka 3) ovog zakona kao i adresu za elektronsku dostavu;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-3/t-3",
+       "tekst": "3) podatke koji povezuju potvrdu sa sadržajem elektronske poruke;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-3/t-4",
+       "tekst": "4) datum i vreme prijema i prosleđivanja elektronske poruke od strane pružaoca usluge, odnosno datum i vreme preuzimanja dostavljene elektronske poruke od strane primaoca."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-3"
+    },
+    {
+     "tekst": "Potvrda iz stava 1. tačka 2) ovog člana smatra se dostavnicom u elektronskom obliku u smislu zakona kojim se uređuje upravni postupak, pri čemu se datum i vreme preuzimanja iz stava 3. tačka 4) ovog člana smatraju datumom i vremenom uručenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-4"
+    },
+    {
+     "tekst": "Datum i vreme prijema podneska koji je stranka u upravnom postupku uputila organu putem kvalifikovane elektronske dostave smatra se da je datum i vreme preuzimanja iz stava 3. tačka 4) ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-5"
+    },
+    {
+     "tekst": "Ako dođe do tehničkih problema prilikom elektronskog dostavljanja odnosno prijema podataka, pružalac usluge kvalifikovane elektronske dostave dužan je da o tome obavesti pošiljaoca i primaoca.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-6"
+    },
+    {
+     "tekst": "Ministarstvo propisuje bliže uslove za usluge kvalifikovane elektronske dostave iz člana 54. ovog zakona i sadržaj potvrda iz stava 3. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55/st-7"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": "Razmena elektronskih poruka između pružalaca usluge kvalifikovane elektronske dostave",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "3. Elektronska dostava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pružaoci usluge kvalifikovane elektronske dostave u obavezi su da prilikom pružanja usluge kvalifikovane elektronske dostave omoguće prijem i slanje poruka i kada je pošiljalac ili primalac poruke korisnik drugog pružaoca usluge kvalifikovane elektronske dostave.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-56/st-1"
+    },
+    {
+     "tekst": "Razmena elektronskih poruka iz stava 1. ovog člana vrši se na način uređen propisom iz člana 55. ovog zakona koji bliže uređuje uslove za usluge kvalifikovane elektronske dostave.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-56/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-56"
+  },
+  {
+   "broj": "57",
+   "naslov": "Pravno dejstvo usluge elektronske dostave",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "3. Elektronska dostava",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podacima poslatim ili primljenim putem usluge elektronske dostave ne može se osporiti pravna snaga i dopuštenost kao dokaz u pravnom prometu samo iz razloga što su u elektronskoj formi ili iz razloga što ne ispunjavaju sve uslove usluge kvalifikovane elektronske dostave.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-57/st-1"
+    },
+    {
+     "tekst": "Za podatke iz elektronske poruke poslate ili primljene putem usluge kvalifikovane elektronske dostave važi pravna pretpostavka integriteta podataka, slanja podataka od naznačenog pošiljaoca, prijem od strane naznačenog primaoca, pouzdanosti datuma i vremena slanja ili primanja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-57/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-57"
+  },
+  {
+   "broj": "58",
+   "naslov": "Kvalifikovani sertifikati za autentikaciju veb sajtova",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "4. Autentikacija veb sajtova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Autentikacija veb sajta koristi se za potvrdu identiteta veb sajta od strane korisnika kvalifikovane usluge od poverenja, kojom se garantuje njegova pouzdanost korišćenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-58/st-1"
+    },
+    {
+     "tekst": "Za autentikaciju veb sajta koristi se kvalifikovani sertifikat koji izdaje pružalac kvalifikovanih usluga od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-58/st-2"
+    },
+    {
+     "tekst": "Kvalifikovani sertifikat za autentikaciju veb sajta mora da ispunjava uslove iz člana 59. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-58/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-58"
+  },
+  {
+   "broj": "59",
+   "naslov": "Sadržaj kvalifikovanih sertifikata za autentikaciju veb sajtova",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "4. Autentikacija veb sajtova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kvalifikovani sertifikati za autentikaciju veb sajtova sadrže:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1/t-1",
+       "tekst": "1) oznaku, koja se može prepoznati pri automatskoj obradi, da je sertifikat izdat kao kvalifikovani sertifikat za autentikaciju veb sajtova;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1/t-2",
+       "tekst": "2) skup podataka koji nedvosmisleno predstavljaju pružaoca usluge izdavanja kvalifikovanih sertifikata za autentikaciju veb sajtova, što obavezno uključuje državu sedišta, poslovno ime i matični broj tog pružaoca usluge;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1/t-3",
+       "tekst": "3) ime i prezime ili pseudonim fizičkog lica kome je izdat sertifikat, odnosno poslovno ime i matični broj pravnog lica kome je izdat sertifikat;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1/t-4",
+       "tekst": "4) adresu, odnosno sedište fizičkog ili pravnog lica kome je izdat sertifikat;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1/t-5",
+       "tekst": "5) naziv internet domena fizičkog ili pravnog lica kome je izdat sertifikat;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1/t-6",
+       "tekst": "6) podatke o početku i kraju roka važenja sertifikata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1/t-7",
+       "tekst": "7) identifikacionu oznaku sertifikata koja mora da bude jedinstvena za pružaoca usluge izdavanja kvalifikovanih sertifikata za autentikaciju veb sajtova;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1/t-8",
+       "tekst": "8) napredan elektronski potpis ili napredan elektronski pečat pružaoca usluge izdavanja kvalifikovanih sertifikata za autentikaciju veb sajtova;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1/t-9",
+       "tekst": "9) lokaciju na kojoj je, bez naknade, dostupan sertifikat naprednog elektronskog potpisa odnosno naprednog elektronskog pečata iz tačke 8) ovog stava;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1/t-10",
+       "tekst": "10) lokaciju usluge putem koje se proverava status validnosti kvalifikovanog elektronskog sertifikata."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-59"
+  },
+  {
+   "broj": "60",
+   "naslov": "Priprema dokumenata za elektronsko čuvanje",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "5. Elektronsko čuvanje dokumenta",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Priprema dokumenata za elektronsko čuvanje odnosi se na:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-60/st-1/t-1",
+       "tekst": "1) dokumenta koja su izvorno nastala u elektronskom obliku koji je pogodan za čuvanje;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-60/st-1/t-2",
+       "tekst": "2) konverziju dokumenta u drugačiji elektronski oblik pogodan za čuvanje;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-60/st-1/t-3",
+       "tekst": "3) digitalizaciju dokumenta koja su izvorno nastala u obliku koji nije elektronski u oblik pogodan za čuvanje."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-60/st-1"
+    },
+    {
+     "tekst": "Dokument pripremljen za elektronsko čuvanje može obuhvatiti i dodatne podatke koji opisuju dokument ili su izvedeni iz dokumenta.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-60/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-60"
+  },
+  {
+   "broj": "61",
+   "naslov": "Priprema dokumenata za pouzdano elektronsko čuvanje",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "5. Elektronsko čuvanje dokumenta",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Priprema dokumenta za pouzdano elektronsko čuvanje mora:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61/st-1/t-1",
+       "tekst": "1) da obezbedi da svi bitni elementi sadržaja izvornog dokumenta budu verno preneti u dokument pripremljen za elektronsko čuvanje, uzimajući u obzir prirodu i svrhu dokumenta, tj. očuvan je integritet sadržaja dokumenta;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61/st-1/t-2",
+       "tekst": "2) da obezbedi da je očuvana upotrebljivost sadržaja izvornog dokumenta;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61/st-1/t-3",
+       "tekst": "3) da obezbedi da su uključeni svi elementi sadržaja izvornog dokumenta koji su od značaja za autentičnost;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61/st-1/t-4",
+       "tekst": "4) da obezbedi potvrdu vernosti izvornog dokumenta i tačnost dodatno uključenih podataka kvalifikovanim elektronskim pečatom ili potpisom sa pridruženim vremenskim žigom;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61/st-1/t-5",
+       "tekst": "5) da obezbedi sprovođenje kontrole tačnosti i kvaliteta konverzije kao i otklanjanje grešaka nastalih u postupku konverzije;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61/st-1/t-6",
+       "tekst": "6) da obezbedi da se dopune sadržaja, unete zabeležbe i podaci o preduzetim radnjama čuvaju odvojeno od izvornih dokumenata;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61/st-1/t-7",
+       "tekst": "7) da obezbedi da se o preduzetim radnjama u postupku pripreme za elektronsko čuvanje vodi uredna evidencija."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61/st-1"
+    },
+    {
+     "tekst": "Ako je propisani rok za čuvanje dokumenta duži od pet godina, dokument pripremljen za čuvanje treba da bude u formatu koji je pogodan za dugoročno čuvanje.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61/st-2"
+    },
+    {
+     "tekst": "Vlada, na predlog Ministarstva, uređuje bliže uslove koje mora da ispunjava pouzdana priprema dokumenta za elektronsko čuvanje i formate dokumenta koji su pogodni za dugotrajno čuvanje.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-61"
+  },
+  {
+   "broj": "62",
+   "naslov": "Pouzdano elektronsko čuvanje dokumenta",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "5. Elektronsko čuvanje dokumenta",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pouzdano elektronsko čuvanje dokumenata koji u izvornom obliku sadrže kvalifikovani elektronski potpis odnosno pečat, kao potvrdu integriteta i porekla tih dokumenata, vrši se tako da se tokom čuvanja koriste postupci i tehnološka rešenja kojima se obezbeđuje mogućnost dokazivanja validnosti kvalifikovanog elektronskog potpisa odnosno pečata tokom celog perioda čuvanja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-62/st-1"
+    },
+    {
+     "tekst": "Pouzdano elektronsko čuvanje dokumenata pripremljenih u skladu sa članom 61. ovog zakona, kojima je kvalifikovanim elektronskim potpisom odnosno pečatom iz člana 61. stav 1. tačka 4) potvrđena vernost izvornom dokumentu i tačnost dodatno uključenih podataka, vrši se tako da se tokom čuvanja koriste postupci i tehnološka rešenja kojima se obezbeđuje mogućnost dokazivanja validnosti kvalifikovanog elektronskog potpisa odnosno pečata tokom celog perioda čuvanja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-62/st-2"
+    },
+    {
+     "tekst": "Ministarstvo propisuje bliže uslove za postupke i tehnološka rešenja iz st. 1. i 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-62/st-3"
+    },
+    {
+     "tekst": "Ministarstvo nadležno za poslove kulture uređuje bliže uslove, zadatke, poslove, standarde i procese digitalizacije kulturnog nasleđa i savremenog stvaralaštva koji se odnose na postupke i tehnološka rešenja iz čl. 61. i 62. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-62/st-4"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-62"
+  },
+  {
+   "broj": "63",
+   "naslov": "Usluga kvalifikovanog elektronskog čuvanja dokumenata",
+   "deo": null,
+   "glava": "V. POJEDINE VRSTE USLUGA OD POVERENJA",
+   "odeljak": "5. Elektronsko čuvanje dokumenta",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usluga kvalifikovanog elektronskog čuvanja dokumenata je kvalifikovana usluga od poverenja putem koje se pruža pouzdano elektronsko čuvanje dokumenata u skladu sa čl. 60– 62. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-63/st-1"
+    },
+    {
+     "tekst": "Pružalac usluge kvalifikovanog elektronskog čuvanja dokumenta može se opredeliti da uslugu kvalifikovanog elektronskog čuvanja dokumenata ograniči samo na čuvanje dokumenata koji u izvornom obliku sadrže kvalifikovani elektronski potpis odnosno pečat.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-63/st-2"
+    },
+    {
+     "tekst": "Za dokument koji se čuva u okviru usluge kvalifikovanog elektronskog čuvanja dokumenata važi pravna pretpostavka vernosti izvornom dokumentu, o čemu pružalac usluge kvalifikovanog elektronskog čuvanja dokumenta izdaje potvrdu.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-63/st-3"
+    },
+    {
+     "tekst": "Ako se dokument čuva u okviru usluge kvalifikovanog elektronskog čuvanja dokumenata tako da period čuvanja predviđen tom uslugom obuhvata propisani period čuvanja datog dokumenta, izvorni dokument može biti uništen, osim ako nije drugačije propisano.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-63/st-4"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-63"
+  },
+  {
+   "broj": "64",
+   "naslov": "Poslovi inspekcije za elektronsku identifikaciju i usluge od poverenja u elektronskom poslovanju",
+   "deo": null,
+   "glava": "VI. INSPEKCIJSKI NADZOR",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Inspekcija za elektronsku identifikaciju i usluge od poverenja u elektronskom poslovanju vrši inspekcijski nadzor nad primenom ovog zakona i radom pružalaca usluga elektronske identifikacije i pružalaca usluga od poverenja (u daljem tekstu: pružaoci usluga) preko inspektora za elektronsku identifikaciju i usluge od poverenja (u daljem tekstu: inspektor).",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-64/st-1"
+    },
+    {
+     "tekst": "U okviru inspekcijskog nadzora pružalaca usluga inspektor utvrđuje da li su ispunjeni uslovi propisani ovim zakonom i propisima donetim za sprovođenje ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-64/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-64"
+  },
+  {
+   "broj": "65",
+   "naslov": "Ovlašćenja inspektora",
+   "deo": null,
+   "glava": "VI. INSPEKCIJSKI NADZOR",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Inspektor je ovlašćen da u postupku inspekcijskog nadzora:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-65/st-1/t-1",
+       "tekst": "1) nalaže otklanjanje utvrđenih nepravilnosti i za to ostavi rok;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-65/st-1/t-2",
+       "tekst": "2) zabranjuje upotrebu neadekvatnih postupaka i infrastrukture, i daje rok pružaocu usluga u kojem je dužan da obezbedi adekvatne postupke i infrastrukturu;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-65/st-1/t-3",
+       "tekst": "3) privremeno zabranjuje vršenje usluge pružaoca usluga do otklanjanja neadekvatnosti postupaka i infrastrukture;"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-65/st-1/t-4",
+       "tekst": "4) naređuje privremeni opoziv nekog ili svih sertifikata izdatih od strane pružaoca usluge, ako postoji osnovana sumnja da se radi o neadekvatnom postupku ili falsifikatu."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-65/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-65"
+  },
+  {
+   "broj": "66",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. KAZNENE, PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 50.000 do 2.000.000 dinara kazniće se za prekršaj pružalac kvalifikovane usluge od poverenja – pravno lice ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-1",
+       "tekst": "1) ne preduzima potrebne tehničke i organizacione mere za upravljanje rizicima koji ugrožavaju pouzdano i bezbedno pružanje tih usluga od poverenja (član 27. stav 1);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-2",
+       "tekst": "2) bez odlaganja, a najkasnije u roku od 24 sata od saznanja, ne obavesti Ministarstvo o svakom narušavanju bezbednosti ili gubitku integriteta usluge koji imaju značajan uticaj na pružanje usluga od poverenja (član 27. stav 3);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-3",
+       "tekst": "3) o povredi bezbednosti ili gubitku integriteta usluge, bez odlaganja, ne obavesti korisnika usluge od poverenja, ako bi ugrožavanje bezbednosti ili gubitak integriteta usluge od poverenja moglo nepovoljno uticati na korisnike usluga od poverenja (član 27. stav 4);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-4",
+       "tekst": "4) pre zaključenja ugovora iz člana 30. stav 1. ovog zakona ne obavesti lice koje je podnelo zahtev za pružanje kvalifikovane usluge od poverenja o svim važnim okolnostima korišćenja usluge iz člana 30. stav 2. tač. 1)–3) ovog zakona (član 30. stav 2);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-5",
+       "tekst": "5) ne ispunjava uslove iz člana 31. (član 31);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-6",
+       "tekst": "6) pri izdavanju kvalifikovanog sertifikata za usluge od poverenja ne proveri podatke o identitetu fizičkog odnosno pravnog lica koji su sadržani u kvalifikovanom sertifikatu, u skladu sa članom 33. stav 2. zakona (član 33. st. 1. i 2);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-7",
+       "tekst": "7) ne izvrši proveru ispunjenosti uslova pre početka pružanja kvalifikovanih usluga od poverenja, odnosno najmanje jednom u 24 meseca (član 34. stav 3);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-8",
+       "tekst": "8) ne izvrši nalog za vanredno ocenjivanje ispunjenosti uslova (član 34. stav 5);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-9",
+       "tekst": "9) pre otpočinjanja pružanja kvalifikovanih usluga od poverenja ne bude upisan u Registar pružaoca kvalifikovanih usluga od poverenja (član 35. stav 3);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-10",
+       "tekst": "10) izdavalac kvalifikovanih elektronskih sertifikata, koji namerava da prestane sa obavljanjem delatnosti, o nameri raskida ugovora ne obavesti svakog korisnika kvalifikovane usluge od poverenja i Ministarstvo najmanje tri meseca pre nastanka o nameravanom prestanku obavljanja delatnosti (član 36. stav 1);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-11",
+       "tekst": "11) u slučaju prestanka sa obavljanjem poslova ne obezbedi kod drugog pružaoca usluga od poverenja nastavak obavljanja usluge za korisnike kojima je izdao sertifikat, ili ne opozove sve izdate sertifikate i o preduzetim merama odmah ne obavesti Ministarstvo (član 36. stav 2);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-12",
+       "tekst": "12) ne dostavi svu dokumentaciju u vezi sa obavljanjem usluga od poverenja drugom izdavaocu na koga prenosi obaveze obavljanja jedne ili više usluga od poverenja, odnosno Ministarstvu (član 36. st. 3. i 4);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-13",
+       "tekst": "13) kvalifikovani elektronski sertifikat ne sadrži sve podatke iz člana 43. stav 1. ovog zakona (član 43. stav 1);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-14",
+       "tekst": "14) izdavalac kvalifikovanih sertifikata ne izvrši opoziv izdatih sertifikata, u slučajevima iz člana 44. stav 1. (član 44. stav 1);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-15",
+       "tekst": "15) izdavalac kvalifikovanih sertifikata ne obavesti korisnika kvalifikovane usluge od poverenja o opozivu sertifikata u roku od 24 časa od primljenog obaveštenja, odnosno nastanka okolnosti zbog kojih se sertifikat opoziva (član 44. stav 2);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-16",
+       "tekst": "16) izdavalac kvalifikovanih sertifikata ne čuva kompletnu dokumentaciju o izdatim i opozvanim kvalifikovanim sertifikatima kao sredstvo za dokazivanje i verifikaciju u upravnim, sudskim i drugim postupcima najmanje deset godina po prestanku važenja sertifikata (član 45);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-17",
+       "tekst": "17) ne obezbedi prijem i slanje poruka i kada je pošiljalac ili primalac poruke korisnik drugog pružaoca usluge kvalifikovane elektronske dostave (član 56. stav 1);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1/t-18",
+       "tekst": "18) pouzdano elektronsko čuvanje dokumenata pripremljenih u skladu sa članom 61. ovog zakona, kojima je kvalifikovanim elektronskim potpisom odnosno pečatom iz člana 61. stav 1. tačka 4) potvrđena vernost izvornom dokumentu i tačnost dodatno uključenih podataka, se ne vrši tako da se tokom čuvanja koriste postupci i tehnološka rešenja kojima se obezbeđuje mogućnost dokazivanja validnosti kvalifikovanog elektronskog potpisa odnosno pečata tokom celog perioda čuvanja (član 62. stav 2)."
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice pružaoca usluge od poverenja novčanom kaznom od 5.000 do 100.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se pružalac usluge od poverenja – fizičko lice u svojstvu registrovanog subjekta novčanom kaznom od 10.000 do 500.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-66"
+  },
+  {
+   "broj": "67",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. KAZNENE, PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 50.000 do 200.000 dinara kazniće se za prekršaj korisnik kvalifikovane usluge od poverenja – pravno lice ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-67/st-1/t-1",
+       "tekst": "1) u slučaju promene podataka iz stava 1. člana 33. ovog zakona ne obavesti bez odlaganja pružaoca kvalifikovane usluge od poverenja (član 33. stav 3);"
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-67/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu novčanom kaznom od 5.000 do 50.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-67/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se korisnik usluge od poverenja – fizičko lice u svojstvu registrovanog subjekta novčanom kaznom od 10.000 do 100.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-67/st-3"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se korisnik usluge od poverenja – fizičko lice novčanom kaznom od 5.000 do 50.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-67/st-4"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-67"
+  },
+  {
+   "broj": "68",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. KAZNENE, PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 50.000 do 2.000.000 dinara kazniće se za prekršaj registrovan pružalac usluge elektronske identifikacije – pravno lice ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-68/st-1/t-1",
+       "tekst": "1) šema elektronske identifikacije ne ispunjava uslove iz člana 17. (član 17);"
+      },
+      {
+       "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-68/st-1/t-2",
+       "tekst": "2) ne preduzima potrebne tehničke i organizacione mere za upravljanje rizicima koji ugrožavaju pouzdano i bezbedno pružanje tih usluga iz člana 22. stav 2. ovog zakona (član 22. st. 1. i 2);"
+      }
+     ],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-68/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice pružaoca usluge elektronske identifikacije novčanom kaznom od 5.000 do 100.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-68/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se pružalac usluge elektronske identifikacije – fizičko lice u svojstvu registrovanog subjekta novčanom kaznom od 10.000 do 500.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-68/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-68"
+  },
+  {
+   "broj": "69",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. KAZNENE, PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 50.000 do 2.000.000 dinara kazniće se za prekršaj pružalac usluge iz člana 64. ovog zakona ako ne postupi po nalogu inspektora u ostavljenom roku iz člana 65. stav 1. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-69/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice pružaoca usluge novčanom kaznom od 5.000 do 100.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-69/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se pružalac usluge – fizičko lice u svojstvu registrovanog subjekta novčanom kaznom od 10.000 do 500.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-69/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-69"
+  },
+  {
+   "broj": "70",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. KAZNENE, PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 5.000 do 100.000 dinara kazniće se za prekršaj odgovorno lice u državnom organu, kao i organu autonomne pokrajine ili jedinice lokalne samouprave ako u postupku koji sprovodi u vršenju javnih ovlašćenja ne prizna punovažnost, odnosno ospori dokaznu snagu elektronskom dokumentu sačinjenom u skladu sa ovim zakonom, odnosno digitalizovanog akta overenog u skladu sa članom 11. ovog zakona, samo zbog toga što je dostavljen u takvom formatu (član 7).",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-70/st-1"
+    },
+    {
+     "tekst": "Novčanom kaznom od 20.000 do 150.000 dinara kazniće se za prekršaj odgovorno lice u državnom organu, kao i organu autonomne pokrajine ili jedinice lokalne samouprave, ako u postupku koji sprovodi u vršenju javnih ovlašćenja ne prizna punovažnost elektronskom dokumentu, uključujući i akte organa javnih vlasti, potpisanom kvalifikovanim elektronskim potpisom ili kvalifikovanim elektronskim pečatom, ako je za punovažnost tog dokumenta propisana obaveza svojeručnog potpisivanja, odnosno stavljanja pečata (čl. 50. i 51).",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-70/st-2"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-70"
+  },
+  {
+   "broj": "71",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. KAZNENE, PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 50.000 do 2.000.000 dinara kazniće se za prekršaj pravno lice koje je organ javne vlasti u smislu ovog zakona, izuzev organa iz člana 70. ovog zakona, ako u postupku koji sprovodi u vršenju javnih ovlašćenja ne prizna punovažnost, odnosno ospori dokaznu snagu elektronskom dokumentu sačinjenom u skladu sa ovim zakonom, odnosno digitalizovanog akta overenog u skladu sa članom 11. ovog zakona, samo zbog toga što je dostavljen u takvom formatu (član 7).",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-71/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu iz stava 1. ovog člana novčanom kaznom od 5.000 do 100.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-71/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se organ javne vlasti ako je fizičko lice novčanom kaznom od 5.000 do 100.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-71/st-3"
+    },
+    {
+     "tekst": "Novčanom kaznom od 100.000 do 2.000.000 dinara kazniće se za prekršaj pravno lice koje je organ javne vlasti u smislu ovog zakona, izuzev organa iz člana 70. ovog zakona, ako u postupku koji sprovodi u vršenju javnih ovlašćenja ne prizna punovažnost elektronskom dokumentu, uključujući i akte organa javnih vlasti, potpisanom kvalifikovanim elektronskim potpisom ili kvalifikovanim elektronskim pečatom, ako je za punovažnost tog dokumenta propisana obaveza svojeručnog potpisivanja, odnosno stavljanja pečata (čl. 50. i 51).",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-71/st-4"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 4. ovog člana kazniće se i odgovorno lice u pravnom licu iz stava 4. ovog člana novčanom kaznom od 20.000 do 150.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-71/st-5"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 4. ovog člana kazniće se organ javne vlasti ako je fizičko lice novčanom kaznom od 20.000 do 150.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-71/st-6"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-71"
+  },
+  {
+   "broj": "72",
+   "naslov": "Sprovođenje zakona",
+   "deo": null,
+   "glava": "VII. KAZNENE, PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": "2. Prelazne i završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podzakonska akta iz člana 18. stav 2, člana 19. stav 3, člana 31. stav 3, člana 35. stav 8, člana 46. stav 5. i člana 47. stav 7. ovog zakona doneće se u roku od šest meseci od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-72/st-1"
+    },
+    {
+     "tekst": "Podzakonska akta iz člana 34. stav 8, člana 38. stav 4, člana 39. stav 4, člana 43. stav 3, člana 48. stav 4, člana 49. stav 2. i člana 52. stav 2. ovog zakona doneće se u roku od 12 meseci od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-72/st-2"
+    },
+    {
+     "tekst": "Podzakonska akta iz člana 55. stav 7, člana 61. stav 3. i člana 62. st. 3. i 4. ovog zakona doneće se u roku od 18 meseci od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-72/st-3"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-72"
+  },
+  {
+   "broj": "73",
+   "naslov": "Prestanak važenja dosadašnjih propisa, nastavak primene podzakonskih akata i nastavak rada na osnovu prethodne registracije",
+   "deo": null,
+   "glava": "VII. KAZNENE, PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": "2. Prelazne i završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog zakona prestaje da važi Zakon o elektronskom potpisu („Službeni glasnik RS”, broj 135/04) i Zakon o elektronskom dokumentu („Službeni glasnik RS”, broj 51/09).",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73/st-1"
+    },
+    {
+     "tekst": "Podzakonski akti doneti na osnovu zakona iz stava 1. ovog člana primenjivaće se i posle prestanka važenja navedenih zakona, sve do donošenja odgovarajućih propisa saglasno ovom zakonu, osim ako su u suprotnosti sa odredbama ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73/st-2"
+    },
+    {
+     "tekst": "Danom stupanja na snagu ovog zakona sertifikaciona tela za izdavanje kvalifikovanih elektronskih sertifikata koja su registrovana na osnovu Zakona o elektronskom potpisu nastavljaju sa radom kao kvalifikovani pružaoci usluge izdavanja kvalifikovanih sertifikata za elektronski potpis.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73/st-3"
+    },
+    {
+     "tekst": "Danom stupanja na snagu ovog zakona izdavaoci vremenskog žiga koji su registrovani na osnovu Zakona o elektronskom dokumentu nastavljaju sa radom kao kvalifikovani pružaoci usluge izdavanja kvalifikovanih elektronskih vremenskih žigova.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73/st-4"
+    },
+    {
+     "tekst": "Sertifikaciona tela iz stava 3. ovog člana i izdavaoci vremenskog žiga iz stava 4. ovog člana dužni su da u roku od 12 meseci od dana stupanja na snagu ovog zakona usklade svoje poslovanje sa odredbama ovog zakona i dostave Ministarstvu izveštaj o ocenjivanju usaglašenosti iz člana 34. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73/st-5"
+    },
+    {
+     "tekst": "Ministarstvo vrši ocenjivanje usaglašenosti iz člana 34. ovog zakona do akreditacije prvog tela za ocenjivanje usaglašenosti, u skladu sa propisima.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73/st-6"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73"
+  },
+  {
+   "broj": "73a",
+   "naslov": "Način ocene usaglašenosti sredstva za kreiranje kvalifikovanog elektronskog potpisa odnosno pečata na daljinu do imenovanja tela za ocenu usaglašenosti",
+   "deo": null,
+   "glava": "VII. KAZNENE, PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": "2. Prelazne i završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom vršenja ocenjivanja usaglašenosti usluge upravljanja kvalifikovanim sredstvom na daljinu, vrši se i ocena usaglašenosti sredstva za kreiranje elektronskog potpisa odnosno pečata sa propisanim uslovima.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73a/st-1"
+    },
+    {
+     "tekst": "Ocenu usaglašenosti sredstva iz stava 1. ovog člana vrši Ministarstvo, odnosno telo za ocenjivanje usaglašenosti iz člana 34. ovog zakona, do imenovanja tela iz člana 47. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73a/st-2"
+    },
+    {
+     "tekst": "Sredstvo iz stava 1. ovog člana smatra se kvalifikovanim samo u okviru ocenjene usluge upravljanja kvalifikovanim sredstvom za kreiranje elektronskog potpisa, odnosno pečata na daljinu koju pruža pružalac kvalifikovane usluge od poverenja.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73a/st-3"
+    },
+    {
+     "tekst": "Sredstvo iz stava 1. ovog člana upisuje se u Registar kvalifikovanih sredstava za kreiranje elektronskih potpisa i elektronskih pečata uz napomenu da se sredstvo smatra kvalifikovanim samo kada se koristi u okviru ocenjene usluge.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73a/st-4"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-73a"
+  },
+  {
+   "broj": "74",
+   "naslov": "Stupanje na snagu zakona",
+   "deo": null,
+   "glava": "VII. KAZNENE, PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": "2. Prelazne i završne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osam dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-74/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/cl-74"
+  },
+  {
+   "broj": "24",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju",
+    "sluzbeni_glasnik": [
+     "52/2021"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Propisi doneti na osnovu Zakona o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju („Službeni glasnik RS”, broj 94/17), uskladiće se sa odredbama ovog zakona u roku od šest meseci od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/izm-52-2021/cl-24/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/izm-52-2021/cl-24"
+  },
+  {
+   "broj": "25",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju",
+    "sluzbeni_glasnik": [
+     "52/2021"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/izm-52-2021/cl-25/st-1"
+    }
+   ],
+   "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt/izm-52-2021/cl-25"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "13",
+   "tekst": "Brisan je raniji stav 3. (vidi član 3. Zakona - 52/2021-22)"
+  }
+ ]
+}

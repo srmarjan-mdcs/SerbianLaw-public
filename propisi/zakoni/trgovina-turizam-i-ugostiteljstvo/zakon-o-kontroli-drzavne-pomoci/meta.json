@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-kontroli-drzavne-pomoci",
+  "naziv": "Zakon o kontroli državne pomoći",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "3. Zaštita konkurencije i kontrola državne pomoći"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-10-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/acb9a043-5dd2-45a2-a43a-d38cb847072c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/acb9a043-5dd2-45a2-a43a-d38cb847072c?lawActId=429143",
+    "pis_guid": "acb9a043-5dd2-45a2-a43a-d38cb847072c",
+    "pis_id": 429143,
+    "verzija_guid": "9CD6796E-77F7-418B-B67A-F5D51E3D7D83",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/73/1",
+    "glasnici_u_pis": [
+      "73/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9410cec973374f1d4271810db0d52e3a8227dfa9323569c92b4b5565f50eea57",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

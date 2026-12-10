@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-rehabilitacije-puteva-i-unapredjenja-bezb",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat rehabilitacije puteva i unapređenja bezbednosti saobraćaja) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/12a69766-3fd2-46e1-aa3f-72d4aa7dd671",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/12a69766-3fd2-46e1-aa3f-72d4aa7dd671?lawActId=409739",
+    "pis_guid": "12a69766-3fd2-46e1-aa3f-72d4aa7dd671",
+    "pis_id": 409739,
+    "verzija_guid": "89DF55B1-B347-4E47-B299-9A15B575C5B0",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/6/3",
+    "glasnici_u_pis": [
+      "6/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "53c4aaf2b74c971d0ea407e3cf18380e098cbb4d3f9fae5f4e669654e095b647",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

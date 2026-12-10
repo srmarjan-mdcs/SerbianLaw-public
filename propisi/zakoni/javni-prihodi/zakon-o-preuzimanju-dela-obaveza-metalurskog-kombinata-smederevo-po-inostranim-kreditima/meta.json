@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-preuzimanju-dela-obaveza-metalurskog-kombinata-smederevo-po-inostranim-kreditima",
+  "naziv": "Zakon o preuzimanju dela obaveza Metalurškog kombinata Smederevo po inostranim kreditima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-12-28"
+    },
+    {
+      "broj": "66/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-11-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c30840f7-c2bf-484d-b6c7-be5611d976b1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c30840f7-c2bf-484d-b6c7-be5611d976b1?lawActId=419972",
+    "pis_guid": "c30840f7-c2bf-484d-b6c7-be5611d976b1",
+    "pis_id": 419972,
+    "verzija_guid": "6320C314-5952-45BF-B4DE-DD2459F6FC9C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1990/20/17",
+    "glasnici_u_pis": [
+      "20/1990",
+      "66/1991"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c32f38517c67e68ec21bce7c6cf6c661812a716955b6ec751ebe3506175711e5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

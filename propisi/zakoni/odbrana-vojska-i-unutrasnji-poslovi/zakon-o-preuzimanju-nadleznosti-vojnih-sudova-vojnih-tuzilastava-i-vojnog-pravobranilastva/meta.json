@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-preuzimanju-nadleznosti-vojnih-sudova-vojnih-tuzilastava-i-vojnog-pravobranilastva",
+  "naziv": "Zakon o preuzimanju nadležnosti vojnih sudova, vojnih tužilaštava i vojnog pravobranilaštva",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "137/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "137/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7651f9e8-e330-4173-ac70-10545963dde7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7651f9e8-e330-4173-ac70-10545963dde7?lawActId=425825",
+    "pis_guid": "7651f9e8-e330-4173-ac70-10545963dde7",
+    "pis_id": 425825,
+    "verzija_guid": "10331419-DA23-4A1D-87AB-A5F91DF81891",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/137/3",
+    "glasnici_u_pis": [
+      "137/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "80608081e4088dcffed326055462f25a2289af915d7cbc72fba3bd4494903faf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

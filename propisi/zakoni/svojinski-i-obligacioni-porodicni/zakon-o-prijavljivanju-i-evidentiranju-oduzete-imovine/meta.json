@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-prijavljivanju-i-evidentiranju-oduzete-imovine",
+  "naziv": "Zakon o prijavljivanju i evidentiranju oduzete imovine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-05-31"
+    },
+    {
+      "broj": "72/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6febf74f-e9d2-4d65-a3b8-3fa5f24643b1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6febf74f-e9d2-4d65-a3b8-3fa5f24643b1?lawActId=392279",
+    "pis_guid": "6febf74f-e9d2-4d65-a3b8-3fa5f24643b1",
+    "pis_id": 392279,
+    "verzija_guid": "07A8FC01-0B51-4BB4-87C3-8CB352DAD121",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/45/9",
+    "glasnici_u_pis": [
+      "45/2005",
+      "72/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e70d001cb0e0802a719f7a2eebd3438903a4229dd608c21de33b2d780318c131",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

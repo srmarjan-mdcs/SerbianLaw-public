@@ -1,0 +1,104 @@
+{
+  "id": "zakonik-o-krivicnom-postupku",
+  "naziv": "Zakonik o krivičnom postupku",
+  "vrsta": "zakonik",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-28"
+    },
+    {
+      "broj": "101/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-30"
+    },
+    {
+      "broj": "121/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-12-24"
+    },
+    {
+      "broj": "32/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-04-08"
+    },
+    {
+      "broj": "45/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-05-22"
+    },
+    {
+      "broj": "55/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-05-23"
+    },
+    {
+      "broj": "35/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-05-21"
+    },
+    {
+      "broj": "27/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-24"
+    },
+    {
+      "broj": "62/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0b4e997a-1ca0-45e6-96b4-c55fb83da7cc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0b4e997a-1ca0-45e6-96b4-c55fb83da7cc?lawActId=432390",
+    "pis_guid": "0b4e997a-1ca0-45e6-96b4-c55fb83da7cc",
+    "pis_id": 432390,
+    "verzija_guid": "8624B235-CA2C-47FF-B169-86389FA8B456",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/72/1",
+    "glasnici_u_pis": [
+      "72/2011",
+      "101/2011",
+      "121/2012",
+      "32/2013",
+      "45/2013",
+      "55/2014",
+      "35/2019",
+      "27/2021",
+      "62/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "00b68c7da12ac5b242d976a235cc37366b64a4dc504dca5c6a87b9b9bca9c367",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

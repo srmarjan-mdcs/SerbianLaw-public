@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-transferu-osudjenih-lica-izmedju-republike-srbije-i-ujedin",
+  "naziv": "Zakon o potvrđivanju Ugovora o transferu osuđenih lica između Republike Srbije i Ujedinjenih Arapskih Emirata",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "5. Izvršenje kazni"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bd5b72b2-6e1a-4e10-86a0-a6a152ae7abf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bd5b72b2-6e1a-4e10-86a0-a6a152ae7abf?lawActId=434882",
+    "pis_guid": "bd5b72b2-6e1a-4e10-86a0-a6a152ae7abf",
+    "pis_id": 434882,
+    "verzija_guid": "7B0DCDF1-836C-4BDB-9D9D-F9E02B60ECCD",
+    "eli": "/eli/rep/mu/skupstina/zakon/2022/7/2",
+    "glasnici_u_pis": [
+      "7/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "412ca8bb39aff92a35112404035fb5fe63758d83fd233c52436afb31219a8559",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "zakon-o-izvrsenju-i-obezbedjenju",
+  "naziv": "Zakon o izvršenju i obezbeđenju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "106/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-21"
+    },
+    {
+      "broj": "106/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-28"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "54/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-07-26"
+    },
+    {
+      "broj": "9/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-04"
+    },
+    {
+      "broj": "10/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-09"
+    },
+    {
+      "broj": "91/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a9b55f5c-d912-4c02-8aaa-5afb937ca1dd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a9b55f5c-d912-4c02-8aaa-5afb937ca1dd?lawActId=439115",
+    "pis_guid": "a9b55f5c-d912-4c02-8aaa-5afb937ca1dd",
+    "pis_id": 439115,
+    "verzija_guid": "0d6cb112-76e9-4ed5-aac9-d03814c56d5e",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/106/1",
+    "glasnici_u_pis": [
+      "106/2015",
+      "106/2016",
+      "113/2017",
+      "54/2019",
+      "9/2020",
+      "10/2023",
+      "91/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e2277dd20b3fcf7ab9f8af00440f074027cb44391c0054fd4ddffa8f7289e47a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 31 brojeva članova: 48, 91, 92, 93, 94, 95, 96, 97, 98, 99 …"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-elektronskoj-trgovini",
+  "naziv": "Zakon o elektronskoj trgovini",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "95/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-10-31"
+    },
+    {
+      "broj": "52/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-07-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8f5b6a5f-81d8-4785-8a38-82f39a09aaa6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8f5b6a5f-81d8-4785-8a38-82f39a09aaa6?lawActId=428785",
+    "pis_guid": "8f5b6a5f-81d8-4785-8a38-82f39a09aaa6",
+    "pis_id": 428785,
+    "verzija_guid": "6B083AFC-8E70-4FA5-9274-5986D736B958",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/4",
+    "glasnici_u_pis": [
+      "41/2009",
+      "95/2013",
+      "52/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "db752ccdeb8a58ffe62383a4a674a473304900fe24ab24d76c0ed0074c0c735d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

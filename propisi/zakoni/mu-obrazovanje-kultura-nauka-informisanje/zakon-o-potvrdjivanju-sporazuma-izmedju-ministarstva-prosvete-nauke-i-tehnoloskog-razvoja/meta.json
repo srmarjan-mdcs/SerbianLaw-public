@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-ministarstva-prosvete-nauke-i-tehnoloskog-razvoja",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Ministarstva prosvete, nauke i tehnološkog razvoja Republike Srbije i Ministarstva prosvete Narodne Republike Kine o međusobnom priznavanju potvrda, diploma i stepena stečenog visokog obrazovanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9218113d-3cd8-4c0b-856e-89ecc834f264",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9218113d-3cd8-4c0b-856e-89ecc834f264?lawActId=440021",
+    "pis_guid": "9218113d-3cd8-4c0b-856e-89ecc834f264",
+    "pis_id": 440021,
+    "verzija_guid": "53e8d4a5-7fe7-402e-b618-b1200ff09323",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/3/18",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "54fe88293944efc93ec60728963eacf8897ed095195c387d8a6058ad08f8a3eb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

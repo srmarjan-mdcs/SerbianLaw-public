@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-program-unapredjenja-efikasnosti-i-odrzivosti-infr",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Program unapređenja efikasnosti i održivosti infrastrukture) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/578fc421-ce4f-4f14-8efe-558307837be2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/578fc421-ce4f-4f14-8efe-558307837be2?lawActId=424567",
+    "pis_guid": "578fc421-ce4f-4f14-8efe-558307837be2",
+    "pis_id": 424567,
+    "verzija_guid": "AB965CCD-2221-4EB8-8D85-95C99DF637C2",
+    "eli": null,
+    "glasnici_u_pis": [
+      "12/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7a9a3c2db5bea9f296b981f2814aa4038b7e923f12cf8c5b2540d6f99a6b2d39",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[12/2017].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 12/2017"
+    }
+  ]
+}

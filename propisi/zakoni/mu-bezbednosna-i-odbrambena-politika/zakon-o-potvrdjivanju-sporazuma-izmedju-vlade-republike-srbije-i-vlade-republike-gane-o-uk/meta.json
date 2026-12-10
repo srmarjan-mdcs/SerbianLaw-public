@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-gane-o-uk",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Gane o ukidanju viza za nosioce diplomatskih i službenih pasoša",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "7. Putne isprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/21c1c09f-b07f-44ab-8825-4d7f48797595",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/21c1c09f-b07f-44ab-8825-4d7f48797595?lawActId=438756",
+    "pis_guid": "21c1c09f-b07f-44ab-8825-4d7f48797595",
+    "pis_id": 438756,
+    "verzija_guid": "3ba7e34c-8562-453e-a4a6-b2656dd440e2",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/5/7",
+    "glasnici_u_pis": [
+      "5/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6396ad0985364307ea4c67c69cc5eb63e82ba356a5cc7a2a93ed91f8ee8a167f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

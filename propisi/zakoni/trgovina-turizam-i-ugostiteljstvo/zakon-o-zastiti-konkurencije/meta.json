@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-zastiti-konkurencije",
+  "naziv": "Zakon o zaštiti konkurencije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "3. Zaštita konkurencije i kontrola državne pomoći"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-07-14"
+    },
+    {
+      "broj": "95/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-10-31"
+    },
+    {
+      "broj": "35/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dcef3a31-0794-4b07-8f0b-0591cb8ffb46",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dcef3a31-0794-4b07-8f0b-0591cb8ffb46?lawActId=439987",
+    "pis_guid": "dcef3a31-0794-4b07-8f0b-0591cb8ffb46",
+    "pis_id": 439987,
+    "verzija_guid": "1bf3b72a-2923-4d17-94c7-6e0469dd80d3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/51/2",
+    "glasnici_u_pis": [
+      "51/2009",
+      "95/2013",
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d1c7c8e79c491226a421cbcb502f0ffe0d3537b48f3129839947b2af5bb60e02",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-opstoj-bezbednosti-proizvoda",
+  "naziv": "Zakon o opštoj bezbednosti proizvoda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "77/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "77/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9405ff7b-572e-4da9-8623-be2253155a9d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9405ff7b-572e-4da9-8623-be2253155a9d?lawActId=429239",
+    "pis_guid": "9405ff7b-572e-4da9-8623-be2253155a9d",
+    "pis_id": 429239,
+    "verzija_guid": "ACFEF994-A458-44B3-B144-D3CAB1379A5F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/2",
+    "glasnici_u_pis": [
+      "41/2009",
+      "77/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "845e1b68f8a9a093a904ce75e118814bb3a5bcf1fc36f0d73135c1a7374fd01c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

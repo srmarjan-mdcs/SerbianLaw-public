@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-merama-za-smanjenje-troskova-postavljanja-elektronskih-komunikacionih-mreza-vrlo-v",
+  "naziv": "Zakon o merama za smanjenje troškova postavljanja elektronskih komunikacionih mreža vrlo visokog kapaciteta",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "80/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0a5d5397-d04c-4687-97f7-fdf81f15a80e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0a5d5397-d04c-4687-97f7-fdf81f15a80e?lawActId=440523",
+    "pis_guid": "0a5d5397-d04c-4687-97f7-fdf81f15a80e",
+    "pis_id": 440523,
+    "verzija_guid": "bb607bf6-011e-4b50-a5de-4b31071684cd",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/80/20",
+    "glasnici_u_pis": [
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bad0dfab65c0b2a5f54bb7a19527a23f836f130bd5d8b629ed9a95b0489039a5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

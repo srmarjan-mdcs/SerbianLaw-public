@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-platnim-uslugama",
+  "naziv": "Zakon o platnim uslugama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "139/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-18"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    },
+    {
+      "broj": "64/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e17bc4c2-63da-4870-9e59-fdf9388941d2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e17bc4c2-63da-4870-9e59-fdf9388941d2?lawActId=437423",
+    "pis_guid": "e17bc4c2-63da-4870-9e59-fdf9388941d2",
+    "pis_id": 437423,
+    "verzija_guid": "bc39a8f2-1463-4e27-9f2e-921a082d962b",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/139/2",
+    "glasnici_u_pis": [
+      "139/2014",
+      "44/2018",
+      "64/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "720862d2648c18f47a0355727343ee70ca8fc238c12add37ccf4a09185d8ba97",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

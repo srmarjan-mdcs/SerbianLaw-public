@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-program-za-otpornost-na-klimatske-promene-i-navodnja-2020",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu (Program za otpornost na klimatske promene i navodnjavanje u Srbiji – faza I) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7cba14c3-f448-4eef-8fde-a57c9676d434",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7cba14c3-f448-4eef-8fde-a57c9676d434?lawActId=430002",
+    "pis_guid": "7cba14c3-f448-4eef-8fde-a57c9676d434",
+    "pis_id": 430002,
+    "verzija_guid": "9044AB4C-34AB-4905-B337-2694C14A1B5E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/4/2",
+    "glasnici_u_pis": [
+      "4/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "573dd93f7b37c59f06e932016e38f2ac1c338628bda33a63c3cced7052851156",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

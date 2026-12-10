@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-kabineta-ministara-ukraji-2013",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Kabineta ministara Ukrajine o drumskom prevozu putnika i stvari",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a97a46bb-8bc7-41a5-bfbb-6df85518e072",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a97a46bb-8bc7-41a5-bfbb-6df85518e072?lawActId=413910",
+    "pis_guid": "a97a46bb-8bc7-41a5-bfbb-6df85518e072",
+    "pis_id": 413910,
+    "verzija_guid": "0FDD05EE-0711-40B6-ADED-943BBC6A38B7",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/1/12",
+    "glasnici_u_pis": [
+      "1/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "99f8c0a24ca06798e97b7688932a64e27f49132d23b9ca44a2bf094e1c11fcf8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

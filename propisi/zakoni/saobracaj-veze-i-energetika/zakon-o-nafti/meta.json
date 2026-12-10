@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-nafti",
+  "naziv": "Zakon o nafti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2b06fa66-6ae0-4394-b192-8c1884988a7e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2b06fa66-6ae0-4394-b192-8c1884988a7e?lawActId=439323",
+    "pis_guid": "2b06fa66-6ae0-4394-b192-8c1884988a7e",
+    "pis_id": 439323,
+    "verzija_guid": "2561425a-7e4c-43bc-be04-b5f998fd109c",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/22",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "999076c49331e8da80e4acc83fd79799015425e26ffdce34f325bbeb49409f5d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

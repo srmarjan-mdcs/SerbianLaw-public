@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-deutsche-bank-ag-london-po-zaduzenju-j",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Deutsche bank AG London po zaduženju Javnog preduzeća „Srbijagas” Novi Sad radi realizacije Projekta Južni tok",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "124/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "124/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0932cc7c-c7fc-4f14-bc65-03d9865049e0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0932cc7c-c7fc-4f14-bc65-03d9865049e0?lawActId=422933",
+    "pis_guid": "0932cc7c-c7fc-4f14-bc65-03d9865049e0",
+    "pis_id": 422933,
+    "verzija_guid": "1F3B7B3F-BE8F-4E0E-943C-EECB9DE53657",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/124/4",
+    "glasnici_u_pis": [
+      "124/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "479bb61a20b56d4b365d24ecb8c29587aa2fa5208f8373d461f5d837bed9254a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

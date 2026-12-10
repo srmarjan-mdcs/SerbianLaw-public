@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zastiti-korisnika-finansijskih-usluga-kod-ugovaranja-na-daljinu",
+  "naziv": "Zakon o zaštiti korisnika finansijskih usluga kod ugovaranja na daljinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fb52d900-3f79-4813-9b9e-5b7723fa0704",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fb52d900-3f79-4813-9b9e-5b7723fa0704?lawActId=426030",
+    "pis_guid": "fb52d900-3f79-4813-9b9e-5b7723fa0704",
+    "pis_id": 426030,
+    "verzija_guid": "BC4A8D40-77C9-4BC8-9289-30217084BA96",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/44/1",
+    "glasnici_u_pis": [
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d7c29b4e2ae0bf6c81cd6296f3b3fb6997b0290c34d271e66a48a405a50f71a9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

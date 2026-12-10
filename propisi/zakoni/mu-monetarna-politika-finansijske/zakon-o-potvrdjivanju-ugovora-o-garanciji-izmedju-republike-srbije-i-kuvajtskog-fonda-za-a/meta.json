@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-garanciji-izmedju-republike-srbije-i-kuvajtskog-fonda-za-a",
+  "naziv": "Zakon o potvrđivanju Ugovora o garanciji između Republike Srbije i Kuvajtskog fonda za arapski ekonomski razvoj (Projekat železnička stanica Beograd Centar – Faza 1)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/37725361-d450-434a-8407-316885633af6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/37725361-d450-434a-8407-316885633af6?lawActId=409750",
+    "pis_guid": "37725361-d450-434a-8407-316885633af6",
+    "pis_id": 409750,
+    "verzija_guid": "709A2E5A-99B4-419A-967A-C8DFC7DCF1D0",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/3/3",
+    "glasnici_u_pis": [
+      "3/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bf9809121c0c7e3a64202bca01c408d03eed5a992f1be25b4cc6abea101ed2b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

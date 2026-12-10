@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-saveta-ministara-republik-2011",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Saveta ministara Republike Albanije o readmisiji lica koja nezakonito borave sa Protokolom između Vlade Republike Srbije i Saveta ministara Republike Albanije o sprovođenju Sporazuma između Vlade Republike Srbije i Saveta ministara Republike Albanije o readmisiji lica koja nezakonito borave",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "8. Migraciona politika, izbeglice i raseljena lica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/600f9486-ebab-4e6d-ada2-2c74417d40fa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/600f9486-ebab-4e6d-ada2-2c74417d40fa?lawActId=409162",
+    "pis_guid": "600f9486-ebab-4e6d-ada2-2c74417d40fa",
+    "pis_id": 409162,
+    "verzija_guid": "8E2C2085-A5E6-466F-859B-37CBFD0524A2",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/7/4",
+    "glasnici_u_pis": [
+      "7/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "109ea33a7f4518c4bba38b1fb32fa7c49de923183e8264c63b9caac1cb89ed40",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

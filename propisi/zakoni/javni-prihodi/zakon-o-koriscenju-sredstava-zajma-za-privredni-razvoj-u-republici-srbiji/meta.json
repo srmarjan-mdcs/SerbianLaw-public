@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-koriscenju-sredstava-zajma-za-privredni-razvoj-u-republici-srbiji",
+  "naziv": "Zakon o korišćenju sredstava zajma za privredni razvoj u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1989-06-30"
+    },
+    {
+      "broj": "49/1992",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1992-07-21"
+    },
+    {
+      "broj": "70/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-12-17"
+    },
+    {
+      "broj": "43/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-04-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da065a2b-62f8-42ae-bd87-44e5ccf900e4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da065a2b-62f8-42ae-bd87-44e5ccf900e4?lawActId=419973",
+    "pis_guid": "da065a2b-62f8-42ae-bd87-44e5ccf900e4",
+    "pis_id": 419973,
+    "verzija_guid": "B61C8135-828A-45D5-9B1E-B065F29C38C0",
+    "eli": "/eli/rep/sgsrs/skupstina/zakon/1989/27/1",
+    "glasnici_u_pis": [
+      "27/1989",
+      "49/1992",
+      "70/1994",
+      "43/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "40a315c7af4218b09969a38107cc8e195e025d29ae0df7b335fdd34f12527f18",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

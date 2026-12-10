@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-svajcarske-konfederacije-o-soci",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Švajcarske Konfederacije o socijalnoj sigurnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "3. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fc261b64-0e9a-4fad-a530-59e82f7921da",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fc261b64-0e9a-4fad-a530-59e82f7921da?lawActId=411648",
+    "pis_guid": "fc261b64-0e9a-4fad-a530-59e82f7921da",
+    "pis_id": 411648,
+    "verzija_guid": "CD1A60BB-CF14-4733-BEA2-F191AEFD9575",
+    "eli": "/eli/rep/mu/skupstina/zakon/2010/13/6",
+    "glasnici_u_pis": [
+      "13/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "038310c58bb79c539bd0e00065d9c4c517ed49d33c31a5f3a8501e850fb96dea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[13/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

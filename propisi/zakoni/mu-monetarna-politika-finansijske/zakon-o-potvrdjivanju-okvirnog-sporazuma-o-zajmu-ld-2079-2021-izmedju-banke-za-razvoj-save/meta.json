@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-sporazuma-o-zajmu-ld-2079-2021-izmedju-banke-za-razvoj-save",
+  "naziv": "Zakon o potvrđivanju Okvirnog sporazuma o zajmu LD 2079 (2021) između Banke za razvoj Saveta Evrope i Republike Srbije za projektni zajam – Univerzitetska infrastruktura",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5d3f02e2-f22d-4b90-8d02-d5b73ec3f3ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5d3f02e2-f22d-4b90-8d02-d5b73ec3f3ac?lawActId=433268",
+    "pis_guid": "5d3f02e2-f22d-4b90-8d02-d5b73ec3f3ac",
+    "pis_id": 433268,
+    "verzija_guid": "C1AE5538-2E96-4006-8A21-BCB8E3B957A9",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/26/2",
+    "glasnici_u_pis": [
+      "26/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b5ce772e8aac575637624affa81d9b9b5e5017c9d949ec90af0b8d986da07c49",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

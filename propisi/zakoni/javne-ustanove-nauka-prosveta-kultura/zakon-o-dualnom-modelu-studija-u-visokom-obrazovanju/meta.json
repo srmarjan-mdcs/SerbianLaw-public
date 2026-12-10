@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-dualnom-modelu-studija-u-visokom-obrazovanju",
+  "naziv": "Zakon o dualnom modelu studija u visokom obrazovanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e7c3fbac-c0b4-4188-af2d-b987ba50f3da",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e7c3fbac-c0b4-4188-af2d-b987ba50f3da?lawActId=429052",
+    "pis_guid": "e7c3fbac-c0b4-4188-af2d-b987ba50f3da",
+    "pis_id": 429052,
+    "verzija_guid": "5741A0F0-8411-469A-AC04-09C446ED13F1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/66/1",
+    "glasnici_u_pis": [
+      "66/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "907c75bf14e5fa162f47a0d4807c20a1606ec15957ee83b2971fda7371792017",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-projekat-zdravs",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Projekat zdravstva)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9ec3b3d9-a2d5-4a6c-a40b-2954588b2377",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9ec3b3d9-a2d5-4a6c-a40b-2954588b2377?lawActId=423050",
+    "pis_guid": "9ec3b3d9-a2d5-4a6c-a40b-2954588b2377",
+    "pis_id": 423050,
+    "verzija_guid": "5833FE1B-C2C6-45DC-BC16-1B6B14E4795A",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2003/27/5",
+    "glasnici_u_pis": [
+      "27/2003"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e18062f7e2569c6f9d9b606770e77c60cdc5f6922e3079aa2c7c49f1416aafa9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

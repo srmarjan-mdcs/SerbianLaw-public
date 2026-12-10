@@ -1,0 +1,61 @@
+{
+  "id": "zakon-o-posebnim-postupcima-radi-realizacije-projekta-revitalizacije-i-razvoja-lokacije-u",
+  "naziv": "Zakon o posebnim postupcima radi realizacije projekta revitalizacije i razvoja lokacije u Beogradu između ulica Kneza Miloša, Masarikove, Birčaninove i Resavske",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-07"
+    },
+    {
+      "broj": "108/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d88c7b11-8edf-45ee-9cbf-f955b08c277a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d88c7b11-8edf-45ee-9cbf-f955b08c277a?lawActId=439308",
+    "pis_guid": "d88c7b11-8edf-45ee-9cbf-f955b08c277a",
+    "pis_id": 439308,
+    "verzija_guid": "83b2eb91-f1e2-4915-82e1-89553e2410d5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/96/2",
+    "glasnici_u_pis": [
+      "96/2025",
+      "108/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a25de69214e72dbb6ca8998f564ea68deb7f3d9c24b6a1f2fad0cdd98dd2cc2e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 9"
+    }
+  ]
+}

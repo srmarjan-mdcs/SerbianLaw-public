@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-udruzenjima",
+  "naziv": "Zakon o udruženjima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "14. Udruženja, političke stranke, crkve, verske zajednice i druge organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-07-14"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/16e62377-afa2-4b81-80a9-042e0926fbd6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/16e62377-afa2-4b81-80a9-042e0926fbd6?lawActId=426084",
+    "pis_guid": "16e62377-afa2-4b81-80a9-042e0926fbd6",
+    "pis_id": 426084,
+    "verzija_guid": "1DE64965-0349-4232-95A2-985E67E433A5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/51/6",
+    "glasnici_u_pis": [
+      "51/2009",
+      "99/2011",
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "05216be13b4af2d7654865d68856a171893d7975ef0bdb10179ef81f146c4614",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

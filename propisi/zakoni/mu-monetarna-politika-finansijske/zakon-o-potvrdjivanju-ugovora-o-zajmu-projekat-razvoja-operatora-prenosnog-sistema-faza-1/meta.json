@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-projekat-razvoja-operatora-prenosnog-sistema-faza-1",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu – Projekat razvoja operatora prenosnog sistema (Faza 1), između Fonda za razvoj Saudijske Arabije i Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c1e24fbe-cf7b-4022-b015-414e604cb7a5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c1e24fbe-cf7b-4022-b015-414e604cb7a5?lawActId=437875",
+    "pis_guid": "c1e24fbe-cf7b-4022-b015-414e604cb7a5",
+    "pis_id": 437875,
+    "verzija_guid": "9de6d424-a05b-45e0-9e0f-c848c084e920",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/9/3",
+    "glasnici_u_pis": [
+      "9/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "da223edf27f220cb6e309a49072c47dbb70161813e9e6b90a4db4c9ba151704d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

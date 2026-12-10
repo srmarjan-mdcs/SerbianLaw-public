@@ -1,0 +1,54 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-posebnim-postupcima-radi-realizacije-projekata-izgradnj",
+  "naziv": "Zakon o prestanku važenja Zakona o posebnim postupcima radi realizacije projekata izgradnje i rekonstrukcije linijskih infrastrukturnih objekata od posebnog značaja za Republiku Srbiju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a86a7f13-b324-4b2f-bc89-364f647f7f60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a86a7f13-b324-4b2f-bc89-364f647f7f60?lawActId=435787",
+    "pis_guid": "a86a7f13-b324-4b2f-bc89-364f647f7f60",
+    "pis_id": 435787,
+    "verzija_guid": "70FDA9E8-A51C-4CD2-8339-88ED8EBEC37E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/62/11",
+    "glasnici_u_pis": [
+      "62/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ea9ef1b4d44c5114c8d8ada9a1db08480bb29132e19ac06c2cdcac6f451df56a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 884 znakova"
+    }
+  ]
+}

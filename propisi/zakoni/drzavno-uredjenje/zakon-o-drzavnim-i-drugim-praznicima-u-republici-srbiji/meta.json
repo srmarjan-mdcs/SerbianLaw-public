@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-drzavnim-i-drugim-praznicima-u-republici-srbiji",
+  "naziv": "Zakon o državnim i drugim praznicima u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "4. Državni i drugi praznici, godišnjice i dani koji se posebno obeležavaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-07-17"
+    },
+    {
+      "broj": "101/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-11-06"
+    },
+    {
+      "broj": "92/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3f9c1228-1e4b-4cf6-97c2-b3f1b6f71c8d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3f9c1228-1e4b-4cf6-97c2-b3f1b6f71c8d?lawActId=416548",
+    "pis_guid": "3f9c1228-1e4b-4cf6-97c2-b3f1b6f71c8d",
+    "pis_id": 416548,
+    "verzija_guid": "1F4FFEC9-A93C-411D-84B1-F76902ABAF5C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2001/43/1",
+    "glasnici_u_pis": [
+      "43/2001",
+      "101/2007",
+      "92/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6f6b39e05b15d71b4a2bcc1139c0fac318eeec63923ec61dbb18bf37b864297e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

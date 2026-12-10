@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-projekat-unapredjenja-kvaliteta-vazduha-u-srbiji-izm",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu (Projekat unapređenja kvaliteta vazduha u Srbiji) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ea95699d-11b0-4705-997c-c71fe105c033",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ea95699d-11b0-4705-997c-c71fe105c033?lawActId=439141",
+    "pis_guid": "ea95699d-11b0-4705-997c-c71fe105c033",
+    "pis_id": 439141,
+    "verzija_guid": "78c8b9e6-ceee-430e-904b-8a7f54a02320",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/10/1",
+    "glasnici_u_pis": [
+      "10/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8829b2370162e577b6be571a1b1cdedc2254a494c793fa4f742e2056d9488866",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

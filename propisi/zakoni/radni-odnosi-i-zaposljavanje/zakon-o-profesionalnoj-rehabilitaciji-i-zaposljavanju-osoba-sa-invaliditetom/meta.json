@@ -1,0 +1,68 @@
+{
+  "id": "zakon-o-profesionalnoj-rehabilitaciji-i-zaposljavanju-osoba-sa-invaliditetom",
+  "naziv": "Zakon o profesionalnoj rehabilitaciji i zapošljavanju osoba sa invaliditetom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "32/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-04-08"
+    },
+    {
+      "broj": "14/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9f2069a6-ac39-49a9-98c1-eb4e157b679d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9f2069a6-ac39-49a9-98c1-eb4e157b679d?lawActId=433536",
+    "pis_guid": "9f2069a6-ac39-49a9-98c1-eb4e157b679d",
+    "pis_id": 433536,
+    "verzija_guid": "2794F612-486A-45DF-AF31-828BDD4D904A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/26",
+    "glasnici_u_pis": [
+      "36/2009",
+      "32/2013",
+      "14/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "02ecb65727573f5417ff47512eb628ebce34cbd473ca17f28229eadde7a5db6d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva članova: 26, 40"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-izmedju-kfw-frankfurt-na-majni-kfw-i-republike-srb",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu između KfW, Frankfurt na Majni („KfW”) i Republike Srbije koju predstavlja ministar finansija („Zajmoprimac”) za Program „Integrisano upravljanje čvrstim otpadom, faza I\"",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7acafc73-31ce-4414-8274-6f517bf1308a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7acafc73-31ce-4414-8274-6f517bf1308a?lawActId=433094",
+    "pis_guid": "7acafc73-31ce-4414-8274-6f517bf1308a",
+    "pis_id": 433094,
+    "verzija_guid": "26C7CE98-0357-4C0A-9DF2-0A4A70E4C4AA",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/24/1",
+    "glasnici_u_pis": [
+      "24/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3be5fcdf67acb89d6bbb651869b6d7a63556c639d1613faf0ce5e34b0d37c25b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

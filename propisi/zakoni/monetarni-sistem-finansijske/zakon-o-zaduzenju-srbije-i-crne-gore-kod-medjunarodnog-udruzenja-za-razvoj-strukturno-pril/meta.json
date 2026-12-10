@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-strukturno-pril",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (strukturno prilagođavanje II – Republika Crna Gora)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "58/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "58/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/93b1c720-67f7-46b8-8743-83ebcd5a3176",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/93b1c720-67f7-46b8-8743-83ebcd5a3176?lawActId=423011",
+    "pis_guid": "93b1c720-67f7-46b8-8743-83ebcd5a3176",
+    "pis_id": 423011,
+    "verzija_guid": "E51B8185-38EC-42D5-9D29-BED5D51EA423",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2004/58/1",
+    "glasnici_u_pis": [
+      "58/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35248a6d5fc2007250c645b17cef762f0934cbd5fd96b75836786799cba1755b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-proceniteljima-vrednosti-nepokretnosti",
+  "naziv": "Zakon o proceniteljima vrednosti nepokretnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "4. Založno pravo na pokretnim stvarima i nepokretnostima"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-29"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ff7359fe-6129-44d1-a8ac-0cd77a4a5ccf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ff7359fe-6129-44d1-a8ac-0cd77a4a5ccf?lawActId=424551",
+    "pis_guid": "ff7359fe-6129-44d1-a8ac-0cd77a4a5ccf",
+    "pis_id": 424551,
+    "verzija_guid": "56B1D788-45E2-4F35-AAA3-69029AD1818A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/108/13",
+    "glasnici_u_pis": [
+      "108/2016",
+      "113/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "12b36d5f799e92bcd8407fa9a574160cb3db1e0badf8c412ffe6479c03bbd265",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

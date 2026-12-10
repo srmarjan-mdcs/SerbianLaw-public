@@ -1,0 +1,2768 @@
+{
+ "akt": "zakon-o-maticnom-registru",
+ "verzija": "109/2025",
+ "uvod": [
+  "ZAKON",
+  "o Matičnom registru",
+  "\"Službeni glasnik RS\", broj 109 od 4. decembra 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "109/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet zakona",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom se uređuje uspostavljanje Matičnog registra i evidencija koje se vode u Matičnom registru, njihova sadržina i nadležnost za vođenje, način vođenja, vrsta izvoda i uverenja koji se izdaju iz Matičnog registra, razmena i korišćenje podataka, uslovi za obavljanje poslova matičara, nadzor nad primenom propisa i druga pitanja od značaja za uspostavljanje i vođenje Matičnog registra.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-1/st-1"
+    },
+    {
+     "tekst": "Pojmovi koji se koriste u ovom zakonu u muškom rodu obuhvataju iste pojmove u ženskom rodu.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-1/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi koji se koriste u ovom zakonu imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-2/st-1/t-1",
+       "tekst": "1) Matični registar je softversko rešenje, odnosno centralizovana elektronski vođena baza podataka koja sadrži Evidenciju rođenja, zaključenja braka i smrti i Evidenciju o državljanstvu Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-2/st-1/t-2",
+       "tekst": "2) Jedinice lokalne samouprave su opštine, gradovi i grad Beograd;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-2/st-1/t-3",
+       "tekst": "3) Organi uprave su opštinska uprava, gradska uprava i Gradska uprava grada Beograda;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-2/st-1/t-4",
+       "tekst": "4) Ministarstvo je ministarstvo nadležno za poslove uprave;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-2/st-1/t-5",
+       "tekst": "5) Ministar je ministar nadležan za poslove uprave;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-2/st-1/t-6",
+       "tekst": "6) Posebna organizacija je organ državne uprave u čijoj je nadležnosti projektovanje, usklađivanje, razvoj i funkcionisanje sistema elektronske uprave i informacionih sistema i infrastrukture organa državne uprave;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-2/st-1/t-7",
+       "tekst": "7) Tehnička greška je greška koja se odnosi na očiglednu grešku koja je nastala prilikom prepisa podataka iz prijave, odnosno javne isprave, odnosno akta nadležnog organa, poput očigledne omaške, greške u brojevima i slovima, itd;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-2/st-1/t-8",
+       "tekst": "8) Diplomatsko-konzularno predstavništvo je diplomatsko-konzularno predstavništvo Republike Srbije u inostranstvu;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-2/st-1/t-9",
+       "tekst": "9) Ovlašćeni diplomatsko-konzularni službenik je službenik iz sastava diplomatsko-konzularnog predstavništva koga ovlasti šef diplomatsko-konzularnog predstavništva, odnosno ministar nadležan za spoljne poslove;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-2/st-1/t-10",
+       "tekst": "10) Jedinstvena identifikaciona oznaka upisa je jedinstvena oznaka koja se dodeljuje prilikom inicijalnog upisa lica u Matični registar."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-2/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Način, cilj i svrha uspostavljanja i vođenja Matičnog registra",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Cilj uspostavljanja Matičnog registra kao softverskog rešenja je centralizovano elektronsko vođenje baze podataka koja sadrži Evidenciju rođenja, zaključenja braka i smrti i Evidenciju o državljanstvu Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-3/st-1"
+    },
+    {
+     "tekst": "Svrha obrade podataka u okviru Matičnog registra je:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-3/st-2/t-1",
+       "tekst": "1) tačno i ažurno vođenje podataka o ličnim statusima građana;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-3/st-2/t-2",
+       "tekst": "2) određivanje ličnog statusa lica i povezivanje sa podacima ličnog statusa deteta;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-3/st-2/t-3",
+       "tekst": "3) razvoj elektronskih usluga zasnovanih na tačnim i ažurnim podacima iz matičnog registra;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-3/st-2/t-4",
+       "tekst": "4) efikasno vođenje upravnih i drugih postupaka organa."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-3/st-2"
+    },
+    {
+     "tekst": "Matični registar, pored Evidencije rođenja, zaključenja braka i smrti i Evidencije o državljanstvu Republike Srbije sadrži i druge evidencije, i to:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-3/st-3/t-1",
+       "tekst": "1) Evidenciju o izdatim dozvolama da se umrli sahrani pre upisa činjenice smrti;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-3/st-3/t-2",
+       "tekst": "2) Evidenciju o odloženim upisima;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-3/st-3/t-3",
+       "tekst": "3) Evidenciju o izdatim izvodima i uverenjima;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-3/st-3/t-4",
+       "tekst": "4) Evidenciju o datim ovlašćenjima za obavljanje poslova matičara."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-3/st-3"
+    },
+    {
+     "tekst": "Matični registar uspostavljaju, održavaju i unapređuju ministarstvo nadležno za poslove uprave u delu koji se odnosi na Evidenciju rođenja, zaključenja braka i smrti i ministarstvo nadležno za unutrašnje poslove u delu koji se odnosi na Evidenciju o državljanstvu Republike Srbije, uz tehničku podršku posebne organizacije.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-3/st-4"
+    },
+    {
+     "tekst": "Rukovalac podataka koji se vode u evidenciji rođenja, zaključenja braka i smrti je ministarstvo nadležno za poslove uprave, a rukovalac podataka koji se vode u Evidenciji o državljanstvu Republike Srbije je ministarstvo nadležno za unutrašnje poslove.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-3/st-5"
+    },
+    {
+     "tekst": "Posebna organizacija, kao obrađivač pruža tehničku podršku u uspostavljanju, održavanju i unapređenju Matičnog registra i sporovodi mere zaštite, odnosno obavlja poslove koji se odnose na čuvanje, obezbeđivanje sigurnosti i bezbednosti podataka koji se vode u Matičnom registru, u skladu sa propisima kojima se uređuje elektronska uprava i informaciona bezbednost.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-3/st-6"
+    },
+    {
+     "tekst": "Obrađivač podataka koji se vode u Matičnom registru neposredno je matičar, odnosno ovlašćeni diplomatsko-konzularni službenik.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-3/st-7"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Značaj Matičnog registra kao osnovne službene evidencije",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci u drugim službenim evidencijama i identifikacionim ispravama državljana Republike Srbije moraju biti istovetni podacima sadržanim u Matičnom registru.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-4/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Dokazna snaga i istinitost podataka",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci iz Matičnog registra, odnosno izvodi i uverenja koja se izdaju na osnovu podataka iz Matičnog registra imaju dokaznu snagu javnih isprava.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-5/st-1"
+    },
+    {
+     "tekst": "Podaci upisani u Matični registar i činjenice koje se njima dokazuju smatraju se istinitim dok se na zakonom propisan način ne dokaže suprotno.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-5/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Obavezni podaci",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": "Sadržina Matičnog registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matični registar sadrži obavezne podatke o licu, koji su zajednički za Evidenciju rođenja, zaključenja braka i smrti i Evidenciju o državljanstvu Republike Srbije, i to: ime i prezime, pol, dan, mesec i godina rođenja, mesto i država rođenja i jedinstveni matični broj građana (u daljem tekstu: JMBG), odnosno evidencijski broj stranca (u daljem tekstu: EBS).",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-6/st-1"
+    },
+    {
+     "tekst": "Izuzetno, za lica za koja se ne određuje ili nije moguće odrediti JMBG, odnosno lica kojima nije određen EBS, ovaj podatak se ne upisuje.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-6/st-2"
+    },
+    {
+     "tekst": "Obavezni podaci o licu upisuju se u Matični registar prilikom prvog upisa bez obzira da li je osnov upisa rođenje, državljanstvo, zaključenje braka ili smrt.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-6/st-3"
+    },
+    {
+     "tekst": "Pored podataka iz stava 1. ovog člana u Evidenciju rođenja, zaključenja braka i smrti upisuju se podaci u vezi sa rođenjem, zaključenjem braka i smrću, dok se u Evidenciju o državljanstvu pored podataka iz stava 1. ovog člana upisuju podaci koji su propisani zakonom kojim je regulisana oblast državljanstva.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-6/st-4"
+    },
+    {
+     "tekst": "U Matični registar upisuju se i ispravke, dopune ili brisanje podataka (u daljem tekstu: promene podataka).",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-6/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Pojam i sadržina Evidencije rođenja, zaključenja braka i smrti",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": "Sadržina Matičnog registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija rođenja, zaključenja braka i smrti je osnovna službena evidencija o ličnom stanju građana, u koju se upisuju činjenica rođenja, braka, smrti i druge zakonom predviđene činjenice i promene u vezi sa njima, na način da se za jedno lice podaci vode jedinstveno sa svim promenama.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-7/st-1"
+    },
+    {
+     "tekst": "Evidencija rođenja, zaključenja braka i smrti sadrži i sledeće podatke:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-7/st-2/t-1",
+       "tekst": "1) podaci u vezi sa rođenjem: prezime određeno pri rođenju, skraćeno lično ime, čas rođenja, opština/grad rođenja, državljanstvo, podaci o roditeljima; ime i prezime roditelja i njihovo prezime određeno pri rođenju, JMBG/EBS roditelja, ukoliko je određen, dan, mesec i godina rođenja roditelja, mesto i opština/grad rođenja roditelja, država rođenja roditelja, državljanstvo roditelja, podaci o: utvrđivanju vremena i mesta rođenja u sudskom postupku; nacionalnoj pripadnosti; materinstvu utvrđenom ili osporenom sudskom odlukom; priznanju očinstva, očinstvu utvrđenom ili osporenom sudskom odlukom; usvojenju i prestanku usvojenja; stavljanju pod starateljstvo i prestanku starateljstva; lišenju i vraćanju poslovne sposobnosti; lišenju i vraćanju roditeljskog prava; produženju i prestanku produženog roditeljskog prava; vršenju roditeljskog prava; promeni ličnog imena, imena ili prezimena roditelja, deteta ili supružnika, odnosno usvojitelja ili staratelja; promeni pola;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-7/st-2/t-2",
+       "tekst": "2) podaci u vezi sa brakom: dan, mesec, godina, mesto, opština/grad i država zaključenja braka; podaci o supružnicima: ime i prezime supružnika; JMBG odnosno EBS; dan, mesec i godina rođenja, mesto i opština/grad rođenja i država rođenja; državljanstvo; prezime koje su supružnici uzeli pri zaključenju braka; ime i prezime svedoka pri zaključenju braka; ime i prezime tumača ako je njegovo prisustvo pri zaključenju braka bilo neophodno; ime i prezime punomoćnika u trenutku zaključenja braka, ako pri zaključenju braka jednog supružnika zastupa punomoćnik; utvrđivanje postojanja, odnosno nepostojanja braka u sudskom postupku; podaci o prestanku braka;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-7/st-2/t-3",
+       "tekst": "3) podaci u vezi sa smrću: dan, mesec, godina i čas smrti; mesto, opština/grad i država gde je smrt nastala, ime i prezime supružnika umrlog i njegovo prezime određeno pri rođenju, ako je umrli bio u braku; proglašenje nestalog lica umrlim i smrt utvrđena u sudskom postupku."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-7/st-2"
+    },
+    {
+     "tekst": "U evidenciju iz stava 1. ovog člana upisuju se i drugi podaci određeni zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-7/st-3"
+    },
+    {
+     "tekst": "U evidenciju iz stava 1. ovog člana podatak o državljanstvu upisuje se samo za lice koje nije državljanin Republike Srbije, prema podatku iz putne isprave.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-7/st-4"
+    },
+    {
+     "tekst": "Podaci iz člana 6. stav 1. ovog zakona i podaci iz st. 2–4. ovog člana čine podatke ličnog statusa lica.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-7/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Povezivanje podataka ličnog statusa sa podacima o deci",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": "Sadržina Matičnog registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U podacima ličnog statusa roditelja sadržani su i podaci o deci, povezivanjem sa podacima ličnog statusa deteta.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-8/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Evidencija o državljanstvu Republike Srbije",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": "Sadržina Matičnog registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidenciju o državljanstvu Republike Srbije vode jedinice lokalne samouprave kao povereni posao, u skladu sa odredbama zakona kojim se uređuje državljanstvo Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-9/st-1"
+    },
+    {
+     "tekst": "Podaci iz evidencije iz stava 1. ovog člana propisani su zakonom kojim se uređuje državljanstvo Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-9/st-2"
+    },
+    {
+     "tekst": "Podatak o državljanstvu Republike Srbije iz evidencije iz stava 1. ovog člana prikazuje se u podacima o ličnom statusu lica.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-9/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Drugi podaci od značaja za vođenje Matičnog registra",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": "Sadržina Matičnog registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matični registar sadrži i druge podatke kojima se omogućuje zakonito, ažurno i efikasno vođenje ovog registra, i to tehničke podatke koji se odnose na:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-10/st-1/t-1",
+       "tekst": "1) redni broj upisa i jedinicu lokalne samouprave koja je izvršila upis; datum upisa i promene podataka, kao i podatke o matičaru koji je izvršio upis i promenu podataka;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-10/st-1/t-2",
+       "tekst": "2) jedinstvene identifikacione oznake upisa;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-10/st-1/t-3",
+       "tekst": "3) podatke o svim predmetima u smislu kancelarijskog poslovanja, koji se odnose na upis i promenu podataka;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-10/st-1/t-4",
+       "tekst": "4) šifrarnike neophodne za vođenje podataka;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-10/st-1/t-5",
+       "tekst": "5) evidencije logova za pristup podacima i to: podatak o licu, odnosno organu koje je pristupilo podacima, datum i vreme pristupa, skup podataka kojima se pristupalo."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-10/st-1"
+    },
+    {
+     "tekst": "Matični registar sadrži i podatke o pravnom osnovu za upis i promenu podataka, kao i podatke o donosiocu akta, odnosno izdavaocu prijave ili javne isprave, vrsti akta ili prijave ili javne isprave i broj i datum izdavanja prijave, akta ili javne isprave.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-10/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Zbirka isprava kao sastavni deo Matičnog registra",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": "Sadržina Matičnog registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sastavni deo Matičnog registra su prijave, javne isprave i akti nadležnih organa na osnovu kojih se vrši upis i promena podataka.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-11/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Osnov za povezivanje i razmenu podataka",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": "Sadržina Matičnog registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnov za povezivanje podataka u Matičnom registru predstavlja JMBG određen u skladu sa propisima o jedinstvenom matičnom broju građana, odnosno jedinstvena identifikaciona oznaka koja se dodeljuje u okviru Matičnog registra.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-12/st-1"
+    },
+    {
+     "tekst": "Osnov za razmenu podataka iz drugih službenih evidencija je JMBG.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-12/st-2"
+    },
+    {
+     "tekst": "Matičar bez odlaganja po službenoj dužnosti pribavlja JMBG radi upisa u Matični registar, na način i u skladu sa propisima o jedinstvenom matičnom broju građana.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-12/st-3"
+    },
+    {
+     "tekst": "U slučaju promene JMBG na osnovu podataka nadležnog organa koji ga je odredio isti se po upisu u Matični registar automatski ažurira u Matičnom registru.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-12/st-4"
+    },
+    {
+     "tekst": "Za stranca kome je određen EBS shodno se primenjuju odredbe st. 1–4. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-12/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Nadležnost",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": "Sadržina Matičnog registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poslove vođenja Matičnog registra i odlučivanja u prvostepenom upravnom postupku u oblasti Matičnog registra kao poveren posao obavljaju jedinice lokalne samouprave.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-13/st-1"
+    },
+    {
+     "tekst": "Poslove iz stava 1. ovog člana vrši organ uprave.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-13/st-2"
+    },
+    {
+     "tekst": "Izuzetno, organi iz st. 1. i 2. ovog člana mogu zajednički da obezbede izvršenje poverenih poslova u skladu sa ovim i posebnim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-13/st-3"
+    },
+    {
+     "tekst": "O žalbi protiv prvostepenog rešenja organa iz stava 2. ovog člana u vezi sa podacima iz Evidencije o rođenju, zaključenju braka i smrti odlučuje Ministar.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-13/st-4"
+    },
+    {
+     "tekst": "O žalbi protiv prvostepenog rešenja organa iz stava 2. ovog člana u vezi sa podacima iz Evidencije o državljanstvu Republike Srbije, odlučuje ministar nadležan za unutrašnje poslove.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-13/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Matičar",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": "Sadržina Matičnog registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matični registar vodi matičar.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-14/st-1"
+    },
+    {
+     "tekst": "Matičar je ovlašćen da upisuje podatke u Matični registar, izdaje izvode i uverenja na osnovu podataka iz evidencije iz čl. 7. i 9. ovog zakona i obavlja druge poslove određene zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-14/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Mesna nadležnost",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": "Sadržina Matičnog registra",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Činjenicu rođenja, zaključenja braka i smrti upisuje matičar organa uprave na čijem području je ta činjenica nastala, osim ako nije drukčije određeno ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-15/st-1"
+    },
+    {
+     "tekst": "Druge činjenice i podatke i promene u vezi sa njima koje se upisuju u Matični registar upisuje matičar jedinice lokalne samouprave, i to koji je izvršio:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-15/st-2/t-1",
+       "tekst": "1) upis činjenice rođenja za podatke iz člana 7. stav 2. tačka 1);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-15/st-2/t-2",
+       "tekst": "2) upis činjenice braka za podatke iz člana 7. stav 2. tačka 2);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-15/st-2/t-3",
+       "tekst": "3) upis činjenice smrti za podatke iz člana 7. stav 2. tačka 3)."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-15/st-2"
+    },
+    {
+     "tekst": "Činjenicu državljanstva Republike Srbije i promene u vezi sa tom činjenicom upisuje nadležni matičar u skladu sa propisima o državljanstvu Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-15/st-3"
+    },
+    {
+     "tekst": "Upisane promene podataka istovremeno se ažuriraju u Matičnom registru.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-15/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "1. Upis rođenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rođenje deteta u zdravstvenoj ustanovi dužna je da matičaru prijavi zdravstvena ustanova dostavljanjem prijave rođenja u elektronskom obliku.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-16/st-1"
+    },
+    {
+     "tekst": "Radi upisa činjenice rođenja u prijavu rođenja iz stava 1. ovog člana upisuju se: ime i prezime deteta; dan, mesec, godina, čas i minut rođenja; pol deteta; mesto rođenja, opština/grad rođenja i država rođenja; podaci o roditeljima: ime i prezime, i prezime određeno pri rođenju; dan mesec i godina rođenja; mesto i opština/grad i država rođenja, JMBG, odnosno EBS; državljanstvo; nacionalna pripadnost; naziv zdravstvene ustanove u kojoj je dete rođeno, odnosno koja je izdala prijavu rođenja ako je dete rođeno van zdravstvene ustanove i ime i prezime doktora medicine koji je podneo prijavu, odnosno ime i prezime nadležnog doktora medicine specijaliste ginekologije i akušerstva u zdravstvenoj ustanovi.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-16/st-2"
+    },
+    {
+     "tekst": "O izvršenom upisu, na osnovu elektronski podnete prijave, obaveštavaju se roditelji deteta, nakon čega im matičar dostavlja izvod sa podacima o rođenju.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-16/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Rođenje van zdravstvene ustanove",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "1. Upis rođenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rođenje deteta van zdravstvene ustanove dužan je da matičaru prijavi doktor medicine, odnosno medicinska sestra-babica koja je prisustvovala porođaju, na način propisan članom 16. stav 1. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-17/st-1"
+    },
+    {
+     "tekst": "Ako lica iz stava 1. ovog člana nisu prisustvovala porođaju, rođenje prijavljuje otac deteta, a ako on nije u mogućnosti da to učini, drugi član domaćinstva, odnosno lice u čijem prisustvu je dete rođeno, ili majka čim za to bude sposobna.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-17/st-2"
+    },
+    {
+     "tekst": "Ako lica iz st. 1. i 2. ovog člana nema ili nisu u mogućnosti da prijave rođenje, prijavljuje ga lice koje je saznalo za rođenje.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-17/st-3"
+    },
+    {
+     "tekst": "U slučaju iz st. 2. i 3. ovog člana, rođenje se prijavljuje zdravstvenoj ustanovi koja obaveštava nadležnog doktora medicine specijalistu ginekologije i akušerstva u zdravstvenoj ustanovi, koji vrši prijavu rođenja na način propisan članom 16. stav 1. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-17/st-4"
+    },
+    {
+     "tekst": "U slučaju rođenja deteta van zdravstvene ustanove u prijavu rođenja upisuju se, pored podataka propisanih članom 16. stav 2. i sledeći podaci: da li je dete rođeno u stanu, odnosno kući ili na drugom mestu: da li je dete rođeno uz pomoć doktora medicine, akušerske sestre-babice, drugog lica ili bez pomoći; kao i ime i prezime lica uz čiju pomoć je dete rođeno, ako su rođenje prijavila lica iz st. 2. i 3. ovog člana i ime i prezime tih lica.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-17/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Rok za prijavu rođenja",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "1. Upis rođenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Rođenje deteta prijavljuje se u roku od osam dana od dana rođenja.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-18/st-1"
+    },
+    {
+     "tekst": "Ako je dete rođeno mrtvo, rođenje se mora prijaviti u roku od 24 časa od njegovog rođenja.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-18/st-2"
+    },
+    {
+     "tekst": "U slučaju da dete umre u roku od osam dana od dana rođenja, ukoliko već nije izdata, prijava rođenja se izdaje odmah, a najkasnije zajedno sa potvrdom o smrti.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-18/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Nadležnost za upis rođenja",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "1. Upis rođenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Činjenicu rođenja deteta upisuje matičar organa uprave na čijem se području nalazi mesto rođenja deteta.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-19/st-1"
+    },
+    {
+     "tekst": "U slučaju kada je dete rođeno u prevoznom sredstvu u toku putovanja, za upis činjenice rođenja nadležan je matičar organa uprave na čijem području se putovanje majke završilo.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-19/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Upis rođenja deteta čiji su roditelji nepoznati",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "1. Upis rođenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Činjenica rođenja deteta čiji su roditelji nepoznati upisuje matičar organa uprave na čijem se području nalazi mesto gde je dete pronađeno.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-20/st-1"
+    },
+    {
+     "tekst": "Upis se vrši na osnovu rešenja nadležnog organa starateljstva koje sadrži sledeće podatke: lično ime deteta, pol deteta i dan, mesec, godinu, čas rođenja, mesto i opštinu/grad rođenja i državljanstvo deteta. Kao mesto rođenja upisuje se mesto gde je dete pronađeno.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-20/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Činjenica rođenja deteta bez roditeljskog staranja",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "1. Upis rođenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Činjenica rođenja deteta bez roditeljskog staranja koja se prijavljuje po isteku roka iz člana 18. stav 1. ovog zakona, a koju nije moguće upisati na način uređen članom 19. ovog zakona, upisuje se po mestu boravišta deteta u vreme pokretanja postupka za upis te činjenice u Matični registar.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-21/st-1"
+    },
+    {
+     "tekst": "Upis se vrši na osnovu rešenja nadležnog organa starateljstva koje sadrži sledeće podatke: lično ime deteta; pol deteta; dan, mesec i godinu rođenja; mesto i opštinu/grad rođenja i državljanstvo deteta. Kao mesto rođenja upisuje se mesto gde dete ima boravište u vreme pokretanja postupka za upis činjenice rođenja, a podaci o roditeljima ukoliko su poznati.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-21/st-2"
+    },
+    {
+     "tekst": "Ako se naknadno utvrdi da je rođenje deteta već upisano u Matični registar, organ starateljstva koji je doneo rešenje iz stava 2. ovog člana, donosi rešenje o poništenju rešenja na osnovu kog će se poništiti kasniji upis činjenice rođenja deteta.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-21/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Upis ličnog imena",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "1. Upis rođenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lica koja su po propisima o ličnom imenu ovlašćena da odrede lično ime deteta dužna su da prijave lično ime deteta prilikom prijave rođenja deteta na način propisan članom 16. stav 1. i članom 17. st. 1. i 4. ovog zakona ili nadležnom matičaru najkasnije u roku od 30 dana od dana rođenja deteta.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-22/st-1"
+    },
+    {
+     "tekst": "Ako se lica iz stava 1. ovog člana ne sporazumeju o ličnom imenu deteta i u drugim slučajevima propisanim zakonom kojim se regulišu porodični odnosi, dužna su da o tome obaveste nadležnog matičara u roku od 30 dana od dana rođenja deteta.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-22/st-2"
+    },
+    {
+     "tekst": "Ako je rok iz stava 1. ovog člana protekao ili u slučaju iz stava 2. ovog člana, matičar bez odlaganja obaveštava nadležni organ starateljstva radi donošenja rešenja na osnovu kog se vrši upis ličnog imena deteta.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-22/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Osnov za upis",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "2. Upis usvojenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usvojeno dete upisuje se u evidenciju iz člana 7. ovog zakona na osnovu rešenja o novom upisu rođenja usvojenika koje donosi organ starateljstva.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-23/st-1"
+    },
+    {
+     "tekst": "Rešenje o novom upisu činjenice rođenja usvojenika sadrži sledeće podatke: ime i prezime deteta; pol deteta; dan, mesec, godinu i čas rođenja; JMBG; mesto i opštinu/grad rođenja i državljanstvo deteta. Podaci o roditeljima zamenjuju se podacima o usvojiteljima.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-23/st-2"
+    },
+    {
+     "tekst": "Rešenje iz stava 1. ovog člana konačno je i njime se poništava raniji upis činjenice rođenja usvojenika.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-23/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Upis prestanka usvojenja",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "2. Upis usvojenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upis poništenja usvojenja u Evidenciju iz člana 7. ovog zakona vrši se na osnovu presude o poništenju usvojenja koju sud dostavlja organu starateljstva pred kojim je zasnovano usvojenje, na osnovu koje organ starateljstva donosi rešenje o poništenju rešenja o novom upisu rođenja usvojenika.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-24/st-1"
+    },
+    {
+     "tekst": "Na osnovu rešenja organa starateljstva iz stava 1. ovog člana osnažuje se prvi upis rođenja deteta.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-24/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Dostavljanje rešenja od strane organa starateljstva",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "2. Upis usvojenja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ starateljstva rešenje iz člana 20. stav 2, člana 21. st. 2. i 3, člana 22. stav 3, člana 23. stav 1. i člana 24. ovog zakona dostavlja nadležnom matičaru radi upisa činjenica u evidenciju iz člana 7. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-25/st-1"
+    },
+    {
+     "tekst": "Organ starateljstva rešenje iz člana 20. stav 2, člana 21. st. 2. i 3. i člana 23. stav 1. ovog zakona dostavlja nadležnom matičaru radi upisa činjenica u evidenciju iz člana 9. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-25/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Mesna nadležnost za upis činjenice zaključenja braka",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "3. Upis činjenice zaključenja i prestanka braka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Činjenicu zaključenja braka upisuje matičar organa uprave na čijem području je mesto gde je brak zaključen.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-26/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Upis braka na osnovu sudske odluke",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "3. Upis činjenice zaključenja i prestanka braka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Brak čije se postojanje ne može dokazati ispravom propisanom ovim zakonom upisuje se na osnovu pravnosnažne odluke suda o utvrđivanju postojanja braka.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-27/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Dostavljanje odluke o prestanku braka po službenoj dužnosti",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "3. Upis činjenice zaključenja i prestanka braka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sud po službenoj dužnosti radi upisa u evidenciju iz člana 7. ovog zakona dostavlja nadležnom matičaru odluku o prestanku braka, u roku od osam dana od dana pravnosnažnosti.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-28/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Prijava činjenice smrti",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "4. Upis činjenice smrti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Činjenicu smrti lica koje je umrlo u zdravstvenoj ustanovi dužna je da prijavi nadležna zdravstvena ustanova, odnosno ukoliko je lice umrlo van zdravstvene ustanove nadležni doktor medicine za stručno utvrđivanje vremena i uzroka smrti umrlih van zdravstvene ustanove (u daljem tekstu: nadležni doktor medicine), dostavljanjem potvrde o smrti u elektronskom obliku.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-29/st-1"
+    },
+    {
+     "tekst": "U slučaju nalaženja tela lica čiji je indentitet nepoznat, potvrdu o smrti izdaje nadležna zdravstvena ustanova, na način propisan stavom 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-29/st-2"
+    },
+    {
+     "tekst": "Činjenica smrti prijavljuje se nadležnom matičaru u roku od tri dana od dana smrti, odnosno nalaženja tela lica čiji je identitet nepoznat.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-29/st-3"
+    },
+    {
+     "tekst": "Ako je posebnim propisom određen kraći rok od tri dana za sahranu, činjenica smrti mora se prijaviti pre sahrane.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-29/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Mesna nadležnost za upis činjenice smrti",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "4. Upis činjenice smrti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Činjenicu smrti upisuje matičar organa uprave na čijem području se nalazi mesto gde je smrt nastupila.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-30/st-1"
+    },
+    {
+     "tekst": "U slučaju kada je smrt nastupila u prevoznom sredstvu u toku putovanja, za upis činjenice smrti nadležan je matičar organa uprave na čijem području se putovanje završilo.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-30/st-2"
+    },
+    {
+     "tekst": "Ako se mesto smrti ne može utvrditi, smrt upisuje matičar organa uprave na čijem se području nalazi mesto gde je pronađeno telo lica čiji je identitet nepoznat.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-30/st-3"
+    },
+    {
+     "tekst": "Izuzetno, ako je smrt nastupila u vanrednim situacijama, činjenicu smrti upisuje matičar organa uprave na čijem području je mesto gde se umrli sahranjuje.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-30/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Potvrda o smrti",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "4. Upis činjenice smrti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Činjenica smrti u evidenciju iz člana 7. ovog zakona upisuje se na osnovu potvrde o smrti koju izdaje zdravstvena ustanova u kojoj je lice umrlo, odnosno nadležni doktor medicine za lice koje je umrlo van zdravstvene ustanove, odnosno nadležna zdravstvena ustanova u slučaju nalaženja tela lica čiji je identitet nepoznat.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-31/st-1"
+    },
+    {
+     "tekst": "Radi upisa činjenice smrti u evidenciju iz člana 7. ovog zakona u potvrdu o smrti upisuju se: ime i prezime umrlog i prezime određeno pri rođenju; dan, mesec, godina i čas smrti; mesto, opština/grad smrti i država smrti; pol; dan, mesec i godina rođenja umrlog; mesto, opština/grad i država rođenja; JMBG, odnosno EBS; državljanstvo; bračni status umrlog; ime i prezime supružnika umrlog i njegovo prezime određeno pri rođenju; ime i prezime roditelja umrlog i njihov JMBG, odnosno EBS; naziv zdravstvene ustanove u kojoj je lice umrlo, odnosno zdravstvene ustanove koja je utvrdila smrt u slučaju nalaženja tela lica čiji je indentitet nepoznat i ime i prezime nadležnog doktora medicine koji je izdao potvrdu o smrti.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-31/st-2"
+    },
+    {
+     "tekst": "Bez potvrde o smrti ne može se izvršiti upis smrti u Matični registar, osim u slučajevima kada je smrt utvrđena u sudskom postupku i kada se upis vrši na osnovu izvoda inostranog organa.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-31/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Prijava činjenice smrti van zdravstvene ustanove",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "4. Upis činjenice smrti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Smrt lica koje je preminulo van zdravstvene ustanove nadležnom doktoru medicine, radi utvrđivanja činjenice smrti, dužni su da prijave članovi porodice s kojima je umrli živeo, a ako ovih lica nema ili nisu u mogućnosti da to učine, druga lica s kojima je umrli živeo ili drugi članovi porodice koji su saznali za smrt, odnosno lica u čijem je stanu smrt nastupila, a ako nema ni ovih lica, činjenicu smrti dužno je da prijavi lice koje je prvo za smrt saznalo.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-32/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Prijava činjenice smrti nastale u vojnom objektu i drugim ustanovama",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "4. Upis činjenice smrti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Smrt lica u vojnom objektu, zavodu za izvršenje krivičnih sankcija, domu za stare, ustanovi za smeštaj učenika i studenata ili u drugoj ustanovi ili organizaciji dužna je da nadležnom doktoru medicine prijavi ustanova ili organizacija u kojoj je lice umrlo.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-33/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Dozvola da se umrli sahrani pre upisa činjenice smrti i vođenje evidencije o izdatim dozvolama",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "4. Upis činjenice smrti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Umrli se može sahraniti pre nego što se njegova smrt upiše u evidenciju iz člana 7. ovog zakona, na osnovu dozvole organa uprave na čijoj teritoriji će se umrli sahraniti, ako iz opravdanih razloga nije bilo moguće prijaviti njegovu smrt matičaru.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-34/st-1"
+    },
+    {
+     "tekst": "U Matičnom registru vodi se Evidencija o izdatim dozvolama iz stava 1. ovog člana koja sadrži sledeće podatke: redni broj upisa; datum upisa u evidenciju; organ koji je doneo rešenje, broj i datum rešenja o dozvoli da se umrli sahrani pre prijave činjenice smrti matičaru; podaci o umrlom, i to: ime i prezime umrlog i prezime određeno pri rođenju; pol umrlog; dan, mesec, godina i čas smrti; mesto i opština/grad smrti; država smrti; dan, mesec i godina rođenja; mesto i opština/grad rođenja, država rođenja; JMBG, odnosno EBS i adresa umrlog u trenutku smrti.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-34/st-2"
+    },
+    {
+     "tekst": "Organ uprave koji je izdao dozvolu iz stava 1. ovog člana dužan je da istu dostavi matičaru prema mestu gde je činjenica smrti nastala, radi upisa u evidenciju iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-34/st-3"
+    },
+    {
+     "tekst": "Podaci iz evidencije iz stava 2. ovog člana čuvaju se trajno u svrhu pravne sigurnosti u vezi sa upisom podataka i sprečavanja eventualnih zloupotreba u vezi sa identitetom lica koje je sahranjeno pre upisa smrti u evidenciju iz člana 7. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-34/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Upis činjenice smrti na osnovu sudske odluke",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "4. Upis činjenice smrti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Proglašenje nestalog lica umrlim i smrt utvrđena u sudskom postupku u evidenciju iz člana 7. ovog zakona upisuje matičar organa uprave po mestu poslednjeg prebivališta umrlog, na osnovu pravnosnažne odluke suda.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-35/st-1"
+    },
+    {
+     "tekst": "Ako je poslednje prebivalište umrlog nepoznato ili u inostranstvu, činjenice iz stava 1. ovog člana upisuje matičar organa uprave prema mestu rođenja tog lica, a ako je umrli rođen u inostranstvu, prema mestu sedišta suda.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-35/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Upis nacionalne pripadnosti",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "5. Upis ostalih podataka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podatak o nacionalnoj pripadnosti upisuje matičar organa uprave prema mestu upisa činjenice rođenja lica.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-36/st-1"
+    },
+    {
+     "tekst": "Podatak o nacionalnoj pripadnosti deteta upisuje se na zahtev roditelja na osnovu njihove zajedničke izjave koji se unosi u prijavu rođenja, odnosno koja se daje na zapisnik matičaru.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-36/st-2"
+    },
+    {
+     "tekst": "Ukoliko jedan od roditelja nije živ ili nije poznat ili je lišen roditeljskog prava, drugi roditelj može odrediti nacionalnu pripadnost deteta.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-36/st-3"
+    },
+    {
+     "tekst": "Ukoliko se roditelji ne saglase u pogledu nacionalne pripadnosti deteta, upis tog podatka neće se izvršiti, a dete sticanjem punoletstva može tražiti da se izvrši upis.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-36/st-4"
+    },
+    {
+     "tekst": "Na promenu ili brisanje podatka o nacionalnoj pripadnosti shodno se primenjuju odredbe o upisu.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-36/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "Upis promene pola",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "5. Upis ostalih podataka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podatak o promeni pola upisuje se na osnovu potvrde o promeni pola koju u elektronskom obliku izdaje nadležna zdravstvena ustanova.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-37/st-1"
+    },
+    {
+     "tekst": "Zdravstvena ustanova iz stava 1. ovog člana dostavlja potvrdu o promeni pola matičaru organa uprave prema mestu upisa činjenice rođenja lica koje je promenilo pol.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-37/st-2"
+    },
+    {
+     "tekst": "Potvrdu iz stava 1. ovog člana zdravstvena ustanova dostavlja u roku od osam dana od dana promene pola.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-37/st-3"
+    },
+    {
+     "tekst": "U potvrdu iz stava 1. ovog člana upisuje se: ime i prezime; datum; mesto i opština/grad rođenja; JMBG, odnosno EBS, ukoliko je određen; ime i prezime roditelja lica kome je promenjen pol; podatak o promeni pola za to lice, kao i ime i prezime doktora medicine koji je izdao potvrdu.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-37/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": "Upis JMBG",
+   "deo": null,
+   "glava": "II. UPIS PODATAKA U EVIDENCIJU ROĐENJA, ZAKLJUČENJA BRAKA I SMRTI",
+   "odeljak": "5. Upis ostalih podataka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučajevima kada u Matičnom registru nije upisan JMBG ili je upisan, a nije određen u skladu sa propisima iz oblasti jedinstvenog matičnog broja građana, matičar preuzima podatke iz službene evidencije jedinstvenih matičnih brojeva građana koju vodi ministarstvo nadležno za unutrašnje poslove.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-38/st-1"
+    },
+    {
+     "tekst": "Podaci se preuzimaju na osnovu pojedinačnog upita, a prema podacima iz ličnog statusa lica sa svim promenama ličnog imena.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-38/st-2"
+    },
+    {
+     "tekst": "Podatak o JMBG upisaće se samo ako je organ na nesumnjiv i nesporan način utvrdio da se taj podatak odnosi na lice za koje se vrši upis.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-38/st-3"
+    },
+    {
+     "tekst": "Podatak o EBS upisaće se u Matični registar na osnovu evidencije o strancima ministarstva nadležnog za unutrašnje poslove.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-38/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": "Jezik i pismo upisa",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Matični registar podaci se upisuju na srpskom jeziku, ćiriličkim pismom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-39/st-1"
+    },
+    {
+     "tekst": "Nazivi mesta u stranim državama i nazivi stranih država upisuju se u skladu s pravilima srpskog jezika i ćiriličkog pisma, a mogu se upisati i u izvornom obliku.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-39/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": "Jezik i pismo na kom se vrši upis ličnog imena",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lično ime deteta, roditelja, supružnika i umrlog upisuje se na srpskom jeziku, ćiriličkim pismom, a pripadnici nacionalne manjine imaju pravo i na upis ličnog imena prema jeziku i pravopisu pripadnika nacionalne manjine.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-40/st-1"
+    },
+    {
+     "tekst": "Lično ime deteta, roditelja, supružnika i umrlog državljanina Republike Srbije upisano u izvod iz odgovarajuće evidencije rođenih, venčanih i umrlih inostranog organa (u daljem tekstu: izvod inostranog organa) prema pravilima jezika i pisma države izdavanja, upisuje se u skladu sa pravilima srpskog jezika i ćiriličkog pisma, a pored toga upisuje se i u obliku sadržanom u izvodu inostranog organa.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-40/st-2"
+    },
+    {
+     "tekst": "Licima koja su stekla državljanstvo Republike Srbije, u skladu sa zakonom kojim se reguliše državljanstvo, lično ime upisuje se na srpskom jeziku i ćiriličkom pismu, a pored toga upisuje se i u obliku sadržanom u javnoj ispravi inostranog organa.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-40/st-3"
+    },
+    {
+     "tekst": "Lično ime stranca, pored upisa na srpskom jeziku i ćiriličkom pismu, upisuje se i u obliku sadržanom u javnoj ispravi inostranog organa.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-40/st-4"
+    },
+    {
+     "tekst": "Izuzetno, upis ličnog imena stranca se može izvršiti na osnovu javne isprave izdate od strane nadležnog organa Republike Srbije u skladu sa propisima koji regulišu prava stranaca i azila.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-40/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": "Činjenice i promene u vezi sa njima koje upisuje matičar",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matičar upisuje samo one činjenice i podatke koji su mu prijavljeni, odnosno koji su sadržani u prijavi, aktu nadležnog organa ili javnoj ispravi, na osnovu kojih se vrši upis.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-41/st-1"
+    },
+    {
+     "tekst": "Strane odluke o ličnom stanju (statusu) državljana Republike Srbije upisuju se u Matični registar na osnovu strane odluke u skladu sa međunarodnim ugovorom ili pravnosnažne sudske odluke kojom je u Republici Srbiji priznata strana odluka.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-41/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": "Dostavljanje pravnosnažnih odluka nadležnih organa",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni organ dužan je da odluku o činjenici rođenja, zaključenja braka i smrti, promenama u vezi sa tim činjenicama, kao i odluku o sticanju i prestanku državljanstva dostavi nadležnom matičaru radi upisa u evidenciju iz čl. 7. i 9. ovog zakona, u roku od osam dana od dana pravnosnažnosti, po pravilu elektronskim putem.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-42/st-1"
+    },
+    {
+     "tekst": "Izuzetno, odluke iz stava 1. ovog člana mogu se dostaviti u papirnom obliku.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-42/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": "Istinitost podataka i način podnošenja prijave",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U prijavi za upis moraju se navesti istiniti, odnosno tačni podaci.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-43/st-1"
+    },
+    {
+     "tekst": "Prijava se podnosi u elektronskom, a izuzetno u papirnom obliku.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-43/st-2"
+    },
+    {
+     "tekst": "O prijavi za zaključenje braka sačinjava se zapisnik čiji su izgled i sadržina propisani.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-43/st-3"
+    },
+    {
+     "tekst": "Prijave činjenica rođenja, zaključenja braka ili smrti državljana Republike Srbije koje su nastale u inostranstvu podnose se nadležnom diplomatsko-konzularnom predstavništvu ili neposredno nadležnom organu iz člana 13. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-43/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": "Odlaganja upisa radi provere",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matičar je dužan da prijavljeni podatak upiše u Matični registar bez odlaganja.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-44/st-1"
+    },
+    {
+     "tekst": "Izuzetno, upis se može odložiti radi provere, odnosno utvrđivanja podataka koji nedostaju, a koji se upisuju u Matični registar.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-44/st-2"
+    },
+    {
+     "tekst": "O odloženim upisima vodi se posebna evidencija u Matičnom registru.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-44/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": "Organ koji vrši ispravku greške",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju da prijava, akt nadležnog organa ili javna isprava na osnovu koje se vrši upis u Matični registar, sadrži grešku ili ne sadrži pojedine podatke, ispravku greške, odnosno, dopunu podataka, vrši organ koji je izdao prijavu, doneo, odnosno izdao akt na osnovu kog se vrši upis, koji se nakon ispravke, odnosno dopune bez odlaganja dostavlja nadležnom matičaru.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-45/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": "Zaključenje upisa",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upis u Matični registar matičar potpisuje kvalifikovanim elektronskim potpisom, čime se taj upis smatra zaključenim.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-46/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": "Prosleđivanje izvoda stranom diplomatsko-konzularnom predstavništvu",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju rođenja, zaključenja braka ili smrti stranca matičar je dužan da u skladu sa odredbama zaključenog međunarodnog ugovora prosledi izvod iz evidencije rođenja, zaključenja braka ili smrti nadležnom stranom diplomatsko-konzularnom predstavništvu, radi obaveštavanja države o promeni u ličnom stanju njenog državljanina, osim za lica koja su u statusu tražioca azila i lica kojima je odobreno pravo na azil.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-47/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": "Saznanje činjenice rođenja",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko matičar sazna za činjenicu rođenja koja nije upisana u evidenciju iz člana 7. ovog zakona, a nastala je na teritoriji Republike Srbije dužan je da bez odlaganja pokrene upravni postupak za naknadni upis ove činjenice, odnosno obavesti organ uprave koji je nadležan za upis činjenice prema mestu rođenja lica radi pokretanja postupka za upis rođenja.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-48/st-1"
+    },
+    {
+     "tekst": "Matičar postupa na način propisan stavom 1. ovog člana po isteku roka iz člana 50. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-48/st-2"
+    },
+    {
+     "tekst": "Ukoliko se vreme i mesto rođenja ne može dokazati na način predviđen ovim zakonom, nakon donošenja rešenja organa uprave kojim se odbija zahtev, isto se dostavlja nadležnom organu starateljstva radi pokretanja sudskog postupka za utvrđivanje vremena i mesta rođenja u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-48/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": "Saznanje činjenice smrti",
+   "deo": null,
+   "glava": "III. NAČIN VOĐENJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko matičar sazna za činjenicu smrti koja nije upisana u evidenciju iz člana 7. ovog zakona, a nastala je na teritoriji Republike Srbije i ne može da se dokaže potvrdom o smrti, dužan je da bez odlaganja obavesti javnog tužioca radi pokretanja sudskog postupka za utvrđivanje smrti u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-49/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": "Naknadni upis činjenica i dopuna podataka",
+   "deo": null,
+   "glava": "IV. NAKNADNI UPIS I ISPRAVKA GREŠKE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se činjenica rođenja, odnosno smrti, prijavljuje po isteku 30 dana od dana kada je ta činjenica nastala, matičar je upisuje u evidenciju iz člana 7. ovog zakona na osnovu rešenja nadležnog organa uprave, odnosno odluke nadležnog organa.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-50/st-1"
+    },
+    {
+     "tekst": "Kada odluku iz stava 1. ovog člana donosi organ uprave, činjenica rođenja, odnosno smrti utvrđuje se na osnovu prijave rođenja, odnosno potvrde o smrti i drugih dokaza u skladu sa zakonom kojim se uređuje opšti upravni postupak.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-50/st-2"
+    },
+    {
+     "tekst": "Ako se pojedini podatak u evidenciju iz člana 7. ovog zakona iz bilo kojih razloga nije mogao upisati prilikom osnovnog upisa, a upisuje se prema ovom zakonu, dopuna podatka se vrši na osnovu rešenja nadležnog organa uprave, odnosno odluke nadležnog organa, osim ukoliko zakonom nije drukčije propisano.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-50/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": "Ispravka tehničke greške",
+   "deo": null,
+   "glava": "IV. NAKNADNI UPIS I ISPRAVKA GREŠKE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Tehničku grešku koju je matičar uočio nakon zaključenja upisa, matičar sam ispravlja, a datum i tekst ispravke beleži se u okviru Matičnog registra.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-51/st-1"
+    },
+    {
+     "tekst": "Postupak ispravke tehničke greške vrši se po službenoj dužnosti ili na zahtev stranke.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-51/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": "Ispravka podataka",
+   "deo": null,
+   "glava": "IV. NAKNADNI UPIS I ISPRAVKA GREŠKE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podatak koji je upisan u evidenciju iz čl. 7. i 9. ovog zakona može se ispraviti samo na osnovu rešenja organa uprave, odnosno akta nadležnog organa, osim u slučajevima iz člana 51. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-52/st-1"
+    },
+    {
+     "tekst": "Postupak ispravke podataka vodi se po službenoj dužnosti ili na zahtev stranke, odnosno lica koje za to ima neposredan i na zakonu zasnovan pravni interes, u skladu s propisom kojim se uređuje opšti upravni postupak.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-52/st-2"
+    },
+    {
+     "tekst": "Nakon ispravke iz stava 1. ovog člana i člana 51. ovog zakona, matičar po službenoj dužnosti obaveštava ministarstvo nadležno za unutrašnje poslove.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-52/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": "Vođenje Matičnog registra u diplomatsko-konzularnim predstavništvima",
+   "deo": null,
+   "glava": "V. MATIČNI REGISTAR U DIPLOMATSKO-KONZULARNIM PREDSTAVNIŠTVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matični registar vodi se u diplomatsko-konzularnim predstavništvima, u skladu sa ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-53/st-1"
+    },
+    {
+     "tekst": "Diplomatsko-konzularna predstavništva koja imaju ovlašćenje za zaključenje braka između državljana Republike Srbije u diplomatsko-konzularnom predstavništvu, u evidenciju iz člana 7. ovog zakona upisuju činjenicu zaključenja braka, kao i promene u vezi sa ovom činjenicom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-53/st-2"
+    },
+    {
+     "tekst": "Diplomatsko-konzularno predstavništvo u kom su vođene matične knjige po ranijim propisima nastavlja u evidenciju iz člana 7. ovog zakona da upisuje promene podataka o ličnim stanjima građana, shodno odredbama ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-53/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": "Ovlašćenja službenika u diplomatsko-konzularnom predstavništvu",
+   "deo": null,
+   "glava": "V. MATIČNI REGISTAR U DIPLOMATSKO-KONZULARNIM PREDSTAVNIŠTVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matični registar u diplomatsko-konzularnom predstavništvu vodi, u svojstvu matičara, ovlašćeni diplomatsko-konzularni službenik.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-54/st-1"
+    },
+    {
+     "tekst": "Lice iz stava 1. ovog člana vrši upis podataka u evidenciju iz člana 7. ovog zakona, izdaje izvode iz Matičnog registra i obavlja druge poslove u skladu sa ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-54/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": "Ispravka tehničke greške, ispravka i dopuna podatka",
+   "deo": null,
+   "glava": "V. MATIČNI REGISTAR U DIPLOMATSKO-KONZULARNIM PREDSTAVNIŠTVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ispravku tehničke greške vrši ovlašćeni diplomatsko-konzularni službenik.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-55/st-1"
+    },
+    {
+     "tekst": "O ispravci, dopuni i brisanju podatka u Matičnom registru koji se vodi u diplomatsko-konzularnom predstavništvu odlučuje šef diplomatsko-konzularnog predstavništva.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-55/st-2"
+    },
+    {
+     "tekst": "O žalbi protiv prvostepenog rešenja iz stava 2. ovog člana odlučuje ministar nadležan za spoljne poslove.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-55/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-55"
+  },
+  {
+   "broj": "56",
+   "naslov": "Shodna primena",
+   "deo": null,
+   "glava": "V. MATIČNI REGISTAR U DIPLOMATSKO-KONZULARNIM PREDSTAVNIŠTVIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odredbe ovog zakona koje se odnose na vođenje Matičnog registra od strane organa uprave shodno se primenjuju na vođenje Matičnog registara u diplomatsko-konzularnim predstavništvima.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-56/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-56"
+  },
+  {
+   "broj": "57",
+   "naslov": "Upis činjenica nastalih u inostranstvu",
+   "deo": null,
+   "glava": "VI. UPIS U MATIČNI REGISTAR NA OSNOVU IZVODA INOSTRANIH ORGANA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Činjenica rođenja, zaključenja braka i smrti državljana Republike Srbije koja je nastala u inostranstvu upisuje se u evidenciju iz člana 7. ovog zakona na osnovu izvoda inostranog organa, koji je propisno overen, ako međunarodnim ugovorom ili ovim zakonom nije drukčije propisano.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-57/st-1"
+    },
+    {
+     "tekst": "Ako se ne može pribaviti izvod inostranog organa, upis činjenica iz stava 1. ovog člana vrši se na osnovu odluke nadležnog suda.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-57/st-2"
+    },
+    {
+     "tekst": "U evidenciju iz člana 7. ovog zakona upisuju se i druge promene ličnog stanja državljana Republike Srbije koje su nastale u inostranstvu, o čemu je stranka dužna da priloži odgovarajuću ispravu.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-57/st-3"
+    },
+    {
+     "tekst": "Upis činjenica iz st. 1. i 3. ovog člana vrši se na osnovu prijave koju stranka može podneti organu uprave ili diplomatsko-konzularnom predstavništvu na čijoj teritoriji je nastala određena činjenica, koja bez odlaganja prijavu i izvod inostranog organa iz stava 1. ovog člana u elektronskom obliku prosleđuje nadležnom matičaru.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-57/st-4"
+    },
+    {
+     "tekst": "Ako na području na kojem je nastala činjenica rođenja, zaključenja braka ili smrti državljanina Republike Srbije, Republika Srbija nema diplomatsko-konzularno predstavništvo, prijava za upis ovih činjenica može se podneti preko najbližeg diplomatsko-konzularnog predstavništva.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-57/st-5"
+    },
+    {
+     "tekst": "Prijavu za upis rođenja deteta podnosi jedan od roditelja, odnosno zakonski zastupnik, u skladu sa propisima kojima se reguliše državljanstvo.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-57/st-6"
+    },
+    {
+     "tekst": "U slučaju smrti državljana Republike Srbije koja je nastala u inostranstvu, ako je u skladu sa međunarodnim ugovorom inostrani organ dostavio inostrani izvod iz evidencije umrlih, upis činjenice smrti vrši se neposredno na osnovu te javne isprave.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-57/st-7"
+    },
+    {
+     "tekst": "Pre upisa činjenice rođenja u evidenciju iz člana 7. ovog zakona nadležni matičar vrši upis činjenice državljanstva Republike Srbije u evidenciju iz člana 9. ovog zakona, u skladu sa propisima o državljanstvu Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-57/st-8"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-57"
+  },
+  {
+   "broj": "58",
+   "naslov": "Nadležnost za upis činjenica rođenja, zaključenja braka ili smrti koje su nastale u inostranstvu",
+   "deo": null,
+   "glava": "VI. UPIS U MATIČNI REGISTAR NA OSNOVU IZVODA INOSTRANIH ORGANA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upis činjenica iz člana 57. ovog zakona vrši matičar organa uprave, i to za:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-58/st-1/t-1",
+       "tekst": "1) činjenicu rođenja – po mestu poslednjeg prebivališta roditelja u vreme rođenja deteta, a ako roditelji nisu imali zajedničko prebivalište – po mestu prebivališta jednog od roditelja, a ako je mesto prebivališta roditelja nepoznato – po mestu rođenja jednog od roditelja;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-58/st-1/t-2",
+       "tekst": "2) činjenicu zaključenja braka – po mestu poslednjeg prebivališta supružnika u vreme zaključenja braka, a ako supružnici nisu imali zajedničko prebivalište – po mestu prebivališta jednog od supružnika, a ako je poslednje prebivalište supružnika nepoznato – po mestu rođenja jednog od njih;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-58/st-1/t-3",
+       "tekst": "3) činjenicu smrti – po mestu poslednjeg prebivališta umrlog, a ako je poslednje prebivalište nepoznato – po mestu rođenja."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-58/st-1"
+    },
+    {
+     "tekst": "Ako se činjenice rođenja, zaključenja braka i smrti ne mogu upisati u evidenciju iz člana 7. ovog zakona na način propisan u stavu 1. ovog člana zbog toga što je mesto rođenja lica nepoznato ili je mesto rođenja u inostranstvu, upis vrši matičar Gradske uprave grada Beograda.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-58/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-58"
+  },
+  {
+   "broj": "59",
+   "naslov": "Upis lica koje je steklo državljanstvo Republike Srbije",
+   "deo": null,
+   "glava": "VI. UPIS U MATIČNI REGISTAR NA OSNOVU IZVODA INOSTRANIH ORGANA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lice koje je steklo državljanstvo Republike Srbije upisuje se u evidenciju iz člana 9. ovog zakona na osnovu rešenja nadležnog organa, u skladu sa propisima o državljanstvu Republike Srbije, nakon čega se bez odlaganja upisuje u evidenciju iz člana 7. ovog zakona na osnovu isprava inostranog organa koje su propisno overene, osim ako međunarodnim ugovorom nije drukčije propisano.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-59/st-1"
+    },
+    {
+     "tekst": "Upis lica iz stava 1. ovog člana vrši se prema mestu prebivališta, odnosno boravišta u Republici Srbiji, a ukoliko lice nema prebivalište, odnosno boravište upis vrši matičar Gradske uprave grada Beograda.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-59/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-59"
+  },
+  {
+   "broj": "60",
+   "naslov": "Upis ličnog imena koje nije određeno u skladu sa domaćim propisima",
+   "deo": null,
+   "glava": "VI. UPIS U MATIČNI REGISTAR NA OSNOVU IZVODA INOSTRANIH ORGANA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako lično ime deteta upisano u izvod inostranog organa nije određeno u skladu s domaćim propisima o ličnom imenu, roditelji pred matičarem, odnosno ovlašćenim diplomatsko-konzularnim službenikom daju izjavu kojom određuju lično ime u skladu sa zakonom kojim se uređuje lično ime.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-60/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-60"
+  },
+  {
+   "broj": "61",
+   "naslov": "Utvrđivanje prezimena supružnika",
+   "deo": null,
+   "glava": "VI. UPIS U MATIČNI REGISTAR NA OSNOVU IZVODA INOSTRANIH ORGANA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako na osnovu izvoda inostranog organa nije moguće utvrditi prezime supružnika koje su uzeli prilikom zaključenja braka, matičar, odnosno ovlašćeni diplomatsko-konzularni službenik pribavlja taj podatak od inostranog organa pred kojim je brak zaključen.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-61/st-1"
+    },
+    {
+     "tekst": "Ako ni na taj način nije moguće utvrditi prezime supružnika, lica iz stava 1. ovog člana tu činjenicu utvrđuju na osnovu izjave supružnika.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-61/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-61"
+  },
+  {
+   "broj": "62",
+   "naslov": "Vrste i sadržina izvoda i uverenja",
+   "deo": null,
+   "glava": "VII. IZVODI I UVERENJA IZ MATIČNOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na osnovu podataka sadržanih u Evidenciji rođenja, zaključenja braka i smrti izdaju se izvod sa podacima o rođenju, izvod sa podacima o zaključenju braka i izvod sa podacima o smrti, kao i uverenja.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-62/st-1"
+    },
+    {
+     "tekst": "Izvodi iz Evidencije rođenja, zaključenja braka i smrti sadrže sledeće podatke, i to:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-62/st-2/t-1",
+       "tekst": "1) Izvod sa podacima o rođenju:"
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-62/st-2"
+    },
+    {
+     "tekst": "ime i prezime; pol; dan, mesec, godina i čas rođenja; mesto i opština /grad i država rođenja; JMBG, odnosno EBS; državljanstvo; nacionalna pripadnost; bračni status i ako je lice u braku ime i prezime i JMBG, odnosno EBS supružnika; podaci o roditeljima, i to: ime i prezime (i prezime određeno pri rođenju); JMBG, odnosno EBS; državljanstvo; podaci o detetu: ime i prezime; pol; dan, mesec, godina i čas rođenja; mesto i opština/grad i država rođenja; JMBG, odnosno EBS i državljanstvo deteta;",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-62/st-3/t-1",
+       "tekst": "2) Izvod sa podacima o zaključenju braka:"
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-62/st-3"
+    },
+    {
+     "tekst": "dan, mesec, godina zaključenja braka; mesto i opština/grad i država zaključenja braka; podaci o ženiku i nevesti, i to: ime i prezime; prezime koje su supružnici uzeli pri zaključenju braka; JMBG, odnosno EBS; dan, mesec i godina rođenja; mesto i opština/grad i država rođenja; državljanstvo; ime i prezime roditelja supružnika;",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-62/st-4/t-1",
+       "tekst": "3) Izvod sa podacima o smrti:"
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-62/st-4"
+    },
+    {
+     "tekst": "ime i prezime (i prezime određeno pri rođenju, ako je umrli bio u braku); pol umrlog; dan, mesec, godina i čas smrti; mesto i opština/grad i država gde je smrt nastala; JMBG, odnosno EBS; dan, mesec i godina rođenja; mesto i opština/grad i država rođenja; državljanstvo; bračni status umrlog; ime i prezime supružnika umrlog i njegovo prezime određeno pri rođenju i ime i prezime roditelja umrlog.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-62/st-5"
+    },
+    {
+     "tekst": "Izvodi iz Evidencije rođenja, zaključenja braka i smrti sadrže poslednje podatke koji su upisani u ovu evidenciju do vremena izdavanja izvoda.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-62/st-6"
+    },
+    {
+     "tekst": "Uverenje iz evidencije rođenja, zaključenja braka i smrti sadrži pojedine podatke upisane u ovu evidenciju ili pojedine činjenice o ličnom stanju građana koje proizlaze iz tih podataka u vreme izdavanja.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-62/st-7"
+    },
+    {
+     "tekst": "Uverenje o državljanstvu Republike Srbije izdaje se u skladu sa propisima o državljanstvu Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-62/st-8"
+    },
+    {
+     "tekst": "Izvodom iz Evidencije rođenja, zaključenja braka i smrti ne dokazuje se državljanstvo Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-62/st-9"
+    },
+    {
+     "tekst": "Obrasce izvoda i uverenja iz Evidencije rođenja, zaključenja braka i smrti tehnički izrađuje i štampa Narodna banka Srbije – Zavod za izradu novčanica i kovanog novca – Topčider.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-62/st-10"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-62"
+  },
+  {
+   "broj": "63",
+   "naslov": "Rok važenja izvoda iz evidencije rođenja, zaključenja braka i smrti",
+   "deo": null,
+   "glava": "VII. IZVODI I UVERENJA IZ MATIČNOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvodi iz Evidencije rođenja, zaključenja braka i smrti nemaju ograničeni rok važenja, a za upotrebu izdatog izvoda koji ne sadrži poslednje upisane podatke iz te evidencije odgovorno je lice koje ga stavi u pravni saobraćaj.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-63/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-63"
+  },
+  {
+   "broj": "64",
+   "naslov": "Evidencija o izdatim izvodima i uverenjima",
+   "deo": null,
+   "glava": "VII. IZVODI I UVERENJA IZ MATIČNOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Matičnom registru vodi se Evidencija o izdatim izvodima i uverenjima iz evidencije iz čl. 7. i 9. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-64/st-1"
+    },
+    {
+     "tekst": "U Evidenciju iz stava 1. ovog člana upisuju se: ime i prezime; JMBG; prebivalište i adresa fizičkog lica, odnosno naziv i sedište pravnog lica po čijem je zahtevu izdat izvod ili uverenje; vrsta isprave koja se izdaje (izvod sa podacima o rođenju, zaključenju braka ili smrti ili uverenje); ime i prezime lica za koje se izdaje izvod ili uverenje; JMBG; podatak o organu uprave za koji se vodi upis za koji se izdaje izvod ili uverenje; tekući broj upisa i godina upisa; datum izdavanja izvoda ili uverenja i ime i prezime i kvalifikovani potpis matičara, odnosno ovlašćenog diplomatsko-konzularnog službenika koji je izdao izvod ili uverenje iz Matičnog registra.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-64/st-2"
+    },
+    {
+     "tekst": "Podaci iz Evidencije iz stava 1. ovog člana čuvaju se trajno, u svrhu praćenja stanja u vezi sa izdavanjem izvoda i uverenja o činjenicama i podacima upisanim u evidenciju iz čl. 7. i 9. ovog zakona i sprečavanja eventualnih zloupotreba u pogledu izdavanja ovih javnih isprava.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-64/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-64"
+  },
+  {
+   "broj": "65",
+   "naslov": "Pravo na uvid u podatke",
+   "deo": null,
+   "glava": "VII. IZVODI I UVERENJA IZ MATIČNOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravo uvida u podatke iz evidencije iz člana 7. ovog zakona ima lice na koje se ti podaci odnose, supružnik, krvni srodnik u pravoj liniji i lice koje je u drugom stepenu krvnog srodstva u pobočnoj liniji, usvojitelj ili staratelj.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-65/st-1"
+    },
+    {
+     "tekst": "Pored lica iz stava 1. ovog člana pravo uvida ima i vanbračni partner čija je vanbračna zajednica utvrđena u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-65/st-2"
+    },
+    {
+     "tekst": "Dete koje je navršilo 15. godinu života i koje je sposobno za rasuđivanje može izvršiti uvid u podatke iz evidencije iz člana 7. ovog zakona, kao i spise na osnovu kojih se vrši upis, a koji se odnose na njegovo poreklo.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-65/st-3"
+    },
+    {
+     "tekst": "Posle novog upisa činjenice rođenja usvojenika pravo uvida u evidenciju iz člana 7. ovog zakona za dete imaju samo dete i usvojitelji deteta, na način utvrđen zakonom koji uređuje oblast porodičnopravne zaštite.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-65/st-4"
+    },
+    {
+     "tekst": "Posle upisa podatka o promeni pola, pravo uvida u podatke u evidenciji iz člana 7. ovog zakona i spise za lice koje je promenilo pol, imaju samo lice koje je promenilo pol, dete, i roditelji tog lica.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-65/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-65"
+  },
+  {
+   "broj": "66",
+   "naslov": "Pravo na izdavanje izvoda i uverenja",
+   "deo": null,
+   "glava": "VII. IZVODI I UVERENJA IZ MATIČNOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvodi i uverenja iz Evidencije iz člana 7. ovog zakona izdaju se licima iz člana 65. ovog zakona, kao i drugim licima samo ako su zakonom ovlašćena da koriste te podatke.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-66/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-66"
+  },
+  {
+   "broj": "67",
+   "naslov": "Odbijanje zahteva",
+   "deo": null,
+   "glava": "VII. IZVODI I UVERENJA IZ MATIČNOG REGISTRA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "O odbijanju zahteva za uvid u podatke iz Evidencije iz člana 7. ovog zakona, kao i spise na osnovu kojih je izvršen upis, odnosno odbijanju zahteva za izdavanje izvoda i uverenja iz Evidencije iz člana 7. ovog zakona, organ uprave, odnosno diplomatsko-konzularno predstavništvo donosi rešenje, u skladu sa zakonom kojim se uređuje opšti upravni postupak.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-67/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-67"
+  },
+  {
+   "broj": "68",
+   "naslov": "Uslovi za obavljanje poslova matičara",
+   "deo": null,
+   "glava": "VIII. USLOVI ZA OBAVLJANJE POSLOVA MATIČARA I STRUČNO USAVRŠAVANJE MATIČARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matičar može biti lice koje ima stečeno visoko obrazovanje na osnovnim akademskim studijama u obimu od najmanje 180 ESPB bodova, osnovnim strukovnim studijama, odnosno na studijama u trajanju do tri godine, položen državni stručni ispit i poseban stručni ispit za matičara i ovlašćenje za obavljanje poslova matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-68/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-68"
+  },
+  {
+   "broj": "69",
+   "naslov": "Ovlašćenje za obavljanje poslova matičara",
+   "deo": null,
+   "glava": "VIII. USLOVI ZA OBAVLJANJE POSLOVA MATIČARA I STRUČNO USAVRŠAVANJE MATIČARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćenje iz člana 68. ovog zakona daje ministar na predlog rukovodioca organa uprave, nakon položenog posebnog stručnog ispita za matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-69/st-1"
+    },
+    {
+     "tekst": "U slučaju privremene sprečenosti matičara da obavlja poslove ili povećanog obima posla ministar na predlog rukovodioca organa uprave može ovlastiti drugo lice u tom organu.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-69/st-2"
+    },
+    {
+     "tekst": "Lice iz stava 2. ovog člana mora da ispunjava uslove iz člana 68. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-69/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-69"
+  },
+  {
+   "broj": "70",
+   "naslov": "Poseban stručni ispit za matičara",
+   "deo": null,
+   "glava": "VIII. USLOVI ZA OBAVLJANJE POSLOVA MATIČARA I STRUČNO USAVRŠAVANJE MATIČARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poseban stručni ispit za matičara polaže se, po pravilu, pre raspoređivanja na poslove matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-70/st-1"
+    },
+    {
+     "tekst": "Izuzetno, poseban stručni ispit za matičara polaže:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-70/st-2/t-1",
+       "tekst": "1) lice koje je zasnovalo radni odnos na neodređeno vreme radi obavljanja poslova matičara, a nema položen poseban stručni ispit za matičara, u roku od šest meseci od dana zasnivanja radnog odnosa;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-70/st-2/t-2",
+       "tekst": "2) lice na probnom radu koje je radni odnos zasnovalo na neodređeno vreme na poslovima matičara, a nema položen poseban stručni ispit za matičara, do okončanja probnog rada."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-70/st-2"
+    },
+    {
+     "tekst": "Poseban stručni ispit za matičara mogu polagati i druga lica koja su se osposobila za samostalan rad u struci, odnosno samostalno obavljanje poslova i imaju najmanje jednu godinu radnog iskustva u nivou i vrsti obrazovanja koji su uslov za obavljanje poslova matičara, a zainteresovana su za rad na poslovima matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-70/st-3"
+    },
+    {
+     "tekst": "Poseban stručni ispit za matičara sprovodi komisija, koju obrazuje ministar.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-70/st-4"
+    },
+    {
+     "tekst": "Troškovi polaganja posebnog stručnog ispita za matičara utvrđuju se zakonom kojim se uređuju republičke administrativne takse.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-70/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-70"
+  },
+  {
+   "broj": "71",
+   "naslov": "Uverenje o položenom posebnom stručnom ispitu za matičara",
+   "deo": null,
+   "glava": "VIII. USLOVI ZA OBAVLJANJE POSLOVA MATIČARA I STRUČNO USAVRŠAVANJE MATIČARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo izdaje uverenje o položenom posebnom stručnom ispitu za matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-71/st-1"
+    },
+    {
+     "tekst": "Uverenje iz stava 1. ovog člana sadrži sledeće podatke: ime i prezime kandidata koji je položio poseban stručni ispit za matičara; dan, mesec i godina, mesto i opština, odnosno grad rođenja, a ako je lice rođeno u inostranstvu i država rođenja; JMBG; naziv visokoškolske ustanove, nivo i vrsta stečenog obrazovanja i stručni naziv i datum polaganja posebnog stručnog ispita za matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-71/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-71"
+  },
+  {
+   "broj": "72",
+   "naslov": "Evidencija o položenom posebnom stručnom ispitu za matičara",
+   "deo": null,
+   "glava": "VIII. USLOVI ZA OBAVLJANJE POSLOVA MATIČARA I STRUČNO USAVRŠAVANJE MATIČARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo vodi Evidenciju o položenom posebnom stručnom ispitu za matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-72/st-1"
+    },
+    {
+     "tekst": "Evidencija iz stava 1. ovog člana vodi se u elektronskom obliku.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-72/st-2"
+    },
+    {
+     "tekst": "U Evidenciju iz stava 1. ovog člana upisuju se: ime i prezime kandidata; dan, mesec i godina, mesto i opština, odnosno grad rođenja, a ako je lice rođeno u inostranstvu i država rođenja; JMBG; naziv visokoškolske ustanove, nivo i vrsta stečenog obrazovanja i stručni naziv; naziv organa jedinice lokalne samouprave, odnosno drugog poslodavca kod koga je kandidat zaposlen; broj i datum rešenja kojim je odobreno polaganje posebnog stručnog ispita za matičara; datum polaganja ispita; podaci o opštem uspehu na ispitu i broj i datum izdatog uverenja o položenom posebnom stručnom ispitu za matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-72/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-72"
+  },
+  {
+   "broj": "73",
+   "naslov": "Evidencija o datim ovlašćenjima za obavljanje poslova matičara",
+   "deo": null,
+   "glava": "VIII. USLOVI ZA OBAVLJANJE POSLOVA MATIČARA I STRUČNO USAVRŠAVANJE MATIČARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo u Matičnom registru vodi Evidenciju o datim ovlašćenjima za obavljanje poslova matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-73/st-1"
+    },
+    {
+     "tekst": "U Evidenciju iz stava 1. ovog člana upisuju se: ime i prezime matičara; organ uprave koji je podneo predlog za davanje ovlašćenja za obavljanje poslova matičara; broj i datum rešenja kojim se daje ovlašćenje za obavljanje poslova matičara; period na koji se daje ovlašćenje; nivo i vrsta stečenog obrazovanja i stručni naziv koji je stekao matičar; datum kada je položen poseban stručni ispit za matičara; jedinica lokalne samouprave za koju je dato ovlašćenje za obavljanje poslova matičara; broj i datum rešenja o prestanku ovlašćenja za obavljanje poslova matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-73/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-73"
+  },
+  {
+   "broj": "74",
+   "naslov": "Stručno usavršavanje matičara",
+   "deo": null,
+   "glava": "VIII. USLOVI ZA OBAVLJANJE POSLOVA MATIČARA I STRUČNO USAVRŠAVANJE MATIČARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Stručno usavršavanje je pravo i dužnost matičara da stiče znanja i veštine, odnosno sposobnosti za obavljanje poslova matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-74/st-1"
+    },
+    {
+     "tekst": "Stručno usavršavanje matičara ostvaruje su u skladu sa zakonom koji uređuje prava i dužnosti iz radnog odnosa zaposlenih u organima jedinica lokalne samouprave.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-74/st-2"
+    },
+    {
+     "tekst": "Lice koje prvi put zasniva radni odnos, odnosno raspoređuje se ili premešta na radno mesto matičara, dužno je da pohađa sektorski posebni program obuke matičara, u roku od godinu dana od dana zasnivanja radnog odnosa, odnosno raspoređivanja ili premeštaja na radno mesto matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-74/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-74"
+  },
+  {
+   "broj": "75",
+   "naslov": "Sektorsko posebno stručno usavršavanje matičara",
+   "deo": null,
+   "glava": "VIII. USLOVI ZA OBAVLJANJE POSLOVA MATIČARA I STRUČNO USAVRŠAVANJE MATIČARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sektorski posebni program obuke matičara, za svaku godinu, priprema, razvija i donosi Ministarstvo, nakon sprovedenog postupka utvrđivanja potreba za sektorskim posebnim stručnim usavršavanjem u poverenim poslovima Matičnog registra.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-75/st-1"
+    },
+    {
+     "tekst": "Ministarstvo samostalno sprovodi doneti program iz stava 1. ovog člana, a može odlučiti da ga sprovede i na drugi način, u skladu sa zakonom koji uređuje prava i dužnosti iz radnog odnosa zaposlenih u organima jedinica lokalne samouprave.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-75/st-2"
+    },
+    {
+     "tekst": "Rukovodilac organa uprave je dužan da po donošenju programa obuke iz stava 1. ovog člana za kalendarsku godinu, donese plan stručnog usavršavanja svih matičara u organu uprave kojim rukovodi i dostavi ga ministarstvu najkasnije do 31. januara godine za koju se ovaj program donosi.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-75/st-3"
+    },
+    {
+     "tekst": "Plan iz stava 3. ovog člana obavezno sadrži naziv jedinice lokalne samouprave, odnosno korisnika sektorskog posebnog programa obuke matičara, podatke o polaznicima obuke (ime i prezime; JMBG; adresa elektronske pošte; broj mobilnog telefona) i tematskim celinama koje svaki od matičara ima pravo i dužnost pohađanja u kalendarskoj godini.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-75/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-75"
+  },
+  {
+   "broj": "76",
+   "naslov": "Evidencija o sektorskim posebnim programima obuke matičara",
+   "deo": null,
+   "glava": "VIII. USLOVI ZA OBAVLJANJE POSLOVA MATIČARA I STRUČNO USAVRŠAVANJE MATIČARA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo vodi Evidenciju o sektorskim posebnim programima obuke matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-76/st-1"
+    },
+    {
+     "tekst": "Evidencija iz stava 1. ovog člana vodi se u elektronskom obliku.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-76/st-2"
+    },
+    {
+     "tekst": "Evidencija iz stava 1. ovog člana sadrži podatke o: jedinicama lokalne samouprave, odnosno korisnicima sektorskog posebnog programa obuke matičara; učesnicima obuke (ime i prezime; JMBG; pol, u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti; nivo i vrsta stečenog obrazovanja i stručni naziv; adresa elektronske pošte; broj mobilnog telefona; ostvareni uspeh, ako se po završetku programa vrši provera znanja učesnika); sprovodiocu kome je povereno izvođenje obuke; predavačima i drugim realizatorima programa obuke (ime i prezime; JMBG; adresa; pol, u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti; nivo i vrsta stečenog obrazovanja i stručni naziv; državni organ, jedinica lokalne samouprave, odnosno drugi poslodavac kod koga je zaposlen; zvanje; radno mesto na koje je raspoređen, odnosno postavljen; broj i datum rešenja o akreditaciji; oblast akreditacije; broj tekućeg računa i naziv banke; adresa elektronske pošte; broj mobilnog telefona); ocenama uspešnosti sprovedenih programa i materijalima koji su pripremljeni za potrebe ili su proizvod programa stručnog usavršavanja.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-76/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-76"
+  },
+  {
+   "broj": "77",
+   "naslov": "Korišćenje podataka iz Matičnog registra",
+   "deo": null,
+   "glava": "IX. KORIŠĆENJE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci iz Matičnog registra koriste se u skladu sa zakonom, odnosno državni organi, organizacije, organi i organizacije pokrajinske autonomije i organi i organizacije jedinica lokalne samouprave, ustanove, javna preduzeća, posebni organi preko kojih se ostvaruje regulatorna funkcija i pravna i fizička lica kojima su poverena javna ovlašćenja obrađuju podatke, odnosno činjenice iz evidencije iz čl. 7. i 9. ovog zakona neophodne za izvršavanje njihovih zakonom utvrđenih poslova i ovlašćenja, saglasno načelu minimizacije podataka.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-77/st-1"
+    },
+    {
+     "tekst": "Podatke iz Matičnog registra obrađuju nadležni organi za sprečavanje, istragu i otkrivanje krivičnih dela, kao i gonjenje učinilaca krivičnih dela ili izvršenje krivičnih sankcija, uključujući i zaštitu i sprečavanje pretnji javnoj i nacionalnoj bezbednosti, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-77/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-77"
+  },
+  {
+   "broj": "78",
+   "naslov": "Prenos podataka u Centralni registar stanovništva",
+   "deo": null,
+   "glava": "IX. KORIŠĆENJE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci iz evidencija iz čl. 7. i 9. ovog zakona se bez odlaganja prenose u Centralni registar stanovništva, u skladu sa zakonom kojim se uređuje Centralni registar stanovništva.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-78/st-1"
+    },
+    {
+     "tekst": "Podaci iz evidencija iz stava 1. ovog člana koji se ne vode u Centralnom registru stanovništva mogu preuzimati državni organi, organizacije, organi i organizacije pokrajinske autonomije i organi i organizacije jedinica lokalne samouprave, ustanove, javna preduzeća, posebni organi preko kojih se ostvaruje regulatorna funkcija i pravna i fizička lica kojima su poverena javna ovlašćenja, ako za to postoji pravni osnov i tehnički uslovi za povezivanje sa Matičnim registrom, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-78/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-78"
+  },
+  {
+   "broj": "79",
+   "naslov": "Preuzimanje podataka od strane Ministarstva",
+   "deo": null,
+   "glava": "IX. KORIŠĆENJE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo preuzima podatke iz evidencije iz člana 7. ovog zakona potrebne za redovno ažuriranje službenih evidencija koje se vode kao elektronske baze podataka iz nadležnosti ministarstva, kao i radi obrade, analize podataka i izrade izveštaja potrebnih za obavljanje poslova iz svoje nadležnosti.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-79/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-79"
+  },
+  {
+   "broj": "80",
+   "naslov": "Preuzimanje podataka za vršenje promena u Jedinstvenom biračkom spisku",
+   "deo": null,
+   "glava": "IX. KORIŠĆENJE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo iz Matičnog registra, odnosno evidencija iz čl. 7. i 9. ovog zakona preuzima podatke koji su od značaja za ažuriranje, odnosno vršenje promena po službenoj dužnosti u jedinstvenom biračkom spisku.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-80/st-1"
+    },
+    {
+     "tekst": "Ažuriranje odnosno vršenje promena po službenoj dužnosti iz stava 1. ovog člana sprovodi se u postupku utvrđenom propisima kojim se uređuje jedinstveni birački spisak.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-80/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-80"
+  },
+  {
+   "broj": "81",
+   "naslov": "Višestruki upisi",
+   "deo": null,
+   "glava": "IX. KORIŠĆENJE PODATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se utvrdi da je određeno lice u istoj jedinici lokalne samouprave upisano u evidencije iz čl. 7. i 9. ovog zakona dva ili više puta, organ uprave po službenoj dužnosti donosi rešenje kojim će poništiti sve poslednje upise, a ostaviti kao važeći samo prvi upis.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-81/st-1"
+    },
+    {
+     "tekst": "Ako se utvrdi da je određeno lice upisano u dve ili više jedinica lokalne samouprave, organi uprave kod kojih je to lice upisano posle prvog upisa, po službenoj dužnosti donose rešenje o poništenju upisa i primerak rešenja dostavljaju upravi koji vodi prvi upis tog lica, koji jedini ostaje važeći.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-81/st-2"
+    },
+    {
+     "tekst": "U slučajevima iz st. 1. i 2. ovog člana prvi upis će se ažurirati podacima iz poništenih upisa.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-81/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-81"
+  },
+  {
+   "broj": "82",
+   "naslov": "Nadzor nad sprovođenjem zakona",
+   "deo": null,
+   "glava": "X. NADZOR I ČUVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadzor nad sprovođenjem ovog zakona i izvršavanjem poslova poverenih ovim zakonom, vrši Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-82/st-1"
+    },
+    {
+     "tekst": "Inspekcijski nadzor vrši Ministarstvo preko upravne inspekcije.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-82/st-2"
+    },
+    {
+     "tekst": "Nadzor nad sprovođenjem ovog zakona u delu koji se odnosi na Matični registar koje se vodi u diplomatsko-konzularnim predstavništvima vrši ministarstvo nadležno za spoljne poslove.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-82/st-3"
+    },
+    {
+     "tekst": "Nadzor nad sprovođenjem ovog zakona u delu koji se odnosi na Evidenciju o državljanstvu Republike Srbije vrši ministarstvo nadležno za unutrašnje poslove.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-82/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-82"
+  },
+  {
+   "broj": "83",
+   "naslov": "Čuvanje",
+   "deo": null,
+   "glava": "X. NADZOR I ČUVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matične knjige, dokumenta koja sadrže podatke iz Matičnog registra i zbirke isprava na osnovu kojih je izvršen upis i promene u Matičnom registru čuvaju se trajno.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-83/st-1"
+    },
+    {
+     "tekst": "Matične knjige, koje su vođene po propisima važećim do stupanja na snagu ovog zakona, uključujući i matične knjige koje su vođene do 9. maja 1946. godine, nadležni organ uprave po isteku 100 godina od poslednjeg upisa, predaje nadležnom javnom arhivu.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-83/st-2"
+    },
+    {
+     "tekst": "Dokumenta koja sadrže podatke ličnog statusa jednog lica iz Matičnog registra, sa zbirkom isprava i predmetima, po isteku 100 godina od poslednjeg upisa predaju se u elektronskom obliku Državnom arhivu Srbije.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-83/st-3"
+    },
+    {
+     "tekst": "Nakon predaje matičnih knjiga, odnosno dokumenta iz st. 2. i 3. ovog člana, nadležni javni arhiv izdaje uverenja, overene kopije i prepise dokumenata čije originale čuva i koje imaju dokaznu snagu javne isprave u skladu sa propisima o arhivskoj građi i arhivskoj delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-83/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-83"
+  },
+  {
+   "broj": "84",
+   "naslov": "Obezbeđivanje pristupa i mere zaštite pristupa Matičnom registru",
+   "deo": null,
+   "glava": "X. NADZOR I ČUVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom obrade podataka primenjuju se odgovarajuće tehničke i organizacione mere zaštite podataka koji se obrađuju, saglasno propisima i usvojenim standardima i srazmerno rizicima koji proizlaze iz obrade i prirode podataka koji su predmet zaštite.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-84/st-1"
+    },
+    {
+     "tekst": "Obrada podataka srazmerna je svrsi, odnosno obrađuju se podaci koji su primereni, bitni i ograničeni na ono što je neophodno u odnosu na svrhu obrade, u skladu sa zakonom kojim se uređuje zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-84/st-2"
+    },
+    {
+     "tekst": "Posebna organizacija preduzima odgovarajuće bezbednosne mere u cilju zaštite podataka od nezakonitog uništenja ili gubitka, menjanja, neovlašćenog obelodanjivanja ili pristupa kada se obrada podataka vrši upotrebom informaciono-komunikacionih tehnologija.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-84/st-3"
+    },
+    {
+     "tekst": "Mere zaštite pristupa Matičnom registru podrazumevaju:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-84/st-4/t-1",
+       "tekst": "1) autentifikaciju visokog nivoa pouzdanosti;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-84/st-4/t-2",
+       "tekst": "2) autorizaciju ovlašćenog službenog lica korisnika podataka, čime se sprečava neovlašćeni pristup podacima."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-84/st-4"
+    },
+    {
+     "tekst": "Ako se Matičnom registru pristupa preko drugog softverskog rešenja vrši se autentifikacija pristupa servisima od strane korisnika podataka koja uključuje i obaveznu primenu serverskih sertifikata.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-84/st-5"
+    },
+    {
+     "tekst": "Svaki pristup Matičnom registru mora biti automatski zabeležen jedinstvenim identifikatorom lica koje je pristupilo podacima, sa tačnim vremenom pristupa, a sistem takođe beleži izvore iz kojih je preuzet podatak, postupak kojim je neki podatak promenjen, kao i datum i vreme izmene podatka.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-84/st-6"
+    },
+    {
+     "tekst": "Obezbeđivanje pristupa i mere zaštite pristupa podacima u Matičnom registru, komunikacija sa drugim softverskim rešenjima korisnika podataka, vrši se u skladu sa propisima kojima se uređuje oblast elektronske uprave, elektronske identifikacije i informacione bezbednosti.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-84/st-7"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-84"
+  },
+  {
+   "broj": "85",
+   "naslov": "Zaštita podataka u Matičnom registru",
+   "deo": null,
+   "glava": "X. NADZOR I ČUVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matični registar nalazi se u Državnom centru za upravljanje i čuvanje podataka koji obezbeđuje fizičku zaštitu podataka i dokumenata u skladu sa zakonom kojim se uređuje elektronska uprava, informaciona bezbednost, kvalifikovano elektronsko čuvanje i zaštita arhivske građe.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-85/st-1"
+    },
+    {
+     "tekst": "Posebna organizacija preduzima mere protiv neovlašćenog ili slučajnog pristupa Matičnom registru, menjanja, uništavanja ili gubitka podataka, neovlašćenog prenosa, drugih oblika nezakonite obrade podataka, kao i mere protiv zloupotrebe ličnih podataka, u skladu sa propisima koji uređuje informaciona bezbednost i elektronska identifikacija.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-85/st-2"
+    },
+    {
+     "tekst": "Posebna organizacija je dužna da obezbedi neprekidno funkcionisanje Matičnog registra formiranjem sekundarne baze podataka i obezbeđivanja rada softverskog rešenja na sekundarnoj lokaciji, čime se osigurava kontinuitet njegovog rada i čuvanje podataka i dokumenata, u skladu sa propisima kojima se uređuje informaciona bezbednost.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-85/st-3"
+    },
+    {
+     "tekst": "Posebna organizacija je dužna da, u cilju zaštite, na kraju svake kalendarske godine, zaključno sa 31. decembrom izradi rezervne kopije, koje se smatraju originalom, svih promena podataka iz Evidencija iz čl. 7. i 9. ovog zakona, koje su nastale u toj godini, sa zbirkom isprava iz člana 11. ovog zakona, a što se bliže uređuje aktom Vlade.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-85/st-4"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-85"
+  },
+  {
+   "broj": "86",
+   "naslov": "Mere koje se preduzimaju u slučaju prekida rada matičnog registra",
+   "deo": null,
+   "glava": "X. NADZOR I ČUVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izuzetno, u slučaju prekida rada Matičnog registra na period duži od 48 časova organ uprave vrši upis u posebnu evidenciju iz člana 44. stav 3. ovog zakona u papirnom obliku.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-86/st-1"
+    },
+    {
+     "tekst": "Nakon ponovnog uspostavljanja rada matičar bez odlaganja vrši upis u Matični registar.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-86/st-2"
+    },
+    {
+     "tekst": "Sadržinu i izgled evidencije iz stava 1. ovog člana i bliži način postupanja propisuju Ministar i ministar nadležan za poslove državljanstva.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-86/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-86"
+  },
+  {
+   "broj": "87",
+   "naslov": "Obnova",
+   "deo": null,
+   "glava": "X. NADZOR I ČUVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako dođe do uništenja ili nestanka podataka iz Matičnog registra obnova se vrši bez odlaganja, u skladu sa propisima kojima se uređuje oblast informacione bezbednosti.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-87/st-1"
+    },
+    {
+     "tekst": "Ministar i ministar nadležan za poslove državljanstva bliže uređuju način postupanja u slučaju uništenja i nestanka podataka iz Matičnog registra, kao i način vršenja obnove.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-87/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-87"
+  },
+  {
+   "broj": "88",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. OVLAŠĆENJE ZA DONOŠENJE PODZAKONSKIH PROPISA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi sprovođenja odredaba ovog zakona, ministar bliže uređuje:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-1",
+       "tekst": "1) način vođenja Matičnog registra;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-2",
+       "tekst": "2) kriterijume na osnovu kojih se određuje broj matičara u okviru jedinica lokalne samouprave;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-3",
+       "tekst": "3) način vršenja uvida u evidenciju iz člana 7. ovog zakona koja se vodi u Matičnom registru;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-4",
+       "tekst": "4) način izdavanja izvoda i uverenja o činjenicama i podacima upisanim u evidenciju rođenih, venčanih i umrlih koja se vodi u Matičnom registru i Registru matičnih knjiga, kao i izvoda namenjenih za upotrebu u inostranstvu i vođenja evidencije u Matičnom registru o izdatim izvodima i uverenjima;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-5",
+       "tekst": "5) način vođenja evidencije u Matičnom registru o dozvolama da se umrli sahrani pre nego što je činjenica smrti prijavljena matičaru;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-6",
+       "tekst": "6) program i način polaganja posebnog stručnog ispita za matičara, sastav i način rada komisije za sprovođenje posebnog stručnog ispita za matičara, lica koja učestvuju u organizaciji i sprovođenju posebnog stručnog ispita za matičara, naknade za rad komisije i lica koja učestvuju u organizaciji i sprovođenju posebnog stručnog ispita za matičara, oblik i izgled obrasca uverenja o položenom posebnom stručnom ispitu za matičara, način izdavanja uverenja o položenom posebnom stručnom ispitu za matičara i način upisa i vođenja evidencije o položenom posebnom stručnom ispitu za matičara;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-7",
+       "tekst": "7) način vođenja evidencije u Matičnom registru o datim ovlašćenjima za obavljanje poslova matičara;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-8",
+       "tekst": "8) način upisa ličnog imena;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-9",
+       "tekst": "9) način upisa podatka o nacionalnoj pripadnosti;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-10",
+       "tekst": "10) način ispravke tehničke greške i promene podataka;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-11",
+       "tekst": "11) način ispravke i naknadnog upisa činjenica i podataka;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-12",
+       "tekst": "12) način čuvanja ispravki podataka unetih u Matični registar;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-13",
+       "tekst": "13) način čuvanja i arhiviranja podataka;"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-88/st-1/t-14",
+       "tekst": "14) obnovu"
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-88/st-1"
+    },
+    {
+     "tekst": "i druga pitanja od značaja za vođenje Matičnog registra.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-88/st-2"
+    },
+    {
+     "tekst": "Ministar propisuje sadržinu i izgled izvoda i uverenja iz evidencije iz člana 7. ovog zakona i sadržinu i izgled prijava rođenja, zaključenja braka i smrti u inostranstvu.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-88/st-3"
+    },
+    {
+     "tekst": "Ministar i ministar nadležan za unutrašnje poslove bliže uređuju način uspostavljanja Matičnog registra.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-88/st-4"
+    },
+    {
+     "tekst": "Ministar i ministar nadležan za poslove zdravlja sporazumno propisuju postupak izdavanja prijave i sadržinu i izgled prijave rođenja deteta, postupak izdavanja i sadržinu i izgled potvrde o promeni pola i postupak izdavanja potvrde o smrti i sadržinu i izgled potvrde o smrti.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-88/st-5"
+    },
+    {
+     "tekst": "Ministar nadležan za unutrašnje poslove i ministar nadležan za porodičnopravnu zaštitu sporazumno propisuju način vođenja postupka o nalaženju deteta i sačinjavanju zapisnika o nalaženju deteta.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-88/st-6"
+    },
+    {
+     "tekst": "Ministar i ministar nadležan za porodičnopravnu zaštitu sporazumno propisuju sadržinu i izgled zahteva i zapisnika za zaključenje braka.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-88/st-7"
+    },
+    {
+     "tekst": "Ministar, ministar nadležan za poslove državljanstva, ministar nadležan za poslove zdravlja i ministar nadležan za poslove porodičnopravne zaštite sporazumno propisuju način postupanja u slučajevima rođenja deteta čija majka nema dokument kojim se dokazuje identitet.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-88/st-8"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-88"
+  },
+  {
+   "broj": "89",
+   "naslov": null,
+   "deo": null,
+   "glava": "XII. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 5.000 do 150.000 dinara kazniće se za prekršaj fizičko lice ili odgovorno lice u pravnom licu ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-1/t-1",
+       "tekst": "1) prijavi činjenicu rođenja ili smrti koje nisu nastupile (čl. 16, 17, 29, 32. i 33. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-1/t-2",
+       "tekst": "2) ne prijavi nadležnom doktoru medicine specijalisti ginekologije i akušerstva u zdravstvenoj ustanovi rođenje deteta van zdravstvene ustanove (član 17. st. 1. i 2. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-1/t-3",
+       "tekst": "3) ne prijavi činjenicu rođenja deteta u propisanom roku (član 18. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-1/t-4",
+       "tekst": "4) ne odredi lično ime detetu u propisanom roku (član 22. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-1/t-5",
+       "tekst": "5) ne prijavi činjenicu smrti u propisanom roku (član 29. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-1/t-6",
+       "tekst": "6) izvrši sahranjivanje pre upisa u evidenciju iz člana 7. ovog zakona bez dozvole nadležnog organa (član 34. stav 1. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-1/t-7",
+       "tekst": "7) ne dostavi potvrdu o promeni pola u propisanom roku (član 37. stav 3. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-1/t-8",
+       "tekst": "8) da neistinite podatke u prijavi za upis (član 43. stav 1. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-1/t-9",
+       "tekst": "9) ne čuva podatke iz Matičnog registra u skladu sa zakonom (član 83. ovog zakona)."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-89/st-1"
+    },
+    {
+     "tekst": "Za prekršaje iz stava 1. ovog člana kazniće se pravno lice novčanom kaznom od 50.000 do 500.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-89/st-2"
+    },
+    {
+     "tekst": "Novčanom kaznom od 15.000 do 50.000 dinara kazniće se za prekršaj odgovorno lice u državnom organu ili organu jedinice lokalne samouprave ako u propisanom roku:",
+     "tacke": [
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-3/t-1",
+       "tekst": "1) po zahtevu ne upiše podatak o nacionalnoj pripadnosti (član 36. ovog zakona)."
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-3/t-2",
+       "tekst": "2) ne izvrši upis ličnog imena pripadnika nacionalne manjine prema jeziku i pravopisu pripadnika nacionalne manjine (član 40. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-maticnom-registru/cl-89/st-3/t-3",
+       "tekst": "3) ne dostavi nadležnom matičaru pravnosnažne odluke i druga akta o činjenici rođenja, zaključenja braka i smrti i promenama u vezi sa tim činjenicama (član 42. ovog zakona)."
+      }
+     ],
+     "id": "zakon-o-maticnom-registru/cl-89/st-3"
+    },
+    {
+     "tekst": "Novčanom kaznom od 15.000 do 50.000 dinara kazniće se za prekršaj odgovorno lice u organu uprave iz člana 13. ovog zakona, koje ne izvrši dopune i ispravke podataka u Matičnom registru (član 50. stav 3. i čl. 51. i 52. ovog zakona).",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-89/st-4"
+    },
+    {
+     "tekst": "Novčanom kaznom od 5.000 do 50.000 dinara kazniće se za prekršaj odgovorno lice u organu uprave iz člana 13. ovog zakona ako ne donese plan stručnog usavršavanja matičara u organu uprave kojim rukovodi i ne dostavi ga ministarstvu u propisanom roku (član 75. stav 3. ovog zakona).",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-89/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-89"
+  },
+  {
+   "broj": "90",
+   "naslov": "Nastavljanje obavljanja poslova matičara",
+   "deo": null,
+   "glava": "XIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Matičari i zamenici matičara koji u trenutku stupanja na snagu ovog zakona obavljaju poslove matičara, odnosno imaju ovlašćenja za obavljanje poslova matičara, a nemaju stečeno visoko obrazovanje na osnovnim akademskim studijama u obimu od najmanje 180 ESPB bodova, osnovnim strukovnim studijama, odnosno na studijama u trajanju do tri godine, a ispunjavaju druge uslove propisane članom 68. ovog zakona, nastavljaju da obavljaju poslove matičara.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-90/st-1"
+    },
+    {
+     "tekst": "Danom početka primene ovog zakona prestaju da važe ovlašćenja za obavljanje poslova matičara data u smislu propisa važećih do stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-90/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-90"
+  },
+  {
+   "broj": "91",
+   "naslov": "Okončanje započetih postupaka",
+   "deo": null,
+   "glava": "XIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupci započeti do dana početka primene ovog zakona okončaće se po odredbama ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-91/st-1"
+    },
+    {
+     "tekst": "Ukoliko je matična knjiga koja je vođena po ranijim propisima, uključujući i matične knjige vođene u diplomatsko-konzularnom predstavništvu, uništena ili nestala obnavlja se u skladu sa propisima koji važe do stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-91/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-91"
+  },
+  {
+   "broj": "92",
+   "naslov": "Prenos podataka",
+   "deo": null,
+   "glava": "XIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prenos podataka iz Registra matičnih knjiga u evidenciju iz člana 7. ovog zakona u Matičnom registaru izvršiće Posebna organizacija u skladu sa propisima o elektronskoj upravi uz nadzor i podršku Ministarstva.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-92/st-1"
+    },
+    {
+     "tekst": "Prenos podataka o državljanstvu iz evidencije o državljanima Republike Srbije u smislu propisa o državljanstvu u Evidenciju o državljanstvu Republike Srbije u Matičnom registaru izvršiće Posebna organizacija u skladu sa propisima o elektronskoj upravi uz nadzor i podršku ministarstva nadležnog za poslove državljanstva.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-92/st-2"
+    },
+    {
+     "tekst": "Organi iz člana 6. st. 2. i 4. Zakona o matičnim knjigama („Službeni glasnik RS”, br. 20/09, 145/14 i 47/18), ministarstvo nadležno za spoljne poslove i ministarstvo nadležno za poslove državljanstva dužni su da po službenoj dužnosti izvrše ispravke i dopune nedostajućih podataka u Registru matičnih knjiga i evidenciji o državljanima Republike Srbije, kao i upis podataka na srpskom jeziku i ćiriličkom pismu, radi nesmetanog prenosa podataka u Matični registar.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-92/st-3"
+    },
+    {
+     "tekst": "Radi prenosa podataka organi iz stava 3. ovog člana su u obavezi da u matičnoj knjizi rođenih, matičnoj knjizi venčanih, matičnoj knjizi umrlih i evidenciji državljana Republike Srbije dopune, odnosno isprave podatke, a naročito: JMBG, lično ime, dan, mesec, godina i čas rođenja; mesto i opština/grad rođenja; država rođenja, ime i prezime roditelja i njihov JMBG.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-92/st-4"
+    },
+    {
+     "tekst": "Prenos podataka će se izvršiti do početka primene ovog zakona, a postupak prenosa bliže uređuju ministar i ministar nadležan za poslove državljanstva.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-92/st-5"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-92"
+  },
+  {
+   "broj": "93",
+   "naslov": "Prestanak vođenja matičnih knjiga i ažuriranja Registra matičnih knjiga",
+   "deo": null,
+   "glava": "XIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog zakona prestaju da se vode matične knjige u Registru matičnih knjiga i u papirnom obliku.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-93/st-1"
+    },
+    {
+     "tekst": "Ukoliko do dana početka primene ovog zakona pojedini upisi, odnosno podaci iz Registra matičnih knjiga nisu mogli biti preneti u Matični registar, za te upise nastavlja da se vodi Registar matičnih knjiga i matičar je dužan da bez odlaganja izvrši potrebne dopune, odnosno ispravke u Registru matičnih knjiga, nakon čega se podaci prenose u Matični registar.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-93/st-2"
+    },
+    {
+     "tekst": "Do prenosa podataka iz stava 2. ovog člana, izvodi i uverenja izdaju se na osnovu podataka sadržanih u Registru matičnih knjiga.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-93/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-93"
+  },
+  {
+   "broj": "94",
+   "naslov": "Rok za donošenje podzakonskih propisa",
+   "deo": null,
+   "glava": "XIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podzakonski propisi za sprovođenje ovog zakona doneće se u roku od godinu dana od stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-94/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-94"
+  },
+  {
+   "broj": "95",
+   "naslov": "Obezbeđivanje uslova",
+   "deo": null,
+   "glava": "XIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo nadležno za poslove zdravlja obezbediće uslove za izdavanje elektronske potvrde o promeni pola do početka primene ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-95/st-1"
+    },
+    {
+     "tekst": "Ministarstvo nadležno za poslove pravosuđa obezbediće uslove za dostavljanje pravnosnažnih sudskih odluka elektronskim putem do početka primene ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-95/st-2"
+    },
+    {
+     "tekst": "Ministarstvo nadležno za spoljne poslove obezbediće vođenje matičnih knjiga u Registru matičnih knjiga do početka prenosa podataka.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-95/st-3"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-95"
+  },
+  {
+   "broj": "96",
+   "naslov": "Prestanak važenja Zakona o matičnim knjigama",
+   "deo": null,
+   "glava": "XIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog zakona prestaje da važi Zakon o matičnim knjigama („Službeni glasnik RS”, br. 20/09, 145/14 i 47/18) i podzakonski akti doneti na osnovu tog zakona.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-96/st-1"
+    },
+    {
+     "tekst": "Danom početka primene zakona prestaju da važe odluke o matičnim područjima.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-96/st-2"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-96"
+  },
+  {
+   "broj": "97",
+   "naslov": "Prestanak važenja drugih propisa",
+   "deo": null,
+   "glava": "XIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog zakona, prestaje da važi član 303. st. 2. i 3. Porodičnog zakona („Službeni glasnik RS”, br. 18/05, 72/11 – dr. zakon i 6/15).",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-97/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-97"
+  },
+  {
+   "broj": "98",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "XIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se istekom tri godine od dana njegovog stupanja na snagu, izuzev odredaba čl. 47. i 92. ovog zakona koje počinju da se primenjuju danom njegovog stupanja na snagu.",
+     "tacke": [],
+     "id": "zakon-o-maticnom-registru/cl-98/st-1"
+    }
+   ],
+   "id": "zakon-o-maticnom-registru/cl-98"
+  }
+ ],
+ "napomene_redakcije": []
+}

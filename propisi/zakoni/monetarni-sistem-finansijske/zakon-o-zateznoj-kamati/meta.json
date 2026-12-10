@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zateznoj-kamati",
+  "naziv": "Zakon o zateznoj kamati",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "8. Kamate"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8847b966-cb02-43ef-a35b-a7c2115c40c4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8847b966-cb02-43ef-a35b-a7c2115c40c4?lawActId=279004",
+    "pis_guid": "8847b966-cb02-43ef-a35b-a7c2115c40c4",
+    "pis_id": 279004,
+    "verzija_guid": "40C9CCC9-3D8C-4A5C-95E6-7160C4AB0B42",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/119/9",
+    "glasnici_u_pis": [
+      "119/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eb4c9b5598e16537d2e9cd22e71c84fd2efdc5cac5e5adebabca64e20ce59abb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

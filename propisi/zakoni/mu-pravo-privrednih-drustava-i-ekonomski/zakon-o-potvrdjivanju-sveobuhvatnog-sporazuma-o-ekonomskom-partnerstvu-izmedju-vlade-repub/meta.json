@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-potvrdjivanju-sveobuhvatnog-sporazuma-o-ekonomskom-partnerstvu-izmedju-vlade-repub",
+  "naziv": "Zakon o potvrđivanju Sveobuhvatnog sporazuma o ekonomskom partnerstvu između Vlade Republike Srbije i Vlade Ujedinjenih Arapskih Emirata",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.2 Akti objavljeni u periodu od 2016. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/796d00f1-424a-4544-b10e-7b9caefd85fe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/796d00f1-424a-4544-b10e-7b9caefd85fe?lawActId=438420",
+    "pis_guid": "796d00f1-424a-4544-b10e-7b9caefd85fe",
+    "pis_id": 438420,
+    "verzija_guid": "0c1a3e14-e3c7-48b4-8a18-a51123afdc99",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/2/1",
+    "glasnici_u_pis": [
+      "2/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "57f36175af09b02454eb911922215222d7c6cfe023f22a623b70026caaa3cc4b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[2/2025].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 1/2025; registar: 2/2025"
+    }
+  ]
+}

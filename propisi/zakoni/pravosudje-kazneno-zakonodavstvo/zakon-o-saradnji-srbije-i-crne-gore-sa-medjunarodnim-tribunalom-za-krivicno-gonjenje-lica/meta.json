@@ -1,0 +1,61 @@
+{
+  "id": "zakon-o-saradnji-srbije-i-crne-gore-sa-medjunarodnim-tribunalom-za-krivicno-gonjenje-lica",
+  "naziv": "Zakon o saradnji Srbije i Crne Gore sa Međunarodnim tribunalom za krivično gonjenje lica odgovornih za teška kršenja međunarodnog humanitarnog prava počinjena na teritoriji bivše Jugoslavije od 1991. godine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-04-11"
+    },
+    {
+      "broj": "16/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-04-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8166ad41-4190-431d-a21a-ed4dd2f52710",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8166ad41-4190-431d-a21a-ed4dd2f52710?lawActId=418727",
+    "pis_guid": "8166ad41-4190-431d-a21a-ed4dd2f52710",
+    "pis_id": 418727,
+    "verzija_guid": "8CBDD054-F73F-4E04-8B2E-22293995FFE1",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/18/1",
+    "glasnici_u_pis": [
+      "18/2002",
+      "16/2003"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "737ec95e68df425fa1c959bc4be6886ab6277f2895d6549f58cacdde68a8db58",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 16/2003; registar: 18/2002, 16/2003"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-projekat-konsol",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Projekat konsolidacije naplate i reforme penzijske administracije u Srbiji)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-22"
+    },
+    {
+      "broj": "53/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/380d0436-9b56-450a-89f2-a545a2df6d1b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/380d0436-9b56-450a-89f2-a545a2df6d1b?lawActId=423003",
+    "pis_guid": "380d0436-9b56-450a-89f2-a545a2df6d1b",
+    "pis_id": 423003,
+    "verzija_guid": "B2734F26-BE5B-417D-B7A1-E689249ADB53",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2005/44/9",
+    "glasnici_u_pis": [
+      "44/2005",
+      "53/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f467cedfe362f791c4e73916efdc11dd7d4ee1b5b0bb716c341bf16c7caa6497",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

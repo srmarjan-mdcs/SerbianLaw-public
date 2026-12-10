@@ -1,0 +1,93 @@
+{
+  "id": "zakon-o-obligacionim-odnosima",
+  "naziv": "Zakon o obligacionim odnosima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/1978",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1978-05-26"
+    },
+    {
+      "broj": "39/1985",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1985-07-28"
+    },
+    {
+      "broj": "45/1989",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1989-07-28"
+    },
+    {
+      "broj": "57/1989",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1989-09-29"
+    },
+    {
+      "broj": "31/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-06-18"
+    },
+    {
+      "broj": "18/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/70677d4a-d9fa-4954-aa38-a71ae86a3e61",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/70677d4a-d9fa-4954-aa38-a71ae86a3e61?lawActId=429975",
+    "pis_guid": "70677d4a-d9fa-4954-aa38-a71ae86a3e61",
+    "pis_id": 429975,
+    "verzija_guid": "6B206942-B43E-41BE-AEFC-41C3B93BAA2F",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1978/29/1",
+    "glasnici_u_pis": [
+      "29/1978",
+      "39/1985",
+      "45/1989",
+      "57/1989",
+      "31/1993",
+      "18/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce0d2cb04381bb25ee75cee98c8bb38615989ba91da27d4c3c5f9d41347f8224",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 20 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 31/1993; registar: 29/1978, 39/1985, 45/1989, 57/1989, 31/1993, 18/2020"
+    }
+  ]
+}

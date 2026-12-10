@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-pravima-pacijenata",
+  "naziv": "Zakon o pravima pacijenata",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "45/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-22"
+    },
+    {
+      "broj": "25/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-04-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8d359f7b-6b21-467a-8417-83bed930515f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8d359f7b-6b21-467a-8417-83bed930515f?lawActId=428139",
+    "pis_guid": "8d359f7b-6b21-467a-8417-83bed930515f",
+    "pis_id": 428139,
+    "verzija_guid": "97D2B1FE-0944-4ECA-BE32-C179B23B970F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/45/2",
+    "glasnici_u_pis": [
+      "45/2013",
+      "25/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8e654983873a0120c83f29aefe97d2eed0c754219a358a4d04dc7e3db8055dd7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-stavljanju-na-trziste-drveta-i-drvnih-proizvoda",
+  "naziv": "Zakon o stavljanju na tržište drveta i drvnih proizvoda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "96/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/633faec6-079a-4bfa-9fb6-25796468ca91",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/633faec6-079a-4bfa-9fb6-25796468ca91?lawActId=439205",
+    "pis_guid": "633faec6-079a-4bfa-9fb6-25796468ca91",
+    "pis_id": 439205,
+    "verzija_guid": "a7a05755-3d08-41b6-b668-bce5a412bdef",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/96/5",
+    "glasnici_u_pis": [
+      "96/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca799dcb1a38797c2665c285261603ad7a0b770049c001079a6767114c7a3ff4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

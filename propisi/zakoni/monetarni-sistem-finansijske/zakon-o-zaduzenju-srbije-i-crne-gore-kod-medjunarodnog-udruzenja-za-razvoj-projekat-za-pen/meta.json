@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-projekat-za-pen",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Projekat za penzionu administraciju Crne Gore)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-07-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a8bb01ad-a4ba-4adc-8fa4-fdf787fc2908",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a8bb01ad-a4ba-4adc-8fa4-fdf787fc2908?lawActId=423023",
+    "pis_guid": "a8bb01ad-a4ba-4adc-8fa4-fdf787fc2908",
+    "pis_id": 423023,
+    "verzija_guid": "6A97955B-AAF7-4167-AAC2-0A7B5D773E2C",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2004/31/6",
+    "glasnici_u_pis": [
+      "31/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4b2c1258a71a4ddaadcfa28ca30dcbcf208c284fac3b9c5858e3486b4a6f6f8d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

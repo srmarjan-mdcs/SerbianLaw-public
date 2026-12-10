@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-organizaciji-i-nadleznosti-drzavnih-organa-za-borbu-protiv-visokotehnoloskog-krimi",
+  "naziv": "Zakon o organizaciji i nadležnosti državnih organa za borbu protiv visokotehnološkog kriminala",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "104/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "10/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-09"
+    },
+    {
+      "broj": "9/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-01-30"
+    },
+    {
+      "broj": "56/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1866af60-d605-404e-b4cf-ef283467f490",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1866af60-d605-404e-b4cf-ef283467f490?lawActId=440262",
+    "pis_guid": "1866af60-d605-404e-b4cf-ef283467f490",
+    "pis_id": 440262,
+    "verzija_guid": "20948540-7685-427b-af1f-d008a3a9374b",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/61/7",
+    "glasnici_u_pis": [
+      "61/2005",
+      "104/2009",
+      "10/2023",
+      "9/2026",
+      "56/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "13db752a66fd22355a67ec5a2add9ac7197e3f0de47713b493aa093293c0944e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 61/2005, 104/2009, 10/2023, 10/2023, 9/2026, 56/2026; registar: 61/2005, 104/2009, 10/2023, 9/2026, 56/2026"
+    }
+  ]
+}

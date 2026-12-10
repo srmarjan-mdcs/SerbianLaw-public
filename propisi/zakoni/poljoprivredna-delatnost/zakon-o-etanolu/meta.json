@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-etanolu",
+  "naziv": "Zakon o etanolu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "5. Alkoholna pića"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/18f1e327-014c-412f-aff3-7fd38f5b1948",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/18f1e327-014c-412f-aff3-7fd38f5b1948?lawActId=425681",
+    "pis_guid": "18f1e327-014c-412f-aff3-7fd38f5b1948",
+    "pis_id": 425681,
+    "verzija_guid": "72DF3608-F1EE-4F0B-A36B-1DC24EFE98F8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/11",
+    "glasnici_u_pis": [
+      "41/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "03804ef9d4765260bba8ce6bfbb867fe03ef9e5e83e9103ab38cb01f8551292c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-razvojnom-fondu-autonomne-pokrajine-vojvodine",
+  "naziv": "Zakon o Razvojnom fondu Autonomne pokrajine Vojvodine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "124/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "124/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/68dfbfb2-cbb6-478d-8b8f-e508558bba7a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/68dfbfb2-cbb6-478d-8b8f-e508558bba7a?lawActId=425553",
+    "pis_guid": "68dfbfb2-cbb6-478d-8b8f-e508558bba7a",
+    "pis_id": 425553,
+    "verzija_guid": "5443D9BC-454F-4CC2-B044-F7B2F57F8FCD",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/124/2",
+    "glasnici_u_pis": [
+      "124/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "03ab8743b12803143d0bc8d0210edd7bf1410bc95bdf2c81cb84b614a2c57f72",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

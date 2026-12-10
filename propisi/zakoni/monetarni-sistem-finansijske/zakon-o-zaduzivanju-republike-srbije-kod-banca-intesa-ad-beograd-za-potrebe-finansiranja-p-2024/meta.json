@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-banca-intesa-ad-beograd-za-potrebe-finansiranja-p-2024",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod Banca Intesa AD Beograd za potrebe finansiranja Projekta Ruma–Šabac–Loznica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "64/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dfaf5792-8e97-46cd-9d59-307e334c992d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dfaf5792-8e97-46cd-9d59-307e334c992d?lawActId=437415",
+    "pis_guid": "dfaf5792-8e97-46cd-9d59-307e334c992d",
+    "pis_id": 437415,
+    "verzija_guid": "0134e10e-fdf8-452d-90b3-f937cf782911",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2024/64/6",
+    "glasnici_u_pis": [
+      "64/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2338372c00a7d59d0e6215bdfa2f02118b36c9753c76b60713fb3abf373916d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

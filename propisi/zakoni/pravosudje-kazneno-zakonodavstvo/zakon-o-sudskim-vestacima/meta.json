@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-sudskim-vestacima",
+  "naziv": "Zakon o sudskim veštacima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "5. Veštačenje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eca4a2f9-a11a-41a7-a0f1-79d1f53f9dad",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eca4a2f9-a11a-41a7-a0f1-79d1f53f9dad?lawActId=360784",
+    "pis_guid": "eca4a2f9-a11a-41a7-a0f1-79d1f53f9dad",
+    "pis_id": 360784,
+    "verzija_guid": "A9652BA0-DE7D-4A8A-953D-8BF785FFAA81",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/44/3",
+    "glasnici_u_pis": [
+      "44/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0baf8bf4c3ef4385cd5bb5df56669a0cfa8ad277b096c58e645a651d5a6dd85c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

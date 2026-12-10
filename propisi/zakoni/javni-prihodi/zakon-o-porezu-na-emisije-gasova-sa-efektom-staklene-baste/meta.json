@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-porezu-na-emisije-gasova-sa-efektom-staklene-baste",
+  "naziv": "Zakon o porezu na emisije gasova sa efektom staklene bašte",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad8c9438-657a-4638-9ca6-a9347fa621a3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad8c9438-657a-4638-9ca6-a9347fa621a3?lawActId=440536",
+    "pis_guid": "ad8c9438-657a-4638-9ca6-a9347fa621a3",
+    "pis_id": 440536,
+    "verzija_guid": "7978da78-10e5-4a55-91af-d203ebfbf07e",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/13",
+    "glasnici_u_pis": [
+      "109/2025",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b59a0265d0fe2d7500e559b3cc0cf49177c076bf9e1ad27b467bf713241a627b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

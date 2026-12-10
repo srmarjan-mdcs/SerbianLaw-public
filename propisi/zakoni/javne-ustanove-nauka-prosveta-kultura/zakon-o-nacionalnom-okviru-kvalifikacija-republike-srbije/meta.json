@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-nacionalnom-okviru-kvalifikacija-republike-srbije",
+  "naziv": "Zakon o Nacionalnom okviru kvalifikacija Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-06"
+    },
+    {
+      "broj": "6/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-01-24"
+    },
+    {
+      "broj": "129/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-28"
+    },
+    {
+      "broj": "76/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/41f9fc17-0305-4f8a-a327-bc729bd2bcd3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/41f9fc17-0305-4f8a-a327-bc729bd2bcd3?lawActId=435994",
+    "pis_guid": "41f9fc17-0305-4f8a-a327-bc729bd2bcd3",
+    "pis_id": 435994,
+    "verzija_guid": "78B2813A-927C-4BCD-81AD-47C8D064D67E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/27/1",
+    "glasnici_u_pis": [
+      "27/2018",
+      "6/2020",
+      "129/2021",
+      "76/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "492037f1088c42a7429f0bd9b37cf7eda29a1ccfd8f28c5932a41f360f558f58",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-posebnoj-dazbini-pri-uvozu-poljoprivrednih-i-prehrambenih-proizvoda",
+  "naziv": "Zakon o posebnoj dažbini pri uvozu poljoprivrednih i prehrambenih proizvoda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9273fd0b-c776-490c-b6d1-727ffebb7e3e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9273fd0b-c776-490c-b6d1-727ffebb7e3e?lawActId=420027",
+    "pis_guid": "9273fd0b-c776-490c-b6d1-727ffebb7e3e",
+    "pis_id": 420027,
+    "verzija_guid": "4BFED8B4-EB42-4F3C-A0D4-E683285EDCF6",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1994/90/1",
+    "glasnici_u_pis": [
+      "90/1994"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d149b10b8b8a39c71fbce56731d832162d8e8476e9bdbea77abcbb9a40a17ba",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

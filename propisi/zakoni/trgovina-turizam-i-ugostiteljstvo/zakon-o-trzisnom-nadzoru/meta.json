@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-trzisnom-nadzoru",
+  "naziv": "Zakon o tržišnom nadzoru",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/55c3ea31-18aa-40cf-9830-1bc62f32e1ce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/55c3ea31-18aa-40cf-9830-1bc62f32e1ce?lawActId=211266",
+    "pis_guid": "55c3ea31-18aa-40cf-9830-1bc62f32e1ce",
+    "pis_id": 211266,
+    "verzija_guid": "3B6BB8A2-85C5-4460-BE7C-98345ED22791",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/92/6",
+    "glasnici_u_pis": [
+      "92/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "14faec601a42762cacd1d70b39e1a5534c992789b72b272601cd60d9444161d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

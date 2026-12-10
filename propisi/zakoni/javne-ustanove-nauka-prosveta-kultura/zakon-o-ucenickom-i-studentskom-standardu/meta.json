@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-ucenickom-i-studentskom-standardu",
+  "naziv": "Zakon o učeničkom i studentskom standardu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "8. Učenički i studentski standard"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-26"
+    },
+    {
+      "broj": "55/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-06-25"
+    },
+    {
+      "broj": "27/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-06"
+    },
+    {
+      "broj": "10/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/96f0735a-b7e1-45e3-809c-d38bcd28f9a1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/96f0735a-b7e1-45e3-809c-d38bcd28f9a1?lawActId=427830",
+    "pis_guid": "96f0735a-b7e1-45e3-809c-d38bcd28f9a1",
+    "pis_id": 427830,
+    "verzija_guid": "0E7D6D2A-BFF8-4CB9-8F10-99956CF7510F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/18/7",
+    "glasnici_u_pis": [
+      "18/2010",
+      "55/2013",
+      "27/2018",
+      "10/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "245a03cf3842ce0b375d13a4e0e5bfc3fc441d679c97a52f41e5db0d53a8595a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 12 brojeva članova: 70, 71, 72, 73, 74, 75, 76, 77, 78, 79 …"
+    }
+  ]
+}

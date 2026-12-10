@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-zavrsnih-akata-svetske-konferencije-o-radio-komunikacijama-wrc-07",
+  "naziv": "Zakon o potvrđivanju Završnih akata Svetske konferencije o radio-komunikacijama (WRC-07)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "5. Elektronske komunikacije i poštanski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ff3e43d2-f435-4681-a2f5-8b0364490945",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ff3e43d2-f435-4681-a2f5-8b0364490945?lawActId=414386",
+    "pis_guid": "ff3e43d2-f435-4681-a2f5-8b0364490945",
+    "pis_id": 414386,
+    "verzija_guid": "C7AC4A4E-EF24-4882-86D0-2266CEB2E9E2",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/2/1",
+    "glasnici_u_pis": [
+      "2/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3a253e1e11ac1a0c3747af491f48b042a846f0ddb9621135e11b5c41fa21237f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[2/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

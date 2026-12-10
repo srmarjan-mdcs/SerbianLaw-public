@@ -81,6 +81,32 @@ class TestIngest(unittest.TestCase):
         self.assertEqual(doc["sluzbeni_glasnik"], ["14/2022"])
         self.assertEqual(ing.split_glasnik("14/2022 i 47/2026"), ["14/2022", "47/2026"])
 
+    def test_samostalni_clanovi_ostali_oblici_zaglavlja(self) -> None:
+        for naslov, broj in (
+            ("Закон о изменама Закона о примеру: “Службени гласник РС”, број 61/2007-17", "61/2007"),
+            ("Закон о изменама и допунама Закона о примеру: „Службени лист СФРЈ“, број 39/1985-1129", "39/1985"),
+            ("Закона о изменама Закона о примеру: \"Службени гласник РС\", број 101/2007-5", "101/2007"),
+            ("Закон о изменама Закона о примеру: „Службени гласник РС”, 62/2023-29", "62/2023"),
+            ('ОДРЕДБЕ КОЈЕ НИСУ УНЕТЕ У "ПРЕЧИШЋЕН ТЕКСТ" ЗАКОНА Закон о изменама Закона о примеру: '
+             '"Службени гласник РС", број 92/2023-266', "92/2023"),
+        ):
+            doc = ing.parse(f"ЗАКОН\nЧлан 1.\nТекст.\n{naslov}\nЧлан 1.\nОвај закон ступа на снагу.\n")
+            sam = doc["clanovi"][1]
+            self.assertEqual(sam["samostalni_clan"]["sluzbeni_glasnik"], [broj], naslov)
+            self.assertEqual(sam["stavovi"][0]["tekst"], "Ovaj zakon stupa na snagu.")
+
+    def test_ostala_glasila_u_zaglavlju(self) -> None:
+        # zakoni o potvrđivanju ugovora, savezni zakoni, zaglavlje bez „br.“, dan bez tačke
+        for zaglavlje, ocekivano in (
+            ('"Службени гласник РС - Међународни уговори", број 10 од 17. маја 2021.', ["10/2021"]),
+            ("„Службени лист СРЈ“, број 9 од 2. марта 2001.", ["9/2001"]),
+            ("„Службени лист СРЈ”, број 73 од 29. децембра 2000, „Службени гласник РС”, број 72 од 18. јула 2003",
+             ["73/2000", "72/2003"]),
+            ("„Службени гласник РС“, 116 од 22. децембра 2008, 103 од 14 децембра 2015", ["116/2008", "103/2015"]),
+        ):
+            doc = ing.parse(f"ЗАКОН\n{zaglavlje}\nЧлан 1.\nТекст.\n")
+            self.assertEqual(doc["sluzbeni_glasnik"], ocekivano, zaglavlje)
+
     def test_samostalni_clan_uredbe(self) -> None:
         doc = ing.parse("УРЕДБА\nЧлан 1.\nТекст.\n"
                         "Уредба о изменама Уредбе о примеру: „Службени гласник РС“, број 5/2023-1\n"

@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-prekrsajima",
+  "naziv": "Zakon o prekršajima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "8. Privredni prestupi i prekršaji"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-25"
+    },
+    {
+      "broj": "13/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-19"
+    },
+    {
+      "broj": "98/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-08"
+    },
+    {
+      "broj": "91/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-24"
+    },
+    {
+      "broj": "112/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-10-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1525d7d7-95d3-4a34-9f3d-05cf7ae73450",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1525d7d7-95d3-4a34-9f3d-05cf7ae73450?lawActId=434479",
+    "pis_guid": "1525d7d7-95d3-4a34-9f3d-05cf7ae73450",
+    "pis_id": 434479,
+    "verzija_guid": "B4F9D417-CD14-45A1-BEB0-3EF5E44A59FE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/65/2",
+    "glasnici_u_pis": [
+      "65/2013",
+      "13/2016",
+      "98/2016",
+      "91/2019",
+      "112/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5fb2318688b1542022504ad98c5b6dd71b7f0b0c223eb4a750f90f6d5ee6d82e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 65/2013, 13/2016, 98/2016, 91/2019, 91/2019, 112/2022; registar: 65/2013, 13/2016, 98/2016, 91/2019, 112/2022"
+    }
+  ]
+}

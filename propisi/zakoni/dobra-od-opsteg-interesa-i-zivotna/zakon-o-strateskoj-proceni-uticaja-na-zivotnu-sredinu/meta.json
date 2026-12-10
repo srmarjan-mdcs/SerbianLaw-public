@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-strateskoj-proceni-uticaja-na-zivotnu-sredinu",
+  "naziv": "Zakon o strateškoj proceni uticaja na životnu sredinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7b5fe648-7bdf-43ab-bf25-73077a15adaa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7b5fe648-7bdf-43ab-bf25-73077a15adaa?lawActId=437820",
+    "pis_guid": "7b5fe648-7bdf-43ab-bf25-73077a15adaa",
+    "pis_id": 437820,
+    "verzija_guid": "0b75c485-6eed-41a3-b75f-83b0b5691617",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2024/94/28",
+    "glasnici_u_pis": [
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3dbd4a6dbca6385f4dad4f63c8a8405393dc382625eed55eb0e16ac55a1de289",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

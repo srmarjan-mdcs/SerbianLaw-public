@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-socijalno-ekonomskom-savetu",
+  "naziv": "Zakon o Socijalno-ekonomskom savetu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "125/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "125/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/efe92271-29d4-4063-95b2-22430ceb2973",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/efe92271-29d4-4063-95b2-22430ceb2973?lawActId=410301",
+    "pis_guid": "efe92271-29d4-4063-95b2-22430ceb2973",
+    "pis_id": 410301,
+    "verzija_guid": "09383AFB-B912-4320-ADF7-8BF2A5F37717",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/125/5",
+    "glasnici_u_pis": [
+      "125/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dbd5a57974282cb182078c958c221aa08a29982afc07e360c78195cad73e19f2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

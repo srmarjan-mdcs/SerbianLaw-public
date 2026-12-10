@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-zaloznom-pravu-na-pokretnim-stvarima-i-pravima-upisanim-u-registar",
+  "naziv": "Zakon o založnom pravu na pokretnim stvarima i pravima upisanim u registar",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "4. Založno pravo na pokretnim stvarima i nepokretnostima"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-05-30"
+    },
+    {
+      "broj": "61/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "64/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-07-26"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "31/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d83772aa-8342-49ef-8147-3834ed4e6788",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d83772aa-8342-49ef-8147-3834ed4e6788?lawActId=428294",
+    "pis_guid": "d83772aa-8342-49ef-8147-3834ed4e6788",
+    "pis_id": 428294,
+    "verzija_guid": "9E8A711F-172C-4F1F-B3CB-B42233411803",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2003/57/2",
+    "glasnici_u_pis": [
+      "57/2003",
+      "61/2005",
+      "64/2006",
+      "99/2011",
+      "31/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6f848058d626bb901df146581f8e37aedb7c106a07be2b42c439482c565a102d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

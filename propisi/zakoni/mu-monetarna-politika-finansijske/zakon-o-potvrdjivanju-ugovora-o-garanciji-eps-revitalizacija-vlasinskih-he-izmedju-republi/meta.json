@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-garanciji-eps-revitalizacija-vlasinskih-he-izmedju-republi",
+  "naziv": "Zakon o potvrđivanju Ugovora o garanciji EPS Revitalizacija Vlasinskih HE između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/372eb056-9dff-46b7-b6a8-e114e1d29a75",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/372eb056-9dff-46b7-b6a8-e114e1d29a75?lawActId=438391",
+    "pis_guid": "372eb056-9dff-46b7-b6a8-e114e1d29a75",
+    "pis_id": 438391,
+    "verzija_guid": "fb114147-60c4-4406-9b02-cd806fac6d43",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/1/8",
+    "glasnici_u_pis": [
+      "1/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "77fbee577d6dd98289cd51ce4c1492d031d1c6a152e5b6811a605c90da5abdb4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

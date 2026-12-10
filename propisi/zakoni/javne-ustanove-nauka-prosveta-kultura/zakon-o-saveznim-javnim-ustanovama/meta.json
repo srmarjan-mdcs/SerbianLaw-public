@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-saveznim-javnim-ustanovama",
+  "naziv": "Zakon o saveznim javnim ustanovama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "2. Javne službe i javne ustanove"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-10-04"
+    },
+    {
+      "broj": "59/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0f241326-2db3-4082-b01b-3639373e3dfd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0f241326-2db3-4082-b01b-3639373e3dfd?lawActId=230265",
+    "pis_guid": "0f241326-2db3-4082-b01b-3639373e3dfd",
+    "pis_id": 230265,
+    "verzija_guid": "623598D9-AC9F-423E-9760-943D6F28956C",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1996/46/15",
+    "glasnici_u_pis": [
+      "46/1996",
+      "59/1998"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ff42f9d562e329e4479e8ec9ef818584469208d3cd106ab2027122823ebefa21",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

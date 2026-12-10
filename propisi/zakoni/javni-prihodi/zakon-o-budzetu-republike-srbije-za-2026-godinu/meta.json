@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-budzetu-republike-srbije-za-2026-godinu",
+  "naziv": "Zakon o budžetu Republike Srbije za 2026. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-03"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6436e002-5c72-4a64-b9b4-e619d499b391",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6436e002-5c72-4a64-b9b4-e619d499b391?lawActId=440519",
+    "pis_guid": "6436e002-5c72-4a64-b9b4-e619d499b391",
+    "pis_id": 440519,
+    "verzija_guid": "26831cc1-8277-4fcc-a00e-d1bedfdd1f29",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/108/1",
+    "glasnici_u_pis": [
+      "108/2025",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0bf7336694fd18915d1cc516f75e159e5d15158e41e95c8ca346cfe5da95fd55",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 3"
+    }
+  ]
+}

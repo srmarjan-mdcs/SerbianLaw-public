@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-poveravanju-javnih-ovlascenja-jugoslovenskom-crvenom-krstu",
+  "naziv": "Zakon o poveravanju javnih ovlašćenja Jugoslovenskom crvenom krstu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "13. Humanitarne organizacije, donacije i humanitarna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/1997",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1997-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/1997",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bb71c041-3533-4245-a4c1-ede9cdeddbba",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bb71c041-3533-4245-a4c1-ede9cdeddbba?lawActId=304264",
+    "pis_guid": "bb71c041-3533-4245-a4c1-ede9cdeddbba",
+    "pis_id": 304264,
+    "verzija_guid": "E7D640AE-D391-4567-A4A4-9BC14E102007",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1997/29/15",
+    "glasnici_u_pis": [
+      "29/1997"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c829332b08d3d84556d20f4f71d3470677d5790d705401058d206eb7197e0fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

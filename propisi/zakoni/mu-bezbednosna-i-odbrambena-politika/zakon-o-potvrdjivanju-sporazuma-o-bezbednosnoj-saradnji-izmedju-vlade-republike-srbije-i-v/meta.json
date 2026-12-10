@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-bezbednosnoj-saradnji-izmedju-vlade-republike-srbije-i-v",
+  "naziv": "Zakon o potvrđivanju Sporazuma o bezbednosnoj saradnji između Vlade Republike Srbije i Vlade Republike Turske",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de3385c6-2fbb-4615-b70f-bd99d8a3641f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de3385c6-2fbb-4615-b70f-bd99d8a3641f?lawActId=430017",
+    "pis_guid": "de3385c6-2fbb-4615-b70f-bd99d8a3641f",
+    "pis_id": 430017,
+    "verzija_guid": "2C77AA65-CA31-48DF-9CE3-F190571548C3",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/4/15",
+    "glasnici_u_pis": [
+      "4/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6c0441c20a108593bedb71893fa4469958dfcafc5eada326bf456db3f759d79b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

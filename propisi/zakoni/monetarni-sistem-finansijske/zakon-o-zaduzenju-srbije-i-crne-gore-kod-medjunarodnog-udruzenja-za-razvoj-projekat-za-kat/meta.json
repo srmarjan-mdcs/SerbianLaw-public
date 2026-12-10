@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-projekat-za-kat",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Projekat za katastar nepokretnosti i upis prava u Srbiji)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-07-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fb6aceb7-a973-4835-9dd0-c871fb73c4b5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fb6aceb7-a973-4835-9dd0-c871fb73c4b5?lawActId=423018",
+    "pis_guid": "fb6aceb7-a973-4835-9dd0-c871fb73c4b5",
+    "pis_id": 423018,
+    "verzija_guid": "49D0894C-4413-4D6D-8873-FEEF31150AA6",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2004/31/1",
+    "glasnici_u_pis": [
+      "31/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d2ee79b704f27f6b07c9a0ee9e8104e5dd90741e5e7882513d02c81c18b8856",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

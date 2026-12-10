@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zastiti-uzbunjivaca",
+  "naziv": "Zakon o zaštiti uzbunjivača",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "16. Sprečavanje korupcije, zaštita uzbunjivača i lobiranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "128/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "128/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/12877ada-f40b-42cb-8acf-9dbc93eb15e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/12877ada-f40b-42cb-8acf-9dbc93eb15e2?lawActId=423202",
+    "pis_guid": "12877ada-f40b-42cb-8acf-9dbc93eb15e2",
+    "pis_id": 423202,
+    "verzija_guid": "0A496120-F6BB-409C-93B3-8F8702DCD06A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/128/1",
+    "glasnici_u_pis": [
+      "128/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5d9a74b2a4cd3c8c0d167e291e4353232714a6474866a3c7ee2bbf6c9a14134e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-akta-o-osnivanju-azijske-infrastrukturne-investicione-banke",
+  "naziv": "Zakon o potvrđivanju Akta o osnivanju Azijske infrastrukturne investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1e10c521-184d-40b2-8e87-cfc2e27bd34f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1e10c521-184d-40b2-8e87-cfc2e27bd34f?lawActId=428144",
+    "pis_guid": "1e10c521-184d-40b2-8e87-cfc2e27bd34f",
+    "pis_id": 428144,
+    "verzija_guid": "38002522-F729-4475-BA03-76727A02DF21",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/4/1",
+    "glasnici_u_pis": [
+      "4/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "238c6e24db8636624e0bedf9a61eda55478a07d637dd48b11cddf7d0bc8a2ca0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

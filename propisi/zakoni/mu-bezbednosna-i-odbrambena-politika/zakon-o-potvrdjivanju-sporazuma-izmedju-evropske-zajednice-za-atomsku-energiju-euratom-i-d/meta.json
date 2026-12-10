@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-evropske-zajednice-za-atomsku-energiju-euratom-i-d",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Evropske zajednice za atomsku energiju (EURATOM) i država nečlanica Evropske unije o učešću potonjih u dogovorima Zajednice za ranu razmenu informacija u slučaju radiološke vanredne situacije (Ecurie)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "10. Vanredne situacije, civilna zaštita, elementarne i druge nepogode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e5dc0962-eb7c-4e76-bad0-c72072384413",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e5dc0962-eb7c-4e76-bad0-c72072384413?lawActId=440312",
+    "pis_guid": "e5dc0962-eb7c-4e76-bad0-c72072384413",
+    "pis_id": 440312,
+    "verzija_guid": "9a68eb86-4b6c-4576-8a23-94ff4a1371e8",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/5/11",
+    "glasnici_u_pis": [
+      "5/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fd245fcb5cee90626753271f1e811bf1099d9827a7913161dbcc2e54aa2b521c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

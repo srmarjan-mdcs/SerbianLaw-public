@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-volontiranju",
+  "naziv": "Zakon o volontiranju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "7. Volontiranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a1bfb20-bca8-4e92-be77-0c60968f619d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a1bfb20-bca8-4e92-be77-0c60968f619d?lawActId=280902",
+    "pis_guid": "9a1bfb20-bca8-4e92-be77-0c60968f619d",
+    "pis_id": 280902,
+    "verzija_guid": "967DDCCD-C8F6-450C-AC47-1E717AA07491",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/36/2",
+    "glasnici_u_pis": [
+      "36/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "83ae41e4faf329488fedae6a7481bc3feac3a29ea38139d1fbde5d9d49ce6294",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

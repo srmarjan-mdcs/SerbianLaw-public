@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-finansiranju-ponovnog-uspostavljanja-zajednicke-stalne-i",
+  "naziv": "Zakon o potvrđivanju Sporazuma o finansiranju ponovnog uspostavljanja zajedničke stalne izložbe u Bloku 17 Državnog muzeja Aušvic – Birkenau",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.2 Akti objavljeni u periodu od 2021. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/307b7a18-3eb3-44cc-806a-9657be728f37",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/307b7a18-3eb3-44cc-806a-9657be728f37?lawActId=437892",
+    "pis_guid": "307b7a18-3eb3-44cc-806a-9657be728f37",
+    "pis_id": 437892,
+    "verzija_guid": "b3721e5c-c137-49f8-8df9-15b93fa646a2",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/9/14",
+    "glasnici_u_pis": [
+      "9/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c4b55e72793ffdfbdd9e68ad6d603a7c7f9e716f423c8b81e456d6f14aba5f7a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

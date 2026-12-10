@@ -1,0 +1,61 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-komponenta-srbi",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Komponenta Srbija i Crna Gora – Projekat za Srbiju)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-22"
+    },
+    {
+      "broj": "53/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b5f229f7-3739-4978-92b8-64af606579e7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b5f229f7-3739-4978-92b8-64af606579e7?lawActId=423005",
+    "pis_guid": "b5f229f7-3739-4978-92b8-64af606579e7",
+    "pis_id": 423005,
+    "verzija_guid": "0D0F2C0F-BFAA-44DD-99EB-C208A9CF82B9",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2005/44/11",
+    "glasnici_u_pis": [
+      "44/2005",
+      "53/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4da9de646859c8e29f4a7a795fc608c4d67e0e8bea869f6e8d185503c84e8951",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 53/2005; registar: 44/2005, 53/2005"
+    }
+  ]
+}

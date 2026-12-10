@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-koju-predstavlja-ministarst",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije koju predstavlja Ministarstvo odbrane i Vlade Republike Mjanmarske Unije koju predstavlja Ministarstvo odbrane o saradnji u oblasti odbrane",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4049433c-35cf-4dfd-bf46-d1f9857b519e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4049433c-35cf-4dfd-bf46-d1f9857b519e?lawActId=408849",
+    "pis_guid": "4049433c-35cf-4dfd-bf46-d1f9857b519e",
+    "pis_id": 408849,
+    "verzija_guid": "E2D8B6FD-4E58-49D6-8D57-1531C2D6639A",
+    "eli": "/eli/rep/mu/skupstina/zakon/2016/3/2",
+    "glasnici_u_pis": [
+      "3/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "583158ee5d1aac247e8409fbe0dc0df1c0352e7341bb7189eb8752d3332decb2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-nemackoj-finansijskoj-instituciji-kfnw-po-zaduz",
+  "naziv": "Zakon o davanju garancije Republike Srbije Nemačkoj finansijskoj instituciji KFNW po zaduženju JP „Elektroprivreda Srbije“ (Mere zaštite životne sredine u termoelektranama na lignit)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bad3ca92-12e8-48e3-a7b4-e0d9df0ad07d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bad3ca92-12e8-48e3-a7b4-e0d9df0ad07d?lawActId=422961",
+    "pis_guid": "bad3ca92-12e8-48e3-a7b4-e0d9df0ad07d",
+    "pis_id": 422961,
+    "verzija_guid": "F5A4FFAA-6FFF-4683-9592-260B62931B61",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2008/97/8",
+    "glasnici_u_pis": [
+      "97/2008"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "03242d52f3647eae8ad1c4c33fb86dfbc6bb6fe62086e44b16b48307519e3ca2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

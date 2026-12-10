@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-stanovanju-i-odrzavanju-zgrada",
+  "naziv": "Zakon o stanovanju i održavanju zgrada",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-23"
+    },
+    {
+      "broj": "9/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/91835ea1-108a-42e6-aab0-a75501aef129",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/91835ea1-108a-42e6-aab0-a75501aef129?lawActId=429829",
+    "pis_guid": "91835ea1-108a-42e6-aab0-a75501aef129",
+    "pis_id": 429829,
+    "verzija_guid": "FB44B8A1-90A2-4392-AAB5-3477948EA4CD",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/104/2",
+    "glasnici_u_pis": [
+      "104/2016",
+      "9/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "603267010234785fc9053ec427eee867d40406d3526c0402f86d4920ececf6cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-export-development-sanada-po-zaduzenju",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Export Development Sanada po zaduženju RTB Bor – Grupe rudarsko-topioničarskog basena Bor d.o.o. u restrukturiranju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e16d44e2-3637-4eac-81e5-8f2bcdd6e410",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e16d44e2-3637-4eac-81e5-8f2bcdd6e410?lawActId=422949",
+    "pis_guid": "e16d44e2-3637-4eac-81e5-8f2bcdd6e410",
+    "pis_id": 422949,
+    "verzija_guid": "0FEB50E5-A84E-4E1A-A484-77CF69F7650E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/91/7",
+    "glasnici_u_pis": [
+      "91/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e2bc913f6be80cc40a6734f02f4ef45479a57687fbea391936b3ba4a97aa522c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

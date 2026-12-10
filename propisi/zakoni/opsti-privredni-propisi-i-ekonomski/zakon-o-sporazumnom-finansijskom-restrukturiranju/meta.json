@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-sporazumnom-finansijskom-restrukturiranju",
+  "naziv": "Zakon o sporazumnom finansijskom restrukturiranju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2d0bdaed-40ce-4706-bee7-fc70f62cbe1f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2d0bdaed-40ce-4706-bee7-fc70f62cbe1f?lawActId=425342",
+    "pis_guid": "2d0bdaed-40ce-4706-bee7-fc70f62cbe1f",
+    "pis_id": 425342,
+    "verzija_guid": "8BD09EF1-B339-43C1-A447-0B4321493C17",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/89/3",
+    "glasnici_u_pis": [
+      "89/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe3378b5018504ee36fef7fbdb9b726e98fa0470f997b66c9607555182b80029",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

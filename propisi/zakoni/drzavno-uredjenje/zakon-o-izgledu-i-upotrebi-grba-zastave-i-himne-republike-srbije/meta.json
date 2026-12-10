@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-izgledu-i-upotrebi-grba-zastave-i-himne-republike-srbije",
+  "naziv": "Zakon o izgledu i upotrebi grba, zastave i himne Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "2. Grb, zastava, himna i pečat"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "10/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b0c3110e-7031-4179-a6d3-2ea9d672c369",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b0c3110e-7031-4179-a6d3-2ea9d672c369?lawActId=435071",
+    "pis_guid": "b0c3110e-7031-4179-a6d3-2ea9d672c369",
+    "pis_id": 435071,
+    "verzija_guid": "3F1BBC35-86F5-4731-A425-5C239A94CB62",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/1",
+    "glasnici_u_pis": [
+      "36/2009",
+      "10/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9e70a768793fed6cc92d2ca39a74591942862f1962eea9b7bbdfdf671a0649a7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

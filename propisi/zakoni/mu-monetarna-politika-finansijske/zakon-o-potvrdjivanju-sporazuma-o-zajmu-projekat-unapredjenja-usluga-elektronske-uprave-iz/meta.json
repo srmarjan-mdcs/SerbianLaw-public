@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-unapredjenja-usluga-elektronske-uprave-iz",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat unapređenja usluga elektronske uprave) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/27d853f8-9dbb-4f60-9c9e-603e85595953",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/27d853f8-9dbb-4f60-9c9e-603e85595953?lawActId=428406",
+    "pis_guid": "27d853f8-9dbb-4f60-9c9e-603e85595953",
+    "pis_id": 428406,
+    "verzija_guid": "C09F697D-C8B8-4639-B6A7-428D23B6A8A4",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/6/7",
+    "glasnici_u_pis": [
+      "6/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1997cd6ff1b80400e1c65a32744d642150d6f26d7976f7c8e5f0d67f37cd4b30",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

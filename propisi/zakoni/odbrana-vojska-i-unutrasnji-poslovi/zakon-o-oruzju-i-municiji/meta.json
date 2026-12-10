@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-oruzju-i-municiji",
+  "naziv": "Zakon o oružju i municiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1ff3176d-c5a7-446a-b7ec-e6c228c2eadd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1ff3176d-c5a7-446a-b7ec-e6c228c2eadd?lawActId=440334",
+    "pis_guid": "1ff3176d-c5a7-446a-b7ec-e6c228c2eadd",
+    "pis_id": 440334,
+    "verzija_guid": "52274d2a-36a3-4b1e-ab31-21bb8a235f1a",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/63/1",
+    "glasnici_u_pis": [
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4bd88fdb4e24822bd6eb9a634d52dca38372b01b3eaa42172faf31430dae244c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

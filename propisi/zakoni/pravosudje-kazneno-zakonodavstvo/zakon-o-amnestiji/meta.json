@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-amnestiji",
+  "naziv": "Zakon o amnestiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "10. Rehabilitacija, amnestija i pomilovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-11-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/975e33eb-724c-4a2a-b158-9365b39e1b1e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/975e33eb-724c-4a2a-b158-9365b39e1b1e?lawActId=333503",
+    "pis_guid": "975e33eb-724c-4a2a-b158-9365b39e1b1e",
+    "pis_id": 333503,
+    "verzija_guid": "04CC12F8-AD80-492C-B471-C12999EB15D0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/107/1",
+    "glasnici_u_pis": [
+      "107/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "12c26371b83c9abb4fbd5e6766ea259c3a41ed9acd20f45b774b8218d9d270aa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-vazdusnom-saobracaju-izmedju-vlade-republike-srbije-i-vl-2-2019",
+  "naziv": "Zakon o potvrđivanju Sporazuma o vazdušnom saobraćaju između Vlade Republike Srbije i Vlade Republike Indije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4cf0d4e2-fa6d-4c2c-857f-bc724db081ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4cf0d4e2-fa6d-4c2c-857f-bc724db081ac?lawActId=427866",
+    "pis_guid": "4cf0d4e2-fa6d-4c2c-857f-bc724db081ac",
+    "pis_id": 427866,
+    "verzija_guid": "9FCA19DA-5A5D-4981-A74A-3939AED930AF",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/2/20",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "45c85aa47cfdc9c94183573e5a272ff4641c19e6416a61bcb309fc3c9c990d17",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-psihoaktivnim-kontrolisanim-supstancama",
+  "naziv": "Zakon o psihoaktivnim kontrolisanim supstancama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-27"
+    },
+    {
+      "broj": "57/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-07-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/62442dc5-7844-44a8-9e53-1ab1dda6f696",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/62442dc5-7844-44a8-9e53-1ab1dda6f696?lawActId=426387",
+    "pis_guid": "62442dc5-7844-44a8-9e53-1ab1dda6f696",
+    "pis_id": 426387,
+    "verzija_guid": "1B2C52E2-FADC-49EF-B7F3-3D0ACA8E583F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/99/4",
+    "glasnici_u_pis": [
+      "99/2010",
+      "57/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f67150a6c763ffc1daf1faebf3ec6fd26161878210e13dc45a0bca9a7428c45c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

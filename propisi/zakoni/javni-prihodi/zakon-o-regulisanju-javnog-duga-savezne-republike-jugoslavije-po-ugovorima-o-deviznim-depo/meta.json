@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-regulisanju-javnog-duga-savezne-republike-jugoslavije-po-ugovorima-o-deviznim-depo",
+  "naziv": "Zakon o regulisanju javnog duga Savezne Republike Jugoslavije po ugovorima o deviznim depozitima građana oročenim kod Dafiment banke AD, Beograd, u likvidaciji i po deviznim sredstvima građana položenim kod Banke privatne privrede Crne Gore DD, Podgorica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-07-03"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/939056f6-abe7-4609-b0be-684a768e245d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/939056f6-abe7-4609-b0be-684a768e245d?lawActId=419990",
+    "pis_guid": "939056f6-abe7-4609-b0be-684a768e245d",
+    "pis_id": 419990,
+    "verzija_guid": "CE09B203-5E58-4916-B2D8-6906740314BA",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/36/7",
+    "glasnici_u_pis": [
+      "36/2002",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "00a2b7af29399116382e1b43a8fc233127288b08815c5e03a62098a39110675d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

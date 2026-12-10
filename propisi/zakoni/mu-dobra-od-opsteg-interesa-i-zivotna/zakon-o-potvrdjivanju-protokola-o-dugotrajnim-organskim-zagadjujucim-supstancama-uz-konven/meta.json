@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-o-dugotrajnim-organskim-zagadjujucim-supstancama-uz-konven",
+  "naziv": "Zakon o potvrđivanju Protokola o dugotrajnim organskim zagađujućim supstancama uz Konvenciju o prekograničnom zagađivanju vazduha na velikim udaljenostima iz 1979. godine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a9d4dfd-4448-4124-9dc5-0a66e4d4f42b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a9d4dfd-4448-4124-9dc5-0a66e4d4f42b?lawActId=413573",
+    "pis_guid": "2a9d4dfd-4448-4124-9dc5-0a66e4d4f42b",
+    "pis_id": 413573,
+    "verzija_guid": "7166BEC8-060E-425B-BA84-C94FF2749BB9",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/1/16",
+    "glasnici_u_pis": [
+      "1/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "331456965afad777a699d2213b3105531f82ad95a1107c725bd3481b53f8123a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2012].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

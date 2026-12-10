@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-prevencije-i-kontrole-nezaraznih-bolesti",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat prevencije i kontrole nezaraznih bolesti u Republici Srbiji) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/033d7f65-4d72-4237-8e1b-33f40fa94567",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/033d7f65-4d72-4237-8e1b-33f40fa94567?lawActId=437883",
+    "pis_guid": "033d7f65-4d72-4237-8e1b-33f40fa94567",
+    "pis_id": 437883,
+    "verzija_guid": "cd3c8f1c-2661-4a08-b5f3-7d90d9ce90c3",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/9/9",
+    "glasnici_u_pis": [
+      "9/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4bb718ba25c4d76c4b49ceff8e87ae3eb5a1613acd68e218c9cf6fbe88bffa3c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "id": "zakon-o-porezima-na-imovinu",
+  "naziv": "Zakon o porezima na imovinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-04-20"
+    },
+    {
+      "broj": "45/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-07-02"
+    },
+    {
+      "broj": "80/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-11-26"
+    },
+    {
+      "broj": "135/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-12-21"
+    },
+    {
+      "broj": "61/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-06-30"
+    },
+    {
+      "broj": "5/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-01-22"
+    },
+    {
+      "broj": "101/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-29"
+    },
+    {
+      "broj": "24/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-04-04"
+    },
+    {
+      "broj": "78/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-10-19"
+    },
+    {
+      "broj": "57/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-06-08"
+    },
+    {
+      "broj": "47/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-05-29"
+    },
+    {
+      "broj": "68/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-07-03"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "99/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-18"
+    },
+    {
+      "broj": "86/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-06"
+    },
+    {
+      "broj": "144/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-11-27"
+    },
+    {
+      "broj": "118/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-09"
+    },
+    {
+      "broj": "138/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-12"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4aa3e2f1-47c7-4b20-b83f-c52d5a5c6b11",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4aa3e2f1-47c7-4b20-b83f-c52d5a5c6b11?lawActId=437849",
+    "pis_guid": "4aa3e2f1-47c7-4b20-b83f-c52d5a5c6b11",
+    "pis_id": 437849,
+    "verzija_guid": "e77325b6-9c33-41c1-a016-18d88786b4a3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2001/26/1",
+    "glasnici_u_pis": [
+      "26/2001",
+      "45/2002",
+      "80/2002",
+      "135/2004",
+      "61/2007",
+      "5/2009",
+      "101/2010",
+      "24/2011",
+      "78/2011",
+      "57/2012",
+      "47/2013",
+      "68/2014",
+      "95/2018",
+      "99/2018",
+      "86/2019",
+      "144/2020",
+      "118/2021",
+      "138/2022",
+      "92/2023",
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "66318ba5c1f42a6222b4dec5cf3237ccd6dfda34568c39c0c63318944975ff0b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 37"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 26/2001, 45/2002, 80/2002, 80/2002, 135/2004, 61/2007, 5/2009, 101/2010, 24/2011, 78/2011, 57/2012, 47/2013, 68/2014, 95/2018, 99/2018, 86/2019, 144/2020, 118/2021, 138/2022, 92/2023, 94/2024; registar: 26/2001, 45/2002, 80/2002, 135/2004, 61/2007, 5/2009, 101/2010, 24/2011, 78/2011, 57/2012, 47/2013, 68/2014, 95/2018, 99/2018, 86/2019, 144/2020, 118/2021, 138/2022, 92/2023, 94/2024"
+    }
+  ]
+}

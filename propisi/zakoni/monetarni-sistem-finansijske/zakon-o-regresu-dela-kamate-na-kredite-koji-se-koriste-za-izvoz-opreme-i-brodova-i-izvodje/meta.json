@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-regresu-dela-kamate-na-kredite-koji-se-koriste-za-izvoz-opreme-i-brodova-i-izvodje",
+  "naziv": "Zakon o regresu dela kamate na kredite koji se koriste za izvoz opreme i brodova i izvođenje investicionih radova u inostranstvu na kredit",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "8. Kamate"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/1990",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1990-04-20"
+    },
+    {
+      "broj": "16/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-04-07"
+    },
+    {
+      "broj": "31/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-06-18"
+    },
+    {
+      "broj": "41/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-23"
+    },
+    {
+      "broj": "50/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/1993",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f626e56e-0eda-48d1-9240-9b1f14073600",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f626e56e-0eda-48d1-9240-9b1f14073600?lawActId=258218",
+    "pis_guid": "f626e56e-0eda-48d1-9240-9b1f14073600",
+    "pis_id": 258218,
+    "verzija_guid": "185B36EB-5F23-4C5B-B53F-A825F6C37A66",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1990/21/4",
+    "glasnici_u_pis": [
+      "21/1990",
+      "16/1993",
+      "31/1993",
+      "41/1993",
+      "50/1993"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9f232d0ebb2e10a49aa1a98e0067152e27182d89365de2809f5d0873d817e221",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

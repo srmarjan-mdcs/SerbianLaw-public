@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-pretvaranju-kredita-odobrenih-od-banaka-nosiocima-primarne-poljoprivredne-proizvod",
+  "naziv": "Zakon o pretvaranju kredita odobrenih od banaka nosiocima primarne poljoprivredne proizvodnje i turističke privrede u javni dug federacije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/1998",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4fb7ada5-ffe4-4534-a6bf-7f28bd9005a5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4fb7ada5-ffe4-4534-a6bf-7f28bd9005a5?lawActId=419994",
+    "pis_guid": "4fb7ada5-ffe4-4534-a6bf-7f28bd9005a5",
+    "pis_id": 419994,
+    "verzija_guid": "3EE854F9-FE8E-4BB0-926B-E3CEA6D4FA55",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1998/12/21",
+    "glasnici_u_pis": [
+      "12/1998"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "453f8e3419cc971f6bfba7ddccbea7a9b2b94a57bd6bbd65465bf88e5b10ad16",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

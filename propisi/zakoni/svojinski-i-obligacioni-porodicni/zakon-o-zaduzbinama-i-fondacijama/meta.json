@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-zaduzbinama-i-fondacijama",
+  "naziv": "Zakon o zadužbinama i fondacijama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "8. Zadužbine, fondacije i fondovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-11-23"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/189e7856-b923-4ab3-bee9-8246dd492c0c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/189e7856-b923-4ab3-bee9-8246dd492c0c?lawActId=426080",
+    "pis_guid": "189e7856-b923-4ab3-bee9-8246dd492c0c",
+    "pis_id": 426080,
+    "verzija_guid": "1AE1ADF3-C631-4EB0-8508-D2BAC5E4F29C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/88/15",
+    "glasnici_u_pis": [
+      "88/2010",
+      "99/2011",
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3eda615950ba383acacc6b3632f2b0548c3efa45fe50b8b872bf969861225103",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

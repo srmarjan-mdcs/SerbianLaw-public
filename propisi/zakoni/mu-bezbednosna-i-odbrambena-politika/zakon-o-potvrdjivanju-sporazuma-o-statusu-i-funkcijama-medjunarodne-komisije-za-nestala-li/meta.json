@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-statusu-i-funkcijama-medjunarodne-komisije-za-nestala-li",
+  "naziv": "Zakon o potvrđivanju Sporazuma o statusu i funkcijama Međunarodne komisije za nestala lica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "8. Migraciona politika, izbeglice i raseljena lica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/80dde216-5b09-4e1e-8294-550c870a9b3c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/80dde216-5b09-4e1e-8294-550c870a9b3c?lawActId=423135",
+    "pis_guid": "80dde216-5b09-4e1e-8294-550c870a9b3c",
+    "pis_id": 423135,
+    "verzija_guid": "7459B2EF-9579-44BA-A8F2-31863DC7D1CA",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/4/9",
+    "glasnici_u_pis": [
+      "4/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "11e1b0d5ac97c7052164166a4a1d7b35979602e96f0e1753bd4d30fdbdafa808",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

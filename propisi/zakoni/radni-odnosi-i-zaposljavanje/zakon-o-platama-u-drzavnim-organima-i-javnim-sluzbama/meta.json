@@ -1,0 +1,125 @@
+{
+  "id": "zakon-o-platama-u-drzavnim-organima-i-javnim-sluzbama",
+  "naziv": "Zakon o platama u državnim organima i javnim službama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "4. Zarade, plate, naknade i druga primanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-06-18"
+    },
+    {
+      "broj": "62/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-07-19"
+    },
+    {
+      "broj": "116/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-12-22"
+    },
+    {
+      "broj": "92/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-07"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "10/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-01-30"
+    },
+    {
+      "broj": "55/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-06-25"
+    },
+    {
+      "broj": "99/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-09-11"
+    },
+    {
+      "broj": "21/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-03-04"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f835553c-2c58-4dbb-81ca-c09230f7b3e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f835553c-2c58-4dbb-81ca-c09230f7b3e9?lawActId=438300",
+    "pis_guid": "f835553c-2c58-4dbb-81ca-c09230f7b3e9",
+    "pis_id": 438300,
+    "verzija_guid": "95345789-c5ec-44f0-9b20-f6e9b4df7f7f",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2001/34/1",
+    "glasnici_u_pis": [
+      "34/2001",
+      "62/2006",
+      "116/2008",
+      "92/2011",
+      "99/2011",
+      "10/2013",
+      "55/2013",
+      "99/2014",
+      "21/2016",
+      "113/2017",
+      "113/2017",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a4e9927da0a0360d6057e216a9a3271cf3138af509d2c944666513491e1c6bc3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

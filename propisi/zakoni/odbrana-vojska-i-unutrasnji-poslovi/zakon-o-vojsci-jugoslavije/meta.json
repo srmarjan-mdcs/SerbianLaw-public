@@ -1,0 +1,142 @@
+{
+  "id": "zakon-o-vojsci-jugoslavije",
+  "naziv": "Zakon o Vojsci Jugoslavije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-05-27"
+    },
+    {
+      "broj": "28/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-06-21"
+    },
+    {
+      "broj": "44/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-06-25"
+    },
+    {
+      "broj": "74/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-12-25"
+    },
+    {
+      "broj": "3/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-01-18"
+    },
+    {
+      "broj": "37/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-07-03"
+    },
+    {
+      "broj": "7/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-02-18"
+    },
+    {
+      "broj": "44/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-10-22"
+    },
+    {
+      "broj": "116/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-12-11"
+    },
+    {
+      "broj": "88/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-10-28"
+    },
+    {
+      "broj": "101/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-29"
+    },
+    {
+      "broj": "10/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-29"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/faab01bc-eb0a-4279-a376-bc34edc4256a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/faab01bc-eb0a-4279-a376-bc34edc4256a?lawActId=439350",
+    "pis_guid": "faab01bc-eb0a-4279-a376-bc34edc4256a",
+    "pis_id": 439350,
+    "verzija_guid": "92837514-5ca9-4d32-8161-5519586f297f",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1994/43/2",
+    "glasnici_u_pis": [
+      "43/1994",
+      "28/1996",
+      "44/1999",
+      "74/1999",
+      "3/2002",
+      "37/2002",
+      "7/2005",
+      "44/2005",
+      "116/2007",
+      "88/2009",
+      "101/2010",
+      "10/2015",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "68156e886216c94b1498c35cc14968d35a8e44f961f337b8411e0ca907cddc95",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 272 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 43/1994, 28/1996, 44/1999, 74/1999, 3/2002, 37/2002, 7/2005, 44/2005, 116/2007, 88/2009, 101/2010, 10/2015, 109/2025, 109/2025; registar: 43/1994, 28/1996, 44/1999, 74/1999, 3/2002, 37/2002, 7/2005, 44/2005, 116/2007, 88/2009, 101/2010, 10/2015, 109/2025"
+    }
+  ]
+}

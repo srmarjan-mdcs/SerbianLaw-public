@@ -1,0 +1,718 @@
+{
+ "akt": "zakon-o-kriticnoj-infrastrukturi",
+ "verzija": "87/2018",
+ "uvod": [
+  "ZAKON",
+  "o kritičnoj infrastrukturi",
+  "\"Službeni glasnik RS\", broj 87 od 13. novembra 2018."
+ ],
+ "sluzbeni_glasnik": [
+  "87/2018"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet zakona",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom uređuje se nacionalna i evropska kritična infrastruktura, identifikacija i određivanje kritične infrastrukture Republike Srbije (u daljem tekstu: kritična infrastruktura), zaštita kritične infrastrukture, nadležnost i odgovornost organa i organizacija u oblasti kritične infrastrukture (u daljem tekstu: nadležni organi i organizacije) i informacije, izveštavanje, pružanje podrške odlučivanju, zaštita podataka, upravljanje i nadzor u oblasti kritične infrastrukture.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-1/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje izraza",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-2/st-1/t-1",
+       "tekst": "1) sektori kritične infrastrukture su oblasti određene ovim zakonom, u kojima se vrši postupak identifikacije i određivanja kritične infrastrukture;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-2/st-1/t-2",
+       "tekst": "2) identifikacija kritične infrastrukture je postupak utvrđivanja sistema, mreža, objekata ili njihovih delova u određenom sektoru koji se, u skladu sa utvrđenim kriterijumima, identifikuju kao kritična infrastruktura;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-2/st-1/t-3",
+       "tekst": "3) određivanje kritične infrastrukture podrazumeva postupak utvrđivanja sistema, mreža, objekata, ili njihovih delova kao kritične infrastrukture u skladu sa ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-2/st-1/t-4",
+       "tekst": "4) zaštita kritične infrastrukture predstavlja skup aktivnosti i mera koje imaju za cilj osiguranje funkcionisanja kritične infrastrukture u slučaju ometanja ili uništenja, odnosno zaštitu u slučaju pretnji i sprečavanje nastanka posledice ometanja ili uništenja;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-2/st-1/t-5",
+       "tekst": "5) operatori kritične infrastrukture su državni organi, organi autonomne pokrajine, organi jedinice lokalne samouprave, javna preduzeća, privredna društva ili druga pravna lica koja upravljaju sistemima, mrežama, objektima ili njihovim delovima koji su određeni kao kritična infrastruktura;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-2/st-1/t-6",
+       "tekst": "6) Bezbednosni plan operatora za upravljanje rizikom je plan koji izrađuje operator kritične infrastrukture, kojim se definišu bezbednosni ciljevi i mere operatora na osnovu analize rizika koju plan sadrži;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-2/st-1/t-7",
+       "tekst": "7) oficir za vezu je lice zaposleno kod operatora kritične infrastrukture, a koje je kontakt između operatora kritične infrastrukture i ministarstva nadležnog za unutrašnje poslove (u daljem tekstu: Ministarstvo);"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-2/st-1/t-8",
+       "tekst": "8) evropska kritična infrastruktura podrazumeva kritičnu infrastrukturu koja se nalazi na teritoriji zemlje članice Evropske unije, čije bi ometanje ili uništenje imalo značajan uticaj na najmanje dve zemlje članice."
+      }
+     ],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-2/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Načela delovanja",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni organi i organizacije, građani i drugi subjekti dužni su da se u preduzimanju mera i aktivnosti utvrđenih ovim i drugim zakonom, programima, planovima i drugim dokumentima u oblasti kritične infrastrukture rukovode sledećim načelima:",
+     "tacke": [
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-3/st-1/t-1",
+       "tekst": "1) načelo integrisanog pristupa – u zaštiti kritične infrastrukture pre, za vreme i posle ometanja ili prekida u funkcionisanju kritične infrastrukture, učestvuju svi nadležni organi i organizacije, građani i drugi subjekti uzimajući u obzir različite vrste opasnosti koje proističu iz analize rizika, i uzimajući u obzir međuzavisnost sektora kritične infrastrukture i njihovu interakciju;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-3/st-1/t-2",
+       "tekst": "2) načelo odgovornosti – za funkcionisanje kritične infrastrukture direktno su odgovorni operatori kritične infrastrukture, a za unapređenje zaštite kritične infrastrukture, pored operatora, i svi nadležni organi i organizacije, građani i drugi subjekti;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-3/st-1/t-3",
+       "tekst": "3) načelo zaštite od raznih vrsta pretnji – operatori, nadležni organi i organizacije, građani i drugi subjekti u obezbeđivanju kontinuiranog rada kritične infrastrukture dužni su da uzmu u obzir različite vrste rizika;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-3/st-1/t-4",
+       "tekst": "4) načelo kontinuiranog planiranja zaštite kritične infrastrukture – zaštita kritične infrastrukture zasniva se na stalnom procesu analize rizika po funkcionisanje kritične infrastrukture i procene adekvatnosti mera zaštite;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-3/st-1/t-5",
+       "tekst": "5) načelo razmene podataka i informacija i zaštite podataka – operatori, nadležni organi i organizacije, građani i drugi subjekti dužni su da blagovremeno i kontinuirano razmenjuju potrebne podatke i informacije istovremeno štiteći podatke vezane za kritičnu infrastrukturu, u skladu sa propisima kojima se uređuje zaštita tajnih podataka."
+      }
+     ],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-3/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Kritična infrastruktura",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kritična infrastruktura su sistemi, mreže, objekti ili njihovi delovi, čiji prekid funkcionisanja ili prekid isporuke roba odnosno usluga može imati ozbiljne posledice na nacionalnu bezbednost, zdravlje i živote ljudi, imovinu, životnu sredinu, bezbednost građana, ekonomsku stabilnost, odnosno ugroziti funkcionisanje Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-4/st-1"
+    },
+    {
+     "tekst": "Ministarstvo uređuje, planira, koordinira, kontroliše aktivnosti, komunicira i daje informacije u vezi sa kritičnom infrastrukturom.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-4/st-2"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Identifikacija kritične infrastrukture",
+   "deo": null,
+   "glava": "II. IDENTIFIKACIJA I ODREĐIVANJE KRITIČNE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Identifikacija kritične infrastrukture vrši se sektorski u skladu sa utvrđenim kriterijumima.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-5/st-1"
+    },
+    {
+     "tekst": "Za sprovođenje postupka identifikacije kritične infrastrukture u određenom sektoru zadužena su ministarstva nadležna za određene oblasti.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-5/st-2"
+    },
+    {
+     "tekst": "Kriterijume za identifikaciju kritične infrastrukture i način izveštavanja, propisuje Vlada.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-5/st-3"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Sektori kritične infrastrukture",
+   "deo": null,
+   "glava": "II. IDENTIFIKACIJA I ODREĐIVANJE KRITIČNE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sektori u kojima se vrši identifikacija i određivanje kritične infrastrukture jesu:",
+     "tacke": [
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-1/t-1",
+       "tekst": "1) energetika;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-1/t-2",
+       "tekst": "2) saobraćaj;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-1/t-3",
+       "tekst": "3) snabdevanje vodom i hranom;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-1/t-4",
+       "tekst": "4) zdravstvo;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-1/t-5",
+       "tekst": "5) finansije;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-1/t-6",
+       "tekst": "6) telekomunikacione i informacione tehnologije;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-1/t-7",
+       "tekst": "7) zaštita životne sredine;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-1/t-8",
+       "tekst": "8) funkcionisanje državnih organa."
+      }
+     ],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-1"
+    },
+    {
+     "tekst": "Osim sektora iz stava 1. ovog člana, kritična infrastruktura može se odrediti i u drugim sektorima, na predlog ministarstva nadležnog za određenu oblast, u skladu sa ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-2"
+    },
+    {
+     "tekst": "Utvrđivanje sektora iz stava 2. ovog člana i kriterijume za identifikaciju kritične infrastrukture u tim sektorima, propisuje Vlada aktom iz člana 5. stav 3. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-6/st-3"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Određivanje kritične infrastrukture",
+   "deo": null,
+   "glava": "II. IDENTIFIKACIJA I ODREĐIVANJE KRITIČNE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kritičnu infrastrukturu na predlog Ministarstva određuje Vlada.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-7/st-1"
+    },
+    {
+     "tekst": "Ministarstva zadužena za sektore kritične infrastrukture dužna su da u roku od šest meseci od donošenja akta iz člana 5. stav 3. ovog zakona, a nakon završenog postupka identifikacije u skladu sa utvrđenim kriterijumima, Ministarstvu dostave predloge kritične infrastrukture u svom sektoru.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-7/st-2"
+    },
+    {
+     "tekst": "Ministarstva zadužena za sektore kritične infrastrukture dužna su da redovno, a najmanje jednom kvartalno izveštavaju Ministarstvo o novonastalim promenama u svom sektoru.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-7/st-3"
+    },
+    {
+     "tekst": "Ministarstva zadužena za sektore kritične infrastrukture dužna su da nakon završenog postupka identifikacije Ministarstvu svake godine, najkasnije do 31. oktobra, dostave predloge izmena i dopuna kritične infrastrukture u svom sektoru.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-7/st-4"
+    },
+    {
+     "tekst": "Ministarstvo može ukazati ministarstvima zaduženim za sektore kritične infrastrukture na potencijalne kritične infrastrukture.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-7/st-5"
+    },
+    {
+     "tekst": "Zaštita, čuvanje, korišćenje, kontrola i nadzor kritične infrastrukture u nadležnosti Ministarstva odbrane i Vojske Srbije sprovodi se u skladu sa Zakonom o odbrani i Zakonom o vojsci Srbije.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-7/st-6"
+    },
+    {
+     "tekst": "Akt o određivanju kritične infrastrukture ažurira se svake godine, najkasnije do 31. decembra.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-7/st-7"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Bezbednosni plan operatora za upravljanje rizikom",
+   "deo": null,
+   "glava": "III. ZAŠTITA KRITIČNE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bezbednosni plan operatora za upravljanje rizikom je dokument kojim se utvrđuju mere smanjenja rizika, definišu odgovornosti i određuju dužnosti, te uspostavlja okvir za postupanje u cilju otklanjanja, odnosno smanjenja posledica bezbednosnih pretnji definisanih u analizi rizika, koja je sastavni deo plana.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-8/st-1"
+    },
+    {
+     "tekst": "Operatori kritične infrastrukture dužni su da izrade Bezbednosni plan operatora za upravljanje rizikom i na isti pribave saglasnost Ministarstva odmah, a najkasnije šest meseci po određivanju sistema, mreža, objekata ili njihovih delova za kritičnu infrastrukturu.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-8/st-2"
+    },
+    {
+     "tekst": "Metodologiju, način izrade i sadržaj Bezbednosnog plana operatora za upravljanje rizikom propisuje ministar nadležan za unutrašnje poslove (u daljem tekstu: ministar).",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-8/st-3"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Oficir za vezu",
+   "deo": null,
+   "glava": "III. ZAŠTITA KRITIČNE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Operatori kritične infrastrukture moraju imati oficira za vezu, odnosno lice koje služi kao kontakt između operatora i Ministarstva, koje obezbeđuje stalnu kontrolu rizika i pretnji, obaveštava o promenama u odnosu na kritičnu infrastrukturu, obaveštava Ministarstvo o evaluaciji rizika, pretnji i ranjivosti, koordinira Bezbednosnim planom operatora za upravljanje rizikom, vrši testiranja kroz vežbe i druge aktivnosti predviđene planom i obavlja sve druge poslove vezane za kritičnu infrastrukturu.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-9/st-1"
+    },
+    {
+     "tekst": "Oficira za vezu imenuje Ministarstvo na predlog operatora kritične infrastrukture iz redova zaposlenih.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-9/st-2"
+    },
+    {
+     "tekst": "Operator kritične infrastrukture Ministarstvu dostavlja predlog za imenovanje oficira za vezu najkasnije tri meseca po određivanju sistema, mreža, objekata ili njihovih delova za kritičnu infrastrukturu.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-9/st-3"
+    },
+    {
+     "tekst": "Predloženo lice mora posedovati licencu za oficira za vezu.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-9/st-4"
+    },
+    {
+     "tekst": "Ministarstvo izdaje licencu iz stava 4. ovog člana licu koje ima:",
+     "tacke": [
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-9/st-5/t-1",
+       "tekst": "1) visoko obrazovanje (master akademske studije, specijalističke akademske ili specijalističke strukovne studije, odnosno osnovne studije u trajanju od najmanje četiri godine po propisu koji je uređivao visoko obrazovanje do 10. septembra 2005. godine);"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-9/st-5/t-2",
+       "tekst": "2) položen poseban stručni ispit za oficira za vezu."
+      }
+     ],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-9/st-5"
+    },
+    {
+     "tekst": "Polaganje posebnog stručnog ispita iz tačke 2) ovog člana organizuje i sprovodi Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-9/st-6"
+    },
+    {
+     "tekst": "Način i program za polaganje posebnog stručnog ispita propisuje ministar.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-9/st-7"
+    },
+    {
+     "tekst": "Operatori kritične infrastrukture obezbeđuju kontinuitet vršenja funkcije oficira za vezu u slučaju njegovog odsustva obaveštavanjem Ministarstva o privremenom obavljanju ovih poslova od strane drugog lica, sa svim potrebnim podacima.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-9/st-8"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Kritična infrastruktura u planskim dokumentima",
+   "deo": null,
+   "glava": "III. ZAŠTITA KRITIČNE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom izrade planskih dokumenata u oblasti prostornog i urbanističkog planiranja, dokumenata iz oblasti nacionalne bezbednosti i oblasti smanjenja rizika i upravljanja vanrednim situacijama, kritična infrastruktura mora se tretirati na poseban način, naročito u delu preventivnih aktivnosti i aktivnosti vezanih za odgovor na vanredne situacije u kojima mora imati prioritet.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-10/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Republički štab za vanredne situacije",
+   "deo": null,
+   "glava": "III. ZAŠTITA KRITIČNE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju nastupanja okolnosti ugrožavanja, ometanja rada ili uništenja kritične infrastrukture rukovođenje i koordinaciju sprovođenja mera i zadataka u navedenim okolnostima preduzima Republički štab za vanredne situacije, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-11/st-1"
+    },
+    {
+     "tekst": "Ministarstvo pruža stručnu podršku štabu iz stava 1. ovog člana i dostavlja sve neophodne podatke i informacije u cilju nesmetanog obavljanja aktivnosti na sprovođenju utvrđenih zadataka.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-11/st-2"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Pojam",
+   "deo": null,
+   "glava": "IV. EVROPSKA KRITIČNA INFRASTRUKTURA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evropska kritična infrastruktura je kritična infrastruktura od interesa za najmanje dve države članice Evropske unije.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-12/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Određivanje evropske kritične infrastrukture",
+   "deo": null,
+   "glava": "IV. EVROPSKA KRITIČNA INFRASTRUKTURA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evropska kritična infrastruktura može se odrediti u sektorima koje određuje Evropska komisija.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-13/st-1"
+    },
+    {
+     "tekst": "Evropsku kritičnu infrastrukturu na teritoriji Republike Srbije, na predlog Ministarstva, određuje Vlada, na zahtev i u saglasnosti sa zainteresovanim državama članicama Evropske unije i obaveštava zainteresovane države članice o određivanju evropske kritične infrastrukture na teritoriji Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-13/st-2"
+    },
+    {
+     "tekst": "Ako se kritična infrastruktura od značaja za Republiku Srbiju nalazi na području druge države članice Evropske unije, Vlada predlaže nadležnom telu te države određivanje evropske kritične infrastrukture.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-13/st-3"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Zaštita evropske kritične infrastrukture",
+   "deo": null,
+   "glava": "IV. EVROPSKA KRITIČNA INFRASTRUKTURA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evropska kritična infrastruktura na teritoriji Republike Srbije štiti se na isti način kao i kritična infrastruktura Republike Srbije, osim kada je to propisima Evropske unije drugačije uređeno.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-14/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Izveštavanje o evropskoj kritičnoj infrastrukturi",
+   "deo": null,
+   "glava": "IV. EVROPSKA KRITIČNA INFRASTRUKTURA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vlada usvaja godišnji izveštaj o broju evropske kritične infrastrukture po sektoru i broju zainteresovanih država na koje svaka određena kritična infrastruktura ima uticaj, na predlog Ministarstva.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-15/st-1"
+    },
+    {
+     "tekst": "Izveštaj iz stava 1. ovog člana dostavlja se Evropskoj komisiji i zainteresovanim državama na koje svaka određena kritična infrastruktura ima uticaj.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-15/st-2"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Razmena informacija o evropskoj kritičnoj infrastrukturi",
+   "deo": null,
+   "glava": "IV. EVROPSKA KRITIČNA INFRASTRUKTURA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontakt tačka za potrebe razmene informacija i koordinaciju aktivnosti u vezi sa evropskom kritičnom infrastrukturom sa drugim državama članicama i telima Evropske unije je Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-16/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Određivanje i razmena",
+   "deo": null,
+   "glava": "V. POSTUPANJE SA TAJNIM PODACIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Određeni podaci u vezi sa kritičnom infrastrukturom mogu se odrediti kao tajni podaci u skladu sa propisima kojima se uređuje tajnost podataka.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-17/st-1"
+    },
+    {
+     "tekst": "Tajni podaci koji se odnose na Evropsku kritičnu infrastrukturu razmenjuju se sa stranim državama i organima Evropske unije u skladu sa zakonom kojim je uređena tajnost podataka i potpisanim međunarodnim sporazumima o razmeni tajnih podataka.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-17/st-2"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Nadležnost",
+   "deo": null,
+   "glava": "VI. NADZOR",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadzor nad primenom ovog zakona i propisa donetih na osnovu njega vrši Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-18/st-1"
+    },
+    {
+     "tekst": "Ministarstvo vrši inspekcijski nadzor preko inspektora.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-18/st-2"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Ovlašćenja inspektora",
+   "deo": null,
+   "glava": "VI. NADZOR",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U vršenju inspekcijskog nadzora, inspektor ima pravo da:",
+     "tacke": [
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-1/t-1",
+       "tekst": "1) utvrdi stanje izvršavanja obaveza predviđenih ovim zakonom, upozori na uočene nepravilnosti i odredi mere i rokove za njihovo otklanjanje;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-1/t-2",
+       "tekst": "2) vrši uvid u dokumenta koja se odnose na kritičnu infrastrukturu;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-1/t-3",
+       "tekst": "3) proverava sprovođenje izdatih naredbi i zaključaka i naloži mere za izvršenje;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-1/t-4",
+       "tekst": "4) naloži izradu, donošenje i ažuriranje dokumenata predviđenih ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-1/t-5",
+       "tekst": "5) naloži obustavu mera i radnji koje nisu u skladu sa Bezbednosnim planom operatora za upravljanje rizikom;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-1/t-6",
+       "tekst": "6) naloži otklanjanje utvrđenih nedostataka u sprovođenju propisanih mera utvrđenih Bezbednosnim planom operatora za upravljanje rizikom;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-1/t-7",
+       "tekst": "7) podnese predlog za pokretanje postupaka za utvrđivanje prekršajne odgovornosti protiv pravnih i odgovornih lica;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-1/t-8",
+       "tekst": "8) naredi preduzimanje hitnih mera;"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-1/t-9",
+       "tekst": "9) preduzme i druge mere za koje je ovlašćen zakonom."
+      }
+     ],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-1"
+    },
+    {
+     "tekst": "Protiv rešenja inspektora može se izjaviti žalba u roku od osam dana od dana dostavljanja rešenja.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-2"
+    },
+    {
+     "tekst": "Žalba protiv rešenja inspektora donetog na osnovu stava 1. tač. 5) i 8) ovog člana ne odlaže izvršenje rešenja.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-3"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom u iznosu od 100.000 do 1.000.000 dinara kazniće se za prekršaj javno preduzeće, privredno društvo ili drugo pravno lice koje upravlja sistemima, mrežama, objektima ili njihovim delovima koji su određeni kao kritična infrastruktura ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-20/st-1/t-1",
+       "tekst": "1) ne pribavi saglasnost Ministarstva na Bezbednosni plan operatora za upravljanje rizikom (član 8. stav 2);"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-20/st-1/t-2",
+       "tekst": "2) ne dostavi Ministarstvu predlog za imenovanje oficira za vezu (član 9. stav 3);"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-20/st-1/t-3",
+       "tekst": "3) ne postupi po nalogu inspektora (član 19. stav 1)."
+      }
+     ],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-20/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 50.000 do 100.000 dinara kazniće se za prekršaj odgovorno lice u nadležnom državnom organu, organu teritorijalne autonomije ili organu jedinice lokalne samouprave, ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-21/st-1/t-1",
+       "tekst": "1) ne dostavi Ministarstvu predloge kritične infrastrukture u svom sektoru (član 7. stav 2);"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-21/st-1/t-2",
+       "tekst": "2) ne izveštava Ministarstvo o novonastalim promenama u svom sektoru (član 7. stav 3);"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-21/st-1/t-3",
+       "tekst": "3) ne dostavi Ministarstvu predloge izmena i dopuna kritične infrastrukture u svom sektoru (član 7. stav 4);"
+      },
+      {
+       "id": "zakon-o-kriticnoj-infrastrukturi/cl-21/st-1/t-4",
+       "tekst": "4) ne postupi po nalogu inspektora (član 19. stav 1)."
+      }
+     ],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-21/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Rok za donošenje podzakonskih akata",
+   "deo": null,
+   "glava": "VIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podzakonski akti za sprovođenje ovog zakona doneće se u roku od šest meseci od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-22/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Rok za usaglašavanje opšteg akta",
+   "deo": null,
+   "glava": "VIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izmene akta o unutrašnjem uređenju i sistematizaciji radnih mesta u Ministarstvu unutrašnjih poslova doneće ministar u roku od 30 dana od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-23/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Primena odredaba o evropskoj kritičnoj infrastrukturi",
+   "deo": null,
+   "glava": "VIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odredbe ovog zakona koje se odnose na evropsku kritičnu infrastrukturu počinju da se primenjuju danom pristupanja Republike Srbije Evropskoj uniji.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-24/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "VIII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od objavljivanja u „Službenom glasniku Republike Srbijeˮ.",
+     "tacke": [],
+     "id": "zakon-o-kriticnoj-infrastrukturi/cl-25/st-1"
+    }
+   ],
+   "id": "zakon-o-kriticnoj-infrastrukturi/cl-25"
+  }
+ ],
+ "napomene_redakcije": []
+}

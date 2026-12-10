@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-regulisanju-javnog-duga-republike-srbije-po-osnovu-neisplacene-devizne-stednje-gra",
+  "naziv": "Zakon o regulisanju javnog duga Republike Srbije po osnovu neisplaćene devizne štednje građana položene kod banaka čije je sedište na teritoriji Republike Srbije i njihovim filijalama na teritorijama bivših republika SFRJ",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-29"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "52/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-07-22"
+    },
+    {
+      "broj": "144/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "144/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f99347c7-ae34-4f98-99cc-575ea8c241eb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f99347c7-ae34-4f98-99cc-575ea8c241eb?lawActId=431166",
+    "pis_guid": "f99347c7-ae34-4f98-99cc-575ea8c241eb",
+    "pis_id": 431166,
+    "verzija_guid": "D8BB8547-86DB-490F-8AE4-DBDB83794A23",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/108/15",
+    "glasnici_u_pis": [
+      "108/2016",
+      "113/2017",
+      "52/2019",
+      "144/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "39f792e2c5a29652fc9d873c72bf44d2317bec8705b29241e345155cabbb1b6d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

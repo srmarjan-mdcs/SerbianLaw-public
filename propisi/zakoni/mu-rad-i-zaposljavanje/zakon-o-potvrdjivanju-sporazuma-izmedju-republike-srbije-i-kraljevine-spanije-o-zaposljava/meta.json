@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-kraljevine-spanije-o-zaposljava",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Kraljevine Španije o zapošljavanju članova porodica diplomatskog, konzularnog, administrativnog i tehničkog osoblja diplomatskih i konzularnih predstavništava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ddaa08b5-229f-4a42-8620-7d1a98a24162",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ddaa08b5-229f-4a42-8620-7d1a98a24162?lawActId=410499",
+    "pis_guid": "ddaa08b5-229f-4a42-8620-7d1a98a24162",
+    "pis_id": 410499,
+    "verzija_guid": "76721794-D5F4-40FE-8686-104A1E93F486",
+    "eli": "/eli/rep/mu/skupstina/zakon/2010/12/8",
+    "glasnici_u_pis": [
+      "12/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9ac659a1ccb6f9feaacb58b650d76f2540b6f709b63d23afa13a5303d5e20b99",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[12/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

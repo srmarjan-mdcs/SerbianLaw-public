@@ -1,0 +1,103 @@
+{
+  "id": "zakon-o-rokovima-izmirenja-novcanih-obaveza-u-komercijalnim-transakcijama",
+  "naziv": "Zakon o rokovima izmirenja novčanih obaveza u komercijalnim transakcijama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-17"
+    },
+    {
+      "broj": "68/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-08-04"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "91/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-24"
+    },
+    {
+      "broj": "44/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-29"
+    },
+    {
+      "broj": "130/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-29"
+    },
+    {
+      "broj": "138/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-12"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/31c7adea-8cfe-48ed-819d-c3745287d20a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/31c7adea-8cfe-48ed-819d-c3745287d20a?lawActId=439326",
+    "pis_guid": "31c7adea-8cfe-48ed-819d-c3745287d20a",
+    "pis_id": 439326,
+    "verzija_guid": "74b27b0f-28d0-4630-b0ff-2b11d9fc65c7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/119/3",
+    "glasnici_u_pis": [
+      "119/2012",
+      "68/2015",
+      "113/2017",
+      "91/2019",
+      "44/2021",
+      "130/2021",
+      "138/2022",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a175f12b3694fa29447ec3a27159cffd50717afdeebdc7f0e1b194cfc72dcefa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 119/2012, 68/2015, 113/2017, 91/2019, 44/2021, 44/2021, 130/2021, 138/2022, 109/2025; registar: 119/2012, 68/2015, 113/2017, 91/2019, 44/2021, 130/2021, 138/2022, 109/2025"
+    }
+  ]
+}

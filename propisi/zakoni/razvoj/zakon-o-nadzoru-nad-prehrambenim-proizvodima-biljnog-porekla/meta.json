@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-nadzoru-nad-prehrambenim-proizvodima-biljnog-porekla",
+  "naziv": "Zakon o nadzoru nad prehrambenim proizvodima biljnog porekla",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-05-29"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e961b97e-20f9-4f6c-a2e9-765a8b84bbf2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e961b97e-20f9-4f6c-a2e9-765a8b84bbf2?lawActId=291947",
+    "pis_guid": "e961b97e-20f9-4f6c-a2e9-765a8b84bbf2",
+    "pis_id": 291947,
+    "verzija_guid": "C51F4C7E-4705-40AD-9676-035C613F2CD2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1996/25/5",
+    "glasnici_u_pis": [
+      "25/1996",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eed6c4bcd716f93da1e0d6f5f8dfd9142bf5703c773e03f32e192ce7cd5ce262",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

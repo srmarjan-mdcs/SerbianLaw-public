@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-projekat-izgradnje-sirokopojasne-komunikacione-infra",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu (Projekat izgradnje širokopojasne komunikacione infrastrukture u ruralnim predelima 2) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c865d66f-bf2d-4eed-a570-a6dbd4686ea9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c865d66f-bf2d-4eed-a570-a6dbd4686ea9?lawActId=433557",
+    "pis_guid": "c865d66f-bf2d-4eed-a570-a6dbd4686ea9",
+    "pis_id": 433557,
+    "verzija_guid": "72B23568-F6FE-4305-98EF-F372AC5890CE",
+    "eli": "/eli/rep/mu/skupstina/zakon/2022/1/7",
+    "glasnici_u_pis": [
+      "1/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "680b4e69b409187effb9b1f7bc7c667081248be533fb502b55da77b18a1c8b14",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

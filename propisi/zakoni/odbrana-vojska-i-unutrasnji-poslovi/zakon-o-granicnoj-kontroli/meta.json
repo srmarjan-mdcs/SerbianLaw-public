@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-granicnoj-kontroli",
+  "naziv": "Zakon o graničnoj kontroli",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "7. Državna granica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7db37f2c-06a2-411d-ba6f-48057e0da5da",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7db37f2c-06a2-411d-ba6f-48057e0da5da?lawActId=425083",
+    "pis_guid": "7db37f2c-06a2-411d-ba6f-48057e0da5da",
+    "pis_id": 425083,
+    "verzija_guid": "6B249DB6-B0B9-4F92-8EB8-1F17FE898B5E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/24/3",
+    "glasnici_u_pis": [
+      "24/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "711f2efb25d2441bc3bff879fe89978762e15a5c8b8aa220acf2a967da078dc6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

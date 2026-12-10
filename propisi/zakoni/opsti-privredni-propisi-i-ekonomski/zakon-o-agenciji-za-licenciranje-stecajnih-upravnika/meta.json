@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-agenciji-za-licenciranje-stecajnih-upravnika",
+  "naziv": "Zakon o Agenciji za licenciranje stečajnih upravnika",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "10. Stečaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-07-24"
+    },
+    {
+      "broj": "104/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "89/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b8a4764d-ffc9-4604-8445-e24285bd93c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b8a4764d-ffc9-4604-8445-e24285bd93c3?lawActId=424355",
+    "pis_guid": "b8a4764d-ffc9-4604-8445-e24285bd93c3",
+    "pis_id": 424355,
+    "verzija_guid": "DFB0BCEB-1EFA-45DD-83A0-16B471A16E85",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/84/2",
+    "glasnici_u_pis": [
+      "84/2004",
+      "104/2009",
+      "89/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3b6cb2dd246010e19519d65958d97efc7efa8ce5ffae7a8109701eb2bbae0768",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

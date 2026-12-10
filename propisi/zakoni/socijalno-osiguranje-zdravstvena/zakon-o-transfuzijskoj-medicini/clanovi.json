@@ -1,0 +1,1859 @@
+{
+ "akt": "zakon-o-transfuzijskoj-medicini",
+ "verzija": "113/2017",
+ "uvod": [
+  "ZAKON",
+  "o transfuzijskoj medicini",
+  "\"Službeni glasnik RS\", br. 40 od 27. aprila 2017, 113 od 17. decembra 2017 - dr. zakon"
+ ],
+ "sluzbeni_glasnik": [
+  "40/2017",
+  "113/2017"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom uređuje se način, postupak, uslovi, organizacija i delatnost transfuzijske medicine, nadzor nad sprovođenjem ovog zakona i nad obavljanjem transfuzijske medicine na teritoriji Republike Srbije, kao i druga pitanja od značaja za sprovođenje transfuzijske medicine.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-1/st-1"
+    },
+    {
+     "tekst": "Transfuzijska medicina, u smislu ovog zakona, obuhvata pripremu krvi i komponenata krvi, kao i kliničku transfuziju.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-1/st-2"
+    },
+    {
+     "tekst": "Priprema krvi i komponenata krvi obuhvata delatnost promocije, planiranja, prikupljanja i testiranja, obrade, čuvanja i distribucije krvi i komponenata krvi i obavlja se u ovlašćenim transfuzijskim ustanovama.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-1/st-3"
+    },
+    {
+     "tekst": "Klinička transfuzija obuhvata delatnost čuvanja i izdavanja krvi i komponenata krvi za terapijsku primenu, pretransfuzijska ispitivanja, brigu za optimalnu primenu krvi i komponenata krvi, autolognu transfuziju, terapijske aferezne procedure, ispitivanja poremećaja hemostaze, perinatalna ispitivanja, praćenje efekata lečenja komponentama krvi i obavlja se u bolničkim bankama krvi (u daljem tekstu: klinička transfuzija).",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-1/st-4"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Primena propisa",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odredbe ovog zakona odnose se na prikupljanje i testiranje krvi i komponenata krvi bez obzira na njihovu dalju namenu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-2/st-1"
+    },
+    {
+     "tekst": "Odredbe ovog zakona ne odnose se na snabdevanje lekovima dobijenim iz ljudske krvi ili ljudske plazme, kao ni na matične ćelije koje stvaraju krvne ćelije.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-2/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Značenje izraza",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojmovi upotrebljeni u ovom zakonu imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-1",
+       "tekst": "1) krv je cela krv uzeta od davaoca krvi i obrađena za transfuziju ili za dalju proizvodnju;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-2",
+       "tekst": "2) komponenta krvi je sastavni deo krvi za terapijsku primenu (eritrociti, leukociti, trombociti, plazma, krioprecipitat) koja se priprema primenom različitih postupaka;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-3",
+       "tekst": "3) proizvod od krvi je svaki terapijski proizvod dobijen od ljudske krvi ili plazme;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-4",
+       "tekst": "4) autologna transfuzija je transfuzija u kojoj su davalac i primalac krvi isto lice i u kojoj se koristi prethodno uzeta krv i komponente krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-5",
+       "tekst": "5) ovlašćena transfuzijska ustanova je zdravstvena ustanova koja obavlja pripremu krvi i komponenata krvi, odnosno obavlja delatnost promociju, planiranja, prikupljanja, testiranja, obrade, čuvanja i distribucije krvi i komponenata krvi ako su namenjeni za transfuziju i ne uključuje bolničke banke krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-6",
+       "tekst": "6) bolnička banka krvi je organizaciona jedinica stacionirane zdravstvene ustanove, koja obavlja kliničku transfuziju za potrebe te zdravstvene ustanove;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-7",
+       "tekst": "7) ozbiljan neželjeni događaj je svaki neželjeni događaj u vezi sa prikupljanjem, testiranjem, obradom, čuvanjem i distribucijom krvi i komponenata krvi, koji može da dovede do smrti ili životne ugroženosti, stanja nesposobnosti, nemoći primaoca krvi i komponenata krvi, ili može dovesti do hospitalizacije ili bolesti, odnosno produžetka hospitalizacije ili bolesti;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-8",
+       "tekst": "8) ozbiljna neželjena reakcija je neočekivana reakcija kod davaoca krvi i komponenata krvi ili primaoca krvi i komponenata krvi u vezi sa prikupljanjem krvi i komponenata krvi ili transfuzijom krvi i komponenata krvi koja dovodi do smrti, ugrožava život, onesposobljava, dovodi do hospitalizacije ili bolesti, odnosno produžetka hospitalizacije ili bolesti;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-9",
+       "tekst": "9) oslobađanje komponente krvi je postupak koji omogućava puštanje komponente krvi iz statusa karantina, korišćenjem sistema i postupaka kojima se obezbeđuje da gotov proizvod ispunjava zahteve za oslobađanje;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-10",
+       "tekst": "10) zabrana davanja krvi jeste privremeno ili trajno oduzimanje mogućnosti nekom licu da daje krv i komponente krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-11",
+       "tekst": "11) distribucija je dostava krvi i komponenata krvi drugim ovlašćenim transfuzijskim ustanovama, bolničkim bankama krvi i proizvođačima lekova od krvi i plazme i ne uključuje izdavanje krvi i komponenata krvi za transfuziju pacijentu;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-12",
+       "tekst": "12) hemovigilanca je niz organizovanih postupaka nadzora, u vezi sa ozbiljnim neželjenim ili neočekivanim događajima ili ozbiljnim neželjenim reakcijama kod davalaca ili primalaca krvi i komponenata krvi, kao i epidemiološko praćenje davalaca krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-13",
+       "tekst": "13) inspekcijski nadzor je formalna i objektivna kontrola u skladu sa usvojenim standardima, kojom se vrši nadzor nad sprovođenjem ovog zakona i podzakonskih akata;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-14",
+       "tekst": "14) transfuzija krvi jeste postupak davanja krvi ili komponenata krvi davaoca primaocu krvi ili komponenata krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-15",
+       "tekst": "15) sledivost je mogućnost praćenja svake pojedinačne jedinice krvi i komponenata krvi dobijene iz nje od davaoca do krajnjeg odredišta, bilo da je to primalac, proizvođač lekova ili se krv ili komponenta krvi uništava, i obrnuto;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-16",
+       "tekst": "16) izdavanje krvi ili komponenata krvi je isporuka krvi ili komponenata krvi pripremljenih za transfuziju primaocu krvi ili komponenti krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1/t-17",
+       "tekst": "17) samodovoljnost je obezbeđivanje dovoljne količine bezbedne krvi za potrebe stanovništva Republike Srbije, od sopstvenih davaoca."
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-3/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Obezbeđenje uslova za dovoljnom količinom krvi",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Republika Srbija u ostvarivanju društvene brige za zdravlje stanovništva obezbeđuje uslove za snabdevanje stanovništva, odnosno zdravstvenog sistema dovoljnom količinom kvalitetne i bezbedne krvi i komponenata krvi:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-4/st-1/t-1",
+       "tekst": "1) podsticanjem samodovoljnosti u snabdevanju stanovništva krvlju i komponentama krvi putem dobrovoljnog, neplaćenog i anonimnog davalaštva krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-4/st-1/t-2",
+       "tekst": "2) stvaranjem uslova za podizanje svesti stanovništva o potrebi davanja krvi i komponenata krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-4/st-1/t-3",
+       "tekst": "3) obezbeđivanjem uslova za prikupljanje, testiranje, obradu, čuvanje, distribuciju, kontrolu kvaliteta i kliničku upotrebu krvi i komponenata krvi u skladu sa dobrom praksom pripreme komponenata krvi, direktivama Evropske unije, preporukama Svetske zdravstvene organizacije kao i drugim propisima u ovoj oblasti;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-4/st-1/t-4",
+       "tekst": "4) uspostavljanjem i razvijanjem jedinstvenog zdravstvenog informacionog sistema u oblasti transfuzijske medicine;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-4/st-1/t-5",
+       "tekst": "5) sprovođenjem mera i aktivnosti u oblasti transfuzijske medicine upotrebom savremenih zdravstvenih tehnologija;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-4/st-1/t-6",
+       "tekst": "6) osiguravanjem razvoja naučne delatnosti iz oblasti transfuzijske medicine uključujući i edukaciju zaposlenih."
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-4/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sredstva za obavljanje transfuzijske medicine obezbeđuju se u skladu sa Zakonom o zdravstvenom osiguranju i propisima donetim za njegovo sprovođenje, izuzev sredstava iz člana 9. ovog zakona koja se obezbeđuju iz budžeta Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-5/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Ustanove koje obavljaju transfuzijsku medicinu",
+   "deo": null,
+   "glava": "II. ORGANIZACIJA TRANSFUZIJSKE SLUŽBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Transfuzijska medicina obavlja se u institutu, odnosno zavodu za transfuziju krvi (u daljem tekstu: ovlašćena transfuzijska ustanova) i bolničkim bankama krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-6/st-1"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova iz stava 1. ovog člana je samostalna zdravstvena ustanova, a bolničke banke krvi su deo stacioniranih zdravstvenih ustanova.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-6/st-2"
+    },
+    {
+     "tekst": "U cilju osiguranja dostupnosti krvi i komponenata krvi za sve zdravstvene ustanove, broj ovlašćenih transfuzijskih ustanova određuje se Planom mreže zdravstvenih ustanova koji donosi Vlada, u skladu sa zakonom kojim se uređuje zdravstvena zaštita.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-6/st-3"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Delatnost ovlašćenih transfuzijskih ustanova",
+   "deo": null,
+   "glava": "II. ORGANIZACIJA TRANSFUZIJSKE SLUŽBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pored delatnosti pripreme krvi i komponenata krvi, kao i delatnosti utvrđenih zakonom kojim se uređuje zdravstvena zaštita, ovlašćena transfuzijska ustanova:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-7/st-1/t-1",
+       "tekst": "1) obezbeđuje potreban broj davalaca krvi u saradnji sa Crvenim krstom Srbije;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-7/st-1/t-2",
+       "tekst": "2) podstiče i organizuje aktivnosti na omasovljavanju dobrovoljnog davalaštva krvi u saradnji sa Crvenim krstom Srbije;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-7/st-1/t-3",
+       "tekst": "3) sprovodi kompletna serološka testiranja krvi ili komponenata krvi i ispitivanja poremećaja hemostaze;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-7/st-1/t-4",
+       "tekst": "4) sprovodi kontrolu kvaliteta krvi i komponenata krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-7/st-1/t-5",
+       "tekst": "5) utvrđuje jedinstvenu doktrinu u oblasti transfuzijske medicine, obezbeđuje njeno sprovođenje i stručno povezivanje sa bolničkim bankama krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-7/st-1/t-6",
+       "tekst": "6) sprovodi edukaciju i učestvuje u obrazovanju kadrova za obavljanje delatnosti transfuzijske medicine."
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-7/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Bolničke banke krvi",
+   "deo": null,
+   "glava": "II. ORGANIZACIJA TRANSFUZIJSKE SLUŽBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na bolničku banku krvi primenjuju se odredbe ovog zakona koje se odnose na zaduženog transfuziologa u zdravstvenoj ustanovi, kadar, sistem kvaliteta, vođenje dokumentacije, sledivost, prijavu ozbiljnih neželjenih događaja, odnosno ozbiljnih neželjenih reakcija, čuvanje, distribuciju i izdavanje krvi i komponenata krvi, kao i čuvanje i poverljivost podataka.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-8/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Promocija davanja krvi i komponenata krvi",
+   "deo": null,
+   "glava": "III. PLANIRANJE SNABDEVANJA KRVLJU I PROMOCIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Promociju dobrovoljnog, neplaćenog i anonimnog davanja krvi i komponenata krvi na teritoriji Republike Srbije sprovode ovlašćene transfuzijske ustanove i Crveni krst Srbije.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-9/st-1"
+    },
+    {
+     "tekst": "Promotivne aktivnosti iz stava 1. ovog člana moraju biti kontinuirane i usklađene s potrebama za dovoljnim količinama bezbedne krvi i komponenata krvi na teritoriji Republike Srbije, tokom cele godine.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-9/st-2"
+    },
+    {
+     "tekst": "Sredstva za promociju davanja krvi obezbeđuju se u budžetu Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-9/st-3"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Godišnji plan potreba za krvlju i godišnji plan akcija davanja krvi",
+   "deo": null,
+   "glava": "III. PLANIRANJE SNABDEVANJA KRVLJU I PROMOCIJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bolničke banke krvi dužne su da svoje godišnje potrebe za krvlju i komponentama krvi dostave ovlašćenim transfuzijskim ustanovama od kojih se snabdevaju najkasnije do 15. oktobra tekuće godine za narednu godinu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-10/st-1"
+    },
+    {
+     "tekst": "Na osnovu izveštaja ovlašćenih transfuzijskih ustanova o potrebama iz stava 1. ovog člana, Institut za transfuziju krvi Srbije donosi Godišnji plan potreba za krvlju i komponentama krvi u Republici Srbiji, najkasnije do 15. novembra tekuće godine za narednu godinu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-10/st-2"
+    },
+    {
+     "tekst": "Na osnovu Godišnjeg plana potreba za krvlju i komponentama krvi u Republici Srbiji Institut za transfuziju krvi Srbije, u saradnji sa drugim ovlašćenim transfuzijskim ustanovama i Crvenim krstom Srbije donosi Godišnji plan akcija davanja krvi najkasnije do 15. decembra tekuće godine.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-10/st-3"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Dozvola za obavljanje transfuzijske medicine",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dozvola za obavljanje delatnosti pripreme krvi i komponenata krvi, odnosno promocije, prikupljanja i testiranja ljudske krvi i komponenata krvi, nezavisno od njihove namene, kao i njihovu obradu, skladištenje i distribuiranje ako su namenjeni za transfuziju izdaje se ovlašćenoj transfuzijskoj ustanovi iz člana 6. stav. 1. ovog zakona, ako ispunjava uslove u pogledu kadra, prostora, opreme i sistema kvaliteta za pripremu krvi i komponenata krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-11/st-1"
+    },
+    {
+     "tekst": "Dozvola za obavljanje delatnosti kliničke transfuzije, odnosno delatnost čuvanja i izdavanja krvi i komponenata krvi za terapijsku primenu, pretransfuzijska ispitivanja, brigu za optimalnu primenu krvi i komponente krvi, autolognu transfuziju, terapijske aferezne procedure, ispitivanja poremećaja hemostaze, perinatalna ispitivanja, praćenje efekata lečenja komponentama krvi izdaje se bolničkim bankama krvi ako ispunjavaju uslove u pogledu kadra, prostora, opreme i sistema kvaliteta za kliničku transfuziju.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-11/st-2"
+    },
+    {
+     "tekst": "Bliže uslove u pogledu kadra, prostora, opreme i sistema kvaliteta koje ispunjavaju ovlašćene transfuzijske ustanove, odnosno bolničke banke krvi propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-11/st-3"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Izdavanje dozvole",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za dobijanje dozvole za obavljanje delatnosti iz člana 11. st. 1. i 2. ovog zakona zdravstvena ustanova, podnosi Upravi za biomedicinu osnovanoj u skladu sa zakonom kojim se uređuje transplantacija organa (u daljem tekstu: Uprava).",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-12/st-1"
+    },
+    {
+     "tekst": "Na osnovu zahteva zdravstvene ustanove i nalaza inspektora za biomedicinu o ispunjenosti uslova za obavljanje delatnosti iz člana 11. st. 1. i 2. ovog zakona, direktor Uprave rešenjem izdaje dozvolu, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-12/st-2"
+    },
+    {
+     "tekst": "Dozvola iz stava 2. ovog člana izdaje se za svaku delatnost iz člana 11. st. 1. i 2. ovog člana, na neodređeno vreme.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-12/st-3"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, odnosno bolnička banka krvi koji su dobili dozvolu za obavljanje jedne od delatnosti iz člana 11. ovog zakona, ne mogu da menjaju način obavljanja delatnosti bez prethodne pismene saglasnosti direktora Uprave.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-12/st-4"
+    },
+    {
+     "tekst": "Način podnošenja zahteva i neophodnu dokumentaciju koja se podnosi uz zahtev iz stava 1. ovog člana, propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-12/st-5"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Oduzimanje dozvole",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Direktor Uprave može da oduzme dozvolu za obavljanje delatnosti iz člana 11. ovog zakona ako se na osnovu inspekcijskog nadzora utvrdi da ovlašćena transfuzijska ustanova, odnosno bolnička banka krvi više ne ispunjava uslove za obavljanje delatnosti iz člana 11. ovog zakona, ili ako se u obavljanju delatnosti ne pridržava odredaba ovog zakona, kao i propisa donetih za sprovođenje ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-13/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Donošenje rešenja o izdavanju, odnosno oduzimanju dozvole",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Direktor Uprave donosi rešenje o izdavanju, odnosno oduzimanju dozvole, u skladu sa ovim zakonom i zakonom kojim se uređuje opšti upravni postupak.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-14/st-1"
+    },
+    {
+     "tekst": "Protiv rešenja iz stava 1. ovog člana dozvoljena je žalba ministru nadležnom za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-14/st-2"
+    },
+    {
+     "tekst": "Rešenje iz stava 2. ovog člana konačno je u upravnom postupku i protiv njega se može pokrenuti upravni spor.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-14/st-3"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Upravljanje kvalitetom",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, odnosno bolnička banka krvi dužna je da uspostavi i održava sistem kvaliteta zasnovan na principima dobre prakse, poslednjem izdanju Vodiča za pripremu, upotrebu i obezbeđenje kvaliteta komponenata krvi Saveta Evrope i odredbama ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-15/st-1"
+    },
+    {
+     "tekst": "Način uspostavljanja i specifikaciju sistema kvaliteta za obavljanje delatnosti pripreme krvi i komponenata krvi, kao i kliničku transfuziju propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-15/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Zaduženi transfuziolog",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U svakoj ovlašćenoj transfuzijskoj ustanovi, kao i bolničkoj banci krvi direktor ovlašćene transfuzijske ustanove, odnosno direktor zdravstvene ustanove u čijem sastavu je bolnička banka krvi imenuje zaduženog transfuziologa.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-1"
+    },
+    {
+     "tekst": "Za zaduženog transfuziologa u ovlašćenoj transfuzijskoj ustanovi, kao i bolničkoj banci krvi imenuje se lice koje je doktor medicine, specijalista transfuziologije sa najmanje pet godina radnog iskustva na poslovima transfuzijske medicine, po položenom specijalističkom ispitu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-2"
+    },
+    {
+     "tekst": "Transfuziolog iz stava 1. ovog člana u ovlašćenoj transfuzijskoj ustanovi i bolničkoj banci krvi zadužen je:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-3/t-1",
+       "tekst": "1) za uspostavljanje i upravljanje sistemom kvaliteta koji je zasnovan na principima dobre prakse u ovlašćenoj transfuzijskoj ustanovi i bolničkoj banci krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-3/t-2",
+       "tekst": "2) za sprovođenje postupka dobijanja dozvole za obavljanje delatnosti transfuzijske medicine iz člana 11. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-3/t-3",
+       "tekst": "3) za organizaciju i sprovođenje kontinuirane edukacije zdravstvenih radnika i zdravstvenih saradnika koji učestvuju na poslovima prikupljanja, testiranja, obrade, čuvanja i distribucije krvi i komponenata krvi, kao i na poslovima kliničke transfuzije u skladu sa članom 17. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-3/t-4",
+       "tekst": "4) za sprovođenje zahteva iz člana 18. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-3/t-5",
+       "tekst": "5) za sprovođenje zahteva iz člana 19. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-3/t-6",
+       "tekst": "6) za sprovođenje zahteva iz člana 20. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-3/t-7",
+       "tekst": "7) za sprovođenje zahteva iz člana 21. ovog zakona."
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-3"
+    },
+    {
+     "tekst": "Pored zaduženja iz stava 3. ovog člana, transfuziolog iz stava 1. ovog člana u ovlašćenoj transfuzijskoj ustanovi, zadužen je:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-4/t-1",
+       "tekst": "1) da je svaka jedinica krvi ili komponenta krvi prikupljena i testirana na način utvrđen ovim zakonom i propisima donetim za sprovođenje ovog zakona, bez obzira na namenu uzete krvi i komponenata krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-4/t-2",
+       "tekst": "2) da je svaka jedinica krvi ili komponenta krvi za terapijsku primenu obrađena, čuvana, distribuirana u skladu sa ovim zakonom i propisima donetim za njegovo sprovođenje."
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-4"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, može zaduženja iz st 3. i 4. ovog člana da poveri i drugim zdravstvenim radnicima koji ispunjavaju uslove iz stava 2. ovog člana i mora Upravi dostaviti podatke (ime, prezime, kontakt) o zaduženom transfuziologu iz stava 1. ovog člana, kao i podatke o svakoj promeni lica i bez odlaganja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-5"
+    },
+    {
+     "tekst": "Bolnička banka krvi može zaduženja iz stava 3. ovog člana da poveri i drugim zdravstvenim radnicima koji ispunjavaju uslove iz stava 2. ovog člana i mora Upravi dostaviti podatke (ime, prezime, kontakt) o zaduženom transfuziologu iz stava 1. ovog člana, kao i podatke o svakoj promeni lica bez odlaganja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-16/st-6"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Zdravstveni radnici i zdravstveni saradnici",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zdravstveni radnici i zdravstveni saradnici koji isključivo rade na poslovima promocije, planiranja, prikupljanja, testiranja, obrade, čuvanja i distribucije krvi i komponenata krvi, kao i na poslovima kliničke transfuzije moraju biti kvalifikovani za obavljanje tih poslova, kao i redovno, pravovremeno obučeni za sprovođenje savremenih pristupa za obavljanje navedenih poslova.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-17/st-1"
+    },
+    {
+     "tekst": "Način redovne, kontinuirane medicinske edukacije zdravstvenih radnika i zdravstvenih saradnika iz stava 1. ovog člana utvrđen je standardnim operativnim procedurama ovlašćene transfuzijske ustanove, odnosno bolničke banke krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-17/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Kreiranje dokumentacije",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, kao i bolnička banka krvi mora kreirati i održavati dokumentaciju o obezbeđenju sistema kvaliteta, stručnim smernicama, obukama i radnim uputstvima, kao i obrascima za izveštavanje.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-18/st-1"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, kao i bolnička banka krvi mora omogućiti dostupnost dokumentacije iz stava 1. ovog člana službenim licima tokom inspekcijskog nadzora.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-18/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Vođenje dokumentacije i godišnji izveštaj",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova vodi i čuva podatke o godišnjoj aktivnosti, testiranju davaoca na krvlju prenosive bolesti, informacijama koje su date davaocima, informacijama prikupljenim od davaoca, uslove o prihvatljivosti davaoca uključujući i kriterijume za trajnu zabranu davanja krvi i moguće izuzetke, kao kriterijumima za privremenu zabranu davanja krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-19/st-1"
+    },
+    {
+     "tekst": "Bolnička banka krvi dužna je da vodi podatke koji se odnose na serološka ispitivanja, izdavanje krvi i komponenata krvi, primaoce krvi i komponenata krvi, aferezne postupke, autologno spašavanje krvi, ispitivanje perinatalne zaštite i poremećaja hemostaze, ozbiljnim neželjenim događajima i ozbiljnim neželjenim reakcijama.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-19/st-2"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova dužna je da o podacima o kojima vodi evidenciju iz stava 1. ovog člana sačini godišnji izveštaj koji dostavlja Upravi do 31. januara tekuće godine za prethodnu godinu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-19/st-3"
+    },
+    {
+     "tekst": "Bolnička banka krvi dužna je da o podacima o kojima vodi evidenciju iz stava 2. ovog člana, sačini godišnji izveštaj koji dostavlja Upravi do 31. januara tekuće godine za prethodnu godinu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-19/st-4"
+    },
+    {
+     "tekst": "Uprava vodi evidenciju o dostavljenim podacima iz st. 3. i 4. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-19/st-5"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, odnosno bolnička banka krvi dužna je da podatke iz st. 1. i 2. ovog člana čuva 15 godina.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-19/st-6"
+    },
+    {
+     "tekst": "Sadržina podataka iz st. 1. i 2. ovog člana, kao i način čuvanja i dostupnosti dokumentacije iz st. 1. i 2. ovog člana propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-19/st-7"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Sledivost",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, kao i bolnička banka krvi mora uspostaviti sistem sledivosti koji obezbeđuje da se krv i komponente krvi prikupljaju, testiraju, obrađuju, čuvaju i distribuiraju na takav način koji osigurava praćenje krvi i komponenata krvi od davaoca do primaoca ili bilo koje druge upotrebe ili odbacivanja zbog nepodobnosti za dalju upotrebu i obrnuto.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-20/st-1"
+    },
+    {
+     "tekst": "Sistem sledivosti iz stava 1. ovog člana obezbeđuje nepogrešivu identifikaciju svakog pojedinačnog davanja krvi i komponente krvi, svake pojedinačne date jedinice krvi i komponente krvi, kao i vrstu komponente.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-20/st-2"
+    },
+    {
+     "tekst": "Sistem sledivosti i identifikacije treba da bude usklađen sa međunarodnim sistemom sledivosti i označavanja radi obezbeđenja sledivosti krvi i komponenata krvi na međunarodnom nivou.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-20/st-3"
+    },
+    {
+     "tekst": "Identifikacija iz stava 2. ovog člana mora biti u elektronskom obliku.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-20/st-4"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova dužna je da osigura da je sistem označavanja krvi i komponenata krvi koje su prikupljene, testirane, obrađene, čuvane i distribuirane usklađen sa sistemom identifikacije iz st. 2. i 3. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-20/st-5"
+    },
+    {
+     "tekst": "Bolnička banka krvi vodi registar o svakoj izdatoj i primenjenoj jedinici krvi i komponenti krvi i podatke o primaocu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-20/st-6"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova i bolnička banka krvi 30 godina čuva podatke kojima se obezbeđuje sistem sledivosti iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-20/st-7"
+    },
+    {
+     "tekst": "Način uspostavljanja sistema sledivosti, kao i podatke koje treba da sadrži oznaka krvi i komponenata krvi, kao i sadržaj registra iz stava 6. ovog člana propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-20/st-8"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Praćenje neželjenih događaja i reakcija",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova dužna je, da bez odlaganja, o svim ozbiljnim neželjenim događajima, odnosno ozbiljnim neželjenim reakcijama u postupku prikupljanja, testiranja, obrade, čuvanja i distribucije krvi i komponenata krvi koji mogu imati uticaja na kvalitet i sigurnost krvi i komponenata krvi obavesti Upravu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-21/st-1"
+    },
+    {
+     "tekst": "Bolnička banka krvi dužna je da bez odlaganja o svim ozbiljnim neželjenim događajima u postupku čuvanja i izdavanja krvi i komponenata krvi, odnosno o svim ozbiljnim neželjenim reakcijama primećenim za vreme ili nakon primene krvi ili komponenata krvi, obavesti ovlašćenu transfuzijsku ustanovu od koga je dobila krv i komponentu krvi, kao i Upravu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-21/st-2"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, kao i bolničke banke krvi moraju uspostaviti tačnu, efikasnu i proverenu proceduru povlačenja krvi i komponenata krvi povezanih s neželjenim događajima, odnosno reakcijama iz st. 1. i 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-21/st-3"
+    },
+    {
+     "tekst": "Način i obrazac za obaveštenje o ozbiljnom neželjenom događaju, odnosno ozbiljnoj neželjenoj reakciji propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-21/st-4"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Testiranje krvi i komponenata krvi",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svaka prikupljena jedinica krvi i komponenta krvi mora biti testirana, najmanje na:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-22/st-1/t-1",
+       "tekst": "1) ABO, Rh D krvnu grupu i skrining klinički značajnih antitela;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-22/st-1/t-2",
+       "tekst": "2) krvlju prenosive bolesti, i to:"
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-22/st-1"
+    },
+    {
+     "tekst": "– HIV1/ 2 (Anti HIV 1/2),",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-22/st-2"
+    },
+    {
+     "tekst": "– hepatitis B (HBs Ag),",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-22/st-3"
+    },
+    {
+     "tekst": "– hepatitis C (Anti HCV),",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-22/st-4"
+    },
+    {
+     "tekst": "– sifilis.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-22/st-5"
+    },
+    {
+     "tekst": "U cilju bezbednosti i kvaliteta krvi i komponenata krvi, svaka testirana jedinica krvi i komponenta krvi testira se tehnikom umnožavanja nukleinske kiseline – NAT koja se obavlja u Institutu za transfuziju krvi Srbije.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-22/st-6"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova obavezna je da o svakom davaocu i prikupljenoj jedinici krvi i komponenti krvi kod koje je utvrđen uzročnik prenosive bolesti podnese prijavu nadležnim zdravstvenim ustanovama, u skladu sa zakonom kojim se uređuje način prijavljivanja zaraznih bolesti.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-22/st-7"
+    },
+    {
+     "tekst": "Način i uslove testiranja krvi i komponenata krvi propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-22/st-8"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Čuvanje, prevoz i distribucija krvi i komponenata krvi",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova dužna je da obezbedi uslove za čuvanje, prevoz i distribuciju krvi i komponenata krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-23/st-1"
+    },
+    {
+     "tekst": "Bolnička banka krvi dužna je da obezbedi uslove za čuvanje i izdavanje krvi i komponenata krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-23/st-2"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, odnosno bolnička banka krvi obezbeđuje uslove za odlaganje, odnosno uništavanje neupotrebljene krvi i komponenata krvi, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-23/st-3"
+    },
+    {
+     "tekst": "Način i uslove za čuvanje, prevoz i distribuciju krvi i komponenata krvi, kao i uslove čuvanja i izdavanja krvi i komponenti krvi propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-23/st-4"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Kvalitet i bezbednost krvi i komponenata krvi",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova mora osigurati da svaka jedinica krvi i komponenta krvi ispunjava zahteve kvaliteta i sigurnosti.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-24/st-1"
+    },
+    {
+     "tekst": "Zahteve kvaliteta i bezbednosti krvi i komponenata krvi propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-24/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": "Davalaštvo",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Davanje krvi i komponenata krvi je dobrovoljno, neplaćeno i anonimno.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-25/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Davaoci krvi",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Davaoci krvi i komponenata krvi mogu biti sva zdrava lica od 18 do 65 godina starosti, za koje je nadležni doktor medicine pregledom utvrdio da ne postoje medicinski razlozi koji bi mogli ugroziti zdravlje davaoca i primaoca krvi i komponenata krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-26/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, kod autologne transfuzije davalac krvi i komponenata krvi može biti i lice mlađe od 18 godina, kao i lice starije od 65 godina.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-26/st-2"
+    },
+    {
+     "tekst": "Maloletni davaoci iz stava 2. ovog člana mogu dati krv i komponente krvi samo uz pismenu saglasnost roditelja, odnosno staratelja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-26/st-3"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, za dobijanje komponenata krvi afereznim postupkom davalac krvi i komponenata krvi može biti i lice do 60 godina starosti.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-26/st-4"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Saglasnost davaoca krvi",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pre svakog davanja krvi ili komponente krvi lice koje hoće da da krv ili komponente krvi, daje pismenu saglasnost za davanje krvi ili komponenata krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-27/st-1"
+    },
+    {
+     "tekst": "Saglasnost iz stava 1. ovog člana daje se doktoru medicine i mora biti izraz slobodne volje davaoca, kome je prethodilo pismeno obaveštenje o mogućim reakcijama tokom davanja krvi i komponenata krvi, o obimu testiranja krvi i komponenata krvi, kao i zaštiti podataka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-27/st-2"
+    },
+    {
+     "tekst": "Obaveštenje iz stava 2. ovog člana daje nadležni doktor medicine.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-27/st-3"
+    },
+    {
+     "tekst": "Obrazac saglasnosti i sadržaj obaveštenja davaocu iz stava 2. ovog člana propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-27/st-4"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Prihvatljivost davaoca",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pre svakog davanja krvi ili komponente krvi, doktor medicine obavezan je da proceni prihvatljivost davaoca krvi ili komponente krvi, na osnovu prikupljenih podataka putem upitnika i zdravstvenog pregleda lica koje pristupa davanju krvi ili komponente krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-28/st-1"
+    },
+    {
+     "tekst": "Doktor medicine iz stava 1. ovog člana ne sme dozvoliti uzimanje krvi ili komponente krvi, ako prema kriterijumima za prihvatljivost davalaca krvi ili komponente krvi utvrdi da tom licu treba privremeno ili trajno zabraniti davanje krvi ili komponente krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-28/st-2"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova mora imati procedure za procenu svih davaoca krvi ili komponenata krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-28/st-3"
+    },
+    {
+     "tekst": "Rezultati procene i testiranja davaoca krvi i komponenata krvi moraju biti dokumentovani i svaki relevantan nalaz koji odstupa od granične vrednosti mora biti saopšten davaocu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-28/st-4"
+    },
+    {
+     "tekst": "Obim pregleda, kao i kriterijume za procenu prihvatljivosti davaoca krvi ili komponenata krvi iz stava 1. ovog člana, propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-28/st-5"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova koja prikuplja krv mora da pre svakog uzimanja jedinice krvi ili komponente krvi od davaoca pribavi podatke koji se unose u upitnik za davaoca.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-1"
+    },
+    {
+     "tekst": "Upitnik iz stava 1. ovog člana sastoji se od dva dela, čiji prvi deo popunjava i potpisuje nadležni zdravstveni radnik, a drugi davalac.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-2"
+    },
+    {
+     "tekst": "Prvi deo upitnika za davaoca sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3/t-1",
+       "tekst": "1) ime, prezime, datum i godinu rođenja, JMBG, podatke potrebne za kontakt sa davaocem i potpis davaoca;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3/t-2",
+       "tekst": "2) registraciju, prijem davaoca i bar-kod krvi i komponenata krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3/t-3",
+       "tekst": "3) rezultate analiza određivanja hemoglobina, odnosno hematokrita i određivanje krvne grupe na pločici;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3/t-4",
+       "tekst": "4) rezultate lekarskog pregleda davaoca;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3/t-5",
+       "tekst": "5) napomene o venepunkciji, kao što su: mesto punkcije, količina uzete krvi, početak i završetak davanja, razlog privremenog prekida davanja i potpis nadležnog doktora medicine;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3/t-6",
+       "tekst": "6) priprema kese sa potpisom službenog lica i brojem lota kese;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3/t-7",
+       "tekst": "7) napomene o tome da li je davalac prihvaćen ili odbijen, kao i razlog odbijanja;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3/t-8",
+       "tekst": "8) potpis nadležnog zdravstvenog radnika;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3/t-9",
+       "tekst": "9) potpis davaoca krvi ili komponente krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3/t-10",
+       "tekst": "10) druge podatke u skladu sa zakonom kojim se uređuje transfuzijska medicina."
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-3"
+    },
+    {
+     "tekst": "Drugi deo upitnika koji popunjava i potpisuje davalac sadrži podatke koji se odnose na ranija davanja krvi, trenutno zdravstveno stanje davaoca, bolesti koje je davalac imao i njihovo lečenje, uzimanje lekova, oblike rizičnih stanja i ponašanja, seksualne odnose tokom proteklih šest meseci, kao i odgovarajuća pitanja za žene davaoce.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-4"
+    },
+    {
+     "tekst": "Drugi deo upitnika potpisuje i nadležni zdravstveni radnik iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-5"
+    },
+    {
+     "tekst": "Nadležni doktor medicine na osnovu podataka dobijenih putem upitnika, kao i u neposrednom razgovoru sa davaocem krvi i komponenata krvi uzima zdravstvenu anamnezu davaoca koja uključuje sve faktore koji mogu pomoći pri identifikaciji i izdvajanju davalaca čija bi krv ili komponente krvi mogle predstavljati rizik za samog davaoca, za primaoca kao i za zdravstvene radnike i zdravstvene saradnike koji učestvuju u pripremi krvi i komponenata krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-6"
+    },
+    {
+     "tekst": "Obrazac upitnika iz stava 1. ovog člana, propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-29/st-7"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Jedinstveni registar davalaca krvi i komponenata krvi",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Institut za transfuziju krvi Srbije vodi jedinstven registar davalaca krvi i komponenata krvi u Republici Srbiji (u daljem tekstu: registar).",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-30/st-1"
+    },
+    {
+     "tekst": "U registru iz stava 1. ovog člana vode se:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-30/st-2/t-1",
+       "tekst": "1) podaci o identifikaciji davalaca koji onemogućavaju nastanak rizika od zamene identiteta - utvrđeni u članu 29. stav 3. tačka 1) ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-30/st-2/t-2",
+       "tekst": "2) podaci o zdravstvenom stanju i anamnezi davalaca krvi i komponentama krvi."
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-30/st-2"
+    },
+    {
+     "tekst": "Registar iz stava 1. ovog člana sastavni je deo jedinstvenog informacionog sistema u oblasti transfuzijske medicine i dostupan je svim ovlašćenim transfuzijskim ustanovama.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-30/st-3"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Primaoci krvi ili komponenata krvi",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Primalac krvi ili komponenata krvi je lice koje je primilo transfuziju krvi ili komponentu krvi, u svrhu lečenja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-31/st-1"
+    },
+    {
+     "tekst": "Nadležni doktor medicine, mora pismeno obavestiti primaoca krvi ili komponente krvi, pre nego što primi krv ili komponentu krvi, o potrebi i proceduri postupka transfuzije krvi, o svim posledicama primanja krvi ili komponente krvi kako bi primalac mogao doneti odluku o prihvatanju, odnosno neprihvatanju predložene medicinske mere.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-31/st-2"
+    },
+    {
+     "tekst": "Primalac krvi ili komponente krvi mora, pre nego što primi krv ili komponentu krvi, u pismenom obliku potvrditi da je obavešten o primanju krvi ili komponente krvi, kao i o svim posledicama i da za istu daje saglasnost.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-31/st-3"
+    },
+    {
+     "tekst": "Saglasnost primaoca krvi i komponenata krvi iz stava 3. ovog člana mora biti data u pismenom obliku.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-31/st-4"
+    },
+    {
+     "tekst": "Primalac krvi ili komponente krvi može usmeno opozvati pristanak na primanje krvi ili komponente krvi, sve dok ne započne njeno izvođenje.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-31/st-5"
+    },
+    {
+     "tekst": "Nadležni doktor medicine dužan je da odustanak primaoca krvi ili komponenata krvi iz stava 5. ovog člana konstatuje u medicinskoj dokumentaciji primaoca krvi ili komponente krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-31/st-6"
+    },
+    {
+     "tekst": "Obrazac obaveštenja iz stava 2. ovog člana i obrazac saglasnosti iz stava 3. ovog člana propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-31/st-7"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Maloletni i poslovno nesposobni primaoci krvi i komponenata krvi",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako je primalac krvi ili komponenata krvi dete ili lice lišeno poslovne sposobnosti, može da primi krv ili komponentu krvi tek nakon datog obaveštenja i pismene saglasnosti njegovog roditelja ili staratelja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-32/st-1"
+    },
+    {
+     "tekst": "Nadležni doktor medicine koji smatra da roditelj ili staratelj ne postupa u najboljem interesu deteta ili lica lišenog poslovne sposobnosti dužan je da o tome odmah obavesti organ starateljstva.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-32/st-2"
+    },
+    {
+     "tekst": "Dete koje je navršilo 15. godinu života i koje je sposobno za rasuđivanje, pre nego što primi krv ili komponentu krvi, može samo dati pismenu saglasnost, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-32/st-3"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Hitno primanje krvi i komponenata krvi",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kad primalac krvi ili komponenata krvi koji je bez svesti, ili iz drugih razloga nije u stanju da da saglasnost, hitno prima krv i komponente krvi bez njegove saglasnosti, na osnovu mišljenja nadležnog doktora medicine koji pruža hitnu medicinsku meru.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-33/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Autologna transfuzija",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni doktor medicine mora primaoca krvi i komponenata krvi upoznati sa mogućnošću autologne transfuzije.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-34/st-1"
+    },
+    {
+     "tekst": "Autologne jedinice krvi moraju biti jasno označene i moraju se čuvati odvojeno od alogenih jedinica krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-34/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Zadatak nadležnog doktora medicine koji u lečenju primenjuje krv i komponente krvi",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni doktor medicine koji u lečenju primenjuje krv i komponente krvi, odgovoran je za opravdanost upotrebe i ispravnost postupka prilikom upotrebe krvi i komponenata krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-35/st-1"
+    },
+    {
+     "tekst": "Nadležni doktor medicine iz stava 1. ovog člana, vodi medicinsku dokumentaciju, vrši finalnu proveru podataka o identitetu pacijenta i preuzetoj komponenti krvi, vrši nadzor nad pacijentom tokom primene krvi, zbrinjava neželjene reakcije vezane za primenu krvi, utvrđuje pozitivne efekte primene krvi ili komponente krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-35/st-2"
+    },
+    {
+     "tekst": "Dokumentacija iz stava 2. ovog člana, čuva se 15 godina.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-35/st-3"
+    },
+    {
+     "tekst": "Vrstu dokumentacije iz stava 2. ovog člana, propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-35/st-4"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Bolnička transfuzijska komisija",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za stručno praćenje čuvanja, izdavanja i primene krvi i komponenata krvi u zdravstvenim ustanovama u kojima su formirane bolničke banke krvi direktor obrazuje bolničku transfuzijsku komisiju.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-36/st-1"
+    },
+    {
+     "tekst": "Bolnička transfuzijska komisija ima najmanje tri člana od kojih jedan član mora biti doktor medicine specijalista transfuziologije.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-36/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "Zaštita podataka",
+   "deo": null,
+   "glava": "IV. DELATNOST TRANSFUZIJSKE MEDICINE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci o ličnosti davaoca krvi i komponenata krvi prikupljaju se i upotrebljavaju samo za namenu utvrđenu ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-37/st-1"
+    },
+    {
+     "tekst": "Podaci o ličnosti davaoca krvi i komponenata krvi, podaci o zdravstvenom stanju, rezultati obavljenih testiranja, kao i razlozi zbog kojih se ne može dati krv, poverljivi su i moraju biti zaštićeni od neovlašćenog pristupa.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-37/st-2"
+    },
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, kao i bolnička banka krvi moraju imati proceduru za razrešavanje neusklađenosti podataka iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-37/st-3"
+    },
+    {
+     "tekst": "Zabranjeno je svako neovlašćeno izdavanje podataka, brisanje ili izmena podataka u kartonu davaoca ili u informacionom sistemu, kao i svaki prenos ili ustupanje informacija.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-37/st-4"
+    },
+    {
+     "tekst": "Način i uslove zaštite podataka iz stava 2. ovog člana propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-37/st-5"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. METODOLOGIJA TROŠKOVA OBRADE KRVI I KOMPONENATA KRVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Metodologiju za određivanje troškova obrade krvi i komponenata krvi, propisuje Vlada, na predlog ministra nadležnog za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-38/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. IZVOZ I UVOZ KRVI I KOMPONENATA KRVI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Krv i komponente krvi ne smeju se uvoziti niti izvoziti iz Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-39/st-1"
+    },
+    {
+     "tekst": "Ministar nadležan za poslove zdravlja, izuzetno, može u slučaju elementarnih i drugih većih nepogoda i vanrednih prilika odobriti uvoz i izvoz krvi ili komponenata krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-39/st-2"
+    },
+    {
+     "tekst": "Ukoliko nastupi slučaj iz stava 2. ovog člana, mora se obezbediti testiranje krvi utvrđeno članom 22. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-39/st-3"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": "Poslovi Uprave",
+   "deo": null,
+   "glava": "VII. UPRAVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uprava obavlja izvršne i sa njima povezane inspekcijske i stručne poslove u oblasti transfuzijske medicine.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-40/st-1"
+    },
+    {
+     "tekst": "Uprava podnosi izveštaj iz oblasti transfuzijske medicine Evropskoj komisiji na zahtev Evropske komisije za zdravlje i bezbednost hrane.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-40/st-2"
+    },
+    {
+     "tekst": "Uprava učestvuje na redovnim sastancima nadležnih tela Evropske komisije iz stava 2. ovog člana u vezi sa implementacijom direktiva iz oblasti transfuzijske medicine.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-40/st-3"
+    },
+    {
+     "tekst": "Registar ozbiljnih neželjenih događaja, odnosno ozbiljnih neželjenih reakcija u Republici Srbiji vodi Uprava.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-40/st-4"
+    },
+    {
+     "tekst": "Inspekcijski nadzor iz stava 1. ovog člana vrši inspektor za biomedicinu.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-40/st-5"
+    },
+    {
+     "tekst": "Inspekcijski nadzor nad obavljanjem delatnosti transfuzijske medicine, vrši se kontinuirano, a najmanje jedanput u dve godine.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-40/st-6"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": "Inspekcijski nadzor",
+   "deo": null,
+   "glava": "VII. UPRAVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U vršenju inspekcijskog nadzora nad obavljanjem delatnosti transfuzijske medicine, inspektor za biomedicinu ovlašćen je da:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-1",
+       "tekst": "1) izvrši inspekcijski nadzor u ovlašćenim transfuzijskim ustanovama, bolničkim bankama krvi, kao i u pravnom licu koje obavlja određene usluge za ovlašćene transfuzijske ustanove, odnosno bolničke banke krvi;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-2",
+       "tekst": "2) uzima uzorke krvi i komponenata krvi za ispitivanje i analizu;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-3",
+       "tekst": "3) pregleda opšte i pojedinačne akte, dokumentaciju i evidencije koje se odnose na obavljanje delatnosti transfuzijske medicine, kao i dokumentaciju koja se odnosi na primenu nacionalnih standarda iz oblasti transfuzijske medicine (vodiči EDQM);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-4",
+       "tekst": "4) sasluša i uzima izjave od odgovornih i zainteresovanih lica;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-5",
+       "tekst": "5) naloži otklanjanje utvrđenih nepravilnosti i nedostataka u obavljanju delatnosti transfuzijske medicine, odnosno određenih poslova transfuzijske medicine, u roku koji ne može biti kraći od 15 dana ni duži od šest meseci od dana prijema akta kojim je ta mera naložena, a u hitnim slučajevima naredi otklanjanje utvrđenih nepravilnosti bez odlaganja;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-6",
+       "tekst": "6) naloži izvršenje propisane mere ovlašćenoj transfuzijskoj ustanovi i bolničkoj banci krvi, u roku koji ne može biti kraći od 15 dana ni duži od tri meseca od dana prijema akta kojim je ta mera naložena, a u hitnim slučajevima naredi izvršenje propisanih mera bez odlaganja;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-7",
+       "tekst": "7) privremeno zabrani obavljanje transfuzijske medicine, odnosno određene delatnosti transfuzijske medicine ovlašćenoj transfuzijskoj ustanovi, odnosno bolničkoj banci krvi ako ne postupi u skladu sa naloženim merama iz stava 1. tačka 5) ovog člana, u roku koji ne može biti kraći od 30 dana ni duži od šest meseci od dana prijema akata kojima je ta mera izrečena;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-8",
+       "tekst": "8) privremeno zabrani obavljanje transfuzijske medicine, odnosno određenih poslova transfuzijske medicine ovlašćenoj transfuzijskoj ustanovi, odnosno bolničkoj banci krvi ako nije otklonila utvrđene nepravilnosti i nedostatke, odnosno ako nije izvršila propisane mere koje je izrekao inspektor za biomedicinu i pokrene postupak za oduzimanje dozvole za obavljanje delatnosti transfuzijske medicine, odnosno određenih poslova transfuzijske medicine;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-9",
+       "tekst": "9) privremeno zabrani obavljanje transfuzijske medicine, odnosno određenih poslova transfuzijske medicine ovlašćenoj transfuzijskoj ustanovi, odnosno bolničkoj banci koja nema dozvolu za obavljanje delatnosti transfuzijske medicine, odnosno određenih poslova transfuzijske medicine, u skladu sa ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-10",
+       "tekst": "10) privremeno zabrani rad zaduženom transfuziologu u ovlašćenoj transfuzijskoj ustanovi i bolničkoj banci krvi, ako obavlja delatnost transfuzijske medicine, odnosno određene poslove transfuzijske medicine suprotno odredbama ovog zakona i propisa donetih za sprovođenje ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-11",
+       "tekst": "11) naredi povlačenje krvi ili komponenata krvi ako ne ispunjavaju uslove iz ovog zakona i propisa donetih za sprovođenje ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-12",
+       "tekst": "12) naredi uništavanje neispravne jedinice krvi ili komponente krvi u skladu sa ovim zakonom i propisima donetim za sprovođenje ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1/t-13",
+       "tekst": "13) preduzima i druge mere, u skladu sa zakonom."
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-1"
+    },
+    {
+     "tekst": "Inspektor za biomedicinu dužan je da izvrši inspekcijski nadzor u slučaju sumnje, odnosno saznanja za svaki ozbiljni neželjeni događaj ili reakciju.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-41/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": "Ovlašćenja inspektora",
+   "deo": null,
+   "glava": "VII. UPRAVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovlašćena transfuzijska ustanova, odnosno bolnička banka krvi dužna je da inspektoru za biomedicinu omogući nesmetano obavljanje poslova u skladu sa ovim zakonom, odnosno da omogući neometan pregled prostorija, opreme, uzimanje uzorka krvi i komponenata krvi, medicinske dokumentacije i druge evidencije koje se vode u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-42/st-1"
+    },
+    {
+     "tekst": "Inspektor iz stava 1. ovog člana ima pravo da, radi sprečavanja mogućeg prikrivanja dokaza, oduzme predmete, uzorke krvi i komponenata krvi kao i medicinsku dokumentaciju i druge evidencije koje se vode u skladu sa zakonom, uz obavezu izdavanja potvrde o njihovom privremenom oduzimanju.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-42/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": "Zapisnik",
+   "deo": null,
+   "glava": "VII. UPRAVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "O izvršenom pregledu i preduzetim radnjama inspektor za biomedicinu dužan je da sačini zapisnik koji sadrži nalaz činjeničnog stanja utvrđenog u ovlašćenoj transfuzijskoj ustanovi, odnosno bolničkoj banci krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-43/st-1"
+    },
+    {
+     "tekst": "Zapisnik iz stava 1. ovog člana dostavlja se ovlašćenoj transfuzijskoj ustanovi, odnosno bolničkoj banci krvi nad kojom je nadzor izvršen.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-43/st-2"
+    },
+    {
+     "tekst": "Inspektor za biomedicinu dužan je da, na osnovu zapisnika iz stava 1. ovog člana donese rešenje kojim se nalažu mere, radnje, kao i rokovi za izvršenje naloženih mera u ovlašćenoj transfuzijskoj ustanovi, odnosno bolničkoj banci krvi.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-43/st-3"
+    },
+    {
+     "tekst": "Protiv rešenja iz stava 3. ovog člana može se izjaviti žalba ministru nadležnom za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-43/st-4"
+    },
+    {
+     "tekst": "Rešenje ministra iz stava 4. ovog člana konačno je u upravnom postupku i protiv njega se može pokrenuti upravni spor.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-43/st-5"
+    },
+    {
+     "tekst": "Ako inspektor za biomedicinu oceni da je postupanjem, odnosno nepostupanjem u ovlašćenoj transfuzijskoj ustanovi, odnosno bolničkoj banci krvi učinjen privredni prestup ili prekršaj, dužan je da bez odlaganja podnese nadležnom organu prijavu za učinjen privredni prestup, odnosno za pokretanje prekršajnog postupka.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-43/st-6"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": "Dužnosti inspektora za biomedicinu",
+   "deo": null,
+   "glava": "VII. UPRAVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Inspektor za biomedicinu samostalan je u svom radu u granicama ovlašćenja utvrđenih zakonom.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-44/st-1"
+    },
+    {
+     "tekst": "Inspektor za biomedicinu dužan je da postupa savesno i nepristrasno u vršenju poslova nadzora, odnosno da obezbedi nedostupnost podataka o ličnosti davaoca, odnosno primaoca do kojih dođe u vršenju nadzora.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-44/st-2"
+    },
+    {
+     "tekst": "Uslove u pogledu stručne osposobljenosti, stručnog usavršavanja inspektora iz stava 1. ovog člana, kao i smernice u vezi vršenja inspekcijskog nadzora iz ovog člana propisuje ministar nadležan za poslove zdravlja.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-44/st-3"
+    },
+    {
+     "tekst": "Inspektor iz stava 1. ovog člana ima službenu legitimaciju kojom se identifikuje i koju je dužan da pokaže na zahtev odgovornog lica ili drugog zainteresovanog lica prilikom vršenja nadzora.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-44/st-4"
+    },
+    {
+     "tekst": "Obrazac i sadržina službene legitimacije iz stava 4. ovog člana propisuje se u skladu sa zakonom kojim se uređuje inspekcijski nadzor.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-44/st-5"
+    },
+    {
+     "tekst": "Na vršenje nadzora inspektora za biomedicinu primenjuju se odredbe zakona kojim je uređen opšti upravni postupak, zakona kojim je uređen rad organa državne uprave, zakona kojim je uređena zdravstvena zaštita, kao i zakona kojim je uređen inspekcijski nadzor ako ovim zakonom nije drukčije uređeno.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-44/st-6"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. UPRAVA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Troškove nastale u postupku utvrđivanja ispunjenosti uslova za obavljanje delatnosti pripreme krvi i komponenata krvi, kao i delatnost kliničke transfuzije snosi podnosilac zahteva.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-45/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": "Prekršaji",
+   "deo": null,
+   "glava": "VIII. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 300.000 do 2.000.000 dinara kazniće se za prekršaj pravno lice – zdravstvena ustanova ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-1",
+       "tekst": "1) ne dostavi godišnje potrebe za krvlju i komponentama krvi u rokovima i na način utvrđen ovim zakonom (član 10. stav 1);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-2",
+       "tekst": "2) ne donese godišnji plan potreba za krvlju i komponentama krvi (član 10. stav 2);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-3",
+       "tekst": "3) ne donese godišnji plan akcija davanja krvi u rokovima utvrđenim zakonom (član 10. stav 3);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-4",
+       "tekst": "4) obavlja delatnost pripreme krvi i komponenata krvi za koju nema dozvolu (član 11. stav 1);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-5",
+       "tekst": "5) obavlja delatnost kliničke transfuzije za koju nema dozvolu (član 11. stav 2);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-6",
+       "tekst": "6) nastavi sa obavljanjem transfuzijske medicine po oduzimanju dozvole za obavljanje delatnosti transfuzijske medicine (član 13);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-7",
+       "tekst": "7) ne uspostavi i održi sistem kvaliteta u obavljanju transfuzijske medicine, odnosno određene delatnosti transfuzijske medicine (član 15. stav 1);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-8",
+       "tekst": "8) ne postupi u skladu sa članom 16. stav 5. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-9",
+       "tekst": "9) ne uspostavi sistem sledivosti koji obezbeđuje da se krv i komponente krvi prikupljaju, testiraju, obrađuju, čuvaju i distribuiraju na takav način koji osigurava praćenje krvi i komponenata krvi od davaoca do primaoca ili bilo koje druge upotrebe ili odbacivanja zbog nepodobnosti za dalju upotrebu i obrnuto ili ako ne obezbedi da sistem označavanja krvi i komponenata krvi koje su prikupljene, testirane, obrađene, čuvane i distribuirane bude usklađen sa sistemom identifikacije (član 20);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-10",
+       "tekst": "10) ne prijavi ozbiljne neželjene događaje, odnosno ozbiljne neželjene reakcije na način predviđen ovim zakonom (član 21);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-11",
+       "tekst": "11) ne izvrši testiranje svake prikupljene jedinice krvi ili komponente krvi u skladu sa ovim zakonom i propisima donetim za sprovođenje ovog zakona ( član 22);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-12",
+       "tekst": "12) ne obezbedi uslove za čuvanje, upravljanje i distribuciju krvi i komponenata krvi (član 23);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-13",
+       "tekst": "13) ne osigura zahteve kvaliteta i bezbednosti krvi i komponenata krvi (član 24);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-14",
+       "tekst": "14) prikuplja krv i komponente krvi u suprotnosti sa članom 25. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-15",
+       "tekst": "15) ne vodi jedinstven registar davalaca krvi u skladu sa zakonom (član 30);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-16",
+       "tekst": "16) ne obrazuje bolničku transfuzijsku komisiju ili ako bolnička transfuzijska komisija ne obavlja zadatke na način utvrđen ovim zakonom (član 36);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-17",
+       "tekst": "17) ne obezbedi zaštitu od pristupa neovlašćenog lica podacima o ličnosti, podacima o zdravstvenom stanju davaoca krvi, rezultatima obavljenih testiranja, kao i razlozima zbog kojih se ne može dati krv (član 37. stav 2);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-18",
+       "tekst": "18) postupi u suprotnosti sa članom 37. stav 4;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-19",
+       "tekst": "19) izveze ili uveze krv i komponente krvi suprotno odredbama ovog zakona ili ako izveze ili uveze krv i komponente krvi u slučaju elementarnih ili drugih većih nepogoda i vanrednih prilika, bez odobrenja ministra (član 39);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1/t-20",
+       "tekst": "20) onemogući nesmetano obavljanje poslova inspektoru za biomedicinu, odnosno ako onemogući pregled prostorija, opreme, jedinice uzete krvi ili komponente krvi, kao i akata i drugih podataka (član 42. stav 1)."
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-1"
+    },
+    {
+     "tekst": "Novčanom kaznom za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u zdravstvenoj ustanovi kaznom od 50.000 do 150.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-46/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 150.000 do 1.000.000 dinara kazniće se za prekršaje, pravno lice – zdravstvena ustanova ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-47/st-1/t-1",
+       "tekst": "1) ne imenuje zaduženog transfuziologa (član 16. stav 1);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-47/st-1/t-2",
+       "tekst": "2) ne obezbedi redovnu i pravovremenu obuku zdravstvenih radnika, odnosno zdravstvenih saradnika (član 17);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-47/st-1/t-3",
+       "tekst": "3) ne kreira dokumentaciju propisanu u članu 18.;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-47/st-1/t-4",
+       "tekst": "4) ne vodi i ne čuva dokumentaciju utvrđenu članom 19. st. 1. i 2. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-47/st-1/t-5",
+       "tekst": "5) ne vodi evidenciju i ne sačini godišnji izveštaj u skladu sa članom 19. stav 3. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-47/st-1/t-6",
+       "tekst": "6) ako ne propiše procedure za procenu svih davalaca krvi i komponenata krvi (član 28. stav 3);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-47/st-1/t-7",
+       "tekst": "7) ne dostavi godišnji izveštaj o radu u rokovima utvrđenim ovim zakonom (član 40);"
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-47/st-1"
+    },
+    {
+     "tekst": "Novčanom kaznom za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u zdravstvenoj ustanovi kaznom od 50.000 do 100.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-47/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 30.000 do 50.000 dinara kazniće se za prekršaj fizičko lice – doktor medicine ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-48/st-1/t-1",
+       "tekst": "1) dozvoli uzimanje krvi i komponenata krvi od lica koje nije dalo pismenu saglasnost za dobrovoljno davanje krvi ili komponente krvi (član 27. stav 1);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-48/st-1/t-2",
+       "tekst": "2) ne da obaveštenje propisano članom 27. stav 2. ovog zakona;"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-48/st-1/t-3",
+       "tekst": "3) pre svakog davanja krvi ili komponenata krvi ne pregleda lice koje je pristupilo davanju krvi ili komponente krvi (član 28. stav 1);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-48/st-1/t-4",
+       "tekst": "4) dozvoli uzimanje krvi ili komponente krvi od lica za koje je utvrđeno da mu prema kriterijumima za izbor davalaca krvi ili komponente krvi treba privremeno ili trajno zabraniti davanje krvi ili komponente krvi (član 28. stav. 2);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-48/st-1/t-5",
+       "tekst": "5) primaocu krvi pre nego što primi krv ili komponentu krvi ne da obaveštenje o svim posledicama primanja krvi ili komponente krvi, ili ako odustanak primaoca krvi ili komponente krvi ne konstatuje u medicinskoj dokumentaciji primaoca krvi ili ako bez pristanka primaoca, odnosno protivno njegovoj volji budu preduzete mere primanja krvi ili komponente krvi suprotno odredbama ovog zakona (član 31);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-48/st-1/t-6",
+       "tekst": "6) ne obavesti organ starateljstva kada smatra da zakonski zastupnik ne postupa u najboljem interesu deteta ili lica lišenog poslovne sposobnosti (član 32. stav 3);"
+      },
+      {
+       "id": "zakon-o-transfuzijskoj-medicini/cl-48/st-1/t-7",
+       "tekst": "7) ne upozna primaoca krvi sa mogućnošću autologne transfuzije (član 34)."
+      }
+     ],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-48/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 20.000 do 50.000 dinara kazniće se za prekršaj fizičko lice - zaduženi transfuziolog ako obavlja delatnost suprotno odredbama člana 16. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-49/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministar zdravlja će doneti propise za sprovođenje ovog zakona u roku od 12 meseci od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-50/st-1"
+    },
+    {
+     "tekst": "Do donošenja propisa iz stava 1. ovog člana zdravstvene ustanove koje obavljaju transfuzijsku medicinu nastavljaju sa radom u skladu sa Zakonom o transfuziološkoj delatnosti i propisima donetim za sprovođenje tog zakona.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-50/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zdravstvene ustanove koje obavljaju transfuzijsku medicinu, uskladiće svoje opšte akte, organizaciju i rad sa odredbama ovog zakona u roku od šest meseci od dana donošenja propisa za sprovođenje ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-51/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Institut za transfuziju krvi Srbije organizovaće vođenje jedinstvenog registra davalaca krvi i komponenata krvi najkasnije u roku od dve godine od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-52/st-1"
+    },
+    {
+     "tekst": "Uprava će organizovati vođenje registra ozbiljnih neželjenih događaja, odnosno ozbiljnih neželjenih reakcija, najkasnije u roku od dve godine od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-52/st-2"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Do organizovanja obavljanja poslova inspektora za biomedicinu utvrđenih ovim zakonom, poslove inspekcijskog nadzora obavlja zdravstvena inspekcija, obrazovana u skladu sa zakonom kojim se uređuje zdravstvena zaštita.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-53/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom početka primene ovog zakona prestaje da važi Zakon o transfuziološkoj delatnosti („Službeni glasnik RS”, broj 72/09).",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-54/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-54"
+  },
+  {
+   "broj": "55",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2019. godine.",
+     "tacke": [],
+     "id": "zakon-o-transfuzijskoj-medicini/cl-55/st-1"
+    }
+   ],
+   "id": "zakon-o-transfuzijskoj-medicini/cl-55"
+  }
+ ],
+ "napomene_redakcije": []
+}

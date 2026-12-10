@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-amandmana-na-medjunarodni-sporazum-o-seceru",
+  "naziv": "Zakon o potvrđivanju Amandmana na Međunarodni sporazum o šećeru",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4929592d-c30b-4f01-9b25-a773cc8ddb5b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4929592d-c30b-4f01-9b25-a773cc8ddb5b?lawActId=439387",
+    "pis_guid": "4929592d-c30b-4f01-9b25-a773cc8ddb5b",
+    "pis_id": 439387,
+    "verzija_guid": "f45ddd13-c000-4fdd-b672-8535833336d0",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/12/1",
+    "glasnici_u_pis": [
+      "12/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ff5f08c98ab7c43046d5eb1b7989bd741627a563b7f91ea7b2643e6fddaee1c5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

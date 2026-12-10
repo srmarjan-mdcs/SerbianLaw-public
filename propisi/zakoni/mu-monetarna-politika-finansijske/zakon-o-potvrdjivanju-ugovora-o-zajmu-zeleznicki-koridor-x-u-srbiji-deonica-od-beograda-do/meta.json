@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-zeleznicki-koridor-x-u-srbiji-deonica-od-beograda-do",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu (Železnički koridor X u Srbiji – deonica od Beograda do Niša) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/751fd286-340b-4885-b84f-62a8484c075d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/751fd286-340b-4885-b84f-62a8484c075d?lawActId=435210",
+    "pis_guid": "751fd286-340b-4885-b84f-62a8484c075d",
+    "pis_id": 435210,
+    "verzija_guid": "219E50BE-FFF5-4345-B155-8EC7B2CE6286",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/2/6",
+    "glasnici_u_pis": [
+      "2/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5e5b0fc9201d9d661f508976a4708aca2f5858ebc9c8630e4d66efbe4d12a57e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

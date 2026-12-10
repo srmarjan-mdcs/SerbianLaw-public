@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-razmeni-podataka-dokumenata-i-obavestenja-u-slucaju-nastupanja-privremene-spreceno",
+  "naziv": "Zakon o razmeni podataka, dokumenata i obaveštenja u slučaju nastupanja privremene sprečenosti za rad korišćenjem softverskog rešenja \"e-Bolovanje – Poslodavac\"",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/815be4ae-0ba1-4250-b46d-fec7998d747d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/815be4ae-0ba1-4250-b46d-fec7998d747d?lawActId=439317",
+    "pis_guid": "815be4ae-0ba1-4250-b46d-fec7998d747d",
+    "pis_id": 439317,
+    "verzija_guid": "1cc486df-8140-4193-b264-77cc03fea703",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/33",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7cfd17e484a3de81c0e65fecd77f437112ec86b13d520444e4d14de7f3f013e6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,918 @@
+{
+ "akt": "zakon-o-fiskalizaciji",
+ "verzija": "80/2026",
+ "uvod": [
+  "ZAKON",
+  "o fiskalizaciji",
+  "\"Službeni glasnik RS\", br. 153 od 21. decembra 2020, 96 od 8. oktobra 2021, 138 od 12. decembra 2022, 80 od 31. avgusta 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "153/2020",
+  "96/2021",
+  "138/2022",
+  "80/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "OSNOVNE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom uređuje se predmet fiskalizacije, postupak fiskalizacije preko elektronskog fiskalnog uređaja, sadržaj fiskalnog računa, određuju se obveznici fiskalizacije i uređuju druga pitanja od značaja za fiskalizaciju.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-1/st-1"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "OSNOVNE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeća značenja:",
+     "tacke": [
+      {
+       "id": "zakon-o-fiskalizaciji/cl-2/st-1/t-1",
+       "tekst": "1) fiskalizacija je skup mera i postupaka koje sprovode obveznici fiskalizacije kako bi se omogućila efikasna kontrola ostvarenog prometa na malo posredstvom elektronskih fiskalnih uređaja;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-2/st-1/t-2",
+       "tekst": "2) elektronski fiskalni uređaj je hardversko i/ili softversko rešenje, koje koristi obveznik fiskalizacije radi izdavanja fiskalnog računa i prenosa podataka o fiskalnim računima u Sistem za upravljanje fiskalizacijom Poreske uprave, a koji se sastoji od jednog procesora fiskalnih računa i jednog ili više elektronskih sistema za izdavanje računa, odobrenih od strane Poreske uprave, kao i bezbednosnog elementa izdatog od strane Poreske uprave;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-2/st-1/t-3",
+       "tekst": "3) Sistem za upravljanje fiskalizacijom je softverska aplikacija Poreske uprave koja preuzima sve podatke iz procesora fiskalnih računa, a ovlašćenim korisnicima dozvoljava pregled određenih podataka, upravlja procesorom fiskalnih računa svakog obveznika fiskalizacije od njegovog iniciranja do gašenja i kreira analize i izveštaje;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-2/st-1/t-4",
+       "tekst": "4) procesor fiskalnih računa je hardverski ili softverski element, čija je upotreba odobrena od strane Poreske uprave, koji razmenjuje podatke sa elektronskim sistemom za izdavanje računa i bezbednosnim elementom, analizira podatke o prometima, formatira podatke kao fiskalni račun, stvara elektronski potpis, prosleđuje fiskalni račun elektronskom sistemu za izdavanje računa, čuva podatke o prometima i prenosi fiskalne podatke u Sistem za upravljanje fiskalizacijom Poreske uprave;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-2/st-1/t-5",
+       "tekst": "5) elektronski sistem za izdavanje računa je hardverski ili softverski element, čija je upotreba odobrena od strane Poreske uprave, u koji obveznik fiskalizacije unosi podatke o prometu i iz kojeg se izdaje fiskalni račun;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-2/st-1/t-6",
+       "tekst": "6) bezbednosni element je hardverski ili softverski element koji sadrži elektronski sertifikat obveznika fiskalizacije koga koristi procesor fiskalnih računa za potpisivanje računa i Poreska uprava kako bi se sprečilo neovlašćeno korišćenje fiskalnih podataka koji se prenose u Sistem za upravljanje fiskalizacijom Poreske uprave, kao i za očuvanje integriteta podataka;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-2/st-1/t-7",
+       "tekst": "7) elektronski potpis je šifrovani digitalni kod koji identifikuje obveznika fiskalizacije i potvrđuje integritet procesora fiskalnih računa prilikom prenosa podataka u Sistem za upravljanje fiskalizacijom Poreske uprave;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-2/st-1/t-8",
+       "tekst": "8) dobavljač elektronskog fiskalnog uređaja je rezidentno pravno lice, odnosno preduzetnik, kome je dodeljen PIB u skladu sa propisima kojima se uređuju poreski postupak i poreska administracija, koje obvezniku fiskalizacije isporučuje hardversko i/ili softversko rešenje potrebno za rad elektronskog fiskalnog uređaja;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-2/st-1/t-9",
+       "tekst": "9) poslovni prostor i poslovne prostorije su zatvoreni ili otvoreni prostor, svaki samonaplatni uređaj – automat, ali i svako pokretno mesto (vozilo, plovni objekat i sl.) koje služi za obavljanje delatnosti (uključujući i deo ili više delova jednog poslovnog prostora i/ili poslovnih prostorija), kao i prostor koji obveznik fiskalizacije, radi obavljanja delatnosti, koristi samo povremeno ili privremeno;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-2/st-1/t-10",
+       "tekst": "10) plaćanje je izmirivanje obaveza za izvršeni promet dobara ili usluga u trenutku izdavanja fiskalnog računa gotovinom, instant transferom odobrenja, čekom, platnom karticom, na drugi bezgotovinski način i sl., odnosno avansno izmirivanje obaveza za budući promet dobara ili usluga."
+      }
+     ],
+     "id": "zakon-o-fiskalizaciji/cl-2/st-1"
+    },
+    {
+     "tekst": "Na ovlašćene korisnike iz stava 1. tačka 3) ovog člana iz Poreske uprave shodno se primenjuju odredbe zakona kojim se uređuje poreski postupak i poreska administracija u pogledu čuvanja tajnosti podataka.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-2/st-2"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "PREDMET FISKALIZACIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Predmet fiskalizacije je promet dobra i usluga na malo (u daljem tekstu: promet na malo) i primljeni avans za promet na malo.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-3/st-1"
+    },
+    {
+     "tekst": "Prometom na malo iz stava 1. ovog člana smatra se svaki izvršen promet dobara i pružanje usluga fizičkim licima, kao i svaki promet dobara i usluga u maloprodajnim objektima, nezavisno od toga da li je korisnik fizičko lice, pravno lice ili preduzetnik, uključujući i promet izvršen putem samonaplatnih uređaja – automata.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-3/st-2"
+    },
+    {
+     "tekst": "Prometom na malo iz stava 1. ovog člana ne smatra se promet izvršen izvan maloprodajnog objekta ako je korisnik isporučenih dobara i pruženih usluga, odnosno dobara i usluga koje će biti isporučene ili pružene u slučaju primljenih avansa, pravno lice, odnosno obveznik poreza na prihode od samostalne delatnosti u smislu zakona kojim se uređuje porez na dohodak građana.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-3/st-3"
+    },
+    {
+     "tekst": "Maloprodajnim objektom iz stava 2. ovog člana smatra se svaki poslovni prostor i poslovna prostorija koji se primarno koriste za promet dobara i pružanje usluga fizičkim licima, kao i sedište obveznika fiskalizacije koji vrši promet na malo preko interneta putem daljinske trgovine.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-3/st-4"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "OBVEZNIK FISKALIZACIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obveznik fiskalizacije je svaki obveznik poreza na prihode od samostalne delatnosti u smislu zakona kojim se uređuje porez na dohodak građana i svaki obveznik poreza na dobit pravnih lica u smislu zakona kojim se uređuje porez na dobit pravnih lica, koji vrši promet na malo.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-4/st-1"
+    },
+    {
+     "tekst": "Obveznik fiskalizacije je u obavezi da evidentira svaki pojedinačno ostvareni promet na malo i to nezavisno od načina plaćanja (gotovinom, instant transferom odobrenja, čekom, platnom karticom, na drugi bezgotovinski način i sl.), uključujući i primljene avanse za budući promet na malo, preko elektronskog fiskalnog uređaja.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-4/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, Vlada može, polazeći od tehničkih i funkcionalnih karakteristika elektronskih fiskalnih uređaja i specifičnosti određene delatnosti, na zajednički predlog ministarstva nadležnog za poslove finansija i ministarstva nadležnog za poslove trgovine, odrediti delatnosti kod čijeg obavljanja ne postoji obaveza evidentiranja prometa na malo preko elektronskog fiskalnog uređaja u smislu stava 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-4/st-3"
+    },
+    {
+     "tekst": "Obveznik fiskalizacije koji obavlja delatnosti oslobođene od obaveze evidentiranja prometa na malo preko elektronskog fiskalnog uređaja aktom Vlade iz stava 3. ovog člana, a istovremeno obavlja i delatnosti koje nisu izuzete, odnosno oslobođene od obaveze evidentiranja prometa na malo preko elektronskog fiskalnog uređaja, dužan je da svaki pojedinačni promet na malo kod obavljanja delatnosti koje nisu obuhvaćene aktom Vlade iz stava 3. ovog člana, evidentira preko elektronskog fiskalnog uređaja.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-4/st-4"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "SADRŽAJ FISKALNOG RAČUNA",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Fiskalni račun je fiskalni dokument kojim se potvrđuje da je pojedinačno ostvareni promet na malo, uključujući i primljeni avans za budući promet na malo, evidentiran u elektronskom fiskalnom uređaju.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-5/st-1"
+    },
+    {
+     "tekst": "Fiskalni račun obavezno sadrži sledeće podatke:",
+     "tacke": [
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-1",
+       "tekst": "1) vrstu računa;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-2",
+       "tekst": "2) tip transakcije;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-3",
+       "tekst": "3) naziv obveznika fiskalizacije i jedinstvenu oznaku poslovnog prostora;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-4",
+       "tekst": "4) poreski identifikacioni broj (PIB) obveznika fiskalizacije;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-5",
+       "tekst": "5) PIB pravnog lica, odnosno obveznika poreza na prihode od samostalne delatnosti u smislu zakona kojim se uređuje porez na dohodak građana, ako je korisnik isporučenih dobara i pruženih usluga, odnosno dobara i usluga koje će biti isporučene ili pružene u slučaju primljenih avansa, pravno lice, odnosno obveznik poreza na prihode od samostalne delatnosti u smislu zakona kojim se uređuje porez na dohodak građana;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-6",
+       "tekst": "6) naziv, šifru ukoliko je obveznik fiskalizacije koristi za označavanje dobra, odnosno usluge, količinu, jedinicu mere, cenu po jedinici mere, oznaku poreske stope i vrednost evidentiranog prometa dobra, odnosno usluge;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-7",
+       "tekst": "7) specifikaciju poreskih stopa;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-8",
+       "tekst": "8) iznos poreza po poreskim stopama;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-9",
+       "tekst": "9) ukupan iznos poreza;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-10",
+       "tekst": "10) brisana je (vidi član 2. Zakona - 138/2022-285)"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-11",
+       "tekst": "11) ukupnu vrednost evidentiranog prometa, ukupan iznos za uplatu (uz napomenu ako je plaćanje izvršeno putem avansa), način plaćanja (gotovinom, instant transferom odobrenja, čekom, platnom karticom, na drugi bezgotovinski način i sl.), uplaćen iznos i iznos razlike za povraćaj kupcu dobara, odnosno korisniku usluga;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-12",
+       "tekst": "12) dan, mesec, godinu, sat, minut i sekund sačinjavanja fiskalnog računa;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-13",
+       "tekst": "13) jedinstveni redni broj fiskalnog računa;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-14",
+       "tekst": "14) jedinstveni redni broj fiskalnog računa po vrsti računa i tipu transakcije;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-15",
+       "tekst": "15) Dvodimenzionalni bar-kôd (eng. QR – Quick Response) za verifikaciju koji sadrži sve elemente elektronskog potpisa kada se štampa fiskalni račun ili hiperlink za verifikaciju kada se fiskalni račun izdaje u elektronskoj formi;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-5/st-2/t-16",
+       "tekst": "16) poziv na broj drugog fiskalnog računa, odnosno drugog relevantnog dokumenta, ukoliko postoji potreba."
+      }
+     ],
+     "id": "zakon-o-fiskalizaciji/cl-5/st-2"
+    },
+    {
+     "tekst": "Fiskalni račun može sadržati reklamne poruke u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-5/st-3"
+    },
+    {
+     "tekst": "Vrste fiskalnog računa, tipove transakcije, načine plaćanja, pozivanje na broj drugog fiskalnog računa i pojedinosti ostalih elemenata fiskalnog računa bliže uređuje ministar finansija.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-5/st-4"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "POSTUPAK FISKALIZACIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obveznik fiskalizacije dužan je da u trenutku prometa na malo, uključujući i primljeni avans za budući promet na malo, izda fiskalni račun korišćenjem elektronskog fiskalnog uređaja, koji se sastoji od elemenata (procesor fiskalnih računa i elektronski sistem za izdavanje računa) čija je upotreba odobrena od strane Poreske uprave.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-6/st-1"
+    },
+    {
+     "tekst": "Poreska uprava vodi registar odobrenih elemenata elektronskog fiskalnog uređaja (procesor fiskalnih računa i elektronski sistem za izdavanje računa).",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-6/st-2"
+    },
+    {
+     "tekst": "Obveznik fiskalizacije ima pravo da se opredeli za vrstu elektronskog fiskalnog uređaja koji će koristiti, i to:",
+     "tacke": [
+      {
+       "id": "zakon-o-fiskalizaciji/cl-6/st-3/t-1",
+       "tekst": "1) elektronski fiskalni uređaj koji koristi sopstveni procesor fiskalnih računa i koji omogućava izdavanje fiskalnih računa čak i u slučaju privremenog ili trajnog prekida internet veze; i/ili"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-6/st-3/t-2",
+       "tekst": "2) elektronski fiskalni uređaj koji koristi procesor fiskalnih računa u Sistemu za upravljanje fiskalizacijom i koji omogućava izdavanje fiskalnih računa isključivo kroz stalnu internet vezu u realnom vremenu."
+      }
+     ],
+     "id": "zakon-o-fiskalizaciji/cl-6/st-3"
+    },
+    {
+     "tekst": "Obveznik fiskalizacije, osim obveznika fiskalizacije koji obavlja promet na malo isključivo putem interneta, odnosno promet na malo sopstvenih korišćenih pokretnih materijalnih sredstava, koji se opredeli za korišćenje elektronskog fiskalnog uređaja iz stava 3. tačka 2) ovog člana, dužan je da u svakom svom poslovnom prostoru i poslovnoj prostoriji kojima se dodeljuje jedinstvena oznaka poslovnog prostora i poslovne prostorije iz člana 9. ovog zakona, obezbedi nesmetan rad i najmanje jedan elektronski fiskalni uređaj iz stava 3. tačka 1) ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-6/st-4"
+    },
+    {
+     "tekst": "Obveznik fiskalizacije odgovoran je za pravilno korišćenje, održavanje i funkcionisanje elektronskog fiskalnog uređaja.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-6/st-5"
+    },
+    {
+     "tekst": "Svaki dobavljač elektronskog fiskalnog uređaja mora dostaviti isključivo elektronske fiskalne uređaje obvezniku fiskalizacije koji se sastoje od elemenata (procesor fiskalnih računa i elektronski sistem za izdavanje računa) čija je upotreba odobrena od strane Poreske uprave.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-6/st-6"
+    },
+    {
+     "tekst": "Elektronski fiskalni uređaj iz stava 6. ovog člana mora da sadrži bezbednosni element koji obezbeđuje funkcionalnost koja omogućava automatsku obustavu njegovog rada, unapred ili tokom eksploatacije, kao i da fiskalni računi budu proverljivi u skladu sa članom 10. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-6/st-7"
+    },
+    {
+     "tekst": "Obveznik fiskalizacije mora proveriti pre otpočinjanja korišćenja elektronskog fiskalnog uređaja da li je upotreba njegovih elemenata (procesor fiskalnih računa i elektronski sistem za izdavanje računa) odobrena od strane Poreske uprave.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-6/st-8"
+    },
+    {
+     "tekst": "Odredbe st. 6. i 7. ovog člana shodno se primenjuju i na obveznika fiskalizacije koji želi da samostalno razvije, instalira i implementira elektronski fiskalni uređaj za potrebe svog poslovanja.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-6/st-9"
+    },
+    {
+     "tekst": "Oblik i sadržaj registra elemenata elektronskih fiskalnih uređaja, moguće vrste elektronskih fiskalnih uređaja, način njihovog korišćenja i odobravanja njihovih elemenata, okolnosti koje mogu dovesti do automatske obustave rada bezbednosnog elementa elektronskog fiskalnog uređaja, postupak ponovne upotrebe bezbednosnog elementa elektronskog fiskalnog uređaja po automatskoj obustavi njegovog rada, pojedinosti alternativnog načina pristupa stalnoj internet vezi, način uvida u podatke dostavljene Poreskoj upravi, bliže uređuje Vlada.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-6/st-10"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "**Službeni glasnik RS, broj 138/2022",
+   "deo": null,
+   "glava": null,
+   "odeljak": "POSTUPAK FISKALIZACIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obveznik fiskalizacije dužan je da koristi bezbednosni element za potpisivanje fiskalnih računa za potrebe sprovođenja postupka fiskalizacije i potvrde identiteta prilikom razmene podataka i informacija sa Poreskom upravom.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-7/st-1"
+    },
+    {
+     "tekst": "Uslove za izdavanje, proceduru izdavanja i način korišćenja bezbednosnog elementa bliže uređuje ministar finansija.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-7/st-2"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "POSTUPAK FISKALIZACIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obveznik fiskalizacije dužan je da u momentu prometa na malo svaki račun obradi posredstvom procesora fiskalnih računa i bezbednosnog elementa (u daljem tekstu: fiskalizuje račun), kao i da Poreskoj upravi dostavlja podatke o izdatim fiskalnim računima putem stalne internet veze u realnom vremenu u trenutku prometa na malo.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-8/st-1"
+    },
+    {
+     "tekst": "Izuzetno, ukoliko postoji prekid internet veze ili ona nije dostupna na mestu prometa, obveznik fiskalizacije dostavlja Poreskoj upravi podatke o izdatim fiskalnim računima periodično, odmah po uspostavljanju internet veze, a najkasnije u roku od pet dana od dana izdavanja pojedinačnog fiskalnog računa.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-8/st-2"
+    },
+    {
+     "tekst": "Poreska uprava evidentira primljeni fiskalni račun, koji je potpisan odgovarajućim elektronskim potpisom u propisanom obliku i strukturi poruke, u Sistemu za upravljanje fiskalizacijom.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-8/st-3"
+    },
+    {
+     "tekst": "Ministar finansija bliže uređuje koje podatke o izdatim fiskalnim računima je obveznik fiskalizacije dužan da dostavi Poreskoj upravi, oblik i način dostavljanja ovih podataka, uslove pod kojima se ovi podaci mogu dostavljati Poreskoj upravi periodično, protokole i bezbednosne mehanizme za dostavljanje ovih podataka, standardne poruke o greškama, kao i protokole o postupanju u slučaju grešaka.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-8/st-4"
+    },
+    {
+     "tekst": "Ukoliko se podaci ne dostavljaju Poreskoj upravi u realnom vremenu, u trenutku prometa na malo, obveznik fiskalizacije je dužan da podatke čuva u internoj memoriji elektronskog fiskalnog uređaja do momenta prenosa ovih podataka Poreskoj upravi, nakon čega nema obavezu daljeg čuvanja podataka o izdatim fiskalnim računima u internoj memoriji elektronskog fiskalnog uređaja.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-8/st-5"
+    },
+    {
+     "tekst": "Način čuvanja i zaštite podataka u internoj memoriji elektronskog fiskalnog uređaja bliže uređuje ministar finansija.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-8/st-6"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "POSTUPAK FISKALIZACIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obveznik fiskalizacije dužan je da, pre početka korišćenja elektronskog fiskalnog uređaja za izdavanje fiskalnih računa, Poreskoj upravi elektronskim putem dostavi podatke o poslovnim prostorima i poslovnim prostorijama u kojima će koristiti elektronski fiskalni uređaj, i to za svaki poslovni prostor i poslovnu prostoriju odvojeno.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-9/st-1"
+    },
+    {
+     "tekst": "U slučaju promene podataka iz stava 1. ovog člana po pojedinačnom poslovnom prostoru i poslovnoj prostoriji, a naročito ako delatnost prestane da se obavlja u poslovnom prostoru i poslovnoj prostoriji ili dođe do promene delatnosti koja se obavlja u poslovnom prostoru i poslovnoj prostoriji, obveznik fiskalizacije dužan je da te podatke dostavi Poreskoj upravi, najkasnije 24 sata pre nastanka promene.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-9/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, u slučaju promene podataka iz stava 1. ovog člana do kojih je došlo usled okolnosti koje ne zavise od volje obveznika fiskalizacije, obveznik fiskalizacije je dužan da te podatke dostavi Poreskoj upravi, najkasnije 24 sata po nastanku promene.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-9/st-3"
+    },
+    {
+     "tekst": "Nakon prijema podataka iz stava 1. ovog člana, Poreska uprava je dužna da generiše jedinstvenu oznaku poslovnog prostora i poslovne prostorije, koja će se koristiti u elektronskom fiskalnom uređaju.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-9/st-4"
+    },
+    {
+     "tekst": "Odredbe st. 1–4. ovog člana primenjuju se i na postupak dostavljanja podataka o samonaplatnom uređaju – automatu.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-9/st-5"
+    },
+    {
+     "tekst": "Vrstu podataka o poslovnom prostoru i poslovnim prostorijama, način dostavljanja podataka o poslovnim prostorima i poslovnim prostorijama iz stava 1. ovog člana, način njihovog dostavljanja Poreskoj upravi i način generisanja oznake poslovnog prostora i poslovne prostorije bliže uređuje ministar finansija.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-9/st-6"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "POSTUPAK FISKALIZACIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kupci i primaoci fiskalnih računa, mogu da provere da li je njihov fiskalni račun izdat u skladu sa odredbama ovog zakona odmah po izdavanju fiskalnog računa.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-10/st-1"
+    },
+    {
+     "tekst": "Način provere prijavljenih fiskalnih računa iz stava 1. ovog člana bliže uređuje ministar finansija.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-10/st-2"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-10"
+  },
+  {
+   "broj": "10a",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "POSTUPAK FISKALIZACIJE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svi podaci iz Sistema za upravljanje fiskalizacijom, koji se odnose na fiskalne račune izdate licima iz člana 5. stav 2. tačka 5) ovog zakona, prenose se u sistem elektronskih faktura propisan zakonom kojim se uređuje elektronsko fakturisanje, po ispunjenju tehničkih uslova.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-10a/st-1"
+    },
+    {
+     "tekst": "Način i postupak prenosa podataka iz stava 1. ovog člana bliže uređuje ministar finansija.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-10a/st-2"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-10a"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "NADZOR",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadzor nad primenom ovog zakona vrši Poreska uprava.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-11/st-1"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "NADZOR",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U toku nadzora nad primenom ovog zakona, inspektor izriče obvezniku fiskalizacije zabranu vršenja delatnosti ako utvrdi da obveznik fiskalizacije ne evidentira svaki pojedinačno ostvareni promet na malo, uključujući i primljene avanse za budući promet na malo preko elektronskog fiskalnog uređaja.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-12/st-1"
+    },
+    {
+     "tekst": "Zabrana vršenja delatnosti obvezniku fiskalizacije kome je u toku nadzora utvrđena nepravilnost iz stava 1. ovog člana, izriče se:",
+     "tacke": [
+      {
+       "id": "zakon-o-fiskalizaciji/cl-12/st-2/t-1",
+       "tekst": "1) u trajanju od 15 dana ukoliko se u postupku nadzora kod obveznika fiskalizacije utvrdi nepravilnost prvi put;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-12/st-2/t-2",
+       "tekst": "2) u trajanju od 90 dana ukoliko se u postupku nadzora kod obveznika fiskalizacije utvrdi nepravilnost drugi put;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-12/st-2/t-3",
+       "tekst": "3) u trajanju od jedne godine ukoliko se u postupku nadzora kod obveznika fiskalizacije utvrdi nepravilnost treći put."
+      }
+     ],
+     "id": "zakon-o-fiskalizaciji/cl-12/st-2"
+    },
+    {
+     "tekst": "Zabrana vršenja delatnosti iz stava 2. ovog člana, izriče se za nepravilnosti utvrđene u periodu od 24 meseca od prve utvrđene nepravilnosti u postupku nadzora.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-12/st-3"
+    },
+    {
+     "tekst": "Zabrana vršenja delatnosti obvezniku fiskalizacije izriče se za poslovni prostor i poslovne prostorije obveznika fiskalizacije u kojima su u toku nadzora utvrđene nepravilnosti iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-12/st-4"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, zabrana vršenja delatnosti poreskom obvezniku koji:",
+     "tacke": [
+      {
+       "id": "zakon-o-fiskalizaciji/cl-12/st-5/t-1",
+       "tekst": "1) delatnost obavlja na prostoru održavanja manifestacija (vašara, festivala, izložbi i drugih manifestacija u sklopu kulturnih, muzičkih, sportskih i drugih društvenih aktivnosti) izriče se za period trajanja te manifestacije;"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-12/st-5/t-2",
+       "tekst": "2) za promet od prodaje roba ili pružanja usluga izda račun koji sadrži dvodimenzionalni bar-kôd (eng. QR - Quick Response), a za koji se verifikacijom utvrdi da nije generisan putem sistema elektronske fiskalizacije Poreske uprave, odnosno sadrži QR kod koji ne vodi ka portalu Poreske uprave ili sadrži QR kod koji vodi ka fiskalnom računu koji se ne odnosi na evidentirani promet, već na drugi fiskalni račun, drugi iznos, datum, artikle ili drugog obveznika ili da predstavlja dokument koji je naknadno izmenjen, kombinovan ili tehnički izrađen, izriče se u trajanju od jedne godine."
+      }
+     ],
+     "id": "zakon-o-fiskalizaciji/cl-12/st-5"
+    },
+    {
+     "tekst": "Mera zabrane vršenja delatnosti obvezniku iz stava 5. ovog člana izriče se odmah.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-12/st-6"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "**Službeni",
+   "deo": null,
+   "glava": null,
+   "odeljak": "*Službeni",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako se u postupku nadzora konstatuje povreda ovog zakona ili propisa donetih na osnovu ovog zakona, odnosno nepravilnost u njihovoj primeni, osim povrede za koju se izriče mera iz člana 12. ovog zakona, Poreska uprava donosi rešenje kojim se nalaže obvezniku fiskalizacije da u roku određenom rešenjem otkloni utvrđene povrede ovog zakona ili propisa donetih na osnovu ovog zakona, odnosno nepravilnosti u primeni ovih propisa, osim kod obveznika fiskalizacije kojima je privremeno oduzet PIB.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-13/st-1"
+    },
+    {
+     "tekst": "Kod obveznika fiskalizacije kojima je privremeno oduzet PIB, Poreska uprava u postupku nadzora rešenjem oduzima bezbednosni element.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-13/st-2"
+    },
+    {
+     "tekst": "Protiv rešenja iz stava 2. ovog člana žalba nije dozvoljena.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-13/st-3"
+    },
+    {
+     "tekst": "Ako obveznik fiskalizacije ne postupi po rešenju iz stava 1. ovog člana u ostavljenom roku, Poreska uprava preduzima meru privremene zabrane obavljanja delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-13/st-4"
+    },
+    {
+     "tekst": "Dejstvo mere iz stava 4. ovog člana traje dok obveznik fiskalizacije ne otkloni utvrđene povrede ovog zakona ili propisa donetih na osnovu ovog zakona, odnosno nepravilnosti u primeni ovih propisa.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-13/st-5"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "*Službeni",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Mere iz člana 12. ovog zakona inspektor naređuje rešenjem.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-14/st-1"
+    },
+    {
+     "tekst": "Mere iz člana 13. ovog zakona donosi rešenjem Poreska uprava.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-14/st-2"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "KAZNENE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 300.000 do 2.000.000 dinara kazniće se za prekršaj pravno lice – obveznik fiskalizacije, ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-fiskalizaciji/cl-15/st-1/t-1",
+       "tekst": "1) ne evidentira svaki pojedinačno ostvareni promet na malo, uključujući i primljene avanse za budući promet na malo preko elektronskog fiskalnog uređaja (član 4. stav 2.);"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-15/st-1/t-2",
+       "tekst": "2) izda fiskalni račun koji ne sadrži obavezne propisane podatke ili sadrži neispravne podatke koji su od značaja za visinu poreske obaveze (član 5. stav 2.);"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-15/st-1/t-3",
+       "tekst": "3) u trenutku prometa ne izda fiskalni račun korišćenjem elektronskog fiskalnog uređaja, koji se sastoji od elemenata (procesor fiskalnih računa i elektronski sistem za izdavanje računa) čija je upotreba odobrena od strane Poreske uprave (član 6. stav 1.);"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-15/st-1/t-4",
+       "tekst": "4) u svakom svom poslovnom prostoru i poslovnoj prostoriji kojima se dodeljuje jedinstvena oznaka poslovnog prostora iz člana 9. ovog zakona, ne obezbedi nesmetan rad najmanje jednog elektronskog fiskalnog uređaja iz člana 6. stav 3. tačka 1) ovog zakona (član 6. stav 4.);"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-15/st-1/t-5",
+       "tekst": "5) izda račun koji nije fiskalizovan u momentu prometa na malo ili ne dostavlja podatke o izdatim fiskalnim računima Poreskoj upravi putem stalne internet veze u realnom vremenu, u trenutku prometa na malo (član 8. stav 1.)."
+      }
+     ],
+     "id": "zakon-o-fiskalizaciji/cl-15/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se odgovorno lice u pravnom licu – obvezniku fiskalizacije novčanom kaznom od 20.000 do 150.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-15/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se preduzetnik – obveznik fiskalizacije novčanom kaznom od 50.000 do 500.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-15/st-3"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se fizičko lice – obveznik fiskalizacije koje je obveznik poreza na prihode od samostalne delatnosti u smislu zakona kojim se uređuje porez na dohodak građana, a koje nije preduzetnik – obveznik fiskalizacije, novčanom kaznom od 20.000 do 150.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-15/st-4"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "KAZNENE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 300.000 dinara kazniće se za prekršaj pravno lice – obveznik fiskalizacije, ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-fiskalizaciji/cl-16/st-1/t-1",
+       "tekst": "1) ne koristi odgovarajući bezbednosni element (član 7.);"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-16/st-1/t-2",
+       "tekst": "2) ne dostavlja podatke o izdatim fiskalnim računima Poreskoj upravi periodično, odmah po uspostavljanju internet veze, a najkasnije u roku od pet dana od dana izdavanja pojedinačnog fiskalnog računa (član 8. stav 2.)."
+      }
+     ],
+     "id": "zakon-o-fiskalizaciji/cl-16/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se odgovorno lice u pravnom licu – obvezniku fiskalizacije novčanom kaznom od 50.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-16/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se preduzetnik – obveznik fiskalizacije novčanom kaznom od 150.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-16/st-3"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se fizičko lice – obveznik fiskalizacije koje je obveznik poreza na prihode od samostalne delatnosti u smislu zakona kojim se uređuje porez na dohodak građana, a koje nije preduzetnik – obveznik fiskalizacije novčanom kaznom od 50.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-16/st-4"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "KAZNENE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 200.000 dinara kazniće se za prekršaj pravno lice – obveznik fiskalizacije, ako",
+     "tacke": [
+      {
+       "id": "zakon-o-fiskalizaciji/cl-17/st-1/t-1",
+       "tekst": "1) pre početka korišćenja elektronskog fiskalnog uređaja ne dostavi Poreskoj upravi elektronskim putem podatke o poslovnim prostorima i poslovnim prostorijama u kojima će koristiti taj elektronski fiskalni uređaj, i to za svaki poslovni prostor i poslovnu prostoriju odvojeno (član 9. stav 1.);"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-17/st-1/t-2",
+       "tekst": "2) u roku od 24 sata pre nastanka promene podataka iz člana 9. stav 1. ovog zakona ne dostavi podatke Poreskoj upravi (član 9. stav 2.);"
+      },
+      {
+       "id": "zakon-o-fiskalizaciji/cl-17/st-1/t-3",
+       "tekst": "3) u roku od 24 sata po nastanku promene podataka iz člana 9. stav 1. ovog zakona ne dostavi podatke Poreskoj upravi (član 9. stav 3.)."
+      }
+     ],
+     "id": "zakon-o-fiskalizaciji/cl-17/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se odgovorno lice u pravnom licu – obvezniku fiskalizacije novčanom kaznom od 30.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-17/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se preduzetnik – obveznik fiskalizacije novčanom kaznom od 100.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-17/st-3"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se fizičko lice – obveznik fiskalizacije koje je obveznik poreza na prihode od samostalne delatnosti u smislu zakona kojim se uređuje porez na dohodak građana, a koje nije preduzetnik – obveznik fiskalizacije, novčanom kaznom od 30.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-17/st-4"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "KAZNENE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 300.000 dinara kazniće se dobavljač elektronskog fiskalnog uređaja – pravno lice koji obvezniku fiskalizacije dostavi elektronski fiskalni uređaj čija upotreba nije odobrena od strane Poreske uprave (član 6. stav 6.).",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-18/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se odgovorno lice u pravnom licu – dobavljaču elektronskog fiskalnog uređaja novčanom kaznom od 50.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-18/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana, kazniće se preduzetnik – dobavljač elektronskog fiskalnog uređaja novčanom kaznom od 150.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-18/st-3"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "PRELAZNE I ZAVRŠNE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lica koja imaju obavezu da vrše evidentiranje svakog pojedinačno ostvarenog prometa preko fiskalne kase u skladu sa Zakonom o fiskalnim kasama („Službeni glasnik RS”, br. 135/04 i 93/12) dužna su da u periodu od 1. novembra 2021. godine do 30. aprila 2022. godine usklade svoje poslovanje sa odredbama ovog zakona i podzakonskim aktima donetim na osnovu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-19/st-1"
+    },
+    {
+     "tekst": "Lica koja nemaju obavezu da vrše evidentiranje svakog pojedinačno ostvarenog prometa preko fiskalne kase u skladu sa Zakonom o fiskalnim kasama („Službeni glasnik RS”, br. 135/04 i 93/12) i Uredbom o određivanju delatnosti kod čijeg obavljanja ne postoji obaveza evidentiranja prometa preko fiskalne kase („Službeni glasnik RS”, br. 61/10, 101/10, 94/11, 83/12, 59/13 i 100/14), a nisu oslobođena od obaveze evidentiranja prometa na malo preko elektronskog fiskalnog uređaja aktom Vlade iz člana 4. stav 3. ovog zakona, dužna su da u periodu od 1. novembra 2021. godine do 30. aprila 2022. godine usklade svoje poslovanje sa odredbama ovog zakona i podzakonskim aktima donetim na osnovu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-19/st-2"
+    },
+    {
+     "tekst": "Obveznik fiskalizacije iz člana 4. ovog zakona, koji ima više poslovnih prostora, odnosno poslovnih prostorija, evidentiranje prometa na malo preko elektronskog fiskalnog uređaja posebno u svakom pojedinačnom poslovnom prostoru, odnosno poslovnoj prostoriji može, u periodu iz st. 1. i 2. ovog člana, započeti u skladu sa Zakonom o fiskalizaciji („Službeni glasnik RS”, broj 135/20), s tim da je dužan da u tim poslovnim prostorima, odnosno poslovnim prostorijama evidentiranje prometa na malo u celosti vrši u skladu sa odredbama Zakona o fiskalizaciji („Službeni glasnik RS”, broj 135/20).",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-19/st-3"
+    },
+    {
+     "tekst": "Ukoliko obveznik fiskalizacije iz stava 3. ovog člana otpočne evidentiranje prometa na malo preko elektronskog fiskalnog uređaja počev od 1. novembra 2021. godine najmanje u jednom poslovnom prostoru, odnosno poslovnoj prostoriji, a ima više poslovnih prostora, odnosno poslovnih prostorija, dužan je da u poslovnim prostorima, odnosno poslovnim prostorijama u kojima ne vrši evidentiranje prometa na malo u skladu sa Zakonom o fiskalizaciji („Službeni glasnik RS”, broj 135/20), evidentiranje prometa na malo vrši u skladu sa Zakonom o fiskalnim kasama („Službeni glasnik RS”, br. 135/04 i 93/12).",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-19/st-4"
+    },
+    {
+     "tekst": "Obveznik fiskalizacije iz člana 4. ovog zakona, koji ima samo jedan poslovni prostor, odnosno samo jednu poslovnu prostoriju, dužan je da evidentiranje prometa na malo vrši u skladu sa Zakonom o fiskalnim kasama („Službeni glasnik RS”, br. 135/04 i 93/12), do otpočinjanja evidentiranja prometa na malo u skladu sa Zakonom o fiskalizaciji („Službeni glasnik RS”, broj 135/20).",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-19/st-5"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-19"
+  },
+  {
+   "broj": "19a",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "PRELAZNE I ZAVRŠNE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sve fiskalne kase koje se nalaze u poslovnom prostoru, odnosno poslovnoj prostoriji, a koje su fiskalizovane na osnovu Zakona o fiskalnim kasama („Službeni glasnik RS”, br. 135/04 i 93/12), danom početka evidentiranja prometa na malo u tom poslovnom prostoru, odnosno poslovnoj prostoriji, u skladu sa Zakonom o fiskalizaciji („Službeni glasnik RS”, broj 135/20), smatraće se defiskalizovanim.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-19a/st-1"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-19a"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "PRELAZNE I ZAVRŠNE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Propisi za sprovođenje ovog zakona doneće se u roku od devet meseci od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-20/st-1"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "PRELAZNE I ZAVRŠNE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zakon o fiskalnim kasama („Službeni glasnik RS”, br. 135/04 i 93/12), prestaje da važi 1. maja 2022. godine.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-21/st-1"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "PRELAZNE I ZAVRŠNE ODREDBE",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. novembra 2021. godine, osim odredaba člana 4. stav 3, člana 5. stav 4, člana 6. stav 10, člana 7. stav 2, člana 8. st. 4. i 6, člana 9. stav 6. i člana 10. stav 2. ovog zakona koje se primenjuju od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/cl-22/st-1"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/cl-22"
+  },
+  {
+   "broj": "10",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o fiskalizaciji",
+    "sluzbeni_glasnik": [
+     "96/2021"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. novembra 2021. godine.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/izm-96-2021/cl-10/st-1"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/izm-96-2021/cl-10"
+  },
+  {
+   "broj": "7",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o fiskalizaciji",
+    "sluzbeni_glasnik": [
+     "138/2022"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Podzakonski akt iz člana 4. ovog zakona doneće se u roku od 180 dana od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/izm-138-2022/cl-7/st-1"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/izm-138-2022/cl-7"
+  },
+  {
+   "broj": "8",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o fiskalizaciji",
+    "sluzbeni_glasnik": [
+     "138/2022"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-fiskalizaciji/izm-138-2022/cl-8/st-1"
+    }
+   ],
+   "id": "zakon-o-fiskalizaciji/izm-138-2022/cl-8"
+  }
+ ],
+ "napomene_redakcije": []
+}

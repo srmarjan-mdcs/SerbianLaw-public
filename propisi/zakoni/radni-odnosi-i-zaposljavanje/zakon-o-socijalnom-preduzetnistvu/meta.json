@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-socijalnom-preduzetnistvu",
+  "naziv": "Zakon o socijalnom preduzetništvu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/570089e3-5009-4e00-93e4-4ac79acca066",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/570089e3-5009-4e00-93e4-4ac79acca066?lawActId=433532",
+    "pis_guid": "570089e3-5009-4e00-93e4-4ac79acca066",
+    "pis_id": 433532,
+    "verzija_guid": "6F279021-C5A7-4771-BE47-6D60B5FB30C5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2022/14/7",
+    "glasnici_u_pis": [
+      "14/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c816f3a841156cecc41e4797791ea805d7ad7377af220500d259a4e6b3bdd774",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

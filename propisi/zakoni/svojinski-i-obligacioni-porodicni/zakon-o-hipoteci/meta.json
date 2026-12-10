@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-hipoteci",
+  "naziv": "Zakon o hipoteci",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "4. Založno pravo na pokretnim stvarima i nepokretnostima"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-27"
+    },
+    {
+      "broj": "60/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-07-08"
+    },
+    {
+      "broj": "63/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-07-17"
+    },
+    {
+      "broj": "83/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-10-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4717797a-8e19-4926-996b-46d9e3eb4a4a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4717797a-8e19-4926-996b-46d9e3eb4a4a?lawActId=423174",
+    "pis_guid": "4717797a-8e19-4926-996b-46d9e3eb4a4a",
+    "pis_id": 423174,
+    "verzija_guid": "8BDBFF5C-9099-4466-AE7A-79A214556283",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/115/6",
+    "glasnici_u_pis": [
+      "115/2005",
+      "60/2015",
+      "63/2015",
+      "83/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b7fc3fd1c4044bd027d5c28b97ad9519504e3a818a455944dbcd06a4951c6d65",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 14 brojeva članova: 14, 18, 31, 34, 36, 41, 49, 51, 57, 58 …"
+    }
+  ]
+}

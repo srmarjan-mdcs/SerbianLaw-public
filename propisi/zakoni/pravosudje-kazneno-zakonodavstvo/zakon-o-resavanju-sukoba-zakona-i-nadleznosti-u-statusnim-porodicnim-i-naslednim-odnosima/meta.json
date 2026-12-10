@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-resavanju-sukoba-zakona-i-nadleznosti-u-statusnim-porodicnim-i-naslednim-odnosima",
+  "naziv": "Zakon o rešavanju sukoba zakona i nadležnosti u statusnim, porodičnim i naslednim odnosima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/1979",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1979-03-02"
+    },
+    {
+      "broj": "20/1990",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "46/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-10-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/423dd5e6-3116-4316-bc57-207173d1a6ef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/423dd5e6-3116-4316-bc57-207173d1a6ef?lawActId=423168",
+    "pis_guid": "423dd5e6-3116-4316-bc57-207173d1a6ef",
+    "pis_id": 423168,
+    "verzija_guid": "A37D421B-8124-41AC-ABE2-1823BD542576",
+    "eli": null,
+    "glasnici_u_pis": [
+      "9/1979",
+      "20/1990",
+      "46/1996"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d38539bc3f7c0a73e909c79dfbdd1a8a6ee1e7e1f2664b37e620056ec906923a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[20/1990].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 9/1979, 46/1996; registar: 9/1979, 20/1990, 46/1996"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-medjubankarskim-naknadama-i-posebnim-pravilima-poslovanja-kod-platnih-transakcija",
+  "naziv": "Zakon o međubankarskim naknadama i posebnim pravilima poslovanja kod platnih transakcija na osnovu platnih kartica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7a480bab-b4fd-4b37-ad76-66ad6e73b277",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7a480bab-b4fd-4b37-ad76-66ad6e73b277?lawActId=426039",
+    "pis_guid": "7a480bab-b4fd-4b37-ad76-66ad6e73b277",
+    "pis_id": 426039,
+    "verzija_guid": "640D1779-EB09-46EC-BF99-69199D19A213",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/44/3",
+    "glasnici_u_pis": [
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "29d85dc8b029c709a97b3ac46a6b369928601bc9aca87771f0fb6914b36bf6ee",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

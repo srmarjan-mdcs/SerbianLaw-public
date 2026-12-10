@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zeleznici",
+  "naziv": "Zakon o železnici",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "3. Železnički saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-05-31"
+    },
+    {
+      "broj": "62/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eb8ee13f-44fb-409a-b4d6-1771f8288794",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eb8ee13f-44fb-409a-b4d6-1771f8288794?lawActId=435785",
+    "pis_guid": "eb8ee13f-44fb-409a-b4d6-1771f8288794",
+    "pis_id": 435785,
+    "verzija_guid": "5D998873-25E6-4EA6-BF14-7A4B210CB51C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/41/7",
+    "glasnici_u_pis": [
+      "41/2018",
+      "62/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a987092e5e2e8a4125031ed134a2d42332838300cea135e309bf28ce25ad0aa6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

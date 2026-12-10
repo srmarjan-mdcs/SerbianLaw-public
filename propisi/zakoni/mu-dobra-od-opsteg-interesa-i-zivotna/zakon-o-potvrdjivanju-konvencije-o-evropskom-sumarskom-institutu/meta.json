@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-konvencije-o-evropskom-sumarskom-institutu",
+  "naziv": "Zakon o potvrđivanju Konvencije o Evropskom šumarskom institutu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6500f94e-3775-458e-92a8-8b332b089404",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6500f94e-3775-458e-92a8-8b332b089404?lawActId=422603",
+    "pis_guid": "6500f94e-3775-458e-92a8-8b332b089404",
+    "pis_id": 422603,
+    "verzija_guid": "0E8E0630-BA66-4099-BE96-51060747ECB6",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/2/1",
+    "glasnici_u_pis": [
+      "2/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d203da539c64e37ed9aa6f7053b7cd86a0ed61a16a9ca8f53f0cfca1714f75b3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-javnim-preduzecima",
+  "naziv": "Zakon o javnim preduzećima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-25"
+    },
+    {
+      "broj": "88/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/64793192-ea1a-4ef8-8886-905c260520bf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/64793192-ea1a-4ef8-8886-905c260520bf?lawActId=429456",
+    "pis_guid": "64793192-ea1a-4ef8-8886-905c260520bf",
+    "pis_id": 429456,
+    "verzija_guid": "CC4092F4-A7AF-4AD2-B6CD-3A2F9CAD3ECC",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/15/1",
+    "glasnici_u_pis": [
+      "15/2016",
+      "88/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "adb35c07420ced5427267e48e4028847f14276592395a2022edc45b92047b09d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-garanciji-federacije-za-obaveze-po-ugovoru-o-refinansiranju-izmedju-narodne-banke",
+  "naziv": "Zakon o garanciji federacije za obaveze po ugovoru o refinansiranju između Narodne banke Jugoslavije i banaka ovlašćenih za poslove s inostranstvom kao dužnika i zastupnika poverioca i inostranih komercijalnih banaka kao poverilaca",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/1988",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1d030a3e-a01d-4a58-b175-389d14ebf205",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1d030a3e-a01d-4a58-b175-389d14ebf205?lawActId=426036",
+    "pis_guid": "1d030a3e-a01d-4a58-b175-389d14ebf205",
+    "pis_id": 426036,
+    "verzija_guid": "11E61FFE-4053-4587-931E-DE8F24634E24",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1988/31/5",
+    "glasnici_u_pis": [
+      "31/1988"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4167fac921ca777a23742d55d6e323f9573bdce5faf4630c5e0b7af2285f7672",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

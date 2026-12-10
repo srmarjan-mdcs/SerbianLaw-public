@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-drugi-programski-zajam-za-razvoj-i-restrukturiranj",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Drugi programski zajam za razvoj i restrukturiranje državnih preduzeća) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/45a7cee9-a9a6-43a3-8e7e-0f79e15630b1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/45a7cee9-a9a6-43a3-8e7e-0f79e15630b1?lawActId=419897",
+    "pis_guid": "45a7cee9-a9a6-43a3-8e7e-0f79e15630b1",
+    "pis_id": 419897,
+    "verzija_guid": "D7CED6C4-A4CC-4AD4-89A4-DBB30294B6ED",
+    "eli": "/eli/rep/mu/skupstina/zakon/2016/11/6",
+    "glasnici_u_pis": [
+      "11/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5092302b3fe69f97cf053402cf0452854f9c911c41f6d111133fe6af28d8d6a9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

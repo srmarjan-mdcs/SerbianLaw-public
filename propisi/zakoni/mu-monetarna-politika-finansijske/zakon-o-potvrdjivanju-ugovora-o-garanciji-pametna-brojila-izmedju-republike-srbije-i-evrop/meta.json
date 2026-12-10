@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-garanciji-pametna-brojila-izmedju-republike-srbije-i-evrop",
+  "naziv": "Zakon o potvrđivanju Ugovora o garanciji (Pametna brojila) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "22/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2ceef9ca-f9f1-4ecd-a1d6-c084ff2735ec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2ceef9ca-f9f1-4ecd-a1d6-c084ff2735ec?lawActId=432972",
+    "pis_guid": "2ceef9ca-f9f1-4ecd-a1d6-c084ff2735ec",
+    "pis_id": 432972,
+    "verzija_guid": "3DCCEDC9-D602-45BC-BAAB-D5728A283C08",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/22/1",
+    "glasnici_u_pis": [
+      "22/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c60a5ef75cbf78ca09f2c3abbe09712817cc8d5cd0b9a118c05f16aa8c8e3ce7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

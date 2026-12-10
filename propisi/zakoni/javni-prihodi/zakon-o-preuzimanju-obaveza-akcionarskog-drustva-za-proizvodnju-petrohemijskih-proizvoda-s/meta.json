@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-preuzimanju-obaveza-akcionarskog-drustva-za-proizvodnju-petrohemijskih-proizvoda-s",
+  "naziv": "Zakon o preuzimanju obaveza akcionarskog društva za proizvodnju petrohemijskih proizvoda, sirovina i hemikalija „HIP – Petrohemija” Pančevo prema privrednom društvu„Naftna industrija Srbije” a.d. Novi Sad i pretvaranju tih obaveza u javni dug Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "108/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ec69fbba-359f-40bc-87b7-8b3d4dfc954e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ec69fbba-359f-40bc-87b7-8b3d4dfc954e?lawActId=419956",
+    "pis_guid": "ec69fbba-359f-40bc-87b7-8b3d4dfc954e",
+    "pis_id": 419956,
+    "verzija_guid": "F5E8893F-9C6F-4C90-B8C4-1673F4B5F5C5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/108/11",
+    "glasnici_u_pis": [
+      "108/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "47ee34e156616ae21d394255a8d0a80a7859505ffd02d0e133269cd8eb296c77",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-ugovora-o-zajmu-izmedju-banke-za-razvoj-saveta-evrope-i-rep",
+  "naziv": "Zakon o potvrđivanju Okvirnog ugovora o zajmu između Banke za razvoj Saveta Evrope i Republike Srbije F/P 1720",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-10-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a8fd911-1cc0-46d1-8dfb-9afc1171e408",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a8fd911-1cc0-46d1-8dfb-9afc1171e408?lawActId=409769",
+    "pis_guid": "2a8fd911-1cc0-46d1-8dfb-9afc1171e408",
+    "pis_id": 409769,
+    "verzija_guid": "20A991E7-61B6-4FC9-AE59-62B5EB7AB2AB",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/8/1",
+    "glasnici_u_pis": [
+      "8/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "03c14176fa061607f9d2c30499994caa35bd55c74b46ead49cbccee605767973",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

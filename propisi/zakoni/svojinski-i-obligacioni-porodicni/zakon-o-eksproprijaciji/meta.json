@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-eksproprijaciji",
+  "naziv": "Zakon o eksproprijaciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-12-28"
+    },
+    {
+      "broj": "23/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-04-06"
+    },
+    {
+      "broj": "20/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-03-19"
+    },
+    {
+      "broj": "55/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-06-25"
+    },
+    {
+      "broj": "106/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a86cf13e-9a34-4377-86ef-91000bac1928",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a86cf13e-9a34-4377-86ef-91000bac1928?lawActId=419901",
+    "pis_guid": "a86cf13e-9a34-4377-86ef-91000bac1928",
+    "pis_id": 419901,
+    "verzija_guid": "0D18C82D-DBA8-453F-BF91-CFF5BC8C43A9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1995/53/19",
+    "glasnici_u_pis": [
+      "53/1995",
+      "23/2001",
+      "20/2009",
+      "55/2013",
+      "106/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0b8e9cfaef5cdd8dd8609b78124d3dda5fd3f4b5f3e3dff9b3ab4d93e3198018",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-studentskom-organizovanju",
+  "naziv": "Zakon o studentskom organizovanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "67/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/549eafb7-3b6f-4335-8f87-647a791e9e97",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/549eafb7-3b6f-4335-8f87-647a791e9e97?lawActId=432451",
+    "pis_guid": "549eafb7-3b6f-4335-8f87-647a791e9e97",
+    "pis_id": 432451,
+    "verzija_guid": "576E9A01-A4B4-4428-BA44-5BBFE474FAF7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/67/1",
+    "glasnici_u_pis": [
+      "67/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "11224ff354455c3756d6c035961167a514a4f98464d0eba6ef7d01aec8a348c4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

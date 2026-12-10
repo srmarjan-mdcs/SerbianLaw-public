@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-republike-srbije-i-velikog-vojvodstva-luksemburg-o-i",
+  "naziv": "Zakon o potvrđivanju Ugovora između Republike Srbije i Velikog Vojvodstva Luksemburg o izbegavanju dvostrukog oporezivanja u odnosu na poreze na dohodak i na imovinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/09d95c44-67ea-453d-b5b6-8ec36bb17994",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/09d95c44-67ea-453d-b5b6-8ec36bb17994?lawActId=409480",
+    "pis_guid": "09d95c44-67ea-453d-b5b6-8ec36bb17994",
+    "pis_id": 409480,
+    "verzija_guid": "76B5A708-0E93-4786-BA16-847495AFF3B5",
+    "eli": "/eli/rep/mu/skupstina/zakon/2016/4/4",
+    "glasnici_u_pis": [
+      "4/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "67784354b86b16d5754d73dbcfdf86df315faa7a285f5b295d3d3c5e5d828a84",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-slovenije-2013",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Slovenije o policijskoj saradnji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-04-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6e170a06-0a07-49dd-a88d-64e856b677a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6e170a06-0a07-49dd-a88d-64e856b677a2?lawActId=408979",
+    "pis_guid": "6e170a06-0a07-49dd-a88d-64e856b677a2",
+    "pis_id": 408979,
+    "verzija_guid": "6E4C7192-12B4-4A67-8734-72366F26893C",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/4/4",
+    "glasnici_u_pis": [
+      "4/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6d70e491fcbe1f273d52eab3a434b2fe8cfe787b86fafd5559644cbc33a497f2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "redosled_clanova",
+      "opis": "brojevi članova ne rastu redom"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 3 brojeva članova: 4, 5, 6"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-modernizacije-zeleznickog-sektora-u-srbij",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat modernizacije železničkog sektora u Srbiji primenom višefaznog programskog pristupa Faza 2) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8c12e740-07c8-487c-bb32-d03779aa81a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8c12e740-07c8-487c-bb32-d03779aa81a2?lawActId=437898",
+    "pis_guid": "8c12e740-07c8-487c-bb32-d03779aa81a2",
+    "pis_id": 437898,
+    "verzija_guid": "182c05c8-c831-4759-8b83-2d9d9f758470",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/9/17",
+    "glasnici_u_pis": [
+      "9/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "72ed50454e7320c03ce071f4bc938d2277127d44793dd37d3625955acb2d08c6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

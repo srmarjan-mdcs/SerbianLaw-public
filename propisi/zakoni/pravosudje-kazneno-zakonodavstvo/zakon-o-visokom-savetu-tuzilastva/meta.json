@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-visokom-savetu-tuzilastva",
+  "naziv": "Zakon o Visokom savetu tužilaštva",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "2. Tužilaštvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-09"
+    },
+    {
+      "broj": "9/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-01-30"
+    },
+    {
+      "broj": "56/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4ac486a3-bdbd-4c6b-aa96-b17c927ca16e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4ac486a3-bdbd-4c6b-aa96-b17c927ca16e?lawActId=440260",
+    "pis_guid": "4ac486a3-bdbd-4c6b-aa96-b17c927ca16e",
+    "pis_id": 440260,
+    "verzija_guid": "83f6cd0b-3b34-441d-9da6-42cd030e1553",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/10/4",
+    "glasnici_u_pis": [
+      "10/2023",
+      "9/2026",
+      "56/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "076591a3c738eba0a9270ae7fd86200ebd701060952648baf4599488dbe4aeaa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

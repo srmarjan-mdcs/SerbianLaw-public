@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-republike-poljske-po-sporazumu-izmedju-saveta-min",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Republike Poljske po Sporazumu između Saveta ministara Srbije i Crne Gore i Vlade Republike Poljske o pružanju kredita za vezanu pomoć",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-05-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0e5bc106-df55-4a70-a4a8-8564ee66089a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0e5bc106-df55-4a70-a4a8-8564ee66089a?lawActId=423001",
+    "pis_guid": "0e5bc106-df55-4a70-a4a8-8564ee66089a",
+    "pis_id": 423001,
+    "verzija_guid": "5D38E6A6-474A-4F59-93B8-CC2B444D2864",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2006/20/6",
+    "glasnici_u_pis": [
+      "20/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "34406a611cfcd4491a9574179db825a1f2a5757ab02d67ecd7516e43c26ece97",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

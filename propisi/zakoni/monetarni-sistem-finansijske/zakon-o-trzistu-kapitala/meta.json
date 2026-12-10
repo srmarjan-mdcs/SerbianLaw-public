@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-trzistu-kapitala",
+  "naziv": "Zakon o tržištu kapitala",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-28"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f0eedd63-6bc4-4421-a883-3c7aa8ffb16e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f0eedd63-6bc4-4421-a883-3c7aa8ffb16e?lawActId=439356",
+    "pis_guid": "f0eedd63-6bc4-4421-a883-3c7aa8ffb16e",
+    "pis_id": 439356,
+    "verzija_guid": "c99b7841-cb98-4317-8ac1-eccbce2ac205",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/129/7",
+    "glasnici_u_pis": [
+      "129/2021",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5cfc01e46dad781d33f75743eb7ca92c6ed68ec175624f0e278052218db78af4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

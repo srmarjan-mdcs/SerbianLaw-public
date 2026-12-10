@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-za-kredit-za-povlascenog-kupca-za-projekat-izgradnje-2019",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu za kredit za povlašćenog kupca za Projekat izgradnje autoputa E-763, deonica Preljina-Požega, između Vlade Republike Srbije, koju predstavlja Ministarstvo finansija, kao zajmoprimca i kineske Export-Import banke, kao zajmodavca",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/15d2154a-12f6-4858-8300-e45145edff40",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/15d2154a-12f6-4858-8300-e45145edff40?lawActId=428401",
+    "pis_guid": "15d2154a-12f6-4858-8300-e45145edff40",
+    "pis_id": 428401,
+    "verzija_guid": "8DD932C3-7564-4EE3-A956-CADD7904962E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/6/2",
+    "glasnici_u_pis": [
+      "6/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f1af235f9e73469eb46492342bc6a7eee03c243c02e76142ae60d33c1dde764",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

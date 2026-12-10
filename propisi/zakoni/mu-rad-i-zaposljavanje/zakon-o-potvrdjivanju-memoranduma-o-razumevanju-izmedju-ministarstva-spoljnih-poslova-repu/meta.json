@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-memoranduma-o-razumevanju-izmedju-ministarstva-spoljnih-poslova-repu",
+  "naziv": "Zakon o potvrđivanju Memoranduma o razumevanju između Ministarstva spoljnih poslova Republike Srbije i Ministarstva spoljnih poslova i spoljne trgovine Mađarske o zapošljavanju članova  porodica diplomatskog, konzularnog i tehničkog osoblja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a52abe7-60c4-4446-b5ee-3dd45f743032",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a52abe7-60c4-4446-b5ee-3dd45f743032?lawActId=434887",
+    "pis_guid": "2a52abe7-60c4-4446-b5ee-3dd45f743032",
+    "pis_id": 434887,
+    "verzija_guid": "C3148FFE-4791-455C-ACB6-9AC3E34E7C56",
+    "eli": "/eli/rep/mu/skupstina/zakon/2022/7/7",
+    "glasnici_u_pis": [
+      "7/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "04b863a46d6b009b8ad3e5b61872010e803e590f4acbddb7b865d9ec83e00fdd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

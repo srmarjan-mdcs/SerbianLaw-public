@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-memoranduma-o-razumevanju-izmedju-vlade-republike-srbije-i-vlade-rep-2013",
+  "naziv": "Zakon o potvrđivanju Memoranduma o razumevanju između Vlade Republike Srbije i Vlade Republike Turske o saradnji u oblasti poljoprivrede",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ba4e5d3a-13f1-4ab3-8bf9-46b76432733a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ba4e5d3a-13f1-4ab3-8bf9-46b76432733a?lawActId=411393",
+    "pis_guid": "ba4e5d3a-13f1-4ab3-8bf9-46b76432733a",
+    "pis_id": 411393,
+    "verzija_guid": "694E4347-1BB2-4B3E-8260-8C1ECC9FCB1A",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/8/1",
+    "glasnici_u_pis": [
+      "8/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "99a938716637dedadb4fa64119f14a4577fbd6c64a0c6a8eee80149227d08aa3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

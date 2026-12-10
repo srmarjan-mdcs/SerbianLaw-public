@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-apeks-zajam-za-mala-i-srednja-preduzeca-i-druge",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora „Apeks zajam za mala i srednja preduzeća i druge prioritete III/B” između Republike Srbije i Evropske investicione banke i Narodne banke Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d470965e-0a2c-40bc-bd71-2b6face6a6c9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d470965e-0a2c-40bc-bd71-2b6face6a6c9?lawActId=418555",
+    "pis_guid": "d470965e-0a2c-40bc-bd71-2b6face6a6c9",
+    "pis_id": 418555,
+    "verzija_guid": "836547FD-EFCA-464B-8B64-C2D4156C4DE6",
+    "eli": "/eli/rep/mu/skupstina/zakon/2016/10/4",
+    "glasnici_u_pis": [
+      "10/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "725be2ebf0add90a02b0e5205519a5f0d2a4a02b5a9e8e1926499a04fcea1cc3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-utvrdjivanju-cinjenica-o-statusu-novorodjene-dece-za-koju-se-sumnja-da-su-nestala",
+  "naziv": "Zakon o utvrđivanju činjenica o statusu novorođene dece za koju se sumnja da su nestala iz porodilišta u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c3039a84-8d13-45cf-88c0-c4107aef8a1c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c3039a84-8d13-45cf-88c0-c4107aef8a1c?lawActId=429983",
+    "pis_guid": "c3039a84-8d13-45cf-88c0-c4107aef8a1c",
+    "pis_id": 429983,
+    "verzija_guid": "F1394988-6958-468D-B886-F223226FE70B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/18/6",
+    "glasnici_u_pis": [
+      "18/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f93125947af440858642064873d6a622dc6379b4f0f00018902f98adba0ab223",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

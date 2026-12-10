@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-u-oblasti-odbrane-izmedju-vlade-republike-srbij-2025",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji u oblasti odbrane između Vlade Republike Srbije i Vlade Centralnoafričke Republike",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8f7a0840-bb83-46d0-ab82-e1259deb0840",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8f7a0840-bb83-46d0-ab82-e1259deb0840?lawActId=439159",
+    "pis_guid": "8f7a0840-bb83-46d0-ab82-e1259deb0840",
+    "pis_id": 439159,
+    "verzija_guid": "e8a5a50a-bbab-407c-97ac-67fbb2391a12",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/10/23",
+    "glasnici_u_pis": [
+      "10/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "65adb1ccf19fccdff6f454b5b43d990d1150f16c746e5bd0621ed0d46bb4eea9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

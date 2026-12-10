@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-societe-generale-banke-srbija-a-d-beog-2010",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Societe Generale Banke Srbija a.d. Beograd i UniSredit Bank Srbija a.d. Beograd po zaduženju Akcionarskog društva za vazdušni saobraćaj „JAT AIRWAYS” a.d. Beograd",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3e2bbebd-1684-4c6e-a362-09741458ad21",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3e2bbebd-1684-4c6e-a362-09741458ad21?lawActId=422950",
+    "pis_guid": "3e2bbebd-1684-4c6e-a362-09741458ad21",
+    "pis_id": 422950,
+    "verzija_guid": "DAA04E24-D7D6-4EB9-9BEC-81455EDEDA7A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/88/17",
+    "glasnici_u_pis": [
+      "88/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3224457c861cd8c3976baaf7f14c6f2c35e8a99b4c1cc1c98ae5b53051b5069d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[88/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

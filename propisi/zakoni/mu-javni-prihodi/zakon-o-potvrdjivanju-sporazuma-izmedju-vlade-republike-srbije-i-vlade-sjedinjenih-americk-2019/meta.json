@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-sjedinjenih-americk-2019",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Sjedinjenih Američkih Država sa ciljem poboljšanja usaglašenosti poreskih propisa na međunarodnom nivou i primene FATKA propisa",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b09beb45-ecaf-4b9b-9762-240d5d28dba6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b09beb45-ecaf-4b9b-9762-240d5d28dba6?lawActId=429629",
+    "pis_guid": "b09beb45-ecaf-4b9b-9762-240d5d28dba6",
+    "pis_id": 429629,
+    "verzija_guid": "4DC4B535-680B-4001-A0AF-E4D92F6EA683",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/16/2",
+    "glasnici_u_pis": [
+      "16/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "04fe847d56dd0a11300a19789a162c70c46e127f18632fb7dfc532ff03be2403",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

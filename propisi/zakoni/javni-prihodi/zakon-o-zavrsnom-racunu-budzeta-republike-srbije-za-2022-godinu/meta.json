@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-zavrsnom-racunu-budzeta-republike-srbije-za-2022-godinu",
+  "naziv": "Zakon o završnom računu budžeta Republike Srbije za 2022. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "2. Završni računi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2c164eca-5de6-4a1f-826a-5da49c48fc92",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2c164eca-5de6-4a1f-826a-5da49c48fc92?lawActId=436240",
+    "pis_guid": "2c164eca-5de6-4a1f-826a-5da49c48fc92",
+    "pis_id": 436240,
+    "verzija_guid": "BF0E043E-C88A-4AAE-963F-3E73CB5DE7BA",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/92/24",
+    "glasnici_u_pis": [
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "96daa2c18c41ca5e9eee686eab10e031937536a6000d33dfec8898559c5e4661",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

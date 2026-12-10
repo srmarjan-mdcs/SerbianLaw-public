@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-saveta-ministara-republike-albanije-saveta-minista",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Saveta ministara Republike Albanije, Saveta ministara Bosne i Hercegovine, Vlade Republike Makedonije, Vlade Crne Gore, Vlade Republike Srbije i Vlade Republike Slovenije o osnivanju Balkanskih vojnomedicinskih snaga",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "10. Vanredne situacije, civilna zaštita, elementarne i druge nepogode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/56a1b302-20a5-4d31-baef-25f318e34fc7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/56a1b302-20a5-4d31-baef-25f318e34fc7?lawActId=423136",
+    "pis_guid": "56a1b302-20a5-4d31-baef-25f318e34fc7",
+    "pis_id": 423136,
+    "verzija_guid": "F2D485F0-7DE5-435D-8AC3-DB872916B42E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/4/2",
+    "glasnici_u_pis": [
+      "4/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c87c5eb7c06ebd2533e9fde901bb8594031e1c4bb77c9dc4b8b855aca2401b2b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

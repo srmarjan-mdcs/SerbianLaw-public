@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-gradjevinskim-proizvodima",
+  "naziv": "Zakon o građevinskim proizvodima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "83/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/db935f7c-2108-4c9d-bc15-3c795def7b9c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/db935f7c-2108-4c9d-bc15-3c795def7b9c?lawActId=426900",
+    "pis_guid": "db935f7c-2108-4c9d-bc15-3c795def7b9c",
+    "pis_id": 426900,
+    "verzija_guid": "D36C33AF-5C10-4785-B066-00247068C6AB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/83/1",
+    "glasnici_u_pis": [
+      "83/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "85e0133fcf129da285c49f3633b18785279b50ca0e633e880df94b8fc98ff80b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

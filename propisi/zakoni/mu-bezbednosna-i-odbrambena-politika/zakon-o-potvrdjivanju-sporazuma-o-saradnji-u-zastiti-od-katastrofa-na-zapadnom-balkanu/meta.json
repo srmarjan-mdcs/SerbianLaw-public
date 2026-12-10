@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-u-zastiti-od-katastrofa-na-zapadnom-balkanu",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji u zaštiti od katastrofa na Zapadnom Balkanu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "10. Vanredne situacije, civilna zaštita, elementarne i druge nepogode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9ade0b63-b4a5-4f83-a27f-43812e2c7881",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9ade0b63-b4a5-4f83-a27f-43812e2c7881?lawActId=433038",
+    "pis_guid": "9ade0b63-b4a5-4f83-a27f-43812e2c7881",
+    "pis_id": 433038,
+    "verzija_guid": "68C1ACD6-9A0D-44BA-89F2-01F697FFF78E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/23/2",
+    "glasnici_u_pis": [
+      "23/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ef2e81650694cba9c059d82bc2ae97abc46a2c09f4c7a874c52aef6ab89ff71",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

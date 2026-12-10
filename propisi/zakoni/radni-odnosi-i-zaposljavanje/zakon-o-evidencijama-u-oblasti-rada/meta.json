@@ -1,0 +1,68 @@
+{
+  "id": "zakon-o-evidencijama-u-oblasti-rada",
+  "naziv": "Zakon o evidencijama u oblasti rada",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-10-04"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "36/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/59dc32e0-6433-4b27-a2bb-7280a55aeba0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/59dc32e0-6433-4b27-a2bb-7280a55aeba0?lawActId=410306",
+    "pis_guid": "59dc32e0-6433-4b27-a2bb-7280a55aeba0",
+    "pis_id": 410306,
+    "verzija_guid": "091065A5-A6F8-40DF-B2E6-CD928812048B",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1996/46/12",
+    "glasnici_u_pis": [
+      "46/1996",
+      "101/2005",
+      "36/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "02fe3bfb1d090c497e9a86e7477d11c12c87cf5ac51413455189d962868c117b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 30 brojeva članova: 8, 9, 10, 11, 12, 13, 14, 15, 16, 17 …"
+    }
+  ]
+}

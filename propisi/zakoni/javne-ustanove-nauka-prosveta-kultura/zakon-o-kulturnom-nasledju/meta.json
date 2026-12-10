@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-kulturnom-nasledju",
+  "naziv": "Zakon o kulturnom nasleđu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "10. Kultura"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "129/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5c321912-6d80-479d-b712-c8ee0216b57c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5c321912-6d80-479d-b712-c8ee0216b57c?lawActId=433283",
+    "pis_guid": "5c321912-6d80-479d-b712-c8ee0216b57c",
+    "pis_id": 433283,
+    "verzija_guid": "F1C05858-EC98-460C-BD64-73990124077F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/129/11",
+    "glasnici_u_pis": [
+      "129/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b54894f25fccdada46ebdb3203bee6dbabf2cd9e20796d595107d10cac69c99",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

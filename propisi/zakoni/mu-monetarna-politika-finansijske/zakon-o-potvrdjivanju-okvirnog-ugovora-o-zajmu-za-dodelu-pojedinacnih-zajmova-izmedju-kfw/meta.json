@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-ugovora-o-zajmu-za-dodelu-pojedinacnih-zajmova-izmedju-kfw",
+  "naziv": "Zakon o potvrđivanju Okvirnog ugovora o zajmu za dodelu pojedinačnih zajmova između KFW-a, Frankfurt na Majni i Republike Srbije i Narodne banke Srbije kao agenta",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/45197f87-b328-4824-884e-99c9a468fa13",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/45197f87-b328-4824-884e-99c9a468fa13?lawActId=409766",
+    "pis_guid": "45197f87-b328-4824-884e-99c9a468fa13",
+    "pis_id": 409766,
+    "verzija_guid": "A342DDCC-1A88-42F9-8749-B5A799C7D673",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/9/1",
+    "glasnici_u_pis": [
+      "9/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d2c4f85e87602ddc4732729f1f1684c8c3574d4873f516dc20b2fa44d11ff18d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[9/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

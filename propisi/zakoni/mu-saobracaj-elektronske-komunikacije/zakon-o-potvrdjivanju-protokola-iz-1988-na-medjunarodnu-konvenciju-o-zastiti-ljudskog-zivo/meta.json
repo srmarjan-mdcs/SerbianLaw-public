@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-iz-1988-na-medjunarodnu-konvenciju-o-zastiti-ljudskog-zivo",
+  "naziv": "Zakon o potvrđivanju Protokola iz 1988. na Međunarodnu konvenciju o zaštiti ljudskog života na moru, 1974.",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "4. Pomorska i unutrašnja plovidba"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/30f75ec1-4743-4d25-92fb-e26f087338a4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/30f75ec1-4743-4d25-92fb-e26f087338a4?lawActId=436025",
+    "pis_guid": "30f75ec1-4743-4d25-92fb-e26f087338a4",
+    "pis_id": 436025,
+    "verzija_guid": "75320770-C6C2-4ABB-81A0-76A26EDE00DC",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/5/11",
+    "glasnici_u_pis": [
+      "5/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0c227b5050475c576cb058f7b50527f1085aef9b77560e1d0a50c2e19feae194",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

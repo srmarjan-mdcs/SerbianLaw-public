@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-posebnim-uslovima-za-evidentiranje-i-upis-prava-na-nepokretnostima",
+  "naziv": "Zakon o posebnim uslovima za evidentiranje i upis prava na nepokretnostima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-23"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bdcca333-5380-4113-9c67-14aea7856f9e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bdcca333-5380-4113-9c67-14aea7856f9e?lawActId=440518",
+    "pis_guid": "bdcca333-5380-4113-9c67-14aea7856f9e",
+    "pis_id": 440518,
+    "verzija_guid": "df02564b-fb24-4458-9092-888e72840cc6",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/91/1",
+    "glasnici_u_pis": [
+      "91/2025",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d3f059c77993e16b977c04b6c184a7e7611092ebbafae21f5137013fdeeb6971",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

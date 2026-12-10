@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-potvrdjivanju-konvencije-o-zastiti-ljudskih-prava-i-dostojanstva-ljudskog-bica-u-p",
+  "naziv": "Zakon o potvrđivanju Konvencije o zaštiti ljudskih prava i dostojanstva ljudskog bića u pogledu primene biologije i medicine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "1. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina",
+    "1.2 Dostojanstvo, nepovredivost fizičkog i psihičkog integriteta"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4af76e01-548e-416b-9fc6-c2151f1925bd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4af76e01-548e-416b-9fc6-c2151f1925bd?lawActId=408424",
+    "pis_guid": "4af76e01-548e-416b-9fc6-c2151f1925bd",
+    "pis_id": 408424,
+    "verzija_guid": "B80AADD6-D078-483C-A40F-FBF31C3269F5",
+    "eli": "/eli/rep/mu/skupstina/zakon/2010/12/16",
+    "glasnici_u_pis": [
+      "12/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "af09ac42916adeaa15da51a7c806a62b1f4b1747af785f82d56bbb17d3f2c62f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[12/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

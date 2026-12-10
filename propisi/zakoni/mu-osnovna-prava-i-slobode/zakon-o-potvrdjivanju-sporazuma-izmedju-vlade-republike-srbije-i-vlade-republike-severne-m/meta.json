@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-severne-m",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Severne Makedonije o saradnji u oblasti borbe protiv trgovine ljudima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "1. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina",
+    "1.3 Zabrana ropstva, položaja sličnog ropstvu i prinudnog rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e30d2582-c591-4745-a4ae-290d1db8904d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e30d2582-c591-4745-a4ae-290d1db8904d?lawActId=431807",
+    "pis_guid": "e30d2582-c591-4745-a4ae-290d1db8904d",
+    "pis_id": 431807,
+    "verzija_guid": "C9F7BB18-92C8-4B81-9BA3-702110F16749",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/3/4",
+    "glasnici_u_pis": [
+      "3/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2693745239721884046be6c8234ba17fb63f381c3d8924cb9b6e302d25834450",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

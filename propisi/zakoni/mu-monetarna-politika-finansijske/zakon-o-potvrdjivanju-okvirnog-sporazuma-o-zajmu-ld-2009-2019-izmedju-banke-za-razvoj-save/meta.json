@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-sporazuma-o-zajmu-ld-2009-2019-izmedju-banke-za-razvoj-save",
+  "naziv": "Zakon o potvrđivanju Okvirnog sporazuma o zajmu LD 2009 (2019) između Banke za razvoj Saveta Evrope i Republike Srbije za projektni zajam za izgradnju nove Univerzitetske dečje klinike, Tiršova 2 u Beogradu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d9eacc8f-8822-4ed9-9001-eea36854cf8e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d9eacc8f-8822-4ed9-9001-eea36854cf8e?lawActId=429848",
+    "pis_guid": "d9eacc8f-8822-4ed9-9001-eea36854cf8e",
+    "pis_id": 429848,
+    "verzija_guid": "A29A8993-8439-4A9C-9866-14D6A9EA24D0",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/2/7",
+    "glasnici_u_pis": [
+      "2/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7f74b58042c366cc1e7f933cc537cf60be9432cc1e7815042182ae46f5d111cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

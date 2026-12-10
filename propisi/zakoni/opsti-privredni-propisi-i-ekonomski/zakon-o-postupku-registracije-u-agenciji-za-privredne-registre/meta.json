@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-postupku-registracije-u-agenciji-za-privredne-registre",
+  "naziv": "Zakon o postupku registracije u Agenciji za privredne registre",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "11. Registracija privrednih subjekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "83/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-08-05"
+    },
+    {
+      "broj": "31/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-04-29"
+    },
+    {
+      "broj": "105/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5bef4f36-864f-45aa-a1e1-561b131cc679",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5bef4f36-864f-45aa-a1e1-561b131cc679?lawActId=432979",
+    "pis_guid": "5bef4f36-864f-45aa-a1e1-561b131cc679",
+    "pis_id": 432979,
+    "verzija_guid": "27A374B0-FF05-4260-B1C1-A77E0089644A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/99/6",
+    "glasnici_u_pis": [
+      "99/2011",
+      "83/2014",
+      "31/2019",
+      "105/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "776d22ee209e74a85e217a15306fddbe6b79d072d0bd9f94fe0afd6a986736f7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

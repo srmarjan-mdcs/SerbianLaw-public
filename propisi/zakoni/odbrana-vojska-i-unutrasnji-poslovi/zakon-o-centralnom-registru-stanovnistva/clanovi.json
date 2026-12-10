@@ -1,0 +1,743 @@
+{
+ "akt": "zakon-o-centralnom-registru-stanovnistva",
+ "verzija": "17/2019",
+ "uvod": [
+  "ZAKON",
+  "o Centralnom registru stanovništva",
+  "„Službeni glasnik RS“, broj 17 od 14. marta 2019."
+ ],
+ "sluzbeni_glasnik": [
+  "17/2019"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet zakona",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom se uređuje uspostavljanje i vođenje, sadržina, način korišćenja, kao i druga pitanja od značaja za uspostavljanje i vođenje Centralnog registra stanovništva Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-1/st-1"
+    },
+    {
+     "tekst": "Pojmovi koji se koriste u ovom zakonu u muškom rodu obuhvataju iste pojmove u ženskom rodu.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-1/st-2"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje pojedinih izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izrazi koji se koriste u ovom zakonu imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-2/st-1/t-1",
+       "tekst": "1) Centralni registar stanovništva Republike Srbije je jedinstvena, elektronski vođena baza podataka o stanovništvu Republike Srbije (u daljem tekstu: Centralni registar);"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-2/st-1/t-2",
+       "tekst": "2) stanovništvo Republike Srbije u smislu ovog zakona čine državljani Republike Srbije, kao i lica koja nisu državljani Republike Srbije, a ostvaruju određena prava, odnosno imaju određene obaveze u smislu posebnih propisa i o kojima se čuvaju podaci u Centralnom registru u rokovima propisanim ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-2/st-1/t-3",
+       "tekst": "3) izvorna službena evidencija u smislu ovog zakona, jeste evidencija o podacima koju saglasno zakonu vode državni organi, organi i organizacije autonomne pokrajine i lokalne samouprave ili imaoci javnih ovlašćenja, iz koje se određeni podaci preuzimaju u Centralni registar, u skladu sa zakonom;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-2/st-1/t-4",
+       "tekst": "4) izvorni organ je državni organ, organ i organizacija autonomne pokrajine i lokalne samouprave ili imalac javnog ovlašćenja koji vodi izvornu evidenciju iz koje se podaci preuzimaju u Centralni registar, u skladu sa zakonom;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-2/st-1/t-5",
+       "tekst": "5) prijemni organ je organ koji preuzima podatke iz Centralnog registra radi vršenja poslova iz svoje nadležnosti, u skladu sa zakonom;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-2/st-1/t-6",
+       "tekst": "6) razmena podataka je proces u kome se podaci prenose između izvorne službene evidencije i Centralnog registra, kao i proces u kome se podaci iz Centralnog registra koriste u skladu sa zakonom;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-2/st-1/t-7",
+       "tekst": "7) mreža za razmenu podataka je tehnički sistem za elektronsku razmenu podataka na servisnoj magistrali putem jedinstvene informaciono-komunikacione mreže elektronske uprave, u i iz Centralnog registra;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-2/st-1/t-8",
+       "tekst": "8) administrator prijemnog organa (u daljem tekstu: administrator), odnosno zamenik administratora (u daljem tekstu: zamenik) je lice koje je ispred prijemnog organa ovlašćeno za saradnju prijemnog organa sa ministarstvom nadležnim za poslove uprave (u daljem tekstu: Ministarstvo) i službom Vlade koja je nadležna za projektovanje, usklađivanje, razvoj i funkcionisanje sistema elektronske uprave (u daljem tekstu: Služba Vlade), kao i da prati rad ovlašćenih lica u prijemnom organu i"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-2/st-1/t-9",
+       "tekst": "9) ovlašćena lica su lica u prijemnom organu koja su ovlašćena za pristupanje i neposredno preuzimanje podataka iz Centralnog registra."
+      }
+     ],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-2/st-1"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Cilj uspostavljanja Centralnog registra",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Cilj uspostavljanja Centralnog registra je postojanje jedinstvene, centralizovane i pouzdane državne baze podataka koja sadrži tačne i ažurne podatke o stanovništvu Republike Srbije u elektronskom obliku propisane ovim zakonom i koja omogućava svim državnim organima i organizacijama, organima i organizacijama autonomne pokrajine i lokalne samouprave, ustanovama, javnim preduzećima, posebnim organima preko kojih se ostvaruje regulatorna funkcija i pravnim i fizičkim licima kojima su poverena javna ovlašćenja da poslove iz svoje nadležnosti obavljaju na pouzdan, ekonomičan i efikasan način, zasnovan na centralizovano obrađenim, tačnim, ažurnim i pouzdanim podacima dobijenim sa jednog mesta – iz Centralnog registra, kao i da se na osnovu podataka iz Centralnog registra obezbede pouzdani podaci u bazama podataka koje organi vode na osnovu drugih propisa.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-3/st-1"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Svrha obrade podataka",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Centralnom registru obrađuju se podaci o stanovništvu sa svrhom:",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-4/st-1"
+    },
+    {
+     "tekst": "─ efikasnog vođenja upravnih i drugih postupaka organa;",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-4/st-2"
+    },
+    {
+     "tekst": "─ efikasnog upravljanja evidencijama u elektronskom obliku u kojima se, između ostalog, vode i podaci o stanovništvu Republike Srbije;",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-4/st-3"
+    },
+    {
+     "tekst": "─ praćenja stanja, pripreme izveštaja i analize podataka potrebnih za obavljanje poslova iz delokruga izvornog ili prijemnog organa.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-4/st-4"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Sadržina Centralnog registra",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Centralnom registru obrađuju se podaci o stanovništvu Republike Srbije i to za:",
+     "tacke": [
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-5/st-1/t-1",
+       "tekst": "1) državljane Republike Srbije sa prebivalištem u Republici Srbiji;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-5/st-1/t-2",
+       "tekst": "2) državljane Republike Srbije bez prijavljenog prebivališta na teritoriji Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-5/st-1/t-3",
+       "tekst": "3) izbeglice u skladu sa Zakonom o izbeglicama i posebnim propisima kojim se reguliše položaj izbeglica;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-5/st-1/t-4",
+       "tekst": "4) strance sa odobrenim privremenim boravkom ili odobrenim stalnim nastanjenjem u Republici Srbiji;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-5/st-1/t-5",
+       "tekst": "5) tražioce azila, strance kojima je odobreno utočište ili supsidijarna zaštita i privremena zaštita u skladu sa zakonom i"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-5/st-1/t-6",
+       "tekst": "6) strance koji nemaju dozvolu za stalno nastanjenje ili privremeni boravak u Republici Srbiji, a imaju stečenu imovinu ili prava i obaveze po osnovu penzijskog i invalidskog osiguranja ili svojstvo poreskog obveznika."
+      }
+     ],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-5/st-1"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Nadležnost za vođenje Centralnog registra",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralni registar uspostavlja i vodi Ministarstvo, uz tehničku podršku Službe Vlade.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-6/st-1"
+    },
+    {
+     "tekst": "Bliži način preuzimanja, razmene podataka, pristupa i zaštite podataka sadržanih u Centralnom registru, kao i druga tehnička pitanja od značaja za vođenje Centralnog registra bliže uređuje Vlada.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-6/st-2"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Nadležnost Ministarstva",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministar nadležan za poslove uprave (u daljem tekstu: Ministar) rešenjem utvrđuje listu prijemnih organa iz člana 3. ovog zakona, koji imaju pravo neposrednog preuzimanja podataka iz Centralnog registra, u postupku propisanom ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-7/st-1"
+    },
+    {
+     "tekst": "U cilju tačnosti i ažurnosti podataka u Centralnom registru Ministarstvo preduzima mere radi njihove usklađenosti sa izvornim evidencijama.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-7/st-2"
+    },
+    {
+     "tekst": "Lice koje uoči da su podaci koji se o njemu vode u Centralnom registru netačni, može podneti Ministarstvu zahtev za njihovu ispravku.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-7/st-3"
+    },
+    {
+     "tekst": "Prijemni organ koji u vršenju poslova iz svoje nadležnosti uoči neslaganje sa podacima u Centralnom registru dužan je da bez odlaganja o tome obavesti Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-7/st-4"
+    },
+    {
+     "tekst": "Zahtev iz stava 3. ovog člana, kao i obaveštenje iz stava 4. ovog člana Ministarstvo prosleđuje izvornom organu radi preduzimanja mera za proveru tačnosti podataka i eventualnog sprovođenja postupka za njihovu izmenu u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-7/st-5"
+    },
+    {
+     "tekst": "O preduzetim merama iz stava 5. ovog člana izvorni organ dostavlja obaveštenje Ministarstvu, koje o tome obaveštava podnosioca zahteva, odnosno prijemni organ.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-7/st-6"
+    },
+    {
+     "tekst": "Ministarstvo obavlja i druge poslove u skladu sa ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-7/st-7"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Nadležnost Službe Vlade",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Služba Vlade obavlja poslove tehničke podrške u uspostavljanju i vođenju Centralnog registra, poslove koji se odnose na čuvanje, sprovođenje mera zaštite i obezbeđivanje sigurnosti i bezbednosti podataka u Centralnom registru, kao i druge poslove utvrđene zakonom.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-8/st-1"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Obrada podataka o ličnosti",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obrada podataka o ličnosti koji se vode u Centralnom registru vrši se u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-9/st-1"
+    },
+    {
+     "tekst": "Podaci o ličnosti koriste se u svrhu utvrđenu ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-9/st-2"
+    },
+    {
+     "tekst": "Prijemni organ koji koristi podatke o ličnosti iz Centralnog registra dužan je da obezbedi zaštitu podatka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-9/st-3"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Izvorne službene evidencije i podaci iz izvornih službenih evidencija",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralni registar vodi se na osnovu podataka iz izvornih službenih evidencija, i to iz:",
+     "tacke": [
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-1",
+       "tekst": "1) Evidencije o matičnim brojevima građana – jedinstveni matični broj građana;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-2",
+       "tekst": "2) Evidencije o državljanstvu – državljanstvo Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-3",
+       "tekst": "3) Registra matičnih knjiga i to: lično ime; pol, datum, mesto, opština/grad rođenja, mesto i država ako je lice rođeno u inostranstvu; lično ime roditelja; podatak o nacionalnoj pripadnosti; datum, mesto, opština/grad zaključenja braka; mesto i država zaključenja braka, ako je zaključen u inostranstvu; lično ime supružnika; bračni status (neoženjen/neudata, u braku/razveden-a, udovac–udovica); datum, mesto, opština/grad smrti, mesto i država smrti ako je smrt nastupila u inostranstvu i životni status (u životu/preminuo);"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-4",
+       "tekst": "4) Evidencije prebivališta, boravišta i privremenog boravka u inostranstvu – grad, opština, naseljeno mesto, ulica, kućni broj, sprat i broj stana kod adrese prebivališta i boravišta, odnosno država kod privremenog boravka u inostranstvu;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-5",
+       "tekst": "5) Evidencije o ličnim kartama – činjenica da li građanin poseduje važeću ličnu kartu, registarski broj i datum isteka roka na koji je lična karta izdata;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-6",
+       "tekst": "6) Evidencije o putnim ispravama – činjenica da li građanin poseduje važeću putnu ispravu, registarski broj i datum isteka roka važenja na koji je putna isprava izdata;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-7",
+       "tekst": "7) Centralnog registra obaveznog socijalnog osiguranja – podatke iz jedinstvene prijave na obavezno socijalno osiguranje i to: osnov osiguranja, datum početka osiguranja, datum promene u osiguranju, datum prestanka osiguranja, zanimanje, vrsta i stepen stručne spreme, poreski identifikacioni broj obveznika doprinosa, jedinstveni broj koji dodeljuje Centralni registar obaveznog socijalnog osiguranja za potrebe obaveznog socijalnog osiguranja obveznicima doprinosa i osiguranim licima, kao i njegovu vezu sa jedinstvenim matičnim brojem građanina;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-8",
+       "tekst": "8) Evidencije poreskih obveznika i to: imovinski status (poseduje/ne poseduje nepokretnost) i procenjena vrednost nepokretnosti;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-9",
+       "tekst": "9) Evidencije o strancima – strancima kojima je odobren privremeni boravak, strancima kojima je odobreno stalno nastanjenje, evidencije o izdatim ličnim kartama za strance, privremenim ličnim kartama za strance i strancima kojima su izdate putne isprave za strance i to:",
+       "podtacke": [
+        {
+         "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-9/pt-1",
+         "tekst": "(1) Opšti podaci: lično ime, ime roditelja, pol, datum, mesto i država rođenja, vrsta broj i rok važenja strane putne isprave, državljanstvo, evidencijski broj stranca, adresa stanovanja ili prebivalište stranca;"
+        },
+        {
+         "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-9/pt-2",
+         "tekst": "(2) Podaci o strancu sa odobrenim privremenim boravkom: osnov privremenog boravka, rok važenja odobrenog boravka, rok važenja lične karte za stranca;"
+        },
+        {
+         "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-9/pt-3",
+         "tekst": "(3) Podaci o strancu sa odobrenim stalnim nastanjenjem: broj i datum rešenja o odobrenom stalnom nastanjenju u Republici Srbiji, rok važenja lične karte za strance, datum i razlog prestanka stalnog nastanjenja u Republici Srbiji;"
+        }
+       ]
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-10",
+       "tekst": "10) Evidencije o tražiocima azila, strancima kojima je odobreno utočište, strancima kojima je odobrena supsidijarna zaštita, strancima kojima je odobrena privremena zaštita, evidencije o izdatim ličnim kartama za tražioce azila, strancima kojima je odobren azil ili privremena zaštita, kao i evidencije o izdatim putnim ispravama za strance kojima je odobren azil i to:",
+       "podtacke": [
+        {
+         "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-10/pt-1",
+         "tekst": "(1) Opšti podaci: lično ime, ime roditelja, pol, datum, mesto i država rođenja, vrsta broj i rok važenja strane putne isprave, državljanstvo, evidencijski broj stranca, adresa stanovanja;"
+        },
+        {
+         "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-10/pt-2",
+         "tekst": "(2) Podaci o tražiocima azila: broj i rok važenja lične karte za tražioce azila, datum i broj podnetog zahteva za azil;"
+        },
+        {
+         "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-10/pt-3",
+         "tekst": "(3) Podaci o licima sa odobrenim utočištem: broj i datum rešenja o odobrenom utočištu, rok važenja lične karte za lice kome je odobreno utočište, broj, datum izdavanja i rok važenja putne isprave za lica kojima je odobreno utočište, datum prestanka prava na utočište;"
+        },
+        {
+         "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-10/pt-4",
+         "tekst": "(4) Podaci o licima sa odobrenom supsidijarnom zaštitom: broj i datum rešenja o odobrenoj supsidijarnoj zaštiti, rok važenja lične karte za lica kojima je odobrena supsidijarna zaštita, broj, datum izdavanja i rok važenja putne isprave za lica kojima je odobrena supsidijarna zaštita ako je izdata, datum prestanka prava na supsidijarnu zaštitu;"
+        },
+        {
+         "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-10/pt-5",
+         "tekst": "(5) Podaci o licima sa odobrenom privremenom zaštitom – broj i datum rešenja o odobrenoj privremenoj zaštiti, rok važenja lične karte za lice kome je odobrena privremena zaštita i datum prestanka privremene zaštite;"
+        }
+       ]
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-11",
+       "tekst": "11) Evidencije o strancima koji nemaju dozvolu za stalno nastanjenje ili privremeni boravak u Republici Srbiji, a imaju stečenu imovinu ili prava i obaveze po osnovu penzijskog i invalidskog osiguranja ili svojstvo poreskog obveznika: evidencijski broj stranca; prezime i ime; datum rođenja; državljanstvo; podaci o imovini, pravu ili obavezi;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-12",
+       "tekst": "12) Evidencije o izbeglim licima iz bivših jugoslovenskih republika i to: lično ime; ime jednog roditelja; dan, mesec i godina rođenja; opština i republika rođenja; mesto i adresa sa koje je lice izbeglo; datum prijavljivanja u Republici Srbiji; mesto u kom lice boravi u Republici Srbiji i adresa stana i jedinstveni matični broj građana dodeljen pre sticanja izbegličkog statusa i"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1/t-13",
+       "tekst": "13) Adresnog registra i to: matični broj i naziv opštine; matični broj i naziv naseljenog mesta; matični broj ulice, naziv ulice i kućni broj."
+      }
+     ],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-1"
+    },
+    {
+     "tekst": "Upis podataka vrši se na osnovu jedinstvenog matičnog broja građana ili evidencijskog broja stranca.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-2"
+    },
+    {
+     "tekst": "Organi koji vode izvorne službene evidencije iz stava 1. ovog člana dužni su da podatke iz svojih evidencija prenesu u Centralni registar, u skladu sa ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-10/st-3"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Podaci o stanovništvu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za stanovništvo iz člana 5. ovog zakona u Centralnom registru vode se podaci iz člana 10. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-11/st-1"
+    },
+    {
+     "tekst": "Podaci u Centralnom registru se usklađuju sa ažurnim podacima izvornih evidencija iz člana 10. stava 1. ovog zakona, u skladu sa propisima kojima se uređuje elektronska uprava i zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-11/st-2"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Tehnički podaci u Centralnom registru",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralni registar sadrži i tehničke podatke kojima se omogućuje efikasno, ažurno i zakonito uspostavljanje, vođenje i razmena podataka iz člana 10. ovog zakona, a naročito:",
+     "tacke": [
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-12/st-1/t-1",
+       "tekst": "1) identifikacione oznake kojima se povezuju izvorne službene evidencije na osnovu kojih se upisuju i koriste podaci u Centralnom registru i to: jedinstveni matični broj građana, evidencijski broj stranca, jedinstveni broj koji dodeljuje Centralni registar obaveznog socijalnog osiguranja za potrebe obaveznog socijalnog osiguranja obveznicima doprinosa i osiguranim licima, i poreski identifikacioni broj;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-12/st-1/t-2",
+       "tekst": "2) šifrarnike neophodne za vođenje podataka u Centralnom registru;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-12/st-1/t-3",
+       "tekst": "3) evidenciju ovlašćenih lica organa iz člana 3. ovog zakona, kao i evidenciju o administratorima prijemnih organa i njihovih zamenika koja sadrži: ime i prezime, jedinstveni matični broj građana, dodeljena prava, kao i evidenciju njihovih prava na dobijanje podataka iz Centralnog registra;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-12/st-1/t-4",
+       "tekst": "4) evidencije logova za pristup podacima i to: podatak o licu odnosno organu koje je pristupilo Centralnom registru, datum i vreme pristupa, skup podataka kojima se pristupalo i pravni osnov za pristup podacima;"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-12/st-1/t-5",
+       "tekst": "5) druge evidencije koje služe za efikasnije upravljanje Centralnim registrom."
+      }
+     ],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-12/st-1"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Unos podataka u Centralni registar",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvorni organi su dužni da podatke iz člana 10. ovog zakona, elektronskim putem prenose u Centralni registar, bez odlaganja nakon upisa u izvornu evidenciju.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-13/st-1"
+    },
+    {
+     "tekst": "Podatak u odnosu na čiju tačnost postoji sumnja, označava se statusom „podatak u proveri”.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-13/st-2"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Preuzimanje podataka iz Centralnog registra",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministar rešenjem utvrđuje listu prijemnih organa iz člana 3. ovog zakona, koji imaju pravo neposrednog preuzimanja podataka iz Centralnog registra, na osnovu zahteva koji prijemni organ podnosi Ministarstvu.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-14/st-1"
+    },
+    {
+     "tekst": "Pre donošenja rešenja iz stava 1. ovog člana ministarstvo pribavlja mišljenje Službe Vlade da prijemni organ ispunjava tehničke uslove za povezivanje sa Centralnim registrom.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-14/st-2"
+    },
+    {
+     "tekst": "Organi iz člana 3. ovog zakona dužni su da u roku od 8 dana po prijemu obaveštenja da je Ministarstvu dostavljeno mišljenje Službe Vlade iz stava 2. ovog člana, dostave akte o administratoru, kao i njegovom zameniku.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-14/st-3"
+    },
+    {
+     "tekst": "Obaveštenje sadrži i upozorenje da organ neće biti stavljen na listu, odnosno da mu neće biti omogućen pristup podacima iz Centralnog registra pre dostavljanja akta o određivanju administratora i njegovog zamenika.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-14/st-4"
+    },
+    {
+     "tekst": "Rešenje iz stava 1. ovog člana objavljuje se na internet stranici Ministarstva i na Portalu eUprave.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-14/st-5"
+    },
+    {
+     "tekst": "O svakoj promeni administratora, odnosno njegovog zamenika organi iz člana 3. ovog zakona dužni su da bez odlaganja obaveste Ministarstvo radi ažuriranja liste administratora, odnosno zamenika, koju vodi Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-14/st-6"
+    },
+    {
+     "tekst": "Prijemni organ iz člana 3. ovog zakona dužan je da vodi evidenciju ovlašćenih lica koja imaju pravo neposrednog preuzimanja podataka iz Centralnog registra.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-14/st-7"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Uvid u podatke Centralnog registra",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravo na uvid i prava na osnovu ostvarenog uvida u podatke Centralnog registra ima fizičko lice na koje se podaci odnose, u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-15/st-1"
+    },
+    {
+     "tekst": "Pravo na uvid u podatke Centralnog registra ima ovlašćeno lice prilikom vršenja poslova u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-15/st-2"
+    },
+    {
+     "tekst": "Po zahtevu lica koje u skladu sa zakonom obavlja statističke i naučnoistraživačke poslove, odnosno delatnosti, u okviru Centralnog registra obrazuje se posebna baza, sa anonimizovanim podacima.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-15/st-3"
+    },
+    {
+     "tekst": "Podaci iz stava 3. ovog člana se anonimizuju u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-15/st-4"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Čuvanje podataka Centralnog registra",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Centralnom registru podaci se čuvaju:",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-16/st-1"
+    },
+    {
+     "tekst": "─ 10 godina, i to: o licima koja su umrla od dana smrti; licima čiji su podaci poništeni od dana poništenja; licima koja su se trajno iselila iz Republike Srbije od dana odjave prebivališta i strancima na odobrenom privremenom boravku od trenutka obrade poslednjeg podatka;",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-16/st-2"
+    },
+    {
+     "tekst": "─ pet godina od dana obrade poslednjeg podataka o tražiocima azila, izuzev podataka koji se odnose na stranca kome je odobren azil (utočište i supsidijarna zaštita) ili privremena zaštita u Republici Srbiji, koji se čuvaju trajno, u skladu sa Zakonom o evidencijama i obradi podataka u oblasti unutrašnjih poslova.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-16/st-3"
+    },
+    {
+     "tekst": "Integritet, zaštitu i čuvanje podataka koji se vode u Centralnom registru Služba Vlade obezbeđuje u skladu sa zakonima kojima se uređuje elektronska uprava i informaciona bezbednost i zaštita podataka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-16/st-4"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Obezbeđivanje pristupa i mere zaštite pristupa Centralnom registru",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obezbeđivanje pristupa i mere zaštite pristupa podacima u Centralnom registru vrši se u skladu sa propisima kojima se uređuje oblast elektronske uprave, elektronske identifikacije i informacione bezbednosti.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-17/st-1"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Fizička zaštita podataka u Centralnom registru",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centralni registar nalazi se u Državnom centru za čuvanje i upravljanje podataka koji obezbeđuje fizičku zaštitu podataka u skladu sa zakonom kojim se uređuje elektronska uprava i informaciona bezbednost.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-18/st-1"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Nadzor",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadzor nad primenom ovog zakona vrši ministarstvo preko upravne inspekcije.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-19/st-1"
+    },
+    {
+     "tekst": "Nadzor nad primenom ovog zakona u delu koji se odnosi na zaštitu podataka o ličnosti vrši Poverenik za informacije od javnog značaja i zaštitu podataka o ličnosti, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-19/st-2"
+    },
+    {
+     "tekst": "Nadzor nad primenom ovog zakona u delu koji se odnosi na informacionu bezbednost vrši ministarstvo nadležno za poslove informacione bezbednosti, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-19/st-3"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Kaznene odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 10.000 do 50.000 dinara kazniće se za prekršaj odgovorno lice u izvornom organu ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-20/st-1/t-1",
+       "tekst": "1) ne prenese podatke iz izvornih službenih evidencija u Centralni registar (član 10. stav 3. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-20/st-1/t-2",
+       "tekst": "2) ne postupi u skladu sa članom 13. ovog zakona."
+      }
+     ],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-20/st-1"
+    },
+    {
+     "tekst": "Novčanom kaznom od 10.000 do 50.000 dinara kazniće se za prekršaj odgovorno lice u prijemnom organu ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-20/st-2/t-1",
+       "tekst": "1) ne obavesti Ministarstvo o promeni administratora, odnosno njegovog zamenika (član 14. stav 6. ovog zakona);"
+      },
+      {
+       "id": "zakon-o-centralnom-registru-stanovnistva/cl-20/st-2/t-2",
+       "tekst": "2) ne vodi evidenciju ovlašćenih lica koja imaju pravo neposrednog preuzimanja podataka iz Centralnog registra (član 14. stav 7. ovog zakona)."
+      }
+     ],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-20/st-2"
+    },
+    {
+     "tekst": "Neovlašćeno prikupljanje ličnih podataka iz Centralnog registra podleže krivičnoj odgovornosti, u skladu sa članom 146. Krivičnog zakonika („Službeni glasnik PC”, br. 85/05, 88/05 – ispravka, 107/05 – ispravka, 72/09, 111/09, 121/12, 104/13, 108/14 i 94/16).",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-20/st-3"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Prelazne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podzakonski propis iz člana 6. stav 2. ovog zakona doneće se u roku od šest meseci od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-21/st-1"
+    },
+    {
+     "tekst": "Danom početka primene ovog zakona prestaje da važi Zakon o jedinstvenom registru stanovništva („Službeni list SFRJ”, broj 24/86) i Zakon o informacionom sistemu Republike Srbije („Službeni glasnik RS”, broj 12/96).",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-21/st-2"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Obavezuju se izvorni organi da do početka primene ovog zakona obezbede sve tehničke uslove za prenos podataka u Centralni registar.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-22/st-1"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Stupanje na snagu i početak primene zakona",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. septembra 2020. godine.",
+     "tacke": [],
+     "id": "zakon-o-centralnom-registru-stanovnistva/cl-23/st-1"
+    }
+   ],
+   "id": "zakon-o-centralnom-registru-stanovnistva/cl-23"
+  }
+ ],
+ "napomene_redakcije": []
+}

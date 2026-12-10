@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-pecatu-drzavnih-i-drugih-organa",
+  "naziv": "Zakon o pečatu državnih i drugih organa",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "2. Grb, zastava, himna i pečat"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-11-06"
+    },
+    {
+      "broj": "49/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/391b76a3-df91-491a-8756-eab9ce0731be",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/391b76a3-df91-491a-8756-eab9ce0731be?lawActId=432187",
+    "pis_guid": "391b76a3-df91-491a-8756-eab9ce0731be",
+    "pis_id": 432187,
+    "verzija_guid": "CD80A569-CB53-4C4B-97AF-854B60B02BC8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/101/6",
+    "glasnici_u_pis": [
+      "101/2007",
+      "49/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6e893c3d490e92fee032af6677418c1796be0154fd9d5262700451f8d0485736",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

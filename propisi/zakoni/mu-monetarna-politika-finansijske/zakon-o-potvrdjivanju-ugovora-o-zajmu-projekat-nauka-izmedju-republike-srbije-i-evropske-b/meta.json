@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-projekat-nauka-izmedju-republike-srbije-i-evropske-b",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu (Projekat nauka) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/08311b15-c3bd-4be4-9ca5-0b176ad04f0e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/08311b15-c3bd-4be4-9ca5-0b176ad04f0e?lawActId=435830",
+    "pis_guid": "08311b15-c3bd-4be4-9ca5-0b176ad04f0e",
+    "pis_id": 435830,
+    "verzija_guid": "7D1EB8F4-EA0E-4D09-BF0F-684871AABAEB",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/4/4",
+    "glasnici_u_pis": [
+      "4/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "47f47dfe1ed1cde1b4c27751bb024bb8820ea9f9f481cb5bd3eb28f30f8a82d7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

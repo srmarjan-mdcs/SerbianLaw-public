@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-erste-gcib-finance-i-b-v-amsterdam-sa-erste-bank",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod Erste GCIB Finance I.B.V. Amsterdam, sa Erste Bank a.d. Novi Sad kao agentom, Marfin Bank a.d. Beograd i Vojvođanske banke a.d. Novi Sad",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0be925ef-37bc-445b-b317-7863bc849c2c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0be925ef-37bc-445b-b317-7863bc849c2c?lawActId=422953",
+    "pis_guid": "0be925ef-37bc-445b-b317-7863bc849c2c",
+    "pis_id": 422953,
+    "verzija_guid": "880B5454-3F1C-4E4B-9333-A9C334292A59",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/18/4",
+    "glasnici_u_pis": [
+      "18/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d8a9fb774c2903a4db783c0b6dee2b2fd891b4332cf650e0c2d9e6cdca0ef27c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

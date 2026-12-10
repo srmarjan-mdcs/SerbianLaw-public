@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-regulisanju-odnosa-republike-srbije-i-duznika-korisnika-javnih-sredstava-za-preuze",
+  "naziv": "Zakon o regulisanju odnosa Republike Srbije i dužnika – korisnika javnih sredstava, za preuzete obaveze po inostranim kreditima, odnosno zajmovima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a076a10-c40e-440c-9ec7-680ba49ef221",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a076a10-c40e-440c-9ec7-680ba49ef221?lawActId=422942",
+    "pis_guid": "9a076a10-c40e-440c-9ec7-680ba49ef221",
+    "pis_id": 422942,
+    "verzija_guid": "8F1458EB-0C74-4E5E-BE2F-8980A5E8CC89",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/88/4",
+    "glasnici_u_pis": [
+      "88/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a88134ab24ce53f0fcfba161908f2b82df2879bbea08d9eb84c7a7d2c686e7b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

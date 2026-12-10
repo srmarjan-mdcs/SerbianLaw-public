@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-republike-srbije-i-sjedinjenih-americkih-drzava-o-iz",
+  "naziv": "Zakon o potvrđivanju Ugovora između Republike Srbije i Sjedinjenih Američkih Država o izručenju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "6. Postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5375f3ca-3c7b-46e9-b104-4ea315f67b3b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5375f3ca-3c7b-46e9-b104-4ea315f67b3b?lawActId=427885",
+    "pis_guid": "5375f3ca-3c7b-46e9-b104-4ea315f67b3b",
+    "pis_id": 427885,
+    "verzija_guid": "5507EE7B-1056-4F94-8AC4-0DA2A998F287",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/2/13",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce36ccceb56f0b10652065bbd1e9b5e1e023b11ca52ba4b2e3fd88b02e0d1df4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

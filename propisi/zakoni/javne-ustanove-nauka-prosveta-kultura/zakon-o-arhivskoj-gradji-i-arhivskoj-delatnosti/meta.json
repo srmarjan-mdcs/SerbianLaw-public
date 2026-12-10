@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-arhivskoj-gradji-i-arhivskoj-delatnosti",
+  "naziv": "Zakon o arhivskoj građi i arhivskoj delatnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "13. Biblioteke, muzeji i arhivi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b3759c6c-79b4-42df-8498-e329d39ba078",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b3759c6c-79b4-42df-8498-e329d39ba078?lawActId=429760",
+    "pis_guid": "b3759c6c-79b4-42df-8498-e329d39ba078",
+    "pis_id": 429760,
+    "verzija_guid": "67FDBC8D-AC3D-4080-935F-9FBB848B8B2E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/6/7",
+    "glasnici_u_pis": [
+      "6/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2453995ca1c11f3768ea1d90867807f8aeb69b8227e5f4e56bbacbf10154b3d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

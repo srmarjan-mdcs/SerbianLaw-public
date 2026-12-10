@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-komunalnim-delatnostima",
+  "naziv": "Zakon o komunalnim delatnostima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "4. Komunalne delatnosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-24"
+    },
+    {
+      "broj": "104/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-23"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/42f781e8-4d76-446a-9969-9b220719c7e7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/42f781e8-4d76-446a-9969-9b220719c7e7?lawActId=437850",
+    "pis_guid": "42f781e8-4d76-446a-9969-9b220719c7e7",
+    "pis_id": 437850,
+    "verzija_guid": "a832fc55-ef83-465d-a869-6c356ef77db9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/88/2",
+    "glasnici_u_pis": [
+      "88/2011",
+      "104/2016",
+      "95/2018",
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c86d90cf3f6b9d444135e60e595838a84dd00127b38b71a38efbbd9a8040603",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-mirovanju-i-otpisu-duga-po-osnovu-doprinosa-za-obavezno-zdravstveno-osiguranje",
+  "naziv": "Zakon o mirovanju i otpisu duga po osnovu doprinosa za obavezno zdravstveno osiguranje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-11-05"
+    },
+    {
+      "broj": "31/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-04-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3ae3ecb2-d1d9-46f8-882c-855bab1f5524",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3ae3ecb2-d1d9-46f8-882c-855bab1f5524?lawActId=418744",
+    "pis_guid": "3ae3ecb2-d1d9-46f8-882c-855bab1f5524",
+    "pis_id": 418744,
+    "verzija_guid": "58DEC0E8-BBAC-4C26-A49E-4FB3021D2488",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2008/102/2",
+    "glasnici_u_pis": [
+      "102/2008",
+      "31/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1f579d06e8ee1ca2eb29079952af91ce0c0fc275c155d91be7465a5c3e55edb8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

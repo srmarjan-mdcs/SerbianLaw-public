@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-otp-banke-srbija-a-d-novi-sad-za-potrebe-finansir-2024",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod OTP banke Srbija a.d. Novi Sad za potrebe finansiranja Projekta izgradnje obilaznice oko Kragujevca",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "64/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-07-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9ea4a064-9f68-4109-9d33-16b0911d5fcd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9ea4a064-9f68-4109-9d33-16b0911d5fcd?lawActId=437416",
+    "pis_guid": "9ea4a064-9f68-4109-9d33-16b0911d5fcd",
+    "pis_id": 437416,
+    "verzija_guid": "eec58fd8-bbf6-4ad2-9387-44251f77e618",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2024/64/7",
+    "glasnici_u_pis": [
+      "64/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b3df75e041060e63d6e3be098b4995417ef06d90c852c1927f1aa05787eebb5b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

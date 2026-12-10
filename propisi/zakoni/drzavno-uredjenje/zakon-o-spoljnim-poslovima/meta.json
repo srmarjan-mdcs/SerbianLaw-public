@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-spoljnim-poslovima",
+  "naziv": "Zakon o spoljnim poslovima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-12-11"
+    },
+    {
+      "broj": "126/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-12-28"
+    },
+    {
+      "broj": "41/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/66084bcd-b524-4fcb-945d-aee231de3afd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/66084bcd-b524-4fcb-945d-aee231de3afd?lawActId=390615",
+    "pis_guid": "66084bcd-b524-4fcb-945d-aee231de3afd",
+    "pis_id": 390615,
+    "verzija_guid": "29C17B04-B1A0-4192-8FA4-31F82A877FFC",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/116/3",
+    "glasnici_u_pis": [
+      "116/2007",
+      "126/2007",
+      "41/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "604ee0c3ff2324a23ef381fed0d0deaf950db511cee46839752fd6322b11359a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

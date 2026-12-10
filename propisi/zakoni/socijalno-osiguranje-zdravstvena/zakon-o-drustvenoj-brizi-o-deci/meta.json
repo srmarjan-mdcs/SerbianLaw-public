@@ -1,0 +1,157 @@
+{
+  "id": "zakon-o-drustvenoj-brizi-o-deci",
+  "naziv": "Zakon o društvenoj brizi o deci",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "29/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-04-15"
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-16"
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-30"
+    },
+    {
+      "broj": "28/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-04-22"
+    },
+    {
+      "broj": "47/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-14"
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-20"
+    },
+    {
+      "broj": "25/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-05-29"
+    },
+    {
+      "broj": "29/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-05-17"
+    },
+    {
+      "broj": "16/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-04-05"
+    },
+    {
+      "broj": "62/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-06-17"
+    },
+    {
+      "broj": "64/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-06-24"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "18/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-03-26"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/40da5adf-2c4f-47f5-b177-c233bdf8305c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/40da5adf-2c4f-47f5-b177-c233bdf8305c?lawActId=424541",
+    "pis_guid": "40da5adf-2c4f-47f5-b177-c233bdf8305c",
+    "pis_id": 424541,
+    "verzija_guid": "D96A12EA-2B5D-4C6A-BCC3-A1B57688CCD0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1992/49/11",
+    "glasnici_u_pis": [
+      "49/1992",
+      "29/1993",
+      "53/1993",
+      "67/1993",
+      "28/1994",
+      "47/1994",
+      "48/1994",
+      "25/1996",
+      "29/2001",
+      "16/2002",
+      "62/2003",
+      "64/2003",
+      "101/2005",
+      "18/2010",
+      "113/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4dc28de89336262e205d91074ffb0eb6e6bcfc97d00628c97e23494c0b2e2dad",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[49/1992].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 47 brojeva članova: 5, 6, 7, 8, 9, 12, 13, 14, 15, 16 …"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 29/1993, 53/1993, 53/1993, 67/1993, 67/1993, 28/1994, 47/1994, 48/1994, 25/1996, 29/2001, 16/2002, 62/2003, 64/2003, 101/2005, 18/2010, 113/2017; registar: 49/1992, 29/1993, 53/1993, 67/1993, 28/1994, 47/1994, 48/1994, 25/1996, 29/2001, 16/2002, 62/2003, 64/2003, 101/2005, 18/2010, 113/2017"
+    }
+  ]
+}

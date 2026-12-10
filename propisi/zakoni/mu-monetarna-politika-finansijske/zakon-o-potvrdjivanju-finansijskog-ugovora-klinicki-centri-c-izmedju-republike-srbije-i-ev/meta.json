@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-klinicki-centri-c-izmedju-republike-srbije-i-ev",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora Klinički centri/C između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/72d7961e-3939-442c-ab07-6c59c6e90890",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/72d7961e-3939-442c-ab07-6c59c6e90890?lawActId=424397",
+    "pis_guid": "72d7961e-3939-442c-ab07-6c59c6e90890",
+    "pis_id": 424397,
+    "verzija_guid": "0169B3A4-9CDE-4081-8116-19A36CB2427F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/11/1",
+    "glasnici_u_pis": [
+      "11/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "71dc259c352274e25f14d47ecaf6f5520900040cfec3f9e266ed6c52fb83a266",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-popisu-stanovnistva-domacinstava-i-stanova-2022-godine",
+  "naziv": "Zakon o popisu stanovništva, domaćinstava i stanova 2022. godine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "2. Statistika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-04"
+    },
+    {
+      "broj": "35/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2e1c2e16-a96b-4e38-89fe-e2fdcd89a96b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2e1c2e16-a96b-4e38-89fe-e2fdcd89a96b?lawActId=431990",
+    "pis_guid": "2e1c2e16-a96b-4e38-89fe-e2fdcd89a96b",
+    "pis_id": 431990,
+    "verzija_guid": "0452F079-FB6F-4BE0-9298-7101623E13D4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/9/11",
+    "glasnici_u_pis": [
+      "9/2020",
+      "35/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "db59311f8686098291074df6d89fde8aa18907544eca9a0d90f7e4d62ec1f907",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-nauci-i-istrazivanjima",
+  "naziv": "Zakon o nauci i istraživanjima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-08"
+    },
+    {
+      "broj": "108/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "108/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8a35987c-bca2-4eec-918c-52710da61d77",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8a35987c-bca2-4eec-918c-52710da61d77?lawActId=439309",
+    "pis_guid": "8a35987c-bca2-4eec-918c-52710da61d77",
+    "pis_id": 439309,
+    "verzija_guid": "34f329df-f6f5-4985-9285-2bcf6d8a64fe",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/49/1",
+    "glasnici_u_pis": [
+      "49/2019",
+      "108/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d635d5af94e512bbf10a4a771c6dadc0513019725f7ee1d448682172d362b250",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-republike-portugal-o-zaposljava",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Republike Portugal o zapošljavanju članova porodice diplomatskog i konzularnog osoblja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/36e3ebfe-7f6b-42c0-b857-e055b67b202c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/36e3ebfe-7f6b-42c0-b857-e055b67b202c?lawActId=423137",
+    "pis_guid": "36e3ebfe-7f6b-42c0-b857-e055b67b202c",
+    "pis_id": 423137,
+    "verzija_guid": "47F26F23-24FD-437F-A4E3-185965138716",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/4/13",
+    "glasnici_u_pis": [
+      "4/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d8959e1f7d724224fe601f7aff079c8bc6fa92a4eeb48276c936eb9b8b7cb6c3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

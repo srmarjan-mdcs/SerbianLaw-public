@@ -1,0 +1,68 @@
+{
+  "id": "zakon-o-prometu-nepokretnosti",
+  "naziv": "Zakon o prometu nepokretnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "13. Promet nepokretnosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-09-01"
+    },
+    {
+      "broj": "121/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-11-05"
+    },
+    {
+      "broj": "6/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ba4fe13c-d36b-4ea6-89c2-397a069f04df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ba4fe13c-d36b-4ea6-89c2-397a069f04df?lawActId=423437",
+    "pis_guid": "ba4fe13c-d36b-4ea6-89c2-397a069f04df",
+    "pis_id": 423437,
+    "verzija_guid": "B18C04CE-6A78-4F2F-9D96-878CC6A1C001",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/93/2",
+    "glasnici_u_pis": [
+      "93/2014",
+      "121/2014",
+      "6/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "76b8c9f676571751eb8deedd7206d4c21c008de97821bd7cbcbfe1202afe3877",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 3 brojeva članova: 4, 14, 15"
+    }
+  ]
+}

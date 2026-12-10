@@ -1,0 +1,146 @@
+{
+  "id": "zakon-o-sudskim-taksama",
+  "naziv": "Zakon o sudskim taksama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-04-22"
+    },
+    {
+      "broj": "53/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1995-12-28"
+    },
+    {
+      "broj": "16/1997",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1997-04-16"
+    },
+    {
+      "broj": "34/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-06-18"
+    },
+    {
+      "broj": "9/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-02-26"
+    },
+    {
+      "broj": "29/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-03-17"
+    },
+    {
+      "broj": "61/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "116/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-12-22"
+    },
+    {
+      "broj": "31/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-04-30"
+    },
+    {
+      "broj": "101/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-30"
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "93/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-09-01"
+    },
+    {
+      "broj": "106/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-21"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "91/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8395b218-9e08-444e-a3d7-c92b00d343c0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8395b218-9e08-444e-a3d7-c92b00d343c0?lawActId=439119",
+    "pis_guid": "8395b218-9e08-444e-a3d7-c92b00d343c0",
+    "pis_id": 439119,
+    "verzija_guid": "d88f6bcc-f2e5-40fa-8ff3-5bf994bccf62",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1994/28/8",
+    "glasnici_u_pis": [
+      "28/1994",
+      "53/1995",
+      "16/1997",
+      "34/2001",
+      "9/2002",
+      "29/2004",
+      "61/2005",
+      "116/2008",
+      "31/2009",
+      "101/2011",
+      "93/2012",
+      "93/2014",
+      "106/2015",
+      "95/2018",
+      "91/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d497923e495bbca32afc3ae6b774b668e71030504d6c5b6999e5d0ca713178d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

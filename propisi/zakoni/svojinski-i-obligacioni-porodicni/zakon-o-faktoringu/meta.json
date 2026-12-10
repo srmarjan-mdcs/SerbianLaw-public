@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-faktoringu",
+  "naziv": "Zakon o faktoringu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "11. Opšti obligacioni odnosi, finansijski lizing i faktoring"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-07-16"
+    },
+    {
+      "broj": "30/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-20"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/98e65381-de76-435f-99ea-92ad07a33545",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/98e65381-de76-435f-99ea-92ad07a33545?lawActId=439348",
+    "pis_guid": "98e65381-de76-435f-99ea-92ad07a33545",
+    "pis_id": 439348,
+    "verzija_guid": "c831f114-3280-4f79-b48c-91e4e1ce81fb",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/62/7",
+    "glasnici_u_pis": [
+      "62/2013",
+      "30/2018",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6e5bebb3b0d18315615feb5bd9aaf9ed6c293c909000cc054a00e7b85253be7a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

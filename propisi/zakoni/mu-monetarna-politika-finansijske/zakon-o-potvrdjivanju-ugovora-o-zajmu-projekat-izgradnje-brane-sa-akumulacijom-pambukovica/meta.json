@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-projekat-izgradnje-brane-sa-akumulacijom-pambukovica",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu (Projekat izgradnje brane sa akumulacijom Pambukovica) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5a11791e-29ed-4da2-8164-f380e837719d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5a11791e-29ed-4da2-8164-f380e837719d?lawActId=440311",
+    "pis_guid": "5a11791e-29ed-4da2-8164-f380e837719d",
+    "pis_id": 440311,
+    "verzija_guid": "72ec9bd2-02e9-49d2-8014-aaf37b3f138f",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/5/12",
+    "glasnici_u_pis": [
+      "5/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6b319b351d288ba4a983e8af407777f920b1f6dbc59f189fb608b6e4f19aab20",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

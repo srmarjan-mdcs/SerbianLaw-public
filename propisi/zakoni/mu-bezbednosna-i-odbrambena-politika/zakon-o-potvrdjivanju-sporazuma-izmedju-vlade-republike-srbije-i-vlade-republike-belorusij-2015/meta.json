@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-belorusij-2015",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Belorusije o saradnji u borbi protiv kriminala",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-02-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e1ce1daa-5599-4e9b-a0e6-884fa541f1f2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e1ce1daa-5599-4e9b-a0e6-884fa541f1f2?lawActId=408973",
+    "pis_guid": "e1ce1daa-5599-4e9b-a0e6-884fa541f1f2",
+    "pis_id": 408973,
+    "verzija_guid": "EE0F84BF-4A67-4224-B3EF-AC6E77EE5DFF",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/3/2",
+    "glasnici_u_pis": [
+      "3/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c6d365622008363aa28aeaf18d0948dd5ef04125d1ff04432a833bf08ec16c87",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

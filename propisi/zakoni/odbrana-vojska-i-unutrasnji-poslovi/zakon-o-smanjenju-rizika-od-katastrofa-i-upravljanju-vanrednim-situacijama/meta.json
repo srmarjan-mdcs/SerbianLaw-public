@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-smanjenju-rizika-od-katastrofa-i-upravljanju-vanrednim-situacijama",
+  "naziv": "Zakon o smanjenju rizika od katastrofa i upravljanju vanrednim situacijama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71393d3c-941e-48ed-b213-57b81e092f71",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71393d3c-941e-48ed-b213-57b81e092f71?lawActId=427019",
+    "pis_guid": "71393d3c-941e-48ed-b213-57b81e092f71",
+    "pis_id": 427019,
+    "verzija_guid": "D037F2E7-BEF6-4A23-A981-96D0AD25618D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/87/1",
+    "glasnici_u_pis": [
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca214e1acdf1fd74eecabdf56ec2530c5dad76f0872f126c928c045bead8037a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

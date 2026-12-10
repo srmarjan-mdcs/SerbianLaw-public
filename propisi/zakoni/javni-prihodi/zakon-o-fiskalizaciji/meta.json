@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-fiskalizaciji",
+  "naziv": "Zakon o fiskalizaciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "153/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-21"
+    },
+    {
+      "broj": "96/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-10-08"
+    },
+    {
+      "broj": "138/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-12"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0891a3ce-85e7-4daf-92ae-6c4dcd4c1d27",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0891a3ce-85e7-4daf-92ae-6c4dcd4c1d27?lawActId=440535",
+    "pis_guid": "0891a3ce-85e7-4daf-92ae-6c4dcd4c1d27",
+    "pis_id": 440535,
+    "verzija_guid": "522ff301-8486-4e24-ab77-f394d8bfcb74",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/153/2",
+    "glasnici_u_pis": [
+      "153/2020",
+      "96/2021",
+      "138/2022",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b3d2e838168dd7d0dc725b026372bacd6a571f4025f36401d43567f3e8595cc6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-elektronskom-dokumentu-elektronskoj-identifikaciji-i-uslugama-od-poverenja-u-elekt",
+  "naziv": "Zakon o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "3. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-10-19"
+    },
+    {
+      "broj": "52/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad1ba3ab-ac2a-4b7d-a08f-4faa6cfbcc26",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ad1ba3ab-ac2a-4b7d-a08f-4faa6cfbcc26?lawActId=432251",
+    "pis_guid": "ad1ba3ab-ac2a-4b7d-a08f-4faa6cfbcc26",
+    "pis_id": 432251,
+    "verzija_guid": "D33CCD7A-C539-41F9-9F13-BE94F42CA2E7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2017/94/4",
+    "glasnici_u_pis": [
+      "94/2017",
+      "52/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0b2d502bb0d244f59341b04c6015ebbba0f43defd4980ba7ced27babf93d5a52",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

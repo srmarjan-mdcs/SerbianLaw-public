@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-ogranicavanju-raspolaganja-imovinom-u-cilju-sprecavanja-terorizma-i-sirenja-oruzja",
+  "naziv": "Zakon o ograničavanju raspolaganja imovinom u cilju sprečavanja terorizma i širenja oružja za masovno uništenje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "5. Sprečavanje pranja novca i finansiranja terorizma i ograničavanje raspolaganja imovinom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-23"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "41/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-31"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/25c8a131-b434-4470-be06-2deec4873656",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/25c8a131-b434-4470-be06-2deec4873656?lawActId=437827",
+    "pis_guid": "25c8a131-b434-4470-be06-2deec4873656",
+    "pis_id": 437827,
+    "verzija_guid": "3322a4df-7311-4f61-850b-c76d62793463",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/29/1",
+    "glasnici_u_pis": [
+      "29/2015",
+      "113/2017",
+      "41/2018",
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "90c8a862daef18ec1d5fb1d7ca4842f7dc16f62dee8d40b060445dfc1704f2cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

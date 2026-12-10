@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-zavrsnom-racunu-budzeta-republike-srbije-za-2016-godinu",
+  "naziv": "Zakon o završnom računu budžeta Republike Srbije za 2016. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "2. Završni računi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a21e0005-b37e-4275-bc15-7a0228dcc54c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a21e0005-b37e-4275-bc15-7a0228dcc54c?lawActId=429594",
+    "pis_guid": "a21e0005-b37e-4275-bc15-7a0228dcc54c",
+    "pis_id": 429594,
+    "verzija_guid": "BA73AE95-B484-4092-8356-C74A6C0BC49C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/95/15",
+    "glasnici_u_pis": [
+      "95/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "31215860400f96755649fdeb3bbae33c03859090f5a75a2047a4c072eeb804fc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

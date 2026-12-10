@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-kinematografiji",
+  "naziv": "Zakon o kinematografiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "14. Kinematografija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "2/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-01-13"
+    },
+    {
+      "broj": "46/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-04-29"
+    },
+    {
+      "broj": "76/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3c874a2a-46b4-4a31-a3fe-0c8f74847336",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3c874a2a-46b4-4a31-a3fe-0c8f74847336?lawActId=435996",
+    "pis_guid": "3c874a2a-46b4-4a31-a3fe-0c8f74847336",
+    "pis_id": 435996,
+    "verzija_guid": "31B8D475-C38D-474F-84C8-8FBA5343713E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/99/2",
+    "glasnici_u_pis": [
+      "99/2011",
+      "2/2012",
+      "46/2014",
+      "76/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "59e5f8ff70cc71a56cd9a92a01504baae79b5b8ee3a5ba503f517a1dbad68d45",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 12"
+    }
+  ]
+}

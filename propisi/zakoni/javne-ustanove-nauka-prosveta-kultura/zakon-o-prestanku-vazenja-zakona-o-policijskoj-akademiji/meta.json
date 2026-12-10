@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-policijskoj-akademiji",
+  "naziv": "Zakon o prestanku važenja Zakona o Policijskoj akademiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "5. Visoko obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "64/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b171a8f1-e773-492e-b37f-6e7a53dc1d2d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b171a8f1-e773-492e-b37f-6e7a53dc1d2d?lawActId=423933",
+    "pis_guid": "b171a8f1-e773-492e-b37f-6e7a53dc1d2d",
+    "pis_id": 423933,
+    "verzija_guid": "9DDF4DDF-A382-47EB-9831-5409BC91EB1D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/64/1",
+    "glasnici_u_pis": [
+      "64/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "39523265e5975c78c809a8ac2d747d85ddab3922e241f8901501ebdba0afb96e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

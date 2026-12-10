@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-arbitrazi",
+  "naziv": "Zakon o arbitraži",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/44e5a83e-31bc-46da-8f1e-e3a1cd89740e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/44e5a83e-31bc-46da-8f1e-e3a1cd89740e?lawActId=423396",
+    "pis_guid": "44e5a83e-31bc-46da-8f1e-e3a1cd89740e",
+    "pis_id": 423396,
+    "verzija_guid": "C610A9E9-75EB-45A5-8E9F-8C8DCF540D02",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/46/9",
+    "glasnici_u_pis": [
+      "46/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5d20fddb471e0ffff674efc38160e684682dc42bcad61893c9d639067f5db8ae",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-prvi-zajam-za-razvojnu-politiku-zelenog-rasta-u-re",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Prvi zajam za razvojnu politiku zelenog rasta u Republici Srbiji) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c5a4e6d1-ecfc-4c40-b903-02021bd80d30",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c5a4e6d1-ecfc-4c40-b903-02021bd80d30?lawActId=435828",
+    "pis_guid": "c5a4e6d1-ecfc-4c40-b903-02021bd80d30",
+    "pis_id": 435828,
+    "verzija_guid": "6F355EC1-BA73-4DD8-9415-FA6C65F635E9",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/4/2",
+    "glasnici_u_pis": [
+      "4/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "42eeb31c977cfced5088a66452b86ff42ade205a853a5ceaf238a1c97d3badf8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-evropske-unije-o-ucescu-r",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Evropske unije o učešću Republike Srbije u programu Kreativna Evropa (2021–2027)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.2 Akti objavljeni u periodu od 2021. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f7d71d02-1a32-4ff5-98bf-d559a59b8f90",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f7d71d02-1a32-4ff5-98bf-d559a59b8f90?lawActId=433269",
+    "pis_guid": "f7d71d02-1a32-4ff5-98bf-d559a59b8f90",
+    "pis_id": 433269,
+    "verzija_guid": "8A89F9F8-39A8-4361-A355-E47AD176D365",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/26/1",
+    "glasnici_u_pis": [
+      "26/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "98758faf7b5e3cf9c625893e2f680dbf78c79b04df889a980de3208d5861740c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

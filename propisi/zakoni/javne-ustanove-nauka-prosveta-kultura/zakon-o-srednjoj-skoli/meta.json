@@ -1,0 +1,131 @@
+{
+  "id": "zakon-o-srednjoj-skoli",
+  "naziv": "Zakon o srednjoj školi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "6. Srednje obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-07-25"
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-16"
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-30"
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-20"
+    },
+    {
+      "broj": "24/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-05-28"
+    },
+    {
+      "broj": "23/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-05-09"
+    },
+    {
+      "broj": "25/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-05-16"
+    },
+    {
+      "broj": "62/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-06-17"
+    },
+    {
+      "broj": "64/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-06-24"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "72/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-09-03"
+    },
+    {
+      "broj": "55/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "55/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3ca378ad-a7b0-41ce-9db2-ffa12582e9c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3ca378ad-a7b0-41ce-9db2-ffa12582e9c3?lawActId=424227",
+    "pis_guid": "3ca378ad-a7b0-41ce-9db2-ffa12582e9c3",
+    "pis_id": 424227,
+    "verzija_guid": "69D07A99-E669-4B0A-8CDC-C849C0E14277",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1992/50/6",
+    "glasnici_u_pis": [
+      "50/1992",
+      "53/1993",
+      "67/1993",
+      "48/1994",
+      "24/1996",
+      "23/2002",
+      "25/2002",
+      "62/2003",
+      "64/2003",
+      "101/2005",
+      "72/2009",
+      "55/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e92eb0048e01f1241ea9464171f856b199a2017fc26f1cd2ca0854431f470cbb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 22 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    }
+  ]
+}

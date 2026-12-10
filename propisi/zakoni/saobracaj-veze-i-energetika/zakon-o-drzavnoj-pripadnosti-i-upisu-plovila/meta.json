@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-drzavnoj-pripadnosti-i-upisu-plovila",
+  "naziv": "Zakon o državnoj pripadnosti i upisu plovila",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-30"
+    },
+    {
+      "broj": "18/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-02-13"
+    },
+    {
+      "broj": "83/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d2d98e3-589a-4789-91ef-8f4252f585a0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d2d98e3-589a-4789-91ef-8f4252f585a0?lawActId=426909",
+    "pis_guid": "9d2d98e3-589a-4789-91ef-8f4252f585a0",
+    "pis_id": 426909,
+    "verzija_guid": "E0ED13C6-06DB-4DFD-BFAA-6393D5C58837",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/10/2",
+    "glasnici_u_pis": [
+      "10/2013",
+      "18/2015",
+      "83/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d314ee448c75ab271e5c2a1610a6cd260c123d00d6916f3d7678619e9d997443",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

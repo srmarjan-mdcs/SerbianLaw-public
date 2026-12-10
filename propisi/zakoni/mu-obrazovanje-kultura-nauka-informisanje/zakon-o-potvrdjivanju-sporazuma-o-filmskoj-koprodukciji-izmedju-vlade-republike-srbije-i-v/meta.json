@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-filmskoj-koprodukciji-izmedju-vlade-republike-srbije-i-v",
+  "naziv": "Zakon o potvrđivanju Sporazuma o filmskoj koprodukciji između Vlade Republike Srbije i Vlade Republike Italije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.2 Akti objavljeni u periodu od 2021. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/55ce334b-a2ae-497f-845e-492c9508ab2a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/55ce334b-a2ae-497f-845e-492c9508ab2a?lawActId=436016",
+    "pis_guid": "55ce334b-a2ae-497f-845e-492c9508ab2a",
+    "pis_id": 436016,
+    "verzija_guid": "11288705-C12D-4D5E-AF55-2E2A601DED7F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/5/3",
+    "glasnici_u_pis": [
+      "5/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "beb7f864b0f8387aea4a8d0cde2568ba0be8edb61d4899dc54173ecb0f36719e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

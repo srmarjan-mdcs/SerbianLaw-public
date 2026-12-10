@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-sportu",
+  "naziv": "Zakon o sportu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "15. Sport"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/35e71049-1a0b-48f7-8ab1-620d01cd477e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/35e71049-1a0b-48f7-8ab1-620d01cd477e?lawActId=417746",
+    "pis_guid": "35e71049-1a0b-48f7-8ab1-620d01cd477e",
+    "pis_id": 417746,
+    "verzija_guid": "FE3BCFD1-D575-4F9B-BF41-063EBE14D35B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/10/2",
+    "glasnici_u_pis": [
+      "10/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5b56b985e515fc0823ed97bd0de79f91fc7be5b2c478a4756d6c8a4cc5aadfaa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

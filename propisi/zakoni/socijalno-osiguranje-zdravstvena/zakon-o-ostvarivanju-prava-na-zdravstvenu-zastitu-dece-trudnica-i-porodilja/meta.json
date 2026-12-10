@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-ostvarivanju-prava-na-zdravstvenu-zastitu-dece-trudnica-i-porodilja",
+  "naziv": "Zakon o ostvarivanju prava na zdravstvenu zaštitu dece, trudnica i porodilja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/34461cee-ae80-41ba-ab54-d8ba3506fb3c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/34461cee-ae80-41ba-ab54-d8ba3506fb3c?lawActId=427105",
+    "pis_guid": "34461cee-ae80-41ba-ab54-d8ba3506fb3c",
+    "pis_id": 427105,
+    "verzija_guid": "B9560950-5F54-41B1-8305-6817F41FB81E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/104/9",
+    "glasnici_u_pis": [
+      "104/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "27ac5a3ee8523ec2c96a2c507268ca4afccf089f2b5ed8eee3f63d357395f196",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

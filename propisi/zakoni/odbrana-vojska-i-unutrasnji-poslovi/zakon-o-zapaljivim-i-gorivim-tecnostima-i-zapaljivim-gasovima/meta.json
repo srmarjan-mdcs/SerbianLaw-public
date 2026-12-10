@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zapaljivim-i-gorivim-tecnostima-i-zapaljivim-gasovima",
+  "naziv": "Zakon o zapaljivim i gorivim tečnostima i zapaljivim gasovima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/75164dda-fa0b-461e-919c-be629c7f2d12",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/75164dda-fa0b-461e-919c-be629c7f2d12?lawActId=417864",
+    "pis_guid": "75164dda-fa0b-461e-919c-be629c7f2d12",
+    "pis_id": 417864,
+    "verzija_guid": "F0ED1CFB-AB93-4C91-831B-A00C731163B9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/54/2",
+    "glasnici_u_pis": [
+      "54/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e18fedd9b74b50a41d7d0de938d19ca7116323048b942a0145fb94f27de1b485",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

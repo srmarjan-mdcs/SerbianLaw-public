@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-demokratske-narodne",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Demokratske Narodne Republike Alžir o uzajamnoj razmeni i zaštiti tajnih podataka u oblasti odbrane",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1459dded-0157-4d6b-a212-43834cfc75cd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1459dded-0157-4d6b-a212-43834cfc75cd?lawActId=408859",
+    "pis_guid": "1459dded-0157-4d6b-a212-43834cfc75cd",
+    "pis_id": 408859,
+    "verzija_guid": "30BC0584-F4B6-4D8A-8A19-0493B41F330B",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/12/1",
+    "glasnici_u_pis": [
+      "12/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c89464903e37f5ce95072777ccc99565968d7b2e4167f65c9d20b3ab4e9b2b2b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

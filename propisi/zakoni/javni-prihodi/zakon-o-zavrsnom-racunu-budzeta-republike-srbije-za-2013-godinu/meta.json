@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-zavrsnom-racunu-budzeta-republike-srbije-za-2013-godinu",
+  "naziv": "Zakon o završnom računu budžeta Republike Srbije za 2013. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "2. Završni računi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/281ca070-4a9d-46db-937f-247135b10912",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/281ca070-4a9d-46db-937f-247135b10912?lawActId=429591",
+    "pis_guid": "281ca070-4a9d-46db-937f-247135b10912",
+    "pis_id": 429591,
+    "verzija_guid": "1639825E-F1F5-415C-8F7F-0BF7D0D40A36",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/95/12",
+    "glasnici_u_pis": [
+      "95/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a4f33142d4077f607623f18cac7eb0a0551a04f593896460991cb3c520f8a6d3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

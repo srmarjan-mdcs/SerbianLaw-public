@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-evropske-investicione-banke-za-projeka-2002",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Evropske investicione banke za Projekat obnove železnica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0b57251f-7f39-4314-badf-912f7bf0a178",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0b57251f-7f39-4314-badf-912f7bf0a178?lawActId=423032",
+    "pis_guid": "0b57251f-7f39-4314-badf-912f7bf0a178",
+    "pis_id": 423032,
+    "verzija_guid": "28ADF8C7-92D4-4D92-9B95-CED587B02620",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/36/4",
+    "glasnici_u_pis": [
+      "36/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "45583969de9066fc1ecc60456d87df42a062bf117c3fa59c3a8887fa3e0bba0e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

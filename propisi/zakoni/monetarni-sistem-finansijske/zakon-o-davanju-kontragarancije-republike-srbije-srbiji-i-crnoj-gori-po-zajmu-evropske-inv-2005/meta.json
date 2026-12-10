@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-kontragarancije-republike-srbije-srbiji-i-crnoj-gori-po-zajmu-evropske-inv-2005",
+  "naziv": "Zakon o davanju kontragarancije Republike Srbije Srbiji i Crnoj Gori po zajmu Evropske investicione banke (Projekat sveobuhvatne rehabilitacije infrastrukture kontrole letenja – Srbija i Crna Gora)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d5874efa-2f5e-44b9-8f1e-34c53ae13dd5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d5874efa-2f5e-44b9-8f1e-34c53ae13dd5?lawActId=422973",
+    "pis_guid": "d5874efa-2f5e-44b9-8f1e-34c53ae13dd5",
+    "pis_id": 422973,
+    "verzija_guid": "B5EE0C4A-7569-4E93-9A49-E6FA12087C3B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/115/7",
+    "glasnici_u_pis": [
+      "115/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cc0982e1f849ee91cd316acb7ef936f8f65aff52be68345846403e5d3095e580",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

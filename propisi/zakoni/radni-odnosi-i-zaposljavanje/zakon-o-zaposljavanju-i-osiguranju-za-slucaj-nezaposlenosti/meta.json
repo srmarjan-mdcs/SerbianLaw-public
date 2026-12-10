@@ -1,0 +1,89 @@
+{
+  "id": "zakon-o-zaposljavanju-i-osiguranju-za-slucaj-nezaposlenosti",
+  "naziv": "Zakon o zapošljavanju i osiguranju za slučaj nezaposlenosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "30/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-05-07"
+    },
+    {
+      "broj": "88/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-11-23"
+    },
+    {
+      "broj": "38/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-04-29"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "49/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0c13b6b7-8a37-4f13-bbc1-492f7a29c7d3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0c13b6b7-8a37-4f13-bbc1-492f7a29c7d3?lawActId=432183",
+    "pis_guid": "0c13b6b7-8a37-4f13-bbc1-492f7a29c7d3",
+    "pis_id": 432183,
+    "verzija_guid": "9DBEB7CB-B3DC-4DF3-BADC-89DAE12AA6DB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/25",
+    "glasnici_u_pis": [
+      "36/2009",
+      "30/2010",
+      "88/2010",
+      "38/2015",
+      "113/2017",
+      "49/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "68ca9045afcae82c3ea82c8b6b63c5ba422cc653655c4fcc4941792df2780ef4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 36/2009, 30/2010, 88/2010, 38/2015, 113/2017, 113/2017, 49/2021; registar: 36/2009, 30/2010, 88/2010, 38/2015, 113/2017, 49/2021"
+    }
+  ]
+}

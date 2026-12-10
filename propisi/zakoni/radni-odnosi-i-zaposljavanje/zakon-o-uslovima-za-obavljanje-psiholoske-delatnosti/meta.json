@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-uslovima-za-obavljanje-psiholoske-delatnosti",
+  "naziv": "Zakon o uslovima za obavljanje psihološke delatnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "8. Psihološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-05-29"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/10d671aa-eebc-45d4-8418-cb597a68c1f9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/10d671aa-eebc-45d4-8418-cb597a68c1f9?lawActId=279429",
+    "pis_guid": "10d671aa-eebc-45d4-8418-cb597a68c1f9",
+    "pis_id": 279429,
+    "verzija_guid": "71F9F9A8-3883-4022-A992-C21877152DF2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1996/25/8",
+    "glasnici_u_pis": [
+      "25/1996",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8ce527eb5d9f60cbeb05ed0fe84b404f9433c6a471951ddee201a6cf602c861a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

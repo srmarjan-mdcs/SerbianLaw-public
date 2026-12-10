@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-multilateralne-konvencije-za-primenu-mera-koje-se-u-cilju-sprecavanj",
+  "naziv": "Zakon o potvrđivanju Multilateralne konvencije za primenu mera koje se u cilju sprečavanja erozije poreske osnovice i premeštanja dobiti odnose na poreske ugovore",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9287c41d-cfdf-42e8-ae2c-05f27c2d29e8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9287c41d-cfdf-42e8-ae2c-05f27c2d29e8?lawActId=425610",
+    "pis_guid": "9287c41d-cfdf-42e8-ae2c-05f27c2d29e8",
+    "pis_id": 425610,
+    "verzija_guid": "1AD7FBBA-897B-4B97-98E6-59A5EE174BD9",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/3/4",
+    "glasnici_u_pis": [
+      "3/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4a288af27f5b988bc4683c0c9813af90245f21fe35baa7eec857ee2e20decc1b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

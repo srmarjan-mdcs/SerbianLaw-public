@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-u-skladu-sa-konvencijom-ujedinjenih-nacija-o-pravu-mora-o",
+  "naziv": "Zakon o potvrđivanju Sporazuma u skladu sa Konvencijom Ujedinjenih nacija o pravu mora o očuvanju i održivom korišćenju morske biološke raznovrsnosti područja izvan nacionalne jurisdikcije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de2cccff-e881-4633-9954-5e8e558deef3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de2cccff-e881-4633-9954-5e8e558deef3?lawActId=440295",
+    "pis_guid": "de2cccff-e881-4633-9954-5e8e558deef3",
+    "pis_id": 440295,
+    "verzija_guid": "3844ddc9-b5fe-4936-9126-ef43a80422b0",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/5/1",
+    "glasnici_u_pis": [
+      "5/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3aaabafe1297e6dc176b3f0f8bc0835e32993271645aa399753a1c87c2872bd7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

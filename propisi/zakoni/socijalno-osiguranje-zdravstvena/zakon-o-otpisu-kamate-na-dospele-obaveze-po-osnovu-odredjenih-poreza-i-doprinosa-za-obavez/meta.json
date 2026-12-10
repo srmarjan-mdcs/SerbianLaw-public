@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-otpisu-kamate-na-dospele-obaveze-po-osnovu-odredjenih-poreza-i-doprinosa-za-obavez",
+  "naziv": "Zakon o otpisu kamate na dospele obaveze po osnovu određenih poreza i doprinosa za obavezno socijalno osiguranje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "9. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-11-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2008",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/42b1af72-9978-47bb-9a1b-28dd095c8d89",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/42b1af72-9978-47bb-9a1b-28dd095c8d89?lawActId=427099",
+    "pis_guid": "42b1af72-9978-47bb-9a1b-28dd095c8d89",
+    "pis_id": 427099,
+    "verzija_guid": "C5802794-5A6A-43F1-A0D0-753DFFA9EA86",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2008/102/3",
+    "glasnici_u_pis": [
+      "102/2008"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "755dd2ffcbdfcb0aec5d2a9e067556e2d5e9b8ccbf03915767ac407dd977bced",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

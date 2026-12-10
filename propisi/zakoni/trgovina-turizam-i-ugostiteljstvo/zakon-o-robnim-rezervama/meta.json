@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-robnim-rezervama",
+  "naziv": "Zakon o robnim rezervama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "4. Robne rezerve"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-27"
+    },
+    {
+      "broj": "145/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-29"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8672ee29-c8f4-41f6-ade0-82fc31a8dbac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8672ee29-c8f4-41f6-ade0-82fc31a8dbac?lawActId=439332",
+    "pis_guid": "8672ee29-c8f4-41f6-ade0-82fc31a8dbac",
+    "pis_id": 439332,
+    "verzija_guid": "31e8419e-7cde-42d3-834a-0e10a379a244",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/104/4",
+    "glasnici_u_pis": [
+      "104/2013",
+      "145/2014",
+      "95/2018",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aca0c60995d2aaa0f477eb1646c7b1edb5f2aecc5fb971867f3089e7303b2875",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 17 brojeva članova: 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 …"
+    }
+  ]
+}

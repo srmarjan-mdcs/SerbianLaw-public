@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-trgovackim-praksama-za-odredjene-vrste-proizvoda",
+  "naziv": "Zakon o trgovačkim praksama za određene vrste proizvoda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a7fcd1fb-ec8f-41f9-bdaf-ac0335768331",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a7fcd1fb-ec8f-41f9-bdaf-ac0335768331?lawActId=439985",
+    "pis_guid": "a7fcd1fb-ec8f-41f9-bdaf-ac0335768331",
+    "pis_id": 439985,
+    "verzija_guid": "c5ac1d28-8eb4-46c1-9938-c3e5f76a0371",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/35/3",
+    "glasnici_u_pis": [
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0debb86350c831a84c67f7bc2db507ac0b4d065a26e308e2dcf78761dd273282",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

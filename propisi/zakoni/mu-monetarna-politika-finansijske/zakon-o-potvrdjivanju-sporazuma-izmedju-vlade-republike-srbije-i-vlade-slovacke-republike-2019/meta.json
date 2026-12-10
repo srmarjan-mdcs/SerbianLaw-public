@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-slovacke-republike-2019",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Slovačke Republike o regulisanju duga Republike Srbije prema Slovačkoj Republici",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9717fa06-b9ad-462c-9b90-844ff4e5f644",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9717fa06-b9ad-462c-9b90-844ff4e5f644?lawActId=429627",
+    "pis_guid": "9717fa06-b9ad-462c-9b90-844ff4e5f644",
+    "pis_id": 429627,
+    "verzija_guid": "89AD0F6F-B804-49FC-B199-E67050CD927A",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/16/1",
+    "glasnici_u_pis": [
+      "16/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "adfef18c475830ef8bd0427842157de099de4e4a6fc2a74fe7c45eef4037a8ce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

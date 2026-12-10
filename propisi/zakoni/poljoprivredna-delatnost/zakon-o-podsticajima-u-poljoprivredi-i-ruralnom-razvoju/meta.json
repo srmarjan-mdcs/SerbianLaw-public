@@ -1,0 +1,90 @@
+{
+  "id": "zakon-o-podsticajima-u-poljoprivredi-i-ruralnom-razvoju",
+  "naziv": "Zakon o podsticajima u poljoprivredi i ruralnom razvoju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-30"
+    },
+    {
+      "broj": "142/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-25"
+    },
+    {
+      "broj": "103/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-14"
+    },
+    {
+      "broj": "101/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-16"
+    },
+    {
+      "broj": "35/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-04-29"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b7a373b9-a028-4c22-bd7a-38cd93eff59b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b7a373b9-a028-4c22-bd7a-38cd93eff59b?lawActId=437845",
+    "pis_guid": "b7a373b9-a028-4c22-bd7a-38cd93eff59b",
+    "pis_id": 437845,
+    "verzija_guid": "9d8a5c93-3359-4d4e-a9c9-cd5a8115b4b1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/10/1",
+    "glasnici_u_pis": [
+      "10/2013",
+      "142/2014",
+      "103/2015",
+      "101/2016",
+      "35/2023",
+      "92/2023",
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6ad2dac31bcf4695b7a103bf817a91feb4e106b97cc11ab3b2490df52a11c726",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

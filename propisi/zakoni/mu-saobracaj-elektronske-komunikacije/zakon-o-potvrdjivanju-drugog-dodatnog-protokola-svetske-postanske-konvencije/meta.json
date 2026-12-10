@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-drugog-dodatnog-protokola-svetske-postanske-konvencije",
+  "naziv": "Zakon o potvrđivanju Drugog dodatnog protokola Svetske poštanske konvencije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "5. Elektronske komunikacije i poštanski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/43891bef-1acf-497e-89c4-52973f191c79",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/43891bef-1acf-497e-89c4-52973f191c79?lawActId=431621",
+    "pis_guid": "43891bef-1acf-497e-89c4-52973f191c79",
+    "pis_id": 431621,
+    "verzija_guid": "198F0E1B-2333-4271-9D90-E566742858E1",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/1/4",
+    "glasnici_u_pis": [
+      "1/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e25c3a3c6a5aa129d1f4014db5638c178be3483911bb1f78283d9524f0be500e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

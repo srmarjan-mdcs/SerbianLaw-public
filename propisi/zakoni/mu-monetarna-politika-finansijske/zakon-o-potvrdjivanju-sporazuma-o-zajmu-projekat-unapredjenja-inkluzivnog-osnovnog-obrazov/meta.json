@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-unapredjenja-inkluzivnog-osnovnog-obrazov",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat unapređenja inkluzivnog osnovnog obrazovanja i vaspitanja u Republici Srbiji) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/04230ae9-463d-48f5-823c-95dcec8e29f4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/04230ae9-463d-48f5-823c-95dcec8e29f4?lawActId=439392",
+    "pis_guid": "04230ae9-463d-48f5-823c-95dcec8e29f4",
+    "pis_id": 439392,
+    "verzija_guid": "8f5d9fa3-252b-4766-a46b-e52014429734",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/12/6",
+    "glasnici_u_pis": [
+      "12/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6559228e38cec61f46f6050ff42821c1510b07add95d876366169047b9be7922",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

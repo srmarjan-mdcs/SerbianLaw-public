@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-evropske-unije-o-operativnim-ak",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Evropske unije o operativnim aktivnostima koje sprovodi Evropska agencija za graničnu i obalsku stražu u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "5. Prelazak državne granice"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/400bed06-03bb-4a79-8b6d-884149a4235c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/400bed06-03bb-4a79-8b6d-884149a4235c?lawActId=437872",
+    "pis_guid": "400bed06-03bb-4a79-8b6d-884149a4235c",
+    "pis_id": 437872,
+    "verzija_guid": "1a17f83f-068a-4df7-b453-58cf0f527b28",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/9/1",
+    "glasnici_u_pis": [
+      "9/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ce905e4d13246090221e2b0c379841c52db8bc0683f1f61386280b600c82e87f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

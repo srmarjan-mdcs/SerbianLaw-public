@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-agenciji-za-osiguranje-depozita",
+  "naziv": "Zakon o Agenciji za osiguranje depozita",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2b27cc34-c61d-4042-bb63-f8704c3e319b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2b27cc34-c61d-4042-bb63-f8704c3e319b?lawActId=437818",
+    "pis_guid": "2b27cc34-c61d-4042-bb63-f8704c3e319b",
+    "pis_id": 437818,
+    "verzija_guid": "7fc8bcb8-b561-4ae1-a7c2-3f9927a2161e",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2024/94/11",
+    "glasnici_u_pis": [
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "da53cb6796ff49742bf4a23ec7bacf17e4ad0e301167dbfbe6246ca0c5d3debe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

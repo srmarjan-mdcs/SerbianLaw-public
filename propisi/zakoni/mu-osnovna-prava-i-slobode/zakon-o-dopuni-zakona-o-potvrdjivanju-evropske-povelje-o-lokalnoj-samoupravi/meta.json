@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-dopuni-zakona-o-potvrdjivanju-evropske-povelje-o-lokalnoj-samoupravi",
+  "naziv": "Zakon o dopuni Zakona o potvrđivanju Evropske povelje o lokalnoj samoupravi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "1. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina",
+    "1.9 Pravo na lokalnu samoupravu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dd7c523c-608e-4f39-a6c1-66e48503e1dc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dd7c523c-608e-4f39-a6c1-66e48503e1dc?lawActId=439182",
+    "pis_guid": "dd7c523c-608e-4f39-a6c1-66e48503e1dc",
+    "pis_id": 439182,
+    "verzija_guid": "50fad795-dd2f-419d-8c23-65df001a2d6f",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/10/31",
+    "glasnici_u_pis": [
+      "10/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fabc087b4581d1cc977a82521229d30720cdd76e9a7e9b8a4943e1d50ebe8d10",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

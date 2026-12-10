@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-evropske-zajednice",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Evropske zajednice",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c29d5a5f-d7bd-4ef2-a6a2-0986773aca43",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c29d5a5f-d7bd-4ef2-a6a2-0986773aca43?lawActId=423028",
+    "pis_guid": "c29d5a5f-d7bd-4ef2-a6a2-0986773aca43",
+    "pis_id": 423028,
+    "verzija_guid": "8FF53C8A-E20E-4684-92A6-B73DA6D6FC97",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2001/53/6",
+    "glasnici_u_pis": [
+      "53/2001"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c727e2797833d3672b04cd617ca7171483da1a988d3a96fdad6dadb1991a5c60",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

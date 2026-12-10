@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-posebnog-sporazuma-o-prvoj-kreditnoj-liniji-broj-crs1025-01-d-za-fin",
+  "naziv": "Zakon o potvrđivanju Posebnog sporazuma o Prvoj kreditnoj liniji broj CRS1025 01 D za finansiranje Programske operacije za razvojnu politiku zelenog rasta u Srbiji između Republike Srbije i Francuske agencije za razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cccf1b33-4166-4355-ad6e-f7d614e66c1e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cccf1b33-4166-4355-ad6e-f7d614e66c1e?lawActId=436445",
+    "pis_guid": "cccf1b33-4166-4355-ad6e-f7d614e66c1e",
+    "pis_id": 436445,
+    "verzija_guid": "3D8A5609-0EA9-48D8-891A-60B1947D978D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/6/16",
+    "glasnici_u_pis": [
+      "6/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8c067163442e62f3ba7ad3e91aeb52b962b90a5f8ba6bbab967078e04b41d428",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

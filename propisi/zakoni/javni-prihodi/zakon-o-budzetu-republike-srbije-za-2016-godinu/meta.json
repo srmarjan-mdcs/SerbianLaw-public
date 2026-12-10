@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-budzetu-republike-srbije-za-2016-godinu",
+  "naziv": "Zakon o budžetu Republike Srbije za 2016. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "103/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cb0526fd-f3ba-448b-92eb-7eb5f2ad7273",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cb0526fd-f3ba-448b-92eb-7eb5f2ad7273?lawActId=419199",
+    "pis_guid": "cb0526fd-f3ba-448b-92eb-7eb5f2ad7273",
+    "pis_id": 419199,
+    "verzija_guid": "CC181464-2FF1-4CFC-895D-5006A80E6CCE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/103/1",
+    "glasnici_u_pis": [
+      "103/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "09e5e5ded26c86e00a86577beb3fac98b91243e64944089d60843789896c7bfa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 17"
+    }
+  ]
+}

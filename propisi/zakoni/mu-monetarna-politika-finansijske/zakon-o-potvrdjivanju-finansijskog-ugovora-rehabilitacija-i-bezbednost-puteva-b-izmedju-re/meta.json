@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-rehabilitacija-i-bezbednost-puteva-b-izmedju-re",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora Rehabilitacija i bezbednost puteva B između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c38a524d-ea11-49a2-b210-8ba8449231b2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c38a524d-ea11-49a2-b210-8ba8449231b2?lawActId=436412",
+    "pis_guid": "c38a524d-ea11-49a2-b210-8ba8449231b2",
+    "pis_id": 436412,
+    "verzija_guid": "28F04142-ACE1-4E5A-940C-37D9FBAD1028",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/6/8",
+    "glasnici_u_pis": [
+      "6/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1dbdd38bce2491fda99772612932285f2edc6af303dfa06c60e5714716f49478",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

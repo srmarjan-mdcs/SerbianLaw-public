@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-pretvaranju-drustvene-svojine-na-poljoprivrednom-zemljistu-u-druge-oblike-svojine",
+  "naziv": "Zakon o pretvaranju društvene svojine na poljoprivrednom zemljištu u druge oblike svojine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "1. Oblici svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-07-21"
+    },
+    {
+      "broj": "54/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-12-26"
+    },
+    {
+      "broj": "62/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/01d9cb01-3c01-4eea-b355-3680e16c0431",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/01d9cb01-3c01-4eea-b355-3680e16c0431?lawActId=342711",
+    "pis_guid": "01d9cb01-3c01-4eea-b355-3680e16c0431",
+    "pis_id": 342711,
+    "verzija_guid": "0449D4C1-9C48-44F3-9680-10423AC7F735",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1992/49/3",
+    "glasnici_u_pis": [
+      "49/1992",
+      "54/1996",
+      "62/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2b2c9e866c7ca6374251ae65c080b628f932a8f30e1704f7341bb30b5be7b006",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

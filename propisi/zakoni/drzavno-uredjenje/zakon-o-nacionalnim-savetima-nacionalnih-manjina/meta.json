@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-nacionalnim-savetima-nacionalnih-manjina",
+  "naziv": "Zakon o nacionalnim savetima nacionalnih manjina",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-09-03"
+    },
+    {
+      "broj": "20/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-02-21"
+    },
+    {
+      "broj": "55/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-05-23"
+    },
+    {
+      "broj": "47/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a9f4c480-0c7c-4ffe-8e99-3502c1d3cae8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a9f4c480-0c7c-4ffe-8e99-3502c1d3cae8?lawActId=426163",
+    "pis_guid": "a9f4c480-0c7c-4ffe-8e99-3502c1d3cae8",
+    "pis_id": 426163,
+    "verzija_guid": "C2DBF2E5-6C2C-4305-8E46-F377A61B7CC9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/72/20",
+    "glasnici_u_pis": [
+      "72/2009",
+      "20/2014",
+      "55/2014",
+      "47/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ae94b83c27618863272ef16a30a902c25ea44b4affb4718b43d36ed09ad1fd85",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

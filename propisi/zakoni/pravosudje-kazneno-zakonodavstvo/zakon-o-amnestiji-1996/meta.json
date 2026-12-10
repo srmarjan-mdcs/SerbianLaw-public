@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-amnestiji-1996",
+  "naziv": "Zakon o amnestiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "10. Rehabilitacija, amnestija i pomilovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-06-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5b07503b-27e3-4ab2-aea3-7f35a6c4acc9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5b07503b-27e3-4ab2-aea3-7f35a6c4acc9?lawActId=241583",
+    "pis_guid": "5b07503b-27e3-4ab2-aea3-7f35a6c4acc9",
+    "pis_id": 241583,
+    "verzija_guid": "B253E4E2-2B3A-4D01-B292-02E14D574DD1",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1996/28/2",
+    "glasnici_u_pis": [
+      "28/1996"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "463533f10538b0182197d7ede41d9962a4242d799459c94be5b470e8424c070d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-projekat-izgradnje-bio4-kampusa-u-beogradu-izmedju-f",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu (Projekat izgradnje BIO4 Kampusa u Beogradu), između Fonda za razvoj Saudijske Arabije i Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0c374f7f-1113-44ba-bf12-91ff1e8f0457",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0c374f7f-1113-44ba-bf12-91ff1e8f0457?lawActId=437873",
+    "pis_guid": "0c374f7f-1113-44ba-bf12-91ff1e8f0457",
+    "pis_id": 437873,
+    "verzija_guid": "43b31fad-7e03-4e08-bdc3-590442b17a80",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/9/2",
+    "glasnici_u_pis": [
+      "9/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1cb78843238e91292fee9e8c49d031c07d6e3909dd7eb1ee85c8426a495cb85c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

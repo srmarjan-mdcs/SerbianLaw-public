@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-fondu-za-nauku-republike-srbije",
+  "naziv": "Zakon o Fondu za nauku Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3b3eeabc-632f-48ef-bca6-37e11ddb570e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3b3eeabc-632f-48ef-bca6-37e11ddb570e?lawActId=427240",
+    "pis_guid": "3b3eeabc-632f-48ef-bca6-37e11ddb570e",
+    "pis_id": 427240,
+    "verzija_guid": "261BBEDC-7378-4E1F-B988-18DA642BBA25",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/95/28",
+    "glasnici_u_pis": [
+      "95/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c72d38ed8f19e040c23d34c207f61a698e7714453df2f01a4a8712aaa8608566",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

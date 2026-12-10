@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-memoranduma-o-razumevanju-izmedju-vlade-republike-srbije-i-vlade-rep-2018",
+  "naziv": "Zakon o potvrđivanju Memoranduma o razumevanju između Vlade Republike Srbije i Vlade Republike Grčke o saradnji u okviru Atinskog multinacionalnog strateško-pomorskog koordinacionog centra („AMSCC”)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "4. Pomorska i unutrašnja plovidba"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-05-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ed91aca9-1e9e-4626-8820-2b65ed482cc9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ed91aca9-1e9e-4626-8820-2b65ed482cc9?lawActId=425766",
+    "pis_guid": "ed91aca9-1e9e-4626-8820-2b65ed482cc9",
+    "pis_id": 425766,
+    "verzija_guid": "567651E9-1D8F-44CD-A29F-8355D8090A78",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/4/2",
+    "glasnici_u_pis": [
+      "4/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8e046130c142faa796870de04aa34074b945449be81660612ea876ae99478eee",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

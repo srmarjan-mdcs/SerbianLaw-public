@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije",
+  "naziv": "Zakon o upravljanju privrednim društvima koja su u vlasništvu Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fb31051c-41cd-4dfb-8072-a6e82c7435d2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fb31051c-41cd-4dfb-8072-a6e82c7435d2?lawActId=435987",
+    "pis_guid": "fb31051c-41cd-4dfb-8072-a6e82c7435d2",
+    "pis_id": 435987,
+    "verzija_guid": "AE145E95-D255-4996-A8B7-C2286DB60EB7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/76/2",
+    "glasnici_u_pis": [
+      "76/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "854fd64adb29b713a9dc9b1a13efd072442188d541e039501c34cc467cbd4356",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

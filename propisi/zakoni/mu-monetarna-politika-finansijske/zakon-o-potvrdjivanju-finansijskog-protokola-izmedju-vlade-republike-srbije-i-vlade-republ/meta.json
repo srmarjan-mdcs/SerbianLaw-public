@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-protokola-izmedju-vlade-republike-srbije-i-vlade-republ",
+  "naziv": "Zakon o potvrđivanju Finansijskog protokola između Vlade Republike Srbije i Vlade Republike Francuske o saradnji u oblasti finansiranja projekta razvoja računara visokih performansi (superkompjuter) i veštačke inteligencije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8286e33c-f2f3-4c52-af1c-b1a84496ff6d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8286e33c-f2f3-4c52-af1c-b1a84496ff6d?lawActId=440023",
+    "pis_guid": "8286e33c-f2f3-4c52-af1c-b1a84496ff6d",
+    "pis_id": 440023,
+    "verzija_guid": "dda53419-e3a4-4826-b8ac-93aa12ed28af",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/3/17",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "14776c6df057818b9d6cc5f701c80b8c478d217a7b817bc35c32c47109f97307",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

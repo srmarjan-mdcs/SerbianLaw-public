@@ -1,0 +1,79 @@
+{
+  "id": "zakon-o-vodama",
+  "naziv": "Zakon o vodama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-07"
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "101/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-16"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/54547db1-244d-4570-a6a5-3a9a56470dfd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/54547db1-244d-4570-a6a5-3a9a56470dfd?lawActId=427460",
+    "pis_guid": "54547db1-244d-4570-a6a5-3a9a56470dfd",
+    "pis_id": 427460,
+    "verzija_guid": "48F94DC1-AFE2-4B25-A44D-20CF15D2AAF5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/30/9",
+    "glasnici_u_pis": [
+      "30/2010",
+      "93/2012",
+      "101/2016",
+      "95/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "65c6f283185da6cd907b0814ea58d4f0081cdf7357a54ccef8084f8380e89bdb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 35 brojeva članova: 153, 154, 155, 156, 157, 158, 159, 160, 161, 162 …"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 30/2010, 93/2012, 101/2016, 95/2018, 95/2018; registar: 30/2010, 93/2012, 101/2016, 95/2018"
+    }
+  ]
+}

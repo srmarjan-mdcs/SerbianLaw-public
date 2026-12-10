@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-za-program-vodosnabdevanja-i-preciscavanja-otpadnih",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu za Program vodosnabdevanja i prečišćavanja otpadnih voda u opštinama srednje veličine u Srbiji III u iznosu do 46.000.000 evra između KfW-a, Frankfurt na Majni i Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-05-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8bc4e5e1-e41d-4293-9f17-d2d17a06bb65",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8bc4e5e1-e41d-4293-9f17-d2d17a06bb65?lawActId=409747",
+    "pis_guid": "8bc4e5e1-e41d-4293-9f17-d2d17a06bb65",
+    "pis_id": 409747,
+    "verzija_guid": "538999E6-A458-4BB1-B13E-C30F250871CE",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/7/2",
+    "glasnici_u_pis": [
+      "7/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "09a274da9f6edd2bea9aae7be8024e7ef38bf43c560f0e2c230e7dbe1cf10820",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

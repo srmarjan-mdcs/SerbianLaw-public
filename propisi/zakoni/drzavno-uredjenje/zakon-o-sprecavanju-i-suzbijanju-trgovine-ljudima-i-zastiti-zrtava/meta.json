@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-sprecavanju-i-suzbijanju-trgovine-ljudima-i-zastiti-zrtava",
+  "naziv": "Zakon o sprečavanju i suzbijanju trgovine ljudima i zaštiti žrtava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2bab8a01-fde0-428c-9e3d-9b2b392ece28",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2bab8a01-fde0-428c-9e3d-9b2b392ece28?lawActId=439982",
+    "pis_guid": "2bab8a01-fde0-428c-9e3d-9b2b392ece28",
+    "pis_id": 439982,
+    "verzija_guid": "639bed43-7300-43a1-b5da-dc7430ed2f24",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/35/5",
+    "glasnici_u_pis": [
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "10abdb5ac660203cabc6729667beb7d0f2ca69cebc24d0eea2d04b7e3d23e382",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

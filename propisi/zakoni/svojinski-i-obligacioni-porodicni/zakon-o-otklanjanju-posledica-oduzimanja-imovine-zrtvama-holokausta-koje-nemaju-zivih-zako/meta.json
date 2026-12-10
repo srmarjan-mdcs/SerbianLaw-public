@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-otklanjanju-posledica-oduzimanja-imovine-zrtvama-holokausta-koje-nemaju-zivih-zako",
+  "naziv": "Zakon o otklanjanju posledica oduzimanja imovine žrtvama holokausta koje nemaju živih zakonskih naslednika",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d5f4ae24-50a7-4a5d-8343-55e4e17b1c85",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d5f4ae24-50a7-4a5d-8343-55e4e17b1c85?lawActId=423781",
+    "pis_guid": "d5f4ae24-50a7-4a5d-8343-55e4e17b1c85",
+    "pis_id": 423781,
+    "verzija_guid": "685F32C4-28E9-4A69-8473-718201CFD514",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/13/4",
+    "glasnici_u_pis": [
+      "13/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f1dd6ac6037fcf417488cb30bcdc563b30a59482923d8d37c5a4fb448d83ba9c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

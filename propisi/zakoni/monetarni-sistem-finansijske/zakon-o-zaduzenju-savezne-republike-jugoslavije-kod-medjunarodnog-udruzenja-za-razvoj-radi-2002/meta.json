@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-medjunarodnog-udruzenja-za-razvoj-radi-2002",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Međunarodnog udruženja za razvoj radi finansiranja Projekta za olakšavanje trgovine i saobraćaj u jugoistočnoj Evropi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/222fb26f-d273-4fe5-887e-2e06d72e67a9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/222fb26f-d273-4fe5-887e-2e06d72e67a9?lawActId=423038",
+    "pis_guid": "222fb26f-d273-4fe5-887e-2e06d72e67a9",
+    "pis_id": 423038,
+    "verzija_guid": "CCCC60CA-4778-4ADB-BFD0-7158B1B0BFAF",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/63/1",
+    "glasnici_u_pis": [
+      "63/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1dfa9447e98628286384533e653b8c1d84f0cbdced2de0d28923ceefdd4823dd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-zavrsnom-racunu-budzeta-republike-srbije-za-2021-godinu",
+  "naziv": "Zakon o završnom računu budžeta Republike Srbije za 2021. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "2. Završni računi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "138/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "138/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d48827f4-e33c-4672-8265-a7e964b43243",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d48827f4-e33c-4672-8265-a7e964b43243?lawActId=434767",
+    "pis_guid": "d48827f4-e33c-4672-8265-a7e964b43243",
+    "pis_id": 434767,
+    "verzija_guid": "2D039FA0-3044-4D11-B489-BB2B920C4AFF",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2022/138/3",
+    "glasnici_u_pis": [
+      "138/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0200be8b2f35506ce46c699fe5b005401038c1dc4ba1c88fd3f24d8ee00538aa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

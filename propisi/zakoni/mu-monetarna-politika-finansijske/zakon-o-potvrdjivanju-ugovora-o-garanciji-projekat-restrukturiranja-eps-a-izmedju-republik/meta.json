@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-garanciji-projekat-restrukturiranja-eps-a-izmedju-republik",
+  "naziv": "Zakon o potvrđivanju Ugovora o garanciji (Projekat restrukturiranja EPS-a) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3e259d68-775b-40a0-a179-d14148b7c1ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3e259d68-775b-40a0-a179-d14148b7c1ac?lawActId=409723",
+    "pis_guid": "3e259d68-775b-40a0-a179-d14148b7c1ac",
+    "pis_id": 409723,
+    "verzija_guid": "FD6379CE-159C-4F47-8A3E-4B852E44140D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/23/5",
+    "glasnici_u_pis": [
+      "23/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4e2fe37aba62409f2df4d35a9ed80f76b2e55126f1937b3fe38162fe393822ea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

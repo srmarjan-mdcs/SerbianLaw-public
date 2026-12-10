@@ -1,0 +1,58 @@
+{
+  "id": "zakon-o-potvrdjivanju-izmena-i-dopuna-konvencije-o-privremenom-uvozu",
+  "naziv": "Zakon o potvrđivanju izmena i dopuna Konvencije o privremenom uvozu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f83c837c-b5c1-4f09-aeaa-3e66746336df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f83c837c-b5c1-4f09-aeaa-3e66746336df?lawActId=425597",
+    "pis_guid": "f83c837c-b5c1-4f09-aeaa-3e66746336df",
+    "pis_id": 425597,
+    "verzija_guid": "4DC982DF-8C34-410A-92E0-8D82E7FF24AF",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/3/1",
+    "glasnici_u_pis": [
+      "3/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "63f5e12297c148d4b9001276664638b9fe1d285785e25df70437348928ce4de0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "redosled_clanova",
+      "opis": "brojevi članova ne rastu redom"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 16 brojeva članova: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 …"
+    }
+  ]
+}

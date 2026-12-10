@@ -1,0 +1,118 @@
+{
+  "id": "zakon-o-bezbednosti-saobracaja-na-putevima-1982",
+  "naziv": "Zakon o bezbednosti saobraćaja na putevima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/1982",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1982-11-06"
+    },
+    {
+      "broj": "15/1984",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1984-04-28"
+    },
+    {
+      "broj": "5/1986",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1986-02-22"
+    },
+    {
+      "broj": "21/1990",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1990-05-05"
+    },
+    {
+      "broj": "28/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-05-24"
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-06-16"
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-30"
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-20"
+    },
+    {
+      "broj": "25/1997",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1997-06-16"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "41/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/34fc1747-cb1d-471b-a9e9-85bb9e1ff994",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/34fc1747-cb1d-471b-a9e9-85bb9e1ff994?lawActId=423492",
+    "pis_guid": "34fc1747-cb1d-471b-a9e9-85bb9e1ff994",
+    "pis_id": 423492,
+    "verzija_guid": "AAF454AD-AF5B-4411-A30B-AFBD4E09CF7E",
+    "eli": "/eli/rep/sgsrs/skupstina/zakon/1982/53/4",
+    "glasnici_u_pis": [
+      "53/1982",
+      "15/1984",
+      "5/1986",
+      "21/1990",
+      "28/1991",
+      "53/1993",
+      "67/1993",
+      "48/1994",
+      "25/1997",
+      "101/2005",
+      "41/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "52a29e32e56f8675c935e81e734c2c495757a0ca5bb3abf2b8a49b49f0cf9feb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

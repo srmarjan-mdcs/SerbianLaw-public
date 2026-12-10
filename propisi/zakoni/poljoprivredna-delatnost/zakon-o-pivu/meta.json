@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-pivu",
+  "naziv": "Zakon o pivu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "5. Alkoholna pića"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/87b7b16d-382a-4b9f-8d5a-4d2d94a82bed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/87b7b16d-382a-4b9f-8d5a-4d2d94a82bed?lawActId=425679",
+    "pis_guid": "87b7b16d-382a-4b9f-8d5a-4d2d94a82bed",
+    "pis_id": 425679,
+    "verzija_guid": "ED689F9B-4783-401B-BCFF-7EA94E6ECF53",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/30/11",
+    "glasnici_u_pis": [
+      "30/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c04af16fc514e91ee4ba50d6700f0c2698730576f045cbd2ef8c9bfce4c2291",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

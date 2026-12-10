@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-crkvama-i-verskim-zajednicama",
+  "naziv": "Zakon o crkvama i verskim zajednicama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "14. Udruženja, političke stranke, crkve, verske zajednice i druge organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-04-27"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/22e9ea52-ca60-4668-a852-a50e7c991aeb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/22e9ea52-ca60-4668-a852-a50e7c991aeb?lawActId=440534",
+    "pis_guid": "22e9ea52-ca60-4668-a852-a50e7c991aeb",
+    "pis_id": 440534,
+    "verzija_guid": "27078ecf-a443-4886-a81a-c7a3713e7bfc",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/36/1",
+    "glasnici_u_pis": [
+      "36/2006",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb894de32f4d1f449f9d4242faffdc7c7f531e0b685ddf21b76947cef1a97d8b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-poljoprivrednom-zemljistu",
+  "naziv": "Zakon o poljoprivrednom zemljištu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Zemljište"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-19"
+    },
+    {
+      "broj": "65/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-07-05"
+    },
+    {
+      "broj": "41/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "112/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-30"
+    },
+    {
+      "broj": "80/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-08-29"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f5d45230-8528-46cd-89d8-bf3b5294f9ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f5d45230-8528-46cd-89d8-bf3b5294f9ab?lawActId=427496",
+    "pis_guid": "f5d45230-8528-46cd-89d8-bf3b5294f9ab",
+    "pis_id": 427496,
+    "verzija_guid": "793A6634-C7EB-49A5-94CF-5CCEBFABBD6A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/62/7",
+    "glasnici_u_pis": [
+      "62/2006",
+      "65/2008",
+      "41/2009",
+      "112/2015",
+      "80/2017",
+      "95/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aac84914e92e251bf477aba91922511b3c3942fb40aff8637aa130d00de64efe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

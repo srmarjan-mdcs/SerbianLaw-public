@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-jakim-alkoholnim-picima",
+  "naziv": "Zakon o jakim alkoholnim pićima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "5. Alkoholna pića"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/10aed78c-ca95-4810-9a2e-dd607ca26f47",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/10aed78c-ca95-4810-9a2e-dd607ca26f47?lawActId=419499",
+    "pis_guid": "10aed78c-ca95-4810-9a2e-dd607ca26f47",
+    "pis_id": 419499,
+    "verzija_guid": "B8AC761B-7BD5-4F22-9486-FFD45BA23F89",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/92/2",
+    "glasnici_u_pis": [
+      "92/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "785fb2e17df61be38b90ede1db3298be1cc00f1409743e11b5b9441754d30835",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

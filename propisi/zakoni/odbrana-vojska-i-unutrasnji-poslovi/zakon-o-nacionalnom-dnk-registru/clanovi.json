@@ -1,0 +1,622 @@
+{
+ "akt": "zakon-o-nacionalnom-dnk-registru",
+ "verzija": "80/2026",
+ "uvod": [
+  "ZAKON",
+  "o nacionalnom DNK registru",
+  "\"Službeni glasnik RS\", br. 24 od 26. marta 2018, 80 od 31. avgusta 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "24/2018",
+  "80/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet zakona",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom uređuju se uspostavljanje i sadržina nacionalnog DNK registra rezultata forenzičko-genetičke analize dezoksiribonukleinske kiseline (u daljem tekstu: Registar) za potrebe krivičnog postupka, utvrđivanja identiteta nestalih ili nepoznatih lica i leševa, delova tela, kao i obrada podataka dobijenih forenzičko-genetičkom analizom i druga pitanja od značaja za vođenje Registra.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-1/st-1"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje izraza",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom zakonu ili u propisima koji iz njega proizilaze, imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-1",
+       "tekst": "1) DNK analiza, odnosno analiza dezoksiribonukleinske kiseline, u smislu ovog zakona, jeste forenzičko-genetička analiza biološkog materijala humanog porekla;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-2",
+       "tekst": "1a) forenzička služba je organizaciona jedinica Ministarstva unutrašnjih poslova nadležna za DNK veštačenja;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-3",
+       "tekst": "2) lokus je određeni specifični deo molekula DNK;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-4",
+       "tekst": "3) alel je varijanta određenog lokusa;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-5",
+       "tekst": "4) DNK profil je podatak koji predstavlja rezultat DNK analize;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-6",
+       "tekst": "4a) jedinstveni DNK profil je DNK profil utvrđen analizom nespornog ili spornog biološkog uzorka poreklom od jedne osobe;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-7",
+       "tekst": "4b) mešani DNK profil je DNK profil utvrđen analizom biološkog uzorka poreklom od više osoba;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-8",
+       "tekst": "5) Evropski standardni set (ESS) označava međunarodno usvojeni skup lokusa;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-9",
+       "tekst": "6) interpolov standardni set lokusa (ISSOL) je međunarodno usvojeni skup lokusa koji koristi Interpol;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-10",
+       "tekst": "7) biološki uzorak, u smislu ovog zakona, je svaki biološki materijal humanog porekla, na kojem se može izvršiti odgovarajuća DNK analiza;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-11",
+       "tekst": "8) nesporni biološki uzorak je biološki materijal uzet od lica ili leša kome je prethodno utvrđen identitet;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1/t-12",
+       "tekst": "9) sporni biološki uzorak je biološki materijal nepoznatog porekla."
+      }
+     ],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-2/st-1"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Upotreba rodno osetljivog jezika",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Svi izrazi u ovom zakonu imaju jednako rodno značenje, bez obzira da li se koriste u muškom ili ženskom rodu i odnose se podjednako i na ženski i na muški rod.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-3/st-1"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Uspostavljanje, vođenje, cilj i svrha uspostavljanja Registra",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registar vodi ministarstvo nadležno za unutrašnje poslove preko nadležne forenzičke službe (u daljem tekstu: Ministarstvo).",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-4/st-1"
+    },
+    {
+     "tekst": "Ministarstvo je odgovorno za tačnost podataka iz Registra.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-4/st-2"
+    },
+    {
+     "tekst": "Registar se uspostavlja za potrebe vođenja krivičnog postupka i utvrđivanja identiteta nestalih ili nepoznatih lica, leševa i delova tela, i sprečavanja i zaštite od pretnji nacionalnoj i javnoj bezbednosti.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-4/st-3"
+    },
+    {
+     "tekst": "Registar se uspostavlja i u svrhu vođenja postupka za utvrđivanje činjenica o statusu novorođene dece za koju se sumnja da su nestala iz porodilišta ili zdravstvenih ustanova u Republici Srbiji, u skladu sa posebnim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-4/st-4"
+    },
+    {
+     "tekst": "Podaci iz Registra mogu se obrađivati samo na način da bi se postigla svrha obrade za koju su podaci prikupljeni .",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-4/st-5"
+    },
+    {
+     "tekst": "Pristup podacima u Registru dozvoljen je samo ovlašćenim licima forenzičke službe, uz primenu odgovarajućih mera zaštite.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-4/st-6"
+    },
+    {
+     "tekst": "Mere zaštite podataka u Registru, propisane su posebnim zakonom kojim se uređuje obrada podataka u oblasti unutrašnjih poslova.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-4/st-7"
+    },
+    {
+     "tekst": "Podaci iz Registra mogu se razmenjivati i prenositi međunarodnim organizacijama, odnosno državama, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-4/st-8"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Sadržina Registra i rokovi čuvanja podataka u Registru",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registar sadrži:",
+     "tacke": [
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-1/t-1",
+       "tekst": "1) Bazu DNK profila utvrđenih iz nespornih bioloških uzoraka;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-1/t-2",
+       "tekst": "2) Bazu DNK profila utvrđenih iz spornih bioloških uzoraka;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-1/t-3",
+       "tekst": "3) Bazu DNK profila utvrđenih u krivičnim postupcima dostavljenih iz DNK laboratorija iz Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-1/t-4",
+       "tekst": "4) Bazu DNK profila utvrđenih u postupcima za utvrđivanje činjenica o statusu novorođene dece za koju se sumnja da su nestala iz porodilišta ili zdravstvenih ustanova u Republici Srbiji."
+      }
+     ],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-1"
+    },
+    {
+     "tekst": "Baza DNK profila utvrđenih iz nespornih bioloških uzoraka sadrži:",
+     "tacke": [
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-1",
+       "tekst": "1) Zbirku DNK profila lica nad kojima je izvršena forenzička registracija, koja sadrži sledeće kategorije:",
+       "podtacke": [
+        {
+         "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-1/pt-1",
+         "tekst": "(1) DNK profile osumnjičenih,"
+        },
+        {
+         "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-1/pt-2",
+         "tekst": "(2) DNK profile optuženih,"
+        },
+        {
+         "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-1/pt-3",
+         "tekst": "(3) DNK profile oštećenih;"
+        }
+       ]
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-2",
+       "tekst": "2) Zbirku DNK profila osuđenih lica koja sadrži sledeće kategorije:",
+       "podtacke": [
+        {
+         "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-2/pt-1",
+         "tekst": "(1) DNK profile lica osuđenih za krivična dela određena u zakonu kojim se uređuju posebne mere za sprečavanje vršenja krivičnih dela protiv polne slobode prema maloletnim licima,"
+        },
+        {
+         "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-2/pt-2",
+         "tekst": "(2) DNK profile drugih osuđenih lica;"
+        }
+       ]
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-3",
+       "tekst": "3) Zbirku DNK profila utvrđenih u postupku sprečavanja i zaštite od pretnji nacionalnoj i javnoj bezbednosti;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-4",
+       "tekst": "4) Zbirku DNK profila koji su dostavljeni od strane nadležnih organa u okviru međunarodne policijske ili pravosudne saradnje;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-5",
+       "tekst": "5) Zbirku DNK profila utvrđenih radi eliminacije sumnje;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2/t-6",
+       "tekst": "6) Zbirku DNK profila drugih lica dostavljenih u svrhu identifikacije lica čiji se identitet utvrđuje."
+      }
+     ],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-2"
+    },
+    {
+     "tekst": "Baza DNK profila utvrđenih iz spornih bioloških uzoraka sadrži:",
+     "tacke": [
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-3/t-1",
+       "tekst": "1) Zbirku jedinstvenih DNK profila lica kojima se utvrđuje identitet;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-3/t-2",
+       "tekst": "2) Zbirku jedinstvenih DNK profila leševa kojima se utvrđuje identitet;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-3/t-3",
+       "tekst": "3) Zbirku jedinstvenih DNK profila koji su uzeti sa mesta izvršenja krivičnog dela;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-3/t-4",
+       "tekst": "4) Zbirku jedinstvenih DNK profila utvrđenih u postupku sprečavanja i zaštite od pretnji nacionalnoj i javnoj bezbednosti;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-3/t-5",
+       "tekst": "5) Zbirku DNK profila koji su dostavljeni od strane nadležnih organa u okviru međunarodne policijske ili pravosudne saradnje;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-3/t-6",
+       "tekst": "6) Zbirku mešanih DNK profila."
+      }
+     ],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-3"
+    },
+    {
+     "tekst": "Baza DNK profila utvrđenih u krivičnim postupcima dostavljenih iz DNK laboratorija iz Republike Srbije sadrži:",
+     "tacke": [
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-4/t-1",
+       "tekst": "1) Zbirku utvrđenih DNK profila iz nespornih bioloških uzoraka;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-4/t-2",
+       "tekst": "2) Zbirku utvrđenih jedinstvenih DNK profila iz spornih bioloških uzoraka."
+      }
+     ],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-4"
+    },
+    {
+     "tekst": "Baza DNK profila utvrđenih u postupcima za utvrđivanje činjenica o statusu novorođene dece za koju se sumnja da su nestala iz porodilišta ili zdravstvenih ustanova u Republici Srbiji sadrži:",
+     "tacke": [
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-5/t-1",
+       "tekst": "1) Zbirku DNK profila utvrđenih iz nespornih bioloških uzoraka mogućih roditelja novorođene dece za koju se sumnja da su nestala;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-5/t-2",
+       "tekst": "2) Zbirku DNK profila utvrđenih iz biološkog materijala novorođene dece za koju se sumnja da su nestala;"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-5/t-3",
+       "tekst": "3) Zbirku DNK profila utvrđenih iz biološkog materijala drugih lica koja se mogu dovesti u vezu sa nestalim novorođenim detetom."
+      }
+     ],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-5"
+    },
+    {
+     "tekst": "Svaka pojedinačna zbirka sadrži svoju posebnu evidenciju identifikacionih podataka, koja sadrži: DNK profil, ime, prezime (prethodno prezime), ime roditelja, datum i mesto rođenja i jedinstveni matični broj građana, oznaku predmeta organa koji vodi postupak i laboratorijski delovodni broj, podatke o poreklu uzorka, ime i prezime tehničara i analitičara koji su radili sa biološkim uzorkom iz koga je dobijen DNK profil, naziv i sedište laboratorije koja je izvršila analizu i podatak o akreditaciji.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-6"
+    },
+    {
+     "tekst": "Identifikacioni podaci i DNK profili lica nad kojima je izvršena forenzička registracija čuvaju se:",
+     "tacke": [
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-7/t-1",
+       "tekst": "1) za osumnjičenog i optuženog – do proteka dvostrukog vremena koje se po zakonu traži za zastarelost krivičnog gonjenja,"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-7/t-2",
+       "tekst": "2) za oštećenog – do okončanja postupka,"
+      },
+      {
+       "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-7/t-3",
+       "tekst": "3) za osuđenog – do rehabilitacije osim za krivična dela određena u zakonu kojim se uređuju posebne mere za sprečavanje vršenja krivičnih dela protiv polne slobode prema maloletnim licima, koji se čuvaju trajno."
+      }
+     ],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-7"
+    },
+    {
+     "tekst": "Identifikacioni podaci i DNK profil lica koje je forenzički registrovano u postupku sprečavanja i zaštite od pretnji nacionalnoj i javnoj bezbednosti čuvaju se 30 godina od uzimanja uzorka.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-8"
+    },
+    {
+     "tekst": "Identifikacioni podaci i DNK profil lica od kog je uzet nesporan uzorak radi eliminacije sumnje čuvaju se 30 godina od uzimanja uzorka.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-9"
+    },
+    {
+     "tekst": "Identifikacioni podaci i DNK profil drugog lica od kog je uzet nesporan uzorak radi utvrđivanja identiteta lica čiji se identitet utvrđuje čuvaju se do utvrđivanja identiteta tog lica.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-10"
+    },
+    {
+     "tekst": "DNK profili lica kojima se utvrđuje identitet čuvaju se tri godine od utvrđivanja identiteta.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-11"
+    },
+    {
+     "tekst": "DNK profili lica koji se odnose na nepoznata ili nestala lica, leševe i delova tela, za koje se vrši utvrđivanje identiteta ili forenzička registracija čuvaju se do utvrđivanja identiteta.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-12"
+    },
+    {
+     "tekst": "Identifikacioni podaci i DNK profil lica koji se obrađuju u postupcima za utvrđivanje činjenica o statusu novorođene dece za koju se sumnja da su nestala iz porodilišta ili zdravstvenih ustanova u Republici Srbiji, čuvaju se 60 godina od uzimanja uzorka.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-5/st-13"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Prikupljanje rezultata DNK analize",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "DNK laboratorija koja u svrhu iz člana 4. st. 3. i 4. ovog zakona izvrši DNK analizu, dužna je da dostavi utvrđene DNK profile i raspoložive identifikacione podatke iz člana 5. stav 6. ovog zakona Ministarstvu, radi unosa u Registar.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-6/st-1"
+    },
+    {
+     "tekst": "Sve DNK laboratorije su u obavezi da dostave Ministarstvu u elektronskoj formi DNK profile i identifikacione podatke, koji su rezultat ranije izvršene DNK analize u svrhu iz člana 4. st. 3. i 4. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-6/st-2"
+    },
+    {
+     "tekst": "Sve DNK laboratorije koje vrše DNK analizu, u smislu ovog zakona, akredituju se u skladu sa standardom SRPS ISO/IEC 17025.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-6/st-3"
+    },
+    {
+     "tekst": "Podaci o akreditovanim DNK laboratorijama u Republici Srbiji dostupni su javnosti u okviru Registra koji vodi nadležno telo Republike Srbije, u skladu sa zakonom kojim se uređuje akreditacija.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-6/st-4"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Upoređivanje DNK profila",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležno javno tužilaštvo, odnosno sud pred kojim se vodi postupak iz člana 4. st. 3. i 4. ovog zakona, kao i organ nadležan za sprečavanje i zaštitu od pretnji nacionalnoj, odnosno javnoj bezbednosti može zahtevati pretraživanje Registra radi upoređivanja DNK profila dobijenog DNK analizom, sa podacima koji se već nalaze u Registru, bez odlaganja.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-7/st-1"
+    },
+    {
+     "tekst": "Zahtev se dostavlja u pismenom obliku, a izuzetno usmeno, uz obavezu naknadnog dostavljanja pisanog zahteva u roku od dva radna dana.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-7/st-2"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na zahtev Komisije za prikupljanje činjenica o statusu novorođene dece za koju se sumnja da su nestala iz porodilišta u Republici Srbiji dostaviće se podaci iz Registra, u skladu sa posebnim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-8/st-1"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Nadzor",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadzor nad sprovođenjem ovog zakona i propisa donetih na osnovu ovog zakona vrši Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-9/st-1"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-9"
+  },
+  {
+   "broj": "9a",
+   "naslov": "Kaznene odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom u iznosu od 100.000 do 1.000.000 dinara kazniće se za prekršaj pravno lice ako ne dostavi utvrđene DNK profile i raspoložive identifikacione podatke u skladu sa odredbom člana 6. stav 1. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-9a/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se preduzetnik novčanom kaznom u iznosu od 20.000 do 250.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-9a/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se odgovorno lice u pravnom licu novčanom kaznom u iznosu od 10.000 do 75.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-9a/st-3"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-9a"
+  },
+  {
+   "broj": "9b",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom u iznosu od 100.000 do 1.000.000 dinara kazniće se za prekršaj pravno lice ako ne dostavi Ministarstvu u elektronskoj formi DNK profile i identifikacione podatke u skladu sa članom 6. stav 2. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-9b/st-1"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se preduzetnik novčanom kaznom u iznosu od 20.000 do 250.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-9b/st-2"
+    },
+    {
+     "tekst": "Za prekršaj iz stava 1. ovog člana kazniće se odgovorno lice u pravnom licu novčanom kaznom u iznosu od 10.000 do 75.000 dinara.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-9b/st-3"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-9b"
+  },
+  {
+   "broj": "10",
+   "naslov": "Rok za uspostavljanje Registra i donošenje podzakonskog akta",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registar će se uspostaviti u roku od dve godine od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-10/st-1"
+    },
+    {
+     "tekst": "Sve DNK laboratorije na teritoriji Republike Srbije su u obavezi da dostave Ministarstvu u elektronskoj formi DNK profile i identifikacione podatke koji su dobijeni za potrebe krivičnog postupka, utvrđivanja identiteta nestalih ili nepoznatih lica i leševa, kao i delova tela, kojima raspolažu na dan stupanja na snagu ovog zakona, a najkasnije u roku od dve godine od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-10/st-2"
+    },
+    {
+     "tekst": "Način vođenja Registra i bliže uslove za razmenu i prenošenje podataka iz Registra propisuje Vlada, u roku od godinu dana od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-10/st-3"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/cl-11/st-1"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/cl-11"
+  },
+  {
+   "broj": "8",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o nacionalnom DNK registru",
+    "sluzbeni_glasnik": [
+     "80/2026"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "DNK laboratorije se najkasnije u roku od pet godina od dana stupanja na snagu ovog zakona akredituju, u skladu sa članom 6. stav 3. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/izm-80-2026/cl-8/st-1"
+    },
+    {
+     "tekst": "Do isteka roka iz stava 1. ovog člana, neakreditovana DNK laboratorija, koja je za potrebe vođenja krivičnog postupka i utvrđivanja identiteta nestalih ili nepoznatih lica i leševa i delova tela, sprečavanja i zaštite od pretnji nacionalnoj i javnoj bezbednosti i u svrhu vođenja postupka za utvrđivanje činjenica o statusu novorođene dece za koju se sumnja da su nestala iz porodilišta ili zdravstvenih ustanova u Republici Srbiji izvršila DNK analizu, dostavlja Ministarstvu jedan primerak nespornog biološkog uzorka, radi provere i unosa DNK profila u Registar.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/izm-80-2026/cl-8/st-2"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/izm-80-2026/cl-8"
+  },
+  {
+   "broj": "9",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o nacionalnom DNK registru",
+    "sluzbeni_glasnik": [
+     "80/2026"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Sve DNK laboratorije dužne su da DNK profile i identifikacione podatke, koji su rezultat DNK analize izvršene pre stupanja na snagu ovog zakona, za potrebe vođenja krivičnog postupka i utvrđivanja identiteta nestalih ili nepoznatih lica i leševa i delova tela, sprečavanja i zaštite od pretnji nacionalnoj i javnoj bezbednosti i u svrhu vođenja postupka za utvrđivanje činjenica o statusu novorođene dece za koju se sumnja da su nestala iz porodilišta ili zdravstvenih ustanova u Republici Srbiji, dostave u roku od dve godine od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/izm-80-2026/cl-9/st-1"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/izm-80-2026/cl-9"
+  },
+  {
+   "broj": "10",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o nacionalnom DNK registru",
+    "sluzbeni_glasnik": [
+     "80/2026"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Stupanjem na snagu ovog zakona prestaju da važe odredbe člana 45. stav 1. tačka 8) i stav 7. Zakona o evidencijama i obradi podataka u oblasti unutrašnjih poslova („Službeni glasnik RSˮ, broj 24/18).",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/izm-80-2026/cl-10/st-1"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/izm-80-2026/cl-10"
+  },
+  {
+   "broj": "11",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmenama i dopunama Zakona o nacionalnom DNK registru",
+    "sluzbeni_glasnik": [
+     "80/2026"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-nacionalnom-dnk-registru/izm-80-2026/cl-11/st-1"
+    }
+   ],
+   "id": "zakon-o-nacionalnom-dnk-registru/izm-80-2026/cl-11"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "7",
+   "tekst": "Brisan je naslov (vidi član 6. Zakona – 80/2026-328)"
+  }
+ ]
+}

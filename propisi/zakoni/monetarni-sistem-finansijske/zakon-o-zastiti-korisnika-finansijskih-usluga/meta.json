@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zastiti-korisnika-finansijskih-usluga",
+  "naziv": "Zakon o zaštiti korisnika finansijskih usluga",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d817287f-5a95-47bb-a31f-bc2fd89b784a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d817287f-5a95-47bb-a31f-bc2fd89b784a?lawActId=438305",
+    "pis_guid": "d817287f-5a95-47bb-a31f-bc2fd89b784a",
+    "pis_id": 438305,
+    "verzija_guid": "a98f9119-63a7-4288-9fdd-49e00e183f10",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/27",
+    "glasnici_u_pis": [
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ace6ea37535523a03fed6ac60da85bcf9105e36645d2e0cf4479a0202298b64e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

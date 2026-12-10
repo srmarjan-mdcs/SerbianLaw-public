@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-geneticki-modifikovanim-organizmima",
+  "naziv": "Zakon o genetički modifikovanim organizmima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f343075c-8b28-4e9f-a3a7-17c2b36eeb3d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f343075c-8b28-4e9f-a3a7-17c2b36eeb3d?lawActId=291945",
+    "pis_guid": "f343075c-8b28-4e9f-a3a7-17c2b36eeb3d",
+    "pis_id": 291945,
+    "verzija_guid": "B8441A22-EED8-46AA-9784-0497040FF8F9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/13",
+    "glasnici_u_pis": [
+      "41/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d16aa9d462b920c357b4cf797be04f14da59d56135420e9099d576dc11af2eda",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

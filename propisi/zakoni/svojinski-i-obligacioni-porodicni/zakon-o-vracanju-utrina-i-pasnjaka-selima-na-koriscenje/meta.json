@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-vracanju-utrina-i-pasnjaka-selima-na-koriscenje",
+  "naziv": "Zakon o vraćanju utrina i pašnjaka selima na korišćenje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "5. Povraćaj i dodeljivanje zemljišta"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/1992",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1cedc34b-07d0-406c-8e2e-981179feb877",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1cedc34b-07d0-406c-8e2e-981179feb877?lawActId=324750",
+    "pis_guid": "1cedc34b-07d0-406c-8e2e-981179feb877",
+    "pis_id": 324750,
+    "verzija_guid": "AEB4EEA0-C216-495C-9807-66B5040986D4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1992/16/1",
+    "glasnici_u_pis": [
+      "16/1992"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6a98b92c17d17498d778ae410786d440efff838bc77d7cdb85a93f7e5574126f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

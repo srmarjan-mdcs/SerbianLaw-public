@@ -1,0 +1,58 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-transportne-zajednice-o-sedistu",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Transportne zajednice o sedištu Stalnog sekretarijata Transportne zajednice",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "6. Ugovori u saobraćaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/95db76f6-b650-4ffe-b578-0f0ba1728783",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/95db76f6-b650-4ffe-b578-0f0ba1728783?lawActId=427868",
+    "pis_guid": "95db76f6-b650-4ffe-b578-0f0ba1728783",
+    "pis_id": 427868,
+    "verzija_guid": "2ECDAD23-00CB-40E6-BBD8-F73AF63F285F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/2/3",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ef4e4098143c1058f27a2f3496a386d464e663430ca0567fceefd935ad99dae2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "redosled_clanova",
+      "opis": "brojevi članova ne rastu redom"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 15 brojeva članova: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 …"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-amandmana-na-konvenciju-o-proceni-uticaja-na-zivotnu-sredinu-u-preko",
+  "naziv": "Zakon o potvrđivanju Amandmana na Konvenciju o proceni uticaja na životnu sredinu u prekograničnom kontekstu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/addd88cd-511d-4917-af66-570d183ace86",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/addd88cd-511d-4917-af66-570d183ace86?lawActId=413556",
+    "pis_guid": "addd88cd-511d-4917-af66-570d183ace86",
+    "pis_id": 413556,
+    "verzija_guid": "4141E6B9-AB81-4448-9481-221B926646A6",
+    "eli": null,
+    "glasnici_u_pis": [
+      "4/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "240bb02dcf56e057e6c993335c88ba89131c9cb1bbdf280754ab9c7261866a8d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

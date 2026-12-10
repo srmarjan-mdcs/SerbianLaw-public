@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-marakeskog-ugovora-za-omogucavanje-pristupa-objavljenim-delima-od-st",
+  "naziv": "Zakon o potvrđivanju Marakeškog ugovora za omogućavanje pristupa objavljenim delima od strane lica koja su slepa, slabovida ili na drugi način onemogućena da koriste štampane materijale",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.3 Akti objavljeni u periodu od 2015. do 2020."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cbc0e366-d3ae-4a77-80bf-9bccc84f77ae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cbc0e366-d3ae-4a77-80bf-9bccc84f77ae?lawActId=429772",
+    "pis_guid": "cbc0e366-d3ae-4a77-80bf-9bccc84f77ae",
+    "pis_id": 429772,
+    "verzija_guid": "6D8B83B7-0B6A-4B5E-B928-D6F0C935231E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/1/2",
+    "glasnici_u_pis": [
+      "1/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b54c3d2ff0e62b12113e9f01a3057a6eace46b99fff27e539277e09d89082a44",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

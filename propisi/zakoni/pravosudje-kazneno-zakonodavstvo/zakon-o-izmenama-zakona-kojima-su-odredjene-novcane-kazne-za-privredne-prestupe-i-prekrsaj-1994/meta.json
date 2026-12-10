@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-izmenama-zakona-kojima-su-odredjene-novcane-kazne-za-privredne-prestupe-i-prekrsaj-1994",
+  "naziv": "Zakon o izmenama zakona kojima su određene novčane kazne za privredne prestupe i prekršaje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "8. Privredni prestupi i prekršaji"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-07-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13ba5ddc-f972-4633-abc9-aa2a2f2bec08",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13ba5ddc-f972-4633-abc9-aa2a2f2bec08?lawActId=267795",
+    "pis_guid": "13ba5ddc-f972-4633-abc9-aa2a2f2bec08",
+    "pis_id": 267795,
+    "verzija_guid": "BE699CAD-1F3C-4064-828A-56EACDAEBD3C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1994/48/1",
+    "glasnici_u_pis": [
+      "48/1994"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "75b9eea4e762cbb49273979aabb7403dcef5acb75ac91118c7db119223b1d9fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

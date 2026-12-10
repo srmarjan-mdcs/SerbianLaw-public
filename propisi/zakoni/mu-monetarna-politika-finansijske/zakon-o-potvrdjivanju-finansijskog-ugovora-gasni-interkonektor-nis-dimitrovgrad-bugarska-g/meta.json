@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-gasni-interkonektor-nis-dimitrovgrad-bugarska-g",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora Gasni interkonektor Niš – Dimitrovgrad – Bugarska (granica) između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9bdaf691-4523-44d7-a791-b5dcd13486dc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9bdaf691-4523-44d7-a791-b5dcd13486dc?lawActId=432512",
+    "pis_guid": "9bdaf691-4523-44d7-a791-b5dcd13486dc",
+    "pis_id": 432512,
+    "verzija_guid": "A056A656-7797-4DFE-B3F4-7EC8CA53F509",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/13/7",
+    "glasnici_u_pis": [
+      "13/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d2cf76f0233fbca44903836766dc373c14998fd905203e59c70f4bc68cc39136",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

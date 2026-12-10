@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-predsedniku-republike",
+  "naziv": "Zakon o predsedniku Republike",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "7. Predsednik Republike"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/61e387d3-b6db-4d8c-a308-881394f12519",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/61e387d3-b6db-4d8c-a308-881394f12519?lawActId=423215",
+    "pis_guid": "61e387d3-b6db-4d8c-a308-881394f12519",
+    "pis_id": 423215,
+    "verzija_guid": "626CAE56-86FA-4E8B-90D2-CC591DFEDAD3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/111/1",
+    "glasnici_u_pis": [
+      "111/2007"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5dcf6f43651a5d5927c69ca7c23660007f05c4dadca7aa66fdec46044c731b5c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}
