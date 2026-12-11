@@ -124,9 +124,16 @@ Podrazumevano (`SEMANTIKA = "d1"`) semantička pretraga ne koristi Vectorize.
 Vektori stavova se prave lokalno istim modelom koji Worker koristi za upit
 (BAAI/bge-m3 = `@cf/baai/bge-m3`), kvantizuju se i upisuju u D1:
 
-* `vektori_blokovi`: binarni vektori (1 bit po dimenziji, 128 B), Worker ih
-  jednom učita u memoriju i pretražuje Hamming rastojanjem;
-* `vektori`: int8 vektori (1 KB) iz kojih se preračunava ~300 kandidata.
+* `vektori_blokovi`: PCA projekcija vektora na 256 bitova (32 B po stavu);
+  Worker ih jednom učita u memoriju i Hamming rastojanjem bira 2.000 kandidata;
+* `vektori_projekcija`: srednja vrednost i 256 PCA komponenti (za upit);
+* `vektori`: pun binarni vektor (128 B, sužava kandidate na 300) i int8 vektor
+  (1 KB) iz kog se računa konačni skor.
+
+Za sve zakone (~650.000 stavova) indeks u memoriji je ~21 MB umesto ~83 MB sa
+punim binarnim vektorom; odziv@10 naspram tačne pretrage 0,955 (puni binarni
+0,959), meri `skripte/oceni_projekciju.py`. `--proj-bitova 0` pravi stari
+format bez projekcije. Stavovi se ugrađuju do 1.024 tokena (`MAX_TOKENA`).
 
 ```bash
 cd mcp
@@ -140,7 +147,7 @@ npx wrangler d1 execute serbianlaw-korpus --remote --file build/vektori.sql   # 
 `korpus.sql` ne briše tabele vektora, pa izgradnja korpusa ne briše vektore;
 novi ili izmenjeni stavovi postaju semantički pretraživi posle sledećeg
 pokretanja `vektori_lokalno.py`. Trošak: $0 mesečno (D1 i CPU u kvotama).
-Za ceo registar binarni indeks (~190 MB) treba podeliti po oblastima.
+Za ceo registar (~1,5 M stavova) projekcija zauzima ~48 MB.
 Poređenje sa Vectorize-om: `/api/v1/pretraga?...&vektori=vectorize`.
 
 Izmereno na laptopu (Ryzen 7 4800H, GTX 1650 4 GB, bge-m3 float32, 1.849 stavova,

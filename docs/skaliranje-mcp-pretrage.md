@@ -21,6 +21,11 @@ u kanonskom korpusu (`propisi/`).
 
 ## 1. Semantička pretraga i ograničenja Workera i D1
 
+> **Odluka (10. 12. 2026):** za sve zakone uvedena je PCA projekcija binarnog
+> indeksa (256 b = 32 B po stavu, format vektora 3): Hamming nad projekcijom →
+> 2.000 kandidata → pun binarni iz D1 → 300 → int8. Za ~650.000 stavova ~21 MB
+> u memoriji, odziv@10 0,955 naspram 0,959. Opcije ispod ostaju za ceo registar.
+
 ### Problem na velikom korpusu
 Trenutni podrazumevani režim (`SEMANTIKA = "d1"`) čuva binarne vektore
 (128 B po stavu) u `vektori_blokovi` i učitava ih u memoriju Cloudflare
