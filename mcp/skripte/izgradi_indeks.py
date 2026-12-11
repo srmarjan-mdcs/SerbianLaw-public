@@ -196,6 +196,10 @@ CREATE INDEX lean_reference_odr ON lean_reference(odredba_id);
 # --------------------------------------------------------------------------- pomoćno
 
 
+MAX_NAREDBE = 90_000  # bajtova; D1 limit je 100 KB po SQL naredbi
+DEO_TEKSTA = 20_000  # znakova; i sa ćirilicom i udvojenim navodnicima ispod MAX_NAREDBE
+
+
 def sql_lit(v) -> str:
     if v is None:
         return "NULL"
@@ -670,10 +674,35 @@ def main() -> int:
     linije = [SEMA]
 
     def ins(tabela: str, redovi: list[dict], kolone: list[str]) -> None:
-        for i in range(0, len(redovi), 50):
-            deo = redovi[i:i + 50]
-            vrednosti = ",\n".join("(" + ",".join(sql_lit(r[k]) for k in kolone) + ")" for r in deo)
-            linije.append(f"INSERT INTO {tabela} ({','.join(kolone)}) VALUES\n{vrednosti};")
+        # D1 prima naredbu od najviše 100.000 bajtova: grupiše se do 50 redova, ali ispod MAX_NAREDBE
+        glava = f"INSERT INTO {tabela} ({','.join(kolone)}) VALUES\n"
+        deo: list[str] = []
+        vel = 0
+        for r in redovi:
+            t = "(" + ",".join(sql_lit(r[k]) for k in kolone) + ")"
+            n = len(t.encode("utf-8")) + 2
+            if n > MAX_NAREDBE:
+                # red duži od jedne naredbe (npr. član sa celim ugovorom kao prilogom): najduža tekstualna
+                # kolona se upisuje u delovima, INSERT sa prvim delom pa UPDATE … || za ostale
+                kol = max((k for k in kolone if isinstance(r[k], str)), key=lambda k: len(r[k]))
+                delovi = [r[kol][i:i + DEO_TEKSTA] for i in range(0, len(r[kol]), DEO_TEKSTA)]
+                prvi = {**r, kol: delovi[0]}
+                linije.append(glava + "(" + ",".join(sql_lit(prvi[k]) for k in kolone) + ");")
+                if tabela == "odredbe_fts":
+                    # FTS bez sadržaja (content='') ne prima UPDATE: indeksira se samo početak takvog
+                    # člana; njegovi stavovi su ionako posebni redovi u indeksu
+                    continue
+                for d in delovi[1:]:
+                    linije.append(f"UPDATE {tabela} SET {kol} = {kol} || {sql_lit(d)} "
+                                  f"WHERE {kolone[0]} = {sql_lit(r[kolone[0]])};")
+                continue
+            if deo and (len(deo) >= 50 or vel + n > MAX_NAREDBE):
+                linije.append(glava + ",\n".join(deo) + ";")
+                deo, vel = [], 0
+            deo.append(t)
+            vel += n
+        if deo:
+            linije.append(glava + ",\n".join(deo) + ";")
 
     ins("meta", [{"kljuc": k, "vrednost": v} for k, v in meta_rows.items()], ["kljuc", "vrednost"])
     ins("akti", akti, list(akti[0].keys()))

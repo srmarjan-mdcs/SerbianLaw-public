@@ -59,12 +59,35 @@ def sql_lit(v) -> str:
     return "'" + str(v).replace("'", "''") + "'"
 
 
+MAX_NAREDBE = 90_000  # bajtova; D1 limit je 100 KB po SQL naredbi
+
+
 def ins(tabela: str, kolone: list[str], redovi: list[tuple], po: int) -> list[str]:
-    out = []
-    for i in range(0, len(redovi), po):
-        vred = ",\n".join("(" + ",".join(sql_lit(x) for x in r) + ")" for r in redovi[i:i + po])
-        out.append(f"INSERT INTO {tabela} ({','.join(kolone)}) VALUES\n{vred};")
+    glava = f"INSERT INTO {tabela} ({','.join(kolone)}) VALUES\n"
+    out, deo, vel = [], [], 0
+    for r in redovi:
+        t = "(" + ",".join(sql_lit(x) for x in r) + ")"
+        n = len(t.encode("utf-8")) + 2
+        if deo and (len(deo) >= po or vel + n > MAX_NAREDBE):
+            out.append(glava + ",\n".join(deo) + ";")
+            deo, vel = [], 0
+        deo.append(t)
+        vel += n
+    if deo:
+        out.append(glava + ",\n".join(deo) + ";")
     return out
+
+
+def podeli_meta(meta: dict, kljuc: str, deo: int = 60_000) -> dict:
+    """Vrednost dužu od jedne SQL naredbe deli na kljuc.0, kljuc.1, …; čitalac ih spaja po kljuc_delova."""
+    v = meta[kljuc]
+    if v is None or len(v.encode("utf-8")) <= deo:
+        return meta
+    delovi = [v[i:i + deo // 2] for i in range(0, len(v), deo // 2)]  # deo//2 znakova: i ćirilica staje
+    meta = {k: x for k, x in meta.items() if k != kljuc}
+    meta[f"{kljuc}_delova"] = str(len(delovi))
+    meta.update({f"{kljuc}.{i}": d for i, d in enumerate(delovi)})
+    return meta
 
 
 def main() -> int:
@@ -142,9 +165,11 @@ def main() -> int:
         "dim": str(DIM), "broj": str(len(stavovi)), "blok": str(BLOK), "akti": json.dumps(akti),
         "izgradjeno": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
     }
+    meta = podeli_meta(meta, "akti")
     linije += ins("vektori_meta", ["kljuc", "vrednost"], list(meta.items()), 50)
-    sql = "\n".join(linije) + "\n"
-    (BUILD / "vektori.sql").write_text(sql, encoding="utf-8", newline="\n")
+    with (BUILD / "vektori.sql").open("w", encoding="utf-8", newline="\n") as f:
+        for linija in linije:  # bez spajanja u jedan string od 1,6 GB
+            f.write(linija + "\n")
 
     if args.vectorize:
         with (BUILD / "vektori.ndjson").open("w", encoding="utf-8", newline="\n") as f:
@@ -155,7 +180,7 @@ def main() -> int:
     stat = {
         "model": model.ime, "vektora": len(stavovi), "izracunato_sada": len(nova),
         "sekundi": round(trajanje, 1), "stavova_u_sekundi": round(len(nova) / trajanje, 1) if nova and trajanje else None,
-        "binarno_bajtova": int(B.nbytes), "u_memoriji_bajtova": int(Bm.nbytes), "int8_bajtova": int(Q.nbytes), "sql_bajtova": len(sql),
+        "binarno_bajtova": int(B.nbytes), "u_memoriji_bajtova": int(Bm.nbytes), "int8_bajtova": int(Q.nbytes), "sql_bajtova": (BUILD / "vektori.sql").stat().st_size,
     }
     (BUILD / "vektori_statistika.json").write_text(json.dumps(stat, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(stat, indent=1))

@@ -144,3 +144,12 @@ describe("PCA projekcija (isto kao binarno_proj u skripte/vektori_zajednicko.py)
     expect(hammingKandidati(ix, vektori[124], 50, 1).every((i) => i % 2 === 1)).toBe(true);
   });
 });
+
+describe("spojiMeta", () => {
+  it("spaja delove koje pravi vektori_lokalno.podeli_meta", async () => {
+    const { spojiMeta } = await import("../src/vektori");
+    expect(spojiMeta({ akti: "[1]" }, "akti")).toBe("[1]");
+    expect(spojiMeta({ akti_delova: "3", "akti.0": "[\"a", "akti.1": "\", \"", "akti.2": "b\"]" }, "akti")).toBe('["a", "b"]');
+    expect(() => spojiMeta({ akti_delova: "2", "akti.0": "x" }, "akti")).toThrow();
+  });
+});

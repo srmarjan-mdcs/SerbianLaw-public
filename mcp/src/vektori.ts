@@ -38,6 +38,19 @@ function uBajtove(x: unknown): Uint8Array {
 
 const kes = new WeakMap<D1Database, { proveraDo: number; izgradjeno: string | null; indeks: Promise<VektorskiIndeks | null> }>();
 
+/** Vrednost koju je vektori_lokalno.py podelio na kljuc.0, kljuc.1, … (naredba u D1 je najviše 100 KB). */
+export function spojiMeta(meta: Record<string, string>, kljuc: string): string {
+  const n = Number(meta[`${kljuc}_delova`] ?? 0);
+  if (!n) return meta[kljuc];
+  let s = "";
+  for (let i = 0; i < n; i++) {
+    const d = meta[`${kljuc}.${i}`];
+    if (d === undefined) throw new Error(`vektori_meta: nedostaje ${kljuc}.${i}`);
+    s += d;
+  }
+  return s;
+}
+
 async function procitajMeta(db: D1Database): Promise<Record<string, string> | null> {
   try {
     const r = await db.prepare("SELECT kljuc, vrednost FROM vektori_meta").all<{ kljuc: string; vrednost: string }>();
@@ -83,7 +96,7 @@ async function ucitaj(db: D1Database, meta: Record<string, string>): Promise<Vek
       aktiBajtovi.set(uBajtove(b.akti), b.od_ord * 2); // uint16, little-endian
     }
   }
-  return { izgradjeno: meta.izgradjeno, model: meta.workers_ai_model ?? null, broj, reci, bitovi, proj, akti, aktiImena: JSON.parse(meta.akti) };
+  return { izgradjeno: meta.izgradjeno, model: meta.workers_ai_model ?? null, broj, reci, bitovi, proj, akti, aktiImena: JSON.parse(spojiMeta(meta, "akti")) };
 }
 
 /** Indeks iz D1 (null ako vektori nisu učitani u bazu). Ponovo se čita samo kad se promeni u bazi. */
