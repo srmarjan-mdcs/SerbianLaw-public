@@ -129,7 +129,7 @@ CREATE TABLE verzije (
   vazi_od_tacno INTEGER NOT NULL DEFAULT 0,
   vazi_do TEXT,
   tekst_hash TEXT NOT NULL,
-  tekst TEXT NOT NULL,
+  tekst TEXT,               -- NULL: isti kao odredbe.tekst (važeća verzija), da se tekst ne čuva dvaput
   PRIMARY KEY (odredba_id, verzija)
 );
 
@@ -450,6 +450,11 @@ def git_commit() -> str | None:
 
 
 def main() -> int:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--bez-medjunarodnih", action="store_true",
+                    help="izostavi akte iz oblasti MEĐUNARODNI UGOVORI (npr. kad baza mora da stane u 500 MB)")
+    args = ap.parse_args()
     BUILD.mkdir(exist_ok=True)
     vazenje_rucno = json.loads((MCP / "podaci" / "vazenje.json").read_text(encoding="utf-8"))
     pis = ucitaj_pis()
@@ -467,6 +472,10 @@ def main() -> int:
 
     meta_fajlovi = sorted((ROOT / "propisi").glob("**/meta.json"))
     metas = [json.loads(p.read_text(encoding="utf-8")) for p in meta_fajlovi]
+    if args.bez_medjunarodnih:
+        par = [(p, m) for p, m in zip(meta_fajlovi, metas) if (m.get("oblast") or [""])[0] != "MEĐUNARODNI UGOVORI"]
+        print(f"izostavljeno međunarodnih ugovora: {len(metas) - len(par)}", file=sys.stderr)
+        meta_fajlovi, metas = [p for p, _ in par], [m for _, m in par]
     akti_norm = {m["id"]: normalizuj(m["naziv"]) for m in metas}
 
     rb = 0
@@ -548,7 +557,7 @@ def main() -> int:
                 fts_naslov = f"{naslov or ''} samostalni clan {sam_gl}" if sam_gl else (naslov or "")
                 fts.append((rb, normalizuj(tekst), normalizuj(fts_naslov)))
                 verzije.append({"odredba_id": st["id"], "verzija": verzija, "vazi_od": vazi_od,
-                                "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(tekst), "tekst": tekst})
+                                "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(tekst), "tekst": None})
                 pojmovi.extend(izvuci_pojmove(st, c))
                 sirove_upuc.append((st["id"], akt_id, st["tekst"]))
                 naziv_akta = meta["naziv"]
@@ -565,7 +574,7 @@ def main() -> int:
                     tekst_po_id[t["id"]] = t["tekst"]
                     verzije.append({"odredba_id": t["id"], "verzija": verzija, "vazi_od": vazi_od,
                                     "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(t["tekst"]),
-                                    "tekst": t["tekst"]})
+                                    "tekst": None})
                     sirove_upuc.append((t["id"], akt_id, t["tekst"]))
 
     ids = set(tekst_po_id)

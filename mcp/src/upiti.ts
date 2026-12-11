@@ -742,7 +742,8 @@ export async function istorija(env: KorpusEnv, adresa: AdresaOdredbe) {
   else throw new GreskaUpita("neispravan_unos", "Navedite `akt` ili odredbu.");
   const { akti, glasnici } = await aktiIGlasnici(db);
   const verzije = o
-    ? (await db.prepare("SELECT verzija, vazi_od, vazi_od_tacno, vazi_do, tekst_hash, tekst FROM verzije WHERE odredba_id = ? ORDER BY vazi_od").bind(o.id).all()).results
+    ? (await db.prepare("SELECT v.verzija, v.vazi_od, v.vazi_od_tacno, v.vazi_do, v.tekst_hash, COALESCE(v.tekst, o.tekst) AS tekst " +
+        "FROM verzije v JOIN odredbe o ON o.id = v.odredba_id WHERE v.odredba_id = ? ORDER BY v.vazi_od").bind(o.id).all()).results
     : undefined;
   return {
     akt: aktId,
@@ -794,7 +795,7 @@ export function razlikaPoRecima(a: string, b: string): { tip: "isto" | "obrisano
 export async function razlika(env: KorpusEnv, ulaz: { id: string; od: string; do: string }) {
   const db = env.KORPUS;
   const o = await odredba(db, ulaz.id);
-  const q = db.prepare("SELECT verzija, tekst FROM verzije WHERE odredba_id = ? AND verzija = ?");
+  const q = db.prepare("SELECT v.verzija, COALESCE(v.tekst, o.tekst) AS tekst FROM verzije v JOIN odredbe o ON o.id = v.odredba_id WHERE v.odredba_id = ? AND v.verzija = ?");
   const [a, b] = await Promise.all([q.bind(o.id, ulaz.od).first<{ tekst: string }>(), q.bind(o.id, ulaz.do).first<{ tekst: string }>()]);
   if (!a || !b) {
     const dostupne = (await db.prepare("SELECT verzija FROM verzije WHERE odredba_id = ?").bind(o.id).all<{ verzija: string }>()).results.map((r) => r.verzija);
