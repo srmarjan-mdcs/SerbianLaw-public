@@ -1,4 +1,7 @@
-"""Deli veliki .sql na delove od najviše ~N MB, po granicama naredbi (linija koja se završava sa ';').
+"""Deli veliki .sql na delove od ~N MB, po granicama naredbi.
+
+Granica je ispred linije kojom počinje nova naredba (INSERT/UPDATE/CREATE/DROP), kad se
+prethodna linija završava sa ';' (tekst odredbe može da sadrži i ';' na kraju reda).
 
 D1 uvoz (`wrangler d1 execute --remote --file`) velikog fajla ume da pukne usred posla
 ("no poll() received"); manji delovi se uvoze jedan po jedan i mogu da se ponove.
@@ -6,6 +9,8 @@ Upotreba: python skripte/podeli_sql.py build/vektori.sql [--mb 200]  ->  build/v
 """
 import argparse
 from pathlib import Path
+
+POCECI = (b"INSERT INTO ", b"UPDATE ", b"CREATE ", b"DROP ")
 
 
 def main() -> int:
@@ -16,16 +21,18 @@ def main() -> int:
     for stari in a.fajl.parent.glob(f"{a.fajl.stem}.[0-9][0-9][0-9].sql"):
         stari.unlink()
     granica = a.mb * 1024 * 1024
-    br, vel, out, napravljeni = 0, 0, None, []
+    br, vel, out, napravljeni, prethodna = 0, 0, None, [], b""
     with a.fajl.open("rb") as f:
         for line in f:
+            if vel >= granica and out is not None and prethodna.rstrip().endswith(b";") \
+                    and line.startswith(POCECI):
+                out.close(); out = None
             if out is None:
                 br += 1
                 p = a.fajl.with_name(f"{a.fajl.stem}.{br:03d}.sql")
                 out = p.open("wb"); napravljeni.append(p); vel = 0
             out.write(line); vel += len(line)
-            if vel >= granica and line.rstrip().endswith(b";"):
-                out.close(); out = None
+            prethodna = line
     if out:
         out.close()
     for p in napravljeni:

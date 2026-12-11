@@ -219,13 +219,14 @@ def validate(refs: list[dict], lean_akti: list[dict] | None, allow_unchanged_tex
             continue
         ok += 1
 
-    # Provera usklađenosti Akti.lean sa propisi/**/meta.json (kad dolazi iz Lean izvoza)
+    # Provera usklađenosti Akti.lean sa propisi/**/meta.json (kad dolazi iz Lean izvoza).
+    # Lean je selektivan: Akti.lean sadrži samo akte koji se formalizuju, pa akt iz korpusa
+    # koji nije u Akti.lean nije greška; svaki akt iz Akti.lean mora biti u korpusu i usklađen.
     if lean_akti is not None:
         lean_by_id = {a["id"]: a for a in lean_akti}
         for akt_id, info in sorted(corpus.items()):
             meta = info["meta"]
             if akt_id not in lean_by_id:
-                errors.append(f"Akti.lean: nedostaje akt '{akt_id}' iz korpusa")
                 continue
             la = lean_by_id[akt_id]
             meta_gl = [g["broj"] for g in meta["sluzbeni_glasnik"]]
