@@ -262,7 +262,10 @@ def _top_parovi(slicnost_bloka, a: int, od, do, prag: float, k: int, parovi: dic
     kk = min(k, n - 1)
     # Vrednosti se zaokružuju, a izbor k najsličnijih ne zavisi od redosleda jednakih vrednosti:
     # np.argpartition (SIMD sortiranje) bira različite elemente kod izjednačenja na različitim CPU-ima.
-    S = np.round(S, 9)
+    # Determinizam među procesorima je zagarantovan za TF-IDF (float64, retke matrice). Kod --vektori
+    # (float32, BLAS) proizvod može da se razlikuje u poslednjim bitovima, pa se zaokružuje grublje,
+    # ali vrednost tačno na granici zaokruživanja i dalje može da ispadne različito.
+    S = np.round(S.astype(np.float64), 9 if S.dtype == np.float64 else 5)
     kti = -np.partition(-S, kk - 1, axis=1)[:, kk - 1]
     for i in range(S.shape[0]):
         idx = np.flatnonzero(S[i] >= max(prag, float(kti[i])))

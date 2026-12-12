@@ -110,6 +110,24 @@ class TestOceniKandidate(unittest.TestCase):
         self.assertFalse(ok.ocena_jos_vazi(sve["H-00000002"], {**stavovi, "y/cl-2/st-1": {"tekst": "novo"}}))
         self.assertFalse(ok.ocena_jos_vazi(sve["H-00000002"], {"x/cl-2/st-1": {"tekst": "a2"}}))
 
+    def test_sablonsko_obrazlozenje_se_odbija(self):
+        self.assertEqual(ok.normalizuj_obrazlozenje('Rok 15 dana u „Zakonu A“ (čl. 3) i rok 8 dana.'),
+                         ok.normalizuj_obrazlozenje('Rok 30 dana u „Zakonu B“ (čl. 7) i  rok 9 dana.'))
+        sablon = [{"id": i, "ocena": "razlika-dopustena", "pravilo": "lex specialis", "formalizabilno": False,
+                   "obrazlozenje": f"Dopuštena razlika: rok od {n} dana u „Zakonu {n}“."}
+                  for i, n in (("H-00000001", 8), ("H-00000002", 15))]
+        with mock.patch.object(ok, "MAKS_PONAVLJANJA", 1):
+            self.assertEqual(self.upisi(sablon), 1)
+            self.assertEqual(ok.ucitaj_ocene(), {})
+            # pojedinačna obrazloženja prolaze
+            sablon[1]["obrazlozenje"] = "Drugi postupak i drugi organ, nije ista materija."
+            self.assertEqual(self.upisi(sablon), 0)
+            self.assertEqual(len(ok.ucitaj_ocene()), 2)
+            # ni nova ocena ne sme da ponovi tekst koji je već u bazi
+            self.stavovi["x/cl-2/st-1"] = "a2"
+            sablon[1]["obrazlozenje"] = "Dopuštena razlika: rok od 30 dana u „Zakonu C“."
+            self.assertEqual(self.upisi(sablon[1:]), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

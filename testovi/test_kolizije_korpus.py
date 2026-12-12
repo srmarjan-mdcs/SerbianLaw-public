@@ -61,13 +61,27 @@ class TestKandidatiKorpus(unittest.TestCase):
 class TestIzborSuseda(unittest.TestCase):
     def test_izjednacenja_ne_zavise_od_redosleda(self):
         import numpy as np
-        # stav 0 (akt A) ima četiri jednako slična stava u drugim aktima; k=2 mora uvek da izabere najmanje indekse
-        S = np.array([[1.0, 0.8, 0.8, 0.8, 0.8]])
-        od, do = np.array([0, 1, 2, 3, 4]), np.array([1, 2, 3, 4, 5])
+        # Dug red sa izjednačenjima: np.argpartition (SIMD) tu bira proizvoljne indekse (npr. 742, 749, ...),
+        # a izbor mora uvek biti najmanjih indeksa.
+        n = 5000
+        S = np.full((1, n), 0.8)
+        S[0, 0] = 1.0  # sopstveni akt, isključen opsegom
+        od, do = np.arange(n), np.arange(n) + 1
         parovi: dict = {}
-        kk._top_parovi(S.copy(), 0, od, do, 0.55, 2, parovi)
-        self.assertEqual(sorted(parovi), [(0, 1), (0, 2)])
+        kk._top_parovi(S.copy(), 0, od, do, 0.55, 20, parovi)
+        self.assertEqual(sorted(parovi), [(0, j) for j in range(1, 21)])
         self.assertEqual(parovi[(0, 1)], 0.8)
+
+    def test_sum_u_poslednjim_bitovima_ne_menja_izbor(self):
+        import numpy as np
+        n = 3000
+        S = np.full((1, n), 0.7)
+        S[0, 0] = 1.0
+        S[0, 2000:] += 1e-13  # razlika ispod zaokruživanja: i dalje izjednačenje
+        od, do = np.arange(n), np.arange(n) + 1
+        parovi: dict = {}
+        kk._top_parovi(S.copy(), 0, od, do, 0.55, 5, parovi)
+        self.assertEqual(sorted(parovi), [(0, j) for j in range(1, 6)])
 
 
 if __name__ == "__main__":

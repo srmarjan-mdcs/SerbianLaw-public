@@ -28,7 +28,7 @@ CI (`provera.yml`) pada ako je ovaj korak preskočen za nove ili izmenjene kandi
        predmete (najčešći slučaj; npr. rok za žalbu u dva različita upravna postupka).
      Budi strog: `kolizija` samo kada bi primena jedne odredbe na istu činjenicu značila kršenje druge.
    - `pravilo`: `lex superior`, `lex specialis`, `lex posterior`, `izuzetak` ili `nijedno`.
-   - `obrazlozenje`: jedna ili dve rečenice na srpskom (latinica), sa oznakama odredbi (npr. „čl. 19 st. 2 Zakona o …“).
+   - `obrazlozenje`: jedna ili dve rečenice na srpskom (latinica), sa oznakama odredbi (npr. „čl. 19 st. 2 Zakona o …“). Svaki par se ocenjuje pojedinačno, bez šablona: `upisi` odbija obrazloženje koje se (bez brojeva, navoda i zagrada) javlja više od 3 puta u bazi.
      Prikazuje se na sajtu kao „LLM ocena“.
    - `formalizabilno`: `true` ako se razlika svodi na brojeve, rokove, pragove ili iznose koje Lean može da uporedi.
    - opciono `"model"`: model kojim radiš (npr. `claude-opus-5-5`).
