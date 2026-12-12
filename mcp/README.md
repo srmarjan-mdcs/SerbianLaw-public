@@ -141,7 +141,7 @@ pip install -r skripte/requirements-vektori.txt   # jednom (torch + sentence-tra
 python3 skripte/izgradi_indeks.py
 python3 skripte/vektori_lokalno.py                # keš po tekstu: sledeći put računa samo izmenjene stavove
 python3 skripte/oceni_lokalno.py                  # kvalitet na srpskom: tekst / tačno / kvantizovano / hibrid
-npx wrangler d1 execute serbianlaw-korpus --remote --file build/vektori.sql   # punjenje produkcije
+python3 skripte/pun_d1.py serbianlaw-korpus build/vektori.sql --remote --vrati-na-gresku   # punjenje produkcije
 ```
 
 `korpus.sql` ne briše tabele vektora, pa izgradnja korpusa ne briše vektore;
@@ -186,6 +186,16 @@ Run workflow (samo sa `main`). Prvi ključ: `npm run kljuc -- srdjan 2000` i
 komanda sa `--remote` koju skripta ispiše. Na kraju:
 `SERBIANLAW_URL=… API_KLJUC=… node skripte/oceni_pretragu.mjs` meri kvalitet
 pretrage na srpskom (tekst / semantički / hibrid).
+
+Punjenje D1 (`skripte/pun_d1.py`, i u workflow-u): `korpus.sql` za sve zakone
+ima ~725 MB, a wrangler ne čita fajl veći od ~512 MB, pa se fajl deli na delove
+od 100 MB i uvozi redom. Uvoz u delovima nije atomski (prvi deo briše tabele),
+zato skripta pre punjenja beleži D1 Time Travel bookmark (u Summary pokretanja i
+u `build/serbianlaw-korpus-povratak.txt`); ako neki deo padne, sa
+`--vrati-na-gresku` vraća bazu na njega. Ručni povratak:
+`npx wrangler d1 time-travel restore serbianlaw-korpus --bookmark=<bookmark>`.
+Posle novog Workera (format vektora 3) semantička pretraga pada na tekstualnu
+dok se ne učita novi `vektori.sql`.
 
 ## Potrošnja tokena (MCP)
 

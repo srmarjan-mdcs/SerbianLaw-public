@@ -8,12 +8,9 @@ PORT=${PORT:-8799}
 python3 skripte/izgradi_indeks.py > /dev/null
 python3 skripte/vektori_lokalno.py --lazni > /dev/null
 rm -rf .wrangler/state
-# wrangler ne čita fajl veći od ~512 MB (ceo korpus je veći): uvoz u delovima
+# wrangler ne čita fajl veći od ~512 MB (ceo korpus je veći): uvoz u delovima, kao u deploy-u
 for f in korpus vektori; do
-  python3 skripte/podeli_sql.py build/$f.sql --mb 200 > /dev/null
-  for d in build/$f.[0-9][0-9][0-9].sql; do
-    npx wrangler d1 execute serbianlaw-korpus --env lokalno --local --file "$d" -y > /dev/null
-  done
+  python3 skripte/pun_d1.py serbianlaw-korpus build/$f.sql --lokalno > /dev/null
 done
 npx wrangler d1 execute serbianlaw-pristup --env lokalno --local --file sql/pristup.sql -y > /dev/null
 

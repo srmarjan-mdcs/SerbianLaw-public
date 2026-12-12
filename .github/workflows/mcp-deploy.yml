@@ -43,9 +43,12 @@ jobs:
       - run: npm run tipovi && npm test
       - name: Izgradi indeks
         run: python3 skripte/izgradi_indeks.py
-      - name: D1 korpus (serbianlaw-korpus)
+      # korpus.sql za sve zakone je veći od ~512 MB (koliko wrangler čita): puni se u delovima.
+      # Pre punjenja se beleži D1 Time Travel bookmark (u Summary ovog pokretanja); ako neki deo
+      # padne, baza se vraća na njega, pa produkcija ne ostaje delimično napunjena.
+      - name: D1 korpus (serbianlaw-korpus), u delovima uz tačku povratka
         if: inputs.korak != 'samo-worker'
-        run: npx wrangler d1 execute serbianlaw-korpus --remote --file build/korpus.sql -y
+        run: python3 skripte/pun_d1.py serbianlaw-korpus build/korpus.sql --remote --vrati-na-gresku
       - name: Šema pristupa (serbianlaw-pristup, ne briše ključeve)
         if: inputs.korak != 'samo-worker'
         run: npx wrangler d1 execute serbianlaw-pristup --remote --file sql/pristup.sql -y
