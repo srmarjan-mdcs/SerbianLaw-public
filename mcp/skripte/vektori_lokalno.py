@@ -29,6 +29,7 @@ import numpy as np
 
 MCP = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(MCP / "skripte"))
+from otisak import otisak_stavova  # noqa: E402
 from vektori_zajednicko import BLOK, DIM, MODEL, PROJ_BITOVA, Model, binarno, binarno_proj, int8, pca_projekcija  # noqa: E402
 
 BUILD = MCP / "build"
@@ -164,6 +165,8 @@ def main() -> int:
         "model": model.ime, "workers_ai_model": "@cf/baai/bge-m3" if not args.lazni else None,
         "dim": str(DIM), "broj": str(len(stavovi)), "blok": str(BLOK), "akti": json.dumps(akti),
         "izgradjeno": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
+        # mora biti jednak meta.otisak_korpusa iz izgradi_indeks.py (isto izdanje korpusa)
+        "otisak_korpusa": otisak_stavova(stavovi),
     }
     meta = podeli_meta(meta, "akti")
     linije += ins("vektori_meta", ["kljuc", "vrednost"], list(meta.items()), 50)
@@ -178,7 +181,7 @@ def main() -> int:
                                     "metadata": {"akt": s["akt"], "clan": s["clan"]}}) + "\n")
 
     stat = {
-        "model": model.ime, "vektora": len(stavovi), "izracunato_sada": len(nova),
+        "model": model.ime, "otisak_korpusa": otisak_stavova(stavovi), "vektora": len(stavovi), "izracunato_sada": len(nova),
         "sekundi": round(trajanje, 1), "stavova_u_sekundi": round(len(nova) / trajanje, 1) if nova and trajanje else None,
         "binarno_bajtova": int(B.nbytes), "u_memoriji_bajtova": int(Bm.nbytes), "int8_bajtova": int(Q.nbytes), "sql_bajtova": (BUILD / "vektori.sql").stat().st_size,
     }

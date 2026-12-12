@@ -1045,6 +1045,8 @@ def main() -> int:
         "azurirano": k.meta.get("azurirano"), "najnoviji_glasnik": k.meta.get("najnoviji_glasnik"),
         "najnoviji_glasnik_datum": k.meta.get("najnoviji_glasnik_datum"), "pracenje_glasnika": k.meta.get("pracenje_glasnika"),
         "git_commit": k.meta.get("git_commit"), "izgradjeno": k.meta.get("izgradjeno"),
+        # izdanje korpusa: mora biti jednako otisku u D1 (/api/v1/stanje), vidi mcp/skripte/objavi.py
+        "otisak_korpusa": k.meta.get("otisak_korpusa"),
     }, ensure_ascii=False, indent=1))
     upisi("nalazi-indeks.json", json.dumps(nalazi_indeks(k), ensure_ascii=False, separators=(",", ":")))
     pj = json.dumps(pretraga_json(k), ensure_ascii=False, separators=(",", ":"))

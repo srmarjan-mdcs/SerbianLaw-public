@@ -1,0 +1,62 @@
+"""Izdanje korpusa (mcp/skripte/objavi.py, otisak.py) bez mreže i bez Cloudflare-a.
+
+Pokretanje: python3 -m unittest discover -s testovi
+"""
+from __future__ import annotations
+
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "mcp" / "skripte"))
+
+import objavi  # noqa: E402
+from otisak import otisak_stavova  # noqa: E402
+
+
+class Otisak(unittest.TestCase):
+    def test_zavisi_od_id_teksta_i_redosleda(self):
+        a = [{"id": "z/cl-1/st-1", "tekst": "Prvi."}, {"id": "z/cl-1/st-2", "tekst": "Drugi."}]
+        self.assertEqual(otisak_stavova(a), otisak_stavova([dict(x) for x in a]))
+        self.assertNotEqual(otisak_stavova(a), otisak_stavova(a[::-1]))
+        self.assertNotEqual(otisak_stavova(a), otisak_stavova([a[0], {**a[1], "tekst": "Drugi!"}]))
+
+
+class Izgradnja(unittest.TestCase):
+    def _pokreni(self, otisci):
+        d = Path(tempfile.mkdtemp())
+        (d / "mcp" / "build").mkdir(parents=True)
+        (d / "sajt" / "dist").mkdir(parents=True)
+        for ime, o in zip(["mcp/build/statistika.json", "mcp/build/vektori_statistika.json", "sajt/dist/stanje.json"], otisci):
+            (d / ime).write_text(json.dumps({"otisak_korpusa": o}), encoding="utf-8")
+        with mock.patch.object(objavi, "pokreni"), mock.patch.object(objavi, "BUILD", d / "mcp" / "build"), \
+                mock.patch.object(objavi, "ROOT", d):
+            return objavi.izgradi("python")
+
+    def test_isti_otisci(self):
+        self.assertEqual(self._pokreni(["abc", "abc", "abc"]), "abc")
+
+    def test_razliciti_otisci_zaustavljaju_objavu(self):
+        with self.assertRaises(objavi.Neuspeh):
+            self._pokreni(["abc", "abd", "abc"])
+        with self.assertRaises(objavi.Neuspeh):
+            self._pokreni(["abc", "abc", None])
+
+    def test_neuspeh_vraca_bazu_i_worker(self):
+        with mock.patch.object(objavi, "proveri_git", return_value="c0ffee"), \
+                mock.patch.object(objavi, "izgradi", return_value="abc"), \
+                mock.patch.object(objavi.pun_d1, "bookmark", return_value="bm1"), \
+                mock.patch.object(objavi.pun_d1, "zapisi_povratak"), \
+                mock.patch.object(objavi.pun_d1, "main", side_effect=[0, 1]), \
+                mock.patch.object(objavi, "vrati") as vrati, \
+                mock.patch.object(objavi.Path, "exists", return_value=True):
+            self.assertEqual(objavi.main([]), 1)
+        vrati.assert_called_once_with("bm1", None, False)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,20 +1,19 @@
 name: MCP deploy
 
 # Samo ručno, sa main grane, posle review-a i merge-a.
+# Podaci (D1 korpus i vektori) se ovde NE pune: izdanje korpusa objavljuje se zajedno sa
+# sajtom i vektorima sa laptopa (mcp/skripte/objavi.py), da sajt, tekst i vektori uvek budu
+# isto izdanje. Ovde ostaje samo Worker (ispravka koda bez novog korpusa) i šema pristupa.
 # Potrebni GitHub Secrets: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID
-# (token: Workers Scripts Edit, D1 Edit, Vectorize Edit, Workers AI Read).
+# (token: Workers Scripts Edit, D1 Edit, Workers AI Read).
 on:
   workflow_dispatch:
     inputs:
       korak:
         description: "Šta se radi"
         type: choice
-        options: [sve, samo-worker, samo-podaci]
-        default: sve
-      vectorize:
-        description: "Napravi i Vectorize indeks preko Workers AI (za poređenje; podrazumevano se koriste vektori iz D1 sa laptopa)"
-        type: boolean
-        default: false
+        options: [samo-worker, worker-i-sema-pristupa]
+        default: samo-worker
 
 concurrency: mcp-deploy
 
@@ -41,26 +40,8 @@ jobs:
           cache-dependency-path: mcp/package-lock.json
       - run: npm ci
       - run: npm run tipovi && npm test
-      - name: Izgradi indeks
-        run: python3 skripte/izgradi_indeks.py
-      # korpus.sql za sve zakone je veći od ~512 MB (koliko wrangler čita): puni se u delovima.
-      # Pre punjenja se beleži D1 Time Travel bookmark (u Summary ovog pokretanja); ako neki deo
-      # padne, baza se vraća na njega, pa produkcija ne ostaje delimično napunjena.
-      - name: D1 korpus (serbianlaw-korpus), u delovima uz tačku povratka
-        if: inputs.korak != 'samo-worker'
-        run: python3 skripte/pun_d1.py serbianlaw-korpus build/korpus.sql --remote --vrati-na-gresku
       - name: Šema pristupa (serbianlaw-pristup, ne briše ključeve)
-        if: inputs.korak != 'samo-worker'
+        if: inputs.korak == 'worker-i-sema-pristupa'
         run: npx wrangler d1 execute serbianlaw-pristup --remote --file sql/pristup.sql -y
-      # Vektori za pretragu iz D1 pune se sa laptopa (skripte/vektori_lokalno.py, vidi mcp/README.md);
-      # korpus.sql ne briše tabele vektora.
-      - name: Embedding (Workers AI) i Vectorize (serbianlaw-stavovi), samo za poređenje
-        if: inputs.korak != 'samo-worker' && inputs.vectorize
-        run: |
-          python3 skripte/vektori.py --model "@cf/baai/bge-m3"
-          npx wrangler vectorize upsert serbianlaw-stavovi --file build/vektori.ndjson
       - name: Worker (serbianlaw-mcp)
-        if: inputs.korak != 'samo-podaci'
         run: npx wrangler deploy --env=""
-      - name: Statistika
-        run: cat build/statistika.json

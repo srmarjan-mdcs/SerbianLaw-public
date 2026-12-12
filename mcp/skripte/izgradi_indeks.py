@@ -37,6 +37,7 @@ sys.path.insert(0, str(MCP / "skripte"))
 sys.path.insert(0, str(ROOT / "alati"))
 
 from normalizacija import normalizuj, u_latinicu  # noqa: E402
+from otisak import otisak_stavova  # noqa: E402
 try:  # posle PR #9 parser je alati/ingest.py
     from ingest import anchor_id as sidro  # noqa: E402
 except ImportError:
@@ -701,6 +702,8 @@ def main() -> int:
         "ocene_llm_bez_ocene": str(ocena_stanje["bez_ocene"]),
         "izgradjeno": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
         "git_commit": git_commit(),
+        # isti otisak upisuje vektori_lokalno.py u vektori_meta; objavi.py i /api/v1/stanje ih porede
+        "otisak_korpusa": otisak_stavova(stavovi_emb),
         "embedding_model": "@cf/baai/bge-m3",
         "embedding_dim": str(EMBEDDING_DIM),
         "napomena": "Prečišćeni tekstovi su nezvanični; merodavan je tekst objavljen u Službenom glasniku RS.",
@@ -774,6 +777,8 @@ def main() -> int:
     nerazreseno = sum(1 for u in upucivanja if not u["cilj_id"])
     stat = {
         "stanje": meta_rows_stanje,
+        "otisak_korpusa": meta_rows["otisak_korpusa"],
+        "git_commit": meta_rows["git_commit"],
         "akata": len(akti),
         "clanova": sum(1 for o in odredbe if o["nivo"] == "clan"),
         "stavova": sum(1 for o in odredbe if o["nivo"] == "stav"),
