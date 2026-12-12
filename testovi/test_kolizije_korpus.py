@@ -1,6 +1,7 @@
 """Kandidati kolizija za ceo korpus (alati/kandidati_korpus.py): signali, obuhvat i stabilne oznake."""
 from __future__ import annotations
 
+import importlib.util
 import sys
 import unittest
 from pathlib import Path
@@ -56,10 +57,7 @@ class TestKandidatiKorpus(unittest.TestCase):
                 self.assertNotIn("↔  ()", k["opis"], k["id"])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
+@unittest.skipUnless(importlib.util.find_spec("numpy"), "numpy je u alati/requirements-kolizije.txt; test se pokreće u poslu kolizije-korpus")
 class TestIzborSuseda(unittest.TestCase):
     def test_izjednacenja_ne_zavise_od_redosleda(self):
         import numpy as np
@@ -70,3 +68,7 @@ class TestIzborSuseda(unittest.TestCase):
         kk._top_parovi(S.copy(), 0, od, do, 0.55, 2, parovi)
         self.assertEqual(sorted(parovi), [(0, 1), (0, 2)])
         self.assertEqual(parovi[(0, 1)], 0.8)
+
+
+if __name__ == "__main__":
+    unittest.main()
