@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-japana-o-podsticanju-i-zastiti",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Japana o podsticanju i zaštiti ulaganja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3680f0fa-3e37-4f12-8a5c-cf7915c0549f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3680f0fa-3e37-4f12-8a5c-cf7915c0549f?lawActId=440019",
+    "pis_guid": "3680f0fa-3e37-4f12-8a5c-cf7915c0549f",
+    "pis_id": 440019,
+    "verzija_guid": "f3b6b9b2-2f99-49f2-ab42-40f788aaaaff",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/3/3",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f573c60988799b6aa0a9eab565c28b3b685e793253481d16baa874600bad10ef",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

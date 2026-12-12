@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-azerbejdz-3-2026",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Azerbejdžan o razvoju, projektovanju, izgradnji i upravljanju elektrane sa gasno-parnim ciklusom u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6eea0e87-8368-45ca-9c39-bfce23f3515a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6eea0e87-8368-45ca-9c39-bfce23f3515a?lawActId=440017",
+    "pis_guid": "6eea0e87-8368-45ca-9c39-bfce23f3515a",
+    "pis_id": 440017,
+    "verzija_guid": "e425b489-271d-4e44-b65d-b940a665678b",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/3/1",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bdccb02e44c3af31dcd9aa64ca6a6f57ef36a5ddf47d06c77267be7ef3e95dc7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-u-oblasti-bezbednosti-i-javnog-reda-izmedju-vla",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji u oblasti bezbednosti i javnog reda između Vlade Republike Srbije i Vlade Republike Ekvatorijalne Gvineje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a13777c8-7ec2-4da6-a820-76b2f45d4c08",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a13777c8-7ec2-4da6-a820-76b2f45d4c08?lawActId=439226",
+    "pis_guid": "a13777c8-7ec2-4da6-a820-76b2f45d4c08",
+    "pis_id": 439226,
+    "verzija_guid": "339895a1-2a44-46ac-aeaa-04ad09abc62c",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/11/3",
+    "glasnici_u_pis": [
+      "11/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a246b3808d7bc1679ee45a2ea663f814da8648a2136e40b25b57f0b0a9c851dc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

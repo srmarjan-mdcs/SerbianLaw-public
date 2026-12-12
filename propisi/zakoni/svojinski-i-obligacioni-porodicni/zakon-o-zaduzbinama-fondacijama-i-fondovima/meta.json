@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-zaduzbinama-fondacijama-i-fondovima",
+  "naziv": "Zakon o zadužbinama, fondacijama i fondovima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "8. Zadužbine, fondacije i fondovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1989-12-28"
+    },
+    {
+      "broj": "88/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-11-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5afd4ae5-ec5e-43b1-beab-0a4e64810e05",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5afd4ae5-ec5e-43b1-beab-0a4e64810e05?lawActId=259507",
+    "pis_guid": "5afd4ae5-ec5e-43b1-beab-0a4e64810e05",
+    "pis_id": 259507,
+    "verzija_guid": "6379E27E-4A67-46A7-A864-FF0C8E4B9FE0",
+    "eli": "/eli/rep/sgsrs/skupstina/zakon/1989/59/12",
+    "glasnici_u_pis": [
+      "59/1989",
+      "88/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fbc75ed58a87476c580ac694226a72efb9036309994ab8a8229147012cedb2e2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

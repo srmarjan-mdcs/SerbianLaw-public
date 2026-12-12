@@ -1,0 +1,89 @@
+{
+  "id": "zakon-o-energetici-2011",
+  "naziv": "Zakon o energetici",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "57/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-08-01"
+    },
+    {
+      "broj": "80/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-10-28"
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "124/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-12-29"
+    },
+    {
+      "broj": "145/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-29"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/566e9b5f-e236-4d5b-9ec4-f5cfbe579be0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/566e9b5f-e236-4d5b-9ec4-f5cfbe579be0?lawActId=437870",
+    "pis_guid": "566e9b5f-e236-4d5b-9ec4-f5cfbe579be0",
+    "pis_id": 437870,
+    "verzija_guid": "733e0ac2-bbf9-4729-b05c-d5b87971c5a5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/57/1",
+    "glasnici_u_pis": [
+      "57/2011",
+      "80/2011",
+      "93/2012",
+      "124/2012",
+      "145/2014",
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8214d822bfe4b3926570ea975ad6d2e9038a0b18ab92a55f98c13c29a253670a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 12 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    }
+  ]
+}

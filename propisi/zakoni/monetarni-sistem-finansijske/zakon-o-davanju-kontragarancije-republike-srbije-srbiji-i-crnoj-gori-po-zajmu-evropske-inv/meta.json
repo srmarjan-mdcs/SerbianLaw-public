@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-kontragarancije-republike-srbije-srbiji-i-crnoj-gori-po-zajmu-evropske-inv",
+  "naziv": "Zakon o davanju kontragarancije Republike Srbije Srbiji i Crnoj Gori  po zajmu Evropske investicione banke za finansiranje projekta za poboljšanje stanja škola – Srbija i Crna Gora",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-04-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f16ee32b-4d21-48b1-b3ef-5dbbc449a37c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f16ee32b-4d21-48b1-b3ef-5dbbc449a37c?lawActId=422971",
+    "pis_guid": "f16ee32b-4d21-48b1-b3ef-5dbbc449a37c",
+    "pis_id": 422971,
+    "verzija_guid": "0A870A8C-0C9C-401A-AF1C-6A4766F12111",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/34/5",
+    "glasnici_u_pis": [
+      "34/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3341ce97771754cb7cf28239bab936b39abb8fb431816c98ec5a4ffcedee8e5b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

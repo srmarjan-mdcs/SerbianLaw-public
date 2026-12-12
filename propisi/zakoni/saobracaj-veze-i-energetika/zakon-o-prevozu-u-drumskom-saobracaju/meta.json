@@ -1,0 +1,90 @@
+{
+  "id": "zakon-o-prevozu-u-drumskom-saobracaju",
+  "naziv": "Zakon o prevozu u drumskom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-11-04"
+    },
+    {
+      "broj": "66/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-11-27"
+    },
+    {
+      "broj": "61/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "91/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-10-25"
+    },
+    {
+      "broj": "62/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-07-19"
+    },
+    {
+      "broj": "31/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-09"
+    },
+    {
+      "broj": "68/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-08-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0ccef249-8e26-4b0c-8607-7c3a66c685a8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0ccef249-8e26-4b0c-8607-7c3a66c685a8?lawActId=420485",
+    "pis_guid": "0ccef249-8e26-4b0c-8607-7c3a66c685a8",
+    "pis_id": 420485,
+    "verzija_guid": "8086D9D4-E0E3-4F67-8402-10498547653C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1995/46/2",
+    "glasnici_u_pis": [
+      "46/1995",
+      "66/2001",
+      "61/2005",
+      "91/2005",
+      "62/2006",
+      "31/2011",
+      "68/2015"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "86aafd88877fd331b16767c885d9eb473c79e7004ecec57dbc3e4ab034a524c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

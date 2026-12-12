@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-inovacionoj-delatnosti",
+  "naziv": "Zakon o inovacionoj delatnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "7. Industrijska svojina i tehnička unapređenja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "129/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d1b4ea78-cc14-478a-a57f-d693d5742251",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d1b4ea78-cc14-478a-a57f-d693d5742251?lawActId=433275",
+    "pis_guid": "d1b4ea78-cc14-478a-a57f-d693d5742251",
+    "pis_id": 433275,
+    "verzija_guid": "1810D7B7-F636-42B5-9EF5-15DBB4A71C68",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/129/1",
+    "glasnici_u_pis": [
+      "129/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d742a8b2a936cc0a1891e5e19a77fed5fb5a9bcfe9befc0d6a6d9a801c646ff3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

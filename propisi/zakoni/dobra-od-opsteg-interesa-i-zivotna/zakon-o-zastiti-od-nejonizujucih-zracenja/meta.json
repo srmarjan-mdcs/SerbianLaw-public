@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zastiti-od-nejonizujucih-zracenja",
+  "naziv": "Zakon o zaštiti od nejonizujućih zračenja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "14. Zaštita od zračenja i nuklearna sigurnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a3ccfaf2-507a-4a64-8644-8b640be7ce5f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a3ccfaf2-507a-4a64-8644-8b640be7ce5f?lawActId=420263",
+    "pis_guid": "a3ccfaf2-507a-4a64-8644-8b640be7ce5f",
+    "pis_id": 420263,
+    "verzija_guid": "31D2E7D2-2ADA-42EF-96C8-0AA5CF567B0B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/4",
+    "glasnici_u_pis": [
+      "36/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "78f8e28d3399378fd664a75b2c19da522c1a5010abff76ea18106b1b467c7ca4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

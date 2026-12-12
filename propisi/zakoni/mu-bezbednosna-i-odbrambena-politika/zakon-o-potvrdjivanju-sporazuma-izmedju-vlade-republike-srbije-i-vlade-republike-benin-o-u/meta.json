@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-benin-o-u",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Benin o ukidanju viza za nosioce diplomatskih, službenih i servisnih pasoša",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "7. Putne isprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-11-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/05317e1a-80b9-4ba1-b9d7-4bb4b6c8b9b1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/05317e1a-80b9-4ba1-b9d7-4bb4b6c8b9b1?lawActId=439225",
+    "pis_guid": "05317e1a-80b9-4ba1-b9d7-4bb4b6c8b9b1",
+    "pis_id": 439225,
+    "verzija_guid": "bb18ad30-e028-4a60-aa79-d5ea8fcc28e7",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/11/2",
+    "glasnici_u_pis": [
+      "11/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "755a48cc928b63ab51e838c2a84c2d1d04f47a3359a485626f6a4cb4a6c7d423",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

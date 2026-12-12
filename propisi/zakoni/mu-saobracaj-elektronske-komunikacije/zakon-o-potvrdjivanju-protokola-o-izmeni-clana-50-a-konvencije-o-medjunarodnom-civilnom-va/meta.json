@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-o-izmeni-clana-50-a-konvencije-o-medjunarodnom-civilnom-va",
+  "naziv": "Zakon o potvrđivanju Protokola o izmeni člana 50(A) Konvencije o međunarodnom civilnom vazduhoplovstvu i Protokola o izmeni člana 56. Konvencije o međunarodnom civilnom vazduhoplovstvu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-05-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2c8ac929-5c9c-4a69-b440-1b64f0b645fa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2c8ac929-5c9c-4a69-b440-1b64f0b645fa?lawActId=425918",
+    "pis_guid": "2c8ac929-5c9c-4a69-b440-1b64f0b645fa",
+    "pis_id": 425918,
+    "verzija_guid": "F6FEFAFF-D8BA-4EDE-8A03-03BECB72E1C1",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/5/1",
+    "glasnici_u_pis": [
+      "5/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9f70210bb24ea7dff0071aac846b83d7121cf1f18d2d511216ff33e92153f03d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

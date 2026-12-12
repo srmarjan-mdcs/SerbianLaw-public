@@ -1,0 +1,54 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-fondu-za-zastitu-zivotne-sredine",
+  "naziv": "Zakon o prestanku važenja Zakona o Fondu za zaštitu životne sredine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e8e04ef1-db6a-482e-8b42-1f8549cd6cfd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e8e04ef1-db6a-482e-8b42-1f8549cd6cfd?lawActId=306080",
+    "pis_guid": "e8e04ef1-db6a-482e-8b42-1f8549cd6cfd",
+    "pis_id": 306080,
+    "verzija_guid": "02BC15D2-1CCB-4867-94CF-B0D0D2343630",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/93/13",
+    "glasnici_u_pis": [
+      "93/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bce1aa9a9d148e3fee050faf67e3bd29c70b19c894359f823dcdbd151e1c1f2c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 879 znakova"
+    }
+  ]
+}

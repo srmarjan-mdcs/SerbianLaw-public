@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-agencije-evropske-unije-za-sara",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Agencije Evropske unije za saradnju u sprovođenju zakona o upućivanju oficira za vezu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9586ff57-a032-4b25-8879-3db3d289879e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9586ff57-a032-4b25-8879-3db3d289879e?lawActId=429318",
+    "pis_guid": "9586ff57-a032-4b25-8879-3db3d289879e",
+    "pis_id": 429318,
+    "verzija_guid": "5DDE2C86-F7AE-4667-ABA7-35C8C2C71A3E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/13/3",
+    "glasnici_u_pis": [
+      "13/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "096b954688890b30500ff3aea6c4d31b71d515fea9ea5d4a5e2de5a61a25f5f9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

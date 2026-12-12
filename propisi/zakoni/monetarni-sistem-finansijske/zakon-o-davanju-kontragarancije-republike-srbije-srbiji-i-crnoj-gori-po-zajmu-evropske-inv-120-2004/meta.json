@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-davanju-kontragarancije-republike-srbije-srbiji-i-crnoj-gori-po-zajmu-evropske-inv-120-2004",
+  "naziv": "Zakon o davanju kontragarancije Republike Srbije Srbiji i Crnoj Gori po zajmu Evropske investicione banke za finansiranje Projekta upravljanja elektroenergetskim sistemom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-11-05"
+    },
+    {
+      "broj": "61/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-07-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/28833d7d-3302-4292-9823-af984f469bd4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/28833d7d-3302-4292-9823-af984f469bd4?lawActId=422985",
+    "pis_guid": "28833d7d-3302-4292-9823-af984f469bd4",
+    "pis_id": 422985,
+    "verzija_guid": "E7224B4A-A7E9-4E2A-B2B1-511D438F5B61",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/120/5",
+    "glasnici_u_pis": [
+      "120/2004",
+      "61/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8cf634c46675f0d60c4bcdbdf2169755bdfd6325803514bd4f2c3ce4aabf1e9a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

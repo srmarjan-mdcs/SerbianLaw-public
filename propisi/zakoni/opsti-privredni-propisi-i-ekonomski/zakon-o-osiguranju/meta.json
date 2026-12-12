@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-osiguranju",
+  "naziv": "Zakon o osiguranju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "139/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-18"
+    },
+    {
+      "broj": "44/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c26fe9f8-dc0f-4350-8969-741018027cd8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c26fe9f8-dc0f-4350-8969-741018027cd8?lawActId=432120",
+    "pis_guid": "c26fe9f8-dc0f-4350-8969-741018027cd8",
+    "pis_id": 432120,
+    "verzija_guid": "F841D6B2-251C-42B9-8F5D-BCC831904212",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/139/1",
+    "glasnici_u_pis": [
+      "139/2014",
+      "44/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7f50a1af38dd1fd2f4ab299ce33cbc75286c0d4a573439b43c07ba0d0fd6404c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

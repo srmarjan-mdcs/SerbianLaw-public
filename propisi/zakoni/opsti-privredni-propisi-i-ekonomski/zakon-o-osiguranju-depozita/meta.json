@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-osiguranju-depozita",
+  "naziv": "Zakon o osiguranju depozita",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "3. Osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-02-04"
+    },
+    {
+      "broj": "51/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-05-25"
+    },
+    {
+      "broj": "73/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-10-11"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a79a43a8-eff5-45a5-b8eb-15a19c5592bd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a79a43a8-eff5-45a5-b8eb-15a19c5592bd?lawActId=437823",
+    "pis_guid": "a79a43a8-eff5-45a5-b8eb-15a19c5592bd",
+    "pis_id": 437823,
+    "verzija_guid": "2a6c5492-8848-49d2-ab94-9db05fe4fb6b",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/14/2",
+    "glasnici_u_pis": [
+      "14/2015",
+      "51/2017",
+      "73/2019",
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "55afe9d4068083c70c9200535eda48080ceedcf02928f15d052c9eae0f372d98",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

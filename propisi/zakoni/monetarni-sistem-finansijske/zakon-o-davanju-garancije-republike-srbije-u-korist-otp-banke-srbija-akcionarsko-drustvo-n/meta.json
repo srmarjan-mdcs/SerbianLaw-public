@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-otp-banke-srbija-akcionarsko-drustvo-n",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist OTP banke Srbija akcionarsko društvo Novi Sad, Banke Poštanska štedionica, akcionarsko društvo, Beograd i Banca Intesa AD Beograd po osnovu zaduženja Elektrodistribucije Srbije d.o.o. Beograd, u vezi sa projektom unapređenje distributivne mreže",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dda5b84e-2202-44c5-8ee2-713e8ba9f0c2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dda5b84e-2202-44c5-8ee2-713e8ba9f0c2?lawActId=438722",
+    "pis_guid": "dda5b84e-2202-44c5-8ee2-713e8ba9f0c2",
+    "pis_id": 438722,
+    "verzija_guid": "c095b239-7fe2-4c56-9d87-84382e5e8ee2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/51/9",
+    "glasnici_u_pis": [
+      "51/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b1a07d4bb16bc339794b78d9b3ef0549d355b52625aac0a1d62bdfe66fd2c0cb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

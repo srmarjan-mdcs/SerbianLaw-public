@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-centralnom-registru-obaveznog-socijalnog-osiguranja",
+  "naziv": "Zakon o Centralnom registru obaveznog socijalnog osiguranja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "9. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "91/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/51218f50-4f8c-4d65-b7a2-4ef6aa56e2a8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/51218f50-4f8c-4d65-b7a2-4ef6aa56e2a8?lawActId=429523",
+    "pis_guid": "51218f50-4f8c-4d65-b7a2-4ef6aa56e2a8",
+    "pis_id": 429523,
+    "verzija_guid": "A3B95D6F-3323-4D41-B4E3-23A84A266865",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/95/1",
+    "glasnici_u_pis": [
+      "95/2018",
+      "91/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2be7194adb3633d18037fa750ea6f3c8010159dfcd1a2a82cd430f63e202d474",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

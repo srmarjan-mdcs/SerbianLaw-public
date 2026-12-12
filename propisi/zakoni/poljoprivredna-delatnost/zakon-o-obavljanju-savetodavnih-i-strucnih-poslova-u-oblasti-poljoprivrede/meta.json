@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-obavljanju-savetodavnih-i-strucnih-poslova-u-oblasti-poljoprivrede",
+  "naziv": "Zakon o obavljanju savetodavnih i stručnih poslova u oblasti poljoprivrede",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fc1271d5-c618-4280-9029-6d65a53e7ad3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fc1271d5-c618-4280-9029-6d65a53e7ad3?lawActId=422681",
+    "pis_guid": "fc1271d5-c618-4280-9029-6d65a53e7ad3",
+    "pis_id": 422681,
+    "verzija_guid": "C5354C9C-3715-497B-80E8-BEAA6F0061A7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/30/14",
+    "glasnici_u_pis": [
+      "30/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5ee22352ef0e0af022f944569b1ca0e2319fe40316350906cd0fe0434769d2e3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

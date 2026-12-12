@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-jedinstvenom-maticnom-broju-gradjana",
+  "naziv": "Zakon o jedinstvenom matičnom broju građana",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "10. Lično ime, lična karta, matični broj građana"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d71d11b-9d29-445b-a6c3-ce793d57fe6d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d71d11b-9d29-445b-a6c3-ce793d57fe6d?lawActId=425070",
+    "pis_guid": "4d71d11b-9d29-445b-a6c3-ce793d57fe6d",
+    "pis_id": 425070,
+    "verzija_guid": "72587BAF-9643-41EC-84FD-8BBC963C8C2B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/24/6",
+    "glasnici_u_pis": [
+      "24/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f749e38ae52e95d827c1f6df2b1178d002baae08efcfd1bd4a27531a98a8a8a6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-oduzimanju-imovine-proistekle-iz-krivicnog-dela",
+  "naziv": "Zakon o oduzimanju imovine proistekle iz krivičnog dela",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-04-08"
+    },
+    {
+      "broj": "94/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-11-24"
+    },
+    {
+      "broj": "35/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d57d626-6d47-4d60-a82c-5f7387e5de0b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d57d626-6d47-4d60-a82c-5f7387e5de0b?lawActId=428395",
+    "pis_guid": "4d57d626-6d47-4d60-a82c-5f7387e5de0b",
+    "pis_id": 428395,
+    "verzija_guid": "6900D6EE-B1CA-44A2-818F-B48EF751EAED",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/32/2",
+    "glasnici_u_pis": [
+      "32/2013",
+      "94/2016",
+      "35/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "364141dcb89b452f0c2dae27548dc0e30ab78163c422aa4e8815f867d52d660e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

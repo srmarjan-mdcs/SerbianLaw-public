@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-izvrsenju-vanzavodskih-sankcija-i-mera",
+  "naziv": "Zakon o izvršenju vanzavodskih sankcija i mera",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "9. Izvršenje krivičnih sankcija i alternativnih sankcija i mera"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-05-23"
+    },
+    {
+      "broj": "87/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fbfa83e8-9aea-4c8e-b81b-1e713b5ef2cf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fbfa83e8-9aea-4c8e-b81b-1e713b5ef2cf?lawActId=427018",
+    "pis_guid": "fbfa83e8-9aea-4c8e-b81b-1e713b5ef2cf",
+    "pis_id": 427018,
+    "verzija_guid": "427538BE-69F3-448A-BD43-913AC857F4D8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/55/3",
+    "glasnici_u_pis": [
+      "55/2014",
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8195d3b1fb4fc0c707f4b9a037a081800e15430dc9ed95d77dc19638d08afce4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

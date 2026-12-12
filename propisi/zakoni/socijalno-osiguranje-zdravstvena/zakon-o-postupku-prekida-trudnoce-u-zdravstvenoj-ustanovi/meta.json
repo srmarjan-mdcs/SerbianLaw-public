@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-postupku-prekida-trudnoce-u-zdravstvenoj-ustanovi",
+  "naziv": "Zakon o postupku prekida trudnoće u zdravstvenoj ustanovi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "7. Zaštita genetičkog i reproduktivnog zdravlja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-05-12"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/93b9401a-78cb-4d22-a35c-17bd0b829e52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/93b9401a-78cb-4d22-a35c-17bd0b829e52?lawActId=422632",
+    "pis_guid": "93b9401a-78cb-4d22-a35c-17bd0b829e52",
+    "pis_id": 422632,
+    "verzija_guid": "5E18EB7E-B539-46AD-A5A1-3F7509719597",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1995/16/1",
+    "glasnici_u_pis": [
+      "16/1995",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "54ee9b660c00207fb931f54e32ff3490c69e7ce20aa6b0bf1872c115c9a5a3a6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "zakon-o-privrednim-drustvima",
+  "naziv": "Zakon o privrednim društvima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-27"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "83/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-08-05"
+    },
+    {
+      "broj": "5/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-20"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "91/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-24"
+    },
+    {
+      "broj": "109/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-19"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e4707d8-058b-4512-9a53-a93c38c4c33f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4e4707d8-058b-4512-9a53-a93c38c4c33f?lawActId=438316",
+    "pis_guid": "4e4707d8-058b-4512-9a53-a93c38c4c33f",
+    "pis_id": 438316,
+    "verzija_guid": "ce60da7d-af22-4383-b12e-d854dc9e03c3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/36/1",
+    "glasnici_u_pis": [
+      "36/2011",
+      "99/2011",
+      "83/2014",
+      "5/2015",
+      "44/2018",
+      "95/2018",
+      "91/2019",
+      "109/2021",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0a9bc013f655288eb5385e0db958f2042b3d7e7ceeabe4ce7b56392179f7661c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

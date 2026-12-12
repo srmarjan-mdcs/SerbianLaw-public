@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-budzetskoj-inspekciji",
+  "naziv": "Zakon o budžetskoj inspekciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "118/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9eddc2af-2653-476f-9acb-9e7b3f0571ae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9eddc2af-2653-476f-9acb-9e7b3f0571ae?lawActId=433140",
+    "pis_guid": "9eddc2af-2653-476f-9acb-9e7b3f0571ae",
+    "pis_id": 433140,
+    "verzija_guid": "7AAD04C4-6CF3-4560-B1CB-F14322B2E249",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/118/7",
+    "glasnici_u_pis": [
+      "118/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b75d28a68f6e0e7d7093e3109bc16632a4f8ef7f38f629db1327fe3e2a376fdc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

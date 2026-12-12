@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-agenciji-za-privredne-registre",
+  "naziv": "Zakon o Agenciji za privredne registre",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "11. Registracija privrednih subjekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-05-21"
+    },
+    {
+      "broj": "111/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-29"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "99/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c5c4dcb3-d9d8-4598-877b-b730404deade",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c5c4dcb3-d9d8-4598-877b-b730404deade?lawActId=425997",
+    "pis_guid": "c5c4dcb3-d9d8-4598-877b-b730404deade",
+    "pis_id": 425997,
+    "verzija_guid": "91FDA003-ECCB-4A7C-BC4D-663C447FC8E0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/55/9",
+    "glasnici_u_pis": [
+      "55/2004",
+      "111/2009",
+      "99/2011"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5242f62103d87c130857773a6e90e78f48fb4bd339efe166583cbf990a199fc7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

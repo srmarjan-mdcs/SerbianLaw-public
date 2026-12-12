@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-kretanju-uz-pomoc-psa-vodica",
+  "naziv": "Zakon o kretanju uz pomoć psa vodiča",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "12. Zaštita osoba sa invaliditetom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "29/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-03-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "29/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a7177359-8362-4cad-acc2-615b00fb0a0c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a7177359-8362-4cad-acc2-615b00fb0a0c?lawActId=423560",
+    "pis_guid": "a7177359-8362-4cad-acc2-615b00fb0a0c",
+    "pis_id": 423560,
+    "verzija_guid": "7080F5E3-0157-44E5-870C-7E1AEDD67E8B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/29/3",
+    "glasnici_u_pis": [
+      "29/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8ec38a1dfe92f71a3132d386694116d70b301207bf1d7703bd7955cb1af5b73b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

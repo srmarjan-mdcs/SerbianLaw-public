@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-odluke-esaa-zajednickog-komiteta-br-1-2008-od-10-decembra-2008-godin",
+  "naziv": "Zakon o potvrđivanju Odluke ESAA Zajedničkog komiteta br. 1/2008 od 10. decembra 2008. godine kojom se zamenjuje Aneks I Multilateralnog sporazuma između Evropske zajednice i njenih država članica, Republike Albanije, Bosne i Hercegovine, Republike Bugarske, Republike Hrvatske, Bivše Jugoslovenske Republike Makedonije, Republike Island, Republike Crne Gore, Kraljevine Norveške, Rumunije, Republike Srbije i Misije privremene uprave Ujedinjenih nacija na Kosovu (u skladu sa Rezolucijom Saveta bezbednosti UN 1244 od 10. juna 1999) o uspostavljanju Zajedničkog evropskog vazduhoplovnog područja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d50c92e3-f688-401f-9819-07db0d789610",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d50c92e3-f688-401f-9819-07db0d789610?lawActId=414118",
+    "pis_guid": "d50c92e3-f688-401f-9819-07db0d789610",
+    "pis_id": 414118,
+    "verzija_guid": "7DD01996-385D-495A-A33E-D881E8718691",
+    "eli": "/eli/rep/mu/skupstina/zakon/2010/12/27",
+    "glasnici_u_pis": [
+      "12/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c559180ab4a64d6f682333bb61c66f041729d7d31f90f3cc673631a29b3abf4b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

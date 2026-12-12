@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-informacionoj-bezbednosti",
+  "naziv": "Zakon o informacionoj bezbednosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "3. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/218d8c7e-9304-4276-b39a-92c66133ab0f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/218d8c7e-9304-4276-b39a-92c66133ab0f?lawActId=439112",
+    "pis_guid": "218d8c7e-9304-4276-b39a-92c66133ab0f",
+    "pis_id": 439112,
+    "verzija_guid": "3af7baa1-09d9-4200-85ed-2313c42f76dd",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/91/5",
+    "glasnici_u_pis": [
+      "91/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "33903a89c05c216a362edffa29ec2c6aadb1533dde7e241459cf8c60059e9590",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

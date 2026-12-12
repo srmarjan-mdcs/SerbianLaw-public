@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-upotrebi-i-zastiti-znaka-i-naziva-crvenog-krsta",
+  "naziv": "Zakon o upotrebi i zaštiti znaka i naziva Crvenog krsta",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "13. Humanitarne organizacije, donacije i humanitarna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1996",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1996-10-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/1996",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3d9179ad-ca4e-436c-b9b2-fc5317f57d0e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3d9179ad-ca4e-436c-b9b2-fc5317f57d0e?lawActId=304265",
+    "pis_guid": "3d9179ad-ca4e-436c-b9b2-fc5317f57d0e",
+    "pis_id": 304265,
+    "verzija_guid": "EBB14B6B-FF7D-4646-8862-FD4BA1A0E365",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1996/46/7",
+    "glasnici_u_pis": [
+      "46/1996"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ba4a15d545a63c4c38ba3435a587f552ea8645cdff4fba5dab8bc3769c28a006",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

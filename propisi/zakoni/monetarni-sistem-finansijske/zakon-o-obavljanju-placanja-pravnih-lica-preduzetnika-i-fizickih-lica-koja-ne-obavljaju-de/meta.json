@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-obavljanju-placanja-pravnih-lica-preduzetnika-i-fizickih-lica-koja-ne-obavljaju-de",
+  "naziv": "Zakon o obavljanju plaćanja pravnih lica, preduzetnika i fizičkih lica koja ne obavljaju delatnost",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-08-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d910ba47-3043-4386-8981-cc24fe5ae580",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d910ba47-3043-4386-8981-cc24fe5ae580?lawActId=418784",
+    "pis_guid": "d910ba47-3043-4386-8981-cc24fe5ae580",
+    "pis_id": 418784,
+    "verzija_guid": "EF9358D3-FF1C-414C-A4C9-37561DEE67CC",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/68/1",
+    "glasnici_u_pis": [
+      "68/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "efbaf9611699de42974a0701db64c8555ca016a013ccc929a6be4ac4d856c8c7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

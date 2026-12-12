@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-republike-italije-o-olaksanju-p",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Republike Italije o olakšanju primene Evropske konvencije o međusobnom pružanju pravne pomoći u krivičnim stvarima od 20. aprila 1959. godine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "3. Međunarodna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/768d15da-d65e-477b-9f84-a9b72cecd603",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/768d15da-d65e-477b-9f84-a9b72cecd603?lawActId=426713",
+    "pis_guid": "768d15da-d65e-477b-9f84-a9b72cecd603",
+    "pis_id": 426713,
+    "verzija_guid": "88459730-BF1D-4A05-9393-0C0CDDD9CD85",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/12/10",
+    "glasnici_u_pis": [
+      "12/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "14f55186d1708f2f29c3518f407d864dd8e2b2f0c81dfb817b46b47703273619",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-uredjenju-imovinskih-odnosa-nastalih-usled-prestanka-prava-i-obaveza-drzavljana-so",
+  "naziv": "Zakon o uređenju imovinskih odnosa nastalih usled prestanka prava i obaveza državljana Socijalističke Federativne Republike Jugoslavije na osnovu međunarodnih ugovora",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/1978",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1978-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/1978",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ce03ece0-9b20-43eb-9df0-9dcdee8c7007",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ce03ece0-9b20-43eb-9df0-9dcdee8c7007?lawActId=392288",
+    "pis_guid": "ce03ece0-9b20-43eb-9df0-9dcdee8c7007",
+    "pis_id": 392288,
+    "verzija_guid": "3456882D-CE2D-40BF-A09E-FEE09CC39A61",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1978/11/5",
+    "glasnici_u_pis": [
+      "11/1978"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1473b3a5e539df63ab1b2f056aec01ebf22f67fcd52321ec6a7e358934f8c315",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

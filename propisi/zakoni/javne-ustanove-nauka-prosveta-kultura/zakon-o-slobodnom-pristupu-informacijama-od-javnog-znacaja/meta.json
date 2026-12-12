@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-slobodnom-pristupu-informacijama-od-javnog-znacaja",
+  "naziv": "Zakon o slobodnom pristupu informacijama od javnog značaja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-11-05"
+    },
+    {
+      "broj": "54/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-06-13"
+    },
+    {
+      "broj": "104/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "36/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-05-28"
+    },
+    {
+      "broj": "105/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0b7f7931-f230-45cf-b550-a1495539249d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0b7f7931-f230-45cf-b550-a1495539249d?lawActId=432980",
+    "pis_guid": "0b7f7931-f230-45cf-b550-a1495539249d",
+    "pis_id": 432980,
+    "verzija_guid": "9E67CA42-A925-4C8B-AF68-7E324EA2583A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/120/7",
+    "glasnici_u_pis": [
+      "120/2004",
+      "54/2007",
+      "104/2009",
+      "36/2010",
+      "105/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0d70a64e5116d61e4c20b9f806326a4fd54002a7177b4125b0ce19ac86869673",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

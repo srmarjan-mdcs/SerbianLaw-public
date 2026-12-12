@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-prosvetnoj-inspekciji",
+  "naziv": "Zakon o prosvetnoj inspekciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-06"
+    },
+    {
+      "broj": "129/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-28"
+    },
+    {
+      "broj": "76/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d6cbe668-0eea-4e4c-b3af-2c929035a2d4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d6cbe668-0eea-4e4c-b3af-2c929035a2d4?lawActId=435988",
+    "pis_guid": "d6cbe668-0eea-4e4c-b3af-2c929035a2d4",
+    "pis_id": 435988,
+    "verzija_guid": "E12160B3-D25E-4447-AD75-4C96B7ED4CC2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/27/3",
+    "glasnici_u_pis": [
+      "27/2018",
+      "129/2021",
+      "76/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4639d6abbce535ab9b49ecb0e1673409ce5d9d9f40b109da672c786a3bd9f455",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

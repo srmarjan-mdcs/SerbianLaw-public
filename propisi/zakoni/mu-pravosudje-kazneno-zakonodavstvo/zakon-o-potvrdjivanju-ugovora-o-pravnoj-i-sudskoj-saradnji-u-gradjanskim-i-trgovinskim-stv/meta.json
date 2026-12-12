@@ -1,0 +1,58 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-pravnoj-i-sudskoj-saradnji-u-gradjanskim-i-trgovinskim-stv",
+  "naziv": "Zakon o potvrđivanju Ugovora o pravnoj i sudskoj saradnji u građanskim i trgovinskim stvarima između Republike Srbije i Ujedinjenih Arapskih Emirata",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "3. Međunarodna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/60ff82fb-5e86-4a8c-9296-6f4920b82914",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/60ff82fb-5e86-4a8c-9296-6f4920b82914?lawActId=434883",
+    "pis_guid": "60ff82fb-5e86-4a8c-9296-6f4920b82914",
+    "pis_id": 434883,
+    "verzija_guid": "698A081E-7F72-48D7-948F-165B80AA9393",
+    "eli": "/eli/rep/mu/skupstina/zakon/2022/7/3",
+    "glasnici_u_pis": [
+      "7/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b8a2126ccc9c7fbc8e42d12163b1f2a92b18a2d272895d97ead3c21d08c37476",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "redosled_clanova",
+      "opis": "brojevi članova ne rastu redom"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 6 brojeva članova: 4, 5, 9, 22, 23, 24"
+    }
+  ]
+}

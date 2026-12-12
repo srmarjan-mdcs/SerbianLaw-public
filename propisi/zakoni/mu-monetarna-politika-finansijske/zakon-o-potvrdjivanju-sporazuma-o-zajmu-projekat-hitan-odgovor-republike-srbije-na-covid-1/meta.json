@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-hitan-odgovor-republike-srbije-na-covid-1",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat „Hitan odgovor Republike Srbije na COVID-19”) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-11-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7df9e01d-bb32-4736-a167-1a2b6f5de6bc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7df9e01d-bb32-4736-a167-1a2b6f5de6bc?lawActId=431189",
+    "pis_guid": "7df9e01d-bb32-4736-a167-1a2b6f5de6bc",
+    "pis_id": 431189,
+    "verzija_guid": "6D9ECA55-5119-4E71-9AD4-FECBC6EDCCD1",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/6/1",
+    "glasnici_u_pis": [
+      "6/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "abcc88c42906f0898bad430908d7dee4866b40f66d54e18c322bd4466e6e6852",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "id": "zakon-o-porezu-na-dodatu-vrednost",
+  "naziv": "Zakon o porezu na dodatu vrednost",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "84/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-07-24"
+    },
+    {
+      "broj": "86/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-07-30"
+    },
+    {
+      "broj": "61/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "61/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-06-30"
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "108/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-06"
+    },
+    {
+      "broj": "68/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-07-03"
+    },
+    {
+      "broj": "142/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-25"
+    },
+    {
+      "broj": "83/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-10-03"
+    },
+    {
+      "broj": "108/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-29"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "30/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-20"
+    },
+    {
+      "broj": "72/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-10-07"
+    },
+    {
+      "broj": "153/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-21"
+    },
+    {
+      "broj": "138/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-12"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4bde60fc-c101-40b3-853a-622119373352",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4bde60fc-c101-40b3-853a-622119373352?lawActId=440547",
+    "pis_guid": "4bde60fc-c101-40b3-853a-622119373352",
+    "pis_id": 440547,
+    "verzija_guid": "0c9fc2fd-a38b-412a-b3f6-89b069157ba0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/84/4",
+    "glasnici_u_pis": [
+      "84/2004",
+      "86/2004",
+      "61/2005",
+      "61/2007",
+      "93/2012",
+      "108/2013",
+      "68/2014",
+      "142/2014",
+      "83/2015",
+      "108/2016",
+      "113/2017",
+      "30/2018",
+      "72/2019",
+      "153/2020",
+      "138/2022",
+      "94/2024",
+      "109/2025",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "50c8ee5d8e9abc2d1e4ce7aa6a2791fa834e3972d6149b6469ff58f4b92a3f14",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

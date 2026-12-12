@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-sprecavanju-diskriminacije-osoba-sa-invaliditetom",
+  "naziv": "Zakon o sprečavanju diskriminacije osoba sa invaliditetom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-04-17"
+    },
+    {
+      "broj": "13/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/327c8154-e994-4831-91fc-929171007a47",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/327c8154-e994-4831-91fc-929171007a47?lawActId=427039",
+    "pis_guid": "327c8154-e994-4831-91fc-929171007a47",
+    "pis_id": 427039,
+    "verzija_guid": "63F872C3-7304-4368-82E5-A0282FB9A601",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/33/1",
+    "glasnici_u_pis": [
+      "33/2006",
+      "13/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f407ee421834a839f04df825d99bf6c395422865df263003693b1c231c348708",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

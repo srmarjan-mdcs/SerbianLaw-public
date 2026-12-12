@@ -1,0 +1,54 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-osnivanju-javnog-preduzeca-za-vazdusni-saobracaj",
+  "naziv": "Zakon o prestanku važenja Zakona o osnivanju Javnog preduzeća za vazdušni saobraćaj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "1. Privredna društva, preduzeća i preduzetnici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-02-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/92ca6d10-97fe-40b1-9f98-e8b4927067ea",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/92ca6d10-97fe-40b1-9f98-e8b4927067ea?lawActId=425348",
+    "pis_guid": "92ca6d10-97fe-40b1-9f98-e8b4927067ea",
+    "pis_id": 425348,
+    "verzija_guid": "D441DAA2-EBAD-467D-B669-A8AFFE5C6ADE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/18/6",
+    "glasnici_u_pis": [
+      "18/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c870f4811c012919300edfb328d09871ad9bfdf4b87137992f72e11d788370d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 995 znakova"
+    }
+  ]
+}

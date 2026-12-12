@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-dobrovoljnim-penzijskim-fondovima-i-penzijskim-planovima",
+  "naziv": "Zakon o dobrovoljnim penzijskim fondovima i penzijskim planovima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-06"
+    },
+    {
+      "broj": "31/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c9393f67-ec2a-4dd7-b50e-b4dffe874ba6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c9393f67-ec2a-4dd7-b50e-b4dffe874ba6?lawActId=426314",
+    "pis_guid": "c9393f67-ec2a-4dd7-b50e-b4dffe874ba6",
+    "pis_id": 426314,
+    "verzija_guid": "530143EB-ECC2-4D11-922F-55728D4E757B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/85/2",
+    "glasnici_u_pis": [
+      "85/2005",
+      "31/2011"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0bdf55dffa43eeb30141a4f95e8a22871a4795042c3781154f5d8739d0790517",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

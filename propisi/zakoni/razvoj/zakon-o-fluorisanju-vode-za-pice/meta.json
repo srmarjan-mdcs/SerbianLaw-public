@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-fluorisanju-vode-za-pice",
+  "naziv": "Zakon o fluorisanju vode za piće",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/1994",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1994-05-30"
+    },
+    {
+      "broj": "38/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-06-10"
+    },
+    {
+      "broj": "25/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-05-29"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fd9f3844-313d-40cc-8537-4edf43bb7fdc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fd9f3844-313d-40cc-8537-4edf43bb7fdc?lawActId=291946",
+    "pis_guid": "fd9f3844-313d-40cc-8537-4edf43bb7fdc",
+    "pis_id": 291946,
+    "verzija_guid": "8177120C-3206-40C7-9496-D818B35510A1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1994/35/4",
+    "glasnici_u_pis": [
+      "35/1994",
+      "38/1994",
+      "25/1996",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "42905b082b07adf9b0967707496000af27b24fa7656af426d9a5072ffbf5fa67",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

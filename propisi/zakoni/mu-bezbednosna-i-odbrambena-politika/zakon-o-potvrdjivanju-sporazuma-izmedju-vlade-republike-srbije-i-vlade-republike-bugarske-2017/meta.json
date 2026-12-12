@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-bugarske-2017",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Bugarske o izmeni Sporazuma između Vlade Republike Srbije i Vlade Republike Bugarske o policijskoj saradnji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a61ada49-7be9-474f-a165-db96d3ba5ba8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a61ada49-7be9-474f-a165-db96d3ba5ba8?lawActId=422609",
+    "pis_guid": "a61ada49-7be9-474f-a165-db96d3ba5ba8",
+    "pis_id": 422609,
+    "verzija_guid": "30B8ED6C-C91C-4113-85D1-830A36D18257",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/2/8",
+    "glasnici_u_pis": [
+      "2/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f7c4828643e5147ce5824c506793d1d40b30ae17465eb379f3a3fa75367af680",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

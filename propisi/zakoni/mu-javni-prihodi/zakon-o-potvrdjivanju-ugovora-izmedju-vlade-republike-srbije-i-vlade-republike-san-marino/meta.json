@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-vlade-republike-srbije-i-vlade-republike-san-marino",
+  "naziv": "Zakon o potvrđivanju Ugovora između Vlade Republike Srbije i Vlade Republike San Marino o izbegavanju dvostrukog oporezivanja i sprečavanju poreske evazije u odnosu na poreze na dohodak",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0b62ff11-2a14-448b-b8b1-cc75345d7e37",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0b62ff11-2a14-448b-b8b1-cc75345d7e37?lawActId=426711",
+    "pis_guid": "0b62ff11-2a14-448b-b8b1-cc75345d7e37",
+    "pis_id": 426711,
+    "verzija_guid": "A5FF0C61-38F7-45E8-8AE4-9042831F7CFC",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/12/7",
+    "glasnici_u_pis": [
+      "12/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb0c1dcc9f741469655315968b3927ed9ffc270b88971d4e698d517213bcfc76",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

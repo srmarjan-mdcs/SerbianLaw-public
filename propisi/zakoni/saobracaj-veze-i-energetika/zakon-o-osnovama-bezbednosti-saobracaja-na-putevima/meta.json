@@ -1,0 +1,159 @@
+{
+  "id": "zakon-o-osnovama-bezbednosti-saobracaja-na-putevima",
+  "naziv": "Zakon o osnovama bezbednosti saobraćaja na putevima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/1988",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1988-08-12"
+    },
+    {
+      "broj": "63/1988",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1988-10-28"
+    },
+    {
+      "broj": "80/1989",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1989-12-08"
+    },
+    {
+      "broj": "29/1990",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1990-06-08"
+    },
+    {
+      "broj": "11/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-02-15"
+    },
+    {
+      "broj": "34/1992",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1992-09-23"
+    },
+    {
+      "broj": "13/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-03-26"
+    },
+    {
+      "broj": "16/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-04-07"
+    },
+    {
+      "broj": "31/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-06-18"
+    },
+    {
+      "broj": "41/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-23"
+    },
+    {
+      "broj": "50/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-26"
+    },
+    {
+      "broj": "24/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-03-18"
+    },
+    {
+      "broj": "41/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-05-20"
+    },
+    {
+      "broj": "28/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-06-21"
+    },
+    {
+      "broj": "3/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-01-18"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/33b98193-f701-4d4b-864d-9f90502f15ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/33b98193-f701-4d4b-864d-9f90502f15ac?lawActId=421966",
+    "pis_guid": "33b98193-f701-4d4b-864d-9f90502f15ac",
+    "pis_id": 421966,
+    "verzija_guid": "EE408223-D032-4C53-A270-DFBBAD7F31AF",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1988/50/1",
+    "glasnici_u_pis": [
+      "50/1988",
+      "63/1988",
+      "80/1989",
+      "29/1990",
+      "11/1991",
+      "34/1992",
+      "13/1993",
+      "16/1993",
+      "31/1993",
+      "41/1993",
+      "50/1993",
+      "24/1994",
+      "41/1994",
+      "28/1996",
+      "3/2002",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a8117a2cfc407682a180af5401af6dc445885486bd0bbe8ae58541813c89ec1f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 50/1988, 63/1988, 80/1989, 29/1990, 11/1991, 34/1992, 13/1993, 16/1993, 31/1993, 41/1993, 50/1993, 24/1994, 41/1994, 28/1996, 3/2002, 101/2005, 41/2009; registar: 50/1988, 63/1988, 80/1989, 29/1990, 11/1991, 34/1992, 13/1993, 16/1993, 31/1993, 41/1993, 50/1993, 24/1994, 41/1994, 28/1996, 3/2002, 101/2005"
+    }
+  ]
+}

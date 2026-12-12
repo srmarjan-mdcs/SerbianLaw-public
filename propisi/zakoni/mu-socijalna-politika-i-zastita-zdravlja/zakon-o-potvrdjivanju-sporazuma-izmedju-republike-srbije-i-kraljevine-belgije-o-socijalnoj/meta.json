@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-kraljevine-belgije-o-socijalnoj",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Kraljevine Belgije o socijalnoj sigurnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "3. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13ebdfac-1c89-43d1-b9f1-3b4cae305d3c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13ebdfac-1c89-43d1-b9f1-3b4cae305d3c?lawActId=411649",
+    "pis_guid": "13ebdfac-1c89-43d1-b9f1-3b4cae305d3c",
+    "pis_id": 411649,
+    "verzija_guid": "28E9F8EE-00A6-4063-8E40-8CF857CFE1A6",
+    "eli": "/eli/rep/mu/skupstina/zakon/2010/12/19",
+    "glasnici_u_pis": [
+      "12/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "23a0ee64c1a7fd6be928c24a21da204046303984772adde4b4eb7d02b38137fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

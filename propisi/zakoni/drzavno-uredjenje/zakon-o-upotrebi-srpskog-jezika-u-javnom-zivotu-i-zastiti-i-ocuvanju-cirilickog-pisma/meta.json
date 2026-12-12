@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-upotrebi-srpskog-jezika-u-javnom-zivotu-i-zastiti-i-ocuvanju-cirilickog-pisma",
+  "naziv": "Zakon o upotrebi srpskog jezika u javnom životu i zaštiti i očuvanju ćiriličkog pisma ",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "5. Službena upotreba jezika i pisama"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-09-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b719d1ae-73da-4a72-a4b9-727913dfde2c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b719d1ae-73da-4a72-a4b9-727913dfde2c?lawActId=432741",
+    "pis_guid": "b719d1ae-73da-4a72-a4b9-727913dfde2c",
+    "pis_id": 432741,
+    "verzija_guid": "C656923E-498F-45F1-A186-6685F3AD473E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/89/1",
+    "glasnici_u_pis": [
+      "89/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "39fa794c5104b0265245b4c0f5becd27cf8582a6c3d5e407fa2ad225957fbed7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

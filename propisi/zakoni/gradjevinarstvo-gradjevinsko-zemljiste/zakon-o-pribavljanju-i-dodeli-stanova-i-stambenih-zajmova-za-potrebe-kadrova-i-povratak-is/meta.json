@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-pribavljanju-i-dodeli-stanova-i-stambenih-zajmova-za-potrebe-kadrova-i-povratak-is",
+  "naziv": "Zakon o pribavljanju i dodeli stanova i stambenih zajmova za potrebe kadrova i povratak iseljenih lica u AP Kosovo i Metohiju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-12-04"
+    },
+    {
+      "broj": "74/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c8b8597b-d176-45b9-abcc-58ef8ecafdfc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c8b8597b-d176-45b9-abcc-58ef8ecafdfc?lawActId=419569",
+    "pis_guid": "c8b8597b-d176-45b9-abcc-58ef8ecafdfc",
+    "pis_id": 419569,
+    "verzija_guid": "6AB7575D-E619-462C-AA95-B280B9DC6741",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1998/59/3",
+    "glasnici_u_pis": [
+      "59/1998",
+      "74/1999"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e6ce264888aa72a12c59e18b4efa85ad5e4421d6a0c20c9dcd86b2a0a6cd8595",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

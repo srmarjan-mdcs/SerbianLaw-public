@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-nacionalnom-dnk-registru",
+  "naziv": "Zakon o nacionalnom DNK registru",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-26"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4acebab3-27f1-4671-bd12-e0397db6c667",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4acebab3-27f1-4671-bd12-e0397db6c667?lawActId=440532",
+    "pis_guid": "4acebab3-27f1-4671-bd12-e0397db6c667",
+    "pis_id": 440532,
+    "verzija_guid": "3ec45d1a-be8b-40ef-9bb9-abd0534e4fe2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/24/5",
+    "glasnici_u_pis": [
+      "24/2018",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e4a3d69e0ff468abb61b9a662a8eb04a981df023f5976e2b5b1fbc0c23499254",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

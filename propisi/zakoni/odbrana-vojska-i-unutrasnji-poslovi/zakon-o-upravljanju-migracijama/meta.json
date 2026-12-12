@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-upravljanju-migracijama",
+  "naziv": "Zakon o upravljanju migracijama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "11. Migracije, izbeglice i raseljena lica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-11-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/41b86725-8042-4118-a8d5-1cc5bcf709d3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/41b86725-8042-4118-a8d5-1cc5bcf709d3?lawActId=422095",
+    "pis_guid": "41b86725-8042-4118-a8d5-1cc5bcf709d3",
+    "pis_id": 422095,
+    "verzija_guid": "EF2E415A-7DF1-4CAA-8B5E-A2E05A806A17",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/107/3",
+    "glasnici_u_pis": [
+      "107/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1c9b615fd125680830a43e35a7bf7ee3ec96e16e59e89fd9ea9a91bfde62e35f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

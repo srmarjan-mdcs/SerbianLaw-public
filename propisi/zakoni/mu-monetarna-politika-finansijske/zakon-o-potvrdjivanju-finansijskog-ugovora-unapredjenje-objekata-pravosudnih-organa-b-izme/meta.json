@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-unapredjenje-objekata-pravosudnih-organa-b-izme",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora „Unapređenje objekata pravosudnih organa B” između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3f50199f-6a23-410f-b1e9-fe8456046afd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3f50199f-6a23-410f-b1e9-fe8456046afd?lawActId=422765",
+    "pis_guid": "3f50199f-6a23-410f-b1e9-fe8456046afd",
+    "pis_id": 422765,
+    "verzija_guid": "DBF11954-81A7-4D8A-975B-7292F5B987CD",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/3/2",
+    "glasnici_u_pis": [
+      "3/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "29d62d5c4369ad1fde037ab8db7795385f5ed01c0b07fa2420c219858180d21c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

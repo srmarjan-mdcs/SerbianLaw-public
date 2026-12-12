@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-naucnoistrazivackoj-delatnosti",
+  "naziv": "Zakon o naučnoistraživačkoj delatnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "4. Naučnoistraživačka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-12"
+    },
+    {
+      "broj": "50/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-06-13"
+    },
+    {
+      "broj": "18/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-03-26"
+    },
+    {
+      "broj": "112/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-30"
+    },
+    {
+      "broj": "49/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/61036934-5a2d-48df-bc4f-6aee10f436b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/61036934-5a2d-48df-bc4f-6aee10f436b9?lawActId=428714",
+    "pis_guid": "61036934-5a2d-48df-bc4f-6aee10f436b9",
+    "pis_id": 428714,
+    "verzija_guid": "E29C55E6-96FD-4725-AF91-38FBF0B3EBCD",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/110/2",
+    "glasnici_u_pis": [
+      "110/2005",
+      "50/2006",
+      "18/2010",
+      "112/2015",
+      "49/2019"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "77e674f3c23e306b223bacd9ddc71b47b801fa8197e032ba48a21a772eebd9de",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 26 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    }
+  ]
+}

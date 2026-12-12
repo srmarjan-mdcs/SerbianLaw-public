@@ -1,0 +1,97 @@
+{
+  "id": "zakon-o-organizaciji-i-nadleznosti-drzavnih-organa-u-postupku-za-ratne-zlocine",
+  "naziv": "Zakon o organizaciji i nadležnosti državnih organa u postupku za ratne zločine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "67/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-07-01"
+    },
+    {
+      "broj": "135/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-12-21"
+    },
+    {
+      "broj": "61/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "101/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-11-06"
+    },
+    {
+      "broj": "104/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "101/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-30"
+    },
+    {
+      "broj": "6/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-22"
+    },
+    {
+      "broj": "10/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9b40ddf6-7b47-49d1-a4e8-92c9fd640ee1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9b40ddf6-7b47-49d1-a4e8-92c9fd640ee1?lawActId=435084",
+    "pis_guid": "9b40ddf6-7b47-49d1-a4e8-92c9fd640ee1",
+    "pis_id": 435084,
+    "verzija_guid": "76A798E6-2AC7-4FD4-8C55-3229A85FA947",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2003/67/4",
+    "glasnici_u_pis": [
+      "67/2003",
+      "135/2004",
+      "61/2005",
+      "101/2007",
+      "104/2009",
+      "101/2011",
+      "6/2015",
+      "10/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "40009c02d801733e573cf1b3493a20c9e290727b394e7d16dd2f4f0d85b0aa98",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-kreditu-izmedju-evropske-unije-i-republike-srbije-i-naro",
+  "naziv": "Zakon o potvrđivanju Sporazuma o kreditu između Evropske unije i Republike Srbije i Narodne banke Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fd83ab7c-1334-46eb-a7f7-928b41e07c35",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fd83ab7c-1334-46eb-a7f7-928b41e07c35?lawActId=409781",
+    "pis_guid": "fd83ab7c-1334-46eb-a7f7-928b41e07c35",
+    "pis_id": 409781,
+    "verzija_guid": "7DE1B6A6-EB1E-4AF0-BBF2-C99F799C73FA",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/1/1",
+    "glasnici_u_pis": [
+      "1/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "15b72a2615ef453cbc4f2e3625c3d4e4a080d741912d527ceaee5caf607e8ca7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-planskom-sistemu-republike-srbije",
+  "naziv": "Zakon o planskom sistemu Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8d252714-1d35-419d-ab7f-bd230b962ab3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8d252714-1d35-419d-ab7f-bd230b962ab3?lawActId=425552",
+    "pis_guid": "8d252714-1d35-419d-ab7f-bd230b962ab3",
+    "pis_id": 425552,
+    "verzija_guid": "0FC07FFA-0E48-46FE-965F-DDA46D60B2EB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/30/1",
+    "glasnici_u_pis": [
+      "30/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bcceb864d62be835604d9cb558b148c15e4e0c3b28a870eda7ce9cd37f2a3f05",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

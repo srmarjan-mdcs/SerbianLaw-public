@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-proglasenju-parka-oplenac-za-prostorni-memorijalni-prirodni-spomenik",
+  "naziv": "Zakon o proglašenju parka Oplenac za prostorni memorijalni prirodni spomenik",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "13. Nacionalni parkovi i zaštićena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/1967",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1967-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/1967",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1dcf30b1-7e9a-45f8-a428-fb5f7c233641",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1dcf30b1-7e9a-45f8-a428-fb5f7c233641?lawActId=375235",
+    "pis_guid": "1dcf30b1-7e9a-45f8-a428-fb5f7c233641",
+    "pis_id": 375235,
+    "verzija_guid": "236042C9-4B09-45CE-8FFF-422DAD2B12DD",
+    "eli": "/eli/rep/sgsrs/skupstina/zakon/1967/25/2",
+    "glasnici_u_pis": [
+      "25/1967"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "066d8fd60f17e216779b90910b7653fdf2f2d9fb77914b93359c57a9ff22bb32",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

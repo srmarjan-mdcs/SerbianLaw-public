@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-integrisanom-sprecavanju-i-kontroli-zagadjivanja-zivotne-sredine",
+  "naziv": "Zakon o integrisanom sprečavanju i kontroli zagađivanja životne sredine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/72d94bd6-a43e-4249-8b06-6f50f9fee3ea",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/72d94bd6-a43e-4249-8b06-6f50f9fee3ea?lawActId=440338",
+    "pis_guid": "72d94bd6-a43e-4249-8b06-6f50f9fee3ea",
+    "pis_id": 440338,
+    "verzija_guid": "ca2a2b08-f645-496d-a4e9-67fd1bf90d44",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/63/6",
+    "glasnici_u_pis": [
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "603e949a2dc98e1e18866e38e1752c96b8b404135675ef08d6cdec7867a14be4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

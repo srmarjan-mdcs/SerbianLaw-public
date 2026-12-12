@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-u-oblasti-odbrane-izmedju-vlade-republike-srbij-2012",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji u oblasti odbrane između Vlade Republike Srbije i Vlade Republike Grčke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b8dc1a0a-18cb-440e-bbad-5c5ee0adf7c6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b8dc1a0a-18cb-440e-bbad-5c5ee0adf7c6?lawActId=408886",
+    "pis_guid": "b8dc1a0a-18cb-440e-bbad-5c5ee0adf7c6",
+    "pis_id": 408886,
+    "verzija_guid": "F4E33AE2-FEA2-4883-914E-F846064B4C13",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/6/2",
+    "glasnici_u_pis": [
+      "6/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6fd946d39dac6663f54892e5d702e616f44007cd73d45366e484cb8c3fd8dedf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

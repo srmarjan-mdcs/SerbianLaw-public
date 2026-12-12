@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-vojnobezbednosnoj-agenciji-i-vojnoobavestajnoj-agenciji",
+  "naziv": "Zakon o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-10-28"
+    },
+    {
+      "broj": "55/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-06-01"
+    },
+    {
+      "broj": "17/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-02-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d1dc52e5-686f-4818-b5f0-8191c912eb30",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d1dc52e5-686f-4818-b5f0-8191c912eb30?lawActId=424940",
+    "pis_guid": "d1dc52e5-686f-4818-b5f0-8191c912eb30",
+    "pis_id": 424940,
+    "verzija_guid": "8E4F5E83-6FA8-4A26-97C9-A2C9C81309E1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/88/6",
+    "glasnici_u_pis": [
+      "88/2009",
+      "55/2012",
+      "17/2013"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "da06706a57a2bbc5b3ada23222a0fb37b762fe3227ee562c4e943b1ec1dfacdf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

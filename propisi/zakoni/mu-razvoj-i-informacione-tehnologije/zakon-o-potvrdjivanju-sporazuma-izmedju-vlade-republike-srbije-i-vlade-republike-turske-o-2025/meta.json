@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-turske-o-2025",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Turske o saradnji u oblasti inovacija u naprednim tehnologijama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VIII RAZVOJ I INFORMACIONE TEHNOLOGIJE",
+    "2. Informacione tehnologije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7131e088-0c9b-4250-a41a-cd393614534a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7131e088-0c9b-4250-a41a-cd393614534a?lawActId=439145",
+    "pis_guid": "7131e088-0c9b-4250-a41a-cd393614534a",
+    "pis_id": 439145,
+    "verzija_guid": "22155ccb-160e-46dd-a51d-d720953607ad",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/10/2",
+    "glasnici_u_pis": [
+      "10/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1b9ba609dee78367255cbb82e0e2ba8d55adca2b3f4a3009dab26d32ce3ec0f7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-povlasticama-u-unutrasnjem-putnickom-saobracaju-invalidnih-lica",
+  "naziv": "Zakon o povlasticama u unutrašnjem putničkom saobraćaju invalidnih lica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "12. Zaštita osoba sa invaliditetom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/1993",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1993-03-19"
+    },
+    {
+      "broj": "25/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-03-31"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b899eb83-c3eb-4281-8b06-aed242b475f4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b899eb83-c3eb-4281-8b06-aed242b475f4?lawActId=423562",
+    "pis_guid": "b899eb83-c3eb-4281-8b06-aed242b475f4",
+    "pis_id": 423562,
+    "verzija_guid": "0B5C4FD0-5430-4A42-91A6-AEB716B1A146",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1993/22/2",
+    "glasnici_u_pis": [
+      "22/1993",
+      "25/1993",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d7d8051726c2e762990dc0280a5f0692d508d77ca87c9e85efe4e03d5107fad2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

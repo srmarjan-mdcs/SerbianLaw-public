@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-kojim-se-regulise-odgovornost-za-naknadu-troskova-izmedju-re",
+  "naziv": "Zakon o potvrđivanju Ugovora kojim se reguliše odgovornost za naknadu troškova između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4640d4b8-951d-4ca7-bfad-d121d74c2484",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4640d4b8-951d-4ca7-bfad-d121d74c2484?lawActId=409780",
+    "pis_guid": "4640d4b8-951d-4ca7-bfad-d121d74c2484",
+    "pis_id": 409780,
+    "verzija_guid": "0E0E9ADF-25A9-438A-8978-76AB8D814A66",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/1/11",
+    "glasnici_u_pis": [
+      "1/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f97bee045d3a2a6bac0a1f05ce9b5d57576236bbfef2a9f245db0c5531cacf9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

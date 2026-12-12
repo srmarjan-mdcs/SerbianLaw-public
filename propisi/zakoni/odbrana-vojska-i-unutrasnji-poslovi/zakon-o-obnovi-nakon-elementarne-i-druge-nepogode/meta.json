@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-obnovi-nakon-elementarne-i-druge-nepogode",
+  "naziv": "Zakon o obnovi nakon elementarne i druge nepogode",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "12. Vanredne situacije (civilna zaštita, elementarne i druge nepogode)"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/76bb63a0-b2d9-4fb1-a4da-da75db8814ce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/76bb63a0-b2d9-4fb1-a4da-da75db8814ce?lawActId=418781",
+    "pis_guid": "76bb63a0-b2d9-4fb1-a4da-da75db8814ce",
+    "pis_id": 418781,
+    "verzija_guid": "5A17BA24-3B4E-4D8F-9CF6-83D78F615DBE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/112/15",
+    "glasnici_u_pis": [
+      "112/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ad1fb4312ef594f3222b420755e67a4494c54e17eb599a1858cf3d0673c45753",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

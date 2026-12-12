@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-otp-bank-nyrt-otp-banka-srbija-a-d-nov",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist OTP BANK NYRT, OTP Banka Srbija a.d. Novi Sad i DSK BANK AD po zaduženju Javnog preduzeća „Srbijagas” Novi Sad",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/be59f7b0-3d92-462a-8603-c40ab9191d7b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/be59f7b0-3d92-462a-8603-c40ab9191d7b?lawActId=435440",
+    "pis_guid": "be59f7b0-3d92-462a-8603-c40ab9191d7b",
+    "pis_id": 435440,
+    "verzija_guid": "FDF956A1-000F-40B4-865E-C2C19AC58697",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/35/6",
+    "glasnici_u_pis": [
+      "35/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a99594edb42eaca2f1030b8109501c5e79cef41c32af76dde46d968b853e0729",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

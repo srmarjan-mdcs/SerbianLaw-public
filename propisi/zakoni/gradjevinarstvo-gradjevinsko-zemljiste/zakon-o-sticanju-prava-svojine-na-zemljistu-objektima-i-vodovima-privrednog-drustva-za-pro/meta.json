@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro",
+  "naziv": "Zakon o sticanju prava svojine na zemljištu, objektima i vodovima Privrednog društva za proizvodnju i preradu čelika Železara Smederevo d.o.o. Smederevo",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-25"
+    },
+    {
+      "broj": "85/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-10-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d3812028-98df-4941-8b6b-ca2391b317b8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d3812028-98df-4941-8b6b-ca2391b317b8?lawActId=416755",
+    "pis_guid": "d3812028-98df-4941-8b6b-ca2391b317b8",
+    "pis_id": 416755,
+    "verzija_guid": "0335D9DB-C534-423A-83F2-2506FC68EE41",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/15/4",
+    "glasnici_u_pis": [
+      "15/2016",
+      "85/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fd66588d350064114624a76bb8a15e05d26bde7cbe5cdf28c95549142d37a3bf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

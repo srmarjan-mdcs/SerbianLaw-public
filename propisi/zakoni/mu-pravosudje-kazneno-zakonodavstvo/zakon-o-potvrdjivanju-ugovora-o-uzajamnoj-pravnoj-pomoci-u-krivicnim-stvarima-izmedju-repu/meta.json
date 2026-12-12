@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-uzajamnoj-pravnoj-pomoci-u-krivicnim-stvarima-izmedju-repu",
+  "naziv": "Zakon o potvrđivanju Ugovora o uzajamnoj pravnoj pomoći u krivičnim stvarima između Republike Srbije i Ujedinjenih Arapskih Emirata",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "3. Međunarodna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cc88e6e9-d62c-4972-9f60-e864fb560a65",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cc88e6e9-d62c-4972-9f60-e864fb560a65?lawActId=434884",
+    "pis_guid": "cc88e6e9-d62c-4972-9f60-e864fb560a65",
+    "pis_id": 434884,
+    "verzija_guid": "FF6F0FDA-96B8-4335-8BB3-0D09820A461F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2022/7/4",
+    "glasnici_u_pis": [
+      "7/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4690cf38b6501b82755a1636ad876a34164994b92bbca7a502a1abecbf6b1c1b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

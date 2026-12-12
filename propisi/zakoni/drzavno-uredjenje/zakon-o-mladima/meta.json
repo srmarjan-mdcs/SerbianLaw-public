@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-mladima",
+  "naziv": "Zakon o mladima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-07-08"
+    },
+    {
+      "broj": "116/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-10-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "116/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fa0d49d2-1cd0-4a7b-8f7b-271e488ae3bf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fa0d49d2-1cd0-4a7b-8f7b-271e488ae3bf?lawActId=434513",
+    "pis_guid": "fa0d49d2-1cd0-4a7b-8f7b-271e488ae3bf",
+    "pis_id": 434513,
+    "verzija_guid": "06432D9B-8B4B-4D4F-8A20-0D3337E1C453",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/50/1",
+    "glasnici_u_pis": [
+      "50/2011",
+      "116/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "67d54eb2e0cca7efebd167db3f71a51144c9b19344aa4ccc70ccbb988bdc3bc6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

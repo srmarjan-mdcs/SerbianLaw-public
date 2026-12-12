@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-pribavljanja-2013",
+  "naziv": "Zakon o utvrđivanju javnog interesa i posebnim postupcima eksproprijacije i pribavljanja dokumentacije radi realizacije izgradnje magistralnog gasovoda granica Bugarske – granica Mađarske",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-02-21"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/638bdc80-1362-4863-abef-f02c6a0de822",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/638bdc80-1362-4863-abef-f02c6a0de822?lawActId=427311",
+    "pis_guid": "638bdc80-1362-4863-abef-f02c6a0de822",
+    "pis_id": 427311,
+    "verzija_guid": "BFAAB065-C375-4216-B8BA-D230D0E930E5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/17/2",
+    "glasnici_u_pis": [
+      "17/2013",
+      "95/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f1321c05146a82a16e356d7418996cd8c7f808d02d212c9430c346e9be4d7624",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

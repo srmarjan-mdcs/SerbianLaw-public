@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-otp-banka-srbija-a-d-novi-sad-banca-in",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist OTP banka Srbija a.d. Novi Sad, Banca Intesa a.d. Beograd, „AIK BANKA” a.d. Beograd i UniCredit Bank Srbija a.d. Beograd po zaduženju Javnog preduzeća „Srbijagas” Novi Sad",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "142/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-25"
+    },
+    {
+      "broj": "30/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e2ac5cc-7d2a-4d64-9c87-be328f2cbf59",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e2ac5cc-7d2a-4d64-9c87-be328f2cbf59?lawActId=425577",
+    "pis_guid": "7e2ac5cc-7d2a-4d64-9c87-be328f2cbf59",
+    "pis_id": 425577,
+    "verzija_guid": "2E10D144-F91F-4F7E-9DF7-356F36C393F3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/142/10",
+    "glasnici_u_pis": [
+      "142/2014",
+      "30/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c668c6a17dca5da357bad243dd3f5838f6af56d44fe8c994c51acc93ef1e051",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

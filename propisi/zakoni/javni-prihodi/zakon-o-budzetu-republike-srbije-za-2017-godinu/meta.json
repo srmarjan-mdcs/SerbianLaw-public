@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-budzetu-republike-srbije-za-2017-godinu",
+  "naziv": "Zakon o budžetu Republike Srbije za 2017. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-12"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e215851d-ea74-43b0-b50f-15f08bc0cfcf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e215851d-ea74-43b0-b50f-15f08bc0cfcf?lawActId=424496",
+    "pis_guid": "e215851d-ea74-43b0-b50f-15f08bc0cfcf",
+    "pis_id": 424496,
+    "verzija_guid": "53939874-19AE-46D6-B105-25B51257F090",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/99/1",
+    "glasnici_u_pis": [
+      "99/2016",
+      "113/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dce658964fe007f3c85cf647fcf425496499d1603d2631e15a5187aa26cfc62f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

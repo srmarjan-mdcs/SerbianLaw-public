@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-kontragarancije-republike-srbije-srbiji-i-crnoj-gori-kao-garantu-prema-evr-2003",
+  "naziv": "Zakon o davanju kontragarancije Republike Srbije Srbiji i Crnoj Gori kao garantu prema Evropskoj banci za obnovu i razvoj po zajmu gradu Kragujevcu, gradu Nišu i gradu Novom Sadu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-02-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c61e01d4-61fd-481b-a52f-4ec2425863c0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c61e01d4-61fd-481b-a52f-4ec2425863c0?lawActId=422991",
+    "pis_guid": "c61e01d4-61fd-481b-a52f-4ec2425863c0",
+    "pis_id": 422991,
+    "verzija_guid": "1ACA0835-B75D-4DFB-A59B-1AEF3A2FE57F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2003/18/2",
+    "glasnici_u_pis": [
+      "18/2003"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "08c16951549497d8ccecdadc7cd3edc30b117af86ce73160208a809fccd53971",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "zakon-o-resavanju-sukoba-zakona-sa-propisima-drugih-zemalja",
+  "naziv": "Zakon o rešavanju sukoba zakona sa propisima drugih zemalja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/1982",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1982-07-23"
+    },
+    {
+      "broj": "72/1982",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1982-12-03"
+    },
+    {
+      "broj": "46/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-10-04"
+    },
+    {
+      "broj": "46/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0697dde9-cee5-4bc0-a22c-bed819f26b74",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0697dde9-cee5-4bc0-a22c-bed819f26b74?lawActId=422101",
+    "pis_guid": "0697dde9-cee5-4bc0-a22c-bed819f26b74",
+    "pis_id": 422101,
+    "verzija_guid": "08553017-0840-470A-9311-17CC091B7B46",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1982/43/2",
+    "glasnici_u_pis": [
+      "43/1982",
+      "72/1982",
+      "46/1996",
+      "46/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "811b4529b097bec5016cc0e0649a310427a4d64b89104fe0c87977f97ee2cdcf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 4 brojeva članova: 97, 98, 99, 100"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 46/1996; registar: 43/1982, 72/1982, 46/1996, 46/2006"
+    }
+  ]
+}

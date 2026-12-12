@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-madjarske-o-saradnj-2020",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Mađarske o saradnji u oblasti održivog upravljanja prekograničnim vodama i slivovima od zajedničkog interesa",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/12579ced-afe7-492c-a130-66d0d0a6050a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/12579ced-afe7-492c-a130-66d0d0a6050a?lawActId=430022",
+    "pis_guid": "12579ced-afe7-492c-a130-66d0d0a6050a",
+    "pis_id": 430022,
+    "verzija_guid": "C52BE636-53F3-48E9-9A08-30AD97AC4300",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/4/21",
+    "glasnici_u_pis": [
+      "4/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4e0f24ec4f517181dc38f11b0b39a66bcc2f78f4c95eca2a74d494b833c55b65",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

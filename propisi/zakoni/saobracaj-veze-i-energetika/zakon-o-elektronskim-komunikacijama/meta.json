@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-elektronskim-komunikacijama",
+  "naziv": "Zakon o elektronskim komunikacijama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/54fc78b1-4aa0-4cd0-837a-0c709c5b6ddf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/54fc78b1-4aa0-4cd0-837a-0c709c5b6ddf?lawActId=435418",
+    "pis_guid": "54fc78b1-4aa0-4cd0-837a-0c709c5b6ddf",
+    "pis_id": 435418,
+    "verzija_guid": "CB284564-2B36-4B8E-AE40-629C455CC359",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/35/1",
+    "glasnici_u_pis": [
+      "35/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "815563b1db6e6e33e11616fbca151edc91aa8102009bf13f5605f53a3ad609a3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

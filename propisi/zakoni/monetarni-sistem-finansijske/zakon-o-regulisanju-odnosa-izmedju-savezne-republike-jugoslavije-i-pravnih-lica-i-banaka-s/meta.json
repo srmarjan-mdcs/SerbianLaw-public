@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-regulisanju-odnosa-izmedju-savezne-republike-jugoslavije-i-pravnih-lica-i-banaka-s",
+  "naziv": "Zakon o regulisanju odnosa između Savezne Republike Jugoslavije i pravnih lica i banaka sa teritorije Savezne Republike Jugoslavije koje su prvobitni dužnici ili garanti prema poveriocima Pariskog i Londonskog kluba",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-07-03"
+    },
+    {
+      "broj": "7/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-01-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2b7e2190-7b88-4e81-a64d-b24c19b34540",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2b7e2190-7b88-4e81-a64d-b24c19b34540?lawActId=423034",
+    "pis_guid": "2b7e2190-7b88-4e81-a64d-b24c19b34540",
+    "pis_id": 423034,
+    "verzija_guid": "67C4CCF7-B53C-410C-8705-4B8324C10A77",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/36/1",
+    "glasnici_u_pis": [
+      "36/2002",
+      "7/2003"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "55f4dee54645946deab0f3f9e9772078edb193bdd401d95d3f11a539cdbd8b92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

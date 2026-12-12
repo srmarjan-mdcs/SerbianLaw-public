@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-pojednostavljenom-radnom-angazovanju-na-sezonskim-poslovima-u-odredjenim-delatnost",
+  "naziv": "Zakon o pojednostavljenom radnom angažovanju na sezonskim poslovima u određenim delatnostima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b74c9e90-ac13-41cb-b360-d06e310924b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b74c9e90-ac13-41cb-b360-d06e310924b9?lawActId=426216",
+    "pis_guid": "b74c9e90-ac13-41cb-b360-d06e310924b9",
+    "pis_id": 426216,
+    "verzija_guid": "2ECABF1F-F282-4845-9571-21DBEBB870F7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/50/2",
+    "glasnici_u_pis": [
+      "50/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5d26d36495dce21d197f30402a9e13263124208b6925099158e3d329c1c8f624",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

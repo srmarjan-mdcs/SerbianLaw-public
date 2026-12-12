@@ -1,0 +1,59 @@
+{
+  "id": "zakon-o-izmeni-zakona-o-potvrdjivanju-evropske-konvencije-o-ekstradiciji-sa-dodatnim-proto",
+  "naziv": "Zakon o izmeni Zakona o potvrđivanju Evropske konvencije o ekstradiciji, sa dodatnim protokolima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "6. Postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9304f4ff-e587-4226-ae5c-44b9359f48d6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9304f4ff-e587-4226-ae5c-44b9359f48d6?lawActId=409362",
+    "pis_guid": "9304f4ff-e587-4226-ae5c-44b9359f48d6",
+    "pis_id": 409362,
+    "verzija_guid": "E415A2A6-29A6-4B14-ACBD-2F3E10A6908D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2010/12/15",
+    "glasnici_u_pis": [
+      "12/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "87da188dc7742efddf632316ad358d25381d01d33f64eecc1de4f7fdf472e0cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[12/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 916 znakova"
+    }
+  ]
+}

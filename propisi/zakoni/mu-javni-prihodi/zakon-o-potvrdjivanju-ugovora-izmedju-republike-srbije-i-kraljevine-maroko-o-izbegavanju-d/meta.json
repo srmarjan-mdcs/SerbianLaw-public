@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-republike-srbije-i-kraljevine-maroko-o-izbegavanju-d",
+  "naziv": "Zakon o potvrđivanju Ugovora između Republike Srbije i Kraljevine Maroko o izbegavanju dvostrukog oporezivanja u odnosu na poreze na dohodak",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e492f33-998d-46b6-9b6b-a6180e1ec2de",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4e492f33-998d-46b6-9b6b-a6180e1ec2de?lawActId=409488",
+    "pis_guid": "4e492f33-998d-46b6-9b6b-a6180e1ec2de",
+    "pis_id": 409488,
+    "verzija_guid": "04A0CABD-00B6-4CFE-A82B-162027D29E57",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/13/10",
+    "glasnici_u_pis": [
+      "13/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c888d6c379d52dba85cd932d5ec8600490072ddbf657cc4143b7a20c777cc519",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

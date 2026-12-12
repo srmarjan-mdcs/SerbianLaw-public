@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-detektivskoj-delatnosti",
+  "naziv": "Zakon o detektivskoj delatnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "14. Detektivska delatnost i privatno obezbeđenje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-27"
+    },
+    {
+      "broj": "87/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/783dde5d-515d-493e-b9c5-e728bdf63add",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/783dde5d-515d-493e-b9c5-e728bdf63add?lawActId=427030",
+    "pis_guid": "783dde5d-515d-493e-b9c5-e728bdf63add",
+    "pis_id": 427030,
+    "verzija_guid": "DD0A1B8A-2252-4915-820D-FDC94D59F301",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/104/2",
+    "glasnici_u_pis": [
+      "104/2013",
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7e40a26dc527902e28ed26371190e9d9cde2eff9b8bab5c874c310a24a0b9a2e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

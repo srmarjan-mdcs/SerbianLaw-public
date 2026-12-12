@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-finske-o",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Finske o sukcesiji i konsolidaciji bilateralnih ugovora",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "3. Zaključivanje, važenje i sukcesija međunarodnih ugovora"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6c20f6da-9f34-4628-ac3d-16222828986f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6c20f6da-9f34-4628-ac3d-16222828986f?lawActId=408611",
+    "pis_guid": "6c20f6da-9f34-4628-ac3d-16222828986f",
+    "pis_id": 408611,
+    "verzija_guid": "31882133-BB39-490E-8044-73A4D3D55165",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/23/4",
+    "glasnici_u_pis": [
+      "23/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c44b5d948e491c3433dae3f5589cc3b86dc6c7c02692018c576e89df90e5d7a5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

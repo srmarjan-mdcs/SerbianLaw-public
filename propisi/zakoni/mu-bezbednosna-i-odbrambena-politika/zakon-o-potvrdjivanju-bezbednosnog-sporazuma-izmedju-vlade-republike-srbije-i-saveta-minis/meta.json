@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-bezbednosnog-sporazuma-izmedju-vlade-republike-srbije-i-saveta-minis",
+  "naziv": "Zakon o potvrđivanju Bezbednosnog sporazuma između Vlade Republike Srbije i Saveta ministara Bosne i Hercegovine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-09-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/22c6b5bd-7257-47cc-bb60-efff05296583",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/22c6b5bd-7257-47cc-bb60-efff05296583?lawActId=408866",
+    "pis_guid": "22c6b5bd-7257-47cc-bb60-efff05296583",
+    "pis_id": 408866,
+    "verzija_guid": "995AB924-A6E5-4C8E-8289-4C3FFC27E27E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/10/2",
+    "glasnici_u_pis": [
+      "10/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b7a0c3ff2493bf9f0ae50965e6ca27a11d1e4f94c957424be99d6c0184cf8f62",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

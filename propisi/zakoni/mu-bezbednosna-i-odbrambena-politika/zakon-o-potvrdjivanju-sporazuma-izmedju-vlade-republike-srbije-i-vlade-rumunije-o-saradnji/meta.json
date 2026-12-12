@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-rumunije-o-saradnji",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Rumunije o saradnji u oblasti odbrane",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-05-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bb5dc468-27d4-49cf-870a-a7f411bcd2db",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bb5dc468-27d4-49cf-870a-a7f411bcd2db?lawActId=425770",
+    "pis_guid": "bb5dc468-27d4-49cf-870a-a7f411bcd2db",
+    "pis_id": 425770,
+    "verzija_guid": "219BCC50-3591-485B-9982-05FF8ED6904B",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/4/4",
+    "glasnici_u_pis": [
+      "4/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fede182fe27f3393670a9a9b7f0c63e9a2cd80186578227c4b26e15891642868",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

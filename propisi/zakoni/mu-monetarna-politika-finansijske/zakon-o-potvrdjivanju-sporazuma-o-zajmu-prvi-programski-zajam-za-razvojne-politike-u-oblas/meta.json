@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-prvi-programski-zajam-za-razvojne-politike-u-oblas",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Prvi programski zajam za razvojne politike u oblasti javnih rashoda i javnih preduzeća) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cbd622b4-b438-4dd8-b807-d8b5cbe56121",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cbd622b4-b438-4dd8-b807-d8b5cbe56121?lawActId=422766",
+    "pis_guid": "cbd622b4-b438-4dd8-b807-d8b5cbe56121",
+    "pis_id": 422766,
+    "verzija_guid": "0534F7B7-B7E7-4FD0-A6DA-D2BCEC03A0BC",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/3/1",
+    "glasnici_u_pis": [
+      "3/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "95e244f2ba6197b1156080225b661bb8a0d4e9d8c5a071948eaeac5f4ee99287",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

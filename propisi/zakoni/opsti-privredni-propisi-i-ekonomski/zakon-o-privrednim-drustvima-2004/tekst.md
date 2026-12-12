@@ -1,0 +1,11 @@
+ZAKON
+
+o privrednim društvima
+
+„Službeni glasnik RS”, br. 125 od 22. novembra 2004, 36 od 27. maja 2011 - dr. zakon
+
+Zakon je prestao da važi 1. februara 2012. godine, danom početka primene Zakona o privrednim društvima ("Službeni glasnik RS", broj 36/2011), osim odredbe člana 456. koja se primenjuje do okončanja privatizacije postojećih društvenih preduzeća i privrednih društava koja posluju društvenim ili državnim kapitalom (vidi čl. 597. i 600. Zakona - 36/2011-3).
+
+###### Član 456
+
+<a id="cl456-st1"></a>Danom stupanja na snagu ovog zakona, prestaje da važi Zakon o preduzećima („Službeni list SRJ”, br. 29/96, 33/96, 29/97, 59/98, 74/99, 9/01 i 36/02), osim čl. 392 do 399. i čl. 400a, 400b, 400v i 421a koji ostaju na snazi do isteka rokova za privatizaciju utvrđenih zakonom kojim se uređuje privatizacija. Čl. 457.

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-stecaju-i-likvidaciji-banaka-i-drustava-za-osiguranje",
+  "naziv": "Zakon o stečaju i likvidaciji banaka i društava za osiguranje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-02-04"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/af9ba683-6c90-4d96-8c1a-86a2a69c4e2f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/af9ba683-6c90-4d96-8c1a-86a2a69c4e2f?lawActId=426056",
+    "pis_guid": "af9ba683-6c90-4d96-8c1a-86a2a69c4e2f",
+    "pis_id": 426056,
+    "verzija_guid": "01D20F9F-AA5D-43FA-B1E9-E4F869E8A480",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/14/3",
+    "glasnici_u_pis": [
+      "14/2015",
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "36599768324e688687fb164b8a7c14a8ecd6e024c8a380c2713de14231179c4e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

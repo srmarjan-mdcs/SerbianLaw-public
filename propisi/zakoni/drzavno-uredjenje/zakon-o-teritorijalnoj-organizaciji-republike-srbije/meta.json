@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-teritorijalnoj-organizaciji-republike-srbije",
+  "naziv": "Zakon o teritorijalnoj organizaciji Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "17. Teritorijalna organizacija i lokalna samouprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-12-29"
+    },
+    {
+      "broj": "18/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-03-01"
+    },
+    {
+      "broj": "47/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-20"
+    },
+    {
+      "broj": "9/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0a6f3853-5e78-4154-8cbb-80b1aee4f240",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0a6f3853-5e78-4154-8cbb-80b1aee4f240?lawActId=429836",
+    "pis_guid": "0a6f3853-5e78-4154-8cbb-80b1aee4f240",
+    "pis_id": 429836,
+    "verzija_guid": "84D281C2-4668-448A-B843-724471AADC4A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/129/1",
+    "glasnici_u_pis": [
+      "129/2007",
+      "18/2016",
+      "47/2018",
+      "9/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a834e4bc7422793ca8f033ed22188c56b52c0c04d8555dac4a72e62658fb8008",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

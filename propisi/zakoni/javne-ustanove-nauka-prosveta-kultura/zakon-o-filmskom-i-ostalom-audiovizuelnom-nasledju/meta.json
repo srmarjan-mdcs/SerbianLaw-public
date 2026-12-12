@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-filmskom-i-ostalom-audiovizuelnom-nasledju",
+  "naziv": "Zakon o filmskom i ostalom audiovizuelnom nasleđu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "14. Kinematografija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1bcfd48e-7ded-433b-9dbc-50ed56af7311",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1bcfd48e-7ded-433b-9dbc-50ed56af7311?lawActId=435990",
+    "pis_guid": "1bcfd48e-7ded-433b-9dbc-50ed56af7311",
+    "pis_id": 435990,
+    "verzija_guid": "D1729B63-7C03-4753-A707-8CA0E83982FD",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/76/10",
+    "glasnici_u_pis": [
+      "76/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c42f9251bfc8976a3a655dfc1ba1bf35240cf3a21e4f95b628965bb01c1427ce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

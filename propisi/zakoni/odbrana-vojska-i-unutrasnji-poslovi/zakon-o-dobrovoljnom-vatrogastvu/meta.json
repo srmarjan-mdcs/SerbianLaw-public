@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-dobrovoljnom-vatrogastvu",
+  "naziv": "Zakon o dobrovoljnom vatrogastvu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "13. Zaštita od požara"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2da5fc6b-e5e7-47f3-88dc-68a2d80d8d58",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2da5fc6b-e5e7-47f3-88dc-68a2d80d8d58?lawActId=427032",
+    "pis_guid": "2da5fc6b-e5e7-47f3-88dc-68a2d80d8d58",
+    "pis_id": 427032,
+    "verzija_guid": "9C62A4ED-058D-4C7E-B71D-81CBB04FFA42",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/87/10",
+    "glasnici_u_pis": [
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "224464725938cb275117966626cdcc989f64e340272a59b93b83a32056d58059",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

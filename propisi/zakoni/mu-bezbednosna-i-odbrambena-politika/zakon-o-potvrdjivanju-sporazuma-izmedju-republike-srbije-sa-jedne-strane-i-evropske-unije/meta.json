@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-sa-jedne-strane-i-evropske-unije",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije, sa jedne strane i Evropske unije, sa druge strane, o učešću Republike Srbije u mehanizmu civilne zaštite Unije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "10. Vanredne situacije, civilna zaštita, elementarne i druge nepogode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b64e6e7b-32cc-44da-bfe5-ba9271c06150",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b64e6e7b-32cc-44da-bfe5-ba9271c06150?lawActId=436013",
+    "pis_guid": "b64e6e7b-32cc-44da-bfe5-ba9271c06150",
+    "pis_id": 436013,
+    "verzija_guid": "734F03D2-E29C-46D3-87A8-FA4229A1F00C",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/5/1",
+    "glasnici_u_pis": [
+      "5/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "571f429881697288385dc73a1a6c36aa18d4d07322585d2431d74a47cc77442d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

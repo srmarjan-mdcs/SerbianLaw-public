@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-prenosu-nadleznosti-za-pruzanje-usluga-u-vazdusnom-saobr",
+  "naziv": "Zakon o potvrđivanju Sporazuma o prenosu nadležnosti za pružanje usluga u vazdušnom saobraćaju između Saveta ministara Bosne i Hercegovine, Vlade Republike Srbije i Vlade Crne Gore",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-02-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9abe13e2-375a-4929-99c1-4e559ad285f0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9abe13e2-375a-4929-99c1-4e559ad285f0?lawActId=431619",
+    "pis_guid": "9abe13e2-375a-4929-99c1-4e559ad285f0",
+    "pis_id": 431619,
+    "verzija_guid": "8AE9136A-4FD8-4FA9-A317-70298F4A1958",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/1/2",
+    "glasnici_u_pis": [
+      "1/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9621af50fbcbcf646043758465d053be1f5867d739b77fad07797206e281f8b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

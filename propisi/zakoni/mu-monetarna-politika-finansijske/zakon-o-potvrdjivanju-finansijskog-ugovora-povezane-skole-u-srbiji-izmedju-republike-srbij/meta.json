@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-povezane-skole-u-srbiji-izmedju-republike-srbij",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora Povezane škole u Srbiji između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e2a80bbd-505f-47a2-a55e-9a946c8768c7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e2a80bbd-505f-47a2-a55e-9a946c8768c7?lawActId=431405",
+    "pis_guid": "e2a80bbd-505f-47a2-a55e-9a946c8768c7",
+    "pis_id": 431405,
+    "verzija_guid": "30C2D3CF-C49A-4998-939F-AE6F53BA6FA7",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/7/3",
+    "glasnici_u_pis": [
+      "7/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "15f806b8c9a9b778883a67090ea1b6e4e93b71bc07acb929764bec47f99d4435",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-ujedinjenih-arapski",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Ujedinjenih Arapskih Emirata o saradnji u oblasti odbrane",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b0caac39-2ea9-4604-a4d1-b37ebf03fcce",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b0caac39-2ea9-4604-a4d1-b37ebf03fcce?lawActId=408878",
+    "pis_guid": "b0caac39-2ea9-4604-a4d1-b37ebf03fcce",
+    "pis_id": 408878,
+    "verzija_guid": "B09F9B34-FDD1-4455-A3D5-B8612C14F58E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/3/5",
+    "glasnici_u_pis": [
+      "3/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "946bf2b9a8224fe95a02b9e7b0f0e9e939f7e76b202e2e00f968a1f74622c825",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

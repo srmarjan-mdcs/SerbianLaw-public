@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-ucescu-civila-u-medjunarodnim-misijama-i-operacijama-van-granica-republike-srbije",
+  "naziv": "Zakon o učešću civila u međunarodnim misijama i operacijama van granica Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/edecdb22-e0a9-4b05-900e-dbce54e0608a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/edecdb22-e0a9-4b05-900e-dbce54e0608a?lawActId=435991",
+    "pis_guid": "edecdb22-e0a9-4b05-900e-dbce54e0608a",
+    "pis_id": 435991,
+    "verzija_guid": "2E15202C-2EF9-40E0-9BB9-7B88AA0852EC",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/76/8",
+    "glasnici_u_pis": [
+      "76/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "700450ffc476ea44cfceaa30b0b3197f0fcb12f898318ad05218c3d5019f4711",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-porezu-na-premije-nezivotnih-osiguranja",
+  "naziv": "Zakon o porezu na premije neživotnih osiguranja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "135/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-21"
+    },
+    {
+      "broj": "68/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d966e77e-3358-4898-93b7-6569077fd91a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d966e77e-3358-4898-93b7-6569077fd91a?lawActId=289741",
+    "pis_guid": "d966e77e-3358-4898-93b7-6569077fd91a",
+    "pis_id": 289741,
+    "verzija_guid": "D37ABA5F-5D67-4AC2-BA24-A8D0704C00A3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/135/15",
+    "glasnici_u_pis": [
+      "135/2004",
+      "68/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb30242ef7a5d08efd7f856ba305c190f6d9cc6919cb8259fc230588864225f7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-akata-svetskog-postanskog-saveza",
+  "naziv": "Zakon o potvrđivanju akata Svetskog poštanskog saveza",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "5. Elektronske komunikacije i poštanski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/351d675b-7138-4935-a034-7cb1bf7491f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/351d675b-7138-4935-a034-7cb1bf7491f3?lawActId=438400",
+    "pis_guid": "351d675b-7138-4935-a034-7cb1bf7491f3",
+    "pis_id": 438400,
+    "verzija_guid": "9766bd8f-a5f3-4e84-9cde-11977cdb2782",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/1/16",
+    "glasnici_u_pis": [
+      "1/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d8126f5589e5afa68eec32005769d58719659ee5f4cb31c4ff3179d60b1d9fbd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

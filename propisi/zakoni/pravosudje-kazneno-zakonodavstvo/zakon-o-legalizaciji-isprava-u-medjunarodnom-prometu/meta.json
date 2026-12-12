@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-legalizaciji-isprava-u-medjunarodnom-prometu",
+  "naziv": "Zakon o legalizaciji isprava u međunarodnom prometu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "12. Overavanje potpisa, rukopisa, prepisa i overavanje isprava u međunarodnom prometu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/1973",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1973-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/1973",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d29d4e54-ac36-48d2-b730-83d38e158a8a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d29d4e54-ac36-48d2-b730-83d38e158a8a?lawActId=300541",
+    "pis_guid": "d29d4e54-ac36-48d2-b730-83d38e158a8a",
+    "pis_id": 300541,
+    "verzija_guid": "CE2B5CF5-A9FB-48B9-AFB8-32A8F0359DBC",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1973/6/9",
+    "glasnici_u_pis": [
+      "6/1973"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5772b4362833dffdd00c5879248d794fb7bd9888415fa24c9daa18dc158e5420",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

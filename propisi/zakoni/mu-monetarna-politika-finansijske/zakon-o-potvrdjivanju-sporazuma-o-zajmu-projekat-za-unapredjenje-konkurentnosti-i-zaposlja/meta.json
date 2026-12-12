@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-za-unapredjenje-konkurentnosti-i-zaposlja",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat za unapređenje konkurentnosti i zapošljavanja) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8d45e700-a381-46e1-ab9d-b643006efc62",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8d45e700-a381-46e1-ab9d-b643006efc62?lawActId=409722",
+    "pis_guid": "8d45e700-a381-46e1-ab9d-b643006efc62",
+    "pis_id": 409722,
+    "verzija_guid": "841F1635-941F-4585-9AAD-BC4A7639EF97",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/24/2",
+    "glasnici_u_pis": [
+      "24/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f2627de65ec51e7ae7fa70d2f871d6bc658f10eab0d6255f59599fe226dbc6b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

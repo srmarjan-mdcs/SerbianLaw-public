@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-angole-o-2023",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Angole o međusobnom ukidanju viza za diplomatske i službene pasoše",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "7. Putne isprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/037db90a-38bd-4c0c-8d5a-22a666fdcd7d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/037db90a-38bd-4c0c-8d5a-22a666fdcd7d?lawActId=435103",
+    "pis_guid": "037db90a-38bd-4c0c-8d5a-22a666fdcd7d",
+    "pis_id": 435103,
+    "verzija_guid": "B91EF1D9-6393-4293-BA3C-CD301035AA0E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/1/3",
+    "glasnici_u_pis": [
+      "1/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ec77d372524f507b8ec25b04f350ffe27eeafd5f7864401497a1243f84d11cb5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

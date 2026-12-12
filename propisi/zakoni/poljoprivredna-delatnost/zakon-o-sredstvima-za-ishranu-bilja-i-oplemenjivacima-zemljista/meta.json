@@ -1,0 +1,61 @@
+{
+  "id": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista",
+  "naziv": "Zakon o sredstvima za ishranu bilja i oplemenjivačima zemljišta",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "4. Zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "17/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d21d212d-544b-4232-811c-b8f4d86e96f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d21d212d-544b-4232-811c-b8f4d86e96f3?lawActId=428003",
+    "pis_guid": "d21d212d-544b-4232-811c-b8f4d86e96f3",
+    "pis_id": 428003,
+    "verzija_guid": "D1B3DBBA-A22B-4CAD-8839-646F18600571",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/7",
+    "glasnici_u_pis": [
+      "41/2009",
+      "17/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4ad12c3950fa5f7e0e5c39430f4ae19d16728486454fb6cdd674bcb27e664603",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 16"
+    }
+  ]
+}

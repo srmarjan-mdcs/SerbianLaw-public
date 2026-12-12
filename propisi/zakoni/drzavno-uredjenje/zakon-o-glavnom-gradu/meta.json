@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-glavnom-gradu",
+  "naziv": "Zakon o glavnom gradu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "17. Teritorijalna organizacija i lokalna samouprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "129/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-12-29"
+    },
+    {
+      "broj": "83/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-08-05"
+    },
+    {
+      "broj": "101/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-16"
+    },
+    {
+      "broj": "37/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-05-29"
+    },
+    {
+      "broj": "111/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "111/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/09a16f66-6a6f-463e-bcf1-7958028fc5f2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/09a16f66-6a6f-463e-bcf1-7958028fc5f2?lawActId=433056",
+    "pis_guid": "09a16f66-6a6f-463e-bcf1-7958028fc5f2",
+    "pis_id": 433056,
+    "verzija_guid": "CFACBB7F-4AED-4EF2-B362-F4FD7A73FCA6",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/129/4",
+    "glasnici_u_pis": [
+      "129/2007",
+      "83/2014",
+      "101/2016",
+      "37/2019",
+      "111/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9e980495c5df45179fcb066351e43fc736c761d1ce86fda94f22274ba077255a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

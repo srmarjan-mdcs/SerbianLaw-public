@@ -1,0 +1,63 @@
+{
+  "id": "zakon-o-ministarstvima",
+  "naziv": "Zakon o ministarstvima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "128/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-10-26"
+    },
+    {
+      "broj": "116/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-10-22"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4cd2d833-d371-4ca1-a802-e998bae79a3b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4cd2d833-d371-4ca1-a802-e998bae79a3b?lawActId=436437",
+    "pis_guid": "4cd2d833-d371-4ca1-a802-e998bae79a3b",
+    "pis_id": 436437,
+    "verzija_guid": "4FC5C324-6705-4595-84F3-49A10FCF3BF2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/128/1",
+    "glasnici_u_pis": [
+      "128/2020",
+      "116/2022",
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "306fdadd4672783bf10a81b01b7a98c1c1e3b9759e454931b7bc0a7581d0f0f4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

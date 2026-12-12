@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-izmedju-kfw-frankfurt-na-majni-i-republike-srbije-ko",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu između KfW, Frankfurt na Majni i Republike Srbije koju predstavlja ministar finansija za Program vodosnabdevanja i kanalizacije u opštinama srednje veličine u Srbiji V",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/309a6a0e-375e-4509-bf60-a79b47b5bd04",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/309a6a0e-375e-4509-bf60-a79b47b5bd04?lawActId=424400",
+    "pis_guid": "309a6a0e-375e-4509-bf60-a79b47b5bd04",
+    "pis_id": 424400,
+    "verzija_guid": "A768D69A-FFE3-464C-A092-5BA11F0DFDF4",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/11/4",
+    "glasnici_u_pis": [
+      "11/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d05da23e8711e59e608080411d42154a40e2cf5a314a948ebd9042ca7a9a42f4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

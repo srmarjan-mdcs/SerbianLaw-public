@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-javnom-redu-i-miru",
+  "naziv": "Zakon o javnom redu i miru",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-01-28"
+    },
+    {
+      "broj": "24/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/16f65fd5-495a-46d2-ae43-7ac06109142a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/16f65fd5-495a-46d2-ae43-7ac06109142a?lawActId=425054",
+    "pis_guid": "16f65fd5-495a-46d2-ae43-7ac06109142a",
+    "pis_id": 425054,
+    "verzija_guid": "E0CE9B3D-64FD-4437-A41B-C926C533A94C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/6/2",
+    "glasnici_u_pis": [
+      "6/2016",
+      "24/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "62a3abca97051a43201e4cc574c46346ea91b6aa576d63b7644918c09c27d1ab",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

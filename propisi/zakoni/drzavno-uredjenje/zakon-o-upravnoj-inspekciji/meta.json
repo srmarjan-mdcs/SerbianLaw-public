@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-upravnoj-inspekciji",
+  "naziv": "Zakon o upravnoj inspekciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.2 Upravna inspekcija i inspekcijski nadzor"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4274309a-f25a-49a7-816f-cb2f9a20ccdf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4274309a-f25a-49a7-816f-cb2f9a20ccdf?lawActId=424137",
+    "pis_guid": "4274309a-f25a-49a7-816f-cb2f9a20ccdf",
+    "pis_id": 424137,
+    "verzija_guid": "FE0907F8-A04A-4211-BA47-E80186CF1C76",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/87/2",
+    "glasnici_u_pis": [
+      "87/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c0bda101bb1c5859f5c62a642a00fd4c9fd336cc8c6474c57864d8f71c5eded1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zastiti-vazduha",
+  "naziv": "Zakon o zaštiti vazduha",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Vazduh"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ff829a5a-1dec-401f-b363-9a766a6b91be",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ff829a5a-1dec-401f-b363-9a766a6b91be?lawActId=438721",
+    "pis_guid": "ff829a5a-1dec-401f-b363-9a766a6b91be",
+    "pis_id": 438721,
+    "verzija_guid": "abf42c30-4806-44f5-958e-428328da551f",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/51/6",
+    "glasnici_u_pis": [
+      "51/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c3bec0ef61e61466083f83a4f81bdc8a380bb043bdfa7bb63a1c411027404478",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

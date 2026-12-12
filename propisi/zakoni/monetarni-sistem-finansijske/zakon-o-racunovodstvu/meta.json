@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-racunovodstvu",
+  "naziv": "Zakon o računovodstvu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-10-11"
+    },
+    {
+      "broj": "44/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0e6f0c88-c8f5-4a42-ab07-688c37807d18",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0e6f0c88-c8f5-4a42-ab07-688c37807d18?lawActId=432123",
+    "pis_guid": "0e6f0c88-c8f5-4a42-ab07-688c37807d18",
+    "pis_id": 432123,
+    "verzija_guid": "6007D79B-B459-489D-A2ED-1D6A471533E7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/73/2",
+    "glasnici_u_pis": [
+      "73/2019",
+      "44/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "da367ab43c89906077a6dc9c59fb6f988f249062deb3a1dca976afe29977bbbc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

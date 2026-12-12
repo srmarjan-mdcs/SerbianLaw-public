@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-vlade-republike-srbije-i-vlade-republike-singapur-o",
+  "naziv": "Zakon o potvrđivanju Ugovora između Vlade Republike Srbije i Vlade Republike Singapur o otklanjanju dvostrukog oporezivanja u odnosu na poreze na dohodak i sprečavanju poreske evazije i izbegavanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/80f7b3cc-79a2-46cd-a39a-4d22efb94067",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/80f7b3cc-79a2-46cd-a39a-4d22efb94067?lawActId=432439",
+    "pis_guid": "80f7b3cc-79a2-46cd-a39a-4d22efb94067",
+    "pis_id": 432439,
+    "verzija_guid": "31699070-01D2-40AA-89A6-4AE4B9F75AC2",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/12/1",
+    "glasnici_u_pis": [
+      "12/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "37228225e24b381b9a494f549234ec0009c9039bf75f6db59354bd77ca46587a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

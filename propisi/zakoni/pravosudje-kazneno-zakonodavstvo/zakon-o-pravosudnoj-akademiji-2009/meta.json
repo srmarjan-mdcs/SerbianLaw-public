@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-pravosudnoj-akademiji-2009",
+  "naziv": "Zakon o Pravosudnoj akademiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "6. Pravosudna akademija i pravosudni ispit"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "32/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-03-20"
+    },
+    {
+      "broj": "106/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "106/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/411254e1-f109-4b24-9f64-bce450222042",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/411254e1-f109-4b24-9f64-bce450222042?lawActId=382418",
+    "pis_guid": "411254e1-f109-4b24-9f64-bce450222042",
+    "pis_id": 382418,
+    "verzija_guid": "512EBD15-5D68-4EFB-B55A-4BB52E19A623",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/104/6",
+    "glasnici_u_pis": [
+      "104/2009",
+      "32/2014",
+      "106/2015"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b676e86106d1192aec946bb5356c9593c3d10afec49affceb56e3226240720a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

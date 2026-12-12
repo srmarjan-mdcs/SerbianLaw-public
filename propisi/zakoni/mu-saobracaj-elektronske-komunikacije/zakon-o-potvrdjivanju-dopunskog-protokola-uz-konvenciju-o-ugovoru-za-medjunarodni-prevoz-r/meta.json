@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-dopunskog-protokola-uz-konvenciju-o-ugovoru-za-medjunarodni-prevoz-r",
+  "naziv": "Zakon o potvrđivanju Dopunskog protokola uz Konvenciju o ugovoru za međunarodni prevoz robe drumom (CMR) o elektronskom tovarnom listu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/246f51ee-b911-4859-a2e7-c24ac796f243",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/246f51ee-b911-4859-a2e7-c24ac796f243?lawActId=440360",
+    "pis_guid": "246f51ee-b911-4859-a2e7-c24ac796f243",
+    "pis_id": 440360,
+    "verzija_guid": "56a1ee60-dd4d-4440-b6e0-2ba544b81cff",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/6/1",
+    "glasnici_u_pis": [
+      "6/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f05cd2399ab58d8691217508ab81ada135d0f73bea4384cac56e8aee11c5cca8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

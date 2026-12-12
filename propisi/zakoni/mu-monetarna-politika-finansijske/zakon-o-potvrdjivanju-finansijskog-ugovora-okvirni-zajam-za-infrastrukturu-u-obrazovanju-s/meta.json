@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-okvirni-zajam-za-infrastrukturu-u-obrazovanju-s",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora Okvirni zajam za infrastrukturu u obrazovanju Srbije između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1aa819cf-bb2f-4f32-a782-7660176d9622",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1aa819cf-bb2f-4f32-a782-7660176d9622?lawActId=435477",
+    "pis_guid": "1aa819cf-bb2f-4f32-a782-7660176d9622",
+    "pis_id": 435477,
+    "verzija_guid": "C4C89B23-CE38-43B0-9421-5BC466DB79FD",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/3/11",
+    "glasnici_u_pis": [
+      "3/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4e86ce305d2c0db12e1a85bbb048c150a5e78faed2f41be710cd80ca4034b90a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

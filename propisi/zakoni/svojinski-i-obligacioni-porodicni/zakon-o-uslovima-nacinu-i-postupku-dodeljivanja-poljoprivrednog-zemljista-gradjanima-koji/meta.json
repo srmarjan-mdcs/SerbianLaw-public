@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-uslovima-nacinu-i-postupku-dodeljivanja-poljoprivrednog-zemljista-gradjanima-koji",
+  "naziv": "Zakon o uslovima, načinu i postupku dodeljivanja poljoprivrednog zemljišta građanima koji žele da žive i rade na teritoriji Autonomne pokrajine Kosovo i Metohija",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "5. Povraćaj i dodeljivanje zemljišta"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-07-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "43/1991",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/df21d4b2-b041-4143-95f0-536a0f5969f9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/df21d4b2-b041-4143-95f0-536a0f5969f9?lawActId=247697",
+    "pis_guid": "df21d4b2-b041-4143-95f0-536a0f5969f9",
+    "pis_id": 247697,
+    "verzija_guid": "38166D4B-55EB-4037-9AE3-3C069DD8206A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1991/43/2",
+    "glasnici_u_pis": [
+      "43/1991"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fc4f42d79f211e47d4732fcac70e8fad6e4c674740ac25e5bc3eedf9571e5d24",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

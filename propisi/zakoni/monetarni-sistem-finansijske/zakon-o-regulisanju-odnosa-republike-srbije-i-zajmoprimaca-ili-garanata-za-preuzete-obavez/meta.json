@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-regulisanju-odnosa-republike-srbije-i-zajmoprimaca-ili-garanata-za-preuzete-obavez",
+  "naziv": "Zakon o regulisanju odnosa Republike Srbije i zajmoprimaca ili garanata za preuzete obaveze po zajmovima Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1c741d07-581c-4ad3-b00f-ea8b31fcf4cb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1c741d07-581c-4ad3-b00f-ea8b31fcf4cb?lawActId=422955",
+    "pis_guid": "1c741d07-581c-4ad3-b00f-ea8b31fcf4cb",
+    "pis_id": 422955,
+    "verzija_guid": "EDDD420C-C615-40CD-9C26-239D178C697F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/104/12",
+    "glasnici_u_pis": [
+      "104/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "00c6582168395338e8cd34a346fc4f9c6eef9b2eb82e20456c8a7c5de651f900",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

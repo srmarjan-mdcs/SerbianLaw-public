@@ -1,0 +1,111 @@
+{
+  "id": "zakon-o-duvanu",
+  "naziv": "Zakon o duvanu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "6. Duvan"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "90/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-10-01"
+    },
+    {
+      "broj": "95/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-17"
+    },
+    {
+      "broj": "36/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-27"
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "108/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-06"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "91/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-24"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/01f976c1-aaa1-41df-899e-a162aa2229e7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/01f976c1-aaa1-41df-899e-a162aa2229e7?lawActId=440545",
+    "pis_guid": "01f976c1-aaa1-41df-899e-a162aa2229e7",
+    "pis_id": 440545,
+    "verzija_guid": "81d3980f-91ca-456f-9376-0cff87afbc9f",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/101/13",
+    "glasnici_u_pis": [
+      "101/2005",
+      "90/2007",
+      "95/2010",
+      "36/2011",
+      "93/2012",
+      "108/2013",
+      "95/2018",
+      "91/2019",
+      "92/2023",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d36267cd5a43391e3c58f18b049dff8735bbd5a200e70fe536df055ebce88329",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

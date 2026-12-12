@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-besplatnoj-pravnoj-pomoci",
+  "naziv": "Zakon o besplatnoj pravnoj pomoći",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "4. Advokatura, javno beležništvo i besplatna pravna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/85342e7d-9327-44e2-97b1-247229021688",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/85342e7d-9327-44e2-97b1-247229021688?lawActId=427046",
+    "pis_guid": "85342e7d-9327-44e2-97b1-247229021688",
+    "pis_id": 427046,
+    "verzija_guid": "6B733C88-5396-43A0-95D8-52F83FEC32D5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/87/15",
+    "glasnici_u_pis": [
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "af3c6521028a1a1a914fba41312ec4ca47ac9a1d9939449aaa363eaf63ab8353",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "zakon-o-sedistima-i-podrucjima-sudova-i-javnih-tuzilastava-2008",
+  "naziv": "Zakon o sedištima i područjima sudova i javnih tužilaštava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-12-22"
+    },
+    {
+      "broj": "101/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/afe0b5e6-9319-4085-8f30-0b2912f44569",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/afe0b5e6-9319-4085-8f30-0b2912f44569?lawActId=352004",
+    "pis_guid": "afe0b5e6-9319-4085-8f30-0b2912f44569",
+    "pis_id": 352004,
+    "verzija_guid": "5235A7CD-8FBC-47F6-A30C-ABF20CE2F91C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2008/116/6",
+    "glasnici_u_pis": [
+      "116/2008",
+      "101/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f06bb008b6bad71ade771361bde151818776b8e495f618bdda449933209ab1d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 4 brojeva članova: 5, 6, 7, 8"
+    }
+  ]
+}

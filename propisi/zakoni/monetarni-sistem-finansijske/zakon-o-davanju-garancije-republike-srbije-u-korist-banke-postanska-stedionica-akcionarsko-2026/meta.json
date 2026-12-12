@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-banke-postanska-stedionica-akcionarsko-2026",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Banke Poštanska štedionica, akcionarsko društvo Beograd, za izmirivanje obaveza Akcionarskog društva za železnički prevoz putnika „Srbijavoz” Beograd, po osnovu ugovora o dugoročnom kreditu radi sprovođenja projekta nabavke 30 novih elektromotornih vozova za gradsko-prigradski železnički sistem",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/db96cf4c-533f-4b47-91bd-bf78b171cb81",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/db96cf4c-533f-4b47-91bd-bf78b171cb81?lawActId=440272",
+    "pis_guid": "db96cf4c-533f-4b47-91bd-bf78b171cb81",
+    "pis_id": 440272,
+    "verzija_guid": "81f0efa4-97ca-48ec-9703-52b3aa0d7a8c",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/56/15",
+    "glasnici_u_pis": [
+      "56/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2d42dd3b0d797adc479381730dc42495e747f63e38526dae00517c96b5e8c31d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

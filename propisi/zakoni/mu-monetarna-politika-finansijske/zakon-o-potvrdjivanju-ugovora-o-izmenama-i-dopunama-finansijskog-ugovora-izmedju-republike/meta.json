@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-izmenama-i-dopunama-finansijskog-ugovora-izmedju-republike",
+  "naziv": "Zakon o potvrđivanju Ugovora o izmenama i dopunama Finansijskog ugovora između Republike Srbije i Evropske investicione banke za Projekat Klinički centri/B",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-08-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/131ec78b-2cea-44aa-ae88-2efd0a912624",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/131ec78b-2cea-44aa-ae88-2efd0a912624?lawActId=409797",
+    "pis_guid": "131ec78b-2cea-44aa-ae88-2efd0a912624",
+    "pis_id": 409797,
+    "verzija_guid": "4FC435BA-A3BB-4230-B8C7-47158AA65613",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/16/2",
+    "glasnici_u_pis": [
+      "16/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e104cd7ef165fd51026784456e2eef2a148862f4f635a767d672dc49e2decc79",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-mirnom-resavanju-radnih-sporova",
+  "naziv": "Zakon o mirnom rešavanju radnih sporova",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "125/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-11-22"
+    },
+    {
+      "broj": "104/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "50/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/956c3bd7-4e8a-4f4b-97b7-5e58e638ded8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/956c3bd7-4e8a-4f4b-97b7-5e58e638ded8?lawActId=426225",
+    "pis_guid": "956c3bd7-4e8a-4f4b-97b7-5e58e638ded8",
+    "pis_id": 426225,
+    "verzija_guid": "83844CF7-BF7D-4AF1-BEE4-7627726AD18E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/125/6",
+    "glasnici_u_pis": [
+      "125/2004",
+      "104/2009",
+      "50/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d2991d478118722dbc7a93029395ebe764b0cfd9b8bf35b36c61ea6f60c34f31",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

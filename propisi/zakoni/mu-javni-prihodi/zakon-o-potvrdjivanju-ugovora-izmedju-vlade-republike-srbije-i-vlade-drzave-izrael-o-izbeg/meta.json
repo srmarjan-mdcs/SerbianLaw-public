@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-vlade-republike-srbije-i-vlade-drzave-izrael-o-izbeg",
+  "naziv": "Zakon o potvrđivanju Ugovora između Vlade Republike Srbije i Vlade Države Izrael o izbegavanju dvostrukog oporezivanja i sprečavanju poreske evazije u odnosu na poreze na dohodak",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8d442383-c2fd-4287-8f45-ccd3d432096e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8d442383-c2fd-4287-8f45-ccd3d432096e?lawActId=427863",
+    "pis_guid": "8d442383-c2fd-4287-8f45-ccd3d432096e",
+    "pis_id": 427863,
+    "verzija_guid": "13688A07-247D-4EDB-BB49-308753E96E9F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/2/16",
+    "glasnici_u_pis": [
+      "2/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "512102da11edd47cde5078c976cdd48eba9b821a21c823776f8daf029b78e250",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

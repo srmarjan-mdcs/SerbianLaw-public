@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zvanicnoj-statistici",
+  "naziv": "Zakon o zvaničnoj statistici",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "2. Statistika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7700c437-fc54-4494-ba8f-bbfe41e5298a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7700c437-fc54-4494-ba8f-bbfe41e5298a?lawActId=439334",
+    "pis_guid": "7700c437-fc54-4494-ba8f-bbfe41e5298a",
+    "pis_id": 439334,
+    "verzija_guid": "10d41fce-4c8d-4e17-a934-8182df9e3bcb",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/25",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e2bc9706693bf743b03910c2107d03d84372268f0697c33902d021aee670a21d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-banca-intesa-ad-beograd-za-izmirivanje",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Banca Intesa AD Beograd za izmirivanje obaveza Javnog preduzeća „Srbijagas” Novi Sad, po osnovu ugovora o kreditu radi izgradnje razvodnog gasovoda Paraćin–Boljevac–Rgotina–Negotin–Prahovo",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "56/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fc9d7cbf-99b3-4c14-a196-c00b34dad7ef",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fc9d7cbf-99b3-4c14-a196-c00b34dad7ef?lawActId=440271",
+    "pis_guid": "fc9d7cbf-99b3-4c14-a196-c00b34dad7ef",
+    "pis_id": 440271,
+    "verzija_guid": "0e0346eb-fa78-4779-ab80-543953cb8a71",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/56/14",
+    "glasnici_u_pis": [
+      "56/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9bac84155a86bfa2d5f3c712e8dc69d87edacf457b3163769110740f36e781c6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -81,6 +81,32 @@ class TestIngest(unittest.TestCase):
         self.assertEqual(doc["sluzbeni_glasnik"], ["14/2022"])
         self.assertEqual(ing.split_glasnik("14/2022 i 47/2026"), ["14/2022", "47/2026"])
 
+    def test_samostalni_clanovi_ostali_oblici_zaglavlja(self) -> None:
+        for naslov, broj in (
+            ("Закон о изменама Закона о примеру: “Службени гласник РС”, број 61/2007-17", "61/2007"),
+            ("Закон о изменама и допунама Закона о примеру: „Службени лист СФРЈ“, број 39/1985-1129", "39/1985"),
+            ("Закона о изменама Закона о примеру: \"Службени гласник РС\", број 101/2007-5", "101/2007"),
+            ("Закон о изменама Закона о примеру: „Службени гласник РС”, 62/2023-29", "62/2023"),
+            ('ОДРЕДБЕ КОЈЕ НИСУ УНЕТЕ У "ПРЕЧИШЋЕН ТЕКСТ" ЗАКОНА Закон о изменама Закона о примеру: '
+             '"Службени гласник РС", број 92/2023-266', "92/2023"),
+        ):
+            doc = ing.parse(f"ЗАКОН\nЧлан 1.\nТекст.\n{naslov}\nЧлан 1.\nОвај закон ступа на снагу.\n")
+            sam = doc["clanovi"][1]
+            self.assertEqual(sam["samostalni_clan"]["sluzbeni_glasnik"], [broj], naslov)
+            self.assertEqual(sam["stavovi"][0]["tekst"], "Ovaj zakon stupa na snagu.")
+
+    def test_ostala_glasila_u_zaglavlju(self) -> None:
+        # zakoni o potvrđivanju ugovora, savezni zakoni, zaglavlje bez „br.“, dan bez tačke
+        for zaglavlje, ocekivano in (
+            ('"Службени гласник РС - Међународни уговори", број 10 од 17. маја 2021.', ["10/2021"]),
+            ("„Службени лист СРЈ“, број 9 од 2. марта 2001.", ["9/2001"]),
+            ("„Службени лист СРЈ”, број 73 од 29. децембра 2000, „Службени гласник РС”, број 72 од 18. јула 2003",
+             ["73/2000", "72/2003"]),
+            ("„Службени гласник РС“, 116 од 22. децембра 2008, 103 од 14 децембра 2015", ["116/2008", "103/2015"]),
+        ):
+            doc = ing.parse(f"ЗАКОН\n{zaglavlje}\nЧлан 1.\nТекст.\n")
+            self.assertEqual(doc["sluzbeni_glasnik"], ocekivano, zaglavlje)
+
     def test_samostalni_clan_uredbe(self) -> None:
         doc = ing.parse("УРЕДБА\nЧлан 1.\nТекст.\n"
                         "Уредба о изменама Уредбе о примеру: „Службени гласник РС“, број 5/2023-1\n"
@@ -124,6 +150,79 @@ class TestPisTekst(unittest.TestCase):
         html = ('<p class="Basic-Paragraph">Прави став закона.'
                 '<span class="hide-change">*Службени гласник РС, број 47/2026</span></p>')
         self.assertEqual(pis_tekst.html_u_tekst(html), "Прави став закона.\n")
+
+
+
+class ZaglavljaTest(unittest.TestCase):
+    def test_zvezdica_i_spojeno(self):
+        popravi_zaglavlja = ing.popravi_zaglavlja
+        ulaz = ["Član 27.", "Prvi stav.", "Član 28.*", "Drugi stav.", "Član 29. Stavljanje u promet određenih opasnih hemikalija mogu da obavljaju samo pravna lica.",
+                "Član 5. Zakona o radu primenjuje se.", "Član 31. Nije sledeći broj."]
+        self.assertEqual(popravi_zaglavlja(ulaz), ["Član 27.", "Prvi stav.", "Član 28.", "Drugi stav.", "Član 29.",
+                                          "Stavljanje u promet određenih opasnih hemikalija mogu da obavljaju samo pravna lica.", "Član 5. Zakona o radu primenjuje se.",
+                                          "Član 31. Nije sledeći broj."])
+
+    def test_ceo_akt_sa_spojenim_zaglavljima(self):
+        recenica = "Ovim zakonom uređuje se integrisano upravljanje hemikalijama i druga pitanja."
+        ulaz = [f"Član 1. {recenica}", f"Član 2. {recenica}", f"Član 4. {recenica}*"]
+        self.assertEqual(ing.popravi_zaglavlja(ulaz), ["Član 1.", recenica, "Član 2.", recenica, "Član 4.", recenica + "*"])
+
+    def test_zvezdica_posle_istog_broja_ostaje_tekst(self):
+        ulaz = ["Član 8.", "Ukupni rashodi.", "Član 8*", "Član 9.", "Osnovica."]
+        self.assertEqual(ing.popravi_zaglavlja(ulaz), ulaz)
+
+    def test_ugovor_u_clanu_se_ne_deli(self):
+        ulaz = ["Član 2.", "Tekst Sporazuma glasi:", "Član 1. Definicije", "Član 3. Obaveze strana", "Član 3.", "Kraj.",
+                "Član 4. Definicije"]
+        self.assertEqual(ing.popravi_zaglavlja(ulaz), ulaz)
+
+class NapomeneTest(unittest.TestCase):
+    def test_napomene_pis_nisu_stavovi(self):
+        doc = ing.parse(
+            "ЗАКОН\nЧлан 152.\nПрви став.\nДруги став.\n"
+            "Чл. 153-177ђ\nПрестали су да важе (види члан 278. Закона - 95/2018-267)\n"
+            "2.2.6. Сливна водна накнада\n"
+            "Брисани су називи чланова 178. до 182. (види члан 2. Закона - 93/2012-27)\n"
+            "Чл. 178. до 182.\nБрисани су (види члан 2. Закона - 93/2012-27)\n"
+            "Концесиона накнада\nЧлан 183.\nТекст члана 183.\n")
+        c152, c183 = doc["clanovi"]
+        self.assertEqual([s["tekst"] for s in c152["stavovi"]], ["Prvi stav.", "Drugi stav."])
+        self.assertEqual(c183["naslov"], "Koncesiona naknada")
+        self.assertEqual(len(doc["napomene_redakcije"]), 6)  # 5 napomena + naslov brisanog dela 2.2.6.
+
+    def test_clan_koji_je_prestao_da_vazi_nema_stav_ni_tudji_naslov(self):
+        doc = ing.parse("ЗАКОН\nЧлан 19.\nТекст.\nНакнаде\nЧлан 20.\n"
+                        "Престао је да важи (види члан 278. Закона - 95/2018-267).\n"
+                        "Забрана дискриминације\nЧлан 21.\nНакнаде се не могу одређивати.\n")
+        c20, c21 = doc["clanovi"][1:]
+        self.assertEqual(c20["stavovi"], [])
+        self.assertEqual(c21["naslov"], "Zabrana diskriminacije")
+
+    def test_napomena_usred_clana_ne_pomera_stavove(self):
+        for napomena in ("Брисан је ранији став 3. (Види члан 47. Закона - 40/2021-1)",
+                         "Брисан је ранији став 2. (видичлан 30. Закона - 86/2019-31)",
+                         "НАПОМЕНА ИЗДАВАЧА: Престао је да важи став 1. овог члана у делу …"):
+            doc = ing.parse(f"ЗАКОН\nЧлан 1.\nПрви.\nДруги.\n{napomena}\nТрећи.\n")
+            self.assertEqual([s["tekst"] for s in doc["clanovi"][0]["stavovi"]], ["Prvi.", "Drugi.", "Treći."], napomena)
+
+    def test_napomena_spojena_sa_naslovom_i_nezatvorena_zagrada(self):
+        doc = ing.parse("ЗАКОН\nЧлан 1.\nТекст.\nЧлан 2.\n"
+                        "Брисан је (види члан 45. Закона - 24/2018-95)Право на помоћ\n"
+                        "Члан 3.\nТекст.\nЧлан 4.\nПрестао је да важи (види члан 100. Закона - 101/2005-91\n"
+                        "Члан 5.\nТекст.\n")
+        cl = {c["broj"]: c for c in doc["clanovi"]}
+        self.assertEqual(cl["2"]["stavovi"], [])
+        self.assertEqual(cl["3"]["naslov"], "Pravo na pomoć")
+        self.assertEqual(cl["4"]["stavovi"], [])
+
+    def test_zvezdica_na_kraju_stava_nije_naslov(self):
+        doc = ing.parse("ЗАКОН\nЧлан 1.\nПрви став.\nДруги став.*\nТрећи став.*\nНаслов\nЧлан 2.\nТекст.\n")
+        self.assertEqual(len(doc["clanovi"][0]["stavovi"]), 3)
+        self.assertEqual(doc["clanovi"][1]["naslov"], "Naslov")
+
+    def test_opseg_clanova_bez_napomene_ostaje_tekst(self):
+        doc = ing.parse("ЗАКОН\nЧлан 1.\nТекст.\nЧл. 5. и 6.\nНаставак.\n")
+        self.assertIn("Čl. 5. i 6.", [s["tekst"] for s in doc["clanovi"][0]["stavovi"]])
 
 
 if __name__ == "__main__":

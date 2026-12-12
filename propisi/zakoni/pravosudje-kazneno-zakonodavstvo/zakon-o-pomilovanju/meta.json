@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-pomilovanju",
+  "naziv": "Zakon o pomilovanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "10. Rehabilitacija, amnestija i pomilovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-11-24"
+    },
+    {
+      "broj": "50/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1995-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a6bc3c5f-caa0-44e2-98f4-d2512110cc0f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a6bc3c5f-caa0-44e2-98f4-d2512110cc0f?lawActId=333504",
+    "pis_guid": "a6bc3c5f-caa0-44e2-98f4-d2512110cc0f",
+    "pis_id": 333504,
+    "verzija_guid": "9764DF9E-1036-42C4-B784-9B5F4224A897",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1995/49/1",
+    "glasnici_u_pis": [
+      "49/1995",
+      "50/1995"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "22a43617d00d6c35ded6ffe10958026f92e4049df995dc0aa5cfd4ca082b4b33",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

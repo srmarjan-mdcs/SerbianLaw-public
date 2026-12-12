@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-slovenije-9-2018",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Slovenije o zapošljavanju državljana Republike Srbije u Republici Sloveniji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-07-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/99b72e57-1bb5-48b6-b1d8-e6d9fac1c86b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/99b72e57-1bb5-48b6-b1d8-e6d9fac1c86b?lawActId=426259",
+    "pis_guid": "99b72e57-1bb5-48b6-b1d8-e6d9fac1c86b",
+    "pis_id": 426259,
+    "verzija_guid": "A4C7C2C9-9FF0-4AD8-9332-5DFA7A54707B",
+    "eli": null,
+    "glasnici_u_pis": [
+      "9/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e360824f225d763017142e9fccff22d7f29f86e5bbef3f76bfcff91ebb689a42",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

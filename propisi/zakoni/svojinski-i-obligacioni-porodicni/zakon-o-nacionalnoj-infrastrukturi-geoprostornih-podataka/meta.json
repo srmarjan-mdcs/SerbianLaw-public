@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-nacionalnoj-infrastrukturi-geoprostornih-podataka",
+  "naziv": "Zakon o nacionalnoj infrastrukturi geoprostornih podataka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2c621b5a-783b-4a67-b423-0e19a33913d7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2c621b5a-783b-4a67-b423-0e19a33913d7?lawActId=425281",
+    "pis_guid": "2c621b5a-783b-4a67-b423-0e19a33913d7",
+    "pis_id": 425281,
+    "verzija_guid": "35CC0923-013A-498A-B16A-AAD5BB8BE1F3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/27/5",
+    "glasnici_u_pis": [
+      "27/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "83c0241e85efc9bc9af4df9b52d47b04af1c7c40347f0640d8a3114dee997c81",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

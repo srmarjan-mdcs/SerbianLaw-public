@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-memoranduma-o-razumevanju-izmedju-ministarstva-spoljnih-poslova-repu-2021",
+  "naziv": "Zakon o potvrđivanju Memoranduma o razumevanju između Ministarstva spoljnih poslova Republike Srbije i Ministarstva spoljnih poslova i međunarodne saradnje Republike Italije o zapošljavanju članova porodica diplomatskog, konzularnog i administrativno-tehničkog osoblja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d4907a12-d507-4079-9a45-67ad29388b6c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d4907a12-d507-4079-9a45-67ad29388b6c?lawActId=432588",
+    "pis_guid": "d4907a12-d507-4079-9a45-67ad29388b6c",
+    "pis_id": 432588,
+    "verzija_guid": "BF7F3196-932F-4124-862D-A2D13281E835",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/15/2",
+    "glasnici_u_pis": [
+      "15/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e260c9618d10b8fb31d47ed636594b088113ed40e3706f2acd234cf8a0a53bc5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

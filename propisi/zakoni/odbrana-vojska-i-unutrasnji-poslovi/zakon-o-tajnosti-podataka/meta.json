@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-tajnosti-podataka",
+  "naziv": "Zakon o tajnosti podataka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0f5a10f2-2e49-428a-8c83-ba0131a23b46",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0f5a10f2-2e49-428a-8c83-ba0131a23b46?lawActId=355949",
+    "pis_guid": "0f5a10f2-2e49-428a-8c83-ba0131a23b46",
+    "pis_id": 355949,
+    "verzija_guid": "2A8FD776-E705-4E46-B7DC-169FD96004B4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/104/7",
+    "glasnici_u_pis": [
+      "104/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9b6f8ee04973dae413daee63f04af8918f981b2f16dac7f759074bff40f95f87",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

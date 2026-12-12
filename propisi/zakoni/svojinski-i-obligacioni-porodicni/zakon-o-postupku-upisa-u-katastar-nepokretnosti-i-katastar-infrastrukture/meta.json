@@ -1,0 +1,77 @@
+{
+  "id": "zakon-o-postupku-upisa-u-katastar-nepokretnosti-i-katastar-infrastrukture",
+  "naziv": "Zakon o postupku upisa u katastar nepokretnosti i katastar infrastrukture",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-05-31"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "31/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-04-29"
+    },
+    {
+      "broj": "15/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-24"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/74bc0f8f-14a8-4bad-a785-6c6564c34d00",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/74bc0f8f-14a8-4bad-a785-6c6564c34d00?lawActId=436303",
+    "pis_guid": "74bc0f8f-14a8-4bad-a785-6c6564c34d00",
+    "pis_id": 436303,
+    "verzija_guid": "4C5D882B-1335-4014-851A-0183CCCC0BD5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/41/3",
+    "glasnici_u_pis": [
+      "41/2018",
+      "95/2018",
+      "31/2019",
+      "15/2020",
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "651e66d9e0ff32b658589aab79ad4b70c3f025172f3342d1eb270a5c73eea6d7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

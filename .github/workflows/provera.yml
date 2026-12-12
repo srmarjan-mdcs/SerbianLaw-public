@@ -22,6 +22,8 @@ jobs:
           git diff --exit-code propisi
       - name: Integritet korpusa (SHA-256, metapodaci, jedinstveni ID-jevi i HTML sidra)
         run: python3 alati/proveri_korpus.py
+      - name: Kapija kvaliteta korpusa (novi nalazi van registar/kvalitet-korpusa.json)
+        run: python3 alati/kvalitet_korpusa.py --proveri
       - name: Determinističko generisanje kandidata kolizija
         run: |
           python3 alati/kandidati_kolizija.py

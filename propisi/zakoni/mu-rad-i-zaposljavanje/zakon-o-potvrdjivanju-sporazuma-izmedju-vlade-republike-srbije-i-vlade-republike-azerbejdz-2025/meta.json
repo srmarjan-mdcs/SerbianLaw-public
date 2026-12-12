@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-azerbejdz-2025",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Azerbejdžan o angažovanju članova porodice članova diplomatsko-konzularnih predstavništava na plaćenim delatnostima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8918967b-c7ed-422f-97d8-0edaac3e9117",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8918967b-c7ed-422f-97d8-0edaac3e9117?lawActId=438402",
+    "pis_guid": "8918967b-c7ed-422f-97d8-0edaac3e9117",
+    "pis_id": 438402,
+    "verzija_guid": "e45aa282-8a8a-4478-9eec-878e1815e504",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/1/17",
+    "glasnici_u_pis": [
+      "1/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cc12934de43dd4a52f65de551653cccf7c4bd0fc74927a874788ec101a5b868e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

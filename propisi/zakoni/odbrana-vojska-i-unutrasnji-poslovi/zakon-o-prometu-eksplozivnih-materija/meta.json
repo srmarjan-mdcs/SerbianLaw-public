@@ -1,0 +1,111 @@
+{
+  "id": "zakon-o-prometu-eksplozivnih-materija",
+  "naziv": "Zakon o prometu eksplozivnih materija",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/1985",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1985-06-21"
+    },
+    {
+      "broj": "6/1989",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1989-01-27"
+    },
+    {
+      "broj": "53/1991",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1991-07-12"
+    },
+    {
+      "broj": "16/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-04-07"
+    },
+    {
+      "broj": "31/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-06-18"
+    },
+    {
+      "broj": "41/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-23"
+    },
+    {
+      "broj": "24/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-03-18"
+    },
+    {
+      "broj": "28/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1996-06-21"
+    },
+    {
+      "broj": "68/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-12-19"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c9104948-1444-4ab4-bef0-0325405af915",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c9104948-1444-4ab4-bef0-0325405af915?lawActId=407856",
+    "pis_guid": "c9104948-1444-4ab4-bef0-0325405af915",
+    "pis_id": 407856,
+    "verzija_guid": "345B55C9-B1EE-43E4-B57B-1BF0EB53ED44",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1985/30/2",
+    "glasnici_u_pis": [
+      "30/1985",
+      "6/1989",
+      "53/1991",
+      "16/1993",
+      "31/1993",
+      "41/1993",
+      "24/1994",
+      "28/1996",
+      "68/2002",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "59a489835e152c7008566ccf0ca2ac5d4c0c1ee00e372da44840af0a50b4ee12",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

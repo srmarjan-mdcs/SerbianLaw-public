@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-o-privilegijama-i-imunitetima-centra-za-sprovodjenje-zakon",
+  "naziv": "Zakon o potvrđivanju Protokola o privilegijama i imunitetima Centra za sprovođenje zakona u jugoistočnoj Evropi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-10-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da2c7c3c-fc0d-4710-b48e-d0bed24987ab",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da2c7c3c-fc0d-4710-b48e-d0bed24987ab?lawActId=408996",
+    "pis_guid": "da2c7c3c-fc0d-4710-b48e-d0bed24987ab",
+    "pis_id": 408996,
+    "verzija_guid": "73B2D7B4-10E3-4608-85EB-91D25E9F6631",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/8/17",
+    "glasnici_u_pis": [
+      "8/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fbdd73ef3047c3f9fd9243e528f7d75a91a58a3b68f5e3c0c3bd8266ba3eb2aa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

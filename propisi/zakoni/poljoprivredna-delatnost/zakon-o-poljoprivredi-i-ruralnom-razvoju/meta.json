@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-poljoprivredi-i-ruralnom-razvoju",
+  "naziv": "Zakon o poljoprivredi i ruralnom razvoju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "10/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-01-30"
+    },
+    {
+      "broj": "101/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-16"
+    },
+    {
+      "broj": "67/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-02"
+    },
+    {
+      "broj": "114/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-30"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e70f7581-71c1-42cd-b8f6-170a45a7cf97",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e70f7581-71c1-42cd-b8f6-170a45a7cf97?lawActId=438295",
+    "pis_guid": "e70f7581-71c1-42cd-b8f6-170a45a7cf97",
+    "pis_id": 438295,
+    "verzija_guid": "868cc76d-638f-4917-941d-fc475e9b7fb9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/3",
+    "glasnici_u_pis": [
+      "41/2009",
+      "10/2013",
+      "101/2016",
+      "67/2021",
+      "114/2021",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dc99b6053ad19c000c6fa9636203f1af991156223a3d15bd32b9733cb74ecfb3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

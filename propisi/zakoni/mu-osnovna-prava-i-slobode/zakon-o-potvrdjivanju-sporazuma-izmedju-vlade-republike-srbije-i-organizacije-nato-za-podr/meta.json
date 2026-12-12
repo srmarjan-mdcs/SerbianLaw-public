@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-organizacije-nato-za-podr",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i organizacije NATO za podršku i nabavku (NSPO) o saradnji u oblasti logističke podrške",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "2. Spoljna politika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3ef22958-fec6-46b2-a48e-655c019d0025",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3ef22958-fec6-46b2-a48e-655c019d0025?lawActId=408469",
+    "pis_guid": "3ef22958-fec6-46b2-a48e-655c019d0025",
+    "pis_id": 408469,
+    "verzija_guid": "D17FFC4A-EC72-45C5-818D-911204709FCA",
+    "eli": "/eli/rep/mu/skupstina/zakon/2016/3/1",
+    "glasnici_u_pis": [
+      "3/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "261e6dfe952ea99fd7a70ec60c1af06483b501beed31209222616702614b72df",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-rumunije-o-bavljenj",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Rumunije o bavljenju plaćenim poslovima članova porodice članova diplomatskih ili konzularnih predstavništava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "23/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/92729594-6d4c-4ebd-873f-f34477aba065",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/92729594-6d4c-4ebd-873f-f34477aba065?lawActId=410478",
+    "pis_guid": "92729594-6d4c-4ebd-873f-f34477aba065",
+    "pis_id": 410478,
+    "verzija_guid": "C3B3824F-6668-4C18-802E-E05126B87FD5",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/23/2",
+    "glasnici_u_pis": [
+      "23/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "beaac25d5d9057e120014e84b1aecbe137f5b5bdb04f1c5befc93846f851760e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

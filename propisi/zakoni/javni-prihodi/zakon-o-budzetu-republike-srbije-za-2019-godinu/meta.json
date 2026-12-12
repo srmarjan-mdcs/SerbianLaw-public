@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-budzetu-republike-srbije-za-2019-godinu",
+  "naziv": "Zakon o budžetu Republike Srbije za 2019. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "72/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-10-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9e4f8890-fa52-497c-aafc-a63eb60f90e6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9e4f8890-fa52-497c-aafc-a63eb60f90e6?lawActId=429140",
+    "pis_guid": "9e4f8890-fa52-497c-aafc-a63eb60f90e6",
+    "pis_id": 429140,
+    "verzija_guid": "911F7055-264D-476D-A6EE-709529C283D5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/95/3",
+    "glasnici_u_pis": [
+      "95/2018",
+      "72/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "173a78b46aeaa5642b5d29ae3a323d0afa43c0d25c66103c2b606b23e5a6dab2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

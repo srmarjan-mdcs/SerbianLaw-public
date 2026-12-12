@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-nemackoj-finansijskoj-organizaciji-kfw-po-zaduz",
+  "naziv": "Zakon o davanju garancije Republike Srbije nemačkoj finansijskoj organizaciji KFW po zaduženju JP „Elektroprivreda Srbije“ (Rehabilitacija Hidroelektrane Bajina Bašta)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f43fb9de-46b0-4804-8dc7-fb2356c34258",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f43fb9de-46b0-4804-8dc7-fb2356c34258?lawActId=422962",
+    "pis_guid": "f43fb9de-46b0-4804-8dc7-fb2356c34258",
+    "pis_id": 422962,
+    "verzija_guid": "D4204BB0-3C5D-4F1A-9DE3-481AB2387A4B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/62/15",
+    "glasnici_u_pis": [
+      "62/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d0b4490f0da04b547338de2ade8424593f0199f8b0d2f9d5f194e9e106664dc9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

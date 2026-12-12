@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-registru-administrativnih-postupaka",
+  "naziv": "Zakon o Registru administrativnih postupaka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-29"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6db301e6-b323-4787-9da0-05b4ce4fe243",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6db301e6-b323-4787-9da0-05b4ce4fe243?lawActId=439357",
+    "pis_guid": "6db301e6-b323-4787-9da0-05b4ce4fe243",
+    "pis_id": 439357,
+    "verzija_guid": "7680aa58-2851-4600-9455-6cf69a4b6fe1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/44/6",
+    "glasnici_u_pis": [
+      "44/2021",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0da57f165e14676cbef595b478edc3940d217fba78008a0ffa7549b252926dd5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

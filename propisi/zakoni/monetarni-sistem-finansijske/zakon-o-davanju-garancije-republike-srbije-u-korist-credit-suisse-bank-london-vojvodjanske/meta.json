@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-credit-suisse-bank-london-vojvodjanske",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Credit Suisse Bank London, Vojvođanske banke a.d. Novi Sad, Unicredit bank Srbija a.d. Beograd i Deutsche Bank AG London po zaduženju Javnog preduzeća „Srbijagas” Novi Sad",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "124/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "124/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e17bb3e2-674d-4ccf-b359-fe8a2bc07e93",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e17bb3e2-674d-4ccf-b359-fe8a2bc07e93?lawActId=422932",
+    "pis_guid": "e17bb3e2-674d-4ccf-b359-fe8a2bc07e93",
+    "pis_id": 422932,
+    "verzija_guid": "D72696AA-0976-4BA1-858C-13BAE52769E6",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/124/5",
+    "glasnici_u_pis": [
+      "124/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "468ab34326e2ed3e623951588d08c3a00d350b0b0e5788aee7e644ec81e2f763",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

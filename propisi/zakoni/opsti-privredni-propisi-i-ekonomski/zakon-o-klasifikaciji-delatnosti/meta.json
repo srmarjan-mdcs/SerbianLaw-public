@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-klasifikaciji-delatnosti",
+  "naziv": "Zakon o klasifikaciji delatnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "9. Klasifikacija delatnosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bae41272-9fe1-4604-aed9-e037ee49ad40",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bae41272-9fe1-4604-aed9-e037ee49ad40?lawActId=326083",
+    "pis_guid": "bae41272-9fe1-4604-aed9-e037ee49ad40",
+    "pis_id": 326083,
+    "verzija_guid": "B5AD506C-BC4B-4229-A6AD-918D80279D91",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/104/13",
+    "glasnici_u_pis": [
+      "104/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8a5c9a98824b2258536cfdd7f44c3a4c6f6a94b8f2825e5a985e1d18979521e4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

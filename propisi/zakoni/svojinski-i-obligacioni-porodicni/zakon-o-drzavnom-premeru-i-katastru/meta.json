@@ -1,0 +1,132 @@
+{
+  "id": "zakon-o-drzavnom-premeru-i-katastru",
+  "naziv": "Zakon o državnom premeru i katastru",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "9. Premer i katastar",
+    "1. Premer i katastar"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-09-03"
+    },
+    {
+      "broj": "18/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-03-26"
+    },
+    {
+      "broj": "65/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-07-25"
+    },
+    {
+      "broj": "15/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-02-06"
+    },
+    {
+      "broj": "96/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-11-26"
+    },
+    {
+      "broj": "47/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-05-15"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "27/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-06"
+    },
+    {
+      "broj": "41/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-31"
+    },
+    {
+      "broj": "9/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-04"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "91/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c30f3576-9c8c-4d16-b640-73d5fa9f04a6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c30f3576-9c8c-4d16-b640-73d5fa9f04a6?lawActId=439114",
+    "pis_guid": "c30f3576-9c8c-4d16-b640-73d5fa9f04a6",
+    "pis_id": 439114,
+    "verzija_guid": "32230385-832b-41e2-821e-6a35777cec61",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/72/12",
+    "glasnici_u_pis": [
+      "72/2009",
+      "18/2010",
+      "65/2013",
+      "15/2015",
+      "96/2015",
+      "47/2017",
+      "113/2017",
+      "27/2018",
+      "41/2018",
+      "9/2020",
+      "92/2023",
+      "91/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb0222900cea10731b896705777eb23d5e43def3f4d4a54141546ddbc54b6bdb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 38 brojeva članova: 59, 60, 61, 73, 74, 75, 76, 77, 78, 79 …"
+    }
+  ]
+}

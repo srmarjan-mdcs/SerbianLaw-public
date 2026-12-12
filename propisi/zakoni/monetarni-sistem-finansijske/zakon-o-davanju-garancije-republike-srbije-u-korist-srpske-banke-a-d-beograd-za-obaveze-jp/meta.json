@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-srpske-banke-a-d-beograd-za-obaveze-jp",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Srpske banke a.d. Beograd za obaveze JP „Jugoimport-SDPR”",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-03-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a4089c77-1143-4f4d-9f9a-a78cfe8edcb3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a4089c77-1143-4f4d-9f9a-a78cfe8edcb3?lawActId=422948",
+    "pis_guid": "a4089c77-1143-4f4d-9f9a-a78cfe8edcb3",
+    "pis_id": 422948,
+    "verzija_guid": "C3EC634B-3548-4535-8DDA-F38D44448F71",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/13/1",
+    "glasnici_u_pis": [
+      "13/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "257c496ebd74a935548a34113b4c07cf33a3722e05ac6fc2df7bafdb8a4c706a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

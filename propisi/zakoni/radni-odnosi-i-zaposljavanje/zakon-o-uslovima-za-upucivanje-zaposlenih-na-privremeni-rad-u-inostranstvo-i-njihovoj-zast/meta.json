@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-uslovima-za-upucivanje-zaposlenih-na-privremeni-rad-u-inostranstvo-i-njihovoj-zast",
+  "naziv": "Zakon o uslovima za upućivanje zaposlenih na privremeni rad u inostranstvo i njihovoj zaštiti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-05"
+    },
+    {
+      "broj": "50/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/434521bb-82ef-450e-8fc1-fca2e473193e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/434521bb-82ef-450e-8fc1-fca2e473193e?lawActId=426213",
+    "pis_guid": "434521bb-82ef-450e-8fc1-fca2e473193e",
+    "pis_id": 426213,
+    "verzija_guid": "2D570080-9D07-4C19-A172-9145BFE3F928",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/91/3",
+    "glasnici_u_pis": [
+      "91/2015",
+      "50/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb006a6464dc9fa50de0e9af658837b94d095a7dd571a0865559b9c99d85172b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

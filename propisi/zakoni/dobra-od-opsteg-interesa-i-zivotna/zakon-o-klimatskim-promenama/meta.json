@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-klimatskim-promenama",
+  "naziv": "Zakon o klimatskim promenama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Vazduh"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bb493f9c-6776-40fc-b99a-de4a8f1252c1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bb493f9c-6776-40fc-b99a-de4a8f1252c1?lawActId=431908",
+    "pis_guid": "bb493f9c-6776-40fc-b99a-de4a8f1252c1",
+    "pis_id": 431908,
+    "verzija_guid": "2CFF5B2E-CD17-4120-85B1-5BA64476950C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/26/1",
+    "glasnici_u_pis": [
+      "26/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "174204d5cd677c5dc50aaaccbdef5dd464bad78a9fb3bc709228a69e99e149d8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

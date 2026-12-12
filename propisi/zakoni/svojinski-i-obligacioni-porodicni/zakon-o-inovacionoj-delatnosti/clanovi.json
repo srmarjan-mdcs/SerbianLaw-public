@@ -1,0 +1,1262 @@
+{
+ "akt": "zakon-o-inovacionoj-delatnosti",
+ "verzija": "129/2021",
+ "uvod": [
+  "ZAKON",
+  "o inovacionoj delatnosti",
+  "\"Službeni glasnik RS\", broj 129 od 28. decembra 2021."
+ ],
+ "sluzbeni_glasnik": [
+  "129/2021"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom uređuju se ciljevi i organizacija primene naučnih saznanja, tehničkih i tehnoloških znanja i pronalazaštva u funkciji unapređenja proizvoda, procesa i usluga kao pokretača razvoja Republike Srbije, a posebno:",
+     "tacke": [
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-1/st-1/t-1",
+       "tekst": "1) subjekti nacionalnog inovacionog sistema;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-1/st-1/t-2",
+       "tekst": "2) organizacija i nadležnosti Fonda za inovacionu delatnost;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-1/st-1/t-3",
+       "tekst": "3) finansiranje inovacione delatnosti i ekonomske podsticajne mere;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-1/st-1/t-4",
+       "tekst": "4) registar subjekata nacionalnog inovacionog sistema."
+      }
+     ],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-1/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-1",
+       "tekst": "1) nacionalni inovacioni sistem jeste skup organizacija, institucija, subjekata nacionalnog inovacionog sistema i njihovih veza u funkciji razvoja inovacione delatnosti u Republici Srbiji;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-2",
+       "tekst": "2) inovaciona delatnost podrazumeva razvojne aktivnosti koje se preduzimaju radi stvaranja novih proizvoda, tehnologija, procesa i usluga ili značajne izmene postojećih, a u skladu sa potrebama tržišta;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-3",
+       "tekst": "3) inovacija jeste primena novog ili značajno poboljšanog proizvoda, procesa ili usluge sa ciljem stvaranja nove dodate vrednosti, i kao takva može biti inovacija proizvoda, inovacija procesa, inovacija organizacije ili marketinška inovacija;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-4",
+       "tekst": "4) inovacija proizvoda označava primenu novog ili značajno poboljšanog proizvoda, koji je nov za odnosno pravno ili fizičko lice (ne mora biti nov za tržište), a nije promena estetske prirode ili isključivo prodaja inoviranih proizvoda koje je proizvelo i razvilo drugo pravno lice;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-5",
+       "tekst": "5) inovacija procesa označava primenu novog ili značajno poboljšanog načina proizvodnje ili isporuke (uključujući značajne promene u tehnici, opremi ili softveru, ali ne isključivo organizacione i menadžerske promene) koji je nov ili unapređen za posmatrano pravno ili fizičko lice, bez obzira ko je razvio;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-6",
+       "tekst": "6) inovacija organizacije označava primenu novih ili znatnih promena u strukturi ili metodama upravljanja, s namerom da se u odnosnom subjektu poboljša korišćenje znanja, kvalitet proizvoda ili usluga, ili poveća efikasnost poslovnih tokova;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-7",
+       "tekst": "7) marketinška inovacija označava primenu nove marketinške metode, uključujući značajne promene u dizajnu proizvoda, pakovanju, plasmanu i promociji proizvoda i naplaćivanju proizvoda;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-8",
+       "tekst": "8) inovacioni projekat jeste skup aktivnosti kojima se inovacija razvija, odnosno plasira na tržište ili u upotrebu;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-9",
+       "tekst": "9) subjekat nacionalnog inovacionog sistema jeste inovativni subjekat, subjekat inovacione infrastrukture, kao i investitor u inovacionu delatnost;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-10",
+       "tekst": "10) inovativni subjekat je privredno društvo, drugo pravno lice, deo pravnog lica, preduzetnik, fizičko lice ili skup fizičkih lica („startap tim”) koji razvija inovacije, odnosno plasira svoje ili tuđe inovacije na tržište ili u upotrebu;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-11",
+       "tekst": "11) subjekti inovacione infrastrukture su pravna lica koja inovativnim subjektima pružaju stručnu, administrativnu, logističku i drugu podršku da svoju inovaciju razviju, stave u upotrebu i plasiraju na tržište, a čija je ključna uloga stvaranje okruženja za saradnju nauke i privrede;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-12",
+       "tekst": "12) investitor u inovacionu delatnost je pravno ili fizičko lice koje ulaže finansijska sredstva u inovativne subjekte i/ili u subjekte inovacione infrastrukture;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1/t-13",
+       "tekst": "13) poslovni anđeo je investitor u inovacionu delatnost koji u startap ulaže finansijska sredstva."
+      }
+     ],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-2/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Inovacione politike",
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Inovacione politike obuhvataju postavljanje ciljeva i obezbeđenje sistemskih uslova za stvaranje, razvoj i primenu inovacija.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-3/st-1"
+    },
+    {
+     "tekst": "Inovacione politike su sadržane u dokumentima javne politike koje utvrđuje Vlada u skladu sa zakonom koji uređuje planski sistem Republike Srbije.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-3/st-2"
+    },
+    {
+     "tekst": "Dokumente javne politike iz stava 2. ovog člana Vladi predlaže Ministarstvo nadležno za naučnoistraživačku delatnost, tehnološki razvoj i inovacioni sistem (u daljem tekstu: Ministarstvo).",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-3/st-3"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Inovacione politike sprovode se putem programa podrške i podsticajnih mera namenjenih inovativnim subjektima i subjektima inovacione infrastrukture, kao i na druge načine u skladu sa ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-4/st-1"
+    },
+    {
+     "tekst": "U skladu sa prioritetima definisanim u inovacionim politikama, nadležno Ministarstvo obezbeđuje uslove i prati realizaciju istih, a po potrebi predlaže Vladi mere za otklanjanje uočenih problema.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-4/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. UVODNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U obavljanju inovacione delatnosti, kao i korišćenju programa podrške i podsticajnih mera, privatni i javni sektor su ravnopravni.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-5/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MINISTARSTVO NADLEŽNO ZA NAUČNOISTRAŽIVAČKU DELATNOST, TEHNOLOŠKI RAZVOJ I INOVACIONI SISTEM",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo je odgovorno za utvrđivanje i realizaciju inovacionih politika, podsticanje razvoja inovacione delatnosti, transfera znanja i tehnologija u privredu, kao i za razvoj i unapređenje nacionalnog inovacionog sistema u Republici Srbiji.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-6/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MINISTARSTVO NADLEŽNO ZA NAUČNOISTRAŽIVAČKU DELATNOST, TEHNOLOŠKI RAZVOJ I INOVACIONI SISTEM",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo:",
+     "tacke": [
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-7/st-1/t-1",
+       "tekst": "1) sarađuje sa drugim organima državne uprave s ciljem podsticanja razvoja ukupnih inovacionih kapaciteta u Republici Srbiji;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-7/st-1/t-2",
+       "tekst": "2) predlaže Vladi dokumente javne politike u oblasti inovacione delatnosti i programe podrške inovativnim subjektima i subjektima inovacione infrastrukture;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-7/st-1/t-3",
+       "tekst": "3) prati realizaciju postojećih aktivnosti u nacionalnom inovacionom sistemu i predlaže programe u skladu sa razvojnim potencijalom Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-7/st-1/t-4",
+       "tekst": "4) donosi akt o načinu realizacije i finansiranja ciljanih programa podrške, akt o uslovima konkurisanja, kriterijumima za izbor realizatora i uslovima pod kojima se ciljani programi podrške realizuju i finansiraju, vrši raspodelu sredstava budžeta Republike Srbije za njihovo finansiranje i kontroliše njihovo namensko trošenje, realizuje javne pozive za finansiranje inovativnih subjekata i subjekata inovacione infrastrukture, u skladu sa zakonom;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-7/st-1/t-5",
+       "tekst": "5) ostvaruje međunarodnu saradnju i stara se o uključivanju subjekata nacionalnog inovacionog sistema u evropski i međunarodni inovacioni prostor, u skladu sa zakonom;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-7/st-1/t-6",
+       "tekst": "6) podnosi Vladi najmanje jednom godišnje izveštaj o stanju i rezultatima inovacione delatnosti u Republici Srbiji;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-7/st-1/t-7",
+       "tekst": "7) dostavlja podatke Nacionalnom savetu za nauku i tehnološki razvoj za izradu godišnjeg izveštaja o stanju u nauci i tehnološkom razvoju;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-7/st-1/t-8",
+       "tekst": "8) daje saglasnost na godišnji program rada Fonda za inovacionu delatnost i naučno-tehnoloških parkova kao korisnika subvencija i koordiniše usklađenost programa rada sa predviđenim dokumentima javnih politika iz nadležnosti Ministarstva."
+      }
+     ],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-7/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. MINISTARSTVO NADLEŽNO ZA NAUČNOISTRAŽIVAČKU DELATNOST, TEHNOLOŠKI RAZVOJ I INOVACIONI SISTEM",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministar nadležan za naučnoistraživačku delatnost, tehnološki razvoj i inovacioni sistem (u daljem tekstu: ministar) može obrazovati posebna tela za praćenje i podsticanje inovacione delatnosti u posebnim oblastima i privrednim granama, radi koordinacije rada, ostvarivanja zajedničkih interesa, kao i nabavke i korišćenja neophodne opreme i prostora.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-8/st-1"
+    },
+    {
+     "tekst": "Ministar obrazuje Mrežu naučno-tehnoloških parkova kao savetodavno telo koje ima za cilj da prati i koordiniše rad naučno-tehnoloških parkova i da vrši procenu potreba za osnivanjem novih naučno-tehnoloških parkova, poštujući načelo ravnomernog regionalnog razvoja.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-8/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. FOND ZA INOVACIONU DELATNOST",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Fond za inovacionu delatnost obavlja poslove podsticanja i finansiranja razvoja inovacione delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-9/st-1"
+    },
+    {
+     "tekst": "Fond za inovacionu delatnost ima svojstvo pravnog lica i upisan je u registar privrednih subjekata.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-9/st-2"
+    },
+    {
+     "tekst": "Sedište Fonda za inovacionu delatnost je u Beogradu.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-9/st-3"
+    },
+    {
+     "tekst": "Poslove iz stava 1. ovog člana Fond za inovacionu delatnost ne obavlja sa ciljem sticanja dobiti, već razvoja inovacione delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-9/st-4"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Poslovi Fonda za inovacionu delatnost",
+   "deo": null,
+   "glava": "III. FOND ZA INOVACIONU DELATNOST",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Fond za inovacionu delatnost obavlja stručne i razvojne poslove u oblasti sprovođenja inovacionih politika, a naročito:",
+     "tacke": [
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-10/st-1/t-1",
+       "tekst": "1) obezbeđivanje i upravljanje finansijskim sredstvima iz nacionalnih, međunarodnih i drugih izvora u cilju sprovođenja inovacionih politika;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-10/st-1/t-2",
+       "tekst": "2) utvrđivanje i sprovođenje programa podrške radi podsticanja inovacione delatnosti u privatnom i javnom sektoru;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-10/st-1/t-3",
+       "tekst": "3) podsticanje, uspostavljanje i ostvarivanje saradnje sa međunarodnim i domaćim finansijskim institucijama i drugim pravnim i fizičkim licima, u skladu sa inovacionim politikama i drugim strateškim dokumentima, kao i zaključenim međunarodnim ugovorima za namene utvrđene ovim zakonom;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-10/st-1/t-4",
+       "tekst": "4) podsticanje razvoja kapaciteta subjekata nacionalnog inovacionog sistema;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-10/st-1/t-5",
+       "tekst": "5) podsticanje javno-privatnih ulaganja u svrhu sprovođenja inovacionih politika;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-10/st-1/t-6",
+       "tekst": "6) vođenje registra subjekata nacionalnog inovacionog sistema;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-10/st-1/t-7",
+       "tekst": "7) druge poslove u skladu sa ovim zakonom i opštim aktima Fonda za inovacionu delatnost."
+      }
+     ],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-10/st-1"
+    },
+    {
+     "tekst": "Fond za inovacionu delatnost u obavljanju svojih poslova primenjuje principe objektivnosti i odgovornosti, međunarodno priznate standarde dobre prakse i javnosti u radu i donošenju odluka.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-10/st-2"
+    },
+    {
+     "tekst": "Prilikom obavljanja poslova iz stava 1. ovog člana Fond za inovacionu delatnost može od subjekata nacionalnog inovacionog sistema zahtevati dostavljanje odgovarajućih podataka i informacija.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-10/st-3"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. FOND ZA INOVACIONU DELATNOST",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za realizaciju poslova Fond za inovacionu delatnost donosi godišnji program rada i finansijski plan za njegovo sprovođenje, koje usvaja Upravni odbor.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-11/st-1"
+    },
+    {
+     "tekst": "Ministarstvo daje saglasnost na godišnji program rada iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-11/st-2"
+    },
+    {
+     "tekst": "Fond za inovacionu delatnost dostavlja Ministarstvu izveštaj o ostvarivanju programa rada za proteklu godinu, najkasnije do 31. marta tekuće godine.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-11/st-3"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Prihodi Fonda za inovacionu delatnost",
+   "deo": null,
+   "glava": "III. FOND ZA INOVACIONU DELATNOST",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prihodi Fonda za inovacionu delatnost ostvaruju se iz:",
+     "tacke": [
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-12/st-1/t-1",
+       "tekst": "1) sredstava budžeta Republike Srbije;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-12/st-1/t-2",
+       "tekst": "2) donacija, priloga, poklona i pomoći;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-12/st-1/t-3",
+       "tekst": "3) sredstava ostvarenih po osnovu realizacije inovacije čiji je razvoj finansirao Fond za inovacionu delatnost;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-12/st-1/t-4",
+       "tekst": "4) sredstava ostvarenih po osnovu prodaje svog udela u vlasništvu privrednog društva, alternativnog investicionog fonda i drugih organizacija stečenih ulaganjem Fonda za inovacionu delatnost u razvoj inovacija;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-12/st-1/t-5",
+       "tekst": "5) prihoda ostvarenih na osnovu međunarodne bilateralne i multilateralne saradnje na programima, projektima i drugim aktivnostima u oblasti inovacione delatnosti;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-12/st-1/t-6",
+       "tekst": "6) prihoda koje ostvari obavljanjem poslova iz svoje nadležnosti;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-12/st-1/t-7",
+       "tekst": "7) drugih izvora, u skladu sa zakonom."
+      }
+     ],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-12/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Sredstva Fonda za inovacionu delatnost",
+   "deo": null,
+   "glava": "III. FOND ZA INOVACIONU DELATNOST",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sredstva Fonda za inovacionu delatnost koriste se za:",
+     "tacke": [
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-13/st-1/t-1",
+       "tekst": "1) pružanje podrške i podsticaja subjektima nacionalnog inovacionog sistema;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-13/st-1/t-2",
+       "tekst": "2) pružanje podrške i podsticaja za realizaciju zajedničkih inovacionih projekata od strane privrednih društava i naučnoistraživačkih organizacija;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-13/st-1/t-3",
+       "tekst": "3) ulaganje u privredna društva, alternativne investicione fondove i druge organizacije, u cilju razvoja inovacija;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-13/st-1/t-4",
+       "tekst": "4) ostvarivanje ciljeva Fonda za inovacionu delatnost."
+      }
+     ],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-13/st-1"
+    },
+    {
+     "tekst": "Fond za inovacionu delatnost može učestvovati i u sufinansiranju programa, projekata i drugih aktivnosti za namene iz stava 1. ovog člana, ako ih organizuju i finansiraju međunarodne organizacije, finansijske institucije i tela ili druga strana i domaća pravna i fizička lica.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-13/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Organi Fonda za inovacionu delatnost",
+   "deo": null,
+   "glava": "III. FOND ZA INOVACIONU DELATNOST",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organi Fonda za inovacionu delatnost su: Upravni odbor, Direktor i Nadzorni odbor.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-1"
+    },
+    {
+     "tekst": "Članove Upravnog i Nadzornog odbora imenuje i razrešava Vlada.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-2"
+    },
+    {
+     "tekst": "Upravni odbor ima pet članova, od kojih su tri člana predstavnici Vlade, a dva člana se imenuju na predlog Fonda za inovacionu delatnost, i to jedan iz reda zaposlenih u Fondu za inovacionu delatnost, a drugi predstavnik Fonda za inovacionu delatnost je iz reda stručnjaka iz oblasti inovacione delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-3"
+    },
+    {
+     "tekst": "Predsednika Upravnog odbora imenuje Vlada, na predlog ministra, iz reda članova Upravnog odbora.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-4"
+    },
+    {
+     "tekst": "Zamenika predsednika Upravnog odbora imenuje Vlada iz reda članova Upravnog odbora predloženih od strane Fonda za inovacionu delatnost.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-5"
+    },
+    {
+     "tekst": "Nadzorni odbor ima tri člana, od kojih su dva člana predstavnici Vlade, a jedan član se imenuje na predlog Fonda za inovacionu delatnost.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-6"
+    },
+    {
+     "tekst": "Predsednika Nadzornog odbora imenuje Vlada iz reda članova, na predlog ministra.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-7"
+    },
+    {
+     "tekst": "Direktora Fonda za inovacionu delatnost, na predlog ministra, a po pribavljenom mišljenju Upravnog odbora, imenuje Vlada.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-8"
+    },
+    {
+     "tekst": "Članovi Upravnog i Nadzornog odbora, kao i Direktor Fonda za inovacionu delatnost, imenuju se na period od četiri godine, sa mogućnošću ponovnog imenovanja.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-9"
+    },
+    {
+     "tekst": "Članovi Upravnog odbora, Nadzornog odbora i Direktor Fonda za inovacionu delatnost, kao i sa njima povezana lica ne mogu se prijavljivati niti učestvovati u projektima koje finansira Fond za inovacionu delatnost.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-10"
+    },
+    {
+     "tekst": "Pojam povezanih lica iz stava 10. ovog člana određuje se u skladu sa Zakonom o privrednim društvima.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-14/st-11"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Opšti akti Fonda za inovacionu delatnost",
+   "deo": null,
+   "glava": "III. FOND ZA INOVACIONU DELATNOST",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Fond za inovacionu delatnost ima statut i druge opšte akte u skladu sa zakonom i statutom.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-15/st-1"
+    },
+    {
+     "tekst": "Statut donosi Upravni odbor Fonda za inovacionu delatnost uz saglasnost Vlade.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-15/st-2"
+    },
+    {
+     "tekst": "Statutom Fonda za inovacionu delatnost uređuje se: organizacija i način poslovanja Fonda za inovacionu delatnost, način predlaganja predstavnika zaposlenih u organe Fonda za inovacionu delatnost, nadležnost Upravnog odbora, Nadzornog odbora i Direktora Fonda za inovacionu delatnost, zastupanje i predstavljanje Fonda za inovacionu delatnost, prava, obaveze i odgovornosti zaposlenih u Fondu za inovacionu delatnost, način organizovanja poslova i druga pitanja od značaja za rad i poslovanje Fonda za inovacionu delatnost.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-15/st-3"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Vrste inovativnih subjekata",
+   "deo": null,
+   "glava": "IV. INOVATIVNI SUBJEKTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Inovativni subjekti mogu biti:",
+     "tacke": [
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-16/st-1/t-1",
+       "tekst": "1) centri nosioci inovacione delatnosti;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-16/st-1/t-2",
+       "tekst": "2) startapi;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-16/st-1/t-3",
+       "tekst": "3) spinofovi;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-16/st-1/t-4",
+       "tekst": "4) drugi inovativni subjekti."
+      }
+     ],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-16/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Centri nosioci inovacione delatnosti",
+   "deo": null,
+   "glava": "IV. INOVATIVNI SUBJEKTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centri nosioci inovacione delatnosti su:",
+     "tacke": [
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-17/st-1/t-1",
+       "tekst": "1) razvojno-proizvodni centar;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-17/st-1/t-2",
+       "tekst": "2) istraživačko-razvojni centar;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-17/st-1/t-3",
+       "tekst": "3) inovacioni centar;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-17/st-1/t-4",
+       "tekst": "4) centar za transfer tehnologija."
+      }
+     ],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-17/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. INOVATIVNI SUBJEKTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Razvojno-proizvodni centar je inovativni subjekat koji stvara inovacije, primenjuje nove tehnologije, vrši plasman proizvoda, usluga i tehnologija, zasnovanih na sopstvenom inovatorskom radu i razvoju.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-18/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. INOVATIVNI SUBJEKTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Istraživačko-razvojni centar je inovativni subjekat u kom se obavljaju primenjena i razvojna istraživanja, stvaraju inovacije i vrši plasiranje novih znanja i tehnologija, u sopstvenu proizvodnju i usluge ili u proizvodnju i usluge drugih privrednih subjekata.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-19/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. INOVATIVNI SUBJEKTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Inovacioni centar je inovativni subjekat u kom se na originalni i sistematski način primenjuju sopstveni i tuđi naučni rezultati i savremeni tehnološki procesi radi stvaranja inovacija, razvoja prototipa, novih proizvoda, procesa i usluga ili poboljšanja postojećih u određenoj oblasti i istovremeno vrši transfer znanja i tehnologija u proizvodnju i usluge drugih privrednih subjekata.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-20/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. INOVATIVNI SUBJEKTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centar za transfer tehnologija je inovativni subjekat osnovan radi obavljanja poslova transfera znanja i tehnologija iz naučno-istraživačkog sektora u privredu.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-21/st-1"
+    },
+    {
+     "tekst": "Transfer znanja i tehnologija obuhvata traganje za idejama i partnerima za procenu i komercijalizaciju inovacija, podršku u vezi sa upravljanjem intelektualnom svojinom, kao i podršku pri plasmanu inovacija na tržište.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-21/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Startapi",
+   "deo": null,
+   "glava": "IV. INOVATIVNI SUBJEKTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Startap (engl. start-up) je novoosnovano privredno društvo ili preduzetnik koji razvija inovativni proizvod ili uslugu i koji ima potencijal brzog i velikog rasta.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-22/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Spinofovi",
+   "deo": null,
+   "glava": "IV. INOVATIVNI SUBJEKTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Spinof (engl. spin-off) je startap koji je osnovalo postojeće pravno lice sa ciljem razvoja i komercijalizacije inovacija.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-23/st-1"
+    },
+    {
+     "tekst": "Spinof naučnoistraživačke organizacije jeste startap osnovan sa ciljem razvoja i komercijalizacije inovacija proisteklih iz naučnoistraživačkog rada.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-23/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Drugi inovativni subjekti",
+   "deo": null,
+   "glava": "IV. INOVATIVNI SUBJEKTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Drugi inovativni subjekti mogu biti pravna i fizička lica koja se bave inovacionom delatnošću i koji su upisani u registar subjekata nacionalnog inovacionog sistema.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-24/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. SUBJEKTI INOVACIONE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Subjekti inovacione infrastrukture mogu biti organizovani kao:",
+     "tacke": [
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-25/st-1/t-1",
+       "tekst": "1) organizacija podrške startapima;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-25/st-1/t-2",
+       "tekst": "2) naučno-tehnološki park;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-25/st-1/t-3",
+       "tekst": "3) drugi subjekti inovacione infrastrukture."
+      }
+     ],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-25/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Organizacija podrške startapima",
+   "deo": null,
+   "glava": "V. SUBJEKTI INOVACIONE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organizacija podrške startapima je privredno društvo čija je pretežna delatnost sprovođenje programa podrške startapima, kao i stavljanje na raspolaganje poslovnog prostora, stručnih, administrativnih, tehničkih i drugih usluga startapima, sa ciljem razvoja inovacione delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-26/st-1"
+    },
+    {
+     "tekst": "Prava i obaveze korisnika usluga i organizacija podrške startapima uređuju se međusobnim ugovorom.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-26/st-2"
+    },
+    {
+     "tekst": "Svi subjekti koji koriste usluge organizacije podrške startapima stiču status korisnika organizacije podrške startapima.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-26/st-3"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Naučno-tehnološki park",
+   "deo": null,
+   "glava": "V. SUBJEKTI INOVACIONE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Naučno-tehnološki park je privredno društvo čiji je cilj podsticanje ekonomskog razvoja kroz promociju i razvoj inovacione delatnosti putem stimulacije i upravljanja tokovima znanja i tehnologija između univerziteta, naučnoistraživačkih organizacija, privrednih subjekata i tržišta, kao i putem pružanja podrške kreiranju i rastu inovativnih privrednih subjekata.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-27/st-1"
+    },
+    {
+     "tekst": "Inovativni subjekti koji koriste usluge naučno-tehnološkog parka stiču status članice naučno-tehnološkog parka, kojoj naučno-tehnološki park na jednoj ili više lokacija obezbeđuje prostorne i infrastrukturne uslove za rad i istovremeno pruža druge usluge radi podizanja nivoa visokoškolskog, naučnoistraživačkog, razvojnog, inovacionog ili proizvodnog rada.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-27/st-2"
+    },
+    {
+     "tekst": "Međusobna prava i obaveze članice i naučno-tehnološkog parka uređuju se ugovorom.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-27/st-3"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. SUBJEKTI INOVACIONE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Naučno-tehnološki park pruža sledeće usluge:",
+     "tacke": [
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-28/st-1/t-1",
+       "tekst": "1) korišćenja poslovnog prostora, laboratorija i telekomunikacione infrastrukture;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-28/st-1/t-2",
+       "tekst": "2) administrativne i knjigovodstvene usluge;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-28/st-1/t-3",
+       "tekst": "3) obuka i treninga;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-28/st-1/t-4",
+       "tekst": "4) podrške razvoju inovativnih proizvoda i usluga, priprema i povezivanje sa potencijalnim investitorima, umrežavanje i promovisanje;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-28/st-1/t-5",
+       "tekst": "5) poslovnog i finansijskog savetovanja;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-28/st-1/t-6",
+       "tekst": "6) povezane s pravima intelektualne svojine;"
+      },
+      {
+       "id": "zakon-o-inovacionoj-delatnosti/cl-28/st-1/t-7",
+       "tekst": "7) druge usluge sa ciljem pružanja podrške razvoju inovacione delatnosti."
+      }
+     ],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-28/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Drugi subjekti inovacione infrastrukture",
+   "deo": null,
+   "glava": "V. SUBJEKTI INOVACIONE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Drugi subjekti inovacione infrastrukture su organizacije ili pravna lica koja obezbeđuju podršku za realizaciju inovacione delatnosti i koja su kao takva upisana u registar subjekata nacionalnog inovacionog sistema.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-29/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. SUBJEKTI INOVACIONE INFRASTRUKTURE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Republika Srbija, autonomna pokrajina, jedinice lokalne samouprave, privredna društva, naučnoistraživačke i obrazovne organizacije, druga pravna i fizička lica, u skladu sa zakonom, mogu biti osnivači ili suosnivači subjekata inovacione infrastrukture.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-30/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. PRAVA INTELEKTUALNE SVOJINE NASTALA KAO REZULTAT ISTRAŽIVANJA U AKREDITOVANOJ NAUČNOISTRAŽIVAČKOJ ORGANIZACIJI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na prava intelektualne svojine koja su nastala kao rezultat istraživanja u akreditovanoj naučnoistraživačkoj organizaciji finansiranoj sredstvima iz budžeta Republike Srbije primenjuje se zakon koji uređuje sistem nauke i istraživanja.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-31/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Finansiranje inovacione delatnosti",
+   "deo": null,
+   "glava": "VII. FINANSIRANJE INOVACIONE DELATNOSTI I EKONOMSKE PODSTICAJNE MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi ostvarivanja ciljeva inovacionih politika mogu se koristiti sredstva budžeta Republike Srbije, autonomne pokrajine i jedinica lokalne samouprave.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-32/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. FINANSIRANJE INOVACIONE DELATNOSTI I EKONOMSKE PODSTICAJNE MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi ostvarivanja ciljeva inovacionih politika, mogu se koristiti sredstva međunarodnih finansijskih organizacija.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-33/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Ekonomske podsticajne mere",
+   "deo": null,
+   "glava": "VII. FINANSIRANJE INOVACIONE DELATNOSTI I EKONOMSKE PODSTICAJNE MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni organi Republike Srbije, autonomne pokrajine ili jedinice lokalne samouprave, kao i svako pravno lice koje upravlja i/ili raspolaže javnim sredstvima, može, radi ostvarivanja ciljeva inovacionih politika, ustanoviti podsticajne mere za subjekte nacionalnog inovacionog sistema.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-34/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Stimulativne procedure i postupci",
+   "deo": null,
+   "glava": "VII. FINANSIRANJE INOVACIONE DELATNOSTI I EKONOMSKE PODSTICAJNE MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadležni organi Republike Srbije, autonomne pokrajine ili jedinice lokalne samouprave, kao i svaki imalac javnog ovlašćenja može, u cilju razvoja inovacione delatnosti, ustanoviti stimulativne procedure i postupke koji bi se primenjivali na subjekte nacionalnog inovacionog sistema, u cilju olakšanog obavljanja inovacione delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-35/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Programi podrške inovacionoj delatnosti",
+   "deo": null,
+   "glava": "VII. FINANSIRANJE INOVACIONE DELATNOSTI I EKONOMSKE PODSTICAJNE MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi podrške razvoju i promocije inovacione delatnosti Vlada, na predlog organa državne uprave, usvaja programe podrške za narednu budžetsku godinu.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-36/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": "Ciljani programi podrške",
+   "deo": null,
+   "glava": "VII. FINANSIRANJE INOVACIONE DELATNOSTI I EKONOMSKE PODSTICAJNE MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Radi podrške subjektima inovacione infrastrukture i/ili inovativnim subjektima u razvoju inovativnih proizvoda i usluga, podsticaja primene i komercijalizacije naučnoistraživačkih rezultata, podrške korišćenju savremenih tehnologija i izgradnji infrastrukture inovativnih subjekata, Vlada, na predlog ministra, usvaja ciljane programe podrške za narednu budžetsku godinu.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-37/st-1"
+    },
+    {
+     "tekst": "Način realizacije pojedinog programa inovacione delatnosti propisuje ministar.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-37/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": "Projekti u okviru ciljanih programa",
+   "deo": null,
+   "glava": "VII. FINANSIRANJE INOVACIONE DELATNOSTI I EKONOMSKE PODSTICAJNE MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Realizacija programa iz člana 37. ovog zakona vrši se putem projekata.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-38/st-1"
+    },
+    {
+     "tekst": "U slučaju kada jedan projekat realizuje više organizacija, međusobnim ugovorom određuju nosioca realizacije projekta.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-38/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. FINANSIRANJE INOVACIONE DELATNOSTI I EKONOMSKE PODSTICAJNE MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo vodi javno dostupnu evidenciju projekata u okviru ciljanih programa.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-39/st-1"
+    },
+    {
+     "tekst": "Po završetku perioda predviđenog za realizaciju projekata u okviru ciljanih programa, u roku od 30 dana, učesnici na projektu dostavljaju Ministarstvu izveštaj o postignutim rezultatima.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-39/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. FINANSIRANJE INOVACIONE DELATNOSTI I EKONOMSKE PODSTICAJNE MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uslove konkurisanja i uslove finansiranja na projektima u okviru ciljanih programa, kao i postupak evidencije i prezentaciju sadržaja i postignutih rezultata na projektima u okviru ciljanih programa, propisuje ministar.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-40/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. FINANSIRANJE INOVACIONE DELATNOSTI I EKONOMSKE PODSTICAJNE MERE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kontrolu namenskog trošenja sredstava budžeta Republike Srbije i realizacije projekata u okviru ciljanih programa, Ministarstvo vrši u skladu sa ugovorom kojim se odobrava sufinansiranje inovacione delatnosti budžetskim sredstvima, u skladu sa ovim zakonom i zakonom kojim se uređuje budžetski sistem.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-41/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. REGISTAR SUBJEKATA NACIONALNOG INOVACIONOG SISTEMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Fond za inovacionu delatnost vodi registar subjekata nacionalnog inovacionog sistema, uz podršku službe Vlade koja je nadležna za projektovanje, usklađivanje, razvoj i funkcionisanje sistema elektronske uprave.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-42/st-1"
+    },
+    {
+     "tekst": "Svrha vođenja registra iz stava 1. ovog člana je vođenje brojčane evidencije subjekata nacionalnog inovacionog sistema, kao i olakšan pristup finansiranju inovacione delatnosti, ekonomskim podsticajnim merama i stimulativnim procedurama i postupcima.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-42/st-2"
+    },
+    {
+     "tekst": "U registar iz stava 1. ovog člana upisuju se podaci o inovativnim subjektima, subjektima inovacione infrastrukture i poslovnim anđelima.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-42/st-3"
+    },
+    {
+     "tekst": "U registru iz stava 1. ovog člana navodi se vrsta svakog upisanog subjekta nacionalnog inovacionog sistema.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-42/st-4"
+    },
+    {
+     "tekst": "Fond za inovacionu delatnost, uz prethodnu saglasnost Ministarstva, propisuje bliže uslove, dostupnost, vrstu, obim i način objavljivanja, način brisanja i rokove čuvanja podataka, kao i sadržinu obrasca za upis i brisanje svake vrste subjekata nacionalnog inovacionog sistema u registar iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-42/st-5"
+    },
+    {
+     "tekst": "Subjekti nacionalnog inovacionog sistema nisu obavezni da se upišu u registar iz stava 1. ovog člana, osim subjekata iz čl. 24. i 29. ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-42/st-6"
+    },
+    {
+     "tekst": "Prilikom obavljanja poslova vođenja registra, Fond za inovacionu delatnost prikuplja i obrađuje podatke o ličnosti, u meri neophodnoj za vršenje navedenog posla u skladu sa Zakonom o zaštiti podataka o ličnosti.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-42/st-7"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": null,
+   "deo": null,
+   "glava": "IX. GODIŠNJI IZVEŠTAJ O INOVACIONOJ DELATNOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Autonomna pokrajina i jedinica lokalne samouprave podnose Ministarstvu godišnji izveštaj o rezultatima i stanju inovacione delatnosti na svojoj teritoriji, kao i utrošku sopstvenih budžetskih sredstava za tu namenu.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-43/st-1"
+    },
+    {
+     "tekst": "Sadržaj i rok za dostavljanje godišnjih izveštaja iz stava 1. ovog člana propisuje ministar.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-43/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": null,
+   "deo": null,
+   "glava": "X. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Fond za inovacionu delatnost, osnovan Zakonom o inovacionoj delatnosti („Službeni glasnik RS”, br. 110/05, 18/20 i 55/13), nastavlja da radi u skladu sa ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-44/st-1"
+    },
+    {
+     "tekst": "Fond za inovacionu delatnost će uskladiti organizaciju, način rada, statut kao i druge opšte akte u roku od šest meseci od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-44/st-2"
+    },
+    {
+     "tekst": "Svi ugovori koje je Fond za inovacionu delatnost potpisao do dana stupanja na snagu ovog zakona ostaju na snazi do isteka roka na koji su zaključeni.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-44/st-3"
+    },
+    {
+     "tekst": "Imenovani članovi Upravnog odbora, Nadzornog odbora i Direktor nastavljaju da obavljaju funkciju do isteka mandata.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-44/st-4"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": null,
+   "deo": null,
+   "glava": "X. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Fond za inovacionu delatnost će sva lica koja su upisana u Registar inovacione delatnosti upisati u Registar subjekata nacionalnog inovacionog sistema.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-45/st-1"
+    },
+    {
+     "tekst": "Prilikom vršenja upisa iz stava 1. ovog člana poslovno-tehnološki inkubatori će biti upisani kao organizacije podrške startapima.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-45/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": null,
+   "deo": null,
+   "glava": "X. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo i Fond za inovacionu delatnost usvojiće odgovarajuće propise najkasnije do 31. decembra 2022. godine.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-46/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": null,
+   "deo": null,
+   "glava": "X. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog zakona prestaje da važi Zakon o inovacionoj delatnosti („Službeni glasnik RS”, br. 110/05, 18/20 i 55/13), osim čl. 11. i 12, čija primena prestaje danom uspostavljanja registra subjekata nacionalnog inovacionog sistema, a najkasnije do 31. decembra 2022. godine.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-47/st-1"
+    },
+    {
+     "tekst": "Danom prestanka primene čl. 11. i 12. Zakona o inovacionoj delatnosti („Službeni glasnik RS”, br. 110/05, 18/20 i 55/13) brišu se podaci iz Registra inovacione delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-47/st-2"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "X. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim člana 42. čija se primena odlaže do obezbeđivanja uslova za uspostavljanje registra subjekata nacionalnog inovacionog sistema, a najkasnije do 31. decembra 2022. godine.",
+     "tacke": [],
+     "id": "zakon-o-inovacionoj-delatnosti/cl-48/st-1"
+    }
+   ],
+   "id": "zakon-o-inovacionoj-delatnosti/cl-48"
+  }
+ ],
+ "napomene_redakcije": []
+}

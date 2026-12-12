@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-ceske-republike-o-s",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Češke Republike o saradnji u oblasti odbrane",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "16/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/179166f3-d949-4db2-b302-1ddd8227d912",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/179166f3-d949-4db2-b302-1ddd8227d912?lawActId=429636",
+    "pis_guid": "179166f3-d949-4db2-b302-1ddd8227d912",
+    "pis_id": 429636,
+    "verzija_guid": "D4343844-7738-4CCE-ABE6-4A03486DF7DA",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/16/7",
+    "glasnici_u_pis": [
+      "16/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f46bb65de20cbc078a57e643275dcad1f7810feb14db369bfe37dcf66ba568a6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

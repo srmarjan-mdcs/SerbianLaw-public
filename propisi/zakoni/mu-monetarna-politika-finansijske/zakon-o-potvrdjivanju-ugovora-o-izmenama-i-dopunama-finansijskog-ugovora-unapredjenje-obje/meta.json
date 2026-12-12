@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-izmenama-i-dopunama-finansijskog-ugovora-unapredjenje-obje",
+  "naziv": "Zakon o potvrđivanju Ugovora o izmenama i dopunama Finansijskog ugovora (Unapređenje objekata pravosudnih organa) između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/208d9730-4e49-41fd-bf8a-0723d99113d9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/208d9730-4e49-41fd-bf8a-0723d99113d9?lawActId=409757",
+    "pis_guid": "208d9730-4e49-41fd-bf8a-0723d99113d9",
+    "pis_id": 409757,
+    "verzija_guid": "B750CD7E-A83E-4181-9400-D1E3AB2C048F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/7/1",
+    "glasnici_u_pis": [
+      "7/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0829885339d993f761e746e5f0e955ebb14ea5f033c637399cd61fe079637f91",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

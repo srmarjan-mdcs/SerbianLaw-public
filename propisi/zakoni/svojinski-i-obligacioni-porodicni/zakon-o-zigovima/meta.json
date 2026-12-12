@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zigovima",
+  "naziv": "Zakon o žigovima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "7. Industrijska svojina i tehnička unapređenja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/79ecbe8f-ebed-4e60-b940-6d7c8a339259",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/79ecbe8f-ebed-4e60-b940-6d7c8a339259?lawActId=429757",
+    "pis_guid": "79ecbe8f-ebed-4e60-b940-6d7c8a339259",
+    "pis_id": 429757,
+    "verzija_guid": "A3956658-1F7D-4BD1-AB70-E5AA8AA6F469",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/6/2",
+    "glasnici_u_pis": [
+      "6/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "afe56378cfff2612a670d0b05490b5bcdca1d363030b6c7c3e7cdb46dfaf86ea",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

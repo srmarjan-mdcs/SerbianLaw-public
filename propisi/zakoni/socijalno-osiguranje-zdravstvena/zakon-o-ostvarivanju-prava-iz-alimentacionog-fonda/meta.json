@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-ostvarivanju-prava-iz-alimentacionog-fonda",
+  "naziv": "Zakon o ostvarivanju prava iz Alimentacionog fonda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e80d38fe-9857-40eb-b3b5-54d0e7f55825",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e80d38fe-9857-40eb-b3b5-54d0e7f55825?lawActId=438716",
+    "pis_guid": "e80d38fe-9857-40eb-b3b5-54d0e7f55825",
+    "pis_id": 438716,
+    "verzija_guid": "cffd8047-966e-4ebb-903e-58653c31c9f4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/51/1",
+    "glasnici_u_pis": [
+      "51/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "34e29802cf84822dfa545efebb4c1aa8559e9718e9297d08aabd2d31a896a2e0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

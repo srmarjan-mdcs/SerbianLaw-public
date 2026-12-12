@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-privatnom-obezbedjenju",
+  "naziv": "Zakon o privatnom obezbeđenju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "14. Detektivska delatnost i privatno obezbeđenje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-11-27"
+    },
+    {
+      "broj": "42/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-05-11"
+    },
+    {
+      "broj": "87/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/79149ddf-ecae-4df9-bae6-f240e3d89de6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/79149ddf-ecae-4df9-bae6-f240e3d89de6?lawActId=427026",
+    "pis_guid": "79149ddf-ecae-4df9-bae6-f240e3d89de6",
+    "pis_id": 427026,
+    "verzija_guid": "F75E71AC-29FF-4051-9664-59B2CBB66BE2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/104/3",
+    "glasnici_u_pis": [
+      "104/2013",
+      "42/2015",
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7e3c58ff51de8385e3e3c5400fc30d1f589b498929ba197c5c66da005da961c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

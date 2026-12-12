@@ -129,7 +129,7 @@ CREATE TABLE verzije (
   vazi_od_tacno INTEGER NOT NULL DEFAULT 0,
   vazi_do TEXT,
   tekst_hash TEXT NOT NULL,
-  tekst TEXT NOT NULL,
+  tekst TEXT,               -- NULL: isti kao odredbe.tekst (važeća verzija), da se tekst ne čuva dvaput
   PRIMARY KEY (odredba_id, verzija)
 );
 
@@ -194,6 +194,10 @@ CREATE INDEX lean_reference_odr ON lean_reference(odredba_id);
 """
 
 # --------------------------------------------------------------------------- pomoćno
+
+
+MAX_NAREDBE = 90_000  # bajtova; D1 limit je 100 KB po SQL naredbi
+DEO_TEKSTA = 20_000  # znakova; i sa ćirilicom i udvojenim navodnicima ispod MAX_NAREDBE
 
 
 def sql_lit(v) -> str:
@@ -450,6 +454,11 @@ def git_commit() -> str | None:
 
 
 def main() -> int:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--bez-medjunarodnih", action="store_true",
+                    help="izostavi akte iz oblasti MEĐUNARODNI UGOVORI (npr. kad baza mora da stane u 500 MB)")
+    args = ap.parse_args()
     BUILD.mkdir(exist_ok=True)
     vazenje_rucno = json.loads((MCP / "podaci" / "vazenje.json").read_text(encoding="utf-8"))
     pis = ucitaj_pis()
@@ -467,6 +476,10 @@ def main() -> int:
 
     meta_fajlovi = sorted((ROOT / "propisi").glob("**/meta.json"))
     metas = [json.loads(p.read_text(encoding="utf-8")) for p in meta_fajlovi]
+    if args.bez_medjunarodnih:
+        par = [(p, m) for p, m in zip(meta_fajlovi, metas) if (m.get("oblast") or [""])[0] != "MEĐUNARODNI UGOVORI"]
+        print(f"izostavljeno međunarodnih ugovora: {len(metas) - len(par)}", file=sys.stderr)
+        meta_fajlovi, metas = [p for p, _ in par], [m for _, m in par]
     akti_norm = {m["id"]: normalizuj(m["naziv"]) for m in metas}
 
     rb = 0
@@ -548,7 +561,7 @@ def main() -> int:
                 fts_naslov = f"{naslov or ''} samostalni clan {sam_gl}" if sam_gl else (naslov or "")
                 fts.append((rb, normalizuj(tekst), normalizuj(fts_naslov)))
                 verzije.append({"odredba_id": st["id"], "verzija": verzija, "vazi_od": vazi_od,
-                                "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(tekst), "tekst": tekst})
+                                "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(tekst), "tekst": None})
                 pojmovi.extend(izvuci_pojmove(st, c))
                 sirove_upuc.append((st["id"], akt_id, st["tekst"]))
                 naziv_akta = meta["naziv"]
@@ -565,7 +578,7 @@ def main() -> int:
                     tekst_po_id[t["id"]] = t["tekst"]
                     verzije.append({"odredba_id": t["id"], "verzija": verzija, "vazi_od": vazi_od,
                                     "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(t["tekst"]),
-                                    "tekst": t["tekst"]})
+                                    "tekst": None})
                     sirove_upuc.append((t["id"], akt_id, t["tekst"]))
 
     ids = set(tekst_po_id)
@@ -661,10 +674,35 @@ def main() -> int:
     linije = [SEMA]
 
     def ins(tabela: str, redovi: list[dict], kolone: list[str]) -> None:
-        for i in range(0, len(redovi), 50):
-            deo = redovi[i:i + 50]
-            vrednosti = ",\n".join("(" + ",".join(sql_lit(r[k]) for k in kolone) + ")" for r in deo)
-            linije.append(f"INSERT INTO {tabela} ({','.join(kolone)}) VALUES\n{vrednosti};")
+        # D1 prima naredbu od najviše 100.000 bajtova: grupiše se do 50 redova, ali ispod MAX_NAREDBE
+        glava = f"INSERT INTO {tabela} ({','.join(kolone)}) VALUES\n"
+        deo: list[str] = []
+        vel = 0
+        for r in redovi:
+            t = "(" + ",".join(sql_lit(r[k]) for k in kolone) + ")"
+            n = len(t.encode("utf-8")) + 2
+            if n > MAX_NAREDBE:
+                # red duži od jedne naredbe (npr. član sa celim ugovorom kao prilogom): najduža tekstualna
+                # kolona se upisuje u delovima, INSERT sa prvim delom pa UPDATE … || za ostale
+                kol = max((k for k in kolone if isinstance(r[k], str)), key=lambda k: len(r[k]))
+                delovi = [r[kol][i:i + DEO_TEKSTA] for i in range(0, len(r[kol]), DEO_TEKSTA)]
+                prvi = {**r, kol: delovi[0]}
+                linije.append(glava + "(" + ",".join(sql_lit(prvi[k]) for k in kolone) + ");")
+                if tabela == "odredbe_fts":
+                    # FTS bez sadržaja (content='') ne prima UPDATE: indeksira se samo početak takvog
+                    # člana; njegovi stavovi su ionako posebni redovi u indeksu
+                    continue
+                for d in delovi[1:]:
+                    linije.append(f"UPDATE {tabela} SET {kol} = {kol} || {sql_lit(d)} "
+                                  f"WHERE {kolone[0]} = {sql_lit(r[kolone[0]])};")
+                continue
+            if deo and (len(deo) >= 50 or vel + n > MAX_NAREDBE):
+                linije.append(glava + ",\n".join(deo) + ";")
+                deo, vel = [], 0
+            deo.append(t)
+            vel += n
+        if deo:
+            linije.append(glava + ",\n".join(deo) + ";")
 
     ins("meta", [{"kljuc": k, "vrednost": v} for k, v in meta_rows.items()], ["kljuc", "vrednost"])
     ins("akti", akti, list(akti[0].keys()))

@@ -1,0 +1,1702 @@
+{
+ "akt": "zakon-o-javnom-dugu",
+ "verzija": "80/2026",
+ "uvod": [
+  "ZAKON",
+  "o javnom dugu",
+  "„Službeni glasnik RS“, br. 61 od 18. jula 2005, 107 od 23. decembra 2009, 78 od 19. oktobra 2011, 68 od 4. avgusta 2015, 95 od 8. decembra 2018, 91 od 24. decembra 2019, 149 od 11. decembra 2020, 80 od 31. avgusta 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "61/2005",
+  "107/2009",
+  "78/2011",
+  "68/2015",
+  "95/2018",
+  "91/2019",
+  "149/2020",
+  "80/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Predmet uređivanja",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom uređuju se uslovi, način i postupak zaduživanja Republike Srbije (u daljem tekstu: Republika), jedinica teritorijalne autonomije i lokalne samouprave (u daljem tekstu: lokalna vlast), Republičkog fonda za zdravstveno osiguranje, Republičkog fonda za penzijsko i invalidsko osiguranje i Nacionalne službe za zapošljavanje (u daljem tekstu: organizacije obaveznog socijalnog osiguranja), kao i javnih preduzeća i drugih pravnih lica, čiji je osnivač Republika (u daljem tekstu: pravna lica), davanje garancija Republike, način i postupak upravljanja javnim dugom i vođenje evidencije o javnom dugu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-1/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Značenje izraza",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-1",
+       "tekst": "1) Dug je novčana obaveza ili obaveza otplaćivanja novčanog zaduživanja;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-2",
+       "tekst": "2) Javni dug Republike jeste:",
+       "podtacke": [
+        {
+         "id": "zakon-o-javnom-dugu/cl-2/st-1/t-2/pt-1",
+         "tekst": "(1) dug Republike koji nastaje po osnovu ugovora koji zaključi Republika,"
+        },
+        {
+         "id": "zakon-o-javnom-dugu/cl-2/st-1/t-2/pt-2",
+         "tekst": "(2) dug Republike po osnovu hartija od vrednosti (u daljem tekstu: državne hartije od vrednosti),"
+        },
+        {
+         "id": "zakon-o-javnom-dugu/cl-2/st-1/t-2/pt-3",
+         "tekst": "(3) dug Republike po osnovu ugovora, odnosno sporazuma kojim su reprogramirane obaveze koje je Republika preuzela po ranije zaključenim ugovorima, kao i emitovanim hartijama od vrednosti po posebnim zakonima,"
+        },
+        {
+         "id": "zakon-o-javnom-dugu/cl-2/st-1/t-2/pt-4",
+         "tekst": "(4) dug Republike koji nastaje po osnovu date garancije Republike (u daljem tekstu: garancija), ili po osnovu neposrednog preuzimanja obaveze u svojstvu dužnika za isplatu duga po osnovu date garancije,"
+        },
+        {
+         "id": "zakon-o-javnom-dugu/cl-2/st-1/t-2/pt-5",
+         "tekst": "(5) dug lokalne vlasti, kao i pravnih lica iz člana 1. ovog zakona za koje je Republika dala garanciju;"
+        }
+       ]
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-3",
+       "tekst": "3) Zaduživanje jeste uzimanje kredita, odnosno zajmova (u daljem tekstu: kredit) i emitovanje državnih hartija od vrednosti za finansiranje budžetskog deficita i deficita tekuće likvidnosti, za refinansiranje obaveza po osnovu javnog duga i za finansiranje investicionih i programskih projekata, kao i davanje garancija ;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-4",
+       "tekst": "4) Garancija jeste uslovna obaveza Republike da plati dospelu, a neizmirenu novčanu obavezu u slučaju ako lokalna vlast, odnosno pravno lice za koje je Republika dala garanciju ne izvrši plaćanje o roku dospeća;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-5",
+       "tekst": "5) brisana je (vidi član 2. Zakona - 68/2015-14)"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-6",
+       "tekst": "6) Državne hartije od vrednosti jesu kratkoročne i dugoročne hartije od vrednosti koje emituje Republika;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-7",
+       "tekst": "7) Finansijske institucije, u smislu ovog zakona, jesu banke, društva za osiguranje, brokersko-dilerska društva, penzioni fondovi, investicioni fondovi ;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-8",
+       "tekst": "7a) Primarni dileri su finansijske institucije koje je ministarstvo nadležno za poslove finansija izabralo da obavljaju određene aktivnosti na tržištu državnih hartija od vrednosti, kao i da unapređuju primarno i sekundarno tržište i čije je učešće na tržištu državnih hartija od vrednosti, kao i druge aktivnosti kojima se unapređuje upravljanje javnim dugom i razvoj tržišta državnih hartija od vrednosti, uređeno ugovorom sa Republikom;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-9",
+       "tekst": "8) Primarno tržište jeste tržište na kojem se vrši inicijalna prodaja državnih hartija od vrednosti, neposredno ili preko posrednika;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-10",
+       "tekst": "8a) Sekundarno tržište jeste tržište na kome se vrši kupoprodaja državnih hartija od vrednosti nakon prodaje na primarnom tržištu;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-11",
+       "tekst": "9) Strana valuta jeste valuta strane države;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-12",
+       "tekst": "10) Privilegovana informacija jeste informacija koja nije dostupna javnosti, a značajna je za utvrđivanje cene državne hartije od vrednosti i čijim korišćenjem se može steći finansijska korist;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-2/st-1/t-13",
+       "tekst": "11) Hedžing kao instrument zaštite od finansijskog rizika, u smislu ovog zakona, predstavlja transakcije u vezi sa finansijskim derivatima, koje imaju za cilj upravljanje rizikom od promene deviznog kursa i/ili rizikom od promene kamatne stope, kao i drugih rizika u vezi sa zaduživanjem Republike kroz zaključivanje ugovora o kreditu, davanje garancija i emitovanje državnih hartija od vrednosti."
+      }
+     ],
+     "id": "zakon-o-javnom-dugu/cl-2/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Zaduživanje u zemlji i inostranstvu",
+   "deo": null,
+   "glava": "II. ZADUŽIVANJE REPUBLIKE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Republika se može zaduživati u zemlji i inostranstvu, odnosno na domaćem i inostranom tržištu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-3/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Zaduživanje u domaćoj i stranoj valuti",
+   "deo": null,
+   "glava": "II. ZADUŽIVANJE REPUBLIKE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Republika se može zaduživati u domaćoj i stranoj valuti, u skladu sa ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-4/st-1"
+    },
+    {
+     "tekst": "Zaduživanje emisijom kratkoročnih državnih hartija od vrednosti u zemlji može se vršiti isključivo u domaćoj valuti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-4/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Ovlašćenje za zaduživanje",
+   "deo": null,
+   "glava": "II. ZADUŽIVANJE REPUBLIKE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Republika se može zadužiti radi finansiranja budžetskog deficita, tekuće likvidnosti, refinansiranja dospelih obaveza po osnovu javnog duga, za finansiranje investicionih i programskih projekata i nabavku finansijske imovine, kao i za izvršavanje obaveza po datim garancijama.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-5/st-1"
+    },
+    {
+     "tekst": "Narodna skupština Republike Srbije odlučuje o zaduživanju Republike putem uzimanja dugoročnih kredita, zaduživanju za finansiranje investicionih i programskih projekata putem uzimanja dugoročnih kredita, o davanju garancija , kao i o neposrednom preuzimanju obaveze u svojstvu dužnika po osnovu date garancije.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-5/st-2"
+    },
+    {
+     "tekst": "Vlada Republike Srbije (u daljem tekstu: Vlada) odlučuje o emitovanju dugoročnih državnih hartija od vrednosti, ako zakonom nije drukčije određeno. Emitovanjem državnih hartija od vrednosti Republika može finansirati projekte navedene u zakonu kojim se uređuje budžet Republike za tekuću godinu, do iznosa navedenih u tom zakonu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-5/st-3"
+    },
+    {
+     "tekst": "Ministar nadležan za poslove finansija (u daljem tekstu: ministar finansija) odlučuje o uzimanju kratkoročnih kredita za finansiranje budžetskog deficita, tekuće likvidnosti i za refinansiranje dospelih obaveza po osnovu javnog duga, kao i o emitovanju kratkoročnih državnih hartija od vrednosti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-5/st-4"
+    },
+    {
+     "tekst": "Ministar finansija je jedini ovlašćen da u ime Vlade i za račun Republike ugovara zaduživanje i zaključuje ugovore o kreditu, odnosno emituje državne hartije od vrednosti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-5/st-5"
+    },
+    {
+     "tekst": "Izuzetno od stava 5. ovog člana, za zaključivanje ugovora o kreditu, odnosno za emisiju državnih hartija od vrednosti, ministar finansija može rešenjem ovlastiti postavljeno lice u ministarstvu nadležnom za poslove finansija (u daljem tekstu: Ministarstvo). Izuzetno, u opravdanim okolnostima, Vlada može odrediti drugog ministra, da u ime Vlade i za račun Republike zaključi ugovor o kreditu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-5/st-6"
+    },
+    {
+     "tekst": "Dugoročnim kreditima, odnosno dugoročnim državnim hartijama od vrednosti, u smislu ovog zakona, smatraju se krediti, odnosno državne hartije od vrednosti čiji se period otplate proteže i na naredne budžetske godine.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-5/st-7"
+    },
+    {
+     "tekst": "Uzimanje kredita, odnosno emitovanje hartija od vrednosti iz st. 3. i 4. ovog člana vrši se u okviru limita utvrđenog zakonom kojim se uređuje budžet Republike za tekuću godinu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-5/st-8"
+    },
+    {
+     "tekst": "Akti o emitovanju državnih hartija od vrednosti iz st. 3. i 4. ovog člana objavljuju se u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-5/st-9"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Zaduživanje za finansiranje tekuće likvidnosti",
+   "deo": null,
+   "glava": "II. ZADUŽIVANJE REPUBLIKE",
+   "odeljak": "***Službeni glasnik RS, broj 149/2020",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaduživanje za finansiranje tekuće likvidnosti jeste uzimanje kredita, odnosno emitovanje državnih hartija od vrednosti radi finansiranja neusklađenih kretanja u prihodima i rashodima budžeta u toku budžetske godine.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-6/st-1"
+    },
+    {
+     "tekst": "Ukupan dug po osnovu zaduživanja iz stava 1. ovog člana mora se vratiti do 31. decembra tekuće budžetske godine.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-6/st-2"
+    },
+    {
+     "tekst": "U toku budžetske godine, zaduživanje za finansiranje tekuće likvidnosti ne sme preći 5% ukupno ostvarenih prihoda u prethodnoj budžetskoj godini.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-6/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Zaduživanje za finansiranje budžetskog deficita i refinansiranje dospelih obaveza po osnovu javnog duga",
+   "deo": null,
+   "glava": "II. ZADUŽIVANJE REPUBLIKE",
+   "odeljak": "***Službeni glasnik RS, broj 149/2020",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaduživanje za finansiranje budžetskog deficita jeste uzimanje kredita, odnosno emitovanje državnih hartija od vrednosti, kod kojeg se dug prenosi u naredne budžetske godine.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-7/st-1"
+    },
+    {
+     "tekst": "Republika se može zaduživati za refinansiranje obaveza po osnovu javnog duga uzimanjem kredita, odnosno emitovanjem državnih hartija od vrednosti, pod uslovom da se sredstva od tog zaduživanja koriste za plaćanje neizmirenog iznosa duga ili plaćanja po osnovu izdatih garancija.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-7/st-2"
+    },
+    {
+     "tekst": "Iznos zaduženja za finansiranje budžetskog deficita i refinansiranje dospelih obaveza po osnovu javnog duga ne sme biti veći od ograničenja utvrđenog u zakonu kojim se uređuje budžet Republike za tu godinu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-7/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. ZADUŽIVANJE REPUBLIKE",
+   "odeljak": "***Službeni glasnik RS, broj 149/2020",
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "zakon-o-javnom-dugu/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Zaduživanje za finansiranje investicionih i programskih projekata",
+   "deo": null,
+   "glava": "II. ZADUŽIVANJE REPUBLIKE",
+   "odeljak": "***Službeni glasnik RS, broj 149/2020",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zaduživanje za finansiranje investicionih i programskih projekata jeste uzimanje kredita, odnosno emitovanje državnih hartija od vrednosti radi finansiranja projekata koji će omogućiti unapređenje, efikasnost i efektivnost privrede i ekonomskog razvoja Republike, pod uslovom da se finansiranje vrši na rok duži od jedne godine.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-9/st-1"
+    },
+    {
+     "tekst": "Emitovanjem državnih hartija od vrednosti Republika može finansirati projekte iz stava 1. ovog člana. Projekti koji se mogu finansirati emitovanjem državnih hartija od vrednosti su projekti koji su navedeni u zakonu kojim se uređuje budžet Republike za tekuću godinu. Emitovanje državnih hartija od vrednosti vrši se do iznosa utvrđenih u zakonu kojim se uređuje budžet Republike za tekuću godinu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-9/st-2"
+    },
+    {
+     "tekst": "Vlada posebnim aktom uređuje način, postupak i ostale kriterijume u vezi sa odabirom projekata koji će se finansirati emitovanjem državnih hartija od vrednosti na domaćem i međunarodnom finansijskom tržištu. Emitovanje državnih hartija od vrednosti na domaćem i međunarodnom finansijskom tržištu vrši se u skladu sa propisima koji uređuju tu oblast.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-9/st-3"
+    },
+    {
+     "tekst": "Vlada posebnim aktom uređuje način praćenja realizacije investicionih i programskih projekata koji se finansiraju iz kredita ili državnih hartija od vrednosti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-9/st-4"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Postupak zaduživanja",
+   "deo": null,
+   "glava": "II. ZADUŽIVANJE REPUBLIKE",
+   "odeljak": "**Službeni glasnik RS, broj 149/2020",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na predlog Ministarstva, Vlada utvrđuje osnovu za pregovore o zaduživanju Republike putem uzimanja kredita i određuje sastav delegacije za vođenje pregovora.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-10/st-1"
+    },
+    {
+     "tekst": "Predstavnik Ministarstva učestvuje od početka postupka na svim pregovorima o zaduživanju Republike.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-10/st-2"
+    },
+    {
+     "tekst": "Ministarstvo dostavlja Vladi izveštaj sa pregovora iz stava 1. ovog člana, sa nacrtom ugovora o kreditu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-10/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Definicija i strategija za upravljanje javnim dugom",
+   "deo": null,
+   "glava": "III. UPRAVLJANJE JAVNIM DUGOM",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Cilj upravljanja javnim dugom je obezbeđivanje sredstava za redovno servisiranje budžetskih potreba po najpovoljnijim uslovima i troškovima finansiranja uz prihvatljiv nivo rizika.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-11/st-1"
+    },
+    {
+     "tekst": "Upravljanje javnim dugom obuhvata:",
+     "tacke": [
+      {
+       "id": "zakon-o-javnom-dugu/cl-11/st-2/t-1",
+       "tekst": "1) obavljanje transakcija radi upravljanja rizikom, uključujući i smanjivanje ili eliminisanje rizika koji mogu nastati na osnovu promene deviznog kursa i/ili na osnovu promene kamatne stope, kao i drugih rizika koji mogu nastati u vezi sa zaduživanjem Republike. Ministar finansija, u ime Vlade i za račun Republike, može zaključivati poslove u vezi sa finansijskim derivatima radi postizanja povoljnije ročnosti, valutne ili kamatne strukture javnog duga, smanjenja ili eliminisanja rizika od promene deviznog kursa i kamatnih stopa i drugih rizika povezanih sa upravljanjem javnim dugom Republike. Poslovi u vezi sa finansijskim derivatima se zaključuju u skladu sa standardizovanim okvirnim ugovorom o finansijskim derivatima koji je uobičajen u poslovnoj praksi, odnosno na način uobičajen u poslovnoj praksi;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-11/st-2/t-2",
+       "tekst": "2) donošenje odluka o kupovini i prodaji stranih valuta;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-11/st-2/t-3",
+       "tekst": "3) praćenje dnevnog salda na sistemu konsolidovanog računa trezora;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-11/st-2/t-4",
+       "tekst": "4) upravljanje prilivima po osnovu javnog duga, investiranje i obavljanje ostalih transakcija sa viškovima likvidnosti, odnosno sredstvima finansijske imovine Republike Srbije pod upravljanjem."
+      }
+     ],
+     "id": "zakon-o-javnom-dugu/cl-11/st-2"
+    },
+    {
+     "tekst": "Vlada uređuje opšte uslove za poslovanje sa finansijskim derivatima od strane Republike, kojim bi se obavljale transakcije iz stava 2. tačka 1) ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-11/st-3"
+    },
+    {
+     "tekst": "Ministar upravlja javnim dugom i priprema strategiju za upravljanje javnim dugom.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-11/st-4"
+    },
+    {
+     "tekst": "U cilju aktivnog upravljanja javnim dugom Vlada imenuje Komitet za upravljanje javnim dugom i sredstvima finansijske imovine Republike Srbije pod upravljanjem, koji za svoj rad odgovara Ministru.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-11/st-5"
+    },
+    {
+     "tekst": "Ministar će doneti Pravilnik o zadacima, funkcionisanju i organizaciji Komiteta za upravljanje javnim dugom i sredstvima finansijske imovine Republike Srbije pod upravljanjem, u roku od 90 dana od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-11/st-6"
+    },
+    {
+     "tekst": "Ministar donosi akt kojim se utvrđuje koja je finansijska imovina pod upravljanjem.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-11/st-7"
+    },
+    {
+     "tekst": "Strategija iz stava 3. ovog člana je sastavni deo Fiskalne strategije za naredni srednjoročni period.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-11/st-8"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Upravljanje prilivima po osnovu javnog duga",
+   "deo": null,
+   "glava": "III. UPRAVLJANJE JAVNIM DUGOM",
+   "odeljak": "***Službeni glasnik RS, broj 149/2020",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za potrebe upravljanja prilivima po osnovu javnog duga i otplate javnog duga, konsolidovani račun trezora Republike ima podračune u domaćoj i stranoj valuti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-12/st-1"
+    },
+    {
+     "tekst": "Podračuni u stranoj valuti iz stava 1. ovog člana vode se u Narodnoj banci Srbije.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-12/st-2"
+    },
+    {
+     "tekst": "Ako ministar finansija, odnosno postavljeno lice u Ministarstvu koje on ovlasti, odluči da je saldo na podračunu priliva po osnovu javnog duga dovoljan da omogući kupovinu i prodaju stranih valuta za neodložno isplaćivanje javnog duga, on je ovlašćen da konvertuje, obavi svop poslove ili druge transakcije sa tim sredstvima, kako bi se došlo do odgovarajućeg iznosa potrebne valute.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-12/st-3"
+    },
+    {
+     "tekst": "Poslove iz stava 3. ovog člana sa sredstvima koja glase na stranu valutu obavlja Narodna banka Srbije.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-12/st-4"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Obaveza otplate javnog duga",
+   "deo": null,
+   "glava": "IV. STATUS JAVNOG DUGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Javni dug predstavlja bezuslovnu i neopozivu obavezu Republike u odnosu na otplatu glavnice, kamate i ostalih pripadajućih troškova.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-13/st-1"
+    },
+    {
+     "tekst": "Obaveza otplate javnog duga iz stava 1. ovog člana može biti u domaćoj ili stranoj valuti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-13/st-2"
+    },
+    {
+     "tekst": "Otplata javnog duga ima stalnu aproprijaciju u budžetu Republike i prioritet u isplati u odnosu na ostale javne rashode utvrđene zakonom kojim se uređuje budžet Republike.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-13/st-3"
+    },
+    {
+     "tekst": "Odredbe zakona kojim se uređuje budžetski",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-13/st-4"
+    },
+    {
+     "tekst": "sistem koje se odnose na privremenu obustavu izvršenja budžeta, ne odnose se na otplatu javnog duga.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-13/st-5"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Iznos javnog duga",
+   "deo": null,
+   "glava": "IV. STATUS JAVNOG DUGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Iznos javnog duga jeste ukupan iznos duga, izražen u domaćoj valuti, koji Republika mora da otplati za obaveze utvrđene u članu 2. tačka 2) podtač. (1) do (3) ovog zakona, odnosno koji postaje obaveza Republike kada se za to ispune uslovi iz garancije za obaveze iz člana 2. tačka 2) podtač. (4) i (5) ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-14/st-1"
+    },
+    {
+     "tekst": "Ukoliko je obaveza nastala u stranoj valuti, za potrebe obračuna javnog duga, javni dug će",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-14/st-2"
+    },
+    {
+     "tekst": "se obračunati u domaćoj valuti po zvaničnom srednjem kursu Narodne banke Srbije, na dan obračuna.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-14/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": "Otplata javnog duga",
+   "deo": null,
+   "glava": "IV. STATUS JAVNOG DUGA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U toku izvršenja budžeta Republike ne mogu se vršiti izmene u planu amortizacije javnog duga, kao ni u metodologiji za primenjivanje tog plana, osim u slučaju prilagođavanja ovih plaćanja promenama u obavezama na ime javnog duga.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-15/st-1"
+    },
+    {
+     "tekst": "Uslovi ugovora koji se odnose na javni dug ne mogu se jednostrano menjati.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-15/st-2"
+    },
+    {
+     "tekst": "Ministar finansija može zaključiti ugovor sa Narodnom bankom Srbije ili nekom drugom državnom institucijom za obavljanje pojedinih poslova u vezi sa otplatom javnog duga.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-15/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Ovlašćenje za davanje garancije",
+   "deo": null,
+   "glava": "V. DAVANJE GARANCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Republika može dati garanciju za izmirenje duga lokalne vlasti i pravnih lica iz člana 1. ovog zakona (u daljem tekstu: dužnik).",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-16/st-1"
+    },
+    {
+     "tekst": "Republika može dati garancije iz stava 1. ovog člana u skladu sa zakonom kojim se uređuje budžet Republike za tekuću godinu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-16/st-2"
+    },
+    {
+     "tekst": "Republika može dati garancije iz stava 1. ovog člana samo ako se sredstvima kredita za koji se daje garancija finansiraju kapitalna ulaganja dužnika. Republika ne može dati garancije iz stava 1. ovog člana ako se sredstvima kredita za koji se daje garancija finansira tekuće poslovanje dužnika odnosno za potrebe likvidnosti dužnika.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-16/st-3"
+    },
+    {
+     "tekst": "Garancije iz stava 1. ovog člana daju se u formi zakona.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-16/st-4"
+    },
+    {
+     "tekst": "Prilikom davanja garancija iz stava 1. ovog člana uzimaće se u obzir propisi kojima se uređuje kontrola državne pomoći.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-16/st-5"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Obim sredstava za davanje garancije",
+   "deo": null,
+   "glava": "V. DAVANJE GARANCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Republika može dati garanciju za izmirenje duga dužnika pod uslovima iz člana 16. stav 2. ovog zakona, u visini sredstava koja se utvrđuju u skladu sa zakonom i ugovorom o kreditu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-17/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Uslovi za davanje garancije",
+   "deo": null,
+   "glava": "V. DAVANJE GARANCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za davanje garancije naplaćuje se provizija.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-18/st-1"
+    },
+    {
+     "tekst": "Ministar finansija bliže uređuje uslove koje moraju da ispunjavaju dužnici da bi Republika dala garanciju, postupak za podnošenje zahteva, sadržinu zahteva za davanje garancije, uslove u pogledu instrumenata obezbeđenja, kao i visinu provizije iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-18/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Račun za posebne namene",
+   "deo": null,
+   "glava": "V. DAVANJE GARANCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministar finansija otvara račun za posebne namene za deponovanje sredstava inostranih kredita u stranoj valuti (u daljem tekstu: specijalni račun), kod Narodne banke Srbije, za kredite dužnika u čiju korist je data garancija, ako sporazumom, odnosno ugovorom o kreditu nije drukčije određeno.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-19/st-1"
+    },
+    {
+     "tekst": "Vlada, na predlog Ministarstva, određuje lice koje daje nalog za prenos sredstava kredita sa specijalnog računa na račun korisnika kredita.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-19/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": "Otplata obaveze",
+   "deo": null,
+   "glava": "V. DAVANJE GARANCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Otplatu obaveze za koju je Republika dala garanciju vrši dužnik.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-20/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": "Otplata obaveze po osnovu date garancije",
+   "deo": null,
+   "glava": "V. DAVANJE GARANCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Otplata obaveze nastale po osnovu date garancije, uslovna je obaveza Republike.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-21/st-1"
+    },
+    {
+     "tekst": "Republika otplaćuje dospelu, a neizmirenu obavezu iz stava 1. ovog člana, ukoliko dužnik ne izvrši svoju obavezu blagovremeno, u skladu sa uslovima utvrđenim u ugovoru o kreditu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-21/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": "Regresno pravo",
+   "deo": null,
+   "glava": "V. DAVANJE GARANCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dužnik ima bezuslovnu i apsolutnu obavezu da plati Republici iznos obaveze koju je ona izvršila prema poveriocu po osnovu date garancije.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-22/st-1"
+    },
+    {
+     "tekst": "Ako je po osnovu date garancije, kao i u slučaju neposrednog preuzimanja obaveza u svojstvu dužnika po osnovu date garancije, Republika izvršila tu obavezu umesto dužnika, Republika ima pravo na povraćaj glavnice, kamate i ostalih troškova koji nastanu zbog neizvršenja, odnosno neblagovremenog izvršenja obaveza, do visine iznosa izmirene obaveze, kao i pravo da od dužnika naplati obračunatu zakonsku zateznu kamatu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-22/st-2"
+    },
+    {
+     "tekst": "Pravo na povraćaj sredstava iz stava 1. ovog člana Republika ostvaruje tako što smanjuje sredstva od utvrđenih budžetskih aproprijacija i subvencija dužnika u iznosu koji je jednak visini izmirene obaveze i obračunate zakonske zatezne kamate iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-22/st-3"
+    },
+    {
+     "tekst": "Ako dužnik nije korisnik budžetskih sredstava Republike, Republika na osnovu ovlašćenja dobijenog od dužnika, ili drugih instrumenata obezbeđenja, inicira naplatu sredstava sa računa dužnika u skladu sa zakonom i drugim propisima kojima se reguliše platni promet, u iznosu koji je jednak visini izmirene obaveze i obračunate zakonske zatezne kamate iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-22/st-4"
+    },
+    {
+     "tekst": "Ministar finansija bliže uređuje postupak i rokove za prenos sredstava iz st. 3. i 4. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-22/st-5"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": "Prestanak važenja garancije",
+   "deo": null,
+   "glava": "V. DAVANJE GARANCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Garancija prestaje da važi:",
+     "tacke": [
+      {
+       "id": "zakon-o-javnom-dugu/cl-23/st-1/t-1",
+       "tekst": "1) kada dužnik u potpunosti izmiri obavezu na koju se garancija odnosi;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-23/st-1/t-2",
+       "tekst": "2) istekom roka važenja garancije;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-23/st-1/t-3",
+       "tekst": "3) kada se izvrši plaćanje po garanciji u skladu sa izdatom garancijom."
+      }
+     ],
+     "id": "zakon-o-javnom-dugu/cl-23/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": "Postupak davanja garancije",
+   "deo": null,
+   "glava": "V. DAVANJE GARANCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Na predlog Ministarstva, Vlada utvrđuje osnovu za davanje garancije.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-24/st-1"
+    },
+    {
+     "tekst": "Predstavnik Ministarstva učestvuje od početka postupka na svim pregovorima o zaduživanju lokalne vlasti i pravnih lica, kada se traži garancija Republike.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-24/st-2"
+    },
+    {
+     "tekst": "Ministarstvo dostavlja Vladi izveštaj sa pregovora iz stava 2. ovog člana, sa nacrtom ugovora o kreditu i tekstom garancije koju daje Republika.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-24/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. DAVANJE GARANCIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "zakon-o-javnom-dugu/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": "Emitovanje i trgovanje državnim hartijama od vrednosti",
+   "deo": null,
+   "glava": "VI. DRŽAVNE HARTIJE OD VREDNOSTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vlada uređuje opšte uslove za emisiju i prodaju državnih hartija od vrednosti na primarnom tržištu i bliže elemente primarnog tržišta državnih hartija od vrednosti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-26/st-1"
+    },
+    {
+     "tekst": "Vlada bliže uređuje uslove za sticanje statusa ovlašćenih učesnika i primarnih dilera na primarnom tržištu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-26/st-2"
+    },
+    {
+     "tekst": "Državne hartije od vrednosti emituju se u nematerijalizovanom obliku.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-26/st-3"
+    },
+    {
+     "tekst": "Ministar finansija može zaključiti ugovor sa Narodnom bankom Srbije ili Centralnim registrom, depoom i kliringom hartija od vrednosti a.d. Beograd (u daljem tekstu: Centralni registar ) za obavljanje pojedinih poslova u vezi sa državnim hartijama od vrednosti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-26/st-4"
+    },
+    {
+     "tekst": "Za obavljanje pojedinih poslova u vezi sa državnim hartijama od vrednosti, u skladu sa zakonom koji uređuje tržište kapitala, može se angažovati jedno ili više stranih pravnih lica koja obavljaju poslove kliringa i saldiranja.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-26/st-5"
+    },
+    {
+     "tekst": "Strana pravna lica iz stava 5. ovog člana angažuju se na osnovu odluke koju donosi Vlada na predlog Ministarstva.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-26/st-6"
+    },
+    {
+     "tekst": "Državnim hartijama od vrednosti može se trgovati na regulisanom tržištu i OTC tržištu pod uslovima koje propisuje Vlada.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-26/st-7"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": "Kupci državnih hartija od vrednosti",
+   "deo": null,
+   "glava": "VI. DRŽAVNE HARTIJE OD VREDNOSTI",
+   "odeljak": "***Službeni glasnik RS, broj 91/2019",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Državne hartije od vrednosti mogu kupovati sva domaća pravna i fizička lica.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-27/st-1"
+    },
+    {
+     "tekst": "Strana pravna i fizička lica mogu kupovati državne hartije od vrednosti pod uslovima koje propisuje Vlada.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-27/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": "Kliring i saldiranje",
+   "deo": null,
+   "glava": "VI. DRŽAVNE HARTIJE OD VREDNOSTI",
+   "odeljak": "***Službeni glasnik RS, broj 91/2019",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministar finansija, ili postavljeno lice u Ministarstvu koje on ovlasti, donosi odluku o kliringu i saldiranju u primarnoj emisiji državnih hartija od vrednosti kojima se može trgovati na inostranom finansijskom tržištu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-28/st-1"
+    },
+    {
+     "tekst": "Kliring i saldiranje državnih hartija od vrednosti emitovanih na domaćem tržištu obavlja Centralni registar i/ili strano pravno lice koje obavlja poslove kliringa i saldiranja, u skladu sa uslovima koje propisuje Vlada.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-28/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": "Isplata državnih hartija od vrednosti",
+   "deo": null,
+   "glava": "VI. DRŽAVNE HARTIJE OD VREDNOSTI",
+   "odeljak": "***Službeni glasnik RS, broj 91/2019",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Državne hartije od vrednosti isplaćuju se na dan dospeća utvrđen u aktu o emisiji.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-29/st-1"
+    },
+    {
+     "tekst": "U slučaju da rok dospeća državnih hartija od vrednosti padne u neradan dan, isplata dospelih državnih hartija od vrednosti će se obaviti prvog narednog radnog dana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-29/st-2"
+    },
+    {
+     "tekst": "Na osnovu rešenja ministra finansija, ili postavljenog lica u Ministarstvu koje on ovlasti, Republika može pre roka dospeća isplatiti državne hartije od vrednosti, samo ukoliko je takva mogućnost predviđena u aktu o emisiji.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-29/st-3"
+    },
+    {
+     "tekst": "Republika može otkupiti državne hartije od vrednosti koje je emitovala pre roka njihovog dospeća, pod uslovom da svim investitorima bude omogućeno da učestvuju u otkupu državnih hartija od vrednosti pre roka njihovog dospeća.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-29/st-4"
+    },
+    {
+     "tekst": "Ministar finansija, ili postavljeno lice u Ministarstvu koje on ovlasti odlučuje o otkupu državnih hartija od vrednosti pre roka njihovog dospeća.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-29/st-5"
+    },
+    {
+     "tekst": "Ministarstvo objavljuje javni poziv za otkup državnih hartija od vrednosti pre roka njihovog dospeća.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-29/st-6"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": "Zabrana korišćenja privilegovanih informacija",
+   "deo": null,
+   "glava": "VI. DRŽAVNE HARTIJE OD VREDNOSTI",
+   "odeljak": "***Službeni glasnik RS, broj 91/2019",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Niko ne može da kupuje državne hartije od vrednosti korišćenjem privilegovanih informacija.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-30/st-1"
+    },
+    {
+     "tekst": "Zabrana korišćenja privilegovanih informacija odnosi se naročito na lica koja raspolažu privilegovanim informacijama, kao što su:",
+     "tacke": [
+      {
+       "id": "zakon-o-javnom-dugu/cl-30/st-2/t-1",
+       "tekst": "1) zaposleni kod emitenta, kao i bračni drug ili vanbračni drug zaposlenog, krvni srodnik zaposlenog u pravoj liniji, u pobočnoj liniji zaključno sa drugim stepenom srodstva, usvojilac ili usvojenik, tazbinski srodnik zaključno sa prvim stepenom srodstva i svako drugo pravno ili fizičko lice koje se, prema drugim osnovama i okolnostima, može opravdano smatrati interesno povezanim sa zaposlenim;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-30/st-2/t-2",
+       "tekst": "2) sva lica koja su u obavljanju svojih poslova saznala za privilegovane informacije;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-30/st-2/t-3",
+       "tekst": "3) sva druga lica koja su znala ili su mogla znati da su stekla privilegovanu informaciju."
+      }
+     ],
+     "id": "zakon-o-javnom-dugu/cl-30/st-2"
+    },
+    {
+     "tekst": "Lice iz stava 2. ovog člana kome su dostupne privilegovane informacije, ne sme ih saopštavati drugim licima, niti na osnovu njih preporučivati drugim licima da trguju državnim hartijama od vrednosti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-30/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": "Izricanje mera",
+   "deo": null,
+   "glava": "VI. DRŽAVNE HARTIJE OD VREDNOSTI",
+   "odeljak": "***Službeni glasnik RS, broj 91/2019",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Učesniku na primarnom tržištu (u daljem tekstu: učesnik) može se izreći zabrana učestvovanja u kupovini državnih hartija od vrednosti na primarnom tržištu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-31/st-1"
+    },
+    {
+     "tekst": "Učesniku se može izreći mera zabrane učestvovanja u kupovini državnih hartija od vrednosti, u trajanju od jedne do tri godine, ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-javnom-dugu/cl-31/st-2/t-1",
+       "tekst": "1) se ne pridržava ovog zakona i drugih akata kojima se uređuje emisija i primarna prodaja državnih hartija od vrednosti;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-31/st-2/t-2",
+       "tekst": "2) ne izvrši obavezu po osnovu podnete ponude za kupovinu državnih hartija od vrednosti;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-31/st-2/t-3",
+       "tekst": "3) se dogovara sa drugim učesnicima, u nameri da utiče na visinu cene državnih hartija od vrednosti;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-31/st-2/t-4",
+       "tekst": "4) kupi državne hartije od vrednosti na osnovu privilegovane informacije."
+      }
+     ],
+     "id": "zakon-o-javnom-dugu/cl-31/st-2"
+    },
+    {
+     "tekst": "Ministar finansija donosi rešenje o zabrani učestvovanja u kupovini državnih hartija od vrednosti na primarnom tržištu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-31/st-3"
+    },
+    {
+     "tekst": "Rešenje iz stava 3. ovog člana je konačno i protiv njega se može voditi upravni spor.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-31/st-4"
+    },
+    {
+     "tekst": "Rešenje iz stava 4. ovog člana objavljuje se u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-31/st-5"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": "Novčana kazna",
+   "deo": null,
+   "glava": "VI. DRŽAVNE HARTIJE OD VREDNOSTI",
+   "odeljak": "***Službeni glasnik RS, broj 91/2019",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko učesnik podnese ponudu za kupovinu državnih hartija od vrednosti, takva ponuda se smatra konačnom i obavezujućom.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-32/st-1"
+    },
+    {
+     "tekst": "Ministarstvo obračunava i naplaćuje novčanu kaznu učesniku za neispunjenje obaveze po osnovu podnete ponude za kupovinu državnih hartija od vrednosti u iznosu od 20% nominalne vrednosti podnete ponude.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-32/st-2"
+    },
+    {
+     "tekst": "Ministar finansija donosi rešenje kojim se izriče novčana kazna iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-32/st-3"
+    },
+    {
+     "tekst": "Rešenje iz stava 3. ovog člana je konačno i protiv njega se može voditi upravni spor.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-32/st-4"
+    },
+    {
+     "tekst": "Učesnik je dužan da novčanu kaznu iz stava 2. ovog člana plati najkasnije u roku od 14 dana od dana prijema rešenja na račun izvršenja budžeta Republike.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-32/st-5"
+    },
+    {
+     "tekst": "Rešenje iz stava 4. ovog člana objavljuje se u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-32/st-6"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": "Ovlašćenje za zaduživanje lokalne vlasti",
+   "deo": null,
+   "glava": "VII. ZADUŽIVANJE LOKALNE VLASTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Odluku o zaduživanju lokalne vlasti donosi nadležni organ lokalne vlasti, po prethodno pribavljenoj saglasnosti Ministarstva.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-33/st-1"
+    },
+    {
+     "tekst": "Zahtev za davanje saglasnosti o zaduživanju podnosi se Ministarstvu, uz obrazloženje razloga zbog kojih nastaje potreba za zaduženjem. Zahtev mora da sadrži: podatke o ostvarenim prihodima i primanjima, odnosno izvršenim rashodima i izdacima u prethodnoj godini, podatke o zaduženosti na dan podnošenja zahteva, plan i izvršenje rashoda i izdataka, kao i plan i ostvarenje prihoda i primanja u godini za koju se podnosi zahtev i podatke o dospelim, a neizmirenim obavezama na dan podnošenja zahteva.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-33/st-2"
+    },
+    {
+     "tekst": "Prilikom davanja saglasnosti Ministarstvo će pored ispunjenosti uslova iz člana 35, odnosno člana 36. ovog zakona, uzeti u obzir i: procenat ostvarenja prihoda i primanja u odnosu na planirane, procenat izvršenja rashoda i izdataka u odnosu na planirane, visinu planiranog budžetskog deficita, visinu neizmirenih obaveza, visinu postojećeg kreditnog zaduženja, kao i sve druge relevantne okolnosti vezane za budžet lokalne vlasti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-33/st-3"
+    },
+    {
+     "tekst": "Saglasnost iz stava 1. ovog člana Ministarstvo daje u roku od 30 dana od dana prijema zahteva za davanje saglasnosti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-33/st-4"
+    },
+    {
+     "tekst": "Ako Ministarstvo u roku iz stava 4. ovog člana ne odgovori na zahtev za davanje saglasnosti, smatraće se da saglasnost nije data.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-33/st-5"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": "Zaduživanje lokalne vlasti",
+   "deo": null,
+   "glava": "VII. ZADUŽIVANJE LOKALNE VLASTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalne vlasti se mogu zaduživati u zemlji i inostranstvu, odnosno na domaćem i inostranom tržištu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-34/st-1"
+    },
+    {
+     "tekst": "Lokalne vlasti se mogu zaduživati u domaćoj i stranoj valuti, u skladu sa ovim zakonom.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-34/st-2"
+    },
+    {
+     "tekst": "Lokalne vlasti ne mogu davati garancije pravnim licima čiji su osnivač niti bilo kom drugom pravnom licu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-34/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": "Zaduživanje lokalne vlasti za finansiranje tekuće likvidnosti",
+   "deo": null,
+   "glava": "VII. ZADUŽIVANJE LOKALNE VLASTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalne vlasti se mogu zaduživati za finansiranje tekuće likvidnosti, koji nastaje usled neuravnoteženosti kretanja u javnim prihodima i javnim rashodima.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-35/st-1"
+    },
+    {
+     "tekst": "Ukupan iznos zaduživanja iz stava 1. ovog člana mora se vratiti pre kraja budžetske godine u kojoj je ugovoreno i ne može se refinansirati ili preneti u narednu budžetsku godinu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-35/st-2"
+    },
+    {
+     "tekst": "U toku budžetske godine zaduživanje za finansiranje deficita tekuće likvidnosti ne sme preći 5% ukupno ostvarenih prihoda budžeta lokalne vlasti u prethodnoj godini.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-35/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": "Dugoročno zaduživanje lokalne vlasti",
+   "deo": null,
+   "glava": "VII. ZADUŽIVANJE LOKALNE VLASTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalne vlasti ne mogu se dugoročno zaduživati, osim u delu zaduživanja radi finansiranja ili refinansiranja kapitalnih investicionih rashoda predviđenih u budžetu lokalne vlasti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-36/st-1"
+    },
+    {
+     "tekst": "Iznos neizmirenog dugoročnog zaduženja za kapitalne investicione rashode iz stava 1. ovog člana ne može biti veći od 50% ukupno ostvarenih tekućih prihoda budžeta lokalne vlasti u prethodnoj godini.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-36/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, iznos neizmirenog dugoročnog zaduženja za kapitalne investicione rashode iz stava 1. ovog člana može biti veći od 50% ukupno ostvarenih tekućih prihoda budžeta lokalne vlasti u prethodnoj godini, u slučajevima kada se radi o dugoročnom zaduživanju čiji je rok otplate, ne računajući period mirovanja, najmanje pet godina.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-36/st-3"
+    },
+    {
+     "tekst": "Iznos glavnice i kamate koji dospeva u svakoj godini na sva neizmirena dugoročna zaduživanja za finansiranje kapitalnih investicionih rashoda iz stava 1. ovog člana, ne može biti veći od 15% ukupno ostvarenih tekućih prihoda budžeta lokalne vlasti u prethodnoj godini.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-36/st-4"
+    },
+    {
+     "tekst": "Izuzetno od stava 4. ovog člana, za dugoročna zaduživanja iz stava 3. ovog člana, iznos glavnice i kamate koji dospeva u svakoj godini na sva neizmirena dugoročna zaduživanja može da bude veći od 15%, ako dve trećine tekućeg suficita u odnosu na ukupno ostvarene tekuće prihode čini udeo veći od 15%.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-36/st-5"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, jedinica teritorijalne autonomije može se zaduživati emitovanjem dugoročnih hartija od vrednosti radi finansiranja investicionih, razvojnih i prioritetnih programa i projekata, kao što su investicije u kapitalna ulaganja i nabavku finansijske imovine.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-36/st-6"
+    },
+    {
+     "tekst": "Ograničenja iz st. 2 – 4. ovog člana ne odnose se na zaduživanja iz stava 6. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-36/st-7"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-36"
+  },
+  {
+   "broj": "36a",
+   "naslov": "**Službeni glasnik RS, broj 78/2011",
+   "deo": null,
+   "glava": "VII. ZADUŽIVANJE LOKALNE VLASTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ukoliko jedinica teritorijalne autonomije ne bude izmirivala dug u skladu sa ugovorenom dinamikom ili obavesti Ministarstvo o nemogućnosti izvršavanja obaveza po osnovu zaduživanja, ministar finansija obustavlja prenos transfernih sredstava iz budžeta Republike Srbije do visine neizmirenih obaveza.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-36a/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-36a"
+  },
+  {
+   "broj": "37",
+   "naslov": "Način plasiranja sredstava i zaduživanja lokalne vlasti",
+   "deo": null,
+   "glava": "VII. ZADUŽIVANJE LOKALNE VLASTI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Lokalne vlasti mogu, u cilju smanjenja troškova zaduživanja, a u skladu sa odgovarajućim stepenom rizika, plasirati sredstva, odnosno obaviti ostale transakcije sa raspoloživom gotovinom, posle redovnog izvršenja budžeta lokalne vlasti, po kamatnoj stopi koja nije niža od referentne kamatne stope Narodne banke Srbije.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-37/st-1"
+    },
+    {
+     "tekst": "Lokalne vlasti se mogu zaduživati uzimanjem kredita ili emitovanjem dugoročnih hartija od vrednosti (municipalnih obveznica), koje mogu kupovati domaća i strana pravna i fizička lica, u skladu sa zakonom kojim se uređuje tržište kapitala.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-37/st-2"
+    },
+    {
+     "tekst": "Lokalne vlasti mesečno dostavljaju Ministarstvu podatke po vrstama zaduživanja, iznosu i otplati duga, vrednosti i nivou kamatnih stopa.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-37/st-3"
+    },
+    {
+     "tekst": "Ministar finansija bliže uređuje način izveštavanja lokalne vlasti o zaduživanju iz stava 3. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-37/st-4"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-37"
+  },
+  {
+   "broj": "38",
+   "naslov": "Regresno pravo",
+   "deo": null,
+   "glava": "VII. ZADUŽIVANJE LOKALNE VLASTI",
+   "odeljak": "**Službeni glasnik RS, broj 68/2015",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako je po osnovu izdate garancije, kao i u slučaju neposrednog preuzimanja obaveza u svojstvu dužnika, Republika izvršila tu obavezu umesto lokalne vlasti, Republika ima pravo na povraćaj glavnice, kamate i ostalih troškova koji nastanu zbog neizvršenja, odnosno neblagovremenog izvršenja obaveza, kao i pravo da od lokalne vlasti naplati zakonsku zateznu kamatu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-38/st-1"
+    },
+    {
+     "tekst": "Republika ostvaruje pravo na povraćaj sredstava iz stava 1. ovog člana obustavom prava učešća opština, gradova, odnosno grada Beograda, u porezima koje im ustupa Republika, odnosno transferima utvrđenim posebnim zakonom, do visine iznosa izmirene obaveze i obračunate zakonske zatezne kamate do dana izmirenja obaveze, ili aktiviranjem drugih instrumenata obezbeđenja.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-38/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-38"
+  },
+  {
+   "broj": "39",
+   "naslov": "Zaduživanje organizacija obaveznog socijalnog osiguranja",
+   "deo": null,
+   "glava": "VIII. ZADUŽIVANJE ORGANIZACIJA OBAVEZNOG SOCIJALNOG OSIGURANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organizacije obaveznog socijalnog osiguranja ne mogu se zaduživati, osim u delu kapitalnih investicionih rashoda iz finansijskog plana, izuzev Republičkog zavoda za zdravstveno osiguranje radi nabavke lekova.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-39/st-1"
+    },
+    {
+     "tekst": "Organizacije obaveznog socijalnog osiguranja ne mogu davati garancije.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-39/st-2"
+    },
+    {
+     "tekst": "Organizacije obaveznog socijalnog osiguranja mogu se zaduživati kod domaćih i inostranih poverilaca radi finansiranja kapitalnih investicionih rashoda, u skladu sa kriterijumima koje utvrđuje Vlada.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-39/st-3"
+    },
+    {
+     "tekst": "Odredba stava 3. ovog člana primenjuje se i na zaduživanje radi nabavke lekova iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-39/st-4"
+    },
+    {
+     "tekst": "Odluku o zaduživanju organizacije obaveznog socijalnog osiguranja donosi nadležni organ organizacije obaveznog socijalnog osiguranja.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-39/st-5"
+    },
+    {
+     "tekst": "Iznos zaduživanja iz stava 3. ovog člana utvrđuje se u skladu sa mogućnostima organizacije obaveznog socijalnog osiguranja da iz sopstvenih prihoda finansira otplatu glavnice i kamate.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-39/st-6"
+    },
+    {
+     "tekst": "Ako se javi kratkoročni deficit u tekućoj likvidnosti u toku budžetske godine, usled neuravnoteženih kretanja u prihodima i rashodima, finansiranje se može vršiti pozajmicom iz budžeta Republike, a na osnovu kriterijuma koje utvrđuje Vlada.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-39/st-7"
+    },
+    {
+     "tekst": "Ukupni iznos kratkoročnog zaduživanja iz budžeta Republike, u toku budžetske godine, mora biti vraćen do 31. decembra tekuće godine.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-39/st-8"
+    },
+    {
+     "tekst": "Iznos kratkoročnog ili dugoročnog zaduživanja za kapitalne investicione rashode, odnosno za lekove, u toku budžetske godine ne može biti veći od 20% ukupno ostvarenih prihoda finansijskog plana organizacije obaveznog socijalnog osiguranja u prethodnoj godini.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-39/st-9"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-39"
+  },
+  {
+   "broj": "40",
+   "naslov": "Praćenje realizacije i kontrola",
+   "deo": null,
+   "glava": "IX. PRAĆENJE REALIZACIJE, KONTROLA, EVIDENCIJA I IZVEŠTAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Praćenje realizacije, kontrolu i izveštavanje u vezi sa sprovođenjem tehničkih i finansijskih odredaba ugovora o kreditu za finansiranje investicionih projekata obavlja jedinica za upravljanje projektom (u daljem tekstu: JUP) koja se obrazuje pri korisniku kredita.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-40/st-1"
+    },
+    {
+     "tekst": "JUP, svakog kvartala, dostavlja Ministarstvu i nadležnom ministarstvu izveštaj o realizaciji projekta iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-40/st-2"
+    },
+    {
+     "tekst": "Ministar finansija bliže uređuje oblik i sadržinu izveštaja o realizaciji ugovora o kreditu za finansiranje investicionih projekata iz stava 2. ovog člana, kao i uslove za otkazivanje kredita i kazne za korisnike kredita usled neuspešne realizacije projektnih zajmova.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-40/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-40"
+  },
+  {
+   "broj": "41",
+   "naslov": "Evidencija i izveštavanje",
+   "deo": null,
+   "glava": "IX. PRAĆENJE REALIZACIJE, KONTROLA, EVIDENCIJA I IZVEŠTAVANJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ministarstvo vodi evidenciju o javnom dugu Republike.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-41/st-1"
+    },
+    {
+     "tekst": "Evidencija iz stava 1. ovog člana sadrži naročito podatke o iznosu i otplati javnog duga, datoj garanciji, vrednosti, nivou kamatnih stopa i proviziji za datu garanciju.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-41/st-2"
+    },
+    {
+     "tekst": "Ministarstvo jednom godišnje podnosi izveštaj Vladi o podacima iz evidencije iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-41/st-3"
+    },
+    {
+     "tekst": "Vlada jednom godišnje podnosi izveštaj Narodnoj skupštini Republike Srbije o svim podacima vezanim za stanje javnog duga.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-41/st-4"
+    },
+    {
+     "tekst": "Ministar finansija može zaključiti ugovor sa Narodnom bankom Srbije za obavljanje pojedinih poslova u vezi sa vođenjem evidencije o javnom dugu Republike.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-41/st-5"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-41"
+  },
+  {
+   "broj": "42",
+   "naslov": "Osnivanje i organizacija",
+   "deo": null,
+   "glava": "X. UPRAVA ZA JAVNI DUG",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osniva se Uprava za javni dug (u daljem tekstu: Uprava), kao organ uprave u sastavu Ministarstva i uređuje njena nadležnost i organizacija.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-42/st-1"
+    },
+    {
+     "tekst": "Za obavljanje poslova iz nadležnosti Uprave obrazuju se organizacioni delovi.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-42/st-2"
+    },
+    {
+     "tekst": "Način obrazovanja, struktura i nadležnosti organizacionih delova iz stava 1. ovog člana uređuju se aktom ministra finansija, na predlog direktora Uprave.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-42/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-42"
+  },
+  {
+   "broj": "43",
+   "naslov": "Rukovođenje",
+   "deo": null,
+   "glava": "X. UPRAVA ZA JAVNI DUG",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Upravom rukovodi direktor.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-43/st-1"
+    },
+    {
+     "tekst": "Direktora Uprave postavlja Vlada, na predlog ministra finansija.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-43/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-43"
+  },
+  {
+   "broj": "44",
+   "naslov": "Nadležnost",
+   "deo": null,
+   "glava": "X. UPRAVA ZA JAVNI DUG",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U vezi sa javnim dugom, Uprava obavlja poslove koji se odnose na:",
+     "tacke": [
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-1",
+       "tekst": "1) realizaciju pregovora o zaduživanju;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-2",
+       "tekst": "2) državne hartije od vrednosti;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-3",
+       "tekst": "3) upravljanje prilivima po osnovu javnog duga investiranje i obavljanje ostalih transakcija sa viškovima likvidnosti odnosno sredstvima finansijske imovine Republike Srbije pod upravljanjem;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-4",
+       "tekst": "4) upravljanje rizikom koji može nastati na osnovu promene deviznog kursa i/ili na osnovu promene kamatne stope, kao i drugih rizika koji mogu nastati u vezi sa zaduživanjem Republike;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-5",
+       "tekst": "5) praćenje i analiziranje stanja i promena na domaćim i inostranim finansijskim tržištima;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-6",
+       "tekst": "6) pripremanje strategije za upravljanje javnim dugom;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-7",
+       "tekst": "7) praćenje zaduživanja lokalne vlasti;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-8",
+       "tekst": "8) praćenje zaduživanja pravnih lica kada se traži garancija;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-9",
+       "tekst": "9) vođenje evidencija i računovodstvenih poslova o javnom dugu i finansijsko izveštavanje;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-10",
+       "tekst": "10) upravljanje finansijskim informacionim sistemom;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-11",
+       "tekst": "10a) praćenje i analiziranje stanja i aktivnosti na primarnom, vanberzanskom i na regulisanom tržištu državnih hartija od vrednosti;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-12",
+       "tekst": "10b) obaveštavanje institucija nadležnih za nadzor nad učesnicima na primarnom tržištu o uočenim nepravilnostima u postupanju tih učesnika na primarnom tržištu;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-13",
+       "tekst": "11) predlaganje zabrane učestvovanja u kupovini državnih hartija od vrednosti na primarnom tržištu;"
+      },
+      {
+       "id": "zakon-o-javnom-dugu/cl-44/st-1/t-14",
+       "tekst": "12) obavljanje drugih poslova, u skladu sa zakonom."
+      }
+     ],
+     "id": "zakon-o-javnom-dugu/cl-44/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-44"
+  },
+  {
+   "broj": "45",
+   "naslov": "Pružanje drugih finansijskih usluga",
+   "deo": null,
+   "glava": "X. UPRAVA ZA JAVNI DUG",
+   "odeljak": "**Službeni glasnik RS, broj 149/2020",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uprava može pružati druge finansijske usluge u skladu sa ugovorom, za koje naplaćuje naknadu koja predstavlja prihod budžeta Republike.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-45/st-1"
+    },
+    {
+     "tekst": "Visinu naknade za vršenje usluga iz stava 1. ovog člana utvrđuje Vlada, na predlog ministra finansija.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-45/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-45"
+  },
+  {
+   "broj": "46",
+   "naslov": "Sredstva za rad",
+   "deo": null,
+   "glava": "X. UPRAVA ZA JAVNI DUG",
+   "odeljak": "**Službeni glasnik RS, broj 149/2020",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sredstva za rad Uprave obezbeđuju se u budžetu Republike.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-46/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-46"
+  },
+  {
+   "broj": "47",
+   "naslov": "Privredni prestup",
+   "deo": null,
+   "glava": "XI. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 300.000 do 3.000.000 dinara kazniće se za privredni prestup učesnik – pravno lice ako ne izvrši obavezu po osnovu podnete ponude za kupovinu državnih hartija od vrednosti (član 31. stav 2. tačka 2) ovog zakona).",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-47/st-1"
+    },
+    {
+     "tekst": "Za privredni prestup iz stava 1. ovog člana kazniće se novčanom kaznom od 50.000 do 200.000 dinara i odgovorno lice u učesniku – pravnom licu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-47/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-47"
+  },
+  {
+   "broj": "48",
+   "naslov": null,
+   "deo": null,
+   "glava": "XI. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 300.000 do 3.000.000 dinara kazniće se za privredni prestup učesnik – pravno lice ako se dogovara sa drugim učesnicima, pre održavanja primarne prodaje, u nameri da utiče na visinu cene državnih hartija od vrednosti (član 31. stav 2. tačka 3) ovog zakona).",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-48/st-1"
+    },
+    {
+     "tekst": "Za privredni prestup iz stava 1. ovog člana kazniće se novčanom kaznom od 50.000 do 200.000 dinara i odgovorno lice u učesniku – pravnom licu.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-48/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-48"
+  },
+  {
+   "broj": "49",
+   "naslov": "Prekršaj odgovornog lica",
+   "deo": null,
+   "glava": "XI. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 10.000 do 50.000 dinara kazniće se za prekršaj odgovorno lice korisnika budžetskih sredstava, odgovorno lice u organizaciji obaveznog socijalnog osiguranja, kao i odgovorno lice u pravnom licu ako izvrši zaduživanje na način koji je u suprotnosti sa odredbama ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-49/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-49"
+  },
+  {
+   "broj": "50",
+   "naslov": "Prekršaj fizičkog lica",
+   "deo": null,
+   "glava": "XI. KAZNENE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 10.000 do 50.000 dinara kazniće se za prekršaj fizičko lice – kupac ako se dogovara sa drugim učesnicima, pre održavanja primarne prodaje, u nameri da utiče na visinu cene državnih hartija od vrednosti (član 29. stav 2. tačka 3) ovog zakona).",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-50/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-50"
+  },
+  {
+   "broj": "51",
+   "naslov": "Ispunjenje obaveza po osnovu zaduženja do stupanja na snagu zakona",
+   "deo": null,
+   "glava": "XII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ugovori o kreditu, odnosno zajmu koje je Republika zaključila do dana stupanja na snagu ovog zakona, kao i akti o emitovanju hartija od vrednosti koje su nadležni organi doneli do dana stupanja na snagu ovog zakona, ostaju na snazi pod uslovima utvrđenim u tim ugovorima, odnosno aktima o emitovanju hartija od vrednosti.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-51/st-1"
+    },
+    {
+     "tekst": "Garancije koje je Republika dala do dana stupanja na snagu ovog zakona, predstavljaju obavezu Republike u skladu sa datom garancijom.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-51/st-2"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-51"
+  },
+  {
+   "broj": "52",
+   "naslov": "Započeti postupci",
+   "deo": null,
+   "glava": "XII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupci za zaključivanje ugovora o kreditu, odnosno zajmu, kao i postupci za davanje garancija Republike, koji su započeti do dana stupanja na snagu ovog zakona, nastaviće se po odredbama ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-52/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-52"
+  },
+  {
+   "broj": "53",
+   "naslov": "Prestanak važenja pojedinih odredaba zakona",
+   "deo": null,
+   "glava": "XII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog zakona prestaju da važe odredbe čl. 52, 53, 56, 57, 58, 59. i 60. i člana 73. stav 1. tačka 4) Zakona o budžetskom sistemu („Službeni glasnik RS”, br. 9/02 i 87/02).",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-53/st-1"
+    },
+    {
+     "tekst": "Ako su odredbe drugih zakona koji važe na dan stupanja na snagu ovog zakona u suprotnosti sa ovim zakonom, primenjivaće se odredbe ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-53/st-2"
+    },
+    {
+     "tekst": "Do početka rada Uprave poslove iz člana 44. ovog zakona obavljaće Ministarstvo – Sektor za trezor.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-53/st-3"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-53"
+  },
+  {
+   "broj": "54",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": "XII. PRELAZNE I ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/cl-54/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/cl-54"
+  },
+  {
+   "broj": "3",
+   "samostalni_clan": {
+    "naslov": "Zakon o izmeni i dopuni Zakona o javnom dugu",
+    "sluzbeni_glasnik": [
+     "80/2026"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. januara 2027. godine.",
+     "tacke": [],
+     "id": "zakon-o-javnom-dugu/izm-80-2026/cl-3/st-1"
+    }
+   ],
+   "id": "zakon-o-javnom-dugu/izm-80-2026/cl-3"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": null,
+   "tekst": "NAPOMENA IZDAVAČA: Zakon o izmeni i dopuni Zakona o javnom dugu („Službeni glasnik RS“, broj 80/2026) stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 8. septembra 2026. godine, a primenjuje se od 1. januara 2027. godine (vidi član 3. Zakona - 80/2026-196) (tekst Zakona pre izmene i dopune iz broja 80/2026 možete pogledati sa desne strane u delu \"Verzije prečišćenog teksta\")."
+  },
+  {
+   "posle_clana": "7",
+   "tekst": "Brisani su raniji st. 3. i 4. (vidi član 5. Zakona - 68/2015-14)"
+  },
+  {
+   "posle_clana": "7",
+   "tekst": "Brisan je naziv člana 8. (vidi član 6. Zakona - 68/2015-14)"
+  },
+  {
+   "posle_clana": "8",
+   "tekst": "Brisan je (vidi član 6. Zakona - 68/2015-14)"
+  },
+  {
+   "posle_clana": "16",
+   "tekst": "Brisan je raniji stav 1. (vidi član 10. Zakona - 68/2015-14)"
+  },
+  {
+   "posle_clana": "24",
+   "tekst": "Brisan je naziv člana 25. (vidi član 12. Zakona - 68/2015-14)"
+  },
+  {
+   "posle_clana": "25",
+   "tekst": "Brisan je (vidi član 12. Zakona - 68/2015-14)"
+  },
+  {
+   "posle_clana": "28",
+   "tekst": "Brisan je raniji stav 2. (vidi član 14. Zakona - 68/2015-14)"
+  }
+ ]
+}

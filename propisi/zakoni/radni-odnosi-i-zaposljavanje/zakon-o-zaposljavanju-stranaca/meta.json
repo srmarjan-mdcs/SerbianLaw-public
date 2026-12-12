@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-zaposljavanju-stranaca",
+  "naziv": "Zakon o zapošljavanju stranaca",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "128/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-11-26"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "50/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-29"
+    },
+    {
+      "broj": "31/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-04-29"
+    },
+    {
+      "broj": "62/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/62dea555-b655-49ad-a073-a1a783fc1f2a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/62dea555-b655-49ad-a073-a1a783fc1f2a?lawActId=435791",
+    "pis_guid": "62dea555-b655-49ad-a073-a1a783fc1f2a",
+    "pis_id": 435791,
+    "verzija_guid": "198CF079-B485-4A08-AD0F-0686B0870FAB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/128/4",
+    "glasnici_u_pis": [
+      "128/2014",
+      "113/2017",
+      "50/2018",
+      "31/2019",
+      "62/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ee34cf716cb1f373b59d6642c02c6711fed7334ef419ad7d859e5368af86b6d3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 9 brojeva članova: 12, 13, 14, 25, 26, 27, 28, 29, 30"
+    }
+  ]
+}

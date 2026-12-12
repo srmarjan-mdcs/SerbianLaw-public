@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-konvencije-o-medjunarodnom-ostvarivanju-izdrzavanja-dece-i-drugih-cl",
+  "naziv": "Zakon o potvrđivanju Konvencije o međunarodnom ostvarivanju izdržavanja dece i drugih članova porodice",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VI IMOVINSKI, BRAČNI I PORODIČNI ODNOSI, PRAVO INTELEKTUALNE SVOJINE I NASLEĐIVANjE",
+    "5. Brak i porodica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4335ab0e-6581-4f5e-ba13-20f8c5d6e2f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4335ab0e-6581-4f5e-ba13-20f8c5d6e2f3?lawActId=430003",
+    "pis_guid": "4335ab0e-6581-4f5e-ba13-20f8c5d6e2f3",
+    "pis_id": 430003,
+    "verzija_guid": "CE6EE26E-2EDE-4097-A639-7C4B5B8F54C2",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/4/3",
+    "glasnici_u_pis": [
+      "4/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8acf8efd108019240d3c112f54c3d031b98ce4483828a629595eaa48eaa3b483",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

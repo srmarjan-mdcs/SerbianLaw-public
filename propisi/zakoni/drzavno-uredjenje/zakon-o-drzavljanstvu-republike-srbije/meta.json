@@ -1,0 +1,68 @@
+{
+  "id": "zakon-o-drzavljanstvu-republike-srbije",
+  "naziv": "Zakon o državljanstvu Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "3. Državljanstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "135/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-21"
+    },
+    {
+      "broj": "90/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-10-01"
+    },
+    {
+      "broj": "24/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/034503fe-5284-443e-8282-4d1187b5d4b3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/034503fe-5284-443e-8282-4d1187b5d4b3?lawActId=425055",
+    "pis_guid": "034503fe-5284-443e-8282-4d1187b5d4b3",
+    "pis_id": 425055,
+    "verzija_guid": "EFF5B943-F26B-4684-9977-FD0928981820",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/135/4",
+    "glasnici_u_pis": [
+      "135/2004",
+      "90/2007",
+      "24/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a758f5547a226c237dda003bb738f00ea0ef33b8898277a5ab6e34420d8bc77a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 3 brojeva članova: 8, 22, 35"
+    }
+  ]
+}

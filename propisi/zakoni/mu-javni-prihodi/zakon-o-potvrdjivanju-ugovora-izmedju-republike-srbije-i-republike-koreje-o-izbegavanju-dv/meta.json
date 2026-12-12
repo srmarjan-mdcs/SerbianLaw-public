@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-republike-srbije-i-republike-koreje-o-izbegavanju-dv",
+  "naziv": "Zakon o potvrđivanju Ugovora između Republike Srbije i Republike Koreje o izbegavanju dvostrukog oporezivanja u odnosu na poreze na dohodak",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b3a7d78d-5c6a-42fe-9942-5a102e5125a6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b3a7d78d-5c6a-42fe-9942-5a102e5125a6?lawActId=409481",
+    "pis_guid": "b3a7d78d-5c6a-42fe-9942-5a102e5125a6",
+    "pis_id": 409481,
+    "verzija_guid": "8A31E7F8-3C9E-4AFA-AB33-A7957602AF1E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2016/4/3",
+    "glasnici_u_pis": [
+      "4/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "906c78c85182470ea479a65ff87e51074f9ab1613a76e9558e21ccb02adf629f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

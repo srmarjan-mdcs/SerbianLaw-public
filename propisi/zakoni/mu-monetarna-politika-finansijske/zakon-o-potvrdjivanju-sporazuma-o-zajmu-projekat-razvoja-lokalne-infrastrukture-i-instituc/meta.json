@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-razvoja-lokalne-infrastrukture-i-instituc",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat razvoja lokalne infrastrukture i institucionalnog jačanja lokalnih samouprava) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/48d0acdd-4d0b-44b1-bee3-a46ffcd1926f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/48d0acdd-4d0b-44b1-bee3-a46ffcd1926f?lawActId=435459",
+    "pis_guid": "48d0acdd-4d0b-44b1-bee3-a46ffcd1926f",
+    "pis_id": 435459,
+    "verzija_guid": "C8B399AD-6427-40C9-9777-2F873F9A85E3",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/3/2",
+    "glasnici_u_pis": [
+      "3/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3b2756d31b102cf68dc93f0b49ca9dad7b64c09c0c4ff0db51ce0301ddf1ce4a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

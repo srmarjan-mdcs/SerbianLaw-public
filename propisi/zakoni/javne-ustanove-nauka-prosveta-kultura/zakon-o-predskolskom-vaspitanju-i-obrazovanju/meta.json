@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-predskolskom-vaspitanju-i-obrazovanju",
+  "naziv": "Zakon o predškolskom vaspitanju i obrazovanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-26"
+    },
+    {
+      "broj": "101/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-11-10"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "10/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-15"
+    },
+    {
+      "broj": "129/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "129/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/966172c9-1f62-4a60-8d04-cf8084b0080d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/966172c9-1f62-4a60-8d04-cf8084b0080d?lawActId=433276",
+    "pis_guid": "966172c9-1f62-4a60-8d04-cf8084b0080d",
+    "pis_id": 433276,
+    "verzija_guid": "D1AA26C8-C3EA-4F66-A54A-B72F54382926",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/18/6",
+    "glasnici_u_pis": [
+      "18/2010",
+      "101/2017",
+      "113/2017",
+      "10/2019",
+      "129/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b29ca79019dea420898d1e04d80b639f888396cebdf03c5d7043f3181a78e700",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

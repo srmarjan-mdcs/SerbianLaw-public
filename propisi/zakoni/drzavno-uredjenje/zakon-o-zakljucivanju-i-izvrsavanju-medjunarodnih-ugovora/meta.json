@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zakljucivanju-i-izvrsavanju-medjunarodnih-ugovora",
+  "naziv": "Zakon o zaključivanju i izvršavanju međunarodnih ugovora",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "32/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-04-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7c0a3bd0-9878-4f93-9049-e967a6baa17c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7c0a3bd0-9878-4f93-9049-e967a6baa17c?lawActId=390614",
+    "pis_guid": "7c0a3bd0-9878-4f93-9049-e967a6baa17c",
+    "pis_id": 390614,
+    "verzija_guid": "958276CA-2311-4F44-94ED-AD96E2C9FAB2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/32/7",
+    "glasnici_u_pis": [
+      "32/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a1766f8512b2b7a31872e031377fbd61472568100701d63364af80656b5eb654",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

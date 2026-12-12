@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-kraljevine-svedske",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Kraljevine Švedske o saradnji u oblasti sprovođenja zakona",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/223a83e9-075d-4f05-81c6-6b6d16e1fbca",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/223a83e9-075d-4f05-81c6-6b6d16e1fbca?lawActId=425110",
+    "pis_guid": "223a83e9-075d-4f05-81c6-6b6d16e1fbca",
+    "pis_id": 425110,
+    "verzija_guid": "CF4A1A10-0EF7-42F7-903A-0231DD0DEB03",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/2/7",
+    "glasnici_u_pis": [
+      "2/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6996fb259666f11384e0baf5a61b78619d59ea2a823e4853a438b05ea5c8e00d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

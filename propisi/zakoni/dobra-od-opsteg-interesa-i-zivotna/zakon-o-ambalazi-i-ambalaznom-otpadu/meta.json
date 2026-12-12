@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-ambalazi-i-ambalaznom-otpadu",
+  "naziv": "Zakon o ambalaži i ambalažnom otpadu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c90f57e3-6924-43cb-9372-0fd170fc2e28",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c90f57e3-6924-43cb-9372-0fd170fc2e28?lawActId=427463",
+    "pis_guid": "c90f57e3-6924-43cb-9372-0fd170fc2e28",
+    "pis_id": 427463,
+    "verzija_guid": "A4695C65-20A4-47E4-8E16-EF8B028026E4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/15",
+    "glasnici_u_pis": [
+      "36/2009",
+      "95/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d27e5afaae3bab8747948ffab42a75b76580a20f8da9df57eb801b3b073e0a02",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

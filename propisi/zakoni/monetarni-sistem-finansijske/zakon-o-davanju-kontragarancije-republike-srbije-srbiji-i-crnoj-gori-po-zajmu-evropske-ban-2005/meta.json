@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-kontragarancije-republike-srbije-srbiji-i-crnoj-gori-po-zajmu-evropske-ban-2005",
+  "naziv": "Zakon o davanju kontragarancije Republike Srbije Srbiji i Crnoj Gori  po zajmu Evropske banke za obnovu i razvoj (Program rekonstrukcije opštinske infrastrukture opštine Subotica)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-07-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4acf891e-7ac2-4125-8452-7d492a0d2e85",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4acf891e-7ac2-4125-8452-7d492a0d2e85?lawActId=422975",
+    "pis_guid": "4acf891e-7ac2-4125-8452-7d492a0d2e85",
+    "pis_id": 422975,
+    "verzija_guid": "00DA1613-8E67-4233-A92B-59E93C9F212A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/61/24",
+    "glasnici_u_pis": [
+      "61/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bff7fbc0f14839fd70f4e6edd76dcc8000c33d3aceaaedfcb3ffd5ea9c8dcf9c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

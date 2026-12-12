@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-komunalnoj-miliciji",
+  "naziv": "Zakon o komunalnoj miliciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "17. Teritorijalna organizacija i lokalna samouprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/40cd04b3-d8c9-4c2b-b121-eae5309c79fe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/40cd04b3-d8c9-4c2b-b121-eae5309c79fe?lawActId=428719",
+    "pis_guid": "40cd04b3-d8c9-4c2b-b121-eae5309c79fe",
+    "pis_id": 428719,
+    "verzija_guid": "41A45C4D-6BD7-499E-A0C2-ED0F806C84F2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/49/3",
+    "glasnici_u_pis": [
+      "49/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "15f35630ef8672d09cdb3f939bcdf0985fd24ac6c87969f080e0a25e60eca7fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

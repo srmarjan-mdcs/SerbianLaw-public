@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-srpskoj-enciklopediji",
+  "naziv": "Zakon o Srpskoj enciklopediji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "3. Akademija nauka i umetnosti i srpska enciklopedija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/59889fc4-1605-44cf-b05c-8e73efbefb2e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/59889fc4-1605-44cf-b05c-8e73efbefb2e?lawActId=288124",
+    "pis_guid": "59889fc4-1605-44cf-b05c-8e73efbefb2e",
+    "pis_id": 288124,
+    "verzija_guid": "608857E9-07E0-44E4-81BA-9A1FFEB8B392",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/110/3",
+    "glasnici_u_pis": [
+      "110/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "df55373bacb646f5a04b4f8a48bf1f9ca85546ce8d95e89c92fadc8318ca7dfd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

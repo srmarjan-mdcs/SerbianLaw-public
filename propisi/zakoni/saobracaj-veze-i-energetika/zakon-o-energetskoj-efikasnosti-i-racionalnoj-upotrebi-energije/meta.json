@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+  "naziv": "Zakon o energetskoj efikasnosti i racionalnoj upotrebi energije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e9750544-adc0-472b-b341-b3684dcfa79a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e9750544-adc0-472b-b341-b3684dcfa79a?lawActId=432070",
+    "pis_guid": "e9750544-adc0-472b-b341-b3684dcfa79a",
+    "pis_id": 432070,
+    "verzija_guid": "5A75C1F3-9232-4AA7-BDD0-5DBF1B465DEB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/40/4",
+    "glasnici_u_pis": [
+      "40/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9fd467d9876a0a7421ee6c5f567c0f96fdbd151fb093f5ef2b84750cd632b87a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

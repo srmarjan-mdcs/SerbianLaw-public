@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-standardizaciji",
+  "naziv": "Zakon o standardizaciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "1. Standardizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "46/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-05-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "46/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/edad88a2-08de-45b1-96b7-57bcc8e879c6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/edad88a2-08de-45b1-96b7-57bcc8e879c6?lawActId=419012",
+    "pis_guid": "edad88a2-08de-45b1-96b7-57bcc8e879c6",
+    "pis_id": 419012,
+    "verzija_guid": "7624EEAB-F450-4ECF-9141-D754337F4709",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/22",
+    "glasnici_u_pis": [
+      "36/2009",
+      "46/2015"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "261869f8091dcda9cc42744ab50d75f22052370c2235f08cb59f78ddcfd2f496",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

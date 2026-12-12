@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-komercijalne-banke-a-d-beograd-po-zadu-2011",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Komercijalne banke a.d. Beograd po zaduženju Građevinske direkcije Srbije d.o.o. Beograd",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-10-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e1369745-ac09-48f5-a274-f1abd868dd33",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e1369745-ac09-48f5-a274-f1abd868dd33?lawActId=422943",
+    "pis_guid": "e1369745-ac09-48f5-a274-f1abd868dd33",
+    "pis_id": 422943,
+    "verzija_guid": "A09CB151-8E62-4110-AB62-4F77E91D5F6F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/78/5",
+    "glasnici_u_pis": [
+      "78/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9eddb1fba0565abd27404d2cc6c6078f165152e27ee3f533d29fd8fe6d5fcafb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

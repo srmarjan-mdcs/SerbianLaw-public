@@ -8,8 +8,10 @@ PORT=${PORT:-8799}
 python3 skripte/izgradi_indeks.py > /dev/null
 python3 skripte/vektori_lokalno.py --lazni > /dev/null
 rm -rf .wrangler/state
-npx wrangler d1 execute serbianlaw-korpus --env lokalno --local --file build/korpus.sql -y > /dev/null
-npx wrangler d1 execute serbianlaw-korpus --env lokalno --local --file build/vektori.sql -y > /dev/null
+# wrangler ne čita fajl veći od ~512 MB (ceo korpus je veći): uvoz u delovima, kao u deploy-u
+for f in korpus vektori; do
+  python3 skripte/pun_d1.py serbianlaw-korpus build/$f.sql --lokalno > /dev/null
+done
 npx wrangler d1 execute serbianlaw-pristup --env lokalno --local --file sql/pristup.sql -y > /dev/null
 
 kljuc() { # id limit → ispisuje ključ, upisuje heš

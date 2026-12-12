@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-aneksa-broj-1-finansijskog-ugovora-zeleznicka-pruga-nis-dimitrovgrad",
+  "naziv": "Zakon o potvrđivanju Aneksa broj 1 Finansijskog ugovora Železnička pruga Niš - Dimitrovgrad od 31. januara 2018. godine između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1b27198e-f22e-4bc6-92ca-aedcfd55767f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1b27198e-f22e-4bc6-92ca-aedcfd55767f?lawActId=427344",
+    "pis_guid": "1b27198e-f22e-4bc6-92ca-aedcfd55767f",
+    "pis_id": 427344,
+    "verzija_guid": "944ADA71-9FD5-43C0-AA79-EB837AF5C170",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/15/4",
+    "glasnici_u_pis": [
+      "15/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "429d9446d32fc3def80023b82e3b28f108cc62ceab98e492dfbdb27ab621c580",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[15/2018].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 3/2018; registar: 15/2018"
+    }
+  ]
+}

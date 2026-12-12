@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-iz-nagoje-o-pristupu-genetickim-resursima-i-pravednoj-i-je",
+  "naziv": "Zakon o potvrđivanju Protokola iz Nagoje o pristupu genetičkim resursima i pravednoj i jednakoj raspodeli koristi koje proističu iz njihovog korišćenja uz Konvenciju o biološkoj raznovrsnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "2. Seme, sadni materijal i zaštita bilja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-09-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2fd9be60-b51a-49ee-b233-f7e2927aee14",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2fd9be60-b51a-49ee-b233-f7e2927aee14?lawActId=426714",
+    "pis_guid": "2fd9be60-b51a-49ee-b233-f7e2927aee14",
+    "pis_id": 426714,
+    "verzija_guid": "3E095D20-D76F-444C-A4CD-EE5FD4D76DB2",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/12/25",
+    "glasnici_u_pis": [
+      "12/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8c230f470bb71c248e17c4346b2f8b05f256d8c08bf516b829824e0b6204468f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

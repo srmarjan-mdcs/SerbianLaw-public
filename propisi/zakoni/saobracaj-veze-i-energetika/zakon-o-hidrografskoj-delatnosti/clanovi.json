@@ -1,0 +1,739 @@
+{
+ "akt": "zakon-o-hidrografskoj-delatnosti",
+ "verzija": "9/2020",
+ "uvod": [
+  "ZAKON",
+  "o hidrografskoj delatnosti",
+  "\"Službeni glasnik RS\", broj 9 od 4. februara 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "9/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "1. Predmet uređivanja",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim zakonom uređuju se način i uslovi za obavljanje hidrografske delatnosti u cilju hidrografsko-navigacionog obezbeđenja plovidbe na unutrašnjim vodnim putevima, zaštite ljudskih života i imovine na unutrašnjim vodnim putevima, istraživanja u svrhu upravljanja resursima unutrašnjih vodnih puteva, kao i zaštite životne sredine.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-1/st-1"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "2. Značenje pojmova",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-2/st-1/t-1",
+       "tekst": "1) INSPIRE geoportal je internet stranica ili njen ekvivalent koji omogućava pristup mrežnim servisima na nivou Evropske unije;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-2/st-1/t-2",
+       "tekst": "2) plovidbena karta je karta na kojoj se prikazuju dubina vode, oblik rečnog dna, obala – njen oblik i objekti izgrađeni na obali, objekti bezbednosti plovidbe, lučki objekti i sl., a koja je namenjena zapovednicima i članovima posade brodova unutrašnje plovidbe;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-2/st-1/t-3",
+       "tekst": "3) topografski premer je geodetsko merenje topografskih objekata i terena propisanom klasom tačnosti, prikupljanje podataka o njihovim kvalitativnim i kvantitativnim osobinama i podataka o geografskim i drugim imenima;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-2/st-1/t-4",
+       "tekst": "4) hidrografski premer je premer koji se sprovodi radi utvrđivanja dubine vode, konfiguracije i sastava rečnog dna, vremena pojave visokih i niskih vodostaja i njihovih vrednosti, utvrđivanja položaja topografskih objekata i fiksnih orijentira za potrebe premera i plovidbe;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-2/st-1/t-5",
+       "tekst": "5) hidro-meteorološka stanica je merna stanica na kojoj se neprekidno mere vodostaj, temperatura vode, brzina, pravac i smer vetra, temperatura vazduha, visina talasa, vidljivost, kao i količina padavina u određenom vremenskom periodu, a povremeno određuje i proticaj vode."
+      }
+     ],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-2/st-1"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Hidrografska delatnost",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Hidrografska delatnost obuhvata hidrografske i topografske premere na unutrašnjim vodnim putevima, prikupljanje hidrografskih kartografskih podataka, podataka za potrebe plovidbe, podataka o geološkom sastavu rečnog dna, izradu, izdavanje i ažuriranje plovidbenih karata u skladu sa preporukama Međunarodne hidrografske organizacije (u daljem tekstu: MHO).",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-3/st-1"
+    },
+    {
+     "tekst": "Hidrografska delatnost iz stava 1. ovog člana je delatnost od interesa za Republiku Srbiju.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-3/st-2"
+    },
+    {
+     "tekst": "Podaci dobijeni obavljanjem hidrografske delatnosti deo su nacionalne infrastrukture geoprostornih podataka u Republici Srbiji u skladu sa zakonom kojim se uređuje nacionalna infrastruktura geoprostornih podataka.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-3/st-3"
+    },
+    {
+     "tekst": "Plovidbene karte obavezno se izrađuju u obliku elektronske plovidbene karte – ENC, u skladu sa međunarodnim Inland ECDIS standardom, a mogu se izrađivati i kao klasične plovidbene karte prema kartografskim standardima.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-3/st-4"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "3. Hidrografska delatnost",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci dobijeni obavljanjem hidrografske delatnosti koriste se za uspostavljanje, ažuriranje i održavanje Centralne baze hidrografskih podataka.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-4/st-1"
+    },
+    {
+     "tekst": "Prilikom uspostavljanja i održavanja Centralne baze hidrografskih podataka uzimaju se u obzir INSPIRE sprovedbena pravila, kao i podzakonski akti doneti na osnovu zakona kojim se uređuje nacionalna infrastruktura geoprostornih podataka, kojima se uređuju sprovedbena pravila.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-4/st-2"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "4. Nadležnost za vršenje poslova hidrografske delatnosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poslove u okviru hidrografske delatnosti na međunarodnim i međudržavnim vodnim putevima vrši Direkcija za vodne puteve, koja je obrazovana kao organ uprave u sastavu ministarstva nadležnog za poslove saobraćaja (u daljem tekstu: Ministarstvo), u skladu sa zakonom kojim se uređuju plovidba i luke na unutrašnjim vodama.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-1"
+    },
+    {
+     "tekst": "Poslovi iz stava 1. ovog člana obuhvataju:",
+     "tacke": [
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2/t-1",
+       "tekst": "1) hidrografske i topografske premere na unutrašnjim vodnim putevima;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2/t-2",
+       "tekst": "2) snimanje objekata u rečnom koritu;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2/t-3",
+       "tekst": "3) prikupljanje i održavanje baze hidrografskih i kartografskih podataka, podataka o geološkom sastavu rečnog dna i obala i podataka za potrebe plovidbe;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2/t-4",
+       "tekst": "4) vođenje Centralne baze hidrografskih podataka;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2/t-5",
+       "tekst": "5) izradu, projektovanje, izdavanje i održavanje službenih plovidbenih karti i njihovo objavljivanje u skladu sa standardima i preporukama MHO;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2/t-6",
+       "tekst": "6) čuvanje originala premera;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2/t-7",
+       "tekst": "7) izdavanje plovidbenih karti i publikacija;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2/t-8",
+       "tekst": "8) prikupljanje, obradu i razmenu hidrografskih i plovidbenih obaveštenja radi stalnog ažuriranja službenih plovidbenih karti i publikacija;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2/t-9",
+       "tekst": "9) organizovanje mreže hidro-meteoroloških stanica za prikupljanje hidrografskih i drugih podataka od značaja za plovidbu u skladu sa zakonom kojim se uređuje obavljanje hidrološke i meteorološke delatnosti, kao i propisima donetim na osnovu tog zakona;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2/t-10",
+       "tekst": "10) druge poslove iz oblasti hidrografske delatnosti u skladu sa zakonom."
+      }
+     ],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-2"
+    },
+    {
+     "tekst": "Poslove iz stava 2. tač. 1), 2), 3), 6), 8 ) i 9) ovog člana na državnim vodnim putevima na teritoriji autonomne pokrajine vrši ovlašćeno pravno lice za tehničko održavanje tih državnih vodnih puteva.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-3"
+    },
+    {
+     "tekst": "Direkcija za vodne puteve je odgovorni subjekt nacionalne infrastrukture geoprostornih podataka u Republici Srbiji u skladu sa zakonom kojim se uređuje nacionalna infrastruktura geoprostornih podataka i nadležna je za stvaranje, prikupljanje i održavanje geopodataka koji se odnose na hidrografiju, a koji su sastavni deo Centralne baze hidrografskih podataka i obezbeđuje da skupovi i servisi geopodataka koji se odnose na hidrografiju budu u skladu sa podzakonskim aktima donetim na osnovu zakona kojim se uređuje nacionalna infrastruktura geoprostornih podataka, kojima se propisuju sprovedbena pravila za interoperabilnost i mrežne servise.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-5/st-4"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "5. Uslovi koje moraju da ispune pravna lica za vršenje poslova hidrografskog premera na unutrašnjim vodnim putevima",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Hidrografski premer na unutrašnjim vodnim putevima, kao i snimanje objekata u rečnom koritu za potrebe Direkcije za vodne puteve, kao i za potrebe drugih pravnih i fizičkih lica, mogu da obavljaju i pravna lica ako ispunjavaju uslove u pogledu:",
+     "tacke": [
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-1/t-1",
+       "tekst": "1) tehničke opreme i odgovarajućih mernih uređaja za hidrografski premer i dubine;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-1/t-2",
+       "tekst": "2) odgovarajućih materijalnih i tehničkih sredstava za obavljanje istražnih radova i izvođenja radova;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-1/t-3",
+       "tekst": "3) tehničke zaštite i zaštite na radu, u skladu sa posebnim propisima."
+      }
+     ],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-1"
+    },
+    {
+     "tekst": "Pored uslova iz stava 1. ovog člana, pravno lice mora da ispunjava uslov u pogledu kadrovskog kapaciteta, odnosno da ima zaposlene na neodređeno vreme, i to:",
+     "tacke": [
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-2/t-1",
+       "tekst": "1) jedno lice sa visokom stručnom spremom ili završenim specijalističkim studijama iz naučne oblasti građevinsko inženjerstvo, smer hidrotehnika;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-2/t-2",
+       "tekst": "2) jedno lice sa licencom odgovornog projektanta geodetskih projekata;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-2/t-3",
+       "tekst": "3) jedno lice sa licencom odgovornog izvođača geodetskih radova;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-2/t-4",
+       "tekst": "4) dva lica sa licencama za obavljanje hidrografskih poslova koje izdaje MHO ili institucija koju priznaje MHO."
+      }
+     ],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-2"
+    },
+    {
+     "tekst": "Ispunjenost uslova iz st. 1. i 2. ovog člana Ministarstvo utvrđuje rešenjem.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-3"
+    },
+    {
+     "tekst": "Rešenje iz stava 3. ovog člana konačno je u upravnom postupku i protiv njega se može pokrenuti spor pred Upravnim sudom.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-4"
+    },
+    {
+     "tekst": "Podnosilac zahteva za izdavanje rešenja snosi troškove plaćanja republičke administrativne takse.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-5"
+    },
+    {
+     "tekst": "Direkcija za vodne puteve vodi evidenciju izdatih rešenja iz stava 3. ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-6"
+    },
+    {
+     "tekst": "Ministarstvo na svojoj internet stranici objavljuje i ažurira spisak institucija priznatih od strane MHO iz stava 2. tačka 4) ovog člana.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-7"
+    },
+    {
+     "tekst": "Ministar nadležan za poslove saobraćaja (u daljem tekstu: ministar), propisuje uslove u pogledu tehničke opreme i mernih uređaja za hidrografski premer i dubine, kao i materijalna i tehnička sredstva za obavljanje istraživanja i izvođenja radova, koje moraju da ispunjavaju pravna lica.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-6/st-8"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Način obavljanja poslova u okviru hidrografske delatnosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravno lice iz člana 6. ovog zakona, dužno je da poslove u okviru hidrografske delatnosti vrši na način i pod uslovima propisanim ovim zakonom i propisima donetim na osnovu ovog zakona, kao i u skladu sa standardima MHO i drugim standardima utvrđenim međunarodnim ugovorima i sporazumima koje je potvrdila Republika Srbija.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-7/st-1"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Način obavljanja poslova u okviru hidrografske delatnosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravno lice iz člana 6. ovog zakona, dužno je da obavesti Direkciju za vodne puteve o datumu početka i obimu poslova u okviru hidrografske delatnosti koje će vršiti na međunarodnim i međudržavnim vodnim putevima, kao i da dostavi po primerak projekta za izvođenje planiranih poslova u okviru hidrografske delatnosti, a prikupljene podatke da dostavi u roku od 30 dana od dana završetka radova.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-8/st-1"
+    },
+    {
+     "tekst": "Ako se poslovi u okviru hidrografske delatnosti vrše na državnim vodnim putevima na teritoriji autonomne pokrajine pravno lice iz stava 1. ovog člana je dužno da obavesti ovlašćeno pravno lice za tehničko održavanje tih državnih vodnih puteva i dostavi po primerak projekta za izvođenje planiranih poslova u okviru hidrografske delatnosti, a prikupljene podatke dostavi u roku od 30 dana od dana završetka radova.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-8/st-2"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "6. Način obavljanja poslova u okviru hidrografske delatnosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci koje u obavljanju delatnosti iz člana 5. ovog zakona prikupi i obradi Direkcija za vodne puteve predstavljaju zvanične hidrografske podatke.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-9/st-1"
+    },
+    {
+     "tekst": "Podaci istraživanja, kao i podaci (hidrografski originali ili hidrografski elaborati), koje je prikupilo i obradilo pravno lice iz člana 6. ovog zakona, smatraće se zvaničnim hidrografskim podacima kada ih pregleda i potvrdi Direkcija za vodne puteve.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-9/st-2"
+    },
+    {
+     "tekst": "Direkcija za vodne puteve čuva i u potrebnom obimu objavljuje zvanične hidrografske podatke u plovidbenim kartama i publikacijama.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-9/st-3"
+    },
+    {
+     "tekst": "Na postupak potvrđivanja iz stava 2. ovog člana primenjuju se odredbe zakona kojim se uređuje opšti upravni postupak.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-9/st-4"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "7. Obaveze pravnog lica koje vrši poslove u okviru hidrografske delatnosti na unutrašnjim vodnim putevima",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravno lice koje vrši poslove u okviru hidrografske delatnosti na međunarodnim i međudržavnim vodnim putevima, dužno je da pre njihovog preduzimanja dostavi podatke o ovim poslovima nadležnoj lučkoj kapetaniji koja će ih bez odlaganja dostaviti Direkciji za vodne puteve.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-10/st-1"
+    },
+    {
+     "tekst": "Pravno lice koje vrši poslove iz stava 1. ovog člana na državnim vodnim putevima na teritoriji autonomne pokrajine dužno je da pre njihovog preduzimanja dostavi podatke o ovim poslovima nadležnoj lučkoj kapetaniji koja će ih bez odlaganja dostaviti ovlašćenom pravnom licu za tehničko održavanje tih državnih vodnih puteva.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-10/st-2"
+    },
+    {
+     "tekst": "Investitor na izgradnji objekta ili na izvođenju građevinskih radova, odnosno bagerovanja na unutrašnjim vodnim putevima ili imalac odobrenja za obavljanje lučke delatnosti, odnosno lučki koncesionar, dužan je da hidrografski elaborat koji je pregledan i potvrđen u skladu sa članom 9. stav 2. ovog zakona, bez odlaganja dostavi Direkciji za vodne puteve nakon izgradnje ili rekonstrukcije ili druge vrste radova na unutrašnjim vodnim putevima, a pre izdavanja upotrebne dozvole u skladu sa zakonom kojim se uređuje planiranje i izgradnja.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-10/st-3"
+    },
+    {
+     "tekst": "Lice iz stava 2. ovog člana dužno je da dostavi Direkciji za vodne puteve podatak o svakoj promeni koja je nastala nakon dostavljanja podataka iz st. 1. i 2. ovog člana bez odlaganja.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-10/st-4"
+    },
+    {
+     "tekst": "Lučki operater koji upravlja lukom, odnosno terminalom luke ili pristaništem, osim vojnog pristaništa, dužan je da najmanje jednom u pet godina Direkciji za vodne puteve dostavi rezultate hidrografskog merenja na lučkom području.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-10/st-5"
+    },
+    {
+     "tekst": "Nadležna lučka kapetanija može izuzetno da zahteva dostavljanje rezultata hidrografskog merenja u periodima koji su kraći od pet godina, ako se raspoloživa dubina brže menja (zamuljivanje, taloženje i dr.), odnosno može da odredi i duži period od pet godina ako se raspoloživa dubina sporije menja, ali taj period ne može biti duži od deset godina.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-10/st-6"
+    },
+    {
+     "tekst": "Podatke iz st. 1–4. ovog člana u plovidbenim kartama i publikacijama objavljuje Direkcija za vodne puteve.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-10/st-7"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "8. Obaveza upotrebe plovidbenih karti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Brodovi unutrašnje plovidbe upisani u domaći upisnik brodova unutrašnje plovidbe moraju da imaju plovidbene karte koje je izdala Direkcija za vodne puteve.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-11/st-1"
+    },
+    {
+     "tekst": "Plovidbene karte iz stava 1. ovog člana moraju da budu ažurirane i objavljene u skladu sa standardima i preporukama MHO, kao i preuzetim međunarodnim obavezama.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-11/st-2"
+    },
+    {
+     "tekst": "Ministar propisuje način izdavanja, održavanje i upotrebe plovidbenih karata.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-11/st-3"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "9. Ograničenja u odnosu na raspolaganje plovidbenim kartama",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zabranjeno je, bez pisanog odobrenja Direkcije za vodne puteve, skeniranje i umnožavanje plovidbenih karata, elaborata i ostalih dokumenata, kao i njihova distribucija, koje na osnovu ovog zakona izdaje Direkcija za vodne puteve.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-12/st-1"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "10. Centralna baza hidrografskih podataka",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Direkcija za vodne puteve uspostavlja i upravlja Centralnom bazom hidrografskih podataka kao integrisanim informacionim sistemom koji se popunjava na osnovu sistematskog prikupljanja podataka obavljanjem hidrografske delatnosti, koji proizvodi informacije od značaja za bezbednost plovidbe, zaštitu životne sredine i iskorišćavanje vodnih resursa i pomoću koga se te informacije razmenjuju.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-13/st-1"
+    },
+    {
+     "tekst": "Centralna baza hidrografskih podataka se sastoji najmanje od:",
+     "tacke": [
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-13/st-2/t-1",
+       "tekst": "1) katastra vodnih objekata koji sadrži podatke o objektima koji su građeni na vodnom zemljištu, kao i informacije o korisnicima, načinu i opsegu korišćenja ovih objekata;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-13/st-2/t-2",
+       "tekst": "2) podataka o objektima, radovima i pojavama značajnim za bezbednost plovidbe, prema područjima jedinica lokalne samouprave;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-13/st-2/t-3",
+       "tekst": "3) karte vodnog zemljišta kojom se utvrđuju granice vodnog zemljišta."
+      }
+     ],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-13/st-2"
+    },
+    {
+     "tekst": "Kao izvor podataka o vodnim objektima, njihovim korisnicima, kao i načinu i opsegu korišćenja vodnih objekata koristi se Geodetsko-katastarski informacioni sistem u skladu sa zakonom kojim se uređuje državni premer i katastar nepokretnosti.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-13/st-3"
+    },
+    {
+     "tekst": "Podaci Centralne baze hidrografskih podataka prikupljaju se u skladu sa odgovarajućim modelom podataka i deo su skupa podataka koji čine osnovni topografski model u skladu sa zakonom kojim se uređuje državni premer i katastar nepokretnosti.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-13/st-4"
+    },
+    {
+     "tekst": "Izrada katastra vodnih objekata i karte vodnog zemljišta u nadležnosti je ministarstva nadležnog za poslove vodoprivrede.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-13/st-5"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "11. Upotreba podataka dobijenih obavljanjem hidrografske delatnosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci dobijeni obavljanjem hidrografske delatnosti od interesa za Republiku Srbiju mogu se davati na korišćenje, ako nisu aktom nadležnog organa, u skladu sa zakonom, proglašeni tajnim.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-14/st-1"
+    },
+    {
+     "tekst": "Podaci iz stava 1. ovog člana obezbeđuju se za potrebe nacionalnog geoportala, objavljivanjem na platformi Nacionalne infrastrukture geoprostornih podataka ili uspostavljanjem mrežnih servisa za skupove i servise podatka u skladu sa INSPIRE sprovedbenim pravilima, kao i podzakonskim aktima donetim na osnovu zakona kojim se uređuje nacionalna infrastruktura geoprostornih podataka, kojima se uređuju sprovedbena pravila.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-14/st-2"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "11. Upotreba podataka dobijenih obavljanjem hidrografske delatnosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za istraživanja, ispitivanja, merenja i snimanja međunarodnih i međudržavnih vodnih puteva Republike Srbije, koje obavlja u okviru delatnosti iz člana 5. ovog zakona, Direkciji za vodne puteve nisu potrebna odobrenja i saglasnosti drugih organa i organizacija.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-15/st-1"
+    },
+    {
+     "tekst": "Za istraživanja, ispitivanja, merenja i snimanja državnih vodnih puteva na teritoriji autonomne pokrajine, koje obavlja u okviru delatnosti iz člana 5. stav 3. ovog zakona, ovlašćenom pravnom licu za tehničko održavanje državnih vodnih puteva na teritoriji autonomne pokrajine nisu potrebna odobrenja i saglasnosti drugih organa i organizacija.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-15/st-2"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "11. Upotreba podataka dobijenih obavljanjem hidrografske delatnosti",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zabranjeno je ometanje obavljanja hidrografske delatnosti, kao i oštećenje opreme za prikupljanje podataka.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-16/st-1"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "12. Nadzor",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nadzor nad sprovođenjem odredaba ovog zakona i propisa donetih na osnovu ovog zakona vrši Ministarstvo.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-17/st-1"
+    },
+    {
+     "tekst": "Inspekcijski nadzor vrši Ministarstvo preko inspektora bezbednosti plovidbe (u daljem tekstu: inspektor).",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-17/st-2"
+    },
+    {
+     "tekst": "Na postupanje, prava i obaveza inspektora koja nisu uređena ovim zakonom, primenjuju se odredbe zakona kojim se uređuje inspekcijski nadzor.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-17/st-3"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "12. Nadzor",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poslovi nadzora nad sprovođenjem odredaba ovog zakona obuhvataju vršenje nadzora nad:",
+     "tacke": [
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-18/st-1/t-1",
+       "tekst": "1) obavljanjem delatnosti hidrografskog premera na unutrašnjim vodnim putevima, kao i nad snimanjem objekata u rečnom koritu, od strane pravnih lica koja su dobila rešenja Ministarstva;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-18/st-1/t-2",
+       "tekst": "2) dostavljanjem podataka i informacija nadležnim organima u skladu sa odredbama ovog zakona;"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-18/st-1/t-3",
+       "tekst": "3) držanjem i upotrebom službenih plovidbenih karti na brodovima unutrašnje plovidbe."
+      }
+     ],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-18/st-1"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "12. Nadzor",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako u vršenju nadzora inspektor utvrdi da delatnost hidrografskog premera na unutrašnjim vodnim putevima, kao i snimanja objekata u rečnom koritu obavlja lice koje nema rešenje Ministarstva, zabraniće tom licu dalje obavljanje ove delatnosti.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-19/st-1"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "13. Kaznene odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 150.000,00 do 2.000.000,00 dinara kazniće se za privredni prestup privredno društvo ili drugo pravno lice ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-20/st-1/t-1",
+       "tekst": "1) obavlja delatnost hidrografskog premera na unutrašnjim vodnim putevima, kao i snimanje objekata u rečnom koritu bez rešenja Ministarstva (član 6. stav 3);"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-20/st-1/t-2",
+       "tekst": "2) se na brodu unutrašnje plovidbe koji je upisan u domaći upisnik brodova unutrašnje plovidbe, ne nalaze službene plovidbene karte izdate od Direkcije za vodne puteve (član 11. stav 1)."
+      }
+     ],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-20/st-1"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "13. Kaznene odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Novčanom kaznom od 50.000,00 do 500.000,00 dinara kazniće se za privredni prestup privredno društvo ili drugo pravno lice ako:",
+     "tacke": [
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-21/st-1/t-1",
+       "tekst": "1) poslove u okviru hidrografske delatnosti ne vrši na način i pod uslovima propisanim ovim zakonom i propisima donetim na osnovu ovog zakona, kao i u skladu sa standardima MHO i drugim standardima utvrđenim međunarodnim ugovorima i sporazumima koji je potvrdila Republika Srbija (član 7);"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-21/st-1/t-2",
+       "tekst": "2) ne obavesti Direkciju za vodne puteve, odnosno ovlašćeno pravno lice za tehničko održavanje državnih vodnih puteva na teritoriji autonomne pokrajine o datumu početka i obimu radova, odnosno ne dostavi po primerak studije projekta, kao i ako prikupljene podatke ne dostavi u roku od 30 dana od dana završetka radova (član 8);"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-21/st-1/t-3",
+       "tekst": "3) pre preduzimanja aktivnosti na unutrašnjim vodnim putevima ne dostavi podatke o ovim aktivnostima nadležnoj lučkoj kapetaniji (član 10. st. 1. i 2);"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-21/st-1/t-4",
+       "tekst": "4) nakon izgradnje ili rekonstrukcije ili druge vrste radova na unutrašnjim vodnim putevima, a pre izdavanja upotrebne dozvole, ne dostavi bez odlaganja Direkciji za vodne puteve hidrografski elaborat (član 10. stav 3);"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-21/st-1/t-5",
+       "tekst": "5) ne dostavi bez odlaganja Direkciji za vodne puteve podatak o svakoj promeni koja je nastala nakon dostavljanja podataka iz člana 10. st. 1. i 2. ovog zakona (član 10. stav 4);"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-21/st-1/t-6",
+       "tekst": "6) lučki operater koji upravlja lukom, odnosno terminalom luke ili pristaništem, osim vojnog pristaništa, ne dostavi Direkciji za vodne puteve rezultate hidrografskog merenja na lučkom području u skladu sa odredbama ovog zakona (član 10. stav 5);"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-21/st-1/t-7",
+       "tekst": "7) bez pisanog odobrenja Direkcije za vodne puteve, skenira i umnožava plovidbene karte, elaborate i ostala dokumenta i vrši njihovu distribuciju (član 12);"
+      },
+      {
+       "id": "zakon-o-hidrografskoj-delatnosti/cl-21/st-1/t-8",
+       "tekst": "8) ometa obavljanje hidrografske delatnosti ili ošteti opremu za prikupljanje podataka (član 16)."
+      }
+     ],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-21/st-1"
+    },
+    {
+     "tekst": "Za radnje iz stava 1. ovog člana kazniće se za privredni prestup i odgovorno lice u pravnom licu novčanom kaznom od 10.000,00 do 100.000,00 dinara.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-21/st-2"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "14. Prelazne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podzakonski akti iz člana 6. stav 8. i člana 11. stav 3. ovog zakona biće doneti u roku od godinu dana od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-22/st-1"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "14. Prelazne odredbe",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Direkcija za vodne puteve uspostaviće mrežu hidrometeoroloških stanica u skladu sa odredbama ovog zakona u roku od tri godine od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-23/st-1"
+    },
+    {
+     "tekst": "Pravna lica koja vrše hidrografski premer na unutrašnjim vodnim putevima, kao i snimanje objekata u rečnom koritu dužna su da svoje poslovanje usklade sa odredbama ovog zakona u roku od šest meseci od dana stupanja na snagu ovog zakona.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-23/st-2"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "15. Stupanje na snagu",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, osim odredaba člana 4, člana 5. stav 4. i člana 13. ovog zakona koje stupaju na snagu 1. juna 2023. godine.",
+     "tacke": [],
+     "id": "zakon-o-hidrografskoj-delatnosti/cl-24/st-1"
+    }
+   ],
+   "id": "zakon-o-hidrografskoj-delatnosti/cl-24"
+  }
+ ],
+ "napomene_redakcije": []
+}

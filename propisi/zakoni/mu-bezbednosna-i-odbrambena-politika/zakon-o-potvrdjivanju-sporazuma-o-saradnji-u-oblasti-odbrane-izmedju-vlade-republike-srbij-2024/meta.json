@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-saradnji-u-oblasti-odbrane-izmedju-vlade-republike-srbij-2024",
+  "naziv": "Zakon o potvrđivanju Sporazuma o saradnji u oblasti odbrane između Vlade Republike Srbije i Vlade Republike Gabon",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7db9dd3c-f8e4-476e-b59c-4f69608a1883",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7db9dd3c-f8e4-476e-b59c-4f69608a1883?lawActId=437431",
+    "pis_guid": "7db9dd3c-f8e4-476e-b59c-4f69608a1883",
+    "pis_id": 437431,
+    "verzija_guid": "71b6a49e-4ff6-4a01-9766-c5447d12d320",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/7/3",
+    "glasnici_u_pis": [
+      "7/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0e81350d6a9b2e24c72ac9398a0145fe685cc8161a4584bd385e64adeab4a493",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

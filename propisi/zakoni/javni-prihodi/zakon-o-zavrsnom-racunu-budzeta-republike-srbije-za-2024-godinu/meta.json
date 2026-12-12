@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-zavrsnom-racunu-budzeta-republike-srbije-za-2024-godinu",
+  "naziv": "Zakon o završnom računu budžeta Republike Srbije za 2024. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "2. Završni računi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1bc0e6c4-d00f-4d9d-834a-5363af938e94",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1bc0e6c4-d00f-4d9d-834a-5363af938e94?lawActId=439315",
+    "pis_guid": "1bc0e6c4-d00f-4d9d-834a-5363af938e94",
+    "pis_id": 439315,
+    "verzija_guid": "d0404b88-22d0-4a9e-a04a-a7a8ed7b37d3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/10",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c741c8cec505cec3d9e7ec45e8407ae1262651535c4f9e88037de4e80b71d95d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

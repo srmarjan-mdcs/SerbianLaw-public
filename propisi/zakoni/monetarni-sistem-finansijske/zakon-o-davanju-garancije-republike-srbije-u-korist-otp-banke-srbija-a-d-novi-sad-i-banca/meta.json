@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-otp-banke-srbija-a-d-novi-sad-i-banca",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist OTP banke Srbija a.d. Novi Sad i Banca Intesa a.d. Beograd po osnovu zaduženja Elektrodistribucije Srbije d.o.o. Beograd",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9b09c355-53a2-4fd9-9f35-8afda5f58394",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9b09c355-53a2-4fd9-9f35-8afda5f58394?lawActId=435793",
+    "pis_guid": "9b09c355-53a2-4fd9-9f35-8afda5f58394",
+    "pis_id": 435793,
+    "verzija_guid": "6067FEDB-0EB7-469E-BD24-8B654A9FBDCE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/62/14",
+    "glasnici_u_pis": [
+      "62/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8d9eb1b1ce218643178936032960bc2ebb4e6a18c1a90a4208ce1437943f25a8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-medjusobnom-priznavanju-profesionalnih-kvalifikacija-za",
+  "naziv": "Zakon o potvrđivanju Sporazuma o međusobnom priznavanju profesionalnih kvalifikacija za medicinske sestre, doktore veterinarske medicine, magistre farmacije i babice u kontekstu Centralno-evropskog sporazuma o slobodnoj trgovini",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "1. Obrazovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-10-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d9002554-43be-422d-b509-5d4f55ee27dc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d9002554-43be-422d-b509-5d4f55ee27dc?lawActId=437636",
+    "pis_guid": "d9002554-43be-422d-b509-5d4f55ee27dc",
+    "pis_id": 437636,
+    "verzija_guid": "d6bfb49e-baeb-47da-869d-70b11581b36e",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/8/1",
+    "glasnici_u_pis": [
+      "8/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5aca81f13b8799a4692481566827a099c37d40f780f12a62b80b9c4c88f1893f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "redosled_clanova",
+      "opis": "brojevi članova ne rastu redom"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 19 brojeva članova: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 …"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-modernizacije-zeleznickog-sektora-u-srbij-2021",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat modernizacije železničkog sektora u Srbiji primenom višefaznog programskog pristupa) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f76c6688-f13e-47f4-93bb-6866d2b53f20",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f76c6688-f13e-47f4-93bb-6866d2b53f20?lawActId=432513",
+    "pis_guid": "f76c6688-f13e-47f4-93bb-6866d2b53f20",
+    "pis_id": 432513,
+    "verzija_guid": "02CAE4BD-AF86-4757-B50D-A6E51C49E34F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/13/6",
+    "glasnici_u_pis": [
+      "13/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8280153765623a3f61eef8d150e007683e4bbe55ecf7d376deee55273b128da9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "zakon-o-vracanju-oduzete-imovine-i-obestecenju",
+  "naziv": "Zakon o vraćanju oduzete imovine i obeštećenju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-28"
+    },
+    {
+      "broj": "108/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-06"
+    },
+    {
+      "broj": "142/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-25"
+    },
+    {
+      "broj": "88/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-10-23"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "153/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-21"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d3380693-2694-4896-8fef-57c3efec3f3f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d3380693-2694-4896-8fef-57c3efec3f3f?lawActId=440540",
+    "pis_guid": "d3380693-2694-4896-8fef-57c3efec3f3f",
+    "pis_id": 440540,
+    "verzija_guid": "33b9d3b0-8233-4aa0-9fa2-17a952e00773",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/72/5",
+    "glasnici_u_pis": [
+      "72/2011",
+      "108/2013",
+      "142/2014",
+      "88/2015",
+      "95/2018",
+      "153/2020",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "94b2e41d74d4a04b77357331018ad7f87974893a952be1f1adcbe907e294c844",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

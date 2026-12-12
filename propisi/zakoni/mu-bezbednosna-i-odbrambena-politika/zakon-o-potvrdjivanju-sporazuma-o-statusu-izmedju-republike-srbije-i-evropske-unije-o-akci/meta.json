@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-statusu-izmedju-republike-srbije-i-evropske-unije-o-akci",
+  "naziv": "Zakon o potvrđivanju Sporazuma o statusu između Republike Srbije i Evropske unije o akcijama koje sprovodi Evropska agencija za graničnu i obalsku stražu u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "5. Prelazak državne granice"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-03-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7a1387f5-4f4e-42bc-bbf0-d08b0b1208b8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7a1387f5-4f4e-42bc-bbf0-d08b0b1208b8?lawActId=431806",
+    "pis_guid": "7a1387f5-4f4e-42bc-bbf0-d08b0b1208b8",
+    "pis_id": 431806,
+    "verzija_guid": "DD623022-22FC-4C2E-A895-1E6C2E1B4D7B",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/3/3",
+    "glasnici_u_pis": [
+      "3/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5cb7f10fa33347d6290567a78c379cc1fce4f0710a38d10223e2beb327376779",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

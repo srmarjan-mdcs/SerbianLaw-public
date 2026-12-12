@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-za-kredit-za-povlascenog-kupca-za-prvu-fazu-paket-pr",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu za kredit za povlašćenog kupca za prvu fazu Paket projekta KOSTOLAC-B POWER PLANT PROJECTS između Vlade Republike Srbije kao zajmoprimca i Kineske Export-Import banke kao zajmodavca",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d8f82979-c3a2-48c3-9af2-f142c9aa5d26",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d8f82979-c3a2-48c3-9af2-f142c9aa5d26?lawActId=409760",
+    "pis_guid": "d8f82979-c3a2-48c3-9af2-f142c9aa5d26",
+    "pis_id": 409760,
+    "verzija_guid": "7A8F5DB3-7936-4AEF-A688-A5D1C0E8BC82",
+    "eli": "/eli/rep/mu/skupstina/zakon/2012/1/4",
+    "glasnici_u_pis": [
+      "1/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c2d0ca8a6d9ed698da1b1a7b978bb056e0bcc4076635ab95cfaece7ee09da44a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[1/2012].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

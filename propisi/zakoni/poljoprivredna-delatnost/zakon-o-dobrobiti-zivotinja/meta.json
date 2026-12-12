@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-dobrobiti-zivotinja",
+  "naziv": "Zakon o dobrobiti životinja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "1. Stočarstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/784f1d13-366a-45df-9abe-130303399338",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/784f1d13-366a-45df-9abe-130303399338?lawActId=425619",
+    "pis_guid": "784f1d13-366a-45df-9abe-130303399338",
+    "pis_id": 425619,
+    "verzija_guid": "88D6F2D3-6C0C-412B-92A0-ACDB6770AE0C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/16",
+    "glasnici_u_pis": [
+      "41/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fa829699d830f7025af0b830ad5f63ef3f21a5277be36b4168a72d79f842fc92",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

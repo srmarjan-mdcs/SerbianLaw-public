@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-pravu-na-besplatne-akcije-i-novcanu-naknadu-koju-gradjani-ostvaruju-u-postupku-pri",
+  "naziv": "Zakon o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u postupku privatizacije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "2. Privatizacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "123/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-12-26"
+    },
+    {
+      "broj": "30/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-05-07"
+    },
+    {
+      "broj": "115/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-10-24"
+    },
+    {
+      "broj": "112/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-30"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aac84028-1349-43a2-89ef-8b8b53b35e01",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aac84028-1349-43a2-89ef-8b8b53b35e01?lawActId=438297",
+    "pis_guid": "aac84028-1349-43a2-89ef-8b8b53b35e01",
+    "pis_id": 438297,
+    "verzija_guid": "2b30208f-41bb-4496-96aa-ecc46cb3ea34",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/123/3",
+    "glasnici_u_pis": [
+      "123/2007",
+      "30/2010",
+      "115/2014",
+      "112/2015",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dd7a688df4ce1939e443f70ce7c70478b9a337b67d2067c12c1e8305cb7bebf2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 14"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-konvencije-o-birou-evropske-konferencije-civilnog-vazduhoplovstva",
+  "naziv": "Zakon o potvrđivanju Konvencije o Birou Evropske konferencije civilnog vazduhoplovstva",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5074ef81-3179-4ae7-9034-437cb5411ba2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5074ef81-3179-4ae7-9034-437cb5411ba2?lawActId=440018",
+    "pis_guid": "5074ef81-3179-4ae7-9034-437cb5411ba2",
+    "pis_id": 440018,
+    "verzija_guid": "c576343f-17c2-4301-a506-0b85cbc6af55",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/3/2",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5631d3047745f5de8be76a4656f00e5cf9628e468a4fdba9af78955b6406e9d2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

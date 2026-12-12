@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-izmenama-i-dopunama-finansijskog-ugovora-program-moderniza",
+  "naziv": "Zakon o potvrđivanju Ugovora o izmenama i dopunama Finansijskog ugovora (Program modernizacije škola) između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e2fa7af7-1cfc-4876-9d08-90437ed0596a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e2fa7af7-1cfc-4876-9d08-90437ed0596a?lawActId=409727",
+    "pis_guid": "e2fa7af7-1cfc-4876-9d08-90437ed0596a",
+    "pis_id": 409727,
+    "verzija_guid": "9C1B8084-E708-4D57-B3F3-D1942E6B988C",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/12/3",
+    "glasnici_u_pis": [
+      "12/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1d53e54cdaaa3356c24db6d19d382aa61fa5c15eaf93380587335e36b2233838",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

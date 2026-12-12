@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-unisredit-bank-srbija-a-d-beograd-za-potrebe-fina",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod UniSredit Bank Srbija a.d. Beograd za potrebe finansiranja Projekta Izgradnje linijske infrastrukture za potrebe razvoja nove oblasti u okviru izgradnje Nacionalnog fudbalskog stadiona sa pratećim sadržajima na teritoriji gradske opštine Surčin u Beogradu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13751ed8-8175-4f78-a308-dfd0fe261139",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13751ed8-8175-4f78-a308-dfd0fe261139?lawActId=436246",
+    "pis_guid": "13751ed8-8175-4f78-a308-dfd0fe261139",
+    "pis_id": 436246,
+    "verzija_guid": "8BC68DDF-059A-4915-BE7E-5F3148DD3B92",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/92/34",
+    "glasnici_u_pis": [
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f20e92c2b2de0d5308ab1e78ea131efc97ae701435334e636c85a360a79bda24",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

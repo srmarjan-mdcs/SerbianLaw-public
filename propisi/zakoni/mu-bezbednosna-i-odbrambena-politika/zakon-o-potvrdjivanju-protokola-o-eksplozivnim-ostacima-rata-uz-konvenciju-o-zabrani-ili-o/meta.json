@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-o-eksplozivnim-ostacima-rata-uz-konvenciju-o-zabrani-ili-o",
+  "naziv": "Zakon o potvrđivanju Protokola o eksplozivnim ostacima rata uz Konvenciju o zabrani ili ograničavanju upotrebe izvesnih vrsta klasičnog oružja za koja se može smatrati da imaju prekomerne traumatske efekte ili da deluju bez razlike u pogledu ciljeva (Protokol V)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "3. Vojna oprema, naoružanje, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d1dd739d-bf8a-48ec-b00f-7b538f7d4975",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d1dd739d-bf8a-48ec-b00f-7b538f7d4975?lawActId=440562",
+    "pis_guid": "d1dd739d-bf8a-48ec-b00f-7b538f7d4975",
+    "pis_id": 440562,
+    "verzija_guid": "093d4478-b21c-4ffd-9d56-13f4aa39b3cc",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/7/7",
+    "glasnici_u_pis": [
+      "7/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b0b75645bbb804a736adb697b4ad4a6577079eda2fd9991c1431982b9788e9d4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

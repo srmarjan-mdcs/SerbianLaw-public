@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-zavrsnom-racunu-budzeta-republike-srbije-za-2020-godinu",
+  "naziv": "Zakon o Završnom računu budžeta Republike Srbije za 2020. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "2. Završni računi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "114/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "114/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dcb2f133-b6f0-4071-b8ad-f1aa9b01fe31",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dcb2f133-b6f0-4071-b8ad-f1aa9b01fe31?lawActId=433099",
+    "pis_guid": "dcb2f133-b6f0-4071-b8ad-f1aa9b01fe31",
+    "pis_id": 433099,
+    "verzija_guid": "62D06039-D2BA-4DBF-A8CF-04A5AEB79A16",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/114/1",
+    "glasnici_u_pis": [
+      "114/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3e7b915c80251f0b86f759d7fbb65d52938a4779eab05a3cf4076f02b1cc3b42",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

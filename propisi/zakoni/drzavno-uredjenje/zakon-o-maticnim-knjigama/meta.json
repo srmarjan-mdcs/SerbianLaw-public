@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-maticnim-knjigama",
+  "naziv": "Zakon o matičnim knjigama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "19. Matične knjige"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-03-19"
+    },
+    {
+      "broj": "145/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-29"
+    },
+    {
+      "broj": "47/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a630eb8a-9e22-446e-a9c4-87882746020f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a630eb8a-9e22-446e-a9c4-87882746020f?lawActId=426159",
+    "pis_guid": "a630eb8a-9e22-446e-a9c4-87882746020f",
+    "pis_id": 426159,
+    "verzija_guid": "A5066F1A-A1D2-4BF3-BEB5-2D913F88ACAF",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/20/3",
+    "glasnici_u_pis": [
+      "20/2009",
+      "145/2014",
+      "47/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8ccad20a2149e2b0239653544bdbd2b8b92a075cf87d0d72ff69e8cfed82864b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

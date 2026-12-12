@@ -1,0 +1,61 @@
+{
+  "id": "zakon-o-javnom-informisanju-i-medijima",
+  "naziv": "Zakon o javnom informisanju i medijima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "51/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/984e7a42-ed49-442c-8a6b-c068e15268b9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/984e7a42-ed49-442c-8a6b-c068e15268b9?lawActId=438718",
+    "pis_guid": "984e7a42-ed49-442c-8a6b-c068e15268b9",
+    "pis_id": 438718,
+    "verzija_guid": "49b4a10e-da6f-44c6-b149-8695c97f6183",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/92/2",
+    "glasnici_u_pis": [
+      "92/2023",
+      "51/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1f15ada5ba29a35e6f5472aa27f1e48ee9b6008c5c7c378048b5484074f1e5d0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 85"
+    }
+  ]
+}

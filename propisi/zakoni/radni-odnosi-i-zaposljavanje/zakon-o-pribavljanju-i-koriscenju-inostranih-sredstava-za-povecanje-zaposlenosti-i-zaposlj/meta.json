@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-pribavljanju-i-koriscenju-inostranih-sredstava-za-povecanje-zaposlenosti-i-zaposlj",
+  "naziv": "Zakon o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i zapošljavanje povratnika sa rada iz inostranstva",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "22/1978",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1978-04-28"
+    },
+    {
+      "broj": "54/1986",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1986-10-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/1986",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e75227b4-3d0c-4119-892b-20034287771f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e75227b4-3d0c-4119-892b-20034287771f?lawActId=426224",
+    "pis_guid": "e75227b4-3d0c-4119-892b-20034287771f",
+    "pis_id": 426224,
+    "verzija_guid": "57037B8B-6908-4E1D-8C5B-94B06AA1219D",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1978/22/3",
+    "glasnici_u_pis": [
+      "22/1978",
+      "54/1986"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d8a51003660a8a0e94febe7db121e843a983b8a9b231de19544f59aa94f89aa5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

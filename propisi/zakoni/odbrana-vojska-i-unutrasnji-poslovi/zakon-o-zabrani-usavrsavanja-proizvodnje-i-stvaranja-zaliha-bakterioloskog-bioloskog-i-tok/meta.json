@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zabrani-usavrsavanja-proizvodnje-i-stvaranja-zaliha-bakterioloskog-bioloskog-i-tok",
+  "naziv": "Zakon o zabrani usavršavanja, proizvodnje i stvaranja zaliha bakteriološkog (biološkog) i toksičkog oružja i o njihovom uništavanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bfe5eac0-f998-4e1a-87a0-dfca1b784ca8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bfe5eac0-f998-4e1a-87a0-dfca1b784ca8?lawActId=419578",
+    "pis_guid": "bfe5eac0-f998-4e1a-87a0-dfca1b784ca8",
+    "pis_id": 419578,
+    "verzija_guid": "E39D6453-CB55-4F41-A435-1674F85B5260",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/87/3",
+    "glasnici_u_pis": [
+      "87/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eb47d139ecbadb22a12c8c9a6a638459598f857348b62a4dd7e9cb7451b74cd6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-izmenama-zakona-o-potvrdjivanju-konvencije-o-zastiti-lica-u-odnosu-na-automatsku-o",
+  "naziv": "Zakon o izmenama Zakona o potvrđivanju Konvencije o zaštiti lica u odnosu na automatsku obradu ličnih podataka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "1. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina",
+    "1.5 Zaštita podataka o ličnosti"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/285cb0e1-f97f-4fca-a6b1-4bc7f7b2796a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/285cb0e1-f97f-4fca-a6b1-4bc7f7b2796a?lawActId=408444",
+    "pis_guid": "285cb0e1-f97f-4fca-a6b1-4bc7f7b2796a",
+    "pis_id": 408444,
+    "verzija_guid": "93C8A78D-BCDD-4998-9250-16FEBD541E2A",
+    "eli": "/eli/rep/mu/skupstina/zakon/2010/12/14",
+    "glasnici_u_pis": [
+      "12/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c128ba6b0690106de6ee22835c69fb9d2ec0ce0fc2271a24f432f95698a6f46a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[12/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-amnestiji-2006",
+  "naziv": "Zakon o amnestiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "10. Rehabilitacija, amnestija i pomilovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2b6f483-89a1-4426-affc-f733d0848346",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2b6f483-89a1-4426-affc-f733d0848346?lawActId=241579",
+    "pis_guid": "d2b6f483-89a1-4426-affc-f733d0848346",
+    "pis_id": 241579,
+    "verzija_guid": "AB436BE0-00F2-47DA-86FF-A0750DA822B3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/33/3",
+    "glasnici_u_pis": [
+      "33/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "55fdf6e234719ee94f55b3cdd43b0f8d8cedec35aa1dcff1a57d96d948a558fc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

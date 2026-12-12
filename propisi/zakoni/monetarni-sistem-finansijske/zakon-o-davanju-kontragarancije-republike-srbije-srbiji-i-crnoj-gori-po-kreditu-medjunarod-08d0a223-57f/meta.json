@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-kontragarancije-republike-srbije-srbiji-i-crnoj-gori-po-kreditu-medjunarod-08d0a223-57f",
+  "naziv": "Zakon o davanju kontragarancije Republike Srbije Srbiji i Crnoj Gori  po kreditu Međunarodnog udruženja za razvoj (Projekat revitalizacije sistema za navodnjavanje i odvodnjavanje Srbije)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-04-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "34/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/08d0a223-57ff-4f3d-8a73-f106eca882a2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/08d0a223-57ff-4f3d-8a73-f106eca882a2?lawActId=422970",
+    "pis_guid": "08d0a223-57ff-4f3d-8a73-f106eca882a2",
+    "pis_id": 422970,
+    "verzija_guid": "BDD1EFB8-3EC4-4F6D-A30B-EC2C06C4E408",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/34/6",
+    "glasnici_u_pis": [
+      "34/2006"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "18a517695154398da6ba252d4cb7a78f63c5d07be891aeeb3016967ac4565bb4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

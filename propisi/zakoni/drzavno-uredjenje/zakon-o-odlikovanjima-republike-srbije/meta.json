@@ -1,0 +1,67 @@
+{
+  "id": "zakon-o-odlikovanjima-republike-srbije",
+  "naziv": "Zakon o odlikovanjima Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "20. Državna odlikovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "36/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a94b74da-9e11-46bb-8c38-a675cc470363",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a94b74da-9e11-46bb-8c38-a675cc470363?lawActId=233773",
+    "pis_guid": "a94b74da-9e11-46bb-8c38-a675cc470363",
+    "pis_id": 233773,
+    "verzija_guid": "82AB38AF-C93A-42C2-8CF4-6361BE40E4A1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/88/7",
+    "glasnici_u_pis": [
+      "88/2009",
+      "36/2010"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e94d70df0c16b53b5aa779dcf659013aaaa99a8ea589ecccd2da730c3a457ead",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[88/2009].datum_objave",
+      "sluzbeni_glasnik[36/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva članova: 26, 30"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

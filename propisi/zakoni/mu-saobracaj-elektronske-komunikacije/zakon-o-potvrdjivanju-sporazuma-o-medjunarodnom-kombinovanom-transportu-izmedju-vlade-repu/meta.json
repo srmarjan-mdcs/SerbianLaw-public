@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-medjunarodnom-kombinovanom-transportu-izmedju-vlade-repu",
+  "naziv": "Zakon o potvrđivanju Sporazuma o međunarodnom kombinovanom transportu između Vlade Republike Srbije i Vlade Slovačke Republike",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "1. Drumski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1f7b4765-3086-47c1-add0-2e5b8acee9c1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1f7b4765-3086-47c1-add0-2e5b8acee9c1?lawActId=413897",
+    "pis_guid": "1f7b4765-3086-47c1-add0-2e5b8acee9c1",
+    "pis_id": 413897,
+    "verzija_guid": "35BA1A07-4593-4F14-8B94-824B001472E1",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/20/2",
+    "glasnici_u_pis": [
+      "20/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "49ca89bfa5ad490a815ee77ef5f914088ffaa49c8c697128d13cba698b3afd46",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

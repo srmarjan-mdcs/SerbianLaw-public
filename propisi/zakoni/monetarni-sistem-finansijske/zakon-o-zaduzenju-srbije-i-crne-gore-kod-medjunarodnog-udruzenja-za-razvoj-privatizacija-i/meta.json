@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-privatizacija-i",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Privatizacija i restrukturiranje banaka i Projekat tehničke pomoći preduzećima)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7bdc600d-29e5-4717-bf04-48d7e5e50f4b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7bdc600d-29e5-4717-bf04-48d7e5e50f4b?lawActId=423047",
+    "pis_guid": "7bdc600d-29e5-4717-bf04-48d7e5e50f4b",
+    "pis_id": 423047,
+    "verzija_guid": "EE42E318-2DF7-42C5-B5F7-E5DA0E9F0000",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2003/27/2",
+    "glasnici_u_pis": [
+      "27/2003"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6dc9986aaaf046e17428809f302cac37e23b1dd3182d38646429daed70b329cc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

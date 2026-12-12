@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-dodatnog-protokola-evropskoj-povelji-o-lokalnoj-samoupravi-o-pravu-d",
+  "naziv": "Zakon o potvrđivanju Dodatnog protokola Evropskoj povelji o lokalnoj samoupravi o pravu da se učestvuje u poslovima lokalnih vlasti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "I OSNOVNA PRAVA I SLOBODE, NjIHOVA ZAŠTITA I SPOLjNA POLITIKA",
+    "1. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina",
+    "1.9 Pravo na lokalnu samoupravu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d1ce1d7a-be79-4fe1-852b-3d60a8c8c636",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d1ce1d7a-be79-4fe1-852b-3d60a8c8c636?lawActId=426150",
+    "pis_guid": "d1ce1d7a-be79-4fe1-852b-3d60a8c8c636",
+    "pis_id": 426150,
+    "verzija_guid": "4AB20980-E9D1-4E54-8C3A-71B17AAE70D3",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/8/1",
+    "glasnici_u_pis": [
+      "8/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "38e126255f51f94d67890e4e5e0d5576acbb1756f4727d9339ee0be2705b1c12",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

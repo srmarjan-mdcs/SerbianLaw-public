@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-spoljnotrgovinskom-poslovanju",
+  "naziv": "Zakon o spoljnotrgovinskom poslovanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "7. Spoljnotrgovinsko poslovanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "36/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-27"
+    },
+    {
+      "broj": "88/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-11-24"
+    },
+    {
+      "broj": "89/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/894607a6-fb3f-4b13-b556-1711a7d444dd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/894607a6-fb3f-4b13-b556-1711a7d444dd?lawActId=424091",
+    "pis_guid": "894607a6-fb3f-4b13-b556-1711a7d444dd",
+    "pis_id": 424091,
+    "verzija_guid": "D19E5444-E35A-4F30-ABDF-46BCDE4CEB04",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/36/21",
+    "glasnici_u_pis": [
+      "36/2009",
+      "36/2011",
+      "88/2011",
+      "89/2015"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "186a8d4fb95f55666f3effb2e62f567abaab25363ec0f740dfc4cb94d07d81fd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 5 brojeva članova: 42, 43, 44, 45, 46"
+    }
+  ]
+}

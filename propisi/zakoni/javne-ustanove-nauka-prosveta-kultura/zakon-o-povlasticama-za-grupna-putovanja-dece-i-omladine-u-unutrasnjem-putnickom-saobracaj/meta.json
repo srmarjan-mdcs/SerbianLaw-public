@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-povlasticama-za-grupna-putovanja-dece-i-omladine-u-unutrasnjem-putnickom-saobracaj",
+  "naziv": "Zakon o povlasticama za grupna putovanja dece i omladine u unutrašnjem putničkom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "8. Učenički i studentski standard"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "68/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1991-11-09"
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-16"
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-30"
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/1994",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/19c0b8f9-25be-4236-9960-e49ad7c2409d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/19c0b8f9-25be-4236-9960-e49ad7c2409d?lawActId=297446",
+    "pis_guid": "19c0b8f9-25be-4236-9960-e49ad7c2409d",
+    "pis_id": 297446,
+    "verzija_guid": "6E25C990-B09F-47B1-97D3-9EBF6AF34BAC",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1991/68/2",
+    "glasnici_u_pis": [
+      "68/1991",
+      "53/1993",
+      "67/1993",
+      "48/1994"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3ddc67a97049b964b86cdd45928f0f142bb4519e2431c69588d5d4a2de84dc38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

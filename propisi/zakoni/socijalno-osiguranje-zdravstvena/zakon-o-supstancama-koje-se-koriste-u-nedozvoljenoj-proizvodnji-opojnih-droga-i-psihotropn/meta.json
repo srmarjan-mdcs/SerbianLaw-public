@@ -1,0 +1,67 @@
+{
+  "id": "zakon-o-supstancama-koje-se-koriste-u-nedozvoljenoj-proizvodnji-opojnih-droga-i-psihotropn",
+  "naziv": "Zakon o supstancama koje se koriste u nedozvoljenoj proizvodnji opojnih droga i psihotropnih supstanci",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "25/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c58e3aaf-1f79-4b90-b214-34565b848fea",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c58e3aaf-1f79-4b90-b214-34565b848fea?lawActId=428141",
+    "pis_guid": "c58e3aaf-1f79-4b90-b214-34565b848fea",
+    "pis_id": 428141,
+    "verzija_guid": "7D9C145B-A69C-4921-9447-898EA8B90ED2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/107/8",
+    "glasnici_u_pis": [
+      "107/2005",
+      "25/2019"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3d9db3ceaec3f4ebf7a4348a4a285b868324ad10c51054f6d0835d490e1df2d5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[107/2005].datum_objave",
+      "sluzbeni_glasnik[25/2019].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 18 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

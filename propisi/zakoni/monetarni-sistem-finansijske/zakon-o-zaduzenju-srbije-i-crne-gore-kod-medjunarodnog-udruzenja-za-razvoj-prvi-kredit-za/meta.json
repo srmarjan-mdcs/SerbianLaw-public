@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-prvi-kredit-za",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Prvi kredit za programski razvoj politike u privatnom i finansijskom sektoru)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b39a23cd-85eb-4d96-9503-a129eabc5770",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b39a23cd-85eb-4d96-9503-a129eabc5770?lawActId=423008",
+    "pis_guid": "b39a23cd-85eb-4d96-9503-a129eabc5770",
+    "pis_id": 423008,
+    "verzija_guid": "3BF7E611-0362-4385-B365-504C9777B24C",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2005/53/2",
+    "glasnici_u_pis": [
+      "53/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "85913bb4862e757375c31b3e1908dc60f9e1bfceacce3b3cae6ba6a083060f50",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-privremenom-registru-drzavljana-republike-srbije-od-16-do-29-godina-kojima-se-upla",
+  "naziv": "Zakon o Privremenom registru državljana Republike Srbije od 16 do 29 godina kojima se uplaćuje novčana pomoć",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "125/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-11-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "125/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6e05ff1e-ae48-4b0e-8bce-ec41ddba85c6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6e05ff1e-ae48-4b0e-8bce-ec41ddba85c6?lawActId=434597",
+    "pis_guid": "6e05ff1e-ae48-4b0e-8bce-ec41ddba85c6",
+    "pis_id": 434597,
+    "verzija_guid": "A4762137-2481-47B8-9CB8-81F5720522FB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2022/125/2",
+    "glasnici_u_pis": [
+      "125/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b835574056c3775519f9e10c6e01a6a115c21a0f8c61052be8b4f5843891f3e3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

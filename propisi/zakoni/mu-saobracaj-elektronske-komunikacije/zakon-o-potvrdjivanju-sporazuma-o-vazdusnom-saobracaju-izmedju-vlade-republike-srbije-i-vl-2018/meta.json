@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-vazdusnom-saobracaju-izmedju-vlade-republike-srbije-i-vl-2018",
+  "naziv": "Zakon o potvrđivanju Sporazuma o vazdušnom saobraćaju između Vlade Republike Srbije i Vlade Republike Tunis",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "2. Vazdušni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-05-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/38353a7d-5e10-4145-9b48-0f01789c650e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/38353a7d-5e10-4145-9b48-0f01789c650e?lawActId=425916",
+    "pis_guid": "38353a7d-5e10-4145-9b48-0f01789c650e",
+    "pis_id": 425916,
+    "verzija_guid": "2E350AAA-2C7A-4173-93C8-18BE2AE19345",
+    "eli": "/eli/rep/mu/skupstina/zakon/2018/5/7",
+    "glasnici_u_pis": [
+      "5/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bbfcf120aab907946feb0ec67924e09f839288675cbd30f5e4343cc0edfb5e45",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

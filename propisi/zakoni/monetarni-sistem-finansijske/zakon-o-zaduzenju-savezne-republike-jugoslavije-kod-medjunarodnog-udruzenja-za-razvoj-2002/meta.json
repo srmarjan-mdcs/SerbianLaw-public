@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-medjunarodnog-udruzenja-za-razvoj-2002",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Međunarodnog udruženja za razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-07-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b7b1f590-0031-42d0-85c0-a075e0cc5e88",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b7b1f590-0031-42d0-85c0-a075e0cc5e88?lawActId=423033",
+    "pis_guid": "b7b1f590-0031-42d0-85c0-a075e0cc5e88",
+    "pis_id": 423033,
+    "verzija_guid": "A4595B38-1F86-4451-937B-84EC35966107",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/36/5",
+    "glasnici_u_pis": [
+      "36/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3ef70cecbdcea6e51d7a42be166568661205364c39b286323123aa4f9bb7ce97",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

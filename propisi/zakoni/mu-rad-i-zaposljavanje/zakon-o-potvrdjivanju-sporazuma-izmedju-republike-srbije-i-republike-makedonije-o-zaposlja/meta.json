@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-republike-makedonije-o-zaposlja",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Republike Makedonije o zapošljavanju članova porodica osoblja diplomatsko-konzularnih predstavništava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "VII RAD I ZAPOŠLjAVANjE",
+    "1. Rad, zapošljavanje i zaštita na radu"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1d2cf94b-8894-4088-a914-d606c693c866",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1d2cf94b-8894-4088-a914-d606c693c866?lawActId=410486",
+    "pis_guid": "1d2cf94b-8894-4088-a914-d606c693c866",
+    "pis_id": 410486,
+    "verzija_guid": "2F4ED4BE-F713-40BD-89E7-6E3CEC8EEFB9",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/6/4",
+    "glasnici_u_pis": [
+      "6/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "645ba022ea22b8a4a3d0887af37fa6ea7d6cac407351dbe19bf62f66efbbe9b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[6/2013].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

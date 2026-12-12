@@ -1,0 +1,54 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-udruzivanju-u-zajednicu-jugoslovenske-elektroprivrede",
+  "naziv": "Zakon o prestanku važenja Zakona o udruživanju u Zajednicu jugoslovenske elektroprivrede",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/23e57333-7e6e-4c19-b25b-4f4d49551722",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/23e57333-7e6e-4c19-b25b-4f4d49551722?lawActId=386669",
+    "pis_guid": "23e57333-7e6e-4c19-b25b-4f4d49551722",
+    "pis_id": 386669,
+    "verzija_guid": "14B85BB6-B7DD-4860-9D59-47A1C402993E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/104/21",
+    "glasnici_u_pis": [
+      "104/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c6da748868c8169f2ce1903c681c4d0b99b6ff5070ca36e80b5c6bc399aff33b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 898 znakova"
+    }
+  ]
+}

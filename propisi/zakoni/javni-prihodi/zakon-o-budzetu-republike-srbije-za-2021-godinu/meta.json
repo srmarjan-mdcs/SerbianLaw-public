@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-budzetu-republike-srbije-za-2021-godinu",
+  "naziv": "Zakon o budžetu Republike Srbije za 2021. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "149/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-11"
+    },
+    {
+      "broj": "40/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-22"
+    },
+    {
+      "broj": "100/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-10-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "100/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0d04b69b-1f1c-4a35-bf4e-1bc4afed233d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0d04b69b-1f1c-4a35-bf4e-1bc4afed233d?lawActId=432928",
+    "pis_guid": "0d04b69b-1f1c-4a35-bf4e-1bc4afed233d",
+    "pis_id": 432928,
+    "verzija_guid": "2CEAC965-B63C-42C8-985E-6ABC51658A26",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/149/1",
+    "glasnici_u_pis": [
+      "149/2020",
+      "40/2021",
+      "100/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a2d0563553cfcb1e8915e7d1f96b3c029aa0bd64664d2703abb67bec89e01460",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 3"
+    }
+  ]
+}

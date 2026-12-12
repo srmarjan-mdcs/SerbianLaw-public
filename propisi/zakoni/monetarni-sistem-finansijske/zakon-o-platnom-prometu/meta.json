@@ -1,0 +1,101 @@
+{
+  "id": "zakon-o-platnom-prometu",
+  "naziv": "Zakon o platnom prometu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-01-18"
+    },
+    {
+      "broj": "5/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-01-25"
+    },
+    {
+      "broj": "43/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-04-20"
+    },
+    {
+      "broj": "62/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "111/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-29"
+    },
+    {
+      "broj": "31/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-09"
+    },
+    {
+      "broj": "139/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "139/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d03b0390-935f-4c4b-8f1c-7c4cd251a429",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d03b0390-935f-4c4b-8f1c-7c4cd251a429?lawActId=426041",
+    "pis_guid": "d03b0390-935f-4c4b-8f1c-7c4cd251a429",
+    "pis_id": 426041,
+    "verzija_guid": "5474B915-C92F-41B3-9F8F-E2D827820890",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/3/2",
+    "glasnici_u_pis": [
+      "3/2002",
+      "5/2003",
+      "43/2004",
+      "62/2006",
+      "111/2009",
+      "31/2011",
+      "139/2014"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fbc6d9a21dde95bfd05671115d067a09bf45b8567088efceef95c7d2a21f4381",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[62/2006].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 46 brojeva članova: 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 …"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 3/2002, 5/2003, 43/2004, 111/2009, 31/2011, 139/2014; registar: 3/2002, 5/2003, 43/2004, 62/2006, 111/2009, 31/2011, 139/2014"
+    }
+  ]
+}

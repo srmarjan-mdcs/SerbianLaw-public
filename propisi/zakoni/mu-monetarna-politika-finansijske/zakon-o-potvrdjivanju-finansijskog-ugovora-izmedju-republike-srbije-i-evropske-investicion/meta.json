@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-ugovora-izmedju-republike-srbije-i-evropske-investicion",
+  "naziv": "Zakon o potvrđivanju Finansijskog ugovora između Republike Srbije i Evropske investicione banke \"Rehabilitacija i bezbednost puteva\"",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/54ccdf5e-d994-4fbb-b680-1adc500de552",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/54ccdf5e-d994-4fbb-b680-1adc500de552?lawActId=409741",
+    "pis_guid": "54ccdf5e-d994-4fbb-b680-1adc500de552",
+    "pis_id": 409741,
+    "verzija_guid": "3C38A770-AE6F-4AA4-8D14-A660C7ADBFFA",
+    "eli": null,
+    "glasnici_u_pis": [
+      "6/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "95a1f98719e38466f9b24cdaf313cc578c5d6d88d7b34eb39055fd2f5346fe75",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

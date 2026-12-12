@@ -1,0 +1,91 @@
+{
+  "id": "zakon-o-elektronskim-komunikacijama-2010",
+  "naziv": "Zakon o elektronskim komunikacijama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "60/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "62/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "35/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c13ba583-02e8-477f-8aca-4a825fb5b470",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c13ba583-02e8-477f-8aca-4a825fb5b470?lawActId=435427",
+    "pis_guid": "c13ba583-02e8-477f-8aca-4a825fb5b470",
+    "pis_id": 435427,
+    "verzija_guid": "D1F21258-58AA-4D76-8614-069A89F37215",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/44/1",
+    "glasnici_u_pis": [
+      "44/2010",
+      "60/2013",
+      "62/2014",
+      "95/2018",
+      "35/2023"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e695eef0c85029aea656bf9b8260879f4015d55600a9d2b0a71fea5821f6e111",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[44/2010].datum_objave",
+      "sluzbeni_glasnik[60/2013].datum_objave",
+      "sluzbeni_glasnik[62/2014].datum_objave",
+      "sluzbeni_glasnik[95/2018].datum_objave",
+      "sluzbeni_glasnik[35/2023].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 129 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-societe-generale-banke-srbija-a-d-beog",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Societe Generale Banke Srbija a.d. Beograd, Komercijalne banke a.d. Beograd, Banke Poštanska štedionica a.d. Beograd, OTP banke Srbija a.d. Novi Sad i Vojvodanske banke a.d. Novi Sad po zaduženju Javnog preduzeća „Srbijagas” Novi Sad, po osnovu ugovora o kreditu za izgradnju gasovoda na teritoriji Republike Srbije od granice sa Republikom Bugarskom do granice sa Mađarskom i drugim susednim zemljama sa Republikom Srbijom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "98/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e9efd5f5-1106-4290-a60d-c695b11edf44",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e9efd5f5-1106-4290-a60d-c695b11edf44?lawActId=427385",
+    "pis_guid": "e9efd5f5-1106-4290-a60d-c695b11edf44",
+    "pis_id": 427385,
+    "verzija_guid": "6742A214-9C2F-40DC-8C02-69F457171209",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/95/20",
+    "glasnici_u_pis": [
+      "95/2018",
+      "98/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "444f923134a4aa1fbb440827f877f3c3ff00bd6516fcd556c934ed92d7615c69",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

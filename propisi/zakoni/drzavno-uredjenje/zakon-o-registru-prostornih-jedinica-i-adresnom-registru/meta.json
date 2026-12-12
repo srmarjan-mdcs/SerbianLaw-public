@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-registru-prostornih-jedinica-i-adresnom-registru",
+  "naziv": "Zakon o Registru prostornih jedinica i Adresnom registru",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "17. Teritorijalna organizacija i lokalna samouprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-02-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ce677645-ee6c-45f1-8589-b7ba0c2bbb3f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ce677645-ee6c-45f1-8589-b7ba0c2bbb3f?lawActId=429828",
+    "pis_guid": "ce677645-ee6c-45f1-8589-b7ba0c2bbb3f",
+    "pis_id": 429828,
+    "verzija_guid": "91F64016-4DD5-4388-BBD0-A6A898611A97",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/9/8",
+    "glasnici_u_pis": [
+      "9/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d7a6964f28cb28dba4177fa0720ee5315b8f0a2f1443a9ad44cea3b2f46b8389",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

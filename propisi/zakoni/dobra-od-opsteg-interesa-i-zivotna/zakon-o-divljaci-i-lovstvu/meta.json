@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-divljaci-i-lovstvu",
+  "naziv": "Zakon o divljači i lovstvu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "9. Divljač"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-26"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1dd5bc8f-d6e2-4ef7-80a1-9e3885b5cdd8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1dd5bc8f-d6e2-4ef7-80a1-9e3885b5cdd8?lawActId=436417",
+    "pis_guid": "1dd5bc8f-d6e2-4ef7-80a1-9e3885b5cdd8",
+    "pis_id": 436417,
+    "verzija_guid": "680F0839-C023-43E8-A9E0-6387F9AA3042",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/18/8",
+    "glasnici_u_pis": [
+      "18/2010",
+      "95/2018",
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dea1b9bc46ab7dc1743b78c339bd6d0f976b4a53fe407e2977cc5233a2405cbf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

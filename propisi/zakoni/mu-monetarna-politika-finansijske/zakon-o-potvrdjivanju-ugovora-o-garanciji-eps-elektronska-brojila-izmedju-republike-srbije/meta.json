@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-garanciji-eps-elektronska-brojila-izmedju-republike-srbije",
+  "naziv": "Zakon o potvrđivanju Ugovora o garanciji EPS elektronska brojila između Republike Srbije i Evropske investicione banke",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-05-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/29689d7e-05f2-41ec-b563-9ebfc75bc29d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/29689d7e-05f2-41ec-b563-9ebfc75bc29d?lawActId=409779",
+    "pis_guid": "29689d7e-05f2-41ec-b563-9ebfc75bc29d",
+    "pis_id": 409779,
+    "verzija_guid": "BC2AA87E-A0FF-4F5B-BFC0-DAFD940CCF5D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/3/4",
+    "glasnici_u_pis": [
+      "3/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eebbca55aa5fd78bb9f045e9f64450904af0acbf4a59b323646f0ac8b7e8eb7e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

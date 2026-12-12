@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-prikupljanju-i-dostavljanju-podataka-o-izvrsenim-zlocinima-protiv-covecnosti-i-med",
+  "naziv": "Zakon o prikupljanju i dostavljanju podataka o izvršenim zločinima protiv čovečnosti i međunarodnog prava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "37/1993",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1993-07-16"
+    },
+    {
+      "broj": "44/1999",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1999-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0cb685a1-d58b-424a-9481-b79bce62bd61",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0cb685a1-d58b-424a-9481-b79bce62bd61?lawActId=418734",
+    "pis_guid": "0cb685a1-d58b-424a-9481-b79bce62bd61",
+    "pis_id": 418734,
+    "verzija_guid": "E65B657E-2FD3-420C-89D9-2972B2DB3056",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1993/37/5",
+    "glasnici_u_pis": [
+      "37/1993",
+      "44/1999"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0dcd595cedaffe41c152d062b12b6e8dc87bb72078d86e9c72c4d063007c99a1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

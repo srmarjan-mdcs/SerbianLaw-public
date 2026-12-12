@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-medjunarodnim-merama-ogranicavanja",
+  "naziv": "Zakon o međunarodnim merama ograničavanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "12. Spoljni poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4fd4f9fa-e64a-4319-b90b-a39b06a10d8a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4fd4f9fa-e64a-4319-b90b-a39b06a10d8a?lawActId=417861",
+    "pis_guid": "4fd4f9fa-e64a-4319-b90b-a39b06a10d8a",
+    "pis_id": 417861,
+    "verzija_guid": "C5ED4F9C-C848-434D-BFC6-7852C449E286",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/10/1",
+    "glasnici_u_pis": [
+      "10/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7e224c7de00500105a923d2b23fa601b3260d318f559a6d7d250bb06f2eac327",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

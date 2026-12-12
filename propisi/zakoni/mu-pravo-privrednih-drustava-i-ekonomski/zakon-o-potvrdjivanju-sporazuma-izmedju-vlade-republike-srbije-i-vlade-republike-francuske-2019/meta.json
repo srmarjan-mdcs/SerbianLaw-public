@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-republike-francuske-2019",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Francuske o aktivnostima Francuske agencije za razvoj i institucije PROPARCO u Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IX PRAVO PRIVREDNIH DRUŠTAVA I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "4. Međunarodna privredna i tehnička saradnja",
+    "4.2 Akti objavljeni u periodu od 2016. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/504607aa-9fc1-4697-ac78-3d2aec45548b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/504607aa-9fc1-4697-ac78-3d2aec45548b?lawActId=428317",
+    "pis_guid": "504607aa-9fc1-4697-ac78-3d2aec45548b",
+    "pis_id": 428317,
+    "verzija_guid": "8C6E143E-2F1B-4154-B467-B109C90C1D48",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/5/3",
+    "glasnici_u_pis": [
+      "5/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dedb26b529ae25f1e213a32920129c484c30b63686f1594217acce421a1ce242",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

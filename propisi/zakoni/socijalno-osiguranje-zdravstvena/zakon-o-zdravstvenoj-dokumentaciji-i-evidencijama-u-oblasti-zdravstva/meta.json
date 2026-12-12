@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva",
+  "naziv": "Zakon o zdravstvenoj dokumentaciji i evidencijama u oblasti zdravstva",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "5. Zdravstvena dokumentacija i evidencije u oblasti zdravstva"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3fd7943a-9793-414c-b491-e4406abb1456",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3fd7943a-9793-414c-b491-e4406abb1456?lawActId=436241",
+    "pis_guid": "3fd7943a-9793-414c-b491-e4406abb1456",
+    "pis_id": 436241,
+    "verzija_guid": "19EE6F94-05B1-4C8E-AD28-4C7FD25B5185",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2023/92/15",
+    "glasnici_u_pis": [
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aaaf56cf5926ee912712f9095d13e2d2a0e23effef4cbcae54d66e21d46e2bdd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

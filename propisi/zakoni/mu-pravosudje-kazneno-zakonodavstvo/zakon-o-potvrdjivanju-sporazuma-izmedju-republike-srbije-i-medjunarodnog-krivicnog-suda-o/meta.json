@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-medjunarodnog-krivicnog-suda-o",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Međunarodnog krivičnog suda o izvršenju kazni Međunarodnog krivičnog suda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "5. Izvršenje kazni"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/576b1476-7c63-4e3e-a61a-37a17a8d3008",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/576b1476-7c63-4e3e-a61a-37a17a8d3008?lawActId=409331",
+    "pis_guid": "576b1476-7c63-4e3e-a61a-37a17a8d3008",
+    "pis_id": 409331,
+    "verzija_guid": "7C04056C-94B4-4922-BCDC-BC33B182E00F",
+    "eli": "/eli/rep/mu/skupstina/zakon/2011/3/6",
+    "glasnici_u_pis": [
+      "3/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bc0dfc4dcde1e50ecb94232e5ea7d6a01506d8f71da64306cdc32384e24159cc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[3/2011].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

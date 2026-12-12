@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-evropske-investicione-banke-projekat-upravljanja",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Evropske investicione banke (Projekat upravljanja elektroenergetskim sistemom)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bdf5d393-950a-4d1e-813a-99a3ee2055e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bdf5d393-950a-4d1e-813a-99a3ee2055e2?lawActId=423014",
+    "pis_guid": "bdf5d393-950a-4d1e-813a-99a3ee2055e2",
+    "pis_id": 423014,
+    "verzija_guid": "2CDA5451-A06B-4AA6-B3C4-A6E13DDBB995",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2004/14/2",
+    "glasnici_u_pis": [
+      "14/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e139ede2bf284997e0e8091ab845816389e75504b53662bd8f771fd93ea43c7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

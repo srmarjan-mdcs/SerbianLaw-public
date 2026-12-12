@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-istrazivanju-nesreca-u-vazdusnom-zeleznickom-i-vodnom-saobracaju",
+  "naziv": "Zakon o istraživanju nesreća u vazdušnom, železničkom i vodnom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "5. Istraživanje nesreća u saobraćaju, Transportna zajednica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-07-27"
+    },
+    {
+      "broj": "83/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-29"
+    },
+    {
+      "broj": "35/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f0e678c4-4f7b-46b5-a3c5-039064560409",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f0e678c4-4f7b-46b5-a3c5-039064560409?lawActId=439984",
+    "pis_guid": "f0e678c4-4f7b-46b5-a3c5-039064560409",
+    "pis_id": 439984,
+    "verzija_guid": "3ca97d31-815b-4e7c-b19c-c8f6c5d28f85",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/66/1",
+    "glasnici_u_pis": [
+      "66/2015",
+      "83/2018",
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e93f750cbe8844afd798050de93f69f5b21be10e3aaf4e400cd5ace2ccdc0445",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

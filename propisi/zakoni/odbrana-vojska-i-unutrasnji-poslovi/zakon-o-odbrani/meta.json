@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-odbrani",
+  "naziv": "Zakon o odbrani",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-12-11"
+    },
+    {
+      "broj": "88/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-10-28"
+    },
+    {
+      "broj": "104/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "10/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-29"
+    },
+    {
+      "broj": "36/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/27cb5460-12d1-4fed-8dfe-f7d386ffe241",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/27cb5460-12d1-4fed-8dfe-f7d386ffe241?lawActId=425815",
+    "pis_guid": "27cb5460-12d1-4fed-8dfe-f7d386ffe241",
+    "pis_id": 425815,
+    "verzija_guid": "66AE702B-8A4A-4113-8E63-1314D7F8F1B5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/116/1",
+    "glasnici_u_pis": [
+      "116/2007",
+      "88/2009",
+      "104/2009",
+      "10/2015",
+      "36/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f633c14ce56f5d5d4e2d9c43cdd1de8953766b3809220fb0e98e39abea039f91",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 116/2007, 88/2009, 88/2009, 104/2009, 10/2015, 36/2018; registar: 116/2007, 88/2009, 104/2009, 10/2015, 36/2018"
+    }
+  ]
+}

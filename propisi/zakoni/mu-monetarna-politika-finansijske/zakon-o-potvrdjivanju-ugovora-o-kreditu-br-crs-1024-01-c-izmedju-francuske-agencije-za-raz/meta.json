@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-kreditu-br-crs-1024-01-c-izmedju-francuske-agencije-za-raz",
+  "naziv": "Zakon o potvrđivanju Ugovora o kreditu br. CRS 1024 01 C između Francuske agencije za razvoj, kao Zajmodavca i Republike Srbije, kao Zajmoprimca",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a9c1153a-05f4-41aa-bab7-00319f4d4379",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a9c1153a-05f4-41aa-bab7-00319f4d4379?lawActId=435460",
+    "pis_guid": "a9c1153a-05f4-41aa-bab7-00319f4d4379",
+    "pis_id": 435460,
+    "verzija_guid": "2753BD9D-F3FC-4E07-BFD0-38C89043ED96",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/3/3",
+    "glasnici_u_pis": [
+      "3/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5680be70c4b6f6f8ab26b585402d909e8fdabc728f923955c8fc91c476c2114f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

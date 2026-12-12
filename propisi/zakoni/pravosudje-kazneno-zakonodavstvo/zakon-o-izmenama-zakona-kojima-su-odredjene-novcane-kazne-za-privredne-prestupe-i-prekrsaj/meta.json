@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-izmenama-zakona-kojima-su-odredjene-novcane-kazne-za-privredne-prestupe-i-prekrsaj",
+  "naziv": "Zakon o izmenama zakona kojima su određene novčane kazne za privredne prestupe i prekršaje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "8. Privredni prestupi i prekršaji"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d4b95e26-e2f3-4f83-bfb0-7fd33364f623",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d4b95e26-e2f3-4f83-bfb0-7fd33364f623?lawActId=267794",
+    "pis_guid": "d4b95e26-e2f3-4f83-bfb0-7fd33364f623",
+    "pis_id": 267794,
+    "verzija_guid": "35F2681A-5CD5-4A80-A767-FB5F74EC0191",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/101/5",
+    "glasnici_u_pis": [
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e41fcd60fe5ed8184d757063cd6c58919ac1bde509958558f03ef30dbec41d59",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

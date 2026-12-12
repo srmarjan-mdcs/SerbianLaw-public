@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajednickim-nabavkama-medicinskih-sredstava",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajedničkim nabavkama medicinskih sredstava",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "6. Proizvodnja i promet lekova i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/229aa94d-1e47-4405-bf50-c98756d32c4a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/229aa94d-1e47-4405-bf50-c98756d32c4a?lawActId=431403",
+    "pis_guid": "229aa94d-1e47-4405-bf50-c98756d32c4a",
+    "pis_id": 431403,
+    "verzija_guid": "476C984A-75DE-423D-89FD-10ED468942F6",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/7/1",
+    "glasnici_u_pis": [
+      "7/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c7e97546fb1f5e58b4ee4d08cb6373a7046e7d1763156da8e7fdbed86f86ed8a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

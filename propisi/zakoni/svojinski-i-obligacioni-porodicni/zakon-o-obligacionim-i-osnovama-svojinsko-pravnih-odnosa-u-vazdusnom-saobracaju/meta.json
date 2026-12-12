@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-obligacionim-i-osnovama-svojinsko-pravnih-odnosa-u-vazdusnom-saobracaju",
+  "naziv": "Zakon o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "12. Obligacioni odnosi u saobraćaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "87/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-11-21"
+    },
+    {
+      "broj": "66/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-07-27"
+    },
+    {
+      "broj": "96/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-11-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "96/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/955c9911-eda4-40e6-bfca-b0795f457134",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/955c9911-eda4-40e6-bfca-b0795f457134?lawActId=439204",
+    "pis_guid": "955c9911-eda4-40e6-bfca-b0795f457134",
+    "pis_id": 439204,
+    "verzija_guid": "9f192b9d-100d-4a07-a31d-9a8646583918",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/87/5",
+    "glasnici_u_pis": [
+      "87/2011",
+      "66/2015",
+      "96/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eedfc935ac70028ff304ef1cf72f7dea71280e8d73a0a9a006d58191f4d7452f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

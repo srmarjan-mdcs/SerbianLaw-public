@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-ruske-federacije-o",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Ruske Federacije o uzajamnoj zaštiti tajnih podataka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-05-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c9eba8cf-c4e9-4253-82fa-715cd1a4e5a1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c9eba8cf-c4e9-4253-82fa-715cd1a4e5a1?lawActId=408855",
+    "pis_guid": "c9eba8cf-c4e9-4253-82fa-715cd1a4e5a1",
+    "pis_id": 408855,
+    "verzija_guid": "3D5287C7-FC34-401B-A7AF-07B09C7944CC",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/10/2",
+    "glasnici_u_pis": [
+      "10/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b89105db72bf47c81233788db8c9909fd5e0004c9076c3fe75313b98465543da",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

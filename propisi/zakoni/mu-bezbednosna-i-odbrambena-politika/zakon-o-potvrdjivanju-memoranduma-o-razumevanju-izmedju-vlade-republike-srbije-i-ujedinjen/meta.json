@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-memoranduma-o-razumevanju-izmedju-vlade-republike-srbije-i-ujedinjen",
+  "naziv": "Zakon o potvrđivanju Memoranduma o razumevanju između Vlade Republike Srbije i Ujedinjenih nacija o pružanju doprinosa u resursima multidimenzionalnoj integrisanoj misiji Ujedinjenih nacija za stabilizaciju u Centralnoafričkoj Republici (MINUSCA)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cc33a145-01fc-4dec-bfab-c84863b4d59f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cc33a145-01fc-4dec-bfab-c84863b4d59f?lawActId=423087",
+    "pis_guid": "cc33a145-01fc-4dec-bfab-c84863b4d59f",
+    "pis_id": 423087,
+    "verzija_guid": "F25FA2E5-2F8A-4B4C-B3D2-3CD0C3B8CE5D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/4/1",
+    "glasnici_u_pis": [
+      "4/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c7ff7f03f293930dcee2471ccb4607143d5a0e8d41ac7dbfa7095102fc001de5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

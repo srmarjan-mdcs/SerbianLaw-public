@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zastiti-zemljista",
+  "naziv": "Zakon o zaštiti zemljišta",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "1. Zemljište"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "112/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "112/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6ddc0aae-6c5d-49eb-b676-4c2bed61411d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6ddc0aae-6c5d-49eb-b676-4c2bed61411d?lawActId=385745",
+    "pis_guid": "6ddc0aae-6c5d-49eb-b676-4c2bed61411d",
+    "pis_id": 385745,
+    "verzija_guid": "C641C91C-B3EC-4393-AFCC-62182D998522",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/112/19",
+    "glasnici_u_pis": [
+      "112/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5f64e1047ae7b24fa3f8e091ebb1f24de772fbd1a84dea856809033e5db9fda0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

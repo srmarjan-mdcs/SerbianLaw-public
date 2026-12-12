@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-vlade-rumunije-o-saradnji-2025",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Rumunije o saradnji u oblasti prevencije, ograničavanja i ublažavanja posledica katastrofa",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "10. Vanredne situacije, civilna zaštita, elementarne i druge nepogode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/554e5d75-c40a-413b-ba56-53458b2dc990",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/554e5d75-c40a-413b-ba56-53458b2dc990?lawActId=439562",
+    "pis_guid": "554e5d75-c40a-413b-ba56-53458b2dc990",
+    "pis_id": 439562,
+    "verzija_guid": "1d50ffb4-933d-4d07-bcc9-68f08485b5b5",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/13/1",
+    "glasnici_u_pis": [
+      "13/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a56a7d4dc8d2f35e4f98d8657aa3a5ea979576fb372a47ec58747916b3938f40",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

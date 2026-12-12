@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-donacijama-i-humanitarnoj-pomoci",
+  "naziv": "Zakon o donacijama i humanitarnoj pomoći",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "13. Humanitarne organizacije, donacije i humanitarna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-09-28"
+    },
+    {
+      "broj": "61/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-11-09"
+    },
+    {
+      "broj": "36/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-07-03"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d3617998-33b0-45e0-960d-bc419b796924",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d3617998-33b0-45e0-960d-bc419b796924?lawActId=280130",
+    "pis_guid": "d3617998-33b0-45e0-960d-bc419b796924",
+    "pis_id": 280130,
+    "verzija_guid": "33045C8F-73F8-4521-8B4C-BC34E1FEB298",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2001/53/8",
+    "glasnici_u_pis": [
+      "53/2001",
+      "61/2001",
+      "36/2002",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5b4f6d96fa37c1d8d2ed6c2d1ef74ae54df95df51e1f8582ebe419a674083ffd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

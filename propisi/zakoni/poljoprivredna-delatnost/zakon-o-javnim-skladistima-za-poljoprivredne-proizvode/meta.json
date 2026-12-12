@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-javnim-skladistima-za-poljoprivredne-proizvode",
+  "naziv": "Zakon o javnim skladištima za poljoprivredne proizvode",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "7. Poljoprivreda i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/09183184-960b-474c-a014-1620fa48a475",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/09183184-960b-474c-a014-1620fa48a475?lawActId=426073",
+    "pis_guid": "09183184-960b-474c-a014-1620fa48a475",
+    "pis_id": 426073,
+    "verzija_guid": "1D532E2F-FE69-4C0F-9472-4C9946452A87",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/12",
+    "glasnici_u_pis": [
+      "41/2009",
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ea8d2e3a7b59154a51ad95580a1095583e25dd07e6fd1f7d799664759da07e55",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

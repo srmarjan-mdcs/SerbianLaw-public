@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-izmedju-vlade-republike-srbije-i-fonda-za-razvoj-abu-2016",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu između Vlade Republike Srbije i Fonda za razvoj Abu Dabija za budžetsku podršku",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bf132ee3-b176-42cf-85d4-c38c234e6cde",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bf132ee3-b176-42cf-85d4-c38c234e6cde?lawActId=418557",
+    "pis_guid": "bf132ee3-b176-42cf-85d4-c38c234e6cde",
+    "pis_id": 418557,
+    "verzija_guid": "6892BAA9-9EDA-4835-9B4A-50D710FBAFB2",
+    "eli": "/eli/rep/mu/skupstina/zakon/2016/10/2",
+    "glasnici_u_pis": [
+      "10/2016"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "535eac2a3d5f4878fcbdab3785b08bc13c5dc1d605510297f9d6b015ef9b7361",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

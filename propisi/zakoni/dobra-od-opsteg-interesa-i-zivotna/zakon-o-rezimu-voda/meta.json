@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-rezimu-voda",
+  "naziv": "Zakon o režimu voda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-12-04"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0b993229-ef45-439d-a5f1-84d5ad3e488d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0b993229-ef45-439d-a5f1-84d5ad3e488d?lawActId=362563",
+    "pis_guid": "0b993229-ef45-439d-a5f1-84d5ad3e488d",
+    "pis_id": 362563,
+    "verzija_guid": "385935BD-EB63-4078-B950-C916EB70EE64",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1998/59/19",
+    "glasnici_u_pis": [
+      "59/1998",
+      "101/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a9f7244aa4ca592d6ab070014d249afa3a226a0b7b43fcc67c2bad9579a9fc9c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

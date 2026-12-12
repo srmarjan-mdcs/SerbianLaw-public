@@ -1,0 +1,128 @@
+{
+  "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama",
+  "naziv": "Zakon o plovidbi i lukama na unutrašnjim vodama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "4. Vodni saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-10-12"
+    },
+    {
+      "broj": "121/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-12-24"
+    },
+    {
+      "broj": "18/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-02-13"
+    },
+    {
+      "broj": "96/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-11-26"
+    },
+    {
+      "broj": "92/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-11-14"
+    },
+    {
+      "broj": "104/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-23"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "41/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-31"
+    },
+    {
+      "broj": "37/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-05-29"
+    },
+    {
+      "broj": "9/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-02-04"
+    },
+    {
+      "broj": "52/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "52/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e85fe5ed-127e-4ee9-a7cd-668d15634a2b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e85fe5ed-127e-4ee9-a7cd-668d15634a2b?lawActId=432245",
+    "pis_guid": "e85fe5ed-127e-4ee9-a7cd-668d15634a2b",
+    "pis_id": 432245,
+    "verzija_guid": "ECA93864-566F-4934-B661-DE1901BE414B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/73/5",
+    "glasnici_u_pis": [
+      "73/2010",
+      "121/2012",
+      "18/2015",
+      "96/2015",
+      "92/2016",
+      "104/2016",
+      "113/2017",
+      "41/2018",
+      "37/2019",
+      "9/2020",
+      "52/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "75c59c22ea85ee698e44be0e935d3d38937fbd4307fb3de6a5d08b5576e71fb8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 44"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 73/2010, 121/2012, 18/2015, 96/2015, 92/2016, 104/2016, 113/2017, 41/2018, 95/2018, 37/2019, 9/2020, 52/2021; registar: 73/2010, 121/2012, 18/2015, 96/2015, 92/2016, 104/2016, 113/2017, 41/2018, 37/2019, 9/2020, 52/2021"
+    }
+  ]
+}

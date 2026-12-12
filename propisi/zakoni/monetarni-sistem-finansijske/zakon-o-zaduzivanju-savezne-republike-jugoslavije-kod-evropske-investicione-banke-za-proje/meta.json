@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-savezne-republike-jugoslavije-kod-evropske-investicione-banke-za-proje",
+  "naziv": "Zakon o zaduživanju Savezne Republike Jugoslavije kod Evropske investicione banke za Projekat obnove puteva u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "42/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/878ec3f0-36a2-4a9b-b4e6-449b453ce053",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/878ec3f0-36a2-4a9b-b4e6-449b453ce053?lawActId=423036",
+    "pis_guid": "878ec3f0-36a2-4a9b-b4e6-449b453ce053",
+    "pis_id": 423036,
+    "verzija_guid": "E334C94B-C4AF-4811-9939-740E1C8EB927",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/42/1",
+    "glasnici_u_pis": [
+      "42/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e4aa853db4874f28f8a569d779331dd2a451929beea9e7d19cfcee60c0b5e004",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

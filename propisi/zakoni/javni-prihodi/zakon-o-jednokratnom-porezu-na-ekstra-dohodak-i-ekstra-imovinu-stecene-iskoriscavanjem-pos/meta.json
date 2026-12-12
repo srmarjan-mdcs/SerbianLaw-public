@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-jednokratnom-porezu-na-ekstra-dohodak-i-ekstra-imovinu-stecene-iskoriscavanjem-pos",
+  "naziv": "Zakon o jednokratnom porezu na ekstra dohodak i ekstra imovinu stečene iskorišćavanjem posebnih pogodnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-06-22"
+    },
+    {
+      "broj": "18/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-04-12"
+    },
+    {
+      "broj": "72/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c0452a18-7f04-4249-80dd-f87975d59884",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c0452a18-7f04-4249-80dd-f87975d59884?lawActId=259448",
+    "pis_guid": "c0452a18-7f04-4249-80dd-f87975d59884",
+    "pis_id": 259448,
+    "verzija_guid": "92C8D0F8-56F4-429A-AC43-CD4C7DC6EA3E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2001/36/1",
+    "glasnici_u_pis": [
+      "36/2001",
+      "18/2002",
+      "72/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c02467a79df66cda194eb8d44a4ae8dae29578d74b0d4baa412b353dd888469e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

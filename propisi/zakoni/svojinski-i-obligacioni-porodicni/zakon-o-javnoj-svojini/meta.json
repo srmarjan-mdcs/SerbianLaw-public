@@ -1,0 +1,104 @@
+{
+  "id": "zakon-o-javnoj-svojini",
+  "naziv": "Zakon o javnoj svojini",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "1. Oblici svojine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-28"
+    },
+    {
+      "broj": "88/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-10-06"
+    },
+    {
+      "broj": "105/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-10-03"
+    },
+    {
+      "broj": "104/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-23"
+    },
+    {
+      "broj": "108/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-29"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "153/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-21"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c84b69e0-1cb3-4762-a183-ff423be4b807",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c84b69e0-1cb3-4762-a183-ff423be4b807?lawActId=437817",
+    "pis_guid": "c84b69e0-1cb3-4762-a183-ff423be4b807",
+    "pis_id": 437817,
+    "verzija_guid": "0e50a53b-7103-4cdb-8a70-ae85ad254da7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/72/4",
+    "glasnici_u_pis": [
+      "72/2011",
+      "88/2013",
+      "105/2014",
+      "104/2016",
+      "108/2016",
+      "113/2017",
+      "95/2018",
+      "153/2020",
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "039a182b7a5e440e450e60b9243a71b11f7cbf13796043e68178bbd31e5c66f4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

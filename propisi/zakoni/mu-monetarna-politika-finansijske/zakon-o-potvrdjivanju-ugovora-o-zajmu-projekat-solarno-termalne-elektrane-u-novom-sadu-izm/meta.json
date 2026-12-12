@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-projekat-solarno-termalne-elektrane-u-novom-sadu-izm",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu (Projekat solarno-termalne elektrane u Novom Sadu) između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/710e00ca-72fe-4934-98b0-e976c2053ba4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/710e00ca-72fe-4934-98b0-e976c2053ba4?lawActId=438386",
+    "pis_guid": "710e00ca-72fe-4934-98b0-e976c2053ba4",
+    "pis_id": 438386,
+    "verzija_guid": "e705ceef-b34f-49a6-ae6b-0d9cd0f8c166",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/1/4",
+    "glasnici_u_pis": [
+      "1/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "95db31de16e892b13d36e70d578cfb174f5b43a5469b49407e7e3a0a7846c06f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

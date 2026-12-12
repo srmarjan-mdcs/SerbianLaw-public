@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-utvrdjivanju-garantne-seme-kao-mera-podrske-privredi-za-ublazavanje-posledica-pand",
+  "naziv": "Zakon o utvrđivanju garantne šeme kao mera podrške privredi za ublažavanje posledica pandemije bolesti COVID-19 izazvane virusom SARS-CoV-2",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "153/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-21"
+    },
+    {
+      "broj": "40/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ab258f3e-03c2-4739-8c4f-7f279ee44524",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ab258f3e-03c2-4739-8c4f-7f279ee44524?lawActId=432077",
+    "pis_guid": "ab258f3e-03c2-4739-8c4f-7f279ee44524",
+    "pis_id": 432077,
+    "verzija_guid": "D3862F03-706E-40BA-9522-90247CB8E4E0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/153/14",
+    "glasnici_u_pis": [
+      "153/2020",
+      "40/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "73df21320800928805b81728d6eb718eccf0e16cab53f528584152d0b71d7e3e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

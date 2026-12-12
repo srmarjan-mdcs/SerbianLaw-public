@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zabrani-manifestacija-neonacistickih-ili-fasistickih-organizacija-i-udruzenja-i-za",
+  "naziv": "Zakon o zabrani manifestacija neonacističkih ili fašističkih organizacija i udruženja i zabrani upotrebe neonacističkih ili fašističkih simbola i obeležja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "14. Udruženja, političke stranke, crkve, verske zajednice i druge organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d7f6b387-df55-4e56-abfb-1a54c4bda085",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d7f6b387-df55-4e56-abfb-1a54c4bda085?lawActId=374284",
+    "pis_guid": "d7f6b387-df55-4e56-abfb-1a54c4bda085",
+    "pis_id": 374284,
+    "verzija_guid": "B1C48C59-D81E-4E1B-8FAF-F607759F66CE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/20",
+    "glasnici_u_pis": [
+      "41/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "203d3cbdc3682a7a494e2366bc5c396ad2ad2bd862bfbe5dc6e7c4f817f459bb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

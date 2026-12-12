@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-utvrdjivanju-garantne-seme-i-subvencionisanju-dela-kamate-kao-mera-podrske-mladima",
+  "naziv": "Zakon o utvrđivanju garantne šeme i subvencionisanju dela kamate kao mera podrške mladima u kupovini prve stambene nepokretnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    },
+    {
+      "broj": "51/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-17"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    },
+    {
+      "broj": "56/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "56/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/45b6f126-6066-4c1c-a040-0f1498714e21",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/45b6f126-6066-4c1c-a040-0f1498714e21?lawActId=440265",
+    "pis_guid": "45b6f126-6066-4c1c-a040-0f1498714e21",
+    "pis_id": 440265,
+    "verzija_guid": "9ae448e1-90d6-4713-89ee-45bea3aaffa1",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/7",
+    "glasnici_u_pis": [
+      "19/2025",
+      "51/2025",
+      "109/2025",
+      "56/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0c4d3515c387fc6a997ae3dd2069657a0233b86fe045361233498167d5a69e15",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

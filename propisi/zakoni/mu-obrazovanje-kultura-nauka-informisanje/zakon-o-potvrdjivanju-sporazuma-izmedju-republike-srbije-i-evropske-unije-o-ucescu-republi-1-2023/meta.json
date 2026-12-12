@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-republike-srbije-i-evropske-unije-o-ucescu-republi-1-2023",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Republike Srbije i Evropske unije o učešću Republike Srbije u programu Evropske unije Horizont Evropa – okvirnom programu za istraživanje i inovacije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XV OBRAZOVANjE, KULTURA, NAUKA, INFORMISANjE I SPORT",
+    "2. Kultura, nauka, omladina, sport",
+    "2.2 Akti objavljeni u periodu od 2021. do 2025."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a02c9a87-6122-400b-9c0b-559b5c1d472f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a02c9a87-6122-400b-9c0b-559b5c1d472f?lawActId=435115",
+    "pis_guid": "a02c9a87-6122-400b-9c0b-559b5c1d472f",
+    "pis_id": 435115,
+    "verzija_guid": "56DB6563-E33B-41B7-8CDA-24BFA025143C",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/1/5",
+    "glasnici_u_pis": [
+      "1/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "60363d1d3d6d2579ab97375dc0c96150df597fa8bc253ebae11fb6b319cb785a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

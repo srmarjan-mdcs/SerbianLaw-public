@@ -134,7 +134,10 @@ class Korpus:
             self.glasnici[g["akt_id"]].append(g)
         self.odredbe = {o["id"]: o for o in q("SELECT * FROM odredbe ORDER BY rb")}
         self.verzije: dict[str, list[dict]] = defaultdict(list)
-        for v in q("SELECT * FROM verzije ORDER BY odredba_id, vazi_od"):
+        # verzije.tekst je NULL kad je isti kao važeći tekst odredbe (ne čuva se dvaput)
+        for v in q("SELECT v.odredba_id, v.verzija, v.vazi_od, v.vazi_od_tacno, v.vazi_do, v.tekst_hash, "
+                   "COALESCE(v.tekst, o.tekst) AS tekst FROM verzije v JOIN odredbe o ON o.id = v.odredba_id "
+                   "ORDER BY v.odredba_id, v.vazi_od"):
             self.verzije[v["odredba_id"]].append(v)
         self.upucivanja = q("SELECT * FROM upucivanja")
         self.nalazi = {n["id"]: n for n in q("SELECT * FROM nalazi ORDER BY izvor DESC, id")}

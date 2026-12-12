@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-centralnoj-evidenciji-stvarnih-vlasnika",
+  "naziv": "Zakon o Centralnoj evidenciji stvarnih vlasnika",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "11. Registracija privrednih subjekata"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    },
+    {
+      "broj": "51/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-06-17"
+    },
+    {
+      "broj": "60/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-07-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "60/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eaec9905-49cd-4235-8685-bef61f78ef15",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eaec9905-49cd-4235-8685-bef61f78ef15?lawActId=438727",
+    "pis_guid": "eaec9905-49cd-4235-8685-bef61f78ef15",
+    "pis_id": 438727,
+    "verzija_guid": "f5d91be7-b3b5-41d0-8151-a390018b735d",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/5",
+    "glasnici_u_pis": [
+      "19/2025",
+      "51/2025",
+      "60/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4307e33c579be5a2ed09d3982d78bc82024595bd2fc40ca9188b6be70d212407",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

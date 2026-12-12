@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-unicredit-bank-srbija-a-d-beograd-za-potrebe-fina-2020",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod UniCredit Bank Srbija a.d. Beograd za potrebe finansiranja projekta Ruma–Šabac–Loznica",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "157/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "157/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e3b54936-547d-4af5-b104-fcf44e8aaa77",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e3b54936-547d-4af5-b104-fcf44e8aaa77?lawActId=431414",
+    "pis_guid": "e3b54936-547d-4af5-b104-fcf44e8aaa77",
+    "pis_id": 431414,
+    "verzija_guid": "9EB09072-7D1F-4CF3-B631-E6A94278E3F4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2020/157/6",
+    "glasnici_u_pis": [
+      "157/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0ed93b70fb317cb23eb07f90783d26b7723baa958ef46ba0620a6d1a9f96d784",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

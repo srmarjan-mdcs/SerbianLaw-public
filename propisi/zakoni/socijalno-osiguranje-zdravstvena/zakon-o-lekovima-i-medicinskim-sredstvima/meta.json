@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-lekovima-i-medicinskim-sredstvima",
+  "naziv": "Zakon o lekovima i medicinskim sredstvima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-07"
+    },
+    {
+      "broj": "107/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-11-09"
+    },
+    {
+      "broj": "105/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-11-23"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ff2881e9-07ef-44d0-b2f0-4681a340ad96",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ff2881e9-07ef-44d0-b2f0-4681a340ad96?lawActId=424572",
+    "pis_guid": "ff2881e9-07ef-44d0-b2f0-4681a340ad96",
+    "pis_id": 424572,
+    "verzija_guid": "7ADCB553-B850-446C-9AEC-D0248A50D0E8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/30/7",
+    "glasnici_u_pis": [
+      "30/2010",
+      "107/2012",
+      "105/2017",
+      "113/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f9e2ddd0d0114cf90d248ae90841ed146e633e2152c620bcdee53719f600e0c6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

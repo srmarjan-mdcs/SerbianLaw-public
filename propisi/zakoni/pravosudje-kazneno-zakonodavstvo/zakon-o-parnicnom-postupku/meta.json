@@ -1,0 +1,96 @@
+{
+  "id": "zakon-o-parnicnom-postupku",
+  "naziv": "Zakon o parničnom postupku",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-09-28"
+    },
+    {
+      "broj": "49/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-06-05"
+    },
+    {
+      "broj": "74/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-08-21"
+    },
+    {
+      "broj": "55/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-05-23"
+    },
+    {
+      "broj": "87/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-13"
+    },
+    {
+      "broj": "18/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-03-03"
+    },
+    {
+      "broj": "10/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ff7a2508-60fe-41f6-a66b-b538c3d17021",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ff7a2508-60fe-41f6-a66b-b538c3d17021?lawActId=435085",
+    "pis_guid": "ff7a2508-60fe-41f6-a66b-b538c3d17021",
+    "pis_id": 435085,
+    "verzija_guid": "935593A1-8403-4742-A200-0316B23D2F4B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/72/2",
+    "glasnici_u_pis": [
+      "72/2011",
+      "49/2013",
+      "74/2013",
+      "55/2014",
+      "87/2018",
+      "18/2020",
+      "10/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "781b736c2645b3a16330ba12062548287346121ddbedfecbe1e00437f4e63998",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 12 brojeva članova: 494, 495, 496, 497, 498, 499, 500, 501, 502, 503 …"
+    }
+  ]
+}

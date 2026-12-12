@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-organizaciji-i-nadleznosti-drzavnih-organa-u-suzbijanju-organizovanog-kriminala-te",
+  "naziv": "Zakon o organizaciji i nadležnosti državnih organa u suzbijanju organizovanog kriminala, terorizma i korupcije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-24"
+    },
+    {
+      "broj": "87/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-13"
+    },
+    {
+      "broj": "10/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bd0deeeb-c2a9-4fc4-adf1-1c46da8e3e41",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bd0deeeb-c2a9-4fc4-adf1-1c46da8e3e41?lawActId=435074",
+    "pis_guid": "bd0deeeb-c2a9-4fc4-adf1-1c46da8e3e41",
+    "pis_id": 435074,
+    "verzija_guid": "72C3DABC-0CA3-4435-A8D0-CB233B17C954",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/94/3",
+    "glasnici_u_pis": [
+      "94/2016",
+      "87/2018",
+      "10/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "88f759ae0eedbc8d4cd241463a64344e9770bff5a6de9680a4254d3b68c55cd3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

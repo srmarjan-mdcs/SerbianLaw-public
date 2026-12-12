@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-zajam-za-razvojne-politike-u-oblasti-upravljanja-r",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Zajam za razvojne politike u oblasti upravljanja rizicima od elementarnih nepogoda sa opcijom odloženog povlačenja sredstava) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3cb0a8b7-6617-4871-b441-b0ec8d3318aa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3cb0a8b7-6617-4871-b441-b0ec8d3318aa?lawActId=424568",
+    "pis_guid": "3cb0a8b7-6617-4871-b441-b0ec8d3318aa",
+    "pis_id": 424568,
+    "verzija_guid": "50D9EEC8-ACB1-4BBB-A6D0-1754016D137D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/12/1",
+    "glasnici_u_pis": [
+      "12/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "770f2cd3a3b80cba0cf7312ea226870f872eba8f72d2992750874e8028355b19",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[12/2017].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: ; registar: 12/2017"
+    }
+  ]
+}

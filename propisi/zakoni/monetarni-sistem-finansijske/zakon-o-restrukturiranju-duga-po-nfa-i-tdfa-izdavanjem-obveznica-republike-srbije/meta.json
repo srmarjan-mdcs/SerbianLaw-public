@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-restrukturiranju-duga-po-nfa-i-tdfa-izdavanjem-obveznica-republike-srbije",
+  "naziv": "Zakon o restrukturiranju duga po NFA i TDFA  izdavanjem obveznica Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-07-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/79ae854d-49e2-4e69-b4c5-4bd46ef5fcf5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/79ae854d-49e2-4e69-b4c5-4bd46ef5fcf5?lawActId=422974",
+    "pis_guid": "79ae854d-49e2-4e69-b4c5-4bd46ef5fcf5",
+    "pis_id": 422974,
+    "verzija_guid": "656A3B09-D022-40C7-B563-C73B608DE7FD",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/61/26",
+    "glasnici_u_pis": [
+      "61/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d058c58e784b6f3196c863fda89ae5c22ec1841897816648e72197ea1bb5c955",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

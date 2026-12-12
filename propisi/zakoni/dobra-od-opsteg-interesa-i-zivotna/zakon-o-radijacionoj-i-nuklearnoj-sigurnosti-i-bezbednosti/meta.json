@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-radijacionoj-i-nuklearnoj-sigurnosti-i-bezbednosti",
+  "naziv": "Zakon o radijacionoj i nuklearnoj sigurnosti i bezbednosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "14. Zaštita od zračenja i nuklearna sigurnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "10/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c5539f3e-1195-4a3f-a5de-08724388a304",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c5539f3e-1195-4a3f-a5de-08724388a304?lawActId=427824",
+    "pis_guid": "c5539f3e-1195-4a3f-a5de-08724388a304",
+    "pis_id": 427824,
+    "verzija_guid": "9C958846-33E1-4BAC-A473-7257CD09E5FB",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/95/41",
+    "glasnici_u_pis": [
+      "95/2018",
+      "10/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d0b0f7dd5abc737db184586b7720916a2bcbe33e281e9ebba0c6425be444bbb3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

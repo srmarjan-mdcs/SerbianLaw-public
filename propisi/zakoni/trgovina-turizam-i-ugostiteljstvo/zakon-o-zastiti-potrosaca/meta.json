@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zastiti-potrosaca",
+  "naziv": "Zakon o zaštiti potrošača",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/be0650dc-af85-4a3d-8539-4a4796616ee6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/be0650dc-af85-4a3d-8539-4a4796616ee6?lawActId=439974",
+    "pis_guid": "be0650dc-af85-4a3d-8539-4a4796616ee6",
+    "pis_id": 439974,
+    "verzija_guid": "936f95c5-e6b2-4dc6-b141-af1aea3a2d0f",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/35/1",
+    "glasnici_u_pis": [
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7faec5f2bb892bab40a4221eeb4b0a640c9d4962e0f9f242e441c9fe3b6dda08",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-slobodnoj-trgovini-izmedju-vlade-republike-srbije-i-vlad",
+  "naziv": "Zakon o potvrđivanju Sporazuma o slobodnoj trgovini između Vlade Republike Srbije i Vlade Arapske Republike Egipta",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina",
+    "1.1 Akti objavljeni u periodu od 2005."
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/da2e7bb4-9aa2-4692-b2a1-c77a66e11b46",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/da2e7bb4-9aa2-4692-b2a1-c77a66e11b46?lawActId=438419",
+    "pis_guid": "da2e7bb4-9aa2-4692-b2a1-c77a66e11b46",
+    "pis_id": 438419,
+    "verzija_guid": "ad86b424-dd5a-4b0f-a360-27f9230a46ca",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/3/1",
+    "glasnici_u_pis": [
+      "3/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6ffcba3b209e235a85db417a72715751e2482c5df88308279a06e4de40d77619",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-elektronskoj-upravi",
+  "naziv": "Zakon o elektronskoj upravi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-04-06"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2bd17d5f-15cc-4b72-ae79-e534ab25b4b2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2bd17d5f-15cc-4b72-ae79-e534ab25b4b2?lawActId=440573",
+    "pis_guid": "2bd17d5f-15cc-4b72-ae79-e534ab25b4b2",
+    "pis_id": 440573,
+    "verzija_guid": "495a9e47-72d4-4710-962d-c49211c9f8f4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/27/4",
+    "glasnici_u_pis": [
+      "27/2018",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "94efc36e791d7828cd9be5d4f5e1a183aecf96f50919960b534082b9b08c9779",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

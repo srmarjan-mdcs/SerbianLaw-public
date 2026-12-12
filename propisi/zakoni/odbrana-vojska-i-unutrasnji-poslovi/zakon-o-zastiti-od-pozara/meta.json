@@ -1,0 +1,72 @@
+{
+  "id": "zakon-o-zastiti-od-pozara",
+  "naziv": "Zakon o zaštiti od požara",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "13. Zaštita od požara"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-29"
+    },
+    {
+      "broj": "20/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-02-24"
+    },
+    {
+      "broj": "87/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "87/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2a0b1b3d-48b4-4934-b638-12607d7ef3a8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2a0b1b3d-48b4-4934-b638-12607d7ef3a8?lawActId=427033",
+    "pis_guid": "2a0b1b3d-48b4-4934-b638-12607d7ef3a8",
+    "pis_id": 427033,
+    "verzija_guid": "2D3E65A2-78EA-4FB6-8AB9-4BE7ECBA3595",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/111/2",
+    "glasnici_u_pis": [
+      "111/2009",
+      "20/2015",
+      "87/2018"
+    ],
+    "preuzeto": "2026-12-07",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "20d354f177397610879610ec8910e9aacbd0840295f57e3ed52cdf135c641e6f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 12 brojeva članova: 58, 59, 60, 61, 62, 66, 67, 68, 69, 70 …"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 111/2009, 20/2015, 87/2018, 87/2018; registar: 111/2009, 20/2015, 87/2018"
+    }
+  ]
+}

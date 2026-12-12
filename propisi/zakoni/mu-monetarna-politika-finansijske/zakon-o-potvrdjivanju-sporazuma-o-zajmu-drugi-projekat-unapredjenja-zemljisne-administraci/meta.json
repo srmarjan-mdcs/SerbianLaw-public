@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-drugi-projekat-unapredjenja-zemljisne-administraci",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Drugi projekat unapređenja zemljišne administracije u Srbiji) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-12-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b80a964d-b300-4d44-b86b-144a7c20e4a9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b80a964d-b300-4d44-b86b-144a7c20e4a9?lawActId=437900",
+    "pis_guid": "b80a964d-b300-4d44-b86b-144a7c20e4a9",
+    "pis_id": 437900,
+    "verzija_guid": "90bd2dcc-3090-40bf-a659-fbb6322a765b",
+    "eli": "/eli/rep/mu/skupstina/zakon/2024/9/18",
+    "glasnici_u_pis": [
+      "9/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "13c82c128aa474f5c1aec2fed2da7f40e8d70a2a205805bb8463633662d42984",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

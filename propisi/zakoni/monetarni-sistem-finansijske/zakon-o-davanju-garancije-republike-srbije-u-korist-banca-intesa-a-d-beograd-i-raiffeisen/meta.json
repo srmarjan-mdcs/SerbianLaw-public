@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-banca-intesa-a-d-beograd-i-raiffeisen",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Banca Intesa a.d. Beograd i Raiffeisen banke a.d. Beograd po zaduženju Javnog preduzeća „Srbijagas” Novi Sad, po osnovu ugovora o kreditu za jačanje transportnih kapaciteta gasovoda u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "123/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-12-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "123/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ea443a95-12af-49ef-9d26-c7fd0832063f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ea443a95-12af-49ef-9d26-c7fd0832063f?lawActId=433187",
+    "pis_guid": "ea443a95-12af-49ef-9d26-c7fd0832063f",
+    "pis_id": 433187,
+    "verzija_guid": "3D78A53C-8699-47CD-9206-918152D5FC8C",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/123/6",
+    "glasnici_u_pis": [
+      "123/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "309279c6a7f5b4adf4b2cb70778170157c79606abebda86c89005ad0ffc407b5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

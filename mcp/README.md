@@ -124,9 +124,16 @@ Podrazumevano (`SEMANTIKA = "d1"`) semantička pretraga ne koristi Vectorize.
 Vektori stavova se prave lokalno istim modelom koji Worker koristi za upit
 (BAAI/bge-m3 = `@cf/baai/bge-m3`), kvantizuju se i upisuju u D1:
 
-* `vektori_blokovi`: binarni vektori (1 bit po dimenziji, 128 B), Worker ih
-  jednom učita u memoriju i pretražuje Hamming rastojanjem;
-* `vektori`: int8 vektori (1 KB) iz kojih se preračunava ~300 kandidata.
+* `vektori_blokovi`: PCA projekcija vektora na 256 bitova (32 B po stavu);
+  Worker ih jednom učita u memoriju i Hamming rastojanjem bira 2.000 kandidata;
+* `vektori_projekcija`: srednja vrednost i 256 PCA komponenti (za upit);
+* `vektori`: pun binarni vektor (128 B, sužava kandidate na 300) i int8 vektor
+  (1 KB) iz kog se računa konačni skor.
+
+Za sve zakone (~650.000 stavova) indeks u memoriji je ~21 MB umesto ~83 MB sa
+punim binarnim vektorom; odziv@10 naspram tačne pretrage 0,955 (puni binarni
+0,959), meri `skripte/oceni_projekciju.py`. `--proj-bitova 0` pravi stari
+format bez projekcije. Stavovi se ugrađuju do 1.024 tokena (`MAX_TOKENA`).
 
 ```bash
 cd mcp
@@ -134,13 +141,13 @@ pip install -r skripte/requirements-vektori.txt   # jednom (torch + sentence-tra
 python3 skripte/izgradi_indeks.py
 python3 skripte/vektori_lokalno.py                # keš po tekstu: sledeći put računa samo izmenjene stavove
 python3 skripte/oceni_lokalno.py                  # kvalitet na srpskom: tekst / tačno / kvantizovano / hibrid
-npx wrangler d1 execute serbianlaw-korpus --remote --file build/vektori.sql   # punjenje produkcije
+python3 skripte/pun_d1.py serbianlaw-korpus build/vektori.sql --remote --vrati-na-gresku   # punjenje produkcije
 ```
 
 `korpus.sql` ne briše tabele vektora, pa izgradnja korpusa ne briše vektore;
 novi ili izmenjeni stavovi postaju semantički pretraživi posle sledećeg
 pokretanja `vektori_lokalno.py`. Trošak: $0 mesečno (D1 i CPU u kvotama).
-Za ceo registar binarni indeks (~190 MB) treba podeliti po oblastima.
+Za ceo registar (~1,5 M stavova) projekcija zauzima ~48 MB.
 Poređenje sa Vectorize-om: `/api/v1/pretraga?...&vektori=vectorize`.
 
 Izmereno na laptopu (Ryzen 7 4800H, GTX 1650 4 GB, bge-m3 float32, 1.849 stavova,
@@ -179,6 +186,16 @@ Run workflow (samo sa `main`). Prvi ključ: `npm run kljuc -- srdjan 2000` i
 komanda sa `--remote` koju skripta ispiše. Na kraju:
 `SERBIANLAW_URL=… API_KLJUC=… node skripte/oceni_pretragu.mjs` meri kvalitet
 pretrage na srpskom (tekst / semantički / hibrid).
+
+Punjenje D1 (`skripte/pun_d1.py`, i u workflow-u): `korpus.sql` za sve zakone
+ima ~725 MB, a wrangler ne čita fajl veći od ~512 MB, pa se fajl deli na delove
+od 100 MB i uvozi redom. Uvoz u delovima nije atomski (prvi deo briše tabele),
+zato skripta pre punjenja beleži D1 Time Travel bookmark (u Summary pokretanja i
+u `build/serbianlaw-korpus-povratak.txt`); ako neki deo padne, sa
+`--vrati-na-gresku` vraća bazu na njega. Ručni povratak:
+`npx wrangler d1 time-travel restore serbianlaw-korpus --bookmark=<bookmark>`.
+Posle novog Workera (format vektora 3) semantička pretraga pada na tekstualnu
+dok se ne učita novi `vektori.sql`.
 
 ## Potrošnja tokena (MCP)
 

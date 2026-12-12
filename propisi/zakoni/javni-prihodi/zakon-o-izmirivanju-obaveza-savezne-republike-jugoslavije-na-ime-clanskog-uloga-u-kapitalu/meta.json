@@ -1,0 +1,56 @@
+{
+  "id": "zakon-o-izmirivanju-obaveza-savezne-republike-jugoslavije-na-ime-clanskog-uloga-u-kapitalu",
+  "naziv": "Zakon o izmirivanju obaveza Savezne Republike Jugoslavije na ime članskog uloga u kapitalu Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-12-29"
+    },
+    {
+      "broj": "3/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-01-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2001",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/84354215-0ade-49cc-bbfa-850f7ac5755a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/84354215-0ade-49cc-bbfa-850f7ac5755a?lawActId=419214",
+    "pis_guid": "84354215-0ade-49cc-bbfa-850f7ac5755a",
+    "pis_id": 419214,
+    "verzija_guid": "6FA6ECB4-475F-4878-A01F-DD2C9F26EDB3",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2000/73/9",
+    "glasnici_u_pis": [
+      "73/2000",
+      "3/2001"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b9bd0a3132c7e4f2d4b5c9dbc220ed00ddfba7154dce5088c6727f046c3c6b88",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

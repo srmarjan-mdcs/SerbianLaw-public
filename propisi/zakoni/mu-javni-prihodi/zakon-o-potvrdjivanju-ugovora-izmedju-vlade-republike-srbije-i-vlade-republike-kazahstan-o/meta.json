@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-vlade-republike-srbije-i-vlade-republike-kazahstan-o",
+  "naziv": "Zakon o potvrđivanju Ugovora između Vlade Republike Srbije i Vlade Republike Kazahstan o izbegavanju dvostrukog oporezivanja i sprečavanju poreske evazije u odnosu na poreze na dohodak i na imovinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/461858a4-adf1-4328-94be-9ac68a21e68c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/461858a4-adf1-4328-94be-9ac68a21e68c?lawActId=409484",
+    "pis_guid": "461858a4-adf1-4328-94be-9ac68a21e68c",
+    "pis_id": 409484,
+    "verzija_guid": "BCBAB7E4-3630-496D-B35C-827BBDAAF68C",
+    "eli": "/eli/rep/mu/skupstina/zakon/2015/21/1",
+    "glasnici_u_pis": [
+      "21/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "81726ceb35cd267ea537851e961f9ba682687f8f4776b2c04ec22ab07a58b999",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

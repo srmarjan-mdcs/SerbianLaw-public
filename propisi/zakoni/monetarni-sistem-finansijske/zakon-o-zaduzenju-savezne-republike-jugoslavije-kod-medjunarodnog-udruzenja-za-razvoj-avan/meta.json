@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-medjunarodnog-udruzenja-za-razvoj-avan",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Međunarodnog udruženja za razvoj (avans za pripremu projekta tehničke pomoći u privatizaciji i restrukturiranju banaka i preduzeća)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6e1f2440-eda2-4085-af43-efb6ab6d31bb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6e1f2440-eda2-4085-af43-efb6ab6d31bb?lawActId=423042",
+    "pis_guid": "6e1f2440-eda2-4085-af43-efb6ab6d31bb",
+    "pis_id": 423042,
+    "verzija_guid": "2F512470-F0A0-4AC2-9F2D-D3DFB04824A4",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/65/3",
+    "glasnici_u_pis": [
+      "65/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "51dd30e8dfe09ab9240ad3f58fcd83c8d073a18494698e257f963745d77aea25",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

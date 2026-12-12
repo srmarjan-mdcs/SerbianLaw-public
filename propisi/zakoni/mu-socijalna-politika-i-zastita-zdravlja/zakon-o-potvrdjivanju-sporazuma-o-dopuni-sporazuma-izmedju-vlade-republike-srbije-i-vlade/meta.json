@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-dopuni-sporazuma-izmedju-vlade-republike-srbije-i-vlade",
+  "naziv": "Zakon o potvrđivanju Sporazuma o dopuni Sporazuma između Vlade Republike Srbije i Vlade Republike Francuske o socijalnoj sigurnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "3. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-09-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3df7bf25-fe8f-4553-89f1-a4ee8e57d474",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3df7bf25-fe8f-4553-89f1-a4ee8e57d474?lawActId=436017",
+    "pis_guid": "3df7bf25-fe8f-4553-89f1-a4ee8e57d474",
+    "pis_id": 436017,
+    "verzija_guid": "7E6B45F1-C240-4180-AE88-8E8F2E048F79",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/5/4",
+    "glasnici_u_pis": [
+      "5/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "53e818f1a2bd9c4a4f51619ed1546fd785e322f13160b6e545231f24f025ca86",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

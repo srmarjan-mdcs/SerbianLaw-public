@@ -1,0 +1,54 @@
+{
+  "id": "zakon-o-meteoroloskoj-i-hidroloskoj-delatnosti",
+  "naziv": "Zakon o meteorološkoj i hidrološkoj delatnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "16. Hidrometeorološki poslovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-11-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c91343f9-472b-4734-80c5-f177edaac9e5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c91343f9-472b-4734-80c5-f177edaac9e5?lawActId=298499",
+    "pis_guid": "c91343f9-472b-4734-80c5-f177edaac9e5",
+    "pis_id": 298499,
+    "verzija_guid": "F398CA30-1459-4756-9EAD-96CC8DEEC6DE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/88/9",
+    "glasnici_u_pis": [
+      "88/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1e4f187b21f032dd865cac27e55ca6e3f2f1f07dd8844ad20f8783c1c317be9b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 28"
+    }
+  ]
+}

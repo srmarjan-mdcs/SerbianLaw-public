@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-konvencije-o-uzajamnoj-administrativnoj-pomoci-u-poreskim-pitanjima",
+  "naziv": "Zakon o potvrđivanju Konvencije o uzajamnoj administrativnoj pomoći u poreskim pitanjima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7f5bfac3-63eb-4cf7-a2fa-25637528e1eb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7f5bfac3-63eb-4cf7-a2fa-25637528e1eb?lawActId=428828",
+    "pis_guid": "7f5bfac3-63eb-4cf7-a2fa-25637528e1eb",
+    "pis_id": 428828,
+    "verzija_guid": "86CFDCEE-0196-4029-A278-A98788F3AD5E",
+    "eli": "/eli/rep/mu/skupstina/zakon/2019/8/1",
+    "glasnici_u_pis": [
+      "8/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "650503b3daad685cb3ba97f1a00f2cb2fe768c264a8d4ebfd7cb61baa576f752",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

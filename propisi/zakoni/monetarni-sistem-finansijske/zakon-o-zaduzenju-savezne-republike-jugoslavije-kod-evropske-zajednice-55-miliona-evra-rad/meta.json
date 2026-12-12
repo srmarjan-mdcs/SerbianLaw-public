@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-evropske-zajednice-55-miliona-evra-rad",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Evropske zajednice (55 miliona evra) radi podrške platnom bilansu i podrške deviznih rezervi zemlje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-01-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0d296554-1f0d-4197-8f28-1b48190d34d8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0d296554-1f0d-4197-8f28-1b48190d34d8?lawActId=423044",
+    "pis_guid": "0d296554-1f0d-4197-8f28-1b48190d34d8",
+    "pis_id": 423044,
+    "verzija_guid": "A7BFA098-315D-4046-932F-C1199FDBEB3C",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2003/5/5",
+    "glasnici_u_pis": [
+      "5/2003"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ba85418c25ff6fd4d987df123baf81ebd317856aa7648d725bdd3207fa6e3386",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

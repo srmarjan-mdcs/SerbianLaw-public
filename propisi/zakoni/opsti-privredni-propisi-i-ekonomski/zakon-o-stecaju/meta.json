@@ -1,0 +1,103 @@
+{
+  "id": "zakon-o-stecaju",
+  "naziv": "Zakon o stečaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "10. Stečaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "71/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-07-25"
+    },
+    {
+      "broj": "83/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-08-05"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "44/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-05-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/16b0c51c-8235-4870-a5f8-887ba54b006c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/16b0c51c-8235-4870-a5f8-887ba54b006c?lawActId=438645",
+    "pis_guid": "16b0c51c-8235-4870-a5f8-887ba54b006c",
+    "pis_id": 438645,
+    "verzija_guid": "b3b179e3-bcaa-422a-a5a5-cd3000f9d9b8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/104/25",
+    "glasnici_u_pis": [
+      "104/2009",
+      "99/2011",
+      "71/2012",
+      "83/2014",
+      "113/2017",
+      "44/2018",
+      "95/2018",
+      "44/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1d32e38a2c1e88f99e4ae617be3487a7c0e5f43537e570ad349add8e824351b2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 5 brojeva članova: 150, 151, 152, 153, 154"
+    }
+  ]
+}

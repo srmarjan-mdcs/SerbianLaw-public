@@ -1,0 +1,110 @@
+{
+  "id": "zakon-o-vojsci-srbije",
+  "naziv": "Zakon o Vojsci Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "116/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-12-11"
+    },
+    {
+      "broj": "88/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-10-28"
+    },
+    {
+      "broj": "101/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-29"
+    },
+    {
+      "broj": "10/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-29"
+    },
+    {
+      "broj": "88/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-10-23"
+    },
+    {
+      "broj": "36/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-10"
+    },
+    {
+      "broj": "94/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-27"
+    },
+    {
+      "broj": "74/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-23"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/97421393-1534-4980-9ef6-1bad435241b2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/97421393-1534-4980-9ef6-1bad435241b2?lawActId=439349",
+    "pis_guid": "97421393-1534-4980-9ef6-1bad435241b2",
+    "pis_id": 439349,
+    "verzija_guid": "c9af3b7e-f867-4c22-9660-d60c262fd5b2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2007/116/2",
+    "glasnici_u_pis": [
+      "116/2007",
+      "88/2009",
+      "101/2010",
+      "10/2015",
+      "88/2015",
+      "36/2018",
+      "94/2019",
+      "74/2021",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7da08b1510090a39fe59b5d4bf78618470cd93d70db91ce3a32d359443130acf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 116/2007, 88/2009, 101/2010, 10/2015, 88/2015, 36/2018, 94/2019, 74/2021, 109/2025, 109/2025; registar: 116/2007, 88/2009, 101/2010, 10/2015, 88/2015, 36/2018, 94/2019, 74/2021, 109/2025"
+    }
+  ]
+}

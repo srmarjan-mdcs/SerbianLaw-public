@@ -1,0 +1,97 @@
+{
+  "id": "zakon-o-eksplozivnim-materijama-zapaljivim-tecnostima-i-gasovima",
+  "naziv": "Zakon o eksplozivnim materijama, zapaljivim tečnostima i gasovima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "5. Oružje, municija, opasne i eksplozivne materije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/1977",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1977-11-05"
+    },
+    {
+      "broj": "45/1985",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1985-11-28"
+    },
+    {
+      "broj": "18/1989",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1989-04-29"
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-16"
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-30"
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-20"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "54/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/17671db8-35b5-4dbb-9115-95215e67ff22",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/17671db8-35b5-4dbb-9115-95215e67ff22?lawActId=419613",
+    "pis_guid": "17671db8-35b5-4dbb-9115-95215e67ff22",
+    "pis_id": 419613,
+    "verzija_guid": "43560F56-02F4-4132-8EE1-ACBB47C9D61F",
+    "eli": "/eli/rep/sgsrs/skupstina/zakon/1977/44/2",
+    "glasnici_u_pis": [
+      "44/1977",
+      "45/1985",
+      "18/1989",
+      "53/1993",
+      "67/1993",
+      "48/1994",
+      "101/2005",
+      "54/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c5704739cbd213f0c4e3d66d14324cca0c1293b027fa05bc949d3548e6115bf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

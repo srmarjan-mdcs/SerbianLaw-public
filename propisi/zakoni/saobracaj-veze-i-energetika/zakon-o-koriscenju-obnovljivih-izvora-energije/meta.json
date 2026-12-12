@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-koriscenju-obnovljivih-izvora-energije",
+  "naziv": "Zakon o korišćenju obnovljivih izvora energije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-04-22"
+    },
+    {
+      "broj": "35/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-04-29"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/efc2e537-f19e-4df8-93cf-a8418e3524af",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/efc2e537-f19e-4df8-93cf-a8418e3524af?lawActId=437869",
+    "pis_guid": "efc2e537-f19e-4df8-93cf-a8418e3524af",
+    "pis_id": 437869,
+    "verzija_guid": "f035b2da-e90f-48e3-9834-6d58621a4b3c",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/40/2",
+    "glasnici_u_pis": [
+      "40/2021",
+      "35/2023",
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c4bc2df3091ad660d60700506344981d1b9877d9d1e4c431ee2b6565919bff8c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

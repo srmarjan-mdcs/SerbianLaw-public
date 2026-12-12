@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-upotrebi-znakovnog-jezika",
+  "naziv": "Zakon o upotrebi znakovnog jezika",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ef08e032-5e6a-44e5-bf52-f39007c9aa82",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ef08e032-5e6a-44e5-bf52-f39007c9aa82?lawActId=417863",
+    "pis_guid": "ef08e032-5e6a-44e5-bf52-f39007c9aa82",
+    "pis_id": 417863,
+    "verzija_guid": "3055C2A2-7A28-473B-AF34-9AAE043BA7C7",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/38/4",
+    "glasnici_u_pis": [
+      "38/2015"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4e69174c530936a3d9297867898dde3237342dff3ee9f7d7b5e33a7506dafec9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

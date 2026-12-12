@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-projekat-unapre",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Projekat unapređenja zdravstva u Crnoj Gori)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-07-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "31/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/98618a51-090a-4b67-85bd-092797c021fe",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/98618a51-090a-4b67-85bd-092797c021fe?lawActId=423022",
+    "pis_guid": "98618a51-090a-4b67-85bd-092797c021fe",
+    "pis_id": 423022,
+    "verzija_guid": "4F2FDAFA-1BDF-499E-A69F-9C76DDF66E51",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2004/31/5",
+    "glasnici_u_pis": [
+      "31/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0963cbc4f467b86b3db3a972e866555f9301cd0e2d36357c9aae1062afcb0fd7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

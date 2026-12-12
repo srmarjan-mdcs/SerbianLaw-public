@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzivanju-republike-srbije-kod-kbc-banke-a-d-beograd-nove-kreditne-banke-maribor",
+  "naziv": "Zakon o zaduživanju Republike Srbije kod KBC Banke a.d. Beograd, Nove Kreditne banke Maribor d.d, Eurobank EFG a.d. Beograd, Vojvođanske banke a.d. Novi Sad, Hypo-Alpe-Adria Bank a.d. Beograd i Erste Bank a.d. Novi Sad i kod Banca intesa a.d. Beograd, UniCredit Bank Srbija a.d. Beograd, Raiffeisen bank a.d. Beograd i Societe Generale Banke Srbija a.d. Beograd koje su dale zajedničku ponudu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "88/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-11-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "88/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5dbb1d7d-9b72-4a1a-a402-374928274256",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5dbb1d7d-9b72-4a1a-a402-374928274256?lawActId=422951",
+    "pis_guid": "5dbb1d7d-9b72-4a1a-a402-374928274256",
+    "pis_id": 422951,
+    "verzija_guid": "179B2D03-2E38-4522-98B8-7D6803F7F579",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/88/16",
+    "glasnici_u_pis": [
+      "88/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5b3ef17710ce1b0af76f3f4a16222d9b17ed4fc4d186a3d69171f271e1d7dc41",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

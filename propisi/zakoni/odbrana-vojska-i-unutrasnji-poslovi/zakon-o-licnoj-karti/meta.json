@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-licnoj-karti",
+  "naziv": "Zakon o ličnoj karti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "10. Lično ime, lična karta, matični broj građana"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-19"
+    },
+    {
+      "broj": "36/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-27"
+    },
+    {
+      "broj": "53/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/deff4026-c0e6-460c-8ebd-ebff7b10427c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/deff4026-c0e6-460c-8ebd-ebff7b10427c?lawActId=432262",
+    "pis_guid": "deff4026-c0e6-460c-8ebd-ebff7b10427c",
+    "pis_id": 432262,
+    "verzija_guid": "F504F302-8154-445C-A282-DDA62403859A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/62/6",
+    "glasnici_u_pis": [
+      "62/2006",
+      "36/2011",
+      "53/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "924170fdb2d4a4ad2565fb937d6256e0e6887ad5587fd906ba2499b50a03e2a0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

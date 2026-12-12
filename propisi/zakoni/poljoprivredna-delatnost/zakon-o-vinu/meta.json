@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-vinu",
+  "naziv": "Zakon o vinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "5. Alkoholna pića"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/473fdf89-31a6-4003-95e0-7454c939b1f9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/473fdf89-31a6-4003-95e0-7454c939b1f9?lawActId=425680",
+    "pis_guid": "473fdf89-31a6-4003-95e0-7454c939b1f9",
+    "pis_id": 425680,
+    "verzija_guid": "58D10408-09B7-49B0-880C-13C7B514C553",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/41/9",
+    "glasnici_u_pis": [
+      "41/2009",
+      "93/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e27b34edd93f4430bfcc7dfc45aafd2a62a32c249a117e2fe33204c722b18f6f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

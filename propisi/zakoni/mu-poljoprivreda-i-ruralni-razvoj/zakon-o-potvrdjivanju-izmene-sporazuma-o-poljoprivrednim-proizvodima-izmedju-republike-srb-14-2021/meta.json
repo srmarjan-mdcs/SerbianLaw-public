@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-izmene-sporazuma-o-poljoprivrednim-proizvodima-izmedju-republike-srb-14-2021",
+  "naziv": "Zakon o potvrđivanju Izmene Sporazuma o poljoprivrednim proizvodima između Republike Srbije i Islanda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIII POLjOPRIVREDA I RURALNI RAZVOJ",
+    "3. Poljoprivredna služba i razvoj poljoprivrede"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4bd837bf-dd10-40e8-8790-bb88d6b236cc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4bd837bf-dd10-40e8-8790-bb88d6b236cc?lawActId=432539",
+    "pis_guid": "4bd837bf-dd10-40e8-8790-bb88d6b236cc",
+    "pis_id": 432539,
+    "verzija_guid": "7405C7AA-4797-4EDB-9FF7-BB8CDCDD2394",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/14/3",
+    "glasnici_u_pis": [
+      "14/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2ae0596483a410c90802ca6ee2f7676a97cac00e322aedd249d9a6d525832bfa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

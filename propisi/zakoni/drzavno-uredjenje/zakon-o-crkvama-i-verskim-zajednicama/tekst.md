@@ -1,0 +1,394 @@
+ZAKON
+
+o crkvama i verskim zajednicama
+
+„Službeni glasnik RS”, br. 36 od 27. aprila 2006, 80 od 31. avgusta 2026.
+
+### I. OSNOVNE ODREDBE
+
+###### Član 1 – Sloboda veroispovesti
+
+<a id="cl1-st1"></a>Svakome se, u skladu sa Ustavom, jemči pravo na slobodu savesti i veroispovesti.
+
+<a id="cl1-st2"></a>Sloboda veroispovesti obuhvata: slobodu da se ima ili nema, zadrži ili promeni veroispovest ili versko uverenje, odnosno slobodu verovanja, slobodu ispovedanja vere u Boga; slobodu da se pojedinačno ili u zajednici sa drugima, javno ili privatno, ispoljava verovanje ili versko uverenje učestvovanjem u bogosluženju i obavljanjem verskih obreda, verskom poukom i nastavom, negovanjem i razvijanjem verske tradicije; slobodu da se razvija i unapređuje verska prosveta i kultura.
+
+###### Član 2 – Zabrana verske diskriminacije
+
+<a id="cl2-st1"></a>Niko ne sme biti podvrgnut prinudi koja bi mogla ugroziti slobodu veroispovesti, niti sme biti prisiljen da se izjasni o svojoj veroispovesti i verskim uverenjima ili njihovom nepostojanju.
+
+<a id="cl2-st2"></a>Niko ne može biti uznemiravan, diskriminisan ili privilegovan zbog svojih verskih uverenja, pripadanja ili nepripadanja verskoj zajednici, učestvovanja ili neučestvovanja u bogosluženju i verskim obredima i korišćenja ili nekorišćenja zajemčenih verskih sloboda i prava.
+
+<a id="cl2-st3"></a>Ne postoji državna religija.
+
+###### Član 3 – Ograničenja ispoljavanja verske slobode
+
+<a id="cl3-st1"></a>Sloboda veroispovesti ili verskog uverenja može biti podvrgnuta samo onim ograničenjima koja su propisana Ustavom, zakonom i ratifikovanim međunarodnim dokumentima, a neophodna su u demokratskom društvu radi zaštite javne bezbednosti, javnog reda, morala i zaštite slobode i prava drugih.
+
+<a id="cl3-st2"></a>Verska sloboda se ne sme koristiti tako da ugrožava pravo na život, pravo na zdravlje, prava dece, pravo na lični i porodični integritet i pravo na imovinu, niti tako da se izaziva i podstiče verska, nacionalna ili rasna netrpeljivost.
+
+### II. PRAVNI POLOŽAJ CRKAVA I VERSKIH ZAJEDNICA
+
+#### 1. Autonomija
+
+###### Član 4 – Subjekti verske slobode
+
+<a id="cl4-st1"></a>Subjekti verske slobode u smislu ovog zakona su tradicionalne crkve i verske zajednice, konfesionalne zajednice i druge verske organizacije (u daljem tekstu: crkve i verske zajednice).
+
+###### Član 5 – Sloboda udruživanja i okupljanja
+
+<a id="cl5-st1"></a>Građani imaju slobodu udruživanja i javnog okupljanja radi ispoljavanja verskih ubeđenja, u skladu sa Ustavom i zakonom.
+
+<a id="cl5-st2"></a>Građani imaju slobodu pristupanja crkvama i verskim zajednicama, u skladu sa zakonom.
+
+###### Član 6 – Autonomija crkava i verskih zajednica
+
+<a id="cl6-st1"></a>Crkve i verske zajednice su nezavisne od države i jednake pred zakonom.
+
+<a id="cl6-st2"></a>Crkve i verske zajednice su slobodne i autonomne u određivanju svog verskog identiteta.
+
+<a id="cl6-st3"></a>Crkve i verske zajednice imaju pravo da samostalno uređuju i sprovode svoj poredak i organizaciju i da samostalno obavljaju svoje unutrašnje i javne poslove.
+
+###### Član 7 – Autonomna regulativa crkava i verskih zajednica
+
+<a id="cl7-st1"></a>Država ne može ometati primenu autonomnih propisa crkava i verskih zajednica.
+
+<a id="cl7-st2"></a>Za izvršenje pravosnažnih odluka i presuda koje izdaju nadležni organi crkava i verskih zajednica država pruža odgovarajuću pomoć, na njihov zahtev, u skladu sa zakonom.
+
+###### Član 8 – Prava sveštenika, odnosno verskih službenika
+
+<a id="cl8-st1"></a>Sveštenike, odnosno verske službenike biraju i postavljaju crkve i verske zajednice, u skladu sa svojim autonomnim propisima.
+
+<a id="cl8-st2"></a>Vršenje svešteničke, odnosno verske službe reguliše se autonomnim propisima crkava i verskih zajednica.
+
+<a id="cl8-st3"></a>Sveštenici, odnosno verski službenici su slobodni i nezavisni u obavljanju bogoslužbene delatnosti koja se vrši u skladu sa zakonom i autonomnim pravom crkve ili verske zajednice.
+
+<a id="cl8-st4"></a>Sveštenici, odnosno verski službenici ne mogu biti pozvani na odgovornost pred državnim organima za svoje postupanje pri obavljanju bogoslužbene delatnosti koja se vrši u skladu sa stavom 3. ovog člana.
+
+<a id="cl8-st5"></a>Sveštenik, odnosno verski službenik ima pravo da učestvuje u svim vidovima javnog života, osim ako je to zabranjeno unutrašnjim pravilima ili pojedinačnom odlukom crkve i verske zajednice koja ga postavlja.
+
+<a id="cl8-st6"></a>Država ne može ograničavati građanska ili politička prava sveštenika, odnosno verskog službenika na osnovu njegovog verskog položaja ili službe koju vrši.
+
+<a id="cl8-st7"></a>Sveštenik ne može biti pozvan da svedoči o činjenicama i okolnostima koje je saznao prilikom ispovesti.
+
+<a id="cl8-st8"></a>Ako nadležni državni organ liši slobode sveštenika, odnosno verskog službenika, dužan je da o tome odmah obavesti nadležni organ crkve, odnosno verske zajednice kojoj isti pripada.
+
+<a id="cl8-st9"></a>Država štiti službenu uniformu i njene delove, kao i obeležja čina i dostojanstva sveštenih lica, odnosno verskih službenika, u skladu sa zakonom i autonomnim pravom crkve ili verske zajednice.
+
+###### Član 9 – Pravna sposobnost crkava i verskih zajednica
+
+<a id="cl9-st1"></a>Crkve i verske zajednice koje su registrovane u skladu sa ovim zakonom imaju svojstvo pravnog lica.
+
+<a id="cl9-st2"></a>Organizacione jedinice i ustanove crkava i verskih zajednica mogu steći svojstvo pravnog lica u skladu sa autonomnim propisima crkve, odnosno verske zajednice, a na osnovu odluke nadležnog organa crkve i verske zajednice.
+
+<a id="cl9-st3"></a>Crkve i verske zajednice mogu svojim aktima menjati i ukidati svoje organizacione jedinice, organe i ustanove koje imaju svojstvo pravnog lica i zahtevati njihovo brisanje iz Registra.
+
+<a id="cl9-st4"></a>Crkve i verske zajednice, kao i njihove organizacione jedinice i ustanove sa svojstvom pravnog lica, u javnoj upotrebi koriste isključivo službeni naziv pod kojim su registrovane.
+
+###### Član 10 – Tradicionalne crkve i verske zajednice
+
+<a id="cl10-st1"></a>Tradicionalne crkve su one koje u Srbiji imaju viševekovni istorijski kontinuitet i čiji je pravni subjektivitet stečen na osnovu posebnih zakona, i to: Srpska Pravoslavna Crkva, Rimokatolička Crkva, Slovačka Evangelička Crkva a. v., Reformatska Hrišćanska Crkva i Evangelička Hrišćanska Crkva a. v.
+
+<a id="cl10-st2"></a>Tradicionalne verske zajednice su one koje u Srbiji imaju viševekovni istorijski kontinuitet i čiji je pravni subjektivitet stečen na osnovu posebnih zakona, i to Islamska verska zajednica i Jevrejska verska zajednica.
+
+###### Član 11 – Srpska Pravoslavna Crkva
+
+<a id="cl11-st1"></a>Srpskoj Pravoslavnoj Crkvi priznaje se kontinuitet sa pravnim subjektivitetom stečenim na osnovu Načertanija o duhovnoj vlasti (Odluka Narodne Skupštine Knjaževstva Srbskog od 21. maja 1836. godine) i Zakona o Srpskoj Pravoslavnoj Crkvi („Službene novine Kraljevine Jugoslavije”, broj 269/1929).
+
+<a id="cl11-st2"></a>Srpska Pravoslavna Crkva ima izuzetnu istorijsku, državotvornu i civilizacijsku ulogu u oblikovanju, očuvanju i razvijanju identiteta srpskog naroda.
+
+###### Član 12 – Rimokatolička Crkva
+
+<a id="cl12-st1"></a>Rimokatoličkoj Crkvi se priznaje kontinuitet sa pravnim subjektivitetom stečenim na osnovu Zakona o konkordatu između Kraljevine Srbije i Svete Stolice (Odluka Narodne skupštine Kraljevine Srbije od 26. jula 1914. godine; „Srpske novine”, broj 199/1914).
+
+<a id="cl12-st2"></a>Slovačka Evangelička Crkva a.v., Reformatska Hrišćanska Crkva, Evangelička Hrišćanska Crkva a. v.
+
+###### Član 13
+
+<a id="cl13-st1"></a>Slovačkoj Evangeličkoj Crkvi a.v., Reformatskoj Hrišćanskoj Crkvi i Evangeličkoj Hrišćanskoj crkvi a. v. priznaje se kontinuitet sa pravnim subjektivitetom stečenim na osnovu Zakona o Evangeličko-hrišćanskim crkvama i o Reformovanoj hrišćanskoj crkvi Kraljevine Jugoslavije („Službene novine Kraljevine Jugoslavije”, broj 95/1930).
+
+###### Član 14 – Jevrejska zajednica
+
+<a id="cl14-st1"></a>Jevrejskoj zajednici se priznaje kontinuitet sa pravnim subjektivitetom stečenim na osnovu Zakona o verskoj zajednici Jevreja u Kraljevini Jugoslaviji („Službene novine Kraljevine Jugoslavije”, broj 301/1929).
+
+###### Član 15 – Islamska zajednica
+
+<a id="cl15-st1"></a>Islamskoj zajednici se priznaje kontinuitet sa pravnim subjektivitetom stečenim na osnovu Zakona o islamskoj verskoj zajednici Kraljevine Jugoslavije („Službene novine Kraljevine Jugoslavije”, broj 29/1930).
+
+###### Član 16 – Konfesionalne zajednice
+
+<a id="cl16-st1"></a>Konfesionalne zajednice su sve one crkve i verske organizacije čiji pravni status je bio regulisan prijavom u skladu sa Zakonom o pravnom položaju verskih zajednica („Službeni list FNRJ”, broj 22/1953) i Zakonom o pravnom položaju verskih zajednica („Službeni glasnik SRS”, broj 44/1977).
+
+#### 2. Registracija
+
+###### Član 17 – Registar crkava i verskih zajednica
+
+<a id="cl17-st1"></a>Ministarstvo nadležno za poslove vera (u daljem tekstu: Ministarstvo) vodi Registar crkava i verskih zajednica (u daljem tekstu: Registar).
+
+###### Član 18 – Postupak registracije verskih organizacija
+
+<a id="cl18-st1"></a>Za upis crkava i verskih zajednica u Registar Ministarstvu se podnosi prijava koja sadrži:
+
+- 1) naziv crkve ili verske zajednice;
+- 2) adresu sedišta crkve ili verske zajednice;
+- 3) ime, prezime i svojstvo lica ovlašćenog da predstavlja i zastupa crkvu ili versku zajednicu.
+
+<a id="cl18-st2"></a>Verske organizacije, osim onih iz člana 10. ovog zakona, za upis u Registar podnose Ministarstvu zahtev koji sadrži:
+
+- 1) odluku o osnivanju verske organizacije sa imenima, prezimenima, brojevima identifikacionih dokumenata i potpisima osnivača od najmanje 0,001% punoletnih državljana Republike Srbije koji imaju prebivalište u Republici Srbiji prema poslednjem zvaničnom popisu stanovništva ili stranih državljana sa stalnim boravkom na teritoriji Republike Srbije;
+- 2) statut ili drugi dokument verske organizacije koji sadrži: opis organizacione strukture, način upravljanja, prava i obaveze članova, način osnivanja i gašenja organizacione jedinice, spisak organizacionih jedinica sa svojstvom pravnog lica i druge podatke od značaja za versku organizaciju;
+- 3) prikaz osnova verskog učenja, verskih obreda, verskih ciljeva i osnovnih aktivnosti verske organizacije;
+- 4) podatke o stalnim izvorima prihoda verske organizacije.
+
+###### Član 19 – Naziv verske organizacije
+
+<a id="cl19-st1"></a>U Registar se ne može upisati verska organizacija čiji naziv sadrži naziv ili deo naziva koji izražava identitet crkve, verske zajednice ili verske organizacije koja je već upisana u Registar ili koja je ranije podnela zahtev za upis.
+
+###### Član 20 – Rešavanje o zahtevu za upis u Registar
+
+<a id="cl20-st1"></a>O zahtevu za upis u Registar Ministarstvo rešava u roku od 60 dana od dana prijema urednog zahteva i potrebne dokumentacije.
+
+<a id="cl20-st2"></a>Ako je zahtev nepotpun ili je naziv suprotan članu 19. ovog zakona Ministarstvo će pozvati podnosioca da zahtev dopuni ili ispravi u roku od 30 dana. Ako zahtev u navedenom roku ne bude dopunjen ili ispravljen, Ministarstvo će odbaciti zahtev.
+
+<a id="cl20-st3"></a>Verska organizacija prijavljena po propisima o udruženjima koja ne podnese zahtev za upis u Registar u roku od jedne godine od dana stupanja na snagu ovog zakona neće se smatrati verskom organizacijom u smislu ovog zakona.
+
+<a id="cl20-st4"></a>Ministarstvo donosi rešenje o odbijanju zahteva za upis verske organizacije u Registar ako su njeni ciljevi, učenje, obredi ili delovanje suprotni Ustavu i javnom poretku ili ako ugrožavaju život, zdravlje, slobodu i prava drugih, prava dece, pravo na lični i porodični integritet i pravo na imovinu.
+
+<a id="cl20-st5"></a>Pri donošenju rešenja o zahtevu za upis u Registar Ministarstvo uzima u obzir i odluke Evropskog suda za ljudska prava, kao i upravne ili sudske odluke u pogledu registracije ili delovanja određene verske organizacije u jednoj ili više država članica Evropske unije.
+
+<a id="cl20-st6"></a>Upisom u Registar verska organizacija stiče svojstvo pravnog lica.
+
+<a id="cl20-st7"></a>Ukoliko Ministarstvo ne donese rešenje u roku iz stava 1. ovog člana smatraće se da je odobren upis verske organizacije u Registar.
+
+###### Član 21 – Sadržina Registra
+
+<a id="cl21-st1"></a>U Registar se upisuje: naziv crkve, verske zajednice ili verske organizacije; sedište i adresa; organizacioni oblici i teritorijalna organizacija; ime i prezime, adresa i svojstvo lica ovlašćenog da predstavlja i zastupa crkvu, versku zajednicu ili versku organizaciju; broj i datum rešenja o upisu; broj i datum rešenja o brisanju iz prethodnog registra pravnih lica, kao i sve promene upisanih podataka.
+
+<a id="cl21-st2"></a>U Registar se unose i podaci o verskim školama, kulturnim ustanovama i udruženjima, humanitarnim, dobrotvornim i zdravstvenim organizacijama čiji je osnivač crkva, verska zajednica ili verska organizacija, kao i podaci o privrednoj ili drugoj delatnosti koju obavlja crkva, verska zajednica ili verska organizacija.
+
+<a id="cl21-st3"></a>O promeni podataka koji se unose u Registar crkva, verska zajednica ili verska organizacija dužna je da obavesti Ministarstvo u roku od 30 dana od njihovog nastupanja.
+
+<a id="cl21-st4"></a>Propis kojim se bliže uređuje sadržina i način vođenja Registra donosi ministar nadležan za poslove vera.
+
+###### Član 22 – Brisanje iz Registra
+
+<a id="cl22-st1"></a>Ministarstvo donosi rešenje o brisanju iz Registra:
+
+- 1) ako crkva, verska zajednica ili verska organizacija podnese takav zahtev;
+- 2) ako nastupe razlozi zbog kojih se odbija upis u Registar;
+- 3) ako je pravosnažnom sudskom presudom ustanovljeno da verska organizacija ostvaruje ciljeve drugačije od onih radi kojih je osnovana.
+
+###### Član 23 – Pravni lek
+
+<a id="cl23-st1"></a>Rešenje o upisu, odbacivanju zahteva za upis, odbijanju upisa ili brisanju iz Registra je konačno i protiv njega se može pokrenuti upravni spor.
+
+###### Član 24 – Postupak sa imovinom
+
+<a id="cl24-st1"></a>Na imovinu crkve, verske zajednice ili verske organizacije koja je brisana iz Registra shodno se primenjuju propisi o udruženjima.
+
+###### Član 25 – Nadzor
+
+<a id="cl25-st1"></a>Nadzor nad sprovođenjem ovog zakona vrši ministarstvo nadležno za poslove vera.
+
+#### 3. Imovina i finansiranje
+
+###### Član 26 – Imovina
+
+<a id="cl26-st1"></a>Crkve i verske zajednice obezbeđuju sredstva za obavljanje svoje delatnosti od prihoda iz sopstvene imovine, zadužbina, legata i fondova, nasleđivanja, poklona i priloga, drugih pravnih poslova i delatnosti na neprofitnim osnovama, u skladu sa zakonom.
+
+<a id="cl26-st2"></a>Crkve i verske zajednice samostalno upravljaju svojom imovinom i novčanim sredstvima, u skladu sa sopstvenim autonomnim propisima.
+
+<a id="cl26-st3"></a>Crkve i verske zajednice mogu da obavljaju privrednu ili drugu delatnost na način i u skladu sa propisima kojima je uređeno obavljanje tih delatnosti.
+
+###### Član 27 – Zaštita imovine
+
+<a id="cl27-st1"></a>Sakralna i kulturna baština crkava i verskih zajednica, uključujući i nepokretna kulturna dobra, ne može biti predmet prinudnog izvršenja ili otuđenja u postupku stečaja ili prinudnog poravnanja.
+
+<a id="cl27-st2"></a>Do donošenja propisa o vraćanju imovine crkava i verskih zajednica nadležni državni organ ili organ lokalne samouprave može im na njihov zahtev, u skladu sa zakonom, ustupiti na korišćenje oduzetu imovinu ili njene delove.
+
+###### Član 28 – Saradnja države sa crkvama i verskim zajednicama
+
+<a id="cl28-st1"></a>Država sarađuje sa crkvama i verskim zajednicama radi unapređivanja verske slobode i ostvarivanja opšteg dobra i zajedničkog interesa.
+
+<a id="cl28-st2"></a>Radi unapređivanja verske slobode i saradnje sa crkvama i verskim zajednicama, u obostranom interesu, država može da materijalno pomaže crkve i verske zajednice.
+
+###### Član 29 – Socijalna prava sveštenika, odnosno verskih službenika
+
+<a id="cl29-st1"></a>Sveštenici, odnosno verski službenici imaju pravo na zdravstveno i penzijsko i invalidsko osiguranje, u skladu sa zakonom.
+
+<a id="cl29-st2"></a>Radi unapređivanja verske slobode, u saglasnosti sa crkvama i verskim zajednicama, sredstva za zdravstveno i penzijsko i invalidsko osiguranje sveštenika odnosno verskih službenika mogu se obezbediti u budžetu Republike Srbije, u skladu sa zakonom.
+
+<a id="cl29-st3"></a>Ako se u budžetu Republike Srbije obezbede sredstva, Vlada utvrđuje iznose sredstava za ostvarivanje socijalnih prava sveštenika odnosno verskih službenika, ravnopravno i srazmerno broju vernika pojedinih crkava i verskih zajednica, prema poslednjem popisu stanovništva u Republici, pri čemu se na crkve i verske zajednice sa malim brojem vernika može primeniti načelo pozitivne diskriminacije.
+
+<a id="cl29-st4"></a>Crkve i verske zajednice mogu osnivati samostalne fondove za socijalno odnosno zdravstveno i penzijsko i invalidsko osiguranje svojih sveštenika odnosno verskih službenika, u skladu sa svojim autonomnim propisima.
+
+<a id="cl29-st5"></a>Sveštenik, odnosno verski službenik koji je strani državljanin, vrši trajnu službu u skladu sa zakonom i autonomnim pravom crkve ili verske zajednice i ima stalni boravak u Republici Srbiji, uživa sva prava iz ovog člana, u skladu sa zakonom.
+
+###### Član 30 – Poreske olakšice
+
+<a id="cl30-st1"></a>Prilikom obavljanja delatnosti i obezbeđivanja prihoda u skladu sa ovim zakonom crkve i verske zajednice mogu biti potpuno ili delimično oslobođene poreskih i drugih obaveza, u skladu sa zakonima kojima se uvodi odgovarajući javni prihod.
+
+<a id="cl30-st2"></a>Fizička i pravna lica koja daju priloge i poklone crkvama i verskim zajednicama mogu biti oslobođena odgovarajućih poreskih obaveza, u skladu sa zakonima kojima se uvodi odgovarajući javni prihod.
+
+### III. DELATNOST CRKAVA I VERSKIH ZAJEDNICA
+
+#### 1. Bogoslužbena delatnost
+
+###### Član 31 – Bogoslužbeni prostor
+
+<a id="cl31-st1"></a>Crkve i verske zajednice obavljaju bogosluženje, verske obrede i ostale verske delatnosti u hramovima, drugim zgradama i prostorima u njihovom vlasništvu ili u iznajmljenim prostorima.
+
+<a id="cl31-st2"></a>Bogosluženje, verski obredi i ostale verske delatnosti mogu se obavljati i na javnim mestima, odnosno otvorenim prostorima, kao i na mestima vezanim za značajne istorijske događaje ili ličnosti, u skladu sa zakonom.
+
+<a id="cl31-st3"></a>Bogoslužbeni prostor i vreme su zaštićeni i nepovredivi, u skladu sa Ustavom i zakonom i autonomnim pravom crkava i verskih zajednica.
+
+<a id="cl31-st4"></a>Bogosluženje i verski obredi se mogu obavljati na zahtev nadležnog organa i u bolnicama, vojnim i policijskim objektima, zavodima za izvršenje krivičnih sankcija i drugim institucijama i objektima, a u školama, ustanovama socijalne i dečje zaštite samo u prigodnim prilikama.
+
+<a id="cl31-st5"></a>Nadležni organi institucija iz stava 4. ovog člana dužni su da u skladu sa mogućnostima obezbede vršenje bogosluženja i verskih obreda na zahtev članova tih institucija ili na zahtev korisnika njihovih usluga.
+
+<a id="cl31-st6"></a>Crkve i verske zajednice, u dogovoru sa nadležnim organom institucije, određuju način i uslove pod kojima će udovoljiti zahtevima da se u njoj povremeno, stalno ili prigodno obavljaju bogosluženje i verski obredi.
+
+###### Član 32 – Graditeljstvo
+
+<a id="cl32-st1"></a>Crkve i verske zajednice mogu samostalno u skladu sa zakonom podizati hramove i druga zdanja za bogoslužbene potrebe, kao i parohijske domove, manastirske konake, administrativnoupravne zgrade, škole, internate i bolnice (u daljem tekstu: verski objekti).
+
+<a id="cl32-st2"></a>Crkve i verske zajednice mogu graditi i stambene zgrade, proizvodne i druge objekte, u skladu sa zakonom.
+
+<a id="cl32-st3"></a>Nadležni organ jedinice lokalne samouprave dužan je da prilikom izrade urbanističkih planova razmotri iskazane potrebe crkava i verskih zajednica za izgradnju verskih objekata.
+
+<a id="cl32-st4"></a>Izgradnja, adaptacija i rekonstrukcija verskih objekata može se izvoditi po donošenju odluke crkve ili verske zajednice, dobijanju potrebnih dozvola predviđenih zakonom i propisima koji regulišu ovu oblast, kao i saglasnosti nadležnog ministarstva i uz stručni nadzor nadležnog državnog organa.
+
+<a id="cl32-st5"></a>Nadležni državni organ je dužan da poštuje pravo crkve i verske zajednice da samostalno organizuje i vodi radove i da utvrđuje namenu, stil i opremanje objekta, u skladu sa zakonom i autonomnim propisima crkava i verskih zajednica.
+
+<a id="cl32-st6"></a>Nadležni državni organ i organ lokalne samouprave može da u budžetu predvidi sredstva za izgradnju, održavanje i obnovu verskih objekata, u skladu sa potrebama i mogućnostima.
+
+<a id="cl32-st7"></a>U hramovima i drugim zdanjima za bogoslužbene potrebe koji su u vlasništvu crkve i verskih zajednica, kao i zemljištu na kome su izgrađeni ti objekti, može se vršiti sahranjivanje na osnovu odluke nadležnog organa crkve, odnosno verske zajednice.
+
+###### Član 33 – Dobrotvorna delatnost
+
+<a id="cl33-st1"></a>Crkve i verske zajednice u okviru svoje socijalne i dobrotvorne delatnosti mogu osnivati odgovarajuće ustanove i organizacije, u skladu sa zakonom.
+
+<a id="cl33-st2"></a>Socijalna i dobrotvorna delatnost crkava i verskih zajednica je odvojena od njihove bogoslužbene delatnosti.
+
+<a id="cl33-st3"></a>Crkve i verske zajednice, kao i ustanove i organizacije iz stava 1. ovog člana, dužne su da u vršenju socijalne i dobrotvorne delatnosti vidno istaknu svoj puni naziv pod kojim su registrovane, a u slučaju ustanova i organizacija i puni naziv crkve ili verske zajednice koja je njihov osnivač.
+
+#### 2. Obrazovna delatnost
+
+###### Član 34 – Verske obrazovne ustanove
+
+<a id="cl34-st1"></a>Crkve i verske zajednice mogu osnivati ustanove radi obrazovanja budućih sveštenika odnosno verskih službenika, unapređivanja duhovne i teološke kulture i drugih srodnih ciljeva (u daljem tekstu: verske obrazovne ustanove).
+
+###### Član 35 – Osnivanje obrazovnih ustanova prema opštim propisima
+
+<a id="cl35-st1"></a>Radi ostvarivanja obrazovno-vaspitnog rada, odnosno obavljanja delatnosti visokog obrazovanja u svim obrazovno-naučnim, odnosno obrazovno-umetničkim poljima, crkve i verske zajednice mogu osnivati i predškolske ustanove, osnovne škole, gimnazije, stručne i umetničke srednje škole i visokoškolske ustanove u skladu sa zakonom.
+
+###### Član 35a – Visokoškolske ustanove Srpske Pravoslavne Crkve
+
+<a id="cl35a-st1"></a>Imajući u vidu istorijsku ulogu Srpske Pravoslavne Crkve u razvoju obrazovanja, nauke, kulture i očuvanju duhovnog i nacionalnog identiteta srpskog naroda i Republike Srbije, Srpska Pravoslavna Crkva osniva poseban univerzitet, kao visokoškolsku ustanovu koja ima poseban društveni značaj.
+
+<a id="cl35a-st2"></a>Osnivač univerziteta iz stava 1. ovog člana zajedno sa Srpskom Pravoslavnom Crkvom može biti i pravno, odnosno fizičko lice, kao i Republika Srbija, na osnovu odluke Srpske Pravoslavne Crkve i drugih osnivača.
+
+<a id="cl35a-st3"></a>U slučaju iz stava 2. ovog člana međusobna prava i obaveze osnivača, osnivački udeli, način finansiranja i druga povezana pitanja uređuju se ugovorom između osnivača. U slučaju kada je jedan od osnivača Republika Srbija, ugovor se potpisuje sa Vladom, uz pribavljeno mišljenje ministarstva nadležnog za visoko obrazovanje.
+
+<a id="cl35a-st4"></a>Visokoškolska ustanova čiji je osnivač Srpska Pravoslavna Crkva ne dostavlja dokaz o osnivačkom kapitalu ili bankarskoj garanciji uz zahtev za početnu akreditaciju, odnosno prvu i svaku narednu akreditaciju visokoškolske ustanove i studijskih programa, odnosno za vršenje upisa studenata na akreditovane studijske programe.
+
+<a id="cl35a-st5"></a>Univerzitet iz stava 1. ovog člana i visokoškolska ustanova čiji su osnivači Republika Srbija i Srpska Pravoslavna Crkva, odnosno čiji je osnivač Srpska Pravoslavna Crkva, koja je u sastavu univerziteta iz stava 1. ovog člana, stiču sredstva za sprovođenje akreditovanih studijskih programa u okviru svoje delatnosti na osnovu ugovora koji visokoškolska ustanova zaključuje sa Vladom, po prethodno pribavljenom mišljenju ministarstva nadležnog za visoko obrazovanje.
+
+<a id="cl35a-st6"></a>Sredstva za finansiranje ustanova iz stava 5. ovog člana za sve namene za koje sredstva obezbeđuje osnivač u skladu sa zakonom kojim se uređuje visoko obrazovanje, obezbeđuju se u budžetu Republike Srbije.
+
+<a id="cl35a-st7"></a>Vlada donosi odluku o broju studenata za upis u prvu godinu akreditovanog studijskog programa koji se finansira iz budžeta Republike Srbije, za visokoškolsku ustanovu iz stava 5. ovog člana, odnosno dodatni broj studenata čije se studije finansiraju iz budžeta Republike Srbije za realizaciju afirmativnih mera.
+
+<a id="cl35a-st8"></a>U narednim godinama studija broj studenata iz stava 7. ovog člana visokoškolska ustanova može povećati za najviše 20% u odnosu na prethodnu godinu, u skladu sa odlukom nadležnog organa visokoškolske ustanove.
+
+<a id="cl35a-st9"></a>Studenti iz st. 7. i 8. ovog člana imaju ista prava i obaveze kao i studenti koji se finansiraju iz budžeta Republike Srbije na visokoškolskim ustanovama čiji je jedini osnivač Republika Srbija, u skladu sa zakonom kojim se uređuje visoko obrazovanje i studentski standard.
+
+<a id="cl35a-st10"></a>U cilju obavljanja naučnoistraživačke delatnosti od opšteg interesa i komercijalizacije rezultata naučnoistraživačkog ili umetničkoistraživačkog rada visokoškolska ustanova iz stava 5. ovog člana može biti osnivač naučnoistraživačke organizacije, u skladu sa zakonom.
+
+<a id="cl35a-st11"></a>Akreditovana naučnoistraživačka organizacija iz stava 10. ovog člana finansira se u skladu sa zakonom kojim se uređuje sistem nauke i istraživanja.
+
+<a id="cl35a-st12"></a>U cilju unapređenja praktičnih veština studenata, realizacije dualnog modela studija i razvoja saradnje sa privredom, visokoškolska ustanova iz stava 5. ovog člana može da obrazuje trening centar kao posebnu organizacionu jedinicu.
+
+<a id="cl35a-st13"></a>Odluku o obrazovanju trening centra donosi organ upravljanja visokoškolske ustanove iz stava 5. ovog člana.
+
+<a id="cl35a-st14"></a>Sredstva za obrazovanje i rad trening centra obezbeđuju se iz budžeta Republike Srbije u okviru sredstava namenjenih za rad visokoškolske ustanove iz stava 5. ovog člana, sopstvenih prihoda visokoškolske ustanove koja je obrazovala trening centar u smislu zakona kojim se uređuje visoko obrazovanje, sredstava osnivača visokoškolske ustanove, projekata, donacija i drugih izvora u skladu sa zakonom.
+
+<a id="cl35a-st15"></a>Poseban društveni značaj univerziteta iz stava 1. ovog člana ne utiče na ravnopravan pravni položaj drugih crkava i verskih zajednica, niti dovodi u pitanje njihovo pravo da osnivaju visokoškolske ustanove i ostvaruju prava u oblasti obrazovanja, nauke i kulture, u skladu sa zakonom.
+
+###### Član 36 – Verske obrazovne ustanove u sistemu obrazovanja
+
+<a id="cl36-st1"></a>Crkva i verska zajednica može pokrenuti postupak verifikacije, odnosno akreditacije verske obrazovne ustanove radi uključivanja u sistem obrazovanja, u skladu sa propisima o obrazovanju.
+
+<a id="cl36-st2"></a>Verske obrazovne ustanove koje dobiju verifikaciju, odnosno akreditaciju imaju pravo na finansiranje iz budžeta, srazmerno broju vernika prema poslednjem popisu stanovništva u Republici.
+
+<a id="cl36-st3"></a>Radi unapređivanja verske slobode i prosvete, država može pružati finansijsku pomoć i verskim obrazovnim ustanovama koje nisu uključene u sistem obrazovanja.
+
+###### Član 37 – Autonomija verskih obrazovnih ustanova
+
+<a id="cl37-st1"></a>Verske obrazovne ustanove imaju organizacionu i programsku autonomiju.
+
+<a id="cl37-st2"></a>Crkva i verska zajednica samostalno utvrđuje nastavni plan i program, udžbenike i priručnike, postavlja i razrešava nastavno i ostalo osoblje i vrši nadzor nad radom verske obrazovne ustanove.
+
+<a id="cl37-st3"></a>Verske obrazovne ustanove uključene u sistem obrazovanja dužne su da poštuju uslove i standarde koji važe u sistemu obrazovanja, u skladu sa propisima o obrazovanju.
+
+###### Član 38 – Svedočanstva i diplome verskih obrazovnih ustanova
+
+<a id="cl38-st1"></a>Svedočanstva i diplome verifikovanih odnosno akreditovanih verskih obrazovnih ustanova imaju isto pravno dejstvo kao i odgovarajuća svedočanstva i diplome stečene u državnim obrazovnim ustanovama.
+
+<a id="cl38-st2"></a>Svedočanstva i diplome stečene u ostalim verskim obrazovnim ustanovama po sprovedenom postupku utvrđivanja ekvivalencije pred nadležnim državnim organom mogu imati isto pravno dejstvo kao i odgovarajuća svedočanstva i diplome stečene u državnim obrazovnim ustanovama.
+
+###### Član 39 – Socijalna prava učenika i studenata verskih obrazovnih ustanova
+
+<a id="cl39-st1"></a>Redovni učenici i studenti verskih obrazovnih ustanova imaju pravo na zdravstvenu i socijalnu zaštitu, učenički i studentski standard i odlaganje i civilno služenje vojnog roka, a njihovi roditelji pravo na dečiji dodatak, pod istim uslovima koji važe za učenike i studente državnih obrazovnih ustanova.
+
+###### Član 40 – Verska nastava u državnim i privatnim školama
+
+<a id="cl40-st1"></a>Jemči se pravo na versku nastavu u državnim i privatnim osnovnim i srednjim školama, u skladu sa zakonom.
+
+#### 3. Kulturna delatnost
+
+###### Član 41 – Nosioci kulturne i naučne delatnosti
+
+<a id="cl41-st1"></a>Nosioci kulturne i naučne delatnosti crkava i verskih zajednica su manastiri, riznice, muzeji, arhivi, naučnoistraživačke ustanove, biblioteke, specijalizovane škole i ustanove, umetničke i konzervatorsko-restauratorske radionice, kulturno-umetnička društva, horovi i druge ustanove i udruženja.
+
+<a id="cl41-st2"></a>Verska zdanja i ustanove od izuzetnog istorijskog, nacionalnog i kulturnog značaja uživaju posebnu zaštitu, brigu i finansijsku podršku državnih organa i organa lokalne samouprave.
+
+###### Član 42 – Zaštita sakralnog nasleđa i kulturnih dobara
+
+<a id="cl42-st1"></a>Crkve i verske zajednice mogu osnivati stručne i naučne ustanove za zaštitu sakralnog nasleđa u okviru jedinstvenog sistema zaštite, u skladu sa zakonom.
+
+<a id="cl42-st2"></a>Verifikovane ustanove iz prethodnog stava mogu uživati finansijsku podršku iz budžeta Republike Srbije ili budžeta jedinice lokalne samouprave.
+
+<a id="cl42-st3"></a>Radi obavljanja naučnoistraživačke delatnosti od opšteg interesa, crkve i verske zajednice, odnosno visokoškolske ustanove čiji su osnivači crkve i verske zajednice mogu osnivati naučnoistraživačke organizacije u skladu sa zakonom.
+
+###### Član 43 – Informativna i izdavačka delatnost
+
+<a id="cl43-st1"></a>Radi unapređivanja verske slobode i slobode informisanja crkve i verske zajednice imaju pravo da u skladu sa Ustavom i zakonom koriste javni radiodifuzni servis, kao i da samostalno ostvaruju sopstvenu informativnu i izdavačku delatnost.
+
+<a id="cl43-st2"></a>Crkve i verske zajednice dužne su da u svojoj informativnoj i izdavačkoj delatnosti vidno navedu svoj puni naziv.
+
+<a id="cl43-st3"></a>U obaveštavanju javnosti o svojim aktivnostima crkve i verske zajednice su dužne da jasno navedu prirodu i sadržaj određene aktivnosti.
+
+###### Član 44 – Finansiranje kulturnih i naučnih ustanova i programa
+
+<a id="cl44-st1"></a>Radi unapređivanja verske slobode i kulture nadležni državni organ i organ lokalne samouprave može, u skladu sa mogućnostima, da obezbeđuje dotacije crkvama i verskim zajednicama za njihove kulturne i naučne ustanove i programe.
+
+<a id="cl44-st2"></a>Crkve i verske zajednice imaju pravo da konkurišu za dodelu sredstava za realizaciju kulturnih i naučnih programa kod nadležnih državnih organa i komisija pod istim uslovima kao i druga pravna i fizička lica.
+
+### IV. PRELAZNE I ZAVRŠNE ODREDBE
+
+###### Član 45 – Rok za donošenje podzakonskog akta
+
+<a id="cl45-st1"></a>Propis za izvršavanje ovog zakona ministar nadležan za poslove vera doneće u roku od 90 dana od dana stupanja na snagu ovog zakona.
+
+###### Član 46 – Stupanje ovog zakona na snagu
+
+<a id="cl46-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Odredbe koje nisu unete u prečišćen tekst: Zakon o izmeni i dopunama Zakona o crkvama i verskim zajednicama ("Sl. glasnik RS", br. 80/2026)
+
+###### Član 4
+
+<a id="izm-80-2026-cl4-st1"></a>Student upisan na akreditovan studijski program koji izvodi visokoškolska ustanova iz člana 2. ovog zakona (član 35a stav 5), koji u tekućoj školskoj godini ostvari 48 ESPB bodova ima pravo da se u narednoj školskoj godini finansira iz budžeta, ako se rangira u okviru ukupnog broja studenata čije se studije finansiraju iz budžeta, u skladu sa zakonom koji uređuje visoko obrazovanje.
+
+###### Član 5
+
+<a id="izm-80-2026-cl5-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.

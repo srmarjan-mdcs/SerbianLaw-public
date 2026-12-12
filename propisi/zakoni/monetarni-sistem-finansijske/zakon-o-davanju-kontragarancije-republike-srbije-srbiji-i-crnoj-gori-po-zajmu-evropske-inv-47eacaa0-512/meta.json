@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-kontragarancije-republike-srbije-srbiji-i-crnoj-gori-po-zajmu-evropske-inv-47eacaa0-512",
+  "naziv": "Zakon o davanju kontragarancije Republike Srbije Srbiji i Crnoj Gori po zajmu Evropske investicione banke za finansiranje projekta obnove energetskog sektora u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-11-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/47eacaa0-5129-4d21-b384-a19d5ce44403",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/47eacaa0-5129-4d21-b384-a19d5ce44403?lawActId=422989",
+    "pis_guid": "47eacaa0-5129-4d21-b384-a19d5ce44403",
+    "pis_id": 422989,
+    "verzija_guid": "BC11BE9A-1C1B-4615-8880-2C56B8756755",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/120/1",
+    "glasnici_u_pis": [
+      "120/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "16e7d6dbae2f456ac4b26f88261f2c13318b8a9a2bd47ec7821d60a63bd5e51c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

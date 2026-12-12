@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-javnim-nabavkama",
+  "naziv": "Zakon o javnim nabavkama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-24"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e2d963ee-159e-4e17-a62a-2573bc1fb592",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e2d963ee-159e-4e17-a62a-2573bc1fb592?lawActId=436298",
+    "pis_guid": "e2d963ee-159e-4e17-a62a-2573bc1fb592",
+    "pis_id": 436298,
+    "verzija_guid": "9D1DD273-1FF7-4E17-8608-E7138E73A304",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/91/1",
+    "glasnici_u_pis": [
+      "91/2019",
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "32e76c9fced3334c00277690299e0400870bfd98513a0808b2cd0ec5bb301eb5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

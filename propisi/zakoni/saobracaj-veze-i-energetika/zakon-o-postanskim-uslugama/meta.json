@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-postanskim-uslugama",
+  "naziv": "Zakon o poštanskim uslugama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2ec8229-e3af-4ce0-8990-013a1f85a1ee",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2ec8229-e3af-4ce0-8990-013a1f85a1ee?lawActId=438290",
+    "pis_guid": "d2ec8229-e3af-4ce0-8990-013a1f85a1ee",
+    "pis_id": 438290,
+    "verzija_guid": "0aefbdb6-ca89-4335-b30d-e5b08ce349c9",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/12",
+    "glasnici_u_pis": [
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "af3d85535a072deb560207610a8f2cd1fd72c492217ac5e3185c54f8e76d7562",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-priznavanju-sorti-poljoprivrednog-bilja",
+  "naziv": "Zakon o priznavanju sorti poljoprivrednog bilja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-05-07"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b714fd67-99a2-450d-8cde-17c93513e5a0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b714fd67-99a2-450d-8cde-17c93513e5a0?lawActId=438307",
+    "pis_guid": "b714fd67-99a2-450d-8cde-17c93513e5a0",
+    "pis_id": 438307,
+    "verzija_guid": "9e5c7744-9150-45ea-a0fa-5c062eeb5dbe",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/30/10",
+    "glasnici_u_pis": [
+      "30/2010",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ebd147be7dedc1ffc320147339600ad9ea7e40e8580c9f39e76d9c233d7d47fe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

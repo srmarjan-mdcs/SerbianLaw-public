@@ -74,7 +74,7 @@ describe("razlika po rečima", () => {
   });
 });
 
-import { hammingKandidati, lazniVektor, uBinarno, type VektorskiIndeks } from "../src/vektori";
+import { hammingKandidati, lazniVektor, uBinarno, uBinarnoProj, type VektorskiIndeks } from "../src/vektori";
 
 describe("vektori (isti format kao skripte/vektori_zajednicko.py)", () => {
   const primeri: { tekst: string; prvih8: number[]; binarno16: number[] }[] = JSON.parse(
@@ -93,7 +93,7 @@ describe("vektori (isti format kao skripte/vektori_zajednicko.py)", () => {
     const bitovi = new Uint32Array(vektori.length * 32);
     vektori.forEach((v, i) => bitovi.set(uBinarno(v), i * 32));
     const akti = Uint16Array.from(tekstovi, (_, i) => i % 2);
-    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, bitovi, akti, aktiImena: ["a", "b"] };
+    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, reci: 32, bitovi, proj: null, akti, aktiImena: ["a", "b"] };
     expect(hammingKandidati(ix, vektori[123], 5)[0]).toBe(123);
     expect(hammingKandidati(ix, vektori[123], 5, 0).every((i) => i % 2 === 0)).toBe(true);
   });
@@ -102,7 +102,7 @@ describe("vektori (isti format kao skripte/vektori_zajednicko.py)", () => {
     const bitovi = new Uint32Array(vektori.length * 32);
     vektori.forEach((v, i) => bitovi.set(uBinarno(v), i * 32));
     const akti = Uint16Array.from(vektori, (_, i) => (i < 50 ? 1 : 0)); // akt 1: 50 vektora
-    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, bitovi, akti, aktiImena: ["a", "b"] };
+    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, reci: 32, bitovi, proj: null, akti, aktiImena: ["a", "b"] };
     const k = hammingKandidati(ix, vektori[10], 300, 1);
     expect(k.length).toBe(50);
     expect(k.every((i) => i < 50)).toBe(true);
@@ -115,7 +115,41 @@ describe("vektori (isti format kao skripte/vektori_zajednicko.py)", () => {
     const bitovi = new Uint32Array(2001 * 32);
     for (let i = 0; i < 2000; i++) bitovi.set(isti, i * 32);
     bitovi.set(uBinarno(cilj), 2000 * 32);
-    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: 2001, bitovi, akti: new Uint16Array(2001), aktiImena: ["a"] };
+    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: 2001, reci: 32, bitovi, proj: null, akti: new Uint16Array(2001), aktiImena: ["a"] };
     expect(hammingKandidati(ix, cilj, 10)[0]).toBe(2000);
+  });
+});
+
+describe("PCA projekcija (isto kao binarno_proj u skripte/vektori_zajednicko.py)", () => {
+  const p: { bitova: number; upiti: { tekst: string; bajtovi: number[] }[] } = JSON.parse(
+    readFileSync(new URL("./projekcija.json", import.meta.url), "utf8"),
+  );
+  // sintetička projekcija, ista kao u Pythonu koji je napravio projekcija.json
+  const w = new Float32Array(p.bitova * 1024);
+  for (let i = 0; i < p.bitova; i++) w.set(lazniVektor(`w ${i}`), i * 1024);
+  const mu = lazniVektor("mu").map((x) => x / 10);
+  for (const u of p.upiti) {
+    it(`bitovi projekcije: ${u.tekst}`, () => {
+      expect([...new Uint8Array(uBinarnoProj(lazniVektor(u.tekst), mu, w).buffer)]).toEqual(u.bajtovi);
+    });
+  }
+  it("Hamming nad projekcijom nalazi isti vektor i poštuje filter akta", () => {
+    const vektori = Array.from({ length: 500 }, (_, i) => lazniVektor(`stav ${i}`));
+    const reci = p.bitova / 32;
+    const bitovi = new Uint32Array(vektori.length * reci);
+    vektori.forEach((v, i) => bitovi.set(uBinarnoProj(v, mu, w), i * reci));
+    const akti = Uint16Array.from(vektori, (_, i) => i % 2);
+    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, reci, bitovi, proj: { mu, w }, akti, aktiImena: ["a", "b"] };
+    expect(hammingKandidati(ix, vektori[123], 5)).toContain(123);
+    expect(hammingKandidati(ix, vektori[124], 50, 1).every((i) => i % 2 === 1)).toBe(true);
+  });
+});
+
+describe("spojiMeta", () => {
+  it("spaja delove koje pravi vektori_lokalno.podeli_meta", async () => {
+    const { spojiMeta } = await import("../src/vektori");
+    expect(spojiMeta({ akti: "[1]" }, "akti")).toBe("[1]");
+    expect(spojiMeta({ akti_delova: "3", "akti.0": "[\"a", "akti.1": "\", \"", "akti.2": "b\"]" }, "akti")).toBe('["a", "b"]');
+    expect(() => spojiMeta({ akti_delova: "2", "akti.0": "x" }, "akti")).toThrow();
   });
 });

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-srpskoj-akademiji-nauka-i-umetnosti",
+  "naziv": "Zakon o Srpskoj akademiji nauka i umetnosti",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "3. Akademija nauka i umetnosti i srpska enciklopedija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6ebd575e-751b-44e5-af81-d5eaa693a3e4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6ebd575e-751b-44e5-af81-d5eaa693a3e4?lawActId=288122",
+    "pis_guid": "6ebd575e-751b-44e5-af81-d5eaa693a3e4",
+    "pis_id": 288122,
+    "verzija_guid": "5026E434-AC7D-4A6E-BD4C-C63525A21FF2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2010/18/11",
+    "glasnici_u_pis": [
+      "18/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "86c2995e73e3af05e452cdf321ace27a7bf890df9f1c08bccd4078958c37ad20",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

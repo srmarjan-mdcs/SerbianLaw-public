@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-biocidnim-proizvodima",
+  "naziv": "Zakon o biocidnim proizvodima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/145c2d66-f86f-4efb-9e5f-770f9693ba28",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/145c2d66-f86f-4efb-9e5f-770f9693ba28?lawActId=433016",
+    "pis_guid": "145c2d66-f86f-4efb-9e5f-770f9693ba28",
+    "pis_id": 433016,
+    "verzija_guid": "75FF4AAF-A382-4E1F-B849-32C6C4240F8B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/109/1",
+    "glasnici_u_pis": [
+      "109/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "69d5ba8109f1be12cb34c720ee11fc9c05c9dc30987b1255da1ad006f01033f2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

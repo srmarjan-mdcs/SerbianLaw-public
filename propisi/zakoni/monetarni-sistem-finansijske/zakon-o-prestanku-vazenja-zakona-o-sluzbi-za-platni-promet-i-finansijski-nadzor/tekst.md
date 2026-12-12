@@ -1,0 +1,31 @@
+ZAKON
+
+o prestanku važenja Zakona o Službi za platni promet i finansijski nadzor
+
+„Službeni glasnik RS, broj 45 od 3. jula 1994.
+
+###### Član 1
+
+<a id="cl1-st1"></a>Zakon o Službi za platni promet i finansijski nadzor („Službeni glasnik RS“, broj 76/91) prestaje da važi danom stupanja na snagu ovog zakona
+
+###### Član 2
+
+<a id="cl2-st1"></a>Nepokretnosti i druga sredstva, koja je po bilansu stanja na dan 31. decembra 1993. Godine koristila Služba za platni promet i finansijski nadzor, kao sredstva u državnoj svojini kojima raspolaže Republika Srbija, koristi bez naknade Službi za platni promet osnovana Zakonom o platnom prometu („Službeni list SRJ“, br. 53/92, 6/93, 16/93 i 31/93), za obavljanje poslova iz ovog delokruga na teritoriji Republike Srbije, u skladu sa odredbama ovog zakona.
+
+<a id="cl2-st2"></a>Prava i obaveze u vezi korišćenja i održavanja nepokretnosti i drugih sredstava iz stava 1. Ovog člana uređuju se ugovorom, koji zaključuju Služba za platni promet i ministar finansija, u ime Republike Srbije.
+
+###### Član 3
+
+<a id="cl3-st1"></a>Nepokretnostima iz člana 2. Ovog zakona raspolaže Vlada Republike Srbije, u skladu sa zakonom.
+
+<a id="cl3-st2"></a>Sredstva ostvarena prodajom nepokretnosti u smislu stav 1. Ovog člana jesu sredstva Republike Srbije.
+
+<a id="cl3-st3"></a>Sredstva ostvarena prodajom drugih sredstava mogu se koristiti za opremanje Službe za platni promet za obavljanje poslova iz svog delokruga na teritoriji Republike Srbije.
+
+###### Član 4
+
+<a id="cl4-st1"></a>Poslovi kontrole koje, do donošenja posebnog saveznog zakona, u smislu člana 66. Zakona o platnom prometu („Službeni list SRJ“, br. 53/92, 6/93, 16/93 i 31/93), obavlja Služba za platni promet, odnosno Glavna filijala za teritoriju Republike Srbije, jesu poslovi i kontrole pravnih lica i radnji koje vode poslovne knjige, utvrđeni republičkim zakonom i drugim republičkim propisima.
+
+###### Član 5
+
+<a id="cl5-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije“.

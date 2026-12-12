@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-izmedju-vlade-republike-srbije-i-vlade-hong-konga-specijanog",
+  "naziv": "Zakon o potvrđivanju Ugovora između Vlade Republike Srbije i Vlade Hong Konga Specijanog administrativnog regiona Narodne Republike Kine o otklanjanju dvostrukog oporezivanja u odnosu na poreze na dohodak i na imovinu i sprečavanju poreske evazije i izbegavanja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "IV JAVNI PRIHODI",
+    "2. Oporezivanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c4455c96-526e-4fa5-80cb-90bd1be33ddf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c4455c96-526e-4fa5-80cb-90bd1be33ddf?lawActId=431406",
+    "pis_guid": "c4455c96-526e-4fa5-80cb-90bd1be33ddf",
+    "pis_id": 431406,
+    "verzija_guid": "F8E073C2-2903-4C9A-8062-4DF5180AF3FD",
+    "eli": "/eli/rep/mu/skupstina/zakon/2020/7/4",
+    "glasnici_u_pis": [
+      "7/2020"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "89afb14677557696d9aad64ddad3afc3d81920241438917242d516b487b5ff2e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

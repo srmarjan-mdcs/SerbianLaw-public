@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-centralnom-registru-stanovnistva",
+  "naziv": "Zakon o Centralnom registru stanovništva",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "10. Lično ime, lična karta, matični broj građana"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "17/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-03-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "17/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/663ae437-cfbd-4aea-9f6d-396e4c13c5ec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/663ae437-cfbd-4aea-9f6d-396e4c13c5ec?lawActId=428001",
+    "pis_guid": "663ae437-cfbd-4aea-9f6d-396e4c13c5ec",
+    "pis_id": 428001,
+    "verzija_guid": "E1970F48-C6A5-46E4-970F-020995D288FE",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/17/1",
+    "glasnici_u_pis": [
+      "17/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "907adcc302b6255aadd66de957d620ee5fa91a41ae3de8f582d40fec3d30fef8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

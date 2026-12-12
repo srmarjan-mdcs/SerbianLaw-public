@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-izdavanja-gra",
+  "naziv": "Zakon o utvrđivanju javnog interesa i posebnim postupcima eksproprijacije i izdavanja građevinske dozvole radi realizacije projekta ‘‘Beograd na vodi’’",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "3. Eksproprijacija i drugi oblici ograničavanja svojine i vraćanje imovine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "34/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-04-14"
+    },
+    {
+      "broj": "103/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-14"
+    },
+    {
+      "broj": "153/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-12-21"
+    },
+    {
+      "broj": "80/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "80/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/42c3b422-e36d-4fe1-9064-ad2b3761c6f5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/42c3b422-e36d-4fe1-9064-ad2b3761c6f5?lawActId=440516",
+    "pis_guid": "42c3b422-e36d-4fe1-9064-ad2b3761c6f5",
+    "pis_id": 440516,
+    "verzija_guid": "3dc5d412-0ed0-4a83-a21c-dbe7ca1cfad5",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/34/1",
+    "glasnici_u_pis": [
+      "34/2015",
+      "103/2015",
+      "153/2020",
+      "80/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fac5eccce3bc6262b83aef6d6be4ab2bda6a88964f1b03f8ce974e5e4b44eb36",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

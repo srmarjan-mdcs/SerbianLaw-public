@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-budzetu-republike-srbije-za-2025-godinu",
+  "naziv": "Zakon o budžetu Republike Srbije za 2025. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-11-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71ebaab0-d13d-4db7-a1fc-81dc220501e0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71ebaab0-d13d-4db7-a1fc-81dc220501e0?lawActId=437836",
+    "pis_guid": "71ebaab0-d13d-4db7-a1fc-81dc220501e0",
+    "pis_id": 437836,
+    "verzija_guid": "b009f68d-f753-4382-937c-dc0c1552336c",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2024/94/1",
+    "glasnici_u_pis": [
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c9b05c81271bfd1658c726054aaaa480073e2f59b1d6c9f89a30e9ab9675d6ca",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "zakon-o-osnovnom-obrazovanju-i-vaspitanju",
+  "naziv": "Zakon o osnovnom obrazovanju i vaspitanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "7. Osnovno i predškolsko obrazovanje i vaspitanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-06-25"
+    },
+    {
+      "broj": "101/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-11-10"
+    },
+    {
+      "broj": "27/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-06"
+    },
+    {
+      "broj": "10/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-02-15"
+    },
+    {
+      "broj": "129/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-28"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1b4aec96-a7be-4ba6-8ffb-d19ef87b4f9a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1b4aec96-a7be-4ba6-8ffb-d19ef87b4f9a?lawActId=438306",
+    "pis_guid": "1b4aec96-a7be-4ba6-8ffb-d19ef87b4f9a",
+    "pis_id": 438306,
+    "verzija_guid": "891cdbd6-6d2c-48ea-8644-6e5345e49ddb",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2013/55/1",
+    "glasnici_u_pis": [
+      "55/2013",
+      "101/2017",
+      "27/2018",
+      "10/2019",
+      "129/2021",
+      "92/2023",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "80ac830da872eb9978f397578676fde61f7ca724c8e8e3f386c6970c8bc92396",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 4 brojeva članova: 96, 97, 98, 99"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 55/2013, 101/2017, 27/2018, 10/2019, 129/2021, 129/2021, 92/2023, 19/2025; registar: 55/2013, 101/2017, 27/2018, 10/2019, 129/2021, 92/2023, 19/2025"
+    }
+  ]
+}

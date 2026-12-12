@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-uspostavljanju-i-funkcionisanju-sistema-za-upravljanje-kohezionom-politikom",
+  "naziv": "Zakon o uspostavljanju i funkcionisanju sistema za upravljanje kohezionom politikom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "1. Planiranje razvoja, regionalni razvoj i nerazvijena područja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a323a9e3-b2ee-4377-ae4f-3fb07ef5af77",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a323a9e3-b2ee-4377-ae4f-3fb07ef5af77?lawActId=439976",
+    "pis_guid": "a323a9e3-b2ee-4377-ae4f-3fb07ef5af77",
+    "pis_id": 439976,
+    "verzija_guid": "9d838bbd-6084-46f2-8012-a14d0e0472c3",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2026/35/4",
+    "glasnici_u_pis": [
+      "35/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "354a8ba519e697d39550f2710d5e69b48638573b87b6f509c765fcfeb69f082e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+ZAKON
+
+o amnestiji
+
+„Službeni glasnik RS“, broj 18 od 26. marta 2010.
+
+###### Član 1
+
+<a id="cl1-st1"></a>Daje se amnestija licima koja su od 18. aprila 2006. godine do dana stupanja na snagu ovog zakona učinila, odnosno za koja postoji osnovana sumnja da su učinila krivična dela: izbegavanje vojne obaveze iz člana 394, izbegavanje popisa i pregleda iz člana 395, neizvršavanje materijalne obaveze iz člana 396, izbegavanje vojne službe onesposobljavanjem i obmanom iz člana 397. i samovoljno odsustvovanje i bekstvo iz Vojske Srbije iz člana 399, propisana Krivičnim zakonikom („Službeni glasnik RS”, br. 85/05, 88/05 – ispravka, 107/05 – ispravka, 72/09 i 111/09).
+
+<a id="cl1-st2"></a>Amnestija lica iz stava 1. ovog člana obuhvata oslobođenje od krivičnog gonjenja, oslobođenje od izvršenja kazne i brisanje osude.
+
+###### Član 2
+
+<a id="cl2-st1"></a>Ako protiv lica iz člana 1. ovog zakona nije pokrenut krivični postupak, postupak se neće pokrenuti, a ako je krivični postupak u toku – obustaviće se.
+
+<a id="cl2-st2"></a>Ako je licu iz člana 1. ovog zakona pravnosnažno izrečena kazna zatvora, oslobodiće se od izvršenja te kazne u celini ili delu koji nije izvršen.
+
+###### Član 3
+
+<a id="cl3-st1"></a>Amnestija ne dira u prava trećih lica koja se zasnivaju na osudi.
+
+###### Član 4
+
+<a id="cl4-st1"></a>Za lice protiv koga se vodi krivični postupak ili je taj postupak pravnosnažno okončan, rešenje o amnestiji donosi nadležan sud prvog stepena po službenoj dužnosti.
+
+###### Član 5
+
+<a id="cl5-st1"></a>Ako se lice iz člana 1. ovog zakona na koje se odnosi amnestija nalazi u pritvoru, nadležni sud doneće rešenje o ukidanju pritvora.
+
+<a id="cl5-st2"></a>Za lice iz člana 1. ovog zakona koje se nalazi na izdržavanju kazne zatvora, rešenje o oslobođenju od daljeg izdržavanja kazne doneće prvostepeni sud opšte nadležnosti na čijem se području nalazi kazneno-popravni zavod, odnosno okružni zatvor.
+
+<a id="cl5-st3"></a>Rešenje iz st. 1. i 2. ovog člana doneće se po službenoj dužnosti, u roku od tri dana od dana stupanja na snagu ovog zakona.
+
+###### Član 6
+
+<a id="cl6-st1"></a>Rešenje iz čl. 4. i 5. ovog zakona može se doneti i na zahtev okrivljenog ili osuđenog lica ili lica koje u korist optuženog može izjaviti žalbu.
+
+###### Član 7
+
+<a id="cl7-st1"></a>Protiv rešenja o primeni amnestije žalbu mogu izjaviti javni tužilac, okrivljeni i njegov branilac, osuđeni i lice koje je ovlašćeno da u korist optuženog izjavi žalbu ako je ono podnelo zahtev.
+
+<a id="cl7-st2"></a>Žalba iz stava 1. ovog člana ne zadržava izvršenje rešenja.
+
+###### Član 8
+
+<a id="cl8-st1"></a>Ako se lice na koje se odnosi rešenje o primeni amnestije iz člana 1. ovog zakona nalazi u pritvoru ili na izdržavanju kazne zatvora, sud će odrediti da se odmah pusti na slobodu.
+
+###### Član 9
+
+<a id="cl9-st1"></a>Brisanje osude iz kaznene evidencije za krivična dela iz člana 1. ovog zakona izvršiće po službenoj dužnosti organ koji vodi kaznenu evidenciju, u roku od tri dana od dana stupanja na snagu ovog zakona.
+
+<a id="cl9-st2"></a>Brisanje osude iz stava 1. ovog člana izvršiće se i na zahtev lica koje može podneti zahtev za davanje amnestije po ovom zakonu.
+
+###### Član 10
+
+<a id="cl10-st1"></a>Ako ovim zakonom nije drukčije određeno, postupak o primeni amnestije po ovom zakonu sprovodi se po odredbama Zakonika o krivičnom postupku.
+
+###### Član 11
+
+<a id="cl11-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.

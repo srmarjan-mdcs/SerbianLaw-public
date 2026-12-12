@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-sprecavanju-dopinga-u-sportu",
+  "naziv": "Zakon o sprečavanju dopinga u sportu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "15. Sport"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "111/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-10-15"
+    },
+    {
+      "broj": "47/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-10"
+    },
+    {
+      "broj": "63/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eb7011c1-83e1-495c-8b9d-70b214533325",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eb7011c1-83e1-495c-8b9d-70b214533325?lawActId=440333",
+    "pis_guid": "eb7011c1-83e1-495c-8b9d-70b214533325",
+    "pis_id": 440333,
+    "verzija_guid": "7efec3f3-dd92-4ce7-b9b5-be02ed6f8032",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2014/111/1",
+    "glasnici_u_pis": [
+      "111/2014",
+      "47/2021",
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "571e8af560892c7f2e60ff87359d577ee0c78871654d7a673dd9e00e55d8f38d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

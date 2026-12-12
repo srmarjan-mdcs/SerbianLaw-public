@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-priznavanju-sorti-poljoprivrednog-i-sumskog-bilja",
+  "naziv": "Zakon o priznavanju sorti poljoprivrednog i šumskog bilja",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/1998",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1998-03-06"
+    },
+    {
+      "broj": "37/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2002-07-03"
+    },
+    {
+      "broj": "135/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-12-21"
+    },
+    {
+      "broj": "18/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-02-24"
+    },
+    {
+      "broj": "45/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6453c3a5-0d49-46cb-8e83-9a2139b12d53",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6453c3a5-0d49-46cb-8e83-9a2139b12d53?lawActId=298412",
+    "pis_guid": "6453c3a5-0d49-46cb-8e83-9a2139b12d53",
+    "pis_id": 298412,
+    "verzija_guid": "806402F2-8ECB-467A-8132-E4D9256F1CDB",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1998/12/22",
+    "glasnici_u_pis": [
+      "12/1998",
+      "37/2002",
+      "135/2004",
+      "18/2005",
+      "45/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9779877f929cd9b05da4792fe619d2f9db1f403fea62e4505d23b44d7a3d754a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

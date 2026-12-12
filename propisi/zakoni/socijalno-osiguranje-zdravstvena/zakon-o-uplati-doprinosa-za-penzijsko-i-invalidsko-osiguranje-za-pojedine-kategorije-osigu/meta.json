@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-uplati-doprinosa-za-penzijsko-i-invalidsko-osiguranje-za-pojedine-kategorije-osigu",
+  "naziv": "Zakon o uplati doprinosa za penzijsko i invalidsko osiguranje za pojedine kategorije osiguranika – zaposlenih",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "85/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/952d426d-8f45-462a-9cc7-2d7aeb7ec43e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/952d426d-8f45-462a-9cc7-2d7aeb7ec43e?lawActId=426740",
+    "pis_guid": "952d426d-8f45-462a-9cc7-2d7aeb7ec43e",
+    "pis_id": 426740,
+    "verzija_guid": "7CB01DBF-EB6C-4FFF-AD00-63E567116691",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/85/3",
+    "glasnici_u_pis": [
+      "85/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5d58587e52a39cd154120da3314ef54b27fe0386caa9b770cabea90e58b2e3e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

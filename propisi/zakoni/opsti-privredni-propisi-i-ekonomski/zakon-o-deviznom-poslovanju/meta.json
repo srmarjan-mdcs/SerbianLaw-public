@@ -1,0 +1,90 @@
+{
+  "id": "zakon-o-deviznom-poslovanju",
+  "naziv": "Zakon o deviznom poslovanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "8. Devizno poslovanje i strana ulaganja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-19"
+    },
+    {
+      "broj": "31/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-05-09"
+    },
+    {
+      "broj": "93/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-09-28"
+    },
+    {
+      "broj": "119/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-12-17"
+    },
+    {
+      "broj": "139/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-12-18"
+    },
+    {
+      "broj": "30/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-04-20"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5951c2df-2f76-4ddd-a056-ba1ac914ce0d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5951c2df-2f76-4ddd-a056-ba1ac914ce0d?lawActId=438313",
+    "pis_guid": "5951c2df-2f76-4ddd-a056-ba1ac914ce0d",
+    "pis_id": 438313,
+    "verzija_guid": "5bcccbd2-3b7d-446d-ad38-10a5741f4db6",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/62/11",
+    "glasnici_u_pis": [
+      "62/2006",
+      "31/2011",
+      "93/2012",
+      "119/2012",
+      "139/2014",
+      "30/2018",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6d0d0fbf84681029ad6a5c211dc47ce7a7a68c326c7ce3dabec0bc67e4fdfbfe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

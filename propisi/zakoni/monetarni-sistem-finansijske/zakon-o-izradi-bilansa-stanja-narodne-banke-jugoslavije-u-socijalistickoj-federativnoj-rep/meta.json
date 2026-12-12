@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-izradi-bilansa-stanja-narodne-banke-jugoslavije-u-socijalistickoj-federativnoj-rep",
+  "naziv": "Zakon o izradi bilansa stanja Narodne banke Jugoslavije u Socijalističkoj Federativnoj Republici Jugoslaviji, o izradi bilansa stanja Narodne banke Jugoslavije u Saveznoj Republici Jugoslaviji i o pokriću viška rashoda nad prihodima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "1. Narodna banka"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "11/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/74d42a6a-a61a-4b5b-a1fc-7ab3643d5531",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/74d42a6a-a61a-4b5b-a1fc-7ab3643d5531?lawActId=272326",
+    "pis_guid": "74d42a6a-a61a-4b5b-a1fc-7ab3643d5531",
+    "pis_id": 272326,
+    "verzija_guid": "87546E97-4932-4F59-A0DE-A4B2769F6629",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/11/3",
+    "glasnici_u_pis": [
+      "11/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e21eb8f213be5e1e9c4e799e650cc89271da7b440d66b90844179d04a19aa2e3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

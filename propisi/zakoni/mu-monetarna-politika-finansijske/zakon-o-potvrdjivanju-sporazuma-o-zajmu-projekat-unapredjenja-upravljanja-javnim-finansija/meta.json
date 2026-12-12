@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-projekat-unapredjenja-upravljanja-javnim-finansija",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu (Projekat unapređenja upravljanja javnim finansijama za zelenu tranziciju) između Republike Srbije i Međunarodne banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "4/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-08-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "4/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/21ae3ce4-ad9d-47bf-8f66-48b02e2a2c60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/21ae3ce4-ad9d-47bf-8f66-48b02e2a2c60?lawActId=435829",
+    "pis_guid": "21ae3ce4-ad9d-47bf-8f66-48b02e2a2c60",
+    "pis_id": 435829,
+    "verzija_guid": "8A6433A1-830E-48A1-A73B-F88744EB01B4",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/4/3",
+    "glasnici_u_pis": [
+      "4/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "daf6962d05e746e06d60a30cb55267cebde93d30a5e9d380a3b97125e66236d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

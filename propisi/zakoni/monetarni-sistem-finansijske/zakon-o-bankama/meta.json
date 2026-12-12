@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-bankama",
+  "naziv": "Zakon o bankama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "2. Banke i druge finansijske organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-02"
+    },
+    {
+      "broj": "91/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-03"
+    },
+    {
+      "broj": "14/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-02-04"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a9c8589-43f1-4946-a350-f76bbfa69447",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a9c8589-43f1-4946-a350-f76bbfa69447?lawActId=438334",
+    "pis_guid": "9a9c8589-43f1-4946-a350-f76bbfa69447",
+    "pis_id": 438334,
+    "verzija_guid": "58db72b7-1ffd-442f-a3e9-6fe3c10c2f39",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/107/4",
+    "glasnici_u_pis": [
+      "107/2005",
+      "91/2010",
+      "14/2015",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35284c66506bc00042e00a1331906665b9aee1e239288de1bbbd74dc0d4a18c6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 2 brojeva članova: 120, 121"
+    }
+  ]
+}

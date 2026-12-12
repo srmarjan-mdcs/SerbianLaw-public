@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-evropske-unije-s-jedne-strane-i-republike-srbije-s",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Evropske unije, s jedne strane i Republike Srbije, s druge strane o pridruživanju Republike Srbije programu EU4HEALTH",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "1. Zdravstvo, socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f92c7bc7-4397-4325-8f39-79b23118f2a9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f92c7bc7-4397-4325-8f39-79b23118f2a9?lawActId=440031",
+    "pis_guid": "f92c7bc7-4397-4325-8f39-79b23118f2a9",
+    "pis_id": 440031,
+    "verzija_guid": "c4ad151c-04e4-4ecc-8775-22f07eea4e51",
+    "eli": "/eli/rep/mu/skupstina/zakon/2026/3/10",
+    "glasnici_u_pis": [
+      "3/2026"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4f42a58ca119b62c8ad236372ea7702dd92b0795e7f386b031275dd4543ca9f6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

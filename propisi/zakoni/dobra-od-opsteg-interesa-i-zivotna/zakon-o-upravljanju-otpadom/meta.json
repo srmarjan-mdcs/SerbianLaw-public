@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-upravljanju-otpadom",
+  "naziv": "Zakon o upravljanju otpadom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "15. Upravljanje otpadom"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/37a96561-ca7c-4304-b8c5-d7657786e5ff",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/37a96561-ca7c-4304-b8c5-d7657786e5ff?lawActId=439331",
+    "pis_guid": "37a96561-ca7c-4304-b8c5-d7657786e5ff",
+    "pis_id": 439331,
+    "verzija_guid": "2881c91e-683e-4188-bf9c-5c20f429849c",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/35",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2a030d4e1f6bbc64f154f774e99eb69a8bfa45cf51ae08c5cf6c5b999686b3c7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

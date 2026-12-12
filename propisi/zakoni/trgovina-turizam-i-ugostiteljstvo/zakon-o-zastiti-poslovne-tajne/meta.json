@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zastiti-poslovne-tajne",
+  "naziv": "Zakon o zaštiti poslovne tajne",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "3. Zaštita konkurencije i kontrola državne pomoći"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6e0c74bd-f0a6-442f-9f07-12a566de23b1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6e0c74bd-f0a6-442f-9f07-12a566de23b1?lawActId=432289",
+    "pis_guid": "6e0c74bd-f0a6-442f-9f07-12a566de23b1",
+    "pis_id": 432289,
+    "verzija_guid": "9B508A95-345E-4D19-808D-E10BF5F85018",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/53/3",
+    "glasnici_u_pis": [
+      "53/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7ddf009ec6777e176a8e9a128a8a3360b33da3d735fa331da3adc87a1b2c1573",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

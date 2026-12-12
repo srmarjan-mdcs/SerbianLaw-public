@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave",
+  "naziv": "Zakon o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "2. Radni odnosi u državnim organima, autonomnim pokrajinama i jedinicama lokalne samouprave"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-03-04"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "114/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-11-30"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5d7e4dfd-c612-4823-8cc4-67d14b8eee20",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5d7e4dfd-c612-4823-8cc4-67d14b8eee20?lawActId=436378",
+    "pis_guid": "5d7e4dfd-c612-4823-8cc4-67d14b8eee20",
+    "pis_id": 436378,
+    "verzija_guid": "0CC55840-70C8-47E7-A39B-6CF4F4826931",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/21/1",
+    "glasnici_u_pis": [
+      "21/2016",
+      "113/2017",
+      "95/2018",
+      "114/2021",
+      "92/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8b4104ba4ec2a72ada31ed1f899bf9c8e1eee7beda3b3a4c95d941da58a210fa",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 21/2016, 113/2017, 113/2017, 95/2018, 114/2021, 92/2023; registar: 21/2016, 113/2017, 95/2018, 114/2021, 92/2023"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-zdravstvenom-osiguranju",
+  "naziv": "Zakon o zdravstvenom osiguranju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "4. Zdravstveno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-03"
+    },
+    {
+      "broj": "92/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-27"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c48bc4c1-31f2-485a-a483-631bece24d53",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c48bc4c1-31f2-485a-a483-631bece24d53?lawActId=439325",
+    "pis_guid": "c48bc4c1-31f2-485a-a483-631bece24d53",
+    "pis_id": 439325,
+    "verzija_guid": "7f1a78f0-5058-42e7-b5dd-7b31970e4e38",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/25/1",
+    "glasnici_u_pis": [
+      "25/2019",
+      "92/2023",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2bca3309e0bbc2b4dd25b64aaf8a00cb3c5914be40c0c0c4a4dde109726d6cdc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

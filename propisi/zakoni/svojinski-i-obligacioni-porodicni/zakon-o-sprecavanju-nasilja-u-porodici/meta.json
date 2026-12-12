@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-sprecavanju-nasilja-u-porodici",
+  "naziv": "Zakon o sprečavanju nasilja u porodici",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "15. Brak, porodica i sprečavanje nasilja u porodici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "94/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-11-24"
+    },
+    {
+      "broj": "10/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-02-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2b1043f5-51be-4d2f-b0c5-4e34d0cb6af4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2b1043f5-51be-4d2f-b0c5-4e34d0cb6af4?lawActId=435087",
+    "pis_guid": "2b1043f5-51be-4d2f-b0c5-4e34d0cb6af4",
+    "pis_id": 435087,
+    "verzija_guid": "D64EEDDD-3C6B-483B-AA2A-0CC8FD7F0B14",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2016/94/1",
+    "glasnici_u_pis": [
+      "94/2016",
+      "10/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "421f12fad3b7b51ea8e1634ec637fe40a6fd45c9864f49009202b4b8790c4895",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

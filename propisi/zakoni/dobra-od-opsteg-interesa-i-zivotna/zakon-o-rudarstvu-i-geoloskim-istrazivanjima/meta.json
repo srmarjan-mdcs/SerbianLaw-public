@@ -1,0 +1,68 @@
+{
+  "id": "zakon-o-rudarstvu-i-geoloskim-istrazivanjima",
+  "naziv": "Zakon o rudarstvu i geološkim istraživanjima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "4. Rude i geološka istraživanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-12-08"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "40/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-04-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c6525645-b6f8-4171-941c-ace213c594cd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c6525645-b6f8-4171-941c-ace213c594cd?lawActId=432071",
+    "pis_guid": "c6525645-b6f8-4171-941c-ace213c594cd",
+    "pis_id": 432071,
+    "verzija_guid": "5C8F7BE2-AEEA-4F25-A25C-3F7F5F62EC50",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2015/101/1",
+    "glasnici_u_pis": [
+      "101/2015",
+      "95/2018",
+      "40/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "005e70429bea48e6b2896b158c4f67f4df4d6824fbd73b5c43f2972909b284dc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 3 brojeva članova: 157, 158, 159"
+    }
+  ]
+}

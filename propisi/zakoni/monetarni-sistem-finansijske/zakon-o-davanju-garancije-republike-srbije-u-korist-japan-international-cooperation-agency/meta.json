@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-japan-international-cooperation-agency",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Japan International Cooperation Agency po zaduženju Javnog preduzeća „Elektroprivreda Srbije”, Beograd",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-03-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c0e86de3-13e9-4828-b495-fe30d001cf52",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c0e86de3-13e9-4828-b495-fe30d001cf52?lawActId=422936",
+    "pis_guid": "c0e86de3-13e9-4828-b495-fe30d001cf52",
+    "pis_id": 422936,
+    "verzija_guid": "75C714DE-65AA-414E-A90D-27B9E32A5473",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2012/15/5",
+    "glasnici_u_pis": [
+      "15/2012"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe5564a7b96e40b4b5929f04e4fdabfc376f267ea9a4900843561af1f85bb2a1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

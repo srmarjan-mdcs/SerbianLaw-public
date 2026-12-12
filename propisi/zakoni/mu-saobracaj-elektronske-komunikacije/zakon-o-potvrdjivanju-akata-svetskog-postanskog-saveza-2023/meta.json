@@ -1,0 +1,58 @@
+{
+  "id": "zakon-o-potvrdjivanju-akata-svetskog-postanskog-saveza-2023",
+  "naziv": "Zakon o potvrđivanju akata Svetskog poštanskog saveza",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XIV SAOBRAĆAJ, ELEKTRONSKE KOMUNIKACIJE I ENERGETIKA",
+    "5. Elektronske komunikacije i poštanski saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "2/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/31920fb5-d1e5-4151-ad02-fecbb0b6dd51",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/31920fb5-d1e5-4151-ad02-fecbb0b6dd51?lawActId=435193",
+    "pis_guid": "31920fb5-d1e5-4151-ad02-fecbb0b6dd51",
+    "pis_id": 435193,
+    "verzija_guid": "E10DEEE2-0DD9-492C-B049-36B90F895C9A",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/2/1",
+    "glasnici_u_pis": [
+      "2/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "68e1bb827d84132b5bf083a465bccad96182719025bc9c2b6eded0acaa04fe5f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "redosled_clanova",
+      "opis": "brojevi članova ne rastu redom"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 137 brojeva članova: 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 …"
+    }
+  ]
+}

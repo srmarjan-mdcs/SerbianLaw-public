@@ -104,6 +104,9 @@ class TestSajt(unittest.TestCase):
         self.assertLess((DIST / "nalazi-indeks.json").stat().st_size, 200_000)
 
     def test_pis_i_eli_u_rezervnoj_pretrazi(self):
+        if not (DIST / "pretraga.json").exists():
+            # izgradi.py namerno izostavlja rezervnu pretragu kad bi bila veća od PRETRAGA_JSON_MAX
+            self.skipTest("korpus je prevelik za rezervnu pretragu u pregledaču")
         p = json.loads((DIST / "pretraga.json").read_text(encoding="utf-8"))
         for akt in p["akti"].values():
             self.assertTrue(akt["pis_url"].startswith("https://"))

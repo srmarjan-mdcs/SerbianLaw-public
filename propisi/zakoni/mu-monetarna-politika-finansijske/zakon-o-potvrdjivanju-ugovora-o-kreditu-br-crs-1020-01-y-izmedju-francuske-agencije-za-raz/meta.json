@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-kreditu-br-crs-1020-01-y-izmedju-francuske-agencije-za-raz",
+  "naziv": "Zakon o potvrđivanju Ugovora o kreditu br. CRS 1020 01 y između Francuske agencije za razvoj i Republike Srbije za realizaciju Programa urbane sredine otporne na klimatske promene",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/eb05e7c6-31cc-4dcc-9826-b4fc84dbddd5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/eb05e7c6-31cc-4dcc-9826-b4fc84dbddd5?lawActId=432517",
+    "pis_guid": "eb05e7c6-31cc-4dcc-9826-b4fc84dbddd5",
+    "pis_id": 432517,
+    "verzija_guid": "77171024-E0B4-409C-A1DC-A4547F1222D7",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/13/2",
+    "glasnici_u_pis": [
+      "13/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b829b27a47ca96f6bd378f30ac4d41b3178cb15b5d4b5635159b0b8955a43f85",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "zakon-o-reproduktivnom-materijalu-sumskog-drveca",
+  "naziv": "Zakon o reproduktivnom materijalu šumskog drveća",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIII POLjOPRIVREDNA DELATNOST",
+    "3. Seme i sadni materijal"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "135/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-21"
+    },
+    {
+      "broj": "8/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-01-28"
+    },
+    {
+      "broj": "41/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f74d6ada-70ee-4808-9b70-4efb0fca9997",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f74d6ada-70ee-4808-9b70-4efb0fca9997?lawActId=438315",
+    "pis_guid": "f74d6ada-70ee-4808-9b70-4efb0fca9997",
+    "pis_id": 438315,
+    "verzija_guid": "c06f4587-d0ea-4369-9ce6-2f1a33584914",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/135/1",
+    "glasnici_u_pis": [
+      "135/2004",
+      "8/2005",
+      "41/2009",
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "296d75940b6411693f2258c2ee169cedddd8e15c0d2066995e129d9538e7dbfd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 6"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-sluzbenim-kontrolama",
+  "naziv": "Zakon o službenim kontrolama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "4. Kvalitet predmeta opšte upotrebe i životnih namirnica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "109/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c82ce400-5764-4d0c-8d87-b0448289aec4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c82ce400-5764-4d0c-8d87-b0448289aec4?lawActId=439340",
+    "pis_guid": "c82ce400-5764-4d0c-8d87-b0448289aec4",
+    "pis_id": 439340,
+    "verzija_guid": "bb6a7837-580c-4bf2-b282-6ccbbc940859",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/109/27",
+    "glasnici_u_pis": [
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5dce3b2a649f88e2d3ec59d940de1cf5ac1ef40ff7fe4f66c3fa233268090aa9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

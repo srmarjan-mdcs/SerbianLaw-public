@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-organizaciji-i-jedinstvenoj-metodologiji-prikupljanja-evidentiranja-i-obrade-podat",
+  "naziv": "Zakon o organizaciji i jedinstvenoj metodologiji prikupljanja, evidentiranja i obrade podataka i informacija za potrebe pravosudnih organa od interesa za celu zemlju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "44/1989",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1989-07-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/1989",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a986bd81-c83f-4129-b5c4-98c0b973ee7f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a986bd81-c83f-4129-b5c4-98c0b973ee7f?lawActId=382427",
+    "pis_guid": "a986bd81-c83f-4129-b5c4-98c0b973ee7f",
+    "pis_id": 382427,
+    "verzija_guid": "ADDEA339-BA01-4AC9-B6F8-2A8EA54CC720",
+    "eli": "/eli/rep/slsfrj/skupstina/zakon/1989/44/2",
+    "glasnici_u_pis": [
+      "44/1989"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f7edaf6603e350f2f5ece8d0b231ddaf299fe66daaef82ec81f60e2b91110776",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

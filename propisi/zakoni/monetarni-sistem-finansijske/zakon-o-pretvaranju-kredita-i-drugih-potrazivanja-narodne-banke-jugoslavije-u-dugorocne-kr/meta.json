@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-pretvaranju-kredita-i-drugih-potrazivanja-narodne-banke-jugoslavije-u-dugorocne-kr",
+  "naziv": "Zakon o pretvaranju kredita i drugih potraživanja Narodne banke Jugoslavije u dugoročne kredite",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "74/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a70d56c2-1445-40e1-a51c-1c120edf6184",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a70d56c2-1445-40e1-a51c-1c120edf6184?lawActId=423027",
+    "pis_guid": "a70d56c2-1445-40e1-a51c-1c120edf6184",
+    "pis_id": 423027,
+    "verzija_guid": "5414ED41-317E-4BFD-9BAD-132D91BB9C4A",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1999/74/7",
+    "glasnici_u_pis": [
+      "74/1999"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bfd05523cb0700a2ddec2f68e454a12faae3c25a132f927072356778fc0274b1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

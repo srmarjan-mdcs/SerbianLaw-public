@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-garanciji-za-kreditnu-liniju-za-agenciju-za-osiguranje-dep",
+  "naziv": "Zakon o potvrđivanju Ugovora o garanciji za kreditnu liniju za Agenciju za osiguranje depozita između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4bfe63dd-4a47-4ddf-89b7-ffd86a248818",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4bfe63dd-4a47-4ddf-89b7-ffd86a248818?lawActId=409730",
+    "pis_guid": "4bfe63dd-4a47-4ddf-89b7-ffd86a248818",
+    "pis_id": 409730,
+    "verzija_guid": "DBDDA856-85A9-4491-A513-C6A7AA4A4403",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/18/1",
+    "glasnici_u_pis": [
+      "18/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2855ab45fe4d5ac8fc5514586506bcf0c2463cd935c32e1ef8e7b3be337a5bf3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

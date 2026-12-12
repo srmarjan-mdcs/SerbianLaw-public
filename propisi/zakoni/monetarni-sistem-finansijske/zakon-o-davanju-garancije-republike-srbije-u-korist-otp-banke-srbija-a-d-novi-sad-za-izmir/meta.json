@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-otp-banke-srbija-a-d-novi-sad-za-izmir",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist OTP banke Srbija a.d. Novi Sad za izmirivanje obaveza Javnog preduzeća „Srbijagas” Novi Sad po osnovu Ugovora o dugoročnom kreditu za izgradnju razvodnog gasovoda Leskovac–Vranje",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "59/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-06-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "59/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aaaeb913-e92c-4db6-b1b8-4fd82137f164",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aaaeb913-e92c-4db6-b1b8-4fd82137f164?lawActId=432334",
+    "pis_guid": "aaaeb913-e92c-4db6-b1b8-4fd82137f164",
+    "pis_id": 432334,
+    "verzija_guid": "CEDB298D-B89C-41E6-A0AB-C8165D4A881B",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/59/3",
+    "glasnici_u_pis": [
+      "59/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2bc395abd80148ea0babe335b9fdfdf0eeb556731b09770b9502b565ff75d420",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-budzetu-republike-srbije-za-2022-godinu",
+  "naziv": "Zakon o budžetu Republike Srbije za 2022. godinu",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-24"
+    },
+    {
+      "broj": "125/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-11-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "125/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9a49149a-786f-454b-98d8-3610ae38408a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9a49149a-786f-454b-98d8-3610ae38408a?lawActId=434584",
+    "pis_guid": "9a49149a-786f-454b-98d8-3610ae38408a",
+    "pis_id": 434584,
+    "verzija_guid": "277C2C5F-172B-4F60-BA57-FD9EC425E703",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/110/1",
+    "glasnici_u_pis": [
+      "110/2021",
+      "125/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "35435693ae71db8a14f74df86a2ac45449c7aac212ada92fd817d039c20912a2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 1 brojeva članova: 3"
+    }
+  ]
+}

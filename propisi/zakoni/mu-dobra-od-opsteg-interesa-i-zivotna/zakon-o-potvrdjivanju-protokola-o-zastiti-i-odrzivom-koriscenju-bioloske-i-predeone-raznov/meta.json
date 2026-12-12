@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-protokola-o-zastiti-i-odrzivom-koriscenju-bioloske-i-predeone-raznov",
+  "naziv": "Zakon o potvrđivanju Protokola o zaštiti i održivom korišćenju biološke i predeone raznovrsnosti uz Okvirnu konvenciju o zaštiti i održivom razvoju Karpata donete u Kijevu 22. maja 2003. godine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-01-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2c3a7a5e-17e2-4cff-b88b-12d179ac014c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2c3a7a5e-17e2-4cff-b88b-12d179ac014c?lawActId=413553",
+    "pis_guid": "2c3a7a5e-17e2-4cff-b88b-12d179ac014c",
+    "pis_id": 413553,
+    "verzija_guid": "638110C0-87EA-4E38-A6E5-7F8057E97910",
+    "eli": "/eli/rep/mu/skupstina/zakon/2013/1/6",
+    "glasnici_u_pis": [
+      "1/2013"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ad6d7fca248ae4f54587a3c4ada78800d2e06b56a22c5c2251974e64e4fa3bdb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

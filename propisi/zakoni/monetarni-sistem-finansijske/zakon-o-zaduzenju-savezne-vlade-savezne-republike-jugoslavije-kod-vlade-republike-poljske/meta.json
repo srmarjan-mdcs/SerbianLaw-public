@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-vlade-savezne-republike-jugoslavije-kod-vlade-republike-poljske",
+  "naziv": "Zakon o zaduženju Savezne vlade Savezne Republike Jugoslavije kod Vlade Republike Poljske o davanju kredita u iznosu od 50 miliona dolara za projekte obnove Elektroprivrede Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6e39d964-e52c-495f-9cb9-6e04cb2bfea4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6e39d964-e52c-495f-9cb9-6e04cb2bfea4?lawActId=423043",
+    "pis_guid": "6e39d964-e52c-495f-9cb9-6e04cb2bfea4",
+    "pis_id": 423043,
+    "verzija_guid": "EC616C06-8723-4583-A0F1-11D296492E80",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/65/4",
+    "glasnici_u_pis": [
+      "65/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "823533135db77c19eb2967081afba97baed1d3731386560acf887298babd9539",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

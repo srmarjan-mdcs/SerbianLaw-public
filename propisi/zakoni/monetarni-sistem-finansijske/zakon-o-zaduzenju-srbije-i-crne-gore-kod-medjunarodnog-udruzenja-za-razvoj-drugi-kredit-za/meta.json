@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-medjunarodnog-udruzenja-za-razvoj-drugi-kredit-za",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Drugi kredit za prilagođavanje privatnog i finansijskog sektora)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "27/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-06-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ba35926a-b96b-4afe-871f-64346324f93e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ba35926a-b96b-4afe-871f-64346324f93e?lawActId=423049",
+    "pis_guid": "ba35926a-b96b-4afe-871f-64346324f93e",
+    "pis_id": 423049,
+    "verzija_guid": "E5FC8073-661A-48FB-8B4E-253526B9402E",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2003/27/4",
+    "glasnici_u_pis": [
+      "27/2003"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8b9d121ca076e237b4ba270800ff62619ad409f63e3b645f682a01624aee5dbd",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

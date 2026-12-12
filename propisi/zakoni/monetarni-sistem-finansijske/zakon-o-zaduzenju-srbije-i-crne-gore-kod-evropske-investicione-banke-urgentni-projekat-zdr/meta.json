@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-srbije-i-crne-gore-kod-evropske-investicione-banke-urgentni-projekat-zdr",
+  "naziv": "Zakon o zaduženju Srbije i Crne Gore kod Evropske investicione banke (Urgentni projekat zdravstva)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-03-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6227bd2b-472a-48d2-8315-1c210143c3b7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6227bd2b-472a-48d2-8315-1c210143c3b7?lawActId=423012",
+    "pis_guid": "6227bd2b-472a-48d2-8315-1c210143c3b7",
+    "pis_id": 423012,
+    "verzija_guid": "E7FAE2C1-A547-4BDC-93D2-4DC8AEFF33E2",
+    "eli": "/eli/rep/slscg/skupstina/zakon/2004/10/1",
+    "glasnici_u_pis": [
+      "10/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "964367675acef6270dc6d2d9392a4bc4f4afb965f1da5d8e8be6a3fedae2ba9f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

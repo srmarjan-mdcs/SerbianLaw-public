@@ -1,0 +1,108 @@
+{
+  "id": "zakon-o-zastiti-zivotne-sredine",
+  "naziv": "Zakon o zaštiti životne sredine",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "11. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "135/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-21"
+    },
+    {
+      "broj": "36/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-05-15"
+    },
+    {
+      "broj": "72/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-09-03"
+    },
+    {
+      "broj": "43/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-06-14"
+    },
+    {
+      "broj": "14/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-22"
+    },
+    {
+      "broj": "76/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-10-12"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "94/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2f958463-27e5-4d10-921d-49872e7726bb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2f958463-27e5-4d10-921d-49872e7726bb?lawActId=437831",
+    "pis_guid": "2f958463-27e5-4d10-921d-49872e7726bb",
+    "pis_id": 437831,
+    "verzija_guid": "5745d4f9-7fd6-4d1d-8d78-407f11b9fb11",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/135/8",
+    "glasnici_u_pis": [
+      "135/2004",
+      "36/2009",
+      "72/2009",
+      "43/2011",
+      "14/2016",
+      "76/2018",
+      "95/2018",
+      "94/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "746761d79e6006a82d37216b4210c32573524a07d28593bb2755ac79f99852df",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[94/2024].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 15 brojeva članova: 45, 46, 47, 48, 49, 50, 91, 92, 93, 94 …"
+    },
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 135/2004, 36/2009, 36/2009, 72/2009, 43/2011, 14/2016, 76/2018, 95/2018, 95/2024; registar: 135/2004, 36/2009, 72/2009, 43/2011, 14/2016, 76/2018, 95/2018, 94/2024"
+    }
+  ]
+}

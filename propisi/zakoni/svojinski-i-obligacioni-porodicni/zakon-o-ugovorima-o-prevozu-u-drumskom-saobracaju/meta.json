@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-ugovorima-o-prevozu-u-drumskom-saobracaju",
+  "naziv": "Zakon o ugovorima o prevozu u drumskom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "12. Obligacioni odnosi u saobraćaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/1995",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1995-06-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/1995",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/930b1e90-c67f-4bbb-8110-650cc8d2f1ac",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/930b1e90-c67f-4bbb-8110-650cc8d2f1ac?lawActId=388073",
+    "pis_guid": "930b1e90-c67f-4bbb-8110-650cc8d2f1ac",
+    "pis_id": 388073,
+    "verzija_guid": "A74958AA-0E7E-4B8F-8806-389E5E205EDB",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/1995/26/4",
+    "glasnici_u_pis": [
+      "26/1995"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "91ed44404838fcc937f37481540595d599950febd1b316a7c51bcda581c27f7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-drugog-dodatnog-protokola-uz-konvenciju-o-visokotehnoloskom-kriminal",
+  "naziv": "Zakon o potvrđivanju Drugog dodatnog protokola uz Konvenciju o visokotehnološkom kriminalu o pojačanoj saradnji i otkrivanju elektronskih dokaza",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I MEĐUNARODNA PRAVNA POMOĆ",
+    "4. Krivična dela"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "7/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "7/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13f850c6-6747-4447-a411-f040569239d6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13f850c6-6747-4447-a411-f040569239d6?lawActId=434886",
+    "pis_guid": "13f850c6-6747-4447-a411-f040569239d6",
+    "pis_id": 434886,
+    "verzija_guid": "A0D2D839-0233-4940-BD89-29C4728BD1EA",
+    "eli": "/eli/rep/mu/skupstina/zakon/2022/7/6",
+    "glasnici_u_pis": [
+      "7/2022"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "01f6650cb04704d00af39049eac50382a9d6f50be63eea6f3ddeceb043294475",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

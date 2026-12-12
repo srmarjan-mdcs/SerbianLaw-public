@@ -1,0 +1,69 @@
+{
+  "id": "zakon-o-ostvarivanju-zastite-clanova-porodice-lica-na-obaveznoj-vojnoj-sluzbi",
+  "naziv": "Zakon o ostvarivanju zaštite članova porodice lica na obaveznoj vojnoj službi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "2. Vojska Srbije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/1977",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1977-03-05"
+    },
+    {
+      "broj": "45/1979",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1979-10-20"
+    },
+    {
+      "broj": "10/1984",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1984-03-24"
+    },
+    {
+      "broj": "49/1989",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1989-10-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/1989",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f42cef7a-46e1-44d2-9bde-8fbfa7d72d6b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f42cef7a-46e1-44d2-9bde-8fbfa7d72d6b?lawActId=425836",
+    "pis_guid": "f42cef7a-46e1-44d2-9bde-8fbfa7d72d6b",
+    "pis_id": 425836,
+    "verzija_guid": "14942769-27D5-4E3E-B98E-28CBEF2C7BD3",
+    "eli": "/eli/rep/sgsrs/skupstina/zakon/1977/9/2",
+    "glasnici_u_pis": [
+      "9/1977",
+      "45/1979",
+      "10/1984",
+      "49/1989"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "13f44f87d197cee5044ce7f51e2e5044e74855e5f02a1e877f3082bf67f970ca",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

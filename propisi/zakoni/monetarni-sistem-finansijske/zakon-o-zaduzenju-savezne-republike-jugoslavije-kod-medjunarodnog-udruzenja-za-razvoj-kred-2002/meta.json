@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-zaduzenju-savezne-republike-jugoslavije-kod-medjunarodnog-udruzenja-za-razvoj-kred-2002",
+  "naziv": "Zakon o zaduženju Savezne Republike Jugoslavije kod Međunarodnog udruženja za razvoj (kredit za finansiranje projekta hitne stabilizacije u snabdevanju električnom energijom u Republici Crnoj Gori od 3,8 miliona SDR)",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-11-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e2613c1-d556-4769-a6b4-957585b3f10c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4e2613c1-d556-4769-a6b4-957585b3f10c?lawActId=423041",
+    "pis_guid": "4e2613c1-d556-4769-a6b4-957585b3f10c",
+    "pis_id": 423041,
+    "verzija_guid": "2AD4504E-1178-4629-98DB-FEDDCFD3190C",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2002/65/2",
+    "glasnici_u_pis": [
+      "65/2002"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8b314b1f6db9b8ee7c6cc2a0536d068ada0ae45d144f98ce997a1218c6fb807b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

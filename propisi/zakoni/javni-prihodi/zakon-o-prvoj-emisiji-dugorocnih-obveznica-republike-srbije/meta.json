@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prvoj-emisiji-dugorocnih-obveznica-republike-srbije",
+  "naziv": "Zakon o prvoj emisiji dugoročnih obveznica Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "4. Javni zajmovi"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-07-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2000",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/905b2fdf-84ac-4b22-ba9c-4a60b5b07da2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/905b2fdf-84ac-4b22-ba9c-4a60b5b07da2?lawActId=419969",
+    "pis_guid": "905b2fdf-84ac-4b22-ba9c-4a60b5b07da2",
+    "pis_id": 419969,
+    "verzija_guid": "11841918-9564-4B7B-9BA9-E5BF38F4C0CF",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2000/25/2",
+    "glasnici_u_pis": [
+      "25/2000"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7d1c0a9534d06d82ea2bd31957aa097d2be606cf14eaa997a43608656ab4d5ed",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

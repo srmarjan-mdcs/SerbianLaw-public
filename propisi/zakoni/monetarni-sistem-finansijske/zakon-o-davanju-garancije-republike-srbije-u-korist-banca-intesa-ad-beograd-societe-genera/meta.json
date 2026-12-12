@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-davanju-garancije-republike-srbije-u-korist-banca-intesa-ad-beograd-societe-genera",
+  "naziv": "Zakon o davanju garancije Republike Srbije u korist Banca Intesa AD Beograd, Societe General Srbija a.d. Beograd, Hypo-Alpe-Adria Bank a.d. Beograd, Erste Bank a.d. Novi Sad, Komercijalne banke a.d. Beograd i Unicredit Bank Srbija a.d. Beograd po zaduženju Javnog preduzeća „Srbijagas” Novi Sad",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "9. Zaduživanje i garancije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ca690251-79f9-40bc-8f7a-85a6d85f4ee9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ca690251-79f9-40bc-8f7a-85a6d85f4ee9?lawActId=422944",
+    "pis_guid": "ca690251-79f9-40bc-8f7a-85a6d85f4ee9",
+    "pis_id": 422944,
+    "verzija_guid": "984D69D8-0E85-47D2-A2F5-DF3C4FEE127F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2011/50/4",
+    "glasnici_u_pis": [
+      "50/2011"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fda7dada64b3d524bf945a5ce24dd296507f940bb76c2e28479b34e4370f8f34",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

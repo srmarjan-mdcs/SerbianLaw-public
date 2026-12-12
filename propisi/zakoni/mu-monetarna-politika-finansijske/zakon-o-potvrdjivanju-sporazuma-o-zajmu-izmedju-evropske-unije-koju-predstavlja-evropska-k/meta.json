@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-zajmu-izmedju-evropske-unije-koju-predstavlja-evropska-k",
+  "naziv": "Zakon o potvrđivanju Sporazuma o zajmu između Evropske unije, koju predstavlja Evropska komisija, kao zajmodavca i Republike Srbije, kao zajmoprimca i Narodne banke Srbije, kao fiskalnog agenta zajmoprimca, u okviru Instrumenta za reformu i rast za Zapadni Balkan",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2bff2fa7-139c-48e5-8a60-7d7db04bd795",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2bff2fa7-139c-48e5-8a60-7d7db04bd795?lawActId=438397",
+    "pis_guid": "2bff2fa7-139c-48e5-8a60-7d7db04bd795",
+    "pis_id": 438397,
+    "verzija_guid": "c57651e1-ece8-4079-8cc5-50cdd4db52e8",
+    "eli": "/eli/rep/mu/skupstina/zakon/2025/1/13",
+    "glasnici_u_pis": [
+      "1/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "25f0e853bc903d02890d5611f495ad9e8b0a9ebd99a631d8e69f746ff02d1cd9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

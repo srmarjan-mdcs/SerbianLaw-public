@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-regulisanim-profesijama-i-priznavanju-profesionalnih-kvalifikacija",
+  "naziv": "Zakon o regulisanim profesijama i priznavanju profesionalnih kvalifikacija",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "1. Osnovi obrazovanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "66/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a5ece7ce-cf64-4972-900d-9682adf14712",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a5ece7ce-cf64-4972-900d-9682adf14712?lawActId=429051",
+    "pis_guid": "a5ece7ce-cf64-4972-900d-9682adf14712",
+    "pis_id": 429051,
+    "verzija_guid": "7545C7AA-9101-4DDD-8C46-81A7D6DA059E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/66/2",
+    "glasnici_u_pis": [
+      "66/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cd5bb754ca38584ad52922c238d81d5c512e3aedca6a95bb9993efab24cb407c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

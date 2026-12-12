@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-sanitarnom-nadzoru",
+  "naziv": "Zakon o sanitarnom nadzoru",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "2. Zdravstvena zaštita"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "125/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-11-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "125/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0092c8ed-9252-4dcf-951e-c6488818f2b3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0092c8ed-9252-4dcf-951e-c6488818f2b3?lawActId=427111",
+    "pis_guid": "0092c8ed-9252-4dcf-951e-c6488818f2b3",
+    "pis_id": 427111,
+    "verzija_guid": "198C1190-814E-4112-980E-F1D639E07627",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2004/125/3",
+    "glasnici_u_pis": [
+      "125/2004"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "43e67bdb7cadd39f2a13a111200f5d99a4191b5fedba876b907d88abd4a9913c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

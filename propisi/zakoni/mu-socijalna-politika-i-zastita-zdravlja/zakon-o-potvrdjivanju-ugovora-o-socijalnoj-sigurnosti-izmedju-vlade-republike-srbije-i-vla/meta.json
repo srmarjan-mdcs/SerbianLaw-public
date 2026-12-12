@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-socijalnoj-sigurnosti-izmedju-vlade-republike-srbije-i-vla",
+  "naziv": "Zakon o potvrđivanju Ugovora o socijalnoj sigurnosti između Vlade Republike Srbije i Vlade Kvebeka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "XVI SOCIJALNA POLITIKA I ZAŠTITA ZDRAVLjA",
+    "3. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "9/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cbc90b86-6e3f-47c0-b8cc-3bd8b9184f10",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cbc90b86-6e3f-47c0-b8cc-3bd8b9184f10?lawActId=432157",
+    "pis_guid": "cbc90b86-6e3f-47c0-b8cc-3bd8b9184f10",
+    "pis_id": 432157,
+    "verzija_guid": "F3106300-85D6-411E-BF3C-81631A759796",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/9/1",
+    "glasnici_u_pis": [
+      "9/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "78048194c2c8376d3e122e49388dd465f1c9857c103d9c52c27871efd4d4373a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

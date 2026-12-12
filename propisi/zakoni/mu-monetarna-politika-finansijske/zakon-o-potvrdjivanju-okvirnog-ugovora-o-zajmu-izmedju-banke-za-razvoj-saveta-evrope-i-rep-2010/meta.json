@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-potvrdjivanju-okvirnog-ugovora-o-zajmu-izmedju-banke-za-razvoj-saveta-evrope-i-rep-2010",
+  "naziv": "Zakon o potvrđivanju Okvirnog ugovora o zajmu između Banke za razvoj Saveta Evrope i Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d6a35394-5fc4-4e84-a63a-e91bb30a70a5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d6a35394-5fc4-4e84-a63a-e91bb30a70a5?lawActId=409782",
+    "pis_guid": "d6a35394-5fc4-4e84-a63a-e91bb30a70a5",
+    "pis_id": 409782,
+    "verzija_guid": "557E9C59-11BF-4775-8BA6-635393EBBE98",
+    "eli": "/eli/rep/mu/skupstina/zakon/2010/13/1",
+    "glasnici_u_pis": [
+      "13/2010"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f42389443ee8fa909a33e0906aa845a192029c6adf1020a071633473342e5651",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[13/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

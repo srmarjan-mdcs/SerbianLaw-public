@@ -1,0 +1,118 @@
+{
+  "id": "zakon-o-finansijskoj-podrsci-porodici-sa-decom",
+  "naziv": "Zakon o finansijskoj podršci porodici sa decom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "10. Socijalna zaštita i društvena briga o deci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-12-17"
+    },
+    {
+      "broj": "50/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-29"
+    },
+    {
+      "broj": "46/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-07"
+    },
+    {
+      "broj": "51/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-21"
+    },
+    {
+      "broj": "53/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-05-28"
+    },
+    {
+      "broj": "66/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-06-30"
+    },
+    {
+      "broj": "130/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-29"
+    },
+    {
+      "broj": "43/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-05-26"
+    },
+    {
+      "broj": "62/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-27"
+    },
+    {
+      "broj": "11/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-02-14"
+    },
+    {
+      "broj": "79/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-09-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "79/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a5e830e3-3f94-4ea9-a291-d474793c401f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a5e830e3-3f94-4ea9-a291-d474793c401f?lawActId=437632",
+    "pis_guid": "a5e830e3-3f94-4ea9-a291-d474793c401f",
+    "pis_id": 437632,
+    "verzija_guid": "ef8ed6c7-3a98-45aa-bafc-564071fd8f81",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2017/113/15",
+    "glasnici_u_pis": [
+      "113/2017",
+      "50/2018",
+      "46/2021",
+      "51/2021",
+      "53/2021",
+      "66/2021",
+      "130/2021",
+      "43/2023",
+      "62/2023",
+      "11/2024",
+      "79/2024"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0e188806e1d6dcf9979f881dd65cd4e0daff6af972a631fabf9544f938d227e2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-kreditu-br-crs-1015-02-d-izmedju-francuske-agencije-za-raz",
+  "naziv": "Zakon o potvrđivanju Ugovora o kreditu br. CRS 1015 02 D između Francuske agencije za razvoj i Republike Srbije za Projekat modernizacije železničkog sektora u Srbiji Faza 1",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "13/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13740da3-72b2-424d-ad60-b310879499bd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/13740da3-72b2-424d-ad60-b310879499bd?lawActId=432516",
+    "pis_guid": "13740da3-72b2-424d-ad60-b310879499bd",
+    "pis_id": 432516,
+    "verzija_guid": "B04007C2-0645-4C3A-BD55-A2C24862F45C",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/13/3",
+    "glasnici_u_pis": [
+      "13/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c2fbc7fd7c6d342f148944be1d02e64061766b24bad244c88514995e5c9404f1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

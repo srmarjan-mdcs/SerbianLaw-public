@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-privremenom-izuzimanju-od-oporezivanja-porezom-na-dohodak-gradjana-odredjenih-vrst",
+  "naziv": "Zakon o privremenom izuzimanju od oporezivanja porezom na dohodak građana određenih vrsta prihoda",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-01-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/24f15d23-8fc8-476d-8beb-1e7298fa0bed",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/24f15d23-8fc8-476d-8beb-1e7298fa0bed?lawActId=281941",
+    "pis_guid": "24f15d23-8fc8-476d-8beb-1e7298fa0bed",
+    "pis_id": 281941,
+    "verzija_guid": "8BE80027-1EF5-490E-97C3-D4C3E333D73D",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/5/5",
+    "glasnici_u_pis": [
+      "5/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f17516fea874ca9f49e954d177308363a3a73e1274f0dc7d4a231d154c943d73",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

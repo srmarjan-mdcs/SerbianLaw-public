@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-privremenom-obavljanju-odredjenih-poslova-platnog-prometa-na-teritoriji-savezne-re",
+  "naziv": "Zakon o privremenom obavljanju određenih poslova platnog prometa na teritoriji Savezne Republike Jugoslavije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Platni sistem i platne usluge"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-03-02"
+    },
+    {
+      "broj": "20/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-03-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2009",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7c0a3e68-7df7-4f79-9e95-49d5630ed0e8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7c0a3e68-7df7-4f79-9e95-49d5630ed0e8?lawActId=426052",
+    "pis_guid": "7c0a3e68-7df7-4f79-9e95-49d5630ed0e8",
+    "pis_id": 426052,
+    "verzija_guid": "61B832FA-2110-43FC-A8D5-E5AC38EBEC44",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2001/9/3",
+    "glasnici_u_pis": [
+      "9/2001",
+      "20/2009"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "be428e274327c6283de36196287ac7001986ae2776c045c5cd27bbab9b5d2b25",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

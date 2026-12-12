@@ -1,0 +1,82 @@
+{
+  "id": "zakon-o-autorskom-i-srodnim-pravima",
+  "naziv": "Zakon o autorskom i srodnim pravima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "6. Autorsko i srodna prava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-12-16"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "119/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-12-17"
+    },
+    {
+      "broj": "29/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-03-18"
+    },
+    {
+      "broj": "66/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "66/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2286fab6-faa3-433a-9320-af09ffe82aa3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2286fab6-faa3-433a-9320-af09ffe82aa3?lawActId=429055",
+    "pis_guid": "2286fab6-faa3-433a-9320-af09ffe82aa3",
+    "pis_id": 429055,
+    "verzija_guid": "D0A7905C-C155-4464-A140-0573EA854518",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2009/104/30",
+    "glasnici_u_pis": [
+      "104/2009",
+      "99/2011",
+      "119/2012",
+      "29/2016",
+      "66/2019"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9fc04d75b46eb10afacade0fe8e929557fae8e6fa941cd528672562d436a42d6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 9 brojeva članova: 192, 193, 194, 195, 196, 197, 198, 199, 200"
+    }
+  ]
+}

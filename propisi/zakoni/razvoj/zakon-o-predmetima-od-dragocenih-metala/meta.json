@@ -1,0 +1,49 @@
+{
+  "id": "zakon-o-predmetima-od-dragocenih-metala",
+  "naziv": "Zakon o predmetima od dragocenih metala",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VIII RAZVOJ",
+    "5. Standardizacija",
+    "4. Kontrola predmeta od dragocenih metala i akreditacija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "47/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "47/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5d5a3444-0418-47c3-98fa-b88e1a241300",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5d5a3444-0418-47c3-98fa-b88e1a241300?lawActId=432165",
+    "pis_guid": "5d5a3444-0418-47c3-98fa-b88e1a241300",
+    "pis_id": 432165,
+    "verzija_guid": "1C92872C-D1D6-48E2-BCD9-F54B05F93274",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2021/47/3",
+    "glasnici_u_pis": [
+      "47/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d7e401fbc75f5863bba65a55ee56cbffdf6f9175f362b36a3b1f1905e0cb02bf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

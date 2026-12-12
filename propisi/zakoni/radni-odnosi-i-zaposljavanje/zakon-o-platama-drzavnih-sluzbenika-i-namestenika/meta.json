@@ -1,0 +1,118 @@
+{
+  "id": "zakon-o-platama-drzavnih-sluzbenika-i-namestenika",
+  "naziv": "Zakon o platama državnih službenika i nameštenika",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "4. Zarade, plate, naknade i druga primanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-07-19"
+    },
+    {
+      "broj": "63/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-07-21"
+    },
+    {
+      "broj": "115/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-12-26"
+    },
+    {
+      "broj": "101/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-11-06"
+    },
+    {
+      "broj": "99/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-12-27"
+    },
+    {
+      "broj": "108/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-06"
+    },
+    {
+      "broj": "99/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-09-11"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "14/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-02-07"
+    },
+    {
+      "broj": "19/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-06"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bfbb3806-3314-4c5d-8e90-a35c0f5d55c0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bfbb3806-3314-4c5d-8e90-a35c0f5d55c0?lawActId=439342",
+    "pis_guid": "bfbb3806-3314-4c5d-8e90-a35c0f5d55c0",
+    "pis_id": 439342,
+    "verzija_guid": "11240dc3-bcbb-48a1-8ae7-bd0e88ab979c",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2006/62/5",
+    "glasnici_u_pis": [
+      "62/2006",
+      "63/2006",
+      "115/2006",
+      "101/2007",
+      "99/2010",
+      "108/2013",
+      "99/2014",
+      "95/2018",
+      "14/2022",
+      "19/2025",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bff2178a43c82b3e92422177e593647b3a34a38e624b23aa6e2e85cb34b2595d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

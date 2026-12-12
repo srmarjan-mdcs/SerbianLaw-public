@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-prestanku-vazenja-zakona-o-sistemu-plata-zaposlenih-u-javnom-sektoru-zakona-o-plat",
+  "naziv": "Zakon o prestanku važenja Zakona o sistemu plata zaposlenih u javnom sektoru, Zakona o platama službenika i nameštenika u organima autonomne pokrajine i jedinice lokalne samouprave, Zakona o zaposlenima u javnim službama i Zakona o platama zaposlenih u javnim agencijama i drugim organizacijama koje je osnovala Republika Srbija, autonomna pokrajina ili jedinica lokalne samouprave",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "4. Zarade, plate, naknade i druga primanja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "19/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d52f4532-b909-4dab-beae-a2bef9ceaba4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d52f4532-b909-4dab-beae-a2bef9ceaba4?lawActId=438310",
+    "pis_guid": "d52f4532-b909-4dab-beae-a2bef9ceaba4",
+    "pis_id": 438310,
+    "verzija_guid": "b96f0647-5ea9-4410-9196-d6df0bd5f885",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2025/19/24",
+    "glasnici_u_pis": [
+      "19/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e91a12549205863b6e399363eebf7893065af5f102ef1ea542e9fcb8e64c2890",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

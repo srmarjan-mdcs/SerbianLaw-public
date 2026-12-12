@@ -1,0 +1,62 @@
+{
+  "id": "zakon-o-alternativnim-investicionim-fondovima",
+  "naziv": "Zakon o alternativnim investicionim fondovima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-10-11"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1661cfe1-196b-4923-873f-141d13f8a986",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1661cfe1-196b-4923-873f-141d13f8a986?lawActId=439351",
+    "pis_guid": "1661cfe1-196b-4923-873f-141d13f8a986",
+    "pis_id": 439351,
+    "verzija_guid": "0d434898-b230-4efa-9f25-db3a1a818e6a",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2019/73/6",
+    "glasnici_u_pis": [
+      "73/2019",
+      "94/2024",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4dc7c3267364cbe8068faeb637ea6262b3e2843a305ae783b1c6e4c0c2bab112",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

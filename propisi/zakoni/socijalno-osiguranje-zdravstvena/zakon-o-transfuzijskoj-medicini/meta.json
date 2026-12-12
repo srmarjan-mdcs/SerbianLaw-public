@@ -1,0 +1,55 @@
+{
+  "id": "zakon-o-transfuzijskoj-medicini",
+  "naziv": "Zakon o transfuzijskoj medicini",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "6. Transplantacije i transfuziološka delatnost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "40/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-04-27"
+    },
+    {
+      "broj": "113/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-12-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "113/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/30a1661d-a294-483e-8feb-57ff1ad54739",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/30a1661d-a294-483e-8feb-57ff1ad54739?lawActId=424574",
+    "pis_guid": "30a1661d-a294-483e-8feb-57ff1ad54739",
+    "pis_id": 424574,
+    "verzija_guid": "3A90A342-E5D3-4FB1-8A74-4A75E1CD1EE4",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2017/40/2",
+    "glasnici_u_pis": [
+      "40/2017",
+      "113/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0069b75647763b1657d449e516c99ddedac1ed4fff20c228cdbff0008ebf8131",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

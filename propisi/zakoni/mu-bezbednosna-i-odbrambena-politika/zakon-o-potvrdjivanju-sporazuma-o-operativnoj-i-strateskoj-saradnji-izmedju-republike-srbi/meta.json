@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-o-operativnoj-i-strateskoj-saradnji-izmedju-republike-srbi",
+  "naziv": "Zakon o potvrđivanju Sporazuma o operativnoj i strateškoj saradnji između Republike Srbije i Evropske policijske kancelarije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "4. Policijska saradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8e54a981-38ae-441e-a395-4d7118c110c9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8e54a981-38ae-441e-a395-4d7118c110c9?lawActId=408975",
+    "pis_guid": "8e54a981-38ae-441e-a395-4d7118c110c9",
+    "pis_id": 408975,
+    "verzija_guid": "B93D451E-4AD4-4AA5-9C92-79F00E06E429",
+    "eli": "/eli/rep/mu/skupstina/zakon/2014/5/6",
+    "glasnici_u_pis": [
+      "5/2014"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3f981f76e7c51c27483a15b103f2c4d71ca58085b0063117cb69ac6be3292654",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

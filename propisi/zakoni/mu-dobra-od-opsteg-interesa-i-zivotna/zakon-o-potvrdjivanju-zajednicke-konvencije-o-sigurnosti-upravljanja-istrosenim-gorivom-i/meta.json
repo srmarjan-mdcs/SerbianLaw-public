@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-zajednicke-konvencije-o-sigurnosti-upravljanja-istrosenim-gorivom-i",
+  "naziv": "Zakon o potvrđivanju Zajedničke konvencije o sigurnosti upravljanja istrošenim gorivom i o sigurnosti upravljanja radioaktivnim otpadom",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "3. Životna sredina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "10/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "10/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d2f2a8d1-4d7b-4c63-816a-d9846b693c3b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d2f2a8d1-4d7b-4c63-816a-d9846b693c3b?lawActId=424308",
+    "pis_guid": "d2f2a8d1-4d7b-4c63-816a-d9846b693c3b",
+    "pis_id": 424308,
+    "verzija_guid": "1EEC7658-0B69-4676-BCCB-75FE07258631",
+    "eli": "/eli/rep/mu/skupstina/zakon/2017/10/3",
+    "glasnici_u_pis": [
+      "10/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6eae22c1e388489c93bdb55c0528d3dba044455bf5a29002f2b130f70f1e5205",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

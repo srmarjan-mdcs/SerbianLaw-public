@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-finansijskog-protokola-izmedju-vlade-republike-srbije-i-vlade-republ-2023",
+  "naziv": "Zakon o potvrđivanju Finansijskog protokola između Vlade Republike Srbije i Vlade Republike Francuske o saradnji u oblasti finansiranja uvođenja opšte automatizacije upravljanja elektrodistributivnom mrežom u Republici Srbiji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-10-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4fcbd598-a4a6-4d3a-8203-8dea2dea6c8e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4fcbd598-a4a6-4d3a-8203-8dea2dea6c8e?lawActId=436413",
+    "pis_guid": "4fcbd598-a4a6-4d3a-8203-8dea2dea6c8e",
+    "pis_id": 436413,
+    "verzija_guid": "A1E914AB-96CB-4AC6-9634-6C85C27F1B17",
+    "eli": "/eli/rep/mu/skupstina/zakon/2023/6/9",
+    "glasnici_u_pis": [
+      "6/2023"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "10a56c9c76d78eba6ee599ba6829e548b2ce0bd6fc03a46ea2d4ea276727eea6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

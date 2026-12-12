@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-ugovora-o-zajmu-projekat-daljinskog-grejanja-u-kragujevcu-izmedju-re",
+  "naziv": "Zakon o potvrđivanju Ugovora o zajmu Projekat daljinskog grejanja u Kragujevcu, između Republike Srbije i Evropske banke za obnovu i razvoj",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "V MONETARNA POLITIKA, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "3. Zaduživanje u inostranstvu, donacije i bespovratna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-07-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7b2a42f8-c4d2-41c5-9fa0-5f2f8630830e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7b2a42f8-c4d2-41c5-9fa0-5f2f8630830e?lawActId=432537",
+    "pis_guid": "7b2a42f8-c4d2-41c5-9fa0-5f2f8630830e",
+    "pis_id": 432537,
+    "verzija_guid": "3F6C974A-5A57-4CC1-98EB-4B31E855E101",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/14/1",
+    "glasnici_u_pis": [
+      "14/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ea2e68beb518a98f0fa9d12891b209821f6f7450ee5c27dba573ac911088604e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-crvenom-krstu-srbije",
+  "naziv": "Zakon o Crvenom krstu Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "13. Humanitarne organizacije, donacije i humanitarna pomoć"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "107/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-12-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6579e0b7-917c-4a87-8b78-6b810262c0e3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6579e0b7-917c-4a87-8b78-6b810262c0e3?lawActId=280122",
+    "pis_guid": "6579e0b7-917c-4a87-8b78-6b810262c0e3",
+    "pis_id": 280122,
+    "verzija_guid": "7472EFB1-5440-492C-BB87-A7DC8612A554",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/107/6",
+    "glasnici_u_pis": [
+      "107/2005"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7c7e02e4976df404d0c94c6fa8fc38c3e9e34649304021c603bad23229e14ef4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

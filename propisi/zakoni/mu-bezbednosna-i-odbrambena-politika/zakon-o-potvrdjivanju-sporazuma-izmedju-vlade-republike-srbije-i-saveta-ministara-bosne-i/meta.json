@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-potvrdjivanju-sporazuma-izmedju-vlade-republike-srbije-i-saveta-ministara-bosne-i",
+  "naziv": "Zakon o potvrđivanju Sporazuma između Vlade Republike Srbije i Saveta ministara Bosne i Hercegovine o pograničnom saobraćaju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "MEĐUNARODNI UGOVORI",
+    "II BEZBEDNOSNA I ODBRAMBENA POLITIKA",
+    "5. Prelazak državne granice"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-10-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "21/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/244710b2-5585-4484-94f6-264cc817a550",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/244710b2-5585-4484-94f6-264cc817a550?lawActId=432912",
+    "pis_guid": "244710b2-5585-4484-94f6-264cc817a550",
+    "pis_id": 432912,
+    "verzija_guid": "F934D64A-1787-45F2-9421-FDB6A4CB736D",
+    "eli": "/eli/rep/mu/skupstina/zakon/2021/21/4",
+    "glasnici_u_pis": [
+      "21/2021"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ced7c257a7039c4d568504a97c81d5a330b2f64b63d2fe88aeef25ec05c9aedc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zakon-o-medicinskim-sredstvima",
+  "naziv": "Zakon o medicinskim sredstvima",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "14. Proizvodnja i promet lekova, otrovnih materija i opojnih droga"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-11-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "105/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1ed616c8-7e70-4872-8ca6-eb058c5ec7e9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1ed616c8-7e70-4872-8ca6-eb058c5ec7e9?lawActId=424373",
+    "pis_guid": "1ed616c8-7e70-4872-8ca6-eb058c5ec7e9",
+    "pis_id": 424373,
+    "verzija_guid": "62D1E831-8B6E-48DA-9BF4-255241F7812F",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2017/105/1",
+    "glasnici_u_pis": [
+      "105/2017"
+    ],
+    "preuzeto": "2026-12-06",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "49f627170ddde08a2efbb4f5bdb8ec5e06b7c81f59f682aae9e27e325ca06037",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}
