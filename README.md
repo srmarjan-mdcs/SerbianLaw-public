@@ -124,6 +124,18 @@ python3 alati/proveri_reference.py
 python3 alati/kandidati_kolizija.py
 ```
 
+## Ažuriranje baze
+
+Posle svake izmene korpusa (novi akt, novi broj Sl. glasnika):
+
+1. obrada i provera: `alati/ingest.py`, `alati/proveri_korpus.py`, `alati/proveri_reference.py`;
+2. kandidati kolizija: `python3 alati/kandidati_kolizija.py && python3 alati/kandidati_korpus.py`;
+3. **LLM ocena kolizija, lokalno u Claude sesiji**: `/oceni-kolizije`
+   ([.claude/commands/oceni-kolizije.md](.claude/commands/oceni-kolizije.md)); ocenjuju se samo novi i
+   izmenjeni parovi. CI pada ako je ovaj korak preskočen.
+
+Isti spisak je u šablonu PR-a. Detalji: [docs/kolizije-korpus.md](docs/kolizije-korpus.md).
+
 ## MCP server i API
 
 Pilot remote MCP servera i JSON API-ja (Cloudflare Workers + D1 + Vectorize)

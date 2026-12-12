@@ -685,11 +685,22 @@ def strana_nalazi(k: Korpus) -> str:
             c[n["status"]] += 1
         return " ".join(f'{znacka(st)} {c[st]}' for st in red_statusa if c[st])
 
+    bez_ocene = int(k.meta.get("ocene_llm_bez_ocene") or 0)
+    ocenjeno = int(k.meta.get("ocene_llm_ocenjeno") or 0)
+    datum_ocene = k.meta.get("ocene_llm_azurirano")
+    poslednja = f"Poslednja LLM ocena: {e(datum_sr(datum_ocene))}." if datum_ocene else "LLM ocena još nije rađena."
+    if bez_ocene:
+        stanje_ocene = (f'<div class="obavestenje upozorenje"><p><span class="znacka zuto">LLM ocena zaostaje</span> '
+                        f'{bez_ocene} od {bez_ocene + ocenjeno} kandidata još nije ocenjeno; '
+                        f'do ocene su prikazani kao heuristički kandidati. {poslednja}</p></div>')
+    else:
+        stanje_ocene = f'<p class="mali sivo">{poslednja} Ocenjeni su svi kandidati ({ocenjeno}).</p>'
     uvod = f"""<p class="sivo">Kolizije se traže u celom korpusu (matični zakoni i Ustav), automatski posle svake izmene korpusa:
 pretraga predlaže parove sličnih odredbi iz različitih zakona sa različitim rokom, pragom, iznosom ili modalnošću,
 jezički model ih ocenjuje, a Lean potvrđuje ili opovrgava gde je moguće.
 Van pretrage su zakoni o potvrđivanju međunarodnih ugovora, budžeti i pojedinačni finansijski zakoni (krediti, garancije) i kaznene odredbe.
 Nalaz je činjenica o tekstu, ne pravno mišljenje.</p>
+{stanje_ocene}
 <ul class="mali sivo">{''.join(f'<li><b>{e(naziv)}</b>: {e(IZVORI_NALAZA[izv])}</li>' for izv, naziv in
     (("lean", "Lean"), ("llm", "LLM ocena"), ("heuristika", "Heuristički kandidat")))}</ul>"""
     redovi = "".join(

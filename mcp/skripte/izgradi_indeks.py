@@ -642,6 +642,7 @@ def main() -> int:
         ocena = ocene_llm.get(k["id"])
         if ocena and ocena["tekst_hash"] != [prvi.get("tekst_hash"), drugi.get("tekst_hash")]:
             ocena = None  # tekst se promenio posle ocene: ocena više ne važi
+        ocena_stanje["ocenjeno" if ocena else "bez_ocene"] += 1
         if ocena and ocena["ocena"] == "nije-ista-materija":
             return  # LLM je odbacio kandidata
         nalazi.append({"id": k["id"], "izvor": "llm" if ocena else "heuristika",
@@ -655,8 +656,9 @@ def main() -> int:
                                "tekst_hash": None, "tekst_hash_aktuelan": None})
 
     ocene_putanja = ROOT / "kolizije" / "ocene-llm.json"
-    ocene_llm = ({o["id"]: o for o in json.loads(ocene_putanja.read_text(encoding="utf-8"))["ocene"]}
-                 if ocene_putanja.exists() else {})
+    ocene_json = json.loads(ocene_putanja.read_text(encoding="utf-8")) if ocene_putanja.exists() else {}
+    ocene_llm = {o["id"]: o for o in ocene_json.get("ocene", [])}
+    ocena_stanje = {"ocenjeno": 0, "bez_ocene": 0}
     kandidati = json.loads((ROOT / "kolizije" / "kandidati.json").read_text(encoding="utf-8"))["kandidati"]
     for k in kandidati:
         dodaj_kandidata(k, "izbori", "alati/kandidati_kolizija.py")
@@ -686,6 +688,10 @@ def main() -> int:
     # --- meta
     meta_rows = {
         **meta_rows_stanje,
+        # LLM ocena kolizija radi se lokalno (docs/kolizije-korpus.md); sajt upozorava kad zaostaje
+        "ocene_llm_azurirano": ocene_json.get("azurirano"),
+        "ocene_llm_ocenjeno": str(ocena_stanje["ocenjeno"]),
+        "ocene_llm_bez_ocene": str(ocena_stanje["bez_ocene"]),
         "izgradjeno": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
         "git_commit": git_commit(),
         "embedding_model": "@cf/baai/bge-m3",

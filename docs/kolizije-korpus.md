@@ -8,14 +8,19 @@ Status: uvedeno 12. 12. 2026. Nastavlja izborni pilot (`alati/kandidati_kolizija
 | Korak | Alat | Izlaz | Kada |
 |---|---|---|---|
 | 1. Kandidati, izborni pilot | `alati/kandidati_kolizija.py` | `kolizije/kandidati.json` | CI (`provera.yml`) proverava da je ažuran |
-| 1. Kandidati, ceo korpus | `alati/kandidati_korpus.py` | `kolizije/kandidati-korpus.json` | CI proverava; `kolizije.yml` osvežava na `main` |
-| 1b. LLM ocena | `alati/oceni_kandidate.py` | `kolizije/ocene-llm.json` | `kolizije.yml`, samo novi i izmenjeni parovi |
+| 1. Kandidati, ceo korpus | `alati/kandidati_korpus.py` | `kolizije/kandidati-korpus.json` | lokalno pri ažuriranju baze; CI proverava da je ažuran |
+| 1b. LLM ocena | `alati/oceni_kandidate.py` + Claude sesija (`/oceni-kolizije`) | `kolizije/ocene-llm.json` | lokalno, pri svakom ažuriranju baze; CI pada ako je preskočena |
 | 2. Lean | `lean/SerbianLaw/Kolizije/` | `kolizije/nalazi-lean.json` | formalizabilni nalazi |
 | Prikaz | `mcp/skripte/izgradi_indeks.py`, `sajt/izgradi.py` | `/nalazi/`, `/nalazi/<oblast>/`, MCP alat `nalazi` | `sajt-deploy.yml` |
 
-Radni tok `kolizije.yml` se pokreće posle izmene `propisi/**` na `main` grani (i ručno), osvežava
-kandidate, ocenjuje nove parove ako postoji secret `ANTHROPIC_API_KEY` i otvara PR. Merge tog PR-a
-objavljuje sajt.
+Ocena kolizija se radi **lokalno**, u Claude sesiji na laptopu, pri svakom ažuriranju baze
+(bez API ključa u GitHub Actions). Da korak ne bi bio zaboravljen:
+
+- CI (`provera.yml`, posao `kolizije-korpus`) pada ako neki kandidat koji je nov ili izmenjen u odnosu na
+  osnovnu granu nema važeću ocenu; poruka navodi tačne komande. Raniji kandidati bez ocene (zaostatak)
+  daju samo upozorenje.
+- Stavka je u šablonu PR-a (`.github/pull_request_template.md`) i u README-u (Ažuriranje baze).
+- Sajt na `/nalazi/` prikazuje datum poslednje ocene i upozorenje kada neki kandidat čeka ocenu.
 
 ## Obuhvat
 
@@ -49,24 +54,27 @@ prelazne i završne odredbe i rokovi za stupanje na snagu, primenu i podzakonske
 Rezultat je deterministički (fiksne verzije u `alati/requirements-kolizije.txt`); traje oko 8 minuta.
 Prvo pokretanje: 505 kandidata u 17 oblasti.
 
-## LLM ocena (korak 1b)
+## LLM ocena (korak 1b), lokalno
 
-Za svaki par model dobija obe odredbe (akt, član, stav, brojevi Sl. glasnika), signal i odnos, i vraća
-strukturisan odgovor: `kolizija` / `razlika-dopustena` / `nije-ista-materija`, pravilo kolizije,
-obrazloženje sa oznakama odredbi i da li je razlika formalizabilna (za Lean).
+```
+python3 alati/kandidati_kolizija.py && python3 alati/kandidati_korpus.py
+python3 alati/oceni_kandidate.py pripremi          # → kolizije/rad/za-ocenu.jsonl (do 200 parova po turi)
+# u Claude sesiji: /oceni-kolizije  (uputstvo: .claude/commands/oceni-kolizije.md) → kolizije/rad/ocene.jsonl
+python3 alati/oceni_kandidate.py upisi kolizije/rad/ocene.jsonl
+python3 alati/oceni_kandidate.py stanje            # ponavlja se dok ne bude 0 koji čekaju ocenu
+```
 
-- Dva prolaza: `OCENA_MODEL` (podrazumevano Claude Haiku 5.5) ocenjuje sve, `OCENA_DRUGI_MODEL`
-  (podrazumevano Claude Opus 5.5) ponovo ocenjuje one koje je prvi označio kao koliziju. Menja se
-  GitHub promenljivim (`vars`), bez izmene koda.
-- Message Batches API (50% jeftinije); `--najvise` ograničava broj parova u jednom pokretanju.
-- Ocena važi dok se tekst nijedne odredbe ne promeni (heš), pa se posle izmene korpusa šalju samo
-  novi i izmenjeni parovi. `--procena` ispisuje broj parova i procenu troška bez poziva API-ja.
-- Na sajtu: `nije-ista-materija` se ne prikazuje; ostalo nosi oznaku „LLM ocena“ (nije dokaz ni
-  pravno mišljenje).
+Za svaki par Claude dobija obe odredbe (akt, član, stav, brojevi Sl. glasnika), signal i odnos, i upisuje
+`kolizija` / `razlika-dopustena` / `nije-ista-materija`, pravilo kolizije, obrazloženje sa oznakama odredbi i
+da li je razlika formalizabilna (za Lean). `upisi` proverava dozvoljene vrednosti i oznake.
 
-Procena troška za 514 kandidata (`--procena`): oko 0,05 USD sa Haiku 5.5, 1 USD sa Sonnet 5.5 i 2 USD sa Opus 5.5. Ako se u ocenu uključe i parovi bez
-signala (do ~29.000), procena je oko 3 USD sa Haiku 5.5, 50–100 USD sa Sonnet 5.5 i 100–200 USD
-sa Opus 5.5 (Batch API).
+**Inkrementalno:** ocena važi dok se tekst nijedne od dve odredbe ne promeni (heš teksta u oceni). Pri
+ažuriranju baze ocenjuju se samo parovi u kojima je bar jedna strana nova ili izmenjena, uključujući parove
+nove odredbe sa postojećim zakonima. Ako se odredba izmeni, ocena njenih parova prestaje da važi; ako se
+ukine ili par otpadne, ocena se briše iz registra. Već ocenjeni korpus se ne analizira ponovo. Jednokratno
+treba oceniti zaostatak koji postoji pre uvođenja ovog koraka (514 kandidata, 12. 12. 2026).
+
+Na sajtu: `nije-ista-materija` se ne prikazuje; ostalo nosi oznaku „LLM ocena“ (nije dokaz ni pravno mišljenje).
 
 ## Lean (korak 2)
 

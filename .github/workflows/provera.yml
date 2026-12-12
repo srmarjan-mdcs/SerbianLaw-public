@@ -37,6 +37,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # ocene se porede sa kandidatima na osnovnoj grani
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -47,6 +49,12 @@ jobs:
         run: |
           python3 alati/kandidati_korpus.py
           git diff --exit-code kolizije/kandidati-korpus.json
+      # Ocena kolizija se radi lokalno u Claude sesiji (docs/kolizije-korpus.md); ovde se samo proverava
+      # da nije preskočena: novi ili izmenjeni kandidati moraju imati važeću ocenu.
+      - name: LLM ocena kolizija nije preskočena
+        run: |
+          if [ -n "${{ github.base_ref }}" ]; then osnova="origin/${{ github.base_ref }}"; else osnova="HEAD^"; fi
+          python3 alati/oceni_kandidate.py proveri --osnova "$osnova"
 
   lean:
     runs-on: ubuntu-latest
