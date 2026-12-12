@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -31,7 +32,9 @@ PODELI = MCP / "skripte" / "podeli_sql.py"
 
 
 def wrangler(args: list[str], **kw) -> subprocess.CompletedProcess:
-    return subprocess.run(["npx", "wrangler", *args], cwd=MCP, text=True, **kw)
+    # na Windows-u je npx zapravo npx.cmd, koji subprocess bez shell=True ne nalazi sam
+    npx = shutil.which("npx") or "npx"
+    return subprocess.run([npx, "wrangler", *args], cwd=MCP, text=True, **kw)
 
 
 def bookmark(baza: str) -> str:
