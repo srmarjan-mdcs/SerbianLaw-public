@@ -864,7 +864,7 @@ export async function pojmovnik(env: KorpusEnv, ulaz: { pojam: string; akt?: str
   };
 }
 
-export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: string; izvor?: "lean" | "heuristika" | "svi" }) {
+export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: string; izvor?: "lean" | "llm" | "heuristika" | "svi" }) {
   const db = env.KORPUS;
   let filterId: string | undefined;
   let aktId: string | undefined;
@@ -878,7 +878,7 @@ export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: 
   if (ulaz.izvor && ulaz.izvor !== "svi") { uslovi.push("n.izvor = ?"); vez.push(ulaz.izvor); }
   const nalazi = (await db
     .prepare(`SELECT * FROM nalazi n${uslovi.length ? " WHERE " + uslovi.join(" AND ") : ""} ORDER BY n.izvor, n.id`)
-    .bind(...vez).all<{ id: string; izvor: string; status: string; vrsta: string; tema: string | null; opis: string; dokaz: string | null; dokaz_url: string | null }>()).results;
+    .bind(...vez).all<{ id: string; izvor: string; status: string; vrsta: string; tema: string | null; oblast: string | null; opis: string; dokaz: string | null; dokaz_url: string | null }>()).results;
   const out = [];
   for (const n of nalazi) {
     const od = (await db.prepare("SELECT * FROM nalazi_odredbe WHERE nalaz_id = ?").bind(n.id).all<{ odredba_id: string; uloga: string; verzija: string; tekst_hash: string | null; tekst_hash_aktuelan: number | null }>()).results;
@@ -904,6 +904,9 @@ export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: 
       kolizija: "potvrđena kolizija",
       anomalija: "formalno dokazana anomalija unutar propisa",
       pravnaPraznina: "formalno dokazana pravna praznina",
+      llmKolizija: "LLM ocena: verovatna kolizija (nije dokaz ni pravno mišljenje)",
+      llmRazlika: "LLM ocena: razlika koju razrešava pravilo kolizije (lex superior / specialis / posterior, izuzetak)",
+      llmZastarela: "tekst odredbe se promenio posle LLM ocene; ocena čeka obnovu",
       kandidat: "heuristički kandidat (korak 1), nije formalno proveren",
     },
     napomena: NAPOMENA,

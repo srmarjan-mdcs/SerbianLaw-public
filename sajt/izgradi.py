@@ -59,8 +59,16 @@ STATUSI = {
     "anomalija": ("Anomalija", "zuto"),
     "pravnaPraznina": ("Pravna praznina", "zuto"),
     "kolizija": ("Kolizija", "crveno"),
+    "llmKolizija": ("LLM: verovatna kolizija", "crveno"),
+    "llmRazlika": ("LLM: dopuštena razlika", "sivo"),
+    "llmZastarela": ("LLM ocena zastarela", "zuto"),
     "kandidat": ("Heuristički kandidat", "sivo"),
     "neMozeSeOceniti": ("Ne može se oceniti", "sivo"),
+}
+IZVORI_NALAZA = {
+    "lean": "Potvrđeno u Lean-u: tvrdnja o tekstu je formalno dokazana.",
+    "llm": "Ocena jezičkog modela: nije dokaz ni pravno mišljenje.",
+    "heuristika": "Predlog pretrage: slični stavovi sa različitim brojem ili modalnošću; još nije ocenjen.",
 }
 ULOGE = {"visa": "Viša norma", "niza": "Niža norma", "prva": "Prva odredba", "druga": "Druga odredba", "odredba": "Odredba"}
 VRSTE_AKATA = {"ustav": "Ustav", "zakon": "Zakoni", "uredba": "Uredbe", "pravilnik": "Pravilnici", "odluka": "Odluke"}
@@ -648,11 +656,11 @@ def strana_nalazi(k: Korpus) -> str:
 </li>""" for o in ocene)
         dugme = (f'<p><a class="dugme malo" href="{e(nova)}" rel="noopener">Dodaj stručnu ocenu</a> '
                  f'<a class="mali" href="{GITHUB}/blob/main/docs/strucne-ocene.md">Uputstvo</a></p>'
-                 if n["izvor"] == "lean" else "")
+                 if n["izvor"] in ("lean", "llm") else "")
         ocene_html = "" if not ocene and not dugme else (f'<details class="ocene"><summary>Stručne ocene ({len(ocene)})</summary>'
                       f'<p class="mali sivo">Lično mišljenje autora sa proverenim kredencijalom; ne menja status nalaza i nije pravni savet.</p>'
                       f'<ul>{stavke}</ul>{dugme}</details>')
-        opis = n["opis"] if "↔  ()" not in n["opis"] else "Različito formulisani uslovi; potrebno uporediti tekstove."
+        opis = n["opis"]
         return f"""<article class="kartica nalaz" id="{e(n['id'])}">
 <div class="red">{znacka(n['status'])}<span class="mali sivo">{e(n['vrsta'])}{tema}</span></div>
 <h3><a href="#{e(n['id'])}">{e(n['id'])}</a></h3>
@@ -662,17 +670,68 @@ def strana_nalazi(k: Korpus) -> str:
 {ocene_html}
 </article>"""
 
-    lean = [kartica(n) for n in k.nalazi.values() if n["izvor"] == "lean"]
-    heur = [kartica(n) for n in k.nalazi.values() if n["izvor"] != "lean"]
+    lean = [n for n in k.nalazi.values() if n["izvor"] == "lean"]
+    ostali = [n for n in k.nalazi.values() if n["izvor"] != "lean"]
+    po_oblasti: dict[str, list[dict]] = defaultdict(list)
+    for n in ostali:
+        po_oblasti[n["oblast"] or "ostalo"].append(n)
+    red_statusa = ["llmKolizija", "llmZastarela", "kandidat", "llmRazlika"]
+
+    def sortiraj(lst: list[dict]) -> list[dict]:
+        return sorted(lst, key=lambda n: (red_statusa.index(n["status"]) if n["status"] in red_statusa else 9, n["id"]))
+
+    def brojevi(lst: list[dict]) -> str:
+        c = defaultdict(int)
+        for n in lst:
+            c[n["status"]] += 1
+        return " ".join(f'{znacka(st)} {c[st]}' for st in red_statusa if c[st])
+
+    bez_ocene = int(k.meta.get("ocene_llm_bez_ocene") or 0)
+    ocenjeno = int(k.meta.get("ocene_llm_ocenjeno") or 0)
+    datum_ocene = k.meta.get("ocene_llm_azurirano")
+    poslednja = f"Poslednja LLM ocena: {e(datum_sr(datum_ocene))}." if datum_ocene else "LLM ocena još nije rađena."
+    if bez_ocene:
+        stanje_ocene = (f'<div class="obavestenje upozorenje"><p><span class="znacka zuto">LLM ocena zaostaje</span> '
+                        f'{bez_ocene} od {bez_ocene + ocenjeno} kandidata još nije ocenjeno; '
+                        f'do ocene su prikazani kao heuristički kandidati. {poslednja}</p></div>')
+    else:
+        stanje_ocene = f'<p class="mali sivo">{poslednja} Ocenjeni su svi kandidati ({ocenjeno}).</p>'
+    uvod = f"""<p class="sivo">Kolizije se traže među matičnim zakonima i Ustavom u korpusu, posle svake izmene korpusa:
+pretraga predlaže parove sličnih odredbi iz različitih zakona sa različitim rokom, pragom, iznosom ili modalnošću,
+jezički model ih ocenjuje, a Lean potvrđuje ili opovrgava gde je moguće.
+Van pretrage su zakoni o potvrđivanju međunarodnih ugovora, budžeti i pojedinačni finansijski zakoni (krediti, garancije) i kaznene odredbe;
+podzakonski akti još nisu u korpusu. „Noviji“ akt znači noviji broj Sl. glasnika za ceo akt, ne za pojedinačnu odredbu.
+Nalaz je činjenica o tekstu, ne pravno mišljenje.</p>
+{stanje_ocene}
+<ul class="mali sivo">{''.join(f'<li><b>{e(naziv)}</b>: {e(IZVORI_NALAZA[izv])}</li>' for izv, naziv in
+    (("lean", "Lean"), ("llm", "LLM ocena"), ("heuristika", "Heuristički kandidat")))}</ul>"""
+    redovi = "".join(
+        f'<tr><td><a href="/nalazi/{e(o)}/">{e(naziv_oblasti(o))}</a></td><td>{len(lst)}</td><td>{brojevi(lst)}</td></tr>'
+        for o, lst in sorted(po_oblasti.items(), key=lambda x: naziv_oblasti(x[0])))
     telo = f"""<h1>Nalazi usklađenosti</h1>
-<p class="sivo">Kolizije se traže u dva koraka: pretraga predlaže kandidate, a Lean potvrđuje ili opovrgava gde je moguće.
-Nalaz je činjenica o tekstu, ne pravno mišljenje; „kandidat za ocenu“ znači da je potrebna ocena pravnika.</p>
+{uvod}
 <h2 id="lean">Potvrđeno u Lean-u ({len(lean)})</h2>
-{''.join(lean)}
-<h2 id="heuristika">Heuristički kandidati ({len(heur)})</h2>
-<p class="sivo mali">Predlozi pretrage koje još nije proverio Lean.</p>
-{''.join(heur)}"""
-    return strana(k, "Nalazi", telo, "nalazi", putanja="/nalazi/")
+{''.join(kartica(n) for n in lean)}
+<h2 id="oblasti">Kandidati po oblastima ({len(ostali)})</h2>
+<div class="tabela"><table><thead><tr><th>Oblast</th><th>Nalaza</th><th>Status</th></tr></thead><tbody>{redovi}</tbody></table></div>"""
+    strane = {"nalazi/index.html": strana(k, "Nalazi", telo, "nalazi", putanja="/nalazi/")}
+    for o, lst in po_oblasti.items():
+        t = f"""<p class="mali"><a href="/nalazi/">← Svi nalazi</a></p>
+<h1>Nalazi: {e(naziv_oblasti(o))} ({len(lst)})</h1>
+{uvod}
+<p>{brojevi(lst)}</p>
+{''.join(kartica(n) for n in sortiraj(lst))}"""
+        strane[f"nalazi/{o}/index.html"] = strana(k, f"Nalazi: {naziv_oblasti(o)}", t, "nalazi", putanja=f"/nalazi/{o}/")
+    return strane
+
+
+def naziv_oblasti(slug: str) -> str:
+    """Naziv oblasti iz PIS klasifikacije (kolizije/kandidati-korpus.json), ne iz sluga direktorijuma."""
+    if not hasattr(naziv_oblasti, "nazivi"):
+        p = ROOT / "kolizije" / "kandidati-korpus.json"
+        naziv_oblasti.nazivi = ({"izbori": "Izbori", **json.loads(p.read_text(encoding="utf-8")).get("nazivi_oblasti", {})}
+                                if p.exists() else {"izbori": "Izbori"})
+    return naziv_oblasti.nazivi.get(slug) or slug.replace("-", " ").capitalize()
 
 
 def strana_novo(k: Korpus, nedelje: list[dict]) -> str:
@@ -815,7 +874,7 @@ MCP_ALATI = [
     ("istorija", "Objavljivanja u Sl. glasniku, stupanje na snagu i verzije odredbe.", "Kada je menjan Zakon o izboru narodnih poslanika?"),
     ("upucivanja", "Odlazna i dolazna upućivanja odredbe.", "Koje odredbe upućuju na član 60?"),
     ("pojmovnik", "Gde je pojam definisan ili uveden skraćenicom („u daljem tekstu“).", "Šta se smatra „izbornom listom“?"),
-    ("kolizije", "Nalazi usklađenosti (Lean i heuristički kandidati).", "Ima li kolizija u izbornim zakonima?"),
+    ("kolizije", "Nalazi usklađenosti za ceo korpus (Lean, LLM ocene i heuristički kandidati).", "Ima li kolizija u propisima o radnim odnosima?"),
     ("proveri_formalno", "Lean formalizacija odredbe i da li je dokaz vezan za aktuelni tekst.", "Da li je rok iz člana 60 ZINP formalizovan?"),
     ("stanje_baze", "Do kog datuma i do kog broja Sl. glasnika je baza ažurna.", "Koliko je baza ažurna?"),
     ("akti", "Spisak propisa u korpusu sa glasnicima.", "Koji su propisi u bazi?"),
@@ -972,7 +1031,8 @@ def main() -> int:
     upisi("propisi/index.html", strana_propisi(k))
     for akt_id in k.akti:
         upisi(f"propisi/{akt_id}/index.html", strana_akta(k, akt_id))
-    upisi("nalazi/index.html", strana_nalazi(k))
+    for putanja, html_strane in strana_nalazi(k).items():
+        upisi(putanja, html_strane)
     upisi("novo/index.html", strana_novo(k, nedelje))
     upisi("novo/rss.xml", rss(nedelje))
     upisi("o-projektu/index.html", strana_o_projektu(k))

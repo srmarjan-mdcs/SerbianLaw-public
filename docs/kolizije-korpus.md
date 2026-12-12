@@ -1,0 +1,92 @@
+# Kolizije nad celim korpusom
+
+Status: uvedeno 12. 12. 2026. Nastavlja izborni pilot (`alati/kandidati_kolizija.py`,
+`lean/SerbianLaw/Kolizije/Pilot.lean`) na ceo korpus.
+
+## Tok (posle svake izmene korpusa)
+
+| Korak | Alat | Izlaz | Kada |
+|---|---|---|---|
+| 1. Kandidati, izborni pilot | `alati/kandidati_kolizija.py` | `kolizije/kandidati.json` | CI (`provera.yml`) proverava da je ažuran |
+| 1. Kandidati, ceo korpus | `alati/kandidati_korpus.py` | `kolizije/kandidati-korpus.json` | lokalno pri ažuriranju baze; CI proverava da je ažuran |
+| 1b. LLM ocena | `alati/oceni_kandidate.py` + Claude sesija (`/oceni-kolizije`) | `kolizije/ocene-llm.json` | lokalno, pri svakom ažuriranju baze; CI pada ako je preskočena |
+| 2. Lean | `lean/SerbianLaw/Kolizije/` | `kolizije/nalazi-lean.json` | formalizabilni nalazi |
+| Prikaz | `mcp/skripte/izgradi_indeks.py`, `sajt/izgradi.py` | `/nalazi/`, `/nalazi/<oblast>/`, MCP alat `nalazi` | `sajt-deploy.yml` |
+
+Ocena kolizija se radi **lokalno**, u Claude sesiji na laptopu, pri svakom ažuriranju baze
+(bez API ključa u GitHub Actions). Da korak ne bi bio zaboravljen:
+
+- CI (`provera.yml`, posao `kolizije-korpus`) pada ako neki kandidat koji je nov ili izmenjen u odnosu na
+  osnovnu granu nema važeću ocenu; poruka navodi tačne komande. Raniji kandidati bez ocene (zaostatak)
+  daju samo upozorenje.
+- Stavka je u šablonu PR-a (`.github/pull_request_template.md`) i u README-u (Ažuriranje baze).
+- Sajt na `/nalazi/` prikazuje datum poslednje ocene i upozorenje kada neki kandidat čeka ocenu.
+
+## Obuhvat
+
+U pretrazi su matični zakoni i Ustav (649 akata, 127.465 stavova). Van pretrage su:
+
+| Skup | Akata | Zašto |
+|---|---:|---|
+| Zakoni o potvrđivanju međunarodnih ugovora | 577 | tekst ugovora; odnos ugovora i zakona je posebno pitanje |
+| Budžeti, završni računi, finansijski planovi | 38 | godišnji iznosi se razlikuju po prirodi |
+| Pojedinačni finansijski zakoni (krediti, garancije, preuzimanje obaveza) | 134 | ugovorni uslovi, ne opšta pravila |
+| Zakoni o izmenama | 3 | već su u prečišćenim tekstovima |
+
+Unutar zakona se izostavljaju kaznene odredbe (različite kazne u različitim zakonima nisu kolizija),
+prelazne i završne odredbe i rokovi za stupanje na snagu, primenu i podzakonske akte.
+
+## Kandidati (korak 1)
+
+1. **Sličnost**: TF-IDF (reči i parovi reči) nad stavovima; za svaki stav 8 najsličnijih stavova iz
+   drugih akata sa kosinusom ≥ 0,55 (oko 29.000 parova). `--vektori` koristi bge-m3 vektore
+   (isti kao produkcioni MCP) umesto TF-IDF-a.
+2. **Signal** (par bez signala nije kandidat):
+   - `vrednost`: ista veličina u istom kontekstu („N dana od dana dostavljanja rešenja“), a različit
+     broj; dani, radni dani, meseci, godine, sati, %, dinari, evri; brojevi i ciframa i rečima;
+   - `modalnost`: kosinus ≥ 0,7, a jedna odredba dopušta ili nalaže („može“, „dužan je“), druga isključuje
+     („ne može“, „nije dužan“).
+3. **Odnos**: `vertikalni` (Ustav ↔ zakon, *lex superior*) ili `horizontalni` (zakon ↔ zakon,
+   *lex specialis* / *lex posterior*; `noviji` je akt sa novijim brojem Sl. glasnika). Strane para se
+   ređaju po hijerarhiji, pa po oznaci odredbe, nikad po datumu izmene akta.
+
+**Ograničenja ovog koraka.** `noviji` je po aktu, ne po odredbi: u prečišćenom tekstu se ne zna kada je
+pojedinačni stav poslednji put menjan, pa *lex posterior* po aktu ne mora da važi za odredbu (to piše i u
+ulazu za ocenu). *Lex specialis* se ne određuje automatski, nego ga procenjuje ocena. Ustav je u pretrazi, ali
+prvo pokretanje nema vertikalnih kandidata, pa grana *lex superior* još nije proverena na stvarnim podacima.
+Podzakonski akti još nisu u korpusu, pa odnos zakon ↔ podzakonski akt nije pokriven.
+4. **Oznaka** `H-xxxxxxxx` je heš para odredbi: ne menja se kada se korpus dopuni, pa se na nju
+   mogu vezati LLM ocene i stručne ocene.
+
+Rezultat je deterministički (fiksne verzije u `alati/requirements-kolizije.txt`); traje 3 do 8 minuta.
+Prvo pokretanje: 505 kandidata u 17 oblasti.
+
+## LLM ocena (korak 1b), lokalno
+
+```
+python3 alati/kandidati_kolizija.py && python3 alati/kandidati_korpus.py
+python3 alati/oceni_kandidate.py pripremi          # → kolizije/rad/za-ocenu.jsonl (do 200 parova po turi)
+# u Claude sesiji: /oceni-kolizije  (uputstvo: .claude/commands/oceni-kolizije.md) → kolizije/rad/ocene.jsonl
+python3 alati/oceni_kandidate.py upisi kolizije/rad/ocene.jsonl
+python3 alati/oceni_kandidate.py stanje            # ponavlja se dok ne bude 0 koji čekaju ocenu
+```
+
+Za svaki par Claude dobija obe odredbe (akt, član, stav, brojevi Sl. glasnika), signal i odnos, i upisuje
+`kolizija` / `razlika-dopustena` / `nije-ista-materija`, pravilo kolizije, obrazloženje sa oznakama odredbi i
+da li je razlika formalizabilna (za Lean). `upisi` proverava dozvoljene vrednosti i oznake.
+
+**Inkrementalno:** ocena važi dok se tekst nijedne od dve odredbe ne promeni (heš teksta u oceni). Pri
+ažuriranju baze ocenjuju se samo parovi u kojima je bar jedna strana nova ili izmenjena, uključujući parove
+nove odredbe sa postojećim zakonima. Heš se čuva po oznaci odredbe, pa redosled strana u paru nije bitan.
+Ako se odredba izmeni ili ukine, ocena njenih parova se briše iz registra (na sajtu do nove ocene stoji
+„LLM ocena zastarela“ sa ranijom ocenom). Par koji samo ispadne iz kandidata (TF-IDF je globalan, pa dopuna
+korpusa pomera sličnost) zadržava ocenu kao keš. Već ocenjeni korpus se ne analizira ponovo. Jednokratno
+treba oceniti zaostatak koji postoji pre uvođenja ovog koraka (514 kandidata, 12. 12. 2026).
+
+Na sajtu: `nije-ista-materija` se ne prikazuje; ostalo nosi oznaku „LLM ocena“ (nije dokaz ni pravno mišljenje).
+
+## Lean (korak 2)
+
+Formalizabilni nalazi (rokovi, pragovi, iznosi) za koje LLM kaže da je ista materija prevode se u
+Lean po uzoru na `Kolizije/Pilot.lean`: vrednosti vezane za član, verziju i heš teksta, dokaz da su
+opsezi saglasni ili ne, i koje pravilo kolizije razrešava odnos. Ostali nalazi ostaju „LLM ocena“.

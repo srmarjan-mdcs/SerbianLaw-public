@@ -105,10 +105,18 @@ class TestSajt(unittest.TestCase):
                 self.assertTrue(cilj.exists(), f"{p}: link {href} ne postoji")
 
     def test_linkovi_na_odredbe_iz_nalaza(self):
+        # glavna strana nalaza i sve strane po oblastima
+        strane = sorted((DIST / "nalazi").glob("**/index.html"))
+        self.assertGreater(len(strane), 1, "nema strana nalaza po oblastima")
+        for p in strane:
+            nalazi = p.read_text(encoding="utf-8")
+            for akt, sidro in re.findall(r'href="/propisi/([^/]+)/#([^"]+)"', nalazi):
+                html = (DIST / "propisi" / akt / "index.html").read_text(encoding="utf-8")
+                self.assertIn(f'id="{sidro}"', html, f"{p.relative_to(DIST)}: nepostojeće sidro {akt}#{sidro}")
+
+    def test_strana_nalaza_prikazuje_stanje_llm_ocene(self):
         nalazi = (DIST / "nalazi" / "index.html").read_text(encoding="utf-8")
-        for akt, sidro in re.findall(r'href="/propisi/([^/]+)/#([^"]+)"', nalazi):
-            html = (DIST / "propisi" / akt / "index.html").read_text(encoding="utf-8")
-            self.assertIn(f'id="{sidro}"', html, f"nalaz vodi na nepostojeće sidro {akt}#{sidro}")
+        self.assertTrue("LLM ocena zaostaje" in nalazi or "Ocenjeni su svi kandidati" in nalazi)
 
     def test_bez_inline_stilova_zbog_csp(self):
         # _headers ima style-src 'self' bez 'unsafe-inline'

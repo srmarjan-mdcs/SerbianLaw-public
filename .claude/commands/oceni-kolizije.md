@@ -1,0 +1,41 @@
+---
+description: Oceni kandidate kolizija (korak 1b) posle ažuriranja korpusa
+---
+
+Oceni kandidate kolizija koji nemaju važeću ocenu. Radi se lokalno, posle svakog ažuriranja korpusa;
+CI (`provera.yml`) pada ako je ovaj korak preskočen za nove ili izmenjene kandidate.
+
+1. Osveži kandidate i pripremi parove:
+   ```
+   python3 alati/kandidati_kolizija.py
+   python3 alati/kandidati_korpus.py
+   python3 alati/oceni_kandidate.py pripremi --najvise 200
+   ```
+2. Pročitaj `kolizije/rad/za-ocenu.jsonl`. Svaki red je jedan par: `id`, `odnos` (vertikalni = Ustav ↔ zakon,
+   horizontalni = zakon ↔ zakon), `signal` (šta je pretraga našla) i odredbe `a` i `b` (akt, brojevi Sl. glasnika,
+   član, stav, naslov člana, tekst).
+3. Za svaki par napiši jedan red u `kolizije/rad/ocene.jsonl` (JSON, bez drugog teksta):
+   ```
+   {"id": "H-…", "ocena": "…", "pravilo": "…", "obrazlozenje": "…", "formalizabilno": true}
+   ```
+   - `ocena`:
+     - `kolizija`: obe odredbe uređuju ISTO pitanje za ISTE subjekte i situacije, a propisuju nešto nespojivo
+       (npr. različit rok za istu radnju istog organa; jedna dopušta, a druga zabranjuje isto ponašanje),
+       i nijedno pravilo kolizije to ne razrešava očigledno;
+     - `razlika-dopustena`: isto pitanje, ali razliku razrešava pravilo (*lex specialis*: poseban zakon za posebnu
+       oblast; *lex posterior*: noviji akt; *lex superior*: viši akt; izričit izuzetak ili upućivanje);
+     - `nije-ista-materija`: odredbe samo liče po formulaciji, a uređuju različite postupke, organe, subjekte ili
+       predmete (najčešći slučaj; npr. rok za žalbu u dva različita upravna postupka).
+     Budi strog: `kolizija` samo kada bi primena jedne odredbe na istu činjenicu značila kršenje druge.
+   - `pravilo`: `lex superior`, `lex specialis`, `lex posterior`, `izuzetak` ili `nijedno`.
+   - `obrazlozenje`: jedna ili dve rečenice na srpskom (latinica), sa oznakama odredbi (npr. „čl. 19 st. 2 Zakona o …“).
+     Prikazuje se na sajtu kao „LLM ocena“.
+   - `formalizabilno`: `true` ako se razlika svodi na brojeve, rokove, pragove ili iznose koje Lean može da uporedi.
+   - opciono `"model"`: model kojim radiš (npr. `claude-opus-5-5`).
+4. Upiši i proveri:
+   ```
+   python3 alati/oceni_kandidate.py upisi kolizije/rad/ocene.jsonl
+   python3 alati/oceni_kandidate.py stanje
+   ```
+   Ako `stanje` kaže da još parova čeka ocenu, ponovi od koraka 1 (`pripremi`) dok ne bude 0.
+5. Commit `kolizije/ocene-llm.json` zajedno sa izmenom korpusa (`kolizije/rad/` ne ide u git).

@@ -32,9 +32,11 @@ tačka) sa verzijama po Službenom glasniku, selektivna formalizacija u
    dozvoljavaju (rokovi, uslovi, raspodela mandata). Svaka formalizacija je
    vezana za tačan član, stav i verziju, uz heš teksta, pa CI otkriva kada se
    citirana odredba promeni.
-3. **Kolizije u dva koraka**: pretraga (i LLM) predlaže kandidate
-   (`kolizije/kandidati.json`), a Lean potvrđuje ili opovrgava gde je moguće
-   (`lean/SerbianLaw/Kolizije/`).
+3. **Kolizije u dva koraka**, nad celim korpusom i automatski posle svake
+   izmene: pretraga predlaže kandidate (`kolizije/kandidati-korpus.json`,
+   izborni pilot u `kolizije/kandidati.json`), LLM ih ocenjuje
+   (`kolizije/ocene-llm.json`), a Lean potvrđuje ili opovrgava gde je moguće
+   (`lean/SerbianLaw/Kolizije/`). Detalji: [docs/kolizije-korpus.md](docs/kolizije-korpus.md).
 4. **Hijerarhija i vremensko važenje** su u modelu od početka: *lex superior*,
    *lex specialis* i *lex posterior*, objava, stupanje na snagu i odložena
    primena.
@@ -121,6 +123,18 @@ python3 alati/proveri_reference.py
 # Kandidati za kolizije (korak 1 – vertikalni i horizontalni parovi)
 python3 alati/kandidati_kolizija.py
 ```
+
+## Ažuriranje baze
+
+Posle svake izmene korpusa (novi akt, novi broj Sl. glasnika):
+
+1. obrada i provera: `alati/ingest.py`, `alati/proveri_korpus.py`, `alati/proveri_reference.py`;
+2. kandidati kolizija: `python3 alati/kandidati_kolizija.py && python3 alati/kandidati_korpus.py`;
+3. **LLM ocena kolizija, lokalno u Claude sesiji**: `/oceni-kolizije`
+   ([.claude/commands/oceni-kolizije.md](.claude/commands/oceni-kolizije.md)); ocenjuju se samo novi i
+   izmenjeni parovi. CI pada ako je ovaj korak preskočen.
+
+Isti spisak je u šablonu PR-a. Detalji: [docs/kolizije-korpus.md](docs/kolizije-korpus.md).
 
 ## MCP server i API
 

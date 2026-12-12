@@ -2,7 +2,9 @@
  "generisano_alatom": "alati/kandidati_kolizija.py",
  "kandidati": [
   {
+   "id": "H-138f6fdb",
    "tema": "rok-raspisivanja-i-okoncanja-izbora",
+   "opis": "Različite vrednosti: 60, 90 (ustav-rs/cl-101/st-1) ↔ 45, 60 (zinp/cl-60/st-2) Subjekt: narodni poslanici.",
    "odnos": "vertikalni",
    "visa": {
     "id": "ustav-rs/cl-101/st-1",
@@ -11,7 +13,8 @@
      60,
      90
     ],
-    "tekst": "Izbore za narodne poslanike raspisuje predsednik Republike, 90 dana pre isteka mandata Narodne skupštine, tako da se izbori okončaju u narednih 60 dana."
+    "tekst": "Izbore za narodne poslanike raspisuje predsednik Republike, 90 dana pre isteka mandata Narodne skupštine, tako da se izbori okončaju u narednih 60 dana.",
+    "tekst_hash": "ebaa0b4202f26101"
    },
    "niza": {
     "id": "zinp/cl-60/st-2",
@@ -20,7 +23,8 @@
      45,
      60
     ],
-    "tekst": "Od dana raspisivanja izbora do dana glasanja ne može proći manje od 45 ni više od 60 dana."
+    "tekst": "Od dana raspisivanja izbora do dana glasanja ne može proći manje od 45 ni više od 60 dana.",
+    "tekst_hash": "beb35c5d621407ef"
    },
    "subjekti": [
     "narodni poslanici"
@@ -28,7 +32,9 @@
    "razlog": "različite vrednosti"
   },
   {
+   "id": "H-acfc5028",
    "tema": "rok-raspisivanja-i-okoncanja-izbora",
+   "opis": "Različite vrednosti: 60 (ustav-rs/cl-109/st-6) ↔ 45, 60 (zinp/cl-60/st-2) Subjekt: narodni poslanici.",
    "odnos": "vertikalni",
    "visa": {
     "id": "ustav-rs/cl-109/st-6",
@@ -36,7 +42,8 @@
     "vrednosti": [
      60
     ],
-    "tekst": "Istovremeno sa raspuštanjem Narodne skupštine predsednik Republike raspisuje izbore za narodne poslanike, tako da se izbori okončaju najkasnije za 60 dana od dana raspisivanja."
+    "tekst": "Istovremeno sa raspuštanjem Narodne skupštine predsednik Republike raspisuje izbore za narodne poslanike, tako da se izbori okončaju najkasnije za 60 dana od dana raspisivanja.",
+    "tekst_hash": "ebb903b5175d57fc"
    },
    "niza": {
     "id": "zinp/cl-60/st-2",
@@ -45,7 +52,8 @@
      45,
      60
     ],
-    "tekst": "Od dana raspisivanja izbora do dana glasanja ne može proći manje od 45 ni više od 60 dana."
+    "tekst": "Od dana raspisivanja izbora do dana glasanja ne može proći manje od 45 ni više od 60 dana.",
+    "tekst_hash": "beb35c5d621407ef"
    },
    "subjekti": [
     "narodni poslanici"
@@ -53,7 +61,9 @@
    "razlog": "različite vrednosti"
   },
   {
+   "id": "H-5da2ee92",
    "tema": "rok-raspisivanja-i-okoncanja-izbora",
+   "opis": "Različite vrednosti: 60, 90 (ustav-rs/cl-114/st-2) ↔ 30, 60 (zipr/cl-10/st-4) Subjekt: predsednik Republike.",
    "odnos": "vertikalni",
    "visa": {
     "id": "ustav-rs/cl-114/st-2",
@@ -62,7 +72,8 @@
      60,
      90
     ],
-    "tekst": "Izbore za predsednika Republike raspisuje predsednik Narodne skupštine 90 dana pre isteka mandata predsednika Republike, tako da se izbori okončaju u narednih 60 dana, u skladu sa zakonom."
+    "tekst": "Izbore za predsednika Republike raspisuje predsednik Narodne skupštine 90 dana pre isteka mandata predsednika Republike, tako da se izbori okončaju u narednih 60 dana, u skladu sa zakonom.",
+    "tekst_hash": "50943b7b6b4f0862"
    },
    "niza": {
     "id": "zipr/cl-10/st-4",
@@ -71,7 +82,8 @@
      30,
      60
     ],
-    "tekst": "Od dana raspisivanja izbora do dana glasanja ne može proteći manje od 30 ni više od 60 dana."
+    "tekst": "Od dana raspisivanja izbora do dana glasanja ne može proteći manje od 30 ni više od 60 dana.",
+    "tekst_hash": "951f3fd8a0d07165"
    },
    "subjekti": [
     "predsednik Republike"
@@ -79,109 +91,133 @@
    "razlog": "različite vrednosti"
   },
   {
+   "id": "H-3287c669",
    "tema": "izborno-pravo-uslovi",
+   "opis": "Različito formulisani uslovi. Samo u ustav-rs/cl-52/st-1: „Svaki punoletan, poslovno sposoban državljanin Republike Srbije ima“. Samo u zinp/cl-3/st-1: „za narodnog poslanika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, …“.",
    "odnos": "vertikalni",
    "visa": {
     "id": "ustav-rs/cl-52/st-1",
     "verzija": "16/2022",
     "vrednosti": [],
-    "tekst": "Svaki punoletan, poslovno sposoban državljanin Republike Srbije ima pravo da bira i da bude biran."
+    "tekst": "Svaki punoletan, poslovno sposoban državljanin Republike Srbije ima pravo da bira i da bude biran.",
+    "tekst_hash": "418c5ded64605e6e"
    },
    "niza": {
     "id": "zinp/cl-3/st-1",
     "verzija": "47/2026",
     "vrednosti": [],
-    "tekst": "Pravo da bira narodne poslanike i da bude biran za narodnog poslanika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti."
+    "tekst": "Pravo da bira narodne poslanike i da bude biran za narodnog poslanika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti.",
+    "tekst_hash": "6eb7be364b399c60"
    },
    "subjekti": [],
    "razlog": "različito formulisani uslovi"
   },
   {
+   "id": "H-149ab10e",
    "tema": "izborno-pravo-uslovi",
+   "opis": "Različito formulisani uslovi. Samo u ustav-rs/cl-52/st-1: „Svaki punoletan, poslovno sposoban državljanin Republike Srbije ima“. Samo u zipr/cl-3/st-1: „za predsednika Republike ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, …“.",
    "odnos": "vertikalni",
    "visa": {
     "id": "ustav-rs/cl-52/st-1",
     "verzija": "16/2022",
     "vrednosti": [],
-    "tekst": "Svaki punoletan, poslovno sposoban državljanin Republike Srbije ima pravo da bira i da bude biran."
+    "tekst": "Svaki punoletan, poslovno sposoban državljanin Republike Srbije ima pravo da bira i da bude biran.",
+    "tekst_hash": "418c5ded64605e6e"
    },
    "niza": {
     "id": "zipr/cl-3/st-1",
     "verzija": "47/2026",
     "vrednosti": [],
-    "tekst": "Pravo da bira predsednika Republike i da bude biran za predsednika Republike ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti."
+    "tekst": "Pravo da bira predsednika Republike i da bude biran za predsednika Republike ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti.",
+    "tekst_hash": "8a64caf3b5e8134f"
    },
    "subjekti": [],
    "razlog": "različito formulisani uslovi"
   },
   {
+   "id": "H-5b982287",
    "tema": "izborno-pravo-uslovi",
+   "opis": "Različito formulisani uslovi. Samo u ustav-rs/cl-52/st-1: „Svaki punoletan, poslovno sposoban državljanin Republike Srbije ima“. Samo u zli/cl-3/st-1: „za odbornika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno …“.",
    "odnos": "vertikalni",
    "visa": {
     "id": "ustav-rs/cl-52/st-1",
     "verzija": "16/2022",
     "vrednosti": [],
-    "tekst": "Svaki punoletan, poslovno sposoban državljanin Republike Srbije ima pravo da bira i da bude biran."
+    "tekst": "Svaki punoletan, poslovno sposoban državljanin Republike Srbije ima pravo da bira i da bude biran.",
+    "tekst_hash": "418c5ded64605e6e"
    },
    "niza": {
     "id": "zli/cl-3/st-1",
     "verzija": "47/2026",
     "vrednosti": [],
-    "tekst": "Pravo da bira odbornike i da bude biran za odbornika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti i koji ima prebivalište na teritoriji jedinice lokalne samouprave u kojoj ostvaruje izborno pravo."
+    "tekst": "Pravo da bira odbornike i da bude biran za odbornika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti i koji ima prebivalište na teritoriji jedinice lokalne samouprave u kojoj ostvaruje izborno pravo.",
+    "tekst_hash": "d69f376986ba4d23"
    },
    "subjekti": [],
    "razlog": "različito formulisani uslovi"
   },
   {
+   "id": "H-e5259e6e",
    "tema": "izborno-pravo-uslovi",
+   "opis": "Različito formulisani uslovi. Samo u zinp/cl-3/st-1: „narodnog poslanika … narodne poslanike“. Samo u zipr/cl-3/st-1: „predsednika Republike … predsednika Republike“.",
    "odnos": "horizontalni",
    "visa": {
     "id": "zinp/cl-3/st-1",
     "verzija": "47/2026",
     "vrednosti": [],
-    "tekst": "Pravo da bira narodne poslanike i da bude biran za narodnog poslanika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti."
+    "tekst": "Pravo da bira narodne poslanike i da bude biran za narodnog poslanika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti.",
+    "tekst_hash": "6eb7be364b399c60"
    },
    "niza": {
     "id": "zipr/cl-3/st-1",
     "verzija": "47/2026",
     "vrednosti": [],
-    "tekst": "Pravo da bira predsednika Republike i da bude biran za predsednika Republike ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti."
+    "tekst": "Pravo da bira predsednika Republike i da bude biran za predsednika Republike ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti.",
+    "tekst_hash": "8a64caf3b5e8134f"
    },
    "subjekti": [],
    "razlog": "različito formulisani uslovi"
   },
   {
+   "id": "H-1b1ac7e3",
    "tema": "izborno-pravo-uslovi",
+   "opis": "Različito formulisani uslovi. Samo u zinp/cl-3/st-1: „narodnog poslanika … narodne poslanike“. Samo u zli/cl-3/st-1: „i koji ima prebivalište na teritoriji jedinice lokalne samouprave u kojoj ostvaruje izborno pravo …“.",
    "odnos": "horizontalni",
    "visa": {
     "id": "zinp/cl-3/st-1",
     "verzija": "47/2026",
     "vrednosti": [],
-    "tekst": "Pravo da bira narodne poslanike i da bude biran za narodnog poslanika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti."
+    "tekst": "Pravo da bira narodne poslanike i da bude biran za narodnog poslanika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti.",
+    "tekst_hash": "6eb7be364b399c60"
    },
    "niza": {
     "id": "zli/cl-3/st-1",
     "verzija": "47/2026",
     "vrednosti": [],
-    "tekst": "Pravo da bira odbornike i da bude biran za odbornika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti i koji ima prebivalište na teritoriji jedinice lokalne samouprave u kojoj ostvaruje izborno pravo."
+    "tekst": "Pravo da bira odbornike i da bude biran za odbornika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti i koji ima prebivalište na teritoriji jedinice lokalne samouprave u kojoj ostvaruje izborno pravo.",
+    "tekst_hash": "d69f376986ba4d23"
    },
    "subjekti": [],
    "razlog": "različito formulisani uslovi"
   },
   {
+   "id": "H-4e1b0b20",
    "tema": "izborno-pravo-uslovi",
+   "opis": "Različito formulisani uslovi. Samo u zipr/cl-3/st-1: „predsednika Republike … predsednika Republike“. Samo u zli/cl-3/st-1: „i koji ima prebivalište na teritoriji jedinice lokalne samouprave u kojoj ostvaruje izborno pravo …“.",
    "odnos": "horizontalni",
    "visa": {
     "id": "zipr/cl-3/st-1",
     "verzija": "47/2026",
     "vrednosti": [],
-    "tekst": "Pravo da bira predsednika Republike i da bude biran za predsednika Republike ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti."
+    "tekst": "Pravo da bira predsednika Republike i da bude biran za predsednika Republike ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti.",
+    "tekst_hash": "8a64caf3b5e8134f"
    },
    "niza": {
     "id": "zli/cl-3/st-1",
     "verzija": "47/2026",
     "vrednosti": [],
-    "tekst": "Pravo da bira odbornike i da bude biran za odbornika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti i koji ima prebivalište na teritoriji jedinice lokalne samouprave u kojoj ostvaruje izborno pravo."
+    "tekst": "Pravo da bira odbornike i da bude biran za odbornika ima punoletni državljanin Republike Srbije nad kojim nije produženo roditeljsko pravo, odnosno koji nije potpuno lišen poslovne sposobnosti i koji ima prebivalište na teritoriji jedinice lokalne samouprave u kojoj ostvaruje izborno pravo.",
+    "tekst_hash": "d69f376986ba4d23"
    },
    "subjekti": [],
    "razlog": "različito formulisani uslovi"
