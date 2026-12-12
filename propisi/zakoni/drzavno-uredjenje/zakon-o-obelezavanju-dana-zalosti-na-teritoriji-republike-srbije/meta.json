@@ -1,0 +1,67 @@
+{
+  "id": "zakon-o-obelezavanju-dana-zalosti-na-teritoriji-republike-srbije",
+  "naziv": "Zakon o obeležavanju dana žalosti na teritoriji Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "4. Državni i drugi praznici, godišnjice i dani koji se posebno obeležavaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "30/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6dbce5a8-26ea-4608-a8da-e23b1671f5a3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6dbce5a8-26ea-4608-a8da-e23b1671f5a3?lawActId=364185",
+    "pis_guid": "6dbce5a8-26ea-4608-a8da-e23b1671f5a3",
+    "pis_id": 364185,
+    "verzija_guid": "97AFE722-2AE3-4F99-8466-54B9BFD2203E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/101/3",
+    "glasnici_u_pis": [
+      "101/2005",
+      "30/2010"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bc149e549f3131a41d8eb1dca5becad88a368601dc43f8e071ac1efd8341d982",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[101/2005].datum_objave",
+      "sluzbeni_glasnik[30/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "spojeni_pasusi",
+      "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

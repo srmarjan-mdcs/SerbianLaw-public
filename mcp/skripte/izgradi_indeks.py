@@ -49,7 +49,7 @@ EMBEDDING_DIM = 1024  # @cf/baai/bge-m3
 
 # Položaj akta u hijerarhiji (samo za sortiranje i prikaz; pravi model je
 # parcijalni poredak u lean/SerbianLaw/Osnove/Akt.lean).
-POLOZAJ = {"ustav": 1, "zakon": 3, "uredba": 4, "pravilnik": 5, "odluka": 5}
+POLOZAJ = {"ustav": 1, "ustavni_zakon": 2, "zakon": 3, "zakonik": 3, "uredba": 4, "pravilnik": 5, "odluka": 5}
 
 
 # --------------------------------------------------------------------------- šema

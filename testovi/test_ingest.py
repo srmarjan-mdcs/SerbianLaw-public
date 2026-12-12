@@ -133,6 +133,24 @@ class TestIngest(unittest.TestCase):
         self.assertEqual(ing.u_latinicu("ХII. ГЛАВА"), "XII. GLAVA")
 
 
+    def test_prazan_istoimeni_clan_je_napomena(self) -> None:
+        # „Član 134a / Brisan je … (vidi …) / Član 134a / tekst“: ostaje važeći tekst
+        doc = ing.parse("ZAKON\nČlan 1.\nPrvi.\nČlan 1a\nBrisan je član 1a (vidi član 2. Zakona - 5/2020-1)\n"
+                        "Član 1a\nNovi tekst.\nČlan 2.\n(vidi Odluku US - 6/2021-1)\nČlan 2.\nDrugi.\n")
+        self.assertEqual([c["broj"] for c in doc["clanovi"]], ["1", "1a", "2"])
+        self.assertEqual(doc["clanovi"][1]["stavovi"][0]["tekst"], "Novi tekst.")
+        self.assertEqual(doc["clanovi"][2]["stavovi"][0]["tekst"], "Drugi.")
+        self.assertIn("(vidi Odluku US - 6/2021-1)", [n["tekst"] for n in doc["napomene_redakcije"]])
+        # „Član 3a / tekst / Član 3a. / Prestao je da važi (vidi …)“: član je prestao, tekst ide u napomene
+        doc = ing.parse("ZAKON\nČlan 3a\nStari tekst.\nČlan 3a.\nPrestao je da važi (vidi član 9. Zakona - 1/2018-1)\n")
+        self.assertEqual([(c["broj"], c["stavovi"]) for c in doc["clanovi"]], [("3a", [])])
+        self.assertIn("Stari tekst.", [n["tekst"] for n in doc["napomene_redakcije"]])
+
+    def test_razliciti_istoimeni_clanovi_ostaju(self) -> None:
+        doc = ing.parse("ZAKON\nČlan 6.\nJedan.\nČlan 6.\nDrugi.\n")
+        self.assertEqual([c["broj"] for c in doc["clanovi"]], ["6", "6"])
+
+
 class TestPisTekst(unittest.TestCase):
     def test_html_u_tekst(self) -> None:
         html = (

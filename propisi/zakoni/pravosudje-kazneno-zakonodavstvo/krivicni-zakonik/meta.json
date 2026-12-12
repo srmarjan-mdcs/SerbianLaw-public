@@ -1,0 +1,125 @@
+{
+  "id": "krivicni-zakonik",
+  "naziv": "Krivični zakonik",
+  "vrsta": "zakonik",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "7. Krivična dela i krivični postupak"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "85/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-10-06"
+    },
+    {
+      "broj": "88/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-10-14"
+    },
+    {
+      "broj": "107/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-12-02"
+    },
+    {
+      "broj": "72/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-09-03"
+    },
+    {
+      "broj": "111/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-29"
+    },
+    {
+      "broj": "121/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2012-12-24"
+    },
+    {
+      "broj": "104/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-11-27"
+    },
+    {
+      "broj": "108/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-10-10"
+    },
+    {
+      "broj": "94/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-11-24"
+    },
+    {
+      "broj": "35/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-05-21"
+    },
+    {
+      "broj": "94/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-28"
+    },
+    {
+      "broj": "63/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-07-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cfea63a3-cb76-4723-9308-0b071a3f3f78",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cfea63a3-cb76-4723-9308-0b071a3f3f78?lawActId=440332",
+    "pis_guid": "cfea63a3-cb76-4723-9308-0b071a3f3f78",
+    "pis_id": 440332,
+    "verzija_guid": "dd150890-2fd9-4ae3-a91c-fbed4d031166",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/85/6",
+    "glasnici_u_pis": [
+      "85/2005",
+      "88/2005",
+      "107/2005",
+      "72/2009",
+      "111/2009",
+      "121/2012",
+      "104/2013",
+      "108/2014",
+      "94/2016",
+      "35/2019",
+      "94/2024",
+      "63/2026"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b6dc6c47cd768810345ee8f7b8fa37b4ad68b9214ce14fb74d11dc1866637e5d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

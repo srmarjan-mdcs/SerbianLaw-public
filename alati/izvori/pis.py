@@ -9,7 +9,8 @@ Komande:
     popis     stablo oblasti registra (`menu`) i spisak akata po oblasti
               (`DI REG/GetRegActs`) → registar/pis/oblasti.json,
               registar/pis/popis.jsonl
-    detalji   za akte iz popisa (podrazumevano: Ustav, zakoni i zakonici):
+    detalji   za akte iz popisa (podrazumevano: Ustav, ustavni zakoni, zakoni i
+              zakonici, i sa pridevom: „Царински закон“, „Кривични законик“):
               metapodaci, ELI, istorija verzija, upućivanja i tekst
               → registar/akti.jsonl (spaja se po guid-u, ništa se ne briše),
               tekstovi u <keš>/pis/tekstovi/
@@ -21,7 +22,7 @@ Komande:
     stanje    kratak izveštaj o napretku
 
 Upotreba:
-    python alati/izvori/pis.py sve [--kes PUTANJA] [--vrste zakon,ustav,zakonik]
+    python alati/izvori/pis.py sve [--kes PUTANJA] [--vrste ustav,ustavni_zakon,zakon,zakonik]
     python alati/izvori/pis.py detalji --ogranicenje 5      # test na 5 akata
 """
 from __future__ import annotations
@@ -206,17 +207,45 @@ def popis(k: Klijent, ogranicenje: int | None = None) -> list[dict]:
 
 # ---------------------------------------------------------------- detalji --
 
-VRSTE = {"ustav": ("Устав",), "zakon": ("Закон",), "zakonik": ("Законик",)}
+# Ključ vrste akta (vrsta_akta) za --vrste i polje `vrsta` u registru. Vrsta u
+# PIS-u je prva reč (ili dve) naslova, pa zakon ima i oblike „Царински закон“,
+# „Породични закон“, „Кривични законик“, „Уставни закон“, a ponekad i latinično
+# slovo istog izgleda u ćiriličnoj reči („Зaкoн“).
+VRSTE_ZAKONA = ("ustav", "ustavni_zakon", "zakon", "zakonik")
+_LAT_U_CIR = str.maketrans("ABCEHKMOPTXYacejopxyt", "АВСЕНКМОРТХУасејорхут")
+_CIR_SLOVO = re.compile(r"[а-шђјљњћџА-ШЂЈЉЊЋЏ]")
+
+
+def ispravi_pismo(s: str) -> str:
+    """Latinična slova istog izgleda u ćiriličnoj reči → ćirilica („Зaкoн“ → „Закон“).
+    Samo za prepoznavanje vrste akta: u nazivima je latinično C/B dvosmisleno (Ц/С, Б/В)."""
+    return re.sub(r"\w+", lambda m: m.group(0).translate(_LAT_U_CIR)
+                  if _CIR_SLOVO.search(m.group(0)) else m.group(0), s or "")
+
+
+def vrsta_akta(vrsta_pis: str) -> str:
+    """„Закон“, „Царински закон“, „Зaкoн“ → zakon; „Кривични законик“ → zakonik;
+    „Уставни закон“ → ustavni_zakon; „Устав“ → ustav; ostalo: slug („Уредбa“ → uredba)."""
+    v = re.sub(r"\s+", " ", ispravi_pismo(vrsta_pis)).strip().lower()
+    if v == "устав":
+        return "ustav"
+    if v == "уставни закон":
+        return "ustavni_zakon"
+    if v.endswith("законик"):
+        return "zakonik"
+    if v.endswith("закон"):
+        return "zakon"
+    return slug(v)
 
 
 def izaberi(redovi: list[dict], vrste: list[str]) -> list[dict]:
     """Jedan unos po aktu; ako se akt javlja u više oblasti, sve se čuvaju
     u `oblasti` (prva je glavna)."""
-    dozvoljene = {v for x in vrste for v in VRSTE.get(x, (x,))}
+    dozvoljene = set(vrste)
     sve_vrste = "sve" in vrste  # svi akti sa HTML tekstom, i podzakonski
     po_guidu: dict[str, dict] = {}
     for r in redovi:
-        if not r["guid"] or not (sve_vrste or r["vrsta"] in dozvoljene):
+        if not r["guid"] or not (sve_vrste or vrsta_akta(r["vrsta"]) in dozvoljene):
             continue
         o = {"id": r["oblast_id"], "put": r["oblast_put"]}
         if r["guid"] in po_guidu:
@@ -226,7 +255,7 @@ def izaberi(redovi: list[dict], vrste: list[str]) -> list[dict]:
             po_guidu[r["guid"]] = {**r, "oblasti": [o]}
     izbor = list(po_guidu.values())
     # zakoni pre podzakonskih (kod `sve` su zakoni već u kešu), međunarodni ugovori na kraj
-    izbor.sort(key=lambda r: (r["vrsta"] not in ("Устав", "Закон", "Законик"),
+    izbor.sort(key=lambda r: (vrsta_akta(r["vrsta"]) not in VRSTE_ZAKONA,
                               r["oblast_put"][0].startswith("МЕЂУНАРОДНИ")))
     return izbor
 
@@ -259,7 +288,7 @@ def detalji_akta(k: Klijent, r: dict, kes: Path) -> dict:
         "id": slug(naziv),  # jedinstvenost obezbeđuje spoji_akte()
         "naziv": naziv,
         "naziv_lat": latinica(naziv),
-        "vrsta": slug(r["vrsta"]),
+        "vrsta": vrsta_akta(r["vrsta"]),
         "oblast": r["oblast_put"],
         "oblast_id": r["oblast_id"],
         "oblasti": r.get("oblasti", [{"id": r["oblast_id"], "put": r["oblast_put"]}]),
@@ -378,7 +407,7 @@ PDF_HREF_RE = re.compile(r"/viewPdf/(\d+)")
 def pdf_akti(redovi: list[dict], prioritetne_vrste: list[str] | None = None) -> list[dict]:
     """Akti koje PIS nudi samo kao PDF (`viewPdf/<regId>`, bez guid-a),
     jedan unos po regId-u, sa svim oblastima u kojima se javljaju.
-    Redosled: prvo prioritetne vrste (podrazumevano ustav/zakon/zakonik),
+    Redosled: prvo prioritetne vrste (podrazumevano VRSTE_ZAKONA),
     a unutar svake grupe republički propisi pre međunarodnih ugovora."""
     po_id: dict[int, dict] = {}
     for r in redovi:
@@ -391,11 +420,10 @@ def pdf_akti(redovi: list[dict], prioritetne_vrste: list[str] | None = None) -> 
                 po_id[rid]["oblasti"].append(o)
         else:
             po_id[rid] = {**r, "reg_id": rid, "oblasti": [o]}
-    vrste = prioritetne_vrste if prioritetne_vrste is not None else ["ustav", "zakon", "zakonik"]
-    dozvoljene = {v for x in vrste for v in VRSTE.get(x, (x,))}
+    dozvoljene = set(prioritetne_vrste if prioritetne_vrste is not None else VRSTE_ZAKONA)
     return sorted(
         po_id.values(),
-        key=lambda r: (r["vrsta"] not in dozvoljene, r["oblast_put"][0].startswith("МЕЂУНАРОДНИ")),
+        key=lambda r: (vrsta_akta(r["vrsta"]) not in dozvoljene, r["oblast_put"][0].startswith("МЕЂУНАРОДНИ")),
     )
 
 
@@ -416,7 +444,7 @@ def pdf_unos(r: dict, putanja: Path | None, status: int | None, telo: bytes | No
         "id": slug(naziv),
         "naziv": naziv,
         "naziv_lat": latinica(naziv),
-        "vrsta": slug(r["vrsta"]),
+        "vrsta": vrsta_akta(r["vrsta"]),
         "oblast": r["oblast_put"],
         "oblast_id": r["oblast_id"],
         "oblasti": r["oblasti"],
@@ -439,7 +467,7 @@ def preuzmi_pdf(k: Klijent, redovi: list[dict], vrste: list[str], kes: Path, ogr
     svi = pdf_akti(redovi, prioritetne_vrste=vrste)
     if ogranicenje:
         svi = svi[:ogranicenje]
-    dozvoljene = {v for x in vrste for v in VRSTE.get(x, (x,))}
+    dozvoljene = set(vrste)
     log(f"pdf: {len(svi)} akata samo u PDF-u")
     fascikla = kes / "pis" / "pdf"
     fascikla.mkdir(parents=True, exist_ok=True)
@@ -454,7 +482,7 @@ def preuzmi_pdf(k: Klijent, redovi: list[dict], vrste: list[str], kes: Path, ogr
         if not unosi:
             return
         upisi_atomicno(pdf_fajl, jsonl(spoji_akte(ucitaj_jsonl(pdf_fajl), unosi)))
-        za_akte = [u for u, r in zip(unosi, izabrani) if r["vrsta"] in dozvoljene]
+        za_akte = [u for u, r in zip(unosi, izabrani) if vrsta_akta(r["vrsta"]) in dozvoljene]
         if za_akte:
             upisi_atomicno(akti_fajl, jsonl(spoji_akte(ucitaj_jsonl(akti_fajl), za_akte)))
         unosi.clear()
@@ -464,7 +492,7 @@ def preuzmi_pdf(k: Klijent, redovi: list[dict], vrste: list[str], kes: Path, ogr
         for i, r in enumerate(svi, 1):
             cilj = fascikla / f"{r['reg_id']}.pdf"
             kljuc = f"pdf:{r['reg_id']}"
-            treba_u_akte = r["vrsta"] in dozvoljene
+            treba_u_akte = vrsta_akta(r["vrsta"]) in dozvoljene
             if cilj.exists() and kljuc in vec_u_pdf and (not treba_u_akte or kljuc in vec_u_akti):
                 continue  # već preuzet i upisan u registre: bez ponovnog čitanja sa diska
             status = 200 if cilj.exists() else None
@@ -515,7 +543,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("komanda", choices=["popis", "detalji", "pdf", "sve", "stanje"])
     ap.add_argument("--kes", type=Path, default=Path(os.environ.get("SERBIANLAW_KES", PODRAZUMEVANI_KES)))
-    ap.add_argument("--vrste", default="ustav,zakon,zakonik")
+    ap.add_argument("--vrste", default=",".join(VRSTE_ZAKONA))
     ap.add_argument("--ponovi", type=int, default=5,
                     help="koliko puta ponoviti ceo posao posle neočekivane greške (ne posle blokade)")
     ap.add_argument("--treca-faza", default="sve",

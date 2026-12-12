@@ -1,0 +1,83 @@
+{
+  "id": "zakon-o-izbeglicama",
+  "naziv": "Zakon o izbeglicama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "11. Migracije, izbeglice i raseljena lica"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "42/2002",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "30/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "107/2012",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "107/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/12a39812-32d6-4334-9b0d-216658653bfa",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/12a39812-32d6-4334-9b0d-216658653bfa?lawActId=421550",
+    "pis_guid": "12a39812-32d6-4334-9b0d-216658653bfa",
+    "pis_id": 421550,
+    "verzija_guid": "7EA6083B-A548-446A-9BCF-65646EEBDE4A",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1992/18/1",
+    "glasnici_u_pis": [
+      "18/1992",
+      "42/2002",
+      "30/2010",
+      "107/2012"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e70c1c298acc41405c02e66374e5a4704c9f3d2ae43085f36fcfb973b690cacb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[18/1992].datum_objave",
+      "sluzbeni_glasnik[42/2002].datum_objave",
+      "sluzbeni_glasnik[30/2010].datum_objave",
+      "sluzbeni_glasnik[107/2012].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "spojeni_pasusi",
+      "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

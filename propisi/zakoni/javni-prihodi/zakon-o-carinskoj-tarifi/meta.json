@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-carinskoj-tarifi",
+  "naziv": "Zakon o Carinskoj tarifi",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-07-18"
+    },
+    {
+      "broj": "61/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-06-30"
+    },
+    {
+      "broj": "5/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-01-22"
+    },
+    {
+      "broj": "95/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "91/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/99e4c919-9fe5-45f4-83dd-c7f0aba59518",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/99e4c919-9fe5-45f4-83dd-c7f0aba59518?lawActId=429529",
+    "pis_guid": "99e4c919-9fe5-45f4-83dd-c7f0aba59518",
+    "pis_id": 429529,
+    "verzija_guid": "2A4DC1DC-0975-4E38-B70D-1223A765A4B2",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/62/1",
+    "glasnici_u_pis": [
+      "62/2005",
+      "61/2007",
+      "5/2009",
+      "95/2018",
+      "91/2019"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b092ced10b06458590e7ba38149db032c1534220d9e21df9f87258f8087f476a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "zakon-o-bezbednosno-informativnoj-agenciji",
+  "naziv": "Zakon o Bezbednosno-informativnoj agenciji",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "1. Odbrana i bezbednost"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "42/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-07-19"
+    },
+    {
+      "broj": "111/2009",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2009-12-29"
+    },
+    {
+      "broj": "65/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-06-27"
+    },
+    {
+      "broj": "66/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-06-29"
+    },
+    {
+      "broj": "36/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-05-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e44f5ec5-f73e-442a-81a8-8e7d77bddec5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e44f5ec5-f73e-442a-81a8-8e7d77bddec5?lawActId=425818",
+    "pis_guid": "e44f5ec5-f73e-442a-81a8-8e7d77bddec5",
+    "pis_id": 425818,
+    "verzija_guid": "7FA8E612-7F35-404A-897F-13DB562D3FA8",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2002/42/3",
+    "glasnici_u_pis": [
+      "42/2002",
+      "111/2009",
+      "65/2014",
+      "66/2014",
+      "36/2018"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e435e4d7c7baba4e8604c0b3784f82bdbcdf771e39f14a8b5ca702ad275184e8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "zakon-o-finansiranju-politickih-stranaka",
+  "naziv": "Zakon o finansiranju političkih stranaka",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "14. Udruženja, političke stranke, crkve, verske zajednice i druge organizacije"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "73/2000",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2000-12-29"
+    },
+    {
+      "broj": "72/2003",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2003-07-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "72/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b4db0e05-60eb-4247-a551-a1f89b422049",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b4db0e05-60eb-4247-a551-a1f89b422049?lawActId=426270",
+    "pis_guid": "b4db0e05-60eb-4247-a551-a1f89b422049",
+    "pis_id": 426270,
+    "verzija_guid": "C296A0C0-9A2C-4996-A422-9EB8D310A05D",
+    "eli": "/eli/rep/slsrj/skupstina/zakon/2000/73/12",
+    "glasnici_u_pis": [
+      "73/2000",
+      "72/2003"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d937c976c108c73b81739c0a772908952e7714e392dc9cca3b032530af118741",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "spojeni_pasusi",
+      "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 12 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    }
+  ]
+}

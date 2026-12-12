@@ -1,0 +1,111 @@
+{
+  "id": "zakon-o-vodama-1991",
+  "naziv": "Zakon o vodama",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "2. Vode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "46/1991",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "54/1996",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    },
+    {
+      "broj": "30/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b38fb7d1-227b-409d-953f-0d9fa086e35e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b38fb7d1-227b-409d-953f-0d9fa086e35e?lawActId=419431",
+    "pis_guid": "b38fb7d1-227b-409d-953f-0d9fa086e35e",
+    "pis_id": 419431,
+    "verzija_guid": "70AF019F-FF27-4003-AC01-7F1A89BBDE61",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1991/46/2",
+    "glasnici_u_pis": [
+      "46/1991",
+      "53/1993",
+      "67/1993",
+      "48/1994",
+      "54/1996",
+      "101/2005",
+      "30/2010"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "50e4e55225394fed1c06cd6904b65e48ab31851521a2e33db6956ae1145d74c7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[46/1991].datum_objave",
+      "sluzbeni_glasnik[53/1993].datum_objave",
+      "sluzbeni_glasnik[67/1993].datum_objave",
+      "sluzbeni_glasnik[48/1994].datum_objave",
+      "sluzbeni_glasnik[54/1996].datum_objave",
+      "sluzbeni_glasnik[101/2005].datum_objave",
+      "sluzbeni_glasnik[30/2010].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "spojeni_pasusi",
+      "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"
+    },
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 80 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    },
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

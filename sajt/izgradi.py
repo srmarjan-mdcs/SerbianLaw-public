@@ -71,7 +71,7 @@ IZVORI_NALAZA = {
     "heuristika": "Predlog pretrage: slični stavovi sa različitim brojem ili modalnošću; još nije ocenjen.",
 }
 ULOGE = {"visa": "Viša norma", "niza": "Niža norma", "prva": "Prva odredba", "druga": "Druga odredba", "odredba": "Odredba"}
-VRSTE_AKATA = {"ustav": "Ustav", "zakon": "Zakoni", "uredba": "Uredbe", "pravilnik": "Pravilnici", "odluka": "Odluke"}
+VRSTE_AKATA = {"ustav": "Ustav", "ustavni_zakon": "Ustavni zakoni", "zakon": "Zakoni", "zakonik": "Zakonici", "uredba": "Uredbe", "pravilnik": "Pravilnici", "odluka": "Odluke"}
 MESECI = ["januar", "februar", "mart", "april", "maj", "jun", "jul", "avgust", "septembar", "oktobar", "novembar", "decembar"]
 
 e = html.escape

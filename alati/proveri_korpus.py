@@ -7,7 +7,10 @@ Proverava:
      (osim ako je neslaganje označeno u `meta.json` → `problem`, tada je upozorenje);
   3. Svi `id` identifikatori u `clanovi.json` (članovi, stavovi, tačke) su jedinstveni;
   4. Sva HTML sidra `<a id="...">` u `tekst.md` su jedinstvena;
-  5. Nema upućivanja na nepostojeći domen `pravno-informacioni-sistem.gov.rs`.
+  5. Nema upućivanja na nepostojeći domen `pravno-informacioni-sistem.gov.rs`;
+  6. Pokrivenost: svaki zakon iz `registar/akti.jsonl` sa tekstom (pokrivenost `tekst`)
+     postoji u `propisi/` ili je u `registar/izostavljeni-akti.json` sa razlogom, a akt
+     sa tog spiska nije istovremeno i u `propisi/`.
 """
 from __future__ import annotations
 
@@ -22,6 +25,31 @@ ROOT = Path(__file__).resolve().parent.parent
 ANCHOR_RE = re.compile(r'<a\s+id="([^"]+)"')
 # akti uvezeni sa ovom oznakom u meta.json („problem“) imaju glasnike iz registra, ne iz zaglavlja teksta
 GLASNIK_OZNAKE = {"glasnik_nije_u_zaglavlju", "glasnik_razlika"}
+VRSTE_ZAKONA = {"ustav", "ustavni_zakon", "zakon", "zakonik"}
+
+
+def proveri_pokrivenost(koren: Path, u_korpusu: set[str]) -> list[str]:
+    """Zakoni iz registra sa tekstom koji nisu ni u propisi/ ni na spisku izostavljenih.
+    `u_korpusu`: id-jevi i PIS guid-ovi akata u propisi/ (pilot akti imaju kratak id, npr. „zinp“)."""
+    reg = koren / "registar" / "akti.jsonl"
+    izost_f = koren / "registar" / "izostavljeni-akti.json"
+    if not reg.exists():
+        return []
+    izostavljeni = json.loads(izost_f.read_text(encoding="utf-8")) if izost_f.exists() else {}
+    greske = []
+    for red in reg.read_text(encoding="utf-8").splitlines():
+        if not red.strip():
+            continue
+        a = json.loads(red)
+        if a.get("vrsta") not in VRSTE_ZAKONA or a.get("pokrivenost") != "tekst":
+            continue
+        guid = ((a.get("izvori") or {}).get("pis") or {}).get("guid")
+        if a["id"] not in u_korpusu and guid not in u_korpusu and a["id"] not in izostavljeni:
+            greske.append(f"pokrivenost: {a['id']} ({a['vrsta']}) ima tekst u registru, a nema ga u propisi/ "
+                          "ni u registar/izostavljeni-akti.json (pokreni alati/uvoz_zakona.py)")
+    for id_ in sorted(set(izostavljeni) & u_korpusu):
+        greske.append(f"pokrivenost: {id_} je u propisi/, a i na spisku izostavljenih (registar/izostavljeni-akti.json)")
+    return greske
 
 
 def main() -> int:
@@ -78,6 +106,12 @@ def main() -> int:
         dup_anchors = [k for k, v in Counter(anchors).items() if v > 1]
         if dup_anchors:
             errors.append(f"{rel}/tekst.md: duplirana HTML sidra ({len(dup_anchors)}): {dup_anchors[:5]}")
+
+    u_korpusu: set[str] = set()
+    for m in meta_files:
+        meta = json.loads(m.read_text(encoding="utf-8"))
+        u_korpusu |= {meta["id"], m.parent.name, (meta.get("izvor") or {}).get("pis_guid")} - {None}
+    errors += proveri_pokrivenost(ROOT, u_korpusu)
 
     for e in errors:
         print("GREŠKA", e)

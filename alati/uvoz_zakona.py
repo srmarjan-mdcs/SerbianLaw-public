@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Uvoz svih zakona iz registra u korpus `propisi/` iz lokalnog PIS keša.
 
-Za svaki zakon (vrste `zakon` i `zakonik`) iz `registar/akti.jsonl` nalazi
+Za svaki zakon (vrste `ustavni_zakon`, `zakon` i `zakonik`) iz `registar/akti.jsonl` nalazi
 keširani HTML (`<kes>/pis/tekstovi/<guid>.html`), pravi
 `propisi/zakoni/<oblast>/<id>/` sa `izvorni.txt` (`pis_tekst.konvertuj`) i
 `meta.json` (iz registra), pa pokreće `ingest.py` (`tekst.md`, `clanovi.json`).
@@ -23,7 +23,8 @@ Akti koje `ingest.py` ne može čisto da razloži:
   * uvoze se sa oznakom `"problem": [{"kod": ..., "opis": ...}]` u meta.json:
     rupe u numeraciji, poremećen redosled članova, glasnik koji nije u zaglavlju
     teksta ili se razlikuje od registra, kratak tekst.
-Spisak po kategorijama ide u `--izvestaj` (JSON).
+Spisak po kategorijama ide u `--izvestaj` (JSON), a izostavljeni akti sa razlogom (pri
+punom uvozu) u `registar/izostavljeni-akti.json`, koji koristi provera pokrivenosti u CI.
 """
 from __future__ import annotations
 
@@ -46,7 +47,7 @@ from pis_tekst import html_u_tekst  # noqa: E402
 
 PODRAZUMEVANI_KES = ROOT.parent / "SerbianLaw-kes"
 ZAKONI = ROOT / "propisi" / "zakoni"
-VRSTE = ("zakon", "zakonik")
+VRSTE = ("ustavni_zakon", "zakon", "zakonik")
 KRATAK_TEKST = 1000  # znakova izvornog teksta
 MESECI = {m: i for i, m in enumerate(
     ("januara", "februara", "marta", "aprila", "maja", "juna", "jula", "avgusta",
@@ -179,6 +180,14 @@ def napravi_meta(r: dict, html: Path, izv: Path, uvod: list[str], probl: list[di
     return meta
 
 
+# „… текст. Члан 3. Надлежни орган …“ i „… Чл. 1. до 80. Престали су …“ usred reda
+SPOJENI_CLAN_RE = re.compile(r"(?<=\S)[ \t]+((?:Члан \d+[а-ш]?\.|Чл\. \d+[а-ш]?\.? (?:до|и|-|–) \d+[а-ш]?\.?)\**)[ \t]+")
+
+
+def razdvoji_spojene_clanove(tekst: str) -> str:
+    return SPOJENI_CLAN_RE.sub(r"\n\1\n", tekst)
+
+
 def uzorak(redovi: list[dict], n: int) -> list[dict]:
     po_oblasti: dict[str, list[dict]] = defaultdict(list)
     for r in sorted(redovi, key=lambda r: r["id"]):
@@ -199,18 +208,33 @@ def uvezi(r: dict, kes: Path) -> tuple[str, list[dict], Path]:
     if not html.exists():
         return izostavi(dst, [{"kod": "nema_kesa", "opis": f"nema {html.name} u kešu"}])
     tekst = html_u_tekst(html.read_text(encoding="utf-8"))
+    spojeni = []
     try:
         doc = ingest.parse(tekst)
     except StopIteration:
-        return izostavi(dst, [{"kod": "nema_clanova", "opis": f"ingest ne nalazi nijedan član ({len(tekst)} znakova)"}])
+        # HTML bez pasusa: više članova u jednom redu. Zaglavlja članova se izdvajaju u
+        # sopstvene redove, a akt ide uz oznaku problema (naslovi mogu ostati spojeni).
+        razdvojen = razdvoji_spojene_clanove(tekst)
+        try:
+            doc = ingest.parse(razdvojen)
+        except StopIteration:
+            return izostavi(dst, [{"kod": "nema_clanova",
+                                   "opis": f"ingest ne nalazi nijedan član ({len(tekst)} znakova)"}])
+        tekst = razdvojen
+        spojeni = [{"kod": "spojeni_pasusi",
+                    "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"}]
     reg_gl = [g["broj"] for g in r["glasnik"]]
-    probl = problemi(doc, tekst, reg_gl)
+    probl = spojeni + problemi(doc, tekst, reg_gl)
     if any(p["kod"] in IZOSTAVLJA_SE for p in probl):
         return izostavi(dst, probl)
     dst.mkdir(parents=True, exist_ok=True)
+    stara = json.loads((dst / "meta.json").read_text(encoding="utf-8")) if (dst / "meta.json").exists() else {}
     izv = dst / "izvorni.txt"
     izv.write_text(tekst, encoding="utf-8", newline="\n")  # isto što i pis_tekst.konvertuj
     meta = napravi_meta(r, html, izv, doc["uvod"], probl)
+    if (stara.get("izvor") or {}).get("sha256_izvorni_txt") == meta["izvor"]["sha256_izvorni_txt"]:
+        # isti tekst: datum preuzimanja ostaje (keš se osvežava, a tekst nije novi)
+        meta["izvor"]["preuzeto"] = stara["izvor"].get("preuzeto", meta["izvor"]["preuzeto"])
     (dst / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n",
                                    encoding="utf-8", newline="\n")
     ingest.obradi(izv, dst)
@@ -265,6 +289,14 @@ def main(argv: list[str] | None = None) -> int:
           f"; preskočeno (pilot): {len(preskoceni)}")
     for k, v in sorted(kategorije.items()):
         print(f"  {k}: {len(v)}")
+    if not (a.samo or a.uzorak):
+        # spisak izostavljenih sa razlogom; CI (proveri_korpus.py) traži da svaki zakon sa
+        # tekstom bude ili u propisi/ ili ovde
+        izost = {i: {"kod": v["problem"][0]["kod"], "opis": v["problem"][0]["opis"],
+                     "medjunarodni_ugovor": v["medjunarodni_ugovor"]}
+                 for i, v in sorted(ishodi.items()) if v["ishod"] == "izostavljen"}
+        (ROOT / "registar" / "izostavljeni-akti.json").write_text(
+            json.dumps(izost, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     if a.izvestaj:
         a.izvestaj.parent.mkdir(parents=True, exist_ok=True)
         a.izvestaj.write_text(json.dumps({"zbir": zbir, "preskoceno": preskoceni, "kategorije": kategorije,

@@ -297,8 +297,45 @@ def parse(text: str) -> dict:
                 clan = {"broj": broj, "samostalni_clan": seg_meta, "stavovi": stavovi}
             clanovi.append(clan)
             pending_headings = [x for x in trailing if x != NAPOMENA_MESTO]
+    clanovi = ukloni_prazne_duplikate(clanovi, napomene)
     return {"uvod": uvod, "sluzbeni_glasnik": glasnik_osnovni, "clanovi": clanovi,
             "napomene_redakcije": napomene}
+
+
+# stav koji je samo upućivanje redakcije, npr. „(vidi Odluku US - 65/2014-99)“
+SAMO_VIDI_RE = re.compile(r"^\(?\s*[Vv]idi\b[^()]*\)?\.?$")
+
+
+def _prazan(c: dict) -> bool:
+    return all(SAMO_VIDI_RE.match(st["tekst"]) and not st["tacke"] for st in c["stavovi"])
+
+
+def ukloni_prazne_duplikate(clanovi: list[dict], napomene: list[dict]) -> list[dict]:
+    """Dva uzastopna člana istog broja u istom delu teksta, od kojih je jedan samo napomena
+    PIS-a, jedan su član:
+      * „Član 134a / Brisan je član 134a … (vidi …) / Član 134a / <novi tekst>“ ili
+        „Član 13. / (vidi Odluku US …) / Član 13. / <tekst>“: ostaje drugi (važeći tekst);
+      * „Član 3a / <tekst> / Član 3a. / Prestao je da važi (vidi …)“: ostaje drugi (član je
+        prestao da važi, pa je bez stavova), a raniji tekst ide u napomene;
+      * isti član ponovljen doslovno (isti stavovi): ostaje jedan.
+    Uklonjeni stavovi idu u `napomene_redakcije`, da se ništa ne izgubi."""
+    out: list[dict] = []
+    for c in clanovi:
+        p = out[-1] if out else None
+        if (p is None or p["broj"] != c["broj"]
+                or p.get("samostalni_clan") != c.get("samostalni_clan")):
+            out.append(c)
+            continue
+        if p["stavovi"] == c["stavovi"]:
+            continue
+        if _prazan(p) or _prazan(c):
+            napomene.extend({"posle_clana": p["broj"], "tekst": st["tekst"]} for st in p["stavovi"])
+            if _prazan(p) and "samostalni_clan" not in c and not c.get("naslov") and p.get("naslov"):
+                c = {**c, "naslov": p["naslov"]}
+            out[-1] = c
+            continue
+        out.append(c)
+    return out
 
 
 def anchor_id(clan: dict, stav_idx: int) -> str:

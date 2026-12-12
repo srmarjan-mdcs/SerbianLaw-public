@@ -3,9 +3,10 @@
 "metoda": "tfidf",
 "prag_slicnosti": 0.55,
 "obuhvat": {
-"akata": 649,
-"stavova": 127465,
+"akata": 661,
+"stavova": 132047,
 "izuzeto_akata": {
+"vrsta": 2,
 "ratifikacija": 577,
 "budzet": 38,
 "pojedinacni-finansijski": 134,
@@ -14,11 +15,11 @@
 },
 "po_oblasti": {
 "dobra-od-opsteg-interesa-i-zivotna": 19,
-"drzavno-uredjenje": 73,
+"drzavno-uredjenje": 72,
 "gradjevinarstvo-gradjevinsko-zemljiste": 18,
 "izbori": 4,
 "javne-ustanove-nauka-prosveta-kultura": 24,
-"javni-prihodi": 30,
+"javni-prihodi": 31,
 "monetarni-sistem-finansijske": 75,
 "odbrana-vojska-i-unutrasnji-poslovi": 13,
 "opsti-privredni-propisi-i-ekonomski": 14,
@@ -28,7 +29,7 @@
 "razvoj": 25,
 "saobracaj-veze-i-energetika": 73,
 "socijalno-osiguranje-zdravstvena": 15,
-"svojinski-i-obligacioni-porodicni": 31,
+"svojinski-i-obligacioni-porodicni": 37,
 "trgovina-turizam-i-ugostiteljstvo": 5
 },
 "nazivi_oblasti": {
@@ -65,7 +66,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8445,
+"slicnost": 0.8442,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 15 / 30",
 "prva": {
 "id": "zakon-o-divljaci-i-lovstvu/cl-100/st-2",
@@ -91,7 +92,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8445,
+"slicnost": 0.8442,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 15 / 30",
 "prva": {
 "id": "zakon-o-divljaci-i-lovstvu/cl-17/st-6",
@@ -117,7 +118,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7054,
+"slicnost": 0.7053,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-ambalazi-i-ambalaznom-otpadu/cl-50/st-2",
@@ -143,7 +144,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6596,
+"slicnost": 0.6601,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-zastiti-i-odrzivom-koriscenju-ribljeg-fonda/cl-56/st-4",
@@ -169,7 +170,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6559,
+"slicnost": 0.6558,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-sumama/cl-105/st-1",
@@ -195,7 +196,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6379,
+"slicnost": 0.6376,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-sumama/cl-105/st-1",
@@ -221,7 +222,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.636,
+"slicnost": 0.6357,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 7",
 "prva": {
 "id": "zakon-o-sumama/cl-105/st-1",
@@ -273,7 +274,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6311,
+"slicnost": 0.631,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-javnim-skijalistima/cl-70/st-4",
@@ -402,7 +403,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6226,
+"slicnost": 0.6241,
 "opis": "Različita vrednost (dana od dana obaveštavanja javnosti): 30 ↔ 20",
 "prva": {
 "id": "zakon-o-proceni-uticaja-na-zivotnu-sredinu/cl-26/st-3",
@@ -427,7 +428,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5744,
+"slicnost": 0.5752,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva za): 5 ↔ 15",
 "prva": {
 "id": "zakon-o-integrisanom-sprecavanju-i-kontroli-zagadjivanja-zivotne-sredine/cl-15/st-1",
@@ -452,7 +453,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5625,
+"slicnost": 0.5623,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-sumama/cl-110/st-2",
@@ -478,7 +479,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5578,
+"slicnost": 0.5589,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 3",
 "prva": {
 "id": "zakon-o-zastiti-prirode/cl-124/st-2",
@@ -504,7 +505,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5578,
+"slicnost": 0.5589,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 3",
 "prva": {
 "id": "zakon-o-divljaci-i-lovstvu/cl-100/st-2",
@@ -530,7 +531,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5578,
+"slicnost": 0.5589,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 3",
 "prva": {
 "id": "zakon-o-divljaci-i-lovstvu/cl-17/st-6",
@@ -556,7 +557,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9504,
+"slicnost": 0.9505,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 7",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-36/st-2",
@@ -582,7 +583,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9485,
+"slicnost": 0.9486,
 "opis": "Različita vrednost (godine od pokretanja disciplinskog postupka): 1 / 2 ↔ 1 / 3",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-118/st-2",
@@ -608,7 +609,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9449,
+"slicnost": 0.9451,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-37/st-2",
@@ -634,7 +635,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9139,
+"slicnost": 0.9141,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-36/st-2",
@@ -685,7 +686,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8911,
+"slicnost": 0.8906,
 "opis": "Različita vrednost (dana od dana rođenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-maticnim-knjigama/cl-48/st-1",
@@ -711,7 +712,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8811,
+"slicnost": 0.8816,
 "opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 ↔ 3",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
@@ -737,7 +738,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8785,
+"slicnost": 0.8787,
 "opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
@@ -763,7 +764,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8594,
+"slicnost": 0.8596,
 "opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 ↔ 7",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
@@ -789,7 +790,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8408,
+"slicnost": 0.8409,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 1",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-36/st-2",
@@ -815,7 +816,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8331,
+"slicnost": 0.8327,
 "opis": "Različita vrednost (dana od dana konačnosti rešenja o prijemu): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-58/st-1",
@@ -841,7 +842,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8194,
+"slicnost": 0.8198,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 1",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-37/st-2",
@@ -866,7 +867,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8102,
+"slicnost": 0.81,
 "opis": "Različita vrednost (dana od dana podnošenja zahteva): 5 / 15 ↔ 7 / 15",
 "prva": {
 "id": "zakon-o-glavnom-gradu/cl-14/st-2",
@@ -892,7 +893,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7885,
+"slicnost": 0.7888,
 "opis": "Različita vrednost (godine radnog iskustva u struci i mora): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-komunalnoj-miliciji/cl-16/st-2",
@@ -918,7 +919,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7862,
+"slicnost": 0.7864,
 "opis": "Različita vrednost (godine radnog iskustva u struci i mora): 3 ↔ 7",
 "prva": {
 "id": "zakon-o-komunalnoj-miliciji/cl-16/st-2",
@@ -943,7 +944,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7854,
+"slicnost": 0.7857,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-36/st-2",
@@ -968,7 +969,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7813,
+"slicnost": 0.7812,
 "opis": "Različita vrednost (meseca od dana kada mu je prestao): 2 ↔ 3",
 "prva": {
 "id": "zakon-o-narodnoj-skupstini/cl-46/st-1",
@@ -994,7 +995,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7742,
+"slicnost": 0.7746,
 "opis": "Različita vrednost (godine radnog iskustva u struci i mora): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-komunalnoj-miliciji/cl-16/st-2",
@@ -1020,7 +1021,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7689,
+"slicnost": 0.7682,
 "opis": "Različita vrednost (dana od dana prijema poziva): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-mladima/cl-23/st-2",
@@ -1045,7 +1046,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7547,
+"slicnost": 0.7551,
 "opis": "Različita vrednost (godina radnog iskustva u struci i položen): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-glavnom-gradu/cl-34/st-2",
@@ -1070,7 +1071,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7536,
+"slicnost": 0.754,
 "opis": "Različita vrednost (godine radnog iskustva u struci i mora): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-komunalnoj-miliciji/cl-16/st-2",
@@ -1096,7 +1097,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7467,
+"slicnost": 0.7471,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-140/st-2",
@@ -1174,7 +1175,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7455,
+"slicnost": 0.7457,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 7",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-140/st-2",
@@ -1214,6 +1215,31 @@
 }
 },
 {
+"id": "H-fc380aea",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-komunalnoj-miliciji",
+"oblast": "drzavno-uredjenje",
+"oblasti": [
+"drzavno-uredjenje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7442,
+"opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 ↔ 3",
+"prva": {
+"id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
+"verzija": "80/2026",
+"tekst_hash": "c4780969ce601a1e"
+},
+"druga": {
+"id": "zakon-o-komunalnoj-miliciji/cl-16/st-2",
+"verzija": "49/2019",
+"tekst_hash": "692c378d39d19f4b"
+}
+},
+{
 "id": "H-c77254c5",
 "odnos": "horizontalni",
 "pravilo": "lex specialis / lex posterior",
@@ -1226,7 +1252,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.744,
+"slicnost": 0.7439,
 "opis": "Različita vrednost (godina radnog iskustva u struci i položen): 5 ↔ 7",
 "prva": {
 "id": "zakon-o-glavnom-gradu/cl-34/st-2",
@@ -1237,31 +1263,6 @@
 "id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-60/st-2",
 "verzija": "92/2023",
 "tekst_hash": "93da4666d6c2718a"
-}
-},
-{
-"id": "H-fc380aea",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-komunalnoj-miliciji",
-"oblast": "drzavno-uredjenje",
-"oblasti": [
-"drzavno-uredjenje"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.7437,
-"opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 ↔ 3",
-"prva": {
-"id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
-"verzija": "80/2026",
-"tekst_hash": "c4780969ce601a1e"
-},
-"druga": {
-"id": "zakon-o-komunalnoj-miliciji/cl-16/st-2",
-"verzija": "49/2019",
-"tekst_hash": "692c378d39d19f4b"
 }
 },
 {
@@ -1277,7 +1278,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7429,
+"slicnost": 0.7428,
 "opis": "Različita vrednost (godina radnog iskustva u struci i položen): 5 ↔ 7",
 "prva": {
 "id": "zakon-o-lokalnoj-samoupravi/cl-54/st-2",
@@ -1328,7 +1329,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7342,
+"slicnost": 0.7341,
 "opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
@@ -1379,7 +1380,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7315,
+"slicnost": 0.7314,
 "opis": "Različita vrednost (godina radnog iskustva u struci ili pet): 7 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-45/st-3",
@@ -1405,7 +1406,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7295,
+"slicnost": 0.7302,
 "opis": "Različita vrednost (godine radnog iskustva u struci i mora): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-komunalnoj-miliciji/cl-16/st-2",
@@ -1431,7 +1432,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7268,
+"slicnost": 0.727,
 "opis": "Različita vrednost (godina radnog iskustva u struci ili pet): 7 ↔ 3",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-45/st-3",
@@ -1481,7 +1482,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7251,
+"slicnost": 0.725,
 "opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
@@ -1507,7 +1508,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7206,
+"slicnost": 0.7207,
 "opis": "Različita vrednost (godina radnog iskustva u struci i mora): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-komunalnoj-miliciji/cl-16/st-1",
@@ -1533,7 +1534,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7196,
+"slicnost": 0.7201,
 "opis": "Različita vrednost (godine radnog iskustva u struci i mora): 3 ↔ 1",
 "prva": {
 "id": "zakon-o-komunalnoj-miliciji/cl-16/st-2",
@@ -1610,7 +1611,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7052,
+"slicnost": 0.7053,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-37/st-2",
@@ -1636,7 +1637,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6949,
+"slicnost": 0.6952,
 "opis": "Različita vrednost (godina radnog iskustva u struci ili pet): 7 ↔ 9",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-45/st-3",
@@ -1662,7 +1663,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6945,
+"slicnost": 0.6946,
 "opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
@@ -1688,7 +1689,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6942,
+"slicnost": 0.6943,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-komunalnoj-miliciji/cl-15/st-2",
@@ -1740,7 +1741,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6904,
+"slicnost": 0.6906,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 1",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-140/st-2",
@@ -1766,7 +1767,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6884,
+"slicnost": 0.6883,
 "opis": "Različita vrednost (godina radnog iskustva u struci i položen): 5 ↔ 1",
 "prva": {
 "id": "zakon-o-glavnom-gradu/cl-34/st-2",
@@ -1818,7 +1819,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6873,
+"slicnost": 0.6872,
 "opis": "Različita vrednost (godina radnog iskustva u struci i položen): 5 ↔ 1",
 "prva": {
 "id": "zakon-o-lokalnoj-samoupravi/cl-54/st-2",
@@ -1829,31 +1830,6 @@
 "id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-63/st-2",
 "verzija": "92/2023",
 "tekst_hash": "443d8c37a0a0bffb"
-}
-},
-{
-"id": "H-4281167a",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-komunalnoj-miliciji",
-"oblast": "drzavno-uredjenje",
-"oblasti": [
-"drzavno-uredjenje"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.6794,
-"opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
-"prva": {
-"id": "zakon-o-drzavnim-sluzbenicima/cl-37/st-2",
-"verzija": "80/2026",
-"tekst_hash": "970572928429f3c8"
-},
-"druga": {
-"id": "zakon-o-komunalnoj-miliciji/cl-15/st-2",
-"verzija": "49/2019",
-"tekst_hash": "952b9abb9ac61634"
 }
 },
 {
@@ -1869,7 +1845,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6766,
+"slicnost": 0.6764,
 "opis": "Različita vrednost (godina radnog iskustva u struci ili pet): 7 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-45/st-3",
@@ -1895,7 +1871,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6761,
+"slicnost": 0.676,
 "opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
@@ -1921,7 +1897,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.671,
+"slicnost": 0.6714,
 "opis": "Različita vrednost (godine radnog iskustva u struci i mora): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-komunalnoj-miliciji/cl-16/st-2",
@@ -1973,7 +1949,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.658,
+"slicnost": 0.6582,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-ustavnom-sudu/cl-99/st-1",
@@ -1999,7 +1975,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.658,
+"slicnost": 0.6582,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-ustavnom-sudu/cl-99/st-1",
@@ -2024,7 +2000,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6529,
+"slicnost": 0.6527,
 "opis": "Različita vrednost (godina radnog iskustva u struci ili pet): 7 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-45/st-3",
@@ -2049,7 +2025,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6519,
+"slicnost": 0.6517,
 "opis": "Različita vrednost (godina radnog iskustva u struci ili pet): 7 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-45/st-3",
@@ -2075,7 +2051,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.644,
+"slicnost": 0.6445,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-37/st-2",
@@ -2101,7 +2077,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6438,
+"slicnost": 0.6436,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-glavnom-gradu/cl-34/st-2",
@@ -2127,7 +2103,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6428,
+"slicnost": 0.6427,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-lokalnoj-samoupravi/cl-54/st-2",
@@ -2153,7 +2129,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6333,
+"slicnost": 0.6338,
 "opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 ↔ 5",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
@@ -2179,7 +2155,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6314,
+"slicnost": 0.6309,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-ustavnom-sudu/cl-99/st-1",
@@ -2205,7 +2181,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6314,
+"slicnost": 0.6309,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-ustavnom-sudu/cl-99/st-1",
@@ -2283,7 +2259,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.614,
+"slicnost": 0.6159,
 "opis": "Različita vrednost (dana od dana prijema žalbe): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-117/st-3",
@@ -2309,7 +2285,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6137,
+"slicnost": 0.6145,
 "opis": "Različita vrednost (godine radnog iskustva u struci i mora): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-komunalnoj-miliciji/cl-16/st-2",
@@ -2360,7 +2336,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.595,
+"slicnost": 0.5952,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-36/st-2",
@@ -2386,7 +2362,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5769,
+"slicnost": 0.5768,
 "opis": "Različita vrednost (godina radnog iskustva u struci ili pet): 7 ↔ 9",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-45/st-3",
@@ -2412,7 +2388,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5519,
+"slicnost": 0.5524,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-drzavnim-sluzbenicima/cl-36/st-2",
@@ -2438,7 +2414,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.8947,
+"slicnost": 0.8948,
 "opis": "Modalnost: Zakon o utvrđivanju javnog interesa i posebnim postupcima eksproprijacije i izdavanja građevinske dozvole radi realizacije projekta ‘‘Beograd na vodi’’ dopušta ili nalaže („može“, „dužan je“), a Zakon o posebnim postupcima radi realizacije projekta revitalizacije i razvoja lokacije u Beogradu između ulica Kneza Miloša, Masarikove, Birčaninove i Resavske isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-posebnim-postupcima-radi-realizacije-projekta-revitalizacije-i-razvoja-lokacije-u/cl-6/st-7",
@@ -2464,7 +2440,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8622,
+"slicnost": 0.8624,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-67/st-3",
@@ -2490,7 +2466,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8622,
+"slicnost": 0.8624,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-66/st-6",
@@ -2593,7 +2569,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6349,
+"slicnost": 0.635,
 "opis": "Različita vrednost (dana od dana oglašavanja): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-50/st-1",
@@ -2619,7 +2595,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6322,
+"slicnost": 0.6328,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-145/st-7",
@@ -2645,7 +2621,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5973,
+"slicnost": 0.5975,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-komunalnim-delatnostima/cl-32/st-5",
@@ -2671,7 +2647,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5956,
+"slicnost": 0.5957,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 7",
 "prva": {
 "id": "zakon-o-komunalnim-delatnostima/cl-32/st-5",
@@ -2697,7 +2673,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5944,
+"slicnost": 0.5948,
 "opis": "Različita vrednost (godine i mogu biti birani dva puta): 2 ↔ 4",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-165/st-8",
@@ -2723,7 +2699,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5858,
+"slicnost": 0.5859,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-145/st-7",
@@ -2749,7 +2725,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.564,
+"slicnost": 0.5634,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-108/st-12",
@@ -2775,7 +2751,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.564,
+"slicnost": 0.5634,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-108/st-12",
@@ -2801,7 +2777,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5628,
+"slicnost": 0.5626,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-planiranju-i-izgradnji/cl-70/st-20",
@@ -2827,7 +2803,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5541,
+"slicnost": 0.5546,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-komunalnim-delatnostima/cl-32/st-6",
@@ -2878,7 +2854,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5524,
+"slicnost": 0.5528,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 7",
 "prva": {
 "id": "zakon-o-komunalnim-delatnostima/cl-32/st-6",
@@ -2928,7 +2904,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.8065,
+"slicnost": 0.8066,
 "opis": "Modalnost: Zakon o lokalnim izborima dopušta ili nalaže („može“, „dužan je“), a Zakon o izboru narodnih poslanika isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zinp/cl-115/st-4",
@@ -2953,7 +2929,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.8055,
+"slicnost": 0.8056,
 "opis": "Modalnost: Zakon o izboru narodnih poslanika dopušta ili nalaže („može“, „dužan je“), a Zakon o lokalnim izborima isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zinp/cl-116/st-4",
@@ -2978,7 +2954,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5756,
+"slicnost": 0.5754,
 "opis": "Različita vrednost (dana od dana kada je konstatovano da): 7 ↔ 2",
 "prva": {
 "id": "zinp/cl-134/st-1",
@@ -3003,7 +2979,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.891,
+"slicnost": 0.8918,
 "opis": "Različita vrednost (godine od sticanja uslova za polaganje stručnog): 3 ↔ 2",
 "prva": {
 "id": "zakon-o-arhivskoj-gradji-i-arhivskoj-delatnosti/cl-63/st-8",
@@ -3028,7 +3004,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8506,
+"slicnost": 0.8513,
 "opis": "Različita vrednost (godine od sticanja uslova za polaganje stručnog): 3 ↔ 2",
 "prva": {
 "id": "zakon-o-filmskom-i-ostalom-audiovizuelnom-nasledju/cl-61/st-8",
@@ -3054,7 +3030,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7788,
+"slicnost": 0.779,
 "opis": "Različita vrednost (dana pre isteka mandata direktora): 60 ↔ 90",
 "prva": {
 "id": "zakon-o-kulturi/cl-35/st-4",
@@ -3079,7 +3055,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.759,
+"slicnost": 0.7587,
 "opis": "Modalnost: Zakon o učeničkom i studentskom standardu dopušta ili nalaže („može“, „dužan je“), a Zakon o osnovama sistema obrazovanja i vaspitanja isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja/cl-95/st-8",
@@ -3104,7 +3080,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7471,
+"slicnost": 0.7472,
 "opis": "Modalnost: Zakon o arhivskoj građi i arhivskoj delatnosti dopušta ili nalaže („može“, „dužan je“), a Zakon o filmskom i ostalom audiovizuelnom nasleđu isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-arhivskoj-gradji-i-arhivskoj-delatnosti/cl-43/st-1",
@@ -3129,7 +3105,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7175,
+"slicnost": 0.7183,
 "opis": "Različita vrednost (dana od dana prijema žalbe sa spisima): 5 / 8 ↔ 3",
 "prva": {
 "id": "zakon-o-javnom-informisanju-i-medijima/cl-136/st-7",
@@ -3155,7 +3131,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7107,
+"slicnost": 0.7101,
 "opis": "Modalnost: Zakon o arhivskoj građi i arhivskoj delatnosti dopušta ili nalaže („može“, „dužan je“), a Zakon o zadrugama isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-arhivskoj-gradji-i-arhivskoj-delatnosti/cl-48/st-5",
@@ -3181,7 +3157,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7054,
+"slicnost": 0.7062,
 "opis": "Modalnost: Zakon o arhivskoj građi i arhivskoj delatnosti dopušta ili nalaže („može“, „dužan je“), a Zakon o energetici isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-arhivskoj-gradji-i-arhivskoj-delatnosti/cl-48/st-5",
@@ -3206,7 +3182,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6971,
+"slicnost": 0.6968,
 "opis": "Različita vrednost (godine i ostvaruju se u dva obrazovna): 4 ↔ 6",
 "prva": {
 "id": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja/cl-25/st-2",
@@ -3232,7 +3208,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6153,
+"slicnost": 0.6146,
 "opis": "Različita vrednost (dana od dana dostavljanja prepisa presude): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-javnom-informisanju-i-medijima/cl-136/st-1",
@@ -3257,7 +3233,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5769,
+"slicnost": 0.5794,
 "opis": "Različita vrednost (godina i ostvaruje se u dva obrazovna): 8 ↔ 6",
 "prva": {
 "id": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja/cl-25/st-1",
@@ -3283,7 +3259,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5767,
+"slicnost": 0.5777,
 "opis": "Različita vrednost (dana od dana prijema žalbe sa spisima): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-javnom-informisanju-i-medijima/cl-77/st-5",
@@ -3309,7 +3285,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5767,
+"slicnost": 0.5777,
 "opis": "Različita vrednost (dana od dana prijema žalbe sa spisima): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-kinematografiji/cl-32/st-5",
@@ -3335,7 +3311,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5767,
+"slicnost": 0.5777,
 "opis": "Različita vrednost (dana od dana prijema žalbe sa spisima): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-javnom-informisanju-i-medijima/cl-77/st-5",
@@ -3361,7 +3337,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5767,
+"slicnost": 0.5777,
 "opis": "Različita vrednost (dana od dana prijema žalbe sa spisima): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-javnom-informisanju-i-medijima/cl-77/st-5",
@@ -3387,7 +3363,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5767,
+"slicnost": 0.5777,
 "opis": "Različita vrednost (dana od dana prijema žalbe sa spisima): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-kinematografiji/cl-32/st-5",
@@ -3413,7 +3389,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5767,
+"slicnost": 0.5777,
 "opis": "Različita vrednost (dana od dana prijema žalbe sa spisima): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-kinematografiji/cl-32/st-5",
@@ -3439,7 +3415,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5767,
+"slicnost": 0.5777,
 "opis": "Različita vrednost (dana od dana prijema žalbe sa spisima): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-javnom-informisanju-i-medijima/cl-77/st-5",
@@ -3465,7 +3441,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5767,
+"slicnost": 0.5777,
 "opis": "Različita vrednost (dana od dana prijema žalbe sa spisima): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-kinematografiji/cl-32/st-5",
@@ -3490,7 +3466,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5722,
+"slicnost": 0.5725,
 "opis": "Različita vrednost (dana od prijema zahteva): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-osnovama-sistema-obrazovanja-i-vaspitanja/cl-116/st-7",
@@ -3516,7 +3492,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5512,
+"slicnost": 0.5519,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-sportu/cl-92/st-10",
@@ -3542,7 +3518,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5512,
+"slicnost": 0.5519,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-sportu/cl-93/st-6",
@@ -3568,7 +3544,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5512,
+"slicnost": 0.5519,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-sportu/cl-95/st-4",
@@ -3594,7 +3570,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5512,
+"slicnost": 0.5519,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-sportu/cl-110/st-8",
@@ -3620,7 +3596,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8622,
+"slicnost": 0.8624,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-akcizama/cl-39g/st-6",
@@ -3646,7 +3622,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8622,
+"slicnost": 0.8624,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-akcizama/cl-39g/st-6",
@@ -3672,7 +3648,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7535,
+"slicnost": 0.753,
 "opis": "Različita vrednost (godine od izrečene disciplinske kazne za težu): 4 ↔ 2 / 4",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-98/st-2",
@@ -3698,7 +3674,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7535,
+"slicnost": 0.7526,
 "opis": "Različita vrednost (godine od izrečene disciplinske kazne za lakšu): 4 ↔ 2 / 4",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-98/st-2",
@@ -3724,7 +3700,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6702,
+"slicnost": 0.6722,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 7",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-1",
@@ -3750,7 +3726,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6588,
+"slicnost": 0.661,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-2",
@@ -3776,7 +3752,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6469,
+"slicnost": 0.6468,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-naknadama-za-koriscenje-javnih-dobara/cl-246/st-9",
@@ -3802,7 +3778,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6412,
+"slicnost": 0.6432,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-1",
@@ -3828,7 +3804,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6322,
+"slicnost": 0.6328,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-akcizama/cl-39g/st-6",
@@ -3854,7 +3830,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6276,
+"slicnost": 0.6295,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-1",
@@ -3880,7 +3856,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6184,
+"slicnost": 0.6202,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 7",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-2",
@@ -3891,32 +3867,6 @@
 "id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-60/st-2",
 "verzija": "92/2023",
 "tekst_hash": "93da4666d6c2718a"
-}
-},
-{
-"id": "H-6e1f6b59",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-drzavnim-sluzbenicima",
-"oblast": "javni-prihodi",
-"oblasti": [
-"drzavno-uredjenje",
-"javni-prihodi"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.6177,
-"opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 / 3 ↔ 1",
-"prva": {
-"id": "zakon-o-carinskoj-sluzbi/cl-63/st-3",
-"verzija": "35/2026",
-"tekst_hash": "963561c78055c0bf"
-},
-"druga": {
-"id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
-"verzija": "80/2026",
-"tekst_hash": "c4780969ce601a1e"
 }
 },
 {
@@ -3932,7 +3882,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6177,
+"slicnost": 0.6197,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-2",
@@ -3943,6 +3893,32 @@
 "id": "zakon-o-drzavnim-sluzbenicima/cl-36/st-2",
 "verzija": "80/2026",
 "tekst_hash": "1dd4b98a55415a33"
+}
+},
+{
+"id": "H-6e1f6b59",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-drzavnim-sluzbenicima",
+"oblast": "javni-prihodi",
+"oblasti": [
+"drzavno-uredjenje",
+"javni-prihodi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6188,
+"opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 1 / 3 ↔ 1",
+"prva": {
+"id": "zakon-o-carinskoj-sluzbi/cl-63/st-3",
+"verzija": "35/2026",
+"tekst_hash": "963561c78055c0bf"
+},
+"druga": {
+"id": "zakon-o-drzavnim-sluzbenicima/cl-38/st-2",
+"verzija": "80/2026",
+"tekst_hash": "c4780969ce601a1e"
 }
 },
 {
@@ -3958,7 +3934,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6172,
+"slicnost": 0.6168,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-naknadama-za-koriscenje-javnih-dobara/cl-194/st-2",
@@ -3984,7 +3960,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6135,
+"slicnost": 0.6155,
 "opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 5 ↔ 1",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-1",
@@ -4010,7 +3986,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5921,
+"slicnost": 0.5917,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-naknadama-za-koriscenje-javnih-dobara/cl-194/st-2",
@@ -4036,7 +4012,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5921,
+"slicnost": 0.5917,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-naknadama-za-koriscenje-javnih-dobara/cl-194/st-2",
@@ -4062,7 +4038,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5897,
+"slicnost": 0.5915,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 5 ↔ 1",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-1",
@@ -4076,29 +4052,28 @@
 }
 },
 {
-"id": "H-00d564fe",
+"id": "H-05fe7ba8",
 "odnos": "horizontalni",
 "pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave",
+"noviji": "zakon-o-porezima-na-imovinu",
 "oblast": "javni-prihodi",
 "oblasti": [
-"javni-prihodi",
-"radni-odnosi-i-zaposljavanje"
+"javni-prihodi"
 ],
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5833,
-"opis": "Različita vrednost (godinu radnog iskustva u struci): 1 / 3 ↔ 3",
+"slicnost": 0.5858,
+"opis": "Različita vrednost (dana od dana prijema zahteva): 30 ↔ 15",
 "prva": {
-"id": "zakon-o-carinskoj-sluzbi/cl-63/st-3",
-"verzija": "35/2026",
-"tekst_hash": "963561c78055c0bf"
+"id": "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-159b/st-1",
+"verzija": "80/2026",
+"tekst_hash": "405fc954ca2c1997"
 },
 "druga": {
-"id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-62/st-2",
-"verzija": "92/2023",
-"tekst_hash": "c8a2c3488dca752c"
+"id": "zakon-o-porezima-na-imovinu/cl-9/st-1",
+"verzija": "94/2024",
+"tekst_hash": "4a29ae49ac7b136f"
 }
 },
 {
@@ -4114,7 +4089,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5833,
+"slicnost": 0.5853,
 "opis": "Različita vrednost (godinu radnog iskustva u struci ili najmanje): 3 ↔ 1",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-2",
@@ -4128,10 +4103,10 @@
 }
 },
 {
-"id": "H-981793fd",
+"id": "H-00d564fe",
 "odnos": "horizontalni",
 "pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-radu",
+"noviji": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave",
 "oblast": "javni-prihodi",
 "oblasti": [
 "javni-prihodi",
@@ -4140,17 +4115,17 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5801,
-"opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
+"slicnost": 0.5847,
+"opis": "Različita vrednost (godinu radnog iskustva u struci): 1 / 3 ↔ 3",
 "prva": {
-"id": "zakon-o-igrama-na-srecu/cl-124/st-1",
-"verzija": "94/2024",
-"tekst_hash": "bc9e1630643b7e29"
+"id": "zakon-o-carinskoj-sluzbi/cl-63/st-3",
+"verzija": "35/2026",
+"tekst_hash": "963561c78055c0bf"
 },
 "druga": {
-"id": "zakon-o-radu/cl-142/st-2",
-"verzija": "109/2025",
-"tekst_hash": "38f82f1637b3e753"
+"id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-62/st-2",
+"verzija": "92/2023",
+"tekst_hash": "c8a2c3488dca752c"
 }
 },
 {
@@ -4166,7 +4141,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.58,
+"slicnost": 0.5813,
 "opis": "Različita vrednost (godinu radnog iskustva u struci): 1 / 3 ↔ 5",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-3",
@@ -4192,7 +4167,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5778,
+"slicnost": 0.579,
 "opis": "Različita vrednost (godina radnog iskustva u struci): 1 / 3 ↔ 5",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-3",
@@ -4203,6 +4178,32 @@
 "id": "zakon-o-drzavnim-sluzbenicima/cl-36/st-2",
 "verzija": "80/2026",
 "tekst_hash": "1dd4b98a55415a33"
+}
+},
+{
+"id": "H-981793fd",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-radu",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi",
+"radni-odnosi-i-zaposljavanje"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5789,
+"opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-igrama-na-srecu/cl-124/st-1",
+"verzija": "94/2024",
+"tekst_hash": "bc9e1630643b7e29"
+},
+"druga": {
+"id": "zakon-o-radu/cl-142/st-2",
+"verzija": "109/2025",
+"tekst_hash": "38f82f1637b3e753"
 }
 },
 {
@@ -4217,7 +4218,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5771,
+"slicnost": 0.577,
 "opis": "Različita vrednost (dinara ne uzima u obzir): 0,5 ↔ 5",
 "prva": {
 "id": "zakon-o-naknadama-za-koriscenje-javnih-dobara/cl-273/st-4",
@@ -4243,7 +4244,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5709,
+"slicnost": 0.5722,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 1 / 3 ↔ 3",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-3",
@@ -4269,7 +4270,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5678,
+"slicnost": 0.5692,
 "opis": "Različita vrednost (godinu radnog iskustva u struci): 1 / 3 ↔ 7",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-3",
@@ -4280,32 +4281,6 @@
 "id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-60/st-2",
 "verzija": "92/2023",
 "tekst_hash": "93da4666d6c2718a"
-}
-},
-{
-"id": "H-ee955fae",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-prebivalistu-i-boravistu-gradjana",
-"oblast": "javni-prihodi",
-"oblasti": [
-"javni-prihodi",
-"odbrana-vojska-i-unutrasnji-poslovi"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.5674,
-"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
-"prva": {
-"id": "zakon-o-naknadama-za-koriscenje-javnih-dobara/cl-205/st-9",
-"verzija": "35/2026",
-"tekst_hash": "6e1791efd5a8f66a"
-},
-"druga": {
-"id": "zakon-o-prebivalistu-i-boravistu-gradjana/cl-18/st-5",
-"verzija": "87/2011",
-"tekst_hash": "310d65919229b4df"
 }
 },
 {
@@ -4321,7 +4296,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5659,
+"slicnost": 0.5679,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 1",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-2",
@@ -4332,6 +4307,32 @@
 "id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-63/st-2",
 "verzija": "92/2023",
 "tekst_hash": "443d8c37a0a0bffb"
+}
+},
+{
+"id": "H-ee955fae",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-prebivalistu-i-boravistu-gradjana",
+"oblast": "javni-prihodi",
+"oblasti": [
+"javni-prihodi",
+"odbrana-vojska-i-unutrasnji-poslovi"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5664,
+"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-naknadama-za-koriscenje-javnih-dobara/cl-205/st-9",
+"verzija": "35/2026",
+"tekst_hash": "6e1791efd5a8f66a"
+},
+"druga": {
+"id": "zakon-o-prebivalistu-i-boravistu-gradjana/cl-18/st-5",
+"verzija": "87/2011",
+"tekst_hash": "310d65919229b4df"
 }
 },
 {
@@ -4347,7 +4348,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5596,
+"slicnost": 0.5607,
 "opis": "Različita vrednost (godinu radnog iskustva u struci): 1 / 3 ↔ 1",
 "prva": {
 "id": "zakon-o-carinskoj-sluzbi/cl-63/st-3",
@@ -4373,7 +4374,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5529,
+"slicnost": 0.5528,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-akcizama/cl-39g/st-6",
@@ -4398,7 +4399,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9409,
+"slicnost": 0.941,
 "opis": "Različita vrednost (meseci od dana puštanja kredita u tečaj): 24 ↔ 12; različita vrednost (meseci od dana puštanja u tečaj): 60 ↔ 36",
 "prva": {
 "id": "zakon-o-utvrdjivanju-druge-garantne-seme-kao-mera-dodatne-podrske-privredi-usled-produzeno/cl-8/st-1",
@@ -4423,7 +4424,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9155,
+"slicnost": 0.9159,
 "opis": "Različita vrednost (meseci od dana puštanja kredita u tečaj): 24 / 60 ↔ 12 / 36",
 "prva": {
 "id": "zakon-o-utvrdjivanju-druge-garantne-seme-kao-mera-dodatne-podrske-privredi-usled-produzeno/cl-9/st-1",
@@ -4449,7 +4450,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8766,
+"slicnost": 0.8769,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 30 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-26/st-5",
@@ -4475,7 +4476,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8766,
+"slicnost": 0.8769,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 30 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-18/st-3",
@@ -4501,7 +4502,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8673,
+"slicnost": 0.8676,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-132/st-4",
@@ -4527,7 +4528,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8673,
+"slicnost": 0.8676,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-132/st-4",
@@ -4553,7 +4554,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8673,
+"slicnost": 0.8676,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-133/st-6",
@@ -4579,7 +4580,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8673,
+"slicnost": 0.8676,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-15/st-3",
@@ -4605,7 +4606,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8673,
+"slicnost": 0.8676,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-133/st-6",
@@ -4631,7 +4632,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8673,
+"slicnost": 0.8676,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-133/st-6",
@@ -4657,7 +4658,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8673,
+"slicnost": 0.8676,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-15/st-3",
@@ -4683,7 +4684,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8673,
+"slicnost": 0.8676,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-132/st-4",
@@ -4709,7 +4710,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8673,
+"slicnost": 0.8676,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-15/st-3",
@@ -4734,7 +4735,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8602,
+"slicnost": 0.8607,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 4 ↔ 3",
 "prva": {
 "id": "zakon-o-bankama/cl-127v/st-2",
@@ -4759,7 +4760,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8602,
+"slicnost": 0.8607,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 4 ↔ 3",
 "prva": {
 "id": "zakon-o-bankama/cl-127v/st-2",
@@ -4784,7 +4785,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8602,
+"slicnost": 0.8607,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 4 ↔ 3",
 "prva": {
 "id": "zakon-o-bankama/cl-127v/st-2",
@@ -4809,7 +4810,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8602,
+"slicnost": 0.8607,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 4 ↔ 3",
 "prva": {
 "id": "zakon-o-bankama/cl-127v/st-2",
@@ -4835,7 +4836,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8431,
+"slicnost": 0.8433,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-132/st-4",
@@ -4861,7 +4862,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8431,
+"slicnost": 0.8433,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-133/st-6",
@@ -4887,7 +4888,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8431,
+"slicnost": 0.8433,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-15/st-3",
@@ -4912,7 +4913,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8408,
+"slicnost": 0.8412,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 4 ↔ 2",
 "prva": {
 "id": "zakon-o-bankama/cl-127v/st-2",
@@ -4937,7 +4938,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.8316,
+"slicnost": 0.8314,
 "opis": "Modalnost: Zakon o utvrđivanju druge garantne šeme kao mera dodatne podrške privredi usled produženog negativnog uticaja pandemije bolesti COVID-19 izazvane virusom SARS-CoV-2 dopušta ili nalaže („može“, „dužan je“), a Zakon o utvrđivanju garantne šeme kao mera podrške privredi za ublažavanje posledica pandemije bolesti COVID-19 izazvane virusom SARS-CoV-2 isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-utvrdjivanju-druge-garantne-seme-kao-mera-dodatne-podrske-privredi-usled-produzeno/cl-7/st-2",
@@ -4962,7 +4963,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8131,
+"slicnost": 0.8126,
 "opis": "Različita vrednost (dana od dana prijema tog zahteva obaveštava): 20 ↔ 15",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-71/st-7",
@@ -4987,7 +4988,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8131,
+"slicnost": 0.8126,
 "opis": "Različita vrednost (dana od dana prijema tog zahteva obaveštava): 20 ↔ 15",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-71/st-7",
@@ -5012,7 +5013,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.79,
+"slicnost": 0.7894,
 "opis": "Različita vrednost (dana od dana prijema tog zahteva obaveštava): 20 ↔ 15",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-57/st-2",
@@ -5038,7 +5039,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7847,
+"slicnost": 0.7851,
 "opis": "Različita vrednost (dana od dana stupanja na snagu ovog): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-obavljanju-placanja-pravnih-lica-preduzetnika-i-fizickih-lica-koja-ne-obavljaju-de/cl-8/st-1",
@@ -5063,7 +5064,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7686,
+"slicnost": 0.7682,
 "opis": "Različita vrednost (dana od dana prijema tog zahteva obaveštava): 20 ↔ 15",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-57/st-2",
@@ -5088,7 +5089,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7686,
+"slicnost": 0.7682,
 "opis": "Različita vrednost (dana od dana prijema tog zahteva obaveštava): 20 ↔ 15",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-57/st-2",
@@ -5113,7 +5114,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7627,
+"slicnost": 0.7621,
 "opis": "Različita vrednost (dana od dana prijema tog zahteva obaveštava): 10 ↔ 15",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-94/st-5",
@@ -5138,7 +5139,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.757,
+"slicnost": 0.7565,
 "opis": "Različita vrednost (dana od dana prijema tog zahteva obaveštava): 20 ↔ 15",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-71/st-7",
@@ -5163,7 +5164,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7567,
+"slicnost": 0.7563,
 "opis": "Modalnost: Zakon o sprečavanju pranja novca i finansiranja terorizma dopušta ili nalaže („može“, „dužan je“), a Zakon o digitalnoj imovini isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-11/st-7",
@@ -5188,7 +5189,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7421,
+"slicnost": 0.7415,
 "opis": "Različita vrednost (dana od dana prijema tog zahteva obaveštava): 10 ↔ 15",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-94/st-5",
@@ -5213,7 +5214,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7421,
+"slicnost": 0.7415,
 "opis": "Različita vrednost (dana od dana prijema tog zahteva obaveštava): 10 ↔ 15",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-94/st-5",
@@ -5239,7 +5240,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7228,
+"slicnost": 0.7235,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-94/st-2",
@@ -5265,7 +5266,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7228,
+"slicnost": 0.7235,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-94/st-2",
@@ -5291,7 +5292,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7228,
+"slicnost": 0.7235,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-94/st-2",
@@ -5316,7 +5317,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7126,
+"slicnost": 0.712,
 "opis": "Modalnost: Zakon o sprečavanju pranja novca i finansiranja terorizma dopušta ili nalaže („može“, „dužan je“), a Zakon o bankama isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-bankama/cl-9/st-6",
@@ -5341,7 +5342,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7126,
+"slicnost": 0.712,
 "opis": "Modalnost: Zakon o sprečavanju pranja novca i finansiranja terorizma dopušta ili nalaže („može“, „dužan je“), a Zakon o platnim uslugama isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-platnim-uslugama/cl-7/st-7",
@@ -5366,7 +5367,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7062,
+"slicnost": 0.7056,
 "opis": "Modalnost: Zakon o sprečavanju pranja novca i finansiranja terorizma dopušta ili nalaže („može“, „dužan je“), a Zakon o zaštiti korisnika finansijskih usluga isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-sprecavanju-pranja-novca-i-finansiranja-terorizma/cl-104b/st-4",
@@ -5392,7 +5393,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6998,
+"slicnost": 0.6997,
 "opis": "Različita vrednost (dana od dana razrešenja ili ostavke): 10 ↔ 7",
 "prva": {
 "id": "zakon-o-bankama/cl-72/st-6",
@@ -5417,7 +5418,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6688,
+"slicnost": 0.669,
 "opis": "Različita vrednost (meseci od dana puštanja kredita u tečaj): 60 ↔ 36",
 "prva": {
 "id": "zakon-o-utvrdjivanju-druge-garantne-seme-kao-mera-dodatne-podrske-privredi-usled-produzeno/cl-2/st-3",
@@ -5443,7 +5444,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6584,
+"slicnost": 0.6585,
 "opis": "Različita vrednost (evra u dinarskoj protivvrednosti): 10.000.000 ↔ 5.000.000",
 "prva": {
 "id": "zakon-o-bankama/cl-12/st-3",
@@ -5468,7 +5469,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6506,
+"slicnost": 0.65,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-94/st-2",
@@ -5507,31 +5508,6 @@
 }
 },
 {
-"id": "H-0792c893",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-utvrdjivanju-garantne-seme-kao-mera-podrske-privredi-za-ublazavanje-posledica-pand",
-"oblast": "monetarni-sistem-finansijske",
-"oblasti": [
-"monetarni-sistem-finansijske"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.6247,
-"opis": "Različita vrednost (% od ukupnog iznosa kredita na koji): 35 / 65 ↔ 50",
-"prva": {
-"id": "zakon-o-utvrdjivanju-druge-garantne-seme-kao-mera-dodatne-podrske-privredi-usled-produzeno/cl-10/st-1",
-"verzija": "129/2021",
-"tekst_hash": "e570574c66e917e5"
-},
-"druga": {
-"id": "zakon-o-utvrdjivanju-garantne-seme-kao-mera-podrske-privredi-za-ublazavanje-posledica-pand/cl-10/st-1",
-"verzija": "40/2021",
-"tekst_hash": "b410d98ce2f91803"
-}
-},
-{
 "id": "H-0429ba96",
 "odnos": "horizontalni",
 "pravilo": "lex specialis / lex posterior",
@@ -5544,7 +5520,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6245,
+"slicnost": 0.6257,
 "opis": "Različita vrednost (evra u dinarskoj protivvrednosti): 10.000.000 ↔ 500.000",
 "prva": {
 "id": "zakon-o-bankama/cl-12/st-3",
@@ -5555,6 +5531,31 @@
 "id": "zakon-o-finansijskom-lizingu/cl-10a/st-3",
 "verzija": "99/2011",
 "tekst_hash": "dd49f14e925df7b0"
+}
+},
+{
+"id": "H-0792c893",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-utvrdjivanju-garantne-seme-kao-mera-podrske-privredi-za-ublazavanje-posledica-pand",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.625,
+"opis": "Različita vrednost (% od ukupnog iznosa kredita na koji): 35 / 65 ↔ 50",
+"prva": {
+"id": "zakon-o-utvrdjivanju-druge-garantne-seme-kao-mera-dodatne-podrske-privredi-usled-produzeno/cl-10/st-1",
+"verzija": "129/2021",
+"tekst_hash": "e570574c66e917e5"
+},
+"druga": {
+"id": "zakon-o-utvrdjivanju-garantne-seme-kao-mera-podrske-privredi-za-ublazavanje-posledica-pand/cl-10/st-1",
+"verzija": "40/2021",
+"tekst_hash": "b410d98ce2f91803"
 }
 },
 {
@@ -5570,7 +5571,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6223,
+"slicnost": 0.6229,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 7 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-131/st-4",
@@ -5595,7 +5596,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6104,
+"slicnost": 0.6105,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 2 ↔ 3",
 "prva": {
 "id": "zakon-o-alternativnim-investicionim-fondovima/cl-111/st-4",
@@ -5620,7 +5621,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6104,
+"slicnost": 0.6105,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 2 ↔ 3",
 "prva": {
 "id": "zakon-o-alternativnim-investicionim-fondovima/cl-111/st-4",
@@ -5645,7 +5646,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6104,
+"slicnost": 0.6105,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 2 ↔ 3",
 "prva": {
 "id": "zakon-o-alternativnim-investicionim-fondovima/cl-111/st-4",
@@ -5670,7 +5671,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6104,
+"slicnost": 0.6105,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 2 ↔ 3",
 "prva": {
 "id": "zakon-o-alternativnim-investicionim-fondovima/cl-111/st-4",
@@ -5696,7 +5697,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5989,
+"slicnost": 0.599,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 30 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-26/st-5",
@@ -5722,7 +5723,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5989,
+"slicnost": 0.599,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 30 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-18/st-3",
@@ -5748,7 +5749,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5941,
+"slicnost": 0.5946,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 30 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-26/st-5",
@@ -5774,7 +5775,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5941,
+"slicnost": 0.5946,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 30 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-18/st-3",
@@ -5799,7 +5800,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.589,
+"slicnost": 0.5886,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 2 ↔ 4",
 "prva": {
 "id": "zakon-o-alternativnim-investicionim-fondovima/cl-111/st-4",
@@ -5825,7 +5826,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5819,
+"slicnost": 0.5817,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 7 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-131/st-4",
@@ -5851,7 +5852,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5759,
+"slicnost": 0.5761,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-15/st-3",
@@ -5877,7 +5878,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5759,
+"slicnost": 0.5761,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-133/st-6",
@@ -5903,7 +5904,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5759,
+"slicnost": 0.5761,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-132/st-4",
@@ -5929,7 +5930,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5722,
+"slicnost": 0.5721,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 7 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-131/st-4",
@@ -5955,7 +5956,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5722,
+"slicnost": 0.5721,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 7 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-131/st-4",
@@ -5981,7 +5982,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5722,
+"slicnost": 0.5721,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 7 ↔ 30",
 "prva": {
 "id": "zakon-o-bankama/cl-131/st-4",
@@ -6007,7 +6008,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5714,
+"slicnost": 0.5719,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-15/st-3",
@@ -6033,7 +6034,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5714,
+"slicnost": 0.5719,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-133/st-6",
@@ -6059,7 +6060,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5714,
+"slicnost": 0.5719,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 90 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-132/st-4",
@@ -6085,7 +6086,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5652,
+"slicnost": 0.5648,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-94/st-4",
@@ -6111,7 +6112,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5652,
+"slicnost": 0.5648,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-94/st-4",
@@ -6137,7 +6138,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5652,
+"slicnost": 0.5648,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-digitalnoj-imovini/cl-94/st-4",
@@ -6162,7 +6163,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5652,
+"slicnost": 0.5648,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 30 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-18/st-3",
@@ -6187,7 +6188,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5652,
+"slicnost": 0.5648,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 30 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-26/st-5",
@@ -6212,7 +6213,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5632,
+"slicnost": 0.5635,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 4 ↔ 2",
 "prva": {
 "id": "zakon-o-bankama/cl-127v/st-2",
@@ -6237,7 +6238,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5632,
+"slicnost": 0.5635,
 "opis": "Različita vrednost (meseca od dana prijema urednog zahteva): 4 ↔ 2",
 "prva": {
 "id": "zakon-o-bankama/cl-127v/st-2",
@@ -6248,6 +6249,31 @@
 "id": "zakon-o-platnim-uslugama/cl-118/st-2",
 "verzija": "64/2024",
 "tekst_hash": "62e82481423878f6"
+}
+},
+{
+"id": "H-76ffb34c",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom",
+"oblast": "monetarni-sistem-finansijske",
+"oblasti": [
+"monetarni-sistem-finansijske"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5573,
+"opis": "Različita vrednost (dana od dana podnošenja urednog zahteva): 90 ↔ 60",
+"prva": {
+"id": "zakon-o-alternativnim-investicionim-fondovima/cl-27/st-2",
+"verzija": "109/2025",
+"tekst_hash": "08acb06762625bdd"
+},
+"druga": {
+"id": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-12/st-4",
+"verzija": "94/2024",
+"tekst_hash": "0ccf3a1e1c385e3e"
 }
 },
 {
@@ -6263,7 +6289,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5562,
+"slicnost": 0.5561,
 "opis": "Različita vrednost (dana od dana prijema urednog zahteva): 7 ↔ 60",
 "prva": {
 "id": "zakon-o-bankama/cl-131/st-4",
@@ -6274,31 +6300,6 @@
 "id": "zakon-o-osiguranju/cl-81/st-3",
 "verzija": "44/2021",
 "tekst_hash": "d63c179e606d7f0f"
-}
-},
-{
-"id": "H-76ffb34c",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom",
-"oblast": "monetarni-sistem-finansijske",
-"oblasti": [
-"monetarni-sistem-finansijske"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.5561,
-"opis": "Različita vrednost (dana od dana podnošenja urednog zahteva): 90 ↔ 60",
-"prva": {
-"id": "zakon-o-alternativnim-investicionim-fondovima/cl-27/st-2",
-"verzija": "109/2025",
-"tekst_hash": "08acb06762625bdd"
-},
-"druga": {
-"id": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom/cl-12/st-4",
-"verzija": "94/2024",
-"tekst_hash": "0ccf3a1e1c385e3e"
 }
 },
 {
@@ -6314,7 +6315,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9485,
+"slicnost": 0.9486,
 "opis": "Različita vrednost (godine od pokretanja disciplinskog postupka): 1 / 3 ↔ 1 / 2",
 "prva": {
 "id": "zakon-o-vojsci-srbije/cl-159/st-4",
@@ -6340,7 +6341,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9025,
+"slicnost": 0.9022,
 "opis": "Različita vrednost (dana za negu člana uže porodice mlađeg): 14 / 30 ↔ 14",
 "prva": {
 "id": "zakon-o-zdravstvenoj-zastiti-i-zdravstvenom-osiguranju-vojnih-osiguranika/cl-92/st-2",
@@ -6366,7 +6367,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.8634,
+"slicnost": 0.864,
 "opis": "Modalnost: Zakon o obnovi nakon elementarne i druge nepogode dopušta ili nalaže („može“, „dužan je“), a Zakon o radnim odnosima u državnim organima isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-obnovi-nakon-elementarne-i-druge-nepogode/cl-20/st-2",
@@ -6391,7 +6392,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7973,
+"slicnost": 0.7969,
 "opis": "Različita vrednost (dana od dana izvršenog nadzora): 3 ↔ 15",
 "prva": {
 "id": "zakon-o-detektivskoj-delatnosti/cl-23/st-3",
@@ -6417,7 +6418,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7552,
+"slicnost": 0.7556,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-2",
@@ -6442,7 +6443,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.739,
+"slicnost": 0.7386,
 "opis": "Različita vrednost (meseca pre pozivanja): 3 ↔ 12",
 "prva": {
 "id": "zakon-o-civilnoj-sluzbi/cl-53/st-1",
@@ -6467,7 +6468,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7053,
+"slicnost": 0.707,
 "opis": "Različita vrednost (godine od pokretanja disciplinskog postupka): 1 / 2 ↔ 1 / 3",
 "prva": {
 "id": "zakon-o-policiji/cl-215/st-2",
@@ -6493,7 +6494,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6344,
+"slicnost": 0.6339,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-ispitivanju-zigosanju-i-obelezavanju-oruzja-naprava-i-municije/cl-13/st-2",
@@ -6519,7 +6520,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6222,
+"slicnost": 0.6219,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 8 ↔ 30",
 "prva": {
 "id": "zakon-o-civilnoj-sluzbi/cl-16/st-1",
@@ -6545,7 +6546,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5983,
+"slicnost": 0.598,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-2",
@@ -6571,7 +6572,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5772,
+"slicnost": 0.5763,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 8 ↔ 30",
 "prva": {
 "id": "zakon-o-civilnoj-sluzbi/cl-16/st-1",
@@ -6597,7 +6598,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5766,
+"slicnost": 0.5757,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-civilnoj-sluzbi/cl-16/st-1",
@@ -6623,7 +6624,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5693,
+"slicnost": 0.5703,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 3",
 "prva": {
 "id": "zakon-o-kriticnoj-infrastrukturi/cl-19/st-2",
@@ -6648,7 +6649,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8257,
+"slicnost": 0.8258,
 "opis": "Različita vrednost (dana od dana stupanja na snagu ovog): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-agenciji-za-licenciranje-stecajnih-upravnika/cl-13/st-1",
@@ -6674,7 +6675,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7257,
+"slicnost": 0.7255,
 "opis": "Različita vrednost (dana od dana prijema žalbe): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-postupku-registracije-u-agenciji-za-privredne-registre/cl-29/st-1",
@@ -6700,7 +6701,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7126,
+"slicnost": 0.712,
 "opis": "Modalnost: Zakon o sprečavanju pranja novca i finansiranja terorizma dopušta ili nalaže („može“, „dužan je“), a Zakon o osiguranju isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-osiguranju/cl-14/st-4",
@@ -6725,7 +6726,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6821,
+"slicnost": 0.6824,
 "opis": "Različita vrednost (dana od dana stupanja na snagu ovog): 30 ↔ 45",
 "prva": {
 "id": "zakon-o-agenciji-za-licenciranje-stecajnih-upravnika/cl-13/st-1",
@@ -6750,7 +6751,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6753,
+"slicnost": 0.6759,
 "opis": "Različita vrednost (godina radnog iskustva na poslovima za koje): 3 / 5 ↔ 5",
 "prva": {
 "id": "zakon-o-javnim-preduzecima/cl-18/st-1",
@@ -6776,7 +6777,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6574,
+"slicnost": 0.6575,
 "opis": "Različita vrednost (dana od dana objavljivanja javnog konkursa u): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-javnim-preduzecima/cl-37/st-3",
@@ -6802,7 +6803,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6574,
+"slicnost": 0.6575,
 "opis": "Različita vrednost (dana od dana objavljivanja javnog konkursa u): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-javnim-preduzecima/cl-37/st-3",
@@ -6827,7 +6828,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6569,
+"slicnost": 0.6568,
 "opis": "Različita vrednost (% ili više od knjigovodstvene vrednosti ukupne): 30 ↔ 10",
 "prva": {
 "id": "zakon-o-privrednim-drustvima/cl-470/st-1",
@@ -6852,7 +6853,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6299,
+"slicnost": 0.6303,
 "opis": "Različita vrednost (godina radnog iskustva na poslovima za koje): 3 / 5 ↔ 5",
 "prva": {
 "id": "zakon-o-javnim-preduzecima/cl-25/st-1",
@@ -6878,7 +6879,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5877,
+"slicnost": 0.5879,
 "opis": "Različita vrednost (% ili više od knjigovodstvene vrednosti ukupne): 30 ↔ 5",
 "prva": {
 "id": "zakon-o-privrednim-drustvima/cl-470/st-1",
@@ -6903,7 +6904,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5725,
+"slicnost": 0.5728,
 "opis": "Različita vrednost (dana od dana stupanja na snagu ovog): 15 ↔ 45",
 "prva": {
 "id": "zakon-o-agenciji-za-privredne-registre/cl-13/st-1",
@@ -6929,7 +6930,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5695,
+"slicnost": 0.5689,
 "opis": "Različita vrednost (meseci od narednog dana od dana objavljivanja): 12 ↔ 6",
 "prva": {
 "id": "zakon-o-postupku-registracije-u-agenciji-za-privredne-registre/cl-30/st-1",
@@ -6954,7 +6955,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5602,
+"slicnost": 0.5606,
 "opis": "Različita vrednost (dana od dana imenovanja donese statut): 15 ↔ 45",
 "prva": {
 "id": "zakon-o-agenciji-za-licenciranje-stecajnih-upravnika/cl-14/st-1",
@@ -6979,7 +6980,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5602,
+"slicnost": 0.5606,
 "opis": "Različita vrednost (dana od dana imenovanja donese statut): 15 ↔ 45",
 "prva": {
 "id": "zakon-o-agenciji-za-privredne-registre/cl-14/st-1",
@@ -7004,7 +7005,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9464,
+"slicnost": 0.9462,
 "opis": "Različita vrednost (dana od dana nastale promene): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-vinu/cl-12/st-6",
@@ -7029,7 +7030,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8848,
+"slicnost": 0.8849,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-80/st-4",
@@ -7054,7 +7055,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8848,
+"slicnost": 0.8849,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-80/st-4",
@@ -7079,7 +7080,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8848,
+"slicnost": 0.8849,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-80/st-4",
@@ -7104,7 +7105,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8814,
+"slicnost": 0.8818,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-podsticajima-u-poljoprivredi-i-ruralnom-razvoju/cl-7v/st-3",
@@ -7129,7 +7130,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8023,
+"slicnost": 0.8022,
 "opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-pivu/cl-6/st-3",
@@ -7155,7 +7156,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7498,
+"slicnost": 0.7506,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-poljoprivredi-i-ruralnom-razvoju/cl-17/st-5",
@@ -7207,7 +7208,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7314,
+"slicnost": 0.7336,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-zastiti-prava-oplemenjivaca-biljnih-sorti/cl-47/st-1",
@@ -7233,7 +7234,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7248,
+"slicnost": 0.7247,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-sredstvima-za-zastitu-bilja/cl-77/st-2",
@@ -7259,7 +7260,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7248,
+"slicnost": 0.7247,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-sredstvima-za-ishranu-bilja-i-oplemenjivacima-zemljista/cl-42/st-2",
@@ -7285,7 +7286,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7248,
+"slicnost": 0.7247,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-priznavanju-sorti-poljoprivrednog-bilja/cl-39/st-2",
@@ -7311,7 +7312,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7247,
+"slicnost": 0.7245,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-80/st-4",
@@ -7337,7 +7338,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7045,
+"slicnost": 0.7046,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-80/st-4",
@@ -7363,7 +7364,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6957,
+"slicnost": 0.6961,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-sredstvima-za-zastitu-bilja/cl-43/st-4",
@@ -7388,7 +7389,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6731,
+"slicnost": 0.6737,
 "opis": "Različita vrednost (dana pre isteka roka važenja postojeće dozvole): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-55/st-1",
@@ -7413,7 +7414,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6615,
+"slicnost": 0.6626,
 "opis": "Različita vrednost (dana pre isteka roka važenja postojeće dozvole): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-62/st-1",
@@ -7438,7 +7439,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.659,
+"slicnost": 0.6607,
 "opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-sredstvima-za-zastitu-bilja/cl-55/st-4",
@@ -7567,7 +7568,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6535,
+"slicnost": 0.655,
 "opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-jakim-alkoholnim-picima/cl-9/st-5",
@@ -7592,7 +7593,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6532,
+"slicnost": 0.653,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-80/st-4",
@@ -7618,7 +7619,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6513,
+"slicnost": 0.6512,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-poljoprivredi-i-ruralnom-razvoju/cl-8e/st-2",
@@ -7629,6 +7630,31 @@
 "id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-178/st-1",
 "verzija": "92/2023",
 "tekst_hash": "953cef3d4a37f951"
+}
+},
+{
+"id": "H-c073936d",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-zdravlju-bilja",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6332,
+"opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
+"prva": {
+"id": "zakon-o-obavljanju-savetodavnih-i-strucnih-poslova-u-oblasti-poljoprivrede/cl-17/st-5",
+"verzija": "30/2010",
+"tekst_hash": "126faa94c2401ee2"
+},
+"druga": {
+"id": "zakon-o-zdravlju-bilja/cl-23/st-2",
+"verzija": "17/2019",
+"tekst_hash": "37830b8502f7b1e7"
 }
 },
 {
@@ -7644,7 +7670,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6331,
+"slicnost": 0.6326,
 "opis": "Različita vrednost (dana od dana podnošenja zahteva): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-semenu-i-sadnom-materijalu-poljoprivrednog-i-ukrasnog-bilja/cl-13/st-3",
@@ -7655,31 +7681,6 @@
 "id": "zakon-o-socijalno-ekonomskom-savetu/cl-19/st-1",
 "verzija": "125/2004",
 "tekst_hash": "802333a05d095759"
-}
-},
-{
-"id": "H-c073936d",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-zdravlju-bilja",
-"oblast": "poljoprivredna-delatnost",
-"oblasti": [
-"poljoprivredna-delatnost"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.6318,
-"opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
-"prva": {
-"id": "zakon-o-obavljanju-savetodavnih-i-strucnih-poslova-u-oblasti-poljoprivrede/cl-17/st-5",
-"verzija": "30/2010",
-"tekst_hash": "126faa94c2401ee2"
-},
-"druga": {
-"id": "zakon-o-zdravlju-bilja/cl-23/st-2",
-"verzija": "17/2019",
-"tekst_hash": "37830b8502f7b1e7"
 }
 },
 {
@@ -7695,7 +7696,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6176,
+"slicnost": 0.6174,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-poljoprivredi-i-ruralnom-razvoju/cl-8e/st-2",
@@ -7721,7 +7722,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6158,
+"slicnost": 0.6154,
 "opis": "Različita vrednost (godine radnog iskustva u struci): 3 ↔ 7",
 "prva": {
 "id": "zakon-o-poljoprivredi-i-ruralnom-razvoju/cl-8e/st-2",
@@ -7732,31 +7733,6 @@
 "id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-60/st-2",
 "verzija": "92/2023",
 "tekst_hash": "93da4666d6c2718a"
-}
-},
-{
-"id": "H-6bd95e5b",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-vinu",
-"oblast": "poljoprivredna-delatnost",
-"oblasti": [
-"poljoprivredna-delatnost"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.6087,
-"opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
-"prva": {
-"id": "zakon-o-semenu-i-sadnom-materijalu-poljoprivrednog-i-ukrasnog-bilja/cl-14/st-3",
-"verzija": "91/2025",
-"tekst_hash": "b890e9713bf6c45f"
-},
-"druga": {
-"id": "zakon-o-vinu/cl-12/st-6",
-"verzija": "93/2012",
-"tekst_hash": "3177d62594b26f96"
 }
 },
 {
@@ -7771,7 +7747,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6086,
+"slicnost": 0.61,
 "opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-pivu/cl-6/st-3",
@@ -7796,7 +7772,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6084,
+"slicnost": 0.61,
 "opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-organskoj-proizvodnji/cl-47/st-3",
@@ -7807,6 +7783,31 @@
 "id": "zakon-o-zdravlju-bilja/cl-23/st-2",
 "verzija": "17/2019",
 "tekst_hash": "37830b8502f7b1e7"
+}
+},
+{
+"id": "H-6bd95e5b",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-vinu",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.61,
+"opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
+"prva": {
+"id": "zakon-o-semenu-i-sadnom-materijalu-poljoprivrednog-i-ukrasnog-bilja/cl-14/st-3",
+"verzija": "91/2025",
+"tekst_hash": "b890e9713bf6c45f"
+},
+"druga": {
+"id": "zakon-o-vinu/cl-12/st-6",
+"verzija": "93/2012",
+"tekst_hash": "3177d62594b26f96"
 }
 },
 {
@@ -7821,7 +7822,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6046,
+"slicnost": 0.6047,
 "opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-jakim-alkoholnim-picima/cl-9/st-5",
@@ -7846,7 +7847,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6023,
+"slicnost": 0.6025,
 "opis": "Različita vrednost (dana pre isteka roka važenja postojeće dozvole): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-12/st-1",
@@ -7871,7 +7872,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6,
+"slicnost": 0.6014,
 "opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-semenu-i-sadnom-materijalu-poljoprivrednog-i-ukrasnog-bilja/cl-14/st-3",
@@ -7896,7 +7897,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5898,
+"slicnost": 0.5901,
 "opis": "Različita vrednost (dana pre isteka roka važenja postojeće dozvole): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-20/st-1",
@@ -7921,7 +7922,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5873,
+"slicnost": 0.5887,
 "opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-organskoj-proizvodnji/cl-47/st-3",
@@ -7960,6 +7961,31 @@
 }
 },
 {
+"id": "H-c93a1f6d",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-vinu",
+"oblast": "poljoprivredna-delatnost",
+"oblasti": [
+"poljoprivredna-delatnost"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5864,
+"opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
+"prva": {
+"id": "zakon-o-jakim-alkoholnim-picima/cl-9/st-5",
+"verzija": "92/2015",
+"tekst_hash": "68607f9076e2102f"
+},
+"druga": {
+"id": "zakon-o-vinu/cl-12/st-6",
+"verzija": "93/2012",
+"tekst_hash": "3177d62594b26f96"
+}
+},
+{
 "id": "H-5558839a",
 "odnos": "horizontalni",
 "pravilo": "lex specialis / lex posterior",
@@ -7971,7 +7997,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5857,
+"slicnost": 0.5854,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-80/st-4",
@@ -7996,7 +8022,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5857,
+"slicnost": 0.5854,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-80/st-4",
@@ -8007,31 +8033,6 @@
 "id": "zakon-o-semenu-i-sadnom-materijalu-poljoprivrednog-i-ukrasnog-bilja/cl-82/st-2",
 "verzija": "91/2025",
 "tekst_hash": "9a177818faf4cfe8"
-}
-},
-{
-"id": "H-c93a1f6d",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-vinu",
-"oblast": "poljoprivredna-delatnost",
-"oblasti": [
-"poljoprivredna-delatnost"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.5852,
-"opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
-"prva": {
-"id": "zakon-o-jakim-alkoholnim-picima/cl-9/st-5",
-"verzija": "92/2015",
-"tekst_hash": "68607f9076e2102f"
-},
-"druga": {
-"id": "zakon-o-vinu/cl-12/st-6",
-"verzija": "93/2012",
-"tekst_hash": "3177d62594b26f96"
 }
 },
 {
@@ -8046,7 +8047,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5832,
+"slicnost": 0.5836,
 "opis": "Različita vrednost (dana pre isteka roka važenja postojeće dozvole): 60 ↔ 30",
 "prva": {
 "id": "zakon-o-duvanu/cl-25đ/st-1",
@@ -8071,7 +8072,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5814,
+"slicnost": 0.5827,
 "opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-uredjenju-trzista-poljoprivrednih-proizvoda/cl-11/st-8",
@@ -8122,7 +8123,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5522,
+"slicnost": 0.5532,
 "opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-obavljanju-savetodavnih-i-strucnih-poslova-u-oblasti-poljoprivrede/cl-17/st-5",
@@ -8136,10 +8137,10 @@
 }
 },
 {
-"id": "H-bced5245",
+"id": "H-9b27cf61",
 "odnos": "horizontalni",
 "pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-zdravlju-bilja",
+"noviji": null,
 "oblast": "poljoprivredna-delatnost",
 "oblasti": [
 "poljoprivredna-delatnost"
@@ -8147,12 +8148,12 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5506,
-"opis": "Različita vrednost (dana od dana nastale promene): 5 ↔ 15",
+"slicnost": 0.5509,
+"opis": "Različita vrednost (dana od dana nastale promene): 30 ↔ 15",
 "prva": {
-"id": "zakon-o-javnim-skladistima-za-poljoprivredne-proizvode/cl-6/st-3",
-"verzija": "44/2018",
-"tekst_hash": "f33b0f21992541ec"
+"id": "zakon-o-sredstvima-za-zastitu-bilja/cl-33/st-4",
+"verzija": "17/2019",
+"tekst_hash": "1d71467d3c536720"
 },
 "druga": {
 "id": "zakon-o-zdravlju-bilja/cl-23/st-2",
@@ -8172,7 +8173,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9507,
+"slicnost": 0.9508,
 "opis": "Različita vrednost (dana od dana dostavljanja prepisa presude): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-privrednim-prestupima/cl-118/st-1",
@@ -8198,7 +8199,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.779,
+"slicnost": 0.7795,
 "opis": "Modalnost: Zakon o zaštiti životne sredine dopušta ili nalaže („može“, „dužan je“), a Zakon o saradnji Srbije i Crne Gore sa Međunarodnim tribunalom za krivično gonjenje lica odgovornih za teška kršenja međunarodnog humanitarnog prava počinjena na teritoriji bivše Jugoslavije od 1991. godine isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-saradnji-srbije-i-crne-gore-sa-medjunarodnim-tribunalom-za-krivicno-gonjenje-lica/cl-31/st-3",
@@ -8224,7 +8225,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.779,
+"slicnost": 0.7795,
 "opis": "Modalnost: Zakon o stečaju dopušta ili nalaže („može“, „dužan je“), a Zakon o saradnji Srbije i Crne Gore sa Međunarodnim tribunalom za krivično gonjenje lica odgovornih za teška kršenja međunarodnog humanitarnog prava počinjena na teritoriji bivše Jugoslavije od 1991. godine isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-saradnji-srbije-i-crne-gore-sa-medjunarodnim-tribunalom-za-krivicno-gonjenje-lica/cl-31/st-3",
@@ -8250,7 +8251,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7629,
+"slicnost": 0.7642,
 "opis": "Različita vrednost (dana od dana prijema žalbe): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-pravosudnoj-akademiji/cl-35/st-5",
@@ -8275,7 +8276,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7189,
+"slicnost": 0.7194,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 3 ↔ 15",
 "prva": {
 "id": "zakon-o-visokom-savetu-sudstva/cl-12/st-5",
@@ -8300,7 +8301,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7189,
+"slicnost": 0.7194,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 15 ↔ 3",
 "prva": {
 "id": "zakon-o-visokom-savetu-sudstva/cl-57/st-1",
@@ -8325,7 +8326,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7137,
+"slicnost": 0.7136,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-sudijama/cl-63/st-3",
@@ -8350,7 +8351,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7137,
+"slicnost": 0.7136,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-sudijama/cl-63/st-3",
@@ -8375,7 +8376,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7094,
+"slicnost": 0.709,
 "opis": "Modalnost: Zakon o vanparničnom postupku dopušta ili nalaže („može“, „dužan je“), a Zakon o javnom beležništvu isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-javnom-beleznistvu/cl-165/st-1",
@@ -8400,7 +8401,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7015,
+"slicnost": 0.7017,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-63/st-3",
@@ -8426,7 +8427,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6807,
+"slicnost": 0.6804,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-sudijama/cl-17/st-1",
@@ -8451,7 +8452,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6742,
+"slicnost": 0.6745,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 3 ↔ 15",
 "prva": {
 "id": "zakon-o-sudijama/cl-17/st-1",
@@ -8476,7 +8477,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6742,
+"slicnost": 0.6745,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 3 ↔ 15",
 "prva": {
 "id": "zakon-o-sudijama/cl-17/st-1",
@@ -8501,7 +8502,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6689,
+"slicnost": 0.6693,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-66/st-1",
@@ -8526,7 +8527,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6636,
+"slicnost": 0.6639,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-98/st-5",
@@ -8551,7 +8552,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6597,
+"slicnost": 0.6593,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-sudijama/cl-73/st-1",
@@ -8576,7 +8577,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6597,
+"slicnost": 0.6593,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-sudijama/cl-73/st-1",
@@ -8601,7 +8602,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6497,
+"slicnost": 0.6498,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 15 ↔ 3",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-63/st-3",
@@ -8626,7 +8627,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6483,
+"slicnost": 0.6484,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-63/st-3",
@@ -8651,7 +8652,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6375,
+"slicnost": 0.6377,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-sudijama/cl-63/st-3",
@@ -8676,7 +8677,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6375,
+"slicnost": 0.6377,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-sudijama/cl-63/st-3",
@@ -8701,7 +8702,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6296,
+"slicnost": 0.6299,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-66/st-1",
@@ -8726,12 +8727,37 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6292,
+"slicnost": 0.6293,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 15 ↔ 3",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-63/st-3",
 "verzija": "80/2026",
 "tekst_hash": "1b3ca3efcf341e9c"
+},
+"druga": {
+"id": "zakon-o-visokom-savetu-tuzilastva/cl-12/st-5",
+"verzija": "56/2026",
+"tekst_hash": "05e466c673faeff3"
+}
+},
+{
+"id": "H-4535af6c",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-visokom-savetu-tuzilastva",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6293,
+"opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
+"prva": {
+"id": "zakon-o-javnom-tuzilastvu/cl-98/st-5",
+"verzija": "80/2026",
+"tekst_hash": "acb4af5edd5e07a1"
 },
 "druga": {
 "id": "zakon-o-visokom-savetu-tuzilastva/cl-12/st-5",
@@ -8751,7 +8777,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6292,
+"slicnost": 0.6293,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 15 ↔ 3",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-63/st-3",
@@ -8761,31 +8787,6 @@
 "druga": {
 "id": "zakon-o-visokom-savetu-sudstva/cl-12/st-5",
 "verzija": "10/2023",
-"tekst_hash": "05e466c673faeff3"
-}
-},
-{
-"id": "H-4535af6c",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-visokom-savetu-tuzilastva",
-"oblast": "pravosudje-kazneno-zakonodavstvo",
-"oblasti": [
-"pravosudje-kazneno-zakonodavstvo"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.6291,
-"opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
-"prva": {
-"id": "zakon-o-javnom-tuzilastvu/cl-98/st-5",
-"verzija": "80/2026",
-"tekst_hash": "acb4af5edd5e07a1"
-},
-"druga": {
-"id": "zakon-o-visokom-savetu-tuzilastva/cl-12/st-5",
-"verzija": "56/2026",
 "tekst_hash": "05e466c673faeff3"
 }
 },
@@ -8801,7 +8802,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6291,
+"slicnost": 0.6293,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-98/st-5",
@@ -8827,7 +8828,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.623,
+"slicnost": 0.6232,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-66/st-1",
@@ -8903,7 +8904,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5957,
+"slicnost": 0.5964,
 "opis": "Različita vrednost (dana od dana prijema žalbe): 30 ↔ 5",
 "prva": {
 "id": "zakon-o-izvrsenju-krivicnih-sankcija/cl-126/st-12",
@@ -8914,31 +8915,6 @@
 "id": "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-148/st-3",
 "verzija": "92/2023",
 "tekst_hash": "b5837f2ee9c1939a"
-}
-},
-{
-"id": "H-0afc0110",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-parnicnom-postupku",
-"oblast": "pravosudje-kazneno-zakonodavstvo",
-"oblasti": [
-"pravosudje-kazneno-zakonodavstvo"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.5897,
-"opis": "Različita vrednost (evra u dinarskoj protivvrednosti po srednjem kursu): 5.000 ↔ 300 / 1.000",
-"prva": {
-"id": "zakon-o-izvrsenju-i-obezbedjenju/cl-394/st-2",
-"verzija": "91/2025",
-"tekst_hash": "82bfcd76afe9da2a"
-},
-"druga": {
-"id": "zakon-o-parnicnom-postupku/cl-368/st-1",
-"verzija": "10/2023",
-"tekst_hash": "a786a28f5e1ebc83"
 }
 },
 {
@@ -8953,7 +8929,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5882,
+"slicnost": 0.5883,
 "opis": "Različita vrednost (dana od dana prijema žalbe): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-izvrsenju-krivicnih-sankcija/cl-126/st-12",
@@ -8978,7 +8954,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5816,
+"slicnost": 0.5811,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-108/st-1",
@@ -8989,6 +8965,31 @@
 "id": "zakon-o-sudijama/cl-17/st-1",
 "verzija": "80/2026",
 "tekst_hash": "25b3e61031e4fc67"
+}
+},
+{
+"id": "H-0afc0110",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-parnicnom-postupku",
+"oblast": "pravosudje-kazneno-zakonodavstvo",
+"oblasti": [
+"pravosudje-kazneno-zakonodavstvo"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.565,
+"opis": "Različita vrednost (evra u dinarskoj protivvrednosti po srednjem kursu): 5.000 ↔ 300 / 1.000",
+"prva": {
+"id": "zakon-o-izvrsenju-i-obezbedjenju/cl-394/st-2",
+"verzija": "91/2025",
+"tekst_hash": "82bfcd76afe9da2a"
+},
+"druga": {
+"id": "zakon-o-parnicnom-postupku/cl-368/st-1",
+"verzija": "10/2023",
+"tekst_hash": "a786a28f5e1ebc83"
 }
 },
 {
@@ -9003,7 +9004,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5613,
+"slicnost": 0.5609,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-108/st-1",
@@ -9028,7 +9029,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5613,
+"slicnost": 0.5609,
 "opis": "Različita vrednost (dana od dana dostavljanja odluke): 30 ↔ 3",
 "prva": {
 "id": "zakon-o-javnom-tuzilastvu/cl-108/st-1",
@@ -9054,7 +9055,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5515,
+"slicnost": 0.5525,
 "opis": "Različita vrednost (dana od dana prijema žalbe): 3 ↔ 30",
 "prva": {
 "id": "zakon-o-pravosudnoj-akademiji/cl-35/st-5",
@@ -9079,7 +9080,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7509,
+"slicnost": 0.7511,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-bezbednosti-i-zdravlju-na-radu/cl-98/st-2",
@@ -9105,7 +9106,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7031,
+"slicnost": 0.7038,
 "opis": "Modalnost: Zakon o sportu dopušta ili nalaže („može“, „dužan je“), a Zakon o radnim odnosima u državnim organima isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-radnim-odnosima-u-drzavnim-organima/cl-73/st-5",
@@ -9131,7 +9132,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6577,
+"slicnost": 0.6571,
 "opis": "Različita vrednost (dana pre isteka roka važenja licence): 60 ↔ 35",
 "prva": {
 "id": "zakon-o-bezbednosti-i-zdravlju-na-radu/cl-73/st-1",
@@ -9183,7 +9184,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9328,
+"slicnost": 0.9329,
 "opis": "Različita vrednost (dana od dana prijema obaveštenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-informacionoj-bezbednosti/cl-49/st-5",
@@ -9194,32 +9195,6 @@
 "id": "zakon-o-postanskim-uslugama/cl-94/st-7",
 "verzija": "19/2025",
 "tekst_hash": "c9fc1f1d8e186e44"
-}
-},
-{
-"id": "H-c9616c6e",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": null,
-"oblast": "razvoj",
-"oblasti": [
-"poljoprivredna-delatnost",
-"razvoj"
-],
-"signali": [
-"modalnost"
-],
-"slicnost": 0.704,
-"opis": "Modalnost: Zakon o bezbednosti hrane dopušta ili nalaže („može“, „dužan je“), a Zakon o zdravlju bilja isključuje („ne može“, „nije dužan“)",
-"prva": {
-"id": "zakon-o-bezbednosti-hrane/cl-67/st-2",
-"verzija": "17/2019",
-"tekst_hash": "24574d349b502b09"
-},
-"druga": {
-"id": "zakon-o-zdravlju-bilja/cl-84/st-2",
-"verzija": "17/2019",
-"tekst_hash": "388e7614368c222a"
 }
 },
 {
@@ -9235,7 +9210,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7034,
+"slicnost": 0.7032,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-metrologiji/cl-52/st-4",
@@ -9246,6 +9221,32 @@
 "id": "zakon-o-zastiti-i-odrzivom-koriscenju-ribljeg-fonda/cl-56/st-4",
 "verzija": "95/2018",
 "tekst_hash": "6a21047a2177fbf7"
+}
+},
+{
+"id": "H-c9616c6e",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": null,
+"oblast": "razvoj",
+"oblasti": [
+"poljoprivredna-delatnost",
+"razvoj"
+],
+"signali": [
+"modalnost"
+],
+"slicnost": 0.703,
+"opis": "Modalnost: Zakon o bezbednosti hrane dopušta ili nalaže („može“, „dužan je“), a Zakon o zdravlju bilja isključuje („ne može“, „nije dužan“)",
+"prva": {
+"id": "zakon-o-bezbednosti-hrane/cl-67/st-2",
+"verzija": "17/2019",
+"tekst_hash": "24574d349b502b09"
+},
+"druga": {
+"id": "zakon-o-zdravlju-bilja/cl-84/st-2",
+"verzija": "17/2019",
+"tekst_hash": "388e7614368c222a"
 }
 },
 {
@@ -9313,7 +9314,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6957,
+"slicnost": 0.6945,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-metrologiji/cl-52/st-4",
@@ -9339,7 +9340,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6944,
+"slicnost": 0.6945,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-metrologiji/cl-10/st-5",
@@ -9365,7 +9366,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6944,
+"slicnost": 0.6945,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-metrologiji/cl-46/st-4",
@@ -9391,7 +9392,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6944,
+"slicnost": 0.6945,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-metrologiji/cl-23/st-3",
@@ -9417,7 +9418,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6944,
+"slicnost": 0.6945,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-metrologiji/cl-45/st-4",
@@ -9443,7 +9444,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.666,
+"slicnost": 0.6668,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-metrologiji/cl-52/st-4",
@@ -9469,7 +9470,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6562,
+"slicnost": 0.6571,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-metrologiji/cl-10/st-5",
@@ -9495,7 +9496,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5931,
+"slicnost": 0.5924,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-31/st-7",
@@ -9521,7 +9522,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5737,
+"slicnost": 0.5735,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-11/st-2",
@@ -9547,7 +9548,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5737,
+"slicnost": 0.5735,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-10/st-6",
@@ -9573,7 +9574,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5737,
+"slicnost": 0.5735,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-23/st-6",
@@ -9599,7 +9600,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5737,
+"slicnost": 0.5735,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-32/st-4",
@@ -9625,7 +9626,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5737,
+"slicnost": 0.5735,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-19/st-5",
@@ -9651,7 +9652,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5656,
+"slicnost": 0.5653,
 "opis": "Različita vrednost (% ili više od knjigovodstvene vrednosti ukupne): 5 ↔ 10",
 "prva": {
 "id": "zakon-o-razvojnom-fondu-autonomne-pokrajine-vojvodine/cl-14/st-3",
@@ -9703,7 +9704,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5513,
+"slicnost": 0.5516,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-19/st-5",
@@ -9729,7 +9730,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5513,
+"slicnost": 0.5516,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-10/st-6",
@@ -9755,7 +9756,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5513,
+"slicnost": 0.5516,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-32/st-4",
@@ -9781,7 +9782,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5513,
+"slicnost": 0.5516,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-23/st-6",
@@ -9807,7 +9808,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5513,
+"slicnost": 0.5516,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-predmetima-od-dragocenih-metala/cl-11/st-2",
@@ -9832,7 +9833,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9328,
+"slicnost": 0.9329,
 "opis": "Različita vrednost (dana od dana prijema obaveštenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-elektronskim-komunikacijama/cl-161/st-7",
@@ -9858,7 +9859,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.9322,
+"slicnost": 0.9325,
 "opis": "Modalnost: Zakon o prevozu putnika u drumskom saobraćaju dopušta ili nalaže („može“, „dužan je“), a Zakon o radnim odnosima u državnim organima isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-137a/st-18",
@@ -9883,7 +9884,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8972,
+"slicnost": 0.8971,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-247/st-2",
@@ -9909,7 +9910,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.886,
+"slicnost": 0.8863,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-drzavnoj-pripadnosti-i-upisu-plovila/cl-177/st-2",
@@ -9934,7 +9935,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8445,
+"slicnost": 0.8442,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja u republici): 15 / 30 ↔ 15",
 "prva": {
 "id": "zakon-o-drzavnoj-pripadnosti-i-upisu-plovila/cl-168/st-1",
@@ -9960,7 +9961,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8445,
+"slicnost": 0.8442,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 / 30 ↔ 15",
 "prva": {
 "id": "zakon-o-drzavnoj-pripadnosti-i-upisu-plovila/cl-168/st-1",
@@ -9985,7 +9986,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8279,
+"slicnost": 0.8272,
 "opis": "Različita vrednost (dana od dana prijema pismenog zahteva): 15 / 45 ↔ 15 / 30",
 "prva": {
 "id": "zakon-o-energetici/cl-142/st-2",
@@ -10010,7 +10011,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8174,
+"slicnost": 0.8171,
 "opis": "Različita vrednost (sati u bilo kom periodu od 24): 14 / 84 ↔ 14 / 72",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-130a/st-2",
@@ -10035,7 +10036,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7671,
+"slicnost": 0.767,
 "opis": "Modalnost: Zakon o prevozu putnika u drumskom saobraćaju dopušta ili nalaže („može“, „dužan je“), a Zakon o prevozu u drumskom saobraćaju isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-84/st-6",
@@ -10138,7 +10139,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.735,
+"slicnost": 0.7351,
 "opis": "Modalnost: Zakon o filmskom i ostalom audiovizuelnom nasleđu dopušta ili nalaže („može“, „dužan je“), a Zakon o energetici isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-energetici/cl-36v/st-5",
@@ -10164,7 +10165,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7275,
+"slicnost": 0.727,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-energetici/cl-183v/st-6",
@@ -10190,7 +10191,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7249,
+"slicnost": 0.7258,
 "opis": "Modalnost: Zakon o postupku upisa u katastar nepokretnosti i katastar infrastrukture dopušta ili nalaže („može“, „dužan je“), a Zakon o energetici isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-energetici/cl-147/st-5",
@@ -10216,7 +10217,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.716,
+"slicnost": 0.7157,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-drzavnoj-pripadnosti-i-upisu-plovila/cl-177/st-2",
@@ -10242,7 +10243,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.716,
+"slicnost": 0.7157,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-drzavnoj-pripadnosti-i-upisu-plovila/cl-177/st-2",
@@ -10268,7 +10269,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7157,
+"slicnost": 0.7156,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-183v/st-6",
@@ -10294,7 +10295,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7157,
+"slicnost": 0.7156,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-183v/st-6",
@@ -10320,7 +10321,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7157,
+"slicnost": 0.7156,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-183v/st-6",
@@ -10346,7 +10347,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7157,
+"slicnost": 0.7156,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-183v/st-6",
@@ -10372,7 +10373,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7138,
+"slicnost": 0.7134,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-drzavnoj-pripadnosti-i-upisu-plovila/cl-177/st-2",
@@ -10398,7 +10399,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7124,
+"slicnost": 0.7118,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 30",
 "prva": {
 "id": "zakon-o-energetici/cl-365k/st-4",
@@ -10424,7 +10425,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7077,
+"slicnost": 0.7075,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 8",
 "prva": {
 "id": "zakon-o-pomorskoj-plovidbi/cl-179/st-3",
@@ -10450,7 +10451,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7077,
+"slicnost": 0.7075,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 8",
 "prva": {
 "id": "zakon-o-pomorskoj-plovidbi/cl-179/st-3",
@@ -10476,7 +10477,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7077,
+"slicnost": 0.7075,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 8",
 "prva": {
 "id": "zakon-o-pomorskoj-plovidbi/cl-179/st-3",
@@ -10502,7 +10503,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7077,
+"slicnost": 0.7075,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 8",
 "prva": {
 "id": "zakon-o-pomorskoj-plovidbi/cl-179/st-3",
@@ -10528,7 +10529,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7069,
+"slicnost": 0.7067,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-247/st-2",
@@ -10554,7 +10555,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7069,
+"slicnost": 0.7067,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-247/st-2",
@@ -10580,7 +10581,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7069,
+"slicnost": 0.7067,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-247/st-2",
@@ -10606,7 +10607,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7069,
+"slicnost": 0.7067,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-247/st-2",
@@ -10632,7 +10633,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7009,
+"slicnost": 0.7005,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-365k/st-4",
@@ -10658,7 +10659,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7009,
+"slicnost": 0.7005,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-365k/st-4",
@@ -10684,7 +10685,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7009,
+"slicnost": 0.7005,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-365k/st-4",
@@ -10710,7 +10711,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7009,
+"slicnost": 0.7005,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-365k/st-4",
@@ -10736,7 +10737,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6909,
+"slicnost": 0.6915,
 "opis": "Različita vrednost (godina radnog iskustva na poslovima za koje): 5 ↔ 3 / 5",
 "prva": {
 "id": "zakon-o-energetici/cl-99/st-2",
@@ -10761,7 +10762,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.689,
+"slicnost": 0.6883,
 "opis": "Različita vrednost (dana od dana prijema pismenog zahteva): 45 ↔ 15 / 30",
 "prva": {
 "id": "zakon-o-energetici/cl-120/st-4",
@@ -10786,7 +10787,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.688,
+"slicnost": 0.6882,
 "opis": "Različita vrednost (meseci dostavi ministarstvu dokaz o ispunjenosti uslova): 6 ↔ 9",
 "prva": {
 "id": "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-35/st-5",
@@ -10811,7 +10812,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.685,
+"slicnost": 0.6846,
 "opis": "Različita vrednost (sati u bilo kom periodu od 24): 12 / 72 ↔ 14 / 72",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-130v/st-1",
@@ -10836,7 +10837,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6774,
+"slicnost": 0.6771,
 "opis": "Različita vrednost (sati u bilo kom periodu od 24): 10 / 84 ↔ 10 / 72",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-130g/st-2",
@@ -10861,7 +10862,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6749,
+"slicnost": 0.675,
 "opis": "Različita vrednost (meseci dostavi ministarstvu dokaz o ispunjenosti tih): 9 ↔ 6",
 "prva": {
 "id": "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-35/st-3",
@@ -10886,7 +10887,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6436,
+"slicnost": 0.6439,
 "opis": "Različita vrednost (dana od dana dostavljanja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-164/st-2",
@@ -10912,7 +10913,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6426,
+"slicnost": 0.6431,
 "opis": "Različita vrednost (godina radnog iskustva na poslovima za koje): 5 ↔ 3 / 5",
 "prva": {
 "id": "zakon-o-energetici/cl-99/st-2",
@@ -10937,7 +10938,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6425,
+"slicnost": 0.6417,
 "opis": "Različita vrednost (dana od dana ispunjenja sledećih uslova): 7 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-145/st-1",
@@ -10963,7 +10964,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6283,
+"slicnost": 0.6284,
 "opis": "Različita vrednost (dana od dana dostavljanja pisanog rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-interoperabilnosti-zeleznickog-sistema/cl-56/st-1",
@@ -11014,7 +11015,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6274,
+"slicnost": 0.6272,
 "opis": "Različita vrednost (meseci dostavi ministarstvu dokaz o ispunjenosti tih): 9 ↔ 6",
 "prva": {
 "id": "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-35/st-3",
@@ -11040,7 +11041,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-106v/st-2",
@@ -11066,7 +11067,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-237b/st-4",
@@ -11092,7 +11093,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-217/st-8",
@@ -11118,7 +11119,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-106v/st-2",
@@ -11144,7 +11145,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-217/st-8",
@@ -11170,7 +11171,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-217/st-8",
@@ -11196,7 +11197,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-237b/st-4",
@@ -11222,7 +11223,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-237b/st-4",
@@ -11248,7 +11249,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-237b/st-4",
@@ -11274,7 +11275,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-106v/st-2",
@@ -11300,7 +11301,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-106v/st-2",
@@ -11326,7 +11327,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6239,
+"slicnost": 0.6233,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-217/st-8",
@@ -11351,7 +11352,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6196,
+"slicnost": 0.6199,
 "opis": "Različita vrednost (dana od dana početka važenja reda vožnje): 5 ↔ 3; različita vrednost (dana u toku važenja reda vožnje): 30 ↔ 10 / 15",
 "prva": {
 "id": "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-74/st-1",
@@ -11376,7 +11377,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6084,
+"slicnost": 0.6082,
 "opis": "Različita vrednost (meseci dostavi ministarstvu dokaz o ispunjenosti uslova): 6 ↔ 9",
 "prva": {
 "id": "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-35/st-2",
@@ -11428,7 +11429,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5991,
+"slicnost": 0.5989,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 / 30 ↔ 15",
 "prva": {
 "id": "zakon-o-drzavnoj-pripadnosti-i-upisu-plovila/cl-168/st-1",
@@ -11454,7 +11455,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5976,
+"slicnost": 0.5972,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-elektronskim-komunikacijama/cl-166/st-4",
@@ -11480,7 +11481,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5953,
+"slicnost": 0.5958,
 "opis": "Različita vrednost (dana od dana dostavljanja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-prevozu-u-drumskom-saobracaju/cl-47/st-1",
@@ -11532,7 +11533,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5884,
+"slicnost": 0.5891,
 "opis": "Različita vrednost (godine radnog iskustva): 5 ↔ 3",
 "prva": {
 "id": "zakon-o-prevozu-tereta-u-drumskom-saobracaju/cl-11/st-4",
@@ -11558,7 +11559,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5766,
+"slicnost": 0.5775,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 3",
 "prva": {
 "id": "zakon-o-drzavnoj-pripadnosti-i-upisu-plovila/cl-177/st-2",
@@ -11583,7 +11584,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.569,
+"slicnost": 0.5682,
 "opis": "Različita vrednost (dana od dana ispunjenja sledećih uslova): 7 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-145/st-1",
@@ -11608,7 +11609,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5646,
+"slicnost": 0.5645,
 "opis": "Različita vrednost (dana od dana ispunjenja sledećih uslova): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-145/st-2",
@@ -11633,7 +11634,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5618,
+"slicnost": 0.5615,
 "opis": "Različita vrednost (dana od dana ispunjenja sledećih uslova): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-energetici/cl-145/st-2",
@@ -11659,7 +11660,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5578,
+"slicnost": 0.5589,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja i odlaže): 15 ↔ 3",
 "prva": {
 "id": "zakon-o-postanskim-uslugama/cl-92/st-2",
@@ -11684,7 +11685,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5527,
+"slicnost": 0.5529,
 "opis": "Različita vrednost (sati u bilo kom periodu od 24): 14 / 84 ↔ 10 / 72",
 "prva": {
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-130a/st-2",
@@ -11734,7 +11735,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8863,
+"slicnost": 0.8865,
 "opis": "Različita vrednost (evra u dinarskoj protivvrednosti po zvaničnom srednjem): 100 ↔ 30",
 "prva": {
 "id": "zakon-o-privremenom-registru-drzavljana-republike-srbije-od-16-do-29-godina-kojima-se-upla-2022/cl-6/st-2",
@@ -11810,7 +11811,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8154,
+"slicnost": 0.8151,
 "opis": "Različita vrednost (dana od dana prijema rešenja o upisu): 7 ↔ 8",
 "prva": {
 "id": "zakon-o-dobrovoljnim-penzijskim-fondovima-i-penzijskim-planovima/cl-19/st-2",
@@ -11835,7 +11836,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8061,
+"slicnost": 0.8065,
 "opis": "Različita vrednost (dinara prenosom sredstava sa posebnog namenskog računa): 5.000 ↔ 6.000",
 "prva": {
 "id": "zakon-o-privremenom-registru-drzavljana-republike-srbije-od-16-do-29-godina-kojima-se-upla/cl-6/st-2",
@@ -11860,7 +11861,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7954,
+"slicnost": 0.7956,
 "opis": "Različita vrednost (evra u dinarskoj protivvrednosti po zvaničnom srednjem): 100 ↔ 30",
 "prva": {
 "id": "zakon-o-privremenom-registru-drzavljana-republike-srbije-od-16-do-29-godina-kojima-se-upla-2022/cl-6/st-1",
@@ -11935,7 +11936,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7257,
+"slicnost": 0.7261,
 "opis": "Različita vrednost (dana od dana prijema obaveštenja): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-74/st-2",
@@ -11961,7 +11962,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6732,
+"slicnost": 0.6736,
 "opis": "Različita vrednost (dana od dana stupanja na snagu ovog): 30 ↔ 60",
 "prva": {
 "id": "zakon-o-otpisu-kamate-na-dospele-obaveze-po-osnovu-odredjenih-poreza-i-doprinosa-za-obavez/cl-5/st-1",
@@ -12011,7 +12012,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5984,
+"slicnost": 0.5986,
 "opis": "Različita vrednost (dana od dana prijema obaveštenja): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-lekovima-i-medicinskim-sredstvima/cl-80/st-2",
@@ -12037,7 +12038,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5693,
+"slicnost": 0.5688,
 "opis": "Različita vrednost (dana pre isteka roka važenja energetske dozvole): 550 ↔ 30",
 "prva": {
 "id": "zakon-o-biocidnim-proizvodima/cl-29/st-2",
@@ -12062,7 +12063,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5692,
+"slicnost": 0.5688,
 "opis": "Različita vrednost (dinara prenosom sredstava sa posebnog namenskog računa): 5.000 ↔ 6.000",
 "prva": {
 "id": "zakon-o-privremenom-registru-drzavljana-republike-srbije-od-16-do-29-godina-kojima-se-upla/cl-6/st-1",
@@ -12087,7 +12088,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9123,
+"slicnost": 0.9124,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-izdavanja-gra/cl-10/st-9",
@@ -12113,7 +12114,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9066,
+"slicnost": 0.9067,
 "opis": "Različita vrednost (evra u dinarskoj protivvrednosti): 50.000 ↔ 10.000",
 "prva": {
 "id": "zakon-o-proceniteljima-vrednosti-nepokretnosti/cl-12/st-4",
@@ -12138,7 +12139,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8738,
+"slicnost": 0.874,
 "opis": "Različita vrednost (dana od dana podnošenja žalbe): 8 ↔ 5",
 "prva": {
 "id": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-izdavanja-gra/cl-11/st-3",
@@ -12164,7 +12165,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8674,
+"slicnost": 0.8675,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 8",
 "prva": {
 "id": "zakon-o-javnoj-svojini/cl-78/st-2",
@@ -12190,7 +12191,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8674,
+"slicnost": 0.8675,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 8",
 "prva": {
 "id": "zakon-o-javnoj-svojini/cl-78/st-2",
@@ -12216,7 +12217,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8674,
+"slicnost": 0.8675,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 8",
 "prva": {
 "id": "zakon-o-javnoj-svojini/cl-78/st-2",
@@ -12242,7 +12243,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.8674,
+"slicnost": 0.8675,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 8",
 "prva": {
 "id": "zakon-o-javnoj-svojini/cl-78/st-2",
@@ -12267,7 +12268,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7929,
+"slicnost": 0.7944,
 "opis": "Različita vrednost (godina od dana stupanja na snagu ovog): 7 ↔ 3",
 "prva": {
 "id": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-izdavanja-gra/cl-6/st-1",
@@ -12293,7 +12294,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.779,
+"slicnost": 0.7795,
 "opis": "Modalnost: Zakon o faktoringu dopušta ili nalaže („može“, „dužan je“), a Zakon o saradnji Srbije i Crne Gore sa Međunarodnim tribunalom za krivično gonjenje lica odgovornih za teška kršenja međunarodnog humanitarnog prava počinjena na teritoriji bivše Jugoslavije od 1991. godine isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-faktoringu/cl-7/st-6",
@@ -12319,7 +12320,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.779,
+"slicnost": 0.7795,
 "opis": "Modalnost: Zakon o faktoringu dopušta ili nalaže („može“, „dužan je“), a Zakon o saradnji Srbije i Crne Gore sa Međunarodnim tribunalom za krivično gonjenje lica odgovornih za teška kršenja međunarodnog humanitarnog prava počinjena na teritoriji bivše Jugoslavije od 1991. godine isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-faktoringu/cl-9/st-3",
@@ -12345,7 +12346,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7747,
+"slicnost": 0.7602,
 "opis": "Različita vrednost (godina od dana donošenja tog rešenja): 3 ↔ 5",
 "prva": {
 "id": "zakon-o-proceniteljima-vrednosti-nepokretnosti/cl-14/st-2",
@@ -12370,7 +12371,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7542,
+"slicnost": 0.7544,
 "opis": "Različita vrednost (dana od dana dobijanja predloga za eksproprijaciju): 8 ↔ 5",
 "prva": {
 "id": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-izdavanja-gra/cl-10/st-6",
@@ -12396,7 +12397,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7483,
+"slicnost": 0.7485,
 "opis": "Modalnost: Zakon o posebnim uslovima za realizaciju projekta izgradnje stanova za pripadnike snaga bezbednosti dopušta ili nalaže („može“, „dužan je“), a Zakon o eksproprijaciji isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-eksproprijaciji/cl-57/st-4",
@@ -12421,7 +12422,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7483,
+"slicnost": 0.7485,
 "opis": "Modalnost: Zakon o utvrđivanju javnog interesa i posebnim postupcima eksproprijacije i izdavanja građevinske dozvole radi realizacije projekta ‘‘Beograd na vodi’’ dopušta ili nalaže („može“, „dužan je“), a Zakon o eksproprijaciji isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-eksproprijaciji/cl-57/st-4",
@@ -12446,7 +12447,7 @@
 "signali": [
 "modalnost"
 ],
-"slicnost": 0.7421,
+"slicnost": 0.7425,
 "opis": "Modalnost: Zakon o utvrđivanju javnog interesa i posebnim postupcima radi realizacije projekta izgradnje infrastrukturnog koridora auto-puta E-761, deonica Pojate–Preljina i krak, deonica Kraljevo–Novi Pazar, sa vezom Raška–Jarinje dopušta ili nalaže („može“, „dužan je“), a Zakon o eksproprijaciji isključuje („ne može“, „nije dužan“)",
 "prva": {
 "id": "zakon-o-eksproprijaciji/cl-57/st-4",
@@ -12472,7 +12473,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.7185,
+"slicnost": 0.718,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-javnoj-svojini/cl-78/st-2",
@@ -12483,31 +12484,6 @@
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-247/st-2",
 "verzija": "52/2021",
 "tekst_hash": "caeac8116c16508f"
-}
-},
-{
-"id": "H-9d05d9bb",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-pribavljanja-2013",
-"oblast": "svojinski-i-obligacioni-porodicni",
-"oblasti": [
-"svojinski-i-obligacioni-porodicni"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.6374,
-"opis": "Različita vrednost (godine od pravosnažnosti odluke o naknadi): 3 ↔ 5",
-"prva": {
-"id": "zakon-o-eksproprijaciji/cl-36/st-3",
-"verzija": "106/2016",
-"tekst_hash": "2412408be088a86c"
-},
-"druga": {
-"id": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-pribavljanja-2013/cl-9/st-3",
-"verzija": "95/2018",
-"tekst_hash": "155e87566c7a97cc"
 }
 },
 {
@@ -12523,7 +12499,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6342,
+"slicnost": 0.6333,
 "opis": "Različita vrednost (dana od dana prijema rešenja o kojoj): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-javnoj-svojini/cl-78/st-2",
@@ -12549,7 +12525,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6342,
+"slicnost": 0.6333,
 "opis": "Različita vrednost (dana od dana prijema rešenja o kojoj): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-javnoj-svojini/cl-78/st-2",
@@ -12575,7 +12551,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6342,
+"slicnost": 0.6333,
 "opis": "Različita vrednost (dana od dana prijema rešenja o kojoj): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-javnoj-svojini/cl-78/st-2",
@@ -12586,6 +12562,213 @@
 "id": "zakon-o-plovidbi-i-lukama-na-unutrasnjim-vodama/cl-106v/st-2",
 "verzija": "52/2021",
 "tekst_hash": "17817ae807d9e0c4"
+}
+},
+{
+"id": "H-9d05d9bb",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-pribavljanja-2013",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6269,
+"opis": "Različita vrednost (godine od pravosnažnosti odluke o naknadi): 3 ↔ 5",
+"prva": {
+"id": "zakon-o-eksproprijaciji/cl-36/st-3",
+"verzija": "106/2016",
+"tekst_hash": "2412408be088a86c"
+},
+"druga": {
+"id": "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-pribavljanja-2013/cl-9/st-3",
+"verzija": "95/2018",
+"tekst_hash": "155e87566c7a97cc"
+}
+},
+{
+"id": "H-06864d27",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"javni-prihodi",
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6203,
+"opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-oznakama-geografskog-porekla/cl-24/st-6",
+"verzija": "44/2018",
+"tekst_hash": "8e8fe2b210760ae4"
+},
+"druga": {
+"id": "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2",
+"verzija": "80/2026",
+"tekst_hash": "33bddb80e104c6aa"
+}
+},
+{
+"id": "H-250803d6",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"javni-prihodi",
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6203,
+"opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-oznakama-geografskog-porekla/cl-54/st-5",
+"verzija": "44/2018",
+"tekst_hash": "7b317db247d4364d"
+},
+"druga": {
+"id": "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2",
+"verzija": "80/2026",
+"tekst_hash": "33bddb80e104c6aa"
+}
+},
+{
+"id": "H-2a19c061",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"javni-prihodi",
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6203,
+"opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-oznakama-geografskog-porekla/cl-49/st-5",
+"verzija": "44/2018",
+"tekst_hash": "7b317db247d4364d"
+},
+"druga": {
+"id": "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2",
+"verzija": "80/2026",
+"tekst_hash": "33bddb80e104c6aa"
+}
+},
+{
+"id": "H-430b6e08",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"javni-prihodi",
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6203,
+"opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-oznakama-geografskog-porekla/cl-40/st-5",
+"verzija": "44/2018",
+"tekst_hash": "7b317db247d4364d"
+},
+"druga": {
+"id": "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2",
+"verzija": "80/2026",
+"tekst_hash": "33bddb80e104c6aa"
+}
+},
+{
+"id": "H-50f7aae9",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"javni-prihodi",
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6203,
+"opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-oznakama-geografskog-porekla/cl-26/st-5",
+"verzija": "44/2018",
+"tekst_hash": "7b317db247d4364d"
+},
+"druga": {
+"id": "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2",
+"verzija": "80/2026",
+"tekst_hash": "33bddb80e104c6aa"
+}
+},
+{
+"id": "H-aef5ed80",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"javni-prihodi",
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6203,
+"opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-oznakama-geografskog-porekla/cl-44/st-4",
+"verzija": "44/2018",
+"tekst_hash": "f191ddf9d128a2fc"
+},
+"druga": {
+"id": "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2",
+"verzija": "80/2026",
+"tekst_hash": "33bddb80e104c6aa"
+}
+},
+{
+"id": "H-b1355e3f",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"javni-prihodi",
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.6203,
+"opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-oznakama-geografskog-porekla/cl-38/st-6",
+"verzija": "44/2018",
+"tekst_hash": "8e8fe2b210760ae4"
+},
+"druga": {
+"id": "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2",
+"verzija": "80/2026",
+"tekst_hash": "33bddb80e104c6aa"
 }
 },
 {
@@ -12601,7 +12784,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6008,
+"slicnost": 0.6012,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 8",
 "prva": {
 "id": "zakon-o-javnoj-svojini/cl-78/st-2",
@@ -12626,7 +12809,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5755,
+"slicnost": 0.5758,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 8 ↔ 15",
 "prva": {
 "id": "zakon-o-drzavnom-premeru-i-katastru/cl-21/st-1",
@@ -12652,7 +12835,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5753,
+"slicnost": 0.5751,
 "opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 8",
 "prva": {
 "id": "zakon-o-javnoj-svojini/cl-78/st-2",
@@ -12678,7 +12861,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5739,
+"slicnost": 0.5725,
 "opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-oznakama-geografskog-porekla/cl-49/st-5",
@@ -12704,7 +12887,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5739,
+"slicnost": 0.5725,
 "opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-oznakama-geografskog-porekla/cl-38/st-6",
@@ -12730,38 +12913,12 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5739,
+"slicnost": 0.5725,
 "opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-oznakama-geografskog-porekla/cl-24/st-6",
 "verzija": "44/2018",
 "tekst_hash": "8e8fe2b210760ae4"
-},
-"druga": {
-"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-5/st-2",
-"verzija": "85/2016",
-"tekst_hash": "11e96b7bc36e2dfb"
-}
-},
-{
-"id": "H-a3fa22e7",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro",
-"oblast": "svojinski-i-obligacioni-porodicni",
-"oblasti": [
-"gradjevinarstvo-gradjevinsko-zemljiste",
-"svojinski-i-obligacioni-porodicni"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.5739,
-"opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
-"prva": {
-"id": "zakon-o-oznakama-geografskog-porekla/cl-54/st-5",
-"verzija": "44/2018",
-"tekst_hash": "7b317db247d4364d"
 },
 "druga": {
 "id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-5/st-2",
@@ -12782,7 +12939,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5739,
+"slicnost": 0.5725,
 "opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-oznakama-geografskog-porekla/cl-44/st-4",
@@ -12808,7 +12965,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5739,
+"slicnost": 0.5725,
 "opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-oznakama-geografskog-porekla/cl-40/st-5",
@@ -12834,7 +12991,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5739,
+"slicnost": 0.5725,
 "opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-oznakama-geografskog-porekla/cl-26/st-5",
@@ -12859,7 +13016,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.5603,
+"slicnost": 0.5601,
 "opis": "Različita vrednost (godina zaštite i troškove objave industrijskog dizajna): 5 ↔ 10",
 "prva": {
 "id": "zakon-o-pravnoj-zastiti-industrijskog-dizajna/cl-36/st-1",
@@ -12885,7 +13042,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.9008,
+"slicnost": 0.9009,
 "opis": "Različita vrednost (dana od dana dostavljanja žalbe): 30 ↔ 15",
 "prva": {
 "id": "zakon-o-stavljanju-na-trziste-drveta-i-drvnih-proizvoda/cl-19/st-2",
@@ -12936,7 +13093,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.724,
+"slicnost": 0.7237,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-ugostiteljstvu/cl-20/st-9",
@@ -12962,7 +13119,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6673,
+"slicnost": 0.6676,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-turizmu/cl-124/st-1",
@@ -12988,7 +13145,7 @@
 "signali": [
 "vrednost"
 ],
-"slicnost": 0.6673,
+"slicnost": 0.6676,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
 "id": "zakon-o-ugostiteljstvu/cl-88/st-1",
