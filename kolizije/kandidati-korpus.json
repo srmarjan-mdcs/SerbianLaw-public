@@ -26,9 +26,9 @@
 "pravosudje-kazneno-zakonodavstvo": 36,
 "radni-odnosi-i-zaposljavanje": 4,
 "razvoj": 25,
-"saobracaj-veze-i-energetika": 68,
+"saobracaj-veze-i-energetika": 73,
 "socijalno-osiguranje-zdravstvena": 15,
-"svojinski-i-obligacioni-porodicni": 36,
+"svojinski-i-obligacioni-porodicni": 31,
 "trgovina-turizam-i-ugostiteljstvo": 5
 },
 "nazivi_oblasti": {
@@ -9457,7 +9457,7 @@
 }
 },
 {
-"id": "H-7170fc40",
+"id": "H-a4349ddf",
 "odnos": "horizontalni",
 "pravilo": "lex specialis / lex posterior",
 "noviji": "zakon-o-zastiti-i-odrzivom-koriscenju-ribljeg-fonda",
@@ -9472,9 +9472,9 @@
 "slicnost": 0.6562,
 "opis": "Različita vrednost (dana od dana dostavljanja rešenja): 15 ↔ 8",
 "prva": {
-"id": "zakon-o-metrologiji/cl-23/st-3",
+"id": "zakon-o-metrologiji/cl-10/st-5",
 "verzija": "15/2016",
-"tekst_hash": "15f2d33f696b4055"
+"tekst_hash": "65324b84ebca6339"
 },
 "druga": {
 "id": "zakon-o-zastiti-i-odrzivom-koriscenju-ribljeg-fonda/cl-56/st-4",
@@ -10386,6 +10386,32 @@
 }
 },
 {
+"id": "H-db3de74f",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-javnoj-svojini",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"saobracaj-veze-i-energetika",
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7124,
+"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 30",
+"prva": {
+"id": "zakon-o-energetici/cl-365k/st-4",
+"verzija": "109/2025",
+"tekst_hash": "24e9f27b4dc8e8a9"
+},
+"druga": {
+"id": "zakon-o-javnoj-svojini/cl-78/st-2",
+"verzija": "94/2024",
+"tekst_hash": "26ce3f5723616abf"
+}
+},
+{
 "id": "H-129e26e3",
 "odnos": "horizontalni",
 "pravilo": "lex specialis / lex posterior",
@@ -10591,6 +10617,110 @@
 "id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-4/st-4",
 "verzija": "85/2016",
 "tekst_hash": "6bd8500f1fcf3d4e"
+}
+},
+{
+"id": "H-179f6533",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7009,
+"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-energetici/cl-365k/st-4",
+"verzija": "109/2025",
+"tekst_hash": "24e9f27b4dc8e8a9"
+},
+"druga": {
+"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b/cl-19/st-3",
+"verzija": "95/2018",
+"tekst_hash": "6bd8500f1fcf3d4e"
+}
+},
+{
+"id": "H-c5377150",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7009,
+"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-energetici/cl-365k/st-4",
+"verzija": "109/2025",
+"tekst_hash": "24e9f27b4dc8e8a9"
+},
+"druga": {
+"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b/cl-8/st-4",
+"verzija": "95/2018",
+"tekst_hash": "6bd8500f1fcf3d4e"
+}
+},
+{
+"id": "H-e878ff4b",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7009,
+"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-energetici/cl-365k/st-4",
+"verzija": "109/2025",
+"tekst_hash": "24e9f27b4dc8e8a9"
+},
+"druga": {
+"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-4/st-4",
+"verzija": "85/2016",
+"tekst_hash": "6bd8500f1fcf3d4e"
+}
+},
+{
+"id": "H-ebd84f7d",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro",
+"oblast": "saobracaj-veze-i-energetika",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"saobracaj-veze-i-energetika"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.7009,
+"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-energetici/cl-365k/st-4",
+"verzija": "109/2025",
+"tekst_hash": "24e9f27b4dc8e8a9"
+},
+"druga": {
+"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-2/st-9",
+"verzija": "85/2016",
+"tekst_hash": "0dfcccbd9f4f9124"
 }
 },
 {
@@ -12356,135 +12486,6 @@
 }
 },
 {
-"id": "H-35e86642",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-oznakama-geografskog-porekla",
-"oblast": "svojinski-i-obligacioni-porodicni",
-"oblasti": [
-"svojinski-i-obligacioni-porodicni"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.7124,
-"opis": "Različita vrednost (dana od dana prijema rešenja): 30 ↔ 15",
-"prva": {
-"id": "zakon-o-javnoj-svojini/cl-78/st-2",
-"verzija": "94/2024",
-"tekst_hash": "26ce3f5723616abf"
-},
-"druga": {
-"id": "zakon-o-oznakama-geografskog-porekla/cl-30/st-2",
-"verzija": "44/2018",
-"tekst_hash": "cb2d7b22c9a3cd6b"
-}
-},
-{
-"id": "H-132d1600",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro",
-"oblast": "svojinski-i-obligacioni-porodicni",
-"oblasti": [
-"gradjevinarstvo-gradjevinsko-zemljiste",
-"svojinski-i-obligacioni-porodicni"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.7009,
-"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
-"prva": {
-"id": "zakon-o-oznakama-geografskog-porekla/cl-30/st-2",
-"verzija": "44/2018",
-"tekst_hash": "cb2d7b22c9a3cd6b"
-},
-"druga": {
-"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-4/st-4",
-"verzija": "85/2016",
-"tekst_hash": "6bd8500f1fcf3d4e"
-}
-},
-{
-"id": "H-3e849683",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b",
-"oblast": "svojinski-i-obligacioni-porodicni",
-"oblasti": [
-"gradjevinarstvo-gradjevinsko-zemljiste",
-"svojinski-i-obligacioni-porodicni"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.7009,
-"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
-"prva": {
-"id": "zakon-o-oznakama-geografskog-porekla/cl-61/st-6",
-"verzija": "44/2018",
-"tekst_hash": "bcbcdedcacd925d4"
-},
-"druga": {
-"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b/cl-8/st-4",
-"verzija": "95/2018",
-"tekst_hash": "6bd8500f1fcf3d4e"
-}
-},
-{
-"id": "H-9e289b58",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro",
-"oblast": "svojinski-i-obligacioni-porodicni",
-"oblasti": [
-"gradjevinarstvo-gradjevinsko-zemljiste",
-"svojinski-i-obligacioni-porodicni"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.7009,
-"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
-"prva": {
-"id": "zakon-o-oznakama-geografskog-porekla/cl-30/st-2",
-"verzija": "44/2018",
-"tekst_hash": "cb2d7b22c9a3cd6b"
-},
-"druga": {
-"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-2/st-9",
-"verzija": "85/2016",
-"tekst_hash": "0dfcccbd9f4f9124"
-}
-},
-{
-"id": "H-ec0e7fe6",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b",
-"oblast": "svojinski-i-obligacioni-porodicni",
-"oblasti": [
-"gradjevinarstvo-gradjevinsko-zemljiste",
-"svojinski-i-obligacioni-porodicni"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.7009,
-"opis": "Različita vrednost (dana od dana prijema rešenja): 15 ↔ 8",
-"prva": {
-"id": "zakon-o-oznakama-geografskog-porekla/cl-61/st-6",
-"verzija": "44/2018",
-"tekst_hash": "bcbcdedcacd925d4"
-},
-"druga": {
-"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-rudarsko-topionicarskog-b/cl-19/st-3",
-"verzija": "95/2018",
-"tekst_hash": "6bd8500f1fcf3d4e"
-}
-},
-{
 "id": "H-9d05d9bb",
 "odnos": "horizontalni",
 "pravilo": "lex specialis / lex posterior",
@@ -12691,6 +12692,32 @@
 }
 },
 {
+"id": "H-0dc6e598",
+"odnos": "horizontalni",
+"pravilo": "lex specialis / lex posterior",
+"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro",
+"oblast": "svojinski-i-obligacioni-porodicni",
+"oblasti": [
+"gradjevinarstvo-gradjevinsko-zemljiste",
+"svojinski-i-obligacioni-porodicni"
+],
+"signali": [
+"vrednost"
+],
+"slicnost": 0.5739,
+"opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
+"prva": {
+"id": "zakon-o-oznakama-geografskog-porekla/cl-38/st-6",
+"verzija": "44/2018",
+"tekst_hash": "8e8fe2b210760ae4"
+},
+"druga": {
+"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-5/st-2",
+"verzija": "85/2016",
+"tekst_hash": "11e96b7bc36e2dfb"
+}
+},
+{
 "id": "H-1ef243db",
 "odnos": "horizontalni",
 "pravilo": "lex specialis / lex posterior",
@@ -12735,32 +12762,6 @@
 "id": "zakon-o-oznakama-geografskog-porekla/cl-54/st-5",
 "verzija": "44/2018",
 "tekst_hash": "7b317db247d4364d"
-},
-"druga": {
-"id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-5/st-2",
-"verzija": "85/2016",
-"tekst_hash": "11e96b7bc36e2dfb"
-}
-},
-{
-"id": "H-c26e95e1",
-"odnos": "horizontalni",
-"pravilo": "lex specialis / lex posterior",
-"noviji": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro",
-"oblast": "svojinski-i-obligacioni-porodicni",
-"oblasti": [
-"gradjevinarstvo-gradjevinsko-zemljiste",
-"svojinski-i-obligacioni-porodicni"
-],
-"signali": [
-"vrednost"
-],
-"slicnost": 0.5739,
-"opis": "Različita vrednost (dana od dana prijema zaključka): 15 ↔ 8",
-"prva": {
-"id": "zakon-o-oznakama-geografskog-porekla/cl-63/st-4",
-"verzija": "44/2018",
-"tekst_hash": "f191ddf9d128a2fc"
 },
 "druga": {
 "id": "zakon-o-sticanju-prava-svojine-na-zemljistu-objektima-i-vodovima-privrednog-drustva-za-pro/cl-5/st-2",

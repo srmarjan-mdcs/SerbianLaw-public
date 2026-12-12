@@ -58,3 +58,15 @@ class TestKandidatiKorpus(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestIzborSuseda(unittest.TestCase):
+    def test_izjednacenja_ne_zavise_od_redosleda(self):
+        import numpy as np
+        # stav 0 (akt A) ima četiri jednako slična stava u drugim aktima; k=2 mora uvek da izabere najmanje indekse
+        S = np.array([[1.0, 0.8, 0.8, 0.8, 0.8]])
+        od, do = np.array([0, 1, 2, 3, 4]), np.array([1, 2, 3, 4, 5])
+        parovi: dict = {}
+        kk._top_parovi(S.copy(), 0, od, do, 0.55, 2, parovi)
+        self.assertEqual(sorted(parovi), [(0, 1), (0, 2)])
+        self.assertEqual(parovi[(0, 1)], 0.8)

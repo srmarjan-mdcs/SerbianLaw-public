@@ -260,11 +260,18 @@ def _top_parovi(slicnost_bloka, a: int, od, do, prag: float, k: int, parovi: dic
     for i in range(S.shape[0]):
         S[i, od[a + i]:do[a + i]] = 0.0  # isti akt se ne poredi sam sa sobom
     kk = min(k, n - 1)
-    top = np.argpartition(-S, kk, axis=1)[:, :kk]
-    vr = np.take_along_axis(S, top, axis=1)
-    for i, j in zip(*np.nonzero(vr >= prag)):
-        gi, gj = a + int(i), int(top[i, j])
-        parovi[(min(gi, gj), max(gi, gj))] = round(float(vr[i, j]), 4)
+    # Vrednosti se zaokružuju, a izbor k najsličnijih ne zavisi od redosleda jednakih vrednosti:
+    # np.argpartition (SIMD sortiranje) bira različite elemente kod izjednačenja na različitim CPU-ima.
+    S = np.round(S, 9)
+    kti = -np.partition(-S, kk - 1, axis=1)[:, kk - 1]
+    for i in range(S.shape[0]):
+        idx = np.flatnonzero(S[i] >= max(prag, float(kti[i])))
+        if not len(idx):
+            continue
+        idx = idx[np.lexsort((idx, -S[i, idx]))][:kk]
+        gi = a + i
+        for gj in idx.tolist():
+            parovi[(min(gi, gj), max(gi, gj))] = round(float(S[i, gj]), 4)
 
 
 def susedi_tfidf(tekstovi: list[str], akt: list[str], prag: float, k: int):
