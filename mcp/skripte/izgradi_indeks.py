@@ -640,16 +640,23 @@ def main() -> int:
         a, b = ("visa", "niza") if k["odnos"] == "vertikalni" else ("prva", "druga")
         prvi, drugi = k.get("visa") or k.get("prva"), k.get("niza") or k.get("druga")
         ocena = ocene_llm.get(k["id"])
-        if ocena and ocena["tekst_hash"] != [prvi.get("tekst_hash"), drugi.get("tekst_hash")]:
-            ocena = None  # tekst se promenio posle ocene: ocena više ne važi
-        ocena_stanje["ocenjeno" if ocena else "bez_ocene"] += 1
-        if ocena and ocena["ocena"] == "nije-ista-materija":
+        # heš po oznaci odredbe: ne zavisi od toga koja je strana „prva“
+        zastarela = bool(ocena) and ocena.get("tekst_hash") != {prvi["id"]: prvi.get("tekst_hash"),
+                                                                 drugi["id"]: drugi.get("tekst_hash")}
+        ocena_stanje["bez_ocene" if not ocena or zastarela else "ocenjeno"] += 1
+        if ocena and not zastarela and ocena["ocena"] == "nije-ista-materija":
             return  # LLM je odbacio kandidata
-        nalazi.append({"id": k["id"], "izvor": "llm" if ocena else "heuristika",
-                       "status": {"kolizija": "llmKolizija", "razlika-dopustena": "llmRazlika"}.get(
-                           ocena["ocena"], "kandidat") if ocena else "kandidat",
+        if zastarela:
+            status, opis = "llmZastarela", (f"Tekst odredbe se promenio posle LLM ocene; ranija ocena "
+                                            f"({ocena['ocena']}): {ocena['obrazlozenje']} Signal pretrage: {k['opis']}")
+        elif ocena:
+            status = {"kolizija": "llmKolizija", "razlika-dopustena": "llmRazlika"}[ocena["ocena"]]
+            opis = ocena["obrazlozenje"]
+        else:
+            status, opis = "kandidat", k["opis"]
+        nalazi.append({"id": k["id"], "izvor": "llm" if ocena else "heuristika", "status": status,
                        "vrsta": k["odnos"], "tema": k.get("tema") or ", ".join(k.get("signali", [])),
-                       "oblast": oblast, "opis": ocena["obrazlozenje"] if ocena else k["opis"],
+                       "oblast": oblast, "opis": opis,
                        "dokaz": None, "dokaz_url": f"{GITHUB}{alat}"})
         for uloga, x in ((a, prvi), (b, drugi)):
             nalazi_odr.append({"nalaz_id": k["id"], "odredba_id": x["id"], "uloga": uloga, "verzija": x.get("verzija"),

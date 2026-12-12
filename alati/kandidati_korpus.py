@@ -85,8 +85,11 @@ def kazneni(clan: dict, tekst: str) -> bool:
 BROJEVI = {
     "jedan": 1, "jednog": 1, "jedne": 1, "jednu": 1, "jednom": 1, "dva": 2, "dve": 2, "dvа": 2, "tri": 3,
     "četiri": 4, "pet": 5, "šest": 6, "sedam": 7, "osam": 8, "devet": 9, "deset": 10, "jedanaest": 11,
-    "dvanaest": 12, "petnaest": 15, "dvadeset": 20, "trideset": 30, "četrdeset": 40, "pedeset": 50,
-    "šezdeset": 60, "devedeset": 90, "sto": 100,
+    "dvanaest": 12, "trinaest": 13, "četrnaest": 14, "petnaest": 15, "šesnaest": 16, "sedamnaest": 17,
+    "osamnaest": 18, "devetnaest": 19, "dvadeset": 20, "dvadeset i jedan": 21, "trideset": 30, "četrdeset": 40,
+    "četrdeset pet": 45, "četrdeset i pet": 45, "pedeset": 50, "šezdeset": 60, "sedamdeset": 70, "osamdeset": 80,
+    "devedeset": 90, "sto": 100, "sto dvadeset": 120, "sto osamdeset": 180, "dvesta": 200, "trista": 300,
+    "trista šezdeset pet": 365,
 }
 _NUM = r"(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?|" + "|".join(sorted(BROJEVI, key=len, reverse=True)) + r")"
 JEDINICE = {
@@ -188,6 +191,15 @@ def fmt(v: float) -> str:
     return s.replace(",", "X").replace(".", ",").replace("X", ".")
 
 
+def naziv_oblasti(meta: dict) -> str | None:
+    """Drugi nivo PIS klasifikacije bez rimskog broja: „V MONETARNI SISTEM, …“ → „Monetarni sistem, …“."""
+    put = [o for o in (meta.get("oblast") or []) if o != "REPUBLIČKI PROPISI"]
+    if not put:
+        return None
+    t = re.sub(r"^[IVXLC]+\s+", "", put[0].strip())
+    return t[:1].upper() + t[1:].lower()
+
+
 def oblast_akta(meta_path: Path) -> str:
     deo = meta_path.relative_to(ROOT / "propisi").parts
     return deo[1] if deo[0] == "zakoni" and len(deo) > 2 else deo[0]
@@ -197,6 +209,7 @@ def oblast_akta(meta_path: Path) -> str:
 
 def ucitaj(ogranici: set[str] | None = None):
     akti, stavovi, izuzeto = {}, [], defaultdict(int)
+    nazivi: dict[str, str] = {}
     for meta_path in sorted((ROOT / "propisi").glob("**/meta.json")):
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
         if ogranici and meta["id"] not in ogranici:
@@ -205,6 +218,9 @@ def ucitaj(ogranici: set[str] | None = None):
         if razlog:
             izuzeto[razlog] += 1
             continue
+        n = naziv_oblasti(meta)
+        if n and oblast_akta(meta_path) not in nazivi and meta["vrsta"] != "ustav":
+            nazivi[oblast_akta(meta_path)] = n
         gl = meta.get("sluzbeni_glasnik") or []
         poslednji = max((g["broj"] for g in gl), key=kljuc_glasnika, default=None)
         datum = max((g.get("datum_objave") or "" for g in gl), default="")
@@ -221,7 +237,7 @@ def ucitaj(ogranici: set[str] | None = None):
                         or _ZAVRSNO_STAV.search(tekst)):
                     continue
                 stavovi.append({"id": st["id"], "akt": meta["id"], "tekst": tekst})
-    return akti, stavovi, dict(izuzeto)
+    return akti, stavovi, dict(izuzeto), nazivi
 
 
 def _opsezi_akata(akt: list[str]):
@@ -320,7 +336,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--izlaz", type=Path, default=IZLAZ)
     a = ap.parse_args(argv)
 
-    akti, stavovi, izuzeto = ucitaj(set(a.akti.split(",")) if a.akti else None)
+    if a.akti and a.izlaz == IZLAZ:
+        ap.error("--akti zahteva --izlaz (inače bi delimičan rezultat prepisao kolizije/kandidati-korpus.json)")
+    akti, stavovi, izuzeto, nazivi = ucitaj(set(a.akti.split(",")) if a.akti else None)
     ids = [s["id"] for s in stavovi]
     akt = [s["akt"] for s in stavovi]
     low = [s["tekst"].lower() for s in stavovi]
@@ -357,8 +375,9 @@ def main(argv: list[str] | None = None) -> int:
             continue
 
         ai, aj = akti[si["akt"]], akti[sj["akt"]]
-        # viša / prva: Ustav ispred zakona; među zakonima noviji akt (lex posterior) ide drugi
-        if aj["vrsta"] == "ustav" or (ai["vrsta"] != "ustav" and (ai["datum"], si["id"]) > (aj["datum"], sj["id"])):
+        # viša / prva: Ustav ispred zakona; među zakonima po oznaci odredbe. Redosled ne sme da zavisi od
+        # datuma izmene akta: izmena drugog člana zakona ne sme da zameni strane u paru.
+        if aj["vrsta"] == "ustav" or (ai["vrsta"] != "ustav" and si["id"] > sj["id"]):
             si, sj, ai, aj = sj, si, aj, ai
             razlike = [(k, vb, va, f) for k, va, vb, f in razlike]
             i, j = j, i
@@ -394,6 +413,9 @@ def main(argv: list[str] | None = None) -> int:
         "prag_slicnosti": a.prag,
         "obuhvat": {"akata": len(akti), "stavova": len(stavovi), "izuzeto_akata": izuzeto},
         "po_oblasti": dict(sorted(po_oblasti.items())),
+        "nazivi_oblasti": dict(sorted(nazivi.items())),
+        "napomena": ("noviji = akt sa novijim brojem Sl. glasnika (po aktu, ne po odredbi: datum izmene pojedinačnog "
+                     "stava u prečišćenom tekstu nije poznat)"),
         "kandidati": kandidati,
     }
     a.izlaz.write_text(json.dumps(out, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")

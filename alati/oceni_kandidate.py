@@ -91,18 +91,32 @@ def sacuvaj(ocene: dict[str, dict]) -> None:
 
 
 def stanje_parova() -> tuple[list[dict], dict, dict, dict[str, dict]]:
-    """Svi kandidati sa važećim heševima, tekstovi i postojeće ocene."""
+    """Svi kandidati sa važećim heševima, tekstovi (i za odredbe iz postojećih ocena) i postojeće ocene."""
     parovi = parovi_kandidata()
-    stavovi, akti = korpus_tekstovi({x["id"] for p in parovi for x in (p["a"], p["b"])})
+    ocene = ucitaj_ocene()
+    stavovi, akti = korpus_tekstovi({x["id"] for p in parovi for x in (p["a"], p["b"])}
+                                    | {i for o in ocene.values() for i in o.get("odredbe", [])})
     parovi = [p for p in parovi if p["a"]["id"] in stavovi and p["b"]["id"] in stavovi]
     for p in parovi:
         for x in (p["a"], p["b"]):
             x["tekst_hash"] = norm_hash(stavovi[x["id"]]["tekst"])
-    return parovi, stavovi, akti, ucitaj_ocene()
+    return parovi, stavovi, akti, ocene
+
+
+def hesevi(p: dict) -> dict[str, str]:
+    """Heš teksta po oznaci odredbe: ne zavisi od toga koja je strana „prva“."""
+    return {p["a"]["id"]: p["a"]["tekst_hash"], p["b"]["id"]: p["b"]["tekst_hash"]}
 
 
 def vazi(p: dict, ocene: dict[str, dict]) -> bool:
-    return ocene.get(p["id"], {}).get("tekst_hash") == [p["a"]["tekst_hash"], p["b"]["tekst_hash"]]
+    return ocene.get(p["id"], {}).get("tekst_hash") == hesevi(p)
+
+
+def ocena_jos_vazi(o: dict, stavovi: dict) -> bool:
+    """Ocena para koji više nije kandidat ostaje kao keš dok obe odredbe postoje sa istim tekstom
+    (TF-IDF je globalan: dopuna korpusa može da izbaci i vrati neizmenjen par)."""
+    h = o.get("tekst_hash")
+    return isinstance(h, dict) and all(i in stavovi and norm_hash(stavovi[i]["tekst"]) == v for i, v in h.items())
 
 
 def odredba(x: dict, stavovi: dict, akti: dict) -> dict:
@@ -128,6 +142,8 @@ def cmd_pripremi(a) -> int:
     with open(izlaz, "w", encoding="utf-8") as f:
         for p in nove:
             f.write(json.dumps({"id": p["id"], "odnos": p["odnos"], "signal": p["signal"],
+                                "napomena": "Brojevi Sl. glasnika su za ceo akt; datum izmene pojedinačnog stava nije "
+                                            "poznat, pa lex posterior po aktu ne mora da važi za odredbu.",
                                 "a": odredba(p["a"], stavovi, akti), "b": odredba(p["b"], stavovi, akti)},
                                ensure_ascii=False) + "\n")
     print(f"{len(nove)} parova → {izlaz.relative_to(ROOT) if izlaz.is_relative_to(ROOT) else izlaz}")
@@ -136,7 +152,7 @@ def cmd_pripremi(a) -> int:
 
 
 def cmd_upisi(a) -> int:
-    parovi, _s, _ak, ocene = stanje_parova()
+    parovi, stavovi, _ak, ocene = stanje_parova()
     po_id = {p["id"]: p for p in parovi}
     greske, nove = [], {}
     for br, red in enumerate(a.fajl.read_text(encoding="utf-8").splitlines(), 1):
@@ -164,19 +180,19 @@ def cmd_upisi(a) -> int:
                          "obrazlozenje": o["obrazlozenje"].strip(), "formalizabilno": o["formalizabilno"],
                          "model": o.get("model") or "claude (lokalna sesija)",
                          "odredbe": [p["a"]["id"], p["b"]["id"]],
-                         "tekst_hash": [p["a"]["tekst_hash"], p["b"]["tekst_hash"]]}
+                         "tekst_hash": hesevi(p)}
     for g in greske:
         print("GREŠKA:", g, file=sys.stderr)
     ocene.update(nove)
-    # parovi kojih više nema (odredba ukinuta, izmenjena ili kandidat otpao) ne ostaju u registru
-    ocene = {i: o for i, o in ocene.items() if i in po_id}
+    # briše se samo ocena čija je odredba ukinuta ili izmenjena; par koji je samo ispao iz kandidata ostaje kao keš
+    ocene = {i: o for i, o in ocene.items() if ocena_jos_vazi(o, stavovi)}
     sacuvaj(ocene)
     print(f"upisano {len(nove)} ocena: {dict(Counter(o['ocena'] for o in nove.values()))}; grešaka: {len(greske)}")
     return 1 if greske else 0
 
 
 def kandidati_na_grani(osnova: str) -> dict[str, list] | None:
-    """{id: [heš a, heš b]} iz kandidata na osnovnoj grani; None ako tamo nema fajla."""
+    """{id: {odredba: heš}} iz kandidata na osnovnoj grani; None ako tamo nema fajla."""
     import subprocess
     out = {}
     nadjen = False
@@ -186,7 +202,8 @@ def kandidati_na_grani(osnova: str) -> dict[str, list] | None:
             continue
         for k in json.loads(r.stdout)["kandidati"]:
             a, b = (k.get("visa") or k.get("prva")), (k.get("niza") or k.get("druga"))
-            out[k.get("id") or oznaka_kandidata(a["id"], b["id"])] = [a.get("tekst_hash"), b.get("tekst_hash")]
+            out[k.get("id") or oznaka_kandidata(a["id"], b["id"])] = {a["id"]: a.get("tekst_hash"),
+                                                                       b["id"]: b.get("tekst_hash")}
             nadjen = nadjen or ime == "kandidati-korpus.json"
     return out if nadjen else None
 
@@ -202,7 +219,7 @@ def cmd_proveri(a) -> int:
     if stari is None:
         obavezni, zaostatak = [], bez
     else:
-        obavezni = [p for p in bez if stari.get(p["id"]) != [p["a"]["tekst_hash"], p["b"]["tekst_hash"]]]
+        obavezni = [p for p in bez if stari.get(p["id"]) != hesevi(p)]
         zaostatak = [p for p in bez if p not in obavezni]
     if zaostatak:
         print(f"::warning title=Kolizije bez LLM ocene::{len(zaostatak)} ranijih kandidata još nema ocenu. "

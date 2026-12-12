@@ -61,6 +61,7 @@ STATUSI = {
     "kolizija": ("Kolizija", "crveno"),
     "llmKolizija": ("LLM: verovatna kolizija", "crveno"),
     "llmRazlika": ("LLM: dopuštena razlika", "sivo"),
+    "llmZastarela": ("LLM ocena zastarela", "zuto"),
     "kandidat": ("Heuristički kandidat", "sivo"),
     "neMozeSeOceniti": ("Ne može se oceniti", "sivo"),
 }
@@ -674,7 +675,7 @@ def strana_nalazi(k: Korpus) -> str:
     po_oblasti: dict[str, list[dict]] = defaultdict(list)
     for n in ostali:
         po_oblasti[n["oblast"] or "ostalo"].append(n)
-    red_statusa = ["llmKolizija", "kandidat", "llmRazlika"]
+    red_statusa = ["llmKolizija", "llmZastarela", "kandidat", "llmRazlika"]
 
     def sortiraj(lst: list[dict]) -> list[dict]:
         return sorted(lst, key=lambda n: (red_statusa.index(n["status"]) if n["status"] in red_statusa else 9, n["id"]))
@@ -695,10 +696,11 @@ def strana_nalazi(k: Korpus) -> str:
                         f'do ocene su prikazani kao heuristički kandidati. {poslednja}</p></div>')
     else:
         stanje_ocene = f'<p class="mali sivo">{poslednja} Ocenjeni su svi kandidati ({ocenjeno}).</p>'
-    uvod = f"""<p class="sivo">Kolizije se traže u celom korpusu (matični zakoni i Ustav), automatski posle svake izmene korpusa:
+    uvod = f"""<p class="sivo">Kolizije se traže među matičnim zakonima i Ustavom u korpusu, posle svake izmene korpusa:
 pretraga predlaže parove sličnih odredbi iz različitih zakona sa različitim rokom, pragom, iznosom ili modalnošću,
 jezički model ih ocenjuje, a Lean potvrđuje ili opovrgava gde je moguće.
-Van pretrage su zakoni o potvrđivanju međunarodnih ugovora, budžeti i pojedinačni finansijski zakoni (krediti, garancije) i kaznene odredbe.
+Van pretrage su zakoni o potvrđivanju međunarodnih ugovora, budžeti i pojedinačni finansijski zakoni (krediti, garancije) i kaznene odredbe;
+podzakonski akti još nisu u korpusu. „Noviji“ akt znači noviji broj Sl. glasnika za ceo akt, ne za pojedinačnu odredbu.
 Nalaz je činjenica o tekstu, ne pravno mišljenje.</p>
 {stanje_ocene}
 <ul class="mali sivo">{''.join(f'<li><b>{e(naziv)}</b>: {e(IZVORI_NALAZA[izv])}</li>' for izv, naziv in
@@ -724,14 +726,12 @@ Nalaz je činjenica o tekstu, ne pravno mišljenje.</p>
 
 
 def naziv_oblasti(slug: str) -> str:
-    """propisi/zakoni/<oblast> → čitljiv naziv („radni-odnosi-i-zaposljavanje“ → „Radni odnosi i zapošljavanje“)."""
-    t = slug.replace("mu-", "međunarodni ugovori: ", 1) if slug.startswith("mu-") else slug
-    t = t.replace("-", " ")
-    for a, b in (("zaposljavanje", "zapošljavanje"), ("gradjevin", "građevin"), ("drzav", "držav"), ("uredjenje", "uređenje"),
-                 ("pravosudje", "pravosuđe"), ("saobracaj", "saobraćaj"), ("zivot", "život"), ("zdravstven", "zdravstven"),
-                 ("drustv", "društv"), ("obrazovanje", "obrazovanje"), ("javni prihodi", "javni prihodi")):
-        t = t.replace(a, b)
-    return t[:1].upper() + t[1:]
+    """Naziv oblasti iz PIS klasifikacije (kolizije/kandidati-korpus.json), ne iz sluga direktorijuma."""
+    if not hasattr(naziv_oblasti, "nazivi"):
+        p = ROOT / "kolizije" / "kandidati-korpus.json"
+        naziv_oblasti.nazivi = ({"izbori": "Izbori", **json.loads(p.read_text(encoding="utf-8")).get("nazivi_oblasti", {})}
+                                if p.exists() else {"izbori": "Izbori"})
+    return naziv_oblasti.nazivi.get(slug) or slug.replace("-", " ").capitalize()
 
 
 def strana_novo(k: Korpus, nedelje: list[dict]) -> str:

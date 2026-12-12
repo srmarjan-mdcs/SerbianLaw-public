@@ -47,11 +47,18 @@ prelazne i završne odredbe i rokovi za stupanje na snagu, primenu i podzakonske
    - `modalnost`: kosinus ≥ 0,7, a jedna odredba dopušta ili nalaže („može“, „dužan je“), druga isključuje
      („ne može“, „nije dužan“).
 3. **Odnos**: `vertikalni` (Ustav ↔ zakon, *lex superior*) ili `horizontalni` (zakon ↔ zakon,
-   *lex specialis* / *lex posterior*; `noviji` je akt sa novijim brojem Sl. glasnika).
+   *lex specialis* / *lex posterior*; `noviji` je akt sa novijim brojem Sl. glasnika). Strane para se
+   ređaju po hijerarhiji, pa po oznaci odredbe, nikad po datumu izmene akta.
+
+**Ograničenja ovog koraka.** `noviji` je po aktu, ne po odredbi: u prečišćenom tekstu se ne zna kada je
+pojedinačni stav poslednji put menjan, pa *lex posterior* po aktu ne mora da važi za odredbu (to piše i u
+ulazu za ocenu). *Lex specialis* se ne određuje automatski, nego ga procenjuje ocena. Ustav je u pretrazi, ali
+prvo pokretanje nema vertikalnih kandidata, pa grana *lex superior* još nije proverena na stvarnim podacima.
+Podzakonski akti još nisu u korpusu, pa odnos zakon ↔ podzakonski akt nije pokriven.
 4. **Oznaka** `H-xxxxxxxx` je heš para odredbi: ne menja se kada se korpus dopuni, pa se na nju
    mogu vezati LLM ocene i stručne ocene.
 
-Rezultat je deterministički (fiksne verzije u `alati/requirements-kolizije.txt`); traje oko 8 minuta.
+Rezultat je deterministički (fiksne verzije u `alati/requirements-kolizije.txt`); traje 3 do 8 minuta.
 Prvo pokretanje: 505 kandidata u 17 oblasti.
 
 ## LLM ocena (korak 1b), lokalno
@@ -70,8 +77,10 @@ da li je razlika formalizabilna (za Lean). `upisi` proverava dozvoljene vrednost
 
 **Inkrementalno:** ocena važi dok se tekst nijedne od dve odredbe ne promeni (heš teksta u oceni). Pri
 ažuriranju baze ocenjuju se samo parovi u kojima je bar jedna strana nova ili izmenjena, uključujući parove
-nove odredbe sa postojećim zakonima. Ako se odredba izmeni, ocena njenih parova prestaje da važi; ako se
-ukine ili par otpadne, ocena se briše iz registra. Već ocenjeni korpus se ne analizira ponovo. Jednokratno
+nove odredbe sa postojećim zakonima. Heš se čuva po oznaci odredbe, pa redosled strana u paru nije bitan.
+Ako se odredba izmeni ili ukine, ocena njenih parova se briše iz registra (na sajtu do nove ocene stoji
+„LLM ocena zastarela“ sa ranijom ocenom). Par koji samo ispadne iz kandidata (TF-IDF je globalan, pa dopuna
+korpusa pomera sličnost) zadržava ocenu kao keš. Već ocenjeni korpus se ne analizira ponovo. Jednokratno
 treba oceniti zaostatak koji postoji pre uvođenja ovog koraka (514 kandidata, 12. 12. 2026).
 
 Na sajtu: `nije-ista-materija` se ne prikazuje; ostalo nosi oznaku „LLM ocena“ (nije dokaz ni pravno mišljenje).
