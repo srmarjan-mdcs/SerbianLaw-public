@@ -4,7 +4,9 @@
 Ulaz (samo fajlovi iz repozitorijuma):
   propisi/**/meta.json, propisi/**/clanovi.json   kanonski korpus
   registar/pis/popis.jsonl                        PIS veze (GUID → URL)
-  kolizije/kandidati.json                         heuristički kandidati (korak 1)
+  kolizije/kandidati.json                         heuristički kandidati, izborni pilot (korak 1)
+  kolizije/kandidati-korpus.json                  heuristički kandidati, ceo korpus (korak 1)
+  kolizije/ocene-llm.json                         LLM ocene kandidata (korak 1b, ako postoje)
   kolizije/nalazi-lean.json                       nalazi iz Lean registra (korak 2)
   lean/**/*.lean                                  Lean reference na odredbe (statički)
   mcp/podaci/vazenje.json                         ručno uneti datumi koje tekst ne daje
@@ -163,10 +165,11 @@ CREATE INDEX pojmovi_norm ON pojmovi(pojam_norm);
 
 CREATE TABLE nalazi (
   id TEXT PRIMARY KEY,
-  izvor TEXT NOT NULL,       -- lean | heuristika
+  izvor TEXT NOT NULL,       -- lean | llm | heuristika
   status TEXT NOT NULL,
   vrsta TEXT NOT NULL,       -- vertikalni | horizontalni | unutrasnji
   tema TEXT,
+  oblast TEXT,               -- oblast korpusa (propisi/zakoni/<oblast>), za heurističke i LLM nalaze
   opis TEXT NOT NULL,
   dokaz TEXT,
   dokaz_url TEXT
@@ -620,6 +623,7 @@ def main() -> int:
     for n in lean_nalazi:
         p = n["predmet"]
         nalazi.append({"id": n["id"], "izvor": "lean", "status": n["status"], "vrsta": p["vrsta"], "tema": None,
+                       "oblast": None,
                        "opis": n["opis"], "dokaz": n["dokaz"],
                        "dokaz_url": f"{GITHUB}lean/SerbianLaw/Kolizije/Pilot.lean"})
         uloge = ([("visa", p["visa"]), ("niza", p["niza"])] if p["vrsta"] == "vertikalni" else
@@ -632,19 +636,38 @@ def main() -> int:
                 aktuelan = int(norm_hash(tekst_po_id[oid]) == r["tekstHash"])
             nalazi_odr.append({"nalaz_id": n["id"], "odredba_id": oid, "uloga": uloga, "verzija": r["verzija"],
                                "tekst_hash": r.get("tekstHash"), "tekst_hash_aktuelan": aktuelan})
-    kandidati = json.loads((ROOT / "kolizije" / "kandidati.json").read_text(encoding="utf-8"))["kandidati"]
-    for i, k in enumerate(kandidati, 1):
-        nid = f"H-{i:04d}"
+    def dodaj_kandidata(k: dict, oblast: str | None, alat: str) -> None:
         a, b = ("visa", "niza") if k["odnos"] == "vertikalni" else ("prva", "druga")
         prvi, drugi = k.get("visa") or k.get("prva"), k.get("niza") or k.get("druga")
-        nalazi.append({"id": nid, "izvor": "heuristika", "status": "kandidat", "vrsta": k["odnos"],
-                       "tema": k["tema"],
-                       "opis": f"{k['razlog']}: {', '.join(map(str, prvi.get('vrednosti', [])))} ↔ "
-                               f"{', '.join(map(str, drugi.get('vrednosti', [])))} ({', '.join(k.get('subjekti', []))})",
-                       "dokaz": None, "dokaz_url": f"{GITHUB}alati/kandidati_kolizija.py"})
+        ocena = ocene_llm.get(k["id"])
+        if ocena and ocena["tekst_hash"] != [prvi.get("tekst_hash"), drugi.get("tekst_hash")]:
+            ocena = None  # tekst se promenio posle ocene: ocena više ne važi
+        if ocena and ocena["ocena"] == "nije-ista-materija":
+            return  # LLM je odbacio kandidata
+        nalazi.append({"id": k["id"], "izvor": "llm" if ocena else "heuristika",
+                       "status": {"kolizija": "llmKolizija", "razlika-dopustena": "llmRazlika"}.get(
+                           ocena["ocena"], "kandidat") if ocena else "kandidat",
+                       "vrsta": k["odnos"], "tema": k.get("tema") or ", ".join(k.get("signali", [])),
+                       "oblast": oblast, "opis": ocena["obrazlozenje"] if ocena else k["opis"],
+                       "dokaz": None, "dokaz_url": f"{GITHUB}{alat}"})
         for uloga, x in ((a, prvi), (b, drugi)):
-            nalazi_odr.append({"nalaz_id": nid, "odredba_id": x["id"], "uloga": uloga, "verzija": x.get("verzija"),
+            nalazi_odr.append({"nalaz_id": k["id"], "odredba_id": x["id"], "uloga": uloga, "verzija": x.get("verzija"),
                                "tekst_hash": None, "tekst_hash_aktuelan": None})
+
+    ocene_putanja = ROOT / "kolizije" / "ocene-llm.json"
+    ocene_llm = ({o["id"]: o for o in json.loads(ocene_putanja.read_text(encoding="utf-8"))["ocene"]}
+                 if ocene_putanja.exists() else {})
+    kandidati = json.loads((ROOT / "kolizije" / "kandidati.json").read_text(encoding="utf-8"))["kandidati"]
+    for k in kandidati:
+        dodaj_kandidata(k, "izbori", "alati/kandidati_kolizija.py")
+    korpus_putanja = ROOT / "kolizije" / "kandidati-korpus.json"
+    kandidati_korpus = (json.loads(korpus_putanja.read_text(encoding="utf-8"))["kandidati"]
+                        if korpus_putanja.exists() else [])
+    vec_ima = {n["id"] for n in nalazi}
+    for k in kandidati_korpus:
+        if k["id"] not in vec_ima and k["prva"]["id"] in ids and k["druga"]["id"] in ids:
+            dodaj_kandidata(k, k["oblast"], "alati/kandidati_korpus.py")
+    kandidati = kandidati + kandidati_korpus
 
     # --- stanje ažurnosti (prikazuje se u svakom odgovoru servera)
     def kljuc_gl(broj: str) -> tuple[int, int]:

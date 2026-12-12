@@ -32,9 +32,11 @@ tačka) sa verzijama po Službenom glasniku, selektivna formalizacija u
    dozvoljavaju (rokovi, uslovi, raspodela mandata). Svaka formalizacija je
    vezana za tačan član, stav i verziju, uz heš teksta, pa CI otkriva kada se
    citirana odredba promeni.
-3. **Kolizije u dva koraka**: pretraga (i LLM) predlaže kandidate
-   (`kolizije/kandidati.json`), a Lean potvrđuje ili opovrgava gde je moguće
-   (`lean/SerbianLaw/Kolizije/`).
+3. **Kolizije u dva koraka**, nad celim korpusom i automatski posle svake
+   izmene: pretraga predlaže kandidate (`kolizije/kandidati-korpus.json`,
+   izborni pilot u `kolizije/kandidati.json`), LLM ih ocenjuje
+   (`kolizije/ocene-llm.json`), a Lean potvrđuje ili opovrgava gde je moguće
+   (`lean/SerbianLaw/Kolizije/`). Detalji: [docs/kolizije-korpus.md](docs/kolizije-korpus.md).
 4. **Hijerarhija i vremensko važenje** su u modelu od početka: *lex superior*,
    *lex specialis* i *lex posterior*, objava, stupanje na snagu i odložena
    primena.

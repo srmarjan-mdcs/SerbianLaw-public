@@ -149,11 +149,11 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
     "kolizije",
     {
       title: "Kolizije i nalazi",
-      description: "Nalazi kompatibilnosti propisa (podrazumevano samo Lean nalazi: saglasno, razlika, anomalija, praznina; za heurističke kandidate prosledi izvor='svi'), po odredbi, aktu ili statusu.",
+      description: "Nalazi kompatibilnosti propisa (podrazumevano samo Lean nalazi: saglasno, razlika, anomalija, praznina; izvor='llm' za LLM ocene i 'heuristika' za neocenjene kandidate iz celog korpusa, 'svi' za sve), po odredbi, aktu ili statusu.",
       inputSchema: z.object({
         ...adresa,
         status: z.string().optional(),
-        izvor: z.enum(["lean", "heuristika", "svi"]).optional().describe("podrazumevano lean"),
+        izvor: z.enum(["lean", "llm", "heuristika", "svi"]).optional().describe("podrazumevano lean"),
       }),
       annotations: samoCitanje,
     },

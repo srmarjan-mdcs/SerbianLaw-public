@@ -17,9 +17,12 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "alati"))
+from kandidati_korpus import norm_hash, oznaka_kandidata, razlika_reci  # noqa: E402
 
 BROJEVI = {
     "jedan": 1, "jedne": 1, "jednu": 1,
@@ -156,11 +159,25 @@ def main() -> None:
                 if d.get("trazi_subjekt", True) and not zajednicki:
                     continue
 
+                if d["vrednost"]:
+                    opis = (f"Različite vrednosti: {', '.join(map(str, a['vrednosti']))} ({a['id']}) ↔ "
+                            f"{', '.join(map(str, b['vrednosti']))} ({b['id']})")
+                else:
+                    samo_a, samo_b = razlika_reci(a["tekst"], b["tekst"])
+                    opis = "Različito formulisani uslovi."
+                    if samo_a:
+                        opis += f" Samo u {a['id']}: „{samo_a}“."
+                    if samo_b:
+                        opis += f" Samo u {b['id']}: „{samo_b}“."
+                if zajednicki:
+                    opis += f" Subjekt: {', '.join(sorted(zajednicki))}."
                 kandidati.append({
+                    "id": oznaka_kandidata(a["id"], b["id"]),
                     "tema": tema,
+                    "opis": opis,
                     "odnos": odnos,
-                    "visa": {k: a[k] for k in ("id", "verzija", "vrednosti", "tekst")},
-                    "niza": {k: b[k] for k in ("id", "verzija", "vrednosti", "tekst")},
+                    "visa": {**{k: a[k] for k in ("id", "verzija", "vrednosti", "tekst")}, "tekst_hash": norm_hash(a["tekst"])},
+                    "niza": {**{k: b[k] for k in ("id", "verzija", "vrednosti", "tekst")}, "tekst_hash": norm_hash(b["tekst"])},
                     "subjekti": sorted(zajednicki),
                     "razlog": "različite vrednosti" if d["vrednost"] else "različito formulisani uslovi",
                 })
@@ -173,7 +190,7 @@ def main() -> None:
     )
     print(f"{len(kandidati)} kandidata → {out.relative_to(ROOT)}")
     for k in kandidati:
-        print(f"  [{k['odnos']:12} | {k['tema']}] {k['visa']['id']} {k['visa']['vrednosti']}  vs  {k['niza']['id']} {k['niza']['vrednosti']}")
+        print(f"  {k['id']} [{k['odnos']:12} | {k['tema']}] {k['opis']}")
 
 
 if __name__ == "__main__":

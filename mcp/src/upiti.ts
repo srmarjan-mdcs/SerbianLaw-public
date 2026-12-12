@@ -864,7 +864,7 @@ export async function pojmovnik(env: KorpusEnv, ulaz: { pojam: string; akt?: str
   };
 }
 
-export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: string; izvor?: "lean" | "heuristika" | "svi" }) {
+export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: string; izvor?: "lean" | "llm" | "heuristika" | "svi" }) {
   const db = env.KORPUS;
   let filterId: string | undefined;
   let aktId: string | undefined;

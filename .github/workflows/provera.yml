@@ -33,6 +33,21 @@ jobs:
       - name: Stručne ocene (format, nalaz i odredbe postoje)
         run: python3 alati/strucne_ocene.py proveri
 
+  kolizije-korpus:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: alati/requirements-kolizije.txt
+      - run: pip install -r alati/requirements-kolizije.txt
+      - name: Determinističko generisanje kandidata za ceo korpus
+        run: |
+          python3 alati/kandidati_korpus.py
+          git diff --exit-code kolizije/kandidati-korpus.json
+
   lean:
     runs-on: ubuntu-latest
     steps:
