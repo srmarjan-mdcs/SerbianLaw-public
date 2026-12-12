@@ -191,10 +191,14 @@ function pokreniPretragu() {
 function alatkeStava(stav) {
   if (!stav || stav.querySelector(".alatke-stava")) return;
   const url = `${location.origin}${location.pathname}#${stav.id}`;
+  // naziv akta i glasnik su jednom na #tekst-akta, stav nosi samo svoj deo (izgradi.py, strana_akta)
+  const akt = document.getElementById("tekst-akta").dataset;
+  const id = `${akt.akt}/${stav.dataset.id}`;
+  const citat = stav.dataset.c ? `${akt.naziv}, ${stav.dataset.c} (${akt.glasnik})` : "";
   const div = document.createElement("div");
   div.className = "alatke-stava";
-  div.innerHTML = `<code>${esc(stav.dataset.id)}</code>
-<button type="button" class="dugme malo" data-kopiraj="${esc(stav.dataset.citat)}">Kopiraj citat</button>
+  div.innerHTML = `<code>${esc(id)}</code>
+<button type="button" class="dugme malo" data-kopiraj="${esc(citat)}">Kopiraj citat</button>
 <button type="button" class="dugme malo" data-kopiraj="${esc(url)}">Kopiraj link</button>` +
     (navigator.share ? `<button type="button" class="dugme malo" data-podeli="${esc(url)}">Podeli</button>` : "");
   stav.querySelector(".tekst").append(div);

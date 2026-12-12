@@ -31,6 +31,26 @@ class TestSajt(unittest.TestCase):
                     sidro = o["id"].split("/", 1)[1].replace("/", "-")
                     self.assertIn(sidro, ids, f"{o['id']} nema sidro na stranici akta")
 
+    def test_fajlovi_staju_na_pages(self):
+        """Cloudflare Pages ne prima fajl veći od 25 MiB (izgradi.py tada pada)."""
+        for p in DIST.rglob("*"):
+            if p.is_file():
+                self.assertLessEqual(p.stat().st_size, 25 * 2**20, p.relative_to(DIST))
+
+    def test_citat_stava(self):
+        """app.js sklapa citat iz #tekst-akta (naziv, glasnik) i data-c stava; isti oblik kao oznaka u API-ju."""
+        html = (DIST / "propisi" / "zakon-o-radu" / "index.html").read_text(encoding="utf-8")
+        akt = re.search(r'id="tekst-akta" data-akt="([^"]+)" data-naziv="([^"]+)" data-glasnik="([^"]+)"', html)
+        self.assertIsNotNone(akt)
+        self.assertEqual(akt.group(1), "zakon-o-radu")
+        self.assertEqual(akt.group(2), "Zakon o radu")
+        self.assertTrue(akt.group(3).startswith("„Sl. glasnik RS“, br. 24/2005"), akt.group(3))
+        stav = re.search(r'<div class="stav" id="cl-189-st-1" data-id="([^"]+)" data-c="([^"]+)">', html)
+        self.assertIsNotNone(stav)
+        self.assertEqual(stav.group(1), "cl-189/st-1")
+        self.assertEqual(stav.group(2), "član 189. stav 1.")
+        self.assertNotIn("data-citat=", html)
+
     def test_jedinstveni_id_na_strani(self):
         for p, html in self.strane.items():
             ids = re.findall(r'\bid="([^"]+)"', html)

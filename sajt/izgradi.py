@@ -49,6 +49,8 @@ ADRESA = os.environ.get("ADRESA_SAJTA", "https://lawgika.pages.dev").rstrip("/")
 
 # Rezervna pretraga u pregledaču pravi se samo dok je korpus mali.
 PRETRAGA_JSON_MAX = 4_000_000
+# Cloudflare Pages ne prima fajl veći od 25 MiB; izgradnja pada ranije, a ne tek pri deploy-u.
+PAGES_MAX_BAJTOVA = 25 * 2**20
 
 STATUSI = {
     "saglasno": ("Saglasno", "zeleno"),
@@ -104,6 +106,13 @@ def oznaka(akt: dict, o: dict) -> str:
     if o.get("tacka"):
         s += f" tačka {o['tacka']})"
     return s
+
+
+def oznaka_stava(k: "Korpus", odredba_id: str) -> str:
+    """Oznaka bez naziva akta („član 2. stav 3.“); app.js dodaje naziv i glasnik sa #tekst-akta."""
+    o = k.odredbe[odredba_id]
+    akt = k.akti[o["akt_id"]]
+    return oznaka(akt, o)[len(akt["naziv"]) + 2:]
 
 
 def glasnik_oznaka(gl: list[dict]) -> str:
@@ -177,11 +186,6 @@ class Korpus:
     def clan_od(self, odredba_id: str) -> str:
         o = self.odredbe.get(odredba_id)
         return o["clan_id"] if o else odredba_id
-
-    def citat(self, odredba_id: str) -> str:
-        o = self.odredbe[odredba_id]
-        akt = self.akti[o["akt_id"]]
-        return f"{oznaka(akt, o)} ({glasnik_oznaka(self.glasnici[akt['id']])})"
 
 
 # --------------------------------------------------------------------------- „Šta je novo“ iz git istorije
@@ -536,9 +540,13 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
             br_html = (f'<a class="br" href="#{e(sidro(s["id"]))}" aria-label="Stav {e(broj)}: stalan link">({e(broj)})</a>'
                        if len(c["stavovi"]) > 1 else f'<a class="br" href="#{e(sidro(s["id"]))}" aria-label="Stalan link na stav">¶</a>')
             tacke = f'<ol class="tacke">{"".join(tekst_tacke(t) for t in s["tacke"])}</ol>' if s.get("tacke") else ""
-            citat = k.citat(s["id"]) if s["id"] in k.odredbe else ""
+            # Naziv akta i glasnik su jednom na #tekst-akta; stav nosi samo svoj deo id-a i oznake
+            # (app.js ih sklapa), jer akt sa desetinama hiljada stavova inače prelazi 25 MiB (Pages).
+            # Samo stav ima relativan data-id: njega čita app.js (alatkeStava); član i tačka
+            # zadržavaju pun id kao oznaku za čitaoca HTML-a, a nijedan kod ga ne koristi.
+            c_attr = f' data-c="{e(oznaka_stava(k, s["id"]))}"' if s["id"] in k.odredbe else ""
             stavovi.append(
-                f'<div class="stav" id="{e(sidro(s["id"]))}" data-id="{e(s["id"])}" data-citat="{e(citat)}">{br_html}'
+                f'<div class="stav" id="{e(sidro(s["id"]))}" data-id="{e(s["id"].split("/", 1)[1])}"{c_attr}>{br_html}'
                 f'<div class="tekst"><p>{e(s["tekst"])}</p>{tacke}</div></div>')
         naslov = c.get("naslov") or (c.get("samostalni_clan") or {}).get("naslov_clana")
         # u naslovu člana samo Lean nalazi, jedna značka po statusu; svi su u „Veze“
@@ -580,7 +588,7 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
 <div id="vazenje" class="obavestenje" hidden></div>
 <div class="akt-raspored">
 <nav class="sadrzaj-akta" aria-label="Sadržaj akta"><details><summary>Sadržaj</summary><ol>{toc}</ol></details></nav>
-<div class="tekst-akta" id="tekst-akta">
+<div class="tekst-akta" id="tekst-akta" data-akt="{e(akt_id)}" data-naziv="{e(a['naziv'])}" data-glasnik="{e(glasnik_oznaka(gl))}">
 {''.join(sadrzaj)}
 </div>
 </div>
@@ -984,6 +992,11 @@ def main() -> int:
         upisi("pretraga.json", pj)
 
     fajlova = sum(1 for p in DIST.rglob("*") if p.is_file())
+    preveliki = [(p, p.stat().st_size) for p in DIST.rglob("*") if p.is_file() and p.stat().st_size > PAGES_MAX_BAJTOVA]
+    for p, b in preveliki:
+        print(f"GREŠKA: {p.relative_to(DIST)} ima {b / 2**20:.1f} MiB; Cloudflare Pages prima do 25 MiB", file=sys.stderr)
+    if preveliki:
+        return 1
     print(f"sajt/dist: {fajlova} fajlova, {len(k.akti)} akata, {len(nedelje)} nedelja u „Šta je novo“")
     return 0
 
