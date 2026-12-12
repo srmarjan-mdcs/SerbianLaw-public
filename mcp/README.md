@@ -197,6 +197,31 @@ u `build/serbianlaw-korpus-povratak.txt`); ako neki deo padne, sa
 Posle novog Workera (format vektora 3) semantička pretraga pada na tekstualnu
 dok se ne učita novi `vektori.sql`.
 
+### Izdanje korpusa: sajt, baza i vektori zajedno (`skripte/objavi.py`)
+
+Nov korpus se objavljuje samo kao celo **izdanje**, sa laptopa (vektori se
+računaju lokalno), da sajt, tekst u D1 i vektori nikad ne budu iz različitih
+stanja. Sva tri nose isti `otisak_korpusa` (SHA-256 nad id-jem i tekstom svih
+stavova, `skripte/otisak.py`): `meta` i `vektori_meta` u D1, `stanje.json` sajta,
+a `/api/v1/stanje` vraća `otisak_korpusa`, `otisak_vektora` i `vektori_uskladjeni`.
+
+```bash
+cd mcp && npm ci
+python skripte/objavi.py --suvo --python-vektori <python sa torch>   # samo izgradnja i provera
+python skripte/objavi.py --python-vektori <python sa torch>          # produkcija, uz potvrdu
+```
+
+Redosled: izgradnja (indeks, vektori, sajt; otisci moraju biti isti) → D1
+bookmark → `korpus.sql` i `vektori.sql` → provera otisaka u produkcijskoj bazi
+→ Worker → Pages. Pages prebacuje na novu verziju tek kad je upload gotov. Ako
+padne bilo šta posle bookmark-a, D1 se vraća na bookmark, a Worker na prethodnu
+verziju, pa ostaje celo staro izdanje. Na kraju skripta čeka da sajt i API
+pokažu novi otisak (Worker kešira stanje do 5 min).
+
+Zato **MCP deploy** u Actions više ne puni D1 (samo Worker i šema pristupa), a
+**Sajt deploy** se ne pokreće sam na push: ručno pokretanje odbija sajt čiji
+otisak nije isti kao u produkcijskoj bazi.
+
 ## Potrošnja tokena (MCP)
 
 A/B merenje 6. 12. 2026. (Opus, Claude Code, 24 upita): sa MCP-om 24/24
