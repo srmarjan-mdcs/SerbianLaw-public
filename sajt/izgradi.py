@@ -187,11 +187,6 @@ class Korpus:
         o = self.odredbe.get(odredba_id)
         return o["clan_id"] if o else odredba_id
 
-    def citat(self, odredba_id: str) -> str:
-        o = self.odredbe[odredba_id]
-        akt = self.akti[o["akt_id"]]
-        return f"{oznaka(akt, o)} ({glasnik_oznaka(self.glasnici[akt['id']])})"
-
 
 # --------------------------------------------------------------------------- „Šta je novo“ iz git istorije
 
@@ -547,6 +542,8 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
             tacke = f'<ol class="tacke">{"".join(tekst_tacke(t) for t in s["tacke"])}</ol>' if s.get("tacke") else ""
             # Naziv akta i glasnik su jednom na #tekst-akta; stav nosi samo svoj deo id-a i oznake
             # (app.js ih sklapa), jer akt sa desetinama hiljada stavova inače prelazi 25 MiB (Pages).
+            # Samo stav ima relativan data-id: njega čita app.js (alatkeStava); član i tačka
+            # zadržavaju pun id kao oznaku za čitaoca HTML-a, a nijedan kod ga ne koristi.
             c_attr = f' data-c="{e(oznaka_stava(k, s["id"]))}"' if s["id"] in k.odredbe else ""
             stavovi.append(
                 f'<div class="stav" id="{e(sidro(s["id"]))}" data-id="{e(s["id"].split("/", 1)[1])}"{c_attr}>{br_html}'
