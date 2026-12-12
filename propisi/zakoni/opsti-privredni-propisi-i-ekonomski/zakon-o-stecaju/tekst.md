@@ -1186,8 +1186,6 @@ o stečaju
 
 ###### Član 92
 
-<a id="cl92-st1"></a>Prestao je da važi (vidi Odluku US - 44/2025-62)
-
 ###### Član 93 – Zabrana izvršenja i namirenja
 
 <a id="cl93-st1"></a>Od dana otvaranja stečajnog postupka ne može se protiv stečajnog dužnika, odnosno nad njegovom imovinom, odrediti i sprovesti prinudno izvršenje, niti bilo koja mera postupka izvršenja osim izvršenja koja se odnose na obaveze stečajne mase i troškova stečajnog postupka.
@@ -1602,11 +1600,11 @@ o stečaju
 
 <a id="cl123-st3"></a>Ako je stečajni dužnik u poslednjoj godini pre otvaranja stečaja vratio kredit ili zajam licu povezanom sa stečajnim dužnikom u smislu ovog zakona, osim licu koje se u okviru svoje redovne delatnosti bavi davanjem kredita, smatraće se da je izvršio radnju namernog oštećenja poverilaca koja je podobna za pobijanje.
 
-###### Član 124 – **Službeni glasnik RS, broj 113/2017
+<a id="cl123-st4"></a>**Službeni glasnik RS, broj 113/2017
 
-<a id="cl124-st1"></a>Povezana lica
+###### Član 124
 
-###### Član 125
+###### Član 125 – Povezana lica
 
 <a id="cl125-st1"></a>Povezanim licima stečajnog dužnika u smislu ovog zakona smatraju se:
 
@@ -1800,13 +1798,9 @@ o stečaju
 
 <a id="cl136-st4"></a>Stečajna masa registruje se u registru stečajnih masa koji vodi organ nadležan za vođenje registra privrednih subjekata i zastupa je stečajni upravnik.
 
-<a id="cl136-st5"></a>Prestao je da važi raniji stav 5. (vidi član 11. Zakona - 99/2011-8)
+<a id="cl136-st5"></a>Za potraživanja prema stečajnom dužniku koja su nastala do obustave stečajnog postupka ni stečajni dužnik ni njegov kupac ne odgovaraju poveriocima, a pravna lica koja su stečajnom dužniku pružala usluge od opšteg interesa ne mogu obustaviti vršenje tih usluga po osnovu neplaćenih računa nastalih pre otvaranja stečajnog postupka.
 
-<a id="cl136-st6"></a>Za potraživanja prema stečajnom dužniku koja su nastala do obustave stečajnog postupka ni stečajni dužnik ni njegov kupac ne odgovaraju poveriocima, a pravna lica koja su stečajnom dužniku pružala usluge od opšteg interesa ne mogu obustaviti vršenje tih usluga po osnovu neplaćenih računa nastalih pre otvaranja stečajnog postupka.
-
-<a id="cl136-st7"></a>U registru privrednih subjekata i drugim odgovarajućim registrima registruju se promene (pravne forme, osnivača, članova i akcionara i drugih podataka) na osnovu rešenja iz člana 133. stav 13. ovog zakona, u skladu sa zakonom kojim se uređuje registracija privrednih subjekata.
-
-##### Prestao je da važi raniji stav 9. (vidi član 11. Zakona - 99/2011-8)
+<a id="cl136-st6"></a>U registru privrednih subjekata i drugim odgovarajućim registrima registruju se promene (pravne forme, osnivača, članova i akcionara i drugih podataka) na osnovu rešenja iz člana 133. stav 13. ovog zakona, u skladu sa zakonom kojim se uređuje registracija privrednih subjekata.
 
 ###### Član 136a – Pravo prioriteta razlučnog, odnosno založnog poverioca
 
@@ -1983,8 +1977,6 @@ o stečaju
 <a id="cl149-st6"></a>Stečajni upravnik ima pravo na nagradu za rad u slučaju prodaje naknadno pronađene imovine i namirenja poverilaca iz ostvarenih sredstava. Nagrada se obračunava u skladu sa osnovama i merilima iz člana 34. stav 2. ovog zakona.
 
 <a id="cl149-st7"></a>X. POSEBNI POSTUPAK U SLUČAJU DUGOTRAJNE NESPOSOBNOSTI ZA PLAĆANJE
-
-<a id="cl149-st8"></a>Čl. 150-154.
 
 ### XI. REORGANIZACIJA
 

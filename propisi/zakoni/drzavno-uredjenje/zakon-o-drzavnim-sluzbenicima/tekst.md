@@ -216,11 +216,11 @@ o državnim službenicima
 
 <a id="cl26-st6"></a>Državni organ vodi evidenciju o dodatnom radu državnih službenika i pisanim saglasnostima iz stava 1. ovog člana.
 
-###### Član 27 – **Službeni glasnik RS, broj 95/2018
+<a id="cl26-st7"></a>**Službeni glasnik RS, broj 95/2018
 
-<a id="cl27-st1"></a>Zabrana osnivanja privrednih društava i javnih službi
+###### Član 27
 
-###### Član 28
+###### Član 28 – Zabrana osnivanja privrednih društava i javnih službi
 
 <a id="cl28-st1"></a>Državni službenik ne sme da osnuje privredno društvo, javnu službu, niti da se bavi preduzetništvom.
 
@@ -324,11 +324,11 @@ o državnim službenicima
 
 <a id="cl38-st2"></a>Za rad na poslovima u zvanju savetnika državni službenik mora da ima stečeno visoko obrazovanje na osnovnim akademskim studijama u obimu od najmanje 240 ESPB bodova, master akademskim studijama, specijalističkim akademskim studijama, specijalističkim strukovnim studijama, master strukovnim studijama, odnosno na osnovnim studijama u trajanju od najmanje četiri godine ili specijalističkim studijama na fakultetu i najmanje jednu godinu radnog iskustva u struci ili najmanje pet godina radnog staža u državnim organima.
 
-###### Član 39 – **Službeni glasnik RS, broj 109/2025
+<a id="cl38-st3"></a>**Službeni glasnik RS, broj 109/2025
 
-<a id="cl39-st1"></a>Saradnik
+###### Član 39
 
-###### Član 40
+###### Član 40 – Saradnik
 
 <a id="cl40-st1"></a>U zvanju saradnika rade se manje složeni poslovi koji obuhvataju ograničen krug međusobno povezanih različitih zadataka i zahtevaju sposobnost samostalne primene utvrđenih metoda rada, postupaka ili stručnih tehnika, uz opšta usmerenja i uputstva i povremeni nadzor pretpostavljenog.
 
@@ -686,11 +686,9 @@ o državnim službenicima
 
 <a id="cl63-st8"></a>Državni organ vodi evidenciju kandidata sa izbornih listi koji su učestvovali u javnom konkursu.
 
-<a id="cl63-st9"></a>NAPOMENA IZDAVAČA: Član 2. Zakona o izmenama i dopunama Zakona o državnim službenicima ("Službeni glasnik RS", broj 19/2025), kojim je izmenjen član 63. stav 2. u delu koji se odnosi na zasnivanje radnog odnosa na određeno vreme zbog privremeno povećanog obima posla i st. 4-6. ovog zakona, primenjuje se od 1. januara 2026. godine (vidi član 7. Zakona - 19/2025-17).
-
 ###### Član 63a – Nastavljanje rada na neodređeno vreme
 
-<a id="cl63a-st1"></a>5. Probni rad
+#### 5. Probni rad
 
 ###### Član 64 – Obaveza i trajanje probnog rada
 
@@ -943,9 +941,7 @@ o državnim službenicima
 
 ###### Član 85
 
-<a id="cl85-st1"></a>Posledice vrednovanja radne uspešnosti državnog službenika koji nije ispunio većinu očekivanja, odnosno kome je potrebno poboljšanje
-
-###### Član 86
+###### Član 86 – Posledice vrednovanja radne uspešnosti državnog službenika koji nije ispunio većinu očekivanja, odnosno kome je potrebno poboljšanje
 
 <a id="cl86-st1"></a>Državni službenik na izvršilačkom radnom mestu kome u godišnjem ili vanrednom vrednovanju radne uspešnosti bude utvrđeno da je potrebno poboljšanje, premešta se na radno mesto razvrstano u niže zvanje koje odgovara njegovoj vrsti i stepenu stručne spreme, odnosno obrazovanja i za koje ispunjava uslove za rad, a ako takvo radno mesto ne postoji određuje mu se niži koeficijent u skladu sa zakonom kojim se uređuju plate u državnim organima.
 
@@ -1662,9 +1658,7 @@ o državnim službenicima
 - 4) ako neopravdano izostane s rada najmanje tri uzastopna radna dana – trećeg dana izostanka s rada;
 - 5) ako, suprotno odredbama člana 99. stav 5. ovog zakona, ne položi državni stručni ispit prema planu i programu za stepen stručne spreme koji je stekao dodatnim obrazovanjem.
 
-<a id="cl131-st2"></a>Prestao je da važi raniji stav 2. (vidi Odluku US - 13/2025-65)
-
-<a id="cl131-st3"></a>Državnom službeniku radni odnos prestaje po sili zakona i iz drugih razloga predviđenih opštim propisima o radu kojima se uređuje prestanak radnog odnosa nezavisno od volje zaposlenog i volje poslodavca.
+<a id="cl131-st2"></a>Državnom službeniku radni odnos prestaje po sili zakona i iz drugih razloga predviđenih opštim propisima o radu kojima se uređuje prestanak radnog odnosa nezavisno od volje zaposlenog i volje poslodavca.
 
 ##### **Službeni glasnik RS, broj 13/2025 (Odluka US)
 
@@ -1963,9 +1957,11 @@ o državnim službenicima
 
 <a id="cl161-st6"></a>Služba za upravljanje kadrovima može vršiti obradu podataka upisanih u Centralnu kadrovsku evidenciju u svrhu izvršavanja poslova iz svoje nadležnosti i u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti.
 
-###### Član 162 – **Službeni glasnik RS, broj 95/2018
+<a id="cl161-st7"></a>**Službeni glasnik RS, broj 95/2018
 
-<a id="cl162-st1"></a>b) Evidencija internog tržišta rada
+###### Član 162
+
+##### b) Evidencija internog tržišta rada
 
 ###### Član 163
 
@@ -2138,11 +2134,7 @@ o državnim službenicima
 
 ###### Član 179
 
-<a id="cl179-st1"></a>Sprovođenje javnih konkursa za položaje
-
-###### Član 180
-
-<a id="cl180-st1"></a>Prestao je da važi (vidi član 64. Zakona – 104/2009-27)
+###### Član 180 – Sprovođenje javnih konkursa za položaje
 
 ###### Član 181 – Primena propisa na sudije i zaposlene u organima za prekršaje
 

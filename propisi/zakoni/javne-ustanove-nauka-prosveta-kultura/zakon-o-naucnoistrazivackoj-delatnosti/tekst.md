@@ -4,10 +4,6 @@ o naučnoistraživačkoj delatnosti
 
 „Službeni glasnik RS“, br. 110 od 12. decembra 2005, 50 od 13. juna 2006 - ispravka, 18 od 26. marta 2010, 112 od 30. decembra 2015, 49 od 8. jula 2019 - dr. zakon
 
-Čl. 1-27.
-
-#### Prestali su da važe (vidi član 136. Zakona - 49/2019-3)
-
 ###### Član 27a – Centar za promociju nauke*
 
 <a id="cl27a-st1"></a>Osniva se Centar za promociju nauke (u daljem tekstu: Centar) radi promocije i popularizacije nauke i tehnike, odnosno naučno-tehnoloških rezultata i dostignuća u zemlji i svetu.*
@@ -34,14 +30,23 @@ o naučnoistraživačkoj delatnosti
 - 2) priprema predlog akta o finansiranju aktivnosti naučnih, naučno-stručnih društava, udruženja i drugih organizacija koji su u funkciji unapređenja naučnoistraživačkog rada, promocije i popularizacije nauke i tehnike;*
 - 3) sarađuje i materijalno podstiče aktivnosti naučnih, naučno-stručnih društava, udruženja i drugih organizacija koji su u funkciji unapređenja naučnoistraživačkog rada, promocije i popularizacije nauke i tehnike;*
 - 4) sarađuje sa institutima, visokoškolskim ustanovama i drugim naučnoistraživačkim organizacijama i privrednim društvima i njihovim asocijacijama na ostvarivanju promocije i popularizacije nauke i tehnologije;*
+- 5) organizuje ili učestvuje u organizovanju skupova, savetovanja, okruglih stolova i drugih manifestacija radi promocije nauke, naučno-tehnoloških rezultata i dostignuća;*
+- 6) brisana je (vidi član 10. Zakona - 112/2015-49)
+- 7) organizuje zajedničko izlaganje naučnih izdanja naučnoistraživačkih organizacija na Međunarodnom sajmu knjiga u Beogradu;*
+- 8) ostvaruje saradnju i pruža usluge u domenu promocije i popularizacije nauke Ministarstvu i ministarstvu nadležnom za visoko obrazovanje;*
+- 9) obavlja poslove u oblasti marketinga i druge poslove u vezi sa promocijom nauke, naučno-tehnoloških rezultata i dostignuća u zemlji i svetu;*
+- 10) izdaje brošure i druge publikacije u vezi sa promocijom i popularizacijom nauke;*
+- 11) obavlja i druge poslove, u skladu sa ovim zakonom i statutom Centra.*
 
-#### 11) obavlja i druge poslove, u skladu sa ovim zakonom i statutom Centra.*
+<a id="cl27b-st2"></a>Program iz tačke 1) ovog člana donosi Vlada, na predlog Upravnog odbora Centra.*
 
-###### Član 27v – Program iz tačke 1) ovog člana donosi Vlada, na predlog Upravnog odbora Centra.*
+###### Član 27v
 
 <a id="cl27v-st1"></a>Sredstva za osnivanje i početak rada Centra obezbeđuju se u budžetu Republike Srbije.*
 
-###### Član 27g – Centar se finansira iz cene koju plaćaju korisnici usluga, budžeta Republike Srbije, donacija i drugih priloga i prihoda.*
+<a id="cl27v-st2"></a>Centar se finansira iz cene koju plaćaju korisnici usluga, budžeta Republike Srbije, donacija i drugih priloga i prihoda.*
+
+###### Član 27g
 
 <a id="cl27g-st1"></a>Organi Centra su: Upravni odbor i direktor.*
 
@@ -85,7 +90,7 @@ o naučnoistraživačkoj delatnosti
 
 <a id="cl27g-st12"></a>Za direktora Centra može biti imenovano lice koje pored opštih uslova propisanih zakonom ispunjava i sledeće uslove: završene diplomske akademske studije; radno iskustvo od najmanje pet godina; da ima dokazane organizacione i upravljačke sposobnosti.*
 
-#### Direktor se imenuje na četiri godine, sa mogućnošću još jednog izbora.*
+<a id="cl27g-st13"></a>Direktor se imenuje na četiri godine, sa mogućnošću još jednog izbora.*
 
 ###### Član 27d – **Službeni glasnik RS, broj 112/2015
 
@@ -111,5 +116,3 @@ o naučnoistraživačkoj delatnosti
 <a id="cl27d-st7"></a>Vlada će imenovati članove Upravnog odbora u roku od 30 dana od dana upisa Centra u sudski registar.*
 
 <a id="cl27d-st8"></a>Centar počinje sa radom danom upisa u sudski registar.*
-
-<a id="cl27d-st9"></a>Čl. 28-119.

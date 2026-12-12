@@ -54,7 +54,7 @@ Glava I.
 
 <a id="cl6a-st1"></a>(1) Strano pravno lice i odgovorno lice u stranom pravnom licu odgovorni su za privredni prestup ako strano pravno lice ima predstavništvo na teritoriji Socijalističke Federativne Republike Jugoslavije, ili ako je privredni prestup učinjen njegovim prevoznim sredstvom, ako propisom kojim je određen privredni prestup nije šta drugo određeno.*
 
-#### (2) Pojam teritorije Socijalističke Federativne Republike Jugoslavije određuje se u smislu člana 113. stav 1. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
+<a id="cl6a-st2"></a>(2) Pojam teritorije Socijalističke Federativne Republike Jugoslavije određuje se u smislu člana 113. stav 1. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
 
 ###### Član 7 – *Službeni list SFRJ, broj 14/1985
 
@@ -126,7 +126,7 @@ Glava I.
 
 <a id="cl20-st1"></a>(1) Sud će pravnom licu* odmeriti kaznu u granicama propisanim za privredni prestup, uzimajući u obzir sve okolnosti koje utiču da kazna bude veća ili manja (otežavajuće i olakšavajuće okolnosti), a naročito težinu učinjenog privrednog prestupa, posledice koje su nastupile ili su mogle nastupiti, okolnosti pod kojima je privredni prestup učinjen i ekonomsku snagu pravnog lica.*
 
-##### (2) Pri odmeravanju kazne odgovornom licu shodno će se primenjivati odredbe člana 41. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
+<a id="cl20-st2"></a>(2) Pri odmeravanju kazne odgovornom licu shodno će se primenjivati odredbe člana 41. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
 
 ###### Član 21 – *Službeni list SFRJ, broj 14/1985
 
@@ -144,8 +144,6 @@ Glava I.
 
 <a id="cl22-st5"></a>(5) Kazna propisana u članu 18. stav 2. ovog zakona ne može se pooštriti.
 
-##### *Službeni list SRJ, broj 24/1994
-
 ###### Član 23 – **Službeni list SRJ, broj 64/2001
 
 <a id="cl23-st1"></a>(1) Sud može odmeriti kaznu i ispod najmanje mere propisane za pojedini privredni prestup (ublažavanje kazne), kad to predviđa ovaj zakon ili propis kojim je određen privredni prestup, ili ako nađe da postoje naročito olakšavajuće okolnosti.
@@ -158,7 +156,9 @@ Glava I.
 
 <a id="cl23a-st1"></a>(1) U presudi se određuje rok plaćanja novčane kazne koji ne može biti kraći od 15 dana niti duži od tri meseca.*
 
-##### (3) Posle smrti osuđenog odgovornog lica novčana kazna neće se izvršiti.*
+<a id="cl23a-st2"></a>(2) U opravdanim slučajevima sud može dozvoliti osuđenom pravnom licu i odgovornom licu da isplate novčanu kaznu u otplatama, s tim da rok isplate ne može biti duži od jedne godine.*
+
+<a id="cl23a-st3"></a>(3) Posle smrti osuđenog odgovornog lica novčana kazna neće se izvršiti.*
 
 ###### Član 24 – *Službeni list SFRJ, broj 14/1985
 
@@ -281,11 +281,15 @@ Glava I.
 
 <a id="cl36b-st3"></a>(3) Ako je pravno lice kome je izrečeno oduzimanje imovinske koristi posle pravnosnažnosti presude prestalo da postoji, imovinska korist oduzeće se od pravnog lica koje je preuzelo imovinu kojom je ono raspolagalo – do visine te imovine.*
 
-##### (5) Ako je saveznim zakonom kojim je određen privredni prestup to propisano, može se umesto oduzimanja imovinske koristi oduzeti razlika u ceni.*
+<a id="cl36b-st4"></a>(4) U pogledu oduzimanja imovinske koristi i zaštite oštećenog shodno će se primenjivati odredbe čl. 85. i 86. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
+
+<a id="cl36b-st5"></a>(5) Ako je saveznim zakonom kojim je određen privredni prestup to propisano, može se umesto oduzimanja imovinske koristi oduzeti razlika u ceni.*
 
 ###### Član 36v – *Službeni list SFRJ, broj 14/1985
 
 <a id="cl36v-st1"></a>(1) Oduzeta imovinska korist pribavljena izvršenjem privrednog prestupa pripada društveno-političkoj zajednici saglasno propisu republike, odnosno autonomne pokrajine na čijoj se teritoriji nalazi sedište osuđenog pravnog lica.*
+
+<a id="cl36v-st2"></a>(2) Imovinska korist pribavljena izvršenjem privrednog prestupa u oblasti spoljnotrgovinskog, deviznog i carinskog poslovanja unosi se u budžet federacije.*
 
 ##### ZASTARELOST
 
@@ -317,7 +321,7 @@ Glava I.
 
 <a id="cl41-st2"></a>(2) Evidenciju vodi prvostepeni sud na čijem je području sedište osuđenog pravnog lica, sedište poslovne jedinice osuđenog stranog pravnog lica ili sedište organa društveno-političke zajednice, drugog državnog organa ili mesne zajednice u kojoj je zaposleno osuđeno odgovorno lice.
 
-##### (3) Propise o načinu vođenja evidencije donosi funkcioner koji rukovodi saveznim organom uprave nadležnim za poslove pravosuđa.*
+<a id="cl41-st3"></a>(3) Propise o načinu vođenja evidencije donosi funkcioner koji rukovodi saveznim organom uprave nadležnim za poslove pravosuđa.*
 
 ###### Član 42 – *Službeni list SFRJ, broj 14/1985
 
@@ -329,7 +333,7 @@ Glava I.
 
 <a id="cl42-st4"></a>(4) Uslovna osuda odgovornog lica ili pravnog lica briše se iz evidencije posle jedne godine od dana kad je proteklo vreme proveravanja, ako u tom roku nije opozvana.
 
-##### (5) Osuda kojom je doneta odluka o oslobađanju od kazne briše se iz evidencije ako osuđeni u roku od jedne godine od dana pravnosnažnosti sudske odluke ne učini novi privredni prestup.*
+<a id="cl42-st5"></a>(5) Osuda kojom je doneta odluka o oslobađanju od kazne briše se iz evidencije ako osuđeni u roku od jedne godine od dana pravnosnažnosti sudske odluke ne učini novi privredni prestup.*
 
 ###### Član 43 – *Službeni list SFRJ, broj 14/1985
 
@@ -376,6 +380,8 @@ Glava I.
 <a id="cl48-st2"></a>(2) Ako je privredni prestup učinjen na teritoriji više republika ili autonomnih pokrajina, a učiniocu privrednog prestupa se sudi u jednoj od tih republika ili autonomnih pokrajina, primeniće se propis republike, odnosno autonomne pokrajine, u kojoj se učiniocu sudi.*
 
 <a id="cl48-st3"></a>(3) Ako je privredni prestup učinjen na teritoriji više republika ili autonomnih pokrajina, a učiniocu privrednog prestupa se sudi van teritorije tih republika ili autonomnih pokrajina, primeniće se propis one od tih republika ili autonomnih pokrajina koji je blaži za učinioca, a ako su ti propisi jednako strogi – primeniće se propis republike odnosno autonomne pokrajine na čijoj je teritoriji započelo izvršenje privrednog prestupa.*
+
+<a id="cl48-st4"></a>(4) Pojam teritorije republike, odnosno autonomne pokrajine određuje se u smislu člana 113. stav 2. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
 
 ##### OPŠTE ODREDBE
 
@@ -992,6 +998,8 @@ Glava I.
 
 <a id="cl135-st3"></a>(3) U skraćenom postupku može se izreći novčana kazna, i to okrivljenom pravnom licu najviše do 100.000**** dinara***, a okrivljenom odgovornom licu najviše do 10.000**** dinara***.
 
+<a id="cl135-st4"></a>(4) U skraćenom postupku ne mogu se izreći zaštitne mere, osim zaštine mere oduzimanja predmeta i ** mere oduzimanja imovinske koristi.**
+
 ##### ***Službeni list SRJ, broj 24/1994
 
 ###### Član 136 – ****Službeni list SRJ, broj 64/2001
@@ -1004,7 +1012,9 @@ Glava I.
 
 <a id="cl137-st1"></a>(1) Protiv rešenja o privrednom prestupu donetog u skraćenom postupku ovlašćena lica mogu izjaviti žalbu u roku od osam dana od dana dostavljanja prepisa rešenja.*
 
-##### (3) Ako drugostepeni sud, odlučujući o žalbi, ukine rešenje o privrednom prestupu doneto u skraćenom postupku, odrediće da se sprovede redovan postupak.*
+<a id="cl137-st2"></a>(2) U postupku po žalbi iz stava 1. ovog člana primenjuju se odredbe čl. 113. do 127. ovog zakona.*
+
+<a id="cl137-st3"></a>(3) Ako drugostepeni sud, odlučujući o žalbi, ukine rešenje o privrednom prestupu doneto u skraćenom postupku, odrediće da se sprovede redovan postupak.*
 
 ###### Član 138 – *Službeni list SFRJ, broj 14/1985
 

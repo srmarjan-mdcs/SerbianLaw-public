@@ -369,8 +369,6 @@ o inspekcijskom nadzoru
 
 <a id="cl21-st7"></a>Ministar nadležan za odgovarajuću oblast inspekcijskog nadzora, odnosno imalac javnih ovlašćenja koji vrši inspekcijski nadzor u određenoj oblasti, ovlašćen je da bliže uredi uslove i način uzimanja i ispitivanja uzoraka.
 
-<a id="cl21-st8"></a>NAPOMENA IZDAVAČA: Prestala je da važi odredba člana 21. stav 6. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ###### Član 21a – Prikrivena kupovina
 
 <a id="cl21a-st1"></a>U slučaju osnovane sumnje da lice obavlja delatnost kao neregistrovani subjekat, ili da ne izdaje račun, može se koristiti, radi dokazivanja, prikrivena kupovina, u skladu sa posebnim zakonom, ako se na drugi način ne mogu obezbediti potrebni dokazi ili bi to bilo značajno otežano.

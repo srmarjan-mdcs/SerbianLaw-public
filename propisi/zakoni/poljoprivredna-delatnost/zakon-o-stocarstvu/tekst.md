@@ -220,6 +220,14 @@ o stočarstvu
 
 <a id="cl10-st9"></a>Organizacija iz stava 1. tačka 8) ovog člana vrši gajenje i promet priplodnog materijala, u skladu sa odgajivačkim programom za ovu vrstu i rasu domaćih životinja.
 
+<a id="cl10-st10"></a>Organizacija iz stava 1. tačka 9) ovog člana vrši skladištenje i promet semena za veštačko osemenjavanje domaćih životinja radi sprovođenja odgajivačkog programa.*
+
+<a id="cl10-st11"></a>Organizacije sa posebnim ovlašćenjima sprovode poslove predviđene glavnim odgajivačkim programom po dobijanju saglasnosti glavne odgajivačke organizacije.*
+
+<a id="cl10-st12"></a>Organizacije iz stava 1. tač. 2) do 9) ovog člana obavljaju poslove iz st. 3. do 10. ovog člana ako ispunjavaju uslove u pogledu stručnog kadra, objekata i opreme.*
+
+<a id="cl10-st13"></a>Ministar bliže propisuje uslove u pogledu stručnog kadra iz stava 12. ovog člana.*
+
 #### 3. Naučno-stručni savet za stočarstvo
 
 ###### Član 11 – Osnivanje Naučno-stručnog saveta za stočarstvo
@@ -457,7 +465,7 @@ o stočarstvu
 
 <a id="cl33-st2"></a>Izvođač veštačkog osemenjavanja, odnosno odgajivač* dužan je da vodi evidenciju o veštačkom osmenjavanju, odnosno prirodnom parenju i da izdaje potvrdu o veštačkom osemenjavanju, odnosno o prirodnom parenju.
 
-#### Ministar bliže propisuje način vođenja evidencije o veštačkom osemenjavanju, odnosno prirodnom parenju, kao i sadržinu potvrde iz stava 2. ovog člana.*
+<a id="cl33-st3"></a>Ministar bliže propisuje način vođenja evidencije o veštačkom osemenjavanju, odnosno prirodnom parenju, kao i sadržinu potvrde iz stava 2. ovog člana.*
 
 ###### Član 34 – Parenje u srodstvu*
 
@@ -469,7 +477,11 @@ o stočarstvu
 
 <a id="cl35-st2"></a>Odgajivač može da koristi priplodnjaka za prirodno parenje ako ima matični list priplodnjaka, pedigre i dozvolu za njegovo korišćenje izdatu od glavne odgajivačke organizacije, ako je priplodnjak upisan u glavnu matičnu evidenciju domaćih životinja i ako se za priplodnjaka vodi propisni spisak.*
 
-#### Zabranjeno je korišćenje za priplod muških grla koja nisu odabrana za priplod, kao i muških grla u tovu.*
+<a id="cl35-st3"></a>Izuzetno od st. 1. i 2. ovog člana, kada ne postoji dovoljan broj kvalitetnih priplodnih domaćih životinja, ministar može da dozvoli korišćenje priplodnjaka i kada nisu ispunjeni propisani uslovi.*
+
+<a id="cl35-st4"></a>Glavnim odgajivačkim programom utvrđuju se uslovi i način korišćenja priplodnjaka, kao i period važenja dozvole za korišćenje priplodnjaka za prirodno parenje.*
+
+<a id="cl35-st5"></a>Zabranjeno je korišćenje za priplod muških grla koja nisu odabrana za priplod, kao i muških grla u tovu.*
 
 ###### Član 36 – Priplodnjaci za proizvodnju semena za veštačko osemenjavanje*
 
@@ -479,7 +491,11 @@ o stočarstvu
 
 <a id="cl36-st3"></a>Centar za reprodukciju životinja i veštačko osemenjavanje može da koristi za proizvodnju semena za veštačko osemenjavanje odabrane priplodnjake ako ima matični list priplodnjaka, pedigre, ako je priplodnjak upisan u glavnu matičnu evidenciju domaćih životinja i ako ima dozvolu za njegovo korišćenje izdatu od strane ministra, na predlog komisije za godišnji pregled centara za reprodukciju životinja i veštačko osemenjavanje koju obrazuje ministar.*
 
-#### Zabranjeno je korišćenje priplodnjaka koji nisu odabrani za korišćenje u priplodu za proizvodnju semena za veštačko osemenjavanje.*
+<a id="cl36-st4"></a>Glavnim odgajivačkim programom određuju se uslovi i način korišćenja priplodnjaka za proizvodnju semena za veštačko osemenjavanje.*
+
+<a id="cl36-st5"></a>Odabiranje priplodnjaka za proizvodnju semena za veštačko osemenjavanje vrši se po potrebi, a najmanje jedanput godišnje.*
+
+<a id="cl36-st6"></a>Zabranjeno je korišćenje priplodnjaka koji nisu odabrani za korišćenje u priplodu za proizvodnju semena za veštačko osemenjavanje.*
 
 ###### Član 37 – Seme za veštačko osemenjavanje*
 
@@ -614,9 +630,7 @@ o stočarstvu
 
 ###### Član 49
 
-<a id="cl49-st1"></a>Ispunjavanje* potreba domaćih životinja u gajenju
-
-###### Član 50
+###### Član 50 – Ispunjavanje* potreba domaćih životinja u gajenju
 
 <a id="cl50-st1"></a>Gajenje se vrši uz ispunjavanje* potreba domaćih životinja u gajenju, tako da se zadovoljavaju njihove biološke potrebe, ne ometaju njihove telesne funkcije i ponašanje, kao i da se sa njima postupa, u skladu sa propisima kojima se uređuje zdravstvena zaštita i dobrobit životinja.
 
@@ -783,7 +797,13 @@ o stočarstvu
 
 <a id="cl64-st1"></a>Intenzivno gajenje divljači iz klase sisara i ptica može da se obavlja samo na farmi divljači.*
 
-#### Ministar bliže propisuje uslove u pogledu objekata, odgovarajuće opreme i stručnog kadra iz stava 2. ovog člana.*
+<a id="cl64-st2"></a>Odgajivač koji se bavi farmskim gajenjem divljači mora da ispunjava uslove u pogledu objekata za gajenje divljači, odgovarajuće opreme za gajenje određene vrste divljači i stručnog kadra.*
+
+<a id="cl64-st3"></a>Odgajivač koji se bavi farmskim gajenjem divljači može uneti divljač na farmu divljači ako ima uverenje o njenom zdravstvenom stanju, u skladu sa propisima kojima se uređuje veterinarstvo.*
+
+<a id="cl64-st4"></a>Odgajivač koji se bavi farmskim gajenjem divljači mora da vodi evidenciju o proizvodnji za pojedine proizvodne faze.*
+
+<a id="cl64-st5"></a>Ministar bliže propisuje uslove u pogledu objekata, odgovarajuće opreme i stručnog kadra iz stava 2. ovog člana.*
 
 ###### Član 64a – Unošenje divljači koje nema na teritoriji Republike Srbije*
 
@@ -805,7 +825,15 @@ o stočarstvu
 
 <a id="cl65-st6"></a>Ograđeni ili pregrađeni delovi ribolovne vode su ograđeni ili pregrađeni prirodni (potoci, reke, rukavci) ili veštački tokovi (kanali), jezera, bare, veštačke akumulacije, drugi antropogeni vodeni ekosistemi, odnosno drugi sistemi koji služe za gajenje riba.*
 
-#### Ministar bliže propisuje uslove u pogledu objekata, opreme i stručnog kadra iz stava 10. ovog člana.*
+<a id="cl65-st7"></a>Drugi objekti za gajenje riba su bazeni za gajenje riba izgrađeni od različitih materijala, različitih oblika koji služe za gajenje riba.*
+
+<a id="cl65-st8"></a>Odgajivač koji se bavi akvakulturom može uneti ribu u objekat ako ima uverenje o njenom zdravstvenom stanju, u skladu sa propisima kojima se uređuje veterinarstvo.*
+
+<a id="cl65-st9"></a>Odgajivač koji se bavi akvakulturom mora da vodi evidenciju o proizvodnji za pojedine proizvodne faze.*
+
+<a id="cl65-st10"></a>Odgajivač koji se bavi akvakulturom mora da ispuni uslove u pogledu objekata iz stava 2. ovog člana, odgovarajuće opreme i stručnog kadra.*
+
+<a id="cl65-st11"></a>Ministar bliže propisuje uslove u pogledu objekata, opreme i stručnog kadra iz stava 10. ovog člana.*
 
 ###### Član 66 – Unošenje riba i ostalih vodenih organizama stranog porekla
 
@@ -875,7 +903,7 @@ o stočarstvu
 
 <a id="cl69-st8"></a>Registar odgajivača* autohtonih rasa domaćih životinja vodi se u elektronskoj formi i može se povezivati sa drugim bazama i registrima koje vodi Ministarstvo.
 
-#### Ministar bliže propisuje uslove u pogledu gajenja i prometa autohtonih rasa domaćih životinja, kao i sadržinu i način vođenja Registra odgajivača autohtonih rasa domaćih životinja.*
+<a id="cl69-st9"></a>Ministar bliže propisuje uslove u pogledu gajenja i prometa autohtonih rasa domaćih životinja, kao i sadržinu i način vođenja Registra odgajivača autohtonih rasa domaćih životinja.*
 
 ###### Član 70 – Posebno očuvanje biološke raznosvrsnosti rase pčela Apis mellifera carnica
 
@@ -894,8 +922,6 @@ o stočarstvu
 
 <a id="cl72-st1"></a>Primarna proizvodnja hrane za domaće životinje obavlja se u skladu sa zakonom kojim se uređuje bezbednost hrane i propisima donetim na osnovu tog zakona.*
 
-<a id="cl72-st2"></a>Čl. 73. i 74.
-
 ###### Član 75 – Proizvodi životinjskog porekla
 
 <a id="cl75-st1"></a>Proizvodi životinjskog porekla, u smislu ovog zakona, jesu: žive domaće životinje; priplodni materijal; meso u obliku trupova i polutki; iznutrice; koža; krzno; dlake; vuna; perje; sirovo mleko; jaja; med; mleč; drugi delovi tela i sporedni proizvodi (stajnjak i osoka), osim proizvoda ribarstva.*
@@ -903,6 +929,8 @@ o stočarstvu
 <a id="cl75-st2"></a>Promet proizvoda životinjskog porekla vrši se ako su ispunjeni propisani uslovi o kvalitetu proizvoda životinjskog porekla.*
 
 <a id="cl75-st3"></a>Kvalitet proizvoda životinjskog porekla utvrđuje pravno lice koje je akreditovano od organizacije nadležne za akreditaciju i ovlašćeno od strane ministra za obavljanje tih poslova.
+
+<a id="cl75-st4"></a>Ministar propisuje uslove u pogledu kvaliteta, načina ocene kvaliteta proizvoda životinjskog porekla, kao i neophodnu opremu za utvrđivanje kvaliteta proizvoda životinjskog porekla.*
 
 ### XII. PROMET PRIPLODNIM MATERIJALOM
 
@@ -995,7 +1023,7 @@ o stočarstvu
 
 <a id="cl83-st2"></a>Poslove poljoprivrednog inspektora može da obavlja lice koje ima stečeno visoko obrazovanje na studijama drugog stepena (master akademske studije, specijalističke akademske studije, specijalističke strukovne studije), odnosno koje je steklo obrazovanje na osnovnim studijama u trajanju od najmanje četiri godine iz oblasti stočarstva ili zootehnike sa položenim državnim stručnim ispitom i sa najmanje tri godine radnog iskustva.*
 
-#### Poslove graničnog veterinarskog inspektora može da obavlja lice koje ispunjava uslove u skladu sa zakonom kojim se uređuje veterinarstvo.*
+<a id="cl83-st3"></a>Poslove graničnog veterinarskog inspektora može da obavlja lice koje ispunjava uslove u skladu sa zakonom kojim se uređuje veterinarstvo.*
 
 ###### Član 84 – Službeno odelo i službena legitimacija
 
@@ -1069,7 +1097,10 @@ o stočarstvu
 - 54) da li se uvoz i izvoz kvalitetne priplodne domaće životinje i genetskog materijala vrši po propisanim uslovima;
 - 55) izvršavanje mera po ovom zakonu.
 
-#### 2) izvršavanje mera po ovom zakonu.*
+<a id="cl85-st2"></a>U vršenju poslova inspekcijskog nadzora, granični veterinarski inspektor ima pravo i dužnost da proverava:*
+
+- 1) da li proizvode ribarstva pri uvozu, izvozu i tranzitu prate propisane potvrde u skladu sa članom 66b st. 1. i 2. ovog zakona, osim za proizvode ribarstva za koje nisu potrebne ove potvrde;*
+- 2) izvršavanje mera po ovom zakonu.*
 
 ###### Član 86 – Mere koje nalaže poljoprivredni inspektor i granični veterinarski inspektor*
 

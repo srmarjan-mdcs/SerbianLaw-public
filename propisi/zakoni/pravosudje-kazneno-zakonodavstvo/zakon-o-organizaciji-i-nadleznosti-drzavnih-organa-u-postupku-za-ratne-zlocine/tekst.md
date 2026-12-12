@@ -122,19 +122,11 @@ o organizaciji i nadležnosti državnih organa u postupku za ratne zločine
 
 ###### Član 13
 
-<a id="cl13-st1"></a>Prestao je da važi (vidi član 4. Zakona - 101/2011-272)
-
 ###### Član 13a
-
-<a id="cl13a-st1"></a>Prestao je da važi član 13a koji je dodat u broju 101/2007 (vidi član 4. Zakona - 101/2011-272)
 
 ###### Član 13b
 
-<a id="cl13b-st1"></a>Prestao je da važi član 13b koji je dodat u broju 104/2009 (vidi član 4. Zakona - 101/2011-272)
-
 ###### Član 14
-
-<a id="cl14-st1"></a>Prestao je da važi (vidi član 4. Zakona - 101/2011-272)
 
 ###### Član 14a
 
@@ -168,11 +160,7 @@ o organizaciji i nadležnosti državnih organa u postupku za ratne zločine
 
 ###### Član 15
 
-<a id="cl15-st1"></a>Prestao je da važi (vidi član 4. Zakona - 101/2011-272)
-
 ###### Član 16
-
-<a id="cl16-st1"></a>Prestao je da važi (vidi član 4. Zakona - 101/2011-272)
 
 ###### Član 16a
 

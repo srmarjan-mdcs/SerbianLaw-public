@@ -4,8 +4,6 @@ o prevozu putnika u drumskom saobraćaju
 
 "Službeni glasnik RS", br. 68 od 4. avgusta 2015, 41 od 31. maja 2018, 44 od 8. juna 2018 - dr. zakon, 83 od 29. oktobra 2018, 31 od 29. aprila 2019, 9 od 4. februara 2020.
 
-NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 78. stav 3, člana 79. stav 6, člana 83. stav 2, člana 84. stav 7, člana 85. stav 2, člana 86. stav 3, člana 91. stav 3, člana 115. stav 1. tačka 2), člana 124. stav 3, člana 150. stav 1. tačka 1), člana 169. stav 1. tačka 17) i člana 170. stav 1. tač. 20), 25), 28), 29) i 32) Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ### I. UVODNE ODREDBE
 
 ###### Član 1
@@ -665,8 +663,6 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 
 <a id="cl65-st7"></a>Rešenje iz st. 4. i 6. ovog člana je konačno.
 
-<a id="cl65-st8"></a>NAPOMENA IZDAVAČA: Član 4. Zakona o izmenama i dopunama Zakona o prevozu putnika u drumskom saobraćaju ("Službeni glasnik RS", broj 9/2020) kojim je izmenjen član 65. Zakona stupa na snagu 1. oktobra 2020. godine. Tekst člana 65. Zakona koji se primenjuje do 1. oktobra 2020. godine možete pogledati ovde.
-
 ###### Član 66
 
 <a id="cl66-st1"></a>Prevoznik dostavlja Privrednoj komori Srbije predlog reda vožnje sa zahtevom da se predloženi red vožnje usaglasi sa registrovanim redovima vožnje u međumesnom prevozu.
@@ -774,8 +770,6 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 - 3) opšti uslovi međumesnog prevoza;
 - 4) istaknut, na prednjoj strani autobusa, naziv linije prema redu vožnje, a u gradskom i prigradskom prevozu i sa strane pored ulaznih vrata istaknut naziv linije ili broj linije.
 
-<a id="cl76-st2"></a>NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2) Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ###### Član 77
 
 <a id="cl77-st1"></a>Linijski prevoz može da se obavlja kao BIS prevoz.
@@ -789,8 +783,6 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 <a id="cl78-st2"></a>Zabranjeno je upravljanje autobusom, kojim se obavlja međumesni prevoz, bez identifikacione isprave.
 
 <a id="cl78-st3"></a>Identifikaciona isprava sadrži naročito ime, prezime i fotografiju vozača, kao podatke o ličnosti, poslovno ime prevoznika, pečat i potpis ovlašćenog lica prevoznika.
-
-<a id="cl78-st4"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 78. stav 3. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
 
 #### 2. Vanlinijski prevoz
 
@@ -809,8 +801,6 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 <a id="cl79-st6"></a>Ugovor na osnovu koga se obavlja vanlinijski prevoz mora biti sačinjen čitko i zaključen i overen pečatom i potpisom ovlašćenog lica prevoznika pre postavljanja autobusa za ukrcavanje putnika u polazištu.
 
 <a id="cl79-st7"></a>Prevoznik je dužan da putni list i ugovor o prevozu čuva dve godine od dana obavljenog prevoza.
-
-<a id="cl79-st8"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 79. stav 6. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
 
 ###### Član 80
 
@@ -847,8 +837,6 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 
 <a id="cl83-st4"></a>Putni list iz stava 1. ovog člana mora biti zaključen i overen posebno za svaku vožnju sadržanu u ugovoru o prevozu i u njemu se ne može nalaziti veći broj imena putnika od broja raspoloživih mesta upisanih u saobraćajnoj dozvoli autobusa.
 
-<a id="cl83-st5"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 83. stav 2. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 #### 3. Poseban linijski prevoz
 
 ###### Član 84
@@ -869,15 +857,11 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 
 <a id="cl84-st8"></a>Prevoznik je dužan da ugovor o prevozu i spisak putnika čuva dve godine od dana obavljenog prevoza.
 
-<a id="cl84-st9"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 84. stav 7. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ###### Član 85
 
 <a id="cl85-st1"></a>U autobusu kojim se obavlja poseban linijski prevoz mora se nalaziti primerak ugovora na osnovu koga se obavlja prevoz, spisak putnika za svaku pojedinačnu vožnju kojom se izvršava ugovor o posebnom linijskom prevozu i na prednjem delu autobusa natpis: „Poseban linijski prevoz”.
 
 <a id="cl85-st2"></a>Spisak putnika iz stava 1. ovog člana mora biti popunjen čitko, zaključen i overen pečatom i potpisom ovlašćenog lica prevoznika, pre postavljanja autobusa za ukrcavanje putnika u polazištu.
-
-<a id="cl85-st3"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 85. stav 2. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
 
 ###### Član 86
 
@@ -886,8 +870,6 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 <a id="cl86-st2"></a>Zabranjeno je prevozniku koji obavlja poseban linijski prevoz da prevozi putnike bez identifikacionih voznih isprava.
 
 <a id="cl86-st3"></a>Identifikaciona vozna isprava sadrži naročito ime, prezime i fotografiju putnika, kao podatke o ličnosti, naziv korisnika prevoza, prevozni put, rok važenja, potpis i pečat izdavaoca vozne isprave.
-
-<a id="cl86-st4"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 86. stav 3. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
 
 #### 4. Taksi prevoz
 
@@ -1329,8 +1311,6 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 
 <a id="cl115-st2"></a>U autobusu kojim strani prevoznik obavlja prevoz iz stava 1. ovog člana mora se nalaziti i izvod licence za međunarodni prevoz putnika izdat u skladu sa nacionalnim zakonodavstvom države sedišta i ugovor o radu, odnosno overena fotokopija ugovora o radu vozača zaključenog između vozača koji upravlja autobusom i prevoznika, odnosno potvrda da je vozač u radnom odnosu kod prevoznika, sa prevodom na srpski jezik.
 
-<a id="cl115-st3"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 115. stav 1. tačka 2) Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ###### Član 116
 
 <a id="cl116-st1"></a>Prevoznik je dužan da linijski prevoz obavlja u skladu sa dozvolama za linijski prevoz koje je izdalo Ministarstvo i nadležni organi država preko čijih teritorija prolazi linija, odobrenim redom vožnje i važećim cenovnikom.
@@ -1401,8 +1381,6 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 <a id="cl124-st2"></a>Upravljanje autobusom kojim se obavlja međunarodni linijski prevoz, bez identifikacione isprave nije dozvoljeno.
 
 <a id="cl124-st3"></a>Identifikaciona isprava sadrži naročito: ime, prezime i fotografiju vozača, kao podatke o ličnosti, poslovno ime prevoznika, pečat i potpis ovlašćenog lica prevoznika.
-
-<a id="cl124-st4"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 124. stav 3. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
 
 ###### Član 125
 
@@ -1802,8 +1780,6 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 
 <a id="cl150-st5"></a>Inspektor je dužan da bez odlaganja o preduzetoj meri iz stava 1. tač. 1), 2), 8) i 9) ovog člana obavesti Ministarstvo unutrašnjih poslova.
 
-<a id="cl150-st6"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 150. stav 1. tačka 1) Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ###### Član 151
 
 <a id="cl151-st1"></a>Zabranjeno je, za vreme trajanja isključenja, koristiti autobus ili putničko vozilo koje je u vršenju inspekcijskog nadzora isključeno iz saobraćaja.
@@ -2099,8 +2075,6 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 
 <a id="cl169-st11"></a>***Službeni glasnik RS, broj 31/2019
 
-<a id="cl169-st12"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 169. stav 1. tačka 17) Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ###### Član 170
 
 <a id="cl170-st1"></a>Novčanom kaznom od 200.000 do 600.000 dinara kazniće se za prekršaj pravno lice ako:
@@ -2170,11 +2144,9 @@ NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 76. tač. 1) i 2), člana 7
 
 <a id="cl170-st6"></a>**Službeni glasnik RS, broj 31/2019
 
-<a id="cl170-st7"></a>NAPOMENA IZDAVAČA:
+<a id="cl170-st7"></a>Prestaju da važe odredbe člana 170. stav 1. tač. 20), 25), 28), 29) Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
 
-<a id="cl170-st8"></a>Prestaju da važe odredbe člana 170. stav 1. tač. 20), 25), 28), 29) Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
-<a id="cl170-st9"></a>Zakon o izmenama i dopunama Zakona o prevozu putnika u drumskom saobraćaju („Službeni glasnik RS“, broj 31/2019) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 7. maja 2019. godine, osim odredaba člana 13. st. 3. i 4. ovog zakona (kojima su izmenjene određene odredbe člana 170. Zakona), koje se primenjuju od 1. januara 2021. godine (vidi član 16. Zakona – 31/2019-14).
+<a id="cl170-st8"></a>Zakon o izmenama i dopunama Zakona o prevozu putnika u drumskom saobraćaju („Službeni glasnik RS“, broj 31/2019) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 7. maja 2019. godine, osim odredaba člana 13. st. 3. i 4. ovog zakona (kojima su izmenjene određene odredbe člana 170. Zakona), koje se primenjuju od 1. januara 2021. godine (vidi član 16. Zakona – 31/2019-14).
 
 ###### Član 171
 

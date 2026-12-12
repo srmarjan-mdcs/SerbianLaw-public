@@ -4,8 +4,6 @@ o filmskom i ostalom audiovizuelnom nasleđu
 
 "Službeni glasnik RS", broj 76 od 7. septembra 2023
 
-NAPOMENA IZDAVAČA: Zakon je stupio na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 15. septembra 2023. godine, a primenjivaće se istekom godinu dana od dana njegovog stupanja na snagu odnosno 15. septembra 2024. godine (vidi član 80. Zakona).
-
 ### I. UVODNE ODREDBE
 
 ###### Član 1 – Predmet zakona

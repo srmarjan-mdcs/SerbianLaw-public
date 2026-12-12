@@ -4,15 +4,11 @@ o kulturnim dobrima
 
 „Službeni glasnik RS”, br. 71 od 22. decembra 1994, 52 od 15. jula 2011 - dr. zakoni, 99 od 27. decembra 2011 - dr. zakon, 6 od 24. januara 2020 - dr. zakon, 35 od 8. aprila 2021 - dr. zakon, 129 od 28. decembra 2021 - dr. zakon, 76 od 7. septembra 2023 - dr. zakon
 
-NAPOMENA IZDAVAČA:
-
 Zakon je prestao da važi danom početka primene Zakona o kulturnom nasleđu ("Službeni glasnik RS", broj 129/2021), odnosno 5. januara 2023. godine, osim odredaba čl. 66–75. u delu koji se odnosi na rad zavoda za zaštitu spomenika kulture i kinoteke, čl. 78, 80, 84. i 85. u delu koji se odnosi na rad zavoda za zaštitu spomenika kulture, čl. 86–95. u delu koji se odnosi na kinoteke, čl. 99–110, člana 111. u delu koji se odnosi na kinoteke, čl. 112–117, člana 120. u delu koji se odnosi na kinoteke i čl. 127–128 (vidi član 137. Zakona - 129/2021-120).
 
 Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na rad kinoteke, čl. 78, 84, 86–95. u delu koji se odnosi na rad kinoteke, član 111. u delu koji se odnosi na rad kinoteke i član 120. u delu koji se odnosi na rad kinotekedanom početka primene Zakona o filmskom i ostalom audiovizuelnom nasleđu ("Službeni glasnik RS", broj 76/2023), odnosno 16. septembra 2024. godine (vidi član 79. Zakona - 76/2023-19).
 
-Čl. 1-65.
-
-###### Član 66 – Prestali su da važe (vidi član 137. Zakona - 129/2021-120)
+###### Član 66
 
 <a id="cl66-st1"></a>Poslove u okviru delatnosti zaštite kulturnih dobara mogu obavljati lica s odgovarajućom stručnom spremom i položenim stručnim ispitom.
 
@@ -30,8 +26,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 <a id="cl68-st2"></a>Troškove prvog polaganja stručnog ispita snosi ustanova zaštite u kojoj radi lice koje polaže stručni ispit.
 
-<a id="cl68-st3"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 68. Zakona u delu koji se odnosi na arhivsku građu i rad arhiva, danom početka primene Zakona o arhivskoj građi i arhivskoj delatnosti ("Službeni glasnik RS", broj 6/2020), odnosno 1. februara 2021. godine (vidi član 74. Zakona - 6/2020-31). Prestala je da važi odredba člana 68. stav 1. Zakona u delu koji se odnosi na muzejsku građu i rad muzeja, danom početka primene Zakona o muzejskoj delatnosti ("Službeni glasnik RS", broj 35/2021), odnosno 17. oktobra 2021. godine (vidi član 92. Zakona - 35/2021-3).
-
 ###### Član 69
 
 <a id="cl69-st1"></a>Radnik koji je u toku rada u ustanovi zaštite položio stručni ispit a stekao je viši stepen obrazovanja, može da obavlja poslove zaštite kulturnih dobara tog stepena obrazovanja, ako položi deo stručnog ispita za taj stepen obrazovanja.
@@ -48,8 +42,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 <a id="cl70-st3"></a>Poslove zaštite kulturnih dobara iz člana 65. tač. 5), 7), 9) i 10) ovog zakona mogu da obavljaju i druga pravna lica koja ispunjavaju uslove u skladu s odredbama ovog zakona.
 
-<a id="cl70-st4"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 70. Zakona u delu koji se odnosi na arhivsku građu i rad arhiva, danom početka primene Zakona o arhivskoj građi i arhivskoj delatnosti ("Službeni glasnik RS", broj 6/2020), odnosno 1. februara 2021. godine (vidi član 74. Zakona - 6/2020-31). Prestale su da važe odredbe člana 70. Zakona u delu koji se odnosi na muzejsku građu i rad muzeja, danom početka primene Zakona o muzejskoj delatnosti ("Službeni glasnik RS", broj 35/2021), odnosno 17. oktobra 2021. godine (vidi član 92. Zakona - 35/2021-3).
-
 ###### Član 71
 
 <a id="cl71-st1"></a>Ustanova zaštite može se osnovati i početi s radom i obavljati delatnost ako su ispunjeni i posebni uslovi u pogledu prostorija, tehničke opreme i stručnog kadra.
@@ -61,8 +53,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 ###### Član 72
 
 <a id="cl72-st1"></a>Ustanove zaštite imaju pravo aktivne legitimacije u pogledu ostvarivanja mera zaštite i korišćenja kulturnih dobara i pokretanja krivičnog i prekršajnog postupka.
-
-<a id="cl72-st2"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 72. Zakona u delu koji se odnosi na muzejsku građu i rad muzeja, danom početka primene Zakona o muzejskoj delatnosti ("Službeni glasnik RS", broj 35/2021), odnosno 17. oktobra 2021. godine (vidi član 92. Zakona - 35/2021-3).
 
 ###### Član 73
 
@@ -78,15 +68,11 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 <a id="cl74-st2"></a>Muzej vrši delatnost zaštite umetničko-istorijskih dela.
 
-<a id="cl74-st3"></a>Prestao je da važi raniji stav 3. (vidi član 74. Zakona - 6/2020-31)
+<a id="cl74-st3"></a>Kinoteka vrši delatnost zaštite filmske građe.
 
-<a id="cl74-st4"></a>Kinoteka vrši delatnost zaštite filmske građe.
+<a id="cl74-st4"></a>Poslovi zaštite znamenitih mesta i zaštite prirodnih prostora u zaštićenoj okolini nepokretnog kulturnog dobra obavlja ustanova koja vrši delatnost zaštite prirode.
 
-<a id="cl74-st5"></a>Poslovi zaštite znamenitih mesta i zaštite prirodnih prostora u zaštićenoj okolini nepokretnog kulturnog dobra obavlja ustanova koja vrši delatnost zaštite prirode.
-
-<a id="cl74-st6"></a>Delatnost zaštite stare i retke knjige vrše biblioteke koje imaju fondove stare i retke knjige i radnike, s odgovarajućom stručnom spremom, osposobljene za vršenje poslova u delatnosti zaštite kulturnih dobara.
-
-<a id="cl74-st7"></a>NAPOMENA IZDAVAČA: Prestala je da važi odredba člana 74. stav 2. Zakona u delu koji se odnosi na muzejsku građu i rad muzeja, danom početka primene Zakona o muzejskoj delatnosti ("Službeni glasnik RS", broj 35/2021), odnosno 17. oktobra 2021. godine (vidi član 92. Zakona - 35/2021-3).
+<a id="cl74-st5"></a>Delatnost zaštite stare i retke knjige vrše biblioteke koje imaju fondove stare i retke knjige i radnike, s odgovarajućom stručnom spremom, osposobljene za vršenje poslova u delatnosti zaštite kulturnih dobara.
 
 ###### Član 75
 
@@ -101,11 +87,7 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 ###### Član 76
 
-<a id="cl76-st1"></a>Prestao je da važi (vidi član 74. Zakona - 6/2020-31)
-
 ###### Član 77
-
-<a id="cl77-st1"></a>Prestao je da važi (vidi član 92. Zakona - 35/2021-3)
 
 ###### Član 78
 
@@ -115,8 +97,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 - 2) obezbeđuje korišćenje filmske građe u kulturne svrhe, putem javnog prikazivanja u svojim prostorijama i na drugi način.
 
 ###### Član 79
-
-<a id="cl79-st1"></a>Prestao je da važi (vidi član 137. Zakona - 129/2021-120)
 
 ###### Član 80
 
@@ -131,15 +111,9 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 ###### Član 81
 
-<a id="cl81-st1"></a>Prestao je da važi (vidi član 74. Zakona - 6/2020-31)
-
 ###### Član 82
 
-<a id="cl82-st1"></a>Prestao je da važi (vidi član 92. Zakona - 35/2021-3)
-
 ###### Član 83
-
-<a id="cl83-st1"></a>Prestao je da važi (vidi član 137. Zakona - 129/2021-120)
 
 ###### Član 84
 
@@ -149,8 +123,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 <a id="cl85-st1"></a>Ministar kulture utvrđuje koji zavodi za zaštitu spomenika kulture, arhivi, muzeji i biblioteke i za koju teritoriju obavljaju poslove zaštite nepokretnih, odnosno pokretnih kulturnih dobara, kao i nadležnost muzeja prema vrstama umetničko-istorijskih dela.
 
-<a id="cl85-st2"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 85. Zakona u delu koji se odnosi na arhivsku građu i rad arhiva, danom početka primene Zakona o arhivskoj građi i arhivskoj delatnosti ("Službeni glasnik RS", broj 6/2020), odnosno 1. februara 2021. godine (vidi član 74. Zakona - 6/2020-31). Prestale su da važe odredbe člana 85. Zakona u delu koji se odnosi na muzejsku građu i rad muzeja, danom početka primene Zakona o muzejskoj delatnosti ("Službeni glasnik RS", broj 35/2021), odnosno 17. oktobra 2021. godine (vidi član 92. Zakona - 35/2021-3).
-
 #### 4. Čuvanje i korišćenje kulturnih dobara u muzeju, arhivu, kinoteci i biblioteci
 
 ###### Član 86
@@ -159,8 +131,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 <a id="cl86-st2"></a>Ustanove iz stava 1. ovog člana dužne su da pokretna kulturna dobra prikupljaju, preuzimaju, čuvaju, stručno obrađuju i obezbeđuju njihovo korišćenje u skladu s ovim zakonom.
 
-<a id="cl86-st3"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 86. Zakona u delu koji se odnosi na arhivsku građu i rad arhiva, danom početka primene Zakona o arhivskoj građi i arhivskoj delatnosti ("Službeni glasnik RS", broj 6/2020), odnosno 1. februara 2021. godine (vidi član 74. Zakona - 6/2020-31). Prestale su da važe odredbe člana 86. Zakona u delu koji se odnosi na muzejsku građu i rad muzeja, danom početka primene Zakona o muzejskoj delatnosti ("Službeni glasnik RS", broj 35/2021), odnosno 17. oktobra 2021. godine (vidi član 92. Zakona - 35/2021-3).
-
 ###### Član 87
 
 <a id="cl87-st1"></a>Muzej, arhiv, kinoteka i određena biblioteka dužni su da obezbede stalni nadzor pokretnih kulturnih dobara od strane za to osposobljenih radnika.
@@ -168,8 +138,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 <a id="cl87-st2"></a>Ustanove zaštite iz stava 1. ovog člana mogu izlagati kulturna dobra ako su ta kulturna dobra obezbeđena od požara, fizičko-hemijskih i bioloških uzročnika oštećenja i neovlašćenog otuđenja u prostorijama gde se stalno čuvaju i izlažu, kao i mestu privremenog izlaganja.
 
 <a id="cl87-st3"></a>Kad se u ustanovi zaštite iz stava 1. ovog člana ne mogu obezbediti uslovi za odgovarajuće čuvanje određenog kulturnog dobra, ministar kulture može odrediti da se to dobro preda na čuvanje određenoj ustanovi zaštite koja može obezbediti njegovu potpuniju zaštitu i dostupnost javnosti.
-
-<a id="cl87-st4"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 87. Zakona u delu koji se odnosi na arhivsku građu i rad arhiva, danom početka primene Zakona o arhivskoj građi i arhivskoj delatnosti ("Službeni glasnik RS", broj 6/2020), odnosno 1. februara 2021. godine (vidi član 74. Zakona - 6/2020-31). Prestale su da važe odredbe člana 87. Zakona u delu koji se odnosi na muzejsku građu i rad muzeja, danom početka primene Zakona o muzejskoj delatnosti ("Službeni glasnik RS", broj 35/2021), odnosno 17. oktobra 2021. godine (vidi član 92. Zakona - 35/2021-3).
 
 ###### Član 88
 
@@ -187,8 +155,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 <a id="cl90-st1"></a>Ustanove zaštite koje obavljaju poslove iz člana 79. ovog zakona donose stručna uputstva o uslovima i načinu čuvanja, korišćenja i održavanja odgovarajuće vrste pokretnih kulturnih dobara i staraju se o njihovom sprovođenju, kao i o obezbeđenju kulturnih dobara od požara, fizičko-hemijske i biološke razgradnje i neovlašćenog otuđenja.
 
-<a id="cl90-st2"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 90. Zakona u delu koji se odnosi na muzejsku građu i rad muzeja, danom početka primene Zakona o muzejskoj delatnosti ("Službeni glasnik RS", broj 35/2021), odnosno 17. oktobra 2021. godine (vidi član 92. Zakona - 35/2021-3).
-
 ###### Član 91
 
 <a id="cl91-st1"></a>Radi propagiranja kulturnih dobara, ustanove mogu ustupati, uz naknadu ili bez nje, kopije, odlivke i reprodukcije kulturnih dobara koje čuvaju, ako je to u skladu s prirodom i namenom ovih dobara, u smislu ovog zakona.
@@ -199,8 +165,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 ###### Član 93
 
-<a id="cl93-st1"></a>Prestao je da važi (vidi član 74. Zakona - 6/2020-31)
-
 ###### Član 94
 
 <a id="cl94-st1"></a>Arhivska i filmska građa mogu se koristiti samo po odobrenju odgovarajuće ustanove zaštite.
@@ -209,27 +173,17 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 <a id="cl94-st3"></a>Arhivi mogu izdati i prepise dokumenata koje čuvaju kao arhivsku građu.
 
-<a id="cl94-st4"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 94. Zakona u delu koji se odnosi na arhivsku građu i rad arhiva, danom početka primene Zakona o arhivskoj građi i arhivskoj delatnosti ("Službeni glasnik RS", broj 6/2020), odnosno 1. februara 2021. godine (vidi član 74. Zakona - 6/2020-31).
-
 ###### Član 95
 
 <a id="cl95-st1"></a>Strani državljani mogu da koriste arhivsku, odnosno filmsku građu, samo na osnovu posebne dozvole, u skladu s odredbama ovog zakona koje se odnose na korišćenje ove građe.
 
 <a id="cl95-st2"></a>Dozvolu iz stava 1. ovog člana daje ministarstvo nadležno za poslove kulture, u skladu s međunarodnim ugovorima, odnosno sporazumima određenih organizacija o faktičkom reciprocitetu korišćenja arhivske i filmske građe a po prethodno pribavljenom mišljenju ustanove zaštite čija se građa koristi.
 
-<a id="cl95-st3"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 95. Zakona u delu koji se odnosi na arhivsku građu i rad arhiva, danom početka primene Zakona o arhivskoj građi i arhivskoj delatnosti ("Službeni glasnik RS", broj 6/2020), odnosno 1. februara 2021. godine (vidi član 74. Zakona - 6/2020-31).
-
 ###### Član 96
-
-<a id="cl96-st1"></a>Prestao je da važi (vidi član 92. Zakona - 35/2021-3)
 
 ###### Član 97
 
-<a id="cl97-st1"></a>Prestao je da važi (vidi član 74. Zakona - 6/2020-31)
-
 ###### Član 98
-
-<a id="cl98-st1"></a>Prestao je da važi (vidi član 92. Zakona - 35/2021-3)
 
 #### 1. Mere tehničke zaštite na nepokretnim kulturnim dobrima
 
@@ -348,8 +302,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 <a id="cl111-st4"></a>Zavisno od vrste pokretnih kulturnih dobara, Narodni muzej u Beogradu, Arhiv Srbije, Narodna biblioteka Srbije i Jugoslovenska kinoteka, propisuju uslove i način preduzimanja mera tehničke zaštite na pokretnim kulturnim dobrima.
 
-<a id="cl111-st5"></a>NAPOMENA IZDAVAČA: Prestala je da važi odredba člana 111. stav 4. Zakona u delu koji se odnosi na arhivsku građu i rad arhiva, danom početka primene Zakona o arhivskoj građi i arhivskoj delatnosti ("Službeni glasnik RS", broj 6/2020), odnosno 1. februara 2021. godine (vidi član 74. Zakona - 6/2020-31). Prestala je da važi odredba člana 111. stav 4. Zakona u delu koji se odnosi na muzejsku građu i rad muzeja, danom početka primene Zakona o muzejskoj delatnosti ("Službeni glasnik RS", broj 35/2021), odnosno 17. oktobra 2021. godine (vidi član 92. Zakona - 35/2021-3).
-
 #### 3. Istraživanja arheoloških nalazišta
 
 ###### Član 112
@@ -392,8 +344,6 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 <a id="cl117-st4"></a>Dokumentacija iz stava 2. ovog člana čuva se trajno.
 
-<a id="cl117-st5"></a>Čl. 118. i 119.
-
 #### 2. Razmena kulturnih dobara
 
 ###### Član 120
@@ -402,9 +352,7 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 <a id="cl120-st2"></a>Ustanove zaštite mogu razmenjivati, uz saglasnost centralne ustanove zaštite, pokretna kulturna dobra i sa drugim pravnim, odnosno fizičkim licima, ako kulturna dobra koja se razmenjuju imaju približno istu materijalnu vrednost.
 
-<a id="cl120-st3"></a>Čl. 121-126.
-
-###### Član 127 – Prestali su da važe (vidi član 137. Zakona - 129/2021-120)
+###### Član 127
 
 <a id="cl127-st1"></a>U vršenju nadzora ministarstvo nadležno za poslove kulture ovlašćeno je da:
 
@@ -420,5 +368,3 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 <a id="cl128-st1"></a>Ako ovlašćeno lice, prilikom vršenja nadzora ustanovi da propis nije primenjen ili je nepravilno primenjen, doneće rešenje kojim će naložiti otklanjanje utvrđenih nepravilnosti i odrediti rok u kome se one moraju otkloniti.
 
 <a id="cl128-st2"></a>Žalba na rešenje iz stava 1. ovog člana ne zadržava izvršenje.
-
-<a id="cl128-st3"></a>Čl. 129-143.

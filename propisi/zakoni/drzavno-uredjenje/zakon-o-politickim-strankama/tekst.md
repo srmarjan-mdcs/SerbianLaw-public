@@ -208,8 +208,6 @@ o političkim strankama
 
 ###### Član 30 – Obnova upisa u Registar
 
-<a id="cl30-st1"></a>Prestao je da važi (vidi Odluku US - 61/2015-54)
-
 ###### Član 31 – Rešenje o obnovi upisa u Registar
 
 <a id="cl31-st1"></a>O obnovi upisa u Registar Ministarstvo donosi rešenje u roku od 30 dana od dana predaje uredne prijave za obnovu upisa u Registar, odnosno dana pokretanja postupka za utvrđivanje činjenica i podataka po službenoj dužnosti iz člana 30. stav 5. ovog zakona.
@@ -253,8 +251,6 @@ o političkim strankama
 <a id="cl35-st5"></a>Ako zastupnik političke stranke u roku iz stava 4. ovog člana ne podnese prijavu za brisanje političke stranke iz Registra, a Ministarstvo utvrdi ili sazna da su nastali uslovi iz stava 3. tač. 1) i 2) ovog člana, pokreće postupak za brisanje političke stranke iz Registra po službenoj dužnosti.
 
 ###### Član 36 – Poseban uslov za prestanak političke stranke
-
-<a id="cl36-st1"></a>Prestao je da važi (vidi Odluku US - 61/2015-54)
 
 ###### Član 37 – Zabrana rada političke stranke
 

@@ -361,17 +361,13 @@ o vazdušnom saobraćaju
 
 ###### Član 11 – Iskakanje padobranaca
 
-<a id="cl11-st1"></a>Ograničenja nošenja naoružanja i aktivne opreme za snimanje
-
-###### Član 12
+###### Član 12 – Ograničenja nošenja naoružanja i aktivne opreme za snimanje
 
 <a id="cl12-st1"></a>Zabranjeno je stranom vazduhoplovu da u vazdušnom prostoru Republike Srbije nosi aktivno napunjeno streljačko, raketno ili bombardersko naoružanje, aktivnu opremu za snimanje i elektronsko ometanje, kao i da vrši dopunu gorivom u vazduhu.
 
 <a id="cl12-st2"></a>Izuzetno, u slučajevima zajedničkih međunarodnih vojnih vežbi na poligonima u Republici Srbiji, Vlada na predlog ministra nadležnog za poslove odbrane može odobriti stranom vojnom vazduhoplovu da nosi aktivno napunjeno streljačko, raketno ili bombardersko naoružanje, kao i aktivnu opremu za snimanje.
 
 ###### Član 13 – Zabranjene, uslovno zabranjene i opasne zone
-
-<a id="cl13-st1"></a>Glava druga
 
 #### BEZBEDNOST U VAZDUHOPLOVSTVU (Safety)
 
@@ -721,7 +717,7 @@ o vazdušnom saobraćaju
 
 ###### Član 50 – Upotreba izraza pri pružanju usluga informisanja vazduhoplova u letu
 
-<a id="cl50-st1"></a>v) Usluge uzbunjivanja
+##### v) Usluge uzbunjivanja
 
 ###### Član 51
 
@@ -990,7 +986,7 @@ o vazdušnom saobraćaju
 - 8) ispunjava uslove iz propisa o obaveznom osiguranju u saobraćaju;
 - 9) ima poslovni ugled.
 
-##### **Službeni glasnik RS, broj 19/2025
+<a id="cl77-st3"></a>**Službeni glasnik RS, broj 19/2025
 
 ###### Član 78 – Finansijski uslovi za izdavanje operativne dozvole
 
@@ -1017,6 +1013,8 @@ o vazdušnom saobraćaju
 - 2) lokalne letove.
 
 <a id="cl79-st4"></a>U slučajevima iz stava 3. ovog člana izdaje se samo sertifikat vazduhoplovnog operatera, osim ako je ovim zakonom predviđeno da se javni avio-prevoz može obavljati i na osnovu date izjave.
+
+##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 80 – Provera ispunjenosti uslova za izdavanje operativne dozvole
 
@@ -1193,6 +1191,8 @@ o vazdušnom saobraćaju
 <a id="cl94-st6"></a>Odluku o utvrđivanju ili promeni statusa aerodroma kao aerodroma sa usklađenim redom letenja ili koordinisanog aerodroma, kao i odluku o imenovanju nezavisnog koordinatora, na zahtev operatera aerodroma, donosi Direktorat, uz saglasnost ministarstva nadležnog za poslove saobraćaja.
 
 <a id="cl94-st7"></a>Pravila za određivanje aerodroma sa usklađenim redom letenja, odnosno koordinisanih aerodroma, dodeljivanje slotova i usklađivanje reda letenja, planiranje saobraćaja na aerodromu sa usklađenim redom letenja ili na koordinisanom aerodromu, kao i rad koordinacionog odbora, koordinatora slotova i usklađivača reda letenja u cilju postizanja efikasnog, usklađenog i koordinisanog vazdušnog saobraćaja na aerodromima sa povećanim obimom saobraćaja, propisuje Direktorat.
+
+<a id="cl94-st8"></a>**Službeni glasnik RS, broj 83/2018
 
 ##### b) Posebne delatnosti u vazdušnom saobraćaju koje se obavljaju uz naknadu
 
@@ -1933,13 +1933,9 @@ o vazdušnom saobraćaju
 
 ###### Član 161 – Periodični pregled vazduhoplova
 
-<a id="cl161-st1"></a>Kontrolni pregled
+###### Član 162 – Kontrolni pregled
 
-###### Član 162
-
-<a id="cl162-st1"></a>Dodatni uslovi za uspostavljanje i održavanje kontinuirane plovidbenosti u javnom avio-prevozu
-
-###### Član 163
+###### Član 163 – Dodatni uslovi za uspostavljanje i održavanje kontinuirane plovidbenosti u javnom avio-prevozu
 
 <a id="cl163-st1"></a>Vazduhoplov kojim se obavlja javni avio-prevoz mora da ispuni dodatne uslove za uspostavljanje i održavanje kontinuirane plovidbenosti.
 
@@ -1971,7 +1967,7 @@ o vazdušnom saobraćaju
 
 ###### Član 166 – Probni let
 
-<a id="cl166-st1"></a>4. Podzakonski propis
+#### 4. Podzakonski propis
 
 ###### Član 167
 
@@ -2374,9 +2370,7 @@ o vazdušnom saobraćaju
 
 ###### Član 202 – Dopušteni nivoi buke i emisije izduvnih gasova na aerodromima
 
-<a id="cl202-st1"></a>Operativna ograničenja koja se odnose na zaštitu od buke na aerodromima
-
-###### Član 203
+###### Član 203 – Operativna ograničenja koja se odnose na zaštitu od buke na aerodromima
 
 <a id="cl203-st1"></a>Operater aerodroma na kojem je u toku prethodne kalendarske godine obavljeno više od 50.000 poletanja i sletanja civilnih vazduhoplova je dužan da obezbedi stalno merenje buke koja se na aerodromu i njegovoj okolini stvara pri poletanju i sletanju vazduhoplova.
 
@@ -2391,8 +2385,6 @@ o vazdušnom saobraćaju
 <a id="cl203-st6"></a>Glava deseta
 
 <a id="cl203-st7"></a>UDESI I OZBILJNE NEZGODE VAZDUHOPLOVA
-
-<a id="cl203-st8"></a>Čl. 204-217.
 
 ##### TRANSPORT OPASNE ROBE VAZDUŠNIM PUTEM
 
@@ -3334,9 +3326,7 @@ o vazdušnom saobraćaju
 
 ###### Član 259 – Prekršaji za koje se kažnjava korisnik vazduhoplova
 
-<a id="cl259-st1"></a>Prekršaji za koje se kažnjava fizičko lice
-
-###### Član 260
+###### Član 260 – Prekršaji za koje se kažnjava fizičko lice
 
 <a id="cl260-st1"></a>Novčanom kaznom od 50.000 do 150.000 dinara kazniće se za prekršaj fizičko lice ako:
 

@@ -460,11 +460,13 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 
 <a id="cl31-st6"></a>Ministar bliže propisuje uslove, način i obrasce zahteva za ostvarivanje prava na regrese.
 
-##### **Službeni glasnik RS, broj 103/2015
+<a id="cl31-st7"></a>**Službeni glasnik RS, broj 103/2015
 
-###### Član 32 – ***Službeni glasnik RS, broj 94/2024
+<a id="cl31-st8"></a>***Službeni glasnik RS, broj 94/2024
 
-<a id="cl32-st1"></a>4. Umanjenje isplata direktnih plaćanja
+###### Član 32
+
+#### 4. Umanjenje isplata direktnih plaćanja
 
 ###### Član 33
 

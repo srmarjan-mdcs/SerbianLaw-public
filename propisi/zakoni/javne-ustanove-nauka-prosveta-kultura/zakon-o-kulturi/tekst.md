@@ -736,7 +736,7 @@ o kulturi
 
 ###### Član 54
 
-<a id="cl54-st1"></a>2. Umetnik, saradnik i stručnjak u kulturi
+#### 2. Umetnik, saradnik i stručnjak u kulturi
 
 ##### Udruženja u kulturi
 

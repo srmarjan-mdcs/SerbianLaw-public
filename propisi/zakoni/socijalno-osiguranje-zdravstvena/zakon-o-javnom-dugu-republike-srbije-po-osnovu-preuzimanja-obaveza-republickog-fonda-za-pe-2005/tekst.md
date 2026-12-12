@@ -32,15 +32,13 @@ o javnom dugu Republike Srbije po osnovu preuzimanja obaveza Republičkog fonda 
 
 <a id="cl4-st5"></a>– u 2010. godini – u visini 1/4 ukupnog iznosa obaveze utvrđene za korisnika prava uvećanog za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od 1. januara 2006. godine do dana konačne isplate u 2010. godini.*
 
-#### Vlada će svojim aktima odrediti datume izmirivanja obaveza korisnicima prava, odnosno datume isplate, u skladu sa dinamikom iz stava 1. ovog člana.*
+<a id="cl4-st6"></a>Vlada će svojim aktima odrediti datume izmirivanja obaveza korisnicima prava, odnosno datume isplate, u skladu sa dinamikom iz stava 1. ovog člana.*
 
 ###### Član 5 – Obavljanje administrativnih poslova
 
 <a id="cl5-st1"></a>Administrativne poslove u vezi sa izmirivanjem obaveza korisnicima prava vršiće Republički fond za penzijsko i invalidsko osiguranje poljoprivrednika (u daljem tekstu: Fond).
 
 <a id="cl5-st2"></a>Republika će, radi izmirivanja obaveza korisnicima prava, Fondu prenositi sredstva za izmirivanje obaveza iz člana 2. ovog zakona u skladu sa dinamikom iz člana 4. ovog zakona.*
-
-<a id="cl5-st3"></a>Čl. 6. i 7.
 
 ###### Član 8
 

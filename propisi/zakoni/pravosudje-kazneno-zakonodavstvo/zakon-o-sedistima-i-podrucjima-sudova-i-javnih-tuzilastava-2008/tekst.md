@@ -4,13 +4,9 @@ o sedištima i područjima sudova i javnih tužilaštava
 
 „Službeni glasnik RS“, 116 od 22. decembra 2008, 101 od 20. novembra 2013 - dr. zakon
 
-NAPOMENA IZDAVAČA: Zakon je prestao da važi danom početka primene Zakona o sedištima i područjima sudova i javnih tužilaštava ("Službeni glasnik RS", broj 101/2013), odnosno 1. januara 2014. godine, osim odredaba člana 2. tačka 13), člana 3. tačka 11), člana 4. tačka 7), člana 9. tačka 11) i člana 10. tačka 7) (vidi čl. 17. i 18. Zakona - 101/2013-3)
-
 ### I. SADRŽINA ZAKONA
 
 ###### Član 1
-
-<a id="cl1-st1"></a>Prestao je da važi (vidi čl. 17. i 18. Zakona - 101/2013-3)
 
 ### II. SUDOVI
 
@@ -46,8 +42,6 @@ NAPOMENA IZDAVAČA: Zakon je prestao da važi danom početka primene Zakona o se
 
 <a id="cl4-st3"></a>Tač. 8) do 26) Prestale su da važe (vidi čl. 17. i 18. Zakona - 101/2013-3)
 
-<a id="cl4-st4"></a>Čl. 5. do 8.
-
 ### III. JAVNA TUŽILAŠTVA
 
 #### 1. Osnovna javna tužilaštva
@@ -71,5 +65,3 @@ NAPOMENA IZDAVAČA: Zakon je prestao da važi danom početka primene Zakona o se
 - 7) Više javno tužilaštvo u Kosovskoj Mitrovici, za područje Višeg suda u Kosovskoj Mitrovici,
 
 <a id="cl10-st3"></a>Tač. 8) do 26) Prestale su da važe (vidi čl. 17. i 18. Zakona - 101/2013-3)
-
-<a id="cl10-st4"></a>Čl. 11. do 19.

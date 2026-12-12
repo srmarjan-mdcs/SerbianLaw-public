@@ -200,8 +200,6 @@ o javnim skladištima za poljoprivredne proizvode
 
 <a id="cl19-st4"></a>Robni zapis može da bude izdat i u elektronskoj formi i u tom slučaju može da sadrži i druge podatke neophodne za vođenje ove vrste evidencije.
 
-<a id="cl19-st5"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 19. stav 2. tačka 12) Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ### V. POSTUPAK IZDAVANJA, PROMETA I ZALOGE ROBNOG ZAPISA
 
 ###### Član 20 – Izdavanje robnog zapisa
@@ -262,8 +260,6 @@ o javnim skladištima za poljoprivredne proizvode
 <a id="cl23-st7"></a>Šteta koja nastane neunošenjem promena u Registar robnih zapisa za poljoprivredne proizvode, a prouzrokovana je neblagovremenim ili nepotpunim prijavljivanjem nastalih promena od strane založnog poverioca, pada na njegov teret.
 
 <a id="cl23-st8"></a>Javno skladište ima založno pravno na uskladištenim poljoprivrednim proizvodima, kao obezbeđenje naplate svojih potraživanja iz ugovora o uskladištenju i ostalih potraživanja nastalih u vezi sa čuvanjem robe.
-
-<a id="cl23-st9"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 19. stav 2. tačka 12) Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
 
 ### VI. PRINUDNA NAPLATA POTRAŽIVANJA PO ROBNOM ZAPISU
 

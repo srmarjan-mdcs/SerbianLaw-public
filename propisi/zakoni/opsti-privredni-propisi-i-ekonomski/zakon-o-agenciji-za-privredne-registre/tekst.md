@@ -56,8 +56,12 @@ o Agenciji za privredne registre
 - 3) obezbeđuje u skladu sa zakonom i drugim propisima elektronsku povezanost registara i evidencija koje vodi Agencija sa drugim registrima, evidencijama i bazama podataka koji se vode u Republici Srbiji i izvan Republike Srbije i povezanost sa drugim korisnicima usluga, putem telekomunikacione mreže ili putem kompjuterskih medija;*
 - 4) obavlja stručne, razvojne, statističke i druge poslove u skladu sa zakonom i drugim propisima;*
 - 5) samostalno se stara o uspostavljanju, razvoju i zaštiti elektronskih baza podataka Agencije i primeni mera za unapređenje elektronskih usluga u skladu sa odgovarajućim nacionalnim i međunarodno prihvaćenim standardima;*
+- 6) samostalno se stara o dokumentaciji i arhivi Agencije primenom mera koje se odnose na obradu, upravljanje, smeštaj, tehničko-tehnološku i bezbednosnu zaštitu;*
+- 7) obavlja i druge poslove propisane zakonom i drugim propisima.*
 
-#### Poslove iz st. 1. do 5. ovog člana Agencija obavlja kao poverene poslove.*
+<a id="cl4-st5"></a>Agencija pruža druge srodne usluge o kojima odlučuje upravni odbor Agencije.*
+
+<a id="cl4-st6"></a>Poslove iz st. 1. do 5. ovog člana Agencija obavlja kao poverene poslove.*
 
 ###### Član 4a – Baze podataka*
 
@@ -85,7 +89,7 @@ o Agenciji za privredne registre
 
 <a id="cl5a-st3"></a>Državnim organima i organizacijama, organima autonomnih pokrajina i jedinicama lokalne samouprave, Agencija će ustupiti podatke i dokumenta bez naknade, na pismeni i obrazloženi zahtev, u slučajevima kada su im ti podaci potrebni za obavljanje poslova iz njihove nadležnosti.*
 
-#### Vrsta, obim, način isporuke podataka i dokumenata i ostala pitanja vezana za korišćenje podataka iz stava 3. ovog člana utvrđuje se aktom upravnog odbora Agencije na koji saglasnost daje Vlada.*
+<a id="cl5a-st4"></a>Vrsta, obim, način isporuke podataka i dokumenata i ostala pitanja vezana za korišćenje podataka iz stava 3. ovog člana utvrđuje se aktom upravnog odbora Agencije na koji saglasnost daje Vlada.*
 
 ###### Član 6 – Finansiranje Agencije*
 
@@ -97,7 +101,11 @@ o Agenciji za privredne registre
 
 <a id="cl6-st4"></a>Ako se godišnjim obračunom prihoda i rashoda utvrdi da su ukupno ostvareni prihodi Agencije veći od ukupno ostvarenih rashoda, razlika sredstava se prenosi u budžet Republike Srbije ili se koristi za razvoj Agencije u skladu sa finansijskim planom Agencije.*
 
-#### Agencija je dužna da vodi poslovne knjige i sastavlja godišnje finansijske izveštaje u skladu sa zakonom kojim se uređuje računovodstvo i revizija.*
+<a id="cl6-st5"></a>O raspodeli viška prihoda iz stava 4. ovog člana odlučuje upravni odbor Agencije uz saglasnost Vlade.*
+
+<a id="cl6-st6"></a>U slučaju da Agencija ne ostvari planirane prihode po osnovu obavljanja poslova iz svoje nadležnosti, nedostajuća sredstva obezbeđuju se iz budžeta Republike Srbije.*
+
+<a id="cl6-st7"></a>Agencija je dužna da vodi poslovne knjige i sastavlja godišnje finansijske izveštaje u skladu sa zakonom kojim se uređuje računovodstvo i revizija.*
 
 ###### Član 7 – Organi Agencije
 
@@ -122,15 +130,35 @@ o Agenciji za privredne registre
 - 9) predlaže mere za otklanjanje smetnji od značaja za efikasno funkcionisanje registara;
 - 10) obavlja druge poslove utvrđene zakonom i statutom.
 
-#### Na statut, godišnji program rada, program razvoja, godišnji finansijski plan i godišnji izveštaj o finansijskom poslovanju saglasnost daje Vlada.**
+<a id="cl8-st4"></a>Na statut, godišnji program rada, program razvoja, godišnji finansijski plan i godišnji izveštaj o finansijskom poslovanju saglasnost daje Vlada.**
 
-###### Član 9 – **Službeni glasnik RS, broj 99/2011
+<a id="cl8-st5"></a>**Službeni glasnik RS, broj 99/2011
 
-<a id="cl9-st1"></a>Direktor
+###### Član 9
 
-###### Član 10
+###### Član 10 – Direktor
 
 <a id="cl10-st1"></a>Direktora Agencije imenuje i razrešava Vlada, na predlog upravnog odbora.*
+
+<a id="cl10-st2"></a>Direktor se imenuje na period od pet godina i može ponovo biti imenovan.*
+
+<a id="cl10-st3"></a>Direktor obavlja sledeće poslove:*
+
+- 1) zastupa i predstavlja Agenciju;*
+- 2) organizuje i rukovodi radom i poslovanjem Agencije;*
+- 3) odgovoran je za zakonitost rada Agencije;*
+- 4) izvršava odluke upravnog odbora i preduzima mere za njihovo sprovođenje;*
+- 5) odgovara za korišćenje ljudskih potencijala i materijalnih resursa Agencije i raspolaganje imovinom Agencije;*
+- 6) predlaže godišnji plan rada Agencije;*
+- 7) predlaže godišnji finansijski plan Agencije;*
+- 8) podnosi godišnji izveštaj o radu Agencije;*
+- 9) podnosi godišnji izveštaj o finansijskom poslovanju Agencije;*
+- 10) donosi pravilnik o unutrašnjoj organizaciji i sistematizaciji radnih mesta u Agenciji i druge opšte akte koje ne donosi upravni odbor;*
+- 11) donosi pojedinačne akte Agencije, ako zakonom nije drukčije propisano;*
+- 12) odlučuje o pravima i odgovornostima zaposlenih u Agenciji;*
+- 12a) donosi na predlog registratora i drugih ovlašćenih lica opšta metodološko-stručna uputstva za obradu podataka koji potiču iz dva ili više registara, evidencija, odnosno baza podataka;**
+- 12b) imenuje stručna savetodavna tela za strateška, razvojna i metodološka pitanja, iz redova priznatih domaćih i međunarodnih stručnjaka iz oblasti koje se tiču poslova Agencije;**
+- 13) obavlja i druge poslove utvrđene zakonom i statutom.*
 
 #### **Službeni glasnik RS, broj 99/2011
 
@@ -154,7 +182,13 @@ o Agenciji za privredne registre
 
 <a id="cl10b-st1"></a>Registrator, u odnosu na registar koji vodi, ima ovlašćenja i obaveze da:*
 
-#### Registrator je nezavisan u radu, u okviru ovlašćenja utvrđenih zakonom i drugim propisom.*
+- 1) se stara o zakonitom, sistematičnom i ažurnom vođenju registra;*
+- 2) bliže određuje način vođenja registra;*
+- 3) donosi odluke o upisu u registar, odnosno vrši registraciju podataka;*
+- 4) propisuje standardne obrasce registracionih prijava i zahteva u postupku vođenja registra;*
+- 5) preduzima druge radnje neophodne za nesmetano i pravilno funkcionisanje registra u skladu sa zakonom.*
+
+<a id="cl10b-st2"></a>Registrator je nezavisan u radu, u okviru ovlašćenja utvrđenih zakonom i drugim propisom.*
 
 ###### Član 11 – Statut i drugi opšti akti
 
@@ -182,13 +216,13 @@ o Agenciji za privredne registre
 
 <a id="cl12a-st1"></a>Radi obavljanja revizije godišnjih finansijskih izveštaja, Agencija u skladu sa zakonom angažuje eksternog revizora.*
 
-#### Izveštaj sa mišljenjem eksternog revizora dostavlja se upravnom odboru Agencije na usvajanje.*
+<a id="cl12a-st2"></a>Izveštaj sa mišljenjem eksternog revizora dostavlja se upravnom odboru Agencije na usvajanje.*
 
 ###### Član 12b – Javnost rada Agencije*
 
 <a id="cl12b-st1"></a>Agencija objavljuje na svojoj internet strani godišnji program rada, finansijski plan, godišnji izveštaj o radu i godišnji finansijski izveštaj, u skladu sa propisima kojima se uređuje pravni položaj i poslovanje javnih agencija i u skladu sa drugim propisima i internim aktima Agencije.*
 
-#### **Službeni glasnik RS, broj 99/2011
+<a id="cl12b-st2"></a>Objavljivanje podataka i dokumenata vrši se na internet strani Agencije, u skladu sa propisima kojima se uređuje postupak registracije u Agenciji i ovim zakonom.**
 
 ###### Član 12v – Odnos Agencije sa korisnicima*
 

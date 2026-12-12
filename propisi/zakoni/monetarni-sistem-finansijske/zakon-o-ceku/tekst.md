@@ -222,17 +222,33 @@ o čeku
 
 <a id="cl25-st1"></a>Novčanom kaznom od 2% do 10% od čekovnog iznosa, a najmanje* 15.000 novih dinara**, kazniće se za prekršaj* preduzeće** ili drugo pravno lice:*
 
+- 1) koje trasira ček bez datuma ili sa neistinitim datumom izdanja;*
+- 2) koje ček iz tačke 1. stav 1. ovog člana, iako zna za njegove nedostatke, preuzme, prenese ili isplati;*
+- 3) koje trasira ček protivno odredbi člana 2. ovog zakona;*
+- 4) koje pretvori poseban precrtaj u opšti ili izbriše bilo precrtaj bilo ime označene banke (član 17).*
+
+<a id="cl25-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u* preduzeću** ili u drugom pravnom licu novčanom kaznom od 1% do 5% od čekovnog iznosa, a najmanje* 900 novih dinara**.*
+
+<a id="cl25-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se i pojedinac novčanom kaznom od 1% do 5% od čekovnog iznosa, a najmanje* 900 novih dinara**.*
+
 #### *Službeni list SFRJ, broj 52/1973
 
 ###### Član 26 – **Službeni list SRJ, broj 46/1996
 
 <a id="cl26-st1"></a>Novčanom kaznom od 10% do 20% od nepokrivenog čekovnog iznosa, a najmanje* 15.000 novih dinara**, kazniće se za prekršaj* preduzeće** ili drugo pravno lice:*
 
+- 1) koje kao trasant čeka izda ček za koji nema uopšte ili nema dovoljno pokrića;*
+- 2) koje kao trasant čeka, iako je znalo da ček ne može punovažno opozvati, tako raspolaže pokrićem da onemogući isplatu čeka (član 15).*
+
+<a id="cl26-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u* preduzeću** ili u drugom pravnom licu novčanom kaznom od 2% do 10% od nepokrivenog čekovnog iznosa, a najmanje* 900 novih dinara**.*
+
+<a id="cl26-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se i pojedinac novčanom kaznom od 2% do 10% od nepokrivenog čekovnog iznosa, a najmanje* 900 novih dinara**.*
+
+<a id="cl26-st4"></a>U slučaju iz stava 1. ovog člana trasant je dužan da imaocu čeka naknadi štetu (član 4).*
+
 ###### Član 27 – **Službeni list SRJ, broj 46/1996
 
-<a id="cl27-st1"></a>Prelazne i završne odredbe
-
-###### Član 28
+###### Član 28 – Prelazne i završne odredbe
 
 <a id="cl28-st1"></a>Za ček vrede propisi čl. 111, 112. i 114. Zakona o menici.
 

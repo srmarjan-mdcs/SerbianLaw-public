@@ -60,7 +60,7 @@ o zaštiti od požara
 
 <a id="cl6a-st1"></a>U cilju sticanja znanja, veština i navika neophodnih za unapređivanje i učvršćivanje pozitivnih stavova i ponašanja značajnih za zaštitu od požara dece i učenika, nadležne školske i predškolske ustanove dužne su da u okviru školskih i predškolskih programa utvrde i sprovedu program edukacije o zaštiti od požara.*
 
-#### Nadzor nad utvrđivanjem i sprovođenjem programa edukacije o zaštiti od požara sprovodi ministarstvo nadležno za poslove prosvete.*
+<a id="cl6a-st2"></a>Nadzor nad utvrđivanjem i sprovođenjem programa edukacije o zaštiti od požara sprovodi ministarstvo nadležno za poslove prosvete.*
 
 ###### Član 7 – Načelo zaštite
 
@@ -114,9 +114,7 @@ o zaštiti od požara
 
 ###### Član 16 – Sanacioni plan
 
-<a id="cl16-st1"></a>Ministarstvo unutrašnjih poslova
-
-###### Član 17
+###### Član 17 – Ministarstvo unutrašnjih poslova
 
 <a id="cl17-st1"></a>Ministarstvo unutrašnjih poslova (u daljem tekstu: Ministarstvo), u okviru svog delokruga, obavlja poslove značajne za sprovođenje zaštite od požara.
 
@@ -201,7 +199,7 @@ o zaštiti od požara
 
 <a id="cl25-st1"></a>Za obavljanje poslova iz člana 24. može se ugovorom angažovati privredno društvo odnosno drugo pravno lice koje ispunjava propisane uslove i ima ovlašćenje Ministarstva za obavljanje ovih poslova.
 
-#### Ministar propisuje bliže uslove za obavljanje poslova iz člana 24. ovog zakona i uslove i način izdavanja i oduzimanja ovlašćenja iz stava 1. ovog člana.*
+<a id="cl25-st2"></a>Ministar propisuje bliže uslove za obavljanje poslova iz člana 24. ovog zakona i uslove i način izdavanja i oduzimanja ovlašćenja iz stava 1. ovog člana.*
 
 ###### Član 26 – Zaštita od požara u objektima posebne namene koje koristi Ministarstvo odbrane i Vojska Srbije
 
@@ -233,13 +231,24 @@ o zaštiti od požara
 
 <a id="cl27a-st1"></a>Subjekti u prvoj, drugoj i trećoj kategoriji ugroženosti od požara moraju imati Plan evakuacije i uputstva za postupanje u slučaju požara, koji moraju biti istaknuti na vidljivom mestu.*
 
-#### Subjekti u trećoj kategoriji ugroženosti od požara Plan evakuacije i uputstva za postupanje u slučaju požara donose u skladu sa članom 28. ovog zakona.*
+<a id="cl27a-st2"></a>Subjekti u trećoj kategoriji ugroženosti od požara Plan evakuacije i uputstva za postupanje u slučaju požara donose u skladu sa članom 28. ovog zakona.*
 
 ###### Član 28 – Pravila zaštite od požara
 
 <a id="cl28-st1"></a>Privredno društvo odnosno drugo pravno ili fizičko lice, koje je vlasnik odnosno korisnik poslovnih, industrijskih i objekata javne namene i slobodnostojećih garaža, a koji nisu u obavezi da imaju Plan zaštite od požara prema članu 27. ovog zakona, kao i objekata u trećoj kategoriji ugroženosti od požara, i stambene zgrade donose Pravila zaštite od požara koja obuhvataju:*
 
 - 1) organizaciju tehnoloških procesa na način da rizik od izbijanja i širenja požara bude otklonjen, a da u slučaju njegovog izbijanja bude obezbeđena bezbedna evakuacija ljudi i imovine i sprečeno njegovo širenje;*
+- 2) zaštitu od požara u zavisnosti od namene objekta sa potrebnim brojem lica osposobljenih za obavljanje poslova zaštite od požara;*
+- 3) Plan evakuacije i uputstva za postupanje u slučaju požara;*
+- 4) način osposobljavanja zaposlenih za sprovođenje zaštite od požara;*
+- 5) prava, obaveze i odgovornosti zaposlenih za sprovođenje preventivnih mera zaštite od požara;*
+- 6) proračun maksimalnog broja ljudi koji se mogu bezbedno evakuisati iz objekta.*
+
+<a id="cl28-st2"></a>Tačke 2), 4), 5) i 6) iz stava 1. ovog člana ne odnose se na obaveze stambene zgrade.*
+
+<a id="cl28-st3"></a>Plan evakuacije i uputstva za postupanje u slučaju požara iz stava 1. tačka 3) ovog člana moraju biti istaknuti na vidljivom mestu.*
+
+<a id="cl28-st4"></a>Subjekti iz stava 1. ovog člana dužni su da postupaju po proračunima iz Pravila zaštite od požara.*
 
 ### III. MERE ZAŠTITE OD POŽARA
 
@@ -273,7 +282,7 @@ o zaštiti od požara
 
 <a id="cl30-st4"></a>Ispunjenost osnovnih zahteva zaštite od požara prema priznatim metodama proračuna i modelima iz stava 3. ovog člana dokazuje se funkcionalnom probom sistema u realnim uslovima prilikom utvrđivanja podobnosti za upotrebu u pogledu sprovedenosti mera zaštite od požara iz člana 36. ovog zakona.*
 
-#### Odstupanje od osnovnog zahteva zaštite od požara moguće je ako je taj zahtev bliže uređen posebnim propisom.*
+<a id="cl30-st5"></a>Odstupanje od osnovnog zahteva zaštite od požara moguće je ako je taj zahtev bliže uređen posebnim propisom.*
 
 ###### Član 31 – Glavni projekat zaštite od požara
 
@@ -331,7 +340,9 @@ o zaštiti od požara
 
 <a id="cl33-st2"></a>Odredba stava 1. ovog člana odnosi se i na davanje saglasnosti na tehničku dokumentaciju koja sadrži izmene nastale u toku građenja objekta u odnosu na tehničku dokumentaciju na koju je data saglasnost, ukoliko te izmene utiču na bezbednost sa aspekta zaštite od požara i eksplozija.*
 
-#### Saglasnost iz stava 1. ovog člana za objekte posebne namene koje koristi Ministarstvo odbrane i Vojska Srbije daje Ministarstvo odbrane, u skladu sa posebnim zakonom.*
+<a id="cl33-st3"></a>Saglasnost iz st. 1. i 2. ovog člana pribavlja investitor, odnosno vlasnik objekta u proceduri propisanoj zakonom koji uređuje izgradnju.*
+
+<a id="cl33-st4"></a>Saglasnost iz stava 1. ovog člana za objekte posebne namene koje koristi Ministarstvo odbrane i Vojska Srbije daje Ministarstvo odbrane, u skladu sa posebnim zakonom.*
 
 ###### Član 34 – Saglasnost za posebne objekte
 
@@ -347,6 +358,10 @@ o zaštiti od požara
 - 8) objekata za skladištenje eksplozivnih materija preko 1000 kg.*
 
 <a id="cl34-st2"></a>Odredba stava 1. ovog člana odnosi se i na davanje saglasnosti na tehničku dokumentaciju koja sadrži izmene nastale u toku građenja objekta u odnosu na tehničku dokumentaciju na koju je data saglasnost, ukoliko te izmene utiču na bezbednost sa aspekta zaštite od požara i eksplozija.*
+
+<a id="cl34-st3"></a>Saglasnost iz stava 1. ovog člana pribavlja investitor, odnosno vlasnik objekta u proceduri propisanoj zakonom koji uređuje izgradnju.*
+
+<a id="cl34-st4"></a>Saglasnost iz stava 1. ovog člana za objekte posebne namene koje koristi Ministarstvo odbrane i Vojska Srbije daje Ministarstvo odbrane, u skladu sa posebnim zakonom.*
 
 ###### Član 35 – Saglasnost za deo objekta
 
@@ -390,8 +405,12 @@ o zaštiti od požara
 - 1) izgrađen u skladu s tehničkom dokumentacijom na koju je data saglasnost;*
 - 2) obezbeđen dokaz o karakteristikama konstrukcija kao i elementima konstrukcija koji treba da budu otporni prema požaru, dokaz o karakteristikama opreme, uređaja i instalacija sa posebnim karakteristikama prema požaru i eksploziji, kao i dokaz o karakteristikama materijala za enterijer i instalacije za koje se postavljaju posebni zahtevi u pogledu karakteristika prema požaru, materijalima koji se koriste ili skladište u tehnološkom procesu;*
 - 3) obezbeđen dokaz o ispravnom funkcionisanju i delovanju izvedenih instalacija i uređaja za automatsko otkrivanje i dojavu požara, gašenje požara i detekciju eksplozivnih i zapaljivih gasova, instalacija u zonama opasnosti od eksplozije, i instalacija za odvođenje dima i toplote;*
+- 4) obezbeđen dokaz o ispravnom funkcionisanju i delovanju izvedenih instalacija hidrantske mreže za gašenje požara, kao i mobilnih uređaja za gašenje požara;*
+- 5) obezbeđen dokaz o izvršenim merenjima i pregledu ugrađenih mašinskih, vodovodnih i električnih instalacija.*
 
-#### Dokaz iz stava 5. tačka 4) ovog člana izdaje ovlašćeno pravno lice iz člana 44. ovog zakona.*
+<a id="cl36-st6"></a>Dokaz iz stava 5. tačka 3) ovog člana izdaje ovlašćeno pravno lice – izvođač radova sa odgovarajućim ovlašćenjem za izvođenje posebnih sistema i mera zaštite od požara.*
+
+<a id="cl36-st7"></a>Dokaz iz stava 5. tačka 4) ovog člana izdaje ovlašćeno pravno lice iz člana 44. ovog zakona.*
 
 ###### Član 37 – Tehnološki procesi
 
@@ -446,7 +465,7 @@ o zaštiti od požara
 
 <a id="cl42-st3"></a>Pri projektovanju i izgradnji objekata iz stava 1. ovog člana (osim visokih objekata) obavezna je izrada procene rizika na osnovu proračunske metode prema odgovarajućim tehničkim propisima i standardima u cilju utvrđivanja potrebe za ugradnjom stabilnih sistema za gašenje požara kada obaveza ugradnje nije definisana posebnim propisom.*
 
-#### Za objekte koji nisu obuhvaćeni stavom 1. obavezna je izrada procene rizika kojom se utvrđuje potreba za ugradnjom sistema za blagovremeno otkrivanje, dojavu i gašenje požara.*
+<a id="cl42-st4"></a>Za objekte koji nisu obuhvaćeni stavom 1. obavezna je izrada procene rizika kojom se utvrđuje potreba za ugradnjom sistema za blagovremeno otkrivanje, dojavu i gašenje požara.*
 
 ###### Član 43 – Održavanje instalacija i uređaja*
 
@@ -524,7 +543,7 @@ o zaštiti od požara
 
 <a id="cl52-st2"></a>Lica iz stava 1. tačka 3) ovog člana koja prvi put zasnivaju radni odnos ili se prvi put raspoređuju na poslove zaštite od požara ne mogu biti starija od 30 godina.
 
-#### Uslovi iz stava 2. ovog člana primenjuju se i na profesionalne vatrogasno-spasilačke jedinice Ministarstva.*
+<a id="cl52-st3"></a>Uslovi iz stava 2. ovog člana primenjuju se i na profesionalne vatrogasno-spasilačke jedinice Ministarstva.*
 
 ###### Član 53 – Osnovna obuka zaposlenih
 
@@ -566,19 +585,11 @@ o zaštiti od požara
 
 <a id="cl57-st2"></a>IV. ORGANIZACIJA VATROGASNE SLUŽBE
 
-<a id="cl57-st3"></a>Čl. 58 - 62.
-
-###### Član 63 – Prestali su da važe (vidi član 120. Zakona - 87/2018-3)
+###### Član 63
 
 ###### Član 64
 
-<a id="cl64-st1"></a>Prestao je da važi (vidi član 120. Zakona - 87/2018-3)
-
 ###### Član 65
-
-<a id="cl65-st1"></a>Prestao je da važi (vidi član 37. Zakona - 87/2018-50)
-
-<a id="cl65-st2"></a>Čl. 66-72.
 
 ### V. NADZOR NAD SPROVOĐENJEM ZAŠTITE OD POŽARA
 
@@ -659,6 +670,10 @@ o zaštiti od požara
 - 2) kontrolu i proveru kvaliteta izvođenja svih vrsta radova i primenu propisa, standarda na koje se tehnički propisi pozivaju i tehničkih normativa iz oblasti zaštite od požara; proveru da li postoje dokazi o kvalitetu materijala, opreme i instalacija koji se ugrađuju, prema overenim glavnim projektima, glavnom projektu zaštite od požara i glavnim projektima posebnih sistema i mera zaštite od požara; davanje uputstva izvođaču radova; saradnju sa projektantom radi obezbeđenja tehnoloških i organizacionih rešenja za izvođenje radova i rešavanje drugih pitanja koja se pojave u toku izvođenja radova.*
 
 <a id="cl80-st2"></a>Nadzor iz stava 1. ovog člana vrši lice koje ispunjava uslove za vršenje stručnog nadzora, u skladu sa propisima o planiranju i izgradnji i koje ima odgovarajuće licence iz čl. 32. i 38. ovog zakona, a pisanim aktom investitora ili njegovog zastupnika je određeno da u toku izvođenja radova obavlja ove poslove.*
+
+<a id="cl80-st3"></a>Ministar propisuje bliže uslove i način oduzimanja ovlašćenja i licenci iz čl. 32. i 38. ovog zakona, kao i sastav i način rada komisije za oduzimanje licenci koju rešenjem obrazuje ministar.*
+
+<a id="cl80-st4"></a>Ministarstvo vodi evidencije o oduzetim ovlašćenjima i licencama iz stava 3. ovog člana.*
 
 ### VI. KAZNENE ODREDBE
 
@@ -741,6 +756,9 @@ o zaštiti od požara
 - 6) ne organizuje protivpožarnu stražu (član 51);
 - 7) primeti neposrednu opasnost od izbijanja požara ili požar a ne ukloni opasnost, odnosno ne ugasi požar ili o požaru bez odlaganja ne obavesti nadležnu vatrogasnu jedinicu ili policijsku stanicu (član 71. stav 1);
 - 8) lažno prijavi požar ili drugu tehničko-tehnološku nesreću (član 71. stav 2);
+- 8a) ne pribavi saglasnosti u skladu sa čl. 33, 34. i 35. ovog zakona.*
+
+<a id="cl84-st2"></a>Novčanom kaznom u iznosu od 10.000 dinara kazniće se za prekršaj fizičko lice ako spaljuje ostatke strnih useva, smeće i biljne ostatke na otvorenom prostoru (član 50. stav 1).*
 
 ### VII. PRELAZNE I ZAVRŠNE ODREDBE
 

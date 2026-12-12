@@ -1172,8 +1172,6 @@ o visokom obrazovanju
 
 <a id="cl69a-st1"></a>Osnovica za obračun i isplatu plata u visokom obrazovanju ne može biti niža od osnovice za obračun i isplatu u osnovnom i srednjem obrazovanju i vaspitanju.
 
-<a id="cl69a-st2"></a>NAPOMENA IZDAVAČA: Član 23. Zakona o izmenama i dopunama Zakona o visokom obrazovanju ("Službeni glasnik RS", broj 19/2025), kojim je dodat naziv člana i član 69a Zakona, primenjuje se od 1. januara 2026. godine (vidi član 50. Zakona - 19/2025-3).
-
 ###### Član 70 – Sopstveni prihodi
 
 <a id="cl70-st1"></a>Sredstva koja visokoškolska ustanova, odnosno visokoškolska jedinica ostvari, izuzev sredstava koja obezbeđuje Republika, čine sopstveni prihod te visokoškolske ustanove, odnosno jedinice (školarina, pružanje usluga trećim licima, poklon, sponzorstvo i drugi izvori sticanja sredstava).
@@ -1843,10 +1841,6 @@ o visokom obrazovanju
 
 <a id="cl113-st7"></a>**Službeni glasnik RS, broj 19/2025
 
-<a id="cl113-st8"></a>Čl. 114–117.
-
-#### Prestali su da važe (vidi član 25. Zakona - 6/2020-20)
-
 ###### Član 118 – Podaci u evidencijama o studentima
 
 <a id="cl118-st1"></a>Podaci o studentima koje visokoškolska ustanova vodi u evidenciji iz člana 113. stav 1. predstavljaju skup ličnih podataka kojima se određuje njihov identitet, obrazovni i socijalni status i potrebna obrazovna, socijalna i zdravstvena podrška.
@@ -1867,15 +1861,9 @@ o visokom obrazovanju
 
 ###### Član 123 – Ažuriranje i čuvanje podataka
 
-<a id="cl123-st1"></a>Prestali su da važe raniji st. 1-3. (vidi član 25. Zakona - 6/2020-20).
-
-<a id="cl123-st2"></a>Podaci o ličnosti iz evidencija koje vodi visokoškolska ustanova čuvaju se trajno, osim podataka o socijalnom i zdravstvenom statusu studenata koji se čuvaju do prestanka statusa studenta o kome se vode.
-
-<a id="cl123-st3"></a>Prestao je da važi raniji stav 5. (vidi član 25. Zakona - 6/2020-20).
+<a id="cl123-st1"></a>Podaci o ličnosti iz evidencija koje vodi visokoškolska ustanova čuvaju se trajno, osim podataka o socijalnom i zdravstvenom statusu studenata koji se čuvaju do prestanka statusa studenta o kome se vode.
 
 ###### Član 124
-
-<a id="cl124-st1"></a>Prestao je da važi (vidi član 25. Zakona - 6/2020-20)
 
 ###### Član 125 – Javne isprave
 
@@ -1898,8 +1886,6 @@ o visokom obrazovanju
 <a id="cl125-st9"></a>Dodatak diplomi obavezno se izdaje uz diplomu.
 
 <a id="cl125-st10"></a>Opis sistema visokog obrazovanja u Republici u vreme stečenog obrazovanja navedenog u diplomi mora biti priložen dodatku diplome.
-
-<a id="cl125-st11"></a>NAPOMENA IZDAVAČA: Članom 42. Zakona o izmenama i dopunama Zakona o visokom obrazovanju ("Službeni glasnik RS", broj 19/2025) propisano je da se u članu 125. stav 5. posle reči: „kratkog programa studija” dodaju zapeta i reči: „odnosno mikrokredencijala”. Budući da se navedene reči ne nalaze u stavu 5, kao i da su sadržane samo u stavu 6. ovog člana, Redakcija je dopunu sprovela u stavu 6.
 
 ###### Član 126 – Diploma i dodatak diplomi
 
@@ -1968,8 +1954,6 @@ o visokom obrazovanju
 
 <a id="cl130-st4"></a>Za priznavanje strane visokoškolske isprave plaća se republička administrativna taksa.
 
-<a id="cl130-st5"></a>NAPOMENA IZDAVAČA: Prestala je da važi odredba člana 130. stav 1. Zakona u delu koji se odnosi na priznavanje strane visokoškolske isprave radi zapošljavanja, danom početka rada ENIC/NARIC centra u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
-
 ###### Član 131 – Vrednovanje stranih studijskih programa
 
 <a id="cl131-st1"></a>Vrednovanje stranog studijskog programa vrši se na osnovu vrste i nivoa postignutih kompetencija stečenih završetkom studijskog programa, uzimajući u obzir sistem obrazovanja u zemlji u kojoj je visokoškolska isprava stečena, uslove upisa, prava koja proističu iz strane visokoškolske isprave u zemlji u kojoj je stečena i druge relevantne činjenice, bez razmatranja formalnih obeležja i strukture studijskog programa.
@@ -1978,15 +1962,11 @@ o visokom obrazovanju
 
 <a id="cl131-st3"></a>Vrednovanje stranog studijskog programa radi zapošljavanja vrši Nacionalni centar za priznavanje stranih visokoškolskih isprava (u daljem tekstu: ENIC/NARIC centar), kao unutrašnja organizaciona jedinica Ministarstva.
 
-<a id="cl131-st4"></a>Prestao je da važi raniji stav 4. (vidi član 53. Zakona - 27/2018-3)
+<a id="cl131-st4"></a>Jednom izvršeno vrednovanje određenog stranog studijskog programa važi za sve naredne slučajeve priznavanja strane visokoškolske isprave kada je strana visokoškolska isprava stečena završavanjem istog studijskog programa.
 
-<a id="cl131-st5"></a>Jednom izvršeno vrednovanje određenog stranog studijskog programa važi za sve naredne slučajeve priznavanja strane visokoškolske isprave kada je strana visokoškolska isprava stečena završavanjem istog studijskog programa.
+<a id="cl131-st5"></a>Informacije o činjenicama iz stava 1. ovog člana daje ENIC/NARIC centar samostalnoj visokoškolskoj ustanovi.
 
-<a id="cl131-st6"></a>Informacije o činjenicama iz stava 1. ovog člana daje ENIC/NARIC centar samostalnoj visokoškolskoj ustanovi.
-
-<a id="cl131-st7"></a>U postupku vrednovanja radi priznavanja domaće visokoškolske isprave u inostranstvu, informacije o samostalnoj visokoškolskoj ustanovi i sistemu obrazovanja daje ENIC/NARIC centar.
-
-<a id="cl131-st8"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredba člana 131. stav 3. Zakona u delu u kojem je propisano da je ENIC/NARIC centar organizaciona jedinica Ministarstva i člana 131. stav 4. Zakona, danom početka rada ENIC/NARIC centra u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
+<a id="cl131-st6"></a>U postupku vrednovanja radi priznavanja domaće visokoškolske isprave u inostranstvu, informacije o samostalnoj visokoškolskoj ustanovi i sistemu obrazovanja daje ENIC/NARIC centar.
 
 ###### Član 132 – Priznavanje strane visokoškolske isprave radi nastavka obrazovanja
 
@@ -2003,8 +1983,6 @@ o visokom obrazovanju
 <a id="cl132-st6"></a>Ukoliko nije drugačije propisano, na postupak akademskog priznavanja primenjuje se zakon kojim se uređuje opšti upravni postupak.
 
 ###### Član 133 – Priznavanje strane visokoškolske isprave radi zapošljavanja
-
-<a id="cl133-st1"></a>Prestao je da važi (vidi član 53. Zakona - 27/2018-3)
 
 ###### Član 134 – Evidencija o sprovedenom postupku priznavanja
 
@@ -2191,8 +2169,6 @@ o visokom obrazovanju
 
 <a id="cl150-st6"></a>Započeti postupci za priznavanje strane visokoškolske isprave, odnosno vrednovanja stranog studijskog programa prema propisima koji su važili do stupanja na snagu ovog zakona, okončaće se po tim propisima.
 
-<a id="cl150-st7"></a>Prestao je da važi raniji stav 7. (vidi član 15. Zakona - 6/2020-3).
-
 ###### Član 151 – Zahtev za redovnu akreditaciju i spoljašnju proveru kvaliteta
 
 <a id="cl151-st1"></a>Visokoškolska ustanova kojoj je izdato uverenje o akreditaciji ustanove, odnosno studijskog programa, u skladu sa propisima koji su važili do stupanja na snagu ovog zakona, dužna je da podnese zahtev za redovnu akreditaciju u roku od šest godina od dana izdavanja uverenja o akreditaciji.
@@ -2208,8 +2184,6 @@ o visokom obrazovanju
 <a id="cl152-st1"></a>Univerzitet će objaviti konkurs za izbor menadžera u roku od devet meseci od dana stupanja na snagu ovog zakona.
 
 ###### Član 153
-
-<a id="cl153-st1"></a>Prestao je da važi (vidi član 25. Zakona - 6/2020-20)
 
 ###### Član 154 – Nacionalni okvir kvalifikacija
 

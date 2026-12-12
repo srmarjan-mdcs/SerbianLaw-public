@@ -412,9 +412,7 @@ o budžetskom sistemu
 
 ###### Član 22 – Iskazivanje sopstvenih prihoda
 
-<a id="cl22-st1"></a>Finansiranje nadležnosti Republike Srbije
-
-###### Član 23
+###### Član 23 – Finansiranje nadležnosti Republike Srbije
 
 <a id="cl23-st1"></a>Za finansiranje nadležnosti Republike Srbije, budžetu Republike Srbije pripadaju javni prihodi i primanja, i to:
 
@@ -642,13 +640,15 @@ o budžetskom sistemu
 - 1) mišljenje Fiskalnog saveta o nacrtu Fiskalne strategije;
 - 2) mišljenje Narodne banke Srbije o nacrtu Fiskalne strategije.
 
-#### ***Službeni glasnik RS, broj 94/2024
+<a id="cl27d-st4"></a>**Službeni glasnik RS, broj 138/2022
 
-###### Član 27đ – ****Službeni glasnik RS, broj 80/2026
+<a id="cl27d-st5"></a>***Službeni glasnik RS, broj 94/2024
 
-<a id="cl27đ-st1"></a>Fiskalna pravila
+<a id="cl27d-st6"></a>****Službeni glasnik RS, broj 80/2026
 
-###### Član 27e
+###### Član 27đ
+
+###### Član 27e – Fiskalna pravila
 
 <a id="cl27e-st1"></a>Fiskalna pravila odnose se na sektor države i ona mogu biti opšta i posebna.
 
@@ -726,6 +726,8 @@ o budžetskom sistemu
 <a id="cl27ž-st9"></a>Pri odobravanju prekoračenja Ministarstvo će voditi računa kako o opravdanosti zahteva, tako i o mogućnosti da se zahtev uklopi u planirani deficit konsolidovanog sektora države za narednu godinu.
 
 <a id="cl27ž-st10"></a>Ukoliko lokalna vlast prekorači limit za deficit u određenoj godini, bez odobrenja Ministarstva, ministar obustavlja prenos transfernih sredstava iz budžeta Republike Srbije, odnosno pripadajući deo poreza na zarade i poreza na dobit preduzeća u narednoj budžetskoj godini za iznos prekoračenja.
+
+#### ***Službeni glasnik RS, broj 94/2024
 
 ###### Član 27z – Izuzetne okolnosti
 
@@ -916,9 +918,7 @@ o budžetskom sistemu
 
 ###### Član 34
 
-<a id="cl34-st1"></a>Uputstvo za pripremu budžeta Republike Srbije
-
-###### Član 35
+###### Član 35 – Uputstvo za pripremu budžeta Republike Srbije
 
 <a id="cl35-st1"></a>Po donošenju Fiskalne strategije, Ministarstvo dostavlja direktnim korisnicima sredstava budžeta Republike Srbije uputstvo za izradu srednjoročnih i finansijskih planova za pripremu budžeta Republike Srbije.
 
@@ -933,13 +933,13 @@ o budžetskom sistemu
 - 7) način na koji će korisnici u obrazloženju predloga finansijskog plana iskazati rodnu analizu rashoda i izdataka;
 - 8) način na koji će korisnici u predlogu finansijskog plana iskazati rashode i izdatke koji se odnose na zaštitu i unapređenje životne sredine.
 
-#### **Službeni glasnik RS, broj 103/2015
+<a id="cl35-st3"></a>**Službeni glasnik RS, broj 103/2015
 
-###### Član 36 – ***Službeni glasnik RS, broj 94/2024
+<a id="cl35-st4"></a>***Službeni glasnik RS, broj 94/2024
 
-<a id="cl36-st1"></a>Uputstvo za izradu odluke o budžetu lokalne vlasti
+###### Član 36
 
-###### Član 36a
+###### Član 36a – Uputstvo za izradu odluke o budžetu lokalne vlasti
 
 <a id="cl36a-st1"></a>Ministarstvo dostavlja lokalnoj vlasti uputstvo za izradu odluke o budžetu lokalne vlasti.
 
@@ -1238,11 +1238,11 @@ o budžetskom sistemu
 
 <a id="cl54a-st3"></a>Vlada će, na predlog Ministarstva, bliže urediti sadržinu, način pripreme i ocene, kao i praćenje sprovođenja i izveštavanje o realizaciji kapitalnih projekata.
 
-###### Član 55 – **Službeni glasnik RS, broj 103/2015
+<a id="cl54a-st4"></a>**Službeni glasnik RS, broj 103/2015
 
-<a id="cl55-st1"></a>Upravljanje preuzetim obavezama
+###### Član 55
 
-###### Član 56
+###### Član 56 – Upravljanje preuzetim obavezama
 
 <a id="cl56-st1"></a>Prilikom preuzimanja obaveza, direktni i indirektni korisnici budžetskih sredstava dužni su da se pridržavaju smernica o rokovima i uslovima plaćanja, koje određuje ministar, odnosno lokalni organ uprave nadležan za finansije.
 
@@ -1487,11 +1487,11 @@ o budžetskom sistemu
 
 <a id="cl70-st5"></a>Izveštaj o korišćenju sredstava stalne budžetske rezerve dostavlja se Narodnoj skupštini, odnosno skupštini lokalne vlasti, uz završni račun budžeta.
 
-###### Član 70a – **Službeni glasnik RS, broj 101/2010
+<a id="cl70-st6"></a>**Službeni glasnik RS, broj 101/2010
 
-<a id="cl70a-st1"></a>Odgovornost funkcionera, odnosno rukovodioca direktnog, odnosno indirektnog korisnika budžetskih sredstava
+###### Član 70a
 
-###### Član 71
+###### Član 71 – Odgovornost funkcionera, odnosno rukovodioca direktnog, odnosno indirektnog korisnika budžetskih sredstava
 
 <a id="cl71-st1"></a>Funkcioner, odnosno rukovodilac direktnog, odnosno indirektnog korisnika budžetskih sredstava, odgovoran je za preuzimanje obaveza, njihovu verifikaciju, izdavanje naloga za plaćanje koje treba izvršiti iz sredstava organa kojim rukovodi i izdavanje naloga za uplatu sredstava koja pripadaju budžetu, kao i za davanje podataka o izvršenim plaćanjima i ostvarenim prihodima i primanjima.
 
@@ -1766,8 +1766,6 @@ o budžetskom sistemu
 <a id="cl83-st5"></a>Ministar propisuje program za stručno obrazovanje i uslove i postupak sertifikovanja, odnosno polaganja ispita za sticanje profesionalnog zvanja ovlašćeni interni revizor u javnom sektoru, stručno osposobljavanje, usavršavanje i daje smernice i uputstva za obavljanje poslova iz stava 2. ovog člana.
 
 <a id="cl83-st6"></a>VII. BUDŽETSKA INSPEKCIJA
-
-<a id="cl83-st7"></a>Čl. 84-91.
 
 ### VIII. EKSTERNA REVIZIJA
 
@@ -2152,8 +2150,6 @@ o budžetskom sistemu
 #### *6Službeni glasnik RS, broj 92/2023
 
 ###### Član 93a – Registar
-
-<a id="cl93a-st1"></a>Prestao je da važi (vidi član 18. Zakona - 68/2015-22)
 
 ###### Član 93b – Centralizovani obračun primanja
 

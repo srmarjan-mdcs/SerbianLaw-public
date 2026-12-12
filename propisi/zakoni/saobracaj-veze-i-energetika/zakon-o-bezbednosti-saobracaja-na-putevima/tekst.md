@@ -361,7 +361,7 @@ o bezbednosti saobraćaja na putevima
 
 ###### Član 19
 
-<a id="cl19-st1"></a>IV. PRAVILA SAOBRAĆAJA
+### IV. PRAVILA SAOBRAĆAJA
 
 #### 1. Opšte odredbe
 
@@ -604,8 +604,6 @@ o bezbednosti saobraćaja na putevima
 - 4) 50 km/h – za autobuse sa priključnim vozilom za prevoz lica, za gradske autobuse, autobuse koji, pored ugrađenih sedišta imaju i određena mesta za stajanje,
 - 5) 40 km/h – za traktore, odnosno 30 km/h kada se u priključnom vozilu koje vuče traktor prevozi najmanje jedno lice,
 - 6) 20 km/h – za turistički voz i radnu mašinu na kojoj se prevoze lica.
-
-<a id="cl45-st2"></a>Prestao je da važi raniji stav 2. (vidi član 78. Zakona - 96/2015-106).
 
 #### 6. Skretanje
 
@@ -1408,8 +1406,6 @@ o bezbednosti saobraćaja na putevima
 
 ###### Član 115
 
-<a id="cl115-st1"></a>Prestao je da važi (vidi član 123. Zakona - 41/2018-32)
-
 #### 30. Prevoz lica vozilima
 
 ###### Član 116
@@ -1851,8 +1847,6 @@ o bezbednosti saobraćaja na putevima
 ### VIII. PUTEVI
 
 ###### Član 156
-
-<a id="cl156-st1"></a>Prestao je da važi (vidi član 123. Zakona - 41/2018-32)
 
 ### IX. TEHNIČKO REGULISANJE SAOBRAĆAJA
 
@@ -3254,15 +3248,9 @@ o bezbednosti saobraćaja na putevima
 
 ###### Član 243
 
-<a id="cl243-st1"></a>Prestao je da važi (vidi član 78. Zakona - 96/2015-106)
-
 ###### Član 244
 
-<a id="cl244-st1"></a>Prestao je da važi (vidi član 78. Zakona - 96/2015-106)
-
 ###### Član 245
-
-<a id="cl245-st1"></a>Prestao je da važi (vidi član 78. Zakona - 96/2015-106)
 
 ### XV. VOZILA
 
@@ -3733,7 +3721,7 @@ o bezbednosti saobraćaja na putevima
 - 2) da su priloženi dokazi o obaveznom osiguranju vozila,
 - 3) da su izmireni propisani troškovi za izdavanje registracione nalepnice.
 
-###### Član 271 – Prestali su da važe raniji st. 3. i 4. (vidi Odluku US - 32/2013-22)
+###### Član 271
 
 <a id="cl271-st1"></a>Vozilo se registruje na ime vlasnika.
 
@@ -4205,8 +4193,9 @@ o bezbednosti saobraćaja na putevima
 - 1) zabrani ovlašćenom licu, organu ili organizaciji upravljanje saobraćajem koje se izvodi protivno zakonu i drugim propisima, tehničkim normativima i standardima, normama kvaliteta i upotrebe materijala,
 - 2) naredi otklanjanje nedostataka u utvrđenom roku, ako utvrdi da se prilikom proizvodnje i upotrebe materijala pri proizvodnji, postavljanju i upotrebi saobraćajne signalizacije, ne primenjuju tehnički propisi, tehnički normativi i standardi i norme kvaliteta, a ako se u utvrđenom roku nedostaci ne otklone, zabrani, odnosno obustavi dalju upotrebu i postavljanje saobraćajne signalizacije,
 - 3) isključi iz saobraćaja vozača koji tokom obavljanja drumskog prevoza na javnim putevima kod sebe nema važeću Karticu ili upisan međunarodni kôd «95» u vozačku dozvolu.
+- 4) prestala je da važi (vidi član 78. Zakona - 96/2015-106)
 
-###### Član 302 – 4) prestala je da važi (vidi član 78. Zakona - 96/2015-106)
+###### Član 302
 
 <a id="cl302-st1"></a>Nadzor nad radom Agencije za bezbednost saobraćaja obavljaju ministarstva nadležna za saobraćaj, zdravlje i prosvetu i Ministarstvo unutrašnjih poslova, shodno svom delokrugu.
 
@@ -4330,9 +4319,7 @@ o bezbednosti saobraćaja na putevima
 
 - 1. Posebne nadležnosti u prekršajnom postupku
 
-<a id="cl311-st5"></a>Čl. 312-313.
-
-###### Član 314 – Prestali su da važe (vidi Odluku US - 9/2016-175)
+###### Član 314
 
 <a id="cl314-st1"></a>Ukoliko se verodostojna isprava iz člana 322. ovog zakona, koristi za dokazivanje prekršaja za koji je propisana novčana kazna u fiksnom iznosu ili je ovaj prekršaj uočen i dokumentovan neposrednim opažanjem policijskog službenika, odnosno drugog lica koje vrši neposredno regulisanje saobraćaja, u skladu sa ovim zakonom, a učinilac prekršaja nije zatečen na licu mesta, organ će pozvati vlasnika, odnosno korisnika vozila da pruži podatke o identitetu lica koje je upravljalo vozilom, što je vlasnik, odnosno korisnik vozila dužan da učini.
 
@@ -5693,10 +5680,6 @@ o bezbednosti saobraćaja na putevima
 <a id="izm-24-2018-cl163-st2"></a>Podzakonski akti doneti na osnovu Zakona o bezbednosti saobraćaja na putevima („Službeni glasnik RS”, br. 41/09, 53/10, 101/11, 32/13 – US, 55/14, 96/15 – dr. zakon i 9/16 – US) ostaju na snazi dok se ne donesu novi, koji regulišu istu materiju, na osnovu ovog zakona, osim ukoliko nisu u suprotnosti sa odredbama ovog zakona.
 
 <a id="izm-24-2018-cl163-st3"></a>Odredba člana 51. ovog zakona, koja se odnosi na član 182. stav 5. tačka 5) Zakona o bezbednosti saobraćaja na putevima („Službeni glasnik RS”, br. 41/09, 53/10, 101/11, 32/13 – US, 55/14, 96/15 – dr. zakon i 9/16 – US) primenjuje se na vozača kojem je probna vozačka dozvola izdata nakon stupanja na snagu ovog zakona.
-
-<a id="izm-24-2018-cl163-st4"></a>Prestali su da važe raniji st. 4. i 5. (vidi član 5. Zakona - 23/2019-3)
-
-<a id="izm-24-2018-cl163-st5"></a>Prestao je da važi raniji stav 6. (vidi član 72. Zakona - 76/2023-9)
 
 ###### Član 164
 

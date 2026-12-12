@@ -4,8 +4,6 @@ o akcizama
 
 „Službeni glasnik RS“, br. 22 od 31. marta 2001, 73 od 24. decembra 2001, 80 od 26. novembra 2002, 80 od 26. novembra 2002 - dr. zakon, 43 od 22. aprila 2003, 72 od 18. jula 2003, 43 od 20. aprila 2004, 55 od 21. maja 2004, 135 od 21. decembra 2004, 46 od 2. juna 2005, 101 od 21. novembra 2005 - dr. zakon, 61 od 30. juna 2007, 5 od 22. januara 2009, 31 od 30. aprila 2009, 101 od 29. decembra 2010, 43 od 14. juna 2011, 101 od 30. decembra 2011, 93 od 28. septembra 2012, 119 od 17. decembra 2012, 47 od 29. maja 2013, 68 od 3. jula 2014 - dr. zakon, 142 od 25. decembra 2014, 55 od 25. juna 2015, 103 od 14 decembra 2015, 108 od 29. decembra 2016, 30 od 20. aprila 2018, 153 od 21. decembra 2020, 53 od 28. maja 2021, 75 od 6. septembra 2023, 94 od 28. novembra 2024, 109 od 4. decembra 2025, 80 od 31. avgusta 2026.
 
-NAPOMENA IZDAVAČA: Vlada Republike Srbije ovlašćena je da objavljuje usklađene dinarske iznose akciza utvrđene zakonom. Usklađeni iznosi akciza objavljeni su u „Službenom glasniku RS“, br. 3 od 22. januara 2010, 4 od 28. januara 2011, 6 od 27. januara 2012, 8 od 3. februara 2012 - ispravka, 8 od 25. januara 2013, 4 od 17. januara 2014, 4 od 17. januara 2014, 4 od 16. januara 2015, 5 od 20. januara 2015, 5 od 25. januara 2016, 5 od 25. januara 2016, 7 od 31. januara 2017, 18 od 9. marta 2018.(1), 18 od 9. marta 2018.(2) i 4 od 25. januara 2019, 5 od 22. januara 2020, 11 od 12. februara 2021, 30 od 5. aprila 2024, 10 od 31. januara 2025, 12 od 7. februara 2025. i 12 od 6. februara 2026.
-
 Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. stav 1. tač. 1), 2) i 3) Zakona o akcizama („Službeni glasnik RS”, br. 87/2026, 90/2026, 92/2026, 95/2026, 96/2026, 98/2026, 101/2026, 105/2026, 109/2026, 112/2026, 115/2026, 120/2026) zbog povećanja proizvođačkih cena derivata nafte usled rasta cene sirove nafte na svetskom tržištu, privremeno se smanjuju iznosi akciza utvrđeni u skladu sa Zakonom o akcizama („Službeni glasnik RS”, br. 22/01, 73/01, 80/02, 80/02 – dr. zakon, 43/03, 72/03, 43/04, 55/04, 135/04, 46/05, 101/05 – dr. zakon, 61/07, 5/09, 31/09, 101/10, 43/11, 101/11, 93/12, 119/12, 47/13, 68/14 – dr. zakon, 142/14, 55/15, 103/15, 108/16, 30/18, 153/20, 53/21, 75/23, 94/24 i 109/25) na olovni benzin, bezolovni benzin i gasna ulja. Ova odluka primenjuje se počev od počev od 14. septembra 2026. godine zaključno sa 6. decembrom 2026. godine (vidi tačku 2. Odluke - 87/2026-9, 90/2026-15, 92/2026-16, 95/2026-3, 96/2026-21, 98/2026-11, 101/2026-11, 105/2026-3, 109/2026-3, 112/2026-39, 115/2026-3, 120/2026-3).
 
 ### I. OSNOVNE ODREDBE
@@ -38,8 +36,6 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
   - (2) učestvuju u postupku za dobijanje, obnavljanje i oduzimanje akcizne dozvole;
   - (3) vode registre proizvođača alkoholnih pića i kafe, evidencije uvoznika alkoholnih pića i kafe, kao i druge registre u vezi sa akciznim proizvodima;
 - 13) „sistem e-akciza” je centralizovani informacioni sistem kojim upravlja ministarstvo nadležno za poslove finansija, a koji preuzima podatke iz drugih registara i evidencija koji se vode kod nadležnih organa, kao i podatke u vezi sa akciznim proizvodima, obveznicima akcize i učesnicima u prometu, omogućava podnošenje elektronskih zahteva za izdavanje kontrolnih akciznih markica, kontrolnih akciznih markica sa QR kodom, produkcionih kodova, elektronskih zahteva za izdavanje i obnavljanje dozvola za akcizna skladišta, upravljanje poslovnim procesima i komunikaciju između korisnika sistema e-akciza u vezi sa akciznim proizvodima i koji evidentira, čuva i obrađuje podatke u vezi sa kretanjem akciznih proizvoda.
-
-<a id="cl1a-st2"></a>Prestali su da važe raniji st. 2. i 3. (vidi član 31. Zakona – 61/2007-5).
 
 ### II. PREDMET OPOREZIVANJA
 
@@ -74,8 +70,6 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 ###### Član 5
 
-<a id="cl5-st1"></a>IV. OBVEZNIK AKCIZE
-
 ###### Član 6
 
 <a id="cl6-st1"></a>Obveznik akcize je proizvođač, odnosno uvoznik akciznih proizvoda.
@@ -95,9 +89,11 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl6-st4"></a>Akcizni proizvodi iz stava 3. ovog člana koji ne ispunjavaju uslove za stavljanje u promet u skladu sa zakonom, oduzeće se u skladu sa propisom kojim se uređuje poreski postupak i poreska administracija.
 
-###### Član 7 – **Službeni glasnik RS, broj 108/2016
+<a id="cl6-st5"></a>**Službeni glasnik RS, broj 108/2016
 
-<a id="cl7-st1"></a>V. OSNOVICA AKCIZE
+###### Član 7
+
+### V. OSNOVICA AKCIZE
 
 ###### Član 8
 
@@ -239,9 +235,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 ###### Član 9b – **Službeni glasnik RS, broj 119/2012
 
-<a id="cl9b-st1"></a>Duvanske prerađevine
-
-###### Član 10
+###### Član 10 – Duvanske prerađevine
 
 <a id="cl10-st1"></a>Na duvanske prerađevine (cigarete, cigare, cigarilose, duvan za pušenje i ostale duvanske prerađevine) plaća se akciza utvrđena odredbama čl. 40a, 40b, 40g i 40d ovog zakona, a na nesagorevajući duvan akciza se plaća u skladu sa stavom 11. ovog člana, osim na duvanske prerađevine koje služe za testiranje kontrole kvaliteta proizvoda.
 
@@ -290,9 +284,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 ###### Član 11 – Etil-alkohol (etanol)
 
-<a id="cl11-st1"></a>Alkoholna pića
-
-###### Član 12
+###### Član 12 – Alkoholna pića
 
 <a id="cl12-st1"></a>Alkoholnim pićima smatraju se pića koja se, u zavisnosti od sirovina od kojih se proizvode i sadržaja etanola, stavljaju u promet kao takva vrsta pića u skladu sa propisom o kvalitetu i drugim zahtevima za alkoholna pića.
 
@@ -313,13 +305,13 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl12a-st3"></a>Na alkoholna pića iz stava 2. ovog člana koja su u pakovanju različitom od jednog litra, akciza se plaća srazmerno pakovanju.
 
-#### **Službeni glasnik RS, broj 75/2023
+<a id="cl12a-st4"></a>**Službeni glasnik RS, broj 75/2023
 
-###### Član 13 – ***Službeni glasnik RS, broj 12/2026
+<a id="cl12a-st5"></a>***Službeni glasnik RS, broj 12/2026
 
-<a id="cl13-st1"></a>Kafa
+###### Član 13
 
-###### Član 14
+###### Član 14 – Kafa
 
 <a id="cl14-st1"></a>Kafom u smislu ovog zakona smatra se:
 
@@ -396,13 +388,9 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 ###### Član 15 – So za ishranu
 
-<a id="cl15-st1"></a>Luksuzni proizvodi
+###### Član 16 – Luksuzni proizvodi
 
-###### Član 16
-
-<a id="cl16-st1"></a>Indeksacija
-
-###### Član 17
+###### Član 17 – Indeksacija
 
 <a id="cl17-st1"></a>Dinarski iznosi akciza iz člana 9. st. 1. i 5, čl. 12a, 14, 14a, 14b, 40o i 40h ovog zakona usklađuju se godišnjim indeksom potrošačkih cena u kalendarskoj godini koja prethodi godini u kojoj se usklađivanje vrši, prema podacima republičkog organa nadležnog za poslove statistike.
 
@@ -553,13 +541,13 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl21a-st2"></a>Akcizu obračunava nadležni carinski organ.
 
-###### Član 21b – **Službeni glasnik RS, broj 93/2012
+<a id="cl21a-st3"></a>**Službeni glasnik RS, broj 93/2012
+
+###### Član 21b
 
 ###### Član 22
 
-<a id="cl22-st1"></a>Posebni slučajevi obračunavanja akcize
-
-###### Član 22a
+###### Član 22a – Posebni slučajevi obračunavanja akcize
 
 <a id="cl22a-st1"></a>Obaveza obračunavanja akcize nastaje i:
 
@@ -610,11 +598,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 ###### Član 27 – Kamata
 
-<a id="cl27-st1"></a>Prestao je da važi (vidi član 192. Zakona – 80/2002-1)
-
 ###### Član 28 – Prinudna naplata
-
-<a id="cl28-st1"></a>Prestao je da važi (vidi član 192. Zakona – 80/2002-1)
 
 ###### Član 29 – Mesto plaćanja akcize
 
@@ -658,9 +642,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 ###### Član 32 – ***Službeni glasnik RS, broj 47/2013
 
-<a id="cl32-st1"></a>Popis zaliha
-
-###### Član 33
+###### Član 33 – Popis zaliha
 
 ###### Član 34
 
@@ -670,13 +652,9 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 ###### Član 35
 
-<a id="cl35-st1"></a>Prestao je da važi (vidi član 192. Zakona – 80/2002-1)
-
 ### XI. KONTROLA OBRAČUNAVANJA I PLAĆANJA AKCIZE
 
 ###### Član 36
-
-<a id="cl36-st1"></a>Prestao je da važi (vidi član 192. Zakona – 80/2002-1)
 
 ### XII. POVRAĆAJ I REFAKCIJA AKCIZE
 
@@ -685,8 +663,6 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 <a id="cl37-st1"></a>Obveznik akcize – proizvođač akciznih proizvoda ima pravo na povraćaj iznosa plaćene akcize na proizvode koji su nabavljeni od proizvođača, odnosno uvoznika akciznih proizvoda ili ih proizvođač sam proizvodi, odnosno uvozi, a za koje je saglasno članu 20. ovog zakona izvršeno umanjenje akcize, a upotrebljeni su u proizvodnji akciznih proizvoda na koje se ne plaća akciza saglasno članu 19. ovog zakona.
 
 ###### Član 38 – Pravo na kamatu
-
-<a id="cl38-st1"></a>Prestao je da važi (vidi član 192. Zakona – 80/2002-1)
 
 ###### Član 39 – Refakcija akcize
 
@@ -1074,31 +1050,17 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 ###### Član 41
 
-<a id="cl41-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 41a
-
-<a id="cl41a-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
 
 ###### Član 42
 
-<a id="cl42-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 43
-
-<a id="cl43-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
 
 ###### Član 44
 
-<a id="cl44-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 45
 
-<a id="cl45-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 46
-
-<a id="cl46-st1"></a>Prestao je da važi (vidi član 192. Zakona – 80/2002-1)
 
 ###### Član 46a
 

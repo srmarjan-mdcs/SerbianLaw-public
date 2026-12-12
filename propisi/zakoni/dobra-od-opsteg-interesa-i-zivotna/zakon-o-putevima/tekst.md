@@ -354,8 +354,6 @@ o putevima
 
 ###### Član 20 – Naknade za upotrebu javnog puta
 
-<a id="cl20-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267).
-
 ###### Član 21 – Zabrana diskriminacije
 
 <a id="cl21-st1"></a>Naknade za upotrebu javnih puteva ne mogu da se određuju na način na koji bi se diskriminisali korisnici javnih puteva prema nacionalnosti, državnoj pripadnosti, odnosno poslovnom sedištu, registraciji vozila, mestu polaska, odnosno odredištu.
@@ -364,29 +362,17 @@ o putevima
 
 ###### Član 22 – Ovlašćenje za utvrđivanje visine naknada
 
-<a id="cl22-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267).
-
 ###### Član 23 – Uplata sredstava ostvarenih od naknade
-
-<a id="cl23-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267).
 
 ###### Član 24 – Namena korišćenja sredstava ostvarenih od naknada
 
-<a id="cl24-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267).
-
 ###### Član 25 – Oslobađanje od obaveze plaćanja naknada
 
-<a id="cl25-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267).
-
 ###### Član 26
-
-<a id="cl26-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267).
 
 ### VI. PUTARINA
 
 ###### Član 27 – Način određivanja i plaćanja
-
-<a id="cl27-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267).
 
 ###### Član 28 – Elektronska naplata putarine (ENP)
 
@@ -404,11 +390,7 @@ o putevima
 
 ###### Član 30 – Zaštita podataka o ličnosti
 
-<a id="cl30-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267).
-
 ###### Član 31
-
-<a id="cl31-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267).
 
 ### VII. ZAŠTITA JAVNIH PUTEVA I VANREDNI PREVOZ
 

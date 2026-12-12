@@ -197,8 +197,6 @@ o energetici
 
 <a id="cl2-st2"></a>Svi izrazi u ovom zakonu upotrebljeni u muškom rodu podrazumevaju se i u ženskom rodu i obrnuto.
 
-<a id="cl2-st3"></a>1NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 2. stav 1. tač. 5), 23), 82), 88), 89) i 126) u delu koji se odnosi na naftu i derivate nafte, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
 ### II. ENERGETSKA POLITIKA I PLANIRANJE RAZVOJA ENERGETIKE
 
 ###### Član 3 – Ciljevi energetske politike
@@ -742,8 +740,6 @@ o energetici
 
 <a id="cl18-st4"></a>Operatori sistema dužni su da obezbede tajnost komercijalno osetljivih i poslovnih podataka energetskih subjekata i kupaca energije i energenata, kao i tajnost komercijalno osetljivih podataka i informacija o svojim aktivnostima, u skladu sa ovim zakonom i drugim propisima.
 
-<a id="cl18-st5"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 18. u delu koji se odnosi na oblast nafte i derivata nafte, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
 ###### Član 19 – Licenca
 
 <a id="cl19-st1"></a>Licenca za obavljanje energetskih delatnosti se izdaje na zahtev domaćeg pravnog lica, odnosno preduzetnika u skladu sa ovim zakonom.
@@ -763,8 +759,6 @@ o energetici
 <a id="cl19-st8"></a>Rešenje Ministarstva odnosno gradskog, odnosno opštinskog veća u slučaju toplotne energije je konačno i protiv njega se može pokrenuti upravni spor.
 
 <a id="cl19-st9"></a>**Službeni glasnik RS, broj 94/2024
-
-<a id="cl19-st10"></a>NAPOMENA IZDAVAČA: Odredba člana 13. Zakona o izmenama i dopunama Zakona o energetici ("Službeni glasnik RS", broj 94/2024) koja se odnosi na član 19. – izdavanje licence za obavljanje energetske delatnosti snabdevanje električnom energijom na zahtev stranog pravnog lica koje je registrovano i koje obavlja ovu delatnost u ugovornoj strani Energetske zajednice, primenjivaće se od 31. decembra 2028. godine (vidi član 127. Zakona - 94/2024-204).
 
 ###### Član 20
 
@@ -909,10 +903,6 @@ o energetici
 
 <a id="cl27-st9"></a>Saglasnost za skladištenje i snabdevanje za sopstvene potrebe
 
-<a id="cl27-st10"></a>Čl. 28. i 29.
-
-#### Prestali su da važe (vidi član 78. Zakona - 109/2025-159)
-
 ###### Član 30 – Energetska dozvola
 
 <a id="cl30-st1"></a>Energetski objekti se grade u skladu sa zakonom kojim se uređuju uslovi i način uređenja prostora, uređivanje i korišćenje građevinskog zemljišta i izgradnja objekata, tehničkim i drugim propisima, a po prethodno pribavljenoj energetskoj dozvoli koja se izdaje u skladu sa ovim zakonom.
@@ -1054,8 +1044,6 @@ o energetici
 
 <a id="cl35a-st6"></a>**Službeni glasnik RS, broj 94/2024
 
-<a id="cl35a-st7"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 35a u delu koji se odnosi na saglasnost za skladištenje i snabdevanje za sopstvene potrebe, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
 ###### Član 35b – Postupanje po zahtevu
 
 <a id="cl35b-st1"></a>Po zahtevu za izdavanje, odnosno izmenu upravnog akta organ nadležan za rešavanje u rokovima propisanom ovim zakonom donosi rešenje u formi elektronskog dokumenta.
@@ -1070,8 +1058,6 @@ o energetici
 
 <a id="cl35b-st6"></a>**Službeni glasnik RS, broj 94/2024
 
-<a id="cl35b-st7"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 35b u delu koji se odnosi na saglasnost za skladištenje i snabdevanje za sopstvene potrebe, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
 ###### Član 35v – Način dostave
 
 <a id="cl35v-st1"></a>Podnesci i dokumenta dostavljaju se elektronskim putem, u skladu sa zakonom kojim se uređuje elektronska uprava.
@@ -1080,15 +1066,11 @@ o energetici
 
 <a id="cl35v-st3"></a>Ministarstvo nadležno za oblast energetike bliže uređuje način razmene dokumenata i podnesaka iz stava 1. ovog člana.
 
-<a id="cl35v-st4"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 35v u delu koji se odnosi na saglasnost za skladištenje i snabdevanje za sopstvene potrebe, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
 ###### Član 35g – Forma dokumenata koji se dostavljaju
 
 <a id="cl35g-st1"></a>Dokumenti koji se dostavljaju elektronskim putem u skladu sa članom 35đ ovog zakona, dostavljaju se u formi elektronskog dokumenta sastavljenog u skladu sa zakonom koji uređuje elektronski dokument.
 
 <a id="cl35g-st2"></a>Izuzetno od stava 1. ovog člana, ako plaćanje takse nije izvršeno elektronskim putem, dokaz o plaćanju takse može se dostaviti i u elektronskom formatu, koji nije potpisan kvalifikovanim elektronskim potpisom.
-
-<a id="cl35g-st3"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 35g u delu koji se odnosi na saglasnost za skladištenje i snabdevanje za sopstvene potrebe, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
 
 ###### Član 35d – Dostava rešenja
 
@@ -1115,13 +1097,9 @@ o energetici
 
 <a id="cl35d-st10"></a>**Službeni glasnik RS, broj 94/2024
 
-<a id="cl35d-st11"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 35d u delu koji se odnosi na saglasnost za skladištenje i snabdevanje za sopstvene potrebe, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
 ###### Član 35đ – Potvrda dostave
 
 <a id="cl35đ-st1"></a>Kada se rešenje dostavlja elektronskim putem, uredna dostava se dokazuje elektronskom potvrdom o prijemu dokumenta (dostavnica).
-
-<a id="cl35đ-st2"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 35đ u delu koji se odnosi na saglasnost za skladištenje i snabdevanje za sopstvene potrebe, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
 
 ###### Član 35e – Elektronska oglasna tabla nadležnog organa
 
@@ -1129,13 +1107,9 @@ o energetici
 
 <a id="cl35e-st2"></a>**Službeni glasnik RS, broj 94/2024
 
-<a id="cl35e-st3"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 35e u delu koji se odnosi na saglasnost za skladištenje i snabdevanje za sopstvene potrebe, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
 ###### Član 35ž – Shodna primena propisa
 
 <a id="cl35ž-st1"></a>Na pitanja koja se odnose na postupke u vezi sa energetskom dozvolom, licencom za obavljanje energetske delatnosti i saglasnošću za skladištenje i snabdevanje za sopstvene potrebe, a koja ovim zakonom nisu posebno uređena, primenjuje se zakon kojim se uređuje opšti upravni postupak.
-
-<a id="cl35ž-st2"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 35ž u delu koji se odnosi na saglasnost za skladištenje i snabdevanje za sopstvene potrebe, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
 
 ###### Član 36 – Direktni gasovod
 
@@ -1838,8 +1812,6 @@ o energetici
 
 <a id="cl64i-st4"></a>Na zahtev nadležnog odbora Narodne skupštine, Republička komisija je dužna da dostavi izveštaj i za period kraći od jedne godine.
 
-<a id="cl64i-st5"></a>Čl. 65-87.
-
 ### VI. CENE ENERGIJE, ENERGENATA I USLUGA
 
 ###### Član 88
@@ -1996,8 +1968,6 @@ o energetici
 <a id="cl94-st4"></a>Proizvođač električne energije je dužan da podatke iz stava 2. tačka 13) ovog člana, stavi na raspolaganje Agenciji, operatoru sistema, organu nadležnom za poslove konkurencije i Sekretarijatu Energetske zajednice u skladu sa Ugovorom o osnivanju Energetske zajednice, u cilju provere osnovanosti odluka o angažovanju kapaciteta i ponašanja učesnika na organizovanom tržištu električne energije, aukcijama za raspodelu kapaciteta, bilateralnim tržištima, tržištu pomoćnih usluga i balansnom tržištu.
 
 <a id="cl94-st5"></a>**Službeni glasnik RS, broj 94/2024
-
-<a id="cl94-st6"></a>NAPOMENA IZDAVAČA: Članom 44. Zakona o izmenama i dopunama Zakona o energetici ("Službeni glasnik RS", broj 94/2024) predviđeno je da se u stavu 2. tačka 13) menja. Redakcija je prilikom prečišćavanja teksta Zakona izmenu tačke 13) izvršila u stavu 3, budući da u stavu 2. nije postojala tačka 13).
 
 ###### Član 95
 
@@ -2550,13 +2520,11 @@ o energetici
 
 <a id="cl119-st2"></a>Odobrenje iz stava 1. ovog člana izdaje se i u slučaju zahteva za promenom odobrene snage ili promena u objektu korisnika prenosnog sistema koja su od uticaja na tehničke zahteve uređene pravilima za priključenje objekata na prenosni sistem, ponovnog priključenja, kao i po službenoj dužnosti u slučaju smanjenja, odnosno ukidanja operativnih ograničenja definisanih odobrenjem za priključenje.
 
-<a id="cl119-st3"></a>Brisan je raniji stav 3. (Vidi član 47. Zakona - 40/2021-1)
+<a id="cl119-st3"></a>Pod promenom odobrene snage korisnika prenosnog sistema se podrazumeva povećanje ili smanjenje odobrene snage.
 
-<a id="cl119-st4"></a>Pod promenom odobrene snage korisnika prenosnog sistema se podrazumeva povećanje ili smanjenje odobrene snage.
+<a id="cl119-st4"></a>U slučaju priključenja objekata preko zajedničkog priključka, podnosioci zahteva posebno podnose zahtev za izdavanje odobrenja za priključenje za svaki objekat.
 
-<a id="cl119-st5"></a>U slučaju priključenja objekata preko zajedničkog priključka, podnosioci zahteva posebno podnose zahtev za izdavanje odobrenja za priključenje za svaki objekat.
-
-<a id="cl119-st6"></a>Uslovi i način izdavanja odobrenja za priključenje na prenosni sistem, odobrena snaga i uslovi za promenu odobrene snage bliže se uređuje propisom o uslovima isporuke i snabdevanja električnom energijom.
+<a id="cl119-st5"></a>Uslovi i način izdavanja odobrenja za priključenje na prenosni sistem, odobrena snaga i uslovi za promenu odobrene snage bliže se uređuje propisom o uslovima isporuke i snabdevanja električnom energijom.
 
 ###### Član 120 – **Službeni glasnik RS, broj 94/2024
 
@@ -3369,9 +3337,7 @@ o energetici
 
 ###### Član 162
 
-<a id="cl162-st1"></a>Pristup prenosnom sistemu u razmeni električne energije između zona trgovanja
-
-###### Član 163
+###### Član 163 – Pristup prenosnom sistemu u razmeni električne energije između zona trgovanja
 
 <a id="cl163-st1"></a>Pristup prenosnom sistemu u prekograničnoj razmeni električne energije se ostvaruje na osnovu prava na korišćenje prekograničnog prenosnog kapaciteta između zona trgovanja.
 
@@ -3853,8 +3819,6 @@ o energetici
 
 <a id="cl173b-st11"></a>Operator prenosnog sistema je dužan da javno objavi, što je bliže moguće trenutku isporuke električne energije, ali ne kasnije od 30 minuta posle isporuke, podatke o balansnoj poziciji elektroenergetskog sistema, procenjenoj ceni poravnanja za balansno odstupanje balansno odgovornih strana, kao i procenjenim cenama balansne energije.
 
-<a id="cl173b-st12"></a>NAPOMENA IZDAVAČA: Član 80. Zakona o izmenama i dopunama Zakona o energetici ("Službeni glasnik RS", broj 94/2024) koji se odnosi na član 173b stav 9. primenjivaće se od 1. januara 2026. godine. Odredba člana 173b stav 7. ovog zakona koja se odnosi na izuzeće balansnog kapaciteta primenjuje se od 1. januara 2028. godine (vidi čl. 127. i 131. Zakona - 94/2024-204).
-
 ###### Član 174 – Balansno tržište električne energije
 
 <a id="cl174-st1"></a>Operator prenosnog sistema kupuje i prodaje električnu energiju od učesnika na tržištu na balansnom tržištu električne energije radi balansiranja i obezbeđenja sigurnog rada sistema.
@@ -4072,8 +4036,6 @@ o energetici
 <a id="cl183d-st8"></a>Agencija je dužna da objavi mišljenje o načinu na koji se mogu prevladati tehničke prepreke za trgovanje i u kom vremenskom roku, ili o roku u kome se pravila trgovanja u Republici Srbiji mogu usaglasiti sa pravilima trgovanja.
 
 <a id="cl183d-st9"></a>U slučaju donošenja rešenja iz stava 6. ovog člana, Agencija obaveštava Nemo, nadležno telo za određivanje Nemo iz druge ugovorne strane ili države članice u kojoj je određen podnosilac zahteva za Nemo, Sekretarijat Energetske zajednice i Regulatorni odbor Energetske zajednice u skladu sa Ugovorom o osnivanju Energetske zajednice i ako su pogođene države članice ACER i Evropsku komisiju.
-
-<a id="cl183d-st10"></a>NAPOMENA IZDAVAČA: Odredbe člana 84. Zakona o izmenama i dopunama Zakona o energetici ("Službeni glasnik RS", broj 94/2024) koje se odnose na član 183d stav 1. ovog zakona primenjuju se od 17. juna 2028. godine (vidi član 128. Zakona - 94/2024-204).
 
 ###### Član 183đ
 
@@ -4537,8 +4499,6 @@ o energetici
 - 7) rokove za postupanje učesnika u postupku;
 - 8) druga pitanja od značaja za promenu snabdevača i agregatora.
 
-<a id="cl197-st9"></a>NAPOMENA IZDAVAČA: Odredba člana 92. Zakona o izmenama i dopunama Zakona o energetici ("Službeni glasnik RS", broj 94/2024) koja se odnosi na član 197. – trajanje postupka promene snabdevača primenjivaće se do 1. januara 2026. godine a nakon toga postupak promene će trajati 24 časa (vidi član 126. Zakona - 94/2024-204).
-
 ###### Član 197a – Obračunski period
 
 <a id="cl197a-st1"></a>Operator sistema je dužan da očitavanje brojila električne energije vrši u skladu sa ovim zakonom i propisima donetim na osnovu ovog zakona, pri čemu:
@@ -4830,8 +4790,6 @@ o energetici
 
 <a id="cl210g-st9"></a>Postupak priključenja elektrane aktivnog kupca bliže se uređuje aktom iz člana 214. ovog zakona i pravilima o radu sistema.
 
-<a id="cl210g-st10"></a>NAPOMENA IZDAVAČA: Odredbe člana 102. Zakona o izmenama i dopunama Zakona o energetici ("Službeni glasnik RS", broj 94/2024) koje se odnose na član 210g stav 3. primenjuju se od 1. januara 2026. godine na krajnje kupce koji steknu status kupca – proizvođača u kategoriji domaćinstvo na način da zaključuju ugovor o potpunom snabdevanju sa neto obračunom (vidi član 131. Zakona - 94/2024-204).
-
 ###### Član 210d
 
 <a id="cl210d-st1"></a>Operator sistema vodi evidenciju aktivnih kupaca.
@@ -4901,8 +4859,6 @@ o energetici
 - 2) uređuje balansnu odgovornost za elektranu energetske zajednice građana samo ukoliko proizvedena električna energije služi za zadovoljenje potreba članova zajednice.
 
 <a id="cl210e-st4"></a>Odredbe ovog člana i člana 210đ ovog zakona shodno se primenjuju i na zajednice obnovljivih izvora energije u smislu zakona o korišćenju obnovljivih izvora energije.
-
-<a id="cl210e-st5"></a>Čl. 211-213.
 
 ###### Član 214 – Uslovi isporuke i snabdevanja električnom energijom
 
@@ -5041,16 +4997,6 @@ o energetici
 
 <a id="cl219-st3"></a>VIII. PRIRODNI GAS
 
-<a id="cl219-st4"></a>Čl. 220-323.
-
-<a id="cl219-st5"></a>Prestali su da važe (vidi član 169. Zakona - 109/2025-171)
-
-<a id="cl219-st6"></a>IX. NAFTA I DERIVATI NAFTE
-
-<a id="cl219-st7"></a>Čl. 324-339.
-
-#### Prestali su da važe (vidi član 78. Zakona - 109/2025-159)
-
 ###### Član 340 – Stavljanje biogoriva na tržište
 
 <a id="cl340-st1"></a>Vlada, na predlog Ministarstva, bliže propisuje udeo biogoriva na tržištu, obveznike sistema stavljanja biogoriva na tržište i njihove obaveze, podsticaje, mere i način stavljanja biogoriva na tržište, izveštavanje u sistemu stavljanja biogoriva na tržište, registar obveznika sistema stavljanja biogoriva na tržište i njihovih izveštaja, kao i druge elemente sistema stavljanja biogoriva na tržište.
@@ -5059,29 +5005,15 @@ o energetici
 
 ###### Član 341
 
-<a id="cl341-st1"></a>Prestao je da važi raniji stav 1. (vidi član 278. Zakona - 95/2018-267)
+<a id="cl341-st1"></a>Sredstva koja se koriste kao podsticaj za sistem stavljanja biogoriva na tržište obezbeđuju se u budžetu Republike Srbije, u visini koja se za svaku godinu određuje zakonom o budžetu Republike Srbije u okviru razdela Ministarstva u skladu sa utvrđenim limitima u fiskalnoj strategiji za tekuću godinu, sa projekcijama za naredne dve godine.
 
-<a id="cl341-st2"></a>Sredstva koja se koriste kao podsticaj za sistem stavljanja biogoriva na tržište obezbeđuju se u budžetu Republike Srbije, u visini koja se za svaku godinu određuje zakonom o budžetu Republike Srbije u okviru razdela Ministarstva u skladu sa utvrđenim limitima u fiskalnoj strategiji za tekuću godinu, sa projekcijama za naredne dve godine.
-
-<a id="cl341-st3"></a>Sredstva iz stava 2. ovog člana koristiće se za podsticanje postepenog povećanja udela biogoriva u sektoru saobraćaja u skladu sa propisom donetim na osnovu ovog zakona.
-
-<a id="cl341-st4"></a>Prestao je da važe raniji st. 4, 5. i 6. (vidi član 278. Zakona - 95/2018-267)
-
-<a id="cl341-st5"></a>Čl. 342-344.
+<a id="cl341-st2"></a>Sredstva iz stava 2. ovog člana koristiće se za podsticanje postepenog povećanja udela biogoriva u sektoru saobraćaja u skladu sa propisom donetim na osnovu ovog zakona.
 
 ### X. REZERVE ENERGENATA
 
 ###### Član 345
 
-<a id="cl345-st1"></a>Prestao je da važi (vidi član 78. Zakona - 109/2025-159)
-
-<a id="cl345-st2"></a>Čl. 346-350.
-
-###### Član 351 – Prestali su da važe (vidi član 38. Zakona - 109/2025-199)
-
-<a id="cl351-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
-
-<a id="cl351-st2"></a>Čl. 352-353.
+###### Član 351
 
 ### XI. TOPLOTNA ENERGIJA
 
@@ -5396,11 +5328,9 @@ o energetici
 
 <a id="cl365n-st2"></a>Sertifikovani instalater koji želi da mu bude produžen sertifikat, a prošlo je više od šest meseci od isteka roka važnosti sertifikata, mora da završi obuku za produženje važnosti sertifikata kod ovlašćenog pružaoca obuke, prema programu obuke za produženje sertifikata, položi stručni ispit za produženje sertifikata i, sa potvrdom o položenom stručnom ispitu, podnese zahtev za produženje sertifikata.
 
-<a id="cl365n-st3"></a>NAPOMENA IZDAVAČA: Odredbe člana 115. Zakona o izmenama i dopunama Zakona o energetici ("Službeni glasnik RS", broj 94/2024) kojima je dodato poglavlje HIIb, nazivi članova i čl. 365g–365n primenjuju se istekom roka od dve godine od dana stupanja na snagu ovog zakona (vidi član 127. Zakona - 94/2024-204).
-
 ###### Član 366
 
-<a id="cl366-st1"></a>XII. NADZOR
+### XII. NADZOR
 
 ###### Član 367
 
@@ -5412,13 +5342,7 @@ o energetici
 
 <a id="cl367-st4"></a>Autonomnoj pokrajini poverava se vršenje inspekcijskog nadzora iz stava 3. ovog člana na teritoriji autonomne pokrajine.
 
-<a id="cl367-st5"></a>Prestali su da važe raniji st. 5-7. (vidi član 78. Zakona - 109/2025-159)
-
-<a id="cl367-st6"></a>Nadzor nad sprovođenjem odredaba ovog zakona i propisa donetih na osnovu ovog zakona vrši i ministarstvo nadležno za poslove zaštite od požara i eksplozija, ministarstvo nadležno za poslove finansija kao i ministarstvo nadležno za poslove zaštite životne sredine, u skladu sa posebnim zakonom.
-
-<a id="cl367-st7"></a>1NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 367. stav 3. u delu koji se odnosi na inspektora opreme pod pritiskom danom stupanja na snagu Zakona o gasu ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 169. Zakona - 109/2025-171).
-
-#### Prestali su da važe (vidi član 169. Zakona - 109/2025-171)
+<a id="cl367-st5"></a>Nadzor nad sprovođenjem odredaba ovog zakona i propisa donetih na osnovu ovog zakona vrši i ministarstvo nadležno za poslove zaštite od požara i eksplozija, ministarstvo nadležno za poslove finansija kao i ministarstvo nadležno za poslove zaštite životne sredine, u skladu sa posebnim zakonom.
 
 ###### Član 368 – Inspekcijski nadzor
 
@@ -5430,9 +5354,7 @@ o energetici
 
 ###### Član 371
 
-<a id="cl371-st1"></a>Elektroenergetski inspektor
-
-###### Član 372
+###### Član 372 – Elektroenergetski inspektor
 
 <a id="cl372-st1"></a>Elektroenergetski inspektor vrši inspekcijski nadzor nad objektima za proizvodnju, prenos i distribuciju električne energije i u drugim objektima napona preko 1 kV, u skladu sa ovlašćenjima utvrđenim ovim zakonom.
 
@@ -5460,21 +5382,11 @@ o energetici
 
 <a id="cl374-st3"></a>Elektroenergetski inspektor vrši i druge poslove utvrđene zakonom ili propisom donetim na osnovu zakona.
 
-<a id="cl374-st4"></a>Čl. 375-377.
-
 ###### Član 378 – Energetski inspektor
 
 <a id="cl378-st1"></a>Energetski inspektor vrši inspekcijski nadzor nad obavljanjem energetskih delatnosti u skladu sa ovim zakonom, nad objektima za skladištenje i proizvodnju nafte, derivata nafte i biogoriva i proizvodnju toplotne energije koji nisu oprema pod pritiskom, kao i nadzor nad sprovođenjem propisa o formiranju obaveznih i operativnih rezervi, kvalitetom prirodnog gasa i propisa u oblasti toplotne energije, kao energetske delatnosti.
 
 <a id="cl378-st2"></a>**Službeni glasnik RS, broj 94/2024
-
-<a id="cl378-st3"></a>1NAPOMENA IZDAVAČA:
-
-<a id="cl378-st4"></a>Prestale su da važe odredbe člana 378. u delu koji se odnosi na objekte za skladištenje i proizvodnju nafte, derivata nafte i biogoriva i propisa o formiranju operativnih rezervi, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
-<a id="cl378-st5"></a>Prestale su da važe odredbe člana 378. u delu koji se odnosi na kvalitet prirodnog gasa, danom stupanja na snagu Zakona o gasu ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 169. Zakona - 109/2025-171).
-
-<a id="cl378-st6"></a>Prestale su da važe odredbe člana 378. u delu koji se odnosi na propise o formiranju obaveznih rezervi, danom stupanja na snagu Zakona o obaveznim rezervama nafte, derivata nafte i prirodnog gasa ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 38. Zakona - 109/2025-199).
 
 ###### Član 379
 
@@ -5496,10 +5408,6 @@ o energetici
 
 <a id="cl380-st3"></a>**Službeni glasnik RS, broj 94/2024
 
-<a id="cl380-st4"></a>1NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 380. stav 1. tač. 4) i 5) u delu koji se odnosi na objekte za skladištenje nafte, derivata nafte, biogoriva, komprimovanog prirodnog gasa i utečnjenog prirodnog gasa ukupnog rezervoarskog prostora većeg od 10 m³, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
-<a id="cl380-st5"></a>Čl. 381-384.
-
 ###### Član 385 – Ovlašćenja inspektora
 
 <a id="cl385-st1"></a>U vršenju inspekcijskog nadzora elektroenergetski inspektor, inspektor opreme pod pritiskom, energetski inspektor i tržišni inspektor je ovlašćen da:1
@@ -5516,12 +5424,6 @@ o energetici
 - 7) naredi izvršavanje propisanih obaveza u određenom roku i da privremeno zabrani rad ako se nalog u ostavljenom roku ne izvrši.
 
 <a id="cl385-st2"></a>Energetski subjekt ili drugo pravno lice ili preduzetnik, odnosno odgovorno lice, kome je rešenjem inspektora naloženo otklanjanje nezakonitosti dužan je da nezakonitosti otkloni u naloženom roku i da u pisanoj formi obavesti inspektora o otklanjanju nezakonitosti u roku koji je određen rešenjem.
-
-<a id="cl385-st3"></a>1NAPOMENA IZDAVAČA:
-
-<a id="cl385-st4"></a>Prestale su da važe odredbe člana 385. stav 1. u delu koji se odnosi na tržišnog inspektora i stav 1. tačka 4) i tačka 5) podtačka (3) u delu koji se odnosi na saglasnost za skladištenje i snabdevanje za sopstvene potrebe, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
-<a id="cl385-st5"></a>Prestale su da važe odredbe člana 385. stav 1. u delu koji se odnosi na inspektora opreme pod pritiskom i člana 385. stav 1. tačka 3) i tačka 5) podtačka (2) u delu koji se odnosi na opremu pod pritiskom, danom stupanja na snagu Zakona o gasu ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 169. Zakona - 109/2025-171).
 
 ###### Član 386
 
@@ -5581,12 +5483,6 @@ o energetici
 
 <a id="cl389-st5"></a>**Službeni glasnik RS, broj 94/2024
 
-<a id="cl389-st6"></a>1NAPOMENA IZDAVAČA:
-
-<a id="cl389-st7"></a>Prestale su da važe odredbe člana 389. stav 1. tač. 8) i 5) u delu koji se odnosi na energetskog subjekta koji obavlja delatnost proizvodnje i trgovine naftom, derivatima, biogorivima, namešavanja biogoriva, biotečnostima, komprimovanim prirodnim gasom, utečnjenim prirodnim gasom i vodonikom i trgovine motornim i drugim gorivima na stanicama za snabdevanje prevoznih sredstava, tač. 16), 17, 18) i 20) u delu koji se odnosi na energetskog subjekta koji obavlja delatnost transporta nafte naftovodom i derivata nafte produktovodom, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
-<a id="cl389-st8"></a>Prestale su da važe odredbe člana 389. stav 1. tač. 1), 19) i 20) u delu koji se odnosi na prirodni gas, danom stupanja na snagu Zakona o gasu ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 169. Zakona - 109/2025-171).
-
 ###### Član 390 – Prekršaji
 
 <a id="cl390-st1"></a>Novčanom kaznom od 500.000 do 2.000.000 dinara kazniće se za prekršaj energetski subjekt, odnosno drugo pravno lice ako:
@@ -5612,12 +5508,6 @@ o energetici
 <a id="cl390-st2"></a>Novčanom kaznom od 50.000 do 100.000 dinara kazniće se za prekršaj iz stava 1. ovog člana odgovorno lice u energetskom subjektu, odnosno u drugom pravnom licu.
 
 <a id="cl390-st3"></a>**Službeni glasnik RS, broj 94/2024
-
-<a id="cl390-st4"></a>1NAPOMENA IZDAVAČA:
-
-<a id="cl390-st5"></a>Prestale su da važe odredbe člana 390. stav 1. tačka 6) u delu koji se odnosi na energetski objekat iz oblasti nafte, derivata nafte, tačka 8) u delu koji se odnosi na energetski objekat za transport nafte naftovodima, odnosno transport derivata nafte produktovodima, tačka 9) u delu koji se odnosi na ugovor o pristupu sistemu za transport nafte naftovodima ili sistemu za transport derivata nafte produktovodima i tačka 11) u delu koji se odnosi na energetski objekat za transport nafte naftovodima, odnosno transport derivata nafte produktovodima, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
-<a id="cl390-st6"></a>Prestale su da važe odredbe člana 390. stav 1. tač. 1), 2), 4), 5), 6), 8), 9), 10), 11), 13), 14) i 15) u delu koji se odnosi na prirodni gas, danom stupanja na snagu Zakona o gasu ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 169. Zakona - 109/2025-171).
 
 ###### Član 390a
 
@@ -5667,12 +5557,6 @@ o energetici
 <a id="cl391-st3"></a>Novčanom kaznom od 10.000 do 50.000 dinara kazniće se za prekršaj i odgovorno lice iz čl. 280. ovog zakona.
 
 <a id="cl391-st4"></a>**Službeni glasnik RS, broj 94/2024
-
-<a id="cl391-st5"></a>1NAPOMENA IZDAVAČA:
-
-<a id="cl391-st6"></a>Prestale su da važe odredbe člana 391. stav 1. tačka 5) u delu koji se odnosi na oblast nafte i derivata nafte, tačka 10) u delu koji se odnosi na energetski objekat iz oblasti nafte, derivata nafte i biogoriva i tačka 12) u delu koji se odnosi na energetski objekat za transport nafte naftovodima, odnosno transport derivata nafte produktovodima, člana 391. stav 2. tačka 9) u delu koji se odnosi na energetski objekt za transport nafte naftovodima odnosno transport derivata nafte produktovodima i tačka 10) u delu koji se odnosi na energetski objekat iz oblasti nafte, derivata nafte i biogoriva, danom stupanja na snagu Zakona o nafti ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 78. Zakona - 109/2025-159).
-
-<a id="cl391-st7"></a>Prestale su da važe odredbe člana 391. stav 1. tač. 8), 9), 10), 11) i 12) i stav 2. tač. 7), 8), 9), 10), 12) i 13) u delu koji se odnosi na prirodni gas, danom stupanja na snagu Zakona o gasu ("Službeni glasnik RS", broj 109/2025), odnosno 12. decembra 2025. godine (vidi član 169. Zakona - 109/2025-171).
 
 ###### Član 391a – Novčane kazne koje izriče Agencija
 
@@ -6006,8 +5890,6 @@ o energetici
 <a id="cl427-st1"></a>Uknjižba vodova koji su delovi mreže iz člana 425. stav 1. ovog zakona izvršiće se shodnom primenom odredaba čl. 425. i 426. ovog zakona i primenom propisa kojima se uređuje katastar vodova.
 
 ###### Član 428 – Rezerve energenata
-
-<a id="cl428-st1"></a>Prestao je da važi (vidi član 38. Zakona - 109/2025-199)
 
 ###### Član 429
 

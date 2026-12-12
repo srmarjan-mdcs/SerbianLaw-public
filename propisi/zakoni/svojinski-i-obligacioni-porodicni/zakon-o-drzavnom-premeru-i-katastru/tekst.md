@@ -4,8 +4,6 @@ o državnom premeru i katastru
 
 “Službeni glasnik RS”, br. 72 od 3. septembra 2009, 18 od 26. marta 2010, 65 od 25. jula 2013, 15 od 6. februara 2015 - US, 96 od 26. novembra 2015, 47 od 15. maja 2017 - Autentično tumačenje, 113 od 17. decembra 2017 - dr. zakon, 27 od 6. aprila 2018 - dr. zakon, 41 od 31. maja 2018 - dr. zakon, 9 od 4. februara 2020 - dr. zakon, 92 od 27. oktobra 2023, 91 od 23. oktobra 2025.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o državnom premeru i katastru ("Službeni glasnik RS", broj 91/2025) stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 31. oktobra 2025. godine, a primenjuje se od 1. januara 2026. godine (vidi član 20. Zakona - 91/2025-13) (tekst Zakona pre izmena i dopuna iz broja 91/2025 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 #### OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet uređivanja
@@ -145,7 +143,9 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o državnom premeru i kat
   - (5) Katastarski službenici sa odgovarajućim obrazovanjem, stiču zvanje mlađeg katastarskog referenta, mlađeg katastarskog saradnika i mlađeg katastarskog savetnika po završenom pripravničkom stažu i položenom državnom stručnom ispitu.
   - (6) Razvrstavanje radnih mesta u zvanja prema složenosti i prirodi poslova, kao i opis poslova radnih mesta uređuje se aktom o unutrašnjem uređenju i sistematizaciji radnih mesta u Zavodu.
 
-##### Prestali su da važe (vidi Odluku US - 15/2015-97)
+<a id="cl10-st2"></a>**Službeni glasnik RS, broj 92/2023
+
+<a id="cl10-st3"></a>***Službeni glasnik RS, broj 91/2025
 
 ###### Član 11 – Upravni poslovi
 
@@ -656,10 +656,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o državnom premeru i kat
 
 - 1. NAČELA KATASTRA NEPOKRETNOSTI
 
-<a id="cl58-st4"></a>Čl. 59. do 61.
-
-##### Prestali su da važe (vidi član 63. Zakona - 41/2018-16)
-
 ###### Član 62 – Načelo javnosti
 
 <a id="cl62-st1"></a>(1) Podaci katastra nepokretnosti su javni i svako može tražiti da izvrši uvid u te podatke, pod uslovima određenim ovim zakonom.
@@ -676,11 +672,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o državnom premeru i kat
 
 ###### Član 65 – Načelo prvenstva
 
-<a id="cl65-st1"></a>Prestao je da važi (vidi član 63. Zakona - 41/2018-16)
-
 ###### Član 66 – Načelo određenosti
-
-<a id="cl66-st1"></a>Prestao je da važi (vidi član 63. Zakona - 41/2018-16)
 
 #### 2. SASTAV I SADRŽINA KATASTRA NEPOKRETNOSTI
 
@@ -737,10 +729,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o državnom premeru i kat
 <a id="cl72-st2"></a>**Službeni glasnik RS, broj 92/2023
 
 - 3. UPIS U KATASTAR NEPOKRETNOSTI
-
-<a id="cl72-st3"></a>Čl. 73. do 82b.
-
-##### Prestali su da važe (vidi član 63. Zakona - 41/2018-16)
 
 ###### Član 83 – 3.2. Opšti uslovi za upis stvarnih prava, predbeležbe i zabeležbe
 
@@ -1195,8 +1183,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o državnom premeru i kat
 
 <a id="cl137g-st9"></a>7.2. Postupak upisa promena na nepokretnostima i stvarnim pravima na njima
 
-<a id="cl137g-st10"></a>Čl. 121-137.
-
 #### 1. OSNOVNE ODREDBE
 
 ###### Član 138 – Katastar infrastrukture
@@ -1252,8 +1238,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o državnom premeru i kat
 #### 2. OSNIVANJE I ODRŽAVANJE KATASTRA INFRASTRUKTURE
 
 ###### Član 145 – Upis u katastar infrastrukture
-
-<a id="cl145-st1"></a>Prestao je da važi (vidi član 63. Zakona - 41/2018-16)
 
 ###### Član 146 – Provođenje promena u katastru infrastrukture
 
@@ -1427,10 +1411,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o državnom premeru i kat
 - 6) obezbeđenja usluga elektronskog poslovnog prometa za korišćenje podataka i servisa koji zahtevaju plaćanje takse;
 - 7) obezbeđivanja mera zaštite informacionog sistema u svim fazama funkcionisanja.
 
-<a id="cl158-st2"></a>Prestala je da važi GLAVA XI NACIONALNA INFRASTRUKTURA GEOPROSTORNIH PODATAKA (vidi član 37. Zakona - 27/2018-32)
-
-<a id="cl158-st3"></a>Čl. 159-167.
-
 ##### GEODETSKI RADOVI U INŽENJERSKO-TEHNIČKIM OBLASTIMA
 
 ###### Član 168 – Inženjersko-tehničke oblasti
@@ -1476,8 +1456,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o državnom premeru i kat
 
 ###### Član 173 – Uvid i izdavanje podataka
 
-<a id="cl173-st1"></a>Prestao je da važi (vidi član 63. Zakona - 41/2018-16)
-
 ###### Član 174 – Taksa za pružanje usluga Zavoda
 
 <a id="cl174-st1"></a>(1) Za usluge koje pruža Zavod, plaća se taksa.
@@ -1487,8 +1465,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o državnom premeru i kat
 ##### (3) Prestao je da važi (vidi član 79. Zakona - 113/2017-192)
 
 ###### Član 175 – Obveznik takse za pružanje usluga i oslobođenja od plaćanja takse
-
-<a id="cl175-st1"></a>Prestao je da važi (vidi član 79. Zakona - 113/2017-192)
 
 ##### INSPEKCIJSKI NADZOR
 

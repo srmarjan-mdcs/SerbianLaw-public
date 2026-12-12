@@ -30,8 +30,6 @@ Sadržina zakona*
 
 <a id="cl2-st2"></a>*Službeni list SRJ, broj 31/1993
 
-<a id="cl2-st3"></a>Čl. 3–9.
-
 #### Autonomija volje*
 
 ###### Član 10 – *Službeni list SRJ, broj 31/1993
@@ -113,8 +111,6 @@ Sadržina zakona*
 <a id="cl23-st1"></a>Na obligacione odnose koji se uređuju drugim saveznim zakonima primenjuju se odredbe ovog zakona u pitanjima koja nisu uređena tim zakonom.
 
 ###### Član 24 – Primena republičkih, odnosno pokrajinskih zakona
-
-<a id="cl24-st1"></a>Prestao je da važi (vidi Odluku USJ – 45/1989-1195)
 
 ###### Član 25 – Primena pojedinih odredaba
 
@@ -776,6 +772,8 @@ Sadržina zakona*
 
 <a id="cl109-st1"></a>(1) Na ništavost sud pazi po službenoj dužnosti i na nju se može pozivati svako zainteresovano lice.
 
+<a id="cl109-st2"></a>(2) Pravo da zahteva utvrđenje ništavosti ima i javni tužilac.*
+
 #### *Službeni list SFRJ, broj 39/1985
 
 ###### Član 110 – Neograničeno isticanje ništavosti
@@ -820,9 +818,7 @@ Sadržina zakona*
 
 <a id="cl117-st2"></a>(2) To pravo u svakom slučaju prestaje istekom roka od tri godine od dana zaključenja ugovora.
 
-<a id="cl117-st3"></a>Čl. 118–120.
-
-<a id="cl117-st4"></a>Odsek 5.
+<a id="cl117-st3"></a>Odsek 5.
 
 ### I. ODGOVORNOST ZA MATERIJALNE I PRAVNE NEDOSTATKE ISPUNJENJA
 
@@ -966,7 +962,7 @@ Sadržina zakona*
 
 ###### Član 140
 
-<a id="cl140-st1"></a>VII. ZELENAŠKI UGOVOR
+### VII. ZELENAŠKI UGOVOR
 
 ###### Član 141
 
@@ -1000,7 +996,7 @@ Sadržina zakona*
 
 ###### Član 144
 
-<a id="cl144-st1"></a>IX. USTUPANJE UGOVORA
+### IX. USTUPANJE UGOVORA
 
 ###### Član 145 – Uslovi ustupanja
 
@@ -1287,6 +1283,10 @@ Sadržina zakona*
 <a id="cl180-st1"></a>(1) Za štetu nastalu smrću, telesnom povredom ili oštećenjem, odnosno uništenjem imovine fizičkog lica* usled akata nasilja ili terora, kao i prilikom javnih demonstracija i manifestacija, odgovara država** čiji su organi po važećim propisima bili dužni da spreče takvu štetu.
 
 <a id="cl180-st2"></a>(2) Organizatori, učesnici, podstrekači i pomagači u aktima nasilja ili terora, javnim demonstracijama i manifestacijama koje su usmerene na podrivanje* ustavnog uređenja**, nemaju pravo na naknadu štete po ovom osnovu.*
+
+<a id="cl180-st3"></a>(3)* Država** ima pravo i obavezu da zahteva naknadu isplaćenog iznosa od lica koje je štetu prouzrokovalo.*
+
+<a id="cl180-st4"></a>(4) To pravo zastareva u rokovima propisanim za zastarelost potraživanja naknade štete.*
 
 #### **Službeni list SRJ, broj 31/1993
 
@@ -2850,11 +2850,11 @@ Sadržina zakona*
 
 <a id="cl395-st1"></a>Ako novčana obaveza glasi na plaćanje u nekoj stranoj valuti ili zlatu, njeno ispunjenje se može zahtevati u domaćem novcu prema kursu koji važi u trenutku ispunjenja obaveze.*
 
-###### Član 396 – *Službeni list SRJ, broj 31/1993
+<a id="cl395-st2"></a>*Službeni list SRJ, broj 31/1993
 
-<a id="cl396-st1"></a>Klizna skala
+###### Član 396
 
-###### Član 397
+###### Član 397 – Klizna skala
 
 <a id="cl397-st1"></a>U ugovorima u kojima se jedna strana obavezuje da izradi i isporuči određene predmete dozvoljeno je ugovoriti da će cena zavisiti od cena materijala i od rada, kao i drugih elemenata koji utiču na visinu troškova proizvodnje, u određeno vreme na određenom tržištu.
 
@@ -2892,9 +2892,7 @@ Sadržina zakona*
 
 ###### Član 401 – Kad kamata prestaje teći
 
-<a id="cl401-st1"></a>Kamata u nenovčanim obavezama
-
-###### Član 402
+###### Član 402 – Kamata u nenovčanim obavezama
 
 <a id="cl402-st1"></a>Odredbe ovog zakona o ugovornoj kamati shodno važe i za ostale obaveze koje imaju za predmet stvari određene po rodu.
 
@@ -3283,6 +3281,8 @@ Sadržina zakona*
 ###### Član 454 – Pojam
 
 <a id="cl454-st1"></a>(1) Ugovorom o prodaji obavezuje se prodavac da prenese na kupca pravo svojine na prodatu stvar i da mu je u tu svrhu preda, a kupac se obavezuje da plati cenu u novcu i preuzme stvar.*
+
+<a id="cl454-st2"></a>(2) Prodavac nekog drugog prava obavezuje se da kupcu pribavi prodato pravo, a kad vršenje tog prava zahteva držanje stvari, da mu i preda stvar.*
 
 #### *Službeni list SRJ, broj 31/1993
 
@@ -4606,8 +4606,6 @@ Sadržina zakona*
 <a id="cl644-st4"></a>(4) Oni su odgovorni prema odredbama prethodnih stavova ne samo naručiocu, nego i svakom drugom sticaocu građevine.
 
 <a id="cl644-st5"></a>(5) Ova njihova odgovornost ne može se ugovorom ni isključiti ni ograničiti.
-
-<a id="cl644-st6"></a>NAPOMENA IZDAVAČA: U stavu (1) člana 644, zbog smisla rečenice, izdavač je, i bez formalnopravno izvršene ispravke od strane zakonodavca, umesto reči „solidarnosti“ upisao reč „solidnosti“, jer je očigledno da je reč o slučajnoj omaški zakonodavca.
 
 ###### Član 645 – Dužnost obaveštavanja i gubitak prava
 
@@ -6989,9 +6987,7 @@ Sadržina zakona*
 
 ###### Član 967
 
-<a id="cl967-st1"></a>Sticanje založnog prava
-
-###### Član 968
+###### Član 968 – Sticanje založnog prava
 
 <a id="cl968-st1"></a>Zalogoprimac stiče založno pravo kad mu stvar koja je predmet ugovora bude predata.
 

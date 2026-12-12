@@ -140,8 +140,6 @@ o robnim rezervama
 
 <a id="cl14-st2"></a>III. FORMIRANJE I KORIŠĆENJE OBAVEZNIH REZERVI NAFTE I DERIVATA NAFTE
 
-<a id="cl14-st3"></a>Čl. 15-31.
-
 ### IV. UPRAVLJANJE I OBEZBEĐENJE SKLADIŠNOG PROSTORA ZA SMEŠTAJ I ČUVANJE ROBNIH REZERVI
 
 ###### Član 32
@@ -200,11 +198,7 @@ o robnim rezervama
 
 ###### Član 39 – Privredni prestupi
 
-<a id="cl39-st1"></a>Prestao je da važi (vidi član 38. Zakona - 109/2025-199)
-
 ###### Član 40 – Prekršaji
-
-<a id="cl40-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 ### VIII. PRELAZNE I ZAVRŠNE ODREDBE
 

@@ -4,10 +4,6 @@ o proizvodnji i prometu naoružanja i vojne opreme
 
 "Službeni list SRJ", broj 41 od 6. septembra 1996, "Službeni list SCG", broj 7 od 18. februara 2005 - dr. zakon, "Službeni glasnik RS", broj 85 od 6. oktobra 2005 - dr. zakonik, 36 od 10. maja 2018 - dr. zakon
 
-NAPOMENA IZDAVAČA: Zakon je prestao da važi danom stupanja na snagu Zakona o proizvodnji i prometu naoružanja i vojne opreme ("Službeni glasnik RS", broj 36/2018) , osim odredaba čl. 8–10. koje ostaju na snazi do donošenja podzakonskih akata za izvršenje tog zakona (vidi član 84. Zakona - 36/2018-17) (tekst propisa pre izmene iz broja 36/2018 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
-Čl. 1-8.
-
 ### II. PROIZVODNJA NAORUŽANJA I VOJNE OPREME
 
 ###### Član 8
@@ -36,5 +32,3 @@ NAPOMENA IZDAVAČA: Zakon je prestao da važi danom stupanja na snagu Zakona o p
 <a id="cl10-st3"></a>Rešenje iz stava 1. ovog člana je konačno.
 
 <a id="cl10-st4"></a>Uz prijavu za upis u sudski registar, odnosno uz prijavu za proširenje delatnosti preduzeće podnosi i dozvolu za proizvodnju naoružanja i vojne opreme.
-
-<a id="cl10-st5"></a>Čl. 11-38.

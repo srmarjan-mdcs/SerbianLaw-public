@@ -4,8 +4,6 @@ o zaštiti životne sredine
 
 "Službeni glasnik RS", br. 135 od 21. decembra 2004, 36 od 15. maja 2009, 36 od 15. maja 2009 - dr. zakon, 72 od 3. septembra 2009 - dr. zakon, 43 od 14. juna 2011 - US, 14 od 22. februara 2016,76 od 12. oktobra 2018, 95 od 8. decembra 2018 - dr. zakon, 95 od 28. novembra 2024 - dr. zakon
 
-NAPOMENA IZDAVAČA: Danom početka primene Zakona o kontroli opasnosti od velikih udesa koji uključuju opasne supstance („Službeni glasnik RS”, broj 94/2024), odnosno 6. decembra 2025. godine, prestaju da važe odredbe Poglavlja 3.2 – Zaštita od hemijskog udesa i čl. 58–63. i član 34. stav 1. tačka 2b) i odredbe koje se odnose na inspekcijski nadzor iz člana 110. tačka 14a), člana 111. tač. 20), 21), 21a), 22) i 23), člana 116. tač. 13), 14) i 15), člana 117. tač. 5), 6), 7) i 8), člana 117a. tač. 8), 9), 10), 11) i 12) i člana 120. tač. 10) i 11) (vidi član 55. Zakona – 94/2024-391).
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
@@ -361,8 +359,6 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o kontroli opasnosti od veliki
 
 <a id="cl27-st4"></a>Određene vrste divlje flore i faune, njihovi razvojni oblici i delovi mogu se sakupljati i stavljati u promet na način i pod uslovima utvrđenim u dozvoli koju izdaje Ministarstvo, po prethodno pribavljenom mišljenju organizacije nadležne za zaštitu prirode.
 
-##### Prestali su da važe raniji st. 5-7. (vidi član 278. Zakona - 95/2018-267)
-
 ###### Član 28 – Promet primeraka divlje flore i faune
 
 <a id="cl28-st1"></a>Prekogranični promet primeraka divlje flore i faune (uvoz, izvoz, unos, iznos, ponovni izvoz) i njihovih razvojnih oblika i delova vrši se pod uslovom da uvoz, odnosno izvoz nije zabranjen, odnosno da količina ili broj primeraka divlje flore i faune kojom se vrši prekogranični promet neće ugroziti opstanak te vrste, kao i pod drugim uslovima propisanim zakonom.
@@ -560,8 +556,6 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o kontroli opasnosti od veliki
 - 1) sadržinu i obrazac zahteva za izdavanje potvrde, dokumentaciju koja se podnosi uz zahtev i sadržinu i obrazac potvrde;
 - 2) sadržinu, način vođenja i izgled evidencije.
 
-<a id="cl44-st11"></a>Čl. 45-50.
-
 ##### 2.3. Zahtevi kvaliteta za proizvode, procese i usluge
 
 ###### Član 51 – Tehnologije, procesi, proizvodi, poluproizvodi, sirovine
@@ -627,25 +621,23 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o kontroli opasnosti od veliki
 
 <a id="cl55-st2"></a>Ministar bliže propisuje postupak i uslove za dodelu priznanja i nagrada.
 
-#### 3. Mere zaštite od opasnih materija
+- 3. Mere zaštite od opasnih materija
 
-###### Član 56 – 3.1. Promet
+<a id="cl55-st3"></a>3.1. Promet
 
-<a id="cl56-st1"></a>Uvoz, izvoz i tranzit otpada
+###### Član 56
 
-###### Član 57
+###### Član 57 – Uvoz, izvoz i tranzit otpada
 
 <a id="cl57-st1"></a>Zabranjen je uvoz opasnog otpada.
 
-<a id="cl57-st2"></a>Prestao je da važi raniji stav 2. (vidi član 102. Zakona - 36/2009-115)
+<a id="cl57-st2"></a>Dozvolu za uvoz, izvoz ili tranzit otpada izdaje Ministarstvo u skladu sa zakonom i drugim propisima.
 
-<a id="cl57-st3"></a>Dozvolu za uvoz, izvoz ili tranzit otpada izdaje Ministarstvo u skladu sa zakonom i drugim propisima.
+<a id="cl57-st3"></a>Pri podnošenju zahteva za izdavanje dozvole za uvoz, izvoz i tranzit iz stava 1. ovog člana podnosilac zahteva prilaže dokumentaciju čiju sadržinu propisuje Ministarstvo.
 
-<a id="cl57-st4"></a>Pri podnošenju zahteva za izdavanje dozvole za uvoz, izvoz i tranzit iz stava 1. ovog člana podnosilac zahteva prilaže dokumentaciju čiju sadržinu propisuje Ministarstvo.
+<a id="cl57-st4"></a>Ministar propisuje uslove koje moraju da ispunjavaju stručne organizacije za ispitivanje otpada.
 
-<a id="cl57-st5"></a>Ministar propisuje uslove koje moraju da ispunjavaju stručne organizacije za ispitivanje otpada.
-
-<a id="cl57-st6"></a>Ministar određuje stručne organizacije iz stava 5. ovog člana.
+<a id="cl57-st5"></a>Ministar određuje stručne organizacije iz stava 5. ovog člana.
 
 ##### 3.2. Zaštita od hemijskog udesa
 
@@ -1052,9 +1044,7 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o kontroli opasnosti od veliki
 
 ###### Član 79 – **Službeni glasnik RS, broj 14/2016
 
-<a id="cl79-st1"></a>Širenje informacija o životnoj sredini
-
-###### Član 80
+###### Član 80 – Širenje informacija o životnoj sredini
 
 <a id="cl80-st1"></a>Organi javne vlasti su dužni da preduzimaju sve neophodne mere i obezbede da se informacije o životnoj sredini koje poseduju ili se čuvaju u njihovo ime aktivno i sistematski šire javnosti, posebno putem sredstava kompjuterske telekomunikacione i/ili elektronske tehnologije.
 
@@ -1118,27 +1108,17 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o kontroli opasnosti od veliki
 
 ###### Član 85 – 1.2. Naknada za zagađivanje životne sredine
 
-<a id="cl85-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
-
 ###### Član 85a – Područja od posebnog interesa
 
 <a id="cl85a-st1"></a>Na predlog ministarstva nadležnog za pitanja životne sredine, Vlada utvrđuje područja od posebnog državnog interesa u oblasti zaštite životne sredine.
 
 <a id="cl85a-st2"></a>Vlada propisuje kriterijume za utvrđivanje područja od posebnog državnog interesa iz stava 1.
 
-##### Prestali su da važe raniji st. 3. i 4. (vidi član 278. Zakona - 95/2018-267)
-
 ###### Član 86 – Povraćaj, oslobađanje ili smanjenje naknade za zagađivanje životne sredine
-
-<a id="cl86-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 ###### Član 87 – Naknada za zaštitu i unapređivanje životne sredine
 
-<a id="cl87-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
-
 ###### Član 88 – Obezbeđenje plaćanja naknada
-
-<a id="cl88-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 ##### 1.3. Sredstva budžeta i međunarodne finansijske pomoći
 
@@ -1238,10 +1218,6 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o kontroli opasnosti od veliki
 <a id="cl90g-st5"></a>Ministar propisuje sadržinu, izgled i način vođenja evidencije iz stava 2. ovog člana.
 
 <a id="cl90g-st6"></a>Poslovi Fonda
-
-<a id="cl90g-st7"></a>Čl. 91. – 99.
-
-##### Prestali su da važe (vidi član 33. Zakona – 72/2009-164)
 
 ###### Član 100 – Autonomna pokrajina i jedinica lokalne samouprave
 
@@ -1669,8 +1645,6 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o kontroli opasnosti od veliki
 
 - 1) otvore budžetski fond u skladu sa zakonom kojim se uređuje budžetski sistem do 31. decembra 2009. godine;
 - 2) usklade važeće propise o naknadi za zaštitu i unapređivanje životne sredine do 31. decembra 2009. godine.
-
-<a id="izm-36-2009-cl73-st2"></a>Prestao je da važi raniji stav 2. (vidi Odluku US - 43/2011-88).
 
 ###### Član 75
 

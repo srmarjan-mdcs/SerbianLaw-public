@@ -662,8 +662,6 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 - 3. Priznanje i izvršenje stranih arbitražnih odluka
 
-<a id="cl96-st3"></a>Čl. 97 - 100.
-
 #### 4. Postupak priznanja i izvršenja stranih sudskih i arbitražnih odluka
 
 ###### Član 101

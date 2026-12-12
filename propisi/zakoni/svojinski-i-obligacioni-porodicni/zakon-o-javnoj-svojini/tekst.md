@@ -550,19 +550,13 @@ o javnoj svojini
 
 <a id="cl54-st1"></a>Stambenim zgradama, u smislu ovog zakona, smatraju se stambene zgrade, stanovi, garaže i poslovni prostor u stambenim zgradama, koji su izgradnjom, kupovinom ili po drugom osnovu pribavljeni u svojinu Republike Srbije, autonomne pokrajine i jedinice lokalne samouprave za potrebe organa Republike Srbije, autonomne pokrajine i jedinice lokalne samouprave.
 
-<a id="cl54-st2"></a>Prestao je da važi (vidi član 157. Zakona - 104/2016-6)
+<a id="cl54-st2"></a>Za zaposlene u ministarstvu nadležnom za poslove odbrane kriterijume i postupak davanja stanova u zakup i njihove kupovine i dodeljivanje stambenih zajmova propisuje ministar nadležan za poslove odbrane.
 
-<a id="cl54-st3"></a>Prestao je da važi (vidi član 157. Zakona - 104/2016-6)
+<a id="cl54-st3"></a>Za zaposlene u Narodnoj banci Srbije kriterijume i postupak davanja stanova u zakup i njihove kupovine i dodeljivanja stambenih zajmova, u skladu sa uredbom iz stava 2. ovog člana, opštim aktom utvrđuje Guverner Narodne banke Srbije.
 
-<a id="cl54-st4"></a>Za zaposlene u ministarstvu nadležnom za poslove odbrane kriterijume i postupak davanja stanova u zakup i njihove kupovine i dodeljivanje stambenih zajmova propisuje ministar nadležan za poslove odbrane.
+<a id="cl54-st4"></a>Visinu zakupnine za korišćenje stambenih zgrada, stanova i garaža propisuje Vlada, odnosno nadležni organ autonomne pokrajine, odnosno jedinice lokalne samouprave.
 
-<a id="cl54-st5"></a>Za zaposlene u Narodnoj banci Srbije kriterijume i postupak davanja stanova u zakup i njihove kupovine i dodeljivanja stambenih zajmova, u skladu sa uredbom iz stava 2. ovog člana, opštim aktom utvrđuje Guverner Narodne banke Srbije.
-
-<a id="cl54-st6"></a>Prestao je da važi (vidi član 157. Zakona - 104/2016-6)
-
-<a id="cl54-st7"></a>Visinu zakupnine za korišćenje stambenih zgrada, stanova i garaža propisuje Vlada, odnosno nadležni organ autonomne pokrajine, odnosno jedinice lokalne samouprave.
-
-<a id="cl54-st8"></a>Stambenim zgradama i stanovima smatraju se takođe i stambene zgrade i stanovi u javnoj svojini namenjeni za socijalno stanovanje čiji je pravni režim propisan posebnim zakonom.
+<a id="cl54-st5"></a>Stambenim zgradama i stanovima smatraju se takođe i stambene zgrade i stanovi u javnoj svojini namenjeni za socijalno stanovanje čiji je pravni režim propisan posebnim zakonom.
 
 ###### Član 55 – Nadležnost Direkcije
 

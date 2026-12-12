@@ -245,8 +245,6 @@ o zapošljavanju i osiguranju za slučaj nezaposlenosti
 
 ###### Član 24
 
-<a id="cl24-st1"></a>Prestao je da važi (vidi član 79. Zakona - 113/2017-192)
-
 ###### Član 25
 
 <a id="cl25-st1"></a>Dozvola za rad agencije izdaje se za period od pet godina i može se produžiti.
@@ -795,6 +793,8 @@ o zapošljavanju i osiguranju za slučaj nezaposlenosti
 <a id="cl80a-st1"></a>Nezaposleni kome je izvršena isplata novčane naknade na koju nije imao pravo, dužan je da Nacionalnoj službi vrati primljene iznose.
 
 <a id="cl80a-st2"></a>Pravosnažno, odnosno konačno rešenje Nacionalne službe kojim se nezaposleni obavezuje da vrati primljene iznose iz stava 1. ovog člana je izvršna isprava u skladu sa zakonom kojim je uređen postupak izvršenja i obezbeđenja.
+
+<a id="cl80a-st3"></a>Nacionalna služba ima pravo na povrat uplaćenog doprinosa za penzijsko i invalidsko i zdravstveno osiguranje, u skladu sa zakonom.*
 
 ### VI. EVIDENCIJE U OBLASTI ZAPOŠLJAVANJA
 

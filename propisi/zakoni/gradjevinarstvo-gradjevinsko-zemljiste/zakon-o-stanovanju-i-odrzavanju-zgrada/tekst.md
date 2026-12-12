@@ -1838,8 +1838,6 @@ o stanovanju i održavanju zgrada
 
 ###### Član 140 – Zakup na neodređeno vreme stana u svojini građana, zadužbina i fondacija
 
-<a id="cl140-st1"></a>Prestao je da važi (vidi član 53. Zakona - 9/2020-3)
-
 ###### Član 141 – Pokretanje postupka iseljenja i pravo na preseljenje iz stana u svojini građana, zadužbina i fondacija
 
 <a id="cl141-st1"></a>Postupak preseljenja/iseljenja lica iz člana 140. stav 1. ovog zakona iz stana u svojini građana, zadužbina i fondacija pokreće se zahtevom vlasnika stana, odnosno zakupca ukoliko vlasnik ne podnese zahtev u roku od 30 dana po stupanju zakona na snagu, koji se podnosi nadležnom organu jedinice lokalne samouprave na čijoj teritoriji se nalazi stan iz kog se traži iseljenje.

@@ -108,7 +108,7 @@ o osnovama uređenja službi bezbednosti Republike Srbije
 
 <a id="cl7-st2"></a>Sekretar Saveta stara se o izvršavanju zaključaka Saveta i obavlja druge poslove koji su određeni poslovnikom i drugim aktima Saveta.
 
-##### Sekretara Saveta imenuje i razrešava predsednik Republike.*
+<a id="cl7-st3"></a>Sekretara Saveta imenuje i razrešava predsednik Republike.*
 
 ###### Član 8 – Kancelarija Saveta
 

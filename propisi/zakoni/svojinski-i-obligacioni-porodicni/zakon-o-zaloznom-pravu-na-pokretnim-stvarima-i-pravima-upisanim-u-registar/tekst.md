@@ -36,8 +36,6 @@ o založnom pravu na pokretnim stvarima i pravima upisanim u registar
 
 <a id="cl4-st3"></a>Poverilac koji je stekao založno pravo predajom stvari u državinu ili na drugi zakonom određeni način, može zahtevati upis svog prava zaloge u Registar zaloge, radi sticanja prava prvenstva naplate u skladu sa ovim zakonom.
 
-<a id="cl4-st4"></a>NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o založnom pravu na pokretnim stvarima upisanim u registar ("Službeni glasnik RS", broj 31/2019) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 7. maja 2019. godine, a odredbe člana 3. ovog zakona kojima je u članu 4. Zakona dodati stav 3. primenjuju se od 1. januara 2021. godine (vidi član 32. i 33. Zakona - 31/2019-17).
-
 ###### Član 5 – Upis u registar
 
 <a id="cl5-st1"></a>Upis založnog prava u Registar zaloge mogu tražiti poverilac ili zalogodavac.
@@ -252,9 +250,7 @@ o založnom pravu na pokretnim stvarima i pravima upisanim u registar
 
 ###### Član 32
 
-<a id="cl32-st1"></a>Zakonsko založno pravo iz ugovora u privredi
-
-###### Član 33
+###### Član 33 – Zakonsko založno pravo iz ugovora u privredi
 
 <a id="cl33-st1"></a>Zakonsko založno pravo prevozioca, komisionara, otpremnika i skladištara, nastala otpremom ili prevozom stvari koje su predmet zaloge prema zakonu kojim se uređuju obligacioni odnosi, imaju prvenstvo u odnosu na založno pravo upisano u Registar zaloge.
 
@@ -286,9 +282,7 @@ o založnom pravu na pokretnim stvarima i pravima upisanim u registar
 
 ###### Član 37
 
-<a id="cl37-st1"></a>Dužnost saradnje
-
-###### Član 38
+###### Član 38 – Dužnost saradnje
 
 <a id="cl38-st1"></a>Zalogodavac je dužan da sarađuje sa založnim poveriocem u postupku namirenja poveriočevog potraživanja iz predmeta založnog prava od trenutka kada mu je dostavljeno poveriočevo obaveštenje.
 
@@ -364,9 +358,7 @@ o založnom pravu na pokretnim stvarima i pravima upisanim u registar
 
 ###### Član 45
 
-<a id="cl45-st1"></a>Javna prodaja putem nadmetanja
-
-###### Član 46
+###### Član 46 – Javna prodaja putem nadmetanja
 
 <a id="cl46-st1"></a>Založni poverilac može pristupiti vansudskoj javnoj prodaji putem nadmetanja ako je takav način predviđen ugovorom o zalozi.
 
@@ -458,15 +450,9 @@ o založnom pravu na pokretnim stvarima i pravima upisanim u registar
 
 <a id="cl56-st5"></a>Lokalne jedinice Registra zaloge formiraju se na teritoriji Republike Srbije. Centralna baza podataka je dostupna putem lokalnih jedinica Registra zaloge, radi upisa ili pretraživanja.
 
-<a id="cl56-st6"></a>NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o založnom pravu na pokretnim stvarima upisanim u registar ("Službeni glasnik RS", broj 31/2019) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 7. maja 2019. godine, a odredbe člana 25. st. 3. i 4. ovog zakona kojima su u članu 56. Zakona dodati st. 2. i 3. primenjuju se od 1. januara 2021. godine (vidi član 32. i 33. Zakona - 31/2019-17).
-
 ###### Član 57 – Nadležnost za vođenje Registra zaloge
 
-<a id="cl57-st1"></a>Prestao je da važi (vidi član 11. Zakona - 99/2011-8)
-
 ###### Član 57a
-
-<a id="cl57a-st1"></a>Prestao je da važi član 57a, koji je dodat u broju 61/2005 (vidi član 11. Zakona - 99/2011-8)
 
 ###### Član 58 – Dostupnost Registra zaloge
 
@@ -487,8 +473,6 @@ o založnom pravu na pokretnim stvarima i pravima upisanim u registar
 <a id="cl59-st5"></a>Dokumentacija na osnovu koje je izvršena registracija podataka dostupna je u skladu sa propisima koji uređuju zaštitu podataka o ličnosti i poslovnu tajnu.
 
 ###### Član 60 – Naknada
-
-<a id="cl60-st1"></a>Prestao je da važi (vidi član 11. Zakona - 99/2011-8)
 
 ###### Član 61 – Dejstva unosa podataka u Registar zaloge prema trećim licima
 
@@ -537,6 +521,8 @@ o založnom pravu na pokretnim stvarima i pravima upisanim u registar
 <a id="cl65-st1"></a>Dokumentacija u papirnoj formi na osnovu koje je izvršen upis podataka u Registar zaloge, odnosno na osnovu koje je založno pravo brisano, čuva se pet godina od dana nastupanja pravnosnažnosti rešenja kojim je založno pravo brisano.
 
 <a id="cl65-st2"></a>Dokumentacija iz stava 1. ovog člana prevodi se u elektronsku formu i čuva u skladu sa propisima kojima se uređuje čuvanje arhivske građe i dokumentarnog materijala.
+
+<a id="cl65-st3"></a>Postupak upisa u Registar zaloge
 
 ### XI PRELAZNE I ZAVRŠNE ODREDBE
 

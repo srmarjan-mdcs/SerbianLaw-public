@@ -86,8 +86,6 @@ o zadužbinama i fondacijama
 
 <a id="cl11-st3"></a>Osnivački akt može da sadrži i druge odredbe od značaja za osnivanje i delovanje zadužbine i fondacije.
 
-<a id="cl11-st4"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 11. stav 1. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ###### Član 12 – Osnovna imovina zadužbine
 
 <a id="cl12-st1"></a>Osnovna imovina zadužbine može biti u stvarima, pravima i novcu.
@@ -203,15 +201,9 @@ o zadužbinama i fondacijama
 
 ###### Član 26 – Odbacivanje prijave za upis
 
-<a id="cl26-st1"></a>Prestao je da važi (vidi čl. 48. i 49. Zakona - 99/2011-9)
-
 ###### Član 27 – Odbijanje prijave za upis
 
-<a id="cl27-st1"></a>Prestao je da važi (vidi čl. 48. i 49. Zakona - 99/2011-9)
-
 ###### Član 28
-
-<a id="cl28-st1"></a>Prestao je da važi (vidi čl. 48. i 49. Zakona - 99/2011-9)
 
 ###### Član 29 – Sticanje svojstva pravnog lica
 
@@ -258,8 +250,6 @@ o zadužbinama i fondacijama
 <a id="cl34-st1"></a>Statutom zadužbine i fondacije uređuju se: naziv i sedište; ciljevi i delatnost; organi i njihova ovlašćenja; način imenovanja upravnog odbora nakon isteka mandata članova upravnog odbora u prvom sazivu; način opoziva članova upravnog odbora; način imenovanja i opoziva upravitelja i drugih organa zadužbine i fondacije; trajanje mandata i način odlučivanja organa zadužbine i fondacije; zastupanje; osnovna imovina zadužbine; druga imovina zadužbine i fondacije – ako fondacija ima imovinu; pravila korišćenja sredstava zadužbine i fondacije i krug korisnika, postupak za izmenu statuta i donošenje i izmenu drugih opštih akata; javnost rada, osim za zadužbine koje su osnovane radi ostvarivanja privatnih interesa; način donošenja odluke o pripajanju, spajanju, podeli, promeni pravne forme ili prestanku rada zadužbine i fondacije; način raspodele imovine u slučaju prestanka rada zadužbine i fondacije; skraćeni naziv i naziv na stranom jeziku ako zadužbina i fondacija imaju skraćeni naziv i naziv na stranom jeziku; oblik i sadržaj pečata; oblik i sadržaj znaka – ako zadužbina i fondacija imaju znak.
 
 <a id="cl34-st2"></a>Statutom se mogu urediti i druga pitanja od značaja za delatnost i ostvarivanje ciljeva zadužbine i fondacije.
-
-<a id="cl34-st3"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 34. stav 1. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
 
 ###### Član 35 – Organi zadužbine i fondacije
 

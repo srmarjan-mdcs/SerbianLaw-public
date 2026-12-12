@@ -4,19 +4,11 @@ o vojnim školama i vojnim naučnoistraživačkim ustanovama
 
 „Službeni list SRJ“, br. 80 od 4. novembra 1994, 85 od 2. decembra 1994 - ispravka, 74 od 25. decembra 1999, „Službeni list SCG“, broj 44 od 22. oktobra 2005, "Službeni glasnik RS", broj 36 od 10. maja 2018 - dr. zakon
 
-NAPOMENA IZDAVAČA: Zakon je prestao da važi danom stupanja na snagu Zakona o vojnom obrazovanju ("Službeni glasnik RS", broj 36/2018) , osim odredaba čl. 126–150. koje ostaju na snazi do donošenja propisa iz člana 35. stav 6. Zakona o naučnoistraživačkoj delatnosti („Službeni glasnik RS”, br. 110/05, 50/06 – ispravka, 18/10 i 112/15) (vidi član 82. Zakona - 36/2018-3) (tekst propisa pre izmene iz broja 36/2018 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
+###### Član 11
 
-Čl. 1-10.
-
-###### Član 11 – Prestali su da važe (vidi član 82. Zakona - 36/2018-3)
-
-<a id="cl11-st1"></a>Čl. 12. i 13.
-
-###### Član 14 – Prestali su da važe (vidi član 82. Zakona - 36/2018-3)
+###### Član 14
 
 ###### Član 15
-
-<a id="cl15-st1"></a>Čl. 16-125.
 
 ### III NAUČNE USTANOVE
 
@@ -218,5 +210,3 @@ NAPOMENA IZDAVAČA: Zakon je prestao da važi danom stupanja na snagu Zakona o v
 <a id="cl150-st1"></a>Organ nadležan za poslove naučnoistraživačke delatnosti vodi evidencionu knjigu naučnih ustanova i istraživačko-razvojnih jedinica, obrazuje bazu podataka o istraživačima i pripravnicima za potrebe naučnih ustanova.
 
 <a id="cl150-st2"></a>Savezni ministar za odbranu utvrđuje obim podataka, sadržaj i način vođenja registara iz stava 1. ovog člana, kao i postupak upisa i brisanja iz tih registara.
-
-<a id="cl150-st3"></a>Čl. 151-159.

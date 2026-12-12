@@ -391,6 +391,8 @@ o menici
 - 2) zateznu kamatu obračunatu u skladu sa saveznim zakonom kojim se uređuje visina stope zatezne kamate;**
 - 3) troškove protesta, poslatih izveštaja kao i ostale troškove.
 
+<a id="cl47-st2"></a>Ako se regres traži pre dospelosti, od menične svote odbija se eskont po stopi koju određuje Narodna banka Jugoslavije, a koja važi na dan regresa.*
+
 ###### Član 48 – **Službeni list SFRJ, broj 57/1989
 
 <a id="cl48-st1"></a>Ko je iskupio menicu može zahtevati od onih koji njemu odgovaraju:
@@ -567,6 +569,8 @@ o menici
 <a id="cl69-st1"></a>Protest se podiže kod suda koji je mesno nadležan za lice protiv koga se podiže protest.**
 
 <a id="cl69-st2"></a>U sudu** radi na protestima sudija, a može i ovlašćeno službeno lice* kome predsednik suda rasporedom poveri tu dužnost.
+
+<a id="cl69-st3"></a>Saveznim propisima može se predvideti da se protest podiže i kod preduzeća PTT saobraćaja.***
 
 ##### **Službeni list SFRJ, broj 57/1989
 
@@ -821,7 +825,7 @@ o menici
 
 <a id="cl104-st2"></a>Kad se koje od tih činjenja mora da izvrši u izvesnom roku čiji je poslednji dan * praznik, tada se taj rok produžava do prvog radnog dana koji dolazi odmah po proteku roka. Praznični dani u toku roka ubrajaju se pri izračunavanju roka.
 
-##### Pod praznikom, u smislu ovog zakona, podrauzmevaju se nedelja i državni praznik ustanovljen saveznim ili republičkim zakonom.*
+<a id="cl104-st3"></a>Pod praznikom, u smislu ovog zakona, podrauzmevaju se nedelja i državni praznik ustanovljen saveznim ili republičkim zakonom.*
 
 ###### Član 105 – *Službeni list SFRJ, broj 16/1965
 

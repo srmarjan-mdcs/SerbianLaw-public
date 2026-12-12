@@ -4,8 +4,6 @@ o železnici
 
 "Službeni glasnik RS", br. 41 od 31. maja 2018, 62 od 27. jula 2023.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o železnici („Službeni glasnik RS”, broj 62/2023) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 4. avgusta 2023. godine, osim odredaba čl. 39. i 40. ovog zakona, koje se primenjuju po isteku godinu dana od dana stupanja na snagu ovog zakona i odredaba člana 38. ovog zakona, koje se primenjuju od dana pristupanja Republike Srbije Evropskoj uniji, odnosno od dana početka pune primene Transportne zajednice u skladu sa članom 40. Ugovora o osnivanju Transportne zajednice i članom 1. Protokola VI – Prelazni aranžmani između Evropske unije, sa jedne strane, i Republike Srbije, sa druge strane („Službeni glasnik RS”, broj 11/17), ako puna primena Transportne zajednice počne pre pristupanja Republike Srbije Evropskoj uniji (vidi član 57. Zakona – 62/2023-29) (tekst Zakona pre izmena i dopuna iz broja 62/2023 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 ### I. UVODNE ODREDBE
 
 ###### Član 1 – Predmet

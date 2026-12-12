@@ -786,8 +786,6 @@ o korišćenju obnovljivih izvora energije
 
 ###### Član 46
 
-<a id="cl46-st1"></a>Prestao je da važi (vidi član 132. Zakona - 94/2024-204)
-
 ### VI. GARANCIJA POREKLA
 
 ###### Član 47 – Proizvođač iz obnovljivih izvora energije
@@ -1685,13 +1683,9 @@ o korišćenju obnovljivih izvora energije
 
 ###### Član 111
 
-<a id="cl111-st1"></a>Prestao je da važi raniji stav 1. (vidi član 25. Zakona - 35/2023-79)
-
-<a id="cl111-st2"></a>Ministarstvo može da objavi javni poziv za prvu aukciju 30 dana od dana objavljivanja maksimalne visine tržišne premije, odnosno maksimalne otkupne cene i maksimalne fid-in tarife iz stava 1. ovog člana.
+<a id="cl111-st1"></a>Ministarstvo može da objavi javni poziv za prvu aukciju 30 dana od dana objavljivanja maksimalne visine tržišne premije, odnosno maksimalne otkupne cene i maksimalne fid-in tarife iz stava 1. ovog člana.
 
 ###### Član 112
-
-<a id="cl112-st1"></a>Prestao je da važi (vidi član 25. Zakona - 35/2023-79)
 
 ###### Član 113
 

@@ -12,6 +12,8 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl1-st2"></a>Ovim zakonom uređuje se i ostvarivanje prava zaposlenih i bivših zaposlenih u preduzećima i privrednim društvima iz stava 1. ovog člana na prenos bez naknade akcija tih preduzeća i privrednih društava.
 
+<a id="cl1-st3"></a>Ovim zakonom osniva se Akcionarski fond i uređuje prenos građanima akcija bez naknade Akcionarskog fonda.*
+
 #### **Službeni glasnik RS, broj 115/2014
 
 ###### Član 2 – Nosioci prava
@@ -62,13 +64,11 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 ###### Član 8 – Odbacivanje prijave
 
-<a id="cl8-st1"></a>Pokretanje upravnog spora*
-
-###### Član 9
+###### Član 9 – Pokretanje upravnog spora*
 
 <a id="cl9-st1"></a>Odluke donete u skladu sa ovim zakonom su konačne.*
 
-#### Protiv odluka iz stava 1. ovog člana može se pokrenuti upravni spor, u roku od 30 dana od dana dostavljanja odluke.*
+<a id="cl9-st2"></a>Protiv odluka iz stava 1. ovog člana može se pokrenuti upravni spor, u roku od 30 dana od dana dostavljanja odluke.*
 
 ###### Član 10 – Bliže uređivanje postupka i načina evidencije nosilaca prava
 
@@ -80,31 +80,73 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl10a-st1"></a>Osniva se Akcionarski fond (u daljem tekstu: Fond).*
 
-#### 65232 – Finansijsko posredovanje.*
+<a id="cl10a-st2"></a>Fond ima prava i obaveze utvrđene ovim zakonom.*
+
+<a id="cl10a-st3"></a>Fond ima svojstvo pravnog lica.*
+
+<a id="cl10a-st4"></a>Sedište Fonda je u Beogradu.*
+
+<a id="cl10a-st5"></a>Fond se osniva kao zatvoreno akcionarsko društvo i na poslovanje Fonda shodno se primenjuju propisi kojima se uređuje položaj privrednih društava.*
+
+<a id="cl10a-st6"></a>Delatnost Fonda je:*
+
+<a id="cl10a-st7"></a>65232 – Finansijsko posredovanje.*
 
 ###### Član 10b – Sredstva za osnivanje Fonda*
 
 <a id="cl10b-st1"></a>Republika Srbija, kao osnivač Fonda, unosi novčani ulog od 50.000 evra, u dinarskoj protivvrednosti po srednjem kursu Narodne banke Srbije na dan uplate.*
 
-#### Novčani ulog Republike Srbije ne prenosi se nosiocima prava.*
+<a id="cl10b-st2"></a>Sredstva za osnivanje Fonda obezbeđuju se u budžetu Republike Srbije.*
+
+<a id="cl10b-st3"></a>Nenovčani ulog Fonda čine akcije i udeli:*
+
+- 1) evidentirani u Privatizacionom registru;*
+- 2) koje Akcijski fond prenosi Fondu, u skladu sa zakonom.*
+
+<a id="cl10b-st4"></a>Novčani ulog Republike Srbije ne prenosi se nosiocima prava.*
 
 ###### Član 10v – Imovina Fonda i akcije Fonda*
 
 <a id="cl10v-st1"></a>Imovinu Fonda čini pravo svojine koju Fond ima na nenovčanom ulogu i to:*
 
-#### Ukupna imovina Fonda iz st. 1. i 2. ovog člana iskazuje se u akcijama Fonda koje se bez naknade prenose nosiocima prava.*
+- 1) na akcijama i udelima evidentiranim u Privatizacionom registru;*
+- 2) na akcijama i udelima koje je Akcijski fond preneo Fondu, u skladu sa zakonom.*
+
+<a id="cl10v-st2"></a>Imovina Fonda povećava se unosom:*
+
+- 1) akcija i udela subjekata privatizacije prenetih na Fond u skladu sa propisima kojima se uređuje privatizacija;**
+
+<a id="cl10v-st3"></a>2)* kapitala** javnih komunalnih preduzeća koja budu privatizovana u skladu sa propisima kojima se uređuje privatizacija;*
+
+- 3) dividende po osnovu akcija, odnosno raspodeljene dobiti po osnovu udela, u vlasništvu Fonda.*
+
+<a id="cl10v-st4"></a>Imovina Fonda može se povećati i unosom kapitala drugih pravnih lica u javnoj svojini, u skladu sa aktom koji donosi Vlada.*
+
+<a id="cl10v-st5"></a>Ukupna imovina Fonda iz st. 1. i 2. ovog člana iskazuje se u akcijama Fonda koje se bez naknade prenose nosiocima prava.*
 
 ###### Član 10g – **Službeni glasnik RS, broj 115/2014
 
 <a id="cl10g-st1"></a>Vrednost imovine Fonda iz člana 10v stav 1. ovog zakona utvrđuje se na osnovu tržišne, odnosno nominalne, vrednosti akcija ili računovodstvene vrednosti akcija kada su izdate bez nominalne vrednosti i računovodstvene vrednosti udela koje su unete u Fond.*
 
-#### Imovina Fonda ne može biti predmet zaloge, ne može se uključiti u likvidacionu ili stečajnu masu niti može biti predmet prinudne naplate u cilju namirivanja potraživanja.*
+<a id="cl10g-st2"></a>Imovina Fonda ne može biti predmet zaloge, ne može se uključiti u likvidacionu ili stečajnu masu niti može biti predmet prinudne naplate u cilju namirivanja potraživanja.*
 
 ###### Član 10d – Obavljanje poslova Fonda*
 
 <a id="cl10d-st1"></a>Ministarstvo nadležno za poslove privatizacije obavlja poslove Fonda u ime i za račun Fonda.*
 
-#### Ministar bliže uređuje uslove i način obavljanja poslova u ime i za račun Fonda.*
+<a id="cl10d-st2"></a>U obavljanju poslova iz stava 1. ovog člana ministarstvo nadležno za poslove privatizacije:*
+
+- 1) se stara o akcijama odnosno udelima koji čine imovinu Fonda i novčanim sredstvima Fonda;*
+- 2) prenosi bez naknade akcije Fonda na lica koja su stekla status nosilaca prava u skladu sa ovim zakonom;*
+- 3) prodaje akcije odnosno udele koji čine imovinu Fonda;*
+- 4) koristi pravo glasa po osnovu akcija, odnosno udela u vlasništvu Fonda, u skladu sa zakonom;*
+- 5) koristi pravo nesaglasnog akcionara u skladu sa zakonom kojim se uređuje pravni položaj privrednih društava;*
+- 6) vodi poslovne knjige Fonda i sastavlja finansijske izveštaje Fonda;*
+- 7) priprema šestomesečne izveštaje o poslovanju Fonda, koje nakon usvajanja od strane Saveta Fonda dostavlja Vladi;*
+- 8) vodi evidenciju akcija i udela Fonda;*
+- 9) vrši i druge poslove za potrebe Fonda u skladu sa zakonom i aktima Fonda.*
+
+<a id="cl10d-st3"></a>Ministar bliže uređuje uslove i način obavljanja poslova u ime i za račun Fonda.*
 
 ###### Član 10đ – Organ Fonda*
 
@@ -131,12 +173,18 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 - 5) usvaja šestomesečni izveštaj o poslovanju Fonda i godišnji finansijski izveštaj Fonda;**
 - 6) angažuje spoljnog revizora radi sačinjavanja izveštaja o godišnjoj reviziji finansijskih izveštaja Fonda, koji se dostavlja Vladi;**
 - 7) radi zastupanja Fonda u postupcima pred sudovima, arbitražama, organima uprave i drugim nadležnim organima, daje punomoćje Državnom pravobranilaštvu ili advokatima sa kojima se zaključuje ugovor o pružanju advokatskih usluga;**
+- 8) obavlja i druge poslove od značaja za rad Fonda.**
 
 #### **Službeni glasnik RS, broj 112/2015
 
 ###### Član 10e – Program Fonda*
 
 <a id="cl10e-st1"></a>Programom Fonda uređuje se:*
+
+- 1) dinamika i obim prodaje akcija odnosno udela;*
+- 2) usklađivanje dinamike prodaje akcija odnosno udela sa planiranim prihodima Fonda;*
+- 3) brisana je (vidi član 5. Zakona - 115/2014-5)
+- 4) i druga pitanja od značaja za delatnost Fonda.*
 
 ### III. PRODAJA AKCIJA I UDELA IZ FONDA*
 
@@ -180,9 +228,12 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 ###### Član 13
 
-<a id="cl13-st1"></a>Brisan je (vidi član 5. Zakona – 30/2010-9) Uslovi pretvaranja javnih akcionarskih društava u akcionarska društva čije akcije nisu uključene u trgovanje na regulisanom tržištu, odnosno multilateralnoj trgovačkoj platformi u smislu zakona kojim se uređuje tržište kapitala i promena pravne forme akcionarskog društva u društvo sa ograničenom odgovornošću*
+<a id="cl13-st1"></a>Uslovi pretvaranja javnih akcionarskih društava u akcionarska društva čije akcije nisu uključene u trgovanje na regulisanom tržištu, odnosno multilateralnoj trgovačkoj platformi u smislu zakona kojim se uređuje tržište kapitala i promena pravne forme akcionarskog društva u društvo sa ograničenom odgovornošću*
 
 <a id="cl13-st2"></a>Javno akcionarsko društvo ne može promeniti pravnu formu u društvo s ograničenom odgovornošću niti javno akcionarsko društvo može povući jednu ili više klasa akcija sa regulisanog tržišta, odnosno multilateralne trgovačke platforme u smislu zakona kojim se uređuje tržište kapitala, do ispunjenja jednog od sledećih uslova:*
+
+- 1) okončanja postupka prodaje svih akcija tog društva u skladu sa ovim zakonom;*
+- 2) okončanja postupka isplate Fonda u slučaju da je* ministarstvo nadležno za poslove privatizacije** u obavljanju poslova u ime i za račun Fonda koristilo pravo nesaglasnog akcionara.*
 
 #### **Službeni glasnik RS, broj 112/2015
 
@@ -202,9 +253,11 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl16-st4"></a>Novčana naknada isplaćuje se nosiocima prava na način i u rokovima propisanim aktom Vlade.
 
-###### Član 17 – **Službeni glasnik RS, broj 112/2015
+<a id="cl16-st5"></a>**Službeni glasnik RS, broj 112/2015
 
-<a id="cl17-st1"></a>IV. PRENOS AKCIJA BEZ NAKNADE GRAĐANIMA
+###### Član 17
+
+### IV. PRENOS AKCIJA BEZ NAKNADE GRAĐANIMA
 
 ###### Član 18 – Pravo na akcije bez naknade
 
@@ -238,19 +291,23 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl19b-st1"></a>Kada se imovina Fonda poveća novim akcijama odnosno udelima, Fond izdaje novu emisiju običnih akcija.*
 
-#### Pravo na akcije iz stava 2. ovog člana imaju samo nosioci prava.*
+<a id="cl19b-st2"></a>Fond će izdati novu emisiju akcija iz stava 1. ovog člana kada se imovina Fonda poveća tako da svi nosioci prava dobiju najmanje po jednu akciju nove emisije.*
 
-###### Član 19v – Odluke iz stava 2. ovog člana donosi Savet.*
+<a id="cl19b-st3"></a>Pravo na akcije iz stava 2. ovog člana imaju samo nosioci prava.*
+
+<a id="cl19b-st4"></a>Odluke iz stava 2. ovog člana donosi Savet.*
+
+###### Član 19v
 
 <a id="cl19v-st1"></a>Zakoniti imalac akcija Fonda koji trguje na tržištu hartija od vrednosti daje nalog brokeru za prvu prodaju besplatnih akcija*,**.*
 
-#### Vlada bliže uređuje postupak i način na koji zakoniti imalac akcije Fonda daje nalog brokeru da sprovede prvu prodaju akcija*,**.*
+<a id="cl19v-st2"></a>Pod realizacijom prvog naloga za prodaju akcija* iz stava 1.** ovog člana podrazumeva se prodaja svih akcija koje su bile predmet prvog naloga datog brokeru.*
+
+<a id="cl19v-st3"></a>Vlada bliže uređuje postupak i način na koji zakoniti imalac akcije Fonda daje nalog brokeru da sprovede prvu prodaju akcija*,**.*
 
 ###### Član 19g – **Službeni glasnik RS, broj 115/2014
 
-<a id="cl19g-st1"></a>Poreski tretman sticanja i prve prodaje besplatnih akcija
-
-###### Član 20
+###### Član 20 – Poreski tretman sticanja i prve prodaje besplatnih akcija
 
 <a id="cl20-st1"></a>Sticanje besplatnih akcija od strane nosilaca prava *, kao i prva prodaja besplatnih akcija od strane nosilaca prava, ne podleže plaćanju poreza na prihod građana po bilo kom osnovu, kao ni plaćanju poreza na prenos apsolutnih prava.
 
@@ -282,9 +339,7 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 ###### Član 24
 
-<a id="cl24-st1"></a>Zaposleni i bivši zaposleni
-
-###### Član 25
+###### Član 25 – Zaposleni i bivši zaposleni
 
 <a id="cl25-st1"></a>Zaposlenima i bivšim zaposlenima u smislu člana 23. stav 1. ovog zakona smatraju se lica koja su zaposlena ili su ranije bila zaposlena u preduzećima i njihovim pravnim prethodnicima, osim bivših zaposlenih koji su na dan stupanja na snagu ovog zakona zaposleni u drugim privrednim subjektima u kojima je pokrenut postupak privatizacije i koja ispunjavaju sledeće uslove:
 
@@ -305,7 +360,7 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl25-st4"></a>Vlada propisuje način i rokove za prenos akcija bez naknade zaposlenima i bivšim zaposlenima javnih preduzeća iz stava 3. tač. 3) i 3a) ovog člana, kao i rok u kome su ta javna preduzeća dužna da dostave prospekt finansijskoj berzi i zaključe ugovor sa finansijskom berzom o listingu i kotaciji, odnosno obezbede uslove za trgovanje akcijama na finansijskoj berzi.*
 
-#### Aktom Vlade iz stava 4. ovog člana propisuje se i način i rokovi za prenos akcija bez naknade nosiocima prava.*
+<a id="cl25-st5"></a>Aktom Vlade iz stava 4. ovog člana propisuje se i način i rokovi za prenos akcija bez naknade nosiocima prava.*
 
 ###### Član 26 – Nemogućnost ostvarivanja prava po dva osnova
 
@@ -317,7 +372,7 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl27-st1"></a>Ograničenja prenosa prava iz člana 4. ovog zakona shodno se primenjuju na zaposlene i bivše zaposlene *.
 
-#### Odredbe člana 9. ovog zakona shodno se primenjuju na zaposlene i bivše zaposlene.*
+<a id="cl27-st2"></a>Odredbe člana 9. ovog zakona shodno se primenjuju na zaposlene i bivše zaposlene.*
 
 ###### Član 28 – Ostvarivanje prava putem novčane naknade
 
@@ -331,7 +386,7 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 ###### Član 30
 
-<a id="cl30-st1"></a>VII. KAZNENE ODREDBE
+### VII. KAZNENE ODREDBE
 
 ###### Član 31 – Krivično delo
 

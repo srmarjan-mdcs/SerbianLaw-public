@@ -1313,8 +1313,6 @@ o odbrani
 
 ###### Član 123
 
-<a id="cl123-st1"></a>Prestao je da važi (vidi član 109. Zakona – 104/2009-13)
-
 ###### Član 124
 
 <a id="cl124-st1"></a>Do donošenja propisa o civilnoj zaštiti, ostaju na snazi odredbe čl. 49. do 66. Zakona o odbrani („Službeni list SRJ”, br. 43/94, 11/95, 28/96, 44/99 i 3/02) i podzakonska akta za njihovo izvršavanje.

@@ -49,7 +49,9 @@ o izvršenju kazne zatvora za krivična dela organizovanog kriminala
 
 <a id="cl6-st1"></a>Zaposlene iz člana 3. i člana 4. stav 1. ovog zakona, uz njihovu saglasnost ili zbog potreba službe bez njihove saglasnosti, na rad u Posebno odeljenje upućuje direktor Uprave za izvršenje krivičnih sankcija (u daljem tekstu: direktor Uprave), na predlog upravnika zavoda u kome se nalazi Posebno odeljenje (u daljem tekstu: upravnik zavoda), na vreme do šest meseci.*
 
-##### Zaposleni koji je upućen na rad ima pravo na troškove prevoza, smeštaja i ishrane, u skladu sa opštim propisima.*
+<a id="cl6-st2"></a>Protiv rešenja o upućivanju na rad u Posebno odeljenje, može se izjaviti žalba ministru nadležnom za pravosuđe, u roku od osam dana od dana prijema rešenja. Žalba ne odlaže izvršenje rešenja.*
+
+<a id="cl6-st3"></a>Zaposleni koji je upućen na rad ima pravo na troškove prevoza, smeštaja i ishrane, u skladu sa opštim propisima.*
 
 ###### Član 7 – Prestanak rada lica upućenog u Posebno odeljenje
 
@@ -113,7 +115,9 @@ o izvršenju kazne zatvora za krivična dela organizovanog kriminala
 
 <a id="cl12-st6"></a>Bezbednosne provere lica iz člana 10. st. 1. i 5. ovog zakona, kao i javnog tužioca, vrši ministarstvo nadležno za unutrašnje poslove i Bezbednosno-informativna agencija. Bezbednosne provere i provere imovnog stanja lica iz člana 10. st. 1. i 5. ovog zakona, kao i javnog tužioca, mogu se obaviti bez znanja tih lica pre stupanja na rad, odnosno pre početka vršenja funkcije, tokom rada, odnosno za vreme vršenja funkcije i godinu dana po prestanku rada, odnosno prestanka vršenja funkcije.*
 
-##### Podaci iz st. 1. i 6. ovog člana su službena tajna.*
+<a id="cl12-st7"></a>Način vršenja bezbednosnih provera, provera imovnog stanja, kao i način evidentiranja prikupljenih podataka uređuje Vlada.*
+
+<a id="cl12-st8"></a>Podaci iz st. 1. i 6. ovog člana su službena tajna.*
 
 ###### Član 13 – Sredstva za rad
 
@@ -411,7 +415,7 @@ o izvršenju kazne zatvora za krivična dela organizovanog kriminala
 
 <a id="cl43-st1"></a>Osuđeni se može privremeno sprovoditi izvan zavoda u kome se nalazi Posebno odeljenje samo uz saglasnost predsednika suda, odnosno ovlašćenog sudije.
 
-#### O sprovođenju osuđenog iz stava 1. ovog člana Posebno odeljenje obaveštava direktora Uprave, policiju, Bezbednosno-informativnu agenciju i javnog tužioca.*
+<a id="cl43-st2"></a>O sprovođenju osuđenog iz stava 1. ovog člana Posebno odeljenje obaveštava direktora Uprave, policiju, Bezbednosno-informativnu agenciju i javnog tužioca.*
 
 ###### Član 44 – Premeštaj osuđenog
 

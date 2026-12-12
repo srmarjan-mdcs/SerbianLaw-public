@@ -42,7 +42,7 @@ o rešavanju sukoba zakona i nadležnosti u statusnim, porodičnim i naslednim o
 
 ###### Član 8 – *Službeni list SRJ” broj 46/1996
 
-<a id="cl8-st1"></a>II. Merodavno pravo u statusnim odnosima
+##### II. Merodavno pravo u statusnim odnosima
 
 ###### Član 9
 

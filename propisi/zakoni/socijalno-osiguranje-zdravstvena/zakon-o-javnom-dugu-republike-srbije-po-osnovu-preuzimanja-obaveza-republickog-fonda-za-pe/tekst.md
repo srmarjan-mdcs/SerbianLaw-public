@@ -36,15 +36,13 @@ o javnom dugu Republike Srbije po osnovu preuzimanja obaveza Republičkog fonda 
 
 <a id="cl4-st7"></a>– u julu 2008. godine – u visini 1/6 ukupnog iznosa obaveze utvrđene za korisnika prava, uvećane za iznos kamate obračunate po stopi od 8,5% na godišnjem nivou, koja se obračunava za period od dana prve isplate u decembru 2005. godine do dana konačne isplate u julu 2008. godine.*
 
-#### Vlada će svojim aktima odrediti datume izmirivanja obaveza korisnicima prava, odnosno datume isplate, u skladu sa dinamikom iz stava 1. ovog člana.*
+<a id="cl4-st8"></a>Vlada će svojim aktima odrediti datume izmirivanja obaveza korisnicima prava, odnosno datume isplate, u skladu sa dinamikom iz stava 1. ovog člana.*
 
 ###### Član 5 – Obavljanje administrativnih poslova
 
 <a id="cl5-st1"></a>Administrativne poslove u vezi sa izmirivanjem obaveza korisnicima prava vršiće Republički fond za penzijsko i invalidsko osiguranje zaposlenih (u daljem tekstu: Fond).
 
 <a id="cl5-st2"></a>Republika će, radi izmirivanja obaveza korisnicima prava, Fondu prenositi sredstva za izmirivanje obaveza iz člana 2. ovog zakona u skladu sa dinamikom iz člana 4. ovog zakona.*
-
-<a id="cl5-st3"></a>Čl. 6. i 7.
 
 ###### Član 8
 

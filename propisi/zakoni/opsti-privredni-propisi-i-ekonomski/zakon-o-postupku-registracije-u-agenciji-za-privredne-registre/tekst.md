@@ -104,10 +104,6 @@ o postupku registracije u Agenciji za privredne registre
 
 <a id="cl9-st3"></a>Kada se prijava podnosi putem pošte, kao datum i vreme podnošenja prijave uzimaju se datum i vreme prijema prijave u Agenciji.
 
-<a id="cl9-st4"></a>**Službeni glasnik RS, broj 105/2021
-
-<a id="cl9-st5"></a>NAPOMENA IZDAVAČA: Odredbe člana 4. Zakona o izmenama i dopunama Zakona o postupku registracije u Agenciji za privredne registre ("Službeni glasnik RS", broj 105/2021) kojom je dopunjen član 9. Zakona primenjuju se po isteku 18 meseci od dana stupanja na snagu ovog zakona (vidi član 16. Zakona - 105/2021-13).
-
 ###### Član 10 – Rok za podnošenje prijave
 
 <a id="cl10-st1"></a>Podnosilac prijave je dužan da Agenciji podnese prijavu u roku od 15 dana od dana nastanka podatka ili dokumenta koji je predmet registracije, odnosno promene registrovanog podatka ili dokumenta, ako zakonom nije određen drugi rok.
@@ -133,8 +129,6 @@ o postupku registracije u Agenciji za privredne registre
 <a id="cl11a-st2"></a>Digitalizaciju akta, odnosno dokumenta i potvrđivanje istovetnosti originalu u skladu sa stavom 1. ovog člana, za potrebe sprovođenja postupka u skladu sa ovim zakonom, osim lica utvrđenih zakonom kojim se uređuju elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju, može izvršiti i advokat upisan u imenik advokata Advokatske komore Srbije, ako advokat svojim elektronskim potpisom, odnosno kvalifikovanim elektronskim pečatom istovremeno potpisuje i prijavu uz koju se taj akt, odnosno dokument dostavlja.
 
 <a id="cl11a-st3"></a>Advokat je dužan da čuva original akta, odnosno dokumenta koji je digitalizovao i podneo Agenciji u skladu sa stavom 2. ovog člana, kao i sam digitalizovani akt, odnosno dokument, u skladu sa zakonom.
-
-<a id="cl11a-st4"></a>NAPOMENA IZDAVAČA: Odredbe člana 5. Zakona o izmenama i dopunama Zakona o postupku registracije u Agenciji za privredne registre ("Službeni glasnik RS", broj 105/2021) kojom je dodat naziv iznad člana i član 11a primenjuju se po isteku godinu dana od dana stupanja na snagu ovog zakona (vidi član 16. Zakona - 105/2021-13).
 
 ###### Član 12 – Potvrda o primljenoj prijavi
 
@@ -255,8 +249,6 @@ o postupku registracije u Agenciji za privredne registre
 
 <a id="cl24-st5"></a>Ako je prijavu podneo punomoćnik, dostavljanje otpravka odluke vrši se punomoćniku u skladu sa odredbama ovog člana.
 
-<a id="cl24-st6"></a>NAPOMENA IZDAVAČA: Odredbe člana 12. Zakona o izmenama i dopunama Zakona o postupku registracije u Agenciji za privredne registre ("Službeni glasnik RS", broj 105/2021) kojima je izmenjen član 24. Zakona, u delu koji se odnosi na dostavljanje u Jedinstveni elektronski sandučić korisnicima usluge elektronske uprave primenjuju se po isteku 18 meseci od dana stupanja na snagu ovog zakona (vidi član 16. Zakona - 105/2021-13).
-
 ### III. PRAVNA SREDSTVA
 
 ###### Član 25 – Žalba
@@ -313,9 +305,7 @@ o postupku registracije u Agenciji za privredne registre
 
 ###### Član 31
 
-<a id="cl31-st1"></a>Upravni spor
-
-###### Član 32
+###### Član 32 – Upravni spor
 
 <a id="cl32-st1"></a>Odluka ministra je konačna i protiv nje se može pokrenuti upravni spor.
 

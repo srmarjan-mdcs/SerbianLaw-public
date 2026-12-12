@@ -175,10 +175,6 @@ o transportu opasne robe
 
 <a id="cl8-st10"></a>Obaveštenje iz stava 9. ovog člana obavezno mora da sadrži: broj rešenja nadležnog organa na osnovu kojeg je izdata dozvola, UN broj i naziv robe, vreme početka transporta, trasu kretanja, vreme i mesto predviđeno za odmor, predviđeno vreme završetka transporta, mesto istovara, registarski broj vozila i podatke o vozaču koji će obavljati transport.
 
-<a id="cl8-st11"></a>**Službeni glasnik RS, broj 35/2026
-
-<a id="cl8-st12"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 8. Zakona koje se odnose na transport opasne robe klase 7 ADR/RID/ADN (radioaktivne materije), danom stupanja na snagu Zakona o radijacionoj i nuklearnoj sigurnosti i bezbednosti („Službeni glasnik RS“, broj 95/2018), odnosno 9. decembra 2018. godine (vidi član 238. Zakona – 95/2018-389 i član 3. Zakona - 10/2019-13).
-
 ###### Član 9 – Kategorije opasnosti od nastupanja posledica u transportu opasne robe
 
 <a id="cl9-st1"></a>Opasnost od nastupanja posledica u transportu opasne robe zbog neprimenjivanja ADR/RID/ADN, ovog zakona i podzakonskih akata donetih na osnovu ovog zakona, klasifikovana je u tri kategorije:
@@ -1269,7 +1265,9 @@ o transportu opasne robe
 
 <a id="cl57-st27"></a>Ministar obrazuje ispitnu komisiju pred kojom kandidat polaže ispit iz st. 3–5. ovog člana. Članovi komisije su predstavnici ministarstva koji imaju iskustvo od najmanje pet godina na poslovima vezanim za transport opasne robe.
 
-###### Član 58 – **Službeni glasnik RS, broj 35/2026
+<a id="cl57-st28"></a>**Službeni glasnik RS, broj 35/2026
+
+###### Član 58
 
 ###### Član 59
 

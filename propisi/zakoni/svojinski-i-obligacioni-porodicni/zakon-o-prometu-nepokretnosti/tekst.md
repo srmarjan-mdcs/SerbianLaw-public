@@ -30,9 +30,13 @@ o prometu nepokretnosti
 
 <a id="cl4-st1"></a>Ugovor o prometu nepokretnosti zaključuje se u obliku javnobeležnički potvrđene (solemnizovane) isprave.*
 
-#### Ako se nepokretnosti koje su predmet ugovora nalaze na području više javnih beleženika, nadležan je svaki od tih javnih beležnika.*
+<a id="cl4-st2"></a>Za posao iz stava 1. ovog člana isključivo je nadležan javni beležnik na čijem se području nalazi nepokretnost koja je predmet ugovora.*
 
-###### Član 4a – Ugovor koji nije zaključen na način iz st. 1. do 3. ovog člana, ne proizvodi pravno dejstvo.*
+<a id="cl4-st3"></a>Ako se nepokretnosti koje su predmet ugovora nalaze na području više javnih beleženika, nadležan je svaki od tih javnih beležnika.*
+
+<a id="cl4-st4"></a>Ugovor koji nije zaključen na način iz st. 1. do 3. ovog člana, ne proizvodi pravno dejstvo.*
+
+###### Član 4a
 
 <a id="cl4a-st1"></a>Ako javni beležnik, na osnovu izvršenog uvida u registar nepokretnosti ili na drugi način, utvrdi da je predmet ugovora o prometu nepokretnosti objekat ili poseban deo zgrade za koji nije izdata upotrebna dozvola ili u pogledu koga je u toku postupak legalizacije, dužan je da o tome upozori ugovornike i da o tome unese upozorenje u skladu sa pravilima kojima je uređena javnobeležnička delatnost, a ako se ugovornici protive unošenju upozorenja, javni beležnik odbija da preduzme traženu službenu radnju.*
 
@@ -49,6 +53,8 @@ o prometu nepokretnosti
 ###### Član 4g
 
 <a id="cl4g-st1"></a>Osnovni sud vodi posebnu evidenciju ugovora o prometu nepokretnosti koje se nalaze na njegovom području. Posebna evidencija sadrži: podatke o ugovornicima, podatke o nepokretnosti i podatke o javnobeležničkom zapisu o ugovoru o prometu nepokretnosti ili podatke o ugovorima o prometu nepokretnosti koje su potvrdili (solemnizovali) javni beležnici. Pravo uvida u posebnu evidenciju imaju svi javni beležnici.*
+
+<a id="cl4g-st2"></a>Propis kojim se bliže uređuje vođenje posebne evidencije iz stava 1. ovog člana donosi ministar nadležan za pravosuđe.*
 
 ### II. PRAVO PREČE KUPOVINE
 
@@ -134,6 +140,7 @@ o prometu nepokretnosti
 
 - 1) ne dostavi nadležnom organu overen prepis ugovora o prometu nepokretnosti u skladu sa članom 4v ovog zakona;*
 - 2) ne dostavi potpisanu izjavu sa priloženim ispravama Republičkoj direkciji za imovinu Republike Srbije, odnosno nadležnom organu autonomne pokrajine ili jedinice lokalne samouprave u skladu sa članom 13. stav 4. ovog zakona;*
+- 3) ne dostavi primerak ugovora nadležnom pravobraniocu u skladu sa članom 14. stav 1. ovog zakona.*
 
 ### V. PRELAZNE I ZAVRŠNE ODREDBE
 

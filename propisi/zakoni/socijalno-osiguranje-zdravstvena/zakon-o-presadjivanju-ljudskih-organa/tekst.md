@@ -309,8 +309,6 @@ o presađivanju ljudskih organa
 
 ###### Član 23
 
-<a id="cl23-st1"></a>Prestao je da važi (vidi Odluku US - 111/2021-19)
-
 ###### Član 24 – Provera identiteta i postupanje sa telom davaoca ljudskih organa
 
 <a id="cl24-st1"></a>Pre uzimanja ljudskih organa sa umrlog lica kod kojeg je utvrđena smrt, u skladu sa ovim zakonom, doktor medicine koji je na čelu tima za uzimanje ljudskih organa, dužan je, zajedno sa koordinatorom, odnosno članom koordinacionog tima iz člana 22a stav 20. ovog zakona, da proveri:

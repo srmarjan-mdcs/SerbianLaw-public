@@ -138,6 +138,10 @@ o hipoteci
 
 <a id="cl14-st2"></a>Založna izjava iz stava 1. ovog člana je isprava sačinjena od strane vlasnika nepokretnosti, kojom se on jednostrano obavezuje da u korist poverioca zasnuje hipoteku radi namirenja obezbeđenog potraživanja na način propisan zakonom.*
 
+<a id="cl14-st3"></a>Založna izjava o zasnivanju jednostrane hipoteke po formi i sadržini odgovara ugovoru o hipoteci.*
+
+<a id="cl14-st4"></a>Upis jednostrane hipoteke na osnovu založne izjave vrši se na zahtev poverioca.*
+
 #### IZVRŠNA ISPRAVA
 
 ###### Član 15 – Svojstvo i upis
@@ -151,6 +155,9 @@ o hipoteci
 - 1) jasno naznačenu odredbu, odnosno izjavu, kojom vlasnik nepokretnosti neopozivo ovlašćuje poverioca da, ako dug ne bude plaćen o dospelosti, * naplati potraživanje iz cene dobijene prodajom u skladu sa vansudskim postupkom prodaje utvrđenim ovim zakonom, bez podnošenja tužbe sudu, kao i da će nepokretnost prinudnim putem da bude ispražnjena i predata kupcu u posed u roku od 15 dana od dana zaključenja ugovora o prodaji, osim ako se hipoteka upisuje na suvlasničkom udelu;
 - 2) izričitu odredbu, odnosno izjavu vlasnika da je upozoren o posledicama neizmirenja duga o dospelosti te da, svestan tih posledica, pristaje na mogućnost izvršenja ugovora o hipoteci prodajom njegove nepokretnosti u skladu sa odredbama ovog zakona o vansudskom postupku namirenja, bez prava na vođenje parnice, kao i da će njegova nepokretnost prinudnim putem biti ispražnjena i predata kupcu u posed u roku od 15 dana od dana zaključenja ugovora o prodaji, ako je vlasnik ne preda dobrovoljno, osim ako se hipoteka upisuje na suvlasničkom udelu;
 - 3) jasno naznačenu odredbu, odnosno izjavu vlasnika da je saglasan da poverilac ima pravo pristupa nepokretnosti, uključujući i ulazak u nepokretnost bez obzira ko se u njoj nalazi (vlasnik, zakupac i dr.), radi kontrole održavanja ili iz drugih opravdanih razloga, kao i da je dužan da sarađuje sa poveriocem u postupku prodaje, a naročito da omogući pristup hipotekovanoj nepokretnosti (ulazak u stan i sl.);
+- 4) brisana je (vidi član 7. Zakona - 60/2015-3)
+
+<a id="cl15-st4"></a>Ugovor o hipoteci, odnosno založna izjava o jednostranoj hipoteci koja nije u formi iz stava 1. ovog člana i koji ne sadrže elemente iz stava 3. ovog člana, nemaju snagu izvršne isprave.*
 
 #### PRAVA I OBAVEZE VLASNIKA NEPOKRETNOSTI
 
@@ -183,7 +190,7 @@ o hipoteci
 
 <a id="cl18-st2"></a>U slučaju iz stava 1. ovog člana, ako dužnik ne pruži dodatno obezbeđenje, poverilac ima pravo da zahteva naplatu celog potraživanja iz vrednosti nepokretnosti bez odlaganja, u skladu sa ovim zakonom.*
 
-#### Smanjenje vrednosti predmeta hipoteke utvrđuje sud u vanparničnom postupku, predviđenom za obezbeđenje dokaza, na zahtev poverioca.*
+<a id="cl18-st3"></a>Smanjenje vrednosti predmeta hipoteke utvrđuje sud u vanparničnom postupku, predviđenom za obezbeđenje dokaza, na zahtev poverioca.*
 
 ###### Član 19 – Sudska zabrana oštećenja
 
@@ -283,7 +290,7 @@ o hipoteci
 
 <a id="cl27-st2"></a>Poverilac će bez odlaganja obavestiti dužnika o naknadnom ugovoru.
 
-#### Naknadni ugovor iz stava 1. ovog člana je moguće zaključiti samo u slučaju da na predmetu hipoteke postoji jedan upisani hipotekarni poverilac.*
+<a id="cl27-st3"></a>Naknadni ugovor iz stava 1. ovog člana je moguće zaključiti samo u slučaju da na predmetu hipoteke postoji jedan upisani hipotekarni poverilac.*
 
 ###### Član 28 – Lična subrogacija
 
@@ -356,8 +363,6 @@ o hipoteci
 <a id="cl31-st10"></a>Akt o otuđenju, odnosno drugom pravnom raspolaganju hipotekovanom nepokretnosti suprotno zabrani iz stava 5. tačka 2) ovog člana, ništav je.*
 
 <a id="cl31-st11"></a>**Službeni glasnik RS, broj 83/2015
-
-<a id="cl31-st12"></a>NAPOMENA IZDAVAČA: Odlukom Ustavnog suda broj IUz-799/2012 ("Službeni glasnik RS", broj 63/2015) utvrđeno je da odredba člana 31. stav 7. Zakona o hipoteci ("Službeni glasnik RS", broj 115/2005), u delu koji glasi: „i protiv njega nije dozvoljena tužba ili pravni lek”, nije u saglasnosti sa Ustavom (vidi Odluku US - 63/2015-300).
 
 ###### Član 32 – Pravo na sastanak
 
@@ -432,6 +437,15 @@ o hipoteci
 <a id="cl36-st4"></a>Ako se prodaja vrši preko lica iz stava 3. ovog člana, uobičajena provizija može biti uključena u prodajnu cenu.*
 
 <a id="cl36-st5"></a>Najkasnije u roku od 15 dana pre zaključenja ugovora o prodaji nepokretnosti, poverilac će o prodaji obavestiti dužnika, vlasnika nepokretnosti i lica koja imaju druga prava na nepokretnosti, obaveštenjem koje sadrži:*
+
+- 1) iznos celokupnog potraživanja;*
+- 2) procenjenu vrednost nepokretnosti;*
+- 3) bitne elemente ugovora o prodaji nepokretnosti;*
+- 4) datum za kada se predviđa zaključenje ugovora o kupoprodaji;*
+- 5) način na koji će se sredstva dobijena od prodaje raspodeliti;*
+- 6) datum kada nepokretnost mora biti iseljena i ispražnjena;*
+- 7) izjavu u kom roku može da se ispuni celokupna obaveza, da bi se izbegla prodaja nepokretnosti;*
+- 8) izjavu u kojoj se omogućava da bilo koje lice može da isplati veću kupoprodajnu cenu od cene predviđene ugovorom o neposrednoj pogodbi do isteka datuma iz tačke 4) ovog stava.*
 
 ###### Član 37 – Ometanje vansudskog postupka namirenja
 
@@ -549,7 +563,7 @@ o hipoteci
 - 1) ispis se vrši na zahtev kupca predmeta hipoteke, hipotekarnog poverioca, hipotekarnog dužnika ili vlasnika hipotekovane nepokretnosti, kada to nije isto lice, na osnovu naknadnog ugovora, kupoprodajnog ugovora, odnosno ugovora o prodaji neposrednom pogodbom i dokazom o isplaćenoj kupoprodajnoj ceni;*
 - 2) sve upisane hipoteke, kao i drugi tereti (upisani u registar posle hipoteke radi čijeg namirenja je izvršena prodaja, odnosno zaključen naknadni ugovor) prestaju po sili zakona i nadležni registar nepokretnosti vrši brisanje po službenoj dužnosti, bez obzira da li je potraživanje namireno u celosti, delimično ili je ostalo nenamireno.*
 
-#### Izuzetno od stava 2. tačka 1) ovog člana, u slučaju zaključenja naknadnog ugovora, ne postoji mogućnost dostavljanja dokaza o isplaćenoj kupoprodajnoj ceni.*
+<a id="cl49-st3"></a>Izuzetno od stava 2. tačka 1) ovog člana, u slučaju zaključenja naknadnog ugovora, ne postoji mogućnost dostavljanja dokaza o isplaćenoj kupoprodajnoj ceni.*
 
 ###### Član 50 – Konfuzija i konsolidacija
 

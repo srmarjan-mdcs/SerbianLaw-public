@@ -278,7 +278,7 @@ o predškolskom vaspitanju i obrazovanju
 
 ###### Član 29 – Model centar
 
-<a id="cl29-st1"></a>IV. ORGANIZACIJA RADA SA DECOM
+### IV. ORGANIZACIJA RADA SA DECOM
 
 ###### Član 30 – Vaspitne grupe
 

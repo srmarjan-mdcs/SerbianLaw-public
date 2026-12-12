@@ -250,8 +250,6 @@ o zaštiti prirode
 
 <a id="cl9-st20"></a>Nadležni organ za izdavanje mišljenja o ispunjenosti uslova zaštite prirode je dužan da u roku 15 dana od dana podnošenja zahteva izda mišljenje, osim ako posebnim propisom nije drugačije propisano.
 
-<a id="cl9-st21"></a>NAPOMENA IZDAVAČA: Odredba člana 3. Zakona o izmenama i dopunama Zakona o zaštiti prirode ("Službeni glasnik RS", broj 71/2021) primenjuju se od 1. januara 2022. godine (vidi član 41. Zakona - 71/2021-3) (tekst člana 9. Zakona koji se primenjuje do 1. januara 2022. godine možete videti ovde).
-
 ###### Član 10 – Ocena prihvatljivosti
 
 <a id="cl10-st1"></a>Ocena prihvatljivosti za ekološku mrežu (u daljem tekstu: ocena prihvatljivosti) je postupak kojim se ocenjuje moguć uticaj strategije, plana, osnove, programa, projekta, radova ili aktivnosti na ciljeve očuvanja i celovitost područja ekološke mreže.
@@ -332,8 +330,6 @@ o zaštiti prirode
 <a id="cl12-st9"></a>***Službeni glasnik RS, broj 14/2016
 
 <a id="cl12-st10"></a>****Službeni glasnik RS, broj 71/2021
-
-<a id="cl12-st11"></a>NAPOMENA IZDAVAČA: Odredbe st. 5. i 6. primenjuju se danom pristupanja Republike Srbije Evropskoj uniji (vidi član 59. Zakona – 88/2010-162).
 
 ###### Član 13 – Otklanjanje štetnih posledica
 
@@ -853,7 +849,7 @@ o zaštiti prirode
 
 ###### Član 47 – Prethodna zaštita
 
-<a id="cl47-st1"></a>2. Strogo zaštićene i zaštićene divlje vrste
+#### 2. Strogo zaštićene i zaštićene divlje vrste
 
 ###### Član 48
 
@@ -1156,8 +1152,6 @@ o zaštiti prirode
 - 5) uređenju prostora i održivom korišćenju prirodnih resursa (programi, planovi i projekti razvoja ekoturizma, organske poljoprivrede i drugo).
 
 ###### Član 70 – Naknada za korišćenje zaštićenog područja
-
-<a id="cl70-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 ### VI. ZAŠTITA I OČUVANJE DIVLJIH VRSTA
 

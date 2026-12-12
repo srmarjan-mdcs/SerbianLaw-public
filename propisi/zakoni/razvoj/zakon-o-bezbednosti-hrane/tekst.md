@@ -4,8 +4,6 @@ o bezbednosti hrane
 
 "Službeni glasnik RS", broj 41 od 2. juna 2009, 17 od 14. marta 2019.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bezbednosti hrane („Službeni glasnik RS“, broj 17/2019) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 22. marta 2019. godine, a primenjuje se od 1. aprila 2019. godine (vidi član 44. Zakona - 17/2019-10) (tekst Zakona pre izmena i dopuna iz broja 17/2019 možete pogledati sa desne strane, u delu "Verzije prečišćenog teksta").
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet uređenja
@@ -650,9 +648,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bezbednosti hrane („S
 
 ###### Član 46
 
-<a id="cl46-st1"></a>Analiza opasnosti i kritičnih kontrolnih tačaka (HACCP)
-
-###### Član 47
+###### Član 47 – Analiza opasnosti i kritičnih kontrolnih tačaka (HACCP)
 
 <a id="cl47-st1"></a>Subjekti u poslovanju hranom dužni su da uspostave sistem za osiguranje bezbednosti hrane u svim fazama proizvodnje, prerade i prometa hrane, osim na nivou primarne proizvodnje, u svakom objektu pod njihovom kontrolom, u skladu sa principima dobre proizvođačke i higijenske prakse i analize opasnosti i kritičnih kontrolnih tačaka (HACCP).
 
@@ -787,9 +783,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bezbednosti hrane („S
 
 ###### Član 60
 
-<a id="cl60-st1"></a>Stavljanje u promet nove hrane
-
-###### Član 61
+###### Član 61 – Stavljanje u promet nove hrane
 
 <a id="cl61-st1"></a>Kada se nova hrana stavlja u promet prvi put na teritoriji Republike Srbije, ili ako se takva hrana nađe u prometu, subjekt u poslovanju hranom mora imati dozvolu, u skladu sa odredbama ovog zakona i posebnih propisa.
 
@@ -801,9 +795,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bezbednosti hrane („S
 
 ###### Član 62
 
-<a id="cl62-st1"></a>Označavanje nove hrane
-
-###### Član 63
+###### Član 63 – Označavanje nove hrane
 
 <a id="cl63-st1"></a>Nova hrana koja se stavlja u promet mora na deklaraciji, pored opštih zahteva za deklarisanje i označavanje iz člana 30. ovog zakona, da sadrži i dodatne podatke o svojstvima nove hrane.
 
@@ -1014,8 +1006,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bezbednosti hrane („S
 <a id="cl74-st4"></a>Mere iz stava 3. tač. 1)–6) i tačka 8) ovog člana nalažu se rešenjem nadležnog graničnog inspektora.
 
 <a id="cl74-st5"></a>Troškovi nastali sprovođenjem mere uništavanja, odnosno vraćanja nebezbedne pošiljke hrane i hrane za životinje padaju na teret stranke, odnosno uvoznika.
-
-<a id="cl74-st6"></a>Čl. 75. i 76.
 
 ###### Član 77 – Mere koje nalaže sanitarni inspektor
 

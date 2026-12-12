@@ -32,8 +32,6 @@ o preuzimanju dela obaveza Metalurškog kombinata Smederevo po inostranim kredit
 
 ###### Član 6
 
-<a id="cl6-st1"></a>Prestao je da važi (vidi član 8. Zakona – 66/1991-2756)
-
 ###### Član 7
 
 <a id="cl7-st1"></a>Do konstituisanja Republičkog fonda za razvoj i prestrukturiranje privrede, poslove iz člana 4. stav 2. ovog zakona obavljaće Agencija za strana ulaganja, svojinske i proizvodne promene.

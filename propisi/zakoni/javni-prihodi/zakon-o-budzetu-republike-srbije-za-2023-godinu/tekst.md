@@ -4,8 +4,6 @@ o budžetu Republike Srbije za 2023. godinu
 
 "Službeni glasnik RS", br. 138 od 12. decembra 2022, 75 od 6. septembra 2023.
 
-NAPOMENA IZDAVAČA: Zakonom o izmenama i dopunama Zakona o budžetu Republike Srbije za 2023. godinu ("Službeni glasnik RS", broj 75/2023) zamenjeni su čl. 1-6, i član 8. (vidi čl. 1-7. Zakona - 75/2023-3).
-
 ### I. OPŠTI DEO
 
 ###### Član 7

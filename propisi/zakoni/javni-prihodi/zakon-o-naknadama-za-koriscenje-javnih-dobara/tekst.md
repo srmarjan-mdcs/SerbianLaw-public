@@ -4,8 +4,6 @@ o naknadama za korišćenje javnih dobara
 
 "Službeni glasnik RS", br. 95 od 8. decembra 2018, 49 od 8. jula 2019, 92 od 27. oktobra 2023, 109 od 4. decembra 2025, 35 od 23. aprila 2026.
 
-NAPOMENA IZDAVAČA: Vlada Republike Srbije ovlašćena je da objavljuje usklađene dinarske iznose poreza utvrđene zakonom. Usklađeni iznosi poreza objavljeni su u „Službenom glasniku RS“, br. 86 od 6. decembra 2019, 156 od 25. decembra 2020, 15 od 19. februara 2021 - dopuna, 15 od 24. februara 2023, 120 od 29. decembra 2023 i 99 od 13. decembra 2024 i 118 od 26. decembra 2025.
-
 ### I. UVODNE ODREDBE
 
 ###### Član 1 – Predmet uređivanja

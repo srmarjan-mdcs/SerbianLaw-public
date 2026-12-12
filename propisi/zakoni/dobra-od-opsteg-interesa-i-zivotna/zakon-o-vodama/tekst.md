@@ -340,13 +340,9 @@ o vodama
 
 ###### Član 21 – Izgradnja, održavanje i upis u javne knjige
 
-<a id="cl21-st1"></a>Sanacija vodnog objekta
+###### Član 22 – Sanacija vodnog objekta
 
-###### Član 22
-
-<a id="cl22-st1"></a>Upravljanje vodnim objektima
-
-###### Član 23
+###### Član 23 – Upravljanje vodnim objektima
 
 <a id="cl23-st1"></a>Pod upravljanjem vodnim objektima u javnoj svojini, u smislu ovog zakona, smatra se izgradnja, rekonstrukcija, sanacija i održavanje (redovno i investiciono) vodnih objekata na vodnom zemljištu, vršenje prava investitora u ime Republike Srbije, odnosno autonomne pokrajine, unapređivanje, čuvanje i staranje o njihovom namenskom korišćenju.
 
@@ -908,9 +904,7 @@ o vodama
 
 ###### Član 63
 
-<a id="cl63-st1"></a>Obaveza izvođenja radova i mera
-
-###### Član 64
+###### Član 64 – Obaveza izvođenja radova i mera
 
 <a id="cl64-st1"></a>Vlasnici i korisnici zemljišta na erozionom području dužni su da izvode radove i preduzimaju mere za zaštitu od erozije i bujica u skladu sa planom upravljanja vodama i uslovima za korišćenje erozionog područja.
 
@@ -1783,7 +1777,7 @@ o vodama
 
 ###### Član 128
 
-<a id="cl128-st1"></a>2. Vodna dokumentacija
+#### 2. Vodna dokumentacija
 
 ###### Član 129 – Vrste vodne dokumentacije
 
@@ -2103,14 +2097,6 @@ o vodama
 
 <a id="cl152-st2"></a>Poslovi iz stava 1. ovog člana, osim poslova međunarodne saradnje, na teritoriji autonomne pokrajine finansiraju se iz budžeta autonomne pokrajine.
 
-<a id="cl152-st3"></a>Čl. 153-177đ
-
-<a id="cl152-st4"></a>Prestali su da važe (vidi član 278. Zakona - 95/2018-267)
-
-<a id="cl152-st5"></a>2.2.6. Slivna vodna naknada
-
-<a id="cl152-st6"></a>Čl. 178. do 182.
-
 ###### Član 183 – 2.3. Koncesiona naknada
 
 <a id="cl183-st1"></a>Obaveza plaćanja koncesione naknade, određivanje visine, rokova, uslova i načina plaćanja te naknade, kao i usmeravanje sredstava ostvarenih od koncesione naknade vrši se u skladu sa zakonom kojim se uređuje oblast koncesija.
@@ -2194,8 +2180,6 @@ o vodama
 <a id="cl190-st3"></a>Neutrošena sredstva iz člana 189. tačka 2) ovog zakona u prethodnoj godini prenose se za iste namene u narednu godinu.
 
 - 4. Obračunavanje i plaćanje naknade za vode
-
-<a id="cl190-st4"></a>Čl. 191-195.
 
 ### X. NADZOR
 

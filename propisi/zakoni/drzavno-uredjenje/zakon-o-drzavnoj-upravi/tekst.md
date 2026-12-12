@@ -504,8 +504,6 @@ o državnoj upravi
 
 ###### Član 63 – Podnošenje plana rada Vladi. Podnošenje Vladi izveštaja o radu
 
-<a id="cl63-st1"></a>Prestao je da važi (vidi član 56. Zakona - 30/2018-3)
-
 #### 2. Međusobni odnosi organa državne uprave
 
 ###### Član 64 – Saradnja

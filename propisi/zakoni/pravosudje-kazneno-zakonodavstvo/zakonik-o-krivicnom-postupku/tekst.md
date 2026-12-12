@@ -3562,8 +3562,6 @@ o krivičnom postupku
 
 ###### Član 366 – Poseban slučaj isključenja javnosti
 
-<a id="cl366-st1"></a>Prestao je da važi (vidi Odluku US - 62/2021-95)
-
 ##### b. Rukovođenje glavnim pretresom
 
 ###### Član 367 – Ovlašćenja predsednika veća

@@ -3008,13 +3008,11 @@ o zdravstvenoj zaštiti
 
 ###### Član 213
 
-<a id="cl213-st1"></a>Prestali su da važe raniji st. 1. i 2. (vidi Odluku US - 29/2025-49)
+<a id="cl213-st1"></a>Fakultet zdravstvene struke je dužan da sa telom umrlog lica postupa dostojanstveno i da ga koristi isključivo radi izvođenja praktične nastave.
 
-<a id="cl213-st2"></a>Fakultet zdravstvene struke je dužan da sa telom umrlog lica postupa dostojanstveno i da ga koristi isključivo radi izvođenja praktične nastave.
+<a id="cl213-st2"></a>Praktičnu nastavu iz anatomije na telu umrlog lica obavljaju isključivo studenti dodiplomskih, poslediplomskih i specijalističkih studija na fakultetu zdravstvene struke, kao i polaznici kurseva kontinuirane edukacije, pod nadzorom nastavnika i saradnika fakulteta.
 
-<a id="cl213-st3"></a>Praktičnu nastavu iz anatomije na telu umrlog lica obavljaju isključivo studenti dodiplomskih, poslediplomskih i specijalističkih studija na fakultetu zdravstvene struke, kao i polaznici kurseva kontinuirane edukacije, pod nadzorom nastavnika i saradnika fakulteta.
-
-<a id="cl213-st4"></a>Fakultet zdravstvene struke je dužan da poštuje želju zaveštaoca da se, posle procesa praktične nastave, njegovo telo iskoristi za stvaranje osteološkog kompleta (kostura) koji se koristi u praktičnoj nastavi iz anatomije.
+<a id="cl213-st3"></a>Fakultet zdravstvene struke je dužan da poštuje želju zaveštaoca da se, posle procesa praktične nastave, njegovo telo iskoristi za stvaranje osteološkog kompleta (kostura) koji se koristi u praktičnoj nastavi iz anatomije.
 
 ###### Član 214
 

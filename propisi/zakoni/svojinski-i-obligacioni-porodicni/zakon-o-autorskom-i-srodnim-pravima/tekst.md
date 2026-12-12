@@ -219,9 +219,7 @@ o autorskom i srodnim pravima
 
 ###### Član 24
 
-<a id="cl24-st1"></a>4.2.5. Pravo izvođenja
-
-###### Član 25
+###### Član 25 – 4.2.5. Pravo izvođenja
 
 <a id="cl25-st1"></a>Autor ima isključivo pravo da drugome zabrani ili dozvoli izvođenje svoga dela.
 
@@ -1536,8 +1534,6 @@ o autorskom i srodnim pravima
 
 <a id="cl171a-st1"></a>Naknada za javno saopštavanje muzičkih dela, interpretacije i fonograma u zanatskim radnjama se ne plaća.
 
-<a id="cl171a-st2"></a>NAPOMENA IZDAVAČA: Član 171a Zakona prestaje da se primenjuje danom pristupanja Republike Srbije Svetskoj trgovinskoj organizaciji (vidi član 71. Zakona - 66/2019-30).
-
 ###### Član 171b – 2.5.1b Određivanje posebne naknade u tarifi za ostvarivanje prava na posebnu naknadu
 
 <a id="cl171b-st1"></a>Iznos posebne naknade koja se plaća po svakom prodatom ili uvezenom uređaju i predmetu sa liste Vlade ne može biti viši od 1% njegove vrednosti, izuzev kada je reč o prodaji ili uvozu praznih kompakt diskova, praznih digitalnih video diskova, praznih digitalnih video diskova visoke definicije, praznih blue-ray diskova, praznih mini diskova, praznih audio kaseta i praznih video kaseta, gde iznos posebne naknade ne može biti viši od 3% od njihove vrednosti.
@@ -1780,8 +1776,6 @@ o autorskom i srodnim pravima
 <a id="cl191-st3"></a>Nadležni organ može zahtevati od organizacije pismeni odgovor u vezi pitanja koja se odnose na delatnost i poslovanje organizacije.
 
 <a id="cl191-st4"></a>Ako utvrdi nepravilnosti u radu organizacije nadležni organ će ukazati na njih, naložiti sprovođenje mera za njihovo otklanjanje i odrediti rok za otklanjanje nepravilnosti.
-
-<a id="cl191-st5"></a>Čl. 192 - 201.
 
 ### Va POSTUPAK ZA DAVANJE SAGLASNOSTI NA TARIFU
 

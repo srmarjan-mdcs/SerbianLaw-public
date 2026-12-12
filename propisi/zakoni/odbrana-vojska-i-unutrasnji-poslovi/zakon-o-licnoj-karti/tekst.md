@@ -229,8 +229,6 @@ o ličnoj karti
 
 <a id="cl23-st4"></a>Nadležni organ izdaće ličnu kartu nakon donošenja rešenja o proglašenju lične karte nevažećom.
 
-<a id="cl23-st5"></a>NAPOMENA IZDAVAČA: Odredba člana 5. Zakona o izmenama i dopunama o ličnoj karti ("Službeni glasnik RS", broj 53/2021), kojom je izmenjen član 23. Zakona, primenjuje se od 1. januara 2022. godine (vidi član 6. Zakona - 53/2021-4) (tekst člana 23. Zakona koji se primenjuje do 1. januara 2022. godine možete videti ovde).
-
 ###### Član 24 – Troškovi izdavanja lične karte. Oslobađanje od plaćanja takse
 
 <a id="cl24-st1"></a>Za izdavanje lične karte plaća se naknada, koja obuhvata cenu obrasca lične karte i troškove tehničke izrade.

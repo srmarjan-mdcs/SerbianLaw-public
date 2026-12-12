@@ -828,13 +828,13 @@ o postupku upisa u katastar nepokretnosti i katastar infrastrukture
 
 <a id="cl54-st5"></a>– uspostavljanje, održavanje i korišćenje evidencije o utvrđenim promenama na nepokretnostima iz člana 49. stav 4. ovog zakona.
 
-### X. KAZNENE ODREDBE I NADZOR NAD SPROVOĐENJEM OBAVEZE DOSTAVE
+<a id="cl54-st6"></a>**Službeni glasnik RS, broj 92/2023
+
+<a id="cl54-st7"></a>X. KAZNENE ODREDBE I NADZOR NAD SPROVOĐENJEM OBAVEZE DOSTAVE
 
 ###### Član 55
 
-<a id="cl55-st1"></a>Nadzor nad sprovođenjem obaveze dostave
-
-###### Član 56
+###### Član 56 – Nadzor nad sprovođenjem obaveze dostave
 
 <a id="cl56-st1"></a>Ako obveznik dostave ne vrši dostavu u roku iz člana 23. ovog zakona, a Zavod o tome stekne saznanje na osnovu podnetih zahteva stranaka u skladu sa članom 25. ovog zakona, dužan je da o tome obavesti organ koji vrši nadzor nad radom obveznika dostave, u cilju preduzimanja mera radi postupanja u skladu sa ovom obavezom.
 

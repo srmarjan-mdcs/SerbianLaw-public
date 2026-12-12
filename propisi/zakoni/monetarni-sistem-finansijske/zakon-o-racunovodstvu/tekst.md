@@ -179,19 +179,17 @@ o računovodstvu
 
 <a id="cl9-st2"></a>Računovodstvena isprava predstavlja pisani dokument ili elektronski zapis o nastaloj poslovnoj promeni, koja obuhvata sve podatke potrebne za knjiženje u poslovnim knjigama tako da se iz računovodstvene isprave nedvosmisleno može saznati osnov, vrsta i sadržaj poslovne promene.
 
-<a id="cl9-st3"></a>Prestao je da važi raniji stav 3. (vidi član 23. Zakona - 44/2021-4)
+<a id="cl9-st3"></a>Računovodstvena isprava sastavlja se u potrebnom broju primeraka na mestu i u vreme nastanka poslovne promene.
 
-<a id="cl9-st4"></a>Računovodstvena isprava sastavlja se u potrebnom broju primeraka na mestu i u vreme nastanka poslovne promene.
+<a id="cl9-st4"></a>Računovodstvena isprava koja je sastavljena u jednom primerku može se otpremiti ako su podaci iz te isprave stalno dostupni.
 
-<a id="cl9-st5"></a>Računovodstvena isprava koja je sastavljena u jednom primerku može se otpremiti ako su podaci iz te isprave stalno dostupni.
+<a id="cl9-st5"></a>Fotokopija računovodstvene isprave je osnov za knjiženje poslovne promene, pod uslovom da je na njoj navedeno mesto čuvanja originalne isprave i da je potvrđena od strane odgovornog lica koji svojim potpisom ili drugom identifikacionom oznakom potvrđuje njenu verodostojnost.
 
-<a id="cl9-st6"></a>Fotokopija računovodstvene isprave je osnov za knjiženje poslovne promene, pod uslovom da je na njoj navedeno mesto čuvanja originalne isprave i da je potvrđena od strane odgovornog lica koji svojim potpisom ili drugom identifikacionom oznakom potvrđuje njenu verodostojnost.
+<a id="cl9-st6"></a>Računovodstvenom ispravom smatra se i isprava ispostavljena, odnosno primljena telekomunikacionim putem, kao i isprava ispostavljena, odnosno primljena putem servisa za elektronsku razmenu podataka (Electronic data Interchange – EDI).
 
-<a id="cl9-st7"></a>Računovodstvenom ispravom smatra se i isprava ispostavljena, odnosno primljena telekomunikacionim putem, kao i isprava ispostavljena, odnosno primljena putem servisa za elektronsku razmenu podataka (Electronic data Interchange – EDI).
+<a id="cl9-st7"></a>Pošiljalac je odgovoran da podaci na ulazu u telekomunikacioni sistem budu zasnovani na računovodstvenim ispravama, kao i da čuva originalne računovodstvene isprave.
 
-<a id="cl9-st8"></a>Pošiljalac je odgovoran da podaci na ulazu u telekomunikacioni sistem budu zasnovani na računovodstvenim ispravama, kao i da čuva originalne računovodstvene isprave.
-
-<a id="cl9-st9"></a>Kada se računovodstvena isprava prenosi putem servisa za elektronsku razmenu podataka, pružalac usluge elektronske razmene podataka dužan je da obezbedi integritet razmenjenih podataka.
+<a id="cl9-st8"></a>Kada se računovodstvena isprava prenosi putem servisa za elektronsku razmenu podataka, pružalac usluge elektronske razmene podataka dužan je da obezbedi integritet razmenjenih podataka.
 
 ###### Član 10 – Odgovornost za računovodstvene isprave
 
@@ -1058,8 +1056,6 @@ o računovodstvu
 <a id="cl64-st1"></a>Odredbe člana 4. stav 7, člana 32. stav 4. tačka 2), člana 39. stav 3. tačka 2) i člana 40. stav 5. tačka 4) ovog zakona primenjuju se od dana prijema Republike Srbije u Evropsku uniju.
 
 <a id="cl64-st2"></a>Odredbe člana 6. st. 13. i 14, člana 29, čl. 44–49, čl. 51. i 52. ovog zakona, počeće da se primenjuju od finansijskih izveštaja koji se sastavljaju na dan 31. decembra 2021. godine.
-
-#### Prestao je da važi raniji stav 3. (vidi član 23. Zakona - 44/2021-4)
 
 ###### Član 65 – Prestanak važenja propisa
 

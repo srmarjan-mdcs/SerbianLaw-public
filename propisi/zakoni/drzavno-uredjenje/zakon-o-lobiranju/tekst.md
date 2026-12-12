@@ -99,8 +99,6 @@ o lobiranju
 
 <a id="cl13-st3"></a>Obrazac uverenja o završenoj obuci za lobistu i naknadu za sprovođenje obuke za lobistu propisuje direktor Agencije.
 
-<a id="cl13-st4"></a>NAPOMENA IZDAVAČA: Prestala je da važi odredba člana 13. stav 3. Zakona, u delu kojim je propisano da naknadu za sprovođenje obuke za lobistu propisuje direktor Agencije za borbu protiv korupcije, danom stupanja na snagu Zakona o izmenama i dopunama Zakona o republičkim administrativnim taksama ("Službeni glasnik RS", broj 86/2019), odnosno 14. decembra 2019. godine (vidi član 71. Zakona - 86/2019-11).
-
 ###### Član 14 – Zahtev za upis u Registar lobista
 
 <a id="cl14-st1"></a>Zahtev za upis u Registar lobista podnosi se Agenciji.

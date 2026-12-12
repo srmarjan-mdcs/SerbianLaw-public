@@ -4,8 +4,6 @@ o javnim agencijama
 
 „Službeni glasnik RS“, br. 18 od 24. februara 2005, 81 od 23. septembra 2005 - ispravka, 47 od 20. juna 2018.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o javnim agencijama stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 28. juna 2018. godine, a primenjuje se od 1. januara 2019. godine, osim člana 15. (kojim je izmenjen član 46. Zakona) koji se primenjuje od dana stupanja na snagu ovog zakona (vidi član 21. Zakona - 47/2018-12) (tekst Zakona pre izmene iz broja 47/2018 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta).
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1 – Pojam javne agencije

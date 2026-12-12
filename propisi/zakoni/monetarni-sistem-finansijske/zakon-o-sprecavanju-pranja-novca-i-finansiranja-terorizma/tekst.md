@@ -1166,8 +1166,6 @@ o sprečavanju pranja novca i finansiranja terorizma
 - 1) o strankama, kao i poslovnim odnosima i transakcijama iz člana 8. ovog zakona u skladu sa članom 103. ovog zakona;
 - 2) dostavljenih Upravi u skladu sa članom 58. ovog zakona.
 
-<a id="cl62-st2"></a>Čl. 63-67.
-
 ### V. INDIKATORI ZA PREPOZNAVANJE OSNOVA SUMNJE
 
 ###### Član 68 – Saradnja prilikom izrade liste indikatora
@@ -1391,8 +1389,6 @@ o sprečavanju pranja novca i finansiranja terorizma
 <a id="cl81-st9"></a>Na zaštitu podataka, informacija i dokumentacije koje se razmenjuju u skladu sa ovim članom primenjuju se odredbe zakona kojim se uređuje zaštita podataka o ličnosti.
 
 <a id="cl81-st10"></a>Uprava je dužna da odredi najmanje jedno lice kao kontakt tačku za razmenu podataka, informacija i dokumentacije u skladu sa odrebama ovog člana.
-
-<a id="cl81-st11"></a>NAPOMENA IZDAVAČA: Odredba člana 21. Zakona o izmenama i dopunama Zakona o sprečavanju pranja novca i finansiranja terorizma ("Službeni glasnik RS", broj 19/2025), odnosno odredbe novoizmenjenog člana 81. stav 3. Zakona primenjuje od dana pristupanja Republike Srbije Evropskoj uniji (vidi član 43. Zakona - 19/2025-129).
 
 ###### Član 82 – Privremeno obustavljanje izvršenja transakcije na zahtev nadležnog organa strane države
 
@@ -2188,11 +2184,11 @@ o sprečavanju pranja novca i finansiranja terorizma
 - 7) ne koristi podatke, informacije i dokumentaciju pribavljenu na osnovu ovog zakona samo za namene određene zakonom (član 57. stav 8.);
 - 8) ne sprovodi redovnu unutrašnju kontrolu i ne organizuje nezavisnu internu reviziju u skladu sa članom 54. stav 2. ovog zakona.
 
-###### Član 122 – Za prekršaj iz stava 1. ovog člana može se izreći i viša kazna od propisane u skladu sa članom 39. stav 4. Zakona o prekršajima
+<a id="cl121-st2"></a>Za prekršaj iz stava 1. ovog člana može se izreći i viša kazna od propisane u skladu sa članom 39. stav 4. Zakona o prekršajima
 
-<a id="cl122-st1"></a>Obaveštenje o odluci kojom se izriče kazna ili druga mera
+###### Član 122
 
-###### Član 123
+###### Član 123 – Obaveštenje o odluci kojom se izriče kazna ili druga mera
 
 <a id="cl123-st1"></a>Organ iz člana 104. ovog zakona je dužan da na svojoj zvaničnoj internet stranici objavi obaveštenje o pravnosnažnoj odluci kojom se izriče kazna ili druga mera obvezniku za kršenje odredaba ovog zakona, i to odmah nakon što je lice kome je izrečena kazna ili druga mera obavešteno o odluci.
 

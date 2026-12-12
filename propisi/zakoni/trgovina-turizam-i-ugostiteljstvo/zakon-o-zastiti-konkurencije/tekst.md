@@ -351,8 +351,6 @@ o zaštiti konkurencije
 
 ###### Član 32
 
-<a id="cl32-st1"></a>Prestao je da važi (vidi član 60. Zakona – 35/2026-43)
-
 ### V. POSTUPAK PRED KOMISIJOM
 
 #### 1. Opšte odredbe o postupku pred Komisijom

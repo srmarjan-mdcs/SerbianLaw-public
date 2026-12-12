@@ -337,8 +337,6 @@ o pravima pacijenata
 
 <a id="cl38-st1"></a>Zaštitu prava pacijenata obezbeđuje jedinica lokalne samouprave, određivanjem lica koje obavlja poslove savetnika za zaštitu prava pacijenata i obrazovanjem Saveta za zdravlje.
 
-#### Prestali su da važe raniji st. 2. i 3. (vidi član 276. Zakona - 25/2019-3)
-
 ###### Član 39 – Savetnik za zaštitu prava pacijenata
 
 <a id="cl39-st1"></a>Poslove savetnika za zaštitu prava pacijenata (u daljem tekstu: savetnik pacijenata) obavlja diplomirani pravnik sa položenim stručnim ispitom za rad u organima državne uprave, sa najmanje tri godine radnog iskustva u struci i poznavanjem propisa iz oblasti zdravstva.

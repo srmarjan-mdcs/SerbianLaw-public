@@ -558,9 +558,7 @@ o strancima
 
 ###### Član 41a – Objedinjeni zahtev za privremeni boravak i dozvolu za rad
 
-<a id="cl41a-st1"></a>Nadležnost za odlučivanje
-
-###### Član 42
+###### Član 42 – Nadležnost za odlučivanje
 
 <a id="cl42-st1"></a>(1) O zahtevu za odobrenje odnosno produženje privremenog boravka odlučuje nadležni organ u roku od 30 dana od dana podnošenja zahteva.
 
@@ -757,9 +755,7 @@ o strancima
 
 ###### Član 50 – Privremeni boravak po osnovu specijalizacije, stručne obuke ili prakse
 
-<a id="cl50-st1"></a>Privremeni boravak po osnovu naučno-istraživačkog rada ili drugih naučno-obrazovnih aktivnosti
-
-###### Član 51
+###### Član 51 – Privremeni boravak po osnovu naučno-istraživačkog rada ili drugih naučno-obrazovnih aktivnosti
 
 <a id="cl51-st1"></a>(1) Privremeni boravak po osnovu naučno-istraživačkog rada ili drugih naučno-obrazovnih aktivnosti može da se odobri strancu koji ispunjava opšte uslove iz člana 43. ovog zakona i koji priloži ugovor zaključen sa naučno-istraživačkom organizacijom o obavljanju naučno-istraživačkog rada i sprovođenja istraživačkih aktivnosti.
 

@@ -4,8 +4,6 @@ o bankama
 
 „Službeni glasnik RS“, br. 107 od 2. decembra 2005, 91 od 3. decembra 2010, 14 od 4. februara 2015, 19 od 6. marta 2025.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bankama ("Službeni glasnik RS", broj 19/2025) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 14. marta 2025. godine, a primenjuje se od 1. oktobra 2025. godine, osim člana 38. ovog zakona, koji se primenjuje od 1. januara 2026. godine (vidi član 88. Zakona - 19/2025-83) (tekst Zakona pre izmena i dopuna iz broja 19/2025 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 #### OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
@@ -129,9 +127,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bankama ("Službeni gla
 
 ###### Član 3a
 
-<a id="cl3a-st1"></a>Poslovi koje banka može obavljati
-
-###### Član 4
+###### Član 4 – Poslovi koje banka može obavljati
 
 <a id="cl4-st1"></a>Banka može, u skladu sa zakonom, obavljati sledeće poslove:
 
@@ -1330,8 +1326,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bankama ("Službeni gla
 
 <a id="cl81a-st7"></a>Narodna banka Srbije može rešenjem naložiti razrešenje nosioca ključne funkcije iz stava 2. ovog člana, ako utvrdi da to lice više ne ispunjava uslove koje je Narodna banka Srbije propisala u skladu sa st. 3. i 6. ovog člana.
 
-<a id="cl81a-st8"></a>NAPOMENA IZDAVAČA: Član 38. Zakona o izmenama i dopunama Zakona o bankama ("Službeni glasnik RS", broj 19/2025), kojim su dodati član 81a i naslov iznad tog člana, primenjuje od 1. januara 2026. godine (vidi član 88. Zakona - 19/2025-83).
-
 #### Sistem unutrašnjih kontrola, funkcija kontrole usklađenosti poslovanja banke i funkcija unutrašnje revizije
 
 ###### Član 82 – Sistem unutrašnjih kontrola
@@ -1666,9 +1660,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bankama ("Službeni gla
 
 ###### Član 102a – **Službeni glasnik RS, broj 19/2025
 
-<a id="cl102a-st1"></a>Lica ovlašćena za neposrednu kontrolu
-
-###### Član 103
+###### Član 103 – Lica ovlašćena za neposrednu kontrolu
 
 <a id="cl103-st1"></a>Neposrednu kontrolu nad poslovanjem banke, u skladu s politikom i procedurama Narodne banke Srbije, vrše zaposleni Narodne banke Srbije koje rešenjem za to odredi guverner Narodne banke Srbije ili lice koje on ovlasti.
 
@@ -2030,9 +2022,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bankama ("Službeni gla
 
 <a id="cl119-st7"></a>Narodna banka Srbije može bliže propisati način sprovođenja procesa supervizorske procene iz stava 1. ovog člana.
 
-<a id="cl119-st8"></a>Čl. 117a - 121.
-
-<a id="cl119-st9"></a>Odeljak 4.
+<a id="cl119-st8"></a>Odeljak 4.
 
 #### Kontrola bankarske grupe na konsolidovanoj osnovi
 
@@ -3158,8 +3148,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bankama ("Službeni gla
 
 ###### Član 134
 
-<a id="cl134-st1"></a>Glava VII
-
 #### KAZNENE ODREDBE
 
 ###### Član 135 – Krivična dela
@@ -3241,7 +3229,9 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o bankama ("Službeni gla
 
 <a id="cl139b-st2"></a>Za radnje iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu novčanom kaznom od 50.000 do 150.000 dinara.
 
-###### Član 140 – **Službeni glasnik RS, broj 19/2025
+<a id="cl139b-st3"></a>**Službeni glasnik RS, broj 19/2025
+
+###### Član 140
 
 <a id="cl140-st1"></a>Novčanom kaznom od 10.000 do 600.000 dinara kazniće se za prekršaj pravno lice – osnivač banke ako:
 

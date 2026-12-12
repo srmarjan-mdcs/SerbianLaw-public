@@ -4,8 +4,6 @@ o duvanu
 
 “Službeni glasnik RS”, br. 101 od 21. novembra 2005, 90 od 1. oktobra 2007, 95 od 17. decembra 2010, 36 od 27. maja 2011, 93 od 28. septembra 2012, 108 od 6. decembra 2013, 95 od 8. decembra 2018, 91 od 24. decembra 2019, 92 od 27. oktobra 2023, 80 od 31. avgusta 2026.
 
-NAPOMENA IZDAVAČA:
-
 Zakon o izmenama i dopunama Zakona o duvanu ("Službeni glasnik RS", broj 92/2023) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ, osim odredbi člana 48. (kojima je dodat član 74a Zakona) i odredbi člana 49. (kojima su dodati nazivi iznad čl. 77a, 77b, 77v, 77g, 77e i 77ž i čl. 77a, 77b, 77v, 77g, 77d, 77đ, 77e i 77ž Zakona) u delu kojim se propisuje obeležavanje srodnih proizvoda, koje se primenjuju od 1. januara 2025. godine i odredbi člana 49. u delu kojim se propisuje obeležavanje duvanskih proizvoda, i to: cigara, cigarilosa, cigareta, rezanog duvana, duvana za lulu i duvana za vodenu lulu, koje se primenjuju od 1. juna 2027. godine (vidi član 77. Zakona - 92/2023-241 i član 5. Zakona - 80/2026-215).
 
 Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada utvrđene zakonom. Usklađeni iznosi objavljeni su u „Službenom glasniku RS“, br. 63 od 21. jula 2006, 10 od 26. januara 2007, 67 od 20. jula 2007, 18 od 14. februara 2008, 73 od 1. avgusta 2008, 9 od 6. februara 2009, 57 od 24. jula 2009, 3 od 22. januara 2010, 53 od 29. jula 2010, 4 od 28. januara 2011, 56 od 29. jula 2011, 6 od 27. januara 2012, 69 od 20. jula 2012, 8 od 25. januara 2013, 64 od 24. jula 2013, 4 od 17. januara 2014, 79 od 29. jula 2014, 5 od 20. januara 2015, 67 od 29. jula 2015, 5 od 25. januara 2016, 65 od 28. jula 2016, 8 od 3. februara 2017, 76 od 9. avgusta 2017, 18 od 9. marta 2018, 62 od 10. avgusta 2018, 4 od 25. januara 2019, 91 od 26. juna 2020, 11 od 12. februara 2021, 13 od 14. februara 2025. i 14 od 13. februara 2026.
@@ -349,9 +347,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 ###### Član 15
 
-<a id="cl15-st1"></a>Evidencija
-
-###### Član 16
+###### Član 16 – Evidencija
 
 <a id="cl16-st1"></a>Proizvođač duvana dužan je da vodi evidenciju podataka koji se odnose na proizvodnju i promet duvana, u skladu sa članom 7. ovog zakona.
 
@@ -1596,7 +1592,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 ###### Član 70
 
-<a id="cl70-st1"></a>VIII. ZABRANA PRODAJE DUVANSKIH I SRODNIH PROIZVODA, SADRŽAJ POJEDINAČNOG PAKOVANJA, VRSTE PODATAKA NA PAKOVANJU I OBELEŽAVANJE PAKOVANJA DUVANSKIH I SRODNIH PROIZVODA U REPUBLICI
+### VIII. ZABRANA PRODAJE DUVANSKIH I SRODNIH PROIZVODA, SADRŽAJ POJEDINAČNOG PAKOVANJA, VRSTE PODATAKA NA PAKOVANJU I OBELEŽAVANJE PAKOVANJA DUVANSKIH I SRODNIH PROIZVODA U REPUBLICI
 
 ###### Član 71 – Zabrana prodaje duvanskih i srodnih proizvoda
 

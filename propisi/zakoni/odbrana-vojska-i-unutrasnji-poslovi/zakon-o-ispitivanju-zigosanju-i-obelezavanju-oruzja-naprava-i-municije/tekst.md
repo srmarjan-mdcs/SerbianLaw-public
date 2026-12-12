@@ -492,8 +492,6 @@ o ispitivanju, žigosanju i obeležavanju oružja, naprava i municije
 
 <a id="cl39-st2"></a>IX. KRIVIČNA DELA
 
-<a id="cl39-st3"></a>NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Krivičnog zakonika ("Službeni glasnik RS", broj 63/2026) stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 18. jula 2026. godine, a odredbe čl. 2. i 3. navedenog zakona počinju da se primenjuju nakon devet meseci od dana stupanja na snagu navedenog zakona. Članom 4. navedenog zakona propisano je da danom početka primene čl. 2. i 3. tog zakona prestaju da važe čl. 40. i 41. Zakona o ispitivanju, žigosanju i obeležavanju oružja, naprava i municije („Službeni glasnik RS”, broj 87/18) (vidi član 5. Zakona - 63/2026-28).
-
 ###### Član 40
 
 <a id="cl40-st1"></a>Ko neovlašćeno ispituje, žigoše i obeležava oružje, naprave ili municiju, kazniće se kaznom zatvora od šest meseci do pet godina i novčanom kaznom.

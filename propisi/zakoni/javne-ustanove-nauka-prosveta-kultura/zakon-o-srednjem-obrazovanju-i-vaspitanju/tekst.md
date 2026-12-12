@@ -154,11 +154,7 @@ o srednjem obrazovanju i vaspitanju
 
 ###### Član 7 – Program nastave i učenja verske nastave
 
-<a id="cl7-st1"></a>Prestao je da važi (vidi član 54. Zakona - 129/2021-9)
-
 ###### Član 8 – Komisija za versku nastavu
-
-<a id="cl8-st1"></a>Prestao je da važi (vidi član 54. Zakona - 129/2021-9)
 
 #### 2. Razvojni plan škole
 
@@ -996,7 +992,7 @@ o srednjem obrazovanju i vaspitanju
 
 ###### Član 68v
 
-<a id="cl68v-st1"></a>VI. EVIDENCIJE I JAVNE ISPRAVE
+### VI. EVIDENCIJE I JAVNE ISPRAVE
 
 ###### Član 69 – Vrste evidencija
 
@@ -1050,13 +1046,13 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl70a-st5"></a>Podaci koji su predmet obrade čuvaju se pet godina.
 
-##### **Službeni glasnik RS, broj 129/2021
+#### **Službeni glasnik RS, broj 129/2021
 
 ###### Član 71 – Evidencija o uspehu učenika
 
 <a id="cl71-st1"></a>Evidenciju o uspehu učenika čine podaci kojima se utvrđuje postignut uspeh učenika u učenju i vladanju i to: ocene u toku klasifikacionog perioda, zaključne ocene iz obaveznih predmeta, izbornih predmeta i vladanja na kraju prvog i drugog polugodišta, zaključne ocene na kraju školske godine, ocene na maturi i završnom ispitu i podaci o izdatim đačkim knjižicama, svedočanstvima i diplomama, uverenjima o uspehu učenika i diplomama za izuzetan uspeh, kao i o ocenama postignutim na ispitima.
 
-##### **Službeni glasnik RS, broj 19/2025
+#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 72 – Evidencija o ispitima
 
@@ -1144,7 +1140,7 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl79-st11"></a>Ministar propisuje obrazac javne isprave i odobrava njegovo izdavanje, osim za elektronsku karticu.
 
-##### **Službeni glasnik RS, broj 92/2023
+#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 80 – Upotreba pečata
 
@@ -1193,8 +1189,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="cl85-st2"></a>Rešenje kojim se utvrđuje stečeno obrazovanje zamenjuje javnu ispravu koju izdaje škola.
 
 <a id="cl85-st3"></a>VII. PRIZNAVANJE STRANE ŠKOLSKE ISPRAVE
-
-<a id="cl85-st4"></a>Čl. 86-89.
 
 ### VIII. VREDNOVANJE OBRAZOVNO-VASPITNOG RADA
 
@@ -1343,8 +1337,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="izm-52-2021-cl7-st3"></a>Počev od školske 2022/2023. godine u školi se polaže završni ispit srednjeg stručnog obrazovanja i vaspitanja, u skladu sa zakonom.
 
 <a id="izm-52-2021-cl7-st4"></a>Počev od školske 2023/2024. godine u školi se polažu stručna, umetnička i opšta matura, u skladu sa zakonom
-
-<a id="izm-52-2021-cl7-st5"></a>NAPOMENA IZDAVAČA: Zakonom o izmenama i dopunama Zakona o srednjem obrazovanju i vaspitanju ("Službeni glasnik RS", broj 19/2025) prestao je da važi član 22. Zakona o izmenama i dopunama Zakona o srednjem obrazovanju i vaspitanju („Službeni glasnik RS”, broj 92/23) kojim je bio izmenjen član 7. Zakona o izmenama i dopunama Zakona o srednjem obrazovanju i vaspitanju („Službeni glasnik PC”, broj 52/21) (vidi član 7. Zakona - 19/2025-8).
 
 ###### Član 8
 

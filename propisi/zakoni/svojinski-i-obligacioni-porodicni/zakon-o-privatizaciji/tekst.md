@@ -230,9 +230,7 @@ o privatizaciji
 
 ###### Član 16 – Troškovi privatizacije
 
-<a id="cl16-st1"></a>Sredstva ostvarena prodajom u postupku privatizacije
-
-###### Član 17
+###### Član 17 – Sredstva ostvarena prodajom u postupku privatizacije
 
 <a id="cl17-st1"></a>Sredstva ostvarena prodajom kapitala ili imovine u postupku privatizacije uplaćuju se na račun ministarstva nadležnog za poslove privrede.
 
@@ -323,7 +321,7 @@ o privatizaciji
 
 ###### Član 22 – Izmena odluke o modelu i metodu
 
-<a id="cl22-st1"></a>III. METODI PRIVATIZACIJE
+### III. METODI PRIVATIZACIJE
 
 ###### Član 23 – Metod javnog prikupljanja ponuda sa javnim nadmetanjem
 
@@ -346,6 +344,8 @@ o privatizaciji
 <a id="cl24-st3"></a>Subjekt privatizacije je dužan da istovremeno sa dostavljanjem popisa i procene iz člana 20. stav 2. ovog zakona ministarstvu nadležnom za poslove privrede dostavi novu privatizacionu dokumentaciju sa stanjem na dan tog popisa i procene.
 
 <a id="cl24-st4"></a>Za tačnost i sveobuhvatnost dostavljene privatizacione dokumentacije odgovorno je lice ovlašćeno za zastupanje subjekta privatizacije pod krivičnom, moralnom i materijalnom odgovornošću.
+
+#### **Službeni glasnik RS, broj 112/2015
 
 ###### Član 25 – Kriterijumi za učestvovanje u javnom prikupljanju ponuda sa javnim nadmetanjem
 
@@ -740,9 +740,7 @@ o privatizaciji
 
 ###### Član 59
 
-<a id="cl59-st1"></a>Istovremena prodaja akcija pojedinačnih akcionara
-
-###### Član 60
+###### Član 60 – Istovremena prodaja akcija pojedinačnih akcionara
 
 <a id="cl60-st1"></a>Istovremeno sa ponudom za prodaju akcija javnim prikupljanjem ponuda sa javnim nadmetanjem, mogu se nuditi na prodaju i akcije pojedinačnih akcionara pravnog lica čije se akcije nude na prodaju radi prodaje većinskog paketa akcija.
 

@@ -4,8 +4,6 @@ o faktoringu
 
 "Službeni glasnik RS", br. 62 od 16. jula 2013, 30 od 20. aprila 2018, 109 od 4. decembra 2025.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o faktoringu („Službeni glasnik RS”, broj 109/2025) stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 12. decembra 2025. godine, osim odredaba čl. 1, 2, 3, 4. i 17. ovog zakona u delu koji se odnosi na nadležnosti Komisije, koje će se primenjivati po isteku šest meseci od dana stupanja na snagu ovog zakona, odnosno 12. juna 2026. godine, kao i odredbe člana 12. stav 1. ovog zakona, koja će se primenjivati od dana početka rada centralne evidencije faktoringa (vidi član 23. Zakona – 109/2025-107).
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1

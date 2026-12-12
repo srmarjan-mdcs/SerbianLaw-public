@@ -6,8 +6,6 @@ o banjama
 
 „Službeni glasnik RS”, br. 80 od 6. novembra 1992, 67 od 30. avgusta 1993 - dr. zakon, 95 od 8. decembra 2018 - dr. zakon
 
-NAPOMENA IZDAVAČA: Iznosi novčanih kazni u čl. 14. i 15. nisu menjani u odnosu na osnovni tekst Zakona. Zakonom o izmenama i dopunama Zakona o valorizovanju novčanih kazni za prekršaje iz republičkih zakona ("Službeni glasnik RS", broj 67/1993) su na uopšten način uvećani iznosi kazni u republičkim zakonima, a ostalim zakonima o valorizovanju kazni, Zakon o banjama nije bio obuhvaćen, kao ni docnijim zakonima kojima su određivane visine novčanih kazni.
-
 ###### Član 1
 
 <a id="cl1-st1"></a>Banja je područje na kome postoji i koristi se jedan ili više prirodnih lekovitih faktora i koje ispunjava uslove u pogledu uređenosti i opremljenosti za njihovo korišćenje u skladu sa odredbama ovog zakona.
@@ -86,8 +84,6 @@ NAPOMENA IZDAVAČA: Iznosi novčanih kazni u čl. 14. i 15. nisu menjani u odnos
 <a id="cl12-st3"></a>Ako se u toku korišćenja prirodnog lekovitog faktora u banji utvrde promene u njegovom sastavu koji nisu u skladu sa atestom, opština je dužna da o tome obavesti Ministarstvo za zdravlje i obezbedi kontrolno atestiranje.
 
 ###### Član 13
-
-<a id="cl13-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 ###### Član 14
 

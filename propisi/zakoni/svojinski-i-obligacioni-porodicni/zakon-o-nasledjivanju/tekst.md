@@ -1200,7 +1200,7 @@ o nasleđivanju
 
 <a id="cl184-st2"></a>Prilikom potvrđivanja (solemnizacije) ugovora javni beležnik je dužan da ugovornike naročito upozori na to da ustupljena imovina ne ulazi u ustupiočevu zaostavštinu i da se njome ne mogu namiriti njegovi nužni naslednici, o čemu stavlja napomenu u klauzuli o potvrđivanju.*
 
-#### U suprotnom, ugovor je ništav.*
+<a id="cl184-st3"></a>U suprotnom, ugovor je ništav.*
 
 ###### Član 185 – Predmet ugovora
 
@@ -1270,7 +1270,7 @@ o nasleđivanju
 
 <a id="cl195-st2"></a>Prilikom potvrđivanja (solemnizacije) ugovora javni beležnik je dužan da ugovornike naročito upozori na to da imovina koja je predmet ugovora ne ulazi u zaostavštinu primaoca izdržavanja i da se njome ne mogu namiriti njegovi nužni naslednici, o čemu stavlja napomenu u klauzuli o potvrđivanju.*
 
-#### U suprotnom, ugovor je ništav.*
+<a id="cl195-st3"></a>U suprotnom, ugovor je ništav.*
 
 ###### Član 196 – Poseban slučaj ništavosti ugovora
 

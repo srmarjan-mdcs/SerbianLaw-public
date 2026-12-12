@@ -91,9 +91,7 @@ o pravnoj zaštiti industrijskog dizajna
 
 ###### Član 10
 
-<a id="cl10-st1"></a>Trajanje zaštite
-
-###### Član 11
+###### Član 11 – Trajanje zaštite
 
 <a id="cl11-st1"></a>Pravo na industrijski dizajn stiče se upisom u registar industrijskog dizajna i traje pet godina od datuma podnošenja prijave nadležnom organu.
 
@@ -152,8 +150,6 @@ o pravnoj zaštiti industrijskog dizajna
 <a id="cl15-st5"></a>Zahtev za međunarodno registrovanje industrijskog dizajna sadrži naročito: podatke o podnosiocu zahteva; broj prijave, odnosno registarski broj industrijskog dizajna; broj predmeta zaštite ako je podneta prijava za više predmeta zaštite; naznačenje zemalja u kojima se traži zaštita; iznos plaćenih taksi za prijavu i potpis i pečat podnosioca prijave.
 
 <a id="cl15-st6"></a>Vlada bliže propisuje sadržinu zahteva iz stava 1. ovog člana, određuje priloge koji se podnose uz zahtev i propisuje njihovu sadržinu.
-
-<a id="cl15-st7"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 15. stav 5. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
 
 ###### Član 16 – Zastupanje
 
@@ -617,13 +613,11 @@ o pravnoj zaštiti industrijskog dizajna
 
 <a id="cl61-st1"></a>Oglašavanje ništavim registrovanog industrijskog dizajna nema dejstvo na sudske odluke u vezi sa utvrđivanjem povrede prava koje su u momentu donošenja tog rešenja bile pravnosnažne, kao i na zaključene ugovore o prenosu prava, odnosno ustupanju licence, ako su i u meri u kojoj su ti ugovori izvršeni, pod uslovom da je tužilac, odnosno nosilac prava na industrijski dizajn savestan.
 
-### IX. GRAĐANSKOPRAVNA ZAŠTITA
+<a id="cl61-st2"></a>IX. GRAĐANSKOPRAVNA ZAŠTITA
 
 ###### Član 62
 
-<a id="cl62-st1"></a>Povreda prava
-
-###### Član 63
+###### Član 63 – Povreda prava
 
 <a id="cl63-st1"></a>Povredom prava smatra se svako neovlašćeno iskorišćavanje registrovanog industrijskog dizajna u smislu člana 39. ovog zakona i neovlašćeno objavljivanje predmeta prijave.
 

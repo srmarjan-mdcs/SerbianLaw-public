@@ -987,9 +987,7 @@ o igrama na sreću
 
 ###### Član 71
 
-<a id="cl71-st1"></a>Zabrana za zaposlene i druga lica
-
-###### Član 72
+###### Član 72 – Zabrana za zaposlene i druga lica
 
 <a id="cl72-st1"></a>Zaposlenima kod priređivača zabranjeno je učešće u igrama na sreću koje priređuje taj priređivač.
 
@@ -1210,9 +1208,7 @@ o igrama na sreću
 
 ###### Član 86
 
-<a id="cl86-st1"></a>Zabrana za zaposlene i druga lica
-
-###### Član 87
+###### Član 87 – Zabrana za zaposlene i druga lica
 
 <a id="cl87-st1"></a>Zaposlenima kod priređivača zabranjeno je učešće u igrama na sreću koje priređuje taj priređivač.
 
@@ -1402,9 +1398,7 @@ o igrama na sreću
 
 ###### Član 99
 
-<a id="cl99-st1"></a>Zabrana za zaposlene
-
-###### Član 100
+###### Član 100 – Zabrana za zaposlene
 
 <a id="cl100-st1"></a>Zaposlenima kod priređivača igara na sreću preko sredstava elektronske komunikacije, zabranjeno je učešće u igrama na sreću preko sredstava elektronske komunikacije koje priređuje taj priređivač.
 
@@ -1502,9 +1496,7 @@ o igrama na sreću
 
 ###### Član 106
 
-<a id="cl106-st1"></a>Naknada za priređivanje
-
-###### Član 107
+###### Član 107 – Naknada za priređivanje
 
 <a id="cl107-st1"></a>Priređivač plaća naknadu za priređivanje nagradne igre u robi i uslugama u visini od 25% od ukupne vrednosti nagradnog fonda.
 

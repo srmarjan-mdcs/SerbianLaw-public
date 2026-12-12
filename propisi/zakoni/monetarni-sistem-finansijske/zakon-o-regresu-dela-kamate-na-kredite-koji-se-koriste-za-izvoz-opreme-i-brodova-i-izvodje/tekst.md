@@ -43,8 +43,6 @@ o regresu dela kamate na kredite koji se koriste za izvoz opreme i brodova i izv
 
 <a id="cl7-st2"></a>Za radnju iz stava 1. ovog člana kazniće se i odgovorno lice u Jugoslovenskoj banci novčanom kaznom od 250 do 2.500 dinara.
 
-<a id="cl7-st3"></a>NAPOMENA IZDAVAČA: Visina novčanih kazni nije usklađivana posle uvođenja novog dinara.
-
 ###### Član 8
 
 <a id="cl8-st1"></a>Izuzetno od odredbe člana 6. stav 2. ovog zakona, u Budžetu federacije za 1990. godinu obezbeđuju se sredstva za regres u iznosu do 942,000.000 dinara, s tim što se obračun vrši od 1. januara 1990. godine.

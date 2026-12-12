@@ -4,8 +4,6 @@ o pravima optuženog u pritvoru Međunarodnog krivičnog tribunala i članova nj
 
 „Službeni glasnik RS“, br oj 35 od 30. marta 2004 .
 
-NAPOMENA IZDAVAČA:
-
 Rešenjem Ustavnog suda I U broj 152/2004 ("Službeni glasnik RS", broj 42/2004) obustavljeno je izvršenje pojedinačnog akta ili radnje, koji bi bili doneti ili preduzeti na osnovu odredaba Zakona o pravima optuženog u pritvoru Međunarodnog krivičnog tribunala i članova njegove porodice („Službeni glasnik RS”, broj 35/2004) (vidi Rešenje USRS - 42/2004-3)
 
 Odlukom Ustavnog suda broj IU-152/2004 ("Službeni glasnik RS", broj 47/2013) odbijeni su predlozi i odbačene inicijative za utvrđivanje neustavnosti, odnosno nesaglasnosti sa potvrđenim međunarodnim ugovorima Zakona o pravima optuženog u pritvoru Međunarodnog krivičnog tribunala i članova njegove porodice („Službeni glasnik RS”, broj 35/04) i u celini je ukinuto Rešenje Ustavnog suda IU broj 152/2004 od 15. aprila 2004. godine („Službeni glasnik RS”, broj 42/2004) (vidi Odluku US - 47/2013-56)

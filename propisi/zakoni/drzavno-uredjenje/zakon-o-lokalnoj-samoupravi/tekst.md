@@ -594,7 +594,7 @@ o lokalnoj samoupravi
 
 <a id="cl70-st2"></a>Referendum o pitanju iz svoje nadležnosti skupština jedinice lokalne samouprave dužna je da raspiše na predlog koji podnese najmanje 10% birača od ukupnog biračkog tela u jedinici lokalne samouprave, na način utvrđen zakonom i statutom.
 
-###### Član 71 – Prestali su da važe raniji st. 3. i 4. (vidi član 81. Zakona - 111/2021-3)
+###### Član 71
 
 <a id="cl71-st1"></a>Organi i službe jedinice lokalne samouprave dužni su da obaveštavaju javnost o svom radu preko sredstava javnog informisanja i na drugi prikladan način.
 

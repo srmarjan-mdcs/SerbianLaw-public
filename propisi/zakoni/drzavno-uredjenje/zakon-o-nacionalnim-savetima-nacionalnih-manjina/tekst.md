@@ -291,9 +291,7 @@ o nacionalnim savetima nacionalnih manjina
 - 3) daje mišljenje u postupku izbora direktora ustanova učeničkog i studentskog standarda čije je sedište na teritoriji jedinice lokalne samouprave u kojoj je jezik nacionalne manjine u službenoj upotrebi;
 - 4) daje mišljenje u postupku razrešenja direktora i članova organa upravljanja iz stava 2. tač. 1) do 3) ovog člana.
 
-<a id="cl12-st3"></a>Prestao je da važi raniji stav 3. (vidi Odluku US - 20/2014-36)
-
-<a id="cl12-st4"></a>U oblasti visokog obrazovanja u ustanovama čiji je osnivač Republika, nacionalni savet:
+<a id="cl12-st3"></a>U oblasti visokog obrazovanja u ustanovama čiji je osnivač Republika, nacionalni savet:
 
 - 1) određuje predstavnika koji sa pravom odlučivanja učestvuje u radu Nacionalnog saveta za visoko obrazovanje, u pitanjima od značaja za izvođenje nastave na jeziku nacionalne manjine kada se u okviru visokog obrazovanja u celini ili delimično izvodi nastava na jeziku nacionalne manjine;
 - 2) daje mišljenje o kandidatima predloženim za organ poslovođenja i organ upravljanja visokoškolske ustanove u kojoj se nastava u celini ili delimično izvodi na jeziku nacionalne manjine.
@@ -436,13 +434,9 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 23
 
-<a id="cl23-st1"></a>Prestao je da važi (vidi Odluku US - 20/2014-36)
-
 #### 7. Prenos osnivačkih prava
 
 ###### Član 24
-
-<a id="cl24-st1"></a>Prestao je da važi (vidi Odluku US - 20/2014-36)
 
 ### IV. ODNOS SA REPUBLIČKIM ORGANIMA, ORGANIMA AUTONOMNE POKRAJINE I ORGANIMA JEDINICA LOKALNE SAMOUPRAVE
 
@@ -452,9 +446,7 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl25-st2"></a>Pre razmatranja i odlučivanja o pitanjima iz oblasti iz člana 2. ovog zakona, organi iz stava 1. ovog člana zatražiće mišljenje nacionalnih saveta.
 
-<a id="cl25-st3"></a>Prestao je da važi raniji stav 3. (vidi Odluku US - 20/2014-36)
-
-<a id="cl25-st4"></a>Nacionalni savet može podneti inicijativu Vladi za ukidanje, odnosno poništenje propisa ministarstava i posebnih organizacija, koji nisu u skladu sa odredbama ovog zakona i drugih zakona i propisa koji se odnose na nacionalne manjine.
+<a id="cl25-st3"></a>Nacionalni savet može podneti inicijativu Vladi za ukidanje, odnosno poništenje propisa ministarstava i posebnih organizacija, koji nisu u skladu sa odredbama ovog zakona i drugih zakona i propisa koji se odnose na nacionalne manjine.
 
 ###### Član 26 – Odnos sa organima autonomne pokrajine i organima jedinice lokalne samouprave
 
@@ -475,8 +467,6 @@ o nacionalnim savetima nacionalnih manjina
 <a id="cl27-st4"></a>Predstavnici nacionalnih saveta učestvuju u radu mešovitih međudržavnih tela čiji je zadatak da nadziru sprovođenje bilateralnih međudržavnih sporazuma o zaštiti prava određene nacionalne manjine.
 
 <a id="cl27-st5"></a>**Službeni glasnik RS, broj 47/2018
-
-<a id="cl27-st6"></a>NAPOMENA IZDAVAČA: Odlukom Ustavnog suda IUz-882/2010 ("Službeni glasnik RS", broj 20/2014) prestala je da važi odredba člana 27. stav 1. u delu koji glasi: „državnim organima,”, dok se u preostalom delu ova odredba ima tumačiti i primenjivati pod uslovima i ograničenjima datim u delu VI tačka 15. obrazloženja ove odluke (vidi Odluku US - 20/2014-36)
 
 ###### Član 28
 
@@ -621,9 +611,7 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 42
 
-<a id="cl42-st1"></a>Primena drugih propisa
-
-###### Član 43
+###### Član 43 – Primena drugih propisa
 
 <a id="cl43-st1"></a>Na izbor nacionalnog saveta i pitanja koja nisu uređena ovim zakonom shodno se primenjuju odredbe zakona kojima se uređuje izbor narodnih poslanika i zakona kojim se uređuje upravni spor.
 
@@ -653,9 +641,7 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 46
 
-<a id="cl46-st1"></a>Opšta pravila o posebnom biračkom spisku
-
-###### Član 47
+###### Član 47 – Opšta pravila o posebnom biračkom spisku
 
 <a id="cl47-st1"></a>Poseban birački spisak je službena evidencija u koju se upisuju pripadnici nacionalne manjine koji imaju biračko pravo.
 
@@ -745,9 +731,7 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 61
 
-<a id="cl61-st1"></a>Nadležnost Republičke izborne komisije
-
-###### Član 62
+###### Član 62 – Nadležnost Republičke izborne komisije
 
 <a id="cl62-st1"></a>Nadležnosti Republičke izborne komisije (u daljem tekstu: Komisija) su:
 
@@ -775,9 +759,7 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 64
 
-<a id="cl64-st1"></a>Sastav biračkog odbora
-
-###### Član 65
+###### Član 65 – Sastav biračkog odbora
 
 <a id="cl65-st1"></a>Birački odbor čine predsednik i najmanje četiri člana.
 
@@ -795,7 +777,9 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl66-st3"></a>Bliža pravila o radu biračkog odbora propisuje Komisija.
 
-###### Član 67 – Biračka mesta
+<a id="cl66-st4"></a>Biračka mesta
+
+###### Član 67
 
 <a id="cl67-st1"></a>Glasanje na izborima odvija se na biračkim mestima koja utvrđuje Komisija.
 
@@ -813,13 +797,13 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 69
 
-<a id="cl69-st1"></a>Uređenje biračkog mesta
-
-###### Član 70
+###### Član 70 – Uređenje biračkog mesta
 
 <a id="cl70-st1"></a>Pravila u vezi sa uređenjem biračkog mesta utvrđuje Komisija.
 
-###### Član 71 – Kandidovanje – izborne liste
+<a id="cl70-st2"></a>Kandidovanje – izborne liste
+
+###### Član 71
 
 <a id="cl71-st1"></a>Izborne liste mogu, pod uslovima propisanim ovim zakonom, predlagati grupa birača upisanih u poseban birački spisak, udruženja čiji se ciljevi ostvaruju u oblasti zaštite prava nacionalne manjine i registrovane političke stranke nacionalne manjine (u daljem tekstu: predlagač).
 
@@ -867,9 +851,7 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 75
 
-<a id="cl75-st1"></a>Podnošenje izborne liste
-
-###### Član 76
+###### Član 76 – Podnošenje izborne liste
 
 <a id="cl76-st1"></a>Izborna lista podnosi se Komisiji najkasnije 15 dana pre održavanja izbora.
 
@@ -943,7 +925,7 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 83
 
-<a id="cl83-st1"></a>Sprovođenje izbora
+##### Sprovođenje izbora
 
 ###### Član 84 – Glasanje
 
@@ -1166,8 +1148,6 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 99
 
-<a id="cl99-st1"></a>3. Izbor za članove nacionalnih saveta putem elektorske skupštine
-
 ###### Član 100
 
 <a id="cl100-st1"></a>Elektorska skupština bira članove nacionalnog saveta ako nisu ispunjeni uslovi za neposredne izbore i ako se posle raspuštanja nacionalnog saveta novi izbori raspisuju u roku od 60 dana od raspuštanja.
@@ -1302,7 +1282,7 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 111
 
-<a id="cl111-st1"></a>VII. FINANSIRANJE DELATNOSTI NACIONALNOG SAVETA
+### VII. FINANSIRANJE DELATNOSTI NACIONALNOG SAVETA
 
 ###### Član 112
 
@@ -1459,7 +1439,7 @@ o nacionalnim savetima nacionalnih manjina
 
 ###### Član 128
 
-<a id="cl128-st1"></a>X. PRELAZNE I ZAVRŠNE ODREDBE
+### X. PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 129
 

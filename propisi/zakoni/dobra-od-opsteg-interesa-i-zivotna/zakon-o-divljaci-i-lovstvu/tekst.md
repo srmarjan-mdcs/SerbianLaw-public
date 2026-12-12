@@ -881,19 +881,15 @@ o divljači i lovstvu
 
 ###### Član 80 – Naknada za korišćenje lovostajem zaštićenih vrsta divljači
 
-<a id="cl80-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
-
 ###### Član 81 – Naknada za lovnu kartu
 
-<a id="cl81-st1"></a>Prestao je da važi raniji stav 1. (vidi član 30. Zakona - 92/2023-237)
+<a id="cl81-st1"></a>Za dobijanje lovne karte naknada za lovnu kartu uplaćuje se na račun propisan za uplatu javnih prihoda.
 
-<a id="cl81-st2"></a>Za dobijanje lovne karte naknada za lovnu kartu uplaćuje se na račun propisan za uplatu javnih prihoda.
+<a id="cl81-st2"></a>Sredstva ostvarena od naknade za lovnu kartu pripadaju Budžetskom fondu za razvoj lovstva Republike Srbije i budžetskom fondu za razvoj lovstva autonomne pokrajine i uplaćuju se na račun propisan za uplatu javnih prihoda.
 
-<a id="cl81-st3"></a>Sredstva ostvarena od naknade za lovnu kartu pripadaju Budžetskom fondu za razvoj lovstva Republike Srbije i budžetskom fondu za razvoj lovstva autonomne pokrajine i uplaćuju se na račun propisan za uplatu javnih prihoda.
+<a id="cl81-st3"></a>Sredstva ostvarena od naknade za lovnu kartu na teritoriji autonomne pokrajine u visini od 30% pripadaju Budžetskom fondu za razvoj lovstva Republike Srbije, a u visini od 70% pripadaju budžetskom fondu za razvoj lovstva autonomne pokrajine.
 
-<a id="cl81-st4"></a>Sredstva ostvarena od naknade za lovnu kartu na teritoriji autonomne pokrajine u visini od 30% pripadaju Budžetskom fondu za razvoj lovstva Republike Srbije, a u visini od 70% pripadaju budžetskom fondu za razvoj lovstva autonomne pokrajine.
-
-<a id="cl81-st5"></a>Sredstva ostvarena od naknade za korišćenje lovostajem zaštićenih vrsta divljači iz člana 80. stav 5. ovog zakona i sredstva ostvarena od naknade za lovnu kartu iz stava 4. ovog člana na teritoriji autonomne pokrajine, a koja pripadaju Budžetskom fondu za razvoj lovstva Republike Srbije koriste se za poslove od republičkog značaja na teritoriji autonomne pokrajine.
+<a id="cl81-st4"></a>Sredstva ostvarena od naknade za korišćenje lovostajem zaštićenih vrsta divljači iz člana 80. stav 5. ovog zakona i sredstva ostvarena od naknade za lovnu kartu iz stava 4. ovog člana na teritoriji autonomne pokrajine, a koja pripadaju Budžetskom fondu za razvoj lovstva Republike Srbije koriste se za poslove od republičkog značaja na teritoriji autonomne pokrajine.
 
 #### 3. Podsticajna sredstva
 

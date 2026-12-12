@@ -4,8 +4,6 @@ o platama u državnim organima i javnim službama
 
 "Službeni glasnik RS", br. 34 od 18. juna 2001, 62 od 19. jula 2006 - dr. zakon, 116 od 22. decembra 2008 - dr. zakoni, 92 od 7. decembra 2011, 99 od 27. decembra 2011 - dr. zakon, 10 od 30. januara 2013, 55 od 25. juna 2013, 99 od 11. septembra 2014, 21 od 4. marta 2016 - dr. zakon, 113 od 17. decembra 2017 - dr. zakon, 113 od 17. decembra 2017 - dr. zakon, 19 od 6. marta 2025.
 
-NAPOMENA IZDAVAČA:
-
 Prestao je da važi član 10. ovog zakona danom početka primene Zakona o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave ("Službeni glasnik RS", broj 21/2016), odnosno 1. decembra 2016. godine (vidi član 202. Zakona - 21/2016-3) (tekst pre izmene iz broja 21/2016 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta).
 
 ###### Član 1
@@ -138,8 +136,6 @@ Prestao je da važi član 10. ovog zakona danom početka primene Zakona o zaposl
 <a id="cl9-st3"></a>Koeficijenti za obračun i isplatu plata zaposlenih u organima teritorijalne autonomije i lokalne samouprave utvrđuju se najviše do koeficijenta utvrđenog aktom Vlade iz člana 8. ovog zakona za samostalnog stručnog saradnika u državnim organima.
 
 ###### Član 10
-
-<a id="cl10-st1"></a>Prestao je da važi (vidi član 202. Zakona - 21/2016-3)
 
 ###### Član 11
 

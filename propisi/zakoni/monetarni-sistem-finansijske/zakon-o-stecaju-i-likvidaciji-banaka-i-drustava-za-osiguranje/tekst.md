@@ -84,8 +84,6 @@ o stečaju i likvidaciji banaka i društava za osiguranje
 
 ###### Član 12 – 3.4. Konačnost prebijanja
 
-<a id="cl12-st1"></a>Prestao je da važi (vidi član 25. Zakona o finansijskom obezbeđenju - 44/2018-44)
-
 ###### Član 13 – 3.5. Prenos portfelja osiguranja društva za osiguranje
 
 <a id="cl13-st1"></a>Agencija, u roku od 30 dana od dana pokretanja postupka stečaja, putem javnog poziva, započinje postupak prenosa celog ili dela portfelja osiguranja, saglasno raspoloživim novčanim sredstvima stečajnog dužnika i isplatnim redovima, u skladu sa ovim zakonom.

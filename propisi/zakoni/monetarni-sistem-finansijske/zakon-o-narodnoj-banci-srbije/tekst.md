@@ -178,9 +178,7 @@ o Narodnoj banci Srbije
 
 ###### Član 17
 
-<a id="cl17-st1"></a>Guverner i viceguverneri
-
-###### Član 18
+###### Član 18 – Guverner i viceguverneri
 
 <a id="cl18-st1"></a>Guverner:
 
@@ -249,9 +247,7 @@ o Narodnoj banci Srbije
 
 ###### Član 21b
 
-<a id="cl21b-st1"></a>Savet
-
-###### Član 22
+###### Član 22 – Savet
 
 <a id="cl22-st1"></a>Savet čine pet članova, uključujući i predsednika, koje bira Narodna skupština na predlog odbora Narodne skupštine nadležnog za poslove finansija (u daljem tekstu: Odbor za finansije).
 
@@ -267,9 +263,13 @@ o Narodnoj banci Srbije
 
 <a id="cl22-st7"></a>Pored uslova iz stava 6. ovog člana, pri izboru članova Saveta vodi se računa i o tome da se u njegovom radu obezbede znanje i iskustvo u oblasti finansijskog izveštavanja, upravljanja rizicima, usklađenosti poslovanja i bezbednosti informaciono-komunikacionih sistema.
 
-#### ***Službeni glasnik RS, broj 106/2012
+<a id="cl22-st8"></a>**Službeni glasnik RS, broj 76/2012
 
-###### Član 23 – ****Službeni glasnik RS, broj 19/2025
+<a id="cl22-st9"></a>***Službeni glasnik RS, broj 106/2012
+
+<a id="cl22-st10"></a>****Službeni glasnik RS, broj 19/2025
+
+###### Član 23
 
 <a id="cl23-st1"></a>Savet:
 
@@ -346,9 +346,11 @@ o Narodnoj banci Srbije
 
 <a id="cl27-st3"></a>Odbor za finansije konstatuje prestanak funkcije funkcionera Narodne banke Srbije.
 
-#### **Službeni glasnik RS, broj 106/2012
+<a id="cl27-st4"></a>**Službeni glasnik RS, broj 106/2012
 
-###### Član 28 – ***Službeni glasnik RS, broj 19/2025
+<a id="cl27-st5"></a>***Službeni glasnik RS, broj 19/2025
+
+###### Član 28
 
 <a id="cl28-st1"></a>Funkcioner Narodne banke Srbije razrešava se funkcije:
 
@@ -372,6 +374,8 @@ o Narodnoj banci Srbije
 
 <a id="cl28-st8"></a>Protiv odluke o razrešenju, funkcioner Narodne banke Srbije može podneti žalbu Ustavnom sudu, u roku od 30 dana od dana objavljivanja ove odluke u „Službenom glasniku Republike Srbije”.
 
+#### **Službeni glasnik RS, broj 106/2012
+
 ###### Član 29 – ***Službeni glasnik RS, broj 44/2018
 
 <a id="cl29-st1"></a>Funkcioner Narodne banke Srbije se posle prestanka funkcije, u periodu od šest meseci, ne može zaposliti ili na drugi način radno angažovati u finansijskoj instituciji, ili drugom pravnom licu nad kojim Narodna banka Srbije vrši nadzor ili s kojim sarađuje u obavljanju svojih funkcija.
@@ -386,7 +390,7 @@ o Narodnoj banci Srbije
 
 ###### Član 33
 
-<a id="cl33-st1"></a>III. UTVRĐIVANJE I SPROVOĐENJE MONETARNE POLITIKE
+### III. UTVRĐIVANJE I SPROVOĐENJE MONETARNE POLITIKE
 
 ###### Član 34 – Mere i instrumenti monetarne i devizne politike
 
@@ -436,9 +440,7 @@ o Narodnoj banci Srbije
 
 ###### Član 39
 
-<a id="cl39-st1"></a>Obavezna rezerva
-
-###### Član 40
+###### Član 40 – Obavezna rezerva
 
 <a id="cl40-st1"></a>Narodna banka Srbije utvrđuje visinu obavezne rezerve banaka propisivanjem stope obavezne rezerve, vrste depozita i drugih sredstava na koja se ta stopa primenjuje.
 
@@ -935,8 +937,6 @@ o Narodnoj banci Srbije
 
 <a id="cl86b-st6"></a>**Službeni glasnik RS, broj 44/2018
 
-<a id="cl86b-st7"></a>NAPOMENA IZDAVAČA:Odlukom Ustavnog suda broj IUz-1243/2010, koja je doneta na sednici održanoj 23. decembra 2014. godine, a koja je objavljena u "Službenom glasniku RS", broj 40 od 7. maja 2015. godine, utvrđeno je da odredba člana 86b Zakona o Narodnoj banci Srbije („Službeni glasnik RS”, br. 72/03, 55/04 i 44/10), nije u saglasnosti sa Ustavom (vidi Odluku US – 40/2015-89). Zakonom o izmenama i dopunama Zakona o Narodnoj banci Srbije ("Službeni glasnik RS", broj 14/2015) koji je stupio na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 12. februara 2015. godine, odredba člana 86b Zakona je izmenjena (vidi član 21. Zakona – 14/2015-14).
-
 ###### Član 86v
 
 <a id="cl86v-st1"></a>Protiv upravnog akta Narodne banke Srbije donetog u obavljanju njenih funkcija može se voditi upravni spor, ali tužba protiv ovog akta ne može sprečiti ni odložiti njegovo izvršenje.
@@ -1083,15 +1083,13 @@ o Narodnoj banci Srbije
 
 ###### Član 87
 
-<a id="cl87-st1"></a>Prestao je da važi (vidi član 431. Krivičnog zakonika – 85/2005-30)
-
 ###### Član 88
 
 ###### Član 89
 
 ###### Član 90
 
-<a id="cl90-st1"></a>3. Mere i novčane kazne
+#### 3. Mere i novčane kazne
 
 ###### Član 91
 

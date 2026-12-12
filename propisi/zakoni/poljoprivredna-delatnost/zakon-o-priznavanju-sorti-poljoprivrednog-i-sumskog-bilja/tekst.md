@@ -99,7 +99,7 @@ o priznavanju sorti poljoprivrednog i šumskog bilja
 
 <a id="cl13-st1"></a>Ispitivanje sorte u oglednom polju radi utvrđivanja bitnih osobina sorte iz člana 4. ovog zakona, traje dve godine,* a ispitivanje mikroorganizma – tri generacije.
 
-##### Dužina trajanja ispitivanja sorti šumskog bilja utvrdiće se po metodi koju propisuje nadležni savezni organ.*
+<a id="cl13-st2"></a>Dužina trajanja ispitivanja sorti šumskog bilja utvrdiće se po metodi koju propisuje nadležni savezni organ.*
 
 ###### Član 14 – *Službeni list SRJ, broj 37/2002
 
@@ -150,6 +150,8 @@ o priznavanju sorti poljoprivrednog i šumskog bilja
 <a id="cl18-st2"></a>Novostvorena sorta će se priznati, odnosno stranoj sorti će se odobriti uvođenje u proizvodnju, ako po nekoj od bitnih osobina iz člana 4. ovog zakona nadmašuje standard.
 
 <a id="cl18-st3"></a>Ako sorta povrća posle prve godine ispitivanja u oglednom polju pokaže bolje rezultate od standarda, podnosilac zahteva može podneti nadležnom saveznom organu zahtev za privremeno priznavanje novostvorene sorte povrća, odnosno privremeno odobravanje uvođenja u proizvodnju strane sorte povrća.*
+
+<a id="cl18-st4"></a>Ako ispitivana sorta iz stava 3. ovog člana i posle druge godine ispitivanja pokaže bolje rezultate od standarda, priznaće se, odnosno odobriće se njeno uvođenje u proizvodnju.*
 
 #### 6. Donošenje rešenja o vrednosti sorte i upis sorte u registar
 

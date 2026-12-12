@@ -82,6 +82,8 @@ o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji
 - 8) planira opremanje i vrši nabavku stvari za svoje potrebe;
 - 9) obavlja i druge poslove iz svoje nadležnosti.
 
+<a id="cl6-st5"></a>Način obavljanja bezbednosne provere iz stava 4. tačka 7) ovog člana uređuje ministar odbrane, u skladu sa zakonom.*
+
 #### 3. Ovlašćenja VBA
 
 ###### Član 7 – Prikupljanje podataka
@@ -155,7 +157,9 @@ o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji
 
 <a id="cl13-st1"></a>Posebni postupci i mere iz člana 12. tač. 1) do 4) ovog zakona preduzimaju se na osnovu pisanog i obrazloženog naloga direktora VBA ili ovlašćenog službenog lica VBA koje on ovlasti.*
 
-###### Član 13a – O izdatim nalozima iz stava 1. ovog člana vodi se evidencija.*
+<a id="cl13-st2"></a>O izdatim nalozima iz stava 1. ovog člana vodi se evidencija.*
+
+###### Član 13a
 
 <a id="cl13a-st1"></a>Poseban postupak i mera iz člana 12. stav 1. tačka 5) ovog zakona preduzima se na osnovu obrazložene odluke nadležnog višeg suda.*
 
@@ -201,13 +205,15 @@ o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji
 
 <a id="cl16-st1"></a>Poštanska, telegrafska i druga javna preduzeća, privredna društva i lica registrovana za poslove telekomunikacionih operatora, druge načine prenošenja informacija i poslove dostave poštanskih pošiljki dužni su da obezbede uslove i da omoguće VBA primenu mera tajnog prikupljanja podataka i izvršenja posebnih postupaka i mera iz člana 12. ovog zakona i mera iz člana 18. stav 3. ovog zakona.
 
-###### Član 17 – Prestao je da važi raniji stav 2. (vidi Odluku US - 55/2012-183)
+###### Član 17
 
 <a id="cl17-st1"></a>Posebni postupci i mere tajnog prikupljanja podataka iz člana 12. tač. 1) do 4) ovog zakona primenjivaće se sve dok postoje razlozi za njihovu primenu.*
 
 <a id="cl17-st2"></a>Posebni postupci i mere tajnog prikupljanja podataka iz člana 12. tač. 5) do 8) ovog zakona, po odluci nadležnog sudije iz člana 13a stav 3. i člana 14. stav 2. ovog zakona, mogu se primenjivati šest meseci, a na osnovu novog predloga mogu se produžiti još jedanput, najduže na šest meseci.*
 
-###### Član 18 – O primeni posebnih postupaka i mera iz člana 12. tač. 5) do 8) ovog zakona, izrađuje se i dostavlja obaveštenje o okončanju primene mere nadležnom sudiji iz stava 2. ovog člana.*
+<a id="cl17-st3"></a>O primeni posebnih postupaka i mera iz člana 12. tač. 5) do 8) ovog zakona, izrađuje se i dostavlja obaveštenje o okončanju primene mere nadležnom sudiji iz stava 2. ovog člana.*
+
+###### Član 18
 
 <a id="cl18-st1"></a>Ako podaci prikupljeni primenom posebnih postupaka i mera iz člana 12. ovog zakona ukazuju na pripremanje ili izvršenje krivičnog dela za koje se goni po službenoj dužnosti, VBA o osnovama sumnje obaveštava nadležno javno tužilaštvo.
 
@@ -349,7 +355,9 @@ o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji
 
 <a id="cl31-st4"></a>Ako VBA ili VOA dođe u posed podataka i informacija iz nadležnosti drugih službi bezbednosti ili policije, te podatke i informacije dostaviće drugim službama bezbednosti ako su od značaja za nacionalnu bezbednost, a policiji ako se odnose na krivična dela na koja se, u skladu sa odredbama Zakonika o krivičnom postupku, primenjuju posebne dokazne radnje.*
 
-###### Član 32 – Ako podaci i informacije nisu iz nadležnosti organa iz stava 4. ovog člana, VBA ili VOA je dužna da ih neodložno uništi u roku od 30 dana, o čemu će komisija sačiniti zapisnik.*
+<a id="cl31-st5"></a>Ako podaci i informacije nisu iz nadležnosti organa iz stava 4. ovog člana, VBA ili VOA je dužna da ih neodložno uništi u roku od 30 dana, o čemu će komisija sačiniti zapisnik.*
+
+###### Član 32
 
 <a id="cl32-st1"></a>Vrste registara, zbirki ličnih podataka i evidencija VBA ili VOA, način njihovog vođenja, pristup, rukovanje i zaštitu, rokove čuvanja, arhiviranje i uništavanje uređuje ministar odbrane, na predlog direktora VBA, odnosno direktora VOA, a po pribavljenom mišljenju Saveta za nacionalnu bezbednost.
 
@@ -605,6 +613,8 @@ o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji
 <a id="cl57-st3"></a>Rukovodilac unutrašnje kontrole je dužan da obavesti generalnog inspektora, a po potrebi i nadležni odbor Narodne skupštine, kada ima saznanja da direktor VBA, odnosno direktor VOA nije otklonio nezakonitost ili nepravilnost u radu koju je utvrdila unutrašnja kontrola.
 
 <a id="cl57-st4"></a>Na zahtev unutrašnje kontrole, a po odluci direktora VBA, odnosno direktora VOA, pripadnik VBA, odnosno VOA je obavezan da se podvrgne bezbednosnoj proveri, proveri psihofizičke sposobnosti, proveri zdravstvenog stanja, poligrafskom testiranju i drugim proverama.
+
+<a id="cl57-st5"></a>Način vršenja unutrašnje kontrole VBA, odnosno VOA, kao i druga pitanja od značaja za njen rad uređuje ministar odbrane.*
 
 ### X. FINANSIRANJE
 

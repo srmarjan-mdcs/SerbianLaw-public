@@ -22,6 +22,8 @@ o Agenciji za osiguranje i finansiranje izvoza Republike Srbije
 
 <a id="cl2-st4"></a>Sedište Agencije je u Užicu*.
 
+<a id="cl2-st5"></a>Agencija može imati jednu ili više filijala i predstavništava.*
+
 ### II. DELATNOST AGENCIJE
 
 ###### Član 3

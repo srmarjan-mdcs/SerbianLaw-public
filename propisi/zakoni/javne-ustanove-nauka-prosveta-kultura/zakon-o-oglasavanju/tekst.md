@@ -162,8 +162,6 @@ o oglašavanju
 
 ###### Član 16 – Oglašavanje prodajnih podsticaja
 
-<a id="cl16-st1"></a>Prestao je da važi (vidi član 72. Zakona - 52/2019-3)
-
 ###### Član 17 – Skrivena tarifa
 
 <a id="cl17-st1"></a>Oglasna poruka koja upućuje na telefonski broj, odnosno drugi korisnički servis za koji važi posebna tarifa, mora uočljivo, jasno i čitljivo sadržati iznos te tarife, odnosno ukupne cene te usluge (uspostavljanje poziva i tarifiranje u minutu i sl.).

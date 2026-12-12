@@ -4,8 +4,6 @@ o porezu na dohodak građana
 
 "Službeni glasnik RS”, br. 24 od 12. aprila 2001, 80 od 26. novembra 2002, 80 od 26. novembra 2002 - dr. zakon, 135 od 21. decembra 2004, 62 od 19. jula 2006, 65 od 28. jula 2006 - ispravka, 31 od 30. aprila 2009, 44 od 9. juna 2009, 18 od 26. marta 2010, 50 od 8. jula 2011, 91 od 2. decembra 2011 - US, 93 od 28. septembra 2012, 114 od 4. decembra 2012 - US, 47 od 29. maja 2013, 48 od 31. maja 2013 - ispravka, 108 od 6. decembra 2013, 57 od 30. maja 2014, 68 od 3. jula 2014 - dr. zakon , 112 od 30. decembra 2015, 113 od 17. decembra 2017, 95 od 8. decembra 2018, 86 od 6. decembra 2019, 153 od 21. decembra 2020, 44 od 29. aprila 2021, 118 od 9. decembra 2021, 138 od 12. decembra 2022, 92 od 27. oktobra 2023, 94 od 28. novembra 2024, 19 od 6. marta 2025, 109 od 4. decembra 2025, 80 od 31. avgusta 2026.
 
-NAPOMENA IZDAVAČA:
-
 Zakon o izmenama i dopunama Zakona o porezu na dohodak građana („Službeni glasnik RS“, broj 80/2026) stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 8. septembra 2026. godine, a primenjuje se od 1. januara 2027. godine, osim odredaba člana 2. st. 2. do 11. i člana 4. st. 2. do 12. ovog zakona koje se primenjuju od 1. januara 2028. godine. (vidi član 6. Zakona - 80/2026-213) (tekst Zakona pre izmena i dopuna iz broja 80/2026 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
 
 Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose utvrđene zakonom. Usklađeni, odnosno dinarski iznosi objavljeni su u "Službenom glasniku RS", br. 3 od 22. januara 2010, 4 od 28. januara 2011, 7 od 31. januara 2012, 8 od 25. januara 2013, 6 od 24. januara 2014, 5 od 20. januara 2015, 5 od 25. januara 2016, 7 od 31. januara 2017, 7 od 26. januara 2018, 4 od 25. januara 2019, 5 od 22. januara 2020, 156 od 25. decembra 2020, 6 od 29. januara 2021, 132 od 30. decembra 2021, 10 od 28. januara 2022, 144 od 30. decembra 2022, 6 od 27. januara 2023, 116 od 26. decembra 2023, 6 od 26. januara 2024, 101 od 20. decembra 2024, 8 od 24. januara 2025, 115 od 19. decembra 2025. i 6 od 23. januara 2026. Dinarski iznosi ("Službeni glasnik RS", broj 115/2025) primenjuju se od prvog dana narednog meseca po objavljivanju tih iznosa u „Službenom glasniku Republike Srbije”, odnosno od 1. januara 2026. godine (vidi tačku 3. Dinarskih iznosa - 115/2025-99). Usklađeni dinarski neoporezivi iznosi ("Službeni glasnik RS", broj 6/2026) primenjuju se od 1. februara 2026. godine (vidi tačku 2. Usklađenih dinarskih neoporezivih iznosa - 6/2026-14).
@@ -244,8 +242,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl14a-st4"></a>Kod utvrđivanja osnovice poreza na zaradu primanja iz ovog člana uvećavaju se za pripadajuće obaveze iz zarade.
 
-<a id="cl14a-st5"></a>NAPOMENA IZDAVAČA: Ranija odredba člana 14a stav 1. tačka 2) Zakona o porezu na dohodak građana („Službeni glasnik RS”, br. 24/01, 80/02, 135/04, 62/06 i 65/06) bila je predmet ocene Ustavnog suda (vidi Odluku US broj IUz 61/2009, koja je objavljena u "Službenom glasniku RS", broj 91/2011).
-
 ###### Član 14b
 
 <a id="cl14b-st1"></a>Zaradom, u smislu čl. 13. i 14. ovog zakona, smatraju se i premije svih vidova dobrovoljnog osiguranja, kao i penzijski doprinos u dobrovoljni penzijski fond, koje poslodavac plaća za zaposlene – osiguranike uključene u dobrovoljno osiguranje, odnosno za zaposlene – članove dobrovoljnog penzijskog fonda, u skladu sa zakonom koji uređuje dobrovoljno osiguranje, odnosno dobrovoljne penzijske fondove i penzijske planove.
@@ -320,9 +316,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 17 – **Službeni glasnik RS, broj 47/2013
 
-<a id="cl17-st1"></a>Poreska oslobođenja
-
-###### Član 18
+###### Član 18 – Poreska oslobođenja
 
 <a id="cl18-st1"></a>Ne plaća se porez na zarade na primanja zaposlenog od poslodavca po osnovu:
 
@@ -590,8 +584,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl21z-st5"></a>Poslodavcem u smislu stava 1. ovog člana smatra se pravno lice, preduzetnik, preduzetnik paušalac, preduzetnik poljoprivrednik, predstavništvo i ogranak stranog pravnog lica.
 
-<a id="cl21z-st6"></a>NAPOMENA IZDAVAČA: Odredbe člana 7. Zakona o izmenama i dopunama Zakona o porezu na dohodak građana ("Službeni glasnik RS", broj 118/2021), kojima je dodat član 21z primenjuju se od 1. marta 2022. godine (vidi član 28. - 118/2021-4).
-
 ###### Član 21i
 
 <a id="cl21i-st1"></a>Poslodavac – pravno lice, koji u okviru svoje delatnosti na teritoriji Republike obavlja istraživanje i razvoj, oslobađa se obaveze plaćanja 70% obračunatog i obustavljenog poreza iz zarade lica koja su neposredno angažovana na poslovima istraživanja i razvoja, srazmerno vremenu koje takva lica provedu na poslovima istraživanja i razvoja u odnosu na puno radno vreme.
@@ -611,10 +603,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl21i-st8"></a>Ograničenje u pravu na korišćenje podsticaja u smislu stava 7. ovog člana ne odnosi se na poslodavca koji koristi pravo na dvostruko priznavanje troškova koji su neposredno povezani sa istraživanjem i razvojem u skladu sa zakonom kojim se uređuje porez na dobit pravnih lica.
 
 <a id="cl21i-st9"></a>Ministar bliže uređuje uslove i način ostvarivanja prava iz ovog člana.
-
-<a id="cl21i-st10"></a>NAPOMENA IZDAVAČA: Odredbe člana 7. Zakona o izmenama i dopunama Zakona o porezu na dohodak građana ("Službeni glasnik RS", broj 118/2021), kojima je dodat član 21i primenjuju se od 1. marta 2022. godine (vidi član 28. - 118/2021-4).
-
-<a id="cl21i-st11"></a>Čl. 22. do 30.
 
 #### POREZ NA PRIHODE OD SAMOSTALNE DELATNOSTI
 
@@ -1044,8 +1032,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl65g-st1"></a>Stopa poreza na prihode od nepokretnosti iznosi 20%.
 
-<a id="cl65g-st2"></a>Čl. 66. do 71.
-
 #### POREZ NA KAPITALNE DOBITKE
 
 ###### Član 72 – Pojam kapitalnog dobitka i kapitalnog gubitka
@@ -1456,8 +1442,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 90
 
-<a id="cl90-st1"></a>Prestao je da važi (vidi član 192. Zakona - 80/2002-1)
-
 #### PODNOŠENJE PORESKE PRIJAVE
 
 ###### Član 91 – Opšti javni poziv
@@ -1543,9 +1527,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 97 – **Službeni glasnik RS, broj 113/2017
 
-<a id="cl97-st1"></a>Nadležnost poreskog organa
-
-###### Član 98
+###### Član 98 – Nadležnost poreskog organa
 
 <a id="cl98-st1"></a>Poresku prijavu obveznik je dužan da podnese:
 
@@ -1668,9 +1650,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 108 – ****Službeni glasnik RS, broj 47/2013
 
-<a id="cl108-st1"></a>Registar isplatilaca prihoda interpretatorima
-
-###### Član 108a
+###### Član 108a – Registar isplatilaca prihoda interpretatorima
 
 <a id="cl108a-st1"></a>Poreska uprava vodi Registar isplatilaca prihoda po osnovu estradnih programa zabavne i narodne muzike i drugih zabavnih programa, na koje se porez plaća po odbitku, interpretatorima, kao autorima ili nosiocima srodnih prava, ansamblima i orkestrima, imitatorima, iluzionistima i drugim izvođačima (u daljem tekstu: interpretator), menadžerima i drugim angažovanim licima (u daljem tekstu: druga angažovana lica).
 
@@ -1698,11 +1678,13 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl108a-st11"></a>Sadržinu prijave iz stava 3. ovog člana i obaveštenja iz stava 8. ovog člana bliže uređuje ministar.
 
-#### **Službeni glasnik RS, broj 62/2006
+<a id="cl108a-st12"></a>**Službeni glasnik RS, broj 62/2006
 
-###### Član 108b – ***Službeni glasnik RS, broj 47/2013
+<a id="cl108a-st13"></a>***Službeni glasnik RS, broj 47/2013
 
-<a id="cl108b-st1"></a>Porezi po rešenju
+###### Član 108b
+
+#### Porezi po rešenju
 
 ###### Član 109 – Način utvrđivanja i dospelost poreza po rešenju
 
@@ -1730,9 +1712,15 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl109-st12"></a>U slučaju kada u toku godine prestane da pruža ugostiteljske usluge, obveznik je dužan da izvrši poresku obavezu zaključno za kvartal u kome je prestao da pruža usluge.
 
-#### ****Službeni glasnik RS, broj 153/2020
+<a id="cl109-st13"></a>**Službeni glasnik RS, broj 112/2015
 
-###### Član 110 – *****Službeni glasnik RS, broj 118/2021
+<a id="cl109-st14"></a>***Službeni glasnik RS, broj 95/2018
+
+<a id="cl109-st15"></a>****Službeni glasnik RS, broj 153/2020
+
+<a id="cl109-st16"></a>*****Službeni glasnik RS, broj 118/2021
+
+###### Član 110
 
 <a id="cl110-st1"></a>Porezi koji se utvrđuju rešenjem poreskog organa plaćaju se u roku od:
 
@@ -1789,25 +1777,13 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 115 – Porez na kapitalne dobitke
 
-<a id="cl115-st1"></a>Porez na ostale prihode
+###### Član 116 – Porez na ostale prihode
 
-###### Član 116
+###### Član 117 – Godišnji porez na dohodak građana
 
-<a id="cl116-st1"></a>Godišnji porez na dohodak građana
+###### Član 118 – Dospelost poreza
 
-###### Član 117
-
-<a id="cl117-st1"></a>Dospelost poreza
-
-###### Član 118
-
-<a id="cl118-st1"></a>Rešenje o utvrđivanju poreza
-
-###### Član 119
-
-<a id="cl119-st1"></a>Žalba
-
-<a id="cl119-st2"></a>Čl. 120 - 156.
+###### Član 119 – Rešenje o utvrđivanju poreza
 
 #### JEMSTVO, POVRAĆAJ POREZA I ZASTARELOST
 
@@ -1829,29 +1805,15 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 162
 
-<a id="cl162-st1"></a>Povraćaj poreza i pravo na kamatu
-
-<a id="cl162-st2"></a>Čl. 163 - 165.
-
 #### KAZNENE ODREDBE
 
 ###### Član 166
 
-<a id="cl166-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 167
-
-<a id="cl167-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
 
 ###### Član 168
 
-<a id="cl168-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
-<a id="cl168-st2"></a>Čl. 169. do 171.
-
 ###### Član 172
-
-<a id="cl172-st1"></a>Prestao je da važi (vidi član 192. Zakona - 80/2002-1)
 
 #### PRELAZNE I ZAVRŠNE ODREDBE
 

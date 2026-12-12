@@ -232,7 +232,7 @@ o mirnom rešavanju radnih sporova
 
 ###### Član 29
 
-<a id="cl29-st1"></a>3. Individualni spor
+#### 3. Individualni spor
 
 ###### Član 30
 

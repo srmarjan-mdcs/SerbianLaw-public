@@ -12,29 +12,7 @@ Glava 1
 
 ORGANIZACIJA VOJSKE
 
-Čl. 1. do 25.
-
-Prestali su da važe (vidi član 197. Zakona – 116/2007-17)
-
-Čl. 26. i 27.
-
-Prestali su da važe (vidi član 142. Zakona – 88/2009-9)
-
-Čl. 28. do 58.
-
-Prestali su da važe (vidi član 197. Zakona – 116/2007-17)
-
-Čl. 59. i 59a
-
-Prestali su da važe (vidi član 72. Zakona - 10/2015-10)
-
-Čl. 60. do 210.
-
-Prestali su da važe (vidi član 197. Zakona – 116/2007-17)
-
-Čl. 211-226.
-
-###### Član 227 – Prestali su da važe (vidi član 192. Zakona – 109/2025-137)
+###### Član 227
 
 <a id="cl227-st1"></a>Uslučaju smrti člana uže porodice, vojnom osiguraniku pripada naknada pogrebnih troškova.
 
@@ -46,58 +24,20 @@ Prestali su da važe (vidi član 197. Zakona – 116/2007-17)
 
 <a id="cl227-st5"></a>Ako ima više članova porodice koji imaju pravo na posmrtnu pomoć, iznos iz stava 4. ovog člana deli se na jednake delove između tih članova porodice.
 
-<a id="cl227-st6"></a>Čl. 228-230.
+<a id="cl227-st6"></a>Glava XVI
 
-<a id="cl227-st7"></a>Prestali su da važe (vidi član 192. Zakona – 109/2025-137)
+<a id="cl227-st7"></a>PENZIJSKO I INVALIDSKO OSIGURANJE
 
-<a id="cl227-st8"></a>Čl. 231-239.
+###### Član 261
 
-<a id="cl227-st9"></a>Prestali su da važe (vidi član 36. Zakona – 109/2025-120)
+###### Član 273
 
-<a id="cl227-st10"></a>Glava XVI
-
-<a id="cl227-st11"></a>PENZIJSKO I INVALIDSKO OSIGURANJE
-
-<a id="cl227-st12"></a>Čl. 240 - 260.
-
-###### Član 261 – Prestali su da važe (vidi član 82. Zakona - 101/2010-246)
-
-<a id="cl261-st1"></a>Prestao je da važi (vidi član 197. Zakona – 116/2007-17)
-
-<a id="cl261-st2"></a>Čl. 262 - 272.
-
-###### Član 273 – Prestali su da važe (vidi član 82. Zakona - 101/2010-246)
-
-<a id="cl273-st1"></a>Prestao je da važi (vidi član 192. Zakona – 109/2025-137)
-
-<a id="cl273-st2"></a>Čl. 274. i 275.
-
-###### Član 276 – Prestali su da važe (vidi član 82. Zakona - 101/2010-246)
+###### Član 276
 
 <a id="cl276-st1"></a>Sredstva za finansiranje zdravstvenog, penzijskog i invalidskog osiguranja vojnih osiguranika, kao i ostalih prava iz socijalnog osiguranja vojnih osiguranika (oporavak, obezbeđivanje stanova i dr.), čine sredstva Fonda socijalnog osiguranja vojnih osiguranika.
 
-###### Član 277 – NAPOMENA IZDAVAČA: Prestao je da važi član 276. u delu koji se odnosi na penzijsko i invalidsko osiguranje vojnih osiguranika (vidi član 82. Zakona - 101/2010-246)
+###### Član 277
 
 <a id="cl277-st1"></a>Stope doprinosa za zdravstveno, penzijsko i invalidsko osiguranje vojnih osiguranika utvrđuje Savezna vlada.
 
-###### Član 278 – NAPOMENA IZDAVAČA: Prestao je da važi član 277. u delu koji se odnosi na penzijsko i invalidsko osiguranje vojnih osiguranika (vidi član 82. Zakona - 101/2010-246)
-
-<a id="cl278-st1"></a>Prestao je da važi (vidi član 192. Zakona – 109/2025-137)
-
-<a id="cl278-st2"></a>Prestale su da važe odredbe Glave XVII -VOJNA OBAVEZA (vidi član 142. Zakona – 88/2009-9)
-
-<a id="cl278-st3"></a>Čl. 279. do 336.
-
-<a id="cl278-st4"></a>Prestali su da važe (vidi član 142. Zakona – 88/2009-9)
-
-<a id="cl278-st5"></a>Čl. 337. do 339.
-
-<a id="cl278-st6"></a>Prestali su da važe (vidi član 197. Zakona – 116/2007-17)
-
-<a id="cl278-st7"></a>Prestale su da važe odredbe Glave XIX - KAZNENE ODREDBE (vidi član 142. Zakona – 88/2009-9)
-
-<a id="cl278-st8"></a>Čl. 340. do 345.
-
-<a id="cl278-st9"></a>Prestali su da važe (vidi član 142. Zakona – 88/2009-9)
-
-<a id="cl278-st10"></a>Čl. 346. do 363.
+###### Član 278

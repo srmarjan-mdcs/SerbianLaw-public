@@ -84,8 +84,6 @@ o udruženjima
 
 <a id="cl11-st3"></a>Pravno lice kao osnivač potpisuje se tako što njegov zastupnik uz naziv pravnog lica dodaje svoj potpis i pečat, matični broj i poresko identifikacioni broj (PIB) pravnog lica.
 
-<a id="cl11-st4"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 11. stav 3. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ###### Član 12 – Statut udruženja
 
 <a id="cl12-st1"></a>Statut je osnovni opšti akt udruženja.
@@ -97,8 +95,6 @@ o udruženjima
 <a id="cl12-st4"></a>Statutom se obavezno uređuje: naziv i sedište udruženja; oblast ostvarivanja ciljeva, ciljevi radi kojih se osniva; unutrašnja organizacija, organi, njihova ovlašćenja, sastav, način izbora i opoziva, trajanje mandata i način odlučivanja; postupak za izmene i dopune statuta i postupak donošenja i izmena drugih opštih akata udruženja, ako ih donosi; zastupanje udruženja; ostvarivanje javnosti rada; uslovi i način učlanjivanja i prestanka članstva; prava, obaveze i odgovornost članova; način sticanja sredstava za ostvarivanje ciljeva i raspolaganje sredstvima, uključujući i odredbe o privrednoj ili drugoj delatnosti kojom se stiče dobit, ako je udruženje obavlja; način odlučivanja o statusnim promenama i prestanku rada; postupanje sa imovinom udruženja u slučaju prestanka udruženja; postupak usvajanja finansijskih i drugih izveštaja; izgled i sadržina pečata; druga pitanja utvrđena zakonom.
 
 <a id="cl12-st5"></a>Statutom se mogu urediti i druga pitanja od značaja za rad udruženja.
-
-<a id="cl12-st6"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 12. stav 4. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
 
 ###### Član 13 – Naziv udruženja
 
@@ -222,8 +218,6 @@ o udruženjima
 
 <a id="cl27-st1"></a>Agencija vodi Registar preko Registratora udruženja (u daljem tekstu: Registrator).
 
-#### Prestao je da važi raniji stav 2. (vidi član 11 Zakona - 99/2011-8)
-
 ###### Član 28 – Sadržina Registra
 
 <a id="cl28-st1"></a>U Registar se upisuju: naziv i skraćeni naziv udruženja, sedište i adresa udruženja; oblast ostvarivanja ciljeva udruženja; datum osnivanja udruženja; privredne i druge delatnosti koje udruženje neposredno obavlja; lično ime, prebivalište, odnosno boravište i jedinstveni matični broj građana, odnosno broj putne isprave i državu izdavanja putne isprave zastupnika udruženja; predviđeno vreme za koje se udruženje osniva; članstvo u savezu udruženja; datum donošenja, odnosno izmena i dopuna statuta; podaci o statusnoj promeni; podaci vezani za likvidaciju i stečaj udruženja; zabeleška o pokretanju postupka za zabranu rada udruženja i zabrana rada udruženja; prestanak udruženja; broj i datum donošenja rešenja o upisu, promeni podataka i brisanju iz Registra.
@@ -240,8 +234,6 @@ o udruženjima
 
 ###### Član 30 – Odbacivanje prijave za upis
 
-<a id="cl30-st1"></a>Prestao je da važi (vidi član 48. Zakona - 99/2011-9)
-
 ###### Član 31 – Prekid postupka upisa
 
 <a id="cl31-st1"></a>Ako Registrator oceni da se radi o udruženju iz člana 2. stav 4. ovog zakona ili da su ciljevi udruženja u suprotnosti sa odredbama člana 3. stav 2. ovog zakona, zaključkom prekida postupak upisa u Registar i Ustavnom sudu podnosi predlog za zabranu rada udruženja.
@@ -251,8 +243,6 @@ o udruženjima
 <a id="cl31-st3"></a>Po prijemu odluke Ustavnog suda Registrator će, zavisno od sadržine odluke, rešenjem odbaciti prijavu – ako je udruženju izrečena zabrana rada ili nastaviti sa postupkom upisa – ako je odbijen predlog za zabranu rada udruženja.
 
 ###### Član 32 – Rešenje o upisu u Registar
-
-<a id="cl32-st1"></a>Prestao je da važi (vidi član 48. Zakona - 99/2011-9)
 
 ###### Član 33 – Promena podataka koji se upisuju u Registar
 
@@ -267,8 +257,6 @@ o udruženjima
 <a id="cl34-st2"></a>Svako može da se pouzda u tačnost podataka upisanih u Registar.
 
 ###### Član 35 – Naknada za vođenje Registra
-
-<a id="cl35-st1"></a>Prestao je da važi (vidi član 11. Zakona - 99/2011-8)
 
 ### V. IMOVINA I OBAVLJANJE AKTIVNOSTI
 
@@ -522,8 +510,6 @@ o udruženjima
 
 <a id="cl61-st1"></a>Agencija vodi Registar stranih udruženja preko Registratora stranih udruženja.
 
-#### Prestao je da važi raniji stav 2. (vidi član 11. Zakona - 99/2011-8)
-
 ###### Član 62 – Sadržina Registra stranih udruženja
 
 <a id="cl62-st1"></a>U Registar stranih udruženja upisuje se: naziv i skraćeni naziv stranog udruženja; država u kojoj je strano udruženje osnovano i sedište tog udruženja u toj državi; naziv organizacionog oblika stranog udruženja; adresa sedišta predstavništva stranog udruženja u Republici Srbiji i njegovih ogranaka; vreme za koje je predstavništvo stranog udruženja osnovano; ime i prezime lica ovlašćenog za zastupanje i predstavljanje stranog udruženja u Republici Srbiji, prebivalište i jedinstveni matični broj građana ako se radi o državljaninu Republike Srbije, odnosno boravište u Republici Srbiji i broj putne isprave i državu izdavanja putne isprave ako se radi o stranom državljaninu; ciljevi stranog udruženja; zabeleška o pokretanju postupka za zabranu rada predstavništva stranog udruženja i zabrana rada predstavništva stranog udruženja; broj i datum donošenja rešenja o upisu, promeni podataka i brisanju iz Registra stranih udruženja.
@@ -582,11 +568,7 @@ o udruženjima
 
 ###### Član 69 – Pravo na žalbu
 
-<a id="cl69-st1"></a>Prestao je da važi (vidi član 48. Zakona - 99/2011-9)
-
 ###### Član 70 – Pravo na upravni spor
-
-<a id="cl70-st1"></a>Prestao je da važi (vidi član 48. Zakona - 99/2011-9)
 
 ### X. NADZOR
 

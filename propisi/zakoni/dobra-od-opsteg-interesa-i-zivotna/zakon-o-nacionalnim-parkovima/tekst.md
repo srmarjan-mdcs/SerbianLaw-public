@@ -4,8 +4,6 @@ o nacionalnim parkovima
 
 "Službeni glasnik RS", br. 84 od 6 oktobra 2015, 95 od 8. decembra 2018 - dr. zakon
 
-NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 15. Zakona danom početka primene Zakona o o naknadama za korišćenje javnih dobara ("Službeni glasnik RS", broj 95/2018), odnosno 1. januara 2019. godine (vidi član 279. Zakona – 95/2018-267) (tekst Zakona pre izmene iz broja 95/2018 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 ### I. UVODNE ODREDBE
 
 ###### Član 1
@@ -143,8 +141,6 @@ NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 15. Zakona danom početk
 <a id="cl14-st4"></a>Ministar nadležan za poslove zaštite životne sredine bliže propisuje izgled značke čuvara zaštićenog područja i uslove za korišćenje značke čuvara.
 
 ###### Član 15
-
-<a id="cl15-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 ###### Član 16
 

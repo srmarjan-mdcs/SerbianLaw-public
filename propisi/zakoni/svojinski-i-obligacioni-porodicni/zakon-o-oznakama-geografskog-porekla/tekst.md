@@ -106,8 +106,6 @@ o oznakama geografskog porekla
 
 <a id="cl14-st6"></a>Organ nadležan za poslove intelektualne svojine bliže propisuje sadržinu zahteva iz st. 1. i 2. ovog člana, određuje priloge koji se podnose uz zahtev i propisuje njihovu sadržinu.
 
-<a id="cl14-st7"></a>NAPOMENA IZDAVAČA: Prestaju da važe odredbe člana 14. st. 4. i 5. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ###### Član 15 – Zastupanje
 
 <a id="cl15-st1"></a>Strano fizičko ili pravno lice u postupku pred organom nadležnim za poslove intelektualne svojine mora zastupati zastupnik upisan u registar zastupnika koji vodi organ nadležan za poslove intelektualne svojine ili domaći advokat.

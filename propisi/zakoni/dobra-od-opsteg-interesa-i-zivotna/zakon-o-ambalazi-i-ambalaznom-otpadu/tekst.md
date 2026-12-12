@@ -485,8 +485,6 @@ o ambalaži i ambalažnom otpadu
 
 ###### Član 43 – Naknada za stavljanje ambalaže u promet
 
-<a id="cl43-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
-
 ###### Član 44 – Depozitni i kaucijski sistem
 
 <a id="cl44-st1"></a>Vlada može uspostaviti depozitni sistem za jednokratnu ambalažu u slučaju kada se utvrdi da je to neophodno radi postizanja nacionalni ciljeva.

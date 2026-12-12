@@ -215,8 +215,6 @@ o privrednim društvima
 
 <a id="cl19-st9"></a>Ako društvo u roku od 30 dana od dana pravnosnažnosti presude iz stava 8. ovog člana ne registruje novu adresu sedišta, registar privrednih subjekata po službenoj dužnosti pokreće postupak prinudne likvidacije tog društva.
 
-<a id="cl19-st10"></a>NAPOMENA IZDAVAČA: Odredbe člana 3. stav 9. Zakona o izmenama i dopunama Zakona o privrednim društvima ("Službeni glasnik RS", broj 109/2021), kojima je izmenjen odgovarajući stav člana 19. Zakona, primenjuju se od 1. juna 2022. godine (vidi član 57. Zakona - 109/2021-15).
-
 ###### Član 20 – Dostavljanje i adresa za prijem pošte
 
 <a id="cl20-st1"></a>Dostavljanje se vrši na adresu sedišta društva.
@@ -234,8 +232,6 @@ o privrednim društvima
 <a id="cl21-st1"></a>Društvo je dužno da ima adresu za prijem elektronske pošte, koja se registruje u skladu sa zakonom o registraciji, kao i da se registruje kao korisnik usluga elektronske uprave, u skladu sa zakonom kojim se uređuje elektronska uprava.
 
 <a id="cl21-st2"></a>Dostavljanje elektronskog dokumenta društvu ili preduzetniku vrši se u skladu sa zakonom kojim se uređuju elektronski dokument, elektronska identifikacija i usluge od poverenja u elektronskom poslovanju, odnosno zakonom kojim se uređuje elektronska uprava kada se dostava vrši u Jedinstveni elektronski sandučić na portalu eUprava, osim ako je posebnim zakonom drugačije propisano.
-
-<a id="cl21-st3"></a>NAPOMENA IZDAVAČA: Odredbe člana 44. Zakona o izmenama i dopunama Zakona o privrednim društvima ("Službeni glasnik RS", broj 109/2021), kojima je izmenjen član 21. Zakona, primenjuju se po isteku roka od 18 meseci od dana stupanja na snagu ovog zakona (vidi član 57. Zakona - 109/2021-15).
 
 #### 5. Poslovno ime
 
@@ -1011,8 +1007,6 @@ o privrednim društvima
 
 <a id="cl87-st11"></a>**Službeni glasnik RS, broj 109/2021
 
-<a id="cl87-st12"></a>NAPOMENA IZDAVAČA: Odredbe člana 15. stav 3. Zakona o izmenama i dopunama Zakona o privrednim društvima ("Službeni glasnik RS", broj 109/2021), kojima je izmenjen odgovarajući stav člana 87. Zakona, primenjuju se od 1. juna 2022. godine (vidi član 57. Zakona - 109/2021-15).
-
 ###### Član 88 – Delatnost preduzetnika
 
 <a id="cl88-st1"></a>Na delatnost preduzetnika shodno se primenjuje član 4. ovog zakona o delatnostima društva.
@@ -1088,8 +1082,6 @@ o privrednim društvima
 <a id="cl91-st11"></a>Lice iz st. 9. i 10. ovog člana dužno je da u roku od 60 dana od dana smrti preduzetnika, pravnosnažnosti rešenja kojim je utvrđen gubitak poslovne sposobnosti, odnosno zaključivanja ugovora o ustupanju i raspodeli imovine za života, prijavi registru privrednih subjekata nastavak obavljanja delatnosti u skladu sa zakonom o registraciji.
 
 <a id="cl91-st12"></a>Ako su za obavljanje delatnosti preduzetnika propisani posebni uslovi u pogledu ličnih kvalifikacija preduzetnika, lice iz st. 9. i 10. ovog člana mora da ispunjava te uslove.
-
-<a id="cl91-st13"></a>NAPOMENA IZDAVAČA: Odredbe člana 16. st. 7. i 8. Zakona o izmenama i dopunama Zakona o privrednim društvima ("Službeni glasnik RS", broj 109/2021), kojima su izmenjeni odgovarajući stavovi člana 91. Zakona, primenjuju se od 1. juna 2022. godine (vidi član 57. Zakona - 109/2021-15).
 
 ###### Član 92 – Nastavak obavljanja delatnosti u formi privrednog društva
 
@@ -1622,7 +1614,7 @@ o privrednim društvima
 
 ###### Član 149
 
-<a id="cl149-st1"></a>3. Udeli
+#### 3. Udeli
 
 ##### 3.1. Osnovna pravila
 
@@ -2095,8 +2087,6 @@ o privrednim društvima
 
 ###### Član 181 – Zajam i davanje obezbeđenja od strane člana društva
 
-<a id="cl181-st1"></a>Prestao je da važi (vidi član 69. Zakona - 83/2014-15)
-
 #### 5. Isplate članovima društva
 
 ###### Član 182 – Opšte pravilo
@@ -2236,7 +2226,7 @@ o privrednim društvima
 
 ###### Član 194
 
-<a id="cl194-st1"></a>6.2. Isključenje člana društva
+##### 6.2. Isključenje člana društva
 
 ###### Član 195 – Isključenje člana odlukom skupštine
 
@@ -3181,9 +3171,7 @@ o privrednim društvima
 
 ###### Član 276
 
-<a id="cl276-st1"></a>Pravo prečeg upisa
-
-###### Član 277
+###### Član 277 – Pravo prečeg upisa
 
 <a id="cl277-st1"></a>Akcionar ima pravo prečeg upisa akcija iz nove emisije srazmerno broju u celosti uplaćenih akcija te klase koje ima na dan donošenja odluke o izdavanju akcija, u odnosu na ukupan broj akcija te klase.
 
@@ -3335,8 +3323,6 @@ o privrednim društvima
 <a id="cl287-st8"></a>***Službeni glasnik RS, broj 44/2018
 
 <a id="cl287-st9"></a>****Službeni glasnik RS, broj 109/2021
-
-<a id="cl287-st10"></a>NAPOMENA IZDAVAČA: Danom pristupanja Republike Srbije Evropskoj uniji prestaje da se primenjuje odredba člana 287. stav 5. Zakona (vidi član 159. Zakona - 44/2018-27).
 
 ###### Član 288 – Način i postupak otuđenja sopstvenih akcija
 
@@ -3641,9 +3627,7 @@ o privrednim društvima
 
 ###### Član 315
 
-<a id="cl315-st1"></a>Načini smanjenja osnovnog kapitala
-
-###### Član 316
+###### Član 316 – Načini smanjenja osnovnog kapitala
 
 <a id="cl316-st1"></a>Osnovni kapital društva može se smanjiti:
 
@@ -5644,8 +5628,6 @@ o privrednim društvima
 
 <a id="cl469j-st1"></a>Odredbe čl. 469d–469i primenjuju se i na posrednike koji nemaju sedište ni sedište uprave, kada pružaju usluge u vezi sa akcijama privrednih društava koja imaju sedište u državi članici Evropske unije i čijim se akcijama trguje na regulisanom tržištu koje se nalazi ili posluje u državi članici Evropske unije.
 
-<a id="cl469j-st2"></a>NAPOMENA IZDAVAČA: Odredbe člana 40. Zakona o izmenama i dopunama Zakona o privrednim društvima ("Službeni glasnik RS", broj 109/2021), kojima je dodata glava IVa i čl. 469a–469j Zakona, primenjuju se od dana pristupanja Republike Srbije Evropskoj uniji (vidi član 57. Zakona - 109/2021-15).
-
 ##### STICANJE I RASPOLAGANJE IMOVINOM VELIKE VREDNOSTI
 
 ###### Član 470 – Pojam i osnovne odredbe
@@ -6413,9 +6395,7 @@ o privrednim društvima
 
 ###### Član 519
 
-<a id="cl519-st1"></a>Pobijanje odluke o prinudnom otkupu
-
-###### Član 520
+###### Član 520 – Pobijanje odluke o prinudnom otkupu
 
 <a id="cl520-st1"></a>Izuzetno od odredaba ovog zakona o pobijanju odluka skupštine, rok za podnošenje tužbe za pobijanje odluke o prinudnom otkupu je 30 dana od dana donošenja te odluke.
 
@@ -6721,8 +6701,6 @@ o privrednim društvima
 
 <a id="cl546-st3"></a>**Službeni glasnik RS, broj 109/2021
 
-<a id="cl546-st4"></a>NAPOMENA IZDAVAČA: Odredbe člana 43. Zakona o izmenama i dopunama Zakona o privrednim društvima ("Službeni glasnik RS", broj 109/2021), kojima je dopunjen član 546. Zakona, primenjuju se od 1. juna 2022. godine (vidi član 57. Zakona - 109/2021-15).
-
 ###### Član 547 – Obaveštenje i pokretanje postupka prinudne likvidacije
 
 <a id="cl547-st1"></a>Pre pokretanja postupka prinudne likvidacije, registrator koji vodi registar privrednih subjekata na internet stranici tog registra objavljuje obaveštenje o privrednom društvu kod koga su se stekli razlozi za prinudnu likvidaciju koje u skladu sa odredbom člana 546. stav 2. nije moguće otkloniti.
@@ -6740,8 +6718,6 @@ o privrednim društvima
 - 3) razlog prinudne likvidacije.
 
 <a id="cl547-st6"></a>Uz poslovno ime društva iz stava 4. ovog člana, dodaje se oznaka: „u prinudnoj likvidacijiˮ.
-
-<a id="cl547-st7"></a>NAPOMENA IZDAVAČA: Odredbe člana 44. Zakona o izmenama i dopunama Zakona o privrednim društvima ("Službeni glasnik RS", broj 109/2021), kojima je izmenjen naziv iznad člana i član 547. Zakona, primenjuju se od 1. juna 2022. godine (vidi član 57. Zakona - 109/2021-15).
 
 ###### Član 547a – Status društva u postupku prinudne likvidacije
 
@@ -7778,8 +7754,6 @@ o privrednim društvima
 
 <a id="cl586-st2"></a>Za radnje iz stava 1. ovog člana, kazniće se za privredni prestup i odgovorno lice u društvu novčanom kaznom od 40.000 do 200.000 dinara.
 
-<a id="cl586-st3"></a>NAPOMENA IZDAVAČA: Odredbe člana 50. stav 2. Zakona o izmenama i dopunama Zakona o privrednim društvima ("Službeni glasnik RS", broj 109/2021) u delu kojim se dodaju tač. 13)–15) u članu 586. Zakona, primenjuju se od dana pristupanja Republike Srbije Evropskoj uniji (vidi član 57. Zakona - 109/2021-15).
-
 ###### Član 586a – Privredni prestupi institucionalnih investitora, rukovodilaca imovinom i savetnika za glasanje
 
 <a id="cl586a-st1"></a>Novčanom kaznom od 200.000 do 2.000.000 dinara kazniće se za privredni prestup privredno društvo – institucionalni investitor ako:
@@ -7823,8 +7797,6 @@ o privrednim društvima
 - 10) informacije o naknadama iz člana 469i st. 4. i 5. ovog zakona nisu javno dostupne najmanje pet godina od dana objavljivanja (član 469i stav 6. ovog zakona).
 
 <a id="cl586b-st2"></a>Za radnje iz stava 1. ovog člana, kazniće se za privredni prestup i odgovorno lice u posredniku novčanom kaznom od 40.000 do 200.000 dinara.
-
-<a id="cl586b-st3"></a>NAPOMENA IZDAVAČA: Odredbe člana 51. Zakona o izmenama i dopunama Zakona o privrednim društvima ("Službeni glasnik RS", broj 109/2021), kojima su dodati nazivi iznad članova i čl. 586a i 586b Zakona, primenjuju se od dana pristupanja Republike Srbije Evropskoj uniji (vidi član 57. Zakona - 109/2021-15).
 
 ##### PREKRŠAJI
 

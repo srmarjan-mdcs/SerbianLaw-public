@@ -56,8 +56,6 @@ o službenoj upotrebi jezika i pisama
 
 <a id="cl7-st3"></a>II. SLUŽBENA UPOTREBA LATINIČKOG PISMA
 
-<a id="cl7-st4"></a>Čl. 8. i 9.
-
 ###### Član 10
 
 <a id="cl10-st1"></a>Kad se, u skladu sa odredbama ovog zakona tekst ispisuje i latiničkim pismom, tekst na latiničkom pismu ispisuje se posle teksta na ćiriličkom pismu, ispod ili desno od njega.
@@ -204,7 +202,7 @@ o službenoj upotrebi jezika i pisama
 
 ###### Član 26
 
-<a id="cl26-st1"></a>VII. PRELAZNE I ZAVRŠNE ODREDBE
+### VII. PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 27
 

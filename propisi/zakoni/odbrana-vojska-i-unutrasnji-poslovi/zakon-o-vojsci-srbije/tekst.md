@@ -894,13 +894,11 @@ o Vojsci Srbije
 
 ###### Član 74
 
-<a id="cl74-st1"></a>Prestao je da važi raniji stav 1. (vidi član 168. Zakona - 109/2025-123)
+<a id="cl74-st1"></a>Profesionalni pripadnici Vojske Srbije upućeni na školovanje oblika studija II i III stepena, školuju se uz rad.
 
-<a id="cl74-st2"></a>Profesionalni pripadnici Vojske Srbije upućeni na školovanje oblika studija II i III stepena, školuju se uz rad.
+<a id="cl74-st2"></a>Oficir, odnosno podoficir upućen na školovanje ili usavršavanje u zemlji i inostranstvu koje traje najmanje jednu školsku godinu razrešava se dužnosti, osim lica upućenih na školovanje uz rad.
 
-<a id="cl74-st3"></a>Oficir, odnosno podoficir upućen na školovanje ili usavršavanje u zemlji i inostranstvu koje traje najmanje jednu školsku godinu razrešava se dužnosti, osim lica upućenih na školovanje uz rad.
-
-<a id="cl74-st4"></a>Licu iz stava 3. ovog člana vreme provedeno na školovanju ili usavršavanju priznaje se kao vreme provedeno na službi u Vojsci Srbije i za to vreme ima prava svog čina i napreduje, pod uslovima propisanim ovim zakonom, kao lice koje je postavljeno na dužnost sa koje je upućeno na školovanje ili usavršavanje.
+<a id="cl74-st3"></a>Licu iz stava 3. ovog člana vreme provedeno na školovanju ili usavršavanju priznaje se kao vreme provedeno na službi u Vojsci Srbije i za to vreme ima prava svog čina i napreduje, pod uslovima propisanim ovim zakonom, kao lice koje je postavljeno na dužnost sa koje je upućeno na školovanje ili usavršavanje.
 
 #### 5. Lečenje i bolovanje
 
@@ -2123,8 +2121,6 @@ o Vojsci Srbije
 <a id="cl191-st1"></a>Do donošenja propisa o penzijskom i invalidskom osiguranju vojnih osiguranika, penzijski osnov za obračun visine vojne penzije vojnom osiguraniku kome prestane služba sa pravom na penziju po stupanju ovog zakona na snagu, čini mesečni iznos plate bez poreza i doprinosa, za puno radno vreme, koja vojnom osiguraniku pripada u mesecu u kojem mu prestaje služba.
 
 ###### Član 192
-
-<a id="cl192-st1"></a>Prestao je da važi (vidi član 82. Zakona - 101/2010-246)
 
 ###### Član 193
 

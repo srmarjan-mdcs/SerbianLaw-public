@@ -1697,9 +1697,7 @@ o državnoj pripadnosti i upisu plovila
 
 ###### Član 188
 
-<a id="cl188-st1"></a>Deo sedmi PRELAZNE I ZAVRŠNE ODREDBE
-
-###### Član 189
+###### Član 189 – Deo sedmi PRELAZNE I ZAVRŠNE ODREDBE
 
 <a id="cl189-st1"></a>Na postupke upisa koji su započeti, a nisu okončani do dana stupanja na snagu ovog zakona, primenjivaće se propisi po kojima su započeti.
 

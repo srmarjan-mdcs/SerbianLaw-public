@@ -20,8 +20,6 @@ U pogledu ocenjivanja ustavnosti i zakonitosti pokrajinskih skupštinskih odluka
 
 <a id="cl2-st1"></a>AP Vojvodina, u skladu sa Ustavom Republike Srbije (u daljem tekstu: Ustav) i Statutom AP Vojvodine (u daljem tekstu: Statut), uređuje nadležnost, izbor, organizaciju i rad organa i službi koje osniva.
 
-<a id="cl2-st2"></a>Prestali su da važe raniji st. 2. i 3. (vidi Odluku US - 67/2012-5).
-
 ###### Član 3 – Međuregionalna saradnja
 
 <a id="cl3-st1"></a>AP Vojvodina sarađuje sa odgovarajućim teritorijalnim zajednicama drugih država, u okviru spoljne politike Republike Srbije, uz poštovanje teritorijalnog jedinstva i pravnog poretka Republike Srbije.
@@ -36,19 +34,15 @@ U pogledu ocenjivanja ustavnosti i zakonitosti pokrajinskih skupštinskih odluka
 
 <a id="cl4-st2"></a>Teritorija AP Vojvodine ne može se menjati bez saglasnosti njenih građana, izražene na referendumu, u skladu sa zakonom.
 
-<a id="cl4-st3"></a>Prestali su da važe raniji st. 3. i 4. (vidi član 81. Zakona - 111/2021-3)
+<a id="cl4-st3"></a>Grad Novi Sad je * administrativni centar i sedište organa AP Vojvodine.
 
-<a id="cl4-st4"></a>Grad Novi Sad je * administrativni centar i sedište organa AP Vojvodine.
-
-<a id="cl4-st5"></a>AP Vojvodina utvrđuje simbole AP Vojvodine i način njihovog korišćenja, u skladu sa Ustavom i Statutom.
+<a id="cl4-st4"></a>AP Vojvodina utvrđuje simbole AP Vojvodine i način njihovog korišćenja, u skladu sa Ustavom i Statutom.
 
 ###### Član 5 – Međusobni odnos republičkih i pokrajinskih organa
 
 <a id="cl5-st1"></a>U ostvarivanju nadležnosti utvrđenih ovim i drugim zakonom, organi AP Vojvodine ostvaruju saradnju sa republičkim organima i organima jedinice lokalne samouprave.
 
 <a id="cl5-st2"></a>Pri izvršavanju zakona i drugih propisa Republike Srbije međusobni odnosi organa Republike Srbije i organa AP Vojvodine zasnivaju se na Ustavom i zakonom utvrđenim pravima i obavezama republičkih organa, odnosno na Ustavom, zakonom i Statutom utvrđenim pravima i obavezama organa AP Vojvodine.
-
-<a id="cl5-st3"></a>Prestao je da važi raniji stav 3. (vidi Odluku US - 67/2012-5).
 
 ###### Član 6 – Zaštita pokrajinskih poslanika i drugih funkcionera
 
@@ -78,13 +72,11 @@ U pogledu ocenjivanja ustavnosti i zakonitosti pokrajinskih skupštinskih odluka
 
 <a id="cl9-st2"></a>Akti iz stava 1. ovog člana donose se u skladu sa Ustavom, potvrđenim međunarodnim ugovorima, zakonom i Statutom AP Vojvodine.
 
-<a id="cl9-st3"></a>Prestali su da važe raniji st. 3. i 4. (vidi Odluku US - 67/2012-5).
+<a id="cl9-st3"></a>Vlada može, u skladu sa Ustavom i zakonom, pred Ustavnim sudom pokrenuti postupak za ocenu ustavnosti ili zakonitosti odluke AP Vojvodine, pre njenog stupanja na snagu. U tom slučaju, Ustavni sud može, do donošenja svoje odluke, odložiti stupanje na snagu osporene odluke AP Vojvodine, u skladu sa Ustavom i zakonom.
 
-<a id="cl9-st4"></a>Vlada može, u skladu sa Ustavom i zakonom, pred Ustavnim sudom pokrenuti postupak za ocenu ustavnosti ili zakonitosti odluke AP Vojvodine, pre njenog stupanja na snagu. U tom slučaju, Ustavni sud može, do donošenja svoje odluke, odložiti stupanje na snagu osporene odluke AP Vojvodine, u skladu sa Ustavom i zakonom.
+<a id="cl9-st4"></a>Vlada, odnosno drugi ovlašćeni predlagač može pokrenuti postupak za ocenjivanje ustavnosti ili zakonitosti opšteg akta AP Vojvodine, u skladu sa Ustavom i zakonom.
 
-<a id="cl9-st5"></a>Vlada, odnosno drugi ovlašćeni predlagač može pokrenuti postupak za ocenjivanje ustavnosti ili zakonitosti opšteg akta AP Vojvodine, u skladu sa Ustavom i zakonom.
-
-<a id="cl9-st6"></a>Izvršenje pojedinačnog akta ili radnje organa AP Vojvodine koja je preduzeta na osnovu opšteg akta organa AP Vojvodine čija se ustavnost ili zakonitost ocenjuje – može biti obustavljeno, u skladu sa Ustavom i zakonom.
+<a id="cl9-st5"></a>Izvršenje pojedinačnog akta ili radnje organa AP Vojvodine koja je preduzeta na osnovu opšteg akta organa AP Vojvodine čija se ustavnost ili zakonitost ocenjuje – može biti obustavljeno, u skladu sa Ustavom i zakonom.
 
 #### 1. Prostorno planiranje, regionalni razvoj i izgradnja objekata
 
@@ -202,8 +194,6 @@ U pogledu ocenjivanja ustavnosti i zakonitosti pokrajinskih skupštinskih odluka
 
 ###### Član 19
 
-<a id="cl19-st1"></a>Prestao je da važi (vidi Odluku US - 67/2012-5).
-
 ###### Član 20
 
 <a id="cl20-st1"></a>AP Vojvodina, preko svojih organa, u oblasti lovstva, u skladu sa zakonom:
@@ -216,8 +206,6 @@ U pogledu ocenjivanja ustavnosti i zakonitosti pokrajinskih skupštinskih odluka
 <a id="cl20-st2"></a>Poslovi iz stava 1. ovog člana vrše se kao povereni.
 
 ###### Član 21
-
-<a id="cl21-st1"></a>Prestao je da važi (vidi Odluku US - 67/2012-5).
 
 ###### Član 22
 
@@ -272,8 +260,6 @@ U pogledu ocenjivanja ustavnosti i zakonitosti pokrajinskih skupštinskih odluka
 <a id="cl26-st1"></a>AP Vojvodina, preko svojih organa, osniva Pokrajinski zavod za zaštitu prirode, radi obavljanja poslova zaštite prirode i prirodnih dobara koja se u celini nalaze na teritoriji AP Vojvodine.
 
 ###### Član 27 – Nacionalni park Fruška gora
-
-<a id="cl27-st1"></a>Prestao je da važi (vidi Odluku US - 67/2012-5).
 
 ###### Član 28
 
@@ -773,11 +759,7 @@ U pogledu ocenjivanja ustavnosti i zakonitosti pokrajinskih skupštinskih odluka
 
 ###### Član 60 – Boračka i invalidska zaštita
 
-<a id="cl60-st1"></a>Prestao je da važi (vidi član 211. Zakona - 18/2020-6)
-
 ###### Član 61 – Zaštita civilnih invalida rata
-
-<a id="cl61-st1"></a>Prestao je da važi (vidi član 211. Zakona - 18/2020-6)
 
 #### 15. Javno informisanje na pokrajinskom nivou
 
@@ -801,8 +783,6 @@ U pogledu ocenjivanja ustavnosti i zakonitosti pokrajinskih skupštinskih odluka
 #### 16. Nauka i tehnološki razvoj
 
 ###### Član 64
-
-<a id="cl64-st1"></a>Prestao je da važi (vidi Odluku US - 67/2012-5).
 
 #### 17. Zapošljavanje
 
@@ -930,11 +910,9 @@ U pogledu ocenjivanja ustavnosti i zakonitosti pokrajinskih skupštinskih odluka
 
 ###### Član 76 – Službena upotreba jezika i pisama
 
-<a id="cl76-st1"></a>Prestao je da važi raniji stav 1. (vidi Odluku US - 67/2012-5).
+<a id="cl76-st1"></a>AP Vojvodina, preko svojih organa, u skladu sa zakonom kojim se uređuje službena upotreba jezika i pisama, vrši inspekcijski nadzor.
 
-<a id="cl76-st2"></a>AP Vojvodina, preko svojih organa, u skladu sa zakonom kojim se uređuje službena upotreba jezika i pisama, vrši inspekcijski nadzor.
-
-<a id="cl76-st3"></a>Posao iz stava 2. ovog člana vrši se kao poveren.
+<a id="cl76-st2"></a>Posao iz stava 2. ovog člana vrši se kao poveren.
 
 ###### Član 77 – Pravosudni ispit
 

@@ -54,9 +54,7 @@ o prosvetnoj inspekciji
 
 ###### Član 8 – Poslovi inspekcijskog nadzora nad radom poslodavca za učenje kroz rad
 
-<a id="cl8-st1"></a>Poslovi inspekcijskog nadzora nad radom ustanova za obrazovanje odraslih i javno priznatih organizatora aktivnosti
-
-###### Član 9
+###### Član 9 – Poslovi inspekcijskog nadzora nad radom ustanova za obrazovanje odraslih i javno priznatih organizatora aktivnosti
 
 <a id="cl9-st1"></a>Prosvetna inspekcija vrši inspekcijski nadzor nad primenom zakona i drugih propisa kojima se uređuje organizacija i način rada ustanova za obrazovanje odraslih i javno priznatih organizatora aktivnosti, a naročito u pogledu:
 

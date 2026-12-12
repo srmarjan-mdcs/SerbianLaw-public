@@ -97,8 +97,6 @@ o evidencijama u oblasti rada
 
 <a id="cl7-st2"></a>Podaci iz evidencije o zaposlenim licima čuvaju se trajno.
 
-<a id="cl7-st3"></a>Čl. 8 - 22.
-
 #### 4. Evidencija o zaradama zaposlenih lica
 
 ###### Član 23
@@ -204,8 +202,6 @@ o evidencijama u oblasti rada
 <a id="cl25-st2"></a>Izveštaji sa podacima iz evidencije o zaradama zaposlenih lica dostavljaju se organizaciji za penzijsko i invalidsko osiguranje.
 
 <a id="cl25-st3"></a>Podaci iz evidencije o zaradama zaposlenih lica čuvaju se trajno.
-
-<a id="cl25-st4"></a>Čl. 26 - 40.
 
 #### 8. Evidencija o korisnicima prava invalidskog osiguranja
 

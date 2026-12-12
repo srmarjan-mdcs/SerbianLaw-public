@@ -654,9 +654,7 @@ o socijalnoj zaštiti
 
 <a id="cl80-st2"></a>Pojedinac koji je sposoban za rad, u smislu propisa o radu i o penzijskom i invalidskom osiguranju, odnosno u smislu propisa o profesionalnoj rehabilitaciji i zapošljavanju osoba sa invaliditetom, ima pravo i dužnost da učestvuje u aktivnostima koje omogućavaju prevazilaženje njegove nepovoljne socijalne situacije, odnosno u sprovođenju mera kojima se obezbeđuje njegova socijalna uključenost (u daljem tekstu: mere socijalne uključenosti).
 
-<a id="cl80-st3"></a>Prestali su da važe raniji st. 3. i 4. (vidi Odluku US - 117/2022-92)
-
-<a id="cl80-st4"></a>Izgled i sadržinu individualnog plana aktivacije propisuje ministar nadležan za socijalnu zaštitu.
+<a id="cl80-st3"></a>Izgled i sadržinu individualnog plana aktivacije propisuje ministar nadležan za socijalnu zaštitu.
 
 #### 1. Novčana socijalna pomoć
 

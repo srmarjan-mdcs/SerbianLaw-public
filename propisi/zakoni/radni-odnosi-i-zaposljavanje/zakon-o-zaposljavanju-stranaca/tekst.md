@@ -4,8 +4,6 @@ o zapošljavanju stranaca
 
 "Službeni glasnik RS", br. 128 od 26. novembra 2014, 113 od 17. decembra 2017, 50 od 29. juna 2018, 31 od 29. aprila 2019, 62 od 27. jula 2023.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o zapošljavanju stranaca („Službeni glasnik RS”, broj 62/2023) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 4. avgusta 2023. godine, a primenjuje se od 1. februara 2024. godine, osim odredaba člana 1. st. 1–3, člana 3, člana 4. – u delu kojim se menja član 9. st. 2–5, člana 12. – u delu kojim se menja član 19. stav 1. tačka 3) i st. 2. i 3, člana 14. – u delu kojim se menja član 21. stav 5. tačka 2) i st. 6. i 7. i člana 19. – u delu kojim se menja član 34. stav 1. tačka 6) koje se primenjuju od dana stupanja na snagu ovog zakona (vidi član 21. Zakona – 62/2023-52) (tekst Zakona pre izmena i dopuna iz broja 62/2023 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet
@@ -194,8 +192,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o zapošljavanju stranaca
 
 <a id="cl11-st6"></a>Vlada može da izuzme određene kategorije stranaca sa deficitarnim zanimanjima, određena zanimanja i profile od pribavljanja saglasnosti, u zavisnosti od stanja na tržištu rada i uz prethodno pribavljeno mišljenje Socijalno-ekonomskog saveta.
 
-<a id="cl11-st7"></a>Član 12-14.
-
 ###### Član 15
 
 <a id="cl15-st1"></a>Poslodavac koji je zaposlio stranca bez vize za duži boravak po osnovu zapošljavanja, jedinstvene dozvole, saglasnosti ili privremenog boravka koji strancu omogućava rad dužan je da mu isplati sva novčana potraživanja, u skladu sa propisima o radu, uz uplatu pripadajućih poreza i doprinosa za obavezno socijalno osiguranje.
@@ -204,7 +200,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o zapošljavanju stranaca
 
 ###### Član 15a
 
-<a id="cl15a-st1"></a>a) Procena za zapošljavanje
+##### a) Procena za zapošljavanje
 
 ###### Član 16
 
@@ -246,7 +242,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o zapošljavanju stranaca
 
 ###### Član 18
 
-<a id="cl18-st1"></a>b) Procena za upućena lica
+##### b) Procena za upućena lica
 
 ###### Član 19
 
@@ -267,7 +263,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o zapošljavanju stranaca
 
 ###### Član 20
 
-<a id="cl20-st1"></a>v) Procena za kretanje u okviru privrednog društva
+##### v) Procena za kretanje u okviru privrednog društva
 
 ###### Član 21
 
@@ -335,8 +331,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o zapošljavanju stranaca
 - 2) jedinstvenu dozvolu za kretanje u okviru privrednog društva.
 
 <a id="cl24-st4"></a>IV. POSTUPAK IZDAVANJA DOZVOLE ZA RAD
-
-<a id="cl24-st5"></a>Član 25-30.
 
 ### V. EVIDENCIJA I SARADNJA
 

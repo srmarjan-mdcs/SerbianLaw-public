@@ -650,8 +650,6 @@ o advokaturi
 - 8) daju mišljenja na predloge zakona i drugih propisa koji su od interesa za položaj advokature;
 - 9) obavljaju i druge poslove, u skladu sa zakonom i drugim propisima.
 
-<a id="cl66-st2"></a>NAPOMENA IZDAVAČA: Upravni odbor Advokatske komore Srbije, u ostvarivanju javnih ovlašćenja Advokatske komore, doneo je 19. aprila 2012. godine Pravilnik o advokatskom ispitu i Pravilnik o Advokatskoj Akademiji Advokatske komore Srbije. Tekstovi pravilnika su preuzeti sa sajta Advokatske komore Srbije www.advokatska-komora.co.rs.
-
 #### (Vidi Pravilnik o Advokatskoj Akademiji Advokatske komore Srbije)
 
 ###### Član 67 – Organi Advokatske komore Srbije

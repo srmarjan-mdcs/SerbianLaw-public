@@ -4,8 +4,6 @@ o zdravstvenoj zaštiti životinja
 
 „Službeni glasnik RS”, br. 37 od 22. juna 1991, 50 od 25. jula 1992, 33 od 4. maja 1993, 52 od 13. jula 1993, 53 od 16. jula 1993 - dr. zakon, 67 od 30. avgusta 1993 - dr. zakon, 48 od 20. jula 1994 - dr. zakon, 53 od 16. jula 1995, 52 od 17. decembra 1996, 25 od 17. jula 2000, 91 od 25. oktobra 2005 - dr zakon, 101 od 21. novembra 2005 - dr zakon
 
-NAPOMENA IZDAVAČA: Danom stupanja na snagu Zakona o veterinarstvu („Službeni glasnik RS”, broj 91/2005) ovaj zakon je prestao da važi osim odredaba čl. 49v, 49g, 49d i člana 49đ stav 1. tačka 2).
-
 ###### Član 49v
 
 <a id="cl49v-st1"></a>Osnivaju se specijalističke veterinarske službe kao javne veterinarske službe, odnosno ustanove, i to:*
@@ -52,7 +50,7 @@ NAPOMENA IZDAVAČA: Danom stupanja na snagu Zakona o veterinarstvu („Službeni
 - 2. Regionalni veterinarski zavod Svetozarevo pod firmom Veterinarski specijalistički institut „Svetozarevo” sa sedištem u Svetozarevu, za područje: Svetozareva, Aranđelovca, Batočine, Despotovca, Knića, Kragujevca, Lapova, Paraćina, Rače, Rekovca, Svilajnca, Ćuprije i Topole.**
 - 3. Regionalni veterinarski zavod Požarevac pod firmom Veterinarski specijalistički institut „Požarevac” sa sedištem u Požarevcu, za područje: Požarevca, Velike Plane, Velikog Gradišta, Golupca, Žabara, Žagubice, Kučeva, Malog Crnića, Petrovca, Smedereva i Smederevske Palanke.**
 
-#### Javne veterinarske službe iz stava 1. ovog člana obavljaće poslove iz člana 40. Zakona na području opština za koje su osnovane.**
+<a id="cl49g-st2"></a>Javne veterinarske službe iz stava 1. ovog člana obavljaće poslove iz člana 40. Zakona na području opština za koje su osnovane.**
 
 ###### Član 49d – **Službeni glasnik RS, broj 50/1992
 
@@ -69,3 +67,6 @@ NAPOMENA IZDAVAČA: Danom stupanja na snagu Zakona o veterinarstvu („Službeni
 ###### Član 49đ
 
 <a id="cl49đ-st1"></a>Osnivaju se stočarsko-veterinarski centri za reprodukciju i veštačko osemenjavanje kao javne veterinarske službe, odnosno ustanove i to:
+
+- 1. prestala je da važi (vidi član 169. Zakona - 91/2005-3)
+- 2. Stočarsko-veterinarski centar za reprodukciju i veštačko osemenjavanje „Niš” sa sedištem u Nišu.**

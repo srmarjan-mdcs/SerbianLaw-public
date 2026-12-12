@@ -78,7 +78,7 @@ o putnim ispravama
 
 ###### Član 14
 
-<a id="cl14-st1"></a>III. NADLEŽNOST ZA IZDAVANJE PUTNIH ISPRAVA
+### III. NADLEŽNOST ZA IZDAVANJE PUTNIH ISPRAVA
 
 ###### Član 15 – Nadležni organ za izdavanje pasoša
 
@@ -102,7 +102,7 @@ o putnim ispravama
 
 ###### Član 18
 
-<a id="cl18-st1"></a>IV. ROKOVI VAŽENJA PUTNIH ISPRAVA
+### IV. ROKOVI VAŽENJA PUTNIH ISPRAVA
 
 ###### Član 19 – Rok važenja pasoša
 
@@ -130,9 +130,7 @@ o putnim ispravama
 
 ###### Član 22
 
-<a id="cl22-st1"></a>Slučajevi izdavanja pasoša sa kraćim rokom važenja
-
-###### Član 23
+###### Član 23 – Slučajevi izdavanja pasoša sa kraćim rokom važenja
 
 <a id="cl23-st1"></a>Lice koje poseduje pasoš dužno je da sa njim pažljivo rukuje i da ga savesno čuva na način da ne dođe u posed neovlašćenog lica.
 
@@ -361,8 +359,6 @@ o putnim ispravama
 <a id="cl45-st1"></a>O izdatim putnim ispravama, o odbijenim zahtevima za izdavanje putnih isprava, o oduzetim putnim ispravama i nevažećim putnim ispravama vodi se jedinstvena evidencija u elektronskom obliku.
 
 <a id="cl45-st2"></a>Način vođenja, sadržina evidencija kao i razmena podataka iz evidencije iz stava 1. ovog člana uređuje se posebnim zakonom o evidencijama i obradi podataka u oblasti unutrašnjih poslova.
-
-<a id="cl45-st3"></a>Čl. 46-49.
 
 ### IX. KAZNENE ODREDBE
 

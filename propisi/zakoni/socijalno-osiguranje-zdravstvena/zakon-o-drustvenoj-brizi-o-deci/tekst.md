@@ -4,13 +4,9 @@ o društvenoj brizi o deci
 
 „Službeni glasnik RS”, br. 49. od 21. avgusta 1992, 29 od 15. aprila 1993, 53 od 16. jula 1993, 53 od 16. jula 1993 - dr. zakon, 67 od 30. avgusta 1993, 67 od 30. avgusta 1993 - dr. zakon, 28 od 22. aprila 1994, 47 od 14. jula 1994, 48 od 20. jula 1994 - dr. zakon, 25 od 29. maja 1996, 29 od 17. maja 2001, 16 od 5. aprila 2002 - dr. zakon, 62 od 17. juna 2003 - dr. zakon, 64 od 24. juna 2003 - ispravka dr. zakona, 101 od 21. novembra 2005 - dr. zakon, 18 od 26. marta 2010 - dr. zakon, 113 od 17. decembra 2017 - dr. zakon
 
-NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodici sa decom ("Službeni glasnik RS", broj 113/2017), odnosno 1. jula 2018. godine, prestaju da važe odredbe čl. 73. do 75. Zakona (vidi član 56. Zakona - 113/2017-266) (tekst zakona pre izmena iz broja 113/2017 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 ### I. OPŠTE ODREDBE
 
 ###### Član 1
-
-<a id="cl1-st1"></a>Prestao je da važi (vidi član 38. Zakona – 16/2002-1).
 
 ###### Član 2
 
@@ -25,19 +21,11 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 ###### Član 3
 
-<a id="cl3-st1"></a>Prestao je da važi (vidi član 174. Zakona – 62/2003-1 i ispravku Zakona – 64/2003-74)
-
 ###### Član 4
-
-<a id="cl4-st1"></a>Prestao je da važi (vidi član 174. Zakona – 62/2003-1 i ispravku Zakona – 64/2003-74)
-
-<a id="cl4-st2"></a>Čl. 5. do 9.
-
-<a id="cl4-st3"></a>Prestali su da važe (vidi član 38. Zakona – 16/2002-1).
 
 ###### Član 10
 
-<a id="cl10-st1"></a>II. PRAVA U OBLASTI DRUŠTVENE BRIGE O DECI
+### II. PRAVA U OBLASTI DRUŠTVENE BRIGE O DECI
 
 ###### Član 11
 
@@ -53,14 +41,6 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 - 7) prestala je da važi (vidi član 174. Zakona – 62/2003-1);
 - 8) odmor i rekreacija dece do 15 godina starosti u dečjem odmaralištu;
 - 9) regresiranje troškova boravka dece u predškolskoj ustanovi, odmora i rekreacije.
-
-<a id="cl11-st2"></a>Prestali su da važe raniji st. 2. do 4. (vidi član 174. Zakona – 62/2003-1).
-
-<a id="cl11-st3"></a>Čl. 12. do 30.
-
-<a id="cl11-st4"></a>Prestali su da važe (vidi član 38. Zakona – 16/2002-1)
-
-<a id="cl11-st5"></a>Čl. 31. do 33.
 
 #### 8. Odmor i rekreacija dece do 15 godina starosti u dečjem odmaralištu
 
@@ -82,22 +62,6 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 <a id="cl36-st1"></a>Ministar nadležan za društvenu brigu o deci propisuje bliže uslove i način ostvarivanja prava na naknadu zarade za vreme porodiljskog, produženog porodiljskog odsustva zaposlenog roditelja i odsustva sa rada usvojioca radi nege deteta (čl. 12. do 18), materinski dodatak (čl. 19. do 20), pomoć za opremu novorođenčeta (član 20a)*, dodatak na decu (čl. 21. do 30), kao i prava iz čl. 30. do 32, i visinu naknade koja se obezbeđuje iz budžeta za ostvarivanje prava iz čl. 30. do 32. ovog zakona.**
 
-<a id="cl36-st2"></a>Prestao je da važi raniji stav 2. (vidi član 174. Zakona – 62/2003-1)
-
-<a id="cl36-st3"></a>**Službeni glasnik RS, broj 28/1994
-
-<a id="cl36-st4"></a>NAPOMENA IZDAVAČA: Prestao je da važi stav 1. ovog člana u delu koji se odnosi na pravo na naknadu zarade za vreme porodiljskog, produženog porodiljskog odsustva zaposlenog roditelja i odsustva sa rada usvojioca radi nege deteta, materijski dodatak, pomoć za opremu novorođenčeta i dodatak na decu (vidi član 38. Zakona – 16/2002-1).
-
-<a id="cl36-st5"></a>III. POSTUPAK ZA OSTVARIVANJE PRAVA
-
-<a id="cl36-st6"></a>Čl. 37. do 42.
-
-<a id="cl36-st7"></a>Prestali su da važe (vidi član 38. Zakona – 16/2002-1).
-
-<a id="cl36-st8"></a>IV. PREDŠKOLSKO VASPITANJE I OBRAZOVANJE
-
-<a id="cl36-st9"></a>Čl. 43. i 44.
-
 ### V. USTANOVE ZA DECU
 
 ###### Član 45
@@ -108,8 +72,6 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 <a id="cl45-st3"></a>Mrežu ustanova za decu utvrđuje opština, na osnovu kriterijuma koje donosi Vlada Republike Srbije.
 
-<a id="cl45-st4"></a>NAPOMENA IZDAVAČA: Član je prestao da važi u delu koji se odnosi na predškolske ustanove (vidi član 174. Zakona – 62/2003-1).
-
 ###### Član 46
 
 <a id="cl46-st1"></a>Ustanova za decu može biti osnovana i početi sa radom ako ima obezbeđen prostor, opremu i stručne i druge radnike.
@@ -117,8 +79,6 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 <a id="cl46-st2"></a>Ministar nadležan za društvenu brigu o deci, ministar nadležan za prosvetu i ministar nadležan za zdravlje, sporazumno utvrđuju bliže uslove u pogledu prostora, opreme, broja stručnih i drugih radnika u ustanovama za decu.
 
 <a id="cl46-st3"></a>Ustanova za decu može početi sa radom kada opštinska uprava utvrdi da su ispunjeni uslovi za njeno osnivanje i početak rada.
-
-<a id="cl46-st4"></a>NAPOMENA IZDAVAČA: Član je prestao da važi u delu koji se odnosi na predškolske ustanove (vidi član 174. Zakona – 62/2003-1).
 
 ###### Član 47
 
@@ -130,13 +90,9 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 <a id="cl47-st4"></a>Kada druga pravna i fizička lica osnivaju ustanove za decu određene ovim zakonom sa delokrugom utvrđenim ovim zakonom, u pogledu uslova za njihovo osnivanje primenjuju se odredbe ovog zakona i akti nadležnog ministarstva propisani za te ustanove.
 
-<a id="cl47-st5"></a>NAPOMENA IZDAVAČA: Član je prestao da važi u delu koji se odnosi na predškolske ustanove (vidi član 174. Zakona – 62/2003-1).
-
 ###### Član 48
 
 <a id="cl48-st1"></a>Na osnivanje, upravljanje, rukovođenje, položaj zaposlenih u ustanovi za decu, nadzor nad zakonitošću rada, kao i na ukidanje, primenjuju se odredbe zakona kojima se uređuje sistem javnih službi.
-
-<a id="cl48-st2"></a>NAPOMENA IZDAVAČA: Član je prestao da važi u delu koji se odnosi na predškolske ustanove (vidi član 174. Zakona – 62/2003-1).
 
 ###### Član 49
 
@@ -146,15 +102,11 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 <a id="cl49-st3"></a>Za direktora ustanove za decu može biti imenovano lice koje ima visoku ili višu školsku spremu prosvetnog, pedagoškog, psihološkog, sociološkog, socijalnog ili zdravstvenog smera.
 
-<a id="cl49-st4"></a>NAPOMENA IZDAVAČA: Član je prestao da važi u delu koji se odnosi na predškolske ustanove (vidi član 174. Zakona – 62/2003-1).
-
 ###### Član 50
 
 <a id="cl50-st1"></a>Organ upravljanja ustanove za decu je upravni odbor.
 
 <a id="cl50-st2"></a>Upravni odbor ima najmanje pet članova.
-
-<a id="cl50-st3"></a>NAPOMENA IZDAVAČA: Član je prestao da važi u delu koji se odnosi na predškolske ustanove (vidi član 174. Zakona – 62/2003-1).
 
 ###### Član 51
 
@@ -162,23 +114,13 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 <a id="cl51-st2"></a>Opštim aktom ustanove za decu utvrđuju se poslovi iz stava 1. ovog člana koji moraju da se obavljaju za vreme trajanja štrajka, kao i način i uslovi za obavljanje tih poslova.
 
-<a id="cl51-st3"></a>NAPOMENA IZDAVAČA: Član je prestao da važi u delu koji se odnosi na predškolske ustanove (vidi član 174. Zakona – 62/2003-1).
-
 ###### Član 52
 
 <a id="cl52-st1"></a>Ustanova za decu vodi evidenciju o svom radu.
 
-<a id="cl52-st2"></a>NAPOMENA IZDAVAČA: Član je prestao da važi u delu koji se odnosi na predškolske ustanove (vidi član 174. Zakona – 62/2003-1).
-
 ###### Član 53
 
 <a id="cl53-st1"></a>Ustanova za decu donosi godišnji program rada, uz prethodnu saglasnost osnivača, najkasnije do 30. septembra tekuće godine i podnosi izveštaj o izvršenju godišnjeg programa rada osnivaču za prethodnu godinu.
-
-<a id="cl53-st2"></a>NAPOMENA IZDAVAČA: Član je prestao da važi u delu koji se odnosi na predškolske ustanove (vidi član 174. Zakona – 62/2003-1).
-
-- 1. Predškolske ustanove
-
-<a id="cl53-st3"></a>Čl. 54. do 62.
 
 #### 2. Dečje odmaralište
 
@@ -188,7 +130,9 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 <a id="cl63-st2"></a>Ministar nadležan za društvenu brigu o deci, ministar nadležan za prosvetu i ministar nadležan za zdravlje sporazumno utvrđuju osnove programa odmora, rekreacije, klimatskog oporavka i nastave u prirodi.
 
-###### Član 64 – Ministar nadležan za društvenu brigu o deci, propisuje normativ ishrane dece i način vođenja evidencije o primeni normativa ishrane.*
+<a id="cl63-st3"></a>Ministar nadležan za društvenu brigu o deci, propisuje normativ ishrane dece i način vođenja evidencije o primeni normativa ishrane.*
+
+###### Član 64
 
 <a id="cl64-st1"></a>Rad sa decom u dečjem odmaralištu organizuje se u grupama.
 
@@ -209,11 +153,7 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 <a id="cl66-st2"></a>Sredstva za ostvarivanje prava iz člana 11. stav 1. tač. 7) do 9) ovog zakona i sredstva za izgradnju, dogradnju i opremanje ustanova za decu obezbeđuju se u budžetu opštine.
 
-<a id="cl66-st3"></a>NAPOMENA IZDAVAČA:
-
-<a id="cl66-st4"></a>Prestao je da važi stav 1. ovog člana, osim u delu koji se odnosi na predškolsko vaspitanje i obrazovanje za decu na dužem bolničkom lečenju i na vaspitno-obrazovni program u trajanju od tri sata pred polazak u osnovnu školu, stupanjem na snagu Zakona o finansijskoj pomoći porodicama sa decom ("Službeni glasnik RS", broj 16/2002), odnosno 1. juna 2002. godine (vidi član 38. Zakona – 16/2002-1).
-
-<a id="cl66-st5"></a>Član je prestao da važi u delu koji se odnosi na predškolsko obrazovanje i vaspitanje (vidi član 174. Zakona – 62/2003-1).
+<a id="cl66-st3"></a>Član je prestao da važi u delu koji se odnosi na predškolsko obrazovanje i vaspitanje (vidi član 174. Zakona – 62/2003-1).
 
 ###### Član 67
 
@@ -223,19 +163,13 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 <a id="cl67-st3"></a>Nadležni opštinski organ utvrđuje cene usluga u ustanovama za decu koje se nalaze u mreži ustanova koje utvrđuje opština.
 
-<a id="cl67-st4"></a>NAPOMENA IZDAVAČA: Član je prestao je da važi u delu koji se odnosi na predškoske ustanove (vidi član 174. Zakona – 62/2003-1).
-
 ### VII. NADZOR NAD ZAKONITOŠĆU RADA I NAD STRUČNIM RADOM
 
 ###### Član 68
 
 <a id="cl68-st1"></a>Nadzor nad zakonitošću rada ustanova za decu vrši ministarstvo nadležno za društvenu brigu o deci. Nadzor nad zakonitošću rada ustanove za decu na teritoriji Autonomne pokrajine Vojvodine poverava se odgovarajućem organu uprave Autonomne pokrajine Vojvodina.
 
-<a id="cl68-st2"></a>NAPOMENA IZDAVAČA: Član je prestao je da važi u delu koji se odnosi na predškoske ustanove (vidi član 174. Zakona – 62/2003-1).
-
 ###### Član 69
-
-<a id="cl69-st1"></a>Prestao je da važi (vidi član 38. Zakona – 16/2002-1).
 
 ###### Član 70
 
@@ -245,13 +179,9 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 <a id="cl70-st3"></a>Ministri nadležni za društvenu brigu o deci, zdravlje i prosvetu sporazumno propisuju način i postupak za vršenje nadzora nad stručnim radom i sporazumno utvrđuju godišnji program sprovođenja nadzora.
 
-<a id="cl70-st4"></a>NAPOMENA IZDAVAČA: Član je prestao je da važi u delu koji se odnosi na predškoske ustanove (vidi član 174. Zakona – 62/2003-1).
-
 ###### Član 71
 
 <a id="cl71-st1"></a>Izveštaj o izvršenom nadzoru nad stručnim radom dostavlja se u roku od 30 dana po obavljenom nadzoru ustanovi u kojoj je izvršen nadzor, osnivaču ustanove i organu koji je dao saglasnost za obavljanje delatnosti, odnosno poslova, drugim pravnim i fizičkim licima.
-
-<a id="cl71-st2"></a>NAPOMENA IZDAVAČA: Član je prestao je da važi u delu koji se odnosi na predškoske ustanove (vidi član 174. Zakona – 62/2003-1).
 
 ###### Član 72
 
@@ -259,17 +189,11 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o finansijskoj podršci porodi
 
 <a id="cl72-st2"></a>Izuzetno od stava 1. ovog člana, nadzor nad poslovima ishrane mogu vršiti i lica sa višom školskom spremom odgovarajuće struke.
 
-<a id="cl72-st3"></a>NAPOMENA IZDAVAČA: Član je prestao je da važi u delu koji se odnosi na predškoske ustanove (vidi član 174. Zakona – 62/2003-1).
-
 ### IX. KAZNENE ODREDBE
 
 ###### Član 76
 
-<a id="cl76-st1"></a>Prestao je da važi (vidi član 38. Zakona – 16/2002-1)
-
 ###### Član 77
-
-<a id="cl77-st1"></a>Prestao je da važi (vidi član 174. Zakona – 62/2003-1)
 
 ###### Član 78
 

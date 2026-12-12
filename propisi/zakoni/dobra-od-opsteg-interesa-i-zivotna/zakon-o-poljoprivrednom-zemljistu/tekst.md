@@ -14,9 +14,7 @@ o poljoprivrednom zemljištu
 
 <a id="cl1-st3"></a>Ovim zakonom obrazuje se Uprava za poljoprivredno zemljište (u daljem tekstu: Uprava), kao organ uprave u sastavu ministarstva nadležnog za poslove poljoprivrede (u daljem tekstu: Ministarstvo) i uređuje njen delokrug.
 
-<a id="cl1-st4"></a>Prestao je da važi raniji stav 2. (vidi član 51. Zakona - 65/2008-3).
-
-<a id="cl1-st5"></a>Vlasnik poljoprivrednog zemljišta ne može biti strano fizičko, odnosno pravno lice, osim ako ovim zakonom nije drugačije određeno u skladu sa Sporazumom o stabilizaciji i pridruživanju između Evropskih zajednica i njihovih država članica, sa jedne strane, i Republike Srbije, sa druge strane („Službeni glasnik RS – Međunarodni ugovori”, br. 83/08 i 12/14 – u daljem tekstu: Sporazum).
+<a id="cl1-st4"></a>Vlasnik poljoprivrednog zemljišta ne može biti strano fizičko, odnosno pravno lice, osim ako ovim zakonom nije drugačije određeno u skladu sa Sporazumom o stabilizaciji i pridruživanju između Evropskih zajednica i njihovih država članica, sa jedne strane, i Republike Srbije, sa druge strane („Službeni glasnik RS – Međunarodni ugovori”, br. 83/08 i 12/14 – u daljem tekstu: Sporazum).
 
 #### ***Službeni glasnik RS, broj 80/2017
 
@@ -87,9 +85,7 @@ o poljoprivrednom zemljištu
 
 ###### Član 8 – Sadržina poljoprivredne osnove jedinice lokalne samouprave
 
-<a id="cl8-st1"></a>Odluka o izradi poljoprivredne osnove
-
-###### Član 9
+###### Član 9 – Odluka o izradi poljoprivredne osnove
 
 <a id="cl9-st1"></a>Izradi poljoprivredne osnove pristupa se na osnovu odluke o izradi poljoprivredne osnove koju donosi organ nadležan za njeno donošenje, a u skladu sa ovim i posebnim zakonom.
 
@@ -115,9 +111,7 @@ o poljoprivrednom zemljištu
 
 ###### Član 12 – Stručna kontrola poljoprivredne osnove
 
-<a id="cl12-st1"></a>Javni uvid
-
-###### Član 13
+###### Član 13 – Javni uvid
 
 <a id="cl13-st1"></a>Pre podnošenja predloga poljoprivredne osnove organu nadležnom za njeno donošenje, poljoprivredna osnova podleže stručnoj kontroli i izlaže se na javni uvid.
 
@@ -232,11 +226,7 @@ o poljoprivrednom zemljištu
 
 ###### Član 25 – Naknada za promenu namene obradivog poljoprivrednog zemljišta i korišćenja u nepoljoprivredne svrhe
 
-<a id="cl25-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
-
 ###### Član 26 – Oslobađanje od obaveze plaćanja naknade za promenu namene
-
-<a id="cl26-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 ###### Član 27 – Usitnjavanje katastarskih parcela obradivog poljoprivrednog zemljišta
 
@@ -713,9 +703,7 @@ o poljoprivrednom zemljištu
 
 ###### Član 65 – Pravo prvenstva zakupa poljoprivrednog zemljišta u državnoj svojini
 
-<a id="cl65-st1"></a>Ugovor o zakupu poljoprivrednog zemljišta u državnoj svojini
-
-###### Član 66
+###### Član 66 – Ugovor o zakupu poljoprivrednog zemljišta u državnoj svojini
 
 <a id="cl66-st1"></a>Na osnovu odluke o davanju u zakup poljoprivrednog zemljišta u državnoj svojini, a po izvršenoj uplati zakupnine postignute na javnom nadmetanju odnosno po pravu prvenstva zakupa i pravu prečeg zakupa i dostavljanju sredstava obezbeđenja za višegodišnje ugovore Ministarstvo i zakupac zaključuju ugovor o zakupu poljoprivrednog zemljišta u državnoj svojini.
 
@@ -954,11 +942,7 @@ o poljoprivrednom zemljištu
 
 ###### Član 78 – Obrazovanje Uprave
 
-<a id="cl78-st1"></a>Prestao je da važi (vidi član 51. Zakona - 65/2008-3)
-
 ###### Član 79 – Poslovi Uprave
-
-<a id="cl79-st1"></a>Prestao je da važi (vidi član 51. Zakona - 65/2008-3)
 
 ### VIII OVLAŠĆENJE ZA DONOŠENJE PODZAKONSKIH AKATA
 

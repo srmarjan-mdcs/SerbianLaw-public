@@ -56,8 +56,6 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl9-st3"></a>*Službeni list SRJ, broj 29/1996
 
-<a id="cl9-st4"></a>Čl. 10-12.
-
 ###### Član 13
 
 <a id="cl13-st1"></a>Više lica imaju pravo susvojine na nepodeljenoj stvari kada je deo svakog od njih određen srazmerno prema celini (idealni deo).
@@ -420,8 +418,6 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl62-st1"></a>Na pravo zaloge na pokretnim stvarima i pravo zaloge na pravima primenjuju se odredbe o zalozi sadržane u propisima kojima su uređeni obligacioni odnosi.
 
-<a id="cl62-st2"></a>Čl. 63 - 69.
-
 ##### DRŽAVINA
 
 ###### Član 70
@@ -529,8 +525,6 @@ o osnovama svojinskopravnih odnosa
 <a id="cl83-st1"></a>Stranim državama za potrebe njihovih diplomatskih i konzularnih predstavništava, kao i organizacijama i specijalizovanim agencijama Organizacije ujedinjenih nacija mogu se, uz prethodnu saglasnost saveznog organa nadležnog za poslove pravde, prodavati zgrade i stanovi za službene potrebe, kao i građevinska zemljišta u svrhu izgradnje takvih zgrada.
 
 <a id="cl83-st2"></a>*Službeni list SRJ, broj 29/1996
-
-<a id="cl83-st3"></a>Čl. 84-85.
 
 ###### Član 85a
 

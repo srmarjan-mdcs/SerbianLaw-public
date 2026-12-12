@@ -31,15 +31,23 @@ o spoljnotrgovinskom poslovanju
 
 <a id="cl3-st1"></a>Domaće lice, u smislu ovog zakona je, pravno lice, ogranak domaćeg i stranog pravnog lica i preduzetnik koji imaju sedište, odnosno koji su registrovani u Republici Srbiji, kao i fizičko lice koje ima prebivalište u Republici Srbiji, osim fizičkog lica koje ima prebivalište, odnosno boravište van Republike Srbije duže od godinu dana.*
 
-###### Član 4 – Strano lice, u smislu ovog zakona, je svako lice koje nije navedeno u stavu 1. ovog člana.*
+<a id="cl3-st2"></a>Strano lice, u smislu ovog zakona, je svako lice koje nije navedeno u stavu 1. ovog člana.*
 
-<a id="cl4-st1"></a>II. PRINCIPI SPOLJNOTRGOVINSKOG POSLOVANJA
+###### Član 4
+
+### II. PRINCIPI SPOLJNOTRGOVINSKOG POSLOVANJA
 
 ###### Član 5 – Sloboda spoljnotrgovinskog prometa robom*
 
 <a id="cl5-st1"></a>Spoljnotrgovinski promet robom je slobodan i može se ograničiti samo u skladu sa odredbama ovog zakona.*
 
-#### Državni organi, verske, sportske, humanitarne i ostale organizacije spoljnotrgovinski promet robom obavljaju isključivo za sopstvene potrebe.*
+<a id="cl5-st2"></a>Domaća i strana pravna lica, njihovi ogranci, kao i preduzetnici, stiču pravo i obavljaju spoljnotrgovinski promet robom pod jednakim uslovima.*
+
+<a id="cl5-st3"></a>Predstavništvo stranog pravnog lica obavlja poslove vezane za spoljnotrgovinsko poslovanje u skladu sa zakonom kojim se uređuju privredna društva.*
+
+<a id="cl5-st4"></a>Domaća i strana fizička lica imaju ista prava u spoljnotrgovinskom prometu robom i taj promet obavljaju isključivo za sopstvene potrebe.*
+
+<a id="cl5-st5"></a>Državni organi, verske, sportske, humanitarne i ostale organizacije spoljnotrgovinski promet robom obavljaju isključivo za sopstvene potrebe.*
 
 ###### Član 6 – Tretman najpovlašćenije nacije
 
@@ -89,6 +97,15 @@ o spoljnotrgovinskom poslovanju
 - 8) preduzimaju u cilju poštovanja obaveza iz međunarodnog robnog sporazuma koji je u saglasnosti sa kriterijumima podnetim članicama STO ili koji je podnet članicama STO, a članice STO nisu imale primedaba,*
 - 9) odnose na ograničavanje izvoza sirovina proizvedenih u Republici Srbiji i potrebnih da se domaćoj prerađivačkoj industriji obezbede neophodne količine tih sirovina u periodima kada se domaća cena održava na nivou ispod svetske cene po odluci Vlade u okviru stabilizacije tržišta te robe, pod uslovom da to ograničavanje nema za posledicu povećanje izvoza ili zaštite za tu domaću industriju i da se tom merom ne vrši nikakva diskriminacija,*
 - 10) uvode ili primenjuju zbog nestašice proizvoda (opšte ili lokalne) kako bi se ti proizvodi pribavili ili raspodelili, pod uslovom da sve države imaju pravo na pravičan udeo u snabdevanju ovim proizvodima i da se takve mere ukidaju kada prestanu da postoje razlozi zbog kojih su uvedene, ili*
+- 11) uvode ili primenjuju u cilju zaštite bezbednosti ako se:*
+
+<a id="cl11-st2"></a>– odnose na fisione materijale ili materijale od kojih oni potiču,*
+
+<a id="cl11-st3"></a>– odnose na promet oružja, municije i sredstava za vođenje rata, kao i na promet druge robe i materijala koji se vrši posredno ili neposredno za potrebe snabdevanja oružanih snaga,*
+
+<a id="cl11-st4"></a>– preduzimaju u vreme rata ili drugih vanrednih situacija u međunarodnim odnosima, ili*
+
+<a id="cl11-st5"></a>– uvode ili primenjuju u cilju ispunjavanja obaveza iz Povelje Ujedinjenih nacija u smislu održavanja međunarodnog mira i bezbednosti.*
 
 ### III. MERE KOJE UTIČU NA SPOLJNOTRGOVINSKO POSLOVANJE
 
@@ -136,7 +153,7 @@ o spoljnotrgovinskom poslovanju
 
 <a id="cl17-st2"></a>Uvoz robe je unošenje, dopremanje, odnosno isporuka robe sa teritorije druge države ili carinske teritorije na teritoriju Republike Srbije, u skladu sa carinskim propisima Republike Srbije.
 
-#### Tranzit robe je prelazak robe preko carinske teritorije Republike Srbije, u skladu sa carinskim propisima Republike Srbije.*
+<a id="cl17-st3"></a>Tranzit robe je prelazak robe preko carinske teritorije Republike Srbije, u skladu sa carinskim propisima Republike Srbije.*
 
 ###### Član 18 – 2) Kvantitativna ograničenja
 
@@ -148,7 +165,17 @@ o spoljnotrgovinskom poslovanju
 
 <a id="cl19-st1"></a>Kvantitativno ograničenje uvoza može da se uvede radi:*
 
-#### Vlada, na predlog ministarstva, uvodi kvantitativna ograničenja iz st. 1. i 2. ovog člana, a na predlog ministarstva ili drugog nadležnog organa – kvantitativna ograničenja iz stava 3. ovog člana.*
+- 1) zaštite od prekomernog uvoza u skladu sa članom 34. ovog zakona, ili*
+- 2) zaštite platnog bilansa u skladu sa čl. 35, 36. i 36a ovog zakona.*
+
+<a id="cl19-st2"></a>Kvantitativno ograničenje izvoza može da se uvede privremeno, u cilju sprečavanja kritične nestašice osnovnih proizvoda ili radi ublažavanja posledica takve nestašice u Republici Srbiji.*
+
+<a id="cl19-st3"></a>Kvantitativna ograničenja uvoza i izvoza mogu da se uvedu:*
+
+- 1) u slučajevima predviđenim članom 11. ovog zakona, ili*
+- 2) radi primene normi ili propisa o klasifikaciji, rangiranju ili plasiranju robe u međunarodnoj trgovini.*
+
+<a id="cl19-st4"></a>Vlada, na predlog ministarstva, uvodi kvantitativna ograničenja iz st. 1. i 2. ovog člana, a na predlog ministarstva ili drugog nadležnog organa – kvantitativna ograničenja iz stava 3. ovog člana.*
 
 ###### Član 20 – Raspodela kvota
 
@@ -308,15 +335,30 @@ o spoljnotrgovinskom poslovanju
 
 <a id="cl35-st1"></a>Mera za zaštitu ravnoteže platnog bilansa može da se uvede ako je neophodno da se:*
 
-#### Radi zaštite ravnoteže platnog bilansa mogu se uvesti mere zasnovane na ceni, u skladu sa zakonom.*
+- 1) zaustavi znatno opadanje deviznih rezervi ili spreči neposredna opasnost od znatnijeg opadanja deviznih rezervi, ili*
+- 2) uvećaju veoma niske devizne rezerve.*
 
-###### Član 36 – Mere zasnovane na ceni obuhvataju uvozne dažbine, zahteve za polaganjem uvoznog depozita i druge trgovinske mere koje utiču na cenu uvezene robe.*
+<a id="cl35-st2"></a>Radi zaštite ravnoteže platnog bilansa mogu se uvesti mere zasnovane na ceni, u skladu sa zakonom.*
+
+<a id="cl35-st3"></a>Mere zasnovane na ceni obuhvataju uvozne dažbine, zahteve za polaganjem uvoznog depozita i druge trgovinske mere koje utiču na cenu uvezene robe.*
+
+###### Član 36
 
 <a id="cl36-st1"></a>Izuzetno od člana 35. ovog zakona, Vlada, na predlog ministarstva i na osnovu podataka i mišljenja dobijenih od Narodne banke Srbije, može da ograniči količinu i vrednost uvoza radi zaštite platnog bilansa, ako mere zasnovane na ceni ne mogu da zaustave naglo pogoršanje platnog bilansa.*
 
-###### Član 36a – Predlog iz stava 1. ovog člana mora da sadrži obrazloženje razloga zbog kojih mere zasnovane na ceni ne rešavaju platnobilansnu situaciju.*
+<a id="cl36-st2"></a>Predlog iz stava 1. ovog člana mora da sadrži obrazloženje razloga zbog kojih mere zasnovane na ceni ne rešavaju platnobilansnu situaciju.*
+
+###### Član 36a
 
 <a id="cl36a-st1"></a>Mere za zaštitu ravnoteže platnog bilansa primenjuju se samo u meri koja je opravdana pod uslovima navedenim u članu 35. ovog zakona, a stepen mera će se postepeno smanjivati sa poboljšavanjem platnog bilansa.*
+
+<a id="cl36a-st2"></a>Kriterijumi za određivanje proizvoda koji podležu merama za zaštitu ravnoteže platnog bilansa moraju biti obrazloženi.*
+
+<a id="cl36a-st3"></a>Određeni osnovni proizvodi mogu se izuzeti od primene mera za zaštitu ravnoteže platnog bilansa.*
+
+<a id="cl36a-st4"></a>Mere za zaštitu ravnoteže platnog bilansa ne mogu da se uvedu ni da se primene radi zaštite domaćih proizvođača.*
+
+<a id="cl36a-st5"></a>Vlada propisuje bliže uslove za primenu mera za zaštitu ravnoteže platnog bilansa na predlog nadležnog ministarstva, odnosno Narodne banke Srbije, u skladu sa zakonom.*
 
 ### VII. OSTALI REŽIMI I MERE
 
@@ -345,12 +387,6 @@ o spoljnotrgovinskom poslovanju
 
 ###### Član 41
 
-<a id="cl41-st1"></a>VIII. PROMOCIJA IZVOZA I STRANIH ULAGANJA
-
-<a id="cl41-st2"></a>Prestala je da važi (vidi član 46. Zakona - 89/2015-3)
-
-<a id="cl41-st3"></a>Čl. 42-46.
-
 ### IX. KAZNENE ODREDBE
 
 ###### Član 47
@@ -369,9 +405,11 @@ o spoljnotrgovinskom poslovanju
 
 <a id="cl48a-st1"></a>Novčanom kaznom od 100.000 do 1.000.000 dinara kazniće se za prekršaj pravno lice ako u zahtevu, odnosno dokumentaciji iz člana 23. ovog zakona da netačne podatke.*
 
-#### Novčanom kaznom od 10.000 do 100.000 dinara kazniće se za prekršaj iz stava 1. ovog člana preduzetnik, fizičko lice, odnosno odgovorno lice u pravnom licu.*
+<a id="cl48a-st2"></a>Novčanom kaznom od 10.000 do 100.000 dinara kazniće se za prekršaj iz stava 1. ovog člana preduzetnik, fizičko lice, odnosno odgovorno lice u pravnom licu.*
 
-###### Član 49 – Ukoliko je prekršaj iz stava 1. ovog člana učinjen bez namere obmanjivanja ili grubog nemara, učiniocu se može izreći opomena.*
+<a id="cl48a-st3"></a>Ukoliko je prekršaj iz stava 1. ovog člana učinjen bez namere obmanjivanja ili grubog nemara, učiniocu se može izreći opomena.*
+
+###### Član 49
 
 <a id="cl49-st1"></a>Novčanom kaznom od 100.000 do 1.000.000 dinara* kazniće se za prekršaj pravno lice koje robu izvozi, odnosno uvozi, a usluge u spoljnotrgovinskom poslu plaća, odnosno naplaćuje u robi ili uslugama, a koje ne postupa u skladu sa uslovima propisanim aktom donetim na osnovu člana 37. stav 2. ovog zakona.
 

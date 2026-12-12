@@ -40,6 +40,8 @@
 
 <a id="cl8-st3"></a>Član 9.* Prema stepenu razvijenosti regioni se razvrstavaju u dve grupe, i to na:* 1) razvijene regione, čiji je stepen razvijenosti iznad republičkog proseka bruto domaćeg proizvoda po glavi stanovnika;* 2) nedovoljno razvijene regione, čiji je stepen razvijenosti ispod republičkog proseka bruto domaćeg proizvoda po glavi stanovnika.* *Službeni glasnik RS, broj 30/2010
 
+#### Član 10. Brisan je (vidi član 6. Zakona – 30/2010-7)
+
 ###### Član 11 – Razvrstavanje jednica lokalne samouprave prema stepenu razvijenosti
 
 <a id="cl11-st1"></a>Prema stepenu razvijenosti jedinice lokalne samouprave razvrstavaju se u četiri grupe, i to: 1) u prvu grupu – jedinice lokalne samouprave čiji je stepen razvijenosti iznad republičkog proseka; 2) u drugu grupu – jedinice lokalne samouprave čiji je stepen razvijenosti u rasponu od 80 % do 100% republičkog proseka; 3) u treću grupu – jedinice lokalne samouprave čiji je stepen razvijenosti u rasponu od 60% do 80% republičkog proseka; 4) u četvrtu grupu – jedinice lokalne samouprave čiji je stepen razvijenosti ispod 60% republičkog proseka.
@@ -132,7 +134,9 @@
 
 <a id="cl33-st2"></a>Član 34* Regionalna razvojna agencija je privredno društvo ili udruženje osnovano za obavljanje poslova odnosno unapređenje regionalnog razvoja, koja je akreditovana, u skladu sa ovim zakonom.* Radi obezbeđenja ravnomernog regionalnog razvoja, utvrđuje se minimalan broj regionalnih razvojnih agencija koje moraju da budu akreditovane u regionima, i to za:* 1) Region Vojvodine – tri regionalne razvojne agencije;* 2) Beogradski region – jedna regionalna razvojna agencija;* 3) Region Šumadije i Zapadne Srbije – četiri regionalne razvojne agencije;* 4) Region Južne i Istočne Srbije – tri regionalne razvojne agencije;* 5) Region Kosovo i Metohija – jedna regionalna razvojna agencija.*
 
-##### Član 36. Brisan je (vidi član 18. Zakona – 30/2010-7)
+<a id="cl33-st3"></a>Član 35. Brisan je (vidi član 18. Zakona – 30/2010-7)
+
+<a id="cl33-st4"></a>Član 36. Brisan je (vidi član 18. Zakona – 30/2010-7)
 
 ###### Član 38 – Član 37. Brisan je (vidi član 18. Zakona – 30/2010-7)
 

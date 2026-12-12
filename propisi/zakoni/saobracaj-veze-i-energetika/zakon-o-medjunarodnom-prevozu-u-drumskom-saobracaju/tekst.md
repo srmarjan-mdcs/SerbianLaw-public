@@ -6,8 +6,6 @@ o međunarodnom prevozu u drumskom saobraćaju
 
 „Službeni list SRJ”, br. 60 od 4. decembra 1998, 5 od 22. januara 1999 - ispravka, 44 od 25. juna 1999, 74 od 25. decembra 1999, 4 od 28. januara 2000 - ispravka, "Službeni glasnik RS", br. 101 od 21. novembra 2005 - dr. zakoni, 18 od 26. marta 2010, 68 od 4. avusta 2015 - dr. zakoni
 
-NAPOMENA IZDAVAČA:
-
 Zakon prestaje da važi danom početka primene Zakona o prevozu tereta u drumskom saobraćaju ("Službeni glasnik RS", broj 68/2015), odnosno 12. februara 2017. godine, osim odredaba o prevozu putnika u drumskom saobraćaju i pružanju staničnih usluga i kaznenih odredaba koje se odnose na prevoz putnika u drumskom saobraćaju i pružanje staničnih usluga (vidi član 65. Zakona - 68/2015-25).
 
 Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumskom saobraćaju ("Službeni glasnik RS", broj 68/2015), odnosno 12. februara 2017. godine, osim odredaba kojima se uređuje prevoz stvari u drumskom saobraćaju i kaznenih odredaba koje se odnose na prevoz stvari u drumskom saobraćaju (vidi član 65. Zakona - 68/2015-37).
@@ -60,10 +58,10 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 28) putni nalog je dokument domaćeg prevoznika na osnovu kojeg se vozilom tog prevoznika može obavljati međunarodni prevoz u drumskom saobraćaju;*
 - 29) kombinovani prevoz je prevoz drumskih teretnih vozila železničkim voznim sredstvima (Ro-La) ili plovnim objektima (Ro-Ro);*
 - 30) putni list je dokument domaćeg ili stranog prevoznika u međunarodnom javnom vanlinijskom prevozu putnika koji prevoznik potpisuje, overava i zaključuje na polazištu posle ukrcavanja putnika u autobus a pre polaska sa polazišta, a isti na graničnom prelazu overava (stavljanjem pečata, datuma i potpisa), nadležni carinski organ Republike Srbije;*
+- 31) licenca vozača je dokument kojim se utvrđuje identitet i osnovno zanimanje vozača;*
+- 32) licenca direktora ili odgovornog lica je dokument kojim se utvrđuje identitet i stručna osposobljenost direktora ili odgovornog lica za poslove upravljanja prevozom.*
 
-#### 31) licenca vozača je dokument kojim se utvrđuje identitet i osnovno zanimanje vozača;*
-
-###### Član 4 – 32) licenca direktora ili odgovornog lica je dokument kojim se utvrđuje identitet i stručna osposobljenost direktora ili odgovornog lica za poslove upravljanja prevozom.*
+###### Član 4
 
 <a id="cl4-st1"></a>Pri obavljanju međunarodnog javnog prevoza u autobusu domaćeg i stranog prevoznika mora da se nalazi original važeće dozvole za međunarodni javni prevoz putnika ako se taj prevoz obavlja u režimu dozvola, a u teretnom vozilu - original važeće odgovarajuće dozvole za međunarodni javni prevoz stvari i međunarodni tovarni list (CMR) popunjen i overen pečatom prevoznika.**
 
@@ -91,9 +89,18 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl4a-st1"></a>Pri obavljanju međunarodnog javnog prevoza stvari na osnovu CEMT dozvole, u toj dozvoli moraju biti neizbrisivo upisani sledeći podaci:*
 
-#### 2) uz dozvolu nije priložen uredno popunjen dnevnik putovanja ili*
+- 1) naziv i adresa prevoznika koji dozvolu koristi;*
+- 2) potpis ovlašćenog lica i pečat organa koji je dozvolu izdao;*
+- 3) datum početka i prestanka važenja dozvole;*
+- 4) datum izdavanja dozvole.*
 
-###### Član 4b – 3) uz dozvolu nema odgovarajuću važeću potvrdu za vozilo.*
+<a id="cl4a-st2"></a>Smatra se da strani prevoznik koji obavlja međunarodni javni prevoz stvari nema CEMT dozvolu ako:*
+
+- 1) u dozvoli nije neizbrisivo upisan neki od podataka iz stava 1. ovog člana ili*
+- 2) uz dozvolu nije priložen uredno popunjen dnevnik putovanja ili*
+- 3) uz dozvolu nema odgovarajuću važeću potvrdu za vozilo.*
+
+###### Član 4b
 
 <a id="cl4b-st1"></a>Pri obavljanju međunarodnog javnog prevoza stvari na osnovu CEMT dozvole između mesta utovara i mesta istovara u toku celokupnog prevoznog puta natovarenog ili praznog vozila, u vozilu stranog prevoznika mora se nalaziti:*
 
@@ -169,7 +176,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl6-st5"></a>Podaci iz stava 4. ovog člana ne mogu se precrtavati ili ispravljati.
 
-###### Član 6a – Domaći prevoznik dužan je da putni list sa spiskom putnika čuva dve godine, računajući od dana njegovog popunjavanja.*
+<a id="cl6-st6"></a>Domaći prevoznik dužan je da putni list sa spiskom putnika čuva dve godine, računajući od dana njegovog popunjavanja.*
+
+###### Član 6a
 
 <a id="cl6a-st1"></a>U vozilu kojim domaći prevoznik ili domaće pravno lice ili preduzetnik obavlja međunarodni prevoz mora se nalaziti putni nalog čitko popunjen na propisan način, overen i potpisan od strane ovlašćenog lica.*
 
@@ -205,7 +214,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl9-st2"></a>Pored uslova iz stava 1. ovog člana, potrebno je da je domaći prevoznik tri godine obavljao odgovarajuću vrstu unutrašnjeg prevoza u drumskom saobraćaju.
 
-#### Domaćem prevozniku koji je do stupanja na snagu ovog zakona obavljao odgovarajuću vrstu međunarodnog javnog prevoza nije potrebno da ispuni uslov iz stava 2. ovog člana.*
+<a id="cl9-st3"></a>Domaćem prevozniku koji je do stupanja na snagu ovog zakona obavljao odgovarajuću vrstu međunarodnog javnog prevoza nije potrebno da ispuni uslov iz stava 2. ovog člana.*
 
 ###### Član 10 – *Službeni list SRJ, broj 44/1999
 
@@ -227,6 +236,8 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl11-st5"></a>Autobusi i teretna vozila iz st. 2. i 3. ovog člana moraju ispunjavati tehničke uslove saglasno propisima o bezbednosti saobraćaja na putevima, tehničke uslove u pogledu buke i emisije* zagađivača** i tehničko-eksploatacione uslove koje utvrđuje savezni ministar nadležan za poslove saobraćaja.*
 
+<a id="cl11-st6"></a>Svaki autobus i teretno vozilo iz st. 2. i 3. ovog člana mora imati obezbeđeno parking mesto na prostoru koji je predviđen za parkiranje.*
+
 #### * Službeni list SRJ, broj 44/1999
 
 ###### Član 12 – **Službeni list SRJ, broj 74/1999
@@ -242,13 +253,19 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 1) direktor završenu srednju školu u četvorogodišnjem trajanju za područje rada saobraćaja, mašinstva, odnosno elektrotehnike, odnosno stečeno visoko obrazovanje na studijama drugog stepena (diplomske akademske studije – master, specijalističke akademske studije, specijalističke strukovne studije), odnosno na osnovnim studijama u trajanju od najmanje četiri godine u oblasti saobraćajnog, mašinskog ili elektrotehničkog inženjerstva i posedovanje licence direktora ili odgovornog lica;*
 - 2) odgovorno lice stečeno visoko obrazovanje na studijama drugog stepena (diplomske akademske studije – master, specijalističke akademske studije, specijalističke strukovne studije), odnosno na osnovnim studijama u trajanju od najmanje četiri godine u oblasti pravnih nauka ili saobraćajnog inženjerstva i posedovanje licence direktora ili odgovornog lica.*
 
-###### Član 13a – Odgovorno lice za poslove upravljanja prevozom sa stečenim visokim obrazovanjem u oblasti pravnih nauka mora da ima i najmanje tri godine radnog iskustva na poslovima upravljanja prevozom.*
+<a id="cl13-st2"></a>Odgovorno lice za poslove upravljanja prevozom sa stečenim visokim obrazovanjem u oblasti pravnih nauka mora da ima i najmanje tri godine radnog iskustva na poslovima upravljanja prevozom.*
+
+###### Član 13a
 
 <a id="cl13a-st1"></a>Za licencu direktora ili odgovornog lica, ta lica polažu odgovarajući stručni ispit.*
 
-#### Program, način i visinu troškova polaganja, uslove za oslobađanje od polaganja stručnog ispita ili dela stručnog ispita iz stava 1. ovog člana propisuje ministar nadležan za poslove saobraćaja.*
+<a id="cl13a-st2"></a>Stručni ispit iz stava 1. ovog člana polaže se pred komisijom koju obrazuje ministar nadležan za poslove saobraćaja.*
 
-###### Član 13b – Sredstva ostvarena od naplaćenih troškova za polaganje stručnog ispita iz stava 1. ovog člana prihod su budžeta Republike Srbije.*
+<a id="cl13a-st3"></a>Program, način i visinu troškova polaganja, uslove za oslobađanje od polaganja stručnog ispita ili dela stručnog ispita iz stava 1. ovog člana propisuje ministar nadležan za poslove saobraćaja.*
+
+<a id="cl13a-st4"></a>Sredstva ostvarena od naplaćenih troškova za polaganje stručnog ispita iz stava 1. ovog člana prihod su budžeta Republike Srbije.*
+
+###### Član 13b
 
 <a id="cl13b-st1"></a>Pre polaganja stručnog ispita kandidati za licencu direktora ili odgovornog lica mogu pohađati stručnu obuku.*
 
@@ -261,7 +278,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl13b-st4"></a>Ministarstvo nadležno za poslove saobraćaja propisuje bliže uslove koje moraju ispunjavati privredno društvo, odnosno drugo pravno lice za izdavanje licence za stručnu obuku, kao i obrazac te licence. *
 
-###### Član 14 – Na osnovu sprovedene stručne obuke privredno društvo i drugo pravno lice iz stava 2. ovog člana izdaje potvrdu o stručnoj obučenosti.*
+<a id="cl13b-st5"></a>Na osnovu sprovedene stručne obuke privredno društvo i drugo pravno lice iz stava 2. ovog člana izdaje potvrdu o stručnoj obučenosti.*
+
+###### Član 14
 
 <a id="cl14-st1"></a>Domaći prevoznik mora imati u radnom odnosu određeni broj vozača, zavisno od broja autobusa, odnosno teretnih vozila kojima namerava da obavlja međunarodni javni prevoz, saglasno propisima o bezbednosti saobraćaja na putevima.
 
@@ -347,6 +366,10 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl21-st8"></a>Ako se s nadležnim organom druge zemlje postigne dogovor o uspostavljanju predložene linije, može se započeti sa postupkom izdavanja dozvola.
 
+<a id="cl21-st9"></a>Savezni organ nadležan za poslove saobraćaja donosi rešenje o odbijanju zahteva za uspostavljanje nove linije za koje nije postignut dogovor sa nadležnim organom druge zemlje.**
+
+<a id="cl21-st10"></a>Rešenje iz st. 6. i 9. ovog člana je konačno.**
+
 ##### * Službeni list SRJ, broj 44/1999
 
 ###### Član 22 – **Službeni list SRJ, broj 74/1999
@@ -377,7 +400,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl24-st3"></a>Ako domaći prevoznik ne obavlja međunarodni javni linijski prevoz putnika u skladu sa izdatom dozvolom, odobrenim redom vožnje, cenovnikom i skicom itinerera, ili ako je domaćem prevozniku ukinuto uverenje o osposobljenosti za obavljanje međunarodnog javnog prevoza, savezni organ nadležan za poslove saobraćaja može mu oduzeti dozvolu za međunarodni javni prevoz putnika i izdati dozvolu za obavljanje međunarodnog javnog prevoza putnika drugom domaćem prevozniku, shodno članu 21. ovog zakona.
 
-##### Rešenje o oduzimanju dozvole za međunarodni javni prevoz putnika iz stava 3. ovog člana je konačno.*
+<a id="cl24-st4"></a>Rešenje o oduzimanju dozvole za međunarodni javni prevoz putnika iz stava 3. ovog člana je konačno.*
 
 ###### Član 25 – *Službeni list SRJ, broj 74/1999
 
@@ -397,7 +420,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl28-st1"></a>Domaći, odnosno strani prevoznik dužan je da vozne karte prodaje na autobuskoj stanici i na drugim posebno organizovanim prodajnim mestima (turističke agencije, turistički biroi, poslovnice i sl.).
 
-##### Domaći odnosno strani prevoznik dužan je da red vožnje i cenovnik istakne na vidnom mestu u autobuskoj stanici i na drugim posebno organizovanim prodajnim mestima.*
+<a id="cl28-st2"></a>Domaći odnosno strani prevoznik dužan je da red vožnje i cenovnik istakne na vidnom mestu u autobuskoj stanici i na drugim posebno organizovanim prodajnim mestima.*
 
 ###### Član 29 – *Službeni list SRJ, broj 74/1999
 
@@ -500,6 +523,8 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl41-st1"></a>Međunarodni javni linijski prevoz putnika može da se obavlja samo sa autobuskih stanica koje imaju rešenje o ispunjenosti uslova za rad autobuskih stanica, doneto u skladu sa uslovima propisanim zakonom kojim se uređuje prevoz u drumskom saobraćaju i propisima donetim na osnovu tog zakona.*
 
+<a id="cl41-st2"></a>Privredni subjekt koji upravlja autobuskom stanicom, mora da obezbedi prijem i otpremu autobusa i ukrcavanje i iskrcavanje putnika u skladu sa odobrenim redom vožnje.*
+
 ### V. MEĐUNARODNI JAVNI PREVOZ STVARI
 
 ###### Član 42
@@ -526,11 +551,15 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl44-st4"></a>Kriterijume iz stava 2. ovog člana, kao i način raspodele stranih dozvola za međunarodni javni prevoz stvari domaćim prevoznicima propisuje Vlada uredbom.
 
-###### Član 45 – Ministarstvo nadležno za poslove saobraćaja preuzima i dodeljuje pojedinačne dozvole koje su stečene na osnovu obavljenog kombinovanog prevoza domaćih prevoznika u drugim državama.*
+<a id="cl44-st5"></a>Ministarstvo nadležno za poslove saobraćaja preuzima i dodeljuje pojedinačne dozvole koje su stečene na osnovu obavljenog kombinovanog prevoza domaćih prevoznika u drugim državama.*
+
+###### Član 45
 
 <a id="cl45-st1"></a>Ministarstvo nadležno za poslove saobraćaja, na osnovu zahteva domaćeg prevoznika, donosi rešenje o dodeli stranih dozvola za međunarodni javni prevoz stvari domaćem prevozniku u skladu sa godišnjim planom raspodele dozvola ili donosi rešenje o odbijanju zahteva prevoznika.*
 
-###### Član 46 – Rešenje o dodeli stranih dozvola za međunarodni javni prevoz stvari domaćem prevozniku i rešenje o odbijanju zahteva prevoznika je konačno.*
+<a id="cl45-st2"></a>Rešenje o dodeli stranih dozvola za međunarodni javni prevoz stvari domaćem prevozniku i rešenje o odbijanju zahteva prevoznika je konačno.*
+
+###### Član 46
 
 <a id="cl46-st1"></a>Ako priključna vozila, u skupu vozila koji čine strano vučno vozilo i priključna vozila, imaju registarske oznake različitih zemalja, međunarodni javni prevoz stvari obavlja se na osnovu dozvole za međunarodni javni prevoz stvari izdate za vučno vozilo.*
 
@@ -539,8 +568,6 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 <a id="cl47-st1"></a>Ako je strani prevoznik iz zemlje s kojom nije zaključen ugovor o međunarodnom javnom prevozu stvari ili iz zemlje sa kojom nisu razmenjeni godišnji kontingenti dozvola, ministarstvo nadležno za poslove saobraćaja može doneti odluku da tom prevozniku nadležni carinski organ izda posebnu dozvolu za prevoz stvari za bilateralni ili tranzitni prevoz, pod uslovom uzajamnosti.*
 
 ###### Član 48
-
-<a id="cl48-st1"></a>Prestao je da važi (vidi član 100. Zakona - 101/2005-91
 
 ###### Član 49
 
@@ -556,6 +583,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 8) delova koje treba zameniti na havarisanim letelicama i avionima;*
 - 9) umetničkih predmeta i dela za izlaganje na izložbama i sajmovima ili za trgovinske namene;*
 - 10) pomoćnog materijala i životinja za pozorišne, muzičke, filmske, sportske, cirkuske ili sajamske priredbe i sa tih priredbi, kao i onih koji su namenjeni radiotonskim, filmskim i televizijskim snimanjima;*
+- 11) stoke u specijalno izrađenim vozilima za tu svrhu ili u vozilima trajno prerađenim za prevoz stoke, koja su priznata kao takva do strane vlasti zemalja članica.*
+
+<a id="cl49-st2"></a>Za prevoz iz stava 1. ovog člana u teretnom vozilu mora da se nalazi dokumentacija iz koje se može utvrditi da je u pitanju prevoz iz tog stava.*
 
 ### VI. MEĐUNARODNI PREVOZ ZA SOPSTVENE POTREBE
 
@@ -603,7 +633,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl55a-st1"></a>Inspektor za međunarodni prevoz, radi obavljanja pregleda, ima pravo da na putevima zaustavlja vozila, osim vozila Vojske Jugoslavije, vozila hitne pomoći i vozila organa unutrašnjih poslova.*
 
-#### Vozila iz stava 1. ovog člana zaustavljaju se isticanjem saobraćajnog znaka „zabranjen saobraćaj svim vozilima u oba smera” na kome je upisano „STOP”.*
+<a id="cl55a-st2"></a>Vozila iz stava 1. ovog člana zaustavljaju se isticanjem saobraćajnog znaka „zabranjen saobraćaj svim vozilima u oba smera” na kome je upisano „STOP”.*
 
 ###### Član 56 – *Službeni list SRJ, broj 74/1999
 
@@ -639,7 +669,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl59-st3"></a>Izuzetno od stava 1. ovog člana, ako je to u interesu obavljanja prevoza, savezni organ nadležan za poslove saobraćaja može izreći opomenu domaćem, odnosno stranom prevozniku i vratiti privremeno oduzetu dozvolu.
 
-###### Član 59a – Rešenje o oduzimanju uverenja, oduzimanju licence, odnosno oduzimanju dozvole iz stava 2. ovog člana je konačno.*
+<a id="cl59-st4"></a>Rešenje o oduzimanju uverenja, oduzimanju licence, odnosno oduzimanju dozvole iz stava 2. ovog člana je konačno.*
+
+###### Član 59a
 
 <a id="cl59a-st1"></a>Zabranjeno je, za vreme trajanja isključenja, koristiti vozilo koje je u vršenju inspekcijskog nadzora isključeno iz saobraćaja.*
 
@@ -663,7 +695,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl62-st2"></a>Funkcioner koji rukovodi saveznim inspektoratom nadležnim za poslove saobraćajne inspekcije ceni kada žalba neće odložiti izvršenje rešenja na osnovu obrazloženog zahteva podnosioca žalbe i ako je odlaganje u interesu obavljanja međunarodnog prevoza.
 
-#### Žalba protiv rešenja inspektora ne odlaže izvršenje rešenja.*
+<a id="cl62-st3"></a>Žalba protiv rešenja inspektora ne odlaže izvršenje rešenja.*
 
 ###### Član 63 – *Službeni list SRJ, broj 74/1999
 
@@ -744,7 +776,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl70-st1"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj pravno lice – privredno društvo koje upravlja autobuskom stanicom, ako ne obezbedi prijem i otpremu autobusa i ukrcavanje i iskrcavanje putnika u skladu sa odobrenim redovima vožnje (član 41. stav 2).*
 
-###### Član 71 – Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice kod privrednog društva koje upravlja autobuskom stanicom novčanom kaznom od 15.000 do 30.000 dinara.*
+<a id="cl70-st2"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice kod privrednog društva koje upravlja autobuskom stanicom novčanom kaznom od 15.000 do 30.000 dinara.*
+
+###### Član 71
 
 <a id="cl71-st1"></a>Novčanom kaznom od * 250.000** do 500.000 dinara* kazniće se strani prevoznik za prekršaj učinjen na teritoriji SRJ:
 
@@ -760,7 +794,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 6) ako bez dozvola za međunarodni javni prevoz stvari za vučno vozilo i za svako priključno vozilo obavlja međunarodni javni prevoz stvari u skupu vozila koji sačinjavaju strano vučno vozilo i priključna vozila koja imaju registarske oznake različitih zemalja, osim ako međunarodnim ugovorom nije drugačije određeno (član 46);
 - 7) ako obavlja međunarodni vangabaritni prevoz bez dozvole za međunarodni vangabaritni prevoz (član 48).
 
-#### Za radnje iz stava 1. ovog člana kazniće se za prekršaj i vozač stranog prevoznika novčanom kaznom od* 25.000 do 50.000** dinara.*
+<a id="cl71-st2"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i vozač stranog prevoznika novčanom kaznom od* 25.000 do 50.000** dinara.*
 
 ###### Član 72 – **Službeni glasnik RS, broj 18/2010
 
@@ -776,8 +810,10 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 5) ako ovlašćenom licu saveznog organa nadležnog za poslove saobraćaja ne omogući da na licu mesta utvrdi da li su ispunjeni uslovi za izdavanje uverenja (član 18);*
 - 6) ako ne započne obavljanje međunarodnog javnog linijskog prevoza putnika najdocnije 15 dana od dana prijema dozvola, sa prilozima iz člana 22. stav 1. i člana 23. stav 1. ovog zakona i ako ne obavlja prevoz putnika u skladu sa izdatom dozvolom, odobrenim redom vožnje, cenovnikom i skicom itinerera (član 24. stav 2);*
 - 7) ako saveznom organu nadležnom za poslove saobraćaja u roku od 15 dana od dana isteka tromesečja za koje se izveštaj podnosi, ne dostavi podatke o broju obavljenih vožnji i prevezenih putnika u jednom i drugom smeru (član 32);*
+- 8) ako prilikom međunarodnog javnog prevoza putnika istovremeno obavlja i unutrašnji prevoz suprotno članu 33. ovog zakona;*
+- 9) ako inspektoru za međunarodni prevoz onemogući vršenje inspekcijskog nadzora ili ako ne dostavi bez odlaganja traženi materijal i podatke (član 56).*
 
-#### **Službeni glasnik RS, broj 101/2005
+<a id="cl72-st2"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice kod domaćeg prevoznika novčanom kaznom od ** 10.000 do 30.000*** dinara.**
 
 ###### Član 73 – ***Službeni glasnik RS, broj 18/2010
 
@@ -797,11 +833,17 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl74a-st1"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj domaći prevoznik ili domaće pravno lice, ako se u vozilu kojim se obavlja međunarodni prevoz ne nalazi putni nalog čitko popunjen na propisan način, koji je ovlašćeno lice overilo i potpisalo (član 6a stav 1).*
 
-#### Novčanom kaznom od 10.000 do 30.000 dinara kazniće se i odgovorno lice u domaćem prevozniku ili domaćem pravnom licu za prekršaj iz stava 1. ovog člana.*
+<a id="cl74a-st2"></a>Novčanom kaznom od 10.000 do 30.000 dinara kazniće se i odgovorno lice u domaćem prevozniku ili domaćem pravnom licu za prekršaj iz stava 1. ovog člana.*
 
-###### Član 74b – Novčanom kaznom od 50.000 do 150.000 dinara kazniće se i preduzetnik za prekršaj iz stava 1. ovog člana.*
+<a id="cl74a-st3"></a>Novčanom kaznom od 50.000 do 150.000 dinara kazniće se i preduzetnik za prekršaj iz stava 1. ovog člana.*
+
+###### Član 74b
 
 <a id="cl74b-st1"></a>Novčanom kaznom od 500.000 do 1.000.000 dinara kazniće se za prekršaj strani prevoznik ili strano pravno lice, ako obavlja međunarodni javni linijski ili vanlinijski prevoz putnika drugim vozilom osim autobusom (član 6v).*
+
+<a id="cl74b-st2"></a>Novčanom kaznom od 25.000 do 50.000 dinara kazniće se i odgovorno lice u stranom prevozniku ili stranom pravnom licu za prekršaj iz stava 1. ovog člana.*
+
+<a id="cl74b-st3"></a>Kaznom iz stava 2. ovog člana kazniće se za prekršaj i vozač stranog prevoznika ili stranog pravnog lica.*
 
 ### XI. PRELAZNE I ZAVRŠNE ODREDBE
 

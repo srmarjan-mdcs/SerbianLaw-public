@@ -504,8 +504,6 @@ o proceniteljima vrednosti nepokretnosti
 
 ###### Član 40 – Takse
 
-<a id="cl40-st1"></a>Prestao je da važi (vidi član 79. Zakona - 113/2017-192)
-
 ###### Član 41 – Imenici
 
 <a id="cl41-st1"></a>Ministarstvo vodi:

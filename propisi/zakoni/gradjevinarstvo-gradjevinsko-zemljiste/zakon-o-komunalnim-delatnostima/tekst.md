@@ -142,7 +142,7 @@ o komunalnim delatnostima
 
 ###### Član 8a – Brisan
 
-<a id="cl8a-st1"></a>IV. POVERAVANJE OBAVLJANJA KOMUNALNE DELATNOSTI
+### IV. POVERAVANJE OBAVLJANJA KOMUNALNE DELATNOSTI
 
 ###### Član 9 – Pojam poveravanja obavljanja komunalne delatnosti
 

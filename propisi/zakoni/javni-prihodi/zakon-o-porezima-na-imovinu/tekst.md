@@ -4,8 +4,6 @@ o porezima na imovinu
 
 "Službeni glasnik RS", br. 26 od 20. aprila 2001, 45 od 2. jula 2002 - SUS, 80 od 26. novembra 2002, 80 od 26. novembra 2002 - dr. zakon, 135 od 21. decembra 2004, 61 od 30. juna 2007, 5 od 22. januara 2009, 101 od 29. decembra 2010, 24 od 4. aprila 2011, 78 od 19. oktobra 2011, 57 od 8. juna 2012 - US, 47 od 29. maja 2013, 68 od 3. jula 2014 - dr. zakon, 95 od 8. decembra 2018, 99 od 18. decembra 2018 - US, 86 od 6. decembra 2019, 144 od 27. novembra 2020, 118 od 9. decembra 2021, 138 od 12. decembra 2022, 92 od 27. oktobra 2023, 94 od 28. novembra 2024.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezima na imovinu ("Službeni glasnik RS", broj 94/2024) stupa na snagu 1. januara 2025. godine (vidi član 20. Zakona - 94/2024-353) (tekst Zakona pre izmena i dopuna iz broja 94/2024 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 #### OSNOVNE ODREDBE
 
 ###### Član 1
@@ -75,9 +73,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezima na imovinu ("S
 
 ###### Član 3
 
-<a id="cl3-st1"></a>Poreski obveznik
-
-###### Član 4
+###### Član 4 – Poreski obveznik
 
 <a id="cl4-st1"></a>Obveznik poreza na imovinu je pravno i fizičko lice (koje vodi, odnosno koje ne vodi poslovne knjige), otvoreni investicioni fond, odnosno alternativni investicioni fond, koji nema svojstvo pravnog lica a koji je upisan u odgovarajući registar u skladu sa zakonom, koje je na nepokretnosti na teritoriji Republike Srbije imalac prava, korisnik ili držalac, iz člana 2. stav 1. ovog zakona na koje se porez na imovinu plaća u skladu sa čl. 2. i 2a ovog zakona.
 
@@ -118,14 +114,12 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezima na imovinu ("S
 
 <a id="cl5-st3"></a>Vrednost nepokretnosti iz stava 1. ovog člana, osim zemljišta, može se umanjiti za amortizaciju po stopi jednakoj za sve nepokretnosti na teritoriji jedinice lokalne samouprave, koja iznosi do 1% godišnje primenom proporcionalne metode, a najviše do 40%, počev od isteka svake kalendarske godine u odnosu na godinu u kojoj je izvršena izgradnja, odnosno poslednja rekonstrukcija objekta, a na osnovu odluke skupštine jedinice lokalne samouprave o visini stope amortizacije koja važi na dan 1. januara godine za koju se utvrđuje porez na imovinu i koja je objavljena u skladu sa ovim zakonom.
 
-<a id="cl5-st4"></a>Prestao je da važi raniji stav 4. (vidi Odluku US - 99/2018-99)
-
-<a id="cl5-st5"></a>Za izgrađeni objekat nad kojim je, odnosno uz koji je, izvršena dogradnja tako da dograđeni deo nije posebni deo tog objekta, umanjenje vrednosti za amortizaciju u skladu sa stavom 3. ovog člana vrši se u visini:
+<a id="cl5-st4"></a>Za izgrađeni objekat nad kojim je, odnosno uz koji je, izvršena dogradnja tako da dograđeni deo nije posebni deo tog objekta, umanjenje vrednosti za amortizaciju u skladu sa stavom 3. ovog člana vrši se u visini:
 
 - 1) po kojoj bi se vrednost objekta umanjivala da nije dograđen – kad je korisna površina dela objekta pre dogradnje veća od korisne površine dograđenog dela;
 - 2) po kojoj bi se umanjivala vrednost dograđenog dela da je posebni deo tog objekta – kad je korisna površina dela objekta pre dogradnje manja ili jednaka u odnosu na korisnu površinu dograđenog dela.
 
-<a id="cl5-st6"></a>Rekonstrukcijom, odnosno dogradnjom objekta, u smislu stava 3. ovog člana, smatra se rekonstrukcija, odnosno dogradnja, u skladu sa zakonom kojim se uređuju planiranje i izgradnja.
+<a id="cl5-st5"></a>Rekonstrukcijom, odnosno dogradnjom objekta, u smislu stava 3. ovog člana, smatra se rekonstrukcija, odnosno dogradnja, u skladu sa zakonom kojim se uređuju planiranje i izgradnja.
 
 #### ***Službeni glasnik RS, broj 138/2022
 
@@ -1043,11 +1037,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezima na imovinu ("S
 
 ###### Član 38
 
-<a id="cl38-st1"></a>Prestao je da važi (vidi Odluku SUS – 45/2002-34)
-
 ###### Član 38a
-
-<a id="cl38a-st1"></a>Prestao je da važi član 38a koji je dodat u broju 135/2004 (vidi Odluku US - 57/2012-17)
 
 ###### Član 38b
 
@@ -1153,8 +1143,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezima na imovinu ("S
 
 ###### Član 41
 
-<a id="cl41-st1"></a>Prestao je da važi (vidi član 192. Zakona – 80/2002-1)
-
 ###### Član 42 – Jemstvo
 
 <a id="cl42-st1"></a>Kad je obveznik poreza na prenos apsolutnih prava prenosilac prava, lice na koje je preneto apsolutno pravo, odnosno poklonodavac, jemči supsidijarno za plaćanje poreza na prenos apsolutnih prava, odnosno za plaćanje poreza na poklon.
@@ -1193,8 +1181,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezima na imovinu ("S
 ###### Član 43
 
 ###### Član 44
-
-<a id="cl44-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
 
 #### PRELAZNE I ZAVRŠNE ODREDBE
 

@@ -1968,10 +1968,6 @@ o policiji
 
 ###### Član 173a
 
-<a id="cl173a-st1"></a>Prestao je da važi (vidi član 82. Zakona - 24/2018-95)
-
-#### NAPOMENA IZDAVAČA: Član 173a primenjivao se zaključno sa 31. decembrom 2018. godine, kada je prestao da važi (vidi član 82. Zakona - 24/2018-95)
-
 ###### Član 174 – Prestanak radnog odnosa sa pravom na invalidsku penziju
 
 <a id="cl174-st1"></a>Policijskom službeniku kod koga nastanu promene u zdravstvenom stanju prouzrokovane povredom na radu, profesionalnom bolešću, povredom van rada ili bolešću koje se ne mogu otkloniti lečenjem ili medicinskom rehabilitacijom i koje ga čine nesposobnim za profesionalno vršenje policijskih poslova prestaje radni odnos u Ministarstvu, sa pravom na invalidsku penziju.
@@ -1988,9 +1984,7 @@ o policiji
 
 ###### Član 176 – Solidarna pomoć
 
-<a id="cl176-st1"></a>Brisan je (vidi član 45. Zakona - 24/2018-95)Pravo na novčanu i drugu pomoć
-
-###### Član 177
+###### Član 177 – Pravo na novčanu i drugu pomoć
 
 <a id="cl177-st1"></a>Ministar može, prilikom obeležavanja državnih i drugih praznika i u saradnji sa Fondom za solidarnu pomoć, ustanoviti dodelu novčane pomoći i druge pomoći porodicama poginulih i teško ranjenih policijskih službenika, kao i drugih zaposlenih, koji su stradali u obavljanju službe ili povodom obavljanja službe.
 
@@ -2998,9 +2992,7 @@ o policiji
 
 ###### Član 256
 
-<a id="cl256-st1"></a>Prestanak važenja određenih zakona
-
-###### Član 257
+###### Član 257 – Prestanak važenja određenih zakona
 
 <a id="cl257-st1"></a>Danom stupanja na snagu ovog zakona prestaje da važi Zakon o policiji („Službeni glasnik RS”, br. 101/05, 63/09 – US, 92/11 i 64/15) osim čl. 75–82, koji će se primenjivati do donošenja zakona iz člana 252. ovog zakona.
 

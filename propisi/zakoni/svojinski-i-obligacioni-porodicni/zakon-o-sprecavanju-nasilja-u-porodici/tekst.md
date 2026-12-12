@@ -55,8 +55,6 @@ o sprečavanju nasilja u porodici
 
 ###### Član 6 – Disciplinska odgovornost
 
-<a id="cl6-st1"></a>Prestao je da važi (vidi član 113. Zakona - 10/2023-14)
-
 ### II. NADLEŽNI ORGANI I USTANOVE
 
 ###### Član 7

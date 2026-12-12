@@ -274,8 +274,6 @@ o vanparničnom postupku
 
 ###### Član 30i
 
-<a id="cl30i-st1"></a>Prestao je da važi (vidi član 73. Zakona - 106/2015-56)
-
 ## Drugi deo
 
 #### Glava prva
@@ -399,10 +397,6 @@ o vanparničnom postupku
 ###### Član 44
 
 <a id="cl44-st1"></a>Pravnosnažno rešenje o lišenju, kao i rešenje o vraćanju poslovne sposobnosti, sud će dostaviti matičaru radi upisa u matičnu knjigu rođenih za to lice, organu koji vodi zemljišnu ili drugu javnu knjigu o evidenciji nepokretnosti ako lice na koje se rešenje odnosi ima nepokretnost, kao i organu starateljstva.
-
-<a id="cl44-st2"></a>Prestale su da važe odredbe Glave druge (Zadržavanje u zdravstvenoj organizaciji koja obavlja delatnost u oblasti neuropsihijatrije) (vidi član 67. Zakona - 45/2013-25)
-
-<a id="cl44-st3"></a>Čl. 45. do 55.
 
 #### Glava treća
 
@@ -599,10 +593,6 @@ o vanparničnom postupku
 ###### Član 74
 
 <a id="cl74-st1"></a>Odredbe ovog zakona o lišenju i vraćanju poslovne sposobnosti shodno se primenjuju na postupak za produženje roditeljskog prava, postupak koji sud sprovodi kada istekne vreme proveravanja, kao i na postupak po predlogu zakonom ovlašćenih lica i organa za donošenje rešenja o prestanku produženog roditeljskog prava, ukoliko ovim ili drugim zakonom nije drukčije određeno.
-
-<a id="cl74-st2"></a>Prestale su da važe odredbe Glave pete (Lišenje i vraćanje roditeljskog prava) (vidi član 362. Zakona - 18/2005-26)
-
-<a id="cl74-st3"></a>Čl. 75. do 78.
 
 #### Glava šesta
 
@@ -961,8 +951,6 @@ o vanparničnom postupku
 <a id="cl126-st2"></a>(2) U tom slučaju shodno će se primenjivati odredbe o dostavljanju pravnosnažnog rešenja o nasleđivanju nadležnom organu uprave, o upisima u zemljišnoj knjizi i o predaji pokretnih stvari koje se nalaze na čuvanju kod suda.
 
 ###### Član 127
-
-<a id="cl127-st1"></a>Prestao je da važi (vidi član 238. Zakona – 46/1995-1689)
 
 #### 7. Nasledno-pravni zahtevi posle pravnosnažnosti rešenja o nasleđivanju
 

@@ -4,8 +4,6 @@ o korišćenju sredstava zajma za privredni razvoj u Republici Srbiji
 
 „Službeni glasnik SRS”, broj 27 od 30. juna 1989, „Službeni glasnik RS”, br. 49 od 21. jula 1992, 70 od 17. decembra 1994, 43 od 20. aprila 2004 - dr. zakon
 
-NAPOMENA IZDAVAČA: Zakon je prestao da važi osim odredaba kojima su uređene obaveze korisnika sredstava zajma u pogledu vraćanja odobrenih sredstava (vidi član 16. Zakona – 43/2004-4).
-
 ###### Član 1
 
 <a id="cl1-st1"></a>Sredstva koja se obezbeđuju Zakonom o zajmu za privredni razvoj u Socijalističkoj Republici Srbiji („Službeni glasnik SRS”, broj 25/89 – u daljem tekstu: Zakon o zajmu) putem zajma i poklona, koristiće se za ulaganja u nove proizvodne i uslužne programe i tehnologije koji doprinose poboljšanju strukture privrede.

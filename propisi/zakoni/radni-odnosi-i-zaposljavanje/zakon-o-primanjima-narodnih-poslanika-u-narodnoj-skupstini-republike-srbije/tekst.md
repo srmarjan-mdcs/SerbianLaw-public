@@ -48,8 +48,6 @@ o primanjima narodnih poslanika u Narodnoj skupštini Republike Srbije*
 
 ###### Član 6 – **Službeni glasnik RS, broj 68/1991
 
-<a id="cl6-st1"></a>Prestao je da važi (vidi član 15. Zakona – 34/2001-1).
-
 ###### Član 7
 
 <a id="cl7-st1"></a>Nagrada narodnom poslaniku umanjuje se kada, u toku meseca neopravdano izostane sa jedne četvrtine sednica Skupštine ili odbora – za 25%, odnosno sa polovine sednica –za 50%.
@@ -58,11 +56,7 @@ o primanjima narodnih poslanika u Narodnoj skupštini Republike Srbije*
 
 ###### Član 8
 
-<a id="cl8-st1"></a>Prestao je da važi (vidi član 15. Zakona – 34/2001-1).
-
 ###### Član 8a
-
-<a id="cl8a-st1"></a>Prestao je da važi član 8a koji je dodat u broju 68/1991 (vidi član 15. Zakona – 34/2001-1).
 
 ###### Član 9
 

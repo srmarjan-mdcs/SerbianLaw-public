@@ -4,8 +4,6 @@ o platnim uslugama
 
 "Službeni glasnik RS", br. 139 od 18. decembra 2014, 44 od 8. juna 2018, 64 od 31. jula 2024.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o platnim uslugama ("Službeni glasnik RS", broj 64/2024) stupioje na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 8. avgusta 2024. godine, a primenjivaće se od 6. maja 2025. godine, osim odredaba čl. 73. do 79. ovog zakona, koje će se primenjivati od dana pristupanja Republike Srbije Evropskoj uniji (vidi član 86. Zakona - 64/2024-5) (tekst Zakona pre izmena i dopuna iz broja 64/2024 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 #### UVODNE ODREDBE
 
 ###### Član 1 – Predmet zakona

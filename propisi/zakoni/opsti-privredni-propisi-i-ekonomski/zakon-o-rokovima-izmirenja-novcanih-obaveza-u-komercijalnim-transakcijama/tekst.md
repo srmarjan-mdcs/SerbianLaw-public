@@ -78,19 +78,11 @@ o rokovima izmirenja novčanih obaveza u komercijalnim transakcijama
 
 ###### Član 4b
 
-<a id="cl4b-st1"></a>Prestao je da važi (vidi član 23. Zakona - 44/2021-4 i član 4. Zakona - 129/2021-119).
-
 ###### Član 4v
 
-<a id="cl4v-st1"></a>Prestali su da važe raniji st. 1. i 2. (vidi član 23. Zakona - 44/2021-4 i član 4. Zakona - 129/2021-119).
-
-<a id="cl4v-st2"></a>Na osnovu podataka iz sistema elektronskih faktura, centralni registar faktura evidentira elektronske fakture izdate od strane poverilaca u komercijalnim transakcijama između javnog sektora i privrednih subjekata, odnosno između subjekata javnog sektora, u kojima su subjekti javnog sektora dužnici, i dodeljuje toj fakturi jedinstveni identifikacioni broj.
-
-<a id="cl4v-st3"></a>Prestao je da važi raniji stav 4. (vidi član 23. Zakona - 44/2021-4 i član 4. Zakona - 129/2021-119).
+<a id="cl4v-st1"></a>Na osnovu podataka iz sistema elektronskih faktura, centralni registar faktura evidentira elektronske fakture izdate od strane poverilaca u komercijalnim transakcijama između javnog sektora i privrednih subjekata, odnosno između subjekata javnog sektora, u kojima su subjekti javnog sektora dužnici, i dodeljuje toj fakturi jedinstveni identifikacioni broj.
 
 ###### Član 4g
-
-<a id="cl4g-st1"></a>Prestao je da važi (vidi član 23. Zakona - 44/2021-4 i član 4. Zakona - 129/2021-119).
 
 ###### Član 5
 
@@ -162,11 +154,7 @@ o rokovima izmirenja novčanih obaveza u komercijalnim transakcijama
 
 <a id="cl12-st7"></a>Novčanom kaznom od 5.000 do 150.000 dinara kazniće se za prekršaj odgovorno lice u javnom sektoru, ukoliko subjekt javnog sektora kojim rukovodi ne ažurira podatke u skladu sa odredbom člana 4a stav 2. ovog zakona.
 
-<a id="cl12-st8"></a>Prestali su da važe raniji st. 6-9. (vidi član 23. Zakona - 44/2021-4 i član 4. Zakona - 129/2021-119).
-
-<a id="cl12-st9"></a>Odgovorno lice iz st. 4, 6. i 7. ovog člana je ministar za ministarstvo, nadležni pokrajinski sekretar za pokrajinski sekretarijat, gradonačelnik za grad, predsednik opštine za opštinu, direktor za javno preduzeće, odnosno rukovodilac drugog subjekta javnog sektora.
-
-<a id="cl12-st10"></a>NAPOMENA IZDAVAČA: Odredba člana 4. Zakona o izmenama i dopuni Zakona o rokovima izmirenja novčanih obaveza u komercijalnim transakcijama ("Službeni glasnik RS", broj 109/2025), kojom je izmenjen i dopunjen član 12. Zakona, koja se odnosi na novčanu kaznu za prekršaj za odgovorno lice u javnom sektoru, ukoliko subjekt javnog sektora kojim rukovodi ne ažurira podatke u skladu sa odredbom člana 2. ovog zakona, primenjivaće se od 2. jula 2026. godine (vidi član 6. Zakona - 109/2025-12).
+<a id="cl12-st8"></a>Odgovorno lice iz st. 4, 6. i 7. ovog člana je ministar za ministarstvo, nadležni pokrajinski sekretar za pokrajinski sekretarijat, gradonačelnik za grad, predsednik opštine za opštinu, direktor za javno preduzeće, odnosno rukovodilac drugog subjekta javnog sektora.
 
 ###### Član 13
 
@@ -243,8 +231,6 @@ o rokovima izmirenja novčanih obaveza u komercijalnim transakcijama
 <a id="izm-91-2019-cl7-st1"></a>Propise iz člana 4. ovog zakona (novododati čl. 4v stav 4. i 4g stav 4) ministar nadležan za poslove finansija doneće u roku od 180 dana od dana stupanja na snagu ovog zakona.
 
 ###### Član 8
-
-<a id="izm-91-2019-cl8-st1"></a>Prestao je da važi (vidi član 23. Zakona - 44/2021-4 i član 4. Zakona - 129/2021-119).
 
 ###### Član 9
 

@@ -550,9 +550,7 @@ o Nacionalnom okviru kvalifikacija Republike Srbije
 
 <a id="cl36-st2"></a>U slučaju iz stava 1. ovog člana škola je dužna da učenika odmah uključi u odgovarajući razred.
 
-<a id="cl36-st3"></a>Prestao je da važi raniji stav 3. (vidi član 35. Zakona - 129/2021-15)
-
-<a id="cl36-st4"></a>Lice o čijem se pravu na priznavanje strane školske isprave srednjeg obrazovanja odlučuje može biti uslovno upisano u prvu godinu studija na visokoškolsku ustanovu ukoliko postupak nije okončan do isteka roka za upis studenata, u skladu sa propisima kojima se uređuju opšta, stručna i umetnička matura i upis na visokoškolske ustanove.
+<a id="cl36-st3"></a>Lice o čijem se pravu na priznavanje strane školske isprave srednjeg obrazovanja odlučuje može biti uslovno upisano u prvu godinu studija na visokoškolsku ustanovu ukoliko postupak nije okončan do isteka roka za upis studenata, u skladu sa propisima kojima se uređuju opšta, stručna i umetnička matura i upis na visokoškolske ustanove.
 
 ###### Član 37 – Rešenje o priznavanju
 
@@ -902,180 +900,178 @@ o Nacionalnom okviru kvalifikacija Republike Srbije
 
 <a id="izm-76-2023-cl28-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="izm-76-2023-cl28-st2"></a>NAPOMENA IZDAVAČA: Zakonom o izmenama i dopunama Zakona o Nacionalnom okviru kvalifikacija Republike Srbije („Službeni glasnik RS”, broj 6/2020) Prilog 1. zamenjen je novim Prilogom 1. (vidi član 12. Zakona - 6/2020-3).
+<a id="izm-76-2023-cl28-st2"></a>PRILOG 1.
 
-<a id="izm-76-2023-cl28-st3"></a>PRILOG 1.
+<a id="izm-76-2023-cl28-st3"></a>NIVO
 
-<a id="izm-76-2023-cl28-st4"></a>NIVO
+<a id="izm-76-2023-cl28-st4"></a>ZNANJE
 
-<a id="izm-76-2023-cl28-st5"></a>ZNANJE
+<a id="izm-76-2023-cl28-st5"></a>VEŠTINE
 
-<a id="izm-76-2023-cl28-st6"></a>VEŠTINE
+<a id="izm-76-2023-cl28-st6"></a>SPOSOBNOSTI I STAVOVI
 
-<a id="izm-76-2023-cl28-st7"></a>SPOSOBNOSTI I STAVOVI
+<a id="izm-76-2023-cl28-st7"></a>Lice sa stečenim nivoom kvalifikacije:
 
-<a id="izm-76-2023-cl28-st8"></a>Lice sa stečenim nivoom kvalifikacije:
+<a id="izm-76-2023-cl28-st8"></a>1.
 
-<a id="izm-76-2023-cl28-st9"></a>1.
+<a id="izm-76-2023-cl28-st9"></a>Poseduje osnovna opšta znanja koja omogućuju dalje učenje
 
-<a id="izm-76-2023-cl28-st10"></a>Poseduje osnovna opšta znanja koja omogućuju dalje učenje
+<a id="izm-76-2023-cl28-st10"></a>Primenjuje veštine potrebne za obavljanje jednostavnih predvidivih zadataka
 
-<a id="izm-76-2023-cl28-st11"></a>Primenjuje veštine potrebne za obavljanje jednostavnih predvidivih zadataka
+<a id="izm-76-2023-cl28-st11"></a>Obavlja zadatke ili uči prema jednostavnim usmenim i pisanim uputstvima, uz neposredni nadzor
 
-<a id="izm-76-2023-cl28-st12"></a>Obavlja zadatke ili uči prema jednostavnim usmenim i pisanim uputstvima, uz neposredni nadzor
+<a id="izm-76-2023-cl28-st12"></a>2.
 
-<a id="izm-76-2023-cl28-st13"></a>2.
+<a id="izm-76-2023-cl28-st13"></a>Poseduje opšta i stručna znanja o činjenicama i osnovnim principima potrebnim za rad i/ili učenje
 
-<a id="izm-76-2023-cl28-st14"></a>Poseduje opšta i stručna znanja o činjenicama i osnovnim principima potrebnim za rad i/ili učenje
+<a id="izm-76-2023-cl28-st14"></a>Primenjuje veštine potrebne za obavljanje, rutinskih, unapred utvrđenih operativnih poslova;
 
-<a id="izm-76-2023-cl28-st15"></a>Primenjuje veštine potrebne za obavljanje, rutinskih, unapred utvrđenih operativnih poslova;
+<a id="izm-76-2023-cl28-st15"></a>Rukuje alatima i mašinama uz detaljna tehnička uputstva koristeći propisane materijale za rad
 
-<a id="izm-76-2023-cl28-st16"></a>Rukuje alatima i mašinama uz detaljna tehnička uputstva koristeći propisane materijale za rad
+<a id="izm-76-2023-cl28-st16"></a>Obavlja poslove u skladu sa utvrđenim tehničko-tehnološkim postupcima, uz nadzor;
 
-<a id="izm-76-2023-cl28-st17"></a>Obavlja poslove u skladu sa utvrđenim tehničko-tehnološkim postupcima, uz nadzor;
+<a id="izm-76-2023-cl28-st17"></a>Odgovorno je za primenu utvrđenih postupaka, sredstava i organizaciju sopstvenog rada
 
-<a id="izm-76-2023-cl28-st18"></a>Odgovorno je za primenu utvrđenih postupaka, sredstava i organizaciju sopstvenog rada
+<a id="izm-76-2023-cl28-st18"></a>3.
 
-<a id="izm-76-2023-cl28-st19"></a>3.
+<a id="izm-76-2023-cl28-st19"></a>Poseduje opšta i stručna znanja o činjenicama, osnovnim principima i procesima potrebnim za rad i/ili učenje
 
-<a id="izm-76-2023-cl28-st20"></a>Poseduje opšta i stručna znanja o činjenicama, osnovnim principima i procesima potrebnim za rad i/ili učenje
+<a id="izm-76-2023-cl28-st20"></a>Primenjuje veštine potrebne za obavljanje manje složenih, raznovrsnih, povremeno nestandardnih operativnih poslova; Prikuplja i vrši izbor relevantnih informacija; Rukuje specijalizovanom opremom, mašinama i postrojenjima koristeći različite materijale
 
-<a id="izm-76-2023-cl28-st21"></a>Primenjuje veštine potrebne za obavljanje manje složenih, raznovrsnih, povremeno nestandardnih operativnih poslova; Prikuplja i vrši izbor relevantnih informacija; Rukuje specijalizovanom opremom, mašinama i postrojenjima koristeći različite materijale
+<a id="izm-76-2023-cl28-st21"></a>Obavlja poslove samostalno u skladu sa tehničko-tehnološkim procedurama uz povremene konsultacije;
 
-<a id="izm-76-2023-cl28-st22"></a>Obavlja poslove samostalno u skladu sa tehničko-tehnološkim procedurama uz povremene konsultacije;
+<a id="izm-76-2023-cl28-st22"></a>Organizuje sopstveni rad;
 
-<a id="izm-76-2023-cl28-st23"></a>Organizuje sopstveni rad;
+<a id="izm-76-2023-cl28-st23"></a>Odgovorno je za primenu procedura i sredstava sopstvenog rada; Preduzimljiv je u radu
 
-<a id="izm-76-2023-cl28-st24"></a>Odgovorno je za primenu procedura i sredstava sopstvenog rada; Preduzimljiv je u radu
+<a id="izm-76-2023-cl28-st24"></a>4.
 
-<a id="izm-76-2023-cl28-st25"></a>4.
+<a id="izm-76-2023-cl28-st25"></a>Poseduje sistematizovana teorijska znanja potrebna za rad i/ili učenje
 
-<a id="izm-76-2023-cl28-st26"></a>Poseduje sistematizovana teorijska znanja potrebna za rad i/ili učenje
+<a id="izm-76-2023-cl28-st26"></a>Primenjuje veštine potrebne za obavljanje složenih, raznovrsnih, učestalo nestandardnih poslova koristeći različite metode i tehnike;
 
-<a id="izm-76-2023-cl28-st27"></a>Primenjuje veštine potrebne za obavljanje složenih, raznovrsnih, učestalo nestandardnih poslova koristeći različite metode i tehnike;
+<a id="izm-76-2023-cl28-st27"></a>Vrši odabir relevantnih informacija prikupljenih iz različitih izvora radi primene u radu ili učenju;
 
-<a id="izm-76-2023-cl28-st28"></a>Vrši odabir relevantnih informacija prikupljenih iz različitih izvora radi primene u radu ili učenju;
+<a id="izm-76-2023-cl28-st28"></a>Rukuje različitom opremom, mašinama i postrojenjima koristeći različite materijale
 
-<a id="izm-76-2023-cl28-st29"></a>Rukuje različitom opremom, mašinama i postrojenjima koristeći različite materijale
+<a id="izm-76-2023-cl28-st29"></a>Obavlja poslove samostalno u skladu sa tehničko-tehnološkim procedurama;
 
-<a id="izm-76-2023-cl28-st30"></a>Obavlja poslove samostalno u skladu sa tehničko-tehnološkim procedurama;
+<a id="izm-76-2023-cl28-st30"></a>Organizuje i kontroliše sopstveni rad i/ili rad manje grupe;
 
-<a id="izm-76-2023-cl28-st31"></a>Organizuje i kontroliše sopstveni rad i/ili rad manje grupe;
+<a id="izm-76-2023-cl28-st31"></a>Uočava probleme i učestvuje u njihovom rešavanju;
 
-<a id="izm-76-2023-cl28-st32"></a>Uočava probleme i učestvuje u njihovom rešavanju;
+<a id="izm-76-2023-cl28-st32"></a>Odgovoran je za izbor postupaka i sredstava za sopstveni rad i/ili rad drugih
 
-<a id="izm-76-2023-cl28-st33"></a>Odgovoran je za izbor postupaka i sredstava za sopstveni rad i/ili rad drugih
+<a id="izm-76-2023-cl28-st33"></a>5.
 
-<a id="izm-76-2023-cl28-st34"></a>5.
+<a id="izm-76-2023-cl28-st34"></a>Poseduje specijalizovana stručna znanja potrebna za rad i/ili učenje
 
-<a id="izm-76-2023-cl28-st35"></a>Poseduje specijalizovana stručna znanja potrebna za rad i/ili učenje
+<a id="izm-76-2023-cl28-st35"></a>Primenjuje veštine potrebne za obavljanje složenih, specifičnih i uglavnom nestandardnih poslova koji zahtevaju učestvovanje u kreiranju novih rešenja;
 
-<a id="izm-76-2023-cl28-st36"></a>Primenjuje veštine potrebne za obavljanje složenih, specifičnih i uglavnom nestandardnih poslova koji zahtevaju učestvovanje u kreiranju novih rešenja;
+<a id="izm-76-2023-cl28-st36"></a>Rukuje specijalizovanom opremom, mašinama i postrojenjima koristeći različite materijale
 
-<a id="izm-76-2023-cl28-st37"></a>Rukuje specijalizovanom opremom, mašinama i postrojenjima koristeći različite materijale
+<a id="izm-76-2023-cl28-st37"></a>Obavlja poslove sa velikom samostalnošću u odlučivanju;
 
-<a id="izm-76-2023-cl28-st38"></a>Obavlja poslove sa velikom samostalnošću u odlučivanju;
+<a id="izm-76-2023-cl28-st38"></a>Vrši organizovanje, kontrolisanje i vrednovanje sopstvenog rada i/ili rada drugih, kao i obučavanje drugih za rad;
 
-<a id="izm-76-2023-cl28-st39"></a>Vrši organizovanje, kontrolisanje i vrednovanje sopstvenog rada i/ili rada drugih, kao i obučavanje drugih za rad;
+<a id="izm-76-2023-cl28-st39"></a>Preuzima odgovornost za određivanje sopstvenog načina i metoda rada, kao i za operativni rad drugih;
 
-<a id="izm-76-2023-cl28-st40"></a>Preuzima odgovornost za određivanje sopstvenog načina i metoda rada, kao i za operativni rad drugih;
+<a id="izm-76-2023-cl28-st40"></a>Ispoljava preduzimljivost za unapređivanje procesa rada i rešavanje problema u nepredvidivim situacijama
 
-<a id="izm-76-2023-cl28-st41"></a>Ispoljava preduzimljivost za unapređivanje procesa rada i rešavanje problema u nepredvidivim situacijama
+<a id="izm-76-2023-cl28-st41"></a>6.1
 
-<a id="izm-76-2023-cl28-st42"></a>6.1
+<a id="izm-76-2023-cl28-st42"></a>Poseduje napredna akademska i/ili stručna znanja koja se odnose na teorije, principe i procese uključujući vrednovanje, kritičko razumevanje i primenu u oblasti učenja i/ili rada
 
-<a id="izm-76-2023-cl28-st43"></a>Poseduje napredna akademska i/ili stručna znanja koja se odnose na teorije, principe i procese uključujući vrednovanje, kritičko razumevanje i primenu u oblasti učenja i/ili rada
+<a id="izm-76-2023-cl28-st43"></a>Rešava složene probleme u oblasti učenja i/ili rada u nestandardnim uslovima;
 
-<a id="izm-76-2023-cl28-st44"></a>Rešava složene probleme u oblasti učenja i/ili rada u nestandardnim uslovima;
+<a id="izm-76-2023-cl28-st44"></a>Primenjuje veštine uspešne komunikacije u interakciji i saradnji sa drugima iz različitih društvenih grupa;
 
-<a id="izm-76-2023-cl28-st45"></a>Primenjuje veštine uspešne komunikacije u interakciji i saradnji sa drugima iz različitih društvenih grupa;
+<a id="izm-76-2023-cl28-st45"></a>Koristi opremu, instrumente i uređaje relevantne za oblast učenja i/ili rada
 
-<a id="izm-76-2023-cl28-st46"></a>Koristi opremu, instrumente i uređaje relevantne za oblast učenja i/ili rada
+<a id="izm-76-2023-cl28-st46"></a>Preduzimljiv je u rešavanju problema u nestandardnim uslovima;
 
-<a id="izm-76-2023-cl28-st47"></a>Preduzimljiv je u rešavanju problema u nestandardnim uslovima;
+<a id="izm-76-2023-cl28-st47"></a>Vodi složene projekte samostalno i sa punom odgovornošću;
 
-<a id="izm-76-2023-cl28-st48"></a>Vodi složene projekte samostalno i sa punom odgovornošću;
+<a id="izm-76-2023-cl28-st48"></a>Primenjuje etičke standarde svoje profesije;
 
-<a id="izm-76-2023-cl28-st49"></a>Primenjuje etičke standarde svoje profesije;
+<a id="izm-76-2023-cl28-st49"></a>Organizuje, kontroliše i obučava druge za rad;
 
-<a id="izm-76-2023-cl28-st50"></a>Organizuje, kontroliše i obučava druge za rad;
+<a id="izm-76-2023-cl28-st50"></a>Analizira i vrednuje različite koncepte, modele i principe teorije i prakse;
 
-<a id="izm-76-2023-cl28-st51"></a>Analizira i vrednuje različite koncepte, modele i principe teorije i prakse;
+<a id="izm-76-2023-cl28-st51"></a>Ispoljava pozitivan odnos prema značaju celoživotnog učenja u ličnom i profesionalnom razvoju
 
-<a id="izm-76-2023-cl28-st52"></a>Ispoljava pozitivan odnos prema značaju celoživotnog učenja u ličnom i profesionalnom razvoju
+<a id="izm-76-2023-cl28-st52"></a>6.2
 
-<a id="izm-76-2023-cl28-st53"></a>6.2
+<a id="izm-76-2023-cl28-st53"></a>Poseduje napredna akademska i/ili stručna znanja koja se odnose na teorije, principe i procese uključujući vrednovanje, kritičko razumevanje i primenu u uskoj specijalističkoj oblasti učenja i/ili rada
 
-<a id="izm-76-2023-cl28-st54"></a>Poseduje napredna akademska i/ili stručna znanja koja se odnose na teorije, principe i procese uključujući vrednovanje, kritičko razumevanje i primenu u uskoj specijalističkoj oblasti učenja i/ili rada
+<a id="izm-76-2023-cl28-st54"></a>Rešava složene probleme u uskoj specijalističkoj oblasti učenja i/ili rada u nestandardnim uslovima;
 
-<a id="izm-76-2023-cl28-st55"></a>Rešava složene probleme u uskoj specijalističkoj oblasti učenja i/ili rada u nestandardnim uslovima;
+<a id="izm-76-2023-cl28-st55"></a>Primenjuje veštine uspešne komunikacije u interakciji i saradnji sa drugima iz različitih društvenih grupa;
 
-<a id="izm-76-2023-cl28-st56"></a>Primenjuje veštine uspešne komunikacije u interakciji i saradnji sa drugima iz različitih društvenih grupa;
+<a id="izm-76-2023-cl28-st56"></a>Koristi i specijalizovanu opremu, instrumente i uređaje relevantne za oblast učenja i/ili rada
 
-<a id="izm-76-2023-cl28-st57"></a>Koristi i specijalizovanu opremu, instrumente i uređaje relevantne za oblast učenja i/ili rada
+<a id="izm-76-2023-cl28-st57"></a>Preduzimljiv je u rešavanju problema u nestandardnim uslovima;
 
-<a id="izm-76-2023-cl28-st58"></a>Preduzimljiv je u rešavanju problema u nestandardnim uslovima;
+<a id="izm-76-2023-cl28-st58"></a>Vodi složene projekte samostalno i sa punom odgovornošću;
 
-<a id="izm-76-2023-cl28-st59"></a>Vodi složene projekte samostalno i sa punom odgovornošću;
+<a id="izm-76-2023-cl28-st59"></a>Primenjuje etičke standarde svoje profesije;
 
-<a id="izm-76-2023-cl28-st60"></a>Primenjuje etičke standarde svoje profesije;
+<a id="izm-76-2023-cl28-st60"></a>Organizuje, kontroliše i obučava druge za rad;
 
-<a id="izm-76-2023-cl28-st61"></a>Organizuje, kontroliše i obučava druge za rad;
+<a id="izm-76-2023-cl28-st61"></a>Analizira i vrednuje različite koncepte, modele i principe teorije i prakse unapređujući postojeću praksu;
 
-<a id="izm-76-2023-cl28-st62"></a>Analizira i vrednuje različite koncepte, modele i principe teorije i prakse unapređujući postojeću praksu;
+<a id="izm-76-2023-cl28-st62"></a>Ispoljava pozitivan odnos prema značaju celoživotnog učenja u ličnom i profesionalnom razvoju
 
-<a id="izm-76-2023-cl28-st63"></a>Ispoljava pozitivan odnos prema značaju celoživotnog učenja u ličnom i profesionalnom razvoju
+<a id="izm-76-2023-cl28-st63"></a>7.1
 
-<a id="izm-76-2023-cl28-st64"></a>7.1
+<a id="izm-76-2023-cl28-st64"></a>Poseduje visoko specijalizovana akademska i/ili stručna znanja koja se odnose na teorije, principe i procese, uključujući vrednovanje, kritičko razumevanje i primenu u oblasti učenja i/ili rada kao osnovu za naučna i primenjena istraživanja
 
-<a id="izm-76-2023-cl28-st65"></a>Poseduje visoko specijalizovana akademska i/ili stručna znanja koja se odnose na teorije, principe i procese, uključujući vrednovanje, kritičko razumevanje i primenu u oblasti učenja i/ili rada kao osnovu za naučna i primenjena istraživanja
+<a id="izm-76-2023-cl28-st65"></a>Rešava složene probleme na inovativan način koji doprinosi razvoju u oblasti učenja i/ili rada;
 
-<a id="izm-76-2023-cl28-st66"></a>Rešava složene probleme na inovativan način koji doprinosi razvoju u oblasti učenja i/ili rada;
+<a id="izm-76-2023-cl28-st66"></a>Upravlja i vodi složenu komunikaciju, interakciju i saradnju sa drugima iz različitih društvenih grupa;
 
-<a id="izm-76-2023-cl28-st67"></a>Upravlja i vodi složenu komunikaciju, interakciju i saradnju sa drugima iz različitih društvenih grupa;
+<a id="izm-76-2023-cl28-st67"></a>Primenjuje složene metode, instrumente i uređaje relevantne za oblast učenja i/ili rada kao osnovu za naučna i primenjena istraživanja
 
-<a id="izm-76-2023-cl28-st68"></a>Primenjuje složene metode, instrumente i uređaje relevantne za oblast učenja i/ili rada kao osnovu za naučna i primenjena istraživanja
+<a id="izm-76-2023-cl28-st68"></a>Deluje preduzetnički i preuzima rukovodeće poslove;
 
-<a id="izm-76-2023-cl28-st69"></a>Deluje preduzetnički i preuzima rukovodeće poslove;
+<a id="izm-76-2023-cl28-st69"></a>Samostalno i sa punom odgovornošću vodi najsloženije projekte;
 
-<a id="izm-76-2023-cl28-st70"></a>Samostalno i sa punom odgovornošću vodi najsloženije projekte;
+<a id="izm-76-2023-cl28-st70"></a>Planira i realizuje naučna i/ili primenjena istraživanja;
 
-<a id="izm-76-2023-cl28-st71"></a>Planira i realizuje naučna i/ili primenjena istraživanja;
+<a id="izm-76-2023-cl28-st71"></a>Kontroliše rad i vrednuje rezultate drugih radi unapređivanja postojeće prakse
 
-<a id="izm-76-2023-cl28-st72"></a>Kontroliše rad i vrednuje rezultate drugih radi unapređivanja postojeće prakse
+<a id="izm-76-2023-cl28-st72"></a>7.2
 
-<a id="izm-76-2023-cl28-st73"></a>7.2
+<a id="izm-76-2023-cl28-st73"></a>Poseduje usko specijalizovana akademska znanja koja se odnose na teorije, principe i procese, uključujući vrednovanje, kritičko razumevanje i primenu u oblasti učenja i/ili rada kao osnovu za naučna i primenjena istraživanja
 
-<a id="izm-76-2023-cl28-st74"></a>Poseduje usko specijalizovana akademska znanja koja se odnose na teorije, principe i procese, uključujući vrednovanje, kritičko razumevanje i primenu u oblasti učenja i/ili rada kao osnovu za naučna i primenjena istraživanja
+<a id="izm-76-2023-cl28-st74"></a>Rešava složene probleme na inovativan način koji doprinosi razvoju u oblasti rada;
 
-<a id="izm-76-2023-cl28-st75"></a>Rešava složene probleme na inovativan način koji doprinosi razvoju u oblasti rada;
+<a id="izm-76-2023-cl28-st75"></a>Upravlja i vodi složenu komunikaciju, interakciju i saradnju sa drugima iz različitih društvenih grupa;
 
-<a id="izm-76-2023-cl28-st76"></a>Upravlja i vodi složenu komunikaciju, interakciju i saradnju sa drugima iz različitih društvenih grupa;
+<a id="izm-76-2023-cl28-st76"></a>Primenjuje složene metode, instrumente i uređaje relevantne za oblast učenja i/ili rada kao osnovu za naučna i primenjena istraživanja
 
-<a id="izm-76-2023-cl28-st77"></a>Primenjuje složene metode, instrumente i uređaje relevantne za oblast učenja i/ili rada kao osnovu za naučna i primenjena istraživanja
+<a id="izm-76-2023-cl28-st77"></a>Deluje preduzetnički i preuzima rukovodeće poslove;
 
-<a id="izm-76-2023-cl28-st78"></a>Deluje preduzetnički i preuzima rukovodeće poslove;
+<a id="izm-76-2023-cl28-st78"></a>Samostalno i sa punom odgovornošću vodi najsloženije projekte;
 
-<a id="izm-76-2023-cl28-st79"></a>Samostalno i sa punom odgovornošću vodi najsloženije projekte;
+<a id="izm-76-2023-cl28-st79"></a>Kontroliše rad i vrednuje rezultate drugih radi unapređivanja postojeće prakse
 
-<a id="izm-76-2023-cl28-st80"></a>Kontroliše rad i vrednuje rezultate drugih radi unapređivanja postojeće prakse
+<a id="izm-76-2023-cl28-st80"></a>8.
 
-<a id="izm-76-2023-cl28-st81"></a>8.
+<a id="izm-76-2023-cl28-st81"></a>Poseduje vrhunska teorijska i praktična znanja potrebna za kritičku analizu i originalna istraživanja u fundamentalnim i primenjenim oblastima nauke sa svrhom proširivanja i redefinisanja postojećih znanja, nauke ili oblasti rada
 
-<a id="izm-76-2023-cl28-st82"></a>Poseduje vrhunska teorijska i praktična znanja potrebna za kritičku analizu i originalna istraživanja u fundamentalnim i primenjenim oblastima nauke sa svrhom proširivanja i redefinisanja postojećih znanja, nauke ili oblasti rada
+<a id="izm-76-2023-cl28-st82"></a>Primenjuje napredne i specijalizovane veštine i tehnike potrebne za rešavanje ključnih problema u istraživanju i za proširivanje i redefinisanje postojećeg znanja ili oblasti rada;
 
-<a id="izm-76-2023-cl28-st83"></a>Primenjuje napredne i specijalizovane veštine i tehnike potrebne za rešavanje ključnih problema u istraživanju i za proširivanje i redefinisanje postojećeg znanja ili oblasti rada;
+<a id="izm-76-2023-cl28-st83"></a>Primenjuje veštine komunikacije za objašnjavanje i kritiku teorija, metodologija i zaključaka, kao i predstavljanje rezultata istraživanja u odnosu na međunarodne standarde i naučnu zajednicu;
 
-<a id="izm-76-2023-cl28-st84"></a>Primenjuje veštine komunikacije za objašnjavanje i kritiku teorija, metodologija i zaključaka, kao i predstavljanje rezultata istraživanja u odnosu na međunarodne standarde i naučnu zajednicu;
+<a id="izm-76-2023-cl28-st84"></a>Razvija nove alate, instrumente i uređaje relevantne za oblast nauke i rada
 
-<a id="izm-76-2023-cl28-st85"></a>Razvija nove alate, instrumente i uređaje relevantne za oblast nauke i rada
+<a id="izm-76-2023-cl28-st85"></a>Samostalno vrednuje savremene rezultate i dostignuća u cilju unapređenja postojećih i stvaranja novih modela, koncepata, ideja i teorija;
 
-<a id="izm-76-2023-cl28-st86"></a>Samostalno vrednuje savremene rezultate i dostignuća u cilju unapređenja postojećih i stvaranja novih modela, koncepata, ideja i teorija;
+<a id="izm-76-2023-cl28-st86"></a>Ispoljava inovativnost, naučni i profesionalni integritet i predanost razvoju novih ideja i/ili procesa koji su u središtu konteksta rada ili nauke, kroz princip samovrednovanja svoga rada i dostignuća;
 
-<a id="izm-76-2023-cl28-st87"></a>Ispoljava inovativnost, naučni i profesionalni integritet i predanost razvoju novih ideja i/ili procesa koji su u središtu konteksta rada ili nauke, kroz princip samovrednovanja svoga rada i dostignuća;
+<a id="izm-76-2023-cl28-st87"></a>Dizajnira, analizira i implementira istraživanja koja čine značajan i originalni doprinos opštem znanju i/ili profesionalnoj praksi;
 
-<a id="izm-76-2023-cl28-st88"></a>Dizajnira, analizira i implementira istraživanja koja čine značajan i originalni doprinos opštem znanju i/ili profesionalnoj praksi;
+<a id="izm-76-2023-cl28-st88"></a>Upravlja interdisciplinarnim i multidisciplinarnim projektima;
 
-<a id="izm-76-2023-cl28-st89"></a>Upravlja interdisciplinarnim i multidisciplinarnim projektima;
-
-<a id="izm-76-2023-cl28-st90"></a>Sposoban je da samostalno pokrene nacionalnu i internacionalnu saradnju u nauci i razvoju
+<a id="izm-76-2023-cl28-st89"></a>Sposoban je da samostalno pokrene nacionalnu i internacionalnu saradnju u nauci i razvoju

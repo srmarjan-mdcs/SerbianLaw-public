@@ -80,8 +80,6 @@ o elektronskoj trgovini
 
 <a id="cl5a-st12"></a>Vlada uređuje sprovođenje administrativne saradnje i elektronske razmene podataka sa zemljama članicama Evropske unije u vezi sa nadzorom nad pružanjem usluga informacionog društva i preduzimanjem mera upozorenja.
 
-<a id="cl5a-st13"></a>NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o elektronskoj trgovini stupio na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 30. jula 2019. godine, osim odredaba člana 2. ovog zakona (novi član 5a) koje se primenjuju od dana ulaska Republike Srbije u Evropsku uniju (vidi član 10. Zakona - 52/2019-16).
-
 ### II. OBAVEZA INFORMISANJA I KOMERCIJALNA PORUKA
 
 ###### Član 6 – Obavezne informacije
@@ -140,9 +138,7 @@ o elektronskoj trgovini
 
 ###### Član 11 – Elektronski potpis
 
-<a id="cl11-st1"></a>Obavezni podaci i obaveštenja pre zaključenja ugovora
-
-###### Član 12
+###### Član 12 – Obavezni podaci i obaveštenja pre zaključenja ugovora
 
 <a id="cl12-st1"></a>Pružalac usluga dužan je da potencijalnom korisniku usluga, pre zaključenja ugovora o pružanju usluga, obezbedi na jasan, razumljiv i nedvosmislen način podatke i obaveštenja o:
 
@@ -251,8 +247,6 @@ o elektronskoj trgovini
 <a id="cl21-st5"></a>Radi vršenja nadzora, pružaoci usluga dužni su da ovlašćenim licima organa iz stava 2. ovog člana bez odlaganja pokažu ili dostave potrebne podatke i dokumentaciju u vezi sa predmetom nadzora.
 
 <a id="cl21-st6"></a>U cilju primene ovog zakona, u delu koji se odnosi na uklanjanje nedopuštenog sadržaja, organi nadležni za primenu i postupanje po zakonima sarađuju sa tržišnom inspekcijom i obaveštavaju se o nepravilnostima i povredama zakona koje su utvrdili. U postupku inspekcijskog nadzora, tržišni inspektor proverava da li pružalac usluge informacionog društva postupa u skladu sa aktom organa nadležnog za primenu i postupanje po zakonu kojim mu je naloženo uklanjanje nedopuštenog sadržaja.
-
-<a id="cl21-st7"></a>NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o elektronskoj trgovini stupio na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 30. jula 2019. godine, osim odredaba člana 8. ovog zakona (u delu izmenjenog člana 21. st. 3. i 4) koje se primenjuju od dana ulaska Republike Srbije u Evropsku uniju (vidi član 10. Zakona - 52/2019-16).
 
 ###### Član 21a – Mera ograničenja pružanja usluga informacionog društva
 

@@ -36,8 +36,6 @@ o „Partizanskoj spomenici 1941”
 
 ###### Član 5
 
-<a id="cl5-st1"></a>Prestao je da važi (vidi član 18. Zakona – 15/1956–233).
-
 ###### Član 6
 
 <a id="cl6-st1"></a>„Partizanska spomenica 1941” opisana u članu 2. ovog zakona zamenjuje dosadašnju spomenicu istog imena.
@@ -50,15 +48,15 @@ o „Partizanskoj spomenici 1941”
 
 <a id="cl7-st2"></a>Ministar narodne odbrane izdavaće svakom nosiocu „Partizanske spomenice 1941” knjižicu sa ličnom fotografijom, kao dokaz o pravu na njeno nošenje.
 
-#### Zahtevi se podnose Državnom sekretarijatu za poslove narodne odbrane.*
+<a id="cl7-st3"></a>Zahtevi za dodeljivanje „Partizanske spomenice 1941” mogu se podneti do 31. decembra 1957. godine zaključno.*
+
+<a id="cl7-st4"></a>Zahtevi se podnose Državnom sekretarijatu za poslove narodne odbrane.*
 
 ###### Član 8 – *Službeni list FNRJ, broj 44/1957
 
 <a id="cl8-st1"></a>Ko neovlašćeno nosi „Partizansku spomenicu 1941”, kazniće se novčanom kaznom do 5.000 dinara ili zatvorom do petnaest dana.*
 
 <a id="cl8-st2"></a>*Službeni list FNRJ, broj 46/1951
-
-<a id="cl8-st3"></a>NAPOMENA IZDAVAČA: Visina novčane kazne nije usklađivana posle uvođenja novog dinara.
 
 ###### Član 9
 

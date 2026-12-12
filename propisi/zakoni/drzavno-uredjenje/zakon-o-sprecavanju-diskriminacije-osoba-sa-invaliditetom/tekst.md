@@ -396,6 +396,10 @@ o sprečavanju diskriminacije osoba sa invaliditetom
 
 <a id="cl52a-st1"></a>Novčanom kaznom od 10.000 do 100.000 dinara kazniće se za prekršaj pravno lice ako odbije da omogući korišćenje usluga potpisivanjem uz pomoć pečata koji sadrži podatke o ličnom identitetu ili uz pomoć pečata sa ugraviranim potpisom osobi sa invaliditetom koja ima trajne posledice telesnog ili senzornog oštećenja ili bolesti (član 34a).*
 
+<a id="cl52a-st2"></a>Novčanom kaznom od 5.000 do 50.000 dinara kazniće se za prekršaj iz stava 1. ovog člana i odgovorno lice u pravnom licu.*
+
+<a id="cl52a-st3"></a>Novčanom kaznom od 5.000 do 50.000 dinara kazniće se za prekršaj iz stava 1. ovog člana fizičko lice.*
+
 ## Sedmi deo: ZAVRŠNA ODREDBA
 
 ###### Član 53 – Stupanje zakona na snagu

@@ -333,9 +333,7 @@ o vojnoj, radnoj i materijalnoj obavezi
 
 ###### Član 38
 
-<a id="cl38-st1"></a>Odlaganje, prekid i oslobađanje od obaveze služenja vojnog roka
-
-###### Član 39
+###### Član 39 – Odlaganje, prekid i oslobađanje od obaveze služenja vojnog roka
 
 <a id="cl39-st1"></a>Služenje vojnog roka se odlaže regrutu:
 
@@ -419,9 +417,7 @@ o vojnoj, radnoj i materijalnoj obavezi
 
 ###### Član 47
 
-<a id="cl47-st1"></a>Rezervni sastav
-
-###### Član 48
+###### Član 48 – Rezervni sastav
 
 <a id="cl48-st1"></a>Rezervni sastav obuhvata:
 

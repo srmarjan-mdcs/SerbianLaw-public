@@ -778,8 +778,6 @@ o javnom tužilaštvu
 
 <a id="cl84-st1"></a>Stručnost i osposobljenost kandidata za nosioca javnotužilačke funkcije koji se prvi put bira na javnotužilačku funkciju utvrđuju se uverenjem o završenoj prethodnoj obuci na Pravosudnoj akademiji.
 
-<a id="cl84-st2"></a>NAPOMENA IZDAVAČA: Član 2. Zakona o izmenama i dopuni Zakona o javnom tužilaštvu ("Službeni glasnik RS", broj 80/2026), kojim je izmenjen član 84. Zakona, stupa na snagu 1. januara 2030. godine (vidi član 4. Zakona - 80/2026-316) (tekst Zakona pre izmene i dopune iz broja 80/2026 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 ###### Član 85 – Zabrana diskriminacije
 
 <a id="cl85-st1"></a>Prilikom izbora i predlaganja kandidata za javnotužilačku funkciju zabranjena je diskriminacija po bilo kom osnovu.

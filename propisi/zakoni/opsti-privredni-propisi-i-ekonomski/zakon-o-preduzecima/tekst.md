@@ -4,13 +4,9 @@ o preduzećima
 
 „Službeni list SRJ”, br. 29. od 26. juna 1996, 33 od 19. jula 1996 (ispravka), 29 od 27. juna 1997, 59 od 4. decembra 1998, 74 od 25. decembra 1999, 9 od 2. marta 2001 (SUS), 36 od 3. jula 2002. i „Službeni glasnik RS”, br. 125 od 22. novembra 2004. (dr. zakon), 36 od 27. maja 2011 (dr. zakon)
 
-NAPOMENA IZDAVAČA:
-
 Zakon je prestao da važi, osim čl. 392. do 399. i čl. 400a, 400b, 400v i 421a, koji ostaju na snazi do isteka rokova za privatizaciju utvrđenih zakonom kojim se uređuje privatizacija (vidi član 456. Zakona o privrednim društvima – 125/2004-79).
 
 Zakon o privrednim društvima („Službeni glasnik RS“, broj 125/2004) prestao je da važi danom početka primene Zakona o privrednim društvima („Službeni glasnik RS“, broj 36/2011), 1. februara 2012. godine, osim odredbe člana 456. tog zakona koja se primenjuje do okončanja privatizacije postojećih društvenih preduzeća i privrednih društava koja posluju društvenim ili državnim kapitalom (vidi član 597. Zakona o privrednim društvima – 36/2011-3).
-
-Čl. 1. do 391.
 
 ### III. DRUŠTVENO PREDUZEĆE
 
@@ -121,7 +117,7 @@ Zakon o privrednim društvima („Službeni glasnik RS“, broj 125/2004) presta
 
 ###### Član 400
 
-<a id="cl400-st1"></a>IIIa. POSEBNE ODREDBE O UPRAVLJANJU PREDUZEĆEM U POSTUPKU PRIVATIZACIJE*
+### IIIa. POSEBNE ODREDBE O UPRAVLJANJU PREDUZEĆEM U POSTUPKU PRIVATIZACIJE*
 
 ###### Član 400a – *Službeni list SRJ, broj 36/2002
 
@@ -151,8 +147,6 @@ Zakon o privrednim društvima („Službeni glasnik RS“, broj 125/2004) presta
 
 <a id="cl400v-st5"></a>*Službeni list SRJ, broj 36/2002
 
-<a id="cl400v-st6"></a>Čl. 401. do 421.
-
 #### 1. Opšta pravila
 
 ###### Član 421a
@@ -162,5 +156,3 @@ Zakon o privrednim društvima („Službeni glasnik RS“, broj 125/2004) presta
 <a id="cl421a-st2"></a>(2) Odluke donete suprotno odredbe člana 1. ovog člana ništave su.*
 
 <a id="cl421a-st3"></a>*Službeni list SRJ, broj 36/2002
-
-<a id="cl421a-st4"></a>Čl. 422. do 450.

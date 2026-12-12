@@ -239,7 +239,9 @@
 
 <a id="cl44-st20"></a>Član 60. Određene opasne hemikalije i proizvodi čije je korišćenje zabranjeno ne smeju se izvoziti. Pored hemikalija iz stava 1. ovog člana ne smeju se izvoziti ni hemikalije, a naročito pesticidi čija čistoća nije u skladu sa propisanom, kao i hemikalije čiji rok upotrebe ističe šest meseci posle izvoza. Spisak opasnih hemikalija i proizvoda čiji je izvoz zabranjen sadrži naročito naziv opasne hemikalije odnosno proizvoda, brojeve kojima se identifikuje hemikalija odnosno proizvod i tarifni broj opasne hemikalije, odnosno proizvoda. Ministarstvo nadležno za zaštitu životne sredine* propisuje Spisak opasnih hemikalija i proizvoda čiji je izvoz zabranjen. *Službeni glasnik RS, broj 93/2012 Član 60a*
 
-###### Član 62 – Izvoznik plaća taksu za procenu podataka koje dostavlja radi sprovođenja postupka prethodnog obaveštenja i PIC postupka.*
+<a id="cl44-st21"></a>Izvoznik plaća taksu za procenu podataka koje dostavlja radi sprovođenja postupka prethodnog obaveštenja i PIC postupka.*
+
+###### Član 62
 
 <a id="cl62-st1"></a>Carinski organ proverava da li je sproveden postupak prethodnog obaveštenja, odnosno PIC postupak.
 
@@ -353,7 +355,9 @@
 
 <a id="cl88-st1"></a>Ministarstva iz člana 86. stav 2. ovog zakona sporazumom obrazuju, u skladu sa propisima kojima se uređuje državna uprava, zajedničko telo radi: planiranja, praćenja, usklađivanja i preduzimanja zajedničkih mera i aktivnosti za sprovođenje ovog zakona, međusobne saradnje, uključujući inspekcijski nadzor i obuku nadležnih inspekcija, u skladu sa ovim zakonom.*
 
-###### Član 89 – Sporazumom iz stava 1. ovog člana uređuju se i pitanja planiranja i programiranja mera i aktivnosti u vršenju nadzora nad sprovođenjem ovog zakona.*
+<a id="cl88-st2"></a>Sporazumom iz stava 1. ovog člana uređuju se i pitanja planiranja i programiranja mera i aktivnosti u vršenju nadzora nad sprovođenjem ovog zakona.*
+
+###### Član 89
 
 <a id="cl89-st1"></a>Inspektori za zaštitu životne sredine i sanitarni inspektori (u daljem tekstu: inspektori) mogu da vrše uzorkovanje i preliminarnu kontrolu sadržaja hemikalije i proizvoda radi utvrđivanja da li su ispunjeni uslovi za stavljanje u promet odnosno za korišćenje hemikalije i proizvoda.** Prilikom uzimanja uzoraka pravno odnosno fizičko lice ili preduzetnik dužan je da nadležnom inspektoru stavi besplatno na raspolaganje potrebne količine uzoraka radi ispitivanja.*
 

@@ -905,8 +905,6 @@ o sredstvima za zaštitu bilja
 
 <a id="cl46-st14"></a>Sertifikat profesionalnog korisnika izrađuje i štampa Narodna banka Srbije – Zavod za izradu novčanica i kovanog novca.
 
-<a id="cl46-st15"></a>NAPOMENA IZDAVAČA: Odredbe člana 23. st. 8–11. Zakona o izmenama i dopunama Zakona o sredstvima za zaštitu bilja („Službeni glasnik RS“, broj 17/2019), kojima je izmenjen član 46. Zakona, primenjuju se od 1. januara 2022. godine (vidi član 42. Zakona - 17/2019-18).
-
 ###### Član 47 – Primena naročito opasnih sredstava za zaštitu bilja
 
 <a id="cl47-st1"></a>Registrovana sredstva za zaštitu bilja koja su klasifikovana kao naročito opasna nisu namenjena za opštu upotrebu i ne smeju ih primenjivati lica koja nemaju rešenje o odobrenju primene, koje donosi ministar.
@@ -995,8 +993,6 @@ o sredstvima za zaštitu bilja
 <a id="cl51-st16"></a>Ministar bliže propisuje uslove u pogledu prostorija, odgovarajuće opreme i stručne osposobljenosti zaposlenih za obavljanje poslova periodičnog pregleda uređaja.
 
 <a id="cl51-st17"></a>Obrazac oznake kojom se uređaji vidno obeležavaju izrađuje i štampa Narodna banka Srbije – Zavod za izradu novčanica i kovanog novca.
-
-<a id="cl51-st18"></a>NAPOMENA IZDAVAČA: Odredbe člana 25. Zakona o izmenama i dopunama Zakona o sredstvima za zaštitu bilja („Službeni glasnik RS“, broj 17/2019), kojima je izmenjen naziv iznad člana 51. i član 51. Zakona primenjuju se od 1. januara 2022. godine (vidi član 42. Zakona - 17/2019-18).
 
 ###### Član 52 – Ostaci sredstava za zaštitu bilja
 

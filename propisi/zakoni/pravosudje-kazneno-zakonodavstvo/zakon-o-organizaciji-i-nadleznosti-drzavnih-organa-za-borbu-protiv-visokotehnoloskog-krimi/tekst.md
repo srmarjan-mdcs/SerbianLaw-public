@@ -64,8 +64,6 @@ o organizaciji i nadležnosti državnih organa za borbu protiv visokotehnološko
 
 ###### Član 8
 
-<a id="cl8-st1"></a>Prestao je da važi (vidi član 153. Zakona - 10/2023-34)
-
 #### 2. Služba za borbu protiv visokotehničkog kriminala
 
 ###### Član 9

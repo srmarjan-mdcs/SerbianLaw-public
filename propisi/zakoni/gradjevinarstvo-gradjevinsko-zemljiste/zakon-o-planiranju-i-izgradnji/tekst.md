@@ -4,8 +4,6 @@ o planiranju i izgradnji
 
 “Službeni glasnik RS”, br. 72 od 3. septembra 2009, 81 od 2. oktobra 2009 - ispravka, 64 od 10. septembra 2010 - US, 24 od 4. aprila 2011, 121 od 24. decembra 2012, 42 od 14. maja 2013 - US, 50 od 7. juna 2013 - US, 98 od 8. novembra 2013 - US, 132 od 9. decembra 2014, 145 od 29. decembra 2014, 83 od 29. oktobra 2018, 31 od 29. aprila 2019, 37 od 29. maja 2019 - dr. zakon, 9 od 4. februara 2020, 52 od 24. maja 2021, 62 od 27. jula 2023, 91 od 23. oktobra 2025, 80 od 31. avgusta 2026.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji ("Službeni glasnik RS", broj 9/2020) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 12. februara 2020. godine, osim odredbe člana 3. ovog zakona, kojom je dopunjen član 8a Zakona, koja stupa na snagu 1. juna 2020. godine i odredaba člana 43. ovog zakona (u delu koji se odnosi na čl. 162d, 162đ, 162e, 162ž, 162z, 162i, 162j, 162k i 162l), koje stupaju na snagu od dana pristupanja Republike Srbije Evropskoj uniji (vidi član 56. Zakona – 9/2020-3).
-
 ### I. OSNOVNE ODREDBE
 
 #### 1. Predmet uređivanja
@@ -216,7 +214,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji 
 
 ###### Član 7
 
-<a id="cl7-st1"></a>8. Objedinjena procedura u postupcima za izdavanje akata u ostvarivanju prava na izgradnju i korišćenje objekata
+#### 8. Objedinjena procedura u postupcima za izdavanje akata u ostvarivanju prava na izgradnju i korišćenje objekata
 
 ###### Član 8
 
@@ -378,9 +376,11 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji 
 
 <a id="cl8đ-st10"></a>Ministar nadležan za poslove građevinarstva bliže utvrđuje sadržaj izvoda iz projekta .
 
-##### **Službeni glasnik RS, broj 83/2018
+<a id="cl8đ-st11"></a>**Službeni glasnik RS, broj 83/2018
 
-###### Član 9 – ***Službeni glasnik RS, broj 9/2020
+<a id="cl8đ-st12"></a>***Službeni glasnik RS, broj 9/2020
+
+###### Član 9
 
 <a id="cl9-st1"></a>II. PROSTORNO I URBANISTIČKO PLANIRANJE
 
@@ -894,7 +894,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji 
 
 ###### Član 42
 
-<a id="cl42-st1"></a>15. Centralni registar planskih dokumenata
+#### 15. Centralni registar planskih dokumenata
 
 ###### Član 43
 
@@ -1163,9 +1163,13 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji 
 
 <a id="cl53a-st9"></a>Ukoliko se objekti privredno-industrijskog kompleksa iz stava 8. ovog člana nalaze u zaštitnom pojasu linijskih infrastrukturnih objekata, za građenje solarne elektrane do 1 MW pribavljaju se uslovi upravljača linijske infrastrukture.
 
-##### ***Službeni glasnik RS, broj 91/2025
+<a id="cl53a-st10"></a>**Službeni glasnik RS, broj 83/2018
 
-###### Član 54 – ****Službeni glasnik RS, broj 80/2026
+<a id="cl53a-st11"></a>***Službeni glasnik RS, broj 91/2025
+
+<a id="cl53a-st12"></a>****Službeni glasnik RS, broj 80/2026
+
+###### Član 54
 
 <a id="cl54-st1"></a>Ako planski dokument, odnosno separat, ne sadrži mogućnosti, ograničenja i uslove za izgradnju objekata, odnosno sve uslove za priključenje na komunalnu, saobraćajnu i ostalu infrastrukturu, nadležni organ te uslove pribavlja po službenoj dužnosti, o trošku podnosioca zahteva uz naknadu stvarnih troškova izdavanja. Imaoci javnih ovlašćenja dužni su da te uslove po zahtevu nadležnog organa dostave u roku od 15 dana od dana prijema zahteva.
 
@@ -1254,7 +1258,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji 
 
 ###### Član 59 – **Službeni glasnik RS, broj 83/2018
 
-<a id="cl59-st1"></a>20. Urbanističko-tehnički dokumenti
+#### 20. Urbanističko-tehnički dokumenti
 
 ###### Član 60 – 20.1. Urbanistički projekat
 
@@ -1508,6 +1512,14 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji 
 
 <a id="cl70-st24"></a>Pravo trajnog korišćenja parking mesta u otvorenom stambenom bloku i stambenom kompleksu, koje je investitor preneo pravnim poslom trećem licu, može se dalje prometovati i raspolagati u obimu stečenih prava. Ovim pravnim poslom ne stiču se uslovi za upis svojinskih prava u evidenciju nepokretnosti i pravima na njima, ali se pravni posao kojim se prenosi to pravo može upisati kao zabeležba u evidenciju nepokretnosti i pravima na njima.
 
+<a id="cl70-st25"></a>**Službeni glasnik RS, broj 31/2019
+
+<a id="cl70-st26"></a>***Službeni glasnik RS, broj 9/2020
+
+<a id="cl70-st27"></a>****Službeni glasnik RS, broj 62/2023
+
+<a id="cl70-st28"></a>*****Službeni glasnik RS, broj 91/2025
+
 ### IV. GRAĐEVINSKO ZEMLJIŠTE
 
 #### 1. Pojam građevinskog zemljišta
@@ -1601,9 +1613,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji 
 
 ###### Član 89 – ***Službeni glasnik RS, broj 80/2026
 
-<a id="cl89-st1"></a>4.3. Izgrađeno i neizgrađeno građevinsko zemljište
-
-###### Član 90
+###### Član 90 – 4.3. Izgrađeno i neizgrađeno građevinsko zemljište
 
 <a id="cl90-st1"></a>Građevinsko zemljište može biti izgrađeno i neizgrađeno.
 
@@ -1942,7 +1952,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji 
 
 ###### Član 106a – **Službeni glasnik RS, broj 91/2025
 
-<a id="cl106a-st1"></a>11. Urbana komasacija
+#### 11. Urbana komasacija
 
 ###### Član 107
 
@@ -2030,6 +2040,8 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji 
 
 <a id="cl108v-st1"></a>Sva dokumenta doneta u postupku urbane komasacije od strane nadležnih organa, učesnika u postupku i imaoca javnih ovlašćenja, uključujući i tehničku dokumentaciju, dostavljaju se u formi elektronskog dokumenta, a razmena i komunikacija se obavlja elektronski.
 
+<a id="cl108v-st2"></a>Čl. 109, 109a, 109b i 109v
+
 ### V. IZGRADNJA OBJEKATA
 
 ###### Član 110
@@ -2112,8 +2124,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o planiranju i izgradnji 
 <a id="cl118a-st5"></a>Elaborat o zaštiti od požara izrađuje lice sa odgovarajućom licencom izdatom u skladu sa propisima kojima se uređuje zaštita od požara.
 
 <a id="cl118a-st6"></a>**Službeni glasnik RS, broj 83/2018
-
-<a id="cl118a-st7"></a>Čl. 119-122.
 
 ###### Član 123 – 1.7. Projekat za izvođenje
 

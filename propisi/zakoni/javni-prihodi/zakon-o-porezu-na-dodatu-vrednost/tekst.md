@@ -4,8 +4,6 @@ o porezu na dodatu vrednost
 
 "Službeni glasnik RS", br. 84 od 24. jula 2004, 86 od 30. jula 2004 - ispravka, 61 od 18. jula 2005, 61 od 30. juna 2007, 93 od 28. septembra 2012, 108 od 6. decembra 2013, 68 od 3. jula 2014 - dr. zakon, 142 od 25. decembra 2014, 83 od 3. oktobra 2015, 108 od 29. decembra 2016, 113 od 17. decembra 2017, 30 od 20. aprila 2018, 72 od 7. oktobra 2019, 153 od 21. decembra 2020, 138 od 12. decembra 2022, 94 od 28. novembra 2024, 109 od 4. decembra 2025, 80 od 31. avgusta 2026.
 
-NAPOMENA IZDAVAČA:
-
 Zakon o izmenama i dopunama Zakona o porezu na dodatu vrednost ("Službeni glasnik RS", broj 80/2026) stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 8. septembra 2026. godine, a primenjuje se od 1. januara 2027. godine, osim člana 1. ovog zakona (kojim je izmenjen član 25. stav 2. tačka 6. Zakona) koji će se primenjivati od dana stupanja na snagu ovog zakona, člana 7. ovog zakona (kojim je izmenjen član 48. Zakona) koji će se primenjivati od 15. decembra 2026. godine i člana 8. st. 3. i 4. ovog zakona (kojima su izmene izvršene u članu 50. Zakona) koji će se primenjivati počev za poreski period januar 2027. godine, odnosno januar–mart 2027. godine (vidi član 17. Zakona - 80/2026-203) (tekst Zakona pre izmena i dopuna iz broja 80/2026 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta")
 
 Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose utvrđene zakonom. Usklađeni dinarski iznosi objavljeni su u "Službenom glasniku RS", br. 6 od 24. januara 2014, 5 od 20. januara 2015, 5 od 25. januara 2016, 7 od 31. januara 2017, 13 od 14. februara 2018, 4 od 25. januara 2019. i 8 od 31. januara 2020.
@@ -1370,9 +1368,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 56
 
-<a id="cl56-st1"></a>Refundacija PDV kupcu prvog stana
-
-###### Član 56a
+###### Član 56a – Refundacija PDV kupcu prvog stana
 
 <a id="cl56a-st1"></a>Pravo na refundaciju PDV za kupovinu prvog stana, na osnovu podnetog zahteva, ima fizičko lice – punoletni državljanin Republike, sa prebivalištem na teritoriji Republike, koji kupuje prvi stan (u daljem tekstu: kupac prvog stana).
 
@@ -1400,9 +1396,13 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl56a-st9"></a>Nadležni poreski organ vodi evidenciju o kupcima prvog stana i članovima porodičnih domaćinstava kupaca prvog stana za koje su kupci prvog stana ostvarili refundaciju PDV, kao i o iznosu ostvarene refundacije PDV.
 
-#### ***Službeni glasnik RS, broj 113/2017
+<a id="cl56a-st10"></a>**Službeni glasnik RS, broj 93/2012
 
-###### Član 56b – ****Službeni glasnik RS, broj 138/2022
+<a id="cl56a-st11"></a>***Službeni glasnik RS, broj 113/2017
+
+<a id="cl56a-st12"></a>****Službeni glasnik RS, broj 138/2022
+
+###### Član 56b
 
 <a id="cl56b-st1"></a>Zakon o izmenama i dopunama Zakona o porezu na dodatu vrednost ("Službeni glasnik RS", broj 108/2016) stupio je na snagu 1. januara 2017. godine. Odredbe člana 4. ovog zakona primenjivaće se od 1. aprila 2017. godine, osim odredbe koja sadrži ovlašćenje za donošenje podzakonskih akata, koja će se primenjivati od dana stupanja na snagu ovog zakona, a odredba člana 9. ovog zakona primenjivaće se od dana početka primene Zakona o finansijskoj podršci porodici sa decom kojim se uređuje jednokratna isplata novčanih sredstava na ime kupovine opreme za bebe (vidi čl. 14 i 15. Zakona - 108/2016-12) (tekst Zakona pre izmene iz broja 108/2016 sa Usklađenim iznosima iz broja 8/2020 možete pogledati ovde).
 
@@ -1424,11 +1424,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 60
 
-<a id="cl60-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 60a
-
-<a id="cl60a-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
 
 ### XIII. PRELAZNI REŽIM
 

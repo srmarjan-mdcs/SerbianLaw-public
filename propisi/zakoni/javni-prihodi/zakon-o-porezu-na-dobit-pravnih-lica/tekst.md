@@ -4,8 +4,6 @@ o porezu na dobit pravnih lica
 
 „Službeni glasnik RS”, br. 25 od 18. aprila 2001, 80 od 26. novembra 2002, 80 od 26. novembra 2002 - dr. zakon, 43 od 22. aprila 2003, 84 od 24. jula 2004, 18 od 26. marta 2010, 101 od 30. decembra 2011, 119 od 17. decembra 2012, 47 od 29. maja 2013, 108 od 6. decembra 2013, 68 od 3. jula 2014 - dr. zakon, 142 od 25. decembra 2014, 91 od 5. novembra 2015 - Autentično tumačenje, 112 od 30. decembra 2015, 113 od 17. decembra 2017, 95 od 8. decembra 2018, 86 od 6. decembra 2019, 153 od 21. decembra 2020, 118 od 9. decembra 2021, 94 od 28. novembra 2024, 80 od 31. avgusta 2026.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih lica („Službeni glasnik RS“, broj 80/2026) stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 8. septembra 2026. godine, a primenjuje se od dana pristupanja Republike Srbije Evropskoj uniji, izuzev odredaba čl. 2, 3, 5, 6, 8, 16. i 19. ovog zakona koje se primenjuju od 1. januara 2027. godine, odnosno odredaba čl. 9–15. ovog zakona koje se primenjuju od 1. januara 2028. godine (vidi član 23. Zakona - 80/2026-205) (tekst Zakona pre izmena i dopuna iz broja 80/2026 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 #### PORESKI OBVEZNIK
 
 ###### Član 1 – Vrste poreskih obveznika
@@ -23,8 +21,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 <a id="cl1-st6"></a>**Službeni glasnik RS, broj 142/2014
 
 <a id="cl1-st7"></a>***Službeni glasnik RS, broj 112/2015
-
-<a id="cl1-st8"></a>NAPOMENA IZDAVAČA: Odredba člana 1. stav 5. primenjuje se od dana stupanja na snagu zakona kojim se uređuje oporezivanje posebnim porezom po tonaži broda (vidi član 20. Zakona - 47/2013-9 i član 1. Zakona - 142/2014-192).
 
 ###### Član 2 – Rezidenti i nerezidenti
 
@@ -200,8 +196,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 
 <a id="cl10b-st9"></a>Ministar finansija bliže uređuje način razvrstavanja stalnih sredstava iz stava 3. ovog člana po grupama, vrste nematerijalnih sredstava, kao i način utvrđivanja amortizacije.
 
-<a id="cl10b-st10"></a>Čl. 11. do 14.
-
 ###### Član 15
 
 <a id="cl15-st1"></a>Kao rashod u poreskom bilansu obveznika priznaju se izdaci u zbirnom iznosu najviše do 5% od ukupnog prihoda za:
@@ -260,8 +254,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 <a id="cl16a-st2"></a>U slučaju da je po osnovu potraživanja iz stava 1. ovog člana izvršena ispravka vrednosti koja je priznata kao rashod u nekom od prethodnih poreskih perioda u skladu sa članom 16. stav 7. i članom 22a stav 1. ovog zakona, takav rashod ostaje priznat bez obaveze ispunjenja uslova iz člana 16. stav 1. tačka 3), odnosno člana 16. stava 2. ovog zakona.
 
 <a id="cl16a-st3"></a>**Službeni glasnik RS, broj 113/2017
-
-<a id="cl16a-st4"></a>Čl. 17. i 18.
 
 ###### Član 19
 
@@ -391,7 +383,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 
 <a id="cl26-st3"></a>Vrednost zaliha obračunata saglasno st. 1. i 2. ovog člana ne može biti veća od njihove prodajne vrednosti na dan podnošenja poreskog bilansa.
 
-#### Čl. 26a do 26k
+<a id="cl26-st4"></a>**Službeni glasnik RS, broj 112/2015
 
 ###### Član 27 – Kapitalni dobici i gubici
 
@@ -908,8 +900,6 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 
 <a id="cl41-st3"></a>**Službeni glasnik RS, broj 119/2012
 
-<a id="cl41-st4"></a>Čl. 42. i 43.
-
 ###### Član 44 – Poreska oslobođenja
 
 <a id="cl44-st1"></a>Plaćanja poreza na dobit oslobađa se nedobitna organizacija za poreski period u kojem ostvareni višak prihoda nad rashodima nije veći od 400.000 dinara, pod uslovom da:
@@ -933,9 +923,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 
 ###### Član 46a
 
-<a id="cl46a-st1"></a>Poreski krediti
-
-###### Član 47
+###### Član 47 – Poreski krediti
 
 ###### Član 48
 
@@ -945,9 +933,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 
 ###### Član 50
 
-<a id="cl50-st1"></a>Podsticaji kod ulaganja
-
-###### Član 50a
+###### Član 50a – Podsticaji kod ulaganja
 
 ###### Član 50b
 
@@ -1071,11 +1057,11 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 
 <a id="cl57-st2"></a>Ako se pre isteka roka iz stava 1. ovog člana izmene uslovi iz člana 55. st. 1. i 2. ovog zakona, ili se jedno pravno lice, više povezanih pravnih lica, ili sva povezana pravna lica u grupi naknadno opredele za pojedinačno oporezivanje pre isteka roka iz stava 1. ovog člana, sva povezana pravna lica su dužna da u poreskoj prijavi koja se podnosi za poreski period u kome su prestali uslovi za poresko konsolidovanje utvrde i srazmerno plate razliku na ime poreske privilegije koju su iskoristili.
 
-###### Član 58 – **Službeni glasnik RS, broj 86/2019
+<a id="cl57-st3"></a>**Službeni glasnik RS, broj 86/2019
 
-<a id="cl58-st1"></a>Transferne cene
+###### Član 58
 
-###### Član 59
+###### Član 59 – Transferne cene
 
 <a id="cl59-st1"></a>Transfernom cenom smatra se cena nastala u vezi sa transakcijama sredstvima ili stvaranjem obaveza među povezanim licima.
 
@@ -1180,7 +1166,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 
 ###### Član 62
 
-<a id="cl62-st1"></a>Pravila protiv premeštanja dobiti
+#### Pravila protiv premeštanja dobiti
 
 ###### Član 62a – Pravilo o ograničenju kamate
 
@@ -1413,9 +1399,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 
 ###### Član 65 – ***Službeni glasnik RS, broj 113/2017
 
-<a id="cl65-st1"></a>Obračunavanje i plaćanje poreza
-
-###### Član 66
+###### Član 66 – Obračunavanje i plaćanje poreza
 
 <a id="cl66-st1"></a>Poreski obveznik je dužan da u poreskoj prijavi obračuna porez na dobit za poreski period za koji se prijava podnosi.
 
@@ -1483,21 +1467,11 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 
 ###### Član 72 – Žalba
 
-<a id="cl72-st1"></a>Prestao je da važi (vidi član 192. Zakona – 80/2002-1)
-
 ###### Član 73 – Obnova postupka
-
-<a id="cl73-st1"></a>Prestao je da važi (vidi član 192. Zakona – 80/2002-1)
 
 ###### Član 74 – Primena zakona koji uređuje poreski postupak
 
 <a id="cl74-st1"></a>U pogledu utvrđivanja, naplate i povraćaja poreza, pravnih lekova, kaznenih odredaba i drugih pitanja koja nisu uređena ovim zakonom primenjuju se odredbe zakona kojim se uređuje poreski postupak i poreska administracija.
-
-<a id="cl74-st2"></a>Čl. 75. i 76.
-
-<a id="cl74-st3"></a>Čl. 77. do 110.
-
-#### Prestali su da važe (vidi član 192. Zakona – 80/2002-1)
 
 ###### Član 111 – Jemstvo
 
@@ -1523,19 +1497,13 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o porezu na dobit pravnih
 
 ###### Član 112
 
-<a id="cl112-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 112a
 
 <a id="cl112a-st1"></a>U slučaju da poreski obveznik propusti da priloži uz poreski bilans dokumentaciju iz člana 60. stav 3. ovog zakona, odnosno priloži je u nepotpunom obliku, nadležni poreski organ će mu izdati opomenu i naložiti da to učini ili da je dopuni u roku koji ne može biti kraći od 30 niti duži od 90 dana od dana dostavljanja opomene.
 
 ###### Član 113
 
-<a id="cl113-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 114
-
-<a id="cl114-st1"></a>Prestao je da važi (vidi član 192. Zakona – 80/2002-1).
 
 #### PRELAZNE I ZAVRŠNE ODREDBE
 

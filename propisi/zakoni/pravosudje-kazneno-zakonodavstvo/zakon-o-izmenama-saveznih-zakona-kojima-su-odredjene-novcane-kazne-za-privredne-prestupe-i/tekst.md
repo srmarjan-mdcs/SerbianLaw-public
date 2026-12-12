@@ -33,8 +33,6 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 
 ###### Član 5
 
-<a id="cl5-st1"></a>Prestao je da važi (vidi član 67. Zakona – 33/1996–5)
-
 ###### Član 6
 
 <a id="cl6-st1"></a>U Zakonu o prelaženju državne granice i kretanju u graničnom pojasu („Službeni list SFRJ”, br. 34/79, 56/80 i 53/85 i „Službeni list SRJ”, broj 24/94):
@@ -94,11 +92,7 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 
 ###### Član 13
 
-<a id="cl13-st1"></a>Prestao je da važi (vidi član 35. Zakona – 24/1998-14)
-
 ###### Član 14
-
-<a id="cl14-st1"></a>Prestao je da važi (vidi član 53. Zakona – 46/1996-23)
 
 ###### Član 15
 
@@ -114,8 +108,6 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 
 ###### Član 16
 
-<a id="cl16-st1"></a>Prestao je da važi (vidi član 42. Zakona – 46/1996-6)
-
 ###### Član 17
 
 <a id="cl17-st1"></a>U Zakonu o proizvodnji i prometu otrovnih materija („Službeni list SRJ”, broj 15/95):
@@ -127,8 +119,6 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 - 5) u članu 64. reči: „100 novih dinara” zamenjuju se rečima: „300 novih dinara”.
 
 ###### Član 18
-
-<a id="cl18-st1"></a>Prestao je da važi (vidi član 56. Zakona – 46/1996-1)
 
 ###### Član 19
 
@@ -142,15 +132,9 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 
 ###### Član 20
 
-<a id="cl20-st1"></a>Prestao je da važi (vidi član 49. Zakona – 46/1996-11)
-
 ###### Član 21
 
-<a id="cl21-st1"></a>Prestao je da važi (vidi član 31. Zakona – 12/1998-25)
-
 ###### Član 22
-
-<a id="cl22-st1"></a>Prestao je da važi (vidi član 14. Zakona – 46/1996-15)
 
 ###### Član 23
 
@@ -173,11 +157,7 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 
 ###### Član 26
 
-<a id="cl26-st1"></a>Prestao je da važi (vidi član 37. Zakona – 41/1996-2)
-
 ###### Član 27
-
-<a id="cl27-st1"></a>Prestao je da važi (vidi član 37. Zakona – 41/1996-2)
 
 ###### Član 28
 
@@ -196,15 +176,9 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 
 ###### Član 29
 
-<a id="cl29-st1"></a>Prestao je da važi (vidi član 150. Zakona – 60/1998-8)
-
 ###### Član 30
 
-<a id="cl30-st1"></a>Prestao je da važi (vidi član 78. Zakona – 60/1998-1)
-
 ###### Član 31
-
-<a id="cl31-st1"></a>Prestao je da važi (vidi član 294. Zakona – 12/1998-131)
 
 ###### Član 32
 
@@ -252,8 +226,6 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 - 5) u članu 22. u stavu 1. reči: „3.000 do 30.000 novih dinara” zamenjuju se rečima: „9.000 do 90.000 novih dinara”, a u stavu 2. reči: „150 do 300 novih dinara” – rečima: „450 do 900 novih dinara”.
 
 ###### Član 36
-
-<a id="cl36-st1"></a>Prestao je da važi (vidi član 15. Zakona – 59/1998-42)
 
 ###### Član 37
 
@@ -369,8 +341,6 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 
 ###### Član 48
 
-<a id="cl48-st1"></a>Prestao je da važi (vidi član 76. Zakona – 46/1996-27)
-
 ###### Član 49
 
 <a id="cl49-st1"></a>U Zakonu o hartijama od vrednosti („Službeni list SRJ”, broj 26/95):
@@ -431,8 +401,6 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 
 ###### Član 55
 
-<a id="cl55-st1"></a>Prestao je da važi (vidi član 32. Zakona – 12/1998 – 164)
-
 ###### Član 56
 
 <a id="cl56-st1"></a>U Zakonu o patentima („Službeni list SRJ”, broj 15/94):
@@ -469,8 +437,6 @@ o izmenama saveznih zakona kojima su određene novčane kazne za privredne prest
 - 2) u članu 88. u stavu 1. reči: „25.000 do 50.000 novih dinara” zamenjuju se rečima: „75.000 do 150.000 novih dinara”, a u stavu 2. reči: „1.500 do 3.000 novih dinara” – rečima: „4.500 do 9.000 novih dinara”.
 
 ###### Član 61
-
-<a id="cl61-st1"></a>Prestao je da važi (vidi član 44. Zakona– 24/1998-48)
 
 ###### Član 62
 

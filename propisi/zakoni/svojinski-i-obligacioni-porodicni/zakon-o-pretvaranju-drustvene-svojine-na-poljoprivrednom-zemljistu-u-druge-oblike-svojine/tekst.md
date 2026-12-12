@@ -12,8 +12,6 @@ o pretvaranju društvene svojine na poljoprivrednom zemljištu u druge oblike sv
 
 ###### Član 2
 
-<a id="cl2-st1"></a>Prestao je da važi (vidi član 95. Zakona - 62/2006-22)
-
 ###### Član 3
 
 <a id="cl3-st1"></a>Ministarstvo nadležno za poslove poljoprivrede i preduzeća koja koriste poljoprivredno zemljište iz člana 1. ovog zakona, izvršiće popis tog zemljišta i odgovarajuće propisne u zemljišnim, odnosno drugim javnim knjigama o evidenciji nepokretnosti najkasnije do 31. decembra 1997. godine.*
@@ -24,23 +22,15 @@ o pretvaranju društvene svojine na poljoprivrednom zemljištu u druge oblike sv
 
 ###### Član 4
 
-<a id="cl4-st1"></a>Prestao je da važi (vidi član 95. Zakona - 62/2006-22)
-
 ###### Član 5
-
-<a id="cl5-st1"></a>Prestao je da važi (vidi član 95. Zakona - 62/2006-22)
 
 ###### Član 6
 
-<a id="cl6-st1"></a>Prestao je da važi raniji stav 1. (vidi član 95. Zakona - 62/2006-22)
+<a id="cl6-st1"></a>Preduzeće ne može otuđiti ili zameniti poljoprivredno zemljište pre izvršenog popisa zemljišta u društvenoj svojini.*
 
-<a id="cl6-st2"></a>Preduzeće ne može otuđiti ili zameniti poljoprivredno zemljište pre izvršenog popisa zemljišta u društvenoj svojini.*
-
-<a id="cl6-st3"></a>Preduzeće ne može vršiti pretvaranje društenog kapitala u druge oblike svojine pre nego što izvrši popis zemljišta u državnoj svojini i odgovarajuće propise zemljištnim, odnosno drugim javnim knjigama o evidenciji nepokretnosti.*
+<a id="cl6-st2"></a>Preduzeće ne može vršiti pretvaranje društenog kapitala u druge oblike svojine pre nego što izvrši popis zemljišta u državnoj svojini i odgovarajuće propise zemljištnim, odnosno drugim javnim knjigama o evidenciji nepokretnosti.*
 
 ###### Član 7 – Prestali su da važe raniji st. 4. i 5. (vidi član 95. Zakona - 62/2006-22 (dr. zakon))
-
-<a id="cl7-st1"></a>Prestao je da važi (vidi član 95. Zakona - 62/2006-22)
 
 ###### Član 8
 
@@ -50,19 +40,13 @@ o pretvaranju društvene svojine na poljoprivrednom zemljištu u druge oblike sv
 
 ###### Član 9
 
-<a id="cl9-st1"></a>Prestao je da važi (vidi član 95. Zakona - 62/2006-22)
-
 ###### Član 10
-
-<a id="cl10-st1"></a>Prestao je da važi (vidi član 95. Zakona - 62/2006-22)
 
 ###### Član 11
 
 <a id="cl11-st1"></a>Zemljište u društvenoj svojini može se otuđiti pod tržišnim uslovima ako se prethodno ponuditi na prodaju ministarstvu nadležnom za poslove poljoprivrede*, a ministarstvo nadležno za poslove poljoprivrede* u roku od 30 dana ne prihvati ovu ponudu.
 
 ###### Član 12
-
-<a id="cl12-st1"></a>Prestao je da važi (vidi član 95. Zakona - 62/2006-22)
 
 ###### Član 13
 

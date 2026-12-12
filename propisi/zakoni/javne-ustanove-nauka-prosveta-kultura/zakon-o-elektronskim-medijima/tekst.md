@@ -254,6 +254,7 @@ o elektronskim medijima
 - 1) istekom vremena na koje je član Saveta izabran;
 - 2) smrću člana Saveta;
 - 3) razrešenjem iz razloga predviđenih ovim zakonom;
+- 4) podnošenjem ostavke Narodnoj skupštini u pismenoj formi, u kom slučaju mandat člana Saveta prestaje danom dostavljanja ostavke.*
 
 #### *vidi Autentično tumačenje - 63/2026-52
 

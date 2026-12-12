@@ -4,8 +4,6 @@ o matičnim knjigama
 
 „Službeni glasnik RS“, br. 20 od 19. marta 2009, 145 od 29. decembra 2014, 47 od 20. juna 2018.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o matičnim knjigama ("Službeni glasnik RS", broj 47/2018) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 28. juna 2018. godine, a primenjuje se počev od 1. januara 2019. godine, izuzev dela člana 25. ovog zakona (kojim se dodaje novi član 45v) koji počinje da se primenjuje stupanjem na snagu ovog zakona (vidi član 47. Zakona - 47/2018-8) (tekst Zakona pre izmene iz broja 47/2018 možete pogledati sa desne strane, u delu "Verzije prečišćenog teksta").
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1

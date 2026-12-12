@@ -6,8 +6,6 @@ o prevozu u drumskom saobraćaju
 
 “Službeni glasnik RS”, br. 46 od 4. novembra 1995, 66 od 27. novembra 2001, 61 od 18. jula 2005, 91 od 25. oktobra 2005, 62 od 19. jula 2006, 31 od 9. maja 2011, 68 od 4. avgusta 2015 - dr. zakoni
 
-NAPOMENA IZDAVAČA:
-
 Zakon prestaje da važi danom početka primene Zakona o prevozu tereta u drumskom saobraćaju ("Službeni glasnik RS", broj 68/2015), odnosno 12. februara 2017. godine, osim odredaba o prevozu putnika u drumskom saobraćaju i pružanju staničnih usluga i kaznenih odredaba koje se odnose na prevoz putnika u drumskom saobraćaju i pružanje staničnih usluga (vidi član 65. Zakona - 68/2015-25).
 
 Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumskom saobraćaju ("Službeni glasnik RS", broj 68/2015), odnosno 12. februara 2017. godine, osim odredaba kojima se uređuje prevoz stvari u drumskom saobraćaju i kaznenih odredaba koje se odnose na prevoz stvari u drumskom saobraćaju (vidi član 65. Zakona - 68/2015-37).
@@ -51,7 +49,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl3-st2"></a>Vozila kojima se obavlja javni prevoz i prevoz za sopstvene potrebe moraju se redovno održavati i kontrolisati radi obezbeđivanja njihove stalne tehničke ispravnosti i bezbednog korišćenja u saobraćaju.
 
-#### Zabranjeno je, za vreme trajanja isključenja, koristiti vozilo koje je u vršenju inspekcijskog nadzora isključeno iz saobraćaja.*
+<a id="cl3-st3"></a>Vozila kojima se obavlja prevoz u drumskom saobraćaju moraju biti registrovana na teritoriji Republike Srbije.**
+
+<a id="cl3-st4"></a>Zabranjeno je, za vreme trajanja isključenja, koristiti vozilo koje je u vršenju inspekcijskog nadzora isključeno iz saobraćaja.*
 
 ###### Član 4 – **Službeni glasnik RS, broj 31/2011
 
@@ -67,9 +67,15 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl5-st4"></a>Na krovu vozila kojim se obavlja prevoz putnika ili stvari u drumskom saobraćaju, osim putničkog automobila kojim se obavlja auto-taksi prevoz putnika i vozila kojima se obavlja osposobljavanje kandidata za vozače, ne može biti stavljeno poslovno ime, odnosno firma, niti se mogu stavljati drugi natpisi.*
 
-#### Poslovno ime, odnosno firma, moraju biti na vozilu ispisani slovima visine najmanje 5 cm i bojom koja se bitno razlikuje od osnovne boje vozila.*
+<a id="cl5-st5"></a>U vozilu kojim se obavlja prevoz putnika, odnosno lica, osim putničkog automobila kojim se obavlja auto-taksi prevoz putnika, ne može se nalaziti taksimetar.*
 
-###### Član 6 – Primalac lizinga i zakupac vozila smatra se vlasnikom vozila u smislu prava i obaveza iz st. 1, 2, 3, 4, 6. i 7. ovog člana.*
+<a id="cl5-st6"></a>Na bočnim stranama autobusa, odnosno na bočnim vratima ili bočnim stranama kabine teretnog motornog vozila ne mogu se stavljati drugi natpisi, osim natpisa iz st. 1. i 2. ovog člana.*
+
+<a id="cl5-st7"></a>Poslovno ime, odnosno firma, moraju biti na vozilu ispisani slovima visine najmanje 5 cm i bojom koja se bitno razlikuje od osnovne boje vozila.*
+
+<a id="cl5-st8"></a>Primalac lizinga i zakupac vozila smatra se vlasnikom vozila u smislu prava i obaveza iz st. 1, 2, 3, 4, 6. i 7. ovog člana.*
+
+###### Član 6
 
 <a id="cl6-st1"></a>Vanlinijski prevoz putnika, osim auto-taksi prevoza putnika ili javni prevoz stvari može obavljati privredno društvo, drugo pravno lice ili preduzetnik registrovan za obavljanje te vrste prevoza i ako ispunjava uslove utvrđene ovim zakonom u pogledu opremljenosti.*
 
@@ -246,7 +252,13 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 5) ugovor o radu vozača ili potvrda da je vozač zaposlen kod prevoznika na koga je registrovan red vožnje;**
 - 6) osim u gradskom i prigradskom prevozu čitko popunjena, numerisana vozna karta izdata putniku za određenu relaciju sa upisanim datumom putovanja i cenom prevoza i sa zaštitnim znakom ili pečatom prevoznika, odnosno autobuske stanice ili putničke agencije koja je kartu izdala ili vozna karta prodata preko Interneta.**
 
-##### Cena usluge u gradskom i prigradskom prevozu i auto-taksi prevozu utvrđuje se posebnim aktom koji donosi opština, grad i grad Beograd.**
+<a id="cl23-st2"></a>U važećem i overenom cenovniku iz stava 1. tačka 2) ovog člana cena prevoza po putnom kilometru ne može biti niža od propisane cene.**
+
+<a id="cl23-st3"></a>U autobusu kojim se obavlja "BIS prevoz" mora biti i dodatna tabla sa natpisom "BIS" i rednim brojem autobusa prema broju uključenih autobusa u "BIS prevozu".*
+
+<a id="cl23-st4"></a>Vlada utvrđuje najnižu cenu međumesnog prevoza po putnom kilometru na osnovu cene koštanja u javnom drumskom prevozu putnika, na predlog ministarstva nadležnog za poslove trgovine.**
+
+<a id="cl23-st5"></a>Cena usluge u gradskom i prigradskom prevozu i auto-taksi prevozu utvrđuje se posebnim aktom koji donosi opština, grad i grad Beograd.**
 
 ###### Član 24 – **Službeni glasnik RS, broj 31/2011
 
@@ -270,7 +282,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl26-st2"></a>Autobuska stanica mora sačiniti izvod iz reda vožnje i istaći ga na vidnom mestu u autobuskoj stanici najkasnije dan pre stupanja na snagu reda vožnje.
 
-###### Član 27 – Privredno društvo koje upravlja autobuskom stanicom dužno je da prevozniku omogući nesmetan prijem, korišćenje i otpremu autobusa sa perona autobuske stanice koja je uneta u važeći red vožnje.*
+<a id="cl26-st3"></a>Privredno društvo koje upravlja autobuskom stanicom dužno je da prevozniku omogući nesmetan prijem, korišćenje i otpremu autobusa sa perona autobuske stanice koja je uneta u važeći red vožnje.*
+
+###### Član 27
 
 <a id="cl27-st1"></a>Privredno društvo** koje upravlja autobuskom stanicom vodi tačnu* evidenciju polazaka i dolazaka autobusa na propisanom obrascu.
 
@@ -336,7 +350,13 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl31a-st3"></a>- na istom prevoznom putu,
 
-##### Prevoznici koji obavljaju vanlinijski prevoz putnika ne mogu ukrcavati i iskrcavati putnike na autobuskim stajalištima.*
+<a id="cl31a-st4"></a>- svakodnevno, odnosno istog dana u nedelji,* i**
+
+<a id="cl31a-st5"></a>- brisana je alineja treća (vidi član 23. Zakona - 31/2011-156)
+
+<a id="cl31a-st6"></a>- sa istim mestima ukrcavanja i iskrcavanja putnika, smatra se linijskim prevozom putnika.*
+
+<a id="cl31a-st7"></a>Prevoznici koji obavljaju vanlinijski prevoz putnika ne mogu ukrcavati i iskrcavati putnike na autobuskim stajalištima.*
 
 ###### Član 32 – **Službeni glasnik RS, broj 31/2011
 
@@ -345,6 +365,8 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 <a id="cl32-st2"></a>Spisak putnika iz stava 1. ovog člana mora biti popunjen čitko** zaključen i overen pečatom prevoznika, pre postavljanja vozila za ukrcavanje putnika u polazištu*.
 
 <a id="cl32-st3"></a>Spisak putnika iz stava 1. ovog člana mora biti sačinjen posebno za svaku vožnju sadržanu u ugovoru o prevozu i u njemu se ne može nalaziti veći broj imena putnika od broja raspoloživih mesta upisanih u saobraćajnoj dozvoli vozila.*
+
+<a id="cl32-st4"></a>U vozilu kojim se obavlja vanlinijski prevoz putnika ili stvari mora se nalaziti ugovor o radu vozača ili potvrda da je vozač zaposlen kod prevoznika koji obavlja vanlinijski prevoz.**
 
 #### 4. Auto-taksi prevoz
 
@@ -360,7 +382,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl34-st1"></a>Putničkim automobilom kojim se obavlja auto-taksi prevoz putnika ne može se obavljati linijski prevoz putnika.
 
-###### Član 35 – Auto-taksi prevoznik ne može koristiti autobuska stajališta koja su određena odlukom opštine, grada i grada Beograda za linijski prevoz putnika.*
+<a id="cl34-st2"></a>Auto-taksi prevoznik ne može koristiti autobuska stajališta koja su određena odlukom opštine, grada i grada Beograda za linijski prevoz putnika.*
+
+###### Član 35
 
 <a id="cl35-st1"></a>Auto-taksi prevoznik je dužan da prilikom otpočinjanja prevoza uključi taksimetar ili preuzme potvrdu o fiksnoj ceni sa stajališta koja su od posebnog interesa za opštinu, grad ili grad Beograd.*
 
@@ -377,6 +401,10 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 <a id="cl36-st3"></a>Saobraćajno-tehnički uslovi iz stava 2. ovog člana definišu se u* petogodišnjem planskom periodu,** a na osnovu karakteristika prevoznih zahteva - vožnji, koje obavljaju stručne organizacije.*
 
 <a id="cl36-st4"></a>Opština, grad i grad Beograd svojom odlukom uređuju posebne uslove koje treba da ispuni prevoznik, karakteristike i obeležja taksi vozila i način obavljanja taksi prevoza koji nisu definisani ovim zakonom. Opština, grad i grad Beograd svojom odlukom utvrđuju i usklađuju ekonomski najnižu cenu u okviru taksi tarife po kojoj se auto-taksi prevoz mora obavljati na njenoj teritoriji.**
+
+<a id="cl36-st5"></a>Taksimetar mora biti podešen isključivo u skladu sa odlukom iz stava 4. ovog člana.**
+
+<a id="cl36-st6"></a>Opština, grad i grad Beograd vodi registar krovnih oznaka.**
 
 ### III PREVOZ ZA SOPSTVENE POTREBE
 
@@ -447,11 +475,15 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl42-st8"></a>Prevoznik je dužan da Ministarstvu prijavi svaku promenu podataka u roku od 15 dana od dana promene, na osnovu kojih se utvrđuje ispunjenost uslova iz stava 1. ovog člana na osnovu čega Ministarstvo izdaje novo rešenje o ispunjenosti uslova iz stava 1. ovog člana.*
 
-#### Rešenje iz stava 1. ovog člana mora se nalaziti u vozilu za vreme obavljanja prevoza.*
+<a id="cl42-st9"></a>Rešenje iz stava 1. ovog člana mora se nalaziti u vozilu za vreme obavljanja prevoza.*
 
-###### Član 43 – Na rešenje iz stava 1. ovog člana žalba nije dozvoljena, ali može da se pokrene upravni spor.*
+<a id="cl42-st10"></a>Na rešenje iz stava 1. ovog člana žalba nije dozvoljena, ali može da se pokrene upravni spor.*
+
+###### Član 43
 
 <a id="cl43-st1"></a>Ministarstvo utvrđuje ispunjenost uslova za rad autobuskih stanica, u skladu sa odredbama ovog zakona i propisa donetog na osnovu ovog zakona.
+
+<a id="cl43-st2"></a>Ispunjenost uslova iz stava 1. ovog člana utvrđuje se rešenjem koje je konačno.*
 
 ### V NADZOR
 
@@ -462,8 +494,12 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 <a id="cl44-st2"></a>Republički inspektor za drumski saobraćaj ima pravo i dužnost da u vršenju inspekcijskog nadzora:*
 
 - 1) pregleda vozila kojima se obavlja prevoz u drumskom saobraćaju i kontroliše potrebnu dokumentaciju za vozila (putne naloge za vozila, ugovore o zakupu vozila, tovarne listove, saobraćajne dozvole i drugo);*
-
-#### 7) kontroliše ugovore, prevozne isprave i poslovanje naručilaca prevoza, odnosno korisnika prevoza, koji se odnose na prevoz.*
+- 2) pregleda autobuske stanice i autobuska stajališta i drugu dokumentaciju* privrednog društva** koje upravlja autobuskom stanicom u vezi sa obavljanjem delatnosti pružanja staničnih usluga;*
+- 3) kontroliše važeće i overene redove vožnje, ugovore o vanlinijskom prevozu sa spiskovima putnika i drugu dokumentaciju u vezi sa obavljanjem delatnosti javnog prevoza;*
+- 4) kontroliše otpremnice, spiskove radnika i drugih lica koja imaju pravo na prevoz za sopstvene potrebe i druge dokumente u vezi sa obavljanjem prevoza stvari i lica za sopstvene potrebe;*
+- 5) utvrđuje identitet prevoznika, voznog osoblja i drugih odgovornih lica za obavljanje prevoza kontrolom ličnih karata i drugih odgovarajućih isprava;*
+- 6) kontroliše prevozna dokumenta u obavljanju javnog prevoza i prevoza za sopstvene potrebe;*
+- 7) kontroliše ugovore, prevozne isprave i poslovanje naručilaca prevoza, odnosno korisnika prevoza, koji se odnose na prevoz.*
 
 ###### Član 44a – **Službeni glasnik RS, broj 31/2011
 
@@ -481,6 +517,8 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 4) zabrani prevoz i upotrebu saobraćajnih sredstava ako se prevoz obavlja, odnosno sredstva upotrebljavaju protivno propisima;*
 - 5) isključi vozilo kojim se vrši javni prevoz i prevoz za sopstvene potrebe protivno odredbama zakona, odredi mesto parkiranja i oduzme saobraćajnu dozvolu i registarske tablice u trajanju od* pet dana***, a u slučaju ponovnog isključivanja vozila istog prevoznika,* privrednog društva***, drugog pravnog lica, preduzetnika ili* fizičkog lica*** u trajanju od* deset*** dana*;**
 - 6) privremeno oduzme vozilo koje je upotrebljeno za izvršenje prekršaja ili privrednog prestupa, do pravosnažnog okončanja prekršajnog, odnosno postupka za privredne prestupe i izda potvrdu o oduzimanju vozila**;***
+- 7) privremeno oduzme identifikacionu ispravu, kojom je utvrđeno pravo na obavljanje delatnosti, do otklanjanja utvrđene nepravilnosti i izda potvrdu o oduzimanju iste;***
+- 8) izriče i naplaćuje novčane kazne na licu mesta kada je to predviđeno ovim zakonom ili propisom donetim na osnovu ovog zakona.***
 
 #### **Službeni glasnik RS, broj 62/2006
 
@@ -492,7 +530,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl44b-st3"></a>Poverava se autonomnoj pokrajini vršenje poslova inspekcijskog nadzora nad primenom ovog zakona i propisa donetih na osnovu ovog zakona u obavljanju linijskog i vanlinijskog prevoza putnika i stvari i prevoza za sopstvene potrebe lica i stvari, koji otpočinje i koji se završava na trasi na teritoriji autonomne pokrajine, kao i u pregledu autobuske stanice, autobuskog stajališta i druge dokumentacije privrednog društva koje upravlja autobuskom stanicom u vezi sa obavljanjem delatnosti pružanja staničnih usluga.**
 
-#### Ovlašćeno lice autonomne pokrajine u vršenju poslova inspekcijskog nadzora nad obavljanjem prevoza iz stava 3. ovog člana ima dužnosti i ovlašćenja iz čl. 44. i 44a ovog zakona.**
+<a id="cl44b-st4"></a>Ovlašćeno lice autonomne pokrajine u vršenju poslova inspekcijskog nadzora nad obavljanjem prevoza iz stava 3. ovog člana ima dužnosti i ovlašćenja iz čl. 44. i 44a ovog zakona.**
 
 ###### Član 44v – **Službeni glasnik RS, broj 31/2011
 
@@ -500,13 +538,15 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl44v-st2"></a>Privremeno oduzeto vozilo koje je upotrebljeno za izvršenje prekršaja ili privrednog prestupa čuva se, do pravosnažnog okončanja prekršajnog, odnosno postupka za privredne prestupe, o trošku vlasnika, odnosno lica od koga je privremeno oduzeto.**
 
-#### Način oduzimanja, čuvanja i postupanja sa vozilom iz stava 2. ovog člana propisuje ministar.**
+<a id="cl44v-st3"></a>Način oduzimanja, čuvanja i postupanja sa vozilom iz stava 2. ovog člana propisuje ministar.**
 
 ###### Član 44g – **Službeni glasnik RS, broj 62/2006
 
 <a id="cl44g-st1"></a>Privredno društvo, drugo pravno lice, preduzetnik ili fizičko lice čiji objekti ili sredstva ili osoblje, odnosno rad podležu inspekcijskom nadzoru, dužan je da republičkom inspektoru za drumski saobraćaj omogući neometano vršenje inspekcijskog nadzora i da bez odlaganja omogući uvid u zahtevanu dokumentaciju i podatke, kao i nesmetan pristup objektima, sredstvima ili osoblju koji su u vezi sa obavljanjem delatnosti prevoza u drumskom saobraćaju.*
 
-###### Član 45 – Lica iz stava 1. ovog člana dužna su da izvrše naložene inspekcijske mere.*
+<a id="cl44g-st2"></a>Lica iz stava 1. ovog člana dužna su da izvrše naložene inspekcijske mere.*
+
+###### Član 45
 
 <a id="cl45-st1"></a>Republički inspektor za drumski saobraćaj za vreme obavljanja inspekcijskih poslova, može* nositi službeno odelo.
 
@@ -558,7 +598,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl48-st4"></a>Za privredni prestup iz stava 1. tač. 3), 4), 6), 7), 8), 10) i 15) ovog člana može se odgovornom licu izreći i zaštitna mera zabrane vršenja dužnosti u trajanju od šest meseci do dve godine u čijem je obavljanju izvršena radnja iz stava 1. tač. 3), 4), 6), 7), 8), 10) i 15).*
 
-###### Član 49 – Za privredni prestup iz stava 1. tačka 6) ovog člana obavezno se izriče i zaštitna mera oduzimanja predmeta – vozila koje je upotrebljeno za izvršenje privrednog prestupa.*
+<a id="cl48-st5"></a>Za privredni prestup iz stava 1. tačka 6) ovog člana obavezno se izriče i zaštitna mera oduzimanja predmeta – vozila koje je upotrebljeno za izvršenje privrednog prestupa.*
+
+###### Član 49
 
 <a id="cl49-st1"></a>Novčanom kaznom od 150.000 do 600.000 dinara kazniće se za prekršaj privredno društvo ili drugo pravno lice ako:*
 
@@ -612,7 +654,9 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl49-st3"></a>Novčanom kaznom od 80.000 do 200.000 dinara kazniće se preduzetnik za prekršaj iz stava 1. tač. 1), 2), 3), 4), 5), 6), 7), 8), 9), 10), 22), 23), 24), 25), 26), 27), 28), 29), 30), 31), 32), 33), 34), 35), 36), 37), 38), 39), 40), 41), 42), 43), 44) i 45) ovog člana.*
 
-###### Član 50 – Novčanom kaznom od 50.000 do 120.000 dinara kazniće se fizičko lice za prekršaj iz stava 1. tač. 1), 2), 3), 4), 5), 39), 40), 41), 42), 44) i 45) ovog člana.*
+<a id="cl49-st4"></a>Novčanom kaznom od 50.000 do 120.000 dinara kazniće se fizičko lice za prekršaj iz stava 1. tač. 1), 2), 3), 4), 5), 39), 40), 41), 42), 44) i 45) ovog člana.*
+
+###### Član 50
 
 <a id="cl50-st1"></a>Novčanom kaznom od 100.000 do 500.000 dinara kazniće se za prekršaj privredno društvo ili drugo pravno lice ako:*
 
@@ -639,20 +683,42 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 22) u obavljanju vanlinijskog prevoza putnika nije popunilo čitko, zaključilo i overilo pečatom prevoznika spisak putnika pre postavljanja vozila za ukrcavanje putnika u polazištu (član 32. stav 2);*
 - 23) spisak putnika kojim se obavlja vanlinijski prevoz putnika nije sačinjen posebno za svaku vožnju sadržanu u ugovoru o prevozu ili se u njemu nalazi veći broj imena putnika od broja raspoloživih mesta upisanih u saobraćajnoj dozvoli (član 32. stav 3);*
 - 24) se u vozilu kojim se obavlja vanlinijski prevoz putnika ili stvari ne nalazi ugovor o radu vozača ili potvrda da je vozač zaposlen kod prevoznika koji obavlja vanlinijski prevoz (član 32. stav 4);*
+- 25) obavlja prevoz putnika za sopstvene potrebe suprotno odredbi člana 39. stav 1. ovog zakona;*
+- 26) se u vozilu kojim obavlja prevoz za sopstvene potrebe ne nalazi ugovor o radu ili potvrda da je vozač zaposlen kod vlasnika vozila (član 39. stav 2);*
+- 27) spisak lica ne čuva dve godine od dana obavljenog prevoza (član 39. stav 3);*
+- 28) obavlja prevoz za sopstvene potrebe, putnika ili stvari suprotno odredbi člana 39. stav 4. ovog zakona;*
+- 29) u teretnom motornom vozilu, kojim obavlja prevoz stvari za sopstvene potrebe, nema dokument (otpremnica i sl.) iz koga se može utvrditi vlasnik i vrsta stvari koje se prevoze (član 39. stav 5);*
+- 30) u vozilu za vreme obavljanja prevoza nema rešenje kojim se utvrđuje ispunjenost uslova za otpočinjanje i obavljanje javnog prevoza putnika i stvari (član 42. stav 9).*
 
-#### Novčanom kaznom od 25.000 do 100.000 dinara kazniće se preduzetnik za prekršaj iz stava 1. tač. 2), 3), 4), 5), 6), 21), 22), 23), 24), 25), 26), 27), 28), 29) i 30) ovog člana.*
+<a id="cl50-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se novčanom kaznom od 10.000 do 40.000 dinara i odgovorno lice u privrednom društvu, odnosno drugom pravnom licu.*
 
-###### Član 51 – Novčanom kaznom od 25.000 do 80.000 dinara kazniće se fizičko lice za prekršaj iz stava 1. tač. 25), 26), 27), 28) i 29) ovog člana.*
+<a id="cl50-st3"></a>Novčanom kaznom od 25.000 do 100.000 dinara kazniće se preduzetnik za prekršaj iz stava 1. tač. 2), 3), 4), 5), 6), 21), 22), 23), 24), 25), 26), 27), 28), 29) i 30) ovog člana.*
+
+<a id="cl50-st4"></a>Novčanom kaznom od 25.000 do 80.000 dinara kazniće se fizičko lice za prekršaj iz stava 1. tač. 25), 26), 27), 28) i 29) ovog člana.*
+
+###### Član 51
 
 <a id="cl51-st1"></a>Novčanom kaznom od 50.000 do 300.000 dinara kazniće se za prekršaj privredno društvo ili drugo pravno lice ako:*
 
 - 1) autobus kojim se obavlja prevoz nema na bočnim stranama ispisano poslovno ime, odnosno firmu (član 5. stav 1);*
 - 2) teretno motorno vozilo kojim se obavlja prevoz nema na bočnim vratima, odnosno na bočnim stranama kabine ispisano poslovno ime, odnosno firmu (član 5. stav 2);*
 - 3) je na bočnim stranama autobusa, ili na bočnim vratima, odnosno na bočnim stranama kabine teretnog motornog vozila stavljen drugi natpis osim poslovnog imena, odnosno firme ili njegovog znaka koji uživa zaštitu u skladu sa zakonom kojim se uređuju žigovi (član 5. stav 6);*
+- 4) poslovno ime, odnosno firma nisu na vozilu ispisani na način propisan članom 5. stav 7. ovog zakona;*
+- 5) prevoznik ili posada vozila na zahtev korisnika prevoza ne da na uvid opšte uslove prevoza (član 11. stav 5);*
+- 6) stvari koje se ne smatraju ručnim prtljagom smešta u deo vozila za smeštaj putnika (član 21. stav 3);*
+- 7) u autobusu kojim se obavlja „BIS prevoz” nema dodatne table sa natpisom „BIS prevoz” ili redni broj autobusa (član 23. stav 3);*
+- 8) u autobuskoj stanici na vidnom mestu ne istakne opšte uslove prevoza i opšte uslove poslovanja autobuske stanice (član 25. stav 5);*
+- 9) ne dostavi registrovan i overen red vožnje za svaku liniju i važeći cenovnik svim autobuskim stanicama koje su unete u red vožnje pre početka važenja reda vožnje (član 26. stav 1);*
+- 10) ne sačini izvod iz reda vožnje i ne istakne ga na vidnom mestu u autobuskoj stanici najkasnije dan pre stupanja na snagu reda vožnje (član 26. stav 2);*
+- 11) ne omogući licu, odnosno korisniku prevoza pristup vozilu, sve do polaska vozila, a po zaključenju izdavanja karata i drugih prevoznih isprava (član 30. stav 4).*
 
-#### Novčanom kaznom od 20.000 do 80.000 dinara kazniće se preduzetnik za prekršaj iz stava 1. tač. 1), 2), 3), 4) i 5) ovog člana.*
+<a id="cl51-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se novčanom kaznom od 10.000 do 30.000 dinara i odgovorno lice u privrednom društvu, odnosno drugom pravnom licu.*
 
-###### Član 52 – Novčanom kaznom od 20.000 do 50.000 dinara kazniće se fizičko lice za prekršaj iz stava 1. tač. 1), 2), 3) i 4) ovog člana.*
+<a id="cl51-st3"></a>Novčanom kaznom od 20.000 do 80.000 dinara kazniće se preduzetnik za prekršaj iz stava 1. tač. 1), 2), 3), 4) i 5) ovog člana.*
+
+<a id="cl51-st4"></a>Novčanom kaznom od 20.000 do 50.000 dinara kazniće se fizičko lice za prekršaj iz stava 1. tač. 1), 2), 3) i 4) ovog člana.*
+
+###### Član 52
 
 <a id="cl52-st1"></a>Novčanom kaznom od 150.000 do 500.000 dinara kazniće se za prekršaj preduzetnik ako:*
 
@@ -664,9 +730,11 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 6) obavlja auto-taksi prevoz putnika suprotno odredbama o bližim uslovima za obavljanje auto-taksi prevoza putnika koje propisuje opština, grad i grad Beograd (član 36. stav 1);*
 - 7) obavlja auto-taksi prevoz putnika suprotno odluci kojom opština, grad i grad Beograd utvrđuje ekonomski najnižu cenu u okviru taksi tarife po kojoj se auto-taksi prevoz mora obavljati na njenoj teritoriji (član 36. stav 4).*
 
-#### Za prekršaj iz stava 1. tačka 5) ovog člana obavezno se izriče i zaštitna mera oduzimanja predmeta – vozila koje je upotrebljeno za izvršenje prekršaja.*
+<a id="cl52-st2"></a>Za prekršaj iz stava 1. tačka 5) ovog člana obavezno se izriče i zaštitna mera oduzimanja predmeta – vozila koje je upotrebljeno za izvršenje prekršaja.*
 
-###### Član 53 – Za prekršaj iz stava 1. tačka 6) ovog člana obavezno se izriče i zaštitna mera zabrane obavljanja delatnosti u čijem vršenju je učinjen prekršaj.*
+<a id="cl52-st3"></a>Za prekršaj iz stava 1. tačka 6) ovog člana obavezno se izriče i zaštitna mera zabrane obavljanja delatnosti u čijem vršenju je učinjen prekršaj.*
+
+###### Član 53
 
 <a id="cl53-st1"></a>Novčanom kaznom od 80.000 do 150.000 dinara ili kaznom zatvora do 30 dana kazniće se za prekršaj fizičko lice ako:*
 
@@ -676,10 +744,13 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 4) obavlja delatnost linijskog prevoza putnika suprotno odredbi člana 6. stav 2. ovog zakona;*
 - 5) obavlja prevoz za sopstvene potrebe a ne ispunjava uslove utvrđene ovim zakonom u pogledu opremljenosti, osim za putničke automobile (član 6. stav 3);*
 - 6) obavlja auto-taksi prevoz, a nije registrovan u Registru privrednih subjekata za obavljanje auto-taksi delatnosti ili nema odobrenje nadležnog organa lokalne samouprave za obavljanje auto-taksi prevoza (član 6a stav 1);*
+- 7) obavlja auto-taksi prevoz putnika suprotno odredbama o bližim uslovima za obavljanje auto-taksi prevoza putnika koje propisuje opština, grad i grad Beograd (član 36. stav 1.).*
 
-#### Za prekršaj iz stava 1. tačka 6) ovog člana obavezno se izriče i zaštitna mera oduzimanja predmeta – vozila koje je upotrebljeno za izvršenje prekršaja.*
+<a id="cl53-st2"></a>Za prekršaj iz stava 1. tačka 6) ovog člana obavezno se izriče i zaštitna mera oduzimanja predmeta – vozila koje je upotrebljeno za izvršenje prekršaja.*
 
-###### Član 53a – Za prekršaj iz stava 1. tačke 7) ovog člana obavezno se izriče i zaštitna mera zabrane obavljanja delatnosti u čijem vršenju je učinjen prekršaj.*
+<a id="cl53-st3"></a>Za prekršaj iz stava 1. tačke 7) ovog člana obavezno se izriče i zaštitna mera zabrane obavljanja delatnosti u čijem vršenju je učinjen prekršaj.*
+
+###### Član 53a
 
 ###### Član 53b
 

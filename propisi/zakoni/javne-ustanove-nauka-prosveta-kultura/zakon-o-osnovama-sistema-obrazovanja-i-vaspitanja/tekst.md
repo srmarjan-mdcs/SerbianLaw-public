@@ -2857,8 +2857,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl154-st16"></a>**Službeni glasnik RS, broj 19/2025
 
-<a id="cl154-st17"></a>NAPOMENA IZDAVAČA: Odredba člana 12. Zakona o izmenama i dopunama Zakona o osnovama sistema obrazovanja i vaspitanja ("Službeni glasnik RS", broj 19/2025) (izmenjen član 154. stav 15.) primenjuje se počev od školske 2025/2026. godine (vidi član 16. Zakona - 19/2025-6).
-
 ###### Član 155 – Radni odnos na određeno vreme
 
 <a id="cl155-st1"></a>Radni odnos na određeno vreme u ustanovi zasniva se na osnovu konkursa, sprovedenog na način propisan za zasnivanje radnog odnosa na neodređeno vreme.
@@ -3157,13 +3155,11 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl173-st1"></a>Način sprovođenja stručno-pedagoškog nadzora i obavljanja poslova savetnika, merila za vrednovanje kvaliteta rada ustanove, način vrednovanja rada prosvetnog savetnika i savetnika i obrazac legitimacije za prosvetnog savetnika, propisuje ministar.
 
-### IX. JEDINSTVENI INFORMACIONI SISTEM PROSVETE
+<a id="cl173-st2"></a>IX. JEDINSTVENI INFORMACIONI SISTEM PROSVETE
 
 ###### Član 174
 
-<a id="cl174-st1"></a>Uspostavljanje jedinstvenog informacionog sistema prosvete
-
-###### Član 175
+###### Član 175 – Uspostavljanje jedinstvenog informacionog sistema prosvete
 
 <a id="cl175-st1"></a>Jedinstveni informacioni sistem prosvete (u daljem tekstu: JISP) je skup baza podataka i računarskih programa, potrebnih za prikupljanje i obradu podataka u evidencijama i registrima, uz obezbeđivanje zaštite podataka o ličnosti.
 
@@ -3601,8 +3597,6 @@ o osnovama sistema obrazovanja i vaspitanja
 <a id="cl203-st1"></a>Ogledi čije je sprovođenje započelo pre stupanja na snagu ovog zakona, vrednovaće se u skladu sa propisom koji je važio do stupanja na snagu ovog zakona.
 
 ###### Član 204
-
-<a id="cl204-st1"></a>Prestao je da važi (vidi član 23. Zakona - 27/2018-22)
 
 ###### Član 205
 

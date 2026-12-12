@@ -150,7 +150,7 @@ o finansijskoj podršci porodici sa decom
 
 <a id="cl12-st6"></a>Naknadu zarade, odnosno naknadu plate za vreme porodiljskog odsustva i odsustva sa rada radi nege deteta, za decu različitog reda rođenja, ne mogu istovremeno koristiti oba roditelja.
 
-###### Član 13 – Prestao je da važi raniji stav 7. (vidi Odluku US - 53/2021-110)
+###### Član 13
 
 <a id="cl13-st1"></a>Osnovica naknade zarade, odnosno naknade plate za vreme porodiljskog odsustva i odsustva sa rada radi nege deteta, za lica iz člana 12. ovog zakona, utvrđuje se na osnovu zbira mesečnih osnovica na koji su plaćeni doprinosi na primanja koja imaju karakter zarade, za poslednjih 18 meseci koji prethode prvom mesecu otpočinjanja porodiljskog odsustva, .
 

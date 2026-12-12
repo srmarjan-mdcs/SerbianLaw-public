@@ -6,8 +6,6 @@ o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine
 
 „Službeni glasnik RS“, br. 46 od 2. juna 2006, 104 od 16. decembra 2009 - dr. zakoni, 129 od 28. decembra 2021.
 
-NAPOMENA IZDAVAČA: Zakon o o izmenama i dopuni Zakona o posebnim ovlašćenjima radi efikasne zaštite prava intelektualne svojine ("Službeni glasnik RS", broj 129/2021) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 5. januara 2022. godine, a primenjuje se po isteku devet meseci od dana stupanja na snagu (vidi član 5. Zakona - 129/2021-120) (tekst Zakona pre izmena i dopuna iz broja 129/2021 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
@@ -259,23 +257,13 @@ NAPOMENA IZDAVAČA: Zakon o o izmenama i dopuni Zakona o posebnim ovlašćenjima
 
 ###### Član 34
 
-<a id="cl34-st1"></a>Prestao je da važi (vidi član 225. Zakona - 104/2009-125)
-
 ###### Član 35
-
-<a id="cl35-st1"></a>Prestao je da važi (vidi član 225. Zakona - 104/2009-125)
 
 ###### Član 36
 
-<a id="cl36-st1"></a>Prestao je da važi (vidi član 90. Zakona - 104/2009-102)
-
 ###### Član 37
 
-<a id="cl37-st1"></a>Prestao je da važi (vidi član 81. Zakona - 104/2009-115)
-
 ###### Član 38
-
-<a id="cl38-st1"></a>Prestao je da važi (vidi član 81. Zakona - 104/2009-115)
 
 ###### Član 39
 
@@ -293,15 +281,9 @@ NAPOMENA IZDAVAČA: Zakon o o izmenama i dopuni Zakona o posebnim ovlašćenjima
 
 ###### Član 41
 
-<a id="cl41-st1"></a>Prestao je da važi (vidi član 90. Zakona - 104/2009-102)
-
 ###### Član 42
 
-<a id="cl42-st1"></a>Prestao je da važi (vidi član 225. Zakona - 104/2009-125)
-
 ###### Član 43
-
-<a id="cl43-st1"></a>Prestao je da važi (vidi član 225. Zakona - 104/2009-125)
 
 ###### Član 44
 

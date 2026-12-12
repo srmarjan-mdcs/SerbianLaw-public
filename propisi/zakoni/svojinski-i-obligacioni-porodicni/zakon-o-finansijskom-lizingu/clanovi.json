@@ -39,7 +39,28 @@
    "stavovi": [
     {
      "tekst": "Posao finansijskog lizinga je posao finansijskog posredovanja koji obavlja davalac lizinga i koji podrazumeva da davalac lizinga, zadržavajući pravo svojine nad predmetom lizinga, na primaoca lizinga prenosi, na određeni vremenski period, ovlašćenje držanja i korišćenja predmeta lizinga, sa svim rizicima i svim koristima povezanim sa pravom svojine, a primalac mu za to plaća lizing naknadu, ukoliko je ispunjen najmanje jedan od sledećih uslova:*",
-     "tacke": [],
+     "tacke": [
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-2/st-1/t-1",
+       "tekst": "1) predmet lizinga je određen od strane primaoca lizinga;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-2/st-1/t-2",
+       "tekst": "2) pravo svojine nad predmetom lizinga se prenosi sa davaoca na primaoca lizinga istekom roka na koji je zaključen ugovor i po izvršenoj isplati ukupno ugovorenog iznosa lizing naknade;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-2/st-1/t-3",
+       "tekst": "3) primalac lizinga ima ugovoreno pravo opcije otkupa predmeta lizinga po izvršenoj isplati ukupno ugovorenog iznosa lizing naknade;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-2/st-1/t-4",
+       "tekst": "4) primalac lizinga ima pravo da produži rok trajanja ugovora o lizingu;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-2/st-1/t-5",
+       "tekst": "5) period na koji se zaključuje ugovor o lizingu odgovara periodu u kome se amortizuje celina ili najbitniji deo predmeta lizinga.*"
+      }
+     ],
      "id": "zakon-o-finansijskom-lizingu/cl-2/st-1"
     }
    ],
@@ -47,26 +68,20 @@
   },
   {
    "broj": "3",
-   "naslov": "5) period na koji se zaključuje ugovor o lizingu odgovara periodu u kome se amortizuje celina ili najbitniji deo predmeta lizinga.*",
+   "naslov": null,
    "deo": null,
    "glava": null,
-   "odeljak": "4) primalac lizinga ima pravo da produži rok trajanja ugovora o lizingu;*",
+   "odeljak": "OSNOVNE ODREDBE",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Predmet lizinga",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-3/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-3"
   },
   {
    "broj": "4",
-   "naslov": null,
+   "naslov": "Predmet lizinga",
    "deo": null,
    "glava": null,
-   "odeljak": "4) primalac lizinga ima pravo da produži rok trajanja ugovora o lizingu;*",
+   "odeljak": "OSNOVNE ODREDBE",
    "pododeljak": null,
    "stavovi": [
     {
@@ -82,7 +97,7 @@
    "naslov": "Obaveštenje isporučioca",
    "deo": null,
    "glava": null,
-   "odeljak": "4) primalac lizinga ima pravo da produži rok trajanja ugovora o lizingu;*",
+   "odeljak": "OSNOVNE ODREDBE",
    "pododeljak": null,
    "stavovi": [
     {
@@ -103,7 +118,7 @@
    "naslov": "Ugovor o lizingu i ugovor o isporuci*",
    "deo": null,
    "glava": null,
-   "odeljak": "4) primalac lizinga ima pravo da produži rok trajanja ugovora o lizingu;*",
+   "odeljak": "OSNOVNE ODREDBE",
    "pododeljak": null,
    "stavovi": [
     {
@@ -150,6 +165,16 @@
      "tekst": "Ugovor o isporuci obavezno sadrži: precizno određenje predmeta isporuke, cenu, mesto, način i rok isporuke, obaveštenje o tome da se predmet pribavlja radi izvršenja ugovora o lizingu, kao i označenje lica koje u tom ugovoru ima svojstvo primaoca lizinga.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-6/st-9"
+    },
+    {
+     "tekst": "Primalac lizinga odobrava ugovor o isporuci, u delu koji se odnosi na određenje predmeta lizinga, cenu, mesto, rok i način isporuke tog predmeta, potpisivanjem ugovora o isporuci.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-6/st-10"
+    },
+    {
+     "tekst": "Ugovor o isporuci mora biti zaključen u pisanoj formi.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-6/st-11"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-6"
@@ -159,7 +184,7 @@
    "naslov": "Lizing naknada",
    "deo": null,
    "glava": null,
-   "odeljak": "Ugovor o isporuci mora biti zaključen u pisanoj formi.*",
+   "odeljak": "OSNOVNE ODREDBE",
    "pododeljak": null,
    "stavovi": [
     {
@@ -180,13 +205,33 @@
    "naslov": "Shodna primena*",
    "deo": null,
    "glava": null,
-   "odeljak": "Ugovor o isporuci mora biti zaključen u pisanoj formi.*",
+   "odeljak": "OSNOVNE ODREDBE",
    "pododeljak": null,
    "stavovi": [
     {
      "tekst": "Odredbe zakona kojim se uređuju privredna društva shodno se primenjuju na davaoce lizinga, osim ako ovim zakonom nije drukčije određeno.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-8/st-1"
+    },
+    {
+     "tekst": "Na obligaciono – pravne odnose subjekata u poslu finansijskog lizinga primenjuju se odredbe zakona kojim se uređuju obligacioni odnosi, ako ovim zakonom nije drukčije određeno.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-8/st-2"
+    },
+    {
+     "tekst": "Narodna banka Srbije, na osnovu nadležnosti utvrđenih ovim zakonom, donosi konačna rešenja kojima odlučuje o pravima, obavezama i pravnim interesima pravnih i fizičkih lica određenih ovim zakonom.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-8/st-3"
+    },
+    {
+     "tekst": "Na postupak donošenja rešenja iz stava 3. ovog člana primenjuju se odredbe zakona kojim je uređen opšti upravni postupak, ako ovim zakonom nije drukčije određeno.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-8/st-4"
+    },
+    {
+     "tekst": "U upravnom sporu protiv konačnog rešenja iz stava 3. ovog člana sud ne može rešiti upravnu stvar.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-8/st-5"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-8"
@@ -229,6 +274,21 @@
      "tekst": "Pored delatnosti iz stava 2. ovog člana, davalac lizinga može obavljati delatnost davanja u zakup vraćenih predmeta lizinga, kao i delatnosti koje se uobičajeno obavljaju uz delatnost finansijskog lizinga (usluge obuke primaoca lizinga u vezi sa korišćenjem predmeta lizinga, usluge montaže, demontaže, usluge servisiranja predmeta lizinga, nabavka rezervnih delova i sl.). *",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-10/st-3"
+    },
+    {
+     "tekst": "Davalac lizinga može, uz naknadu, otuđivati predmete lizinga koji su mu vraćeni u državinu, po prestanku ugovora o lizingu, odnosno ugovora o zakupu.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10/st-4"
+    },
+    {
+     "tekst": "Davalac lizinga ne može odobravati novčane zajmove.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10/st-5"
+    },
+    {
+     "tekst": "Posao finansijskog lizinga može obavljati samo privredno društvo koje ispunjava uslove iz stava 1. ovog člana.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10/st-6"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-10"
@@ -238,7 +298,7 @@
    "naslov": "Osnivački i osnovni kapital*",
    "deo": null,
    "glava": null,
-   "odeljak": "Posao finansijskog lizinga može obavljati samo privredno društvo koje ispunjava uslove iz stava 1. ovog člana.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -270,6 +330,11 @@
      "tekst": "Davalac lizinga je dužan da u svom poslovanju obezbedi da mu novčani deo osnovnog kapitala uvek bude u iznosu koji nije manji od iznosa iz st. 3. i 4. ovog člana, prema zvaničnom srednjem kursu dinara na dan obračuna.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-10a/st-6"
+    },
+    {
+     "tekst": "Narodna banka Srbije može propisati kriterijume za utvrđivanje elemenata i visine kapitala iz stava 6. ovog člana.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10a/st-7"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-10a"
@@ -279,13 +344,31 @@
    "naslov": "Organi*",
    "deo": null,
    "glava": null,
-   "odeljak": "Narodna banka Srbije može propisati kriterijume za utvrđivanje elemenata i visine kapitala iz stava 6. ovog člana.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
      "tekst": "Organi davaoca lizinga su:*",
-     "tacke": [],
+     "tacke": [
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10b/st-1/t-1",
+       "tekst": "1) skupština;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10b/st-1/t-2",
+       "tekst": "2) upravni odbor;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10b/st-1/t-3",
+       "tekst": "3) izvršni odbor.*"
+      }
+     ],
      "id": "zakon-o-finansijskom-lizingu/cl-10b/st-1"
+    },
+    {
+     "tekst": "Davalac lizinga može imati i druge organe.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10b/st-2"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-10b"
@@ -295,7 +378,7 @@
    "naslov": "Skupština*",
    "deo": null,
    "glava": null,
-   "odeljak": "Davalac lizinga može imati i druge organe.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -372,13 +455,18 @@
    "naslov": "Organi upravljanja*",
    "deo": null,
    "glava": null,
-   "odeljak": "Davalac lizinga može imati i druge organe.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
      "tekst": "Organi upravljanja davaoca lizinga su upravni odbor i izvršni odbor.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-10g/st-1"
+    },
+    {
+     "tekst": "Organi upravljanja davaoca lizinga su odgovorni za zakonitost poslovanja davaoca lizinga.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10g/st-2"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-10g"
@@ -388,7 +476,7 @@
    "naslov": "Sastav Upravnog odbora*",
    "deo": null,
    "glava": null,
-   "odeljak": "Organi upravljanja davaoca lizinga su odgovorni za zakonitost poslovanja davaoca lizinga.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -410,6 +498,16 @@
      "tekst": "Indirektno vlasništvo označava mogućnost efektivnog ostvarivanja vlasničkih prava u davaocu lizinga od strane lica koje nema direktno vlasništvo u tom davaocu lizinga, a koje koristi vlasništvo koje drugo lice direktno ima u tom davaocu lizinga.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-10d/st-4"
+    },
+    {
+     "tekst": "Član upravnog odbora može biti zaposlen u davaocu lizinga, i to samo u svojstvu člana upravnog odbora.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10d/st-5"
+    },
+    {
+     "tekst": "Član upravnog odbora davaoca lizinga mora imati dobru poslovnu reputaciju i odgovarajuće kvalifikacije, propisane ovim zakonom i aktom Narodne banke Srbije.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10d/st-6"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-10d"
@@ -419,13 +517,79 @@
    "naslov": "Delokrug Upravnog odbora*",
    "deo": null,
    "glava": null,
-   "odeljak": "Član upravnog odbora davaoca lizinga mora imati dobru poslovnu reputaciju i odgovarajuće kvalifikacije, propisane ovim zakonom i aktom Narodne banke Srbije.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
      "tekst": "Upravni odbor davaoca lizinga odgovoran je za upravljanje rizicima u davaocu lizinga.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-1"
+    },
+    {
+     "tekst": "Upravni odbor davaoca lizinga:*",
+     "tacke": [
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-1",
+       "tekst": "1) saziva sednice skupštine;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-2",
+       "tekst": "2) priprema predlog odluka za skupštinu davaoca lizinga i odgovoran je za sprovođenje tih odluka;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-3",
+       "tekst": "3) predlaže skupštini usvajanje i sprovođenje poslovne politike;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-4",
+       "tekst": "4) imenuje i razrešava predsednika i članove izvršnog odbora;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-5",
+       "tekst": "5) nadzire rad izvršnog odbora;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-6",
+       "tekst": "6) usvaja tromesečne i godišnje izveštaje izvršnog odbora o poslovanju i podnosi skupštini usvojeni godišnji izveštaj na konačno usvajanje;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-7",
+       "tekst": "7) obaveštava Narodnu banku Srbije i druge nadležne organe o utvrđenim nepravilnostima;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-8",
+       "tekst": "8) usvaja organizacionu strukturu;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-9",
+       "tekst": "9) utvrđuje iznose do kojih izvršni odbor može odlučivati o plasmanima i zaduživanju i odlučuje o plasmanima i zaduživanju preko tih iznosa;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-10",
+       "tekst": "10) usvaja program i plan interne revizije;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-11",
+       "tekst": "11) uspostavlja sistem unutrašnjih kontrola;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-12",
+       "tekst": "12) utvrđuje sistem za upravljanje rizicima;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-13",
+       "tekst": "13) donosi odluke o poveravanju poslova iz člana 13i stav 6. i člana 13j stav 5. ovog zakona;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-14",
+       "tekst": "14) predlaže skupštini eksternog revizora i razmatra izveštaje eksterne i interne revizije;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2/t-15",
+       "tekst": "15) obavlja druge poslove u skladu sa statutom.*"
+      }
+     ],
+     "id": "zakon-o-finansijskom-lizingu/cl-10đ/st-2"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-10đ"
@@ -435,7 +599,7 @@
    "naslov": "Sednice Upravnog odbora*",
    "deo": null,
    "glava": null,
-   "odeljak": "15) obavlja druge poslove u skladu sa statutom.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -456,7 +620,7 @@
    "naslov": "Sastav izvršnog odbora*",
    "deo": null,
    "glava": null,
-   "odeljak": "15) obavlja druge poslove u skladu sa statutom.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -473,6 +637,21 @@
      "tekst": "U zaključenju pravnih poslova i pri preduzimanju drugih pravnih radnji u ime i za račun davaoca lizinga, predsednik izvršnog odbora davaoca lizinga dužan je da obezbedi potpis jednog člana tog odbora.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-10ž/st-3"
+    },
+    {
+     "tekst": "Članovi izvršnog odbora davaoca lizinga su u radnom odnosu u davaocu lizinga na neodređeno vreme sa punim radnim vremenom.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10ž/st-4"
+    },
+    {
+     "tekst": "Članovi izvršnog odbora davaoca lizinga moraju imati odgovarajuće kvalifikacije, koje propisuje Narodna banka Srbije, u smislu člana 13v stav 3. ovog zakona.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10ž/st-5"
+    },
+    {
+     "tekst": "Član upravnog odbora davaoca lizinga ne može biti član izvršnog odbora davaoca lizinga.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10ž/st-6"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-10ž"
@@ -482,13 +661,64 @@
    "naslov": "Delokrug Izvršnog odbora*",
    "deo": null,
    "glava": null,
-   "odeljak": "Član upravnog odbora davaoca lizinga ne može biti član izvršnog odbora davaoca lizinga.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
      "tekst": "Izvršni odbor davaoca lizinga:*",
-     "tacke": [],
+     "tacke": [
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1/t-1",
+       "tekst": "1) sprovodi odluke skupštine i upravnog odbora;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1/t-2",
+       "tekst": "2) obezbeđuje zakonitost rada davaoca lizinga;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1/t-3",
+       "tekst": "3) odlučuje o plasmanima i zaduživanju davaoca lizinga do iznosa koji utvrdi upravni odbor;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1/t-4",
+       "tekst": "4) predlaže upravnom odboru opšte uslove poslovanja davaoca lizinga, kao i njihove izmene i dopune;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1/t-5",
+       "tekst": "5) identifikuje i meri rizike kojima je davalac lizinga izložen u svom poslovanju, sprovodi principe i procedure upravljanja rizikom koje odobri upravni odbor;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1/t-6",
+       "tekst": "6) sprovodi procedure nadzora nad poslovanjem, redovno ih procenjuje i po potrebi unapređuje u skladu sa poslovnom politikom davaoca lizinga;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1/t-7",
+       "tekst": "7) obaveštava upravni odbor o svim postupanjima koja nisu u skladu sa propisima i drugim aktima davaoca lizinga;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1/t-8",
+       "tekst": "8) podnosi upravnom odboru tromesečne i godišnje izveštaje o poslovanju, bilanse stanja i bilanse uspeha davaoca lizinga;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1/t-9",
+       "tekst": "9) odlučuje o pitanjima koja nisu u delokrugu skupštine i upravnog odbora;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1/t-10",
+       "tekst": "10) obavlja druge poslove u skladu sa statutom.*"
+      }
+     ],
      "id": "zakon-o-finansijskom-lizingu/cl-10z/st-1"
+    },
+    {
+     "tekst": "Poslove iz stava 1. tačka 5) ovog člana davalac lizinga može poveriti drugom licu u finansijskom sektoru čije je sedište na teritoriji Republike Srbije.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10z/st-2"
+    },
+    {
+     "tekst": "Poveravanjem poslova iz stava 2. ovog člana, izvršni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-10z/st-3"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-10z"
@@ -498,7 +728,7 @@
    "naslov": "Primalac lizinga",
    "deo": null,
    "glava": null,
-   "odeljak": "Poveravanjem poslova iz stava 2. ovog člana, izvršni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -514,7 +744,7 @@
    "naslov": "Isporučilac predmeta lizinga",
    "deo": null,
    "glava": null,
-   "odeljak": "Poveravanjem poslova iz stava 2. ovog člana, izvršni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -530,15 +760,9 @@
    "naslov": null,
    "deo": null,
    "glava": null,
-   "odeljak": "Poveravanjem poslova iz stava 2. ovog člana, izvršni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*",
+   "odeljak": "SUBJEKTI U POSLU FINANSIJSKOG LIZINGA",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Glava IIA*",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-13/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-13"
   },
   {
@@ -652,6 +876,11 @@
      "tekst": "Ako Narodna banka Srbije odbije zahtev iz stava 1. ovog člana, lice koje je podnelo taj zahtev ne može podneti novi zahtev za izdavanje dozvole za obavljanje poslova finansijskog lizinga u roku od godinu dana od dana odbijanja zahteva.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-13a/st-10"
+    },
+    {
+     "tekst": "Narodna banka Srbije može ukinuti rešenje kojim je izdala dozvolu za obavljanje poslova finansijskog lizinga, ako utvrdi da više nisu ispunjeni uslovi na osnovu kojih je doneto to rešenje.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13a/st-11"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-13a"
@@ -661,7 +890,7 @@
    "naslov": "Saglasnost za sticanje vlasništva nad udelima/akcijama davaoca lizinga*",
    "deo": null,
    "glava": null,
-   "odeljak": "Narodna banka Srbije može ukinuti rešenje kojim je izdala dozvolu za obavljanje poslova finansijskog lizinga, ako utvrdi da više nisu ispunjeni uslovi na osnovu kojih je doneto to rešenje.*",
+   "odeljak": "DOZVOLA ZA OBAVLJANJE POSLOVA FINANSIJSKOG LIZINGA I NADZOR NAD OBAVLJANJEM TIH POSLOVA*",
    "pododeljak": null,
    "stavovi": [
     {
@@ -729,7 +958,7 @@
    "naslov": "Saglasnost na imenovanje članova upravnog odbora, odnosno članova izvršnog odbora*",
    "deo": null,
    "glava": null,
-   "odeljak": "Narodna banka Srbije može ukinuti rešenje kojim je izdala dozvolu za obavljanje poslova finansijskog lizinga, ako utvrdi da više nisu ispunjeni uslovi na osnovu kojih je doneto to rešenje.*",
+   "odeljak": "DOZVOLA ZA OBAVLJANJE POSLOVA FINANSIJSKOG LIZINGA I NADZOR NAD OBAVLJANJEM TIH POSLOVA*",
    "pododeljak": null,
    "stavovi": [
     {
@@ -811,13 +1040,35 @@
    "naslov": "Obaveza obaveštavanja Narodne banke Srbije*",
    "deo": null,
    "glava": null,
-   "odeljak": "Narodna banka Srbije može ukinuti rešenje kojim je izdala dozvolu za obavljanje poslova finansijskog lizinga, ako utvrdi da više nisu ispunjeni uslovi na osnovu kojih je doneto to rešenje.*",
+   "odeljak": "DOZVOLA ZA OBAVLJANJE POSLOVA FINANSIJSKOG LIZINGA I NADZOR NAD OBAVLJANJEM TIH POSLOVA*",
    "pododeljak": null,
    "stavovi": [
     {
      "tekst": "Davalac lizinga je dužan da Narodnoj banci Srbije dostavlja:*",
-     "tacke": [],
+     "tacke": [
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-13g/st-1/t-1",
+       "tekst": "1) godišnje finansijske izveštaje o poslovanju, sa izveštajem ovlašćenog eksternog revizora – u roku od 120 dana od završetka kalendarske godine za koju se dostavlja izveštaj;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-13g/st-1/t-2",
+       "tekst": "2) obaveštenje o statusnim i drugim promenama koje se registruju u Registru privrednih subjekata – u roku od deset radnih dana od dana nastanka te promene;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-13g/st-1/t-3",
+       "tekst": "3) druge podatke propisane ovim zakonom i podzakonskim aktima donetim na osnovu ovog zakona – u propisanim rokovima;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-13g/st-1/t-4",
+       "tekst": "4) druge podatke na zahtev Narodne banke Srbije – u roku određenom u zahtevu Narodne banke Srbije.*"
+      }
+     ],
      "id": "zakon-o-finansijskom-lizingu/cl-13g/st-1"
+    },
+    {
+     "tekst": "Narodna banka Srbije propisuje sadržinu i oblik izveštaja, kao i način njihovog dostavljanja i rokove iz stava 1. tač. 3) i 4) ovog člana.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13g/st-2"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-13g"
@@ -827,7 +1078,7 @@
    "naslov": "Eksterni revizor*",
    "deo": null,
    "glava": null,
-   "odeljak": "Narodna banka Srbije propisuje sadržinu i oblik izveštaja, kao i način njihovog dostavljanja i rokove iz stava 1. tač. 3) i 4) ovog člana.*",
+   "odeljak": "DOZVOLA ZA OBAVLJANJE POSLOVA FINANSIJSKOG LIZINGA I NADZOR NAD OBAVLJANJEM TIH POSLOVA*",
    "pododeljak": null,
    "stavovi": [
     {
@@ -863,7 +1114,7 @@
    "naslov": "Sredstva rezerve*",
    "deo": null,
    "glava": null,
-   "odeljak": "Narodna banka Srbije propisuje sadržinu i oblik izveštaja, kao i način njihovog dostavljanja i rokove iz stava 1. tač. 3) i 4) ovog člana.*",
+   "odeljak": "DOZVOLA ZA OBAVLJANJE POSLOVA FINANSIJSKOG LIZINGA I NADZOR NAD OBAVLJANJEM TIH POSLOVA*",
    "pododeljak": null,
    "stavovi": [
     {
@@ -875,6 +1126,11 @@
      "tekst": "Propisom iz stava 1. ovog člana, Narodna banka Srbije će propisati i način utvrđivanja osnovice za obračun sredstava rezerve, visinu stope po kojoj se obračunavaju sredstva rezerve, rokove u kojima se vrši obračun i izdvajanje tih sredstava, kao i način i rokove za dostavljanje izveštaja Narodnoj banci Srbije o obračunatim i izdvojenim sredstvima rezerve.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-13đ/st-2"
+    },
+    {
+     "tekst": "Sredstva rezerve iz stava 1. ovog člana ne mogu biti predmet prinudne naplate.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13đ/st-3"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-13đ"
@@ -884,7 +1140,7 @@
    "naslov": "Minimalni uslovi za zaključenje ugovora o lizingu*",
    "deo": null,
    "glava": null,
-   "odeljak": "Sredstva rezerve iz stava 1. ovog člana ne mogu biti predmet prinudne naplate.*",
+   "odeljak": "DOZVOLA ZA OBAVLJANJE POSLOVA FINANSIJSKOG LIZINGA I NADZOR NAD OBAVLJANJEM TIH POSLOVA*",
    "pododeljak": null,
    "stavovi": [
     {
@@ -973,6 +1229,11 @@
      "tekst": "Novčana kazna iz stava 5. ovog člana licu koje obavlja funkciju člana upravnog, odnosno člana izvršnog odbora davaoca lizinga, ne može biti manja od zarade koja je tom licu isplaćena u prethodnom mesecu, ni veća od zbira zarada isplaćenih tom licu u prethodnih šest meseci.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-13ž/st-7"
+    },
+    {
+     "tekst": "Narodna banka Srbije propisuje bliže uslove i način vršenja nadzora nad obavljanjem poslova davaoca lizinga i izricanja mera određenih ovim članom.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13ž/st-8"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-13ž"
@@ -982,7 +1243,7 @@
    "naslov": "Oduzimanje dozvole za obavljanje poslova finansijskog lizinga*",
    "deo": null,
    "glava": null,
-   "odeljak": "Narodna banka Srbije propisuje bliže uslove i način vršenja nadzora nad obavljanjem poslova davaoca lizinga i izricanja mera određenih ovim članom.*",
+   "odeljak": "**Službeni glasnik RS, broj 31/2011",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1059,7 +1320,7 @@
    "naslov": "Praćenje i merenje rizika, upravljanje rizicima, sistem i poslovi unutrašnje kontrole*",
    "deo": null,
    "glava": null,
-   "odeljak": "Narodna banka Srbije propisuje bliže uslove i način vršenja nadzora nad obavljanjem poslova davaoca lizinga i izricanja mera određenih ovim članom.*",
+   "odeljak": "**Službeni glasnik RS, broj 31/2011",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1128,6 +1389,21 @@
      "tekst": "Narodna banka Srbije može da propiše bliže kriterijume za identifikaciju, merenje i procenu rizika kojima je izložen davalac lizinga u svom poslovanju, uključujući i način izračunavanja pojedinih pokazatelja poslovanja davaoca lizinga u vezi sa upravljanjem rizicima i ograničenja koja se odnose na te rizike.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-13i/st-5"
+    },
+    {
+     "tekst": "Poslove identifikovanja, merenja, procene i upravljanje rizicima, davalac lizinga može poveriti drugom licu u finansijskom sektoru čije je sedište na teritoriji Republike Srbije.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13i/st-6"
+    },
+    {
+     "tekst": "Lice u finansijskom sektoru, u smislu stava 6. ovog člana, ima značenje utvrđeno zakonom kojim se uređuje poslovanje banaka.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13i/st-7"
+    },
+    {
+     "tekst": "Poveravanjem poslova iz stava 6. ovog člana, upravni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13i/st-8"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-13i"
@@ -1137,13 +1413,60 @@
    "naslov": "Interna revizija*",
    "deo": null,
    "glava": null,
-   "odeljak": "Poveravanjem poslova iz stava 6. ovog člana, upravni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*",
+   "odeljak": "**Službeni glasnik RS, broj 31/2011",
    "pododeljak": null,
    "stavovi": [
     {
      "tekst": "U davaocu lizinga obavljaju se poslovi interne revizije.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-13j/st-1"
+    },
+    {
+     "tekst": "Poslovi interne revizije obuhvataju naročito:*",
+     "tacke": [
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-13j/st-2/t-1",
+       "tekst": "1) ocenu adekvatnosti i pouzdanosti sistema unutrašnje kontrole davaoca lizinga;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-13j/st-2/t-2",
+       "tekst": "2) predlaganje uslova pod kojima se rizici na odgovarajući način identifikuju i kontrolišu;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-13j/st-2/t-3",
+       "tekst": "3) utvrđivanje slabosti u poslovanju davaoca lizinga i zaposlenih;*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-13j/st-2/t-4",
+       "tekst": "4) kontrolu tačnosti prikaza politika upravljanja rizicima i sistema unutrašnjih kontrola koji se dostavljaju Narodnoj banci Srbije.*"
+      }
+     ],
+     "id": "zakon-o-finansijskom-lizingu/cl-13j/st-2"
+    },
+    {
+     "tekst": "Davalac lizinga je dužan da obezbedi internu reviziju sa zadatkom da ispituje, ocenjuje i prati adekvatnost i efikasnost sistema internih kontrola, u skladu sa ovim zakonom.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13j/st-3"
+    },
+    {
+     "tekst": "Narodna banka Srbije može da propiše bliže uslove i način vršenja interne revizije.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13j/st-4"
+    },
+    {
+     "tekst": "Poslove interne revizije, davalac lizinga može poveriti drugom licu u finansijskom sektoru čije je sedište na teritoriji Republike Srbije.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13j/st-5"
+    },
+    {
+     "tekst": "Lice u finansijskom sektoru, u smislu stava 5. ovog člana, ima značenje utvrđeno zakonom kojim se uređuje poslovanje banaka.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13j/st-6"
+    },
+    {
+     "tekst": "Poveravanjem poslova iz stava 5. ovog člana, upravni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-13j/st-7"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-13j"
@@ -1153,7 +1476,7 @@
    "naslov": "Stečaj i likvidacija davaoca lizinga*",
    "deo": null,
    "glava": null,
-   "odeljak": "Poveravanjem poslova iz stava 5. ovog člana, upravni odbor davaoca lizinga se ne oslobađa odgovornosti za zakonitost obavljanja tih poslova u skladu sa ovim zakonom.*",
+   "odeljak": "**Službeni glasnik RS, broj 31/2011",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1196,6 +1519,11 @@
      "tekst": "Davalac lizinga je dužan da prema specifikaciji primaoca lizinga pribavi predmet lizinga od isporučioca koga je odredio primalac lizinga.",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-14/st-1"
+    },
+    {
+     "tekst": "Davalac lizinga ne može opteretiti hipotekom nepokretnost koju je dao u finansijski lizing.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-14/st-2"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-14"
@@ -1205,7 +1533,7 @@
    "naslov": "Zaštita u slučaju stečaja primaoca lizinga",
    "deo": null,
    "glava": null,
-   "odeljak": "Davalac lizinga ne može opteretiti hipotekom nepokretnost koju je dao u finansijski lizing.*",
+   "odeljak": "PRAVA I OBAVEZE DAVAOCA LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1226,7 +1554,7 @@
    "naslov": "Isključenje odgovornosti za materijalne nedostatke",
    "deo": null,
    "glava": null,
-   "odeljak": "Davalac lizinga ne može opteretiti hipotekom nepokretnost koju je dao u finansijski lizing.*",
+   "odeljak": "PRAVA I OBAVEZE DAVAOCA LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1242,7 +1570,7 @@
    "naslov": "Isključenje odgovornosti za štetu prouzrokovanu predmetom lizinga",
    "deo": null,
    "glava": null,
-   "odeljak": "Davalac lizinga ne može opteretiti hipotekom nepokretnost koju je dao u finansijski lizing.*",
+   "odeljak": "PRAVA I OBAVEZE DAVAOCA LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1258,7 +1586,7 @@
    "naslov": "Odgovornost za pravne nedostatke",
    "deo": null,
    "glava": null,
-   "odeljak": "Davalac lizinga ne može opteretiti hipotekom nepokretnost koju je dao u finansijski lizing.*",
+   "odeljak": "PRAVA I OBAVEZE DAVAOCA LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1274,7 +1602,7 @@
    "naslov": "Obaveštavanje davaoca lizinga",
    "deo": null,
    "glava": null,
-   "odeljak": "Davalac lizinga ne može opteretiti hipotekom nepokretnost koju je dao u finansijski lizing.*",
+   "odeljak": "PRAVA I OBAVEZE DAVAOCA LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1305,7 +1633,7 @@
    "naslov": "Sankcije pravnih nedostataka",
    "deo": null,
    "glava": null,
-   "odeljak": "Davalac lizinga ne može opteretiti hipotekom nepokretnost koju je dao u finansijski lizing.*",
+   "odeljak": "PRAVA I OBAVEZE DAVAOCA LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1336,7 +1664,7 @@
    "naslov": "Ugovorno ograničenje ili isključenje odgovornosti davaoca lizinga",
    "deo": null,
    "glava": null,
-   "odeljak": "Davalac lizinga ne može opteretiti hipotekom nepokretnost koju je dao u finansijski lizing.*",
+   "odeljak": "PRAVA I OBAVEZE DAVAOCA LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1352,7 +1680,7 @@
    "naslov": "Prenos prava svojine na predmetu lizinga",
    "deo": null,
    "glava": null,
-   "odeljak": "Davalac lizinga ne može opteretiti hipotekom nepokretnost koju je dao u finansijski lizing.*",
+   "odeljak": "PRAVA I OBAVEZE DAVAOCA LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -1917,13 +2245,7 @@
    "glava": null,
    "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Prestao je da važi (vidi član 11. Zakona - 99/2011-8)",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-44/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-44"
   },
   {
@@ -1933,13 +2255,7 @@
    "glava": null,
    "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Prestao je da važi član 44a koji je dodat u broju 61/2005 (vidi član 11. Zakona - 99/2011-8)",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-44a/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-44a"
   },
   {
@@ -1986,13 +2302,7 @@
    "glava": null,
    "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Prestao je da važi (vidi član 11. Zakona - 99/2011-8)",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-47/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-47"
   },
   {
@@ -2043,6 +2353,11 @@
      "tekst": "Za štetu koju treće savesno lice pretrpi usled neispunjenja obaveze upisa iz stava 1. ovog člana, odgovara davalac lizinga, a sa njim solidarno i primalac lizinga ako je ugovorom o finansijskom lizingu određeno da i on može da podnese zahtev za upis u Registar.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-49/st-3"
+    },
+    {
+     "tekst": "Zahtev za upis zabeležbe spora radi zaštite prava i interesa u vezi sa predmetom finansijskog lizinga ili ugovorom o finansijskom lizingu može podneti svako zainteresovano lice.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-49/st-4"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-49"
@@ -2052,7 +2367,7 @@
    "naslov": "Podaci sadržani u Registru*",
    "deo": null,
    "glava": null,
-   "odeljak": "Zahtev za upis zabeležbe spora radi zaštite prava i interesa u vezi sa predmetom finansijskog lizinga ili ugovorom o finansijskom lizingu može podneti svako zainteresovano lice.*",
+   "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
@@ -2094,22 +2409,37 @@
      "tekst": "Ako je subjekt u poslu finansijskog lizinga domaće pravno lice, podaci iz stava 1. tačka 1. ovog člana odnose se na poslovno ime i matični broj, a ako je subjekt u poslu finansijskog lizinga strano pravno lice podaci iz stava 1. tačka 1. ovog člana odnose se na poslovno ime, oznaku pod kojom se vodi u stranom registru privrednih subjekata, naziv tog registra i naziv države u kojoj se nalazi njegovo sedište.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-50/st-3"
+    },
+    {
+     "tekst": "U Registar se upisuju i sve promene podataka iz stava 1. ovog člana.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-50/st-4"
+    },
+    {
+     "tekst": "U Registru ostaje trag o podacima iz stava 1. ovoga člana koji su brisani iz Registra.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-50/st-5"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-50"
   },
   {
    "broj": "51",
-   "naslov": "U Registru ostaje trag o podacima iz stava 1. ovoga člana koji su brisani iz Registra.*",
+   "naslov": null,
    "deo": null,
    "glava": null,
-   "odeljak": "U Registar se upisuju i sve promene podataka iz stava 1. ovog člana.*",
+   "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
    "stavovi": [
     {
      "tekst": "Dokumentacija na osnovu koje je izvršen upis u Registar je sastavni deo Registra do njenog prevođenja u elektronsku formu.*",
      "tacke": [],
      "id": "zakon-o-finansijskom-lizingu/cl-51/st-1"
+    },
+    {
+     "tekst": "Posle prevođenja dokumentacije iz stava 1. ovog člana u elektronsku formu i unošenja u Registar, ta dokumentacija se čuva u skladu sa propisima kojima se uređuje arhivska građa.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-51/st-2"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-51"
@@ -2119,15 +2449,9 @@
    "naslov": "Postupak upisa u Registar*",
    "deo": null,
    "glava": null,
-   "odeljak": "Posle prevođenja dokumentacije iz stava 1. ovog člana u elektronsku formu i unošenja u Registar, ta dokumentacija se čuva u skladu sa propisima kojima se uređuje arhivska građa.*",
+   "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Prestao je da važi član 51a koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-51a/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-51a"
   },
   {
@@ -2135,15 +2459,9 @@
    "naslov": null,
    "deo": null,
    "glava": null,
-   "odeljak": "Posle prevođenja dokumentacije iz stava 1. ovog člana u elektronsku formu i unošenja u Registar, ta dokumentacija se čuva u skladu sa propisima kojima se uređuje arhivska građa.*",
+   "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Prestao je da važi član 51b koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-51b/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-51b"
   },
   {
@@ -2151,15 +2469,9 @@
    "naslov": null,
    "deo": null,
    "glava": null,
-   "odeljak": "Posle prevođenja dokumentacije iz stava 1. ovog člana u elektronsku formu i unošenja u Registar, ta dokumentacija se čuva u skladu sa propisima kojima se uređuje arhivska građa.*",
+   "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Prestao je da važi član 51v koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-51v/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-51v"
   },
   {
@@ -2167,15 +2479,9 @@
    "naslov": null,
    "deo": null,
    "glava": null,
-   "odeljak": "Posle prevođenja dokumentacije iz stava 1. ovog člana u elektronsku formu i unošenja u Registar, ta dokumentacija se čuva u skladu sa propisima kojima se uređuje arhivska građa.*",
+   "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Prestao je da važi član 51g koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-51g/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-51g"
   },
   {
@@ -2183,15 +2489,9 @@
    "naslov": null,
    "deo": null,
    "glava": null,
-   "odeljak": "Posle prevođenja dokumentacije iz stava 1. ovog člana u elektronsku formu i unošenja u Registar, ta dokumentacija se čuva u skladu sa propisima kojima se uređuje arhivska građa.*",
+   "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Prestao je da važi član 51d koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-51d/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-51d"
   },
   {
@@ -2199,15 +2499,9 @@
    "naslov": null,
    "deo": null,
    "glava": null,
-   "odeljak": "Posle prevođenja dokumentacije iz stava 1. ovog člana u elektronsku formu i unošenja u Registar, ta dokumentacija se čuva u skladu sa propisima kojima se uređuje arhivska građa.*",
+   "odeljak": "REGISTAR FINANSIJSKOG LIZINGA",
    "pododeljak": null,
-   "stavovi": [
-    {
-     "tekst": "Prestao je da važi član 51đ koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)",
-     "tacke": [],
-     "id": "zakon-o-finansijskom-lizingu/cl-51đ/st-1"
-    }
-   ],
+   "stavovi": [],
    "id": "zakon-o-finansijskom-lizingu/cl-51đ"
   },
   {
@@ -2231,6 +2525,16 @@
       }
      ],
      "id": "zakon-o-finansijskom-lizingu/cl-51e/st-1"
+    },
+    {
+     "tekst": "Za privredni prestup iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu novčanom kaznom od 20.000 do 200.000 dinara.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-51e/st-2"
+    },
+    {
+     "tekst": "Za privredni prestup iz stava 1. ovog člana, pravnom licu sud može, uz kaznu, izreći i zaštitnu meru zabrane obavljanja delatnosti u trajanju od šest meseci do 10 godina.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-51e/st-3"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-51e"
@@ -2240,13 +2544,31 @@
    "naslov": "Prekršaji*",
    "deo": null,
    "glava": null,
-   "odeljak": "Za privredni prestup iz stava 1. ovog člana, pravnom licu sud može, uz kaznu, izreći i zaštitnu meru zabrane obavljanja delatnosti u trajanju od šest meseci do 10 godina.*",
+   "odeljak": "KAZNENE ODREDBE*",
    "pododeljak": null,
    "stavovi": [
     {
      "tekst": "Novčanom kaznom od 100.000 do 1.000.000 dinara kazniće se za prekršaj davalac lizinga ako:*",
-     "tacke": [],
+     "tacke": [
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-51ž/st-1/t-1",
+       "tekst": "1) Narodnoj banci Srbije ne dostavi dokumentaciju iz člana 13g i člana 13đ stav 2. ovog zakona na propisani način i u propisanim rokovima (član 13g i član 13đ stav 2);*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-51ž/st-1/t-2",
+       "tekst": "2) ne izdvaja sredstva rezerve saglasno propisu Narodne banke Srbije iz člana 13đ stav 1. ovog zakona (član 13đ stav 1);*"
+      },
+      {
+       "id": "zakon-o-finansijskom-lizingu/cl-51ž/st-1/t-3",
+       "tekst": "3) Agenciji ne podnese dokumentaciju iz člana 13a stav 9, člana 13b stav 8. i člana 49. stav 1. ovog zakona, u propisanim rokovima (član 13a stav 9, član 13b stav 8. i član 49. stav 1).*"
+      }
+     ],
      "id": "zakon-o-finansijskom-lizingu/cl-51ž/st-1"
+    },
+    {
+     "tekst": "Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u davaocu lizinga novčanom kaznom od 10.000 do 50.000 dinara.*",
+     "tacke": [],
+     "id": "zakon-o-finansijskom-lizingu/cl-51ž/st-2"
     }
    ],
    "id": "zakon-o-finansijskom-lizingu/cl-51ž"
@@ -2438,8 +2760,44 @@
    "tekst": "Brisan je (vidi član 10. Zakona - 31/2011-139)"
   },
   {
+   "posle_clana": "44",
+   "tekst": "Prestao je da važi (vidi član 11. Zakona - 99/2011-8)"
+  },
+  {
+   "posle_clana": "44a",
+   "tekst": "Prestao je da važi član 44a koji je dodat u broju 61/2005 (vidi član 11. Zakona - 99/2011-8)"
+  },
+  {
+   "posle_clana": "47",
+   "tekst": "Prestao je da važi (vidi član 11. Zakona - 99/2011-8)"
+  },
+  {
    "posle_clana": "50",
    "tekst": "Brisan je podnaslov iznad člana 51. (vidi član 9. Zakona – 61/2005-26)"
+  },
+  {
+   "posle_clana": "51a",
+   "tekst": "Prestao je da važi član 51a koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)"
+  },
+  {
+   "posle_clana": "51b",
+   "tekst": "Prestao je da važi član 51b koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)"
+  },
+  {
+   "posle_clana": "51v",
+   "tekst": "Prestao je da važi član 51v koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)"
+  },
+  {
+   "posle_clana": "51g",
+   "tekst": "Prestao je da važi član 51g koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)"
+  },
+  {
+   "posle_clana": "51d",
+   "tekst": "Prestao je da važi član 51d koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)"
+  },
+  {
+   "posle_clana": "51đ",
+   "tekst": "Prestao je da važi član 51đ koji je dodat u broju 61/2005 (vidi čl. 48. i 49. Zakona - 99/2011-9)"
   }
  ]
 }

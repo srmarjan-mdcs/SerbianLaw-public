@@ -790,9 +790,7 @@ o zdravlju bilja
 
 ###### Član 62
 
-<a id="cl62-st1"></a>Zamena biljnog pasoša
-
-###### Član 63
+###### Član 63 – Zamena biljnog pasoša
 
 <a id="cl63-st1"></a>Ako se pošiljka deli na više pojedinačnih pošiljki ili se više pojedinačnih pošiljki ili njihovih delova združuje u jednu pošiljku, odnosno ako se zdravstveno stanje pošiljke promeni, izdaje se zamena biljnog pasoša za novu pošiljku .
 

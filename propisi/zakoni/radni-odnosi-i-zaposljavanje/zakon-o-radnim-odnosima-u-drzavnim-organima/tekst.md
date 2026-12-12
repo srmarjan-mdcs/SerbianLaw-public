@@ -30,8 +30,6 @@ o radnim odnosima u državnim organima
 
 <a id="cl4-st2"></a>Zaposleni u državnim organima i postavljena lica ne mogu se u obavljanju svojih poslova rukovoditi svojim političkim ubeđenjima niti ih mogu izražavati i zastupati.
 
-<a id="cl4-st3"></a>Prestao je da važi raniji stav 3. (vidi Odluku US – 49/2005-6).
-
 ###### Član 5
 
 <a id="cl5-st1"></a>Broj i struktura zaposlenih u državnom organu i postavljenih lica utvrđuju se aktom kojim se sistematizuju radna mesta u organu (u daljem tekstu: akt o sistematizaciji radnih mesta).
@@ -85,7 +83,7 @@ o radnim odnosima u državnim organima
 
 ###### Član 10a
 
-<a id="cl10a-st1"></a>Prestao je da važi raniji stav 1. (vidi Odluku US - 23/2013-39)
+<a id="cl10a-st1"></a>Radni odnos zasnovan na određeno vreme ne može da postane radni odnos na neodređeno vreme, ako ovim zakonom nije drukčije određeno.*
 
 ### III. PRIPRAVNICI
 
@@ -219,7 +217,9 @@ o radnim odnosima u državnim organima
 - 2) u okviru više školske spreme: viši saradnik i saradnik,
 - 3) u okviru srednje školske spreme: viši referent i referent.
 
-###### Član 28 – Zvanje savetnika i višeg savetnika može steći zaposleni u državnom organu čija se nadležnost prostire na celoj teritoriji Republike.*
+<a id="cl27-st2"></a>Zvanje savetnika i višeg savetnika može steći zaposleni u državnom organu čija se nadležnost prostire na celoj teritoriji Republike.*
+
+###### Član 28
 
 <a id="cl28-st1"></a>Zvanja u okviru visoke školske spreme stiču se pod sledećim uslovima:
 
@@ -234,7 +234,9 @@ o radnim odnosima u državnim organima
 
 <a id="cl28a-st2"></a>Zvanje višeg savetnika može steći do 5% zaposlenih s visokom školskom spremom u državnom organu. U državnom organu koji ima manje od dvadeset zaposlenih s visokom školskom spremom to zvanje može steći jedan zaposleni.*
 
-###### Član 29 – Izuzetno, uz prethodnu saglasnost odbora Vlade nadležnog za državne organe, zvanje višeg savetnika može se utvrditi za još najviše 5% zaposlenih.*
+<a id="cl28a-st3"></a>Izuzetno, uz prethodnu saglasnost odbora Vlade nadležnog za državne organe, zvanje višeg savetnika može se utvrditi za još najviše 5% zaposlenih.*
+
+###### Član 29
 
 <a id="cl29-st1"></a>U službi Vlade postoji zvanje republičkog savetnika.
 
@@ -296,9 +298,11 @@ o radnim odnosima u državnim organima
 
 <a id="cl35-st1"></a>Zaposleni koji je ocenjen najnižom ocenom gubi zvanje i prelazi u neposredno niže zvanje u okviru iste školske spreme, a ako takvo zvanje ne postoji, prelazi u najviše zvanje u okviru neposredno niže školske spreme.*
 
-#### Zaposleni kome je utvrđeno niže zvanje može biti raspoređen na drugo radno mesto, koje odgovara njegovom znanju i sposobnostima.*
+<a id="cl35-st2"></a>Zaposleni kome je utvrđeno niže zvanje može biti raspoređen na drugo radno mesto, koje odgovara njegovom znanju i sposobnostima.*
 
-###### Član 36 – Ako ne postoji odgovarajuće radno mesto na koje se može rasporediti, prestaje mu radni odnos.*
+<a id="cl35-st3"></a>Ako ne postoji odgovarajuće radno mesto na koje se može rasporediti, prestaje mu radni odnos.*
+
+###### Član 36
 
 <a id="cl36-st1"></a>Za sve zaposlene u državnim organima i postavljena lica vodi se evidencija o svim okolnostima vezanim za njihov rad (radni list).
 
@@ -316,11 +320,19 @@ o radnim odnosima u državnim organima
 
 <a id="cl36a-st1"></a>Radno vreme u državnom organu traje četrdeset časova u radnoj nedelji.*
 
-#### Raspored radnog vremena u službama predsednika Republike, Narodne skupštine i Ustavnog suda određuju lica ili tela određena aktima tih organa.*
+<a id="cl36a-st2"></a>Raspored radnog vremena u službama Vlade, ministarstvima, posebnim organizacijama, Republičkom javnom pravobranilaštvu i organima za prekršaje određuje Vlada.*
 
-###### Član 36b – Raspored radnog vremena u sudovima određuje predsednik Vrhovnog suda Srbije, a u javnim tužilaštvima - Republički javni tužilac.*
+<a id="cl36a-st3"></a>Raspored radnog vremena u službama predsednika Republike, Narodne skupštine i Ustavnog suda određuju lica ili tela određena aktima tih organa.*
+
+<a id="cl36a-st4"></a>Raspored radnog vremena u sudovima određuje predsednik Vrhovnog suda Srbije, a u javnim tužilaštvima - Republički javni tužilac.*
+
+###### Član 36b
 
 <a id="cl36b-st1"></a>Za svaku kalendarsku godinu zaposleni ima pravo na godišnji odmor u trajanju od najmanje 18 a najviše 25 radnih dana.*
+
+<a id="cl36b-st2"></a>Dužina godišnjeg odmora utvrđuje se u skladu sa kriterijumima utvrđenim posebnim kolektivnim ugovorom.*
+
+<a id="cl36b-st3"></a>Zaposleni sa navršenih 30 godina penzijskog staža ima pravo na godišnji odmor u trajanju od 30 radnih dana.*
 
 ### VIII. PLATE
 
@@ -334,17 +346,13 @@ o radnim odnosima u državnim organima
 
 <a id="cl37-st3"></a>Plata se prima i za vreme korišćenja godišnjeg odmora i za dane državnih praznika za koje je zakonom propisano da se ne radi.
 
-<a id="cl37-st4"></a>Čl. 38. do 41.
-
-###### Član 42 – Prestali su da važe (vidi član 15. Zakona - 34/2001-1)
+###### Član 42
 
 <a id="cl42-st1"></a>Izabrana lica, osim lica na stalnim funkcijama (sudije, javni tužioci), koja su pre izbora na funkciju ostvarila pravo na penziju imaju pravo na deo plate u visini razlike između njihove penzije i plate koju bi primali na toj funkciji da nisu ostvarili pravo na penziju.
 
 ###### Član 43
 
 <a id="cl43-st1"></a>Plata pripravnika u državnom organu, iznosi 80% od najniže plate u okviru zvanja za koje se pripravnik osposobljava.
-
-<a id="cl43-st2"></a>Čl. 44. do 49.
 
 ### IX. NAKNADE I DRUGA PRIMANJA
 
@@ -356,15 +364,11 @@ o radnim odnosima u državnim organima
 
 <a id="cl50-st3"></a>Visina naknade iz st. 1. i 2. ovog člana utvrđuje se aktom Vlade, u skladu sa zakonom.
 
-<a id="cl50-st4"></a>NAPOMENA IZDAVAČA: Prestao je da važi član 50. stav 2. u delu koji se odnosi na naknadu za regresiranje godišnjeg odmora i otpremninu povodom penzionisanja (vidi član 15. Zakona o platama u državnim organima i javnim službama - 34/2001-1).
-
 ###### Član 51
 
 <a id="cl51-st1"></a>Zaposleni u državnim organima i izabrana odnosno postavljena lica imaju pravo na naknadu materijalnih troškova: za dnevnice i noćenje na službenom putovanju, za upotrebu sopstvenog vozila u službene svrhe, za prevoz na rad i s rada, za selidbene troškove, za naknadu za ishranu u toku rada i za naknadu za odvojeni život.
 
 <a id="cl51-st2"></a>Visina, uslovi i način isplate naknada iz stava 1. ovog člana utvrđuje se aktom Vlade.
-
-<a id="cl51-st3"></a>NAPOMENA IZDAVAČA: Prestao je da važi član 51. stav 1. u delu koji se odnosi na naknadu za ishranu u toku rada (vidi član 15. Zakona o platama u državnim organima i javnim službama - 34/2001-1).
 
 ###### Član 52
 
@@ -409,7 +413,9 @@ o radnim odnosima u državnim organima
 - 3) neopravdan izostanak s posla jedan radni dan,*
 - 4) neobaveštavanje o propustima u vezi sa zaštitom na radu.
 
-###### Član 59 – Za povrede iz stava 1. ovog člana može se izreći novčana kazna u visini do 20% od jednomesečnog iznosa plate isplaćene za mesec u kome je odluka doneta.*
+<a id="cl58-st2"></a>Za povrede iz stava 1. ovog člana može se izreći novčana kazna u visini do 20% od jednomesečnog iznosa plate isplaćene za mesec u kome je odluka doneta.*
+
+###### Član 59
 
 <a id="cl59-st1"></a>Teže povrede radnih obaveza i dužnosti jesu:
 
@@ -444,7 +450,9 @@ o radnim odnosima u državnim organima
 
 <a id="cl60-st1"></a>Disciplinski postupak protiv zaposlenog vodi i disciplinsku meru izriče funkcioner koji rukovodi državnim organom.*
 
-###### Član 61 – Ovlašćenje za vođenje disciplinskog postupka i izricanje disciplinske mere može se preneti na drugog funkcionera iz državnog organa.*
+<a id="cl60-st2"></a>Ovlašćenje za vođenje disciplinskog postupka i izricanje disciplinske mere može se preneti na drugog funkcionera iz državnog organa.*
+
+###### Član 61
 
 ###### Član 62
 
@@ -458,17 +466,25 @@ o radnim odnosima u državnim organima
 
 <a id="cl62a-st1"></a>Disciplinski postupak je javan, s tim što se javnost može isključiti ako to zahteva potreba čuvanja državne ili druge propisane tajne.*
 
-#### O saslušanju zaposlenog i sprovođenju drugih dokaza u postupku vodi se zapisnik.*
+<a id="cl62a-st2"></a>Zaposleni čija se disciplinska odgovornost utvrđuje mora biti saslušan u disciplinskom postupku i mora mu se omogućiti odbrana.*
 
-###### Član 62b – U disciplinskom postupku shodno se primenjuju pravila upravnog postupka o usmenoj raspravi, dokazivanju, zapisniku i dostavljanju.*
+<a id="cl62a-st3"></a>O saslušanju zaposlenog i sprovođenju drugih dokaza u postupku vodi se zapisnik.*
+
+<a id="cl62a-st4"></a>U disciplinskom postupku shodno se primenjuju pravila upravnog postupka o usmenoj raspravi, dokazivanju, zapisniku i dostavljanju.*
+
+###### Član 62b
 
 <a id="cl62b-st1"></a>Po sprovedenom disciplinskom postupku donosi se rešenje kojim se zaposleni oglašava krivim i izriče mu se disciplinska mera, oslobađa se od odgovornosti ili se postupak obustavlja.*
 
-###### Član 62v – Rešenje mora biti obrazloženo.*
+<a id="cl62b-st2"></a>Rešenje mora biti obrazloženo.*
+
+###### Član 62v
 
 <a id="cl62v-st1"></a>Pokretanje i vođenje disciplinskog postupka zastareva u roku od šest meseci od dana izvršene povrede.*
 
-###### Član 62g – Rok iz stava 1. ovog člana ne teče za vreme odsustvovanja sa rada zbog bolovanja ili godišnjeg odmora.*
+<a id="cl62v-st2"></a>Rok iz stava 1. ovog člana ne teče za vreme odsustvovanja sa rada zbog bolovanja ili godišnjeg odmora.*
+
+###### Član 62g
 
 <a id="cl62g-st1"></a>Zaposleni protiv koga je pokrenut disciplinski postupak za težu povredu radne dužnosti može da bude udaljen sa rada do okončanja disciplinskog postupka, ako bi njegovo ostajanje na radu moglo da šteti interesima državnog organa.*
 
@@ -486,9 +502,18 @@ o radnim odnosima u državnim organima
 
 <a id="cl64a-st1"></a>Radni odnos prestaje na osnovu pismenog otkaza zaposlenog ili postavljenog lica koji se dostavlja funkcioneru koji rukovodi državnim organom, odnosno organu ili telu nadležnom za postavljenje, najmanje 15 dana pre dana označenog kao dan prestanka radnog odnosa.*
 
-#### 6) kada usled promena u organizaciji stekne status neraspoređenog, a ne može mu se obezbediti radno mesto u istom ili u drugom državnom organu.*
+<a id="cl64a-st2"></a>Zaposlenom se otkazuje radni odnos u sledećim slučajevima:*
 
-###### Član 64b – Odredba stava 2. tačka 6) primenjuje se i na postavljena lica.*
+- 1) ako se u roku od jedne godine od zasnivanja radnog odnosa utvrdi da je radni odnos zasnovan suprotno zakonu;*
+- 2) ako ne pokaže odgovarajuće rezultate na probnom radu;*
+- 3) ako odbije da radi na radnom mestu na koje je raspoređen ili upućen;*
+- 4) ako izgubi zvanje a nema odgovarajućeg radnog mesta na koje se može rasporediti u novom zvanju;*
+- 5) ako se po isteku roka mirovanja radnog odnosa u skladu sa opštim propisima o radnim odnosima ne vrati na rad u roku od 15 dana;*
+- 6) kada usled promena u organizaciji stekne status neraspoređenog, a ne može mu se obezbediti radno mesto u istom ili u drugom državnom organu.*
+
+<a id="cl64a-st3"></a>Odredba stava 2. tačka 6) primenjuje se i na postavljena lica.*
+
+###### Član 64b
 
 <a id="cl64b-st1"></a>Zaposlenom i postavljenom licu kome je izrečena disciplinska mera prestanak radnog odnosa, radni odnos prestaje danom konačnosti rešenja o izricanju mere.*
 
@@ -594,13 +619,9 @@ o radnim odnosima u državnim organima
 
 <a id="cl74-st2"></a>Aktom kojim se u ustanovama i službi iz stava 1. ovog člana utvrđuju zvanja i zanimanja, odnosno postavljena lica, vrši se njihovo upodobljavanje sa zvanjima, zanimanjima i postavljenim licima iz ovog zakona prema vrsti i stepenu školske spreme i potrebnom radnom iskustvu, a razvrstavaju se u platne grupe iz čl. 45. i 47. ovog zakona tako što se upodobljavaju zvanjima i zanimanjima, odnosno postavljenim licima, iz ovog zakona prema srodnosti i stepenu složenosti poslova koje obavljaju.
 
-<a id="cl74-st3"></a>NAPOMENA IZDAVAČA: Prestao je da važi član 74. stav 2. u delu koji se odnosi na razvrstavanje u platne grupe (vidi član 15. Zakona o platama u državnim organima i javnim službama - 34/2001-1).
-
 ###### Član 75
 
 <a id="cl75-st1"></a>Odredbe ovog zakona sadržane u glavama II do XIV* shodno se primenjuju na organe autonomnih pokrajina, gradova i opština, s tim što osnovicu iz člana 39. ovog zakona za obračun plata zaposlenih i izabranih odnosno postavljenih lica u tim organima čini prosečna zarada po zaposlenom isplaćena za prethodni mesec u autonomnoj pokrajini, odnosno gradu, odnosno opštini, a najveća plata u ovim organima ne može preći iznos petostruke prosečne zarade po zaposlenom u Republici.
-
-<a id="cl75-st2"></a>NAPOMENA IZDAVAČA: Prestao je da važi član 75. u delu koji utvrđuje osnovicu za obračun plata i najvišu platu u organima autonomnih pokrajina, gradova i opština (vidi član 15. Zakona o platama u državnim organima i javnim službama - 34/2001-1).
 
 ### XIV. PRELAZNE I ZAVRŠNE ODREDBE
 

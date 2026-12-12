@@ -108,9 +108,11 @@ o načinu i uslovima priznavanja prava i vraćanju zemljišta koje je prešlo u 
 
 <a id="cl12b-st1"></a>U slučaju kad je visinu novčane naknade utvrdio nadležni sud, naknada se plaća u jednakim tromesečnim ratama, u roku od 10 godina, počev od isteka godine dana od dana pravosnažnosti sudske odluke.*
 
-#### Izuzetno, pravo na naknadu za neizgrađeno gradsko građevinsko zemljište ostvaruje se na način, u rokovima i postupku utvrđenim zakonom kojim se uređuje građevinsko zemljište.*
+<a id="cl12b-st2"></a>Izuzetno, pravo na naknadu za neizgrađeno gradsko građevinsko zemljište ostvaruje se na način, u rokovima i postupku utvrđenim zakonom kojim se uređuje građevinsko zemljište.*
 
-###### Član 13 – Na dospele obaveze iz stava 1. ovog člana plaća se kamata u visini rasta cena na malo, prema poslednjim objavljenim podacima republičkog organa nadležnog za poslove statistike.*
+<a id="cl12b-st3"></a>Na dospele obaveze iz stava 1. ovog člana plaća se kamata u visini rasta cena na malo, prema poslednjim objavljenim podacima republičkog organa nadležnog za poslove statistike.*
+
+###### Član 13
 
 <a id="cl13-st1"></a>Organizacija obavezna na vraćanje oduzetog zemljišta, na davanje drugog odgovarajućeg zemljišta ili plaćanje novčane naknade, ukoliko je oduzeto zemljište stekla teretnim pravnim poslom, ima pravo regresa od pravnog prethodnika.
 
@@ -134,9 +136,15 @@ o načinu i uslovima priznavanja prava i vraćanju zemljišta koje je prešlo u 
 
 <a id="cl16-st1"></a>Svi podnesci i akti doneti po odredbama čl. 1–15. ovog zakona oslobođeni su plaćanja takse.
 
-#### Republički geodetski zavod obaviće geodetsko-tehničke radove u opštinama u postupku vraćanja zemljišta na zahtev Komisije.*
+<a id="cl16-st2"></a>Raniji sopstvenici – podnosioci zahteva za vraćanje zemljišta po odredbama ovog zakona oslobođeni su plaćanja troškova postupka.*
 
-###### Član 17 – Geodetsko-tehnički radovi vrše se na način predviđen zakonom i tehničkim uputstvom koje je sastavni deo Uredbe za sprovođenje zakona („Sl. glasnik RS”, br. 44/91 i 4/92).*
+<a id="cl16-st3"></a>Troškovi postupka iz stava 2. ovog člana padaju na teret Republike.*
+
+<a id="cl16-st4"></a>Republički geodetski zavod obaviće geodetsko-tehničke radove u opštinama u postupku vraćanja zemljišta na zahtev Komisije.*
+
+<a id="cl16-st5"></a>Geodetsko-tehnički radovi vrše se na način predviđen zakonom i tehničkim uputstvom koje je sastavni deo Uredbe za sprovođenje zakona („Sl. glasnik RS”, br. 44/91 i 4/92).*
+
+###### Član 17
 
 <a id="cl17-st1"></a>Ništav je ugovor o poklonu zemljišta koji je učinjen u korist društvenog pravnog lica u periodu sprovođenja mera otkupa od 10. avgusta 1945. godine do 2. avgusta 1952. godine u uslovima postojanja pritisaka i prinude da se poklon učini.
 

@@ -4,8 +4,6 @@ o zadužbinama, fondacijama i fondovima
 
 „Službeni glasnik SRS”, broj 59 od 28. decembra 1989, "Službeni glasnik RS", broj 88 od 23. novembra 2010 - dr. zakon
 
-NAPOMENA IZDAVAČA: Zakon je prestao da važi danom početka primene Zakona o zadužbinama i fondacijama ("Službeni glasnik RS", broj 88/2010), odnosno 2. februara 2011. godine, osim u delu u kojem se uređuje pravni status fondova čiji je osnivač ili suosnivač Republika Srbija, autonomna pokrajina odnosno jedinica lokalne samouprave (vidi čl. 71. i 72. Zakona - 88/2010-200).
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1

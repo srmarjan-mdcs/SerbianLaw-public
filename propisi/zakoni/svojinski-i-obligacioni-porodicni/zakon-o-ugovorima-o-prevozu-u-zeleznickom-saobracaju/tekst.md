@@ -198,8 +198,6 @@ o ugovorima o prevozu u železničkom saobraćaju
 - 2) nastavak putovanja ili preusmeravanje, pod sličnim uslovima prevoza, do uputne stanice u što kraćem roku;
 - 3) nastavak putovanja ili preusmeravanje, pod sličnim uslovima prevoza, do uputne stanice drugog dana prema putnikovoj želji.
 
-<a id="cl14b-st2"></a>NAPOMENA IZDAVAČA: Odredba člana 6. Zakona o izmenama i dopunama Zakona o ugovorima o prevozu u železničkom saobraćaju ("Službeni glasnik RS", broj 49/2021) u delu kojim se dodaju član 14b primenjuju se po isteku dve godine od dana stupanja na snagu ovog zakona (vidi član 21. Zakona - 49/2021-16).
-
 ###### Član 14v
 
 <a id="cl14v-st1"></a>Bez gubljenja prava na prevoz, putnik može zahtevati naknadu zbog kašnjenja od prevoznika ukoliko dođe do kašnjenja između otpremne i uputne stanice koje su navedene na karti i za koje nije izvršen povraćaj cene karte u skladu sa članom 14b ovog zakona. Minimalni iznos naknade u slučaju kašnjenja iznosi:
@@ -225,8 +223,6 @@ o ugovorima o prevozu u železničkom saobraćaju
 
 <a id="cl14v-st10"></a>Putnik nema pravo na naknadu ako je obavešten o kašnjenju pre kupovine karte ili ako je kašnjenje zbog nastavka putovanja drugom uslugom ili preusmeravanjem kraće od 60 minuta.
 
-<a id="cl14v-st11"></a>NAPOMENA IZDAVAČA: Odredba člana 6. Zakona o izmenama i dopunama Zakona o ugovorima o prevozu u železničkom saobraćaju ("Službeni glasnik RS", broj 49/2021) u delu kojim se dodaju član 14v primenjuju se po isteku dve godine od dana stupanja na snagu ovog zakona (vidi član 21. Zakona - 49/2021-16).
-
 ###### Član 14g
 
 <a id="cl14g-st1"></a>U slučaju kašnjenja u dolasku ili odlasku, prevoznik ili upravljač stanice moraju obavestiti putnike o okolnostima kašnjenja i procenjenom vremenu odlaska i dolaska čim im ta informacija postane dostupna.
@@ -242,8 +238,6 @@ o ugovorima o prevozu u železničkom saobraćaju
 <a id="cl14g-st4"></a>U realizaciji obaveza iz st. 1–3. ovog člana, ako se među putnicima nalaze lica sa invaliditetom ili smanjenom pokretljivošću, prevoznik koji obavlja prevoz mora uzeti u obzir posebne potrebe tih lica, kao i njihovih pratilaca.
 
 <a id="cl14g-st5"></a>Prevoznik, na zahtev putnika, mora navesti na karti da je železnička usluga pretrpela kašnjenje, uzrokovala propuštanje presedanja ili da je otkazana, u zavisnosti od slučaja.
-
-<a id="cl14g-st6"></a>NAPOMENA IZDAVAČA: Odredba člana 6. Zakona o izmenama i dopunama Zakona o ugovorima o prevozu u železničkom saobraćaju ("Službeni glasnik RS", broj 49/2021) u delu kojim se dodaju član 14g st. 2–4 primenjuju se od dana pristupanja Republike Srbije Evropskoj uniji, odnosno od dana početka pune primene Transportne zajednice u skladu sa članom 40. Ugovora o osnivanju Transportne zajednice i članom 1. Protokola VI – Prelazni aranžmani između Evropske unije, sa jedne strane, i Republike Srbije, sa druge strane („Službeni glasnik RS – Međunarodni ugovori”, broj 11/17), ako puna primena Transportne zajednice počne pre pristupanja Republike Srbije Evropskoj uniji. (vidi član 21. Zakona - 49/2021-16).
 
 ###### Član 14d
 

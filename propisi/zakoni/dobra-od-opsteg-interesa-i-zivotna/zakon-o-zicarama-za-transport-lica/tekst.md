@@ -564,13 +564,11 @@ o žičarama za transport lica
 
 <a id="cl36-st10"></a>Za postojeće žičare odobrenje za rad se daje uz uslov izvršenog godišnjeg stručnog pregleda kojim se pozitivno ocenjuje sposobnost za bezbedan rad žičare za naredni period.
 
-<a id="cl36-st11"></a>Prestao je da važi raniji stav 11. (vidi član 79. Zakona - 113/2017-192)
+<a id="cl36-st11"></a>Ministar propisuje postupak dobijanja odobrenja za rad specifične vučne instalacije iz stava 3. ovog člana.
 
-<a id="cl36-st12"></a>Ministar propisuje postupak dobijanja odobrenja za rad specifične vučne instalacije iz stava 3. ovog člana.
+<a id="cl36-st12"></a>Za izdavanje Odobrenja za rad žičare plaća se taksa.
 
-<a id="cl36-st13"></a>Za izdavanje Odobrenja za rad žičare plaća se taksa.
-
-<a id="cl36-st14"></a>Visina takse iz stava 12. ovog člana utvrđuje se zakonom kojim se uređuju republičke administrativne takse.
+<a id="cl36-st13"></a>Visina takse iz stava 12. ovog člana utvrđuje se zakonom kojim se uređuju republičke administrativne takse.
 
 ###### Član 37 – Stručni pregled
 

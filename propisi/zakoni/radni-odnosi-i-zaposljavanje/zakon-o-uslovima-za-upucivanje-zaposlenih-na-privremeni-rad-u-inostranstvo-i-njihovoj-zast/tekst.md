@@ -163,9 +163,7 @@ o uslovima za upućivanje zaposlenih na privremeni rad u inostranstvo i njihovoj
 
 ###### Član 22
 
-<a id="cl22-st1"></a>Saradnja između organa i organizacija
-
-###### Član 23
+###### Član 23 – Saradnja između organa i organizacija
 
 <a id="cl23-st1"></a>Organi i organizacije koji obavljaju poslove državne uprave u vezi sa nadzorom nad ostvarivanjem prava zaposlenih na privremenom radu u inostranstvu utvrđenih ovim i drugim zakonom dužni su da međusobno sarađuju i razmenjuju informacije u cilju zaštite prava zaposlenih upućenih na privremeni rad u inostranstvo.
 

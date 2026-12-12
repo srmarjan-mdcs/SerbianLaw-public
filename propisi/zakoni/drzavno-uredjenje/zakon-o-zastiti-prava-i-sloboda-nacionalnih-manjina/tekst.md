@@ -264,8 +264,6 @@ o zaštiti prava i sloboda nacionalnih manjina
 
 ###### Član 24
 
-<a id="cl24-st1"></a>Prestao je da važi (vidi član 138. Zakona – 72/2009-221)
-
 ###### Član 25
 
 <a id="cl25-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom listu SRJ”.

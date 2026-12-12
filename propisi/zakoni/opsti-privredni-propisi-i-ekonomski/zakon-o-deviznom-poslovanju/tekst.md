@@ -184,7 +184,7 @@ o deviznom poslovanju
 
 ###### Član 9
 
-<a id="cl9-st1"></a>IV. KAPITALNI POSLOVI
+### IV. KAPITALNI POSLOVI
 
 ###### Član 10
 
@@ -831,7 +831,7 @@ o deviznom poslovanju
 
 ###### Član 56
 
-<a id="cl56-st1"></a>X. KAZNENE ODREDBE
+### X. KAZNENE ODREDBE
 
 #### 1. Krivično delo
 

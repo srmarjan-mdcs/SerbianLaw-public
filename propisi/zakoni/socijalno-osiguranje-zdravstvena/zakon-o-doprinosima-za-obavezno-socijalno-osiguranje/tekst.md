@@ -4,8 +4,6 @@ o doprinosima za obavezno socijalno osiguranje
 
 "Službeni glasnik RS", br. 84 od 24. jula 2004, 61 od 18. jula 2005, 62 od 19. jula 2006, 5 od 22. januara 2009, 52 od 15. jula 2011, 101 od 30. decembra 2011, 47 od 29. maja 2013, 108 od 6. decembra 2013, 57 od 30. maja 2014, 68 od 3. jula 2014 - dr. zakon, 112 od 30. decembra 2015, 113 od 17. decembra 2017, 95 od 8. decembra 2018, 86 od 6. decembra 2019, 153 od 21. decembra 2020, 44 od 29. aprila 2021, 118 od 9. decembra 2021, 138 od 12. decembra 2022, 92 od 27. oktobra 2023, 94 od 28. novembra 2024, 109 od 4. decembra 2025, 80 od 31. avgusta 2026.
 
-NAPOMENA IZDAVAČA:
-
 Zakon o izmenama i dopunama Zakona o doprinosima za obavezno socijalno osiguranje („Službeni glasnik RS“, broj 80/2026) stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 8. septembra 2026. godine, a primenjuje se od 1. januara 2027. godine, osim odredaba člana 1. st. 2. do 12. i člana 3. st. 2. do 11. ovog zakona koje se primenjuju od 1. januara 2028. godine (vidi član 5. Zakona - 80/2026-214) (tekst Zakona pre izmena i dopuna iz broja 80/2026 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
 
 Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose utvrđene zakonom (vidi član 65a Zakona). Usklađeni iznosi objavljeni su u „Službenom glasniku RS“, br. 7 od 18. januara 2008, 7 od 30. januara 2009, 3 od 22. januara 2010, 4 od 28. januara 2011, 7 od 31. januara 2012, 8 od 25. januara 2013, 6 od 24. januara 2014, 5 od 20. januara 2015, 5 od 25. januara 2016, 7 od 31. januara 2017, 7. od 26. januara 2018, 4 od 25. januara 2019, 5 od 22. januara 2020, 6 od 29. januara 2021, 10 od 28. januara 2022, 6 od 27. januara 2023, 6 od 26. januara 2024, 8 od 24. januara 2025. i 6 od 23. januara 2026. Usklađeni dinarski iznos ("Službeni glasnik RS", broj 6/2026) primenjuje se od 1. februara 2026. godine (vidi tačku 2. Usklađenog dinarskog iznosa - 6/2026-15).
@@ -855,7 +853,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 65v
 
-<a id="cl65v-st1"></a>IX POVRAĆAJ VIŠE PLAĆENOG DOPRINOSA I PRESTANAK PLAĆANJA DOPRINOSA U TOKU TEKUĆE GODINE
+### IX POVRAĆAJ VIŠE PLAĆENOG DOPRINOSA I PRESTANAK PLAĆANJA DOPRINOSA U TOKU TEKUĆE GODINE
 
 ###### Član 66
 
@@ -893,27 +891,15 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 72
 
-<a id="cl72-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 72a
-
-<a id="cl72a-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
 
 ###### Član 72b
 
-<a id="cl72b-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 73
-
-<a id="cl73-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
 
 ###### Član 74
 
-<a id="cl74-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 74a
-
-<a id="cl74a-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
 
 ### XII PRELAZNE I ZAVRŠNE ODREDBE
 

@@ -860,15 +860,13 @@ o prekršajima
 
 <a id="cl100-st1"></a>Prekršajni postupak u prvom stepenu vode prekršajni sudovi.
 
-<a id="cl100-st2"></a>Prestao je da važi raniji stav 2. (vidi član 246. Zakona - 91/2019-3)
+<a id="cl100-st2"></a>U prekršajnom postupku iz stava 2. ovog člana shodno se primenjuju odredbe ovog zakona, osim ako zakonom kojim se uređuju javne nabavke nije drugačije propisano.
 
-<a id="cl100-st3"></a>U prekršajnom postupku iz stava 2. ovog člana shodno se primenjuju odredbe ovog zakona, osim ako zakonom kojim se uređuju javne nabavke nije drugačije propisano.
+<a id="cl100-st3"></a>Prekršajni postupak po žalbama na odluke prekršajnih sudova i komisije iz stava 2. ovog člana vodi drugostepeni prekršajni sud.
 
-<a id="cl100-st4"></a>Prekršajni postupak po žalbama na odluke prekršajnih sudova i komisije iz stava 2. ovog člana vodi drugostepeni prekršajni sud.
+<a id="cl100-st4"></a>Drugostepeni prekršajni sud odlučuje i o sukobu i prenošenju mesne nadležnosti sudova i vrši druge poslove određene zakonom.
 
-<a id="cl100-st5"></a>Drugostepeni prekršajni sud odlučuje i o sukobu i prenošenju mesne nadležnosti sudova i vrši druge poslove određene zakonom.
-
-<a id="cl100-st6"></a>Drugostepeni prekršajni sud pregleda i prati rad sudova, pribavlja od sudova podatke i izveštaje potrebne za praćenje prekršajne prakse, primenu zakona i drugih propisa, praćenje i proučavanje društvenih odnosa i pojava i podatke o drugim pitanjima od interesa za ostvarivanje njihove funkcije.
+<a id="cl100-st5"></a>Drugostepeni prekršajni sud pregleda i prati rad sudova, pribavlja od sudova podatke i izveštaje potrebne za praćenje prekršajne prakse, primenu zakona i drugih propisa, praćenje i proučavanje društvenih odnosa i pojava i podatke o drugim pitanjima od interesa za ostvarivanje njihove funkcije.
 
 ###### Član 101 – Javnost rada
 
@@ -2729,8 +2727,6 @@ o prekršajima
 
 <a id="cl281-st2"></a>Zahtev za ponavljanje postupka podnosi se u roku od 60 dana od dana kada je stranka saznala za postojanje činjenica i okolnosti iz člana 280. stav 1. tačke 1) do 6) ovog zakona.
 
-##### Prestao je da važi raniji stav 3. (vidi Odluku US - 112/2022-155)
-
 ###### Član 282 – Postupak po zahtevu
 
 <a id="cl282-st1"></a>O zahtevu za ponavljanje prekršajnog postupka odlučuje sud koji je doneo prvostepenu odluku.
@@ -3238,8 +3234,6 @@ o prekršajima
 <a id="cl335-st4"></a>Pristup podacima iz registra novčanih kazni odobrava i bliže uređuje posebnim aktom ministar za poslove pravosuđa.
 
 ###### Član 336 – Posledice upisa u registar novčanih kazni
-
-<a id="cl336-st1"></a>Prestao je da važi (vidi Odluku US - 98/2016-98)
 
 ##### KOLIZIONE NORME I USTUPANJE PREDMETA NA IZVRŠENJE U ODNOSIMA IZMEĐU SUDOVA U REPUBLICI SRBIJI
 

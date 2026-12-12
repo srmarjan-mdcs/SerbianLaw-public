@@ -119,8 +119,6 @@ o obrazovanju odraslih
 
 ###### Član 12 – Savet za stručno obrazovanje i obrazovanje odraslih
 
-<a id="cl12-st1"></a>Prestao je da važi (vidi član 209. Zakona - 88/2017-3)
-
 ###### Član 13 – Zavod za vrednovanje kvaliteta obrazovanja i vaspitanja
 
 <a id="cl13-st1"></a>Zavod za vrednovanje kvaliteta obrazovanja i vaspitanja obavlja stručne poslove koji se odnose na pripremu opštih standarda postignuća obrazovanja i posebnih standarda postignuća u osnovnom i opštem srednjem i umetničkom obrazovanju odraslih i vrednovanje ogleda u obrazovanju odraslih.
@@ -175,8 +173,6 @@ o obrazovanju odraslih
 
 <a id="cl17-st5"></a>Bliže uslove u pogledu programa, kadra, prostora, opreme i nastavnih sredstava uključujući i uslove za obezbeđivanje pristupačnosti nastave i programa za osobe sa invaliditetom propisuje ministar.
 
-<a id="cl17-st6"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe čl. 17–19, 24–27, 42. i 65. Zakona, u delu koji se odnosi na postupak za izdavanje odobrenja drugoj organizaciji koja obavlja delatnost i ima sedište na teritoriji autonomne pokrajine, danom početka rada Agencije za kvalifikacije u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
-
 ###### Član 18 – Postupak za izdavanje odobrenja drugoj organizaciji
 
 <a id="cl18-st1"></a>Postupak za izdavanje odobrenja drugoj organizaciji radi sticanja statusa javno priznatog organizatora aktivnosti pokreće se zahtevom koji se podnosi Ministarstvu.
@@ -199,8 +195,6 @@ o obrazovanju odraslih
 
 <a id="cl18-st10"></a>Druga organizacija podnosi zahtev za izmenu odobrenja i kada vrši statusnu promenu, menja sedište, odnosno objekat ili uvodi novu aktivnost obrazovanja odraslih.
 
-<a id="cl18-st11"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe čl. 17–19, 24–27, 42. i 65. Zakona, u delu koji se odnosi na postupak za izdavanje odobrenja drugoj organizaciji koja obavlja delatnost i ima sedište na teritoriji autonomne pokrajine, danom početka rada Agencije za kvalifikacije u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
-
 ###### Član 19 – Oduzimanje odobrenja
 
 <a id="cl19-st1"></a>Odobrenje se oduzima ako druga organizacija kao javno priznati organizator aktivnosti prestane da ispunjava uslove za izdavanje odobrenja ili ako aktivnosti obrazovanja odraslih obavlja u suprotnosti sa ovim zakonom, na osnovu zapisnika prosvetnog inspektora Ministarstva ili izveštaja prosvetnog savetnika.
@@ -212,8 +206,6 @@ o obrazovanju odraslih
 <a id="cl19-st4"></a>Rešenje iz stava 3. ovog člana konačno je.
 
 <a id="cl19-st5"></a>Javno priznati organizator aktivnosti kome je oduzeto odobrenje iz razloga navedenih u st. 1. i 2. može tek po isteku dve godine od dana oduzimanja odobrenja za rad, ponovo pokrenuti postupak za izdavanje odobrenja radi sticanja statusa javno priznatog organizatora aktivnosti.
-
-<a id="cl19-st6"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe čl. 17–19, 24–27, 42. i 65. Zakona, u delu koji se odnosi na postupak za izdavanje odobrenja drugoj organizaciji koja obavlja delatnost i ima sedište na teritoriji autonomne pokrajine, danom početka rada Agencije za kvalifikacije u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
 
 ###### Član 20 – Ostvarivanje obrazovanja odraslih
 
@@ -258,8 +250,6 @@ o obrazovanju odraslih
 
 <a id="cl24-st2"></a>Odrasli može da stekne kvalifikaciju ili njen deo, ključne ili stručne kompetencije, u skladu sa utvrđenim standardom i u postupku za priznavanje prethodnog učenja kod javno priznatog organizatora aktivnosti koji ima rešenje za obavljanje aktivnosti iz člana 17. stav 1. ovog zakona.
 
-<a id="cl24-st3"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe čl. 17–19, 24–27, 42. i 65. Zakona, u delu koji se odnosi na postupak za izdavanje odobrenja drugoj organizaciji koja obavlja delatnost i ima sedište na teritoriji autonomne pokrajine, danom početka rada Agencije za kvalifikacije u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
-
 ###### Član 25 – Postupak za priznavanje prethodnog učenja
 
 <a id="cl25-st1"></a>Na zahtev odraslog, poslodavca ili organizacije nadležne za poslove zapošljavanja, javno priznati organizator aktivnosti koji ima rešenje za obavljanje aktivnosti iz člana 17. stav 1. ovog zakona, u posebnom postupku procenjuje znanja, veštine i stavove stečene obrazovanjem, životnim ili radnim iskustvom, u skladu sa standardom kvalifikacije i propisima donetim na osnovu ovog zakona.
@@ -270,13 +260,9 @@ o obrazovanju odraslih
 
 <a id="cl25-st4"></a>Standarde i način sprovođenja postupka za priznavanje prethodnog učenja propisuje ministar.
 
-<a id="cl25-st5"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe čl. 17–19, 24–27, 42. i 65. Zakona, u delu koji se odnosi na postupak za izdavanje odobrenja drugoj organizaciji koja obavlja delatnost i ima sedište na teritoriji autonomne pokrajine, danom početka rada Agencije za kvalifikacije u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
-
 ###### Član 26 – Saradnja javno priznatih organizatora aktivnosti
 
 <a id="cl26-st1"></a>Javno priznati organizator aktivnosti može izvoditi pojedinačni odobreni program samostalno, u saradnji sa drugim javno priznatim organizatorima aktivnosti ili sa pravnim licima i preduzetnicima kod kojih se obavlja praktičan rad, a koji se nalazi u evidenciji koju vodi Zavod za unapređivanje obrazovanja i vaspitanja.
-
-<a id="cl26-st2"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe čl. 17–19, 24–27, 42. i 65. Zakona, u delu koji se odnosi na postupak za izdavanje odobrenja drugoj organizaciji koja obavlja delatnost i ima sedište na teritoriji autonomne pokrajine, danom početka rada Agencije za kvalifikacije u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
 
 ###### Član 27 – Model centar
 
@@ -290,8 +276,6 @@ o obrazovanju odraslih
 <a id="cl27-st3"></a>Rešenje o utvrđivanju statusa model centra iz st. 1. i 2. ovog člana donosi ministar.
 
 <a id="cl27-st4"></a>Bliže uslove za sticanje statusa model centra, način rada, finansiranja i druga pitanja od značaja za model centar propisuje ministar.
-
-<a id="cl27-st5"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe čl. 17–19, 24–27, 42. i 65. Zakona, u delu koji se odnosi na postupak za izdavanje odobrenja drugoj organizaciji koja obavlja delatnost i ima sedište na teritoriji autonomne pokrajine, danom početka rada Agencije za kvalifikacije u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
 
 ### IV. EVIDENCIJE I JAVNE ISPRAVE
 
@@ -423,8 +407,6 @@ o obrazovanju odraslih
 <a id="cl42-st2"></a>Sadržaj i način vođenja registra propisuje ministar.
 
 <a id="cl42-st3"></a>Registar aktivnosti obrazovanja odraslih i javno priznatih organizatora aktivnosti kojima su data ili oduzeta odobrenja je javan i objavljuje se na zvaničnoj web stranici Ministarstva.
-
-<a id="cl42-st4"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe čl. 17–19, 24–27, 42. i 65. Zakona, u delu koji se odnosi na postupak za izdavanje odobrenja drugoj organizaciji koja obavlja delatnost i ima sedište na teritoriji autonomne pokrajine, danom početka rada Agencije za kvalifikacije u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
 
 ### V. PLANOVI I PROGRAMI OBRAZOVANJA ODRASLIH
 
@@ -653,11 +635,7 @@ o obrazovanju odraslih
 
 <a id="cl62-st1"></a>Inspekcijski i stručno-pedagoški nadzor nad radom javno priznatih organizatora aktivnosti vrši Ministarstvo, u skladu sa Zakonom.
 
-<a id="cl62-st2"></a>NAPOMENA IZDAVAČA: Prestaje da važi član 62. Zakona, u delu koji se odnosi na stručno-pedagoški nadzor danom stupanja na snagu Zakona o izmenama i dopunama Zakona o Nacionalnom okviru kvalifikacija Republike Srbije („Službeni glasnik RS”, broj 6/2020), odnosno 2. februara 2020. godine (vidi član 15. Zakona - 6/2020-3).
-
 ###### Član 63
-
-<a id="cl63-st1"></a>Prestao je da važi (vidi član 15. Zakona - 6/2020-3)
 
 ### XI. KAZNENE ODREDBE
 
@@ -678,8 +656,6 @@ o obrazovanju odraslih
 ###### Član 65
 
 <a id="cl65-st1"></a>Poslove utvrđene članom 18. stav 1. (postupak za izdavanje odobrenja drugoj organizaciji koja obavlja delatnost i ima sedište na teritoriji autonomne pokrajine); članom 19. (oduzimanje odobrenja) i članom 62. (inspekcijski nadzor), kao poverene obavlja nadležni organ autonomne pokrajine.
-
-<a id="cl65-st2"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe čl. 17–19, 24–27, 42. i 65. Zakona, u delu koji se odnosi na postupak za izdavanje odobrenja drugoj organizaciji koja obavlja delatnost i ima sedište na teritoriji autonomne pokrajine, danom početka rada Agencije za kvalifikacije u skladu sa Zakonom o Nacionalnom okviru kvalifikacije („Službeni glasnik RS“, broj 27/2018-3) (vidi član 53. Zakona – 27/2018-3).
 
 ### XIII. PRELAZNE I ZAVRŠNE ODREDBE
 

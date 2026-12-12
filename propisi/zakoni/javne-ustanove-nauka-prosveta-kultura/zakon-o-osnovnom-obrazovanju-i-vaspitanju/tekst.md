@@ -255,9 +255,7 @@ o osnovnom obrazovanju i vaspitanju
 
 ###### Član 24 – Model centar
 
-<a id="cl24-st1"></a>Obavezni i izborni predmeti i aktivnosti
-
-###### Član 25
+###### Član 25 – Obavezni i izborni predmeti i aktivnosti
 
 <a id="cl25-st1"></a>U školi se izučavaju obavezni i izborni predmeti i aktivnosti propisani planom i programom nastave i učenja, prema školskom programu, u skladu sa Zakonom.
 
@@ -459,9 +457,7 @@ o osnovnom obrazovanju i vaspitanju
 
 ###### Član 33
 
-<a id="cl33-st1"></a>Razredna i predmetna nastava
-
-###### Član 34
+###### Član 34 – Razredna i predmetna nastava
 
 <a id="cl34-st1"></a>Za učenike prvog ciklusa organizuje se razredna nastava, a za učenike drugog ciklusa predmetna nastava, a kada postoje uslovi i zajednička nastava više srodnih predmeta sa interdisciplinarnim sadržajem, u skladu sa školskim programom.
 
@@ -1215,8 +1211,6 @@ o osnovnom obrazovanju i vaspitanju
 
 <a id="cl95a-st3"></a>X. PRIZNAVANJE STRANIH ŠKOLSKIH ISPRAVA
 
-<a id="cl95a-st4"></a>Čl. 96-99.
-
 ### XI. FINANSIRANJE
 
 ###### Član 100
@@ -1259,9 +1253,7 @@ o osnovnom obrazovanju i vaspitanju
 
 ###### Član 104a
 
-<a id="cl104a-st1"></a>Rok za donošenje podzakonskih akata
-
-###### Član 105
+###### Član 105 – Rok za donošenje podzakonskih akata
 
 <a id="cl105-st1"></a>Ministar će doneti podzakonske akte na osnovu ovlašćenja iz ovog zakona u roku od dve godine od dana početka primene ovog zakona.
 

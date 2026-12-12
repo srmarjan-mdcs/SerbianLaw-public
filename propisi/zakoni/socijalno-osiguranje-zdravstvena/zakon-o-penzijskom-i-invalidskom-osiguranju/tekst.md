@@ -46,9 +46,7 @@ o penzijskom i invalidskom osiguranju
 
 ###### Član 8
 
-<a id="cl8-st1"></a>Prestao je da važi raniji stav 1. (vidi član 77. Zakona – 84/2004-37)
-
-<a id="cl8-st2"></a>Sredstva za povećane obaveze koje nastaju usled sticanja i ostvarivanja prava pod posebnim uslovima za određene kategorije osiguranika obezbeđuju se u budžetu.
+<a id="cl8-st1"></a>Sredstva za povećane obaveze koje nastaju usled sticanja i ostvarivanja prava pod posebnim uslovima za određene kategorije osiguranika obezbeđuju se u budžetu.
 
 ###### Član 9
 
@@ -447,9 +445,7 @@ o penzijskom i invalidskom osiguranju
 
 ###### Član 41
 
-<a id="cl41-st1"></a>5a Pravo na novčanu naknadu za pomoć i negu drugog lica
-
-###### Član 41a
+###### Član 41a – 5a Pravo na novčanu naknadu za pomoć i negu drugog lica
 
 <a id="cl41a-st1"></a>Pravo na novčanu naknadu za pomoć i negu drugog lica, ima osiguranik i korisnik penzije, kome je zbog prirode i težine stanja povrede ili bolesti utvrđena potreba za pomoći i negom za obavljanje radnji radi zadovoljavanja osnovnih životnih potreba.
 
@@ -630,8 +626,6 @@ o penzijskom i invalidskom osiguranju
 
 - 1) šest meseci, koja je rodila jedno dete;
 - 2) godinu dana, koja je rodila dvoje dece.
-
-<a id="cl60-st3"></a>NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o penzijskom i invalidskom osiguranju ("Službeni glasnik RS", broj 75/2014) stupio je na snagu osmog dana od dana objavljivanja u "Službenom glasniku Republike Srbije", odnosno 29. jula 2014. godine, a primenjuje se od 1. januara 2015. godine, osim odredbe člana 9. ovog zakona, kojom je u članu 60. Zakona o penzijskom i invalidskom osiguranju dodat stav 2, a koja se primenjuje od 1. januara 2032. godine (vidi član 22. Zakona - 75/2014-13).
 
 ### VIII. UTVRĐIVANJE VISINE PRAVA IZ PENZIJSKOG I INVALIDSKOG OSIGURANJA
 
@@ -825,9 +819,7 @@ o penzijskom i invalidskom osiguranju
 
 ###### Član 75
 
-<a id="cl75-st1"></a>4a Novčana naknada za pomoć i negu drugog lica
-
-###### Član 75a
+###### Član 75a – 4a Novčana naknada za pomoć i negu drugog lica
 
 <a id="cl75a-st1"></a>Visina novčane naknade za pomoć i negu drugog lica određuje se u visini iznosa usklađene novčane naknade za pomoć i negu zatečenih korisnika ovog prava u osiguranju zaposlenih.
 
@@ -902,8 +894,6 @@ o penzijskom i invalidskom osiguranju
 <a id="cl80a-st5"></a>Ako, u skladu sa zakonom kojim se uređuje budžetski sistem, do 1. jula 2014. godine ne bude donet propis kojim će se urediti ujednačavanje nivoa plata, odnosno zarada zaposlenih u javnom sektoru, usklađivanje penzije u oktobru 2014. godine neće se vršiti na način propisan stavom 1. ovog člana, već će se vršiti u skladu sa propisima kojima se uređuje budžetski sistem.
 
 ###### Član 80b
-
-<a id="cl80b-st1"></a>NAPOMENA IZDAVAČA: Odredba člana 23. Zakona o izmenama i dopunama Zakona o penzijskom i invalidskom osiguranju ("Službeni glasnik RS", broj 86/2019), kojom je brisan član 80b Zakona primenjuje se počev od 1. januara 2020. godine (vidi član 41. Zakona - 86/2019-31) (tekst Zakona pre izmena i dopuna iz broja 86/2019 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
 
 ###### Član 80v
 
@@ -1148,9 +1138,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl112-st1"></a>Osiguraniku koji pravo na invalidsku penziju ostvaruje u postupku pokrenutom u toku trajanja osiguranja, invalidska penzija isplaćuje se od dana prestanka osiguranja .
 
-<a id="cl112-st2"></a>Brisan je raniji stav 2. (vidičlan 30. Zakona - 86/2019-31)
-
-<a id="cl112-st3"></a>Kada se pravo na invalidsku penziju ostvaruje posle prestanka zaposlenja odnosno osiguranja, a invalidnost je postojala pre podnošenja zahteva, invalidska penzija isplaćuje se od dana nastanka invalidnosti, ali najviše za šest meseci unazad od dana podnošenja zahteva.
+<a id="cl112-st2"></a>Kada se pravo na invalidsku penziju ostvaruje posle prestanka zaposlenja odnosno osiguranja, a invalidnost je postojala pre podnošenja zahteva, invalidska penzija isplaćuje se od dana nastanka invalidnosti, ali najviše za šest meseci unazad od dana podnošenja zahteva.
 
 ###### Član 113 – **Službeni glasnik RS, broj 86/2019
 
@@ -1498,8 +1486,6 @@ o penzijskom i invalidskom osiguranju
 - 3) jednog člana iz reda poslodavaca, na predlog reprezentativnog udruženja poslodavaca osnovanog na nivou Republike, u skladu sa zakonom kojim se uređuje rad, koje ima najveći broj članova;
 - 4) jednog člana iz reda korisnika prava, na predlog saveza penzionera osnovanog na nivou Republike, koje ima najveći broj članova. Savez penzionera podnosi dokaz o broju registrovanih članova ministarstvu nadležnom za poslove penzijskog i invalidskog osiguranja, u skladu sa aktom koji donosi ministar.
 
-<a id="cl155-st2"></a>Čl. 156. i 157.
-
 ###### Član 158
 
 <a id="cl158-st1"></a>Članovi upravnog odbora imenuju se na vreme od četiri godine.
@@ -1534,10 +1520,6 @@ o penzijskom i invalidskom osiguranju
 <a id="cl160-st5"></a>Upravni odbor podnosi Vladi izveštaj o radu i izveštaj o finansijskom poslovanju Fonda za prethodnu godinu najkasnije mesec dana od dana donošenja odluke o završnom računu.
 
 ###### Član 161
-
-<a id="cl161-st1"></a>Čl. 162. i 163.
-
-<a id="cl161-st2"></a>Čl. 164. do 166.
 
 ###### Član 167
 
@@ -1592,8 +1574,6 @@ o penzijskom i invalidskom osiguranju
 
 ###### Član 170 – **Službeni glasnik RS, broj 101/2010
 
-<a id="cl170-st1"></a>Prestao je da važi (vidi član 77. Zakona – 84/2004-37).
-
 ###### Član 171
 
 <a id="cl171-st1"></a>Sredstva za penzijsko i invalidsko osiguranje koriste se samo za namene određene zakonom, i to za:
@@ -1620,23 +1600,11 @@ o penzijskom i invalidskom osiguranju
 
 ###### Član 174
 
-<a id="cl174-st1"></a>Prestao je da važi raniji stav 1. (vidi član 77. Zakona – 84/2004-37)
+<a id="cl174-st1"></a>Doprinos plaća i osiguranik koji ostvaruje ugovorenu naknadu po osnovu ugovora iz člana 12. stav 1. tačka 3) ovog zakona i kada nema svojstvo osiguranika po tom osnovu.
 
-<a id="cl174-st2"></a>Doprinos plaća i osiguranik koji ostvaruje ugovorenu naknadu po osnovu ugovora iz člana 12. stav 1. tačka 3) ovog zakona i kada nema svojstvo osiguranika po tom osnovu.
-
-<a id="cl174-st3"></a>Doprinos plaća i osiguranik zaposleni koji obavlja poslove iz člana 12. stav 1. tač. 1) do 3) ovog zakona i poslove po osnovu ugovora o dopunskom radu, predviđenim posebnim zakonom.
-
-<a id="cl174-st4"></a>Prestali su da važe raniji st. 4. i 5. (vidi član 77. Zakona – 84/2004-37).
-
-<a id="cl174-st5"></a>Čl. 175. do 182.
-
-<a id="cl174-st6"></a>Prestali su da važe (vidi član 77. Zakona – 84/2004-37).
+<a id="cl174-st2"></a>Doprinos plaća i osiguranik zaposleni koji obavlja poslove iz člana 12. stav 1. tač. 1) do 3) ovog zakona i poslove po osnovu ugovora o dopunskom radu, predviđenim posebnim zakonom.
 
 ###### Član 183
-
-<a id="cl183-st1"></a>Čl. 184. do 190.
-
-<a id="cl183-st2"></a>Prestali su da važe (vidi član 77. Zakona – 84/2004-37).
 
 ###### Član 191
 
@@ -1650,10 +1618,6 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl191a-st1"></a>Na osiguranike iz člana 12. stav 1. tačka 3a) ovog zakona, u pogledu obaveze plaćanja doprinosa za penzijsko i invalidsko osiguranje, rokova i obaveze dostavljanja prijava, primenjuju se propisi kojima se uređuju poreski postupak i poreska administracija, porez na dohodak građana, doprinosi za obavezno socijalno osiguranje i drugi propisi u nadležnosti ministarstva nadležnog za poslove finansija.
 
-<a id="cl191a-st2"></a>Čl. 192. do 194.
-
-<a id="cl191a-st3"></a>Prestali su da važe (vidi član 77. Zakona – 84/2004-37).
-
 ###### Član 195
 
 <a id="cl195-st1"></a>Osnovicu na koju se plaća doprinos za osiguranike samostalnih delatnosti iz člana 12. stav 1. tačka 3) ovog zakona čini ugovorena naknada na koju se plaća porez u skladu sa zakonom kojim se uređuje porez na dohodak građana.
@@ -1664,31 +1628,15 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl195-st4"></a>Osnovicu na koju se obračunava i plaća doprinos za osiguranike zaposlene i osiguranike samostalnih delatnosti, koji obavljaju i poslove po osnovu ugovora iz člana 12. stav 1. tačka 3), čini i ugovorena naknada, koja zajedno sa zaradom i drugom osnovicom, odnosno najnižom osnovicom, ne može biti veća od petostrukog iznosa prosečne zarade po zaposlenom u Republici na godišnjem nivou, prema podacima koje objavljuje republički organ nadležan za poslove statistike.
 
-<a id="cl195-st5"></a>Čl. 196. do 200.
-
-<a id="cl195-st6"></a>Prestali su da važe (vidi član 77. Zakona – 84/2004-37).
-
 ###### Član 201
 
-<a id="cl201-st1"></a>Prestao je da važi raniji stav 1. (vidi član 77. Zakona – 84/2004-37)
+<a id="cl201-st1"></a>Doprinos za osiguranike zaposlene koji ostvaruju prihod, odnosno dobit po osnovu obavljanja samostalne delatnosti, izuzev osiguranika iz člana 12. stav 1. tačka 3), plaća sam osiguranik, na isti način i u istim rokovima kao i osiguranik samostalnih delatnosti.
 
-<a id="cl201-st2"></a>Doprinos za osiguranike zaposlene koji ostvaruju prihod, odnosno dobit po osnovu obavljanja samostalne delatnosti, izuzev osiguranika iz člana 12. stav 1. tačka 3), plaća sam osiguranik, na isti način i u istim rokovima kao i osiguranik samostalnih delatnosti.
-
-<a id="cl201-st3"></a>Prestali su da važe raniji st. 3. i 4. (vidi član 77. Zakona – 84/2004-37)
-
-<a id="cl201-st4"></a>Doprinos za osiguranike, koji ostvaruju ugovorenu naknadu za obavljanje poslova iz člana 12. stav 1. tačka 3) ovog zakona, obračunava i uplaćuje isplatilac ugovorene naknade na teret osiguranika, prilikom isplate ugovorene naknade.
-
-<a id="cl201-st5"></a>Prestao je da važi raniji stav 6. (vidi član 77. Zakona – 84/2004-37)
-
-<a id="cl201-st6"></a>Čl. 202. i 203.
-
-<a id="cl201-st7"></a>Prestali su da važe (vidi član 77. Zakona – 84/2004-37).
+<a id="cl201-st2"></a>Doprinos za osiguranike, koji ostvaruju ugovorenu naknadu za obavljanje poslova iz člana 12. stav 1. tačka 3) ovog zakona, obračunava i uplaćuje isplatilac ugovorene naknade na teret osiguranika, prilikom isplate ugovorene naknade.
 
 ###### Član 204
 
 ###### Član 205
-
-<a id="cl205-st1"></a>Prestao je da važi (vidi član 77. Zakona – 84/2004-37).
 
 ###### Član 206
 
@@ -1752,17 +1700,11 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl212-st1"></a>Novčanom kaznom od 2.500 do 50.000 dinara kazniće se za prekršaj korisnik prava iz penzijskog i invalidskog osiguranja koji ne prijavi, odnosno neblagovremeno prijavi promenu koja je od uticaja na pravo, odnosno obim korišćenja tog prava (član 88. stav 3).
 
-<a id="cl212-st2"></a>Čl. 213. i 214.
-
 ###### Član 215
 
 <a id="cl215-st1"></a>Novčanom kaznom od 10.000 do 800.000 dinara kazniće se za prekršaj fond ako u matičnu evidenciju ne unese podatke u rokovima iz člana 145. ovog zakona.
 
 <a id="cl215-st2"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u fondu novčanom kaznom od 2.500 do 50.000 dinara.
-
-<a id="cl215-st3"></a>Čl. 216. i 217.
-
-<a id="cl215-st4"></a>Prestali su da važe (vidi član 77. Zakona – 84/2004-37).
 
 ### XVII. PRELAZNE I ZAVRŠNE ODREDBE
 
@@ -1996,8 +1938,6 @@ o penzijskom i invalidskom osiguranju
 <a id="cl257-st4"></a>Lični bodovi utvrđeni na način iz stava 3. ovog člana jesu osnov za određivanje novog iznosa penzije u skladu sa ovim zakonom.
 
 <a id="cl257-st5"></a>Korisniku prava iz stava 1. utvrđuje se povoljniji iznos penzije.
-
-<a id="cl257-st6"></a>NAPOMENA IZDAVAČA: Odlukom Ustavnog suda IU broj 5/2005 ("Službeni glasnik RS", broj 63/2006) utvrđeno je da odredba člana 257. stav 3. u delu koji glasi: „najranije od početka primene ovog zakona,” u vreme važenja nije bila u saglasnosti s Ustavom. Ove reči su brisane Zakonom o izmenama i dopunama Zakona o penzijskom i invalidskom osiguranju ("Službeni glasnik RS", broj 85/2005).
 
 ###### Član 258 – (vidi Odluku US - 63/2006-27)
 

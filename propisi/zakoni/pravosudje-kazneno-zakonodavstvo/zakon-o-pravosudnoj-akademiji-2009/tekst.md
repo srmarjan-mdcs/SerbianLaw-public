@@ -318,7 +318,9 @@ o Pravosudnoj akademiji
 
 <a id="cl20-st1"></a>Mentori na programu početne obuke i mentori na programu obuke sudijskih, odnosno tužilačkih pomoćnika i pripravnika imaju pravo na naknadu za mentorski rad u iznosu od 10% svoje osnovne plate.*
 
-#### Povremeni predavači imaju pravo na naknadu za rad i na naknadu troškova u vezi sa pripremom i sprovođenjem obuke u skladu sa aktom Upravnog odbora.*
+<a id="cl20-st2"></a>Stalni predavači iz reda sudija i zamenika javnih tužilaca imaju platu jednaku plati koju bi imali da obavljaju sudijsku, odnosno tužilačku funkciju, ako je to za njih povoljnije.*
+
+<a id="cl20-st3"></a>Povremeni predavači imaju pravo na naknadu za rad i na naknadu troškova u vezi sa pripremom i sprovođenjem obuke u skladu sa aktom Upravnog odbora.*
 
 ###### Član 21 – Stručna i tehnička služba
 
@@ -500,15 +502,9 @@ o Pravosudnoj akademiji
 
 <a id="cl40-st8"></a>Po završenoj početnoj obuci korisnik je dužan da konkuriše na mesta sudije prekršajnog suda ili osnovnog suda, odnosno zamenika osnovnog javnog tužioca.
 
-<a id="cl40-st9"></a>Prestao je da važi raniji stav 8. (vidi Odluku US* - 32/2014-15)
+<a id="cl40-st9"></a>Visoki savet sudstva, odnosno Državno veće tužilaca može licu koje je završilo početnu obuku odobriti zasnivanje radnog odnosa na određeno vreme u sudu, odnosno tužilaštvu najduže tri godine, ukoliko se javljao na konkurs za izbor sudije ili zamenika javnog tužioca, a nije izabran.
 
-<a id="cl40-st10"></a>Prestao je da važi raniji stav 9. (vidi Odluku US* - 32/2014-15)
-
-<a id="cl40-st11"></a>Visoki savet sudstva, odnosno Državno veće tužilaca može licu koje je završilo početnu obuku odobriti zasnivanje radnog odnosa na određeno vreme u sudu, odnosno tužilaštvu najduže tri godine, ukoliko se javljao na konkurs za izbor sudije ili zamenika javnog tužioca, a nije izabran.
-
-<a id="cl40-st12"></a>Prestao je da važi raniji stav 11. (vidi Odluku US* - 32/2014-15)
-
-<a id="cl40-st13"></a>Korisnik je obavezan da redovno pohađa početnu obuku i poštuje pravila utvrđena opštim aktima Akademije.
+<a id="cl40-st10"></a>Korisnik je obavezan da redovno pohađa početnu obuku i poštuje pravila utvrđena opštim aktima Akademije.
 
 #### 2. Stalna obuka
 

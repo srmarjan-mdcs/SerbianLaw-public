@@ -6,8 +6,6 @@ o platnom prometu
 
 ###### Član 1
 
-<a id="cl1-st1"></a>Prestao je da važi (vidi član 231. Zakona - 139/2014-48)
-
 ###### Član 2
 
 <a id="cl2-st1"></a>Pojedini pojmovi u smislu ovog zakona imaju sledeća značenja:
@@ -51,31 +49,7 @@ o platnom prometu
 
 <a id="cl2-st4"></a>***Službeni glasnik RS, broj 31/2011
 
-<a id="cl2-st5"></a>Čl. 3-16.
-
-#### Prestali su da važe (vidi član 231. Zakona - 139/2014-48)
-
-###### Član 18 – Prestali su da važe naslov ispred člana 17. i član 17. (vidi član 17. Zakona - 43/2004-9)
-
-<a id="cl18-st1"></a>Prestao je da važi (vidi član 231. Zakona - 139/2014-48)
-
-<a id="cl18-st2"></a>Prestali su da važe naslov ispred člana 19. i član 19. (vidi član 18. Zakona - 43/2004 -9)
-
-<a id="cl18-st3"></a>Čl. 20-37.
-
-<a id="cl18-st4"></a>Prestali su da važe (vidi član 231. Zakona - 139/2014-48)
-
-<a id="cl18-st5"></a>Prestali su da važe naslov ispred člana 38. i član 38. (vidi član 27. Zakona - 43/2004-9)
-
-<a id="cl18-st6"></a>Čl. 39. i 40.
-
-<a id="cl18-st7"></a>Prestali su da važe (vidi član 231. Zakona - 139/2014-48)
-
-<a id="cl18-st8"></a>Čl. 41-43.
-
-<a id="cl18-st9"></a>Prestali su da važe (vidi član 30. Zakona - 43/2004-9)
-
-<a id="cl18-st10"></a>Čl. 44-46.
+###### Član 18
 
 ### XI. PRINUDNA NAPLATA S RAČUNA KLIJENTA
 
@@ -110,7 +84,9 @@ o platnom prometu
 
 <a id="cl47a-st5"></a>Kao datum i vreme registrovanja menica i ovlašćenja smatra se datum i vreme kada su na internet strani Narodne banke Srbije objavljeni podaci iz stava 2. ovog člana, za čiju tačnost i verodostojnost odgovara banka.*
 
-###### Član 48 – Narodna banka Srbije propisuje bliže uslove, sadržinu i način vođenja registra menica i ovlašćenja, kao i način brisanja podataka iz registra.*
+<a id="cl47a-st6"></a>Narodna banka Srbije propisuje bliže uslove, sadržinu i način vođenja registra menica i ovlašćenja, kao i način brisanja podataka iz registra.*
+
+###### Član 48
 
 <a id="cl48-st1"></a>Prinudnu naplatu vrši Narodna banka Srbije.*
 
@@ -124,42 +100,48 @@ o platnom prometu
 
 <a id="cl48-st6"></a>Ako dužnik ima oročena sredstva kod banke, banka je dužna da, posle isteka ugovorenog roka na koji su ta sredstva oročena, i ta sredstva koristi za izvršavanje naloga za prinudnu naplatu u kom slučaju ne može produžavati ugovor na osnovu koga su ta sredstva oročena.*
 
-#### Nakon potpunog izvršenja naloga za prinudnu naplatu, Narodna banka Srbije bez odlaganja obaveštava banke o tom izvršenju, radi deblokade sredstava dužnika na njegovim računima kod tih banaka.*
+<a id="cl48-st7"></a>Sredstva dužnika na računu kod banke blokirana na osnovu naloga za prinudnu naplatu ne mogu se koristiti za druga plaćanja tog dužnika.*
 
-###### Član 49 – Osnovi i nalozi za prinudnu naplatu evidentiraju se i izvršavaju prema vremenu prijema kod Narodne banke Srbije.*
+<a id="cl48-st8"></a>Nakon potpunog izvršenja naloga za prinudnu naplatu, Narodna banka Srbije bez odlaganja obaveštava banke o tom izvršenju, radi deblokade sredstava dužnika na njegovim računima kod tih banaka.*
+
+<a id="cl48-st9"></a>Osnovi i nalozi za prinudnu naplatu evidentiraju se i izvršavaju prema vremenu prijema kod Narodne banke Srbije.*
+
+###### Član 49
 
 <a id="cl49-st1"></a>Nalozi iz člana 47. stav 1. tačka 3) ovog zakona izvršavaju se sa računa dužnika kod banke navedene u tim nalozima.*
 
 <a id="cl49-st2"></a>Ako na računu iz stava 1. ovog člana nema sredstava za izvršavanje naloga iz tog stava ili ih nema dovoljno - banka navedena u ovim nalozima podatke iz tih naloga odmah dostavlja Narodnoj banci Srbije, radi izvršenja prinudne naplate s računa dužnika kod banaka na kojima ima sredstava, na način utvrđen u članu 48. ovog zakona.**
 
-#### Čl. 49a-49v
+<a id="cl49-st3"></a>**Službeni glasnik RS, broj 31/2011
 
-###### Član 50 – Prestali su da važe (vidi član 231. Zakona - 139/2014-48)
+###### Član 50
 
 <a id="cl50-st1"></a>Novčanom kaznom od 200.000 do 2.000.000 dinara kazniće se za prekršaj pravno lice:*
 
-#### Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u pravnom licu – novčanom kaznom od 10.000 do 150.000 dinara.*
+<a id="cl50-st2"></a>1)-5) prestale su da važe (vidi član 231. Zakona - 139/2014-48)
 
-###### Član 51 – Za radnje iz stava 1. ovog člana kazniće se za prekršaj i fizičko lice koje obavlja delatnost – novčanom kaznom od 10.000 do 150.000 dinara.*
+- 6) ako svoja sredstva na računu kod banke blokirana na osnovu naloga za prinudnu naplatu koristi za druga plaćanja (član 48. stav 7);*
+- 7) prestala je da važi (vidi član 231. Zakona - 139/2014-48)
+
+<a id="cl50-st3"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u pravnom licu – novčanom kaznom od 10.000 do 150.000 dinara.*
+
+<a id="cl50-st4"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i fizičko lice koje obavlja delatnost – novčanom kaznom od 10.000 do 150.000 dinara.*
+
+###### Član 51
 
 <a id="cl51-st1"></a>Novčanom kaznom od 200.000 do 2.000.000 dinara kazniće se za prekršaj banka:**
 
-#### Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u banci – novčanom kaznom od 10.000 do 150.000 dinara.**
+<a id="cl51-st2"></a>1)-17) prestale su da važe (vidi član 231. Zakona - 139/2014-48)
+
+- 18) ako ne postupa u skladu sa članom 48.* st. 2. do 8. ovog zakona** i propisima donetim na osnovu člana 57. stav 3. tog zakona;*
+- 19) ako ne postupa u skladu sa članom 49. stav 2. ovog zakona.*
+
+<a id="cl51-st3"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u banci – novčanom kaznom od 10.000 do 150.000 dinara.**
 
 ###### Član 52 – **Službeni glasnik RS, broj 31/2011
 
-<a id="cl52-st1"></a>Prestao je da važi (vidi član 39. Zakona - 43/2004-9)
+###### Član 54
 
-###### Član 54 – Prestali su da važe naslov iznad člana 53. i član 53. (vidi član 12. Zakona - 31/2011-154)
+###### Član 57
 
-<a id="cl54-st1"></a>Prestao je da važi (vidi član 44. Zakona – 111/2009-53)
-
-<a id="cl54-st2"></a>Čl. 55. i 56.
-
-###### Član 57 – Prestali su da važe (vidi član 231. Zakona - 139/2014-48)
-
-<a id="cl57-st1"></a>Prestali su da važe raniji st. 1. i 2. (vidi član 231. Zakona 139/2014-48)
-
-<a id="cl57-st2"></a>Način prinudne naplate s računa klijenta u smislu ovog člana propisuje Narodna banka Srbije*.
-
-<a id="cl57-st3"></a>Čl. 58-60.
+<a id="cl57-st1"></a>Način prinudne naplate s računa klijenta u smislu ovog člana propisuje Narodna banka Srbije*.

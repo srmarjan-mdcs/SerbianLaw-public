@@ -69,8 +69,6 @@ o jednokratnom porezu na ekstra dohodak i ekstra imovinu stečene iskorišćavan
 
 <a id="cl5-st5"></a>Povezanim licem se, u smislu ovog zakona, smatra lice koje je kao takvo određeno u zakonu kojim se uređuje porez na dohodak građana, odnosno porez na dobit preduzeća.
 
-<a id="cl5-st6"></a>NAPOMENA IZDAVAČA: Stav 3. je prestao da važi u delu koji se odnosi na člana upravnog odbora pravnog lica (vidi Odluku SUS – 18/2002-43).
-
 ###### Član 6 – Član porodice, odnosno domaćinstva kao poreski dužnik
 
 <a id="cl6-st1"></a>Obveznik jednokratnog poreza je i srodnik, odnosno član porodice i domaćinstva kome je lice koje je, iskoristivši posebne pogodnosti iz člana 2. ovog zakona, omogućilo da stekne prihode, odnosno imovinu pod uslovima koji nisu bili dostupni svim građanima.
@@ -223,8 +221,6 @@ o jednokratnom porezu na ekstra dohodak i ekstra imovinu stečene iskorišćavan
 
 ###### Član 11 – Podnošenje poreske prijave
 
-<a id="cl11-st1"></a>Prestao je da važi (vidi Odluku SUS - 18/2002-43).
-
 ###### Član 12 – Drugi načini otpočinjanja postupka utvrđivanja poreza
 
 <a id="cl12-st1"></a>Postupak utvrđivanja i naplate jednokratnog poreza počinje i dostavljanjem izveštaja Komisije Vlade Republike Srbije za ispitivanje zloupotreba u oblasti privrede i finansijskog poslovanja nadležnom poreskom organu.
@@ -277,9 +273,7 @@ o jednokratnom porezu na ekstra dohodak i ekstra imovinu stečene iskorišćavan
 
 <a id="cl19-st3"></a>Rešenje kojim se usvaja ili odbija zahtev za plaćanje poreza na rate donosi nadležni prvostepeni poreski organ u roku od osam dana od dana podnošenja zahteva.
 
-<a id="cl19-st4"></a>Prestao je da važi raniji stav 4. (vidi Odluku SUS - 18/2002-43).
-
-<a id="cl19-st5"></a>Pre donošenja rešenja iz stava 3. ovog člana, nadležni poreski organ može da zatraži hipoteku, ručnu zalogu, jemstvo ili drugo obezbeđenje plaćanja.
+<a id="cl19-st4"></a>Pre donošenja rešenja iz stava 3. ovog člana, nadležni poreski organ može da zatraži hipoteku, ručnu zalogu, jemstvo ili drugo obezbeđenje plaćanja.
 
 ###### Član 20 – Redovna naplata
 
@@ -372,8 +366,6 @@ o jednokratnom porezu na ekstra dohodak i ekstra imovinu stečene iskorišćavan
 
 <a id="cl31-st1"></a>Odredbe o zastarelosti iz Zakona o obligacionim odnosima i poreskih zakona ne primenjuju se u postupku utvrđivanja i naplate jednokratnog poreza.
 
-<a id="cl31-st2"></a>NAPOMENA IZDAVAČA: Član 31. prestao je da važi u delu koji se odnosi na neprimenu Zakona o obligacionim odnosima (vidi Odluku SUS – 18/2002-43).
-
 ###### Član 32 – Kaznene odredbe
 
 <a id="cl32-st1"></a>Novčanom kaznom od 50.000 do 200.000 dinara kazniće se za prekršaj pravno lice ako ne podnese poresku prijavu (čl. 11. i 12).
@@ -383,8 +375,6 @@ o jednokratnom porezu na ekstra dohodak i ekstra imovinu stečene iskorišćavan
 <a id="cl32-st3"></a>Novčanom kaznom od dvostrukog do desetostrukog iznosa dugovanog poreza kazniće se za prekršaj poreski obveznik ili drugi poreski dužnik koji prekršajnom radnjom iz st. 1. i 2. ovog člana, ili unošenjem u poresku prijavu netačnih podataka, izbegne plaćanje poreza.
 
 <a id="cl32-st4"></a>Za radnje iz st. 1. i 3. ovog člana odgovorno lice u pravnom licu kazniće se za prekršaj novčanom kaznom od 25.000 do 100.000 dinara.
-
-<a id="cl32-st5"></a>NAPOMENA IZDAVAČA: Član 32. prestao je da važi u delu koji se odnosi na član 11. (vidi Odluku SUS – 18/2002-43).
 
 ###### Član 33
 

@@ -57,8 +57,6 @@ o patentima
 
 <a id="cl2-st2"></a>**Službeni glasnik RS, broj 123/2021
 
-<a id="cl2-st3"></a>NAPOMENA IZDAVAČA: Odredbe člana 1. Zakona o izmenama i dopunama Zakona o patentima ("Službeni glasnik RS", broj 123/2021), kojima je dopunjen član 2. Zakona o patentima, primenjuju se od 2. jula 2022. godine i prestaju da važe danom pristupanja Republike Srbije Evropskoj uniji (vidičlan 20. Zakona - 123/2021-2).
-
 ###### Član 2a – Prikupljanje, obrada i zaštita podataka
 
 <a id="cl2a-st1"></a>Nadležni organ prilikom prikupljanja i obrade podataka o ličnosti postupa u skladu sa zakonom kojim se uređuje zaštita podataka o ličnosti.
@@ -704,9 +702,7 @@ o patentima
 
 ###### Član 59
 
-<a id="cl59-st1"></a>Naknada zaposlenom
-
-###### Član 60
+###### Član 60 – Naknada zaposlenom
 
 <a id="cl60-st1"></a>Kriterijumi za utvrđivanje visine naknade, način i vreme plaćanja naknade određuju se opštim aktom, ugovorom kojim se uređuje radnopravni odnos između poslodavca i zaposlenog ili posebnim ugovorom koji poslodavac i pronalazač zaključe povodom konkretnog pronalaska.
 
@@ -774,9 +770,7 @@ o patentima
 
 ###### Član 65
 
-<a id="cl65-st1"></a>Obaveza čuvanja poslovne tajne
-
-###### Član 66
+###### Član 66 – Obaveza čuvanja poslovne tajne
 
 <a id="cl66-st1"></a>Poslodavac i pronalazač dužni su da prilikom komunikacije sa trećim licima u vezi sa pronalaskom koji je stvoren u radnom odnosu postupaju u skladu sa zakonom kojim se uređuje poslovna tajna dok prijava patenta ili priznat mali patent ne budu objavljeni ili pronalazak ne postane na drugi način dostupan javnosti.
 
@@ -1417,8 +1411,6 @@ o patentima
 
 - 1) tome da su te radnje dozvoljene u skladu sa članom 114a ovog zakona;
 - 2) tome da bi stavljanje u promet, uvoz ili ponovni uvoz proizvoda iz člana 113. stav 2. ovog zakona ili medicinskog proizvoda koji sadrži taj proizvod iz člana 114a stav 1. tačka 1) podtačka (1) ovog zakona ili stavljanje u promet proizvoda iz člana 113. stav 2. ovog zakona ili medicinskog proizvoda koji sadrži taj proizvod iz člana 114a stav 1. tačka 1) podtačka (3) ovog zakona predstavljalo povredu prava nosioca sertifikata ukoliko se sertifikat primenjuje.
-
-<a id="cl114v-st2"></a>NAPOMENA IZDAVAČA: Odredbe člana 7. Zakona o izmenama i dopunama Zakona o patentima ("Službeni glasnik RS", broj 123/2021), kojima su dodati nazivi iznad članova i čl. 114a–114v Zakona o patentima, primenjuju se od 2. jula 2022. godine i prestaju da važe danom pristupanja Republike Srbije Evropskoj uniji (vidičlan 20. Zakona - 123/2021-2).
 
 ###### Član 115 – Subjekti zaštite
 

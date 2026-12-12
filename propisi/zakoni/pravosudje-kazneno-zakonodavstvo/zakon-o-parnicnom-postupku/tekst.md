@@ -70,8 +70,6 @@ o parničnom postupku
 
 <a id="cl10-st2"></a>Sud je dužan da postupak sprovede bez odugovlačenja, u skladu sa prethodno određenim vremenskim okvirom za preduzimanje parničnih radnji (u daljem tekstu: vremenski okvir) i sa što manje troškova.
 
-<a id="cl10-st3"></a>Prestao je da važi raniji stav 3. (vidi član 113. Zakona - 10/2023-14).
-
 ###### Član 11
 
 <a id="cl11-st1"></a>Sud će da uputi stranke na medijaciju ili na informativno ročište za medijaciju, u skladu sa zakonom, odnosno da ukaže strankama na mogućnost za vansudsko rešavanje spora medijacijom ili na drugi sporazuman način.
@@ -634,25 +632,23 @@ o parničnom postupku
 
 <a id="cl85-st1"></a>Stranke mogu da preduzimaju radnje u postupku lično ili preko punomoćnika .
 
-<a id="cl85-st2"></a>Prestao je da važi raniji stav 2. (vidi Odluku US - 49/2013-54)
+<a id="cl85-st2"></a>Punomoćnik fizičkog lica može biti advokat, krvni srodnik u pravoj liniji, brat, sestra ili bračni drug, kao i predstavnik službe pravne pomoći jedinice lokalne samouprave koji je diplomirani pravnik sa položenim pravosudnim ispitom.
 
-<a id="cl85-st3"></a>Punomoćnik fizičkog lica može biti advokat, krvni srodnik u pravoj liniji, brat, sestra ili bračni drug, kao i predstavnik službe pravne pomoći jedinice lokalne samouprave koji je diplomirani pravnik sa položenim pravosudnim ispitom.
+<a id="cl85-st3"></a>Punomoćnik zaposlenog u sporu iz radnog odnosa može biti i predstavnik sindikata čiji je zaposleni član, pod uslovom da je diplomirani pravnik sa položenim pravosudnim ispitom.
 
-<a id="cl85-st4"></a>Punomoćnik zaposlenog u sporu iz radnog odnosa može biti i predstavnik sindikata čiji je zaposleni član, pod uslovom da je diplomirani pravnik sa položenim pravosudnim ispitom.
+<a id="cl85-st4"></a>Punomoćnik pravnog lica može biti advokat, kao i diplomirani pravnik sa položenim pravosudnim ispitom koji je u radnom odnosu u tom pravnom licu.
 
-<a id="cl85-st5"></a>Punomoćnik pravnog lica može biti advokat, kao i diplomirani pravnik sa položenim pravosudnim ispitom koji je u radnom odnosu u tom pravnom licu.
+<a id="cl85-st5"></a>Punomoćnik mora biti potpuno poslovno sposobno lice.
 
-<a id="cl85-st6"></a>Punomoćnik mora biti potpuno poslovno sposobno lice.
+<a id="cl85-st6"></a>Stranku mora da zastupa advokat u postupku po vanrednim pravnim lekovima, izuzev ako je sama advokat.
 
-<a id="cl85-st7"></a>Stranku mora da zastupa advokat u postupku po vanrednim pravnim lekovima, izuzev ako je sama advokat.
+<a id="cl85-st7"></a>Zastupanje Republike Srbije i njenih organa, jedinica teritorijalne autonomije i lokalne samouprave uređuje se posebnim propisima.
 
-<a id="cl85-st8"></a>Zastupanje Republike Srbije i njenih organa, jedinica teritorijalne autonomije i lokalne samouprave uređuje se posebnim propisima.
+<a id="cl85-st8"></a>Sud može da pozove stranku koja ima punomoćnika da se pred sudom lično izjasni o činjenicama koje treba da se utvrde u parnici.
 
-<a id="cl85-st9"></a>Sud može da pozove stranku koja ima punomoćnika da se pred sudom lično izjasni o činjenicama koje treba da se utvrde u parnici.
+<a id="cl85-st9"></a>Stranka koju zastupa punomoćnik može uvek da pristupi sudu i daje izjave pored svog punomoćnika i sama preduzima radnje, ako ovim zakonom nije drugačije propisano.
 
-<a id="cl85-st10"></a>Stranka koju zastupa punomoćnik može uvek da pristupi sudu i daje izjave pored svog punomoćnika i sama preduzima radnje, ako ovim zakonom nije drugačije propisano.
-
-<a id="cl85-st11"></a>Stranku koja nema punomoćnika i koja se iz neznanja ne koristi pravima koja joj pripadaju po ovom zakonu, sud će upozoriti da može angažovati punomoćnika, u skladu sa ovim zakonom.
+<a id="cl85-st10"></a>Stranku koja nema punomoćnika i koja se iz neznanja ne koristi pravima koja joj pripadaju po ovom zakonu, sud će upozoriti da može angažovati punomoćnika, u skladu sa ovim zakonom.
 
 ###### Član 86 – **Službeni glasnik RS, broj 55/2014
 
@@ -3077,8 +3073,6 @@ o parničnom postupku
 
 <a id="cl383-st6"></a>Odredba stava 4. ovog člana primenjuje se i ako je u ponovljenom postupku tužba preinačena povećanjem postojećeg zahteva.
 
-<a id="cl383-st7"></a>Prestao je da važi raniji stav 7. (vidi član 113. Zakona - 10/2023-14).
-
 ###### Član 384
 
 <a id="cl384-st1"></a>Na raspravu se pozivaju stranke, odnosno njihovi zakonski zastupnici ili punomoćnici, kao i oni svedoci i veštaci za koje sud odluči da se saslušaju.
@@ -3435,11 +3429,9 @@ o parničnom postupku
 
 <a id="cl428-st2"></a>Ako bi rok iz stava 1. ovog člana počeo da teče pre nego što je odluka postala pravnosnažna, taj rok se računa od pravnosnažnosti odluke, ako protiv nje nije bio izjavljen pravni lek, odnosno od dostavljanja pravnosnažne odluke suda izrečene u poslednjem stepenu.
 
-<a id="cl428-st3"></a>Prestao je da važi raniji stav 3. (vidi Odluku US - 74/2013-18)
+<a id="cl428-st3"></a>Po proteku roka od pet godina od dana kada je odluka postala pravnosnažna, predlog za ponavljanje postupka ne može da se podnese, osim ako se ponavljanje traži iz razloga navedenih u članu 426. tač. 11) i 12) ovog zakona.
 
-<a id="cl428-st4"></a>Po proteku roka od pet godina od dana kada je odluka postala pravnosnažna, predlog za ponavljanje postupka ne može da se podnese, osim ako se ponavljanje traži iz razloga navedenih u članu 426. tač. 11) i 12) ovog zakona.
-
-<a id="cl428-st5"></a>Izuzetno od stava 3. ovog člana, predlog za ponavljanje postupka iz razloga navedenih u članu 426. stav 1. tačka 2) ovog zakona ne može da se podnese po proteku roka od deset godina od dana kad je odluka postala pravnosnažna.
+<a id="cl428-st4"></a>Izuzetno od stava 3. ovog člana, predlog za ponavljanje postupka iz razloga navedenih u članu 426. stav 1. tačka 2) ovog zakona ne može da se podnese po proteku roka od deset godina od dana kad je odluka postala pravnosnažna.
 
 ###### Član 429
 
@@ -3913,8 +3905,6 @@ o parničnom postupku
 <a id="cl493-st5"></a>Glava XXXVI
 
 <a id="cl493-st6"></a>POSTUPAK ZA ZAŠTITU KOLEKTIVNIH PRAVA I INTERESA GRAĐANA
-
-<a id="cl493-st7"></a>Čl. 494. do 505.
 
 ##### PRELAZNE I ZAVRŠNE ODREDBE
 

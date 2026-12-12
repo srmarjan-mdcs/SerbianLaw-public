@@ -1249,8 +1249,6 @@ o učeničkom i studentskom standardu
 
 <a id="cl69-st2"></a>O pojedinačnim pravima, obavezama i odgovornostima zaposlenih u ustanovi odlučuje direktor ustanove, u skladu sa zakonom, kolektivnim ugovorom i ugovorom o radu.
 
-<a id="cl69-st3"></a>Čl. 70. do 81.
-
 ### VII. FINANSIRANJE PRAVA UČENIKA I STUDENATA
 
 ###### Član 82 – Sredstva za ostvarivanje prava u oblasti učeničkog i studentskog standarda
@@ -1328,8 +1326,6 @@ o učeničkom i studentskom standardu
 
 <a id="cl88-st4"></a>Ministarstvo ima prema nadležnim pokrajinskim organima u pogledu poverenih poslova državne uprave iz stava 1. ovog člana prava i dužnosti propisane zakonom kojim se uređuje državna uprava.
 
-<a id="cl88-st5"></a>NAPOMENA IZDAVAČA: Prestala ja da važi odredba člana 88. stav 1. Zakona – u delu koji se odnosi na poveravanje poslova inspekcijskog nadzora Autonomnoj pokrajini Vojvodini danom stupanja na snagu Zakona o prosvetnoj inspekciji ("Službeni glasnik RS, broj 27/2018), odnosno 14. aprila 2018. godine (vidi član 23. Zakona - 27/2018-22).
-
 ### XI. USTANOVE ČIJI JE OSNIVAČ REPUBLIKA SRBIJA NA TERITORIJI AUTONOMNE POKRAJINE KOSOVO I METOHIJA
 
 ###### Član 89
@@ -1357,8 +1353,6 @@ o učeničkom i studentskom standardu
 <a id="cl91a-st1"></a>Bliži uslovi za rad prosvetnog inspektora propisuju se u skladu sa zakonom kojim se uređuje inspekcijski nadzor u oblasti obrazovanja i vaspitanja.
 
 ###### Član 92 – Uslovi za inspektora
-
-<a id="cl92-st1"></a>Prestao je da važi (vidi član 23. Zakona - 27/2018-22)
 
 ###### Član 93 – Stručno-pedagoški nadzor u domu učenika, odnosno učeničkom centru
 

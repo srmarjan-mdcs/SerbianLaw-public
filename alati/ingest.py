@@ -53,7 +53,16 @@ NEUNETE_OSTATAK_RE = re.compile(r'^[\s"“”„]*(?:[A-ZČĆŠŽĐ]+[\s"“”�
 GLASNIK_RE = re.compile(r'^[„"“*]?Službeni (?:glasnik (?:RS(?:\s*[–-]\s*Međunarodni ugovori)?|SRS)|list (?:SRJ|SCG|SFRJ|FNRJ))'
                         r'[“”"]?,?\s*(?:(?:br\.|broj)\s*)?(.*)$')
 # redakcijska napomena PIS-a umesto brisane odredbe, npr. „Brisan je raniji stav 4. (vidi član 4. Zakona - 99/2011-3)“
-NAPOMENA_RE = re.compile(r"^Brisan[aoei]? (?:je|su) .*\(vidi [^)]*\)\.?$")
+# i „Prestali su da važe (vidi član 278. Zakona - 95/2018-267)“, „(Vidi …)“, „(vidičlan …)“
+# (zagrada ponekad nije zatvorena: „Prestao je da važi (vidi član 100. Zakona - 101/2005-91“)
+NAPOMENA_RE = re.compile(r"^(?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\b.*\([Vv]idi\s*[^()]*\)?\.?$")
+# napomena izdavača PIS-a („NAPOMENA IZDAVAČA: Prestao je da važi stav 1. …“, ponekad sa oznakom fusnote „1NAPOMENA…“)
+NAPOMENA_IZDAVACA_RE = re.compile(r"^\d*\**\s*NAPOMENA IZDAVAČA\s*:")
+# napomena spojena sa naslovom sledećeg člana: „Brisan je (vidi član 45. Zakona - 24/2018-95)Pravo na …“
+NAPOMENA_SPOJENA_RE = re.compile(r"^((?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\b[^()]*\([Vv]idi[^()]*\)\.?)\s*([A-ZČĆŠŽĐ].*)$")
+# oznaka opsega članova ispred napomene („Čl. 153-177đ“, „Čl. 178. do 182.“, „Čl. 28. i 29.“):
+# izdvaja se samo kad odmah iza nje sledi napomena
+CLAN_OPSEG_RE = re.compile(r"^(?:Čl\.|Član)\s+\d+[a-zčćđšž]*\.?\s*(?:-|–|i|do)\s*\d+[a-zčćđšž]*\.?$")
 GLASNIK_BROJ_RE = re.compile(r"(\d+) od \d+\.?\s*\w+ (\d{4})")  # tačka posle dana ponekad izostaje
 GLASNIK_KRATKO_RE = re.compile(r"\b(\d+)/(\d{4})\b")
 END_PUNCT = (".", ",", ";", ":", "!", "?", "–", "-")
@@ -88,8 +97,17 @@ def u_latinicu(text: str) -> str:
     return _DIGRAF_RE.sub(lambda m: m.group(0).upper(), latinica(popravi_mesovito_pismo(text)))
 
 
+# mesto izdvojene redakcijske napomene: telo člana se ne nastavlja preko nje unazad (naslov
+# sledećeg člana ne postaje stav člana koji je prestao da važi, a tabela ispred napomene ne
+# postaje naslov), u stavove se ne upisuje; član koji ima samo napomenu ostaje bez stavova
+NAPOMENA_MESTO = "\x00napomena"
+
+
 def is_heading_candidate(block: str) -> bool:
-    return len(block) < 200 and not block.rstrip().endswith(END_PUNCT) and "\n" not in block
+    if block == NAPOMENA_MESTO:
+        return False
+    # zvezdica na kraju je PIS oznaka izmene („…uređuje se:*“), ne kraj naslova
+    return len(block) < 200 and not block.rstrip().rstrip("*").rstrip().endswith(END_PUNCT) and "\n" not in block
 
 
 def split_glasnik(s: str) -> list[str]:
@@ -137,14 +155,32 @@ def parse(text: str) -> dict:
     # Redakcijske napomene o brisanim odredbama nisu tekst propisa: izdvajaju se
     # (uz broj prethodnog člana), da ne bi pomerile numeraciju stavova.
     napomene, ostalo, poslednji = [], [], None
+    razdvojeni: list[str] = []
     for b in blocks:
+        m = NAPOMENA_SPOJENA_RE.match(b)
+        razdvojeni += [m.group(1), m.group(2)] if m else [b]
+    blocks = razdvojeni
+    for i, b in enumerate(blocks):
         if CLAN_RE.match(b):
             poslednji = CLAN_RE.match(b).group(1)
-        if NAPOMENA_RE.match(b):
+        if NAPOMENA_RE.match(b) or NAPOMENA_IZDAVACA_RE.match(b) or (CLAN_OPSEG_RE.match(b) and i + 1 < len(blocks)
+                                    and NAPOMENA_RE.match(blocks[i + 1])):
             napomene.append({"posle_clana": poslednji, "tekst": b})
+            if ostalo and ostalo[-1] != NAPOMENA_MESTO:
+                ostalo.append(NAPOMENA_MESTO)
         else:
             ostalo.append(b)
-    blocks = ostalo
+    # naslov brisanog dela između dve napomene („Čl. 153-177đ / Prestali… / 2.2.6. Slivna vodna
+    # naknada / Čl. 178. do 182. / Brisani su…“) nije stav: ide u napomene
+    blocks = []
+    for i, b in enumerate(ostalo):
+        if (0 < i < len(ostalo) - 1 and ostalo[i - 1] == NAPOMENA_MESTO and ostalo[i + 1] == NAPOMENA_MESTO
+                and is_heading_candidate(b) and not CLAN_RE.match(b)):
+            napomene.append({"posle_clana": napomene[-1]["posle_clana"] if napomene else None, "tekst": b})
+            continue
+        if b == NAPOMENA_MESTO and blocks and blocks[-1] == NAPOMENA_MESTO:
+            continue
+        blocks.append(b)
 
     # Uvod: sve pre prvog člana (proglašenje, preambula, naslov, glasnik)
     first = next(i for i, b in enumerate(blocks) if CLAN_RE.match(b))
@@ -152,7 +188,7 @@ def parse(text: str) -> dict:
     # naslovi neposredno ispred prvog člana pripadaju strukturi, ne uvodu
     while uvod_end > 0 and is_heading_candidate(blocks[uvod_end - 1]) and not GLASNIK_RE.search(blocks[uvod_end - 1]):
         uvod_end -= 1
-    uvod = blocks[:uvod_end]
+    uvod = [b for b in blocks[:uvod_end] if b != NAPOMENA_MESTO]
     glasnik_osnovni = None
     for b in uvod:
         m = GLASNIK_RE.search(b)
@@ -196,15 +232,15 @@ def parse(text: str) -> dict:
         for n, k in enumerate(idx):
             end = idx[n + 1] if n + 1 < len(idx) else len(seg)
             bodies.append((k, seg[k + 1 : end]))
-        pending_headings = list(pre)
+        pending_headings = [x for x in pre if x != NAPOMENA_MESTO]
         for k, body in bodies:
             # trailing heading kandidati na kraju tela pripadaju sledećem članu
             j = len(body)
             if seg_meta is None:
                 while j > 0 and is_heading_candidate(body[j - 1]):
                     j -= 1
-                # telo člana ne sme biti prazno
-                if j == 0 and body:
+                # telo člana ne sme biti prazno (osim kad je u njemu bila samo napomena)
+                if j == 0 and body and NAPOMENA_MESTO not in body:
                     j = 1
             content, trailing = body[:j], body[j:]
             naslov = None
@@ -238,6 +274,8 @@ def parse(text: str) -> dict:
                     h += 1
             stavovi: list[dict] = []
             for line in content:
+                if line == NAPOMENA_MESTO:
+                    continue
                 if PODTACKA_RE.match(line) and stavovi and stavovi[-1]["tacke"]:
                     last_t = stavovi[-1]["tacke"][-1]
                     if isinstance(last_t, str):
@@ -258,7 +296,7 @@ def parse(text: str) -> dict:
             if seg_meta is not None:
                 clan = {"broj": broj, "samostalni_clan": seg_meta, "stavovi": stavovi}
             clanovi.append(clan)
-            pending_headings = trailing
+            pending_headings = [x for x in trailing if x != NAPOMENA_MESTO]
     return {"uvod": uvod, "sluzbeni_glasnik": glasnik_osnovni, "clanovi": clanovi,
             "napomene_redakcije": napomene}
 

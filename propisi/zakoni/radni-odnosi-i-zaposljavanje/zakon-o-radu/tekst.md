@@ -4,8 +4,6 @@ o radu
 
 "Službeni glasnik RS" br. 24 od 15. marta 2005, 61 od 18. jula 2005, 54 od 17. jula 2009, 32 od 8. aprila 2013, 75 od 21. jula 2014, 13 od 24. februara 2017 - US, 113 od 17. decembra 2017, 95 od 8. decembra 2018 - Autentično tumačenje, 109 od 4. decembra 2025 – dr. zakon
 
-NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata i obaveštenja u slučaju nastupanja privremene sprečenosti za rad korišćenjem softverskog rešenja „e-Bolovanje – Poslodavac” („Službeni glasnik RS”, broj 109/2025), odnosno 1. januara 2026. godine, na zaposlene, odnosno lica koja su na radu, na službi ili obavljaju poslove kod poslodavca iz člana 2. stav 1. navedenog zakona prestali su da se primenjuju član 103. i član 179. stav 3. tačka 2) Zakona o radu (vidi član 14. Zakona – 109/2025-268).
-
 ### I. OSNOVNE ODREDBE
 
 #### 1. Predmet
@@ -657,9 +655,7 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata
 
 ###### Član 74
 
-<a id="cl74-st1"></a>7) Raspored korišćenja godišnjeg odmora
-
-###### Član 75
+###### Član 75 – 7) Raspored korišćenja godišnjeg odmora
 
 <a id="cl75-st1"></a>U zavisnosti od potrebe posla, poslodavac odlučuje o vremenu korišćenja godišnjeg odmora, uz prethodnu konsultaciju zaposlenog.
 
@@ -920,8 +916,6 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata
 <a id="cl103-st5"></a>Ako poslodavac posumnja u opravdanost razloga za odsustvovanje sa rada u smislu stava 1. ovog člana, može da podnese zahtev nadležnom zdravstvenom organu radi utvrđivanja zdravstvene sposobnosti zaposlenog, u skladu sa zakonom.
 
 <a id="cl103-st6"></a>Način izdavanja i sadržaj potvrde o nastupanju privremene sprečenosti za rad u smislu propisa o zdravstvenom osiguranju sporazumno propisuju ministar i ministar nadležan za zdravlje.
-
-<a id="cl103-st7"></a>NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata i obaveštenja u slučaju nastupanja privremene sprečenosti za rad korišćenjem softverskog rešenja „e-Bolovanje – Poslodavac” („Službeni glasnik RS”, broj 109/2025), odnosno 1. januara 2026. godine, na zaposlene, odnosno lica koja su na radu, na službi ili obavljaju poslove kod poslodavca iz člana 2. stav 1. navedenog zakona prestali su da se primenjuju član 103. i član 179. stav 3. tačka 2) Zakona o radu (vidi član 14. Zakona – 109/2025-268).
 
 ### VIII. ZARADA, NAKNADA ZARADE I DRUGA PRIMANJA
 
@@ -1370,7 +1364,7 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata
 
 ###### Član 152
 
-<a id="cl152-st1"></a>XI. VIŠAK ZAPOSLENIH
+### XI. VIŠAK ZAPOSLENIH
 
 ###### Član 153
 
@@ -1511,7 +1505,7 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata
 
 ###### Član 170
 
-<a id="cl170-st1"></a>XV. IZMENA UGOVORA O RADU
+### XV. IZMENA UGOVORA O RADU
 
 #### 1. Izmena ugovorenih uslova rada
 
@@ -1655,8 +1649,6 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata
 - 1) ako usled tehnoloških, ekonomskih ili organizacionih promena prestane potreba za obavljanjem određenog posla ili dođe do smanjenja obima posla;
 - 2) ako odbije zaključenje aneksa ugovora u smislu člana 171. stav 1. tač. 1–5) ovog zakona.
 
-<a id="cl179-st6"></a>NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata i obaveštenja u slučaju nastupanja privremene sprečenosti za rad korišćenjem softverskog rešenja „e-Bolovanje – Poslodavac” („Službeni glasnik RS”, broj 109/2025), odnosno 1. januara 2026. godine, na zaposlene, odnosno lica koja su na radu, na službi ili obavljaju poslove kod poslodavca iz člana 2. stav 1. navedenog zakona prestali su da se primenjuju član 103. i član 179. stav 3. tačka 2) Zakona o radu (vidi član 14. Zakona – 109/2025-268).
-
 ###### Član 179a – 2) Mere za nepoštovanje radne discipline, odnosno povredu radnih obaveza
 
 <a id="cl179a-st1"></a>Poslodavac može zaposlenom za povredu radne obaveze ili nepoštovanje radne discipline u smislu člana 179. st. 2. i 3. ovog zakona da, ako smatra da postoje olakšavajuće okolnosti ili da povreda radne obaveze, odnosno nepoštovanje radne discipline, nije takve prirode da zaposlenom treba da prestane radni odnos, umesto otkaza ugovora o radu, izrekne jednu od sledećih mera:
@@ -1762,7 +1754,7 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata
 
 ###### Član 190
 
-<a id="cl190-st1"></a>8. Pravne posledice nezakonitog prestanka radnog odnosa
+#### 8. Pravne posledice nezakonitog prestanka radnog odnosa
 
 ###### Član 191
 
@@ -1859,9 +1851,7 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata
 
 ###### Član 200
 
-<a id="cl200-st1"></a>4) Ugovor o stručnom osposobljavanju i usavršavanju
-
-###### Član 201
+###### Član 201 – 4) Ugovor o stručnom osposobljavanju i usavršavanju
 
 <a id="cl201-st1"></a>Ugovor o stručnom osposobljavanju može da se zaključi, radi obavljanja pripravničkog staža, odnosno polaganja stručnog ispita, kad je to zakonom, odnosno pravilnikom predviđeno kao poseban uslov za samostalan rad u struci.
 
@@ -1883,11 +1873,9 @@ NAPOMENA IZDAVAČA: Danom početka primene Zakona o razmeni podataka, dokumenata
 
 ###### Član 203
 
-<a id="cl203-st1"></a>3. Radna knjižica
+#### 3. Radna knjižica
 
 ###### Član 204
-
-<a id="cl204-st1"></a>Prestao je da važi (vidi član 116. Zakona - 75/2014-3)
 
 ### XIX. ORGANIZACIJE ZAPOSLENIH I POSLODAVACA
 

@@ -4,8 +4,6 @@ o sudijama
 
 "Službeni glasnik RS", br. 10 od 9. februara 2023, 9 od 30. januara 2026, 56 od 25. juna 2026, 80 od 31. avgusta 2026.
 
-NAPOMENA IZDAVAČA: Zakon o izmeni Zakona o sudijama („Službeni glasnik RS“, broj 80/2026) stupa na snagu 1. januara 2030. godine, izuzev odredbe člana 2. koja stupa na snagu 1. marta 2027. godine (vidi član 3. Zakona - 80/2026-308) (tekst Zakona pre izmene iz broja 80/2026 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona

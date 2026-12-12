@@ -133,8 +133,6 @@ o izvršenju i obezbeđenju
 
 ###### Član 16 – Disciplinska povreda
 
-<a id="cl16-st1"></a>Prestao je da važi (vidi član 113. Zakona - 10/2023-14)
-
 ###### Član 17 – Staranje da se ne povredi pravo na suđenje u razumnom roku
 
 <a id="cl17-st1"></a>Nepostupanje sudija prvostepenog ili drugostepenog suda po prigovoru ili žalbi u rokovima koji su određeni ovim zakonom uvek se uzima u obzir u postupku za zaštitu prava na suđenje u razumnom roku.
@@ -207,9 +205,7 @@ o izvršenju i obezbeđenju
 
 ###### Član 26
 
-<a id="cl26-st1"></a>Nedozvoljenost vanrednih pravnih lekova
-
-###### Član 27
+###### Član 27 – Nedozvoljenost vanrednih pravnih lekova
 
 <a id="cl27-st1"></a>Protiv pravnosnažnog rešenja nisu dozvoljeni revizija, niti ponavljanje postupka.
 
@@ -896,8 +892,6 @@ o izvršenju i obezbeđenju
 
 <a id="cl90-st5"></a>U slučaju iz stava 4. ovog člana ako je rešenje o izvršenju doneto na osnovu menice, a veće je rešenjem odredilo da se postupak nastavi kao parnični postupak povodom prigovora protiv platnog naloga i da se zastaje sa izvršnim postupkom do pravnosnažnog okončanja ovog parničnog postupka, neće se ukidati izvršne radnje koje su do tog trenutka sprovedene. Ako sud u parničnom postupku donese presudu kojom se u celini ili delimično održava na snazi rešenje o izvršenju u delu u kom je izvršni dužnik obavezan da namiri potraživanje, izvršni postupak će se posle pravnosnažnosti presude nastaviti u stanju u kom je bio u trenutku donošenja rešenja kojim je određen zastoj izvršnog postupka. Ako sud u parničnom postupku donese presudu kojom se u celini ukida rešenje o izvršenju u delu u kom je izvršni dužnik obavezan da namiri potraživanje, posle pravnosnažnosti presude izvršni postupak će se obustaviti.
 
-<a id="cl90-st6"></a>Čl. 91-107.
-
 #### 5. Prigovor trećeg lica
 
 ###### Član 108 – Pretpostavke za prigovor i sadržina prigovora
@@ -924,9 +918,7 @@ o izvršenju i obezbeđenju
 
 ###### Član 110
 
-<a id="cl110-st1"></a>Parnični postupak za utvrđivanje nedozvoljenosti izvršenja
-
-###### Član 111
+###### Član 111 – Parnični postupak za utvrđivanje nedozvoljenosti izvršenja
 
 <a id="cl111-st1"></a>Treće lice može u roku od 30 dana od dana prijema rešenja o odbacivanju ili odbijanju prigovora da pokrene parnični postupak protiv izvršnog poverioca radi utvrđenja da je izvršenje na predmetu nedozvoljeno.
 
@@ -3485,12 +3477,6 @@ o izvršenju i obezbeđenju
 <a id="cl400-st2"></a>O žalbi protiv rešenja javnog izvršitelja kojim je odlučeno o predlogu za izvršenje iz stava 1. ovog člana odlučuje drugostepeni sud na čijem području izvršni dužnik ima prebivalište, boravište ili sedište.
 
 <a id="cl400-st3"></a>U svemu ostalom shodno se primenjuju odredbe ovog zakona.
-
-<a id="cl400-st4"></a>Čl. 401-405.
-
-<a id="cl400-st5"></a>Čl. 406-408.
-
-<a id="cl400-st6"></a>Čl. 409-413.
 
 ##### OPŠTA PRAVILA
 

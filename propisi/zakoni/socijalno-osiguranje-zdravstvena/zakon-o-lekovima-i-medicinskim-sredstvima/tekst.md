@@ -4,8 +4,6 @@ o lekovima i medicinskim sredstvima
 
 „Službeni glasnik RS“, br. 30 od 7. maja 2010, 107 od 9. novembra 2012, 105 od 23. novembra 2017 - dr. zakon, 113 od 17. decembra 2017 - dr. zakon
 
-NAPOMENA IZDAVAČA: Zakon prestaje da važi u delu kojim se uređuju medicinska sredstva za humanu upotrebu danom početka primene Zakona o medicinskim sredstvima ("Službeni glasnik RS", broj 105/2017), odnosno 1. decembra 2018. godine (vidi član 137. Zakona - 105/2017-3).
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1

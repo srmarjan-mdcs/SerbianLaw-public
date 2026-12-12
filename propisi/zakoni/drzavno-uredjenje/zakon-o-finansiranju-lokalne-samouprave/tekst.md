@@ -4,8 +4,6 @@ o finansiranju lokalne samouprave
 
 „Službeni glasnik RS“, br. 62 od 19. jula 2006, 47 od 29. juna 2011, 93 od 28. septembra 2012, 83 od 10. oktobra 2016, 104 od 23. decembra 2016 - dr. zakon, 95 od 8. decembra 2018 - dr. zakon , 111 od 25. novembra 2021 - dr. zakon
 
-NAPOMENA IZDAVAČA:
-
 Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada utvrđene zakonom. Usklađeni iznosi objavljeni su u „Službenom glasniku RS“, br. 99 od 15. novembra 2013. godine, 125 od 14. novembra 2014. godine, 95. od 20. novembra 2015. godine, 91 od 10. novembra 2016, 96 od 27. oktobra 2017, 86 od 6. decembra 2019, 126 od 23. oktobra 2020, 99 od 22. oktobra 2021, 124 od 10. novembra 2022, 85 od 25. oktobra 2024, 115 od 19. decembra 2025 i 112 od 13. novembra 2026.
 
 Usklađeni najviši iznosi lokalne komunalne takse za držanje motornih drumskih i priključnih vozila, osim poljoprivrednih vozila i mašina ("Službeni glasnik RS", broj 112/2026) primenjuju se od prvog dana narednog meseca od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno od 1. decembra 2026. godine (vidi tačku 2. Usklađenih najviših iznosa - 112/2026-113).
@@ -133,10 +131,14 @@ Usklađeni najviši iznosi lokalne komunalne takse za držanje motornih drumskih
 - 8) brisana je (vidi član 2. Zakona - 93/2012-22)
 - 9) prestala je da važi (vidi član 278. Zakona - 95/2018-267)
 - 10) držanje sredstava za igru („zabavne igre”);
+- 11) brisana je (vidi član 2. Zakona - 93/2012-22)
+- 12) brisana je (vidi član 2. Zakona - 93/2012-22)
+- 13) prestala je da važi (vidi član 23. Zakona - 104/2016-56)
+- 14) prestala je da važi (vidi član 278. Zakona - 95/2018-267)
+- 15) brisana je (vidi član 2. Zakona - 93/2012-22)
+- 16) prestala je da važi (vidi član 278. Zakona - 95/2018-267)
 
-##### 15) brisana je (vidi član 2. Zakona - 93/2012-22)
-
-###### Član 15a – 16) prestala je da važi (vidi član 278. Zakona - 95/2018-267)
+###### Član 15a
 
 <a id="cl15a-st1"></a>Preduzetnici i pravna lica koja su prema zakonu kojim se uređuje računovodstvo razvrstana u mala pravna lica (osim preduzetnika i pravnih lica koja obavljaju delatnosti: bankarstva; osiguranja imovine i lica; proizvodnje i trgovine naftom i derivatima nafte; proizvodnje i trgovine na veliko duvanskim proizvodima; proizvodnje cementa; poštanskih, mobilnih i telefonskih usluga; elektroprivrede; kazina, kockarnica, kladionica, bingo sala i pružanja kockarskih usluga i noćnih barova i diskoteka), a imaju godišnji prihod do 50.000.000 dinara, ne plaćaju lokalnu komunalnu taksu za isticanje firme na poslovnom prostoru (u daljem tekstu: firmarina).
 
@@ -151,8 +153,6 @@ Usklađeni najviši iznosi lokalne komunalne takse za držanje motornih drumskih
 <a id="cl15a-st6"></a>Izuzetno od st. 3. i 4. ovog člana, jedinica lokalne samouprave može utvrditi i veći iznos firmarine, uz prethodnu saglasnost ministarstva nadležnog za finansije.
 
 ###### Član 15b
-
-<a id="cl15b-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 ###### Član 15v
 
@@ -289,7 +289,7 @@ Usklađeni najviši iznosi lokalne komunalne takse za držanje motornih drumskih
 
 <a id="cl23-st2"></a>Odluku donose i građani koji nemaju izborno pravo i prebivalište na području na kome se prikupljaju sredstva, ako na tom području imaju nepokretnu imovinu, a sredstvima se poboljšavaju uslovi korišćenja te imovine.
 
-###### Član 24 – Prestao je da važi raniji stav 3. (vidi član 81. Zakona - 111/2021-3)
+###### Član 24
 
 <a id="cl24-st1"></a>Odluka se objavljuje na način na koji se objavljuju akti jedinice lokalne samouprave.
 
@@ -419,9 +419,7 @@ Usklađeni najviši iznosi lokalne komunalne takse za držanje motornih drumskih
 
 ###### Član 40
 
-<a id="cl40-st1"></a>Opšti transfer
-
-###### Član 41
+###### Član 41 – Opšti transfer
 
 <a id="cl41-st1"></a>Pravo na opšti transfer imaju sve jedinice lokalne samouprave.
 

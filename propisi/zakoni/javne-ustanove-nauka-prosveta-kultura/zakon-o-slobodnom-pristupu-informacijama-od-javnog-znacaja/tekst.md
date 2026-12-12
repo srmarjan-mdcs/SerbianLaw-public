@@ -93,9 +93,7 @@ o slobodnom pristupu informacijama od javnog značaja
 
 ###### Član 13
 
-<a id="cl13-st1"></a>Privatnost i druga prava ličnosti
-
-###### Član 14
+###### Član 14 – Privatnost i druga prava ličnosti
 
 <a id="cl14-st1"></a>Organ vlasti može tražiocu ograničiti ostvarivanje prava na pristup informacijama od javnog značaja ako bi time povredio pravo na privatnost, pravo na zaštitu podataka o ličnosti, pravo na ugled ili koje drugo pravo lica na koje se tražena informacija lično odnosi, osim:
 
@@ -595,7 +593,7 @@ o slobodnom pristupu informacijama od javnog značaja
 
 ###### Član 48
 
-<a id="cl48-st1"></a>X ZAVRŠNE ODREDBE
+### X ZAVRŠNE ODREDBE
 
 ###### Član 49
 

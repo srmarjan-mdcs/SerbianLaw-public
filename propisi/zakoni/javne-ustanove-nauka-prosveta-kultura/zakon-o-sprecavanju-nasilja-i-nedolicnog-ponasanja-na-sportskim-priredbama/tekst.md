@@ -104,8 +104,6 @@ o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama
 
 ###### Član 8b
 
-<a id="cl8b-st1"></a>Prestao je da važi (vidi član 90. Zakona - 104/2013-8)
-
 ###### Član 9
 
 <a id="cl9-st1"></a>Organizator je dužan da ostvari saradnju sa Ministarstvom, radi sprovođenja mera i naloga koji se odnose na održavanje javnog reda i mira.
@@ -225,8 +223,6 @@ o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama
 #### 1. Krivično delo
 
 ###### Član 20 – Nasilničko ponašanje na sportskoj priredbi
-
-<a id="cl20-st1"></a>Prestao je da važi (vidi član 189. Zakona – 72/2009-53)
 
 #### 2. Prekršaji
 

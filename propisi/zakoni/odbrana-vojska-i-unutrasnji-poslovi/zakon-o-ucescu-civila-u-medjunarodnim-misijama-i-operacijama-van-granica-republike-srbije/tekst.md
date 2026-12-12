@@ -4,8 +4,6 @@ o učešću civila u međunarodnim misijama i operacijama van granica Republike 
 
 "Službeni glasnik RS", broj 76 od 7. septembra 2023.
 
-NAPOMENA IZDAVAČA: Zakon je stupio na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 15. septembra 2023. godine, a počinje da se primenjuje po isteku šest meseci od dana stupanja na snagu zakona, odnosno 15. marta 2024. godine (vidi član 38. Zakona).
-
 ### I. GLAVA PRVA
 
 #### 1. Predmet zakona i obim njegove primene

@@ -230,7 +230,7 @@ o pomorskoj plovidbi
 
 ###### Član 14
 
-<a id="cl14-st1"></a>2. Pilotaža
+#### 2. Pilotaža
 
 ###### Član 15
 
@@ -369,8 +369,6 @@ o pomorskoj plovidbi
 <a id="cl19a-st4"></a>Prilikom obavljanja poslova koji se odnose na priznate organizacije ministarstvo ne može da objavljuje podatke kojima raspolaže ili do kojih dođe razmenom podataka sa drugim organima i organizacijama, kao ni podatke koji su obuhvaćeni poslovnom tajnom.
 
 <a id="cl19a-st5"></a>Priznate organizacije ili druga lica koja dostave podatke dužni su da navedu koji se dokumenti smatraju poverljivim.
-
-<a id="cl19a-st6"></a>NAPOMENA IZDAVAČA: Odredba člana 7. Zakona o izmenama i dopunama Zakona o pomorskoj plovidbi ("Službeni glasnik RS", broj 83/2018), kojom je dodat član 19a primenjivaće se od dana prijema Republike Srbije u punopravno članstvo Evropske unije (vidi član 23. Zakona - 83/2018-71).
 
 ###### Član 20 – Pregledi pomorskih brodova
 
@@ -1154,8 +1152,6 @@ o pomorskoj plovidbi
 
 <a id="cl74-st12"></a>Ministarstvo će obavestiti državu koja je izdala ovlašćenje o osposobljenosti, odnosno posebnoj osposobljenosti o oduzimanju ovlašćenja o ekvivalentnoj osposobljenosti zbog izvršenja krivičnog dela ili prekršaja imaoca isprave.
 
-<a id="cl74-st13"></a>NAPOMENA IZDAVAČA: Odredbe člana 15. st. 3, 4. i 7. Zakona o izmenama i dopunama Zakona o pomorskoj plovidbi ("Službeni glasnik RS", broj 18/2015) primenjuju se od dana pristupanja Republike Srbije Evropskoj uniji (vidi član 26. Zakona - 18/2015-3).
-
 ###### Član 74a
 
 <a id="cl74a-st1"></a>Lučka kapetanija Beograd donosi rešenje o oduzimanju ovlašćenja o osposobljenosti, odnosno posebnoj osposobljenosti ili rešenje o oduzimanju overe ovlašćenja o osposobljenosti ako:
@@ -1398,11 +1394,9 @@ o pomorskoj plovidbi
 
 <a id="cl84e-st2"></a>Za izdavanje identifikacione karte pomorca plaća se taksa, koja obuhvata cenu obrasca identifikacione karte pomorca i troškove tehničke izrade.
 
-<a id="cl84e-st3"></a>Prestao je da važi raniji stav 3. (vidi član 79. Zakona - 113/2017-192)
+<a id="cl84e-st3"></a>Troškove izrade obrasca identifikacione karte pomorca snosi lice koje je podnelo zahtev za izdavanje identifikacione karte pomorca.
 
-<a id="cl84e-st4"></a>Troškove izrade obrasca identifikacione karte pomorca snosi lice koje je podnelo zahtev za izdavanje identifikacione karte pomorca.
-
-<a id="cl84e-st5"></a>Ministar propisuje način i postupak izdavanja identifikacione karte pomorca, način uzimanja biometrijskog podatka, obrazac, zaštitne elemente na obrascu i materijale koji se koriste za izradu obrasca identifikacione karte pomorca.
+<a id="cl84e-st4"></a>Ministar propisuje način i postupak izdavanja identifikacione karte pomorca, način uzimanja biometrijskog podatka, obrazac, zaštitne elemente na obrascu i materijale koji se koriste za izradu obrasca identifikacione karte pomorca.
 
 ###### Član 84ž
 
@@ -1773,13 +1767,11 @@ o pomorskoj plovidbi
 
 <a id="cl121-st4"></a>Troškove polaganja stručnog ispita snosi lice koje polaže stručni ispit, koje uplaćuje na račun propisan za uplatu javnih prihoda budžeta Republike Srbije.
 
-<a id="cl121-st5"></a>Prestao je da važi raniji stav 5. (vidi član 79. Zakona - 113/2017-192)
+<a id="cl121-st5"></a>Za izdavanje dozvole za upravljanje plaća se republička administrativna taksa.
 
-<a id="cl121-st6"></a>Za izdavanje dozvole za upravljanje plaća se republička administrativna taksa.
+<a id="cl121-st6"></a>Ministarstvo vodi evidenciju izdatih dozvola za upravljanje jahtom, odnosno čamcem.
 
-<a id="cl121-st7"></a>Ministarstvo vodi evidenciju izdatih dozvola za upravljanje jahtom, odnosno čamcem.
-
-<a id="cl121-st8"></a>Ministar propisuje uslove koje moraju da ispunjavaju pravna lica koja vrše obuku lica za voditelja jahte, uslove koje moraju da ispunjavaju lica za upravljanje jahtom, odnosno čamcem, obuku, program, troškove i način polaganja stručnog ispita, kao i obrazac, sadržinu, način izdavanja i trajanje dozvole za upravljanje jahtom, odnosno čamcem i način vođenja evidencije izdatih dozvola.
+<a id="cl121-st7"></a>Ministar propisuje uslove koje moraju da ispunjavaju pravna lica koja vrše obuku lica za voditelja jahte, uslove koje moraju da ispunjavaju lica za upravljanje jahtom, odnosno čamcem, obuku, program, troškove i način polaganja stručnog ispita, kao i obrazac, sadržinu, način izdavanja i trajanje dozvole za upravljanje jahtom, odnosno čamcem i način vođenja evidencije izdatih dozvola.
 
 ##### TRAGANJE I SPASAVANJE
 
@@ -2411,8 +2403,6 @@ o pomorskoj plovidbi
 
 <a id="cl178-st5"></a>Ministar propisuje uslove i način polaganja stručnog ispita, program i troškove polaganja, kao i obrazac službene legitimacije inspektora.
 
-<a id="cl178-st6"></a>NAPOMENA IZDAVAČA: Prestala je da važi odredba člana 178. stav 5. Zakona o pomorskoj plovidbi u delu koji se odnosi na ovlašćenje ministra nadležnog za poslove saobraćaja za propisivanje troškova polaganja stručnog ispita za poslove nadzora nad radom i životnim uslovima pomoraca danom stupanja na snagu Zakona o izmenama i dopunama Zakona o republičkim administrativnim taksama („Službeni glasnik RS“, broj 113/2017), odnosno 25. decembra 2017. godine (vidi član 79. Zakona – 113/2017-192).
-
 ###### Član 178a
 
 <a id="cl178a-st1"></a>Inspektor priznate organizacije iz člana 178. stav 3. ovog zakona u vršenju nadzora nad radnim i životnim uslovima pomoraca na pomorskom brodu ima pravo da zadrži pomorski brod radi otklanjanja nedostataka koje utvrdi, a koji se odnose na uslove života i rada pomoraca, kao i da vrši nadzor na zahtev države luke.
@@ -2743,8 +2733,6 @@ o pomorskoj plovidbi
 <a id="cl203-st1"></a>Pored kazne za prekršaje iz čl. 196, 198. i 199. ovog zakona zapovedniku i drugom članu posade broda i drugih plovila, za prekršaje, može se kao zaštitna mera, zabraniti da vrši određene poslove na bilo kom brodu na period od godinu dana.
 
 ###### Član 204
-
-<a id="cl204-st1"></a>Deo dvanaesti
 
 ##### PRELAZNE I ZAVRŠNE ODREDBE
 

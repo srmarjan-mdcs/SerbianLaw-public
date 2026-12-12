@@ -6,8 +6,6 @@ o bezbednosti saobraćaja na putevima
 
 „Službeni glasnik SRS”, br. 53 od 6. novembra 1982 - prečišćen tekst, 15 od 28. aprila 1984, 5 od 22. februara 1986, 21 od 5. maja 1990. i „Službeni glasnik RS”, br. 28 od 24. maja 1991, 53 od 16. juna 1993 - dr. zakon, 67 od 30. avgusta 1993 - dr. zakon, 48 od 20. jula 1994 - dr. zakon, 25 od 16. juna 1997 - US, 101 od 21. novembra 2005 - dr. zakon, 41 od 2. juna 2009 - dr. zakon
 
-NAPOMENA IZDAVAČA:
-
 Na osnovu člana 89. Zakona i izmenama i dopunama Zakona o bezbednosti saobraćaja na putevima („Službeni glasnik SR Srbije“, broj 19/82), Zakonodavno-pravna komisija Skupštine Socijalističke Republike Srbije, na sednici održanoj 23. septembra 1982. godine, utvrdila je prečišćeni tekst Zakona o bezbednosti saobraćaja na putevima.
 
 Prečišćeni tekst Zakona o bezbednosti saobraćaja na putevima obuhvata:
@@ -762,7 +760,7 @@ Prečišćeni tekst Zakona o bezbednosti saobraćaja na putevima obuhvata:
 
 <a id="cl119-st1"></a>Važenje vozačke dozvole i dozvole za vozača traktora produžava na zahtev vozača opštinski organ unutrašnjih poslova koji vozača vodi u svojoj evidenciji.
 
-###### Član 120 – Prestali su da važe raniji st. 2. i 3. (vidi Odluku US – 25/97-509)
+###### Član 120
 
 <a id="cl120-st1"></a>Republički sekretarijat za unutrašnje poslove propisaće postupak za izdavanje, zamenu, produženje važenja i način vođenja evidencije o vozačkim dozvolama i dozvolama za vozače traktora, kao i postupak za izdavanje i način vođenja evidencije o izdatim potvrdama o poznavanju saobraćajnih propisa.
 
@@ -1377,7 +1375,9 @@ Prečišćeni tekst Zakona o bezbednosti saobraćaja na putevima obuhvata:
 - 6. vozač traktora, radne mašine, motokultivatora i bicikla sa motorom koji u saobraćaju na putu postupa protivno odredbama člana 139. ovog zakona;
 - 7. vozač traktora, radne mašine, motokultivatora i bicikla sa motorom, koji upravlja vozilom a nema pri sebi ili na zahtev ovlašćenog lica ne pokaže potvrdu o registraciji za vozilo kojim upravlja (član 140).
 
-###### Član 187 – Ako je prekršajem iz stava 1. ovog člana izazvana neposredna opasnost za drugog učesnika u saobraćaju ili saobraćajna nezgoda, učinilac će se kazniti novčanom kaznom od 1.500 do 15.000 dinara.**
+<a id="cl186-st2"></a>Ako je prekršajem iz stava 1. ovog člana izazvana neposredna opasnost za drugog učesnika u saobraćaju ili saobraćajna nezgoda, učinilac će se kazniti novčanom kaznom od 1.500 do 15.000 dinara.**
+
+###### Član 187
 
 <a id="cl187-st1"></a>Novčanu kaznu na licu mesta za prekršaj iz čl. 210. stav 1, 211. stav 1, 212. stav 1. i 213. stav 1. Zakona o osnovama bezbednosti saobraćaja na putevima i za prekršaj iz čl. 184. stav 1, 185. stav 1. i člana 186. stav 1. ovog zakona naplaćuje radnik milicije koji vrši kontrolu i regulisanje saobraćaja na putevima.
 

@@ -2,9 +2,7 @@ Redakcijski prečišćen tekst
 
 ZAKON o elektronskim komunikacijama „Službeni glasnik RS“, br. 44 od 30. juna 2010, 60 od 10. jula 2013 - US, 62 od 13. juna 2014, 95 od 8. decembra 2018 - dr. zakon, 35 od 29. aprila 2023 - dr. zakon Čl. 1-29. Prestali su da važe (vidi član 180. Zakona - 35/2023-3)
 
-Prestao je da važi raniji naziv člana 30. (vidi član 278. Zakona - 95/2018-267) Član 30. Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
-
-Prestao je da važi raniji naziv člana 31. (vidi član 278. Zakona - 95/2018-267) Član 31. Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
+Član 31. Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 Čl. 32-50. Prestali su da važe (vidi član 180. Zakona - 35/2023-3)
 

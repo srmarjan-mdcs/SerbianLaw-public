@@ -493,9 +493,7 @@ o preuzimanju akcionarskih društava
 
 ###### Član 35
 
-<a id="cl35-st1"></a>Zabrana sticanja i otuđivanja akcija s pravom glasa
-
-###### Član 36
+###### Član 36 – Zabrana sticanja i otuđivanja akcija s pravom glasa
 
 <a id="cl36-st1"></a>Od trenutka nastanka obaveze objavljivanja ponude za preuzimanje do isteka roka važenja ponude, ponuđač i lica koja sa njim zajednički deluju ne smeju steći akcije s pravom glasa ciljnog društva, niti se smeju obavezati da će ih steći na drugi način, osim ponudom za preuzimanje, kao što ne smeju ni otuđivati niti se obavezivati da će otuđiti akcije s pravom glasa ciljnog društva.
 
@@ -603,11 +601,11 @@ o preuzimanju akcionarskih društava
 
 <a id="cl41b-st3"></a>Ako punomoćnik iz stava 2. ovog člana nije imenovan odluka će se smatrati dostavljenom objavljivanjem u „Službenom glasniku Republike Srbije”.
 
-###### Član 42 – **Službeni glasnik RS, broj 108/2016
+<a id="cl41b-st4"></a>**Službeni glasnik RS, broj 108/2016
 
-<a id="cl42-st1"></a>Akti Komisije
+###### Član 42
 
-###### Član 43
+###### Član 43 – Akti Komisije
 
 <a id="cl43-st1"></a>Akti koje donosi Komisija su konačni.
 

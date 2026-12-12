@@ -775,7 +775,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 ###### Član 90
 
-<a id="cl90-st1"></a>IV. PREUZIMANJE
+### IV. PREUZIMANJE
 
 ###### Član 91
 
@@ -793,7 +793,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 ###### Član 93
 
-<a id="cl93-st1"></a>V. JAVNI KONKURS ZA POPUNU RADNIH MESTA
+### V. JAVNI KONKURS ZA POPUNU RADNIH MESTA
 
 ###### Član 94
 
@@ -1463,8 +1463,6 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 ###### Član 134 – Primena propisa o ocenjivanju
 
-<a id="cl134-st1"></a>Glava jedanaest
-
 #### DISCIPLINSKA ODGOVORNOST SLUŽBENIKA
 
 ###### Član 135 – Pojam
@@ -1915,13 +1913,9 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 ###### Član 185 – Radna mesta nameštenika
 
-<a id="cl185-st1"></a>Prestali su da važe raniji st. 1. i 2. (vidi član 41. Zakona - 113/2017-298).
+<a id="cl185-st1"></a>Radna mesta nameštenika, uslovi za zaposlenje na njima i broj nameštenika određuju se Pravilnikom.
 
-<a id="cl185-st2"></a>Radna mesta nameštenika, uslovi za zaposlenje na njima i broj nameštenika određuju se Pravilnikom.
-
-<a id="cl185-st3"></a>Da bi se popunilo slobodno radno mesto nameštenika potrebno je da je ono predviđeno Pravilnikom i da je njegovo popunjavanje predviđeno Kadrovskim planom.
-
-<a id="cl185-st4"></a>NAPOMENA IZDAVAČA: Član 185. st. 1. i 2. Zakona prestaje da važi danom početka primene Zakona o platama službenika i nameštenika u organima autonomne pokrajine i jedinice lokalne samouprave („Službeni glasnik RS“, broj 113/2017), odnosno 1. januara 2025. godine (vidi član 41. Zakona – 113/2017-298 i član 3. Zakona - 123/2021-2) (tekst Zakona pre izmene iz broja 113/2017 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
+<a id="cl185-st2"></a>Da bi se popunilo slobodno radno mesto nameštenika potrebno je da je ono predviđeno Pravilnikom i da je njegovo popunjavanje predviđeno Kadrovskim planom.
 
 ###### Član 186 – Radni odnos nameštenika
 

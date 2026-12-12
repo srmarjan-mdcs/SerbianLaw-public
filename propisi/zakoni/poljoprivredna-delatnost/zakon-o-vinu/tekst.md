@@ -582,7 +582,7 @@ o vinu
 
 ###### Član 54
 
-<a id="cl54-st1"></a>VII. NADZOR
+### VII. NADZOR
 
 ###### Član 55 – Inspekcijski nadzor
 

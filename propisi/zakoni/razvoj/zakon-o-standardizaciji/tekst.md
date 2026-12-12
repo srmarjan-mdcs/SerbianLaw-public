@@ -16,7 +16,9 @@ o standardizaciji
 
 <a id="cl2-st2"></a>Ovaj zakon se ne primenjuje na granske i interne standarde i srodne dokumente za proizvode, procese i usluge u oblasti odbrane zemlje, železničkog, vazdušnog, vodnog saobraćaja, računovodstvenih usluga i u drugim oblastima, koje za svoje potrebe mogu donositi organi državne uprave, privredna društva i druga pravna lica.*
 
-###### Član 3 – Posebnim zakonima i drugim propisima, uređuju se donošenje, označavanje i primena standarda i srodnih dokumenata i druga pitanja od značaja za standardizaciju u oblastima iz stava 2. ovog člana.*
+<a id="cl2-st3"></a>Posebnim zakonima i drugim propisima, uređuju se donošenje, označavanje i primena standarda i srodnih dokumenata i druga pitanja od značaja za standardizaciju u oblastima iz stava 2. ovog člana.*
+
+###### Član 3
 
 <a id="cl3-st1"></a>Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeće značenje:*
 
@@ -208,7 +210,9 @@ o standardizaciji
 
 <a id="cl12-st9"></a>Način učešća svih zainteresovanih strana u postupku donošenja srpskih standarda i srodnih dokumenata i pristup donetim srpskim standardima i srodnim dokumentima, kao i podsticaji i olakšice za mala i srednja privredna društva i preduzetnike, udruženja potrošača i nevladine organizacije, bliže se uređuje opštim aktom Instituta.*
 
-###### Član 13 – Institut razmenjuje najbolje prakse sa ciljem podsticanja učešća malih i srednjih privrednih društava u aktivnostima standardizacije.*
+<a id="cl12-st10"></a>Institut razmenjuje najbolje prakse sa ciljem podsticanja učešća malih i srednjih privrednih društava u aktivnostima standardizacije.*
+
+###### Član 13
 
 <a id="cl13-st1"></a>Akt kojim se proglašava da je srpski standard ili srodni dokument donet, kao i akt o povlačenju srpskog standarda ili srodnog dokumenta donosi direktor Instituta.*
 
@@ -226,7 +230,9 @@ o standardizaciji
 
 <a id="cl15-st2"></a>Izuzetno, kada je osnova za donošenje srpskog standarda, standard, odnosno srodni dokument iz člana 12. stav 6.* ovog zakona, srpski standard može biti objavljen i na jednom od zvaničnih jezika evropskih organizacija za standardizaciju.
 
-###### Član 16 – Odredbe st. 1. i 2. ovog člana, shodno se primenjuju i na srodne dokumente.*
+<a id="cl15-st3"></a>Odredbe st. 1. i 2. ovog člana, shodno se primenjuju i na srodne dokumente.*
+
+###### Član 16
 
 <a id="cl16-st1"></a>Srpski standardi i srodni dokumenti objavljuju se kao posebna izdanja Instituta u štampanom, odnosno elektronskom obliku.
 

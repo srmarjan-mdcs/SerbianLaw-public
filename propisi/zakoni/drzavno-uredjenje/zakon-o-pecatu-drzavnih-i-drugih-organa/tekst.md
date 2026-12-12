@@ -4,8 +4,6 @@ o pečatu državnih i drugih organa
 
 „Službeni glasnik RS”, br. 101 od 6. novembra 2007, 49 od 14. maja 2021.
 
-NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o pečatu državnih i drugih organa ("Službeni glasnik RS", broj 49/2021) stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 22. maja 2021. godine, a primenjuje se istekom 30 dana od dana stupanja na snagu ovog zakona, osim odredbe člana 10. koja uređuje način pribavljanja saglasnosti na sadržinu i izgled pečata u delu koji se odnosi na pečat u formi otiska, koja se primenjuje od 1. januara 2022. godine (vidi član 25. Zakona - 49/2021-14) (tekst Zakona pre izmena i dopuna iz broja 49/2021 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 ###### Član 1 – Sadržina zakona
 
 <a id="cl1-st1"></a>Ovim zakonom uređuju se namena, forma, sadržina, izgled i upotreba pečata koje u vršenju poslova iz svog delokruga koriste Narodna skupština, predsednik Republike, Vlada, organi državne uprave, Zaštitnik građana, Vojska Srbije, sudovi, javna tužilaštva, Ustavni sud, Republičko javno pravobranilaštvo, službe Narodne skupštine, predsednika Republike, Vlade, Ustavnog suda i službe organa čije članove bira Narodna skupština, organi autonomnih pokrajina i jedinica lokalne samouprave (u daljem tekstu: državni i drugi organi), kao i pečata koje koriste javne agencije, javna preduzeća, privredna društva, ustanove, organizacije i pojedinci kada vrše pojedina javna ovlašćenja koja su im poverena zakonom (u daljem tekstu: imaoci javnih ovlašćenja).
@@ -221,9 +219,7 @@ NAPOMENA IZDAVAČA: Zakon o izmenama i dopunama Zakona o pečatu državnih i dru
 
 ###### Član 21
 
-<a id="cl21-st1"></a>Kaznene odredbe
-
-###### Član 22
+###### Član 22 – Kaznene odredbe
 
 <a id="cl22-st1"></a>Novčanom kaznom od 50.000 do 500.000 dinara kazniće se za prekršaj preduzetnik:
 

@@ -8,7 +8,9 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl1-st1"></a>Radi stvaranja materijalnih i drugih uslova za brže povećanje zaposlenosti i radi zapošljavanja povratnika sa rada iz inostranstva, * osniva se Fond za finansiranje povećanja zaposlenosti u privredno nedovoljno razvijenim i izrazito emigracionim područjima Socijalističke Federativne Republike Jugoslavije (u daljem tekstu: Fond).
 
-#### Izrazito emigraciona područja, u smislu ovog zakona, jesu opštine iz kojih se na privremenom radu u inostranstvu nalazi više od 5% radno aktivnog stanovništva.*
+<a id="cl1-st2"></a>Privredno nedovoljno razvijena područja, u smislu ovog zakona, jesu privredno nedovoljno razvijene opštine utvrđene republičkim, odnosno pokrajinskim zakonom.*
+
+<a id="cl1-st3"></a>Izrazito emigraciona područja, u smislu ovog zakona, jesu opštine iz kojih se na privremenom radu u inostranstvu nalazi više od 5% radno aktivnog stanovništva.*
 
 ###### Član 2 – *Službeni list SFRJ, broj 54/1986
 
@@ -18,7 +20,9 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl2-st3"></a>Usmeravanje sredstava, u smislu stava 1. ovog člana, vrši se u skladu sa dogovorom zaključenim između Saveznog izvršnog veća, izvršnih veća skupština republika i izvršnih veća skupština autonomnih pokrajina, kojim se utvrđuje učešće republika i autonomnih pokrajina u kreditima iz sredstava Fonda za period od pet godina unapred.
 
-#### Fond pribavlja i koristi inostrana sredstva pod uslovima i na način koji su utvrđeni ovim zakonom.*
+<a id="cl2-st4"></a>Krediti iz stava 2. ovog člana uzimaju se i vraćaju u skladu sa saveznim zakonom kojim se uređuju kreditni odnosi sa inostranstvom.*
+
+<a id="cl2-st5"></a>Fond pribavlja i koristi inostrana sredstva pod uslovima i na način koji su utvrđeni ovim zakonom.*
 
 ###### Član 3 – *Službeni list SFRJ, broj 54/1986
 
@@ -74,7 +78,10 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl12a-st1"></a>Plan upotrebe sredstava Fonda sadrži:*
 
-#### 4) visinu sredstava potrebnih za poslovanje Fonda.*
+- 1) visinu sredstava Fonda;*
+- 2) visinu sredstava za plaćanje obaveza po uzetim kreditima;*
+- 3) raspored sredstava Fonda na pojedine korisnike saglasno dogovoru iz člana 2. stav 3. ovog zakona;*
+- 4) visinu sredstava potrebnih za poslovanje Fonda.*
 
 ###### Član 13 – *Službeni list SFRJ, broj 54/1986
 
@@ -104,7 +111,11 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl16-st1"></a>Fondom upravlja Upravni odbor Fonda.*
 
-#### Savezno izvršno veće i nadležni organi republika i nadležni organi autonomnih pokrajina imaju po jednog člana i zamenika člana Upravnog odbora fonda.*
+<a id="cl16-st2"></a>Upravni odbor Fonda ima predsednika i osam članova.*
+
+<a id="cl16-st3"></a>Predsednik i članovi Upravnog odbora Fonda imaju zamenike.*
+
+<a id="cl16-st4"></a>Savezno izvršno veće i nadležni organi republika i nadležni organi autonomnih pokrajina imaju po jednog člana i zamenika člana Upravnog odbora fonda.*
 
 ###### Član 17 – *Službeni list SFRJ, broj 54/1986
 
@@ -114,7 +125,18 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl18-st1"></a>Upravni odbor Fonda:*
 
-#### Ako Upravni odbor fonda ne donese odluku o davanju kredita zbog toga što se pri odlučivanju ne može da postigne potrebna većina glasova, odluku će doneti Savezno izvršno veće.*
+- 1) donosi statut Fonda, plan upotrebe sredstava Fonda i završni račun Fonda;*
+- 2) utvrđuje poslovnu politiku Fonda;*
+- 3) zasniva kreditne odnose sa inostranstvom saglasno saveznom zakonu kojim se uređuju kreditni odnosi sa inostranstvom;*
+- 4) razmatra investicione projekte i odlučuje koji će se projekti predložiti za finansiranje u skladu sa međunarodnim ugovorom o pribavljanju inostranih sredstava; *
+- 5) predlaže Saveznom izvršnom veću bliže uslove za davanje kredita iz sredstava Fonda;*
+- 6) odobrava kredite iz sredstava Fonda;*
+- 7) bira predsednika i zamenika predsednika Upravnog odbora Fonda;*
+- 8) obavlja i druge poslove utvrđene saveznim zakonom i statutom Fonda.*
+
+<a id="cl18-st2"></a>Upravni odbor Fonda odlučuje većinom glasova svih članova Upravnog odbora.*
+
+<a id="cl18-st3"></a>Ako Upravni odbor fonda ne donese odluku o davanju kredita zbog toga što se pri odlučivanju ne može da postigne potrebna većina glasova, odluku će doneti Savezno izvršno veće.*
 
 ###### Član 19 – *Službeni list SFRJ, broj 54/1986
 

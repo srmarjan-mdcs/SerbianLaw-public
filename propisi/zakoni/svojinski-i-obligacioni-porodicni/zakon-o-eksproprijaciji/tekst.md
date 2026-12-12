@@ -360,8 +360,6 @@ o eksproprijaciji
 
 ###### Član 44
 
-<a id="cl44-st1"></a>Prestao je da važi (vidi Odluku SUS - „Službeni glasnik RS“ - 23/2001-15 i „Službeni list SRJ“ – 16/2001-3).
-
 ###### Član 45
 
 <a id="cl45-st1"></a>Naknada za eksproprisani vinograd ili voćnjak koji daje plodove određuje se tako što se odredi obeštećenje za zemljište prema članu 42. ovog zakona, pa se tom iznosu doda tržišna cena neamortizovanih investicija uloženih za podizanje i održavanje takvog vinograda ili voćnjaka i iznos čistog prinosa koji bi taj vinograd ili voćnjak dao, s obzirom na svoju starost i plodnost, za onoliko godina koliko je potrebno da se podigne i da stupi u punu rodnost nov vinograd ili voćnjak.

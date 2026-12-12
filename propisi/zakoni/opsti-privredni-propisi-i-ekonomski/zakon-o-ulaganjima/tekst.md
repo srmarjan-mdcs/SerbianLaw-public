@@ -96,7 +96,7 @@ o ulaganjima
 
 ###### Član 10
 
-<a id="cl10-st1"></a>III. ULAGANJA OD POSEBNOG ZNAČAJA I OBLICI DRŽAVNE POMOĆI
+### III. ULAGANJA OD POSEBNOG ZNAČAJA I OBLICI DRŽAVNE POMOĆI
 
 ###### Član 11 – Pojam ulaganja od posebnog značaja
 
@@ -108,9 +108,7 @@ o ulaganjima
 
 ###### Član 12
 
-<a id="cl12-st1"></a>Oblici državne pomoći
-
-###### Član 13
+###### Član 13 – Oblici državne pomoći
 
 <a id="cl13-st1"></a>Ulagači mogu ostvariti pravo na sledeće oblike državne pomoći za ulaganja, u skladu sa propisima kojima se uređuju:
 
@@ -172,9 +170,7 @@ o ulaganjima
 
 ###### Član 18
 
-<a id="cl18-st1"></a>Postupanje jedinice za lokalni ekonomski razvoj i podršku ulaganjima
-
-###### Član 19
+###### Član 19 – Postupanje jedinice za lokalni ekonomski razvoj i podršku ulaganjima
 
 <a id="cl19-st1"></a>Jedinica za lokalni ekonomski razvoj i podršku ulaganjima pruža stručnu pomoć i podršku ulagaču u realizaciji ulaganja, ako to zatraži ulagač u skladu sa članom 16. ovog zakona.
 
@@ -196,9 +192,7 @@ o ulaganjima
 
 ###### Član 23
 
-<a id="cl23-st1"></a>Informacije od javnog značaja
-
-###### Član 24
+###### Član 24 – Informacije od javnog značaja
 
 <a id="cl24-st1"></a>Pristup informacijama od javnog značaja u oblasti ulaganja ostvaruje se u skladu sa zakonom kojim se uređuje slobodan pristup informacijama od javnog značaja.
 
@@ -392,7 +386,7 @@ o ulaganjima
 
 ###### Član 41
 
-<a id="cl41-st1"></a>VII. NADZOR
+### VII. NADZOR
 
 ###### Član 42 – Nadzor nad sprovođenjem zakona
 

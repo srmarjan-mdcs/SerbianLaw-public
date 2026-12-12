@@ -449,8 +449,6 @@ o rudarstvu i geološkim istraživanjima
 
 <a id="cl23g-st5"></a>Kompetentno lice može zaključiti ugovor o osiguranju od profesionalne odgovornosti na višem iznosu osiguranog slučaja od kolektivnog osiguranja koje se obezbeđuje preko Komore.
 
-<a id="cl23g-st6"></a>NAPOMENA IZDAVAČA: Odredba člana 14. Zakona o izmenama i dopunama Zakona o rudarstvu i geološkim istraživanjima ("Službeni glasnik RS", broj 40/2021) (kojom je izmenjen član 23. Zakona o rudarstvu i geološkim istraživanjima) primenjuje se u roku od godinu dana od dana stupanja na snagu ovoga zakona (vidi član 93. Zakona - 40/2021-45) (tekst člana 23. pre izmene iz broja 40/2021 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 #### 5. Izvođenje geoloških istraživanja
 
 ###### Član 24
@@ -1899,8 +1897,6 @@ o rudarstvu i geološkim istraživanjima
 
 <a id="cl125-st2"></a>Stručni ispit iz stava 1. ovog člana polaže se pred komisijom koju obrazuje Komora na predlog ministra.
 
-<a id="cl125-st3"></a>NAPOMENA IZDAVAČA: Odredba člana 72. stav 1. Zakona o izmenama i dopunama Zakona o rudarstvu i geološkim istraživanjima ("Službeni glasnik RS", broj 40/2021) (kojom je izmenjen stav 2. člana 125. Zakona o rudarstvu i geološkim istraživanjima) primenjuje se u roku od godinu dana od dana stupanja na snagu ovoga zakona (vidi član 93. Zakona - 40/2021-45).
-
 ### VII. LICENCE ZA OBAVLJANJE ODREĐENIH POSLOVA PRI GEOLOŠKIM ISTRAŽIVANJIMA I EKSPLOATACIJI
 
 ###### Član 126
@@ -1940,7 +1936,7 @@ o rudarstvu i geološkim istraživanjima
 
 ###### Član 128
 
-<a id="cl128-st1"></a>VIII. ZAŠTITNE MERE
+### VIII. ZAŠTITNE MERE
 
 ###### Član 129
 
@@ -2164,11 +2160,9 @@ o rudarstvu i geološkim istraživanjima
 
 <a id="cl156-st2"></a>X. NAKNADE ZA GEOLOŠKA ISTRAŽIVANJA I KORIŠĆENJE MINERALNIH SIROVINA I GEOTERMALNIH RESURSA
 
-<a id="cl156-st3"></a>Čl. 157-159.
+###### Član 160
 
-###### Član 160 – Prestali su da važe (vidi član 278. Zakona - 95/2018-267)
-
-<a id="cl160-st1"></a>XI. KATASTAR I INFORMACIONI SISTEM U OBLASTI GEOLOŠKIH ISTRAŽIVANJA I RUDARSTVA
+### XI. KATASTAR I INFORMACIONI SISTEM U OBLASTI GEOLOŠKIH ISTRAŽIVANJA I RUDARSTVA
 
 ###### Član 161
 

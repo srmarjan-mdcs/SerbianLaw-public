@@ -291,8 +291,6 @@ o obaveznom osiguranju u saobraćaju
 
 <a id="cl26-st1"></a>Društvo za osiguranje novčanu naknadu šteta na licima utvrđuje primenom propisanih kriterijuma za naknadu te štete.
 
-##### Prestao je da važi raniji stav 2. (vidi Odluku US - 7/2013-37)
-
 ###### Član 27 – Naknada male štete
 
 <a id="cl27-st1"></a>Štete za koje odštetni zahtev iznosi manje od 1.000 evra u dinarskoj protivvrednosti i za koje su uz zahtev dostavljeni dokazi na osnovu kojih se može utvrditi obaveza društva za osiguranje, smatraju se malim štetama.
@@ -362,6 +360,10 @@ o obaveznom osiguranju u saobraćaju
 <a id="cl35-st2"></a>Stvarnom štetom iz stava 1. ovog člana smatraju se troškovi lečenja i drugi nužni troškovi prouzrokovani lečenjem, kao i srazmeran iznos penzije oštećenog lica odnosno članova njegove porodice, a koji se određuje u kapitalizovanom iznosu prema preostalom vremenu staža osiguranja i godinama života lica potrebnih za sticanje prava na starosnu penziju.
 
 <a id="cl35-st3"></a>Društvo za osiguranje dužno je da 5% bruto premije osiguranja od autoodgovornosti uplaćuje na račun pravnog lica koje obezbeđuje i sprovodi obavezno zdravstveno osiguranje (u daljem tekstu: Republički fond) u skladu sa zakonom kojim se uređuje obavezno zdravstveno osiguranje.*
+
+<a id="cl35-st4"></a>Procenat iz stava 3. ovog člana obračunat na iznos bruto premije osiguranja od autoodgovornosti u prethodnom mesecu društvo za osiguranje uplaćuje do 20. u mesecu.*
+
+<a id="cl35-st5"></a>Uplatom iznosa iz stava 3. ovog člana smatra se da su izmirene sve stvarne štete iz stava 2. ovog člana prema Republičkom fondu.*
 
 #### 2. Naknada štete prouzrokovane upotrebom motornog vozila inostrane registracije
 
@@ -1060,8 +1062,6 @@ o obaveznom osiguranju u saobraćaju
 <a id="cl106-st3"></a>Društvo za osiguranje je dužno da štetu isplati u roku iz stava 2. ovog člana i u slučaju kad u postupku naknade štete utvrdi da je iznos štete do 500 evra u dinarskoj protivvrednosti, iako zahtev za naknadu štete nije opredeljen kao zahtev za naknadu štete iz stava 1. ovog člana.
 
 ###### Član 107
-
-<a id="cl107-st1"></a>Prestao je da važi 1. januara 2010. godine (vidi član 118. Zakona)
 
 ###### Član 108
 

@@ -562,8 +562,6 @@ o Državnoj revizorskoj instituciji
 
 <a id="cl40-st13"></a>Organ kojem je bio uručen poziv za razrešenje odgovornog lica, o pozivu mora odlučivati i o svojoj odluci obavestiti Instituciju u roku od 15 dana od dana uručenja poziva.
 
-<a id="cl40-st14"></a>NAPOMENA IZDAVAČA: Prestaje da važi odredba člana 40. stav 2. Zakona, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika, danom početka primene člana 160. Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine (vidi član 160. Zakona – 44/2018-27).
-
 ###### Član 41 – Pokretanje prekršajnog odnosno krivičnog postupka i obaveštavanje javnog pravobranioca
 
 <a id="cl41-st1"></a>Institucija je dužna da bez odlaganja podnese zahtev za pokretanje prekršajnog postupka, odnosno podnese krivičnu prijavu nadležnom organu, ako u postupku revizije otkrije materijalno značajne radnje koje ukazuju na postojanje elemenata prekršaja odnosno krivičnog dela.

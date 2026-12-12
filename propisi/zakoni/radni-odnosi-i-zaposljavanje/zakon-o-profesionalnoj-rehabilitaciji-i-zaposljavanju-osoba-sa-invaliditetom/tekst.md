@@ -222,7 +222,9 @@ o profesionalnoj rehabilitaciji i zapošljavanju osoba sa invaliditetom
 
 <a id="cl26-st1"></a>Poslodavac koji ne zaposli osobe sa invaliditetom u skladu sa članom 24. ovog zakona dužan je da uplati iznos od 50% prosečne zarade po zaposlenom u Republici Srbiji prema poslednjem objavljenom podatku republičkog organa nadležnog za poslove statistike za svaku osobu sa invaliditetom koju nije zaposlio.*
 
-###### Član 27 – Uplatom sredstava iz stava 1. ovog člana, poslodavac ispunjava obavezu zapošljavanja.*
+<a id="cl26-st2"></a>Uplatom sredstava iz stava 1. ovog člana, poslodavac ispunjava obavezu zapošljavanja.*
+
+###### Član 27
 
 <a id="cl27-st1"></a>Poslodavac koji, u postupku javne ili druge nabavke, izvrši finansijske obaveze iz ugovora o poslovno-tehničkoj saradnji sa preduzećem za profesionalnu rehabilitaciju i zapošljavanje osoba sa invaliditetom, kao i iz ugovora o kupovini proizvoda ili vršenju usluga tog preduzeća, izuzev obaveza nastalih u realizaciji ugovora iz oblasti trgovine na veliko – u vrednosti od 20 prosečnih zarada po zaposlenom u Republici Srbiji* prema poslednjem objavljenom podatku republičkog organa nadležnog za poslove statistike u momentu zaključenja ugovora, oslobađa se obaveze zapošljavanja jedne osobe sa invaliditetom iz člana 24. ovog zakona, za narednih 12 meseci od dana izvršenja obaveze.
 
@@ -234,11 +236,9 @@ o profesionalnoj rehabilitaciji i zapošljavanju osoba sa invaliditetom
 
 <a id="cl28-st3"></a>Prihod Budžetskog fonda predstavljaju sredstva iz budžeta Republike Srbije i sredstva iz člana 26. ovog zakona i koriste se za podsticanje zapošljavanja, profesionalnu rehabilitaciju, finansiranje zarada osoba sa invaliditetom zaposlenih u preduzeću za profesionalnu rehabilitaciju i zapošljavanje osoba sa invaliditetom ili socijalnom preduzeću i organizaciji i druge namene u skladu sa zakonom.*
 
-<a id="cl28-st4"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 28. Zakona u delu koji se odnosi na socijalno preduzeće i organizaciju danom stupanja na snagu Zakona o socijalnom preduzetništvu, odnosno 15. februara 2022. godine (vidi član 22. Zakona - 14/2022-47).
-
 ###### Član 29
 
-<a id="cl29-st1"></a>VII. MERE AKTIVNE POLITIKE ZAPOŠLJAVANJA OSOBA SA INVALIDITETOM
+### VII. MERE AKTIVNE POLITIKE ZAPOŠLJAVANJA OSOBA SA INVALIDITETOM
 
 ###### Član 30
 
@@ -271,8 +271,6 @@ o profesionalnoj rehabilitaciji i zapošljavanju osoba sa invaliditetom
 - 1) preduzeća za profesionalnu rehabilitaciju i zapošljavanje osoba sa invaliditetom;
 - 2) radni centri;
 - 3) socijalno preduzeće i organizacija.
-
-<a id="cl34-st2"></a>NAPOMENA IZDAVAČA: Prestale su da važe odredbe člana 34. Zakona u delu koji se odnosi na socijalno preduzeće i organizaciju danom stupanja na snagu Zakona o socijalnom preduzetništvu, odnosno 15. februara 2022. godine (vidi član 22. Zakona - 14/2022-47).
 
 #### 1. Preduzeće za profesionalnu rehabilitaciju i zapošljavanje osoba sa invaliditetom
 
@@ -364,8 +362,6 @@ o profesionalnoj rehabilitaciji i zapošljavanju osoba sa invaliditetom
 #### 3. Socijalno preduzeće i organizacija
 
 ###### Član 45
-
-<a id="cl45-st1"></a>Prestao je da važi (vidi član 22. Zakona - 14/2022-47)
 
 ### IX. NADZOR
 

@@ -137,8 +137,6 @@ o zaštiti i održivom korišćenju ribljeg fonda
 
 ###### Član 7 – Naknada za korišćenje ribarskog područja
 
-<a id="cl7-st1"></a>Prestao je da važi (vidi član 7. Zakona - 95/2018-267)
-
 ###### Član 8 – Ugovor o ustupanju na korišćenje ribarskog područja
 
 <a id="cl8-st1"></a>O ustupanju na korišćenje ribarskog područja ministar, odnosno nadležni pokrajinski organ, zaključuje ugovor sa korisnikom ribarskog područja.

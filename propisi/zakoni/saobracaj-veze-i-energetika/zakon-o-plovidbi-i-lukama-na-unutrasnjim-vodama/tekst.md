@@ -176,7 +176,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 ###### Član 10
 
-<a id="cl10-st1"></a>III. VODNI PUTEVI
+### III. VODNI PUTEVI
 
 #### 1. Vodni putevi
 
@@ -422,8 +422,6 @@ o plovidbi i lukama na unutrašnjim vodama
 
 ###### Član 31 – Naknada za plovidbu i korišćenje objekata bezbednosti plovidbe na državnom vodnom putu
 
-<a id="cl31-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267).
-
 ###### Član 32 – Postavljanje kablova, cevovoda i drugih objekata i otvaranje skelskih prelaza na zajedničkom vodnom putu
 
 <a id="cl32-st1"></a>Postavljanje kablova, cevovoda i drugih objekata, kao i otvaranje skelskog prelaza na vodnim putevima koji se nalaze između Republike Srbije i susedne države sa kojom Republika Srbija deli vodni put, vrši se u skladu sa sporazumom između dve države.
@@ -547,17 +545,11 @@ o plovidbi i lukama na unutrašnjim vodama
 
 ###### Član 41 – Plovidba stranih plovila
 
-<a id="cl41-st1"></a>Prestao je da važi (vidi član 796. Zakona - 96/2015-21)
-
 ###### Član 42
 
-<a id="cl42-st1"></a>Kabotaža
+###### Član 43 – Kabotaža
 
-###### Član 43
-
-<a id="cl43-st1"></a>Prestao je da važi (vidi član 796. Zakona - 96/2015-21)
-
-###### Član 45 – Prestao je da važi (vidi član 796. Zakona - 96/2015-21)
+###### Član 45
 
 <a id="cl45-st1"></a>Strana ratna plovila i strana javna plovila mogu izuzetno da uplove u vodne puteve Republike Srbije, ako za to prethodno dobiju odobrenje nadležnog organa.
 
@@ -707,8 +699,6 @@ o plovidbi i lukama na unutrašnjim vodama
 <a id="cl58-st2"></a>Poslove pilotaže može obavljati pravno lice koje ima zaposlene locmane koji imaju odgovarajuću stručnu spremu i položen stručni ispit za locmana i koje ovlasti ministar.
 
 <a id="cl58-st3"></a>Način i uslove za obavljanja pilotaže, uslove, program, način i troškove polaganja stručnog ispita za locmana i obrazac locmanske legitimacije propisuje ministar.
-
-<a id="cl58-st4"></a>NAPOMENA IZDAVAČA: Prestala je da važi odredba člana 58. stav 3. Zakona o plovidbi i lukama na unutrašnjim vodama u delu koji se odnosi na ovlašćenje ministra nadležnog za poslove saobraćaja da utvrđuje troškove polaganja stručnog ispita za locmana, danom stupanja na snagu Zakona o izmenama i dopunama Zakona o republičkim administrativnim taksama („Službeni glasnik RS“, broj 113/2017), odnosno 25. decembra 2017. godine (vidi član 79. Zakona – 113/2017-192).
 
 ###### Član 59
 
@@ -1146,8 +1136,6 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl92-st5"></a>**Službeni glasnik RS, broj 18/2015
 
-<a id="cl92-st6"></a>NAPOMENA IZDAVAČA: Odredbe člana 39. st. 1. i 2. Zakona o izmenama i dopunama Zakona o plovidbi i lukama na unutrašnjim vodama ("Službeni glasnik RS", broj 18/2015) prestaju da važe danom prijema Republike Srbije u punopravno članstvo Evropske unije (vidi član 116. stav 2. Zakona - 18/2015-7).
-
 ###### Član 93
 
 <a id="cl93-st1"></a>Pregled broda radi utvrđivanja njegove sposobnosti za vršenje probne vožnje obavlja se pre polaska broda na probnu vožnju.
@@ -1385,8 +1373,6 @@ o plovidbi i lukama na unutrašnjim vodama
 <a id="cl112-st3"></a>Svedočanstvo o deratizaciji i svedočanstvo o oslobođenju od deratizacije izdaje organ nadležan za poslove zdravlja.
 
 ###### Član 113
-
-<a id="cl113-st1"></a>Prestao je da važi (vidi član 80. Zakona - 104/2016-34)
 
 ###### Član 114
 
@@ -2130,11 +2116,9 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl165-st4"></a>Troškove polaganja stručnog ispita snosi lice koje polaže stručni ispit, koje uplaćuje na račun propisan za javne prihode Budžeta.
 
-<a id="cl165-st5"></a>Prestao je da važi raniji stav 5. (vidi član 79. Zakona - 113/22017-192)
+<a id="cl165-st5"></a>Za izdavanje dozvole za upravljanje plaća se republička administrativna taksa.
 
-<a id="cl165-st6"></a>Za izdavanje dozvole za upravljanje plaća se republička administrativna taksa.
-
-<a id="cl165-st7"></a>Ministar propisuje uslove koje moraju da ispunjavaju lica za upravljanje plovilima iz stava 1. ovog člana, program, troškove i način polaganje stručnog ispita, kao i obrazac, sadržinu, način izdavanja i trajanja dozvole za upravljanje.
+<a id="cl165-st6"></a>Ministar propisuje uslove koje moraju da ispunjavaju lica za upravljanje plovilima iz stava 1. ovog člana, program, troškove i način polaganje stručnog ispita, kao i obrazac, sadržinu, način izdavanja i trajanja dozvole za upravljanje.
 
 ###### Član 165a
 
@@ -3047,9 +3031,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl229-st1"></a>Naknade za korišćenje luka i pristaništa uređene su zakonom kojim se uređuju naknade za korišćenje javnih dobara, osim naknade za operativnu upotrebu luke, odnosno pristaništa kao dobra u opštoj upotrebi koja je uređena ovim zakonom.
 
-##### Čl. 229a-229v
-
-###### Član 229g – Prestali su da važe (vidi član 278. Zakona - 95/2018-267)
+###### Član 229g
 
 <a id="cl229g-st1"></a>Obveznik plaćanja naknade za operativnu upotrebu luke, odnosno pristaništa kao dobra u opštoj upotrebi je lučki operater koji koristi luku, odnosno pristanište kao dobro u opštoj upotrebi na osnovu odobrenja za obavljanje lučkih delatnosti .
 
@@ -3076,8 +3058,6 @@ o plovidbi i lukama na unutrašnjim vodama
 ##### ***Službeni glasnik RS, broj 41/2018
 
 ###### Član 229d – ****Službeni glasnik RS, broj 52/2021
-
-<a id="cl229d-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 ###### Član 229đ – Finansijska transparentnost luka
 
@@ -3109,17 +3089,13 @@ o plovidbi i lukama na unutrašnjim vodama
 
 ###### Član 230
 
-<a id="cl230-st1"></a>Prestali su da važe raniji st. 1. i 2. (vidi član 278. Zakona - 95/2018-267).
-
-<a id="cl230-st2"></a>Lučki operater iz člana 217. stav 1. ovog zakona ne plaća naknadu iz člana 229g ovog zakona.
+<a id="cl230-st1"></a>Lučki operater iz člana 217. stav 1. ovog zakona ne plaća naknadu iz člana 229g ovog zakona.
 
 ###### Član 231 – **Službeni glasnik RS, broj 52/2021
 
 <a id="cl231-st1"></a>Strana i domaća plovila, strani i domaći lučki operateri i korisnici luke, odnosno pristaništa izjednačeni su u pogledu obaveze plaćanja i visine lučkih i pristanišnih naknada.
 
 ###### Član 232
-
-<a id="cl232-st1"></a>Prestao je da važi (vidi član 278. Zakona - 95/2018-267)
 
 ###### Član 233 – Lučke i pristanišne takse
 
@@ -3710,9 +3686,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl278-st1"></a>Pored kazne za prekršaje iz člana 271. tač. 2), 13), 16), 18) i 19) i člana 274. tačka 2) ovog zakona zapovedniku i drugom članu posade broda i drugog plovila, za prekršaj, može se, kao zaštitna mera, zabraniti vršenje svih ili pojedinih ovlašćenja za vršenje poslova određenog zvanja na bilo kom brodu, odnosno drugom plovilu u trajanju od 30 dana do jedne godine.
 
-###### Član 279 – **Službeni glasnik RS, broj 92/2016
-
-<a id="cl279-st1"></a>Deo deveti
+###### Član 279
 
 ### I. PRELAZNE I ZAVRŠNE ODREDBE
 
@@ -3942,8 +3916,6 @@ o plovidbi i lukama na unutrašnjim vodama
 <a id="izm-41-2018-cl60-st9"></a>Pored obaveze plaćanja naknade za operativnu upotrebu luke, odnosno pristaništa u skladu sa stavom 8. ovog člana, privredna društva koja upravljaju objektima za deponovanje i separaciju rečnih agregata iz st. 4. i 6. ovog člana, kao i brodovi koji pristaju u ove objekte, odnosno vlasnici robe čiji se pretovar vrši u ovim objektima, dužni su da plaćaju propisane lučke naknade.
 
 <a id="izm-41-2018-cl60-st10"></a>Javno vodoprivredno preduzeće zaključuje ugovor o zakupu vodnog zemljišta koje se koristi za potrebe pretovara rečnih agregata (šljunka i peska), neposrednom pogodbom sa privrednim društvom iz st. 4. i 6. ovog člana.
-
-<a id="izm-41-2018-cl60-st11"></a>NAPOMENA IZDAVAČA: Na teritoriji grada Beograda stupanjem na snagu Zakona o izmenama i dopunama Zakona o glavnom gradu („Službeni glasnik RS“, broj 37/2019), odnosno 6. juna 2019. godine, prestala je primena odredbe člana 60. stav 1. Zakona o izmenama i dopunama Zakona o plovidbi i lukama na unutrašnjim vodama („Službeni glasnik RSˮ, broj 41/18) u pogledu primene roka koji ističe najkasnije do 31. decembra 2023. godine, a primenjuju se rokovi predviđeni stavom 4. ovog člana Zakona (vidi član 21. Zakona – 37/2019-3).
 
 ###### Član 61
 

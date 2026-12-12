@@ -4,8 +4,6 @@ o privremenom obavljanju određenih poslova platnog prometa na terotoriji Savezn
 
 „Službeni list SRJ“, broj 9 od 2. marta 2001, “Službeni glasnik RS”, broj 20 od 19. marta 2009 - dr. zakon
 
-NAPOMENA IZDAVAČA: Odredba člana 36. Zakona o sprečavanju pranja novca i finansiranja terorizma ("Službeni glasnik RS", broj 20/2009) o ograničenjima gotovinskog poslovanja, ne odnosi se na ovaj zakon (vidi član 96. Zakona – RS 20/2009-12)
-
 ###### Član 1
 
 <a id="cl1-st1"></a>Ovim zakonom privremeno se uređuje obavljanje određenih poslova platnog prometa na teritoriji Savezne Republike Jugoslavije.

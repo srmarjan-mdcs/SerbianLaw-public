@@ -298,8 +298,6 @@ o veterinarstvu
 - 2) u stalnom radnom odnosu zaposlenog veterinara sa licencom, koji je specijalista za poslove reprodukcije životinja;
 - 2) odgovarajuće objekte, prostorije, opremu i sredstva za dobijanje, obradu i promet semena za veštačko osemenjavanje, jajnih ćelija i oplođenih jajnih ćelija.
 
-<a id="cl20-st3"></a>NAPOMENA IZDAVAČA: član 13. Zakona o izmenama i dopunama Zakona o veterinarstvu (30/2010-120) glasi: „U članu 20. stav 2. tačka 1) menja se i glasi: „2) u stalnom radnom odnosu zaposlenog veterinara sa licencom, koji je specijalista za poslove reprodukcije životinja;”.
-
 ###### Član 20a – 5a) Centar za skladištenje i distribuciju semena za veštačko osemenjavanje
 
 <a id="cl20a-st1"></a>Centar za skladištenje i distribuciju semena za veštačko osemenjavanje obavlja:
@@ -424,8 +422,6 @@ o veterinarstvu
 #### 3. Direkcija za nacionalnu referentnu laboratoriju
 
 ###### Član 29
-
-<a id="cl29-st1"></a>Prestao je da važi (vidi član 43. Zakona - 17/2019-10)
 
 ###### Član 29a – 3a Referentna laboratorija
 
@@ -1024,13 +1020,11 @@ o veterinarstvu
 
 ###### Član 80
 
-<a id="cl80-st1"></a>5. Veterinarsko-sanitarna kontrola za potrebe Vojske Srbije
+#### 5. Veterinarsko-sanitarna kontrola za potrebe Vojske Srbije
 
 ###### Član 81
 
 <a id="cl81-st1"></a>Veterinarsko-sanitarne preglede i kontrolu u proizvodnji i prometu životinja, proizvoda životinjskog porekla, hrane životinjskog porekla, hrane za životinje i otpadaka životinjskog porekla koju vrše nadležni veterinarski organi Vojske Srbije na teritoriji Republike Srbije obavljaju se u skladu sa ovim zakonom.
-
-<a id="cl81-st2"></a>NAPOMENA IZDAVAČA: Član 81. Zakona prestaje da važi danom početka primene Zakona o službenim kontrolama („Službeni glasnik RS”, broj 109/2025), odnosno 1. juna 2026. godine (vidi član 94. Zakona – 109/2025-231).
 
 #### 6. NASSR program
 
@@ -1216,9 +1210,7 @@ o veterinarstvu
 
 ###### Član 99
 
-<a id="cl99-st1"></a>Dozvola za okupljanje životinja
-
-###### Član 100
+###### Član 100 – Dozvola za okupljanje životinja
 
 <a id="cl100-st1"></a>Organizovanje izložbi životinja, takmičenje životinja i priredbi sa putujućim životinjama (cirkusi, sajmovi, putujući zoološki vrtovi, i sl.), kao i organizovanje prodaje životinja, proizvoda životinjskog porekla, hrane životinjskog porekla i hrane za životinje van određenog poslovnog prostora vrši se na osnovu dozvole koju izdaje Ministarstvo.
 
@@ -1813,8 +1805,6 @@ o veterinarstvu
 <a id="cl148-st4"></a>Rešenje o ispunjenosti uslova za obavljanje poslova iz stava 1. ovog člana objavljuje se u „Službenom glasniku Republike Srbije”.
 
 <a id="cl148-st5"></a>Lice koje obavlja stručne poslove veterinarske inspekcije mora imati ovlašćenje koje izdaje Ministarstvo.
-
-<a id="cl148-st6"></a>NAPOMENA IZDAVAČA: Član 148. Zakona prestaje da važi danom početka primene Zakona o službenim kontrolama („Službeni glasnik RS”, broj 109/2025), odnosno 1. juna 2026. godine (vidi član 94. Zakona – 109/2025-231).
 
 ###### Član 149
 

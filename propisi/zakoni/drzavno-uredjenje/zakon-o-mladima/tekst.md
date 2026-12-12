@@ -174,8 +174,7 @@ o mladima
 - 8) podstiče aktivnost mladih u oblastima omladinskog sektora na lokalnom nivou kroz podršku realizaciji lokalnih akcionih planova za mlade i programa i projekata lokalnih kancelarija za mlade;
 - 9) sprovode istraživanja o položaju i potrebama mladih u Republici Srbiji;
 - 10) realizuje i afirmiše međunarodna saradnja u oblastima omladinskog sektora;
-
-#### Prestao je da važi raniji stav 2. (vidi član 12. Zakona - 116/2022-3)
+- 11) prestala je da važi (vidi član 12. Zakona - 116/2022-3)
 
 ###### Član 21 – Finansiranje i sufinansiranje programa i projekata od javnog interesa u oblastima omladinskog sektora
 
@@ -185,9 +184,7 @@ o mladima
 - 2) lokalne samouprave;
 - 3) ustanove, naučnoistraživački instituti i druga pravna lica sa sedištem u Republici Srbiji.
 
-<a id="cl21-st2"></a>Prestao je da važi raniji stav 2. (vidi član 12. Zakona - 116/2022-3)
-
-<a id="cl21-st3"></a>Nosilac programa i projekata od javnog interesa u oblastima omladinskog sektora koji se finansiraju i sufinansiraju u skladu sa odredbama ovog zakona ne može za finansiranje istih aktivnosti da koristi istovremeno sredstva iz republičkog, pokrajinskog i lokalnog budžeta.
+<a id="cl21-st2"></a>Nosilac programa i projekata od javnog interesa u oblastima omladinskog sektora koji se finansiraju i sufinansiraju u skladu sa odredbama ovog zakona ne može za finansiranje istih aktivnosti da koristi istovremeno sredstva iz republičkog, pokrajinskog i lokalnog budžeta.
 
 ###### Član 22 – Uslovi za finansiranje, sufinansiranje i sprovođenje programa i projekata
 
@@ -195,15 +192,13 @@ o mladima
 
 <a id="cl22-st2"></a>Nosioci programa i projekata iz člana 21. stav 1. tačka 2) ovog zakona moraju da imaju osnovanu kancelariju za mlade.
 
-<a id="cl22-st3"></a>Prestao je da važi raniji stav 3. (vidi član 12. Zakona - 116/2022-3)
+<a id="cl22-st3"></a>Finansiranje ili sufinansiranje programa i projekata iz člana 21. ovog zakona vrši se na osnovu javnog konkursa, u skladu sa sredstvima utvrđenim u budžetu Republike Srbije za finansiranje javnog interesa u oblastima omladinskog sektora.
 
-<a id="cl22-st4"></a>Finansiranje ili sufinansiranje programa i projekata iz člana 21. ovog zakona vrši se na osnovu javnog konkursa, u skladu sa sredstvima utvrđenim u budžetu Republike Srbije za finansiranje javnog interesa u oblastima omladinskog sektora.
+<a id="cl22-st4"></a>Ministar, u skladu s propisima kojima se uređuje državna uprava, rešenjem obrazuje posebnu radnu grupu – Komisiju za stručni pregled podnetih predloga programa i projekata za finansiranje iz člana 20. stav 1. tač. 1)-10) ovog zakona.
 
-<a id="cl22-st5"></a>Ministar, u skladu s propisima kojima se uređuje državna uprava, rešenjem obrazuje posebnu radnu grupu – Komisiju za stručni pregled podnetih predloga programa i projekata za finansiranje iz člana 20. stav 1. tač. 1)-10) ovog zakona.
+<a id="cl22-st5"></a>Ministar, na predlog komisije iz stava 5. ovog člana, utvrđuje koji će se programi i projekti od javnog interesa u oblastima omladinskog sektora finansirati ili sufinansirati iz sredstava budžeta Republike Srbije.
 
-<a id="cl22-st6"></a>Ministar, na predlog komisije iz stava 5. ovog člana, utvrđuje koji će se programi i projekti od javnog interesa u oblastima omladinskog sektora finansirati ili sufinansirati iz sredstava budžeta Republike Srbije.
-
-###### Član 23 – Prestao je da važi raniji stav 7. (vidi član 12. Zakona - 116/2022-3)
+###### Član 23
 
 <a id="cl23-st1"></a>Sa nosiocem programa ili projekta kome se dodele finansijska sredstva, Ministarstvo zaključuje ugovor o realizaciji programa ili projekta od značaja za mlade u oblastima omladinskog sektora iz člana 20. ovog zakona.
 

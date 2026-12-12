@@ -336,7 +336,7 @@ o Vladi
 
 ###### Član 41
 
-<a id="cl41-st1"></a>IV. AKTI VLADE
+### IV. AKTI VLADE
 
 ###### Član 42 – Uredba i poslovnik
 

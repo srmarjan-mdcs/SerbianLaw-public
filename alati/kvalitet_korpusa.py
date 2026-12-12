@@ -10,6 +10,7 @@ ovde se traže greške uvoza i parsiranja koje prolaze tiho, a kvare pretragu,
   rupe_u_numeraciji         nedostaju brojevi članova (član nije prepoznat ili je izostavljen)
   naslov_clana_u_stavu      u tekstu stava stoji zaglavlje „Član N“ (propušten početak člana, ugovor u tekstu)
   uputi_na_nepostojeci      „članom N … ovog zakona“, a član N ne postoji u aktu
+  napomena_u_stavu          redakcijska napomena PIS-a („Prestali su da važe (vidi …)“, „Čl. 153-177đ“) upisana kao stav
   prilog_u_tekstu           stav liči na prilog: ugovor, sporazum, tabela ili obrazac unet u član
   dugacak_stav              stav duži od DUGACAK znakova (tabela, prilog; skraćuje se za vektore)
   prazan_stav               stav bez teksta
@@ -69,9 +70,13 @@ LOS_ZNAK_RE = re.compile("[�\x00-\x08\x0b\x0c\x0e-\x1f]")
 # redakcijske napomene o članovima koji su prestali da važe ili su brisani (nisu rupa u parsiranju):
 # „Чл. 28. и 29. / Престали су да важе“, „Чл. 1-65. / Престали…“, „Члан 12. / Брисан је…“
 PRESTALI_RE = re.compile(
-    r"(?:Чл\.|Члан|Čl\.|Član)\s+(\d+)\.?(?:\s*(?:и|i|-|–|до|do)\s*(\d+)\.?)?\s*(?:\([^)]*\))?\s*\n\s*"
+    r"(?:Чл\.|Члан|Čl\.|Član)\s+(\d+)[а-шa-zčćđšž]*\.?(?:\s*(?:и|i|-|–|до|do)\s*(\d+)[а-шa-zčćđšž]*\.?)?\s*(?:\([^)]*\))?\s*\n\s*"
     r"(?:Престал|Престао|Брисан|Prestal|Prestao|Brisan)")
 GLASNIK_RE = re.compile(r"^(\d+)(?:-\d+)?/(\d{4})$")
+# isto što alati/ingest.py izdvaja u napomene_redakcije; u stavu znači da ga ingest nije prepoznao
+NAPOMENA_RE = re.compile(
+    r"^(?:\d*\**\s*NAPOMENA IZDAVAČA\s*:|(?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\b.*\([Vv]idi"
+    r"|(?:Čl\.|Član)\s+\d+[a-zčćđšž]*\.?\s*(?:-|–|i|do)\s*\d+[a-zčćđšž]*\.?$)")
 
 
 def broj(b: str) -> int | None:
@@ -129,6 +134,8 @@ def proveri_akt(d: Path) -> tuple[dict, list[tuple[str, str]]]:
             if not t.strip():
                 nal.append(("prazan_stav", sid))
                 continue
+            if NAPOMENA_RE.match(t):
+                nal.append(("napomena_u_stavu", f"{sid}: {t[:60]!r}"))
             if NASLOV_CLANA_RE.search(t):
                 nal.append(("naslov_clana_u_stavu", sid))
             if PRILOG_RE.search(t):

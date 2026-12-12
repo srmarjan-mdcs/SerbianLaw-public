@@ -1348,7 +1348,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 ###### Član 170
 
-<a id="cl170-st1"></a>3. Sticanje prava na upravljanje motornim vozilom
+#### 3. Sticanje prava na upravljanje motornim vozilom
 
 ###### Član 171
 
@@ -1646,7 +1646,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl205-st2"></a>Vozilo koje u Socijalističku Federativnu Republiku Jugoslaviju uđe sa stranim registarskim tablicama na kojima oznake i broj nisu u skladu sa odredbama međunarodnih ugovora koje je ratifikovala Socijalistička Federativna Republika Jugoslavija mora se privremeno registrovati.
 
-##### Privremena registracija vozila, odnosno produženje privremene registracije vozila vrši se svake godine.*
+<a id="cl205-st3"></a>Privremena registracija vozila, odnosno produženje privremene registracije vozila vrši se svake godine.*
 
 ###### Član 206 – *Službeni list SFRJ, broj 11/1991
 
@@ -1791,6 +1791,8 @@ o osnovama bezbednosti saobraćaja na putevima
 - 5) ako red vožnje u linijskom saobraćaju na putu ne odgovara uslovima utvrđenim u članu 220. stav 1. ovog zakona;
 - 6) ako vrši saobraćaj na liniji na kojoj je saobraćaj obustavljen po odredbi člana 220. stav 2. ovog zakona.
 
+<a id="cl221-st2"></a>Odgovorno lice u preduzeću,* samoupravnoj interesnoj zajednici ili drugom pravnom licu kazniće se za privredni prestup iz stava 1. ovog člana novčanom kaznom od 20.000 do 200.000 dinara.****
+
 #### ***Službeni list SRJ, broj 3/2002
 
 ###### Član 222 – ****Službeni glasnik RS, broj 101/2005
@@ -1927,8 +1929,6 @@ o osnovama bezbednosti saobraćaja na putevima
 <a id="cl223-st10"></a>Novčanom kaznom od od 3.000 do 30.000 dinara**** kazniće se za prekršaj iz stava 1. ovog člana i odgovorno lice u organu društveno-političke zajednice ili drugom državnom organu.
 
 ###### Član 224 – ****Službeni glasnik RS, broj 101/2005
-
-<a id="cl224-st1"></a>Prestao je da važi (vidi Odluku SUS – 13/1993-284)
 
 ###### Član 225
 

@@ -4,8 +4,6 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 „Službeni list SFRJ”, br. 39 od 2. avgusta 1974, 74 od 14. novembra 1987, „Službeni list SRJ”, br. 16 od 7. aprila 1993 - dr. zakon, 31 od 18. juna 1993 - dr. zakon, 41 od 23. jula 1993 - dr. zakon, 50 od 26. avgusta 1993 - dr. zakon, 24 od 18. marta 1994 - dr. zakon, 28 od 21. juna 1996 - dr. zakon, „Službeni glasnik RS”, broj 43 od 22. aprila 2003 - dr. zakon
 
-NAPOMENA IZDAVAČA: Prestao je da važi osim odredaba kojima se uređuje položaj inostranih informativnih ustanova i predstavnika inostranih sredstava informisanja (vidi član 102. Zakona – 43/2003-1).
-
 ### I. UVODNE ODREDBE
 
 ###### Član 1
@@ -533,7 +531,7 @@ NAPOMENA IZDAVAČA: Prestao je da važi osim odredaba kojima se uređuje položa
 - 10) ako ne vodi ili nepropisno vodi knjige o svom materijalnom ili finansijskom poslovanju (član 56);
 - 11) ako određenom organu, na njegov zahtev, u ostavljenom roku ne dostavi podatke i obaveštenja o delatnosti inostrane informativne ustanove ili ako spreči ili omete određeni organ u vršenju neposrednog uvida u njene prostorije, knjige ili drugu dokumentaciju o materijalnom ili finansijskom poslovanju ili brojnom stanju osoblja, ili ako određenom organu, u propisanom roku, ne dostavi godišnji izveštaj o svom radu, materijalnom i finansijskom poslovanju i brojnom stanju osoblja (član 64. st. 3. i 4).
 
-#### Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u inostranoj informativnoj ustanovi novčanom kaznom od 900 do 9.000 novih dinara.*
+<a id="cl68-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u inostranoj informativnoj ustanovi novčanom kaznom od 900 do 9.000 novih dinara.*
 
 ###### Član 69 – *Službeni list SRJ, broj 28/1996
 

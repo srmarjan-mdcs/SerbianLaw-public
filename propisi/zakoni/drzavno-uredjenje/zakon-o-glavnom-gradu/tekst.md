@@ -479,7 +479,7 @@ o glavnom gradu
 
 <a id="cl47-st2"></a>Referendum o pitanju iz svoga delokruga Skupština grada dužna je da raspiše na predlog koji podnese najmanje 10% birača od ukupnog biračkog tela u Gradu, na način utvrđen zakonom i Statutom.
 
-###### Član 48 – Prestali su da važe raniji st. 3. i 4. (vidi član 81. Zakona - 111/2021-3)
+###### Član 48
 
 <a id="cl48-st1"></a>Organi i službe Grada dužni su da obaveštavaju javnost o svom radu preko sredstava javnog informisanja i na drugi prikladan način.
 

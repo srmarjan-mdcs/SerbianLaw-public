@@ -91,9 +91,7 @@ o poljoprivredi i ruralnom razvoju
 
 ###### Član 7
 
-<a id="cl7-st1"></a>IPARD program
-
-###### Član 7a
+###### Član 7a – IPARD program
 
 <a id="cl7a-st1"></a>IPARD program sadrži opšte i specifične ciljeve, mere i druge aktivnosti, kao i očekivane rezultate, oblike, vrste, namene, intenzitet pomoći i obim pojedinih mera IPARD podsticaja.
 
@@ -482,8 +480,6 @@ o poljoprivredi i ruralnom razvoju
 
 <a id="cl21-st5"></a>Vlada bliže uređuje uslove faktičkog korišćenja poljoprivrednog zemljišta, kao i obrazac posebne izjave o faktičkom korišćenju poljoprivrednog zemljišta.
 
-<a id="cl21-st6"></a>NAPOMENA IZDAVAČA: Zakon o dopuni Zakona o poljoprivredi i ruralnom razvoju („Službeni glasnik RS“, broj 19/2025), kojim su u članu 21. dodati st. 2-5. stupio je na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 14. marta 2025. godine, a primenjuje se do 31. decembra 2026. godine. (vidi član 2. Zakona - 19/2025-52).
-
 ###### Član 22 – Upis subjekata u Registar
 
 <a id="cl22-st1"></a>U Registar se upisuju lica iz člana 20. stav 1. ovog zakona, a kada je subjekt upisa poljoprivrednik mogu se upisati i članovi poljoprivrednog gazdinstva.
@@ -640,8 +636,6 @@ o poljoprivredi i ruralnom razvoju
 
 ###### Član 34 – Sistem tržišnih informacija poljoprivrede Srbije
 
-<a id="cl34-st1"></a>Prestao je da važi (vidi član 47. Zakona - 67/2021-10)
-
 ###### Član 34a – Sistem za identifikaciju zemljišnih parcela
 
 <a id="cl34a-st1"></a>Sistem za identifikaciju zemljišnih parcela (Land Parcel Identificaton Systems – u daljem tekstu: LPIS) je elektronska baza podataka o referentnim parcelama poljoprivrednog zemljišta, kojom se na jedinstven način evidentira stvarni način korišćenja poljoprivrednog zemljišta u Republici Srbiji, kao i nastale promene u prostoru (na osnovu prostornih podataka iz oblasti geodezije, ekologije, šumarstva, hidrografije, infrastrukture, energetike, prostornog planiranja, građevine, poljoprivrede i dr.), a koja se koristi za sprovođenje mera poljoprivredne politike i politike ruralnog razvoja.
@@ -660,8 +654,6 @@ o poljoprivredi i ruralnom razvoju
 
 <a id="cl34a-st8"></a>Vlada bliže uređuje organizaciju, uslove i način upisa, kao i dostavljanja podataka i vođenja LPIS.
 
-<a id="cl34a-st9"></a>NAPOMENA IZDAVAČA: Odredbe člana 18. Zakona izmenama i dopunama Zakona o poljoprivredi i ruralnom razvoju ("Službeni glasnik RS", broj 114/2021), kojima je izmenjen član 34a Zakona primenjuju se od 1. januara 2025. godine (vidičlan 22. Zakona - 114/2021-186) (tekst Zakona pre izmena i dopuna iz broja 114/2021 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 ###### Član 34b – Integrisani sistem upravljanja i kontrole – IACS
 
 <a id="cl34b-st1"></a>Integrisani sistem upravljanja i kontrole (Integrated Administration and Control System – IACS) je sistem za sprovođenje i kontrolu isplate direktnih podsticaja i podsticaja merama ruralnog razvoja koji su vezani za površinu poljoprivrednog zemljišta, u skladu sa zakonom kojim se uređuju podsticaji u poljoprivredi i ruralnom razvoju, i sastoji se od niza povezanih elektronskih baza podataka, i to: Registra podsticaja, Registra poljoprivrednih gazdinstava, LPIS, Centralne baze podataka o obeležavanju životinja, aplikativnog sistema za obradu zahteva za ostvarivanje prava na podsticaje pomoću geoprostornih podataka, integrisanog sistema kontrole, sistema praćenja i nadgledanja, modula za kontrolu na licu mesta i daljinsku detekciju, modula za ovlašćenje za plaćanje, modula za poslovanje, izveštavanje i sistema upravljanja dokumentima, modula za upravljanje korisnicima i drugih komponenti koje se koriste za prijem i obradu zahteva za ostvarivanje prava na podsticaje.
@@ -671,8 +663,6 @@ o poljoprivredi i ruralnom razvoju
 <a id="cl34b-st3"></a>Uprava od drugih državnih organa, organizacija, ustanova i privrednih subjekata u javnoj svojini, bez naknade pribavlja podatke potrebne za uspostavljanje i održavanje Integrisanog sistema upravljanja i kontrole.
 
 <a id="cl34b-st4"></a>Vlada bliže uređuje organizaciju Integrisanog sistema upravljanja i kontrole, specifikaciju i strukturu podataka u bazi podataka, subjekte koji su obavezni da dostavljaju podatke i snimke, kao i način njihovog dostavljanja.
-
-<a id="cl34b-st5"></a>NAPOMENA IZDAVAČA: Odredbe člana 19. Zakona izmenama i dopunama Zakona o poljoprivredi i ruralnom razvoju ("Službeni glasnik RS", broj 114/2021) kojima je dodat naziv i član 34b Zakona primenjuju se od 1. januara 2027. godine (vidičlan 22. Zakona - 114/2021-186) (tekst Zakona pre izmena i dopuna iz broja 114/2021 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
 
 ### VIII. NADZOR
 
@@ -727,8 +717,6 @@ o poljoprivredi i ruralnom razvoju
 
 ###### Član 41 – Privredni prestup
 
-<a id="cl41-st1"></a>Prestao je da važi (vidi član 54. Zakona - 10/2013-3).
-
 ###### Član 42 – Privredni prestup i prekršaj pravnog lica
 
 <a id="cl42-st1"></a>Novčanom kaznom od 500.000 do 3.000.000 dinara kazniće se za privredni prestup pravno lice ako nenamenski koristi sredstva IPARD podsticaja (član 8g stav 1. tačka 5)).
@@ -754,8 +742,6 @@ o poljoprivredi i ruralnom razvoju
 - 2) postupi suprotno odredbama člana 8g stav 1. tač. 1), 2), 3), 4) i 6).
 
 ###### Član 43 – Prekršaj preduzetnika i poljoprivrednika
-
-<a id="cl43-st1"></a>Prestao je da važi (vidi član 54. Zakona - 10/2013-3)
 
 ### X. PRELAZNE I ZAVRŠNE ODREDBE
 

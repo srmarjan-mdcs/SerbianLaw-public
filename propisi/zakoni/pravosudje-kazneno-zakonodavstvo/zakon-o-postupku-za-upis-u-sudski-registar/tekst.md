@@ -1,3 +1,7 @@
+Redakcijski prečišćen tekst
+
+ZAKON o postupku za upis u sudski registar "Službeni list SRJ", broj 80 od 4. novembra 1994, "Službeni glasnik RS", broj 55 od 21. maja 2004 - dr. zakon
+
 #### OSNOVNE ODREDBE
 
 ###### Član 1

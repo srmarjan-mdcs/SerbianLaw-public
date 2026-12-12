@@ -417,11 +417,9 @@ o trgovačkom brodarstvu
 
 <a id="cl19-st22"></a>Troškove polaganja ispita iz stava 4. ovog člana snosi lice koje polaže ispit, koje uplaćuje na račun propisan za javne prihode budžeta Republike Srbije.
 
-<a id="cl19-st23"></a>Prestao je da važi raniji stav 23. (vidi član 79. Zakona - 113/2017-192)
+<a id="cl19-st23"></a>Za izdavanje svedočanstva o osposobljenosti za obavljanje delatnosti vozara unutrašnje plovidbe i odobrenja za obavljanje delatnosti vozara unutrašnje plovidbe, podnosilac zahteva plaća republičku administrativnu taksu.
 
-<a id="cl19-st24"></a>Za izdavanje svedočanstva o osposobljenosti za obavljanje delatnosti vozara unutrašnje plovidbe i odobrenja za obavljanje delatnosti vozara unutrašnje plovidbe, podnosilac zahteva plaća republičku administrativnu taksu.
-
-<a id="cl19-st25"></a>Ministar propisuje način formiranja i sastav komisije za sprovođenje ispita za sticanje svedočanstva o osposobljenosti za obavljanje delatnosti vozara unutrašnje plovidbe, rokove za sprovođenje ispita, način podnošenja prijave i obaveznu sadržinu prijave za polaganje ispita, sadržinu i način sprovođenja ispita, sadržinu i obrazac svedočanstva o osposobljenosti za obavljanje delatnosti vozara unutrašnje plovidbe, sadržinu i obrazac odobrenja za obavljanje delatnosti vozara unutrašnje plovidbe, kao i oblasti poslovanja koje su obuhvaćene delatnošću vozara unutrašnje plovidbe a koje čine program ispita za sticanje svedočanstva o osposobljenosti za obavljanje delatnosti vozara unutrašnje plovidbe.
+<a id="cl19-st24"></a>Ministar propisuje način formiranja i sastav komisije za sprovođenje ispita za sticanje svedočanstva o osposobljenosti za obavljanje delatnosti vozara unutrašnje plovidbe, rokove za sprovođenje ispita, način podnošenja prijave i obaveznu sadržinu prijave za polaganje ispita, sadržinu i način sprovođenja ispita, sadržinu i obrazac svedočanstva o osposobljenosti za obavljanje delatnosti vozara unutrašnje plovidbe, sadržinu i obrazac odobrenja za obavljanje delatnosti vozara unutrašnje plovidbe, kao i oblasti poslovanja koje su obuhvaćene delatnošću vozara unutrašnje plovidbe a koje čine program ispita za sticanje svedočanstva o osposobljenosti za obavljanje delatnosti vozara unutrašnje plovidbe.
 
 ###### Član 20 – Uslovi za obavljanje plovidbeno-agencijske delatnosti u trgovačkom brodarstvu
 
@@ -477,33 +475,31 @@ o trgovačkom brodarstvu
 
 <a id="cl21-st7"></a>Troškove polaganja stručnog ispita iz stava 3. tačka 4) ovog člana, snosi lice koje polaže stručni ispit, koje uplaćuje na račun propisan za javne prihode budžeta Republike Srbije.
 
-<a id="cl21-st8"></a>Prestao je da važi raniji stav 8. (vidi član 79. Zakona - 113/2017-192)
+<a id="cl21-st8"></a>Za izdavanje dozvole iz stava 4. ovog člana, podnosilac zahteva plaća republičku administrativnu taksu.
 
-<a id="cl21-st9"></a>Za izdavanje dozvole iz stava 4. ovog člana, podnosilac zahteva plaća republičku administrativnu taksu.
+<a id="cl21-st9"></a>Fizičko lice iz stava 3. ovog člana, koje podnese dokaz da je duže od tri godine od dana stupanja na snagu ovog zakona obavljalo poslove brodskog agenta, odnosno agenta posrednika, nije dužno da podnese dokaz o ispunjenosti uslova iz stava 3. tačka 4) ovog člana.
 
-<a id="cl21-st10"></a>Fizičko lice iz stava 3. ovog člana, koje podnese dokaz da je duže od tri godine od dana stupanja na snagu ovog zakona obavljalo poslove brodskog agenta, odnosno agenta posrednika, nije dužno da podnese dokaz o ispunjenosti uslova iz stava 3. tačka 4) ovog člana.
+<a id="cl21-st10"></a>Fizičko lice koje neposredno obavlja poslove brodskog agenta, odnosno agenta posrednika, ne može da obavlja poslove špeditera.
 
-<a id="cl21-st11"></a>Fizičko lice koje neposredno obavlja poslove brodskog agenta, odnosno agenta posrednika, ne može da obavlja poslove špeditera.
+<a id="cl21-st11"></a>Pravno lice koje obavlja poslove brodskog agenta ne može da obavlja poslove lučkog operatera.
 
-<a id="cl21-st12"></a>Pravno lice koje obavlja poslove brodskog agenta ne može da obavlja poslove lučkog operatera.
+<a id="cl21-st12"></a>Kao polisa osiguranja iz stava 2. tačka 6) ovog člana, može da se podnese odgovarajuća domaća ili međunarodna polisa osiguranja.
 
-<a id="cl21-st13"></a>Kao polisa osiguranja iz stava 2. tačka 6) ovog člana, može da se podnese odgovarajuća domaća ili međunarodna polisa osiguranja.
+<a id="cl21-st13"></a>Osiguranje iz stava 13. ovog člana, mora da bude na snazi za celo vreme obavljanja plovidbeno-agencijskih delatnosti.
 
-<a id="cl21-st14"></a>Osiguranje iz stava 13. ovog člana, mora da bude na snazi za celo vreme obavljanja plovidbeno-agencijskih delatnosti.
+<a id="cl21-st14"></a>Brodski agent dužan je da koristi usluge Rečnih informacionih servisa samo u odnosu na brodove koji su obuhvaćeni punomoćjem nalogodavca.
 
-<a id="cl21-st15"></a>Brodski agent dužan je da koristi usluge Rečnih informacionih servisa samo u odnosu na brodove koji su obuhvaćeni punomoćjem nalogodavca.
-
-<a id="cl21-st16"></a>Brodski agent, odnosno agent posrednik briše se iz upisnika brodskih agenata i agenata posrednika u sledećim slučajevima:
+<a id="cl21-st15"></a>Brodski agent, odnosno agent posrednik briše se iz upisnika brodskih agenata i agenata posrednika u sledećim slučajevima:
 
 - 1) na osnovu pravosnažne odluke suda ili drugog nadležnog organa;
 - 2) ako prestane da ispunjava bilo koji uslov iz stava 2. ovog člana;
 - 3) u slučaju obavljanja druge registrovane delatnosti koja je nespojiva sa obavljanjem plovidbeno-agencijskih delatnosti.
 
-<a id="cl21-st17"></a>Brodski agent, odnosno agent posrednik može da bude brisan iz upisnika brodskih agenata i agenata posrednika i na zahtev brodskog agenta, odnosno agenta posrednika u slučaju brisanja iz registra Agencije za privredne registre.
+<a id="cl21-st16"></a>Brodski agent, odnosno agent posrednik može da bude brisan iz upisnika brodskih agenata i agenata posrednika i na zahtev brodskog agenta, odnosno agenta posrednika u slučaju brisanja iz registra Agencije za privredne registre.
 
-<a id="cl21-st18"></a>Upisnik brodskih agenata i agenata posrednika vodi se u pisanom i elektronskom obliku.
+<a id="cl21-st17"></a>Upisnik brodskih agenata i agenata posrednika vodi se u pisanom i elektronskom obliku.
 
-<a id="cl21-st19"></a>Ministar propisuje bliže zahteve u odnosu na prostor i opremu koji su potrebni za nesmetano obavljanje poslova brodskih agenata i agenata posrednika, podatke koji se upisuju u upisnik brodskih agenata i agenata posrednika, uslove za polaganje stručnog ispita za obavljanje poslova brodskih agenata i agenata posrednika, program i način polaganja stručnog ispita za obavljanje poslova brodskih agenata i agenata posrednika, kao i obrazac uverenja o položenom stručnom ispitu za obavljanje poslova brodskih agenata i agenata posrednika i licence za obavljanje poslova brodskog agenta, odnosno agenta posrednika, odnosno dozvole za obavljanje poslova brodskog agenta, odnosno agenta posrednika.
+<a id="cl21-st18"></a>Ministar propisuje bliže zahteve u odnosu na prostor i opremu koji su potrebni za nesmetano obavljanje poslova brodskih agenata i agenata posrednika, podatke koji se upisuju u upisnik brodskih agenata i agenata posrednika, uslove za polaganje stručnog ispita za obavljanje poslova brodskih agenata i agenata posrednika, program i način polaganja stručnog ispita za obavljanje poslova brodskih agenata i agenata posrednika, kao i obrazac uverenja o položenom stručnom ispitu za obavljanje poslova brodskih agenata i agenata posrednika i licence za obavljanje poslova brodskog agenta, odnosno agenta posrednika, odnosno dozvole za obavljanje poslova brodskog agenta, odnosno agenta posrednika.
 
 ###### Član 22 – Uslovi za obavljanje delatnosti pomorske kompanije
 

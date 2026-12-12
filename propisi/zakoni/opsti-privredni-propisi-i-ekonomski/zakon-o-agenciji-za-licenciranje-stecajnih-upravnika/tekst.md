@@ -156,9 +156,7 @@ o Agenciji za licenciranje stečajnih upravnika
 
 ###### Član 4
 
-<a id="cl4-st1"></a>Obavljanje pojedinih stručnih poslova
-
-###### Član 5
+###### Član 5 – Obavljanje pojedinih stručnih poslova
 
 <a id="cl5-st1"></a>Za obavljanje pojedinih stručnih poslova iz svoje nadležnosti Agencija može angažovati domaća ili strana pravna ili fizička lica.
 
@@ -199,9 +197,7 @@ o Agenciji za licenciranje stečajnih upravnika
 
 ###### Član 9 – **Službeni glasnik RS, broj 89/2015
 
-<a id="cl9-st1"></a>Direktor
-
-###### Član 10
+###### Član 10 – Direktor
 
 <a id="cl10-st1"></a>Direktor Agencije imenuje se i razrešava u skladu sa zakonom kojim se uređuju javne agencije.
 

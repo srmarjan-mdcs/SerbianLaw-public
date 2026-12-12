@@ -4,8 +4,6 @@ o javnom dugu
 
 „Službeni glasnik RS“, br. 61 od 18. jula 2005, 107 od 23. decembra 2009, 78 od 19. oktobra 2011, 68 od 4. avgusta 2015, 95 od 8. decembra 2018, 91 od 24. decembra 2019, 149 od 11. decembra 2020, 80 od 31. avgusta 2026.
 
-NAPOMENA IZDAVAČA: Zakon o izmeni i dopuni Zakona o javnom dugu („Službeni glasnik RS“, broj 80/2026) stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 8. septembra 2026. godine, a primenjuje se od 1. januara 2027. godine (vidi član 3. Zakona - 80/2026-196) (tekst Zakona pre izmene i dopune iz broja 80/2026 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet uređivanja
@@ -87,9 +85,7 @@ NAPOMENA IZDAVAČA: Zakon o izmeni i dopuni Zakona o javnom dugu („Službeni g
 
 ###### Član 8
 
-<a id="cl8-st1"></a>Zaduživanje za finansiranje investicionih i programskih projekata
-
-###### Član 9
+###### Član 9 – Zaduživanje za finansiranje investicionih i programskih projekata
 
 <a id="cl9-st1"></a>Zaduživanje za finansiranje investicionih i programskih projekata jeste uzimanje kredita, odnosno emitovanje državnih hartija od vrednosti radi finansiranja projekata koji će omogućiti unapređenje, efikasnost i efektivnost privrede i ekonomskog razvoja Republike, pod uslovom da se finansiranje vrši na rok duži od jedne godine.
 
@@ -246,7 +242,7 @@ NAPOMENA IZDAVAČA: Zakon o izmeni i dopuni Zakona o javnom dugu („Službeni g
 
 ###### Član 25
 
-<a id="cl25-st1"></a>VI. DRŽAVNE HARTIJE OD VREDNOSTI
+### VI. DRŽAVNE HARTIJE OD VREDNOSTI
 
 ###### Član 26 – Emitovanje i trgovanje državnim hartijama od vrednosti
 

@@ -71,8 +71,6 @@ o porezu na premije neživotnih osiguranja
 
 ###### Član 12
 
-<a id="cl12-st1"></a>Prestao je da važi (vidi član 85. Zakona - 68/2014-3)
-
 ###### Član 13
 
 <a id="cl13-st1"></a>Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije", a primenjivaće se od 1. januara 2005. godine.

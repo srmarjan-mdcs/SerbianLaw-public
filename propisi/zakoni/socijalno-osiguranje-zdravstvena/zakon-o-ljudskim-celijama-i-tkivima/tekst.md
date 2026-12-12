@@ -418,8 +418,6 @@ o ljudskim ćelijama i tkivima
 
 ###### Član 28 – Uslovi za darivanje tkiva
 
-<a id="cl28-st1"></a>Prestao je da važi (vidi Odluku US - 111/2021-24)
-
 ###### Član 29 – Pismeni pristanak primaoca
 
 <a id="cl29-st1"></a>Primena ljudskih ćelija i tkiva dopuštena je ako je primalac dao pismeni pristanak.

@@ -149,8 +149,6 @@ o javnim službama
 
 ###### Član 23
 
-<a id="cl23-st1"></a>Prestao je da važi (vidi član 190. Zakona – 79/2005-12)
-
 ###### Član 24
 
 <a id="cl24-st1"></a>Nadzor nad zakonitošću rada ustanove vrši nadležni organ uprave.

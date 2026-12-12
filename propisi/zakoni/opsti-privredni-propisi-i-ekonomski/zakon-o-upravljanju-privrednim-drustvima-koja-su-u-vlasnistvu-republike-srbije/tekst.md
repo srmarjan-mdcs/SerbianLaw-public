@@ -4,8 +4,6 @@ o upravljanju privrednim društvima koja su u vlasništvu Republike Srbije
 
 "Službeni glasnik RS", broj 76 od 7. septembra 2023.
 
-NAPOMENA IZDAVAČA: Zakon je stupio na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, odnosno 15. septembra 2023. godine, a počinje da se primenjuje po isteku 12 meseci od dana stupanja na snagu ovog zakona, odnosno 15. septembra 2024. godine, osim odredaba člana 12. stav 1, člana 24. stav 3, člana 33. stav 1, člana 34. stav 2, člana 42. stav 4. i člana 50. st. 3. i 4, koje se primenjuju od dana stupanja na snagu ovog zakona (vidi član 51. Zakona).
-
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1

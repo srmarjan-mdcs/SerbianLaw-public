@@ -622,9 +622,7 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 ###### Član 60 – Određivanje pritvora
 
-<a id="cl60-st1"></a>Korišćenje pečata i štambilja
-
-###### Član 61
+###### Član 61 – Korišćenje pečata i štambilja
 
 <a id="cl61-st1"></a>Javni beležnik može da koristi pečat i štambilje samo za radnje koje je preduzeo tokom obavljanja svoje delatnosti.
 
@@ -752,8 +750,6 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 - 3. Postupak sačinjavanja javnobeležničke isprave
 
-<a id="cl71-st2"></a>Čl. 72. do 81.
-
 #### 4. Javnobeležnički zapisi
 
 ###### Član 82 – Pravni poslovi koji imaju oblik javnobeležničkog zapisa
@@ -772,9 +768,7 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 ###### Član 83 – Drugi pravni poslovi koji mogu imati oblik javnobeležničkog zapisa
 
-<a id="cl83-st1"></a>Sadržina javnobeležničkog zapisa
-
-###### Član 84
+###### Član 84 – Sadržina javnobeležničkog zapisa
 
 <a id="cl84-st1"></a>Javnobeležnički zapis sadrži:
 
@@ -886,8 +880,6 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 ###### Član 92 – Overavanje potpisa na nejavnoj ispravi (legalizacija)
 
-<a id="cl92-st1"></a>Prestao je da važi (vidi član 30. Zakona - 93/2014-3)
-
 ###### Član 93 – Overavanje nejavne isprave (solemnizacija)
 
 <a id="cl93-st1"></a>Javni beležnik potvrđuje (solemnizuje) privatnu ispravu kada je to zakonom određeno.
@@ -963,8 +955,6 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 ###### Član 94 – Overavanje prepisa isprava
 
-<a id="cl94-st1"></a>Prestao je da važi (vidi član 30. Zakona - 93/2014-3)
-
 ###### Član 95 – Overa prevoda
 
 <a id="cl95-st1"></a>Javni beležnik je ovlašćen da overi prevod ako istovremeno ima svojstvo sudskog prevodioca za jezik sa koga se prevod vrši, a ako se prevod vrši na strani jezik, onda i za jezik na koji se prevod vrši.
@@ -983,9 +973,7 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 ###### Član 96 – Overa odluka organa upravljanja pravnog lica
 
-<a id="cl96-st1"></a>Bliže uređenje overa
-
-###### Član 97
+###### Član 97 – Bliže uređenje overa
 
 <a id="cl97-st1"></a>Pravila o overavanju, dokumentima potrebnim za overu, upisivanju overenih isprava u knjige javnog beležnika i druga pitanja vezana za overe isprava koja nisu uređena ovim zakonom, bliže se uređuju Javnobeležničkim poslovnikom.
 
@@ -1002,8 +990,6 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 <a id="cl98-st4"></a>Sud ne može poveriti javnom beležniku poslove za koje je nadležan drugi državni organ po zakonima koji uređuju nadležnost i postupak pred tim organom.
 
 ###### Član 99 – Poveravanje poslova od strane suda
-
-<a id="cl99-st1"></a>Prestao je da važi (vidi član 59. Zakona - 55/2014-55)
 
 ### V. JAVNOBELEŽNIČKE KNJIGE I SPISI
 
@@ -1677,9 +1663,7 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 ###### Član 160
 
-<a id="cl160-st1"></a>Postupak po predlogu disciplinskog tužioca
-
-###### Član 161
+###### Član 161 – Postupak po predlogu disciplinskog tužioca
 
 <a id="cl161-st1"></a>Disciplinska komisija odmah dostavlja zahtev javnom beležniku da u roku od 15 dana odgovori na navode iz zahteva.
 
