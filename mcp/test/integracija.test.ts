@@ -186,12 +186,22 @@ d("MCP", () => {
     const s = await alat("procitaj_odredbu", { akt: "zinp", clan: "60", stav: "2" });
     expect(s.tekst).toContain("45");
   });
-  it("kolizije: MCP podrazumevano vraća samo Lean nalaze, a izvor=svi i heurističke", async () => {
+  it("kolizije: MCP podrazumevano vraća samo Lean nalaze, a izvor=svi i one koje Lean nije potvrdio", async () => {
     const lean = await alat("kolizije", { akt: "zinp" });
     expect(lean.nalazi.length).toBeGreaterThan(0);
     expect(lean.nalazi.every((n: any) => n.izvor === "lean")).toBe(true);
     const svi = await alat("kolizije", { akt: "zinp", izvor: "svi" });
-    expect(svi.nalazi.some((n: any) => n.izvor === "heuristika")).toBe(true);
+    // kandidati koje Lean nije potvrdio: heuristika ili, kad postoji ocena, llm
+    expect(svi.nalazi.some((n: any) => n.izvor === "heuristika" || n.izvor === "llm")).toBe(true);
+    // izvor=llm: samo LLM ocene, i to bez parova ocenjenih kao „nije ista materija“
+    const llm = await alat("kolizije", { akt: "zinp", izvor: "llm" });
+    expect(llm.nalazi.length).toBeGreaterThan(0);
+    expect(llm.nalazi.every((n: any) => n.izvor === "llm")).toBe(true);
+    expect(llm.nalazi.every((n: any) => ["llmKolizija", "llmRazlika", "llmZastarela"].includes(n.status))).toBe(true);
+    const ids = llm.nalazi.map((n: any) => n.id);
+    expect(ids).toContain("H-138f6fdb"); // Ustav čl. 101 i ZINP čl. 60: razlika-dopustena
+    expect(ids).not.toContain("H-e5259e6e"); // ZINP i ZIPR čl. 3: nije ista materija
+    expect(svi.nalazi.map((n: any) => n.id)).not.toContain("H-e5259e6e");
   });
   it("proveri_formalno: radi i na nivou celog akta", async () => {
     const r = await alat("proveri_formalno", { akt: "zinp" });

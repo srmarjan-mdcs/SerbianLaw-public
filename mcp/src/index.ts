@@ -76,9 +76,9 @@ const RUTE: Record<string, (env: Env, p: URLSearchParams) => Promise<unknown>> =
   },
   pojmovi: (env, p) => U.pojmovnik(env, { pojam: p.get("q") ?? p.get("pojam") ?? "", akt: p.get("akt") ?? undefined }),
   nalazi: (env, p) => {
-    const izvor = p.get("izvor") as "lean" | "heuristika" | "svi" | null;
-    if (izvor && !["lean", "heuristika", "svi"].includes(izvor)) {
-      throw new U.GreskaUpita("neispravan_unos", "izvor: lean | heuristika | svi");
+    const izvor = p.get("izvor") as "lean" | "llm" | "heuristika" | "svi" | null;
+    if (izvor && !["lean", "llm", "heuristika", "svi"].includes(izvor)) {
+      throw new U.GreskaUpita("neispravan_unos", "izvor: lean | llm | heuristika | svi");
     }
     return U.kolizije(env, { ...adresa(p), status: p.get("status") ?? undefined, izvor: izvor ?? undefined });
   },

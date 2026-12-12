@@ -151,6 +151,17 @@ def cmd_pripremi(a) -> int:
     return 0
 
 
+MAKS_PONAVLJANJA = 3  # isto (normalizovano) obrazloženje sme da se javi najviše toliko puta u celoj bazi
+
+
+def normalizuj_obrazlozenje(t: str) -> str:
+    """Obrazloženje bez navoda, zagrada i brojeva: otkriva šablonske tekstove kojima su menjani samo nazivi i rokovi."""
+    import re
+    t = re.sub(r"„[^“”]*[“”]|\"[^\"]*\"|\([^)]*\)", "", t)
+    t = re.sub(r"\d+", "#", t.lower())
+    return re.sub(r"\s+", " ", t).strip()
+
+
 def cmd_upisi(a) -> int:
     parovi, stavovi, _ak, ocene = stanje_parova()
     po_id = {p["id"]: p for p in parovi}
@@ -181,6 +192,13 @@ def cmd_upisi(a) -> int:
                          "model": o.get("model") or "claude (lokalna sesija)",
                          "odredbe": [p["a"]["id"], p["b"]["id"]],
                          "tekst_hash": hesevi(p)}
+    # šablon umesto pojedinačne ocene: isto obrazloženje za mnogo različitih parova se odbija
+    broj = Counter(normalizuj_obrazlozenje(o["obrazlozenje"]) for i, o in ocene.items() if i not in nove)
+    broj.update(normalizuj_obrazlozenje(o["obrazlozenje"]) for o in nove.values())
+    for i in [i for i, o in nove.items() if broj[normalizuj_obrazlozenje(o["obrazlozenje"])] > MAKS_PONAVLJANJA]:
+        greske.append(f"{i}: isto obrazloženje se javlja {broj[normalizuj_obrazlozenje(nove[i]['obrazlozenje'])]} puta "
+                      f"(dozvoljeno {MAKS_PONAVLJANJA}); svaki par treba oceniti pojedinačno")
+        del nove[i]
     for g in greske:
         print("GREŠKA:", g, file=sys.stderr)
     ocene.update(nove)

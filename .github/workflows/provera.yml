@@ -45,6 +45,8 @@ jobs:
           cache: pip
           cache-dependency-path: alati/requirements-kolizije.txt
       - run: pip install -r alati/requirements-kolizije.txt
+      - name: Testovi izbora suseda (traže numpy)
+        run: python3 -m unittest testovi.test_kolizije_korpus -v
       - name: Determinističko generisanje kandidata za ceo korpus
         run: |
           python3 alati/kandidati_korpus.py
