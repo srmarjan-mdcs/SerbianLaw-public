@@ -8,7 +8,8 @@ Vektori se računaju na laptopu (bge-m3), pa se izdanje objavljuje odavde, ne iz
   1. provera: čist checkout, HEAD = origin/main (osim uz --dozvoli-granu);
   2. izgradnja: izgradi_indeks.py → korpus.sql, vektori_lokalno.py → vektori.sql,
      sajt/izgradi.py → sajt/dist; otisci sva tri moraju biti isti;
-  3. D1: Time Travel bookmark, pa korpus.sql i vektori.sql; provera otisaka u
+  3. R2: vektorski indeks (build/vektori_indeks.bin) pod novim ključem izdanja;
+     D1: Time Travel bookmark, pa korpus.sql i vektori.sql; provera otisaka u
      produkcijskoj bazi (meta i vektori_meta);
   4. Worker (wrangler deploy);
   5. sajt (wrangler pages deploy; Pages prebacuje na novu verziju tek kad je
@@ -42,6 +43,7 @@ sys.path.insert(0, str(MCP / "skripte"))
 import pun_d1  # noqa: E402
 
 BAZA = "serbianlaw-korpus"
+R2_BUCKET = "serbianlaw-vektori"
 PAGES_PROJEKAT = "lawgika"
 ADRESA = os.environ.get("ADRESA_SAJTA", "https://lawgika.pages.dev").rstrip("/")
 
@@ -119,6 +121,16 @@ def d1_otisci() -> tuple[str | None, str | None]:
     return red.get("tekst"), red.get("vektori")
 
 
+def posalji_r2_indeks() -> None:
+    """build/vektori_indeks.bin → R2 pod ključem izdanja. Stari objekti ostaju (povratak na prethodno
+    izdanje D1 i dalje nalazi svoj indeks); ključ je nov za svako izdanje, pa se ništa ne prepisuje."""
+    kljuc = json.loads((BUILD / "vektori_statistika.json").read_text(encoding="utf-8"))["r2_kljuc"]
+    r = pun_d1.wrangler(["r2", "object", "put", f"{R2_BUCKET}/{kljuc}", "--file", str(BUILD / "vektori_indeks.bin"),
+                         "--content-type", "application/octet-stream", "--remote"])
+    if r.returncode != 0:
+        raise Neuspeh(f"slanje vektorskog indeksa u R2 ({kljuc}) nije uspelo")
+
+
 def tekuca_verzija_workera() -> str | None:
     r = pun_d1.wrangler(["deployments", "list", "--json"], capture_output=True)
     try:
@@ -191,6 +203,9 @@ def main(argv=None) -> int:
         if a.suvo:
             print("Suvo: produkcija nije menjana.")
             return 0
+
+        korak("R2: vektorski indeks (pre D1, da vektori_meta.r2_kljuc uvek pokazuje na postojeći objekat)")
+        posalji_r2_indeks()
 
         korak("D1: tačka povratka i punjenje (tekst, pa vektori)")
         bookmark = pun_d1.bookmark(BAZA)

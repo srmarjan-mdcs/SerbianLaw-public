@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { citajR2Indeks } from "../src/vektori";
 import { ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
 import { datumiPrimene, NAPOMENA, odlozenaNaDatum, razlikaPoRecima } from "../src/upiti";
 import { sazmi } from "../src/sazmi";
@@ -94,7 +96,7 @@ describe("vektori (isti format kao skripte/vektori_zajednicko.py)", () => {
     const bitovi = new Uint32Array(vektori.length * 32);
     vektori.forEach((v, i) => bitovi.set(uBinarno(v), i * 32));
     const akti = Uint16Array.from(tekstovi, (_, i) => i % 2);
-    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, reci: 32, bitovi, proj: null, akti, aktiImena: ["a", "b"] };
+    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, reci: 32, bitovi, proj: null, akti, aktiImena: ["a", "b"], izvor: "d1" };
     expect(hammingKandidati(ix, vektori[123], 5)[0]).toBe(123);
     expect(hammingKandidati(ix, vektori[123], 5, 0).every((i) => i % 2 === 0)).toBe(true);
   });
@@ -103,7 +105,7 @@ describe("vektori (isti format kao skripte/vektori_zajednicko.py)", () => {
     const bitovi = new Uint32Array(vektori.length * 32);
     vektori.forEach((v, i) => bitovi.set(uBinarno(v), i * 32));
     const akti = Uint16Array.from(vektori, (_, i) => (i < 50 ? 1 : 0)); // akt 1: 50 vektora
-    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, reci: 32, bitovi, proj: null, akti, aktiImena: ["a", "b"] };
+    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, reci: 32, bitovi, proj: null, akti, aktiImena: ["a", "b"], izvor: "d1" };
     const k = hammingKandidati(ix, vektori[10], 300, 1);
     expect(k.length).toBe(50);
     expect(k.every((i) => i < 50)).toBe(true);
@@ -116,7 +118,7 @@ describe("vektori (isti format kao skripte/vektori_zajednicko.py)", () => {
     const bitovi = new Uint32Array(2001 * 32);
     for (let i = 0; i < 2000; i++) bitovi.set(isti, i * 32);
     bitovi.set(uBinarno(cilj), 2000 * 32);
-    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: 2001, reci: 32, bitovi, proj: null, akti: new Uint16Array(2001), aktiImena: ["a"] };
+    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: 2001, reci: 32, bitovi, proj: null, akti: new Uint16Array(2001), aktiImena: ["a"], izvor: "d1" };
     expect(hammingKandidati(ix, cilj, 10)[0]).toBe(2000);
   });
 });
@@ -140,7 +142,7 @@ describe("PCA projekcija (isto kao binarno_proj u skripte/vektori_zajednicko.py)
     const bitovi = new Uint32Array(vektori.length * reci);
     vektori.forEach((v, i) => bitovi.set(uBinarnoProj(v, mu, w), i * reci));
     const akti = Uint16Array.from(vektori, (_, i) => i % 2);
-    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, reci, bitovi, proj: { mu, w }, akti, aktiImena: ["a", "b"] };
+    const ix: VektorskiIndeks = { izgradjeno: "x", model: null, broj: vektori.length, reci, bitovi, proj: { mu, w }, akti, aktiImena: ["a", "b"], izvor: "d1" };
     expect(hammingKandidati(ix, vektori[123], 5)).toContain(123);
     expect(hammingKandidati(ix, vektori[124], 50, 1).every((i) => i % 2 === 1)).toBe(true);
   });
@@ -177,5 +179,39 @@ describe("ponavljanje prolaznih grešaka D1", () => {
     let k = 0;
     await expect(sPonavljanjem(async () => { k++; throw new Error("D1 DB is overloaded"); }, 3, 1)).rejects.toThrow("overloaded");
     expect(k).toBe(3);
+  });
+});
+
+describe("vektorski indeks iz R2 (isti format kao r2_indeks u skripte/vektori_zajednicko.py)", () => {
+  // mali indeks pravi Python funkcija iz produkcijske skripte, pa test hvata svako razilaženje formata
+  const py = `
+import sys, json, numpy as np
+sys.path.insert(0, "skripte")
+from vektori_zajednicko import r2_indeks
+rng = np.random.default_rng(1)
+broj, bitova, dim = 5, 64, 1024
+mu = rng.standard_normal(dim).astype("<f4"); w = rng.standard_normal((bitova, dim)).astype("<f4")
+bm = rng.integers(0, 256, (broj, bitova // 8), dtype=np.uint8); akti = np.array([0, 1, 1, 2, 0], "<u2")
+z = {"format": "3", "izgradjeno": "2026-12-13T21:00:00+00:00", "otisak_korpusa": "x", "broj": broj, "dim": dim, "proj_bitova": bitova}
+b = r2_indeks(z, [("mu", mu.tobytes()), ("w", w.tobytes()), ("bitovi", bm.tobytes()), ("akti", akti.tobytes())])
+sys.stdout.write(json.dumps({"hex": b.hex(), "mu0": float(mu[0]), "w_poslednji": float(w[-1, -1]), "bitovi": bm.tobytes().hex()}))
+`;
+  const izlaz = JSON.parse(execFileSync("python3", ["-c", py], { cwd: new URL("..", import.meta.url), encoding: "utf8" }));
+  const bajtovi = Uint8Array.from(izlaz.hex.match(/../g).map((h: string) => parseInt(h, 16)));
+  const meta = { format: "3", izgradjeno: "2026-12-13T21:00:00+00:00", broj: "5", akti: JSON.stringify(["a", "b", "c"]), workers_ai_model: "@cf/baai/bge-m3" };
+
+  it("čita projekciju, binarne vektore i akte bez kopiranja", () => {
+    const ix = citajR2Indeks(bajtovi.buffer, meta);
+    expect(ix.izvor).toBe("r2");
+    expect([ix.broj, ix.reci, ix.aktiImena]).toEqual([5, 2, ["a", "b", "c"]]);
+    expect(Array.from(ix.akti)).toEqual([0, 1, 1, 2, 0]);
+    expect(ix.proj!.mu[0]).toBeCloseTo(izlaz.mu0, 6);
+    expect(ix.proj!.w[64 * 1024 - 1]).toBeCloseTo(izlaz.w_poslednji, 6);
+    expect(Buffer.from(new Uint8Array(ix.bitovi.buffer, ix.bitovi.byteOffset, ix.bitovi.byteLength)).toString("hex")).toBe(izlaz.bitovi);
+    expect(ix.bitovi.buffer).toBe(bajtovi.buffer);
+  });
+
+  it("odbija objekat iz drugog izdanja nego što kaže D1", () => {
+    expect(() => citajR2Indeks(bajtovi.buffer, { ...meta, izgradjeno: "2026-12-14T00:00:00+00:00" })).toThrow("nije izdanje iz D1");
   });
 });

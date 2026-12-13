@@ -3,6 +3,8 @@
 
 Ulaz:  mcp/build/stavovi.jsonl (iz izgradi_indeks.py)
 Izlaz: mcp/build/vektori.sql          tabele vektori, vektori_blokovi, vektori_meta (D1 serbianlaw-korpus)
+       mcp/build/vektori_indeks.bin   indeks iz memorije Workera u jednom fajlu, za R2 (serbianlaw-vektori);
+                                      ključ je u vektori_meta.r2_kljuc i vektori_statistika.json
        mcp/build/vektori_f32.npy      puni float32 vektori (za ocenu i Vectorize)
        mcp/build/vektori_kes.sqlite   keš po hešu teksta: ponovna izgradnja računa samo izmenjene stavove
        mcp/build/vektori.ndjson       (opciono, --vectorize) za `wrangler vectorize upsert`
@@ -30,7 +32,7 @@ import numpy as np
 MCP = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(MCP / "skripte"))
 from otisak import otisak_stavova  # noqa: E402
-from vektori_zajednicko import BLOK, DIM, MODEL, PROJ_BITOVA, Model, binarno, binarno_proj, int8, pca_projekcija  # noqa: E402
+from vektori_zajednicko import BLOK, DIM, MODEL, PROJ_BITOVA, Model, binarno, binarno_proj, int8, pca_projekcija, r2_indeks, r2_kljuc  # noqa: E402
 
 BUILD = MCP / "build"
 
@@ -159,14 +161,28 @@ def main() -> int:
     blokovi = [(b, b * BLOK, min(BLOK, len(stavovi) - b * BLOK), Bm[b * BLOK:(b + 1) * BLOK].tobytes(),
                 akt_idx[b * BLOK:(b + 1) * BLOK].tobytes()) for b in range((len(stavovi) + BLOK - 1) // BLOK)]
     linije += ins("vektori_blokovi", ["blok", "od_ord", "broj", "bitovi", "akti"], blokovi, 1)
+    izgradjeno = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+    otisak = otisak_stavova(stavovi)
+    kljuc = r2_kljuc(otisak, izgradjeno)
+    # isti indeks (projekcija, binarni vektori, akti) u jednom fajlu za R2: Worker ga čita jednim
+    # GET-om umesto ~80 upita u D1; tabele vektori_blokovi i vektori_projekcija ostaju kao rezerva
+    zaglavlje = {"format": "3", "izgradjeno": izgradjeno, "otisak_korpusa": otisak, "broj": len(stavovi),
+                 "dim": DIM, "proj_bitova": args.proj_bitova}
+    delovi = [("bitovi", Bm.tobytes()), ("akti", akt_idx.tobytes())]
+    if args.proj_bitova:
+        delovi = [("mu", mu.astype("<f4").tobytes()), ("w", W.astype("<f4").tobytes())] + delovi
+    (BUILD / "vektori_indeks.bin").write_bytes(r2_indeks(zaglavlje, delovi))
+
     meta = {
         "format": "3",  # 3: PCA projekcija (proj_bitova); mora odgovarati FORMAT u src/vektori.ts
         "proj_bitova": str(args.proj_bitova),
         "model": model.ime, "workers_ai_model": "@cf/baai/bge-m3" if not args.lazni else None,
         "dim": str(DIM), "broj": str(len(stavovi)), "blok": str(BLOK), "akti": json.dumps(akti),
-        "izgradjeno": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
+        "izgradjeno": izgradjeno,
         # mora biti jednak meta.otisak_korpusa iz izgradi_indeks.py (isto izdanje korpusa)
-        "otisak_korpusa": otisak_stavova(stavovi),
+        "otisak_korpusa": otisak,
+        # objekat u R2 (objavi.py ga šalje pre punjenja D1); bez njega Worker čita blokove iz D1
+        "r2_kljuc": kljuc,
     }
     meta = podeli_meta(meta, "akti")
     linije += ins("vektori_meta", ["kljuc", "vrednost"], list(meta.items()), 50)
@@ -184,6 +200,7 @@ def main() -> int:
         "model": model.ime, "otisak_korpusa": otisak_stavova(stavovi), "vektora": len(stavovi), "izracunato_sada": len(nova),
         "sekundi": round(trajanje, 1), "stavova_u_sekundi": round(len(nova) / trajanje, 1) if nova and trajanje else None,
         "binarno_bajtova": int(B.nbytes), "u_memoriji_bajtova": int(Bm.nbytes), "int8_bajtova": int(Q.nbytes), "sql_bajtova": (BUILD / "vektori.sql").stat().st_size,
+        "r2_kljuc": kljuc, "r2_bajtova": (BUILD / "vektori_indeks.bin").stat().st_size,
     }
     (BUILD / "vektori_statistika.json").write_text(json.dumps(stat, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(stat, indent=1))

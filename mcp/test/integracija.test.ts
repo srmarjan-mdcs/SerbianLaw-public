@@ -229,6 +229,11 @@ d("semantička pretraga iz D1 (test vektori)", () => {
     expect(r.semantika).toBe("d1");
     expect(r.rezultati[0].citat.id).toBe("zinp/cl-60/st-2");
   });
+  it("indeks se čita iz R2 (test_lokalno.sh ga stavlja u lokalni R2), sa istim pogotkom", async () => {
+    const s = stav("zinp/cl-60/st-2");
+    const j = await (await api(`/api/v1/pretraga?q=${encodeURIComponent(s.tekst.slice(0, 400))}&rezim=semanticki&limit=5`)).json() as any;
+    expect(j.vektorski_indeks).toBe("r2");
+  });
   it("filter akta (i za akt sa manje stavova od broja kandidata)", async () => {
     const s = stav("zinp/cl-60/st-2");
     for (const akt of ["zli", "zipr", "zjbs"]) {

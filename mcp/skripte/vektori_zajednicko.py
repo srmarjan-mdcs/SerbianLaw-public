@@ -7,6 +7,9 @@ Format mora da odgovara `src/vektori.ts`:
 """
 from __future__ import annotations
 
+import json
+import struct
+
 import numpy as np
 
 MODEL = "BAAI/bge-m3"          # isti model kao @cf/baai/bge-m3 na Workers AI
@@ -134,3 +137,46 @@ def pretrazi_kvantizovano(upit: np.ndarray, bitovi: np.ndarray, q8: np.ndarray, 
 
 def pretrazi_tacno(upit: np.ndarray, v: np.ndarray, k: int = 10) -> list[int]:
     return [int(i) for i in np.argsort(-(v @ upit))[:k]]
+
+
+# --------------------------------------------------------------------------- indeks za R2
+
+R2_MAGIJA = b"SLVI"
+R2_VERZIJA = 1
+
+
+def r2_kljuc(otisak_korpusa: str, izgradjeno: str) -> str:
+    """Ključ objekta u R2 bucket-u serbianlaw-vektori; novo izdanje = nov ključ (stari ostaju za povratak)."""
+    return f"vektori/{otisak_korpusa[:16]}-{''.join(c for c in izgradjeno if c.isdigit())}.bin"
+
+
+def r2_indeks(zaglavlje: dict, delovi: list[tuple[str, bytes]]) -> bytes:
+    """Ceo indeks iz memorije Workera u jednom fajlu (čita ga `src/vektori.ts`, citajR2Indeks):
+
+        "SLVI" | uint32 LE verzija | uint32 LE dužina JSON-a | JSON zaglavlje | delovi
+
+    Zaglavlje nosi i `delovi: {ime: [pomeraj, dužina]}` (pomeraji od početka fajla, poravnati na 8 B,
+    pa Worker pravi Float32Array / Uint32Array / Uint16Array direktno nad baferom, bez kopiranja).
+    """
+    def poravnaj(n: int) -> int:
+        return (n + 7) // 8 * 8
+
+    # dužina zaglavlja zavisi od pomeraja, a pomeraji od dužine zaglavlja: ponavlja se dok se ne ustali
+    pocetak = 0
+    while True:
+        poz, mapa = pocetak, {}
+        for ime, b in delovi:
+            mapa[ime] = [poz, len(b)]
+            poz = poravnaj(poz + len(b))
+        js = json.dumps({**zaglavlje, "delovi": mapa}, ensure_ascii=False).encode("utf-8")
+        novi = poravnaj(12 + len(js))
+        if novi == pocetak:
+            break
+        pocetak = novi
+    out = bytearray(R2_MAGIJA + struct.pack("<II", R2_VERZIJA, len(js)) + js)
+    out += b" " * (pocetak - len(out))
+    for ime, b in delovi:
+        assert len(out) == mapa[ime][0]
+        out += b
+        out += b"\0" * (poravnaj(len(out)) - len(out))
+    return bytes(out)

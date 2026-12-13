@@ -3,7 +3,7 @@ import { NAPOMENA } from "./upiti";
 // Odgovori alata idu u kontekst modela pri svakom sledećem potezu, pa su
 // sažeti: bez ponovljene napomene, sa kratkim citatom (puni citat daje JSON API).
 type Json = unknown;
-const SUVISNO = new Set(["tekst_hash", "skor", "pronadjeno_preko"]);
+const SUVISNO = new Set(["tekst_hash", "skor", "pronadjeno_preko", "vektorski_indeks"]);
 
 function jeCitat(x: Record<string, unknown>): boolean {
   return typeof x.oznaka === "string" && "repo_url" in x;
