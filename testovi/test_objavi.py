@@ -56,6 +56,7 @@ class Izgradnja(unittest.TestCase):
     def test_neocekivana_greska_posle_bookmarka_vraca_bazu(self):
         with mock.patch.object(objavi, "proveri_git", return_value="c0ffee"), \
                 mock.patch.object(objavi, "izgradi", return_value="abc"), \
+                mock.patch.object(objavi, "posalji_r2_indeks"), \
                 mock.patch.object(objavi.pun_d1, "bookmark", return_value="bm1"), \
                 mock.patch.object(objavi.pun_d1, "zapisi_povratak"), \
                 mock.patch.object(objavi.pun_d1, "main", return_value=0), \
@@ -68,6 +69,7 @@ class Izgradnja(unittest.TestCase):
     def test_neuspeh_vraca_bazu_i_worker(self):
         with mock.patch.object(objavi, "proveri_git", return_value="c0ffee"), \
                 mock.patch.object(objavi, "izgradi", return_value="abc"), \
+                mock.patch.object(objavi, "posalji_r2_indeks"), \
                 mock.patch.object(objavi.pun_d1, "bookmark", return_value="bm1"), \
                 mock.patch.object(objavi.pun_d1, "zapisi_povratak"), \
                 mock.patch.object(objavi.pun_d1, "main", side_effect=[0, 1]), \
@@ -75,6 +77,20 @@ class Izgradnja(unittest.TestCase):
                 mock.patch.object(objavi.Path, "exists", return_value=True):
             self.assertEqual(objavi.main([]), 1)
         vrati.assert_called_once_with("bm1", None, False)
+
+    def test_neuspeh_slanja_u_r2_ne_dira_bazu(self):
+        # R2 ide pre D1: ako slanje indeksa padne, D1 se ne puni i nema šta da se vraća
+        with mock.patch.object(objavi, "proveri_git", return_value="c0ffee"), \
+                mock.patch.object(objavi, "izgradi", return_value="abc"), \
+                mock.patch.object(objavi, "posalji_r2_indeks", side_effect=objavi.Neuspeh("r2")), \
+                mock.patch.object(objavi.pun_d1, "bookmark") as bookmark, \
+                mock.patch.object(objavi.pun_d1, "main") as puni, \
+                mock.patch.object(objavi, "vrati") as vrati, \
+                mock.patch.object(objavi.Path, "exists", return_value=True):
+            self.assertEqual(objavi.main([]), 1)
+        bookmark.assert_not_called()
+        puni.assert_not_called()
+        vrati.assert_called_once_with(None, None, False)
 
 
 if __name__ == "__main__":
