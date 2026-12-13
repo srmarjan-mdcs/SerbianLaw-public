@@ -14,7 +14,7 @@ o donacijama i humanitarnoj pomoći
 
 <a id="cl2-st1"></a>Donacije i humanitarna pomoć, u smislu ovog zakona, mogu biti u robi, osim duvana i duvanskih prerađevina, alkoholnih pića i putničkih automobila,* uslugama, novcu, hartijama od vrednosti, imovinskim i drugim pravima.
 
-###### Član 3 – *Službeni list SRJ, broj 36/2002
+###### Član 3
 
 <a id="cl3-st1"></a>Uvoz robe i usluga po osnovu donacije i humanitarne pomoći, kao i uvoz robe i usluga koji se kupuju iz sredstava dobijenih od donacije i humanitarne pomoći i iz sredstava ostvarenih realizacijom hartija od vrednosti i po osnovu korišćenja ustupljenih prava, je slobodan.
 
@@ -28,7 +28,7 @@ o donacijama i humanitarnoj pomoći
 
 <a id="cl4-st4"></a>Roba u smislu ovog zakona se ne može uvoziti ukoliko je odlukom Savezne vlade zabranjen uvoz te robe radi sprečavanja ugrožavanja života i zdravlja ljudi i životne sredine.
 
-###### Član 5 – *Službeni list SRJ, broj 61/2001
+###### Član 5
 
 <a id="cl5-st1"></a>Primalac donacije i pomoći oslobođen je plaćanja carine, drugih uvoznih dažbina i taksi koje se plaćaju prilikom uvoza robe koja je predmet donacije i humanitarne pomoći u smislu ovog zakona.
 
@@ -54,7 +54,7 @@ o donacijama i humanitarnoj pomoći
 
 <a id="cl7-st3"></a>Savezna uprava carina vodi evidenciju o robi koja je predmet donacije i humanitarne* pomoći u smislu ovog zakona.
 
-###### Član 8 – *Službeni list SRJ, broj 61/2001
+###### Član 8
 
 <a id="cl8-st1"></a>Devize primljene po osnovu donacije i humanitarne pomoći, u smislu ovog zakona, primalac donacije i pomoći drži na svom deviznom računu kod ovlašćene banke i koristi za plaćanje uvoza u skladu sa ugovorom o donaciji, odnosno ugovorom o pružanju humanitarne pomoći.
 

@@ -119,7 +119,7 @@ Zakon o privrednim društvima („Službeni glasnik RS“, broj 125/2004) presta
 
 ### IIIa. POSEBNE ODREDBE O UPRAVLJANJU PREDUZEĆEM U POSTUPKU PRIVATIZACIJE*
 
-###### Član 400a – *Službeni list SRJ, broj 36/2002
+###### Član 400a
 
 <a id="cl400a-st1"></a>(1) U preduzeću koje posluje društvenim ili državnim kapitalom vlada republike članice imenuje predstavnike društvenog ili državnog kapitala u skupštini i upravnom odboru od lica iz preduzeća ili izvan preduzeća, kad organ nadležan za sprovođenje postupka privatizacije utvrdi da je organ preduzeća doneo odluku kojom se sprečava ili otežava sprovođenje postupka privatizacije, kao i kad ovaj organ propusti da donese odluku, zaključi ugovor ili preduzme druge mere u postupku privatizacije .
 
@@ -127,7 +127,7 @@ Zakon o privrednim društvima („Službeni glasnik RS“, broj 125/2004) presta
 
 <a id="cl400a-st3"></a>(3) U preduzeću koje posluje društvenim kapitalom, društveni kapital iskazuje se u akcijama ili udelima određene nominalne vrednosti koji nemaju status sopstvenih akcija, odnosno udela, u smislu ovog zakona.
 
-###### Član 400b – *Službeni list SRJ, broj 36/2002
+###### Član 400b
 
 <a id="cl400b-st1"></a>(1) Kupac društvenog, odnosno državnog kapitala ili imovine stiče pravo svojine nad tim kapitalom ili imovinom isplatom prodajne cene. Isplatom prodajne cene smatra se i uplata prodajne cene na devizni račun sa posebnom namenom. Izuzetno, kada se prodajna cena plaća u ratama, kupac stiče pravo svojine nad kapitalom uplatom u visini od 45% od prodajne cene.
 
@@ -135,7 +135,7 @@ Zakon o privrednim društvima („Službeni glasnik RS“, broj 125/2004) presta
 
 <a id="cl400b-st3"></a>(3) Odredba stava 1. ovog člana ne odnosi se na ugovore o kupovini akcija ili udela društvenog, odnosno državnog kapitala zaključene do dana stupanja na snagu ovog zakona.
 
-###### Član 400v – *Službeni list SRJ, broj 36/2002
+###### Član 400v
 
 <a id="cl400v-st1"></a>(1) Zavisno preduzeće može, radi sprovođenja postupka privatizacije, da donese odluku o istupanju iz holdinga, odnosno matičnog preduzeća u slučajevima organizovanja prenosom kapitala bez naknade, podele imovine, sticanja kapitala u drugom preduzeću, investiranja kapitala u nova preduzeća, kao i u drugim slučajevima.*
 

@@ -25,9 +25,7 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 - 5) „konzularne takse“ jesu takse koje se plaćaju za spise i radnje diplomatsko-konzularnih predstavništava Republike Srbije*; ***
 - 6) „elektronsko plaćanje” je plaćanje koje se vrši preko sistema elektronske uprave ili korišćenjem drugog elektronskog sistema koji je tehnički i funkcionalno povezan sa sistemom elektronske uprave tako da obezbeđuje elektronsko prikupljanje i evidentiranje podataka o plaćanju u realnom vremenu (u daljem tekstu: „elektronski sistemˮ).***
 
-#### **Službeni glasnik RS, broj 138/2022
-
-###### Član 2 – ***Službeni glasnik RS, broj 109/2025
+###### Član 2 – **Službeni glasnik RS, broj 138/2022
 
 <a id="cl2-st1"></a>Za spise i radnje u upravnim stvarima, kao i za druge spise i radnje kod organa, plaćaju se takse po odredbama ovog zakona.*
 
@@ -49,7 +47,7 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 
 <a id="cl3-st2"></a>Ako za propisanu taksu postoji više obveznika, njihova obaveza je solidarna.
 
-###### Član 4 – **Službeni glasnik RS, broj 113/2017
+###### Član 4
 
 <a id="cl4-st1"></a>Obveznik koji kod DKP podnese zahtev nadležnom organu u Republici Srbiji za pokretanje postupka za izdavanje spisa, odnosno za izvršenje radnje, za koje je u Odeljku A Tarife propisana taksa, taksu za spise i radnje organa u Republici Srbiji, u propisanom iznosu preračunatom u devize, uplaćuje u devizama, odnosno efektivnom stranom novcu koji se kupuje i prodaje na deviznom tržištu u skladu sa propisom Narodne banke Srbije (u daljem tekstu: devize), na devizni račun DKP u zemlji u kojoj je zahtev podnet.**
 
@@ -77,9 +75,7 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 
 <a id="cl4-st10"></a>DKP je dužan da o naplaćenoj taksi u gotovom novcu i o izdatim potvrdama iz stava ** 8***. ovog člana vodi evidenciju.**
 
-#### **Službeni glasnik RS, broj 5/2009
-
-###### Član 4a – ***Službeni glasnik RS, broj 50/2011
+###### Član 4a – **Službeni glasnik RS, broj 5/2009
 
 <a id="cl4a-st1"></a>Obveznik koji kod DKP podnese zahtev za pokretanje postupka za izdavanje spisa, odnosno za izvršenje radnje, za koje se, po odredbama ovog zakona, plaća konzularna taksa, taksu za spise i radnje uplaćuje u propisanom iznosu, na devizni račun DKP u zemlji u kojoj je zahtev podnet, osim u slučaju iz člana 16. stav 2. ovog zakona.*
 
@@ -133,9 +129,9 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 
 <a id="cl10-st6"></a>Izuzetno od stava 5. ovog člana, u slučaju elektronskog plaćanja takse, dokazom o uplati takse smatra se podatak o izvršenoj uplati takse sadržan u elektronskom sistemu, u koji organ vrši uvid po službenoj dužnosti.****
 
-#### ***Službeni glasnik RS, broj 94/2024
+#### **Službeni glasnik RS, broj 50/2011
 
-###### Član 11 – ****Službeni glasnik RS, broj 109/2025
+###### Član 11 – ***Službeni glasnik RS, broj 94/2024
 
 <a id="cl11-st1"></a>Taksa se plaća u propisanom iznosu za zahtev i za spise i radnje koje se u vezi sa tim zahtevom donose, odnosno vrše, ako ovim zakonom nije drukčije propisano*.
 
@@ -161,7 +157,7 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 
 <a id="cl14-st4"></a>Ako obveznik iz st. 1. i 2. ovog člana ne podnese dokaz da je propisana taksa, kao i taksa za opomenu, uplaćena, nadležni organ će obavestiti obveznika kada spis bude donet, odnosno radnja izvršena i, ako takse ne budu uplaćene i dokaz o tome dostavljen nadležnom organu, po isteku deset dana od dana obaveštenja obavestiti Poresku upravu i priložiti potrebne dokaze, radi pokretanja postupka prinudne naplate.*
 
-###### Član 15 – **Službeni glasnik RS, broj 109/2025
+###### Član 15
 
 <a id="cl15-st1"></a>Za zahteve koji bez priloženog dokaza o plaćenoj taksi u propisanom iznosu stignu poštom iz inostranstva, uručenje zatraženog rešenja ili druge isprave, odnosno saopštenje obvezniku da je radnja izvršena, izvršiće se po prijemu tog dokaza.*
 
@@ -200,7 +196,7 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 - 6) diplomatsko-konzularna predstavništva strane države, pod uslovom uzajamnosti;**
 - 7) vlasnik, odnosno držalac kulturnog dobra i dobra pod prethodnom zaštitom, u vezi sa zaštitom, korišćenjem i raspolaganjem kulturnim dobrom, odnosno dobrom pod prethodnom zaštitom.**
 
-###### Član 19 – **Službeni glasnik RS, broj 94/2024
+###### Član 19
 
 <a id="cl19-st1"></a>Ne plaća se taksa za:
 

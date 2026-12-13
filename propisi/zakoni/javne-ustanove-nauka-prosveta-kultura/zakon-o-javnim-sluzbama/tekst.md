@@ -28,7 +28,7 @@ o javnim službama
 
 <a id="cl3-st4"></a>Za obavljanje delatnosti, odnosno poslova utvrđenih zakonom koji se odnosi na javno informisanje na jezicima nacionalnih manjina, mogu se osnivati ustanove ili preduzeća.
 
-###### Član 4 – **Službeni glasnik RS, broj 83/2014
+###### Član 4
 
 <a id="cl4-st1"></a>Ustanovu, preduzeće i drugi oblik organizovanja za obavljanje delatnosti, odnosno poslova iz člana 3. ovog zakona mogu osnovati: Republika, autonomna pokrajina, grad, opština i druga pravna i fizička lica.
 

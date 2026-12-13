@@ -148,7 +148,7 @@ o Agenciji za licenciranje stečajnih upravnika
 
 <a id="cl3ž-st3"></a>Rešenja iz st. 1. i 2. ovog člana su konačna i protiv njih se može pokrenuti upravni spor.
 
-###### Član 3z – **Službeni glasnik RS, broj 89/2015
+###### Član 3z
 
 <a id="cl3z-st1"></a>Na postupak stručnog nadzora shodno se primenjuju odredbe zakona kojim se uređuje upravni postupak, ukoliko nije drugačije propisano ovim zakonom.
 
@@ -195,7 +195,7 @@ o Agenciji za licenciranje stečajnih upravnika
 - 7) donosi poslovnik o radu;
 - 8) obavlja i druge poslove, u skladu sa zakonom i statutom.
 
-###### Član 9 – **Službeni glasnik RS, broj 89/2015
+###### Član 9
 
 ###### Član 10 – Direktor
 

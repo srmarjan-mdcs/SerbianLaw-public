@@ -30,15 +30,13 @@ o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama
 
 <a id="cl2-st8"></a>Gledalište, u smislu ovog zakona, jeste uređen prostor na sportskom objektu namenjen za smeštaj gledalaca (tribine), odnosno prostor uz sportski teren namenjen za gledaoce ako objekat nema tribine.
 
-#### **Službeni glasnik RS, broj 111/2009
-
-###### Član 3 – ***Službeni glasnik RS, broj 87/2018
+###### Član 3 – **Službeni glasnik RS, broj 111/2009
 
 <a id="cl3-st1"></a>Organizator sportske priredbe, u saradnji sa Ministarstvom, dužan je da osigura bezbedno održavanje sportske priredbe i da preduzme mere kojima se predupređuje i onemogućava izbijanje nasilja i nedoličnog ponašanja gledalaca.
 
 <a id="cl3-st2"></a>Organizator sportske priredbe vrši kontrolu nad sprovođenjem mera utvrđenih ovim zakonom.
 
-###### Član 4 – **Službeni glasnik RS, broj 87/2018
+###### Član 4
 
 <a id="cl4-st1"></a>Pod nasiljem i nedoličnim ponašanjem na sportskim priredbama, u smislu ovog zakona, smatra se naročito:
 
@@ -56,7 +54,7 @@ o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama
 
 <a id="cl4-st2"></a>Svi izrazi u ovom zakonu imaju jednako rodno značenje, bez obzira da li se koriste u muškom ili ženskom rodu i odnose se podjednako na muški i na ženski rod.
 
-###### Član 5 – **Službeni glasnik RS, broj 87/2018
+###### Član 5
 
 <a id="cl5-st1"></a>Na organizovanje sportskih priredbi shodno se primenjuju i propisi o okupljanju građana i privatnom obezbeđenju.
 
@@ -87,7 +85,7 @@ o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama
 
 <a id="cl8-st2"></a>Prilikom održavanja međunarodnih sportskih priredaba, sportskih priredaba povećanog rizika ili sportskih priredaba najvišeg ranga nacionalnih ekipnih sportskih takmičenja, organizator je dužan da, za obavljanje poslova redarske službe, angažuje pravno lice ili preduzetnika za vršenje poslova privatnog obezbeđenja.
 
-###### Član 8a – **Službeni glasnik RS, broj 87/2018
+###### Član 8a
 
 <a id="cl8a-st1"></a>Prilikom obavljanja poslova fizičkog obezbeđenja i održavanja reda na sportskoj priredbi, redarska služba je dužna da:
 
@@ -152,7 +150,7 @@ o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama
 
 <a id="cl13-st7"></a>Organizator je dužan da onemogući ulazak na sportsku priredbu licima koja ne poseduju identifikacioni dokument, odnosno licima mlađim od 16 godina koja nisu u pratnji roditelja ili staratelja.
 
-###### Član 14 – **Službeni glasnik RS, broj 87/2018
+###### Član 14
 
 <a id="cl14-st1"></a>Na dan održavanja sportske priredbe povećanog rizika ulaznice se prodaju samo u sportskom objektu u kome se sportska priredba održava ili u njegovoj neposrednoj blizini.
 
@@ -200,7 +198,7 @@ o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama
 
 <a id="cl17-st3"></a>Ako organizator sportske priredbe ne postupi po nalozima Ministarstva, a zbog uočenih nedostataka u značajnoj meri može biti ugrožena bezbednost učesnika sportske priredbe, Ministarstvo može zabraniti održavanje sportske priredbe.
 
-###### Član 18 – **Službeni glasnik RS, broj 87/2018
+###### Član 18
 
 <a id="cl18-st1"></a>Zabranjena je prodaja ili konzumiranje alkoholnih pića u sportskom objektu ili na udaljenosti do jednog kilometra od središnje tačke sportskog terena u Beogradu, Kragujevcu, Nišu i Novom Sadu, a u ostalim mestima do 300 metara za vreme održavanja sportske priredbe, vazdušnom linijom.
 

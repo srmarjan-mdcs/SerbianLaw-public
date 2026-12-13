@@ -1042,7 +1042,7 @@ o zaštiti životne sredine
 
 <a id="cl78-st5"></a>Organi javne vlasti su dužni da čuvaju informacije o životnoj sredini kojima raspolažu ili koje se čuvaju u njihovo ime, u obliku ili formatu koje je moguće lako reprodukovati i koji su dostupni preko kompjuterskih telekomunikacija ili drugih elektronskih sredstava.
 
-###### Član 79 – **Službeni glasnik RS, broj 14/2016
+###### Član 79
 
 ###### Član 80 – Širenje informacija o životnoj sredini
 
@@ -1406,7 +1406,7 @@ o zaštiti životne sredine
 
 <a id="cl111-st5"></a>Protiv rešenja iz stava 4. ovog člana može se voditi upravni spor.
 
-###### Član 112 – **Službeni glasnik RS, broj 14/2016
+###### Član 112
 
 <a id="cl112-st1"></a>U vršenju poslova iz čl. 110. i 111. ovog zakona inspektor može privremeno oduzeti predmete, robu ili uređaje čija upotreba nije dozvoljena ili koji su nastali, odnosno kojima su izvršene nedozvoljene radnje.
 
@@ -1499,7 +1499,7 @@ o zaštiti životne sredine
 
 <a id="cl117-st4"></a>Za prekršaj iz stava 1. ovog člana može se izreći i zaštitna mera zabrane vršenja određene delatnosti u trajanju do tri godine, a odgovornom licu da vrši određene poslove u trajanju do jedne godine.
 
-###### Član 117a – **Službeni glasnik RS, broj 14/2016
+###### Član 117a
 
 <a id="cl117a-st1"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj preduzetnik ako:
 
@@ -1526,7 +1526,7 @@ o zaštiti životne sredine
 
 <a id="cl117a-st2"></a>Za prekršaj iz stava 1. ovog člana može se izreći i zaštitna mera zabrane vršenja delatnosti u trajanju do tri godine.
 
-###### Član 118 – **Službeni glasnik RS, broj 14/2016
+###### Član 118
 
 <a id="cl118-st1"></a>Novčanom kaznom od 5.000 do 50.000 dinara ili kaznom zatvora do 30 dana kazniće se za prekršaj fizičko lice ako:
 
@@ -1569,7 +1569,7 @@ o zaštiti životne sredine
 
 <a id="cl120-st2"></a>Za prekršaj iz stava 1. ovog člana odgovornom licu u organu uprave, odnosno jedinici lokalne samouprave, odnosno organizaciji koja vrši javna ovlašćenja može se uz izrečenu kaznu izreći i zaštitna mera zabrane vršenja određenih poslova u trajanju do jedne godine.
 
-###### Član 121 – **Službeni glasnik RS, broj 14/2016
+###### Član 121
 
 <a id="cl121-st1"></a>Za prekršaj iz čl. 117, 117a, 118. i 118a ovog zakona može se uz kaznu izreći i zaštitna mera oduzimanja predmeta koji su upotrebljeni ili namenjeni za izvršenje prekršaja, odnosno koji su nastali ili pribavljeni izvršavanjem prekršaja.
 

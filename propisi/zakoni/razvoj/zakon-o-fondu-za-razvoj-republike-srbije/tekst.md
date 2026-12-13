@@ -20,9 +20,7 @@ o Fondu za razvoj Republike Srbije
 - 4) podsticanja zapošljavanja;
 - 5) podsticanja izvoza.
 
-#### 6) brisana je (vidi član 1. Zakona - 119/2012-27)
-
-###### Član 3 – **Službeni glasnik RS, broj 119/2012
+###### Član 3 – 6) brisana je (vidi član 1. Zakona - 119/2012-27)
 
 <a id="cl3-st1"></a>Fond ima svojstvo pravnog lica sa pravima, obavezama i odgovornostima utvrđenim ovim zakonom.
 
@@ -34,7 +32,7 @@ o Fondu za razvoj Republike Srbije
 
 <a id="cl3-st5"></a>Fond može da ima filijale u drugim gradovima u Republici Srbiji, o čijem obrazovanju Upravni odbor Fonda donosi odluku.
 
-###### Član 4 – **Službeni glasnik RS, broj 5/2015
+###### Član 4
 
 <a id="cl4-st1"></a>Fond može, u skladu sa zakonom, da se organizuje kao akcionarsko društvo.
 
@@ -85,9 +83,7 @@ o Fondu za razvoj Republike Srbije
 
 <a id="cl7-st6"></a>Fond može slobodna sredstva plasirati za kupovinu prvoklasnih hartija od vrednosti, uz saglasnost Vlade.
 
-#### **Službeni glasnik RS, broj 119/2012
-
-###### Član 8 – ***Službeni glasnik RS, broj 5/2015
+###### Član 8 – **Službeni glasnik RS, broj 119/2012
 
 <a id="cl8-st1"></a>Fond je dužan da održava osnovni kapital u iznosu od najmanje 10 miliona evra radi stabilnog i sigurnog poslovanja.
 
@@ -186,9 +182,7 @@ o Fondu za razvoj Republike Srbije
 
 <a id="cl16-st2"></a>Upravni odbor Fonda odgovoran je da poslovanje Fonda bude u skladu sa zakonom, aktima Fonda i drugim propisima.
 
-#### **Službeni glasnik RS, broj 119/2012
-
-###### Član 17 – ***Službeni glasnik RS, broj 5/2015
+###### Član 17 – **Službeni glasnik RS, broj 119/2012
 
 <a id="cl17-st1"></a>Direktora Fonda imenuje i razrešava Vlada.
 

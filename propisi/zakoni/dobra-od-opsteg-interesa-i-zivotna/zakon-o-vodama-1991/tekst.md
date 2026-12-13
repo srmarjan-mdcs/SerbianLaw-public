@@ -1,4 +1,8 @@
-Redakcijski prečišćen tekst ZAKON o vodama „Službeni glasnik RS", br. 46 od 31. jula 1991, 53 od 16. jula 1993, 53 od 16. jula 1993 - dr. zakon, 67 od 30. avgusta 1993 - dr. zakon, 48 od 20. jula 1994 - dr. zakon, 54 od 26. decembra 1996, 101 od 21. novembra 2005 - dr. zakon, 30 od 7. maja 2010 - dr. zakon NAPOMENA IZDAVAČA: Zakon je prestao da važi, osim odredaba čl. 81. do 96. (vidi član 227. Zakona o vodama – 30/2010-81)
+Redakcijski prečišćen tekst
+
+ZAKON o vodama
+
+„Službeni glasnik RS", br. 46 od 31. jula 1991, 53 od 16. jula 1993, 53 od 16. jula 1993 - dr. zakon, 67 od 30. avgusta 1993 - dr. zakon, 48 od 20. jula 1994 - dr. zakon, 54 od 26. decembra 1996, 101 od 21. novembra 2005 - dr. zakon, 30 od 7. maja 2010 - dr. zakon NAPOMENA IZDAVAČA: Zakon je prestao da važi, osim odredaba čl. 81. do 96. (vidi član 227. Zakona o vodama – 30/2010-81)
 
 ### VII. JAVNO VODOPRIVREDNO PREDUZEĆE
 

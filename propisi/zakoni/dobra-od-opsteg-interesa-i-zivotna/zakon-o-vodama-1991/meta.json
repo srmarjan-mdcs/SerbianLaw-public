@@ -14,43 +14,43 @@
       "broj": "46/1991",
       "opis": "osnovni tekst",
       "uloga": "osnovni",
-      "datum_objave": null
+      "datum_objave": "1991-07-31"
     },
     {
       "broj": "53/1993",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "1993-07-16"
     },
     {
       "broj": "67/1993",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "1993-08-30"
     },
     {
       "broj": "48/1994",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "1994-07-20"
     },
     {
       "broj": "54/1996",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "1996-12-26"
     },
     {
       "broj": "101/2005",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2005-11-21"
     },
     {
       "broj": "30/2010",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2010-05-07"
     }
   ],
   "verzija": {
@@ -76,7 +76,7 @@
     ],
     "preuzeto": "2026-12-12",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "50e4e55225394fed1c06cd6904b65e48ab31851521a2e33db6956ae1145d74c7",
+    "sha256_izvorni_txt": "577964972c91e119858a0f418298fc1e7c71adac0d190e26be92579dfde3d6c6",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
@@ -84,14 +84,7 @@
     "izvor_metapodataka": "registar/akti.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
     "nedostaje": [
-      "donosilac",
-      "sluzbeni_glasnik[46/1991].datum_objave",
-      "sluzbeni_glasnik[53/1993].datum_objave",
-      "sluzbeni_glasnik[67/1993].datum_objave",
-      "sluzbeni_glasnik[48/1994].datum_objave",
-      "sluzbeni_glasnik[54/1996].datum_objave",
-      "sluzbeni_glasnik[101/2005].datum_objave",
-      "sluzbeni_glasnik[30/2010].datum_objave"
+      "donosilac"
     ]
   },
   "problem": [
@@ -104,8 +97,8 @@
       "opis": "nedostaje 80 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
     },
     {
-      "kod": "glasnik_nije_u_zaglavlju",
-      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 46/1991, 53/1993, 53/1993, 67/1993, 48/1994, 54/1996, 101/2005, 30/2010; registar: 46/1991, 53/1993, 67/1993, 48/1994, 54/1996, 101/2005, 30/2010"
     }
   ]
 }

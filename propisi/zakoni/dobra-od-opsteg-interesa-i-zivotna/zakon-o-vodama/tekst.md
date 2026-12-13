@@ -208,7 +208,7 @@ o vodama
 
 <a id="cl10a-st4"></a>Protiv rešenja iz st. 2. i 3. ovog člana o davanju u zakup vodnog zemljišta može se izjaviti žalba ministarstvu, nadležnom organu autonomne pokrajine za zakup na teritoriji autonomne pokrajine, odnosno nadležnom organu grada Beograda za zakup na teritoriji grada Beograda za postavljanje plutajućih objekata, u roku od 15 dana od dana obaveštavanja stranke o rešenju.
 
-###### Član 10b – **Službeni glasnik RS, broj 95/2018
+###### Član 10b
 
 <a id="cl10b-st1"></a>Vodno zemljište u javnoj svojini može se dati u zakup u postupku javnog nadmetanja ili prikupljanja pismenih ponuda putem javnog oglašavanja.
 
@@ -234,7 +234,7 @@ o vodama
 
 <a id="cl10v-st8"></a>Izuzetno od stava 6. ovog člana, prihodi od davanja u zakup vodnog zemljišta za postavljanje plutajućih objekata ostvareni na teritoriji grada Beograda prihod su budžeta grada Beograda.
 
-###### Član 10g – **Službeni glasnik RS, broj 95/2018
+###### Član 10g
 
 <a id="cl10g-st1"></a>Rok na koji se vodno zemljište daje u zakup ne može biti duži od 15 godina, izuzev za izgradnju objekata u kom slučaju rok ne može biti duži od 50 godina.
 

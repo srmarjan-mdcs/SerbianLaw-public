@@ -83,7 +83,7 @@ o penzijskom i invalidskom osiguranju
 - 10) lica koja u skladu sa zakonom obavljaju privremene i povremene poslove preko omladinskih zadruga, koje se u smislu ovog zakona smatraju poslodavcem, a imaju navršenih 26 godina života, odnosno bez obzira na godine života ako nisu na školovanju;
 - 11) lica za čijim je radom prestala potreba, kao i lica kojima je prestalo zaposlenje zbog stečaja, likvidacije, odnosno u svim slučajevima prestanka rada poslodavca, dok ostvaruju novčanu naknadu prema propisima o radu i zapošljavanju.
 
-###### Član 12 – **Službeni glasnik RS, broj 101/2010
+###### Član 12
 
 <a id="cl12-st1"></a>Osiguranici samostalnih delatnosti jesu:
 
@@ -97,9 +97,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl12-st2"></a>Radom u smislu stava 1. tačka 2) ovog člana smatra se i predstavljanje i zastupanje privrednih društava od strane njihovih osnivača, odnosno članova na osnovu upisa u registar nadležne organizacije .
 
-#### **Službeni glasnik RS, broj 73/2018
-
-###### Član 13 – ***Službeni glasnik RS, broj 86/2019
+###### Član 13 – **Službeni glasnik RS, broj 73/2018
 
 <a id="cl13-st1"></a>Osiguranici poljoprivrednici su lica koja se bave poljoprivrednom delatnošću kao nosioci poljoprivrednog domaćinstva, članovi poljoprivrednog domaćinstva, nosioci porodičnog poljoprivrednog gazdinstva, članovi porodičnog poljoprivrednog gazdinstva ili članovi mešovitog domaćinstva, ako nisu osiguranici zaposleni, osiguranici samostalnih delatnosti, korisnici penzije ili nisu na školovanju. Poljoprivrednim domaćinstvom, porodičnim poljoprivrednim gazdinstvom, odnosno mešovitim domaćinstvom, u smislu ovog zakona, smatra se zajednica života, privređivanja i trošenja prihoda, bez obzira na srodstvo između njegovih članova, na poljoprivrednom domaćinstvu, odnosno gazdinstvu sa najmanje 0,5 hektara poljoprivrednog zemljišta, odnosno sa manje od 0,5 hektara poljoprivrednog zemljišta, drugog zemljišta ili građevinske celine na kojem se obavlja stočarska, povrtarska ili vinogradarska proizvodnja, uzgoj ribe, gajenje pečuraka, puževa, pčela i drugi uzgoj ili gajenje.
 
@@ -111,7 +109,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl13-st5"></a>Ostali članovi domaćinstva, porodičnog poljoprivrednog gazdinstva, odnosno mešovitog domaćinstva, mogu se osigurati pod uslovom propisanim ovim zakonom.
 
-###### Član 14 – **Službeni glasnik RS, broj 75/2014
+###### Član 14
 
 <a id="cl14-st1"></a>Svojstvo osiguranika stiče se danom početka a prestaje danom prestanka zaposlenja, obavljanja samostalne ili poljoprivredne delatnosti, odnosno obavljanja ugovorenih poslova.
 
@@ -127,9 +125,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl14-st7"></a>Izuzetno od člana 10. stav 2. ovog zakona, svojstvo osiguranika poljoprivrednika ne prestaje u slučaju obavljanja poslova iz člana 12. stav 1. tač. 3) i 3a) ovog zakona.
 
-#### **Službeni glasnik RS, broj 86/2019
-
-###### Član 15 – ***Službeni glasnik RS, broj 62/2021
+###### Član 15 – **Službeni glasnik RS, broj 86/2019
 
 <a id="cl15-st1"></a>Lica koja nisu obavezno osigurana u smislu ovog zakona, odnosno nisu korisnici prava na penziju mogu se uključiti u obavezno osiguranje i obezbediti prava iz ovog osiguranja pod uslovima, u obimu i na način predviđen ovim zakonom.
 
@@ -188,7 +184,7 @@ o penzijskom i invalidskom osiguranju
 - 1) kad navrši 65 godina života i najmanje 15 godina staža osiguranja;
 - 2) kad navrši 45 godina staža osiguranja.
 
-###### Član 19a – **Službeni glasnik RS, broj 75/2014
+###### Član 19a
 
 <a id="cl19a-st1"></a>Izuzetno od člana 19. tačka 1) ovog zakona, osiguranik žena koja navrši najmanje 15 godina staža osiguranja, stiče pravo na starosnu penziju kad navrši:
 
@@ -247,7 +243,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl21-st1"></a>Invalidnost postoji kad kod osiguranika nastane potpuni gubitak radne sposobnosti, odnosno kad kod profesionalnog vojnog lica nastane potpuni gubitak sposobnosti za profesionalnu vojnu službu i kada kod policijskog službenika nastane potpuni gubitak radne sposobnosti za profesionalno vršenje policijskih poslova, zbog promena u zdravstvenom stanju prouzrokovanih povredom na radu, profesionalnom bolešću, povredom van rada ili bolešću, koje se ne mogu otkloniti lečenjem ili medicinskom rehabilitacijom.
 
-###### Član 22 – **Službeni glasnik RS, broj 86/2019
+###### Član 22
 
 <a id="cl22-st1"></a>Povredom na radu, u smislu ovog zakona, smatra se povreda osiguranika koja se dogodi u prostornoj, vremenskoj i uzročnoj povezanosti sa obavljanjem posla po osnovu koga je osiguran, prouzrokovana neposrednim i kratkotrajnim mehaničkim, fizičkim ili hemijskim dejstvom, naglim promenama položaja tela, iznenadnim opterećenjem tela ili drugim promenama fiziološkog stanja organizma.
 
@@ -300,7 +296,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl27-st2"></a>Ako je smrt lica iz člana 17. ovog zakona nastala kao posledica povrede na radu ili profesionalne bolesti, članovi njegove porodice stiču pravo na porodičnu penziju bez obzira na dužinu penzijskog staža tog lica.
 
-###### Član 28 – **Službeni glasnik RS, broj 75/2014
+###### Član 28
 
 <a id="cl28-st1"></a>Članovima porodice umrlog osiguranika, odnosno korisnika prava iz člana 27. ovog zakona smatraju se:
 
@@ -314,7 +310,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl28-st4"></a>Postojanje vanbračne zajednice iz stava 1. ovog člana, utvrđuje se u vanparničnom postupku.
 
-###### Član 28a – **Službeni glasnik RS, broj 62/2021
+###### Član 28a
 
 ###### Član 29
 
@@ -328,7 +324,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl29-st3"></a>Udova koja u toku trajanja prava na porodičnu penziju stečenog na način iz stava 1. tač. 2) i 3) ovog člana navrši 53 godine života, trajno zadržava pravo na porodičnu penziju. Udova kojoj pravo na porodičnu penziju prestane pre navršenih 53, ali posle navršenih 45 godina života može ponovo ostvariti pravo kad navrši 53 godine života.
 
-###### Član 30 – **Službeni glasnik RS, broj 86/2019
+###### Član 30
 
 <a id="cl30-st1"></a>Udovac stiče pravo na porodičnu penziju:
 
@@ -338,7 +334,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl30-st2"></a>Udovac koji u toku trajanja prava na porodičnu penziju stečenog na način iz stava 1. tač. 2) i 3) ovog člana navrši 58 godina života, trajno zadržava pravo na porodičnu penziju.
 
-###### Član 30a – **Službeni glasnik RS, broj 86/2019
+###### Član 30a
 
 <a id="cl30a-st1"></a>Supružnik, odnosno vanbračni partner profesionalnog vojnog lica prema propisima o Vojsci Srbije koje je poginulo za vreme dejstava, pravo na porodičnu penziju stiče bez obzira na navršene godine života pod uslovom da nije ponovo sklopio brak.
 
@@ -470,9 +466,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl42-st3"></a>Izuzetno, stav 2. ovog člana ne odnosi se na zaposlene iz stava 1. tač. 4a) i 6) ovog člana.
 
-##### **Službeni glasnik RS, broj 75/2014
-
-###### Član 43 – ***Službeni glasnik RS, broj 86/2019
+###### Član 43 – **Službeni glasnik RS, broj 75/2014
 
 <a id="cl43-st1"></a>Osiguranik iz člana 42. tač. 1)–4) i tač. 5) i 6) ovog zakona, kome prestane zaposlenje s pravom na penziju pre ispunjenja uslova iz člana 19. ovog zakona, stiče pravo na starosnu penziju ako je navršio najmanje 55 godina života i 25 godina staža osiguranja, od čega najmanje 15 godina efektivno provedenih na radnim mestima na kojima se staž osiguranja računa sa uvećanim trajanjem, u organu iz člana 42. ovog zakona.
 
@@ -487,7 +481,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl43-st5"></a>Izuzetno od stava 1. ovog člana, i člana 19. ovog zakona, policijski službenici – pripadnici specijalnih jedinica policije, pripadnici Bezbednosno-informativne agencije, pripadnici Vojnobezbednosne agencije i Vojnoobaveštajne agencije koji rade na posebno složenim, specifičnim, odnosno operativnim poslovima, stiču pravo na starosnu penziju kad navrše najmanje 53 godine života i 20 godina efektivno provedenih na tim poslovima.
 
-###### Član 43a – **Službeni glasnik RS, broj 86/2019
+###### Član 43a
 
 <a id="cl43a-st1"></a>Izuzetno od člana 43. stav 1. ovog zakona, osiguranik stiče pravo na starosnu penziju kad navrši:
 
@@ -548,7 +542,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl50-st3"></a>Staž osiguranja ostvaren po osnovu utvrđenim u st. 1. i 2. ovog člana, u jednoj kalendarskoj godini može iznositi najviše 12 meseci.
 
-###### Član 51 – **Službeni glasnik RS, broj 62/2021
+###### Član 51
 
 <a id="cl51-st1"></a>Osiguraniku samostalnih delatnosti u staž osiguranja računa se i vreme za koje je privremeno obustavio obavljanje delatnosti, u skladu sa zakonom, ako je za to vreme uplatio doprinos za penzijsko i invalidsko osiguranje, u skladu sa zakonom kojim se uređuju doprinosi za obavezno socijalno osiguranje.
 
@@ -588,9 +582,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl55-st4"></a>Radna mesta odnosno poslovi, kao i stepeni uvećanja staža osiguranja iz st. 1. do 3. ovog člana, podležu reviziji najdocnije po isteku 10 godina od dana njihovog utvrđivanja.
 
-##### **Službeni glasnik RS, broj 75/2014
-
-###### Član 56 – ***Službeni glasnik RS, broj 86/2019
+###### Član 56 – **Službeni glasnik RS, broj 75/2014
 
 <a id="cl56-st1"></a>Radna mesta, odnosno poslove lica iz člana 55. stav 2. ovog zakona, kao i stepen uvećanja staža osiguranja utvrđuje nadležni ministar u skladu sa zakonom, odnosno direktor Bezbednosno-informativne agencije, sporazumno sa ministrom nadležnim za poslove penzijskog i invalidskog osiguranja.
 
@@ -689,7 +681,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl66-st3"></a>Osiguraniku iz stava 2. ovog člana, koji nema utvrđen staž osiguranja za celu kalendarsku godinu, godišnji lični koeficijent utvrđuje se srazmerno stažu osiguranja navršenom u toj kalendarskoj godini.
 
-###### Član 67 – **Službeni glasnik RS, broj 73/2018
+###### Član 67
 
 <a id="cl67-st1"></a>Lični koeficijent utvrđuje se tako što se zbir godišnjih ličnih koeficijenata iz čl. 63. do 66. ovog zakona podeli sa periodom (godine, meseci i dani) za koje su obračunati, s tim što se svaka godina računa kao 1, svaki mesec kao 0,0833, a svaki dan kao 0,00278.
 
@@ -795,15 +787,13 @@ o penzijskom i invalidskom osiguranju
 - 3) supružnik iz razvedenog braka, ako mu je sudskom presudom utvrđeno pravo na izdržavanje;
 - 4) vanbračni partner posle prestanka zajednice života vanbračnih partnera, ako mu je sudskom presudom utvrđeno pravo na izdržavanje.
 
-##### **Službeni glasnik RS, broj 86/2019
-
-###### Član 72 – ***Službeni glasnik RS, broj 62/2021
+###### Član 72 – **Službeni glasnik RS, broj 86/2019
 
 <a id="cl72-st1"></a>Kao najmanji osnov za određivanje porodične penzije uzima se starosna penzija, prevremena starosna penzija umrlog osiguranika, odnosno korisnika prava, određena za penzijski staž od 20 godina.
 
 <a id="cl72-st2"></a>Ukupan iznos porodične penzije ne može preći najviši iznos starosne, prevremene starosne penzije, odnosno invalidske penzije.
 
-###### Član 73 – **Službeni glasnik RS, broj 75/2014
+###### Član 73
 
 <a id="cl73-st1"></a>Deca bez oba roditelja imaju pravo, pored porodične penzije po jednom roditelju, i na porodičnu penziju po drugom roditelju.
 
@@ -837,13 +827,11 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl76-st5"></a>Ako najniži iznos penzije iz stava 1. ovog člana isplaćene u osiguranju zaposlenih za prethodnu godinu iznosi manje od 27% od iznosa prosečne zarade zaposlenih bez poreza i doprinosa na teritoriji Republike u prethodnoj godini, za korisnike u osiguranju zaposlenih i u osiguranju samostalnih delatnosti najniži iznos penzije vanredno se usklađuje od 1. januara tekuće godine za procenat kojim se obezbeđuje da se najniži iznos penzije za prethodnu godinu dovede na nivo od 27% prosečne zarade bez poreza i doprinosa u prethodnoj godini.
 
-###### Član 77 – **Službeni glasnik RS, broj 75/2014
+###### Član 77
 
 <a id="cl77-st1"></a>Osiguraniku koji je ostvario pravo na inostranu penziju pripada iznos u visini razlike do najnižeg iznosa penzije ako mu je iznos penzije, utvrđen po ovom zakonu, i inostrane penzije obračunate prema važećem deviznom kursu na dan ostvarivanja prava, manji od iznosa najniže penzije određene prema članu 76. ovog zakona.
 
-##### **Službeni glasnik RS, broj 101/2010
-
-###### Član 78 – ***Službeni glasnik RS, broj 62/2021
+###### Član 78 – **Službeni glasnik RS, broj 101/2010
 
 <a id="cl78-st1"></a>Najviši iznos penzije određuje se tako što lični koeficijent ne može iznositi više od 3,8.
 
@@ -881,7 +869,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl80-st4"></a>Usklađivanje penzije u smislu st. 1–3. ovog člana vrši se na osnovu podataka organa nadležnog za poslove statistike o promeni prosečne zarade bez poreza i doprinosa zaposlenih na teritoriji Republike Srbije i promeni potrošačkih cena za period od 12 meseci računajući unazad počev od meseca juna tekuće kalendarske godine, u odnosu na period od 12 meseci koji prethodi navedenom periodu.
 
-###### Član 80a – **Službeni glasnik RS, broj 94/2024
+###### Član 80a
 
 <a id="cl80a-st1"></a>Izuzetno od člana 80. st. 1. do 3. ovog zakona, penzija se usklađuje:
 
@@ -929,9 +917,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl82a-st4"></a>Izuzetno od stava 1. ovog člana, osiguranici iz člana 12. stav 1. tačka 1) ovog zakona koji obavljaju delatnost u skladu sa zakonom kojim se uređuje rad privatnih preduzetnika, osiguranici iz člana 14. stav 5. ovog zakona i osiguranici koji su izabrana, imenovana ili postavljena lica, kao i lica koja su hranitelji u skladu sa zakonom, pravo na starosnu penziju ili prevremenu starosnu penziju mogu ostvariti ispunjenjem uslova za sticanje prava na starosnu penziju ili prevremenu starosnu penziju.
 
-##### **Službeni glasnik RS, broj 75/2014
-
-###### Član 83 – ***Službeni glasnik RS, broj 86/2019
+###### Član 83 – **Službeni glasnik RS, broj 75/2014
 
 ###### Član 84
 
@@ -981,7 +967,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl93-st4"></a>U obavljanju kontrole iz stava 2. ovog člana, može se dati saglasnost ili primedba. Primedba kojom se ukazuje na uočene nedostatke i daje uputstvo za njihovo otklanjanje, obavezna je za organe koji su vršili veštačenje.
 
-###### Član 94 – **Službeni glasnik RS, broj 86/2019
+###### Član 94
 
 <a id="cl94-st1"></a>Postupak za ostvarivanje prava po osnovu invalidnosti pokreće se na zahtev osiguranika na osnovu predloga za utvrđivanje invalidnosti, u skladu sa opštim aktom fonda.
 
@@ -1003,7 +989,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl97-st1"></a>Kao dan nastanka invalidnosti, telesnog oštećenja i potrebe za pomoći i negom drugog lica uzima se dan kada je na osnovu pregleda dat nalaz, mišljenje i ocena organa veštačenja , odnosno neki raniji dan za koji postoji odgovarajuća medicinska dokumentacija.
 
-###### Član 98 – **Službeni glasnik RS, broj 86/2019
+###### Član 98
 
 <a id="cl98-st1"></a>Rešenje o pravima iz penzijskog i invalidskog osiguranja i o penzijskom stažu donosi organ fonda određen opštim aktom fonda.
 
@@ -1023,7 +1009,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl98a-st6"></a>Ako se utvrdi da je korisniku isplaćen veći akontativni iznos penzije od konačnog iznosa, Fond će vršiti obustavu do 1/3 mesečnog iznosa penzije, sve dok se na taj način iznos razlike ne izmiri, osim ako se Fond i korisnik drugačije ne sporazumeju.
 
-###### Član 99 – **Službeni glasnik RS, broj 86/2019
+###### Član 99
 
 <a id="cl99-st1"></a>Protiv prvostepenog rešenja može se izjaviti žalba organu određenom opštim aktom fonda u roku od 15 dana od dana prijema rešenja.
 
@@ -1102,7 +1088,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl108-st7"></a>Korisnik penzije i novčane naknade dužan je da, na zahtev Fonda, dostavi uverenje o životu.
 
-###### Član 109 – **Službeni glasnik RS, broj 73/2018
+###### Član 109
 
 <a id="cl109-st1"></a>Fond je dužan da korisniku prava isplaćuje iznose penzije, odnosno novčane naknade u Republici Srbiji.
 
@@ -1118,7 +1104,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl109-st7"></a>Odredbe st. 5. i 6. ovog člana primenjuju se i na poverioca kome su uplaćena sredstva nakon poslednjeg dana u mesecu u kojem je korisnik umro, po osnovu realizacije obustave od penzije, odnosno novčane naknade.
 
-###### Član 110 – **Službeni glasnik RS, broj 76/2023
+###### Član 110
 
 <a id="cl110-st1"></a>Prava iz penzijskog i invalidskog osiguranja prestaju kada, u toku njihovog korišćenja, prestanu da postoje uslovi za sticanje i ostvarivanje tih prava.
 
@@ -1134,13 +1120,13 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl111-st3"></a>Izuzetno od st. 1. i 2. ovog člana, porodična penzija ostvarena po smrti korisnika penzije, isplaćuje se najranije od prvog dana narednog meseca po isteku meseca u kome je nastupila smrt korisnika.
 
-###### Član 112 – **Službeni glasnik RS, broj 76/2023
+###### Član 112
 
 <a id="cl112-st1"></a>Osiguraniku koji pravo na invalidsku penziju ostvaruje u postupku pokrenutom u toku trajanja osiguranja, invalidska penzija isplaćuje se od dana prestanka osiguranja .
 
 <a id="cl112-st2"></a>Kada se pravo na invalidsku penziju ostvaruje posle prestanka zaposlenja odnosno osiguranja, a invalidnost je postojala pre podnošenja zahteva, invalidska penzija isplaćuje se od dana nastanka invalidnosti, ali najviše za šest meseci unazad od dana podnošenja zahteva.
 
-###### Član 113 – **Službeni glasnik RS, broj 86/2019
+###### Član 113
 
 <a id="cl113-st1"></a>Novčana naknada za telesno oštećenje isplaćuje se od dana nastanka telesnog oštećenja, ali najviše za šest meseci unazad od dana podnošenja zahteva, ako je telesno oštećenje postojalo pre podnošenja zahteva.
 
@@ -1180,9 +1166,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl117-st6"></a>Ako se korisniku porodične penzije, zbog zaposlenja, odnosno obavljanja delatnosti po osnovu koje je obavezno osiguran ili zbog korišćenja starosne, prevremene starosne penzije ili invalidske penzije, ne isplaćuje porodična penzija koja mu pripada, ostalim članovima uže porodice isplaćuje se za to vreme porodična penzija u visini koja se određuje kao da korisnik penzije nema pravo na porodičnu penziju.
 
-##### **Službeni glasnik RS, broj 101/2010
-
-###### Član 118 – ***Službeni glasnik RS, broj 75/2014
+###### Član 118 – **Službeni glasnik RS, broj 101/2010
 
 <a id="cl118-st1"></a>Pravo na porodičnu penziju prestaje članu porodice koji usled nastale promene više ne ispunjava uslove za sticanje i korišćenje tog prava.
 
@@ -1295,7 +1279,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl129-st3"></a>Osiguranicima koji nemaju jedinstven matični broj građana fond određuje lični broj.
 
-###### Član 130 – **Službeni glasnik RS, broj 62/2021
+###### Član 130
 
 <a id="cl130-st1"></a>U matičnu evidenciju, pored podataka iz člana 129. stav 1. tač. 1)–4) ovog zakona, unose se i sledeći podaci o korisnicima prava iz penzijskog i invalidskog osiguranja:
 
@@ -1331,7 +1315,7 @@ o penzijskom i invalidskom osiguranju
 - 5) penzijskom stažu navršenom u inostranstvu;
 - 6) smrti korisnika prava.
 
-###### Član 133 – **Službeni glasnik RS, broj 62/2021
+###### Član 133
 
 ###### Član 134
 
@@ -1357,7 +1341,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl137-st6"></a>Odredbe st. 1. do 5. ovog člana primenjuju se i u slučaju odjave osiguranja.
 
-###### Član 138 – **Službeni glasnik RS, broj 62/2021
+###### Član 138
 
 <a id="cl138-st1"></a>Licu kome svojstvo osiguranika nije utvrđeno u rokovima određenim za podnošenje prijave na osiguranje, to svojstvo može se utvrditi najranije od 1. januara 1965. godine, na način utvrđen ovim zakonom i opštim aktom Fonda.
 
@@ -1377,7 +1361,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl140-st4"></a>Odredbe st. 2. i 3. ovog člana neće se primenjivati u slučaju kad je doprinos obračunat i plaćen na osnovicu, zaradu ili deo zarade zaključno sa 31. januarom tekuće godine za prethodnu godinu, odnosno u slučaju kada su isplaćena zarada ili deo zarade manji od zarade koja mu je pripadala za mesec za koji je doprinos plaćen.
 
-###### Član 141 – **Službeni glasnik RS, broj 73/2018
+###### Član 141
 
 ###### Član 142
 
@@ -1572,7 +1556,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl169-st2"></a>Pokrajinski fond, u skladu sa zakonom i statutom, ima podračun preko koga se vrše uplate i isplate sredstava republičkog fonda na teritoriji autonomne pokrajine.
 
-###### Član 170 – **Službeni glasnik RS, broj 101/2010
+###### Član 170
 
 ###### Član 171
 
@@ -1588,9 +1572,9 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl171-st4"></a>Isplata novčane pomoći iz stava 3. ovog člana vrši se u iznosu koji utvrdi Vlada, vodeći računa o bilansnim mogućnostima Fonda.
 
-#### ***Službeni glasnik RS, broj 73/2018
+#### **Službeni glasnik RS, broj 101/2010
 
-###### Član 172 – ****Službeni glasnik RS, broj 76/2023
+###### Član 172 – ***Službeni glasnik RS, broj 73/2018
 
 <a id="cl172-st1"></a>Sopstveni prihodi fonda koji ostaju po izmirenju obaveza iz člana 171. ovog zakona koriste se za ulaganja u hartije od vrednosti, za plasman kod poslovnih banaka i druge namene, radi ostvarivanja dobiti.
 
@@ -1674,7 +1658,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl208-st5"></a>Pri utvrđivanju visine štete ne uzimaju se u obzir iznos uplaćenog doprinosa za to osiguranje, niti dužina navršenog penzijskog staža.
 
-###### Član 209 – **Službeni glasnik RS, broj 62/2021
+###### Član 209
 
 <a id="cl209-st1"></a>Zahtevom za naknadu štete može se obuhvatiti ukupan iznos štete ili iznos dela štete koji se odnosi na određeni protekli period.
 
@@ -1788,7 +1772,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl231-st5"></a>Prilikom određivanja penzije iz st. 1. do 3. ovog člana, vrši se prethodno usklađivanje penzije, počev od 1. januara godine u kojoj osiguranik ostvaruje pravo na penziju na način na koji se usklađuje penzija u prethodnoj godini, u skladu sa ovim zakonom.
 
-###### Član 232 – **Službeni glasnik RS, broj 5/2009
+###### Član 232
 
 <a id="cl232-st1"></a>Podaci o zaradi za 2002. godinu unose se u matičnu evidenciju na osnovu podataka o zaradi umanjenoj za plaćene poreze i doprinose.
 
@@ -1963,7 +1947,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl261a-st2"></a>Nakon isteka perioda iz stava 1. ovog člana, iznos iz stava 1. ovog člana predstavlja osnov za prvo naredno usklađivanje penzije, najnižeg iznosa penzije, novčane naknade i vrednosti opšteg boda.
 
-###### Član 262 – **Službeni glasnik RS, broj 107/2009
+###### Član 262
 
 <a id="cl262-st1"></a>Danom stupanja na snagu ovog zakona prestaju da važe Zakon o osnovama penzijskog i invalidskog osiguranja („Službeni list SRJ", broj 5/2003), Zakon o osnovama penzijskog i invalidskog osiguranja („Službeni list SRJ”, br. 30/96, 70/2001, 3/2002 i 39/2002) i Zakon o penzijskom i invalidskom osiguranju („Službeni glasnik RS”, br. 52/96, 46/98, 29/2001 i 80/2002).
 

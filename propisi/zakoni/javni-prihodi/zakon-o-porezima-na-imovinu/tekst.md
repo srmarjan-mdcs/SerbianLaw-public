@@ -52,9 +52,9 @@ o porezima na imovinu
 
 <a id="cl2-st11"></a>Pravom korišćenja stana ili kuće za stanovanje konstituisanim u korist fizičkog lica, u smislu stava 1. tačka 2) ovog člana smatra se pravo korišćenja za period iz stava 4. ovog člana, u skladu sa zakonom kojim se uređuje zbrinjavanje izbeglica.
 
-#### ***Službeni glasnik RS, broj 86/2019
+#### **Službeni glasnik RS, broj 95/2018
 
-###### Član 2a – ****Službeni glasnik RS, broj 118/2021
+###### Član 2a – ***Službeni glasnik RS, broj 86/2019
 
 <a id="cl2a-st1"></a>Kad na nepokretnosti, pored prava svojine, postoji neko od prava, odnosno korišćenje ili državina, iz člana 2. stav 1. tač. 2) do 5) i tač. 7) i 8) ovog zakona, odnosno u slučaju iz tačke 6) tog člana, porez na imovinu plaća se na to pravo, odnosno na korišćenje ili državinu, a ne na pravo svojine.
 
@@ -121,9 +121,9 @@ o porezima na imovinu
 
 <a id="cl5-st5"></a>Rekonstrukcijom, odnosno dogradnjom objekta, u smislu stava 3. ovog člana, smatra se rekonstrukcija, odnosno dogradnja, u skladu sa zakonom kojim se uređuju planiranje i izgradnja.
 
-#### ***Službeni glasnik RS, broj 138/2022
+#### **Službeni glasnik RS, broj 144/2020
 
-###### Član 6 – ****Službeni glasnik RS, broj 94/2024
+###### Član 6 – ***Službeni glasnik RS, broj 138/2022
 
 <a id="cl6-st1"></a>Vrednost nepokretnosti iz člana 5. ovog zakona utvrđuje se primenom sledećih elemenata:
 
@@ -164,9 +164,9 @@ o porezima na imovinu
 
 <a id="cl6-st15"></a>Javnim objektima, u smislu stava 3. ovog člana, smatraju se objekti koji su namenjeni za javno korišćenje (bolnice, domovi zdravlja, domovi za stare, objekti obrazovanja, otvoreni i zatvoreni sportski i rekreativni objekti, objekti kulture, pošte i dr.), u svim oblicima svojine.
 
-#### ***Službeni glasnik RS, broj 144/2020
+#### **Službeni glasnik RS, broj 95/2018
 
-###### Član 6a – ****Službeni glasnik RS, broj 94/2024
+###### Član 6a – ***Službeni glasnik RS, broj 144/2020
 
 <a id="cl6a-st1"></a>Za svrhu utvrđivanja osnovice poreza na imovinu, nepokretnosti se razvrstavaju u sledeće grupe odgovarajućih nepokretnosti:
 
@@ -191,9 +191,7 @@ o porezima na imovinu
 
 <a id="cl6a-st7"></a>Drugo zemljište, u smislu stava 1. tačka 4) ovog člana, jeste zemljište koje nije građevinsko, poljoprivredno ili šumsko zemljište.
 
-#### **Službeni glasnik RS, broj 95/2018
-
-###### Član 6b – ***Službeni glasnik RS, broj 144/2020
+###### Član 6b – **Službeni glasnik RS, broj 95/2018
 
 <a id="cl6b-st1"></a>Kod razvrstavanja nepokretnosti u skladu sa članom 6a stav 1. ovog zakona, pojedini pojmovi imaju sledeće značenje:
 
@@ -218,7 +216,7 @@ o porezima na imovinu
 
 <a id="cl6b-st5"></a>(3) nadstrešnice osnove preko 10 m² koje su samostalni objekti.
 
-###### Član 7 – **Službeni glasnik RS, broj 138/2022
+###### Član 7
 
 <a id="cl7-st1"></a>Osnovica poreza na imovinu za nepokretnosti obveznika koji vodi poslovne knjige i čiju vrednost u poslovnim knjigama iskazuje po metodu fer vrednosti u skladu sa međunarodnim računovodstvenim standardima (MRS), odnosno međunarodnim standardima finansijskog izveštavanja (MSFI) i usvojenim računovodstvenim politikama je fer vrednost iskazana na poslednji dan poslovne godine obveznika u tekućoj godini.
 
@@ -265,9 +263,7 @@ o porezima na imovinu
 
 <a id="cl7-st16"></a>Pripadajućim zemljištem, u smislu stava 2. tačka 2) ovog člana, smatra se katastarska parcela zemljišta na kojoj se nalazi objekat ili njegov deo, odnosno deo zemljišta određen granicom (međom) – ako takav deo postoji.
 
-#### ***Službeni glasnik RS, broj 144/2020
-
-###### Član 7a – ****Službeni glasnik RS, broj 94/2024
+###### Član 7a – ***Službeni glasnik RS, broj 144/2020
 
 <a id="cl7a-st1"></a>Jedinica lokalne samouprave dužna je da objavi akt kojim se utvrđuju prosečne cene odgovarajućih nepokretnosti u zonama u skladu sa članom 6. st. 5, 7. i 11. ovog zakona do 30. novembra svake tekuće godine, na način na koji se objavljuju njeni opšti akti.
 
@@ -302,9 +298,7 @@ o porezima na imovinu
 
 <a id="cl7a-st10"></a>Smatra se da je jedinica lokalne samouprave do 30. novembra tekuće godine donela i objavila akte kojima su uređeni stopa amortizacije, odnosno stope poreza na imovinu, odnosno zone, odnosno koeficijenti za nepokretnosti u zonama, odnosno da se u poljoprivredno ili šumsko zemljište razvrstava neizgrađeno građevinsko zemljište koje se koristi isključivo za gajenje biljaka, sadnog materijala ili šuma, ako su akti kojima je to uređeno objavljeni do 30. novembra tekuće godine, odnosno pre tekuće godine pod uslovom da njihova primena nije ograničena zaključno sa tekućom godinom.
 
-#### **Službeni glasnik RS, broj 144/2020
-
-###### Član 7b – ***Službeni glasnik RS, broj 94/2024
+###### Član 7b – **Službeni glasnik RS, broj 144/2020
 
 <a id="cl7b-st1"></a>Ako obveznik koji vodi poslovne knjige vrednost nepokretnosti u poslovnim knjigama za koje mu je poreska obaveza nastala pre poreske godine iskazuje po vrednosti iz člana 7. stav 1. ovog zakona počev od poreske godine, odnosno ako je vrednost nepokretnosti u poslovnim knjigama, počev od poreske godine prestao da iskazuje u skladu sa članom 7. stav 1. ovog zakona, odnosno kad je obveznik osnovan u poreskoj godini, osnovica poreza na imovinu za poresku godinu utvrđuje se u skladu sa članom 7. st. 2. do 9. i stavom 12. i članom 7a st. 3, 5. i 6–8. ovog zakona.
 
@@ -317,9 +311,9 @@ o porezima na imovinu
 - 1) odgovarajućih objekata ni u zoni, ni u najopremljenijoj zoni, a objavila je prosečnu cenu kvadratnog metra odgovarajućeg zemljišta – vrednost objekta čini knjigovodstvena vrednost u kojoj je sadržana vrednost tog objekta iskazana na poslednji dan poslovne godine obveznika u tekućoj godini;
 - 2) odgovarajućeg zemljišta ni u zoni, ni u najopremljenijoj zoni, a objavila je prosečnu cenu kvadratnog metra odgovarajućih objekata – vrednost zemljišta čini knjigovodstvena vrednost u kojoj je sadržana vrednost tog zemljišta iskazana na poslednji dan poslovne godine obveznika u tekućoj godini.
 
-#### ***Službeni glasnik RS, broj 138/2022
+#### **Službeni glasnik RS, broj 144/2020
 
-###### Član 8 – ****Službeni glasnik RS, broj 94/2024
+###### Član 8 – ***Službeni glasnik RS, broj 138/2022
 
 ###### Član 9
 
@@ -491,7 +485,7 @@ o porezima na imovinu
 - 4) kad obveznik u slučaju iz člana 7. st. 1, 6–8, 10. i 11. i člana 7a st. 6. i 7. ovog zakona vrednost objekta i vrednost pripadajućeg zemljišta ne iskazuje odvojeno u poslovnim knjigama;
 - 5) iznad podzemnog objekta čija je gornja osnova u potpunosti ispod površine zemljišta, odnosno u delu u kome je ta osnova ispod površine zemljišta.
 
-###### Član 12b – **Službeni glasnik RS, broj 94/2024
+###### Član 12b
 
 <a id="cl12b-st1"></a>Objekti namenjeni za primarnu poljoprivrednu proizvodnju, u skladu sa članom 12. stav 1. tačka 10) ovog zakona, su objekti za smeštaj mehanizacije za poljoprivredu, repromaterijala, smeštaj i čuvanje gotovih poljoprivrednih proizvoda, staje za gajenje stoke, objekti za potrebe gajenja i prikazivanje starih autohtonih sorti biljnih kultura i rasa domaćih životinja i objekti za gajenje pečurki, puževa i riba.
 
@@ -696,7 +690,7 @@ o porezima na imovinu
 - 3) prenos uz naknadu celokupne imovine pravnog lica;
 - 4) prodaja stečajnog dužnika kao pravnog lica – ako kupac nije preuzeo obaveze pravnog lica koje je kupio, ili je preuzeo samo deo tih obaveza.
 
-###### Član 24a – **Službeni glasnik RS, broj 95/2018
+###### Član 24a
 
 <a id="cl24a-st1"></a>Od oporezivanja porezom na prenos apsolutnih prava izuzima se:
 
@@ -862,9 +856,9 @@ o porezima na imovinu
 
 <a id="cl31a-st5"></a>Uslovi za ostvarivanje prava na poresko oslobođenje iz stava 1. ovog člana i člana 31b ovog zakona moraju da budu ispunjeni na dan zaključenja ugovora, odnosno drugog akta po osnovu kojeg kupac kupuje prvi stan (uključujući kupovinu stana u izvršnom postupku).
 
-#### ***Službeni glasnik RS, broj 144/2020
+#### **Službeni glasnik RS, broj 47/2013
 
-###### Član 31b – ****Službeni glasnik RS, broj 138/2022
+###### Član 31b – ***Službeni glasnik RS, broj 144/2020
 
 <a id="cl31b-st1"></a>Pravo na poresko oslobođenje u skladu sa odredbama člana 31a ovog zakona nema obveznik koji pravo svojine na stanu prenosi:
 
@@ -898,9 +892,9 @@ o porezima na imovinu
 
 <a id="cl33-st5"></a>Promene u toku poreske godine od značaja za visinu obaveze po osnovu poreza na imovinu ne utiču na utvrđivanje poreske obaveze za tu godinu istom obvezniku (koji vodi, odnosno koji ne vodi poslovne knjige), osim u slučajevima iz člana 12. st. 3, 4. i 8. ovog zakona, odnosno promene korisne površine nepokretnosti u toku poreske godine.
 
-#### ***Službeni glasnik RS, broj 118/2021
+#### **Službeni glasnik RS, broj 144/2020
 
-###### Član 33a – ****Službeni glasnik RS, broj 94/2024
+###### Član 33a – ***Službeni glasnik RS, broj 118/2021
 
 <a id="cl33a-st1"></a>Za svrhu oporezivanja porezom na nasleđe i poklon, odnosno porezom na prenos apsolutnih prava, nasleđe i poklon koji su ostvareni – primljeni u stranoj valuti, odnosno prenos apsolutnih prava izvršen uz naknadu u stranoj valuti, konvertuje se iz strane valute u dinar, na dan nastanka poreske obaveze, po kursu za konverziju iznosa iz strane valute u dinar uređenim zakonom kojim su uređeni poreski postupak i poreska administracija.
 
@@ -936,9 +930,7 @@ o porezima na imovinu
 
 <a id="cl33b-st11"></a>Danom predaje poreske prijave javnom beležniku u skladu sa stavom 9. ovog člana, smatraće se da je obveznik koji ne vodi poslovne knjige poresku prijavu predao neposredno nadležnom poreskom organu JLS.
 
-#### **Službeni glasnik RS, broj 144/2020
-
-###### Član 33v – ***Službeni glasnik RS, broj 94/2024
+###### Član 33v – **Službeni glasnik RS, broj 144/2020
 
 <a id="cl33v-st1"></a>Obveznik poreza na imovinu dužan je da podnese poresku prijavu nadležnom poreskom organu JLS, osim u slučaju iz člana 33b st. 1. do 8. ovog zakona, u roku od 30 dana, za:
 
@@ -956,9 +948,9 @@ o porezima na imovinu
 
 <a id="cl33v-st3"></a>Poreska prijava podnosi se i za imovinu za koju obveznik ima pravo na poresko oslobođenje.
 
-#### ***Službeni glasnik RS, broj 144/2020
+#### **Službeni glasnik RS, broj 86/2019
 
-###### Član 33g – ****Službeni glasnik RS, broj 94/2024
+###### Član 33g – ***Službeni glasnik RS, broj 144/2020
 
 <a id="cl33g-st1"></a>Za imovinu za koju je podneo poresku prijavu u skladu sa ovim zakonom, obveznik koji vodi poslovne knjige dužan je da do 31. marta svake sledeće poreske godine podnese poresku prijavu sa utvrđenim porezom za tu godinu.
 
@@ -966,9 +958,7 @@ o porezima na imovinu
 
 <a id="cl33g-st3"></a>Prijava iz stava 2. ovog člana podnosi se od 1. do 31. januara poreske godine koja sledi godini u kojoj je došlo do promene koja se prijavljuje, osim u slučaju iz člana 33v stav 1. tač. 6) do 8) ovog zakona.
 
-#### **Službeni glasnik RS, broj 86/2019
-
-###### Član 34 – ***Službeni glasnik RS, broj 144/2020
+###### Član 34 – **Službeni glasnik RS, broj 86/2019
 
 <a id="cl34-st1"></a>Poreska prijava ne podnosi se za utvrđivanje poreza na nasleđe i poklon, odnosno poreza na prenos apsolutnih prava, po osnovu isprave koju je sastavio, overio ili potvrdio javni beležnik, odnosno pravosnažne odluke koju je javni beležnik doneo u vršenju zakonom poverenih javnih ovlašćenja, u slučaju kad u skladu sa čl. 17. i 29. ovog zakona poreska obaveza nastaje danom sastavljanja, overe ili potvrđivanja isprave (u daljem tekstu: izvršenje radnje), odnosno danom pravosnažnosti odluke koju je doneo javni beležnik, i to za:
 
@@ -992,7 +982,7 @@ o porezima na imovinu
 
 <a id="cl34-st7"></a>Ako obveznik u ostavljenom roku ne dostavi dokaze, odnosno izjašnjenje ili izjavu iz stava 3. tač. 1) i 2) ovog člana, smatraće se da obveznik ne raspolaže dokazima, odnosno da izjava nije podneta, odnosno da ne postoje dugovi, odnosno da obveznik nema pravo na poresko oslobođenje ili na poreski kredit.
 
-###### Član 35 – **Službeni glasnik RS, broj 144/2020
+###### Član 35
 
 <a id="cl35-st1"></a>Obveznik poreza na nasleđe i poklon dužan je da podnese poresku prijavu, sa odgovarajućom dokumentacijom potrebnom za utvrđivanje poreza u roku od 30 dana od dana nastanka poreske obaveze u smislu člana 17. st. 1. do 4. ovog zakona, osim u slučaju iz člana 34. ovog zakona.
 
@@ -1045,9 +1035,7 @@ o porezima na imovinu
 
 <a id="cl38b-st2"></a>Za imovinu za koju poreska obaveza nastane u toku poreske godine, porez na imovinu za tu godinu utvrđuje se za period od nastanka poreske obaveze do isteka te godine, odnosno do prestanka poreske obaveze u toj godini.
 
-#### **Službeni glasnik RS, broj 144/2020
-
-###### Član 39 – ***Službeni glasnik RS, broj 118/2021
+###### Član 39 – **Službeni glasnik RS, broj 144/2020
 
 <a id="cl39-st1"></a>Porez na imovinu obveznik koji ne vodi poslovne knjige plaća tromesečno, u iznosu utvrđenom rešenjem, srazmernom broju dana u tromesečju za koje se porez plaća u odnosu na poresku obavezu utvrđenu za poresku godinu, u roku od 45 dana od dana početka tromesečja, na propisani uplatni račun javnih prihoda.
 
@@ -1071,13 +1059,13 @@ o porezima na imovinu
 
 <a id="cl39-st11"></a>Na dugovani porez za svako tromesečje i na iznose akontacija koji nisu plaćeni u propisanom roku, od narednog dana od dana dospelosti obračunava se kamata.
 
-###### Član 39a – ***Službeni glasnik RS, broj 94/2024
+###### Član 39a – **Službeni glasnik RS, broj 144/2020
 
 ###### Član 39b
 
 <a id="cl39b-st1"></a>Nadležni poreski organ utvrđuje pravo na poresko oslobođenje u skladu sa odredbama čl. 31a i 31b stav 1. ovog zakona, na osnovu podataka kojima raspolaže, izjave kupca iz člana 36. stav 2. ovog zakona, kao i drugih dokaza da su ispunjeni uslovi za ostvarivanje tog prava.
 
-###### Član 39v – **Službeni glasnik RS, broj 95/2018
+###### Član 39v
 
 <a id="cl39v-st1"></a>Obveznik koji vodi poslovne knjige porez na imovinu plaća tromesečno, u iznosu koji je srazmeran broju dana u tromesečju za koje se porez plaća u odnosu na poresku obavezu utvrđenu za poresku godinu, u roku od 45 dana od dana početka tromesečja, na propisani uplatni račun javnih prihoda.
 
@@ -1103,7 +1091,7 @@ o porezima na imovinu
 
 <a id="cl39v-st10"></a>Na dugovani porez za svako tromesečje i na iznose akontacija koji nisu plaćeni u propisanom roku, od narednog dana od dana dospelosti obračunava se kamata.
 
-###### Član 40 – ***Službeni glasnik RS, broj 94/2024
+###### Član 40 – **Službeni glasnik RS, broj 144/2020
 
 <a id="cl40-st1"></a>Porez na nasleđe i poklon utvrđuje se rešenjem poreskog organa nadležnog za prijem poreskih prijava u skladu sa članom 35. ovog zakona, a plaća u roku od 15 dana od dana dostavljanja rešenja.
 
@@ -1128,9 +1116,7 @@ o porezima na imovinu
 
 <a id="cl40-st10"></a>Evidencija iz stava 9. ovog člana sadrži naročito podatke o: obvezniku, lokaciji i vrsti imovine, prijavljenoj i utvrđenoj poreskoj osnovici, te utvrđenom i naplaćenom porezu.
 
-#### **Službeni glasnik RS, broj 118/2021
-
-###### Član 40a – ***Službeni glasnik RS, broj 138/2022
+###### Član 40a – **Službeni glasnik RS, broj 118/2021
 
 <a id="cl40a-st1"></a>Porez na prenos apsolutnih prava utvrđuje se rešenjem poreskog organa nadležnog za prijem poreskih prijava u skladu sa članom 36. ovog zakona, na prenos uz naknadu prava svojine na upotrebljavanom motornom vozilu koji se vrši između fizičkih lica koja nisu obveznici poreza na dodatu vrednost, i to na:
 

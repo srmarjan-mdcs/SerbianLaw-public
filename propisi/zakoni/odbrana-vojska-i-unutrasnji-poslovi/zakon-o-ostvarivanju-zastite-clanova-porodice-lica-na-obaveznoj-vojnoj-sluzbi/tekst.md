@@ -18,7 +18,7 @@ o ostvarivanju zaštite članova porodice lica na obaveznoj vojnoj službi
 
 <a id="cl2-st4"></a>Prihod domaćinstva članova porodice hranioca utvrđuje se prema stanju za mesec koji prethodi mesecu u kome je podnet zahtev za materijalno obezbeđenje, ako ovim zakonom odnosno odlukom skupštine opštine nije drukčije određeno.
 
-###### Član 3 – **Službeni glasnik SRS, broj 49/1989
+###### Član 3
 
 <a id="cl3-st1"></a>Kao mesečni prihod domaćinstva iz člana 2. ovog zakona smatraju se prihodi svih članova domaćinstva, osim hranioca, umanjeni za poreze i doprinose koji se plaćaju iz pojedinih izvora prihoda, i to:
 

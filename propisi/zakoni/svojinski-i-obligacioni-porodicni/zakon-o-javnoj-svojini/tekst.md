@@ -822,7 +822,7 @@ o javnoj svojini
 
 <a id="cl77-st2"></a>Ukoliko se zahtev za upis prava javne svojine za određenu nepokretnost ne podnese u roku iz stava 1. ovog člana, nadležni organ za upis prava na nepokretnostima, izvršiće, po službenoj dužnosti, po sili zakona na toj nepokretnosti upis prava javne svojine Republike Srbije .
 
-###### Član 77a – **Službeni glasnik RS, broj 95/2018
+###### Član 77a
 
 <a id="cl77a-st1"></a>Nadležni organ za upis prava na nepokretnostima dužan je da po službenoj dužnosti, po sili zakona, izvrši upis prava javne svojine jedinice lokalne samouprave na nekategorisanim putevima i opštinskim putevima na kojima je kao korisnik upisana jedinica lokalne samouprave, odnosno njeni organi i organizacije, kao i na nepokretnostima iz člana 72. stav 5. alineje 2. i 3. ovog zakona.
 
@@ -912,7 +912,7 @@ o javnoj svojini
 
 <a id="cl82-st10"></a>Zabrana za upis iz stava 4. tačka 4) ovog člana nije smetnja da se nepokretnost u javnoj svojini, na osnovu odluke Vlade, odnosno nadležnog organa autonomne pokrajine, odnosno jedinice lokalne samouprave, u skladu sa ovim zakonom, prenese u svojinu javnog preduzeća, odnosno društva kapitala.
 
-###### Član 82a – **Službeni glasnik RS, broj 95/2018
+###### Član 82a
 
 <a id="cl82a-st1"></a>Izuzetno od člana 77. stav 2. i člana 82. stav 8. ovog zakona, upis prava javne svojine autonomne pokrajine i jedinice lokalne samouprave, odnosno prava svojine javnog preduzeća i društva kapitala, izvršiće se i u slučaju kad se zahtev za upis ne podnese u roku iz člana 77. stav 1. i člana 82. stav 3. ovog zakona, na osnovu naknadnog zahteva za upis prava svojine, ako su za to ispunjeni uslovi propisani ovim zakonom.
 

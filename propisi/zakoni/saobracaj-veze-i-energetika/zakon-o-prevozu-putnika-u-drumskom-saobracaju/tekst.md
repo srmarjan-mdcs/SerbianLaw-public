@@ -83,7 +83,7 @@ o prevozu putnika u drumskom saobraćaju
 
 <a id="cl5-st4"></a>Sadržina putnog naloga iz stava 3. ovog člana sadrži naročito ime, prezime i potpis vozača, ime i prezime članova posade, potpis lica ovlašćenog za izdavanje putnog naloga kao podatke o ličnosti.
 
-###### Član 6 – **Službeni glasnik RS, broj 31/2019
+###### Član 6
 
 <a id="cl6-st1"></a>Autobus kojim se obavlja prevoz u drumskom saobraćaju, osim autobusa kojim se obavlja gradski i prigradski prevoz putnika, mora da ima na bočnim stranama ispisano poslovno ime prevoznika, a može da ima i njegov znak koji uživa zaštitu u skladu sa zakonom kojim se uređuju žigovi.
 
@@ -697,7 +697,7 @@ o prevozu putnika u drumskom saobraćaju
 
 <a id="cl67-st5"></a>Rešenje iz st. 2. i 4. ovog člana je konačno.
 
-###### Član 68 – **Službeni glasnik RS, broj 9/2020
+###### Član 68
 
 <a id="cl68-st1"></a>U slučaju prestanka obavljanja međumesnog prevoza po registrovanom redu vožnje zbog prestanka važenja licence za prevoz ili brisanja reda vožnje iz registra, pod uslovom da na toj relaciji drugi prevoznici ne obavljaju međumesni prevoz, Ministarstvo donosi rešenje kojim se drugom prevozniku dozvoljava privremeno obavljanje međumesnog prevoza po registrovanom redu vožnje po kome je prestalo obavljanje međumesnog prevoza najkasnije do 1. oktobra sledeće kalendarske godine.
 
@@ -906,7 +906,7 @@ o prevozu putnika u drumskom saobraćaju
 
 <a id="cl87b-st7"></a>Vozač koji ima kvalifikacionu karticu vozača ili vozačku dozvolu sa upisanim kodom „95” ili sertifikat o stručnoj kompetentnosti za obavljanje poslova profesionalnog vozača smatra se da ispunjava uslove propisane u stavu 1. tač. 2) i 3) ovog člana.
 
-###### Član 87v – **Službeni glasnik RS, broj 31/2019
+###### Član 87v
 
 <a id="cl87v-st1"></a>Vozilo mora da ispunjava sledeće uslove:
 
@@ -920,7 +920,7 @@ o prevozu putnika u drumskom saobraćaju
 - 8) da ima krovnu oznaku izdatu u skladu sa članom 89a ovog zakona;
 - 9) da ispunjava bliže i posebne uslove koje propisuje jedinica lokalne samouprave u pogledu obaveze obeležavanja vozila, izgleda i urednosti vozila, kao i ispravnosti opreme vozila.
 
-###### Član 87g – **Službeni glasnik RS, broj 31/2019
+###### Član 87g
 
 <a id="cl87g-st1"></a>Privredno društvo ne ispunjava uslov poslovnog ugleda ako mu je pravnosnažno izrečena zaštitna mera zabrane vršenja delatnosti javnog prevoza u drumskom saobraćaju propisana zakonom kojim se uređuju privredni prestupi ili zakonom kojim se uređuju prekršaji, dok traje izrečena mera.
 
@@ -1562,7 +1562,7 @@ o prevozu putnika u drumskom saobraćaju
 
 <a id="cl137a-st18"></a>Protiv konačnog rešenja iz stava 1. ovog člana može se pokrenuti upravni spor.
 
-###### Član 137b – **Službeni glasnik RS, broj 31/2019
+###### Član 137b
 
 <a id="cl137b-st1"></a>Opštinska, odnosno gradska uprava, odnosno uprava nadležna za poslove saobraćaja najmanje jednom u tri godine vrši proveru ispunjenosti uslova za obavljanje limo servisa.
 
@@ -1874,11 +1874,11 @@ o prevozu putnika u drumskom saobraćaju
 
 <a id="cl160-st8"></a>Na osnovi stop tablice koju koristi komunalni policajac ispisan je tekst: „STOP KOMUNALNA POLICIJA”.
 
-###### Član 161 – **Službeni glasnik RS, broj 31/2019
+###### Član 161
 
 <a id="cl161-st1"></a>Vozač je dužan da zaustavi autobus ili putničko vozilo kojim se obavlja prevoz u drumskom saobraćaju ako Inspektor, odnosno ovlašćeno lice autonomne pokrajine, opštinske, odnosno gradske uprave, odnosno uprave nadležne za poslove saobraćaja, odnosno komunalni policajac istakne stop tablicu iz člana 160. st. 7. i 8. ovog zakona.
 
-###### Član 162 – **Službeni glasnik RS, broj 31/2019
+###### Član 162
 
 <a id="cl162-st1"></a>Inspektor je dužan da u vršenju inspekcijskog nadzora ima službenu legitimaciju i službenu značku.
 
@@ -1951,7 +1951,7 @@ o prevozu putnika u drumskom saobraćaju
 
 <a id="cl167-st5"></a>Za privredni prestup iz stava 1. tač. 13a), 13b), 17) i 19) ovog člana obavezno se izriče i zaštitna mera zabrane pravnom licu da se bavi određenom privrednom delatnošću u trajanju od šest meseci do dve godine.
 
-###### Član 168 – **Službeni glasnik RS, broj 31/2019
+###### Član 168
 
 <a id="cl168-st1"></a>Novčanom kaznom od 150.000 do 500.000 dinara kazniće se za prekršaj preduzetnik ako:
 
@@ -1985,7 +1985,7 @@ o prevozu putnika u drumskom saobraćaju
 
 <a id="cl168-st5"></a>Za prekršaj iz stava 1. tač. 13a), 13b), 17) i 19) ovog člana obavezno se izriče i zaštitna mera zabrane vršenja određenih delatnosti u trajanju od šest meseci do dve godine.
 
-###### Član 169 – **Službeni glasnik RS, broj 31/2019
+###### Član 169
 
 <a id="cl169-st1"></a>Novčanom kaznom od 300.000 do 1.000.000 dinara kazniće se za prekršaj pravno lice ako:
 
@@ -2216,7 +2216,7 @@ o prevozu putnika u drumskom saobraćaju
 
 <a id="cl173-st4"></a>Novčanom kaznom u fiksnom iznosu od 30.000 dinara kazniće se fizičko lice za prekršaj iz stava 1. ovog člana.
 
-###### Član 173a – **Službeni glasnik RS, broj 83/2018
+###### Član 173a
 
 <a id="cl173a-st1"></a>Novčanom kaznom od 50.000 do 150.000 dinara kazniće se za prekršaj odgovorno lice u organu jedinice lokalne samouprave ako dva puta godišnje ne dostavi Ministarstvu izveštaj o privrednim subjektima koji imaju pravo da obavljaju limo servis (član 137a stav 15).
 

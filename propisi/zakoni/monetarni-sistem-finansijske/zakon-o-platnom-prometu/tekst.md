@@ -138,7 +138,7 @@ o platnom prometu
 
 <a id="cl51-st3"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u banci – novčanom kaznom od 10.000 do 150.000 dinara.**
 
-###### Član 52 – **Službeni glasnik RS, broj 31/2011
+###### Član 52
 
 ###### Član 54
 

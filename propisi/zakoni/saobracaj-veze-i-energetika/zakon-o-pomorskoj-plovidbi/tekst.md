@@ -130,7 +130,7 @@ o pomorskoj plovidbi
 
 <a id="cl9-st3"></a>Na način i uslove rada radio-službe za bezbednost plovidbe na domaćim brodovima, kao i na uslove koje moraju da ispunjavaju brodske radio stanice, primenjuju se odredbe Radio pravila, koje je usvojila Međunarodna unija za telekomunikacije.
 
-###### Član 9a – **Službeni glasnik RS, broj 18/2015
+###### Član 9a
 
 <a id="cl9a-st1"></a>Ministarstvo je dužno da Evropskoj komisiji i državama članicama Evropske unije za domaći brod učini dostupnim podatke o:
 
@@ -282,9 +282,7 @@ o pomorskoj plovidbi
 
 <a id="cl17-st6"></a>Vlada propisuje način postepenog isključivanja iz plovidbe tankera bez dvostruke oplate i uvođenja u plovidbu tankera sa dvostrukom oplatom ili drugim ekvivalentnim zahtevima za gradnju u skladu sa MARPOL Konvencijom i zabranu prevoza teških oblika ulja tankerima sa jednostrukom oplatom.
 
-##### **Službeni glasnik RS, broj 18/2015
-
-###### Član 18 – ***Službeni glasnik RS, broj 83/2018
+###### Član 18 – **Službeni glasnik RS, broj 18/2015
 
 <a id="cl18-st1"></a>Sposobnost broda za plovidbu prema odredbama člana 17. stav 1. ovog zakona, utvrđuje priznata organizacija vršenjem tehničkog nadzora i dokazuje izdavanjem odgovarajućih brodskih isprava i knjiga u skladu sa odredbama Tehničkih pravila za statutarnu sertifikaciju pomorskih brodova (u daljem tekstu: Tehnička pravila).
 
@@ -883,7 +881,7 @@ o pomorskoj plovidbi
 
 <a id="cl67-st8"></a>Prilikom obavljanja poslova iz stava 7. ovog člana, u radu komisije po potrebi učestvuje i predstavnik posrednika.
 
-###### Član 67a – **Službeni glasnik RS, broj 83/2018
+###### Član 67a
 
 <a id="cl67a-st1"></a>Ministarstvo će izdati odobrenje iz člana 67. ovog zakona pravnom licu koje, pored uslova propisanih zakonom kojim se uređuje zapošljavanje, ispunjava sledeće uslove:
 
@@ -1249,7 +1247,7 @@ o pomorskoj plovidbi
 
 <a id="cl83-st10"></a>Zdravstvena ustanova iz stava 2. ovog člana, u okviru dela svog unutrašnjeg uređenja za sprovođenje zdravstvenih pregleda pomoraca mora da uvede i održava sistem upravljanja kvalitetom u skladu sa međunarodnim ISO standardima upravljanja kvalitetom kojima su obuhvaćeni poslovi vršenja zdravstvenih pregleda pomoraca u skladu sa specifičnim zahtevima koji su propisani STCW Konvencijom i MLC Konvencijom, i koji mora da bude ocenjen od strane priznate organizacije.
 
-###### Član 83a – **Službeni glasnik RS, broj 18/2015
+###### Član 83a
 
 <a id="cl83a-st1"></a>O zdravstvenoj sposobnosti pomorca zdravstvena ustanova iz člana 83. stav 2. ovog zakona izdaje uverenje o zdravstvenoj sposobnosti pomoraca (u daljem tekstu: uverenje).
 
@@ -1262,7 +1260,7 @@ o pomorskoj plovidbi
 
 <a id="cl83a-st4"></a>Ako rok važenja uverenja iz stava 1. ovog člana istekne tokom trajanja putovanja, uverenje ostaje na snazi do sledeće luke pristajanja u kojoj se nalazi zdravstvena ustanova ovlašćena za vršenje zdravstvenih pregleda pomoraca od strane države luke, ali najduže tri meseca.
 
-###### Član 83b – **Službeni glasnik RS, broj 18/2015
+###### Član 83b
 
 <a id="cl83b-st1"></a>Zdravstveni pregled lica koja na brodu rade na poslovima na kojima dolaze u dodir s namirnicama, odnosno pitkom vodom ili na poslovima pružanja higijenske ili zdravstvene nege koja u skladu sa odredbama zakona kojim se uređuje zaštita stanovništva od zaraznih bolesti, podležu zdravstvenom nadzoru, obavljaju se u skladu sa propisima kojima se uređuje zaštita stanovništva od zaraznih bolesti.
 
@@ -1338,7 +1336,7 @@ o pomorskoj plovidbi
 
 <a id="cl84v-st6"></a>Obrazac identifikacione karte pomorca izrađuje se u skladu sa standardima propisanim u Konvenciji o identifikacionoj karti pomoraca br. 185, kao i smernicama usvojenim od strane Međunarodne organizacije rada.
 
-###### Član 84g – **Službeni glasnik RS, broj 83/2018
+###### Član 84g
 
 <a id="cl84g-st1"></a>Lučka kapetanija Beograd rešenjem će odbiti zahtev za izdavanje identifikacione karte pomorca u sledećim slučajevima:
 
@@ -1438,7 +1436,7 @@ o pomorskoj plovidbi
 
 <a id="cl86-st8"></a>Član posade koji obavlja poslove vršenja straže koji ima zdravstvene probleme za koje lekar koji je ovlašćen da vrši zdravstvene preglede pomoraca potvrdi da su prouzrokovani obavljanjem noćnog rada premešta se, ako je to moguće, na dnevni rad za obavljanje poslova za koje ima ovlašćenje o osposobljenosti, odnosno posebnoj osposobljenosti.
 
-###### Član 87 – **Službeni glasnik RS, broj 18/2015
+###### Član 87
 
 <a id="cl87-st1"></a>U predelima vrlo gustog saobraćaja, u uslovima ograničene vidljivosti i u svim ostalim opasnim plovidbenim situacijama kad se upotrebljava uređaj za automatsku navigaciju treba da postoji mogućnost preuzimanja navigacije brodom od strane dežurnog oficira i navigatora.
 
@@ -1856,7 +1854,7 @@ o pomorskoj plovidbi
 - 2) najkasnije kada brod napusti prethodnu luku, ako je vreme putovanja kraće od 24 sata;
 - 3) ako luka pristajanja nije poznata ili je promenjena tokom putovanja, čim ti podaci budu poznati.
 
-###### Član 128 – **Službeni glasnik RS, broj 18/2015
+###### Član 128
 
 <a id="cl128-st1"></a>Brodar, plovidbeni agent ili zapovednik domaćeg broda dužan je da podatke iz člana 127. ovog zakona prijavi:
 

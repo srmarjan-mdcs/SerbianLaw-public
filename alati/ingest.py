@@ -59,6 +59,9 @@ NAPOMENA_RE = re.compile(r"^(?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\
 # napomena izdavača PIS-a („NAPOMENA IZDAVAČA: Prestao je da važi stav 1. …“, ponekad sa oznakom fusnote „1NAPOMENA…“)
 NAPOMENA_IZDAVACA_RE = re.compile(r"^\d*\**\s*NAPOMENA IZDAVAČA\s*:")
 # napomena spojena sa naslovom sledećeg člana: „Brisan je (vidi član 45. Zakona - 24/2018-95)Pravo na …“
+# fusnota PIS-a o izmeni („**Službeni glasnik RS, broj 24/2018“) na kraju člana; ispred sledećeg
+# člana ne sme postati njegov naslov
+FUSNOTA_GLASNIK_RE = re.compile(r"^\*+\s*Službeni (?:glasnik|list)\b[^*]*$")
 NAPOMENA_SPOJENA_RE = re.compile(r"^((?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\b[^()]*\([Vv]idi[^()]*\)\.?)\s*([A-ZČĆŠŽĐ].*)$")
 # oznaka opsega članova ispred napomene („Čl. 153-177đ“, „Čl. 178. do 182.“, „Čl. 28. i 29.“):
 # izdvaja se samo kad odmah iza nje sledi napomena
@@ -163,6 +166,10 @@ def parse(text: str) -> dict:
     for i, b in enumerate(blocks):
         if CLAN_RE.match(b):
             poslednji = CLAN_RE.match(b).group(1)
+        if (FUSNOTA_GLASNIK_RE.match(b) and poslednji is not None and i + 1 < len(blocks)
+                and CLAN_RE.match(blocks[i + 1])):
+            napomene.append({"posle_clana": poslednji, "tekst": b})
+            continue
         if NAPOMENA_RE.match(b) or NAPOMENA_IZDAVACA_RE.match(b) or (CLAN_OPSEG_RE.match(b) and i + 1 < len(blocks)
                                     and NAPOMENA_RE.match(blocks[i + 1])):
             napomene.append({"posle_clana": poslednji, "tekst": b})

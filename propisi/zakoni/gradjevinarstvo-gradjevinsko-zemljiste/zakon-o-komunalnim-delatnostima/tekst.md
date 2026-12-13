@@ -158,7 +158,7 @@ o komunalnim delatnostima
 
 <a id="cl9-st6"></a>Na postupak poveravanja obavljanja komunalne delatnosti čije se finansiranje obezbeđuje iz budžeta jedinice lokalne samouprave, odnosno čije se finansiranje obezbeđuje u celosti ili delimično naplatom naknade od korisnika komunalnih usluga, primenjuju se odredbe zakona kojima se uređuje javno-privatno partnerstvo i koncesije.
 
-###### Član 9a – **Službeni glasnik RS, broj 94/2024
+###### Član 9a
 
 <a id="cl9a-st1"></a>Izuzetno od člana 9. stav 1. ovog zakona, komunalna delatnost iz člana 2. stav 3. tačka 6a) ovog zakona ne poverava se, već je mogu obavljati samo privredni subjekti koji ispune propisane uslove.
 

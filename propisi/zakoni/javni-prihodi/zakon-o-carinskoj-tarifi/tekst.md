@@ -22,7 +22,7 @@ o Carinskoj tarifi
 
 <a id="cl2-st6"></a>Na robu iz ostalih zemalja primenjuju se stope predviđene u Carinskoj tarifi, uvećane za 70%.
 
-###### Član 3 – **Službeni glasnik RS, broj 5/2009
+###### Član 3
 
 <a id="cl3-st1"></a>Carinsku tarifu čini nomenklatura roba i stope, odnosno iznos carine propisane za pojedine robe navedene u toj nomenklaturi.
 

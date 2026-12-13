@@ -17,7 +17,7 @@ o izmirenju obaveza Savezne Republike Jugoslavije na ime članskog uloga u kapit
 - 1) 12.618.000 evra iz sredstava zajma po osnovu Zakona o potvrđivanju Sporazuma između Savezne vlade Savezne Republike Jugoslavije i Vlade Švajcarske Konfederacije u vezi sa finansiranjem upisa kapitala Savezne Republike Jugoslavije u Evropsku banku za obnovu i razvoj (“Službeni list – Međunarodni ugovori”, br. 3/2000*).
 - 2) 1.402.000 evra – iznos uplaćen po osnovu Zakona o načinu obezbeđivanja sredstava federacije na ime članskog uloga Socijalističke Federativne Republike Jugoslavije u osnivački kapital Evropske banke za obnovu i razvoj (“Službeni list SFRJ”, br. 18/91).
 
-###### Član 3 – *Službeni list SRJ, broj 3/2001
+###### Član 3
 
 <a id="cl3-st1"></a>Po ispunjenju obaveze iz člana 5. tačka 1. alineja prva sporazuma iz člana 2. ovog zakona, na zahtev funkcionera koji rukovodi saveznim organom uprave nadležnim za poslove finansija, Državni sekretarijat za ekonomske odnose Švajcarske Konfederacije izvršiće uplatu članskog uloga iz tačke 1. stav 2. člana 2. ovog zakona.
 

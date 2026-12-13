@@ -28,9 +28,7 @@ o stanovanju
 
 <a id="cl16-st8"></a>U slučaju da se ne može izvršiti fizička deoba stana u smislu stava 7. ovog člana, sustanar može da otkupi deo stana koji sam koristi. Delove stana koji se zajednički koriste, sustanar može da otkupi srazmerno veličini stana koji sam koristi, o čemu sa drugim sustanarom zaključuje sporazum.
 
-#### **Službeni glasnik RS, broj 33/1993
-
-###### Član 17 – ***Službeni glasnik RS, broj 16/1997
+###### Član 17 – **Službeni glasnik RS, broj 33/1993
 
 <a id="cl17-st1"></a>Od otkupa po odredbama ovog zakona izuzima se stan:
 
@@ -59,9 +57,7 @@ o stanovanju
 
 <a id="cl17-st10"></a>Zakupnine za stanove koji pripadaju zadužbini koja je obnovila rad u skladu sa zakonom uplaćuju se toj zadužbini.
 
-#### **Službeni glasnik RS, broj 16/1997
-
-###### Član 18 – ***Službeni glasnik RS, broj 46/1998
+###### Član 18 – **Službeni glasnik RS, broj 16/1997
 
 <a id="cl18-st1"></a>O otkupu stana zaključuje se ugovor koji sadrži naročito: ugovorne strane; vreme i mesto zaključenja ugovora; podatke o stanu koji je predmet ugovora; cenu; izjavu vlasnika da pristaje na uknjižbu; izjavu kupca da prihvata hipoteku; uslove, način i rokove izvršenja ugovora; razloge za raskid ugovora.
 
@@ -94,9 +90,7 @@ o stanovanju
 
 <a id="cl20-st6"></a>Na otkup stana po odredbama ovog zakona ne plaća se porez na promet nepokretnosti.
 
-#### **Službeni glasnik RS, broj 46/1994
-
-###### Član 21 – ***Službeni glasnik RS, broj 99/2011
+###### Član 21 – **Službeni glasnik RS, broj 46/1994
 
 <a id="cl21-st1"></a>Ugovorna cena stana dobija se kada se otkupna cena stana, utvrđena u smislu člana 20. ovog zakona, umanji na ime:
 
@@ -119,7 +113,7 @@ o stanovanju
 
 <a id="cl22-st3"></a>Pravo na dodatno umanjenje ugovorne cene stana od 50% imaju i lica čiji je član porodičnog domaćinstva poginuo kao borac u oružanim akcijama posle 17. avgusta 1990. godine.
 
-###### Član 23 – **Službeni glasnik RS, broj 84/1992
+###### Član 23
 
 <a id="cl23-st1"></a>Ako se dug otplaćuje u mesečnim ratama, one se utvrđuju tako što se ukupan iznos duga podeli brojem meseci u kojima se dug otplaćuje.
 
@@ -131,9 +125,9 @@ o stanovanju
 
 <a id="cl23-st5"></a>Podatke o prosečnoj mesečnoj zaradi u Republici utvrđuje Republički zavod za statistiku i objavljuje u „Službenom glasniku Republike Srbije".
 
-#### ***Službeni glasnik RS, broj 47/1994
+#### **Službeni glasnik RS, broj 46/1994
 
-###### Član 24 – ****Službeni glasnik RS, broj 99/2011
+###### Član 24 – ***Službeni glasnik RS, broj 47/1994
 
 <a id="cl24-st1"></a>Opština preko organa i organizacija koje ona odredi, vrši proveru zakonitog utvrđivanja otkupne cene stana u društvenoj i državnoj svojini na teritoriji opštine.
 

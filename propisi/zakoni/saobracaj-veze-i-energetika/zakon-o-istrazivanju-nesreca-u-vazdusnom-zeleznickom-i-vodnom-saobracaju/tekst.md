@@ -144,7 +144,7 @@ o istraživanju nesreća u vazdušnom, železničkom i vodnom saobraćaju
 
 <a id="cl5-st5"></a>Nadležni pravosudni organi koji vode istragu dostavljaju Centru spise i isprave, odnosno njihove kopije, potrebne za vođenje postupka istraživanja nesreća u vazdušnom, železničkom i vodnom saobraćaju, ako se time ne ometa istražni postupak u skladu sa zakonom kojim se uređuje krivični postupak.
 
-###### Član 6 – **Službeni glasnik RS, broj 35/2026
+###### Član 6
 
 <a id="cl6-st1"></a>Centrom rukovodi Glavni istražitelj koji ima položaj direktora posebne organizacije.
 
@@ -847,7 +847,7 @@ o istraživanju nesreća u vazdušnom, železničkom i vodnom saobraćaju
 
 <a id="cl51-st3"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u privrednom društvu ili drugom pravnom licu novčanom kaznom od 50.000 do 150.000 dinara.
 
-###### Član 52 – **Službeni glasnik RS, broj 35/2026
+###### Član 52
 
 <a id="cl52-st1"></a>Novčanom kaznom od 50.000 do 150.000 dinara kazniće se za prekršaj fizičko lice ako:
 

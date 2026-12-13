@@ -185,8 +185,23 @@ _SLOVO = "[а-шђјљњћџ]"  # slovna oznaka člana („Члан 12ђ.“)
 SPOJENI_CLAN_RE = re.compile(rf"(?<=\S)[ \t]+((?:Члан \d+{_SLOVO}?\.|Чл\. \d+{_SLOVO}?\.? (?:до|и|-|–) \d+{_SLOVO}?\.?)\**)[ \t]+")
 
 
+_GLASNIK_POCETAK = r"[„\"“]Службени (?:гласник|лист)"
+
+
+def razdvoji_zaglavlje(zaglavlje: str) -> str:
+    """Zaglavlje bez pasusa („Редакцијски пречишћен текст ЗАКОН о водама „Службени гласник РС“,
+    бр. … 2010. Уводна одредба“): naziv, glasnik i naslov ispred prvog člana u posebne redove."""
+    z = re.sub(r"(?<=\S)[ \t]+((?:УСТАВНИ )?ЗАКОН(?:ИК)?\b)", r"\n\1", zaglavlje)
+    z = re.sub(rf"^((?:УСТАВНИ )?ЗАКОН(?:ИК)?\b[^\n„\"“]*?)[ \t]+(?={_GLASNIK_POCETAK})", r"\1\n", z, flags=re.M)
+    # naslov odmah posle glasnika: „… 30 од 7. маја 2010. Уводна одредба“
+    return re.sub(rf"^({_GLASNIK_POCETAK}[^\n]*\d{{4}}\.)[ \t]+([А-ШЂЈЉЊЋЏ][^\n\d]*)$", r"\1\n\2", z, flags=re.M)
+
+
 def razdvoji_spojene_clanove(tekst: str) -> str:
-    return SPOJENI_CLAN_RE.sub(r"\n\1\n", tekst)
+    tekst = SPOJENI_CLAN_RE.sub(r"\n\1\n", tekst)
+    m = re.search(r"^Чл(?:ан|\.) \d", tekst, flags=re.M)
+    kraj = m.start() if m else len(tekst)
+    return razdvoji_zaglavlje(tekst[:kraj]) + tekst[kraj:]
 
 
 def uzorak(redovi: list[dict], n: int) -> list[dict]:

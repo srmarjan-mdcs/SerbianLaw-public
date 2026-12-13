@@ -603,7 +603,7 @@ o zaposlenima u autonomnim pokrajinama i jedinicama lokalne samouprave
 
 <a id="cl68-st2"></a>Za rad na poslovima u zvanju mlađeg referenta službenik mora da ima stečeno srednje obrazovanje u četvorogodišnjem trajanju i najmanje šest meseci radnog iskustva u struci.
 
-###### Član 68a – **Službeni glasnik RS, broj 92/2023
+###### Član 68a
 
 <a id="cl68a-st1"></a>Pod radnim iskustvom u struci u smislu odredaba ovog zakona podrazumeva se radno iskustvo na poslovima u okviru zahtevane vrste i stepena stručne spreme, odnosno obrazovanja koje se zahteva za radno mesto čije poslove službenik obavlja.
 

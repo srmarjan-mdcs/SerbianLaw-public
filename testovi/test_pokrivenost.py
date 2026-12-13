@@ -64,5 +64,15 @@ class SpojeniClanovi(unittest.TestCase):
         self.assertEqual(uvoz_zakona.razdvoji_spojene_clanove(t), t)
 
 
+
+class Zaglavlje(unittest.TestCase):
+    def test_naziv_glasnik_i_naslov_u_posebnim_redovima(self):
+        t = ("Редакцијски пречишћен текст ЗАКОН о обележавању дана жалости „Службени гласник РС“, бр. 101 од "
+             "21. новембра 2005, 30 од 7. маја 2010. Уводна одредба\nЧлан 1.\nТекст.")
+        self.assertEqual(uvoz_zakona.razdvoji_spojene_clanove(t).split("\n"), [
+            "Редакцијски пречишћен текст", "ЗАКОН о обележавању дана жалости",
+            "„Службени гласник РС“, бр. 101 од 21. новембра 2005, 30 од 7. маја 2010.",
+            "Уводна одредба", "Члан 1.", "Текст."])
+
 if __name__ == "__main__":
     unittest.main()

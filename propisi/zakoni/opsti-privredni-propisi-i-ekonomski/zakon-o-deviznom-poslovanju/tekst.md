@@ -176,7 +176,7 @@ o deviznom poslovanju
 
 <a id="cl7-st4"></a>Potraživanja i dugovanja koja su nastala po osnovu realizovanog spoljnotrgovinskog prometa robe i usluga rezidenta – javnog preduzeća i pravnog lica sa državnim kapitalom ili pravnog lica koje je u procesu restrukturiranja ili privatizacije mogu se prenositi, odnosno platiti ili naplatiti samo na osnovu ugovora, saglasnosti ili izjava zaključenih između svih učesnika u poslu, uz prethodno pribavljenu saglasnost Vlade, osim potraživanja i dugovanja rezidenta – pravnog lica koje je Republika osnovala posebnim zakonom radi finansiranja izvoza.
 
-###### Član 8 – **Službeni glasnik RS, broj 30/2018
+###### Član 8
 
 <a id="cl8-st1"></a>Rezident ne može izvršiti naplatu, plaćanje ili izdati nalog za plaćanje, odnosno izvršiti prenos nerezidentu, na osnovu ugovora u kojem nije navedena stvarna cena ili na osnovu neistinite isprave.
 
@@ -226,9 +226,7 @@ o deviznom poslovanju
 
 <a id="cl13-st6"></a>Narodna banka Srbije propisuje rokove i način izveštavanja o poslovima iz ovog člana.
 
-##### **Službeni glasnik RS, broj 119/2012
-
-###### Član 14 – ***Službeni glasnik RS, broj 30/2018
+###### Član 14 – **Službeni glasnik RS, broj 119/2012
 
 <a id="cl14-st1"></a>Nerezidenti mogu vršiti plaćanje i naplatu radi kupovine i prodaje u Republici dugoročnih dužničkih kao i vlasničkih hartija od vrednosti, u skladu sa zakonom koji uređuje tržište kapitala.
 
@@ -290,9 +288,7 @@ o deviznom poslovanju
 
 <a id="cl18-st13"></a>Nerezident može bez ograničenja davati garancije, jemstva i druga sredstva obezbeđenja u korist nerezidenta – kreditora po kreditima koje rezidenti uzimaju iz inostranstva.
 
-##### **Službeni glasnik RS, broj 119/2012
-
-###### Član 19 – ***Službeni glasnik RS, broj 30/2018
+###### Član 19 – **Službeni glasnik RS, broj 119/2012
 
 <a id="cl19-st1"></a>Za izvršavanje obaveza iz zaključenog ugovora o kreditnom poslu sa inostranstvom odgovoran je rezident koji zaključi ugovor, kao i rezident po čijem ovlašćenju i za čiji račun je ugovor zaključen, odnosno banka i rezident – pravno lice koje od tog rezidenta kupi potraživanje, odnosno preuzme dug prema nerezidentu po osnovu kreditnog posla sa inostranstvom.
 
@@ -310,7 +306,7 @@ o deviznom poslovanju
 
 <a id="cl20-st4"></a>Potraživanja i dugovanja koja su nastala po osnovu kreditnog posla sa inostranstvom rezidenta – javnog preduzeća i pravnog lica sa državnim kapitalom ili pravnog lica koje je u procesu restrukturiranja ili privatizacije mogu se prenositi, odnosno platiti ili naplatiti samo na osnovu ugovora, saglasnosti ili izjava zaključenih između svih učesnika u poslu, uz prethodno pribavljenu saglasnost Vlade, osim potraživanja i dugovanja rezidenta – pravnog lica koje je Republika osnovala posebnim zakonom radi finansiranja izvoza.
 
-###### Član 21 – **Službeni glasnik RS, broj 30/2018
+###### Član 21
 
 <a id="cl21-st1"></a>Finansijski krediti uzeti iz inostranstva mogu se koristiti za plaćanje uvoza robe i usluga i finansiranje izvođenja investicionih radova u inostranstvu, koje rezidenti zaključuju u okviru obavljanja svoje delatnosti, kao i za otplatu ranije korišćenih kredita iz inostranstva (refinansiranje).
 
@@ -416,9 +412,7 @@ o deviznom poslovanju
 
 <a id="cl32-st8"></a>Narodna banka Srbije propisuje bliže uslove i način obavljanja platnog prometa sa inostranstvom po tekućim i kapitalnim poslovima.
 
-##### **Službeni glasnik RS, broj 139/2014
-
-###### Član 33 – ***Službeni glasnik RS, broj 30/2018
+###### Član 33 – **Službeni glasnik RS, broj 139/2014
 
 <a id="cl33-st1"></a>Rezident može izvršiti naplatu, odnosno plaćanje i drugom nerezidentu, a ne nerezidentu kome duguje, odnosno od koga potražuje, po tekućem ili kapitalnom poslu, pod uslovom da je taj posao dozvoljen ovim zakonom.
 
@@ -432,9 +426,7 @@ o deviznom poslovanju
 
 <a id="cl33-st6"></a>Rezidenti su dužni da o promenama po kreditnim poslovima sa inostranstvom određenim u st. 1. i 2. ovog člana izveste Narodnu banku Srbije u skladu sa propisom donetim na osnovu člana 24. ovog zakona.
 
-##### **Službeni glasnik RS, broj 119/2012
-
-###### Član 34 – ***Službeni glasnik RS, broj 30/2018
+###### Član 34 – **Službeni glasnik RS, broj 119/2012
 
 <a id="cl34-st1"></a>Plaćanje, naplaćivanje i prenos između rezidenata i između rezidenata i nerezidenata u Republici se vrši u dinarima.
 
@@ -465,7 +457,7 @@ o deviznom poslovanju
 
 <a id="cl34-st9"></a>Narodna banka Srbije propisuje u kojim slučajevima i pod kojim uslovima se plaćanje, naplaćivanje, uplate i isplate mogu vršiti i u efektivnom stranom novcu.
 
-###### Član 35 – ***Službeni glasnik RS, broj 30/2018
+###### Član 35 – **Službeni glasnik RS, broj 119/2012
 
 <a id="cl35-st1"></a>Banka drži devize i kod druge banke, odnosno kod Narodne banke Srbije.
 
@@ -946,9 +938,9 @@ o deviznom poslovanju
 
 <a id="cl59-st6"></a>Za prekršaj iz st. 1. do 4. ovog člana može se izreći i viša kazna od propisane u skladu sa članom 39. stav 4. Zakona o prekršajima.
 
-##### ***Službeni glasnik RS, broj 30/2018
+##### **Službeni glasnik RS, broj 119/2012
 
-###### Član 60 – ****Službeni glasnik RS, broj 19/2025
+###### Član 60 – ***Službeni glasnik RS, broj 30/2018
 
 ###### Član 61
 
@@ -997,9 +989,7 @@ o deviznom poslovanju
 
 <a id="cl61-st2"></a>Za prekršaj iz stava 1. ovog člana može se izreći i viša kazna od propisane u skladu sa članom 39. stav 4. Zakona o prekršajima.
 
-##### **Službeni glasnik RS, broj 30/2018
-
-###### Član 62 – ***Službeni glasnik RS, broj 19/2025
+###### Član 62 – **Službeni glasnik RS, broj 30/2018
 
 <a id="cl62-st1"></a>Novčanom kaznom od 5.000 do 150.000 dinara kazniće se za prekršaj rezident – fizičko lice:
 
@@ -1035,7 +1025,7 @@ o deviznom poslovanju
 - 29) ako postupa suprotno merama iz člana 42. ovog zakona;
 - 30) ako postupi suprotno članu 49a stav 3. ovog zakona.
 
-###### Član 62a – **Službeni glasnik RS, broj 30/2018
+###### Član 62a
 
 ###### Član 63
 
@@ -1061,7 +1051,7 @@ o deviznom poslovanju
 - 18) ako postupi suprotno merama iz člana 42. ovog zakona;
 - 19) ako postupi suprotno članu 49a stav 3. ovog zakona.
 
-###### Član 64 – **Službeni glasnik RS, broj 30/2018
+###### Član 64
 
 <a id="cl64-st1"></a>Za prekršaj iz čl. 59. do 63. ovog zakona, pored novčane kazne, izreći će se i zaštitna mera oduzimanja predmeta koji su upotrebljeni ili su bili namenjeni za izvršenje prekršaja ili su nastali izvršenjem prekršaja.
 

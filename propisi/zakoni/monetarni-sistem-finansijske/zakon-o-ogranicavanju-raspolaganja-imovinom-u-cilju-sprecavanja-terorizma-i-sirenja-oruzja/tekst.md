@@ -103,7 +103,7 @@ o ograničavanju raspolaganja imovinom u cilju sprečavanja terorizma i širenja
 
 <a id="cl6-st4"></a>Rešenje o stavljanju na listu označenih lica, doneto na osnovu obrazloženog zahteva strane države, dostavlja se označenom licu, u skladu sa zakonom.
 
-###### Član 6a – **Službeni glasnik RS, broj 41/2018
+###### Član 6a
 
 <a id="cl6a-st1"></a>Rešenje o stavljanju na listu iz čl. 5. i 6. ovog zakona objavljuje se u „Službenom glasniku Republike Srbije”, kao i na zvaničnim internet stranicama Uprave i ministarstva nadležnog za unutrašnje poslove.
 

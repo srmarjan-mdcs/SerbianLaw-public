@@ -1,6 +1,8 @@
 Redakcijski prečišćen tekst
 
-ZAKON o izbeglicama „Službeni glasnik RS" broj 18 od 4. aprila 1992, "Službeni list SRJ" broj 42 od 2. avgusta 2002 - SUS, "Službeni glasnik RS", br. 30 od 7. maja 2010, 107 od 9. novembra 2012 - dr. zakon
+ZAKON o izbeglicama
+
+„Službeni glasnik RS" broj 18 od 4. aprila 1992, "Službeni list SRJ" broj 42 od 2. avgusta 2002 - SUS, "Službeni glasnik RS", br. 30 od 7. maja 2010, 107 od 9. novembra 2012 - dr. zakon
 
 ###### Član 1
 
@@ -10,7 +12,7 @@ ZAKON o izbeglicama „Službeni glasnik RS" broj 18 od 4. aprila 1992, "Službe
 
 <a id="cl2-st1"></a>Zbrinjavanje izbeglica obuhvata organizovani prihvat, privremeni smeštaj, pomoć u ishrani, ** materijalnu i drugu pomoć. Izbeglice imaju pravo na zdravstvenu i socijalnu zaštitu,** zapošljavanje i školovanje, u skladu sa zakonom, i podležu * odnosno radnoj obavezi pod istim uslovima kao i građani Republike Srbije. Prava i obaveze iz st. 1. i 2. ovog člana izbeglice ostvaruju prema svom boravištu u Republici Srbiji. Način i obim zbrinjavanja izbeglica propisuje Vlada Republike Srbije (u daljem tekstu: Vlada). *Službeni list SRJ, broj 42/2002 (Odluka SUS)
 
-###### Član 3 – **Službeni glasnik RS, broj 30/2010
+###### Član 3
 
 <a id="cl3-st1"></a>Nadležni organ u Republici Srbiji, autonomnoj pokrajini i jedinici lokalne samouprave, obezbeđuje zbrinjavanje i pruža pomoć u integraciji i povratku izbeglica*. Neposrednu pomoć izbeglicama mogu pružati organizacija Crvenog krsta, druge humanitarne, verske i druge organizacije, udruženja i građani *. *Službeni glasnik RS, broj 30/2010
 

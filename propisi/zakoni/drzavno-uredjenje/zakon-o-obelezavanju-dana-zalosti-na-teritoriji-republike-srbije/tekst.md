@@ -1,6 +1,10 @@
-#### Redakcijski prečišćen tekst
+Redakcijski prečišćen tekst
 
-###### Član 1 – ZAKON o obeležavanju dana žalosti na teritoriji Republike Srbije „Službeni glasnik RS“, br. 101 od 21. novembra 2005, 30 od 7. maja 2010. Uvodna odredba
+ZAKON o obeležavanju dana žalosti na teritoriji Republike Srbije
+
+„Službeni glasnik RS“, br. 101 od 21. novembra 2005, 30 od 7. maja 2010.
+
+###### Član 1 – Uvodna odredba
 
 <a id="cl1-st1"></a>Ovim zakonom uređuju se uslovi i način obeležavanja dana žalosti na teritoriji Republike Srbije, obaveze državnih organa i organizacija, organa teritorijalne autonomije i lokalne samouprave, javnih ustanova i javnih preduzeća koje oni osnivaju, organizacija kojima je zakonom povereno vršenje poslova državne uprave kao upravnih ovlašćenja (u daljem tekstu: organi i organizacije), obaveze drugih pravnih i fizičkih lica, kao i sankcije za nepoštovanje utvrđenih obaveza u pogledu obeležavanja dana žalosti. Proglašenje dana žalosti
 

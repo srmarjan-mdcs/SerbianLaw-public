@@ -66,7 +66,7 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl4-st5"></a>Uz rešenje o upisu nacionalnom savetu dostavlja se jedan primerak statuta koji Ministarstvo overava svojim pečatom i potpisom ovlašćenog državnog službenika, čime se potvrđuje njegova istovetnost sa primerkom statuta koji se čuva u Ministarstvu.
 
-###### Član 4a – **Službeni glasnik RS, broj 47/2018
+###### Član 4a
 
 <a id="cl4a-st1"></a>Nacionalni savet dužan je da podnese prijavu za upis promena podataka koji su upisani u Registar u roku od deset dana od promene.
 
@@ -89,7 +89,7 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl4b-st5"></a>Nacionalna manjina čiji je nacionalni savet brisan iz Registra ima pravo da bira novi nacionalni savet, na dan kada se održavaju izbori za članove svih nacionalnih saveta.
 
-###### Član 4v – **Službeni glasnik RS, broj 47/2018
+###### Član 4v
 
 <a id="cl4v-st1"></a>Ministarstvo dostavlja pokrajinskom organu uprave u čijem delokrugu su poslovi manjinskih prava rešenja o upisu u Registar, rešenja kojima se odlučuje o prijavi za upis promena u Registru i rešenja o brisanju iz Registra, za nacionalne savete koji imaju registrovano sedište na teritoriji Autonomne pokrajine Vojvodine.
 
@@ -160,7 +160,7 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl7-st8"></a>U odbore za obrazovanje, kulturu, obaveštavanje i službenu upotrebu jezika i pisma nacionalni savet može da izabere i stručnjake koji poseduju odgovarajuće znanje i iskustvo u oblasti za koju se odbori obrazuju, a koji ne moraju biti članovi nacionalnog saveta. Odbori daju stručna mišljenja, predloge i izrađuju analize za potrebe nacionalnog saveta.
 
-###### Član 7a – **Službeni glasnik RS, broj 47/2018
+###### Član 7a
 
 <a id="cl7a-st1"></a>Predsednik nacionalnog saveta i član izvršnog odbora ne može biti član rukovodećih organa političke stranke kao što su predsednik, predsedništvo, izvršni odbor i sl.
 
@@ -188,7 +188,7 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl8-st5"></a>Ostale odluke nacionalni savet donosi većinom glasova prisutnih članova.
 
-###### Član 8a – **Službeni glasnik RS, broj 47/2018
+###### Član 8a
 
 <a id="cl8a-st1"></a>Rad nacionalnog saveta je javan.
 
@@ -667,7 +667,7 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl48-st8"></a>O svakoj promeni koja se vrši na osnovu podataka iz stava 6. ovog člana donosi se rešenje.
 
-###### Član 49 – **Službeni glasnik RS, broj 47/2018
+###### Član 49
 
 ###### Član 50
 
@@ -689,7 +689,7 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl52-st4"></a>Zahtev za upis u poseban birački spisak pripadnik nacionalne manjine podnosi organu uprave jedinice lokalne samouprave prema mestu prebivališta, odnosno mestu boravišta za interno raseljena lica, u pisanoj formi, na posebnom obrascu koji propisuje ministar i svojeručno ga potpisuje.
 
-###### Član 53 – **Službeni glasnik RS, broj 47/2018
+###### Član 53
 
 <a id="cl53-st1"></a>Brisanje iz posebnog biračkog spiska vrši se po službenoj dužnosti ili na zahtev.
 
@@ -697,7 +697,7 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl53-st3"></a>Birač podnosi zahtev za brisanje iz posebnog biračkog spiska organu uprave jedinice lokalne samouprave prema mestu prebivališta, odnosno mestu boravišta za interno raseljena lica, na posebnom obrascu koji propisuje ministar, i svojeručno ga potpisuje.
 
-###### Član 54 – **Službeni glasnik RS, broj 47/2018
+###### Član 54
 
 ###### Član 55
 

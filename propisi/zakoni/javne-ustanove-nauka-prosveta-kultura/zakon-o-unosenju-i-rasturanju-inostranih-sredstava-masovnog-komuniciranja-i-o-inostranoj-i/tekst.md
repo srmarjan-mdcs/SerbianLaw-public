@@ -115,7 +115,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl13-st3"></a>Uslove i način korišćenja unesenih inostranih štampanih stvari iz stava 2. ovog člana, kao i korišćenje i objavljivanje rezultata dobijenih na osnovu proučavanja takvih inostranih štampanih stvari, državni organi, naučne i arhivske ustanove regulišu opštim aktom.
 
-###### Član 14 – * Službeni list SFRJ, broj 74/1987
+###### Član 14
 
 <a id="cl14-st1"></a>Inostrana štampana stvar oduzeće se bez naknade:
 
@@ -216,7 +216,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl28-st4"></a>Rešenje o zahtevu za registrovanje iz stava 3. ovog člana donosi se po slobodnoj oceni i ne obrazlaže se.
 
-###### Član 29 – * Službeni list SFRJ, broj 74/1987
+###### Član 29
 
 <a id="cl29-st1"></a>Na zahtev inostrane novinske agencije, odnosno inostrane periodične publikacije, mogu se kao njihovi stalni dopisnici u Jugoslaviji registrovati i njihovi dopisnici u nekoj drugoj zemlji koji s vremena na vreme borave u Jugoslaviji radi obavljanja informativne delatnosti.
 
@@ -257,7 +257,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl33-st3"></a>U zahtevu iz stava 2. ovog člana moraju se navesti i promene podataka navedenih u zahtevu za registrovanje inostranog dopisništva, odnosno stalnog inostranog dopisnika (član 31), koje su u međuvremenu nastale.
 
-###### Član 34 – * Službeni list SFRJ, broj 74/1987
+###### Član 34
 
 <a id="cl34-st1"></a>Registrovani stalni inostrani dopisnici imaju, radi vršenja svoje informativne delatnosti, pogodnosti određene saveznim zakonom ili propisom donesenim na osnovu saveznog zakona, u skladu sa načelom reciprociteta.
 
@@ -269,7 +269,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl34-st5"></a>Stalni inostrani dopisnik koji prestane da obavlja poslove inostranog dopisnika u Jugoslaviji dužan je da saveznom organu uprave nadležnom za poslove informacija* vrati legitimaciju u roku od 3 dana od dana prestanka obavljanja poslova inostranog dopisnika u Jugoslaviji.
 
-###### Član 35 – * Službeni list SFRJ, broj 74/1987
+###### Član 35
 
 <a id="cl35-st1"></a>Inostrana novinska agencija i inostrana periodična publikacija dužne su da o svakoj promeni rukovodioca inostranog dopisništva obaveste savezni organ uprave nadležan za poslove informacija* u roku od 8 dana od dana nastale promene.
 
@@ -277,7 +277,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl35-st3"></a>Po odredbi stava 2. ovog člana dužni su da postupe i ostali stalni inostrani dopisnici koji se registruju po odredbama ovog zakona.
 
-###### Član 36 – * Službeni list SFRJ, broj 74/1987
+###### Član 36
 
 <a id="cl36-st1"></a>Inostrani dopisnici imaju pravo da iz Jugoslavije šalju informacije svojim novinskim agencijama, odnosno periodičnim publikacijama, bez ikakve prijave ili odobrenja.
 
@@ -289,13 +289,13 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl37-st1"></a>Savezni organ uprave nadležan za poslove informacija,* u okviru svog delokruga, stara se da se stalnim i privremenim inostranim dopisnicima olakša pristup izvorima informacija i pruža im potrebnu pomoć u radu.
 
-###### Član 38 – * Službeni list SFRJ, broj 74/1987
+###### Član 38
 
 <a id="cl38-st1"></a>Savezni organ uprave nadležan za poslove informacija* može iz svog registra brisati inostrano dopisništvo, odnosno stalnog inostranog dopisnika, ako se ne pridržava važećih propisa ili normi o obavljanju informativne delatnosti (član 2).
 
 <a id="cl38-st2"></a>Stalni inostrani dopisnik brisaće se iz registra ako u Jugoslaviji bude osuđen na bezuslovnu kaznu zatvora preko šest meseci ili kaznu strogog zatvora, ili ako mu bude uskraćeno pravo daljeg boravka u Jugoslaviji.
 
-###### Član 39 – * Službeni list SFRJ, broj 74/1987
+###### Član 39
 
 <a id="cl39-st1"></a>Odredbe člana 28, člana 31. st. 2. i 4, čl. 32. i 33, člana 35. st. 2. i 3, čl. 36, 37. i 38. ovog zakona važe i za saradnike inostranih novinskih agencija i inostranih periodičnih publikacija (član 27. stav 2).
 
@@ -315,7 +315,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl42-st1"></a>Inostrane informativne ustanove ne mogu vršiti informativnu delatnost pre nego što se registruju kod saveznog organa uprave nadležnog za poslove informacija.*
 
-###### Član 43 – * Službeni list SFRJ, broj 74/1987
+###### Član 43
 
 <a id="cl43-st1"></a>Zahtev za registrovanje inostrane informativne ustanove mora da sadrži sledeće podatke:
 
@@ -339,7 +339,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl45-st3"></a>Donošenjem rešenja iz stava 1. ovog člana inostrana informativna ustanova stiče pravo da vrši delatnost u Jugoslaviji.
 
-###### Član 46 – * Službeni list SFRJ, broj 74/1987
+###### Član 46
 
 <a id="cl46-st1"></a>Registrovanje inostrane informativne ustanove odbiće se ako ustanova ne ispunjava uslove predviđene ovim zakonom, drugim propisom koji važi na teritoriji na kojoj ustanova namerava da obavlja svoju delatnost, odnosno međunarodnim ugovorom.
 
@@ -349,7 +349,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl47-st2"></a>Osnivač inostrane informativne ustanove dužan je da saveznom organu uprave nadležnom za poslove informacija* prijavi prestanak rada ustanove.
 
-###### Član 48 – * Službeni list SFRJ, broj 74/1987
+###### Član 48
 
 <a id="cl48-st1"></a>Inostrana informativna ustanova je građansko pravno lice.
 
@@ -367,7 +367,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl49-st5"></a>Rukovodiocu inostrane informativne ustanove, njegovim zamenicima i pomoćnicima izdaje se legitimacija shodno odredbama člana 34. ovog zakona. U pogledu izdavanja i vraćanja legitimacija shodno se primenjuju odredbe člana 34. ovog zakona.
 
-###### Član 50 – * Službeni list SFRJ, broj 74/1987
+###### Član 50
 
 <a id="cl50-st1"></a>Inostrana informativna ustanova ne može biti smeštena u zgradi diplomatskog ili konzularnog predstavništva inostrane države, niti u stambenim prostorijama lica koja uživaju diplomatski imunitet.
 
@@ -420,7 +420,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 - 1) ako se u obavljanju svoje delatnosti ne pridržava važećih propisa ili normi o obavljanju informativne delatnosti ili međunarodnog ugovora, odnosno ugovora zaključenog sa međunarodnom organizacijom (član 2);
 - 2) ako inostrana država kojoj pripada ustanova ograniči ili zabrani rad jugoslovenskoj informativnoj ustanovi na svojoj teritoriji protivno odredbama zaključenog međunarodnog ugovora.
 
-###### Član 58 – * Službeni list SFRJ, broj 74/1987
+###### Član 58
 
 <a id="cl58-st1"></a>Odredbe ovog zakona koje se odnose na inostrane informativne ustanove shodno se primenjuju i na inostrane turističko-informativne ustanove koje se osnivaju na osnovu ugovora zaključenog između Jugoslavije i inostrane države.
 
@@ -484,7 +484,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl65-st1"></a>Ko protivno zabrani, izrečenoj izvršnim rešenjem prema odredbi člana 59. ovog zakona, unese ili rastura inostranu štampanu stvar, unese ili javno prikaže inostrani film, emituje putem radija ili televizije inostrani film ili drugi inostrani videomaterijal ili auditivni materijal, unese ili rastura ili javno reprodukuje inostrane dijapozitive, fonograme, videograme ili druga slična sredstva, unese ili rastura inostrani film za privatno prikazivanje, unese ili rastura ili javno upotrebi značke ili druge predmete inostranog porekla, kazniće se za krivično delo zatvorom od tri meseca do tri godine.*
 
-###### Član 66 – * Službeni list SFRJ, broj 74/1987
+###### Član 66
 
 <a id="cl66-st1"></a>Novčanom kaznom od 1.500 do 150.000 novih dinara* kazniće se za prekršaj organizacija udruženog rada ili drugo pravno lice:
 
@@ -503,9 +503,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl66-st3"></a>Pojedinac koji učini prekršaj iz stava 1. ovog člana kazniće se novčanom kaznom od 900 do 9.000 novih dinara* ili kaznom zatvora do dva meseca.
 
-#### *Službeni list SRJ, broj 28/1996
-
-###### Član 67 – ** Službeni list SFRJ, broj 74/1987
+###### Član 67 – *Službeni list SRJ, broj 28/1996
 
 <a id="cl67-st1"></a>Novčanom kaznom od 900 do 9.000 novih dinara* kazniće se za prekršaj pojedinac:
 
@@ -515,7 +513,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 - 4) ako obavlja poslove za inostranu informativnu ustanovu pre nego što je registrovan kod nadležnog organa (član 49. stav 3), ili ako u određenom roku posle prestanka obavljanja poslova za inostranu informativnu ustanovu ne vrati legitimaciju nadležnom organu (član 49. stav 5);
 - 5) ako kao rukovodilac inostranog dopisništva određenom organu, na njegov zahtev, u ostavljenom roku, ne dostavi podatke i obaveštenja o delatnosti inostranog dopisništva, ili ako spreči ili omete određeni organ u vršenju neposrednog uvida u njegove prostorije, knjige ili drugu dokumentaciju o materijalnom ili finansijskom poslovanju ili brojnom stanju osoblja (član 64. stav 3).
 
-###### Član 68 – *Službeni list SRJ, broj 28/1996
+###### Član 68
 
 <a id="cl68-st1"></a>Novčanom kaznom od 1.500 do 150.000 novih dinara* kazniće se za prekršaj inostrana informativna ustanova:
 
@@ -533,7 +531,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl68-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u inostranoj informativnoj ustanovi novčanom kaznom od 900 do 9.000 novih dinara.*
 
-###### Član 69 – *Službeni list SRJ, broj 28/1996
+###### Član 69
 
 <a id="cl69-st1"></a>Inostrana turističko-informativna ustanova koja u vezi sa svojom delatnošću učini prekršaj iz člana 68. stav 1. ovog zakona kazniće se za prekršaj novčanom kaznom od 1.500 do 150.000 novih dinara*, a odgovorno lice u inostranoj turističko-informativnoj ustanovi – novčanom kaznom od 900 do 9.000 novih dinara.*
 

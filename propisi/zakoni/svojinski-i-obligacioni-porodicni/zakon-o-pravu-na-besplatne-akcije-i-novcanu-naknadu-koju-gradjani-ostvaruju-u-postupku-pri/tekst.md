@@ -124,7 +124,7 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl10v-st5"></a>Ukupna imovina Fonda iz st. 1. i 2. ovog člana iskazuje se u akcijama Fonda koje se bez naknade prenose nosiocima prava.*
 
-###### Član 10g – **Službeni glasnik RS, broj 115/2014
+###### Član 10g
 
 <a id="cl10g-st1"></a>Vrednost imovine Fonda iz člana 10v stav 1. ovog zakona utvrđuje se na osnovu tržišne, odnosno nominalne, vrednosti akcija ili računovodstvene vrednosti akcija kada su izdate bez nominalne vrednosti i računovodstvene vrednosti udela koje su unete u Fond.*
 
@@ -263,7 +263,7 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl18-st1"></a>Fond izdaje akcije (u daljem tekstu: akcije Fonda) koje se bez naknade prenose licima koja su upisana u evidenciju nosilaca prava, koju vodi* ministarstvo nadležno za poslove privatizacije** kao javnu i elektronsku bazu podataka.*
 
-###### Član 18a – **Službeni glasnik RS, broj 112/2015
+###### Član 18a
 
 <a id="cl18a-st1"></a>Pored akcija Fonda iz člana 18. ovog zakona, nosioci prava ostvaruju pravo i na podelu akcija bez naknade u sledećim javnim preduzećima i privrednim društvima sa učešćem državnog kapitala odnosno privrednim društvima koja obavljaju delatnost od opšteg interesa:*
 
@@ -287,7 +287,7 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl19a-st2"></a>Akcije Fonda koje se prenose nosiocima prava su obične akcije, iste nominalne vrednosti, glase na ime i imaju pravo glasa, koje ostvaruje Republika Srbija preko* ministarstva nadležnog za poslove privatizacije**.*
 
-###### Član 19b – **Službeni glasnik RS, broj 112/2015
+###### Član 19b
 
 <a id="cl19b-st1"></a>Kada se imovina Fonda poveća novim akcijama odnosno udelima, Fond izdaje novu emisiju običnih akcija.*
 
@@ -305,7 +305,7 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl19v-st3"></a>Vlada bliže uređuje postupak i način na koji zakoniti imalac akcije Fonda daje nalog brokeru da sprovede prvu prodaju akcija*,**.*
 
-###### Član 19g – **Službeni glasnik RS, broj 115/2014
+###### Član 19g
 
 ###### Član 20 – Poreski tretman sticanja i prve prodaje besplatnih akcija
 

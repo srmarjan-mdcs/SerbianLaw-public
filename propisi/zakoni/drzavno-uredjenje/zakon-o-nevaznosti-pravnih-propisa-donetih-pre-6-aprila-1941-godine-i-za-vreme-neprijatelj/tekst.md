@@ -72,7 +72,7 @@ o nevažnosti pravnih propisa donetih pre 6. aprila 1941. godine i za vreme nepr
 
 <a id="cl11-st3"></a>Javni tužilac može po ovakvim disciplinskim krivicama kojima su povređeni propisi doneti pre 6. aprila 1941. godine u pogledu imovinskih interesa države staviti predlog za ponovno pokretanje disciplinskog postupka.
 
-###### Član 12 – *Službeni list FNRJ, broj 105/1946
+###### Član 12
 
 <a id="cl12-st1"></a>Ovaj zakon stupa na snagu osmog dana po objavljivanju u "Službenom listu Federativne Narodne Republike Jugoslavije".
 

@@ -32,7 +32,7 @@ o reproduktivnom materijalu šumskog drveća
 
 <a id="cl4-st5"></a>Odredbe ovog zakona, osim odredaba čl. 16, 34a i 36. ne odnose se na reproduktivni materijal ukrasnog drveća i žbunja.
 
-###### Član 5 – **Službeni glasnik RS, broj 19/2025
+###### Član 5
 
 <a id="cl5-st1"></a>Pojedini izrazi, upotrebljeni u ovom zakonu, imaju sledeće značenje:
 
@@ -185,7 +185,7 @@ o reproduktivnom materijalu šumskog drveća
 
 <a id="cl15-st4"></a>Ispunjenost uslova iz stava 1. ovog člana utvrđuje ministar.
 
-###### Član 16 – **Službeni glasnik RS, broj 19/2025
+###### Član 16
 
 <a id="cl16-st1"></a>Ministarstvo ustanovljava i vodi registar matičnjaka, šumskih rasadnika i rasadnika ukrasnog drveća i žbunja.
 
@@ -201,7 +201,7 @@ o reproduktivnom materijalu šumskog drveća
 
 - 2) nije podneo prijavu za kontrolu proizvodnje u periodu od najmanje dve godine.
 
-###### Član 17 – **Službeni glasnik RS, broj 19/2025
+###### Član 17
 
 <a id="cl17-st1"></a>Proizvođač reproduktivnog materijala je dužan da vodi knjigu evidencije reproduktivnog materijala.
 
@@ -247,7 +247,7 @@ o reproduktivnom materijalu šumskog drveća
 
 <a id="cl22-st6"></a>Ministarstvo izdaje uverenje o poreklu iz stava 1. ovog člana u roku od 15 dana od dana prijema urednog zahteva.
 
-###### Član 23 – **Službeni glasnik RS, broj 19/2025
+###### Član 23
 
 <a id="cl23-st1"></a>Ministar bliže propisuje: način i postupak vršenja kontrole proizvodnje, obrazac prijave za kontrolu proizvodnje, obrazac zapisnika o kontroli u toku procesa proizvodnje i obrazac uverenja o poreklu reproduktivnog materijala.
 
@@ -327,7 +327,7 @@ o reproduktivnom materijalu šumskog drveća
 
 <a id="cl31-st3"></a>Ministar bliže propisuje uslove koje treba da ispuni preduzeće, odnosno drugo pravno lice iz stava 1. ovog člana.
 
-###### Član 32 – **Službeni glasnik RS, broj 19/2025
+###### Član 32
 
 <a id="cl32-st1"></a>Za dorađen reproduktivni materijal koji ispunjava propisane norme kvaliteta, preduzeće, odnosno drugo pravno lice iz člana 30. ovog zakona izdaje deklaraciju o kvalitetu reproduktivnog materijala.
 
@@ -387,7 +387,7 @@ o reproduktivnom materijalu šumskog drveća
 
 <a id="cl37a-st6"></a>Ministar bliže određuje količine semena koje se za pojedine vrste šumskog drveća smatraju malim.
 
-###### Član 38 – **Službeni glasnik RS, broj 19/2025
+###### Član 38
 
 <a id="cl38-st1"></a>Na ambalažu pošiljke reproduktivnog materijala proizvođač, odnosno dorađivač reproduktivnog materijala stavlja etiketu koja sadrži podatke o:
 
@@ -423,7 +423,7 @@ o reproduktivnom materijalu šumskog drveća
 
 <a id="cl38-st5"></a>U slučaju reproduktivnog materijala kategorije „testiranoˮ, čiji je polazni materijal uslovno priznat u skladu sa propisima donetim na osnovu ovog zakona, na etiketi mora biti naznačeno „uslovno priznatoˮ.
 
-###### Član 38a – **Službeni glasnik RS, broj 19/2025
+###### Član 38a
 
 <a id="cl38a-st1"></a>Proizvođač, odnosno dobavljač dužan je da vodi i čuva evidenciju o izdatim etiketama iz člana 38. ovog zakona najmanje pet godina
 
@@ -538,7 +538,7 @@ o reproduktivnom materijalu šumskog drveća
 
 <a id="cl48-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se novčanom kaznom od 5.000 do 50.000 dinara i odgovorno lice u preduzeću ili drugom pravnom licu.
 
-###### Član 49 – **Službeni glasnik RS, broj 19/2025
+###### Član 49
 
 <a id="cl49-st1"></a>Novčanom kaznom od 5.000 do 500.000 dinara kazniće se za prekršaj preduzetnik, ako:
 
@@ -565,7 +565,7 @@ o reproduktivnom materijalu šumskog drveća
 - 13a) ne vodi i ne čuva evidenciju o izdatim etiketama iz člana 38. ovog zakona najmanje pet godina (član 38a);*
 - 14) postupi suprotno odredbi člana 40. stav 1. ovog zakona.
 
-###### Član 49a – **Službeni glasnik RS, broj 19/2025
+###### Član 49a
 
 <a id="cl49a-st1"></a>Novčanom kaznom od 5.000 do 50.000 dinara kazniće se za prekršaj fizičko lice, ako:
 

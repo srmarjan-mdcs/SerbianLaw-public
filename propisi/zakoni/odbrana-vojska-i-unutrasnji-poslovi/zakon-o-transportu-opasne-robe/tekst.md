@@ -799,7 +799,7 @@ o transportu opasne robe
 
 <a id="cl36-st7"></a>Ministarstvo uspostavlja i vodi registar imenovanih savetnika za bezbednost kod učesnika u transportu opasne robe u elektronskoj formi. Registar sadrži kontakt podatke savetnika, broj sertifikata, vid saobraćaja i rok važenja sertifikata.
 
-###### Član 37 – **Službeni glasnik RS, broj 35/2026
+###### Član 37
 
 <a id="cl37-st1"></a>Savetnik za bezbednost je dužan da izvršava obaveze iz odeljka 1.8.3 ADR/RID/ADN.
 
@@ -1018,7 +1018,7 @@ o transportu opasne robe
 
 <a id="cl43-st20"></a>Odobrenje iz stava 19. ovog člana je konačno u upravnom postupku i izdaje se na period od najduže pet godina.
 
-###### Član 44 – **Službeni glasnik RS, broj 35/2026
+###### Član 44
 
 <a id="cl44-st1"></a>Vozilom za transport opasne robe upravlja vozač koji:
 
@@ -1182,7 +1182,7 @@ o transportu opasne robe
 
 <a id="cl54-st18"></a>Na postupak izdavanja, produženja i oduzimanja ADN sertifikata o odobrenju za brod, kao i kontrole broda, koji nisu uređeni ovim zakonom, shodno se primenjuju odredbe poglavlja 1.16 ADN.
 
-###### Član 55 – **Službeni glasnik RS, broj 35/2026
+###### Član 55
 
 <a id="cl55-st1"></a>Ovlašćivanje iz člana 54. stav 3. ovog zakona vrši se priznavanjem klasifikacionog društva koje vrši ministarstvo u skladu sa odredbama zakona kojim se uređuju plovidba i luke na unutrašnjim vodama.
 
@@ -1406,7 +1406,7 @@ o transportu opasne robe
 
 <a id="cl68-st3"></a>Pored kazne za privredni prestup iz stava 1. ovog člana, pravnom licu – učesniku u transportu, za privredni prestup kojim se prouzrokuje opasnost I kategorije u skladu sa članom 9. stav 1. tačka 1) ovog zakona, izriče se zaštitna mera zabrana pravnom licu da se bavi određenom privrednom delatnošću – zabrana obavljanja delatnosti transporta opasne robe u trajanju od šest meseci, računajući od dana pravosnažnosti presude kojom je utvrđena njegova odgovornost za prouzrokovanje opasnosti I kategorije.
 
-###### Član 69 – **Službeni glasnik RS, broj 35/2026
+###### Član 69
 
 <a id="cl69-st1"></a>Novčanom kaznom od 300.000 do 3.000.000 dinara kazniće se za privredni prestup pravno lice – proizvođač ambalaže, pokretne opreme pod pritiskom, odnosno cisterne, kao i imenovano telo:
 
@@ -1455,7 +1455,7 @@ o transportu opasne robe
 
 <a id="cl70-st3"></a>Za radnje iz stava 1. ovog člana kazniće se preduzetnik novčanom kaznom od 20.000 do 500.000 dinara.
 
-###### Član 71 – **Službeni glasnik RS, broj 35/2026
+###### Član 71
 
 <a id="cl71-st1"></a>Novčanom kaznom od 100.000 do 2.000.000 dinara kazniće se za prekršaj pravno lice – imenovano telo i proizvođač ambalaže, posude, IBC ili velike ambalaže, odnosno centar za obuku:
 

@@ -12,7 +12,7 @@ o rokovima izmirenja novčanih obaveza u komercijalnim transakcijama
 
 <a id="cl1-st3"></a>Odredbe ovog zakona ne primenjuju se na privredne subjekte nad kojima je otvoren postupak stečaja, u skladu sa zakonom kojim se uređuje stečaj, a u komercijalnim transakcijama u kojima su ovi privredni subjekti dužnici.
 
-###### Član 2 – **Službeni glasnik RS, broj 138/2022
+###### Član 2
 
 <a id="cl2-st1"></a>Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeće značenje:
 
@@ -29,9 +29,9 @@ o rokovima izmirenja novčanih obaveza u komercijalnim transakcijama
 - 10) sistem elektronskih faktura ima značenje utvrđeno u zakonu kojim se uređuje elektronsko fakturisanje;
 - 11) centralni registar faktura je registar koji uspostavlja i vodi Ministarstvo finansija – Uprava za trezor, a u kojem se evidentiraju isključivo elektronske fakture izdate od strane poverilaca u komercijalnim transakcijama između javnog sektora i privrednih subjekata, odnosno između subjekata javnog sektora, u kojima su subjekti javnog sektora dužnici, na osnovu podataka dobijenih iz sistema elektronskih faktura.
 
-#### ***Službeni glasnik RS, broj 138/2022
+#### **Službeni glasnik RS, broj 91/2019
 
-###### Član 3 – ****Službeni glasnik RS, broj 109/2025
+###### Član 3 – ***Službeni glasnik RS, broj 138/2022
 
 <a id="cl3-st1"></a>Ugovorom između privrednih subjekata ne može se predvideti rok za izmirenje novčanih obaveza duži od 60 dana.
 
@@ -54,7 +54,7 @@ o rokovima izmirenja novčanih obaveza u komercijalnim transakcijama
 
 <a id="cl3-st8"></a>Izuzetno od st. 1, 2. i 5. ovog člana, ugovorom između registrovanog poljoprivrednog gazdinstva ili zemljoradničke zadruge i drugog privrednog subjekta, kada je dužnik registrovano poljoprivredno gazdinstvo ili zemljoradnička zadruga mogu se ugovoriti duži rokovi u slučajevima nabavke repromaterijala za obavljanje osnovne delatnosti, i to za semenski i sadni materijal, zaštitna sredstva i đubrivo.
 
-###### Član 4 – **Službeni glasnik RS, broj 138/2022
+###### Član 4
 
 <a id="cl4-st1"></a>Ugovorom između javnog sektora i privrednih subjekata ne može se predvideti rok za izmirenje novčanih obaveza duži od 45 dana, u slučaju kada je u tom ugovornom odnosu javni sektor dužnik.
 
@@ -116,9 +116,7 @@ o rokovima izmirenja novčanih obaveza u komercijalnim transakcijama
 
 <a id="cl8-st4"></a>Ministar nadležan za poslove finansija posebnim aktima bliže uređuje način i postupak vršenja nadzora iz stava 1. ovog člana, kao i način i postupak preuzimanja podataka iz stava 2. ovog člana.
 
-#### **Službeni glasnik RS, broj 113/2017
-
-###### Član 9 – ***Službeni glasnik RS, broj 109/2025
+###### Član 9 – **Službeni glasnik RS, broj 113/2017
 
 <a id="cl9-st1"></a>Nadzor nad sprovođenjem ovog zakona u komercijalnim transakcijama između privrednih subjekata vrši Ministarstvo finansija – Poreska uprava.
 

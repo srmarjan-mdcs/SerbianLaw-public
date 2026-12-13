@@ -2696,17 +2696,15 @@ o vazdušnom saobraćaju
 
 <a id="cl227-st5"></a>Za postupanje po zahtevu za izdavanje, produženje važenja ili izmenu dozvole za obavljanje kontrole pristupa, pregleda obezbeđivanja, nadgledanje i patroliranje, kao i za izdavanje, produženje važenja ili izmenu odobrenja za sticanje statusa regulisanog agenta, poznatog pošiljaoca i regulisanog snabdevača zaliha namenjenih potrošnji tokom leta, plaća se taksa Direktoratu.
 
-##### Obaveze operatera aerodroma i operatera vazduhoplova
+##### ***Službeni glasnik RS, broj 19/2025
 
-###### Član 228 – **Službeni glasnik RS, broj 19/2025
+###### Član 228 – Obaveze operatera aerodroma i operatera vazduhoplova
 
 <a id="cl228-st1"></a>Operater aerodroma dužan je da, u skladu sa bezbednosnom procenom rizika, obavlja pregled i zaštitu objekata, instalacija, uređaja i opreme na aerodromu i dužan je da obezbedi: prostor za pregled vazduhoplova koji je predmet nezakonitog ometanja; uslove za kontrolu i sprečavanje neovlašćenog pristupa u kontrolisanu i obezbeđivano-restriktivnu zonu aerodroma; odgovarajuće prostorije i tehničku opremu za obavljanje pregleda obezbeđivanja, kao i odgovarajući prostor za uništavanje otkrivenih eksplozivnih naprava ili opremu za bezbedan transport eksplozivnih naprava.
 
 <a id="cl228-st2"></a>Operater vazduhoplova je dužan da obezbedi zaštitu vazduhoplova, kao i obavljanje pregleda obezbeđivanja vazduhoplova ili provere obezbeđivanja vazduhoplova, u skladu sa Nacionalnim programom za obezbeđivanje u vazduhoplovstvu
 
 <a id="cl228-st3"></a>Pregled obezbeđivanja vazduhoplova koji je predmet nezakonitog ometanja ili za koji se sumnja da je predmet nezakonitog ometanja, iskrcavanje i pregled obezbeđivanja putnika, istovar i pregled obezbeđivanja prtljaga, robe i pošte iz takvog vazduhoplova, kao i uklanjanje otkrivenih eksplozivnih, zapaljivih ili opasnih materija obavlja ministarstvo nadležno za unutrašnje poslove.
-
-##### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 229 – Naknada za obezbeđivanje
 

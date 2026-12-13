@@ -12,7 +12,7 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl1-st3"></a>Izrazito emigraciona područja, u smislu ovog zakona, jesu opštine iz kojih se na privremenom radu u inostranstvu nalazi više od 5% radno aktivnog stanovništva.*
 
-###### Član 2 – *Službeni list SFRJ, broj 54/1986
+###### Član 2
 
 <a id="cl2-st1"></a>Radi povećanja zaposlenosti i zapošljavanja povratnika sa rada iz inostranstva Fond prikuplja i usmerava inostrana sredstva za finansiranje projekata u privredno nedovoljno razvijenim i izrazito emigracionim područjima Socijalističke Federativne Republike Jugoslavije, u skladu sa međunarodnim ugovorom i odredbama ovog zakona.*
 
@@ -24,11 +24,11 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl2-st5"></a>Fond pribavlja i koristi inostrana sredstva pod uslovima i na način koji su utvrđeni ovim zakonom.*
 
-###### Član 3 – *Službeni list SFRJ, broj 54/1986
+###### Član 3
 
 <a id="cl3-st1"></a>Sredstva Fonda se obrazuju iz sredstava pribavljenih u smislu člana 2. stav 1. ovog zakona, anuiteta po odobrenim kreditima, kamata, i drugih izvora sredstava* i poklona.
 
-###### Član 4 – *Službeni list SFRJ, broj 54/1986
+###### Član 4
 
 ###### Član 5
 
@@ -48,7 +48,7 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl6-st4"></a>Krediti iz sredstava Fonda mogu se, izuzetno, odobravati i za druge namene, u skladu sa zadacima Fonda i međunarodnim ugovorom*.
 
-###### Član 7 – *Službeni list SFRJ, broj 54/1986
+###### Član 7
 
 <a id="cl7-st1"></a>Iz sredstava Fonda daju se krediti investitorima za realizaciju investicionih projekata u privredno nedovoljno razvijenim i izrazito emigracionim područjima Socijalističke Federativne Republike Jugoslavije, kojima se uz najmanje ulaganje obezbeđuje produktivnost zapošljavanja većeg broja radnika.
 
@@ -60,15 +60,15 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl8-st2"></a>U okviru kriterijuma iz stava 1. ovog člana, treba postepeno obezbediti kreditiranje investicionih projekata u privredno nedovoljno razvijenim i izrazito emigracionim područjima u svim republikama i autonomnim pokrajinama, a u okviru učešća utvrđenog dogovorom iz člana 2. stav 3.* ovog zakona.
 
-###### Član 9 – *Službeni list SFRJ, broj 54/1986
+###### Član 9
 
 <a id="cl9-st1"></a>Bliže uslove* za davanje kredita iz sredstava Fonda utvrđuje Upravni odbor Fonda.
 
-###### Član 10 – *Službeni list SFRJ, broj 54/1986
+###### Član 10
 
 <a id="cl10-st1"></a>Krediti iz sredstava Fonda mogu se odobravati investitorima samo uz garanciju ovlašćene banke. Ti krediti se mogu odobravati ako su ispunjeni uslovi iz saveznog zakona kojim se uređuju kreditni odnosi sa inostranstvom.*
 
-###### Član 11 – *Službeni list SFRJ, broj 54/1986
+###### Član 11
 
 ###### Član 12
 
@@ -83,7 +83,7 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 - 3) raspored sredstava Fonda na pojedine korisnike saglasno dogovoru iz člana 2. stav 3. ovog zakona;*
 - 4) visinu sredstava potrebnih za poslovanje Fonda.*
 
-###### Član 13 – *Službeni list SFRJ, broj 54/1986
+###### Član 13
 
 <a id="cl13-st1"></a>Sredstva Fonda vode se na posebnom računu kod Službe društvenog knjigovodstva.
 
@@ -103,7 +103,7 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 - 8) obaveštava, najmanje jedanput godišnje, Skupštinu Socijalističke Federativne Republike Jugoslavije, skupštine republika i skupštine autonomnih pokrajina, Savezno izvršno veće, izvršna veća skupština republika i izvršna veća skupština autonomnih pokrajina o stanju i korišćenju sredstava Fonda;
 - 9) obavlja druge zadatke i poslove koji su utvrđeni ovim zakonom, drugim saveznim propisima i statutom Fonda.
 
-###### Član 15 – *Službeni list SFRJ, broj 54/1986
+###### Član 15
 
 <a id="cl15-st1"></a>Fond ima pravo uvida u korišćenje sredstava datih korisnicima sredstava Fonda. Korisnici sredstava Fonda dužni su da Fondu, na njegov zahtev, daju podatke i omoguće uvid u dokumentaciju radi utvrđivanja da li se sredstva Fonda koriste u skladu sa uslovima utvrđenim ugovorima koji su zaključeni između Fonda i korisnika sredstava Fonda.
 
@@ -117,7 +117,7 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl16-st4"></a>Savezno izvršno veće i nadležni organi republika i nadležni organi autonomnih pokrajina imaju po jednog člana i zamenika člana Upravnog odbora fonda.*
 
-###### Član 17 – *Službeni list SFRJ, broj 54/1986
+###### Član 17
 
 <a id="cl17-st1"></a>Mandat članova Upravnog odbora Fonda traje četiri godine.
 
@@ -138,7 +138,7 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl18-st3"></a>Ako Upravni odbor fonda ne donese odluku o davanju kredita zbog toga što se pri odlučivanju ne može da postigne potrebna većina glasova, odluku će doneti Savezno izvršno veće.*
 
-###### Član 19 – *Službeni list SFRJ, broj 54/1986
+###### Član 19
 
 <a id="cl19-st1"></a>Poslovanjem Fonda rukovodi direktor Fonda.
 
@@ -180,7 +180,7 @@ o pribavljanju i korišćenju inostranih sredstava za povećanje zaposlenosti i 
 
 <a id="cl23-st4"></a>Ako nadležni organi republika i nadležni organi autonomnih pokrajina ne dostave mišljenje u roku od 30 dana od dana dostavljanja završnog računa i izveštaja o poslovanju Fonda, Savezno izvršno veće odobriće završni račun i izveštaj o poslovanju fonda i bez tog mišljenja.*
 
-###### Član 24 – *Službeni list SFRJ, broj 54/1986
+###### Član 24
 
 <a id="cl24-st1"></a>Na poslovanje Fonda shodno se primenjuju propisi o bankarskom i kreditnom poslovanju.
 

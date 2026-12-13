@@ -18,9 +18,7 @@ o organizaciji i nadležnosti državnih organa u postupku za ratne zločine
 - 2) teška kršenja međunarodnog humanitarnog prava izvršena na teritoriji bivše Jugoslavije od 1. januara 1991. godine koja su navedena u Statutu Međunarodnog krivičnog suda za bivšu Jugoslaviju ;
 - 3) krivično delo pomoć učiniocu posle izvršenog krivičnog dela iz člana 333. Krivičnog zakonika, ako je izvršeno u vezi sa krivičnim delima iz tač. 1) i 2) ovog člana.
 
-#### **Službeni glasnik RS, broj 101/2007
-
-###### Član 3 – ***Službeni glasnik RS, broj 104/2009
+###### Član 3 – **Službeni glasnik RS, broj 101/2007
 
 <a id="cl3-st1"></a>Državni organi Republike Srbije određeni ovim zakonom nadležni su za vođenje postupka za krivična dela iz člana 2. ovog zakona, koja su izvršena na teritoriji bivše Socijalističke Federativne Republike Jugoslavije, bez obzira na državljanstvo učinioca ili žrtve.
 
@@ -36,7 +34,7 @@ o organizaciji i nadležnosti državnih organa u postupku za ratne zločine
 
 <a id="cl4-st3"></a>Ako ovim zakonom nije drugačije određeno, na Javno tužilaštvo za ratne zločine primenjuju se odredbe zakona kojim se uređuje javno tužilaštvo.
 
-###### Član 5 – **Službeni glasnik RS, broj 10/2023
+###### Član 5
 
 <a id="cl5-st1"></a>Prilikom izbora Glavnog javnog tužioca, odnosno javnog tužioca Javnog tužilaštva za ratne zločine (u daljem tekstu: javni tužilac), prednost imaju kandidati koji poseduju potrebna stručna znanja i iskustvo u oblasti krivičnog prava, međunarodnog humanitarnog prava i ljudskih prava.
 
@@ -144,9 +142,7 @@ o organizaciji i nadležnosti državnih organa u postupku za ratne zločine
 
 <a id="cl14a-st7"></a>Predstavnici Međunarodnog krivičnog suda za bivšu Jugoslaviju imaju pravo da prisustvuju svim fazama krivičnog postupka pred domaćim sudom i da budu obavešteni o njegovom toku.
 
-#### **Službeni glasnik RS, broj 104/2009
-
-###### Član 14b – ***Službeni glasnik RS, broj 10/2023
+###### Član 14b – **Službeni glasnik RS, broj 104/2009
 
 <a id="cl14b-st1"></a>Vreme koje je lice provelo u pritvoru u postupku pred Međunarodnim krivičnim sudom za bivšu Jugoslaviju ne uračunava se u trajanje pritvora koji je u postupku pred domaćim sudom određen u skladu sa odredbama Zakonika o krivičnom postupku.
 
@@ -178,7 +174,7 @@ o organizaciji i nadležnosti državnih organa u postupku za ratne zločine
 
 <a id="cl17-st2"></a>Plate lica iz stava 1. ovog člana uređuje Vlada.
 
-###### Član 18 – **Službeni glasnik RS, broj 10/2023
+###### Član 18
 
 <a id="cl18-st1"></a>Sudije raspoređene u Odeljenje Višeg suda i Odeljenje Apelacionog suda, Glavni javni tužilac i javni tužioci, imaju pravo na staž osiguranja koji se računa sa uvećanim trajanjem, i to tako što se 12 meseci provedenih na radu u odeljenjima za ratne zločine, odnosno Javnom tužilaštvu za ratne zločine računa kao 16 meseci staža osiguranja.
 
@@ -188,7 +184,7 @@ o organizaciji i nadležnosti državnih organa u postupku za ratne zločine
 
 <a id="cl19-st1"></a>Ministarstvo nadležno za pravosuđe obezbeđuje odgovarajuće prostorije i sve druge tehničke uslove potrebne za efikasan i bezbedan rad Javnog tužilaštva za ratne zločine, Odeljenja Višeg suda, Odeljenja Apelacionog suda, Službe za pomoć i podršku i Posebne pritvorske jedinice.
 
-###### Član 20 – **Službeni glasnik RS, broj 10/2023
+###### Član 20
 
 <a id="cl20-st1"></a>Sredstva za rad Javnog tužilaštva za ratne zločine, Odeljenja Višeg suda, Odeljenja Apelacionog suda, Službe za pomoć i podršku, Službe i Posebne pritvorske jedinice obezbeđuju se u budžetu Republike Srbije.
 

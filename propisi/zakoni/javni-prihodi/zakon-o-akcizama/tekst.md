@@ -221,9 +221,9 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl9-st43"></a>Biotečnosti, definisane su zakonom kojim se uređuje oblast energetike, kao tečna goriva za proizvodnju električne i toplotne energije i energije za grejanje i hlađenje, proizvedene iz biomase, osim za saobraćaj.
 
-#### ****Službeni glasnik RS, broj 12/2026
+#### ***Službeni glasnik RS, broj 10/2025
 
-###### Član 9a – *****Službeni glasnik RS, broj 87/2026
+###### Član 9a – ****Službeni glasnik RS, broj 12/2026
 
 <a id="cl9a-st1"></a>Na svaki proizvod iz člana 9. stav 2. tačka 1) ovog zakona, koji se prodaje i upotrebljava kao pogonsko gorivo, plaća se akciza u zavisnosti od klasifikacije istog, saglasno članu 9. stav 1. ovog zakona.
 
@@ -233,7 +233,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl9a-st4"></a>Ministar nadležan za poslove finansija i ministar nadležan za poslove energetike objavljuju listu aditiva, odnosno ekstendera iz člana 9. stav 2. tačka 2) ovog zakona.
 
-###### Član 9b – **Službeni glasnik RS, broj 119/2012
+###### Član 9b
 
 ###### Član 10 – Duvanske prerađevine
 
@@ -350,9 +350,9 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl14-st10"></a>Način obračunavanja i plaćanja akcize na kafu, vrstu, sadržinu i način vođenja evidencija, dostavljanja podataka i podnošenja poreske prijave propisaće ministar nadležan za poslove finansija.
 
-#### ***Službeni glasnik RS, broj 75/2023
+#### **Službeni glasnik RS, broj 108/2016
 
-###### Član 14a – ****Službeni glasnik RS, broj 12/2026
+###### Član 14a – ***Službeni glasnik RS, broj 75/2023
 
 <a id="cl14a-st1"></a>Tečnostima za punjenje elektronskih cigareta, u smislu ovog zakona, smatraju se proizvodi obuhvaćeni tarifnim oznakama nomenklature CT 3824 99 56 00 i 3824 99 57 00, koji prilikom korišćenja elektronske cigarete na predviđeni način stvaraju paru za udisanje, kao i tečnosti za punjenje elektronskih cigareta sadržane u elektronskoj cigareti iz tarifne oznake nomenklature CT 8543 70 70 00 ili u delovima elektronske cigarete iz tarifne oznake nomenklature CT 8543 90 00 00.
 
@@ -364,13 +364,13 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 - 4) u periodu od 1. januara do 31. decembra 2029. godine u iznosu od 16,12 din./ml;
 - 5) od 1. januara 2030. godine u iznosu od 17,12 din./ml.
 
-###### Član 14b – **Službeni glasnik RS, broj 109/2025
+###### Član 14b
 
 <a id="cl14b-st1"></a>Nikotinskim vrećicama, u smislu ovog zakona, tarifne oznake nomenklature CT 2404 91 90 00 smatraju se proizvodi za jednokratnu upotrebu koji sadrže nikotin ili jedinjenja nikotina i druge sastojke, upakovani u vrećice ili porozne vrećice i isključivo su namenjeni oralnoj upotrebi, a koji se stavljaju u promet u skladu sa normativima propisanim za tržište Republike Srbije.
 
 <a id="cl14b-st2"></a>Akciza na nikotinske vrećice plaća se na jedan kilogram neto mase sadržane u nikotinskim vrećicama, u iznosu od 5.186,57 din/kg.
 
-###### Član 14v – **Službeni glasnik RS, broj 12/2026
+###### Član 14v
 
 <a id="cl14v-st1"></a>Biljni proizvodi za pušenje, odnosno zagrevanje tarifne oznake nomenklature CT 2402 90 00 00, 2403 99 90 00, 2404 12 00 00, 2404 19 10 00 ili 2404 19 90 00 jesu proizvodi na bazi bilja, trave ili voća, koji se upotrebljavaju sagorevanjem, odnosno zagrevanjem.
 
@@ -638,9 +638,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl31a-st8"></a>Izuzetno od člana 23. ovog zakona, obveznik akcize obračunatu akcizu iz stava 3. ovog člana uplaćuje najkasnije u roku od 45 dana od dana primene novog iznosa akcize na uplatne račune za akcizu na cigarete proizvedene u zemlji.
 
-#### **Službeni glasnik RS, broj 119/2012
-
-###### Član 32 – ***Službeni glasnik RS, broj 47/2013
+###### Član 32 – **Službeni glasnik RS, broj 119/2012
 
 ###### Član 33 – Popis zaliha
 
@@ -676,9 +674,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl39-st5"></a>Pravo na refakciju plaćene akcize ima kupac akciznih proizvoda, koje je izvezao akcizni proizvod nabavljen u zemlji od lica iz člana 6. stav 2. tačka 5a) ovog zakona koje prodaje akcizne proizvode koji su stečeni u skladu sa zakonom i koji se vode u poslovnim knjigama tog lica, a koji nije proizvođač, odnosno uvoznik tih akciznih proizvoda.
 
-#### **Službeni glasnik RS, broj 108/2016
-
-###### Član 39a – ***Službeni glasnik RS, broj 153/2020
+###### Član 39a – **Službeni glasnik RS, broj 108/2016
 
 <a id="cl39a-st1"></a>Kupac – krajnji korisnik koji derivate nafte, biogoriva i biotečnosti iz člana 9. stav 1. tač. 3), 5) i 7) ovog zakona, koristi za transportne svrhe, odnosno za grejanje, može ostvariti refakciju plaćene akcize na te derivate nafte, biogoriva i biotečnosti, pod uslovom da te derivate nafte, biogoriva i biotečnosti nabavlja od uvoznika, odnosno proizvođača, da je na te derivate nafte, biogoriva i biotečnosti uvoznik, odnosno proizvođač platio propisani iznos akcize, da je kupac – krajnji korisnik platio račun u kome je iskazan obračunati iznos akcize, a kada se ovi derivati nafte, biogoriva i biotečnosti prodaju kupcu – krajnjem korisniku preko ovlašćenog distributera tih derivata nafte, biogoriva i biotečnosti, kupac – krajnji korisnik ostvaruje pravo na refakciju plaćene akcize pod uslovom da poseduje fiskalni račun, odnosno račun i da je platio te derivate nafte, biogoriva i biotečnosti.
 
@@ -694,9 +690,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl39a-st7"></a>Bliže uslove, način i postupak za ostvarivanje prava na refakciju plaćene akcize iz ovog člana propisaće ministar nadležan za poslove finansija.
 
-#### **Službeni glasnik RS, broj 103/2015
-
-###### Član 39b – ***Službeni glasnik RS, broj 75/2023
+###### Član 39b – **Službeni glasnik RS, broj 103/2015
 
 <a id="cl39b-st1"></a>Kupac – krajnji korisnik koji derivate nafte i biotečnosti iz člana 9. stav 1. tač. 3), 4), 5), 6) i 7) ovog zakona, koristi kao energetska goriva u proizvodnji električne i toplotne energije ili kada se navedeni derivati nafte koriste kao energetsko gorivo ili kao reprodukcioni materijal u industrijske svrhe, može ostvariti refakciju plaćene akcize na te derivate nafte i biotečnosti, pod uslovom da te derivate nafte i biotečnosti nabavlja od uvoznika, odnosno proizvođača, da je na te derivate nafte i biotečnosti uvoznik, odnosno proizvođač platio propisani iznos akcize i da je kupac – krajnji korisnik platio račun u kome je iskazan obračunati iznos akcize.
 
@@ -706,7 +700,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl39b-st4"></a>Ministar nadležan za poslove finansija bliže propisuje uslove, način i postupak za ostvarivanje prava na refakciju plaćene akcize iz ovog člana i utvrđuje listu gasnih ulja koja se koriste u industrijske svrhe u smislu stava 1. ovog člana.
 
-###### Član 39v – ***Službeni glasnik RS, broj 30/2018
+###### Član 39v – **Službeni glasnik RS, broj 103/2015
 
 <a id="cl39v-st1"></a>Ako obveznik ostvari refakciju plaćene akcize iz člana 39b ovog zakona u industrijske svrhe, nema pravo na umanjenje obračunate akcize iz člana 20. ovog zakona.
 
@@ -744,7 +738,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 ### XIIa OBRAČUNAVANJE I PLAĆANJE AKCIZE NA CIGARETE
 
-###### Član 40a – **Službeni glasnik RS, broj 61/2007
+###### Član 40a
 
 <a id="cl40a-st1"></a>Na cigarete iz uvoza i na cigarete proizvedene u zemlji (tarifne oznake nomenklature CT 2402 20 10 00 i 2402 20 90 00) plaća se akciza, i to:
 
@@ -763,13 +757,13 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl40a-st3"></a>Na cigarete koje su u pakovanju različitom od pakovanja iz stava 2. ovog člana, akciza se plaća srazmerno pakovanju.
 
-###### Član 40b – **Službeni glasnik RS, broj 109/2025
+###### Član 40b
 
 <a id="cl40b-st1"></a>Na cigarete iz uvoza i na cigarete proizvedene u zemlji, pored akcize iz člana 40a ovog zakona, plaća se i akciza po stopi od 33%.
 
 <a id="cl40b-st2"></a>Osnovicu za obračun akcize iz stava 1. ovog člana čini maloprodajna cena cigareta, koju utvrđuje proizvođač, odnosno uvoznik cigareta.
 
-###### Član 40v – **Službeni glasnik RS, broj 93/2012
+###### Član 40v
 
 <a id="cl40v-st1"></a>Dinarski iznosi akcize iz čl. 40a i 40g ovog zakona usklađuju se sa godišnjim indeksom potrošačkih cena.
 
@@ -781,17 +775,15 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl40v-st5"></a>Ukoliko godišnji indeks potrošačkih cena iz stava 1. ovog člana prelazi 2%, dinarski iznosi akciza iz člana 40a ovog zakona usklađivaće se za razliku koju čini indeks potrošačkih cena u kalendarskoj godini koja prethodi godini u kojoj se usklađivanje vrši umanjen za 2%, s tim da ako je iznos te razlike iskazan sa decimalnim zapisom tako da je prvi i drugi decimalni zapis manji od 24, zaokruživanje decimalnog zapisa celog broja se vrši na nulu, ako je iznos te razlike od 24 do 74, zaokruživanje se vrši na decimalni zapis 50, a ako je iznos te razlike veći od 75, zaokruživanje se vrši na prvi naredni celi broj.
 
-#### ****Službeni glasnik RS, broj 119/2012
+#### ***Službeni glasnik RS, broj 101/2010
 
-###### Član 40g – *****Službeni glasnik RS, broj 108/2016
+###### Član 40g – ****Službeni glasnik RS, broj 119/2012
 
 <a id="cl40g-st1"></a>Na cigare i cigarilose (tarifne oznake nomenklature CT 2402 10 00 00) plaća se akciza u iznosu od 30,48 din/kom.
 
 <a id="cl40g-st2"></a>Akciza na cigare i cigarilose iz stava 1. ovog člana plaća se po komadu.
 
-#### **Službeni glasnik RS, broj 93/2012
-
-###### Član 40d – ***Službeni glasnik RS, broj 12/2026
+###### Član 40d – **Službeni glasnik RS, broj 93/2012
 
 <a id="cl40d-st1"></a>Na duvan za pušenje i ostale duvanske prerađevine (tarifni broj nomenklature CT 2403) plaća se akciza po stopi od, i to:
 
@@ -807,9 +799,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl40d-st4"></a>Izuzetno od stava 2. ovog člana na proizvode iz stava 1. ovog člana, koji se u celini ili delimično sastoje od supstanci koje nisu duvan, ali koji u pogledu drugih kriterijuma odgovaraju tim proizvodima, akciza se obračunava na osnovicu koju čini maloprodajna cena po kilogramu duvana za pušenje i ostalih duvanskih prerađevina, srazmerno procentu sadržine duvana u ovom proizvodu.
 
-#### **Službeni glasnik RS, broj 119/2012
-
-###### Član 40đ – ***Službeni glasnik RS, broj 108/2016
+###### Član 40đ – **Službeni glasnik RS, broj 119/2012
 
 <a id="cl40đ-st1"></a>Maloprodajne cene duvanskih prerađevina iz člana 10. stav 1. ovog zakona određuju proizvođači, odnosno uvoznici tih duvanskih prerađevina.
 
@@ -849,7 +839,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl40i-st3"></a>Isporučenom količinom električne energije za krajnju potrošnju, u smislu stava 1. ovog člana, koja je izvršena krajnjim kupcima koji imaju status kupca – proizvođača, smatra se utrošena električna energija koja se obračunava, odnosno utvrđuje u skladu sa propisima kojima se uređuje korišćenje obnovljivih izvora energije.
 
-###### Član 40j – **Službeni glasnik RS, broj 75/2023
+###### Član 40j
 
 <a id="cl40j-st1"></a>Obveznik akcize na električnu energiju je lice koje se, u skladu sa zakonom kojim se uređuje oblast energetike, smatra snabdevačem električnom energijom.
 
@@ -859,9 +849,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl40k-st2"></a>Izuzetno od stava 1. ovog člana, osnovica za obračun akcize na isporučenu električnu energiju za krajnju potrošnju iz člana 40i stav 3. ovog zakona je iznos naknade za utrošenu električnu energiju koja se obračunava, odnosno utvrđuje u skladu sa propisima kojima se uređuje korišćenje obnovljivih izvora energije, bez akcize i poreza na dodatu vrednost.
 
-#### **Službeni glasnik RS, broj 103/2015
-
-###### Član 40l – ***Službeni glasnik RS, broj 75/2023
+###### Član 40l – **Službeni glasnik RS, broj 103/2015
 
 <a id="cl40l-st1"></a>Snabdevač električnom energijom obračunava akcizu na električnu energiju na osnovu izdatih računa, odnosno na osnovu obračuna potrošnje električne energije za sopstvene potrebe, u obračunskom periodu.
 
@@ -882,7 +870,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl40l-st8"></a>Račun, odnosno obračun iz stava 7. ovog člana obavezno sadrži podatak o datumu nastanka obaveze po osnovu akcize, osnovici za obračun akcize, stopi akcize i iznosu obračunate akcize.
 
-###### Član 40lj – **Službeni glasnik RS, broj 103/2015
+###### Član 40lj
 
 <a id="cl40lj-st1"></a>Akciza se ne plaća na električnu energiju:
 
@@ -898,7 +886,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl40lj-st2"></a>Oslobođenje iz stava 1. tačka 1) podtač. (1) i (3) ovog člana ostvaruje se pod uslovom reciprociteta, a na osnovu potvrde ministarstva nadležnog za spoljne poslove.
 
-###### Član 40m – **Službeni glasnik RS, broj 103/2015
+###### Član 40m
 
 <a id="cl40m-st1"></a>Obveznik akcize dužan je da utvrđenu obavezu po osnovu akcize na električnu energiju iskaže u poreskoj prijavi koju dostavlja nadležnom poreskom organu najkasnije u roku od 15 dana po isteku obračunskog perioda.
 
@@ -924,7 +912,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl40o-st4"></a>Krajnjim korisnikom iz stava 2. ovog člana smatra se korisnik čiji je objekat priključen na transportni, odnosno distributivni sistem, kao i korisnik kojem je prirodni gas isporučilo lice iz stava 3. ovog člana.
 
-###### Član 40p – **Službeni glasnik RS, broj 12/2026
+###### Član 40p
 
 <a id="cl40p-st1"></a>Obveznik akcize na prirodni gas je lice koje se, u skladu sa zakonom kojim se uređuje oblast energetike, smatra snabdevačem, odnosno javnim snabdevačem prirodnim gasom.
 
@@ -997,7 +985,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 - 2) privredno društvo ili preduzetnik koji, u skladu sa zakonom kojim se uređuje oblast energetike, obavlja delatnosti trgovine motornim i drugim gorivima na stanicama za snabdevanje prevoznih sredstava, koji komprimuje prirodni gas;
 - 3) privredno društvo ili preduzetnik koji komprimuje prirodni gas i koristi ga za pogon sopstvenih prevoznih sredstava na sopstvenim stanicama za snabdevanje prevoznih sredstava.
 
-###### Član 40c – **Službeni glasnik RS, broj 12/2026
+###### Član 40c
 
 <a id="cl40c-st1"></a>Osnovicu za obračun akcize na komprimovani prirodni gas iz člana 40h stav 1. ovog zakona čini:
 

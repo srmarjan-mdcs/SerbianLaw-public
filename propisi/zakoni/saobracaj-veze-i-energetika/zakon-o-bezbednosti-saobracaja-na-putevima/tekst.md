@@ -276,9 +276,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl9-st5"></a>Agencija proverava ispunjenost uslova koje mora da ispunjava pravno lice iz stava 4. ovog člana.
 
-##### **Službeni glasnik RS, broj 128/2020
-
-###### Član 10 – ***Službeni glasnik RS, broj 76/2023
+###### Član 10 – **Službeni glasnik RS, broj 128/2020
 
 <a id="cl10-st1"></a>Agencija se finansira iz:
 
@@ -734,9 +732,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl55-st7"></a>Izuzetno, preticanje odnosno obilaženje iz stava 3. tač. 14) i 15) ovog člana dozvoljeno je radi preticanja, odnosno obilaženja lakog električnog vozila, bicikla, radne mašine, traktora, motokultivatora, odnosno zaprežnog vozila, pod uslovima iz stava 1. ovog člana.
 
-##### **Službeni glasnik RS, broj 24/2018
-
-###### Član 56 – ***Službeni glasnik RS, broj 76/2023
+###### Član 56 – **Službeni glasnik RS, broj 24/2018
 
 <a id="cl56-st1"></a>Posle preticanja ili obilaženja vozač je dužan da se, bez ometanja ili ugrožavanja ostalih učesnika u saobraćaju, vrati u saobraćajnu traku kojom se kretao pre toga.
 
@@ -1072,7 +1068,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl89-st4"></a>Ako se dva ili više vozača bicikala, lakih električnih vozila, mopeda i tricikala kreću u grupi, dužni su da se kreću jedan za drugim.
 
-###### Član 90 – **Službeni glasnik RS, broj 76/2023
+###### Član 90
 
 <a id="cl90-st1"></a>Vozač lakog električnog vozila, bicikla, mopeda, lakog i teškog tricikla, lakog i teškog četvorocikla i motocikla, pri upravljanju vozilom na način propisan odredbom člana 32. stav 1. ovog zakona, naročito, ne sme da:
 
@@ -1084,7 +1080,7 @@ o bezbednosti saobraćaja na putevima
 - 6) prevozi predmete koji mogu da ga ometaju tokom upravljanja,
 - 7) upotrebljava na oba uva slušalice za audio uređaje.
 
-###### Član 91 – **Službeni glasnik RS, broj 76/2023
+###### Član 91
 
 <a id="cl91-st1"></a>Vozač i putnik motocikla, mopeda, tricikla i četvorocikla moraju za vreme vožnje nositi na glavi zakopčanu homologovanu zaštitnu kacigu, na način propisan deklaracijom proizvođača kacige, osim ukoliko na vozilu postoji ugrađena kabina.
 
@@ -1094,7 +1090,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl91-st4"></a>Bliže propise o uslovima koje moraju da ispunjavaju zaštitne kacige koje koriste vozači lakog električnog vozila i vozači, odnosno lica koja se prevoze na motociklu, mopedu, triciklu i četvorociklu, donosi ministar nadležan za poslove saobraćaja.
 
-###### Član 92 – **Službeni glasnik RS, broj 76/2023
+###### Član 92
 
 <a id="cl92-st1"></a>Bicikl, moped i motocikl u saobraćaju na putu mogu da imaju priključno vozilo sa dva točka namenjeno za prevoz tereta, priključeno tako da je obezbeđena stabilnost vozila u kom ne smeju da se prevoze putnici. Priključno vozilo ne sme biti šire od jednog metra, a na zadnjoj levoj strani mora imati poziciono svetlo crvene boje ili trouglasti katadiopter ako je vuče bicikl.
 
@@ -2152,7 +2148,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl180-st6"></a>Bliže uslove koje moraju da ispunjavaju lica iz stava 4. ovog člana propisuje ministar nadležan za unutrašnje poslove.
 
-###### Član 181 – **Službeni glasnik RS, broj 76/2023
+###### Član 181
 
 <a id="cl181-st1"></a>Vozačku dozvolu za kategorije VE mogu dobiti samo oni vozači koji već imaju vozačku dozvolu za kategoriju B.
 
@@ -2598,9 +2594,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl203-st16"></a>Agencija obavlja poslove iz st. 4. i 12. ovog člana kao poverene.
 
-##### **Službeni glasnik RS, broj 76/2023
-
-###### Član 204 – ***Službeni glasnik RS, broj 19/2025
+###### Član 204 – **Službeni glasnik RS, broj 76/2023
 
 <a id="cl204-st1"></a>Obuku za sticanje početne kvalifikacije i periodičnu obuku vozača sprovodi pravno lice, koje ispunjava propisane uslove i koje za to dobije dozvolu od Agencije.
 
@@ -2949,7 +2943,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl221-st8"></a>Poslove navedene u stavu 3. ovog člana Agencija obavlja kao poverene.
 
-###### Član 222 – **Službeni glasnik RS, broj 76/2023
+###### Član 222
 
 <a id="cl222-st1"></a>Program za polaganje stručnog ispita za predavača teorijske obuke obuhvata sadržaje iz oblasti:
 
@@ -3005,7 +2999,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl224-st9"></a>Poslove iz stava 3. ovog člana Agencija obavlja kao poverene.
 
-###### Član 225 – **Službeni glasnik RS, broj 76/2023
+###### Član 225
 
 <a id="cl225-st1"></a>Agencija organizuje seminare unapređenja znanja, obavlja proveru znanja, propisuje i vodi registar izdatih dozvola (licenci) za instruktora vožnje.
 
@@ -3188,7 +3182,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl238-st12"></a>Poslove iz stava 4. ovog člana Agencija obavlja kao poverene.
 
-###### Član 239 – **Službeni glasnik RS, broj 76/2023
+###### Član 239
 
 <a id="cl239-st1"></a>Program za polaganje stručnog ispita za ispitivača obuhvata sadržaje iz oblasti:
 
@@ -3278,9 +3272,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl246-st10"></a>Izuzetno od stava 2. ovog člana, smatraće se tehnički ispravnim i vozilo za koje je Agencija izdala potvrdu u skladu sa odredbama člana 249. stav 18. ovog zakona, ako uređaji koje takvo vozilo poseduje zadovoljavaju propisane tehničke normative.
 
-##### **Službeni glasnik RS, broj 76/2023
-
-###### Član 247 – ***Službeni glasnik RS, broj 19/2025
+###### Član 247 – **Službeni glasnik RS, broj 76/2023
 
 <a id="cl247-st1"></a>Vlasnik, odnosno korisnik vozila obavezan je da, na poziv policijskog službenika, u roku od osam dana od dana prijema poziva, da potpune i tačne podatke o identitetu lica kome je omogućeno upravljanje vozilom i dokaz na osnovu kojeg se na nesporan način može utvrditi da je to lice upravljalo vozilom u određeno vreme.
 
@@ -3290,9 +3282,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl247-st4"></a>Dokazom iz stava 1. ovog člana smatraće se pisana izjava overena od strane nadležnog organa kojom lice čije je podatke dao vlasnik, odnosno korisnik vozila, potvrđuje da je upravljalo vozilom u određeno vreme.
 
-##### **Službeni glasnik RS, broj 23/2019
-
-###### Član 248 – ***Službeni glasnik RS, broj 76/2023
+###### Član 248 – **Službeni glasnik RS, broj 23/2019
 
 <a id="cl248-st1"></a>Vozila registrovana u inostranstvu mogu da učestvuju u saobraćaju na teritoriji Republike Srbije ako imaju sklopove, uređaje i opremu, propisane važećom međunarodnom Konvencijom o saobraćaju na putevima i ako su u ispravnom stanju.
 
@@ -3346,9 +3336,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl249-st21"></a>Za autonomna vozila, koja nisu usaglašena sa jednoobraznim tehničkim uslovima iz stava 1. ovog člana, Agencija izdaje uverenje iz stava 3. ovog člana ukoliko se prethodno utvrdi da vozilo ispunjava odgovarajuće zahteve iz propisa koji bliže uređuje uslove o postupku i načinu ispitivanja autonomnih vozila u svrhu testiranja, uslove koje mora ispunjavati pravno lice koje vrši ispitivanja, vođenje evidencije o obavljenim ispitivanjima autonomnih vozila, način provere ispunjenosti uslova od strane pravnog lica, kao i obrazac zahteva, koji donosi ministar nadležan za poslove saobraćaja, na predlog Agencije.
 
-##### **Službeni glasnik RS, broj 76/2023
-
-###### Član 250 – ***Službeni glasnik RS, broj 19/2025
+###### Član 250 – **Službeni glasnik RS, broj 76/2023
 
 <a id="cl250-st1"></a>Prepravka vozila mora biti izvršena u skladu sa smernicama proizvođača vozila, kada smernice za takvu vrstu prepravke postoje, osim u slučaju kada proizvođač, odnosno predstavnik proizvođača u Republici Srbiji, da saglasnost da se prepravka može izvršiti uz odstupanje od smernica proizvođača. Ukoliko za datu prepravku ne postoje javno dostupne smernice proizvođača vozila, prepravka se može izvršiti prema pravilima struke, uz ispunjenje zahteva propisa koji bliže uređuju ispitivanje vozila.
 
@@ -3370,7 +3358,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl250-st10"></a>Poslove iz st. 3– 8. ovog člana Agencija obavlja kao poverene.
 
-###### Član 251 – **Službeni glasnik RS, broj 76/2023
+###### Član 251
 
 <a id="cl251-st1"></a>Kada se na tehničkom pregledu ili na drugi način, za vozila koja su registrovana u Republici Srbiji ili se uvoze u Republiku Srbiju, posumnja u tačnost podataka upisanih u saobraćajnu dozvolu i ti podaci ne postoje u Bazi podataka o motornim i priključnim vozilima (koju obezbeđuje Agencija), odnosno kada se utvrdi neslaganje podataka za vozilo koji su upisani u saobraćajnu dozvolu, sa podacima iz Baze podataka o motornim i priključnim vozilima, sprovešće se, pre izdavanja saobraćajne dozvole, odnosno izdavanja registracione nalepnice, postupak utvrđivanja da li vozilo ispunjava propisane uslove iz ovog zakona i tom prilikom utvrditi stvarno stanje u pogledu spornih tehničkih karakteristika.
 
@@ -3446,7 +3434,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl255-st8"></a>Ministar nadležan za unutrašnje poslove donosi bliže propise o načinu vođenja registra iz stava 7. ovog člana.
 
-###### Član 256 – **Službeni glasnik RS, broj 76/2023
+###### Član 256
 
 <a id="cl256-st1"></a>Ministar unutrašnjih poslova donosi bliže propise o uslovima koje moraju ispunjavati privredna društva koja vrše tehnički pregled vozila i evidencijama koje su ta privredna društva dužna da vode.
 
@@ -3688,9 +3676,9 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl268-st17"></a>Pravno lice koje izdaje registracione nalepnice dužno je da to radi savesno i na propisan način.
 
-##### ***Službeni glasnik RS, broj 87/2018
+##### **Službeni glasnik RS, broj 24/2018
 
-###### Član 269 – ****Službeni glasnik RS, broj 76/2023
+###### Član 269 – ***Službeni glasnik RS, broj 87/2018
 
 <a id="cl269-st1"></a>Izuzetno u saobraćaju na putu može da učestvuje registrovano vozilo nakon isteka roka važenja registracione nalepnice, radi odlaska na tehnički pregled, opravku, odnosno ispitivanje, ako je označeno tablicama za privremeno označavanje i ako mu je izdata potvrda o njihovom korišćenju.
 
@@ -3785,7 +3773,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl275-st2"></a>Sve vrste registarskih tablica iz stava 1. ovog člana jednoobrazne su na celoj teritoriji Republike Srbije.
 
-###### Član 276 – **Službeni glasnik RS, broj 76/2023
+###### Član 276
 
 <a id="cl276-st1"></a>U slučaju gubitka ili nestanka registarske tablice, odnosno registracione nalepnice, vlasnik, odnosno vozač je dužan da odmah o tome obavesti najbližu organizacionu jedinicu Ministarstva unutrašnjih poslova.
 
@@ -4267,7 +4255,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl307-st17"></a>Organ iz stava 1. ovog člana vodi evidenciju pravnih lica kojima je oduzeta dozvola, odnosno koja su prestala da obavljaju obuke kandidata za vozače, uz navođenje razloga oduzimanja dozvole ili prestanka obavljanja delatnosti, u elektronskom obliku.
 
-###### Član 308 – **Službeni glasnik RS, broj 76/2023
+###### Član 308
 
 <a id="cl308-st1"></a>Nadzor nad radom privrednog društva ovlašćenog za vršenje tehničkog pregleda vozila vrši Ministarstvo unutrašnjih poslova.
 
@@ -4287,7 +4275,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl308-st9"></a>Žalba izjavljena protiv rešenja o oduzimanju dozvole (licence) iz stava 7. ovog člana ne odlaže izvršenje rešenja.
 
-###### Član 309 – **Službeni glasnik RS, broj 76/2023
+###### Član 309
 
 <a id="cl309-st1"></a>Nadzor nad poštovanjem propisa o bezbednosti saobraćaja u privrednim društvima, drugim pravnim licima, državnim organima, jedinicama lokalne samouprave i od strane preduzetnika, koji obavljaju prevoz u drumskom saobraćaju, obavlja Ministarstvo unutrašnjih poslova.
 
@@ -4535,7 +4523,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl326-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se novčanom kaznom od 6.000 do 50.000 dinara odgovorno lice u državnom organu, odnosno organu jedinica lokalne samouprave.
 
-###### Član 327 – **Službeni glasnik RS, broj 76/2023
+###### Član 327
 
 <a id="cl327-st1"></a>Novčanom kaznom u iznosu od 50.000 do 600.000 dinara kazniće se za prekršaj pravno lice koje postupi suprotno odredbama iz sledećih članova ovog zakona:
 
@@ -4739,7 +4727,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl329-st4"></a>Vozaču iz stava 1. ovog člana izreći će se 15 kaznenih poena, a u slučaju iz stava 2. ovog člana 17 kaznenih poena.
 
-###### Član 330 – **Službeni glasnik RS, broj 41/2018
+###### Član 330
 
 <a id="cl330-st1"></a>Kaznom zatvora od najmanje 15 dana ili novčanom kaznom od 100.000 dinara do 120.000 dinara kazniće se za prekršaj vozač ili lice koje :
 
@@ -4780,9 +4768,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl330-st7"></a>Izuzetno od stava 5. ovog člana, za prekršaj iz stava 1. tačka 4) ovog člana u slučaju teške alkoholisanosti izreći će se 9 kaznenih poena, a ukoliko je prilikom izvršenja ovog prekršaja prouzrokovana saobraćajna nezgoda, izreći će se 11 kaznenih poena.
 
-##### **Službeni glasnik RS, broj 41/2018
-
-###### Član 331 – ***Službeni glasnik RS, broj 76/2023
+###### Član 331 – **Službeni glasnik RS, broj 41/2018
 
 <a id="cl331-st1"></a>Novčanom kaznom u iznosu od 20.000 do 40.000 dinara ili kaznom zatvora u trajanju do 30 dana kazniće se za prekršaj lice koje postupi suprotno odredbama iz sledećih članova ovog zakona:
 
@@ -4886,13 +4872,13 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl331-st2"></a>Ukoliko je lice izvršenjem prekršaja iz stava 1. ovog člana izazvalo neposrednu opasnost za drugog učesnika u saobraćaju, ili prouzrokovalo saobraćajnu nezgodu, odnosno pribavilo sebi ili drugom protivpravnu imovinsku ili drugu korist, kazniće se novčanom kaznom u iznosu od 40.000 do 60.000 dinara ili kaznom zatvora do 60 dana.
 
-##### ***Službeni glasnik RS, broj 41/2018
+##### **Službeni glasnik RS, broj 24/2018
 
-###### Član 331a – ****Službeni glasnik RS, broj 76/2023
+###### Član 331a – ***Službeni glasnik RS, broj 41/2018
 
 <a id="cl331a-st1"></a>Novčanom kaznom u iznosu od 50.000 dinara kazniće se za prekršaj lice koje ne postupi u skladu sa saobraćajnim znakom „obavezan smer kretanjaˮ, „dozvoljeni smerovi kretanjaˮ i „zabrana saobraćaja za teretna vozilaˮ, kada obavlja tranzitni prevoz vozilom čija je najveća dozvoljena masa veća od mase navedene na pripadajućoj dopunskoj tabli znaka.
 
-###### Član 332 – **Službeni glasnik RS, broj 19/2025
+###### Član 332
 
 <a id="cl332-st1"></a>Novčanom kaznom u iznosu od 10.000 do 20.000 dinara kazniće se za prekršaj lice koje postupi suprotno odredbama iz sledećih članova ovog zakona:
 
@@ -5006,7 +4992,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl332-st2"></a>Ukoliko je lice izvršenjem prekršaja iz stava 1. ovog člana izazvalo neposrednu opasnost za drugog učesnika u saobraćaju, ili prouzrokovalo saobraćajnu nezgodu, odnosno pribavilo sebi ili drugom protivpravnu imovinsku ili drugu korist, kazniće se novčanom kaznom u iznosu od 20.000 do 40.000 dinara ili kaznom zatvora do 45 dana.
 
-###### Član 332a – **Službeni glasnik RS, broj 24/2018
+###### Član 332a
 
 <a id="cl332a-st1"></a>Novčanom kaznom u iznosu od 10.000 dinara kazniće se za prekršaj lice koje postupi suprotno odredbama iz sledećih članova ovog zakona:
 
@@ -5043,9 +5029,9 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl332a-st2"></a>Ukoliko je lice izvršenjem prekršaja iz stava 1. ovog člana izazvalo neposrednu opasnost za drugog učesnika u saobraćaju, ili prouzrokovalo saobraćajnu nezgodu, kazniće se novčanom kaznom u iznosu od 15.000 do 30.000 dinara.
 
-##### ***Službeni glasnik RS, broj 87/2018
+##### **Službeni glasnik RS, broj 41/2018
 
-###### Član 333 – ****Službeni glasnik RS, broj 76/2023
+###### Član 333 – ***Službeni glasnik RS, broj 87/2018
 
 <a id="cl333-st1"></a>Novčanom kaznom u iznosu od 5.000 dinara kazniće se za prekršaj lice koji postupi suprotno odredbama iz sledećih članova ovog zakona:
 
@@ -5220,9 +5206,9 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl334-st2"></a>Ukoliko je lice izvršenjem prekršaja iz stava 1. ovog člana izazvalo neposrednu opasnost za drugog učesnika u saobraćaju, ili prouzrokovalo saobraćajnu nezgodu kazniće se novčanom kaznom u iznosu od 5.000 do 15.000 dinara.
 
-##### ****Službeni glasnik RS, broj 87/2018
+##### ***Službeni glasnik RS, broj 24/2018
 
-###### Član 335 – *****Službeni glasnik RS, broj 76/2023
+###### Član 335 – ****Službeni glasnik RS, broj 87/2018
 
 <a id="cl335-st1"></a>Za povrede odredbi iz sledećih članova ovog zakona izriču se kumulativno i kazneni poeni:
 
@@ -5339,7 +5325,7 @@ o bezbednosti saobraćaja na putevima
 - 106) člana 105. st. 3. i 4. – 2 kaznena poena,
 - 107) člana 187. st. 2. i 4. – 8 kaznenih poena licu u stanju visoke alkoholisanosti.
 
-###### Član 336 – **Službeni glasnik RS, broj 41/2018
+###### Član 336
 
 <a id="cl336-st1"></a>Ukoliko je za prekršaj iz člana 331. ovog zakona predviđeno izricanje kaznenih poena, u slučaju kada je izvršenjem tog prekršaja prouzrokovana saobraćajna nezgoda, obavezno će se propisani broj kaznenih poena za taj prekršaj povećati za 3.
 
@@ -5439,9 +5425,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl338-st6"></a>Ako su ispunjeni uslovi za zaključenje sporazuma o priznanju prekršaja, prilikom zaključenja sporazuma moguće je u zavisnosti od zakonom propisane dužine trajanja zaštitne mere, sporazumeti se da zaštitna mera (zabrana upravljanja motornim vozilom) ne bude izrečena, odnosno bude izrečena učiniocu prekršaja u trajanju kraćem od propisanog u stavu 1. ovog člana.
 
-##### **Službeni glasnik RS, broj 41/2018
-
-###### Član 338a – ***Službeni glasnik RS, broj 76/2023
+###### Član 338a – **Službeni glasnik RS, broj 41/2018
 
 <a id="cl338a-st1"></a>Teži prekršaji iz oblasti bezbednosti javnog saobraćaja jesu prekršaji kažnjivi po čl. 329. i 330. ovog zakona.
 
@@ -5527,7 +5511,7 @@ o bezbednosti saobraćaja na putevima
 - 26) na osnovu člana 249. ovog zakona, o homologaciji motornih vozila i njihovih prikolica i sistema, sastavnih delova i zasebnih tehničkih jedinica namenjenih za takva vozila, vozila sa dva i tri točka i četvorocikle i poljoprivrednih i šumskih vozila, na predlog Agencije,
 - 27) na osnovu člana 249. ovog zakona, o merama protiv emisije gasovitih zagađivača i čvrstih zagađujućih čestica iz motora sa unutrašnjim sagorevanjem koji se ugrađuju u vandrumsku pokretnu mehanizaciju, na predlog Agencije.
 
-###### Član 343 – **Službeni glasnik RS, broj 76/2023
+###### Član 343
 
 <a id="cl343-st1"></a>Bliže propise za sprovođenje ovog zakona donosi ministar nadležan za poslove zdravlja u roku od šest meseci:
 
@@ -5623,7 +5607,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl350-st6"></a>Odredbe ovog zakona koje se odnose na uslove koje mora ispuniti vozač turističkog voza u pogledu posedovanja posebne dozvole za upravljanje turističkim vozom, ne primenjuju se do isteka jedne godine od uspostavljanja uslova za funkcionisanje i obavljanje poslova Agencije iz člana 9. stav 2. ovog zakona.
 
-###### Član 351 – **Službeni glasnik RS, broj 76/2023
+###### Član 351
 
 <a id="cl351-st1"></a>Rešenja kojima se privredna društva za vršenje tehničkog pregleda ovlašćuju prestaju da važe nakon isteka tri godine od početka primene podzakonskog akta kojim će biti uređeno pitanje vršenja tehničkih pregleda na osnovu ovog zakona.
 
@@ -5651,9 +5635,7 @@ o bezbednosti saobraćaja na putevima
 
 <a id="cl351-st13"></a>Potvrde o registraciji vozila na motorni pogon, izdate za radnu mašinu, motokultivator i izdate potvrde o registraciji traktora namenjenog za obavljanje poljoprivrednih radova i priključno vozilo koje vuče ovaj traktor, uz odgovarajuću potvrdu o tehničkoj ispravnosti, važe do promene vlasnika, nosioca prava korišćenja, promene prebivališta vlasnika na teritoriju drugog registarskog područja ili drugih podataka koji su uneti u potvrdu o registraciji.
 
-#### **Službeni glasnik RS, broj 24/2018
-
-###### Član 352 – ***Službeni glasnik RS, broj 23/2019
+###### Član 352 – **Službeni glasnik RS, broj 24/2018
 
 <a id="cl352-st1"></a>Prekršaji i privredni prestupi učinjeni pre početka primene ovog zakona, vodiće se po odredbama zakona koji su važili u vreme izvršenja prekršaja, odnosno privrednog prestupa, ukoliko su povrede tih odredbi kažnjive i po ovom zakonu.
 

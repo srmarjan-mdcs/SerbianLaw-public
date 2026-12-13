@@ -1592,9 +1592,9 @@ o državnom premeru i katastru
   - (4) Novčanom kaznom od 100.000 do 500.000 dinara kazniće se za prekršaj pravno lice koje izda ili stavi u promet kartografsku publikaciju bez prethodno pribavljene saglasnosti Zavoda (član 156. stav 3).
   - (5) Za prekršaj iz stava 4. ovog člana kazniće se i odgovorno lice u pravnom licu, novčanom kaznom od 25.000 do 50.000 dinara.
 
-##### ***Službeni glasnik RS, broj 92/2023
+##### **Službeni glasnik RS, broj 96/2015
 
-###### Član 184 – ****Službeni glasnik RS, broj 91/2025
+###### Član 184 – ***Službeni glasnik RS, broj 92/2023
 
 <a id="cl184-st1"></a>(1) Pravno lice kazniće se za prekršaj novčanom kaznom od 100.000 do 250.000 dinara, ako:
 
@@ -1609,9 +1609,7 @@ o državnom premeru i katastru
   - (2) Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu, novčanom kaznom od 15.000 do 30.000 dinara.
   - (3) Preduzetnik – osnivač radnje kazniće se za prekršaj iz stava 1. ovog člana, novčanom kaznom od 20.000 do 100.000 dinara.
 
-##### **Službeni glasnik RS, broj 96/2015
-
-###### Član 185 – ***Službeni glasnik RS, broj 92/2023
+###### Član 185 – **Službeni glasnik RS, broj 96/2015
 
 <a id="cl185-st1"></a>(1) Fizičko lice – imalac prava na nepokretnosti kazniće se za prekršaj novčanom kaznom od 10.000 do 50.000 dinara, ako:
 

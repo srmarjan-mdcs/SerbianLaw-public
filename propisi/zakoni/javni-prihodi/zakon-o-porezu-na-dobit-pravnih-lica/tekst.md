@@ -34,7 +34,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl3-st2"></a>Nerezidentni obveznik je, u smislu ovog zakona, pravno lice koje je osnovano i ima mesto stvarne uprave i kontrole van teritorije Republike.
 
-###### Član 3a – **Službeni glasnik RS, broj 47/2013
+###### Član 3a
 
 <a id="cl3a-st1"></a>Za potrebe primene odredbi ovog zakona, jurisdikcijom sa preferencijalnim poreskim sistemom smatra se teritorija sa poreskim suverenitetom na kojoj se primenjuje zakonodavstvo koje pruža mogućnosti za značajno manje poresko opterećenje dobiti pravnih lica, bilo svih pravnih lica ili onih koja ispunjavaju posebne uslove, kao i dividendi koje ona raspodeljuju svojim osnivačima u poređenju sa onim predviđenim odredbama ovog zakona i zakona koji uređuje oporezivanje dohotka građana, odnosno za onemogućavanje ili otežavanje utvrđivanja stvarnih vlasnika pravnih lica od strane poreskih organa Republike Srbije i onemogućavanje ili otežavanje utvrđivanja onih poreskih činjenica koje bi bile od značaja za utvrđivanje poreskih obaveza prema propisima Republike Srbije (u daljem tekstu: jurisdikcija sa preferencijalnim poreskim sistemom).
 
@@ -101,9 +101,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl7-st2"></a>Za utvrđivanje oporezive dobiti obveznika koji, prema propisima kojima se uređuje računovodstvo , ne primenjuje MRS, odnosno MSFI i MSFI za MSP, priznaju se rashodi utvrđeni u skladu sa načinom priznavanja, merenja i procenjivanja rashoda koji propisuje ministar finansija, osim rashoda za koje je ovim zakonom propisan drugi način utvrđivanja.
 
-#### **Službeni glasnik RS, broj 18/2010
-
-###### Član 7a – ***Službeni glasnik RS, broj 112/2015
+###### Član 7a – **Službeni glasnik RS, broj 18/2010
 
 <a id="cl7a-st1"></a>Na teret rashoda ne priznaju se:
 
@@ -117,13 +115,13 @@ o porezu na dobit pravnih lica
 - 7) zatezne kamate između povezanih lica;
 - 8) troškovi koji nisu nastali u svrhu obavljanja poslovne delatnosti, ako ovim zakonom nije drukčije uređeno.
 
-###### Član 8 – ***Službeni glasnik RS, broj 119/2012
+###### Član 8 – **Službeni glasnik RS, broj 18/2010
 
 <a id="cl8-st1"></a>Troškovi materijala i nabavna vrednost prodate robe priznaju se u iznosima obračunatim primenom metode ponderisane prosečne cene ili FIFO metode.
 
 <a id="cl8-st2"></a>U pogledu nabavne cene materijala i vrednosti robe nabavljenih od povezanih lica primenjuju se odredbe člana 61. ovog zakona.
 
-###### Član 9 – **Službeni glasnik RS, broj 18/2010
+###### Član 9
 
 <a id="cl9-st1"></a>Troškovi zarada, odnosno plata, priznaju se u iznosu obračunatom na teret poslovnih rashoda.
 
@@ -133,7 +131,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl9a-st1"></a>Obračunate otpremnine i novčane naknade zaposlenom po osnovu odlaska u penziju ili prestanka radnog odnosa po drugom osnovu, priznaju se kao rashod u poreskom bilansu u poreskom periodu u kome su isplaćene.
 
-###### Član 10 – **Službeni glasnik RS, broj 18/2010
+###### Član 10
 
 <a id="cl10-st1"></a>Amortizacija stalnih sredstava priznaje se kao rashod u iznosu i na način utvrđen ovim zakonom.
 
@@ -161,9 +159,9 @@ o porezu na dobit pravnih lica
 
 <a id="cl10-st10"></a>Ministar finansija bliže uređuje način razvrstavanja stalnih sredstava iz stava 3. ovog člana po grupama, vrstu nematerijalnih sredstava, kao i način utvrđivanja amortizacije.
 
-#### ****Službeni glasnik RS, broj 112/2015
+#### ***Službeni glasnik RS, broj 119/2012
 
-###### Član 10a – *****Službeni glasnik RS, broj 113/2017
+###### Član 10a – ****Službeni glasnik RS, broj 112/2015
 
 <a id="cl10a-st1"></a>U slučaju da je stalno sredstvo na koje se primenjuju odredbe člana 10. ovog zakona nabavljeno iz transakcije sa povezanim licem iz člana 59. ovog zakona, osnovicu za njegovu amortizaciju čini manji od sledeća dva iznosa:
 
@@ -215,9 +213,9 @@ o porezu na dobit pravnih lica
 
 <a id="cl15-st7"></a>Bliže propise o tome šta se u smislu ovog zakona smatra ulaganjem u oblasti kulture donosi ministar nadležan za poslove kulture, po pribavljenom mišljenju ministra finansija.
 
-#### ****Službeni glasnik RS, broj 142/2014
+#### ***Službeni glasnik RS, broj 47/2013
 
-###### Član 16 – *****Službeni glasnik RS, broj 112/2015
+###### Član 16 – ****Službeni glasnik RS, broj 142/2014
 
 <a id="cl16-st1"></a>Na teret rashoda priznaje se otpis vrednosti pojedinačnih potraživanja koja se u skladu sa propisima o računovodstvu i MRS, odnosno MSFI i MSFI za MSP iskazuju kao prihod, osim potraživanja iz člana 7a tačka 2) ovog zakona, pod uslovom:
 
@@ -245,9 +243,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl16-st11"></a>Sva otpisana, ispravljena i druga potraživanja koja nisu priznata kao rashod, a koja se kasnije naplate, u momentu naplate ne ulaze u prihode poreskog obveznika.
 
-#### ****Službeni glasnik RS, broj 112/2015
-
-###### Član 16a – *****Službeni glasnik RS, broj 113/2017
+###### Član 16a – ****Službeni glasnik RS, broj 112/2015
 
 <a id="cl16a-st1"></a>Na teret rashoda priznaje se gubitak od prodaje pojedinačnih potraživanja u iznosu koji je iskazan u bilansu uspeha obveznika, u poreskom periodu u kome je izvršena prodaja tih potraživanja.
 
@@ -299,17 +295,15 @@ o porezu na dobit pravnih lica
 
 <a id="cl22b-st2"></a>Na teret rashoda priznaju se i ostala dugoročna rezervisanja koja ispunjavaju uslove za priznavanje u skladu sa MRS, odnosno MSFI i MSFI za MSP, u visini iskorišćenih iznosa tih rezervisanja u poreskom periodu, odnosno izmirenih obaveza i odliva resursa po osnovu tih rezervisanja.
 
-#### **Službeni glasnik RS, broj 18/2010
-
-###### Član 22v – ***Službeni glasnik RS, broj 112/2015
+###### Član 22v – **Službeni glasnik RS, broj 18/2010
 
 <a id="cl22v-st1"></a>Na teret rashoda u poreskom bilansu ne priznaju se rashodi nastali po osnovu obezvređenja imovine, koje se utvrđuje kao razlika između neto sadašnje vrednosti imovine utvrđene u skladu sa MRS, odnosno MSFI i njene procenjene nadoknadive vrednosti, ali se priznaju u poreskom periodu u kome je ta imovina otuđena, odnosno upotrebljena, odnosno u kome je nastalo oštećenje te imovine usled više sile.
 
 <a id="cl22v-st2"></a>Izuzetno od stava 1. ovog člana, na teret rashoda u poreskom bilansu priznaju se rashodi nastali po osnovu obezvređenja obveznikovog učešća u kapitalu subjekta privatizacije u postupku restrukturiranja, stečenog konverzijom obveznikovog potraživanja u učešće u kapitalu tog subjekta.
 
-#### ***Službeni glasnik RS, broj 101/2011
+#### **Službeni glasnik RS, broj 18/2010
 
-###### Član 22g – ****Službeni glasnik RS, broj 119/2012
+###### Član 22g – ***Službeni glasnik RS, broj 101/2011
 
 <a id="cl22g-st1"></a>Kao rashod u poreskom bilansu obveznika mogu se priznati, u dvostruko uvećanom iznosu, troškovi koji su neposredno povezani sa istraživanjem i razvojem koje obveznik obavlja u Republici.
 
@@ -325,9 +319,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl23-st2"></a>Za utvrđivanje oporezive dobiti obveznika koji, prema propisima kojima se uređuje računovodstvo , ne primenjuje MRS, odnosno MSFI i MSFI za MSP, priznaju se prihodi utvrđeni u skladu sa načinom priznavanja, merenja i procenjivanja prihoda koji propisuje ministar finansija, osim prihoda za koje je ovim zakonom propisan drugi način utvrđivanja.
 
-#### **Službeni glasnik RS, broj 18/2010
-
-###### Član 24 – ***Službeni glasnik RS, broj 112/2015
+###### Član 24 – **Službeni glasnik RS, broj 18/2010
 
 ###### Član 25
 
@@ -341,9 +333,9 @@ o porezu na dobit pravnih lica
 
 <a id="cl25-st5"></a>Ministar finansija bliže uređuje način izuzimanja prihoda iz st. 1, 2, 3. i 4. ovog člana iz poreske osnovice.
 
-#### ***Službeni glasnik RS, broj 86/2019
+#### **Službeni glasnik RS, broj 119/2012
 
-###### Član 25a – ****Službeni glasnik RS, broj 80/2026
+###### Član 25a – ***Službeni glasnik RS, broj 86/2019
 
 <a id="cl25a-st1"></a>Prihodi nastali po osnovu neiskorišćenih dugoročnih rezervisanja koja nisu bila priznata kao rashod u poreskom periodu u kom su izvršena, ne ulaze u poresku osnovicu u poreskom periodu u kom su iskazani.
 
@@ -357,9 +349,9 @@ o porezu na dobit pravnih lica
 
 <a id="cl25a-st6"></a>Ministar finansija bliže uređuje način izuzimanja prihoda iz st. 1, 2, 3, 4. i 5. ovog člana iz poreske osnovice.
 
-#### ****Službeni glasnik RS, broj 95/2018
+#### ***Službeni glasnik RS, broj 47/2013
 
-###### Član 25b – *****Službeni glasnik RS, broj 80/2026
+###### Član 25b – ****Službeni glasnik RS, broj 95/2018
 
 <a id="cl25b-st1"></a>Kvalifikovani prihod, koji ostvari obveznik, nosilac autorskog ili srodnog prava, po osnovu naknade za iskorišćavanje deponovanog autorskog dela ili predmeta srodnog prava, osim naknade za prenos autorskog ili srodnog prava u celini, može se, ukoliko se za to obveznik opredeli i u skladu sa uslovima i na način predviđen ovim članom, izuzeti iz poreske osnovice u iznosu od 80% tako ostvarenog prihoda.
 
@@ -413,9 +405,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl28-st3"></a>Kod prenosa prava putem razmene za drugo pravo, prodajnom cenom se smatra tržišna cena prava koje se dobija u naknadu, korigovana za eventualno primljenu ili plaćenu razliku u novcu.
 
-#### **Službeni glasnik RS, broj 91/2015 (Autentično tumačenje)
-
-###### Član 29 – ***Službeni glasnik RS, broj 113/2017
+###### Član 29 – **Službeni glasnik RS, broj 91/2015 (Autentično tumačenje)
 
 <a id="cl29-st1"></a>Za svrhu određivanja kapitalnog dobitka, nabavna cena, u smislu ovog zakona, jeste cena po kojoj je obveznik stekao imovinu, umanjena po osnovu amortizacije utvrđene u skladu sa ovim zakonom.
 
@@ -470,9 +460,9 @@ o porezu na dobit pravnih lica
 
 <a id="cl30-st8"></a>Kapitalni gubici nastali po osnovu unosa imovinskih prava u skladu sa stavom 5. ovog člana ne mogu se prebijati sa kapitalnim dobicima.
 
-#### ***Službeni glasnik RS, broj 95/2018
+#### **Službeni glasnik RS, broj 18/2010
 
-###### Član 30a – ****Službeni glasnik RS, broj 118/2021
+###### Član 30a – ***Službeni glasnik RS, broj 95/2018
 
 ###### Član 30b
 
@@ -530,9 +520,9 @@ o porezu na dobit pravnih lica
 
 <a id="cl34-st7"></a>Za ispunjenje obaveze poreza na dobit utvrđene poreskom prijavom podnetom po okončanju postupka likvidacije solidarno odgovaraju članovi društva koje je prestalo likvidacijom do visine vrednosti imovine koja im je pojedinačno pripala u postupku likvidacije utvrđene u skladu sa propisima kojima se uređuje oporezivanje dobiti pravnih lica.
 
-#### ***Službeni glasnik RS, broj 113/2017
+#### **Službeni glasnik RS, broj 112/2015
 
-###### Član 35 – ****Službeni glasnik RS, broj 94/2024
+###### Član 35 – ***Službeni glasnik RS, broj 113/2017
 
 <a id="cl35-st1"></a>Likvidacioni ostatak, odnosno višak deobne mase u novcu, odnosno nenovčanoj imovini, iznad vrednosti uloženog kapitala koji se raspodeljuje članovima privrednog društva nad kojim je okončan postupak likvidacije, odnosno zaključen postupak stečaja, smatra se dividendom.
 
@@ -735,7 +725,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl39-st2"></a>Stopa poreza na dobit pravnih lica iznosi 15%.
 
-###### Član 40 – **Službeni glasnik RS, broj 119/2012
+###### Član 40
 
 <a id="cl40-st1"></a>Ukoliko međunarodnim ugovorom o izbegavanju dvostrukog oporezivanja nije drukčije uređeno, porez na dobit po odbitku po stopi od 20% obračunava se i plaća na prihode koje ostvari nerezidentno pravno lice od rezidentnog pravnog lica po osnovu:
 
@@ -775,9 +765,9 @@ o porezu na dobit pravnih lica
 
 <a id="cl40-st16"></a>Sadržaj poreske prijave iz stava 6. ovog člana bliže uređuje ministar finansija.
 
-#### ****Službeni glasnik RS, broj 153/2020
+#### ***Službeni glasnik RS, broj 113/2017
 
-###### Član 40a – *****Službeni glasnik RS, broj 80/2026
+###### Član 40a – ****Službeni glasnik RS, broj 153/2020
 
 <a id="cl40a-st1"></a>Kod obračuna poreza po odbitku na prihode nerezidenta, isplatilac prihoda primenjuje odredbe ugovora o izbegavanju dvostrukog oporezivanja, pod uslovom da nerezident dokaže status rezidenta države sa kojom je Republika zaključila ugovor o izbegavanju dvostrukog oporezivanja i da je nerezident stvarni vlasnik prihoda.
 
@@ -913,7 +903,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl44-st3"></a>Nedobitna organizacija dužna je da vodi evidenciju o prihodima i rashodima, da podnese poreski bilans i poresku prijavu.
 
-###### Član 45 – **Službeni glasnik RS, broj 142/2014
+###### Član 45
 
 ###### Član 46
 
@@ -991,9 +981,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl52-st7"></a>Filijalom, u smislu ovog zakona, smatra se pravno lice u čijem kapitalu matično pravno lice učestvuje pod uslovima predviđenim ovim zakonom.
 
-#### **Službeni glasnik RS, broj 18/2010
-
-###### Član 53 – ***Službeni glasnik RS, broj 119/2012
+###### Član 53 – **Službeni glasnik RS, broj 18/2010
 
 <a id="cl53-st1"></a>Pravo na poreski kredit iz člana 52. ovog zakona ima matično pravno lice koje je neprekidno u periodu od najmanje godinu dana koji prethodi podnošenju bilansa posedovalo 10% ili više akcija, odnosno udela nerezidentne filijale.
 
@@ -1001,7 +989,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl53-st3"></a>Odredbe st. 1. i 2. ovog člana shodno se primenjuju i u slučaju kada matično pravno lice ostvaruje posrednu kontrolu nad nerezidentnom filijalom kroz posedovanje 10% ili više akcija, odnosno udela druge nerezidentne filijale.
 
-###### Član 53a – **Službeni glasnik RS, broj 119/2012
+###### Član 53a
 
 <a id="cl53a-st1"></a>Rezidentni obveznik koji iz druge države ostvari prihode od kamata, autorskih naknada, naknada po osnovu zakupa nepokretnosti i pokretnih stvari, dividendi koje ne ispunjavaju uslove da bi se na njih primenile odredbe člana 52. ovog zakona, kao i usluga, na koje je plaćen porez po odbitku u toj drugoj državi, može umanjiti obračunati porez na dobit pravnih lica u Republici za iznos poreza po odbitku plaćenog u toj drugoj državi.
 
@@ -1011,9 +999,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl53a-st4"></a>U slučaju da obveznik koristi pravo iz člana 25b ovog zakona, odredbe ovog člana shodno se primenjuju samo u odnosu na prihode od autorskih naknada koji su uključeni u poresku osnovicu, odnosno samo u odnosu na onaj deo plaćenog poreza po odbitku u drugoj državi koji je srazmeran prihodima koji su uključeni u poresku osnovicu.
 
-#### **Službeni glasnik RS, broj 95/2018
-
-###### Član 53b – ***Službeni glasnik RS, broj 86/2019
+###### Član 53b – **Službeni glasnik RS, broj 95/2018
 
 <a id="cl53b-st1"></a>Rezidentni obveznik koji u drugoj državi ostvari kapitalni dobitak po osnovu prodaje imovine iz člana 27. stav 1. ovog zakona, na koji je plaćen porez u toj drugoj državi, može umanjiti obračunati porez na dobit pravnih lica u Republici za iznos poreza plaćenog u toj drugoj državi.
 
@@ -1051,7 +1037,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl56-st5"></a>Ministar finansija bliže uređuje način sprečavanja dvostrukog oslobođenja ili dvostrukog oporezivanja pojedinih pozicija u konsolidovanom poreskom bilansu.
 
-###### Član 57 – **Službeni glasnik RS, broj 18/2010
+###### Član 57
 
 <a id="cl57-st1"></a>Jednom odobreno poresko konsolidovanje primenjuje se najmanje pet godina, odnosno poreskih perioda.
 
@@ -1108,7 +1094,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl60-st13"></a>Odredbe st. 1. do 12. ovog člana odnose se i na transakcije između stalne poslovne jedinice iz člana 4. ovog zakona i njene nerezidentne centrale.
 
-###### Član 61 – **Službeni glasnik RS, broj 113/2017
+###### Član 61
 
 <a id="cl61-st1"></a>Kod utvrđivanja cene transakcije po principu „van dohvata ruke”, koriste se sledeće metode:
 
@@ -1129,7 +1115,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl61-st6"></a>Ukoliko poreski obveznik odluči da iskoristi pravo predviđeno u stavu 4. ovog člana, poreska uprava, za potrebe utvrđivanja iznosa kamate koja bi se po principu „van dohvata ruke” obračunavala na zajmove, odnosno kredite između tog obveznika i sa njima povezanih lica nije vezana iznosima kamatnih stopa iz stava 3. ovog člana.
 
-###### Član 61a – **Službeni glasnik RS, broj 47/2013
+###### Član 61a
 
 <a id="cl61a-st1"></a>Ministar finansija će, oslanjajući se na izvore vezane za oporezivanje transakcija između povezanih lica Organizacije za ekonomsku saradnju i razvoj (OECD), kao i drugih međunarodnih organizacija, bliže urediti primenu odredbi člana 10a i čl. 59. do 61. ovog zakona.
 
@@ -1381,9 +1367,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl63-st10"></a>Sadržaj poreske prijave i poreskog bilansa koje podnosi poreski obveznik iz člana 1. st. 1. do 3. i člana 5. ovog zakona, kao i izveštaja iz stava 7. ovog člana, bliže uređuje ministar finansija.
 
-#### **Službeni glasnik RS, broj 113/2017
-
-###### Član 64 – ***Službeni glasnik RS, broj 94/2024
+###### Član 64 – **Službeni glasnik RS, broj 113/2017
 
 <a id="cl64-st1"></a>Obveznik poreza koji u toku godine otpočne sa obavljanjem delatnosti dužan je da podnese poresku prijavu u roku od 15 dana od dana upisa u registar nadležnog organa.
 
@@ -1395,9 +1379,7 @@ o porezu na dobit pravnih lica
 
 <a id="cl64-st5"></a>Odredbe st. 3. i 4. ovog člana shodno se primenjuju i u slučaju obustave postupka likvidacije u toku godine.
 
-#### **Službeni glasnik RS, broj 18/2010
-
-###### Član 65 – ***Službeni glasnik RS, broj 113/2017
+###### Član 65 – **Službeni glasnik RS, broj 18/2010
 
 ###### Član 66 – Obračunavanje i plaćanje poreza
 
@@ -1419,15 +1401,15 @@ o porezu na dobit pravnih lica
 
 <a id="cl67-st5"></a>Na iznos mesečnih akontacija koje nisu plaćene u roku utvrđenom u stavu 2. ovog člana, poreski obveznik dužan je da obračuna i plati kamatu, u skladu sa zakonom kojim se uređuje poreski postupak i poreska administracija.
 
-#### ***Službeni glasnik RS, broj 119/2012
+#### **Službeni glasnik RS, broj 18/2010
 
-###### Član 68 – ****Službeni glasnik RS, broj 142/2014
+###### Član 68 – ***Službeni glasnik RS, broj 119/2012
 
 <a id="cl68-st1"></a>Ako u tekućoj godini dođe do značajnih promena u poslovanju obveznika, promene poreskih instrumenata ili drugih okolnosti koje bitno utiču na visinu mesečne akontacije poreza, poreski obveznik može, po podnošenju poreske prijave iz člana 63. stav 1. ovog zakona, podneti poresku prijavu sa poreskim bilansom, u kojoj će iskazati podatke od značaja za izmenu mesečne akontacije i obračunati njenu visinu, najkasnije u roku od 30 dana po isteku perioda za koji se sastavlja poreski bilans.
 
 <a id="cl68-st2"></a>Poreski obveznik može započeti plaćanje akontacije u skladu sa poreskom prijavom iz stava 1. ovog člana za mesec u kome je prijava podneta, i to počev od prvog dana narednog meseca u odnosu na mesec u kome je prijava podneta.
 
-###### Član 68a – **Službeni glasnik RS, broj 18/2010
+###### Član 68a
 
 <a id="cl68a-st1"></a>Poreski obveznik koji nema obavezu plaćanja poreza na dobit u vidu mesečnih akontacija u skladu sa ovim zakonom, porez na dobit plaća za poreski period u roku propisanom za podnošenje poreske prijave i poreskog bilansa za taj period.
 

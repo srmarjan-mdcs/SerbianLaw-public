@@ -16,7 +16,7 @@ o državnim i drugim praznicima u Republici Srbiji
 
 <a id="cl1a-st2"></a>Nova godina praznuje se 1. i 2. januara, Praznik rada – 1. i 2. maja, Dan pobede 9. maja a Dan primirja u Prvom svetskom ratu 11. novembra.
 
-###### Član 2 – **Službeni glasnik RS, broj 92/2011
+###### Član 2
 
 <a id="cl2-st1"></a>U Republici Srbiji praznuju se verski praznici:
 

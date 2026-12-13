@@ -59,7 +59,7 @@ o vojnim školama i vojnim naučnoistraživačkim ustanovama
 
 <a id="cl130-st4"></a>Ispunjavanje uslova iz st. 1. i 2. ovog člana utvrđuje savezni ministar za odbranu.
 
-###### Član 131 – *Službeni list SRJ, broj 74/1999
+###### Član 131
 
 <a id="cl131-st1"></a>Istraživačko-razvojna jedinica može obavljati naučnoistraživački rad ako ima:
 
@@ -69,13 +69,13 @@ o vojnim školama i vojnim naučnoistraživačkim ustanovama
 
 <a id="cl131-st2"></a>Ispunjenost uslova iz stava 1. ovog člana, za istraživačko-razvojne jedinice iz svog sastava, utvrđuje savezni ministar za odbranu, odnosno načelnik Generalštaba.
 
-###### Član 132 – *Službeni list SRJ, broj 74/1999
+###### Član 132
 
 <a id="cl132-st1"></a>Radom naučne ustanove rukovodi direktor koga postavlja nadležni starešina iz reda kandidata sa naučnim zvanjem iz oblasti rada odnosne naučne ustanove.
 
 <a id="cl132-st2"></a>Radom istraživačko-razvojne jedinice rukovodi načelnik koga postavlja nadležni starešina iz reda kandidata sa zvanjem istraživač-saradnik ili višim zvanjem iz oblasti rada jedinice.
 
-###### Član 133 – *Službeni list SRJ, broj 74/1999
+###### Član 133
 
 <a id="cl133-st1"></a>Propisi o komandovanju u Vojsci Jugoslavije i o upravljanju vojnim ustanovama odnose se i na naučne ustanove.
 
@@ -89,7 +89,7 @@ o vojnim školama i vojnim naučnoistraživačkim ustanovama
 
 <a id="cl134-st3"></a>Statutom naučne ustanove, odnosno istraživačko-razvojne jedinice utvrđuje se broj članova veća, način njihovog izbora, trajanje mandata, kao i poslovi koje veće obavlja.
 
-###### Član 135 – *Službeni list SRJ, broj 74/1999
+###### Član 135
 
 <a id="cl135-st1"></a>Naučno, odnosno stručno veće:
 
@@ -103,7 +103,7 @@ o vojnim školama i vojnim naučnoistraživačkim ustanovama
 
 <a id="cl135-st3"></a>Naučno veće može odlučivati o sticanju zvanja ako u svom sastavu ima najmanje 15 istraživača u naučnom, odnosno odgovarajućem nastavničkom zvanju, od kojih je najmanje 10 u stalnom radnom odnosu u naučnoj ustanovi.
 
-###### Član 136 – *Službeni list SRJ, broj 74/1999
+###### Član 136
 
 <a id="cl136-st1"></a>Radom naučnog, odnosno stručnog veća rukovodi predsednik veća.
 
@@ -129,7 +129,7 @@ o vojnim školama i vojnim naučnoistraživačkim ustanovama
 
 <a id="cl138-st4"></a>Proverom osposobljenosti utvrđuje se da li je lice za vreme pripravničkog staža ovladalo znanjima i naučnom metodologijom potrebnom za rad u odgovarajućoj oblasti i ispoljilo smisao za naučni rad.
 
-###### Član 139 – *Službeni list SRJ, broj 74/1999
+###### Član 139
 
 <a id="cl139-st1"></a>Istraživač može steći sledeća zvanja: istraživač-saradnik i naučno zvanje: naučni saradnik, viši naučni saradnik i naučni savetnik.
 
@@ -143,7 +143,7 @@ o vojnim školama i vojnim naučnoistraživačkim ustanovama
 
 <a id="cl139-st6"></a>Uslove za sticanje naučnog i istraživačkog zvanja propisuje savezni ministar za odbranu.
 
-###### Član 140 – *Službeni list SRJ, broj 74/1999
+###### Član 140
 
 <a id="cl140-st1"></a>Zvanja nastavnika u visokim vojnim školama određena iz stava 1. člana 117. ovog zakona odgovaraju određenim naučnim zvanjima utvrđenim u članu 139. stav 1. ovog zakona, i to: zvanje asistent - zvanju istraživač-saradnik, zvanje docent - zvanju naučni saradnik, zvanje vanredni profesor - zvanju viši naučni saradnik i zvanje redovni profesor - zvanju naučni savetnik.
 
@@ -173,7 +173,7 @@ o vojnim školama i vojnim naučnoistraživačkim ustanovama
 
 <a id="cl144-st3"></a>Članovi komisije ne mogu biti u zvanju nižem od zvanja koje kandidat stiče.
 
-###### Član 145 – *Službeni list SRJ, broj 74/1999
+###### Član 145
 
 <a id="cl145-st1"></a>Komisija podnosi predlog iz člana 144. ovog zakona u roku određenom aktom o njenom obrazovanju, koji ne može biti duži od 30 dana.
 

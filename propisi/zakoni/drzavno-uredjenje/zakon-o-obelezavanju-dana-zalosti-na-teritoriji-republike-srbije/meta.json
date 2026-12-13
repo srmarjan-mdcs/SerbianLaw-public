@@ -14,13 +14,13 @@
       "broj": "101/2005",
       "opis": "osnovni tekst",
       "uloga": "osnovni",
-      "datum_objave": null
+      "datum_objave": "2005-11-21"
     },
     {
       "broj": "30/2010",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2010-05-07"
     }
   ],
   "verzija": {
@@ -41,7 +41,7 @@
     ],
     "preuzeto": "2026-12-12",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "bc149e549f3131a41d8eb1dca5becad88a368601dc43f8e071ac1efd8341d982",
+    "sha256_izvorni_txt": "f94c946555f5717f4410ed34e8f772494be767813555a3a3beeb43aa229858ec",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
@@ -49,19 +49,13 @@
     "izvor_metapodataka": "registar/akti.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
     "nedostaje": [
-      "donosilac",
-      "sluzbeni_glasnik[101/2005].datum_objave",
-      "sluzbeni_glasnik[30/2010].datum_objave"
+      "donosilac"
     ]
   },
   "problem": [
     {
       "kod": "spojeni_pasusi",
       "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"
-    },
-    {
-      "kod": "glasnik_nije_u_zaglavlju",
-      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
     }
   ]
 }

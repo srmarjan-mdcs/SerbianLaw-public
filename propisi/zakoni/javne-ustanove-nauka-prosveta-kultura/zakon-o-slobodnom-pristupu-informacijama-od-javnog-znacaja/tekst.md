@@ -272,7 +272,7 @@ o slobodnom pristupu informacijama od javnog značaja
 
 <a id="cl28-st4"></a>Ako Poverenik ne može sprovesti svoje rešenje na način iz stava 2. ovog člana, Vlada mu na njegov zahtev pruža pomoć u postupku upravnog izvršenja tog rešenja – primenom mera iz svoje nadležnosti, odnosno obezbeđivanjem izvršenja rešenja Poverenika neposrednom prinudom.
 
-###### Član 28a – **Službeni glasnik RS, broj 105/2021
+###### Član 28a
 
 <a id="cl28a-st1"></a>Poverenik će prinuditi izvršenika – organ vlasti da ispuni obaveze iz rešenja Poverenika posrednom prinudom, izricanjem novčanih kazni.
 

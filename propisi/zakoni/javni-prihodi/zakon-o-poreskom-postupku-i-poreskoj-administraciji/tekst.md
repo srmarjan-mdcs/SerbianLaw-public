@@ -682,7 +682,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl30-st3"></a>Banka dužna je da, radi povezivanja privremenog računa sa kasnije otvorenim računom iz stava 1. ovog člana, vodi evidenciju privremenih računa u elektronskoj formi, koju propisuje ministar.
 
-###### Član 30a – **Službeni glasnik RS, broj 144/2020
+###### Član 30a
 
 <a id="cl30a-st1"></a>Banka će dozvoliti isplatu zarada, naknada zarada, kao i drugih prihoda fizičkih lica po osnovu kojih postoji obaveza plaćanja poreza po odbitku samo ako nalog kojim se banci nalaže isplata tih prihoda, kao i plaćanje poreza po odbitku sadrži poziv na broj odobrenja za plaćanje ukupne obaveze po tom osnovu, koji dodeljuje Poreska uprava, na način iz člana 41. ovog zakona.
 
@@ -816,7 +816,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl37-st6"></a>Poreski obveznik koji podatke obrađuje sredstvima za automatsku obradu podataka, dužan je da, na zahtev Poreske uprave, obezbedi izvod podataka na mediju koji Poreska uprava naznači, kao i da omogući Poreskoj upravi potpuni uvid u računovodstveni sistem kroz dokumentaciju, a kada je neophodno i kroz pristup hardveru i softveru.
 
-###### Član 37a – **Službeni glasnik RS, broj 144/2020
+###### Član 37a
 
 <a id="cl37a-st1"></a>Poreski obveznici – pravna lica, kao i fondovi koji vrše obradu i unos podataka u poslovne knjige na računaru dužni su da na zahtev poreskog organa obezbede:
 
@@ -965,9 +965,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl41-st13"></a>Akt za izvršavanje ovog člana doneće ministar.
 
-#### **Službeni glasnik RS, broj 68/2014
-
-###### Član 41a – ***Službeni glasnik RS, broj 91/2015 (Autentično tumačenje)
+###### Član 41a – **Službeni glasnik RS, broj 68/2014
 
 <a id="cl41a-st1"></a>Ako je drugim propisom predviđeno podnošenje izveštaja sa podacima o porezu po odbitku uređeno na drukčiji način, primenjuju se odredbe ovog zakona.
 
@@ -1399,9 +1397,9 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl70-st8"></a>U slučaju kada se u skladu sa zakonom kojim se uređuje porez na dodatu vrednost vrši povraćaj poreza, poreskom obvezniku se vrši povraćaj umanjen za iznos dugovanog poreza dospelog po drugom osnovu.
 
-#### ****Službeni glasnik RS, broj 112/2015
+#### ***Službeni glasnik RS, broj 68/2014
 
-###### Član 70a – *****Službeni glasnik RS, broj 30/2018
+###### Član 70a – ****Službeni glasnik RS, broj 112/2015
 
 <a id="cl70a-st1"></a>Poreska uprava po službenoj dužnosti vrši namirenje dospelih, a neizmirenih obaveza po jednom uplatnom računu akcize iz preplate sa drugog uplatnog računa akcize iskazanih u istoj poreskoj prijavi za isti obračunski period.
 
@@ -1508,7 +1506,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl74a-st2"></a>Saglasnost za odlaganje plaćanja dugovanog poreza u skladu sa stavom 1. ovog člana daje lice iz člana 73. stav 3. ovog zakona.
 
-###### Član 74b – **Službeni glasnik RS, broj 30/2018
+###### Član 74b
 
 <a id="cl74b-st1"></a>Izuzetno od člana 73. stav 4. ovog zakona, nadležni organ može, na pismeni i obrazloženi zahtev poreskog obveznika koji je zaključio ugovor o finansijskom restrukturiranju, u skladu sa zakonom kojim se uređuje sporazumno finansijsko restrukturiranje privrednih društava, odobriti odlaganje plaćanja dugovanog poreza u jednakim ratama do 60 meseci, uz mogućnost korišćenja odloženog plaćanja za prvih 24 meseca.
 
@@ -1626,9 +1624,9 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl82-st1"></a>Predmet prinudne naplate ne mogu biti imovina i prihodi poreskog obveznika koji su zakonom izuzeti od izvršenja.
 
-#### **Službeni glasnik RS, broj 53/2010
+#### Troškovi postupka prinudne naplate poreza
 
-###### Član 83 – ***Službeni glasnik RS, broj 68/2014
+###### Član 83 – **Službeni glasnik RS, broj 53/2010
 
 <a id="cl83-st1"></a>Troškovi prinudne naplate padaju na teret poreskog obveznika.
 
@@ -2201,9 +2199,9 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl114-st5"></a>Poreska uprava rešenje iz stava 4. ovog člana može doneti i bez zahteva stranke, vodeći računa o ekonomičnosti postupka.
 
-#### Zastarelost prava na povraćaj i refakciju odnosno refundaciju, poreza i sporednih poreskih davanja
+#### **Službeni glasnik RS, broj 94/2024
 
-###### Član 114a – **Službeni glasnik RS, broj 101/2011
+###### Član 114a – Zastarelost prava na povraćaj i refakciju odnosno refundaciju, poreza i sporednih poreskih davanja
 
 <a id="cl114a-st1"></a>Pravo poreskog obveznika na povraćaj, poreski kredit, refakciju i refundaciju, kao i namirenje dospelih obaveza putem preknjižavanja poreza i povraćaj sporednih poreskih davanja zastareva za pet godina od dana kada je zastarelost počela da teče.
 
@@ -2213,9 +2211,9 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl114a-st4"></a>Po isteku roka iz stava 1. ovog člana prestaje pravo poreskog obveznika na refakciju i refundaciju.
 
-#### Zastarelost pokretanja i vođenja prekršajnog postupka
+#### *6Službeni glasnik RS, broj 94/2024
 
-###### Član 114b – **Službeni glasnik RS, broj 68/2014
+###### Član 114b – Zastarelost pokretanja i vođenja prekršajnog postupka
 
 <a id="cl114b-st1"></a>Prekršajni postupak za koji u skladu sa zakonom Poreska uprava podnosi zahtev za pokretanje, odnosno izdaje prekršajne naloge, ne može se pokrenuti ni voditi ako protekne pet godina od dana kada je prekršaj učinjen.
 
@@ -2255,9 +2253,9 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl114ž-st2"></a>Poreska uprava, po isteku roka iz stava 1. ovog člana, po službenoj dužnosti, donosi rešenje o prestanku poreske obaveze, odnosno o prestanku prava na povraćaj, poreski kredit, refakciju, refundaciju, kao i na namirenje dospelih obaveza putem preknjižavanja poreza, zbog zastarelosti.
 
-#### Zastoj zastarelosti prava na utvrđivanje i naplatu poreza i sporednih poreskih davanja, povraćaj, poreski kredit, refakciju refundaciju, kao i namirenje dospelih obaveza putem preknjižavanja poreza
+#### ****Službeni glasnik RS, broj 15/2016
 
-###### Član 114z – **Službeni glasnik RS, broj 80/2026
+###### Član 114z – Zastoj zastarelosti prava na utvrđivanje i naplatu poreza i sporednih poreskih davanja, povraćaj, poreski kredit, refakciju refundaciju, kao i namirenje dospelih obaveza putem preknjižavanja poreza
 
 <a id="cl114z-st1"></a>Zastarelost prava Poreske uprave na utvrđivanje i naplatu poreza i sporednih poreskih davanja, povraćaj, poreski kredit, refakciju refundaciju, kao i namirenje dospelih obaveza putem preknjižavanja poreza ne teče:
 
@@ -2267,9 +2265,9 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl114z-st2"></a>Vreme trajanja zastoja zastarelosti iz stava 1. ovog člana ne računa se u apsolutni rok za zastarelost.
 
-#### Otpust poreza i sporednih poreskih davanja
+#### ****Službeni glasnik RS, broj 80/2026
 
-###### Član 115 – **Službeni glasnik RS, broj 94/2024
+###### Član 115 – Otpust poreza i sporednih poreskih davanja
 
 <a id="cl115-st1"></a>Vlada može, na predlog ministra, doneti odluku o delimičnom ili potpunom otpustu poreza i sporednih poreskih davanja, osim doprinosa za obavezno socijalno osiguranje, poreskog obveznika koji se prodaje u postupku privatizacije, odnosno koji je u postupku restrukturiranja.
 
@@ -2491,9 +2489,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl129a-st4"></a>Rešenje o utvrđivanju poreza iz stava 2. ovog člana dostavlja se licu koje obavlja neregistrovanu, odnosno neprijavljenu delatnost, sa nalogom da u roku od 15 dana od dana dostavljanja rešenja plati utvrđenu poresku obavezu na propisane uplatne račune javnih prihoda, a u dodatnom roku od 30 dana, kod nadležnih organa izvrši registraciju, odnosno prijavu te delatnosti i otkloni druge utvrđene povrede zakona.
 
-#### **Službeni glasnik RS, broj 112/2015
-
-###### Član 129b – ***Službeni glasnik RS, broj 30/2018
+###### Član 129b – **Službeni glasnik RS, broj 112/2015
 
 <a id="cl129b-st1"></a>Ako se u postupku poreske kontrole utvrdi da lice, koje je obavljajući neregistrovanu, odnosno neprijavljenu delatnost, stavljalo robu u promet, poreski inspektor rešenjem oduzima robu koju je zatekao u kontroli, sa kojom se postupa na način uređen članom 134. ovog zakona.
 
@@ -2501,9 +2497,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl129b-st3"></a>Privremeno oduzeta oprema iz stava 2. ovog člana, može se ostaviti na čuvanje licu od koga je privremeno oduzeta do isteka roka iz člana 129a stav 4. ovog zakona, ukoliko se proceni da bi troškovi oduzimanja i čuvanja bili nesrazmerno veliki u odnosu na poresku obavezu.
 
-#### **Službeni glasnik RS, broj 47/2013
-
-###### Član 129v – ***Službeni glasnik RS, broj 30/2018
+###### Član 129v – **Službeni glasnik RS, broj 47/2013
 
 <a id="cl129v-st1"></a>Ako lice koje obavlja neregistrovanu, odnosno neprijavljenu delatnost, u roku propisanom članom 129a stav 4. ovog zakona, izvrši registraciju, odnosno prijavu delatnosti, plati utvrđenu poresku obavezu i otkloni druge utvrđene nepravilnosti, oduzeta oprema mu se vraća.
 
@@ -2892,7 +2886,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl159-st6"></a>Jedinstveni informacioni sistem lokalnih poreskih administracija obezbeđuje i vršenje drugih postupaka u vezi sa utvrđivanjem i naplatom izvornih javnih prihoda jedinica lokalne samouprave, kao i podnošenje elektronskih poreskih prijava.
 
-###### Član 159a – **Službeni glasnik RS, broj 94/2024
+###### Član 159a
 
 <a id="cl159a-st1"></a>Status rezidenta države sa kojom je zaključen ugovor o izbegavanju dvostrukog oporezivanja nerezident dokazuje potvrdom o rezidentnosti overenom od nadležnog organa druge države ugovornice čiji je rezident i to na posebnom obrascu ili overenom prevodu potvrde na obrascu koji propisuje nadležni organ države sa kojom je zaključen ugovor o izbegavanju dvostrukog oporezivanja.
 
@@ -2902,9 +2896,9 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl159a-st4"></a>Potvrdu iz stava 2. ovog člana izdaje Poreska uprava.
 
-#### ****Službeni glasnik RS, broj 108/2013
+#### ***Službeni glasnik RS, broj 47/2013
 
-###### Član 159b – *****Službeni glasnik RS, broj 68/2014
+###### Član 159b – ****Službeni glasnik RS, broj 108/2013
 
 <a id="cl159b-st1"></a>Državni organi i organizacije, organi teritorijalne autonomije i lokalne samouprave, javna preduzeća i pravna i fizička lica kojima su poverena javna ovlašćenja dužni su da na zahtev organa jedinice lokalne samouprave, u roku od 30 dana od dana prijema zahteva, dostave podatke kojima raspolažu vršeći poslove iz svoje nadležnosti, a koji su od značaja za utvrđivanje, kontrolu i naplatu izvornih prihoda jedinice lokalne samouprave na koje se primenjuje ovaj zakon.
 
@@ -2967,9 +2961,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl162-st5"></a>Inspektor Poreske policije mora imati zaštitnu opremu sa oznakama Poreske policije čiji izgled i slučajeve u kojima se koristi, propisuje ministar.
 
-#### **Službeni glasnik RS, broj 55/2004
-
-###### Član 162a – ***Službeni glasnik RS, broj 53/2010
+###### Član 162a – **Službeni glasnik RS, broj 55/2004
 
 <a id="cl162a-st1"></a>Poreski službenik na jedinstvenom mestu za pružanje poreskih usluga i poreski službenik koji postupa po zahtevima poreskih obveznika za izdavanje poreskih uverenja može imati službenu uniformu.
 
@@ -2999,9 +2991,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl164-st4"></a>U okviru svog informacionog sistema, Poreska uprava uređuje i obezbeđuje standarde, definicije, klasifikacije i nomenklature, kodiranje podataka, tehniku obrade, prenos i iskazivanje podataka.
 
-#### Ovlašćenja Poreske uprave u poreskom i prekršajnom postupku
-
-###### Član 165 – **Službeni glasnik RS, broj 68/2014
+###### Član 165 – Ovlašćenja Poreske uprave u poreskom i prekršajnom postupku
 
 <a id="cl165-st1"></a>Po žalbama izjavljenim protiv prvostepenih rešenja donetih u poreskom postupku, odnosno u postupcima iz člana 2a stav 1. ovog zakona, rešava drugostepeni organ – ministarstvo nadležno za poslove finansija.
 
@@ -3031,9 +3021,9 @@ o poreskom postupku i poreskoj administraciji
 - 5a) postupak i način vršenja unutrašnje kontrole;
 - 6) druga pitanja u skladu sa ovim i drugim zakonom.
 
-#### ***Službeni glasnik RS, broj 138/2022
+#### **Službeni glasnik RS, broj 101/2011
 
-###### Član 167a – ****Službeni glasnik RS, broj 80/2026
+###### Član 167a – ***Službeni glasnik RS, broj 138/2022
 
 ###### Član 168 – Organizacione jedinice
 
@@ -3077,9 +3067,9 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl169a-st3"></a>Odluku o popunjavanju radnih mesta na način iz stava 2. ovog člana donosi direktor Poreske uprave.
 
-#### Popunjavanje radnih mesta putem javnog konkursa
+#### ***Službeni glasnik RS, broj 80/2026
 
-###### Član 169b – **Službeni glasnik RS, broj 30/2018
+###### Član 169b – Popunjavanje radnih mesta putem javnog konkursa
 
 <a id="cl169b-st1"></a>Javni konkurs se objavljuje na internet strani Poreske uprave, na portalu e-uprave, u periodičnom izdanju oglasa nacionalne službe za zapošljavanje i na internet strani službe za upravljanje kadrovima.
 
@@ -3267,7 +3257,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl169s-st1"></a>Priznanja, nagrade i uvećanja plata
 
-###### Član 169t – **Službeni glasnik RS, broj 30/2018
+###### Član 169t
 
 <a id="cl169t-st1"></a>Za izuzetna dostignuća u obavljanju poslova Poreske uprave, vanredni doprinos unapređenju rada službe, jačanju ugleda Poreske uprave, kreativan rad, inovacije ili drugi vid stvaralaštva, koji je u znatnoj meri doprineo rezultatima rada službe, poreskom službeniku i namešteniku mogu se dodeliti priznanja i novčane nagrade.
 
@@ -3277,9 +3267,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl169t-st4"></a>Vrste, postupak dodele priznanja, kriterijume za utvrđivanje visine, kao i visinu novčanih nagrada i uvećanja plata propisuje ministar, na predlog direktora Poreske uprave.
 
-#### **Službeni glasnik RS, broj 47/2013
-
-###### Član 169ć – ***Službeni glasnik RS, broj 30/2018
+###### Član 169ć – **Službeni glasnik RS, broj 47/2013
 
 <a id="cl169ć-st1"></a>Poreski službenici, u zavisnosti od prirode poslova i uslova rada, imaju pravo na službenu uniformu, radnu odeću i obuću.
 
@@ -3699,9 +3687,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl182a-st2"></a>Ako odgovorno lice u poreskom obvezniku – pravnom licu iz stava 1. ovog člana, u roku od dve godine od dana pravosnažnosti osuđujuće presude za prekršaj iz člana 177. st. 1, 2, 3, 4. i 6. ovog zakona učini isti prekršaj, može se, uz novčanu kaznu, izreći i zabrana odgovornom licu da vrši određene poslove u trajanju od šest meseci do tri godine.
 
-#### **Službeni glasnik RS, broj 138/2022
-
-###### Član 182b – ***Službeni glasnik RS, broj 94/2024
+###### Član 182b – **Službeni glasnik RS, broj 138/2022
 
 <a id="cl182b-st1"></a>Protiv lica koje učini radnju, odnosno propust, u vezi sa porezom čije utvrđivanje obavlja sam poreski obveznik koji se smatraju poreskim prekršajem iz člana 177, člana 179. stav 1. tač. 2b) i 3) i stav 3. u vezi sa stavom 1. tačka 3) tog člana, kao i člana 180. stav 1. tač. 5) i 6) i stav 3. ovog zakona, neće se podnositi zahtev za pokretanje prekršajnog postupka, ako to lice, pre preduzimanja bilo koje radnje poreskog organa u vezi učinjene radnje ili propusta, odnosno pre otpočinjanja poreske kontrole ili podnošenja zahteva za pokretanje prekršajnog postupka, samoinicijativno prijavi učinjenu radnju, odnosno propust i istovremeno plati dugovani iznos poreza uvećan za obračunatu kamatu iz člana 75. ovog zakona.
 
@@ -3761,9 +3747,7 @@ o poreskom postupku i poreskoj administraciji
 
 <a id="cl186-st13"></a>Vrednost imovine na dan 31. decembra 2005. godine čini zbir ukupne vrednosti imovine iz člana 59. stav 3. ovog zakona sa stanjem na dan 31. decembra 2005. godine, uvećana za vrednost imovine koja je u periodu od 1. januara 2003. do 31. decembra 2005. godine stečena teretno i otuđena teretno ili besteretno.
 
-#### **Službeni glasnik RS, broj 70/2003
-
-###### Član 186a – ***Službeni glasnik RS, broj 61/2007
+###### Član 186a – **Službeni glasnik RS, broj 70/2003
 
 <a id="cl186a-st1"></a>Poreska uprava utvrdiće jedinstvenu poresku osnovicu unakrsnom procenom za period od 1. januara 2003. do 31. decembra 2005. godine i fizičkim licima i preduzetnicima čija ukupna vrednost imovine na dan 31. decembra 2005. godine prelazi 20.000.000 dinara, saglasno članu 59. i članu 186. st. 11–13. ovog zakona.
 

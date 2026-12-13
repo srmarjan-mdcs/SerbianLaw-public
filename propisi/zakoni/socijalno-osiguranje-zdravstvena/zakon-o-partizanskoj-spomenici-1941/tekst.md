@@ -52,7 +52,7 @@ o „Partizanskoj spomenici 1941”
 
 <a id="cl7-st4"></a>Zahtevi se podnose Državnom sekretarijatu za poslove narodne odbrane.*
 
-###### Član 8 – *Službeni list FNRJ, broj 44/1957
+###### Član 8
 
 <a id="cl8-st1"></a>Ko neovlašćeno nosi „Partizansku spomenicu 1941”, kazniće se novčanom kaznom do 5.000 dinara ili zatvorom do petnaest dana.*
 

@@ -535,7 +535,7 @@ o poljoprivrednom zemljištu
 
 <a id="cl60-st9"></a>Podaci iz stava 8. ovog člana obuhvataju tabelarne podatke o poljoprivrednom zemljištu, digitalne katastarske planove, orto-foto snimke, listove nepokretnosti, alfanumeričke podatke o katastarskim parcelama i dr.
 
-###### Član 61 – **Službeni glasnik RS, broj 112/2015
+###### Član 61
 
 <a id="cl61-st1"></a>Poljoprivredno zemljište u državnoj svojini može se dati na korišćenje bez plaćanja naknade obrazovnim ustanovama - školama, stručnim poljoprivrednim službama i socijalnim ustanovama u površini koja je primerena delatnosti kojom se bave, a najviše do 100 hektara, a visokoobrazovnim ustanovama - fakultetima i naučnim institutima čiji je osnivač država i ustanovama za izvršenje krivičnih sankcija najviše do 1.000 hektara.
 

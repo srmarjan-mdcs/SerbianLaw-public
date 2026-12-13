@@ -650,7 +650,7 @@ o parničnom postupku
 
 <a id="cl85-st10"></a>Stranku koja nema punomoćnika i koja se iz neznanja ne koristi pravima koja joj pripadaju po ovom zakonu, sud će upozoriti da može angažovati punomoćnika, u skladu sa ovim zakonom.
 
-###### Član 86 – **Službeni glasnik RS, broj 55/2014
+###### Član 86
 
 <a id="cl86-st1"></a>Radnje u postupku koje punomoćnik preduzima u granicama punomoćja imaju isto pravno dejstvo kao da ih je preduzela sama stranka.
 

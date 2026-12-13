@@ -42,7 +42,7 @@ o zdravstvenoj zaštiti životinja
 
 <a id="cl49v-st11"></a>Javne veterinarske službe iz stava 1. ovog člana obavljaće poslove iz člana 40. Zakona na području opština za koje su osnovane.
 
-###### Član 49g – **Službeni glasnik RS, broj 52/1993
+###### Član 49g
 
 <a id="cl49g-st1"></a>Kao javne veterinarske službe, odnosno ustanove nastaviće sa radom:
 
@@ -52,7 +52,7 @@ o zdravstvenoj zaštiti životinja
 
 <a id="cl49g-st2"></a>Javne veterinarske službe iz stava 1. ovog člana obavljaće poslove iz člana 40. Zakona na području opština za koje su osnovane.**
 
-###### Član 49d – **Službeni glasnik RS, broj 50/1992
+###### Član 49d
 
 <a id="cl49d-st1"></a>Nastavljaju sa radom kao veterinarski naučni i istrživački instituti, odnosno ustanove:
 

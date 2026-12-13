@@ -32,7 +32,7 @@ o mirnom rešavanju radnih sporova
 
 <a id="cl2-st3"></a>Stranom u kolektivnom sporu smatraju se poslodavac, sindikat, ovlašćeni predstavnik zaposlenih, zaposleni, štrajkački odbor, osnivač za javna preduzeća, društva kapitala čiji je osnivač javno preduzeće, društva kapitala i javne službe čiji je osnivač Republika, autonomna pokrajina ili jedinica lokalne samouprave.
 
-###### Član 3 – **Službeni glasnik RS, broj 50/2018
+###### Član 3
 
 <a id="cl3-st1"></a>Individualnim radnim sporom (u daljem tekstu: individualni spor), u smislu ovog zakona, smatra se spor povodom:
 
@@ -162,7 +162,7 @@ o mirnom rešavanju radnih sporova
 
 <a id="cl18-st1"></a>Strane u sporu iz člana 2. stav 1. tač. 1), 1a), 3), 4) i 5a) ovog zakona, u delatnostima u kojima postoji obaveza obezbeđivanja minimuma procesa rada u skladu sa zakonom kojim se uređuje ostvarivanje prava na štrajk, dužne su da pristupe mirnom rešavanju kolektivnog spora, u skladu sa ovim zakonom.
 
-###### Član 19 – **Službeni glasnik RS, broj 50/2018
+###### Član 19
 
 <a id="cl19-st1"></a>U delatnostima iz člana 18. ovog zakona strane u sporu su dužne da podnesu predlog, u roku od tri radna dana od dana nastanka spora, u skladu sa ovim zakonom.
 
@@ -218,7 +218,7 @@ o mirnom rešavanju radnih sporova
 
 <a id="cl26-st4"></a>Ako predmet spora nije kolektivni ugovor, sporazum ima snagu izvršne isprave.
 
-###### Član 27 – **Službeni glasnik RS, broj 50/2018
+###### Član 27
 
 <a id="cl27-st1"></a>Strana u sporu koja ne postupi po preporuci iz člana 24. ovog zakona dužna je da bez odlaganja navede razloge za nepostupanje i dostavi ih miritelju.
 
@@ -325,7 +325,7 @@ o mirnom rešavanju radnih sporova
 
 <a id="cl36-st4"></a>Rešenje je pravnosnažno i izvršno danom dostavljanja stranama u sporu, osim rešenja iz člana 35b stav 2. ovog zakona, a ako je u rešenju određeno da se radnja koja je predmet izvršenja može izvršiti u ostavljenom roku, rešenje postaje izvršno istekom tog roka.
 
-###### Član 37 – **Službeni glasnik RS, broj 50/2018
+###### Član 37
 
 <a id="cl37-st1"></a>Strane u sporu su dužne da obaveste sud o donošenju rešenja ako je postupak pred sudom prekinut.
 
@@ -346,7 +346,7 @@ o mirnom rešavanju radnih sporova
 
 <a id="cl38-st3"></a>Odredba člana 38. stav 1. tačka 1) ovog člana, u pogledu državljanstva Republike Srbije, ne primenjuje se na državljane država članica Evropske unije, od pristupanja Republike Srbije Evropskoj uniji.
 
-###### Član 39 – **Službeni glasnik RS, broj 50/2018
+###### Član 39
 
 <a id="cl39-st1"></a>Izbor miritelja i arbitara vrši se putem javnog oglasa koji, u Službenom glasniku Republike Srbije, objavljuje Agencija.
 
@@ -431,7 +431,7 @@ o mirnom rešavanju radnih sporova
 
 <a id="cl46-st3"></a>Rešenje o brisanju iz Imenika je konačno i protiv njega se može voditi upravni spor, u skladu sa zakonom.
 
-###### Član 47 – **Službeni glasnik RS, broj 50/2018
+###### Član 47
 
 <a id="cl47-st1"></a>Rešenje o upisu i brisanju iz Imenika objavljuje se u „Službenom glasniku Republike Srbije”.
 

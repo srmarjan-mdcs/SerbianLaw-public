@@ -61,9 +61,7 @@ o odbrani
 - 23) multinacionalne operacije su aktivnosti koje se preduzimaju u okviru sistema kolektivne bezbednosti i sistema kolektivne odbrane, u skladu s međunarodnim pravom i potvrđenim međunarodnim ugovorima;
 - 24) standard odbrane Republike Srbije (SORS) je dokument koji se donosi u propisanom postupku za specifične potrebe odbrane i sadrži tehničke specifikacije ili kriterijume kojima se obezbeđuje da materijali, proizvodi, procesi ili usluge odgovaraju nameni i kvalitetu.
 
-#### **Službeni glasnik RS, broj 10/2015
-
-###### Član 5 – ***Službeni glasnik RS, broj 36/2018
+###### Član 5 – **Službeni glasnik RS, broj 10/2015
 
 <a id="cl5-st1"></a>Odbrana zemlje se ostvaruje:
 
@@ -184,7 +182,7 @@ o odbrani
 - 25) brisana je (vidi član 5. Zakona - 10/2015-3)
 - 26) vrši i druge poslove određene zakonom.
 
-###### Član 13 – **Službeni glasnik RS, broj 36/2018
+###### Član 13
 
 <a id="cl13-st1"></a>U ratnom i vanrednom stanju, Vlada sprovodi odluke Narodne skupštine i predsednika Republike, koje se odnose na:
 
@@ -266,9 +264,7 @@ o odbrani
 
 <a id="cl14-st5"></a>Propisi iz st. 3. i 4. ovog člana objavljuju se u „Službenom vojnom listu”, na način koji propiše ministar odbrane.
 
-#### **Službeni glasnik RS, broj 10/2015
-
-###### Član 14a – ***Službeni glasnik RS, broj 36/2018
+###### Član 14a – **Službeni glasnik RS, broj 10/2015
 
 <a id="cl14a-st1"></a>Ministarstvo odbrane ima svoj znak i druga obeležja.
 
@@ -411,7 +407,7 @@ o odbrani
 
 <a id="cl22-st3"></a>U oblasti saradnje iz stava 2. ovog člana, Ministarstvo odbrane može da zaključuje sporazume kojima se uređuju pitanja od zajedničkog interesa u oblasti odbrane i vojne saradnje, a ne preuzimaju se nove obaveze za Republiku Srbiju.
 
-###### Član 23 – **Službeni glasnik RS, broj 36/2018
+###### Član 23
 
 <a id="cl23-st1"></a>Diplomatsku funkciju u oblasti odbrane i Vojske Srbije vrše izaslanstva odbrane i vojna predstavništva.
 
@@ -451,7 +447,7 @@ o odbrani
 
 <a id="cl24-st3"></a>Organi iz stava 1. ovog člana neposredno izvršavaju zadatke odbrane utvrđene planovima odbrane i odlukama nadležnih organa.
 
-###### Član 25 – **Službeni glasnik RS, broj 36/2018
+###### Član 25
 
 <a id="cl25-st1"></a>Ministarstvo unutrašnjih poslova ima posebna prava i dužnosti u oblasti odbrane, koje se odnose na:
 
@@ -551,9 +547,7 @@ o odbrani
 
 <a id="cl39-st2"></a>U izvršavanju zadataka iz stava 1. ovog člana, policijske i vojne snage su potčinjene starešini Vojske Srbije koga ovlasti predsednik Republike, na zajednički predlog ministra unutrašnjih poslova i ministra odbrane.
 
-#### **Službeni glasnik RS, broj 10/2015
-
-###### Član 40 – ***Službeni glasnik RS, broj 36/2018
+###### Član 40 – **Službeni glasnik RS, broj 10/2015
 
 <a id="cl40-st1"></a>U slučaju ugrožavanja mira i bezbednosti u svetu, pripadnici Vojske Srbije u skladu sa zakonom i odlukom Narodne skupštine, mogu biti upućeni u multinacionalne operacije van granica Republike Srbije.
 
@@ -598,7 +592,7 @@ o odbrani
 
 <a id="cl45-st3"></a>Planiranje, organizovanje, sprovođenje i kontrolu vršenja logističke podrške iz stava 1. ovog člana uređuje ministar odbrane.
 
-###### Član 46 – **Službeni glasnik RS, broj 36/2018
+###### Član 46
 
 <a id="cl46-st1"></a>Nabavku naoružanja i vojne opreme za potrebe Vojske Srbije vrši Ministarstvo odbrane, na osnovu zakona i potvrđenih međunarodnih konvencija, ugovora i sporazuma o prometu naoružanja, vojne opreme i robe dvostruke namene.
 
@@ -650,7 +644,7 @@ o odbrani
 
 <a id="cl51-st3"></a>Za potrebe izvršavanja obaveze iz stava 1. ovog člana vodi se evidencija, u skladu s posebnim zakonom.
 
-###### Član 52 – **Službeni glasnik RS, broj 36/2018
+###### Član 52
 
 <a id="cl52-st1"></a>U slučaju proglašenja ratnog ili vanrednog stanja, lica koja su u radnom odnosu dužna su da nastave obavljanje poslova na svom radnom mestu, ako nisu pozvana na službu u Vojsci Srbije ili raspoređena na druge poslove i zadatke, u skladu sa zakonom.
 
@@ -727,9 +721,7 @@ o odbrani
 
 <a id="cl62-st3"></a>Ostala privredna društva, druga pravna lica i preduzetnici imaju obavezu da iz svog delokruga, na zahtev Ministarstva odbrane, dostavljaju podatke od značaja za odbranu.
 
-#### **Službeni glasnik RS, broj 10/2015
-
-###### Član 63 – ***Službeni glasnik RS, broj 36/2018
+###### Član 63 – **Službeni glasnik RS, broj 10/2015
 
 <a id="cl63-st1"></a>Odredbe ovog zakona o materijalnoj obavezi građana odnose se i na obaveze pravnih lica i preduzetnika.
 
@@ -887,7 +879,7 @@ o odbrani
 
 <a id="cl81-st8"></a>Način i postupak izvršavanja obaveze planiranja iz stava 1. ovog člana i organizovanja priprema za odbranu uređuje Vlada.
 
-###### Član 82 – **Službeni glasnik RS, broj 36/2018
+###### Član 82
 
 <a id="cl82-st1"></a>Pravna lica od značaja za odbranu dužna su da samostalno planiraju: mere kojima obezbeđuju vršenje proizvodnje i usluga, snabdevanje sirovinama, repromaterijalom, energijom, potreban broj radnika za vršenje proizvodnje i zaštitu radnika i materijalnih i drugih dobara, u skladu s utvrđenim bilansnim potrebama, mogućnostima i zadacima iz Plana odbrane Republike Srbije.
 
@@ -1087,7 +1079,7 @@ o odbrani
 
 <a id="cl105-st6"></a>Prava na nepokretnostima posebne namene koje koriste Ministarstvo odbrane i Vojska Srbije upisuju se u javnu knjigu o evidenciji nepokretnosti i prava na njima, u skladu sa zakonom i u evidenciju vojnih nepokretnosti, na način koji propiše ministar odbrane.
 
-###### Član 105a – **Službeni glasnik RS, broj 36/2018
+###### Član 105a
 
 <a id="cl105a-st1"></a>Stabilnu specifičnu opremu koja se koristi u Ministarstvu odbrane i Vojsci Srbije čine sve nepokretne stvari koje u toku eksploatacije rade u uslovima posebnog rizika, kao što su: kotlovi, oprema pod pritiskom, uređaji na gas, uređaji koji se koriste u eksplozivnoj sredini, instalacije i druga specifična oprema u oblasti odbrane.
 
@@ -1143,7 +1135,7 @@ o odbrani
 
 <a id="cl107b-st8"></a>Vojno pravobranilaštvo može po potrebi angažovati sudske veštake odgovarajuće struke sa liste sudskih veštaka.
 
-###### Član 107v – **Službeni glasnik RS, broj 36/2018
+###### Član 107v
 
 <a id="cl107v-st1"></a>Sudovi, organi uprave i drugi nadležni organi dužni su da u stvarima u kojima je predviđeno zastupanje od strane Vojnog pravobranilaštva dostavljaju sva pismena neposredno Vojnom pravobranilaštvu.
 
@@ -1159,13 +1151,13 @@ o odbrani
 
 <a id="cl107g-st2"></a>Za vojnog pravobranioca i zamenike vojnog pravobranioca može biti postavljeno lice koje ispunjava uslove propisane za postavljenje državnog pravobranioca, odnosno zamenika državnog pravobranioca.
 
-###### Član 107d – **Službeni glasnik RS, broj 36/2018
+###### Član 107d
 
 <a id="cl107d-st1"></a>Zaposleni u Vojnom pravobranilaštvu su: sekretar Vojnog pravobranilaštva, pravobranilački pomoćnici, pravobranilački pripravnici i drugi profesionalni pripadnici Vojske Srbije zaposleni na administrativno tehničkim i drugim pratećim poslovima od značaja za rad Vojnog pravobranilaštva.
 
 <a id="cl107d-st2"></a>Na prava i obaveze vojnog pravobranioca, zamenika vojnog pravobranioca i zaposlenih u Vojnom pravobranilaštvu primenjuju se propisi o službi u Vojsci Srbije.
 
-###### Član 107đ – **Službeni glasnik RS, broj 36/2018
+###### Član 107đ
 
 <a id="cl107đ-st1"></a>Organizaciju rada i uređenje Vojnog pravobranilaštva, shodno propisima za rad pravobranilaštva Republike Srbije, uređuje ministar odbrane, uz saglasnost Vlade.
 
@@ -1177,9 +1169,7 @@ o odbrani
 
 <a id="cl108-st2"></a>Kancelarijsko poslovanje u Ministarstvu odbrane i Vojsci Srbije uređuje Vlada.
 
-#### **Službeni glasnik RS, broj 10/2015
-
-###### Član 108a – ***Službeni glasnik RS, broj 36/2018
+###### Član 108a – **Službeni glasnik RS, broj 10/2015
 
 <a id="cl108a-st1"></a>Odredbe ovog zakona o pravima, obavezama i odgovornosti zaposlenih u Ministarstvu odbrane jednako se odnose na žene i muškarce.
 
@@ -1187,7 +1177,7 @@ o odbrani
 
 <a id="cl109-st1"></a>Sastavni deo Pravilnika o unutrašnjem uređenju i sistematizaciji radnih mesta u Ministarstvu odbrane je pregled broja sistematizovanih radnih i formacijskih mesta profesionalnih pripadnika Vojske Srbije raspoređenih u Ministarstvo odbrane i vojnim jedinicama i vojnim ustanovama u kojima se ne obavljaju poslovi iz nadležnosti Ministarstva odbrane, a koji su organizaciono i funkcionalno vezani za Ministarstvo odbrane.
 
-###### Član 110 – **Službeni glasnik RS, broj 36/2018
+###### Član 110
 
 <a id="cl110-st1"></a>Radni odnos u Ministarstvu odbrane može zasnovati lice koje, pored opštih uslova za zasnivanje radnog odnosa u državnim organima, mora da ispunjava i posebne uslove propisane za profesionalna vojna lica, koje uređuje ministar odbrane.
 

@@ -40,9 +40,7 @@ o sudskim taksama
 
 <a id="cl3-st3"></a>Ako se postupak okonča pre zaključenja prvog ročišta za glavnu raspravu, rešenjem o odbacivanju tužbe ili rešenjem o povlačenju tužbe ili rešenjem o obustavi ili presudom zbog propuštanja ili presudom zbog izostanka ili presudom bez održavanja rasprave, taksena obaveza za tužbu nastaje danom dostavljanja odluke kojom se postupak okončava tužiocu.
 
-#### **Službeni glasnik RS, broj 95/2018
-
-###### Član 4 – ***Službeni glasnik RS, broj 91/2025
+###### Član 4 – **Službeni glasnik RS, broj 95/2018
 
 <a id="cl4-st1"></a>Taksa se plaća najkasnije u roku od osam dana od dana nastanka taksene obaveze, ako ovim zakonom nije drugačije određeno.
 
@@ -96,9 +94,7 @@ o sudskim taksama
 
 <a id="cl9-st6"></a>Stranke se oslobađaju od plaćanja takse ukoliko se parnični postupak okonča do dana zaključenja prvog ročišta za glavnu raspravu posredovanjem, mirnim rešavanjem radnog spora, sudskim poravnanjem, priznanjem tužbenog zahteva ili odricanjem od tužbenog zahteva.
 
-#### **Službeni glasnik RS, broj 95/2018
-
-###### Član 10 – ***Službeni glasnik RS, broj 91/2025
+###### Član 10 – **Službeni glasnik RS, broj 95/2018
 
 <a id="cl10-st1"></a>Sud može osloboditi taksenog obveznika od plaćanja takse ako bi plaćanjem takse, imajući u vidu visinu sredstava iz kojih se obveznik i članovi njegovog domaćinstva izdržavaju, ta sredstva bila u tolikoj meri umanjena da bi time bila ugrožena njihova socijalna sigurnost.
 
@@ -164,7 +160,7 @@ o sudskim taksama
 
 <a id="cl17-st3"></a>Neplaćene takse sud će unositi u popis taksa.
 
-###### Član 18 – **Službeni glasnik RS, broj 91/2025
+###### Član 18
 
 <a id="cl18-st1"></a>Oslobođenje od plaćanja takse koristi samo licu kome je to oslobođenje priznato.
 
@@ -246,7 +242,7 @@ o sudskim taksama
 
 <a id="cl28-st1"></a>Ako se po odredbama čl. 21. do 27. ovog zakona ne može utvrditi vrednost predmeta spora, kao vrednost se uzima iznos od 15.000 dinara, bez obzira koji je sud nadležan za rešavanje spora, odnosno iznos od 30.000 dinara u privrednim sporovima.
 
-###### Član 29 – **Službeni glasnik RS, broj 91/2025
+###### Član 29
 
 <a id="cl29-st1"></a>Iznos takse koju je takseni obveznik dužan da plati obračunava, u skladu sa odredbama ovog zakona, lice koje odredi predsednik suda.
 
@@ -290,7 +286,7 @@ o sudskim taksama
 
 <a id="cl33-st3"></a>Ako predmet spora nije procenjiv, kao vrednost se uzima iznos od 15.000 dinara.
 
-###### Član 34 – **Službeni glasnik RS, broj 91/2025
+###### Član 34
 
 <a id="cl34-st1"></a>U postupku u upravnim sporovima shodno se primenjuju odredbe člana 29. ovog zakona.
 
@@ -372,9 +368,7 @@ o sudskim taksama
 
 <a id="cl41-st3"></a>Nije dozvoljena žalba ako je rešenje iz stava 1. ovog člana doneo Vrhovni sud.
 
-#### **Službeni glasnik RS, broj 31/2009
-
-###### Član 42 – ***Službeni glasnik RS, broj 91/2025
+###### Član 42 – **Službeni glasnik RS, broj 31/2009
 
 ### V. POVRAĆAJ TAKSE
 
@@ -390,7 +384,7 @@ o sudskim taksama
 
 <a id="cl44-st2"></a>Ako usvoji zahtev, sud donosi rešenje o povraćaju takse i dostavlja ga Upravi za trezor, radi izvršenja.
 
-###### Član 45 – **Službeni glasnik RS, broj 106/2015
+###### Član 45
 
 ###### Član 46
 

@@ -335,7 +335,7 @@ o državljanstvu Republike Srbije
 
 <a id="cl48-st5"></a>Propise o načinu upisa činjenice državljanstva u matičnu knjigu rođenih, obrascima za vođenje evidencija o rešenjima o sticanju i prestanku državljanstva i obrascu uverenja o državljanstvu donosi ministar nadležan za unutrašnje poslove.
 
-###### Član 49 – **Službeni glasnik RS, broj 24/2018
+###### Član 49
 
 <a id="cl49-st1"></a>Knjige državljana Republike Srbije vođene po propisima koji su bili na snazi do stupanja na snagu ovog zakona zaključiće se u pogledu novih upisa sa danom početka primene ovog zakona.
 

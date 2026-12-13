@@ -14,25 +14,25 @@
       "broj": "18/1992",
       "opis": "osnovni tekst",
       "uloga": "osnovni",
-      "datum_objave": null
+      "datum_objave": "1992-04-04"
     },
     {
       "broj": "42/2002",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2002-08-02"
     },
     {
       "broj": "30/2010",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2010-05-07"
     },
     {
       "broj": "107/2012",
       "opis": null,
       "uloga": "izmene",
-      "datum_objave": null
+      "datum_objave": "2012-11-09"
     }
   ],
   "verzija": {
@@ -55,7 +55,7 @@
     ],
     "preuzeto": "2026-12-12",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "e70c1c298acc41405c02e66374e5a4704c9f3d2ae43085f36fcfb973b690cacb",
+    "sha256_izvorni_txt": "85f7c718411d6fb3a55f5659cc1cf0915b6286597d3431bcfff15c2a7c51eac2",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
@@ -63,21 +63,13 @@
     "izvor_metapodataka": "registar/akti.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
     "nedostaje": [
-      "donosilac",
-      "sluzbeni_glasnik[18/1992].datum_objave",
-      "sluzbeni_glasnik[42/2002].datum_objave",
-      "sluzbeni_glasnik[30/2010].datum_objave",
-      "sluzbeni_glasnik[107/2012].datum_objave"
+      "donosilac"
     ]
   },
   "problem": [
     {
       "kod": "spojeni_pasusi",
       "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"
-    },
-    {
-      "kod": "glasnik_nije_u_zaglavlju",
-      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
     }
   ]
 }

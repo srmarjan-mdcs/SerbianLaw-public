@@ -26,7 +26,7 @@ o osiguranju
 
 <a id="cl243-st6"></a>Ministarstvo vrši nadzor nad sprovođenjem postupka iz stava* 5**. ovog člana.*
 
-###### Član 243a – **Službeni glasnik RS, broj 101/2007
+###### Član 243a
 
 <a id="cl243a-st1"></a>U postupku privatizacije prodaje se* 70 % društvenog kapitala koji se privatizuje** u društvu za osiguranje (u daljem tekstu: subjekt privatizacije).*
 
@@ -38,7 +38,7 @@ o osiguranju
 
 <a id="cl243a-st5"></a>Vlada propisuje postupak prodaje kapitala i imovine iz stava 4. ovog člana.*
 
-###### Član 243b – **Službeni glasnik RS, broj 101/2007
+###### Član 243b
 
 <a id="cl243b-st1"></a>Agencija zaključuje ugovor o prodaji kapitala iz člana 243a ovog zakona sa kupcem. Ugovor se smatra zaključenim kada ga potpišu Agencija i kupac.*
 
@@ -54,7 +54,7 @@ o osiguranju
 
 <a id="cl243v-st4"></a>Visinu provizije iz stava 2. ovog člana propisuje ministar nadležan za poslove finansija.**
 
-###### Član 243g – **Službeni glasnik RS, broj 101/2007
+###### Član 243g
 
 ###### Član 243d
 
@@ -62,7 +62,7 @@ o osiguranju
 
 <a id="cl243d-st2"></a>Sredstva iz stava 1. ovog člana uplaćena na račun budžeta Republike Srbije raspoređuju se shodno odgovarajućim odredbama zakona kojim se uređuje privatizacija.*
 
-###### Član 243đ – **Službeni glasnik RS, broj 101/2007
+###### Član 243đ
 
 <a id="cl243đ-st1"></a>Agencija organizuje i sprovodi i postupak prodaje akcija društava za osiguranje, koje su u vlasništvu Republike Srbije, Fonda za razvoj Republike Srbije i Republičkog fonda za penzijsko i invalidsko osiguranje.*
 
