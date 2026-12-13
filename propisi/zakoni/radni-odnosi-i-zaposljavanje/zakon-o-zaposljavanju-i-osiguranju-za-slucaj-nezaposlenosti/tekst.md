@@ -229,7 +229,7 @@ o zapošljavanju i osiguranju za slučaj nezaposlenosti
 
 <a id="cl21-st6"></a>Ministarstvo vodi registar izdatih dozvola.
 
-###### Član 22 – **Službeni glasnik RS, broj 49/2021
+###### Član 22
 
 <a id="cl22-st1"></a>Agenciju ne može osnovati, niti u njoj poslove zapošljavanja može obavljati lice koje je:
 

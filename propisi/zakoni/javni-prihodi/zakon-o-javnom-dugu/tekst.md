@@ -377,7 +377,7 @@ o javnom dugu
 
 <a id="cl36-st7"></a>Ograničenja iz st. 2 – 4. ovog člana ne odnose se na zaduživanja iz stava 6. ovog člana.
 
-###### Član 36a – **Službeni glasnik RS, broj 78/2011
+###### Član 36a
 
 <a id="cl36a-st1"></a>Ukoliko jedinica teritorijalne autonomije ne bude izmirivala dug u skladu sa ugovorenom dinamikom ili obavesti Ministarstvo o nemogućnosti izvršavanja obaveza po osnovu zaduživanja, ministar finansija obustavlja prenos transfernih sredstava iz budžeta Republike Srbije do visine neizmirenih obaveza.
 

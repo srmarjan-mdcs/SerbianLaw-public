@@ -1432,7 +1432,7 @@ o autorskom i srodnim pravima
 
 <a id="cl160-st7"></a>Odluke nadležnog organa iz st. 1. i 3. ovog člana su konačne i protiv njih se može pokrenuti upravni spor.
 
-###### Član 161 – **Službeni glasnik RS, broj 66/2019
+###### Član 161
 
 <a id="cl161-st1"></a>Organizacija stiče svojstvo pravnog lica upisom u registar u koji se upisuju udruženja u skladu sa zakonom koji uređuje pravni položaj udruženja.
 
@@ -1457,7 +1457,7 @@ o autorskom i srodnim pravima
 
 <a id="cl162-st5"></a>Rešenje o izdavanju, obnovi i oduzimanju dozvole za obavljanje delatnosti objavljuje se u „Službenom glasniku Republike Srbije”.
 
-###### Član 163 – **Službeni glasnik RS, broj 66/2019
+###### Član 163
 
 <a id="cl163-st1"></a>Organizacija se upisuje u evidenciju organizacija za kolektivno ostvarivanje autorskog i srodnih prava koju vodi nadležni organ.
 
@@ -1920,7 +1920,7 @@ o autorskom i srodnim pravima
 
 <a id="cl208a-st4"></a>Ako nosilac prava ne postupi u skladu sa odredbom stava 1. ovog člana, tvrdeći da ne postoje uslovi pod kojima je dozvoljeno iskorišćavanje dela, odnosno primerka srodnog prava na osnovu odredbi o ograničenjima autorskog i srodnih prava koji su propisani odredbama ovog zakona, lice koje hoće da ostvari sadržajna ograničenja prava može da podnese tužbu protiv nosioca prava i da zahteva pristup autorskom delu, odnosno predmetu srodnog prava i korišćenje u skladu sa odredbama ovog zakona koje se odnose na ograničenja autorskog prava.
 
-###### Član 209 – **Službeni glasnik RS, broj 66/2019
+###### Član 209
 
 <a id="cl209-st1"></a>Autorsko pravo i pravo interpretatora ne mogu biti predmet prinudnog izvršenja.
 
@@ -2066,7 +2066,7 @@ o autorskom i srodnim pravima
 
 <a id="cl215-st4"></a>Presuda kojom je učiniocu izrečena kazna za privredni prestup iz stava 1. ovog člana javno se objavljuje.
 
-###### Član 216 – **Službeni glasnik RS, broj 66/2019
+###### Član 216
 
 <a id="cl216-st1"></a>Za radnje iz člana 215. stav 1. tač. 1, 2, 3, 4, 5. i 7. ovog zakona kazniće se za prekršaj preduzetnik novčanom kaznom u iznosu od 50.000 do 500.000 dinara.
 

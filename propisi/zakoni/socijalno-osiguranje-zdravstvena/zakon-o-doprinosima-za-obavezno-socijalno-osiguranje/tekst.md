@@ -140,7 +140,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl8-st5"></a>Obaveza plaćanja doprinosa na osnovicu, za osiguranike iz stava 1. tačka 15a) ovog člana izvršava se na teret sredstava budžeta Republike, saglasno zakonu koji uređuje sistem obaveznog zdravstvenog osiguranja.
 
-###### Član 9 – **Službeni glasnik RS, broj 52/2011
+###### Član 9
 
 <a id="cl9-st1"></a>Obveznici doprinosa za osiguranje za slučaj nezaposlenosti su osiguranici u skladu sa zakonom koji uređuje sistem obaveznog osiguranja za slučaj nezaposlenosti, i to:
 
@@ -170,9 +170,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 4a) poslodavac u skladu sa zakonom koji uređuje rad – za lice na stručnom osposobljavanju i usavršavanju;
 - 5) drugi pravni subjekti, u skladu sa zakonima koji uređuju sistem obaveznog socijalnog osiguranja.
 
-#### **Službeni glasnik RS, broj 113/2017
-
-###### Član 12 – ***Službeni glasnik RS, broj 95/2018
+###### Član 12 – **Službeni glasnik RS, broj 113/2017
 
 <a id="cl12-st1"></a>Kada osiguranik ostvaruje prihode po više različitih osnova (radni odnos, samostalna delatnost, ugovori i dr.), doprinos za obavezno penzijsko i invalidsko osiguranje obračunava se i plaća po svim tim osnovima, do iznosa najviše godišnje osnovice doprinosa, u skladu sa ovim zakonom.
 
@@ -192,9 +190,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl13-st5"></a>Izuzetno od stava 1. ovog člana, u osnovicu doprinosa za zaposlene i za poslodavce ne uračunavaju se primanja koja zaposleni ostvari od poslodavca, na koja se ne plaća porez na zarade saglasno zakonu kojim se uređuje porez na dohodak građana.
 
-#### ***Službeni glasnik RS, broj 113/2017
+#### **Službeni glasnik RS, broj 47/2013
 
-###### Član 14 – ****Službeni glasnik RS, broj 6/2026
+###### Član 14 – ***Službeni glasnik RS, broj 113/2017
 
 <a id="cl14-st1"></a>Osnovica doprinosa za upućene radnike, ako nisu obavezno osigurani po propisima države u koju su upućeni ili ako međunarodnim ugovorom nije drukčije određeno, kao i za poslodavce, je iznos zarade koju bi, u skladu sa zakonom, opštim aktom i ugovorom o radu, ostvarili u Republici na istim ili sličnim poslovima.
 
@@ -253,7 +251,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl23-st2"></a>Izuzetno od stava 1. ovog člana, osnovica doprinosa za osnivače, odnosno članove privrednog društva koji su zasnovali radni odnos sa privrednim društvom čiji su osnivači, odnosno članovi je zarada u skladu sa članom 13. ovog zakona.
 
-###### Član 24 – **Službeni glasnik RS, broj 108/2013
+###### Član 24
 
 ###### Član 25
 
@@ -266,9 +264,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 3) dvostruka prosečna mesečna zarada u Republici isplaćena po zaposlenom u prethodnoj godini;
 - 4) četvorostruka prosečna mesečna zarada u Republici isplaćena po zaposlenom u prethodnoj godini.
 
-#### **Službeni glasnik RS, broj 62/2006
-
-###### Član 26 – ***Službeni glasnik RS, broj 112/2015
+###### Član 26 – **Službeni glasnik RS, broj 62/2006
 
 <a id="cl26-st1"></a>Osnovica doprinosa za sveštenike i verske službenike je jedan od iznosa na koji osiguranika, polazeći od dužnosti na koju je osiguranik raspoređen, njegove školske spreme, godina radnog staža i drugih kriterijuma sadržanih u unutrašnjem zakonodavstvu crkve, odnosno verske zajednice, opredeli crkva, odnosno verska zajednica, i to:
 
@@ -279,9 +275,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl26-st3"></a>Osnovica opredeljena za određenog osiguranika u smislu st. 1. i 2. ovog člana ne može se menjati u toku tekuće godine, a može se izmeniti za narednu godinu, pod uslovom da podaci o izmenjenoj osnovici doprinosa budu dostavljeni nadležnoj organizacionoj jedinici Poreske uprave do 15. februara godine za koju se utvrđuje obaveza.
 
-#### ***Službeni glasnik RS, broj 52/2011
+#### **Službeni glasnik RS, broj 5/2009
 
-###### Član 27 – ****Službeni glasnik RS, broj 101/2011
+###### Član 27 – ***Službeni glasnik RS, broj 52/2011
 
 <a id="cl27-st1"></a>Osnovica doprinosa za poljoprivrednike koji su u skladu sa zakonom koji uređuje porez na dohodak građana obveznici poreza na prihode od samostalne delatnosti je:
 
@@ -304,7 +300,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl28-st3"></a>Ukoliko su osnovice doprinosa iz stava 2. ovog člana niže od oporezivog prihoda, osnovica doprinosa je oporezivi prihod.
 
-###### Član 29 – **Službeni glasnik RS, broj 94/2024
+###### Član 29
 
 <a id="cl29-st1"></a>Osnovica doprinosa za lica uključena u obavezno socijalno osiguranje su osnovice propisane aktom organizacije za obavezno socijalno osiguranje, na koji saglasnost daje Vlada Republike Srbije.
 
@@ -360,13 +356,13 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl37-st2"></a>Iznos najniže mesečne osnovice, iz stava 1. ovog člana, svake godine objavljuje ministar nadležan za poslove finansija, a primenjuje se od prvog dana narednog meseca po objavljivanju tog iznosa.
 
-###### Član 38 – **Službeni glasnik RS, broj 86/2019
+###### Član 38
 
 <a id="cl38-st1"></a>Najnižu mesečnu osnovicu doprinosa za osiguranike iz čl. 25, 26. i 27. ovog zakona čini iznos od 35% prosečne mesečne zarade u Republici isplaćene, odnosno ostvarene u periodu za prethodnih 12 meseci počev od meseca septembra u godini koja prethodi godini za koju se utvrđuju i plaćaju doprinosi, prema objavljenom podatku republičkog organa nadležnog za poslove statistike.
 
 <a id="cl38-st2"></a>Iznos najniže mesečne osnovice iz stava 1. ovog člana, svake godine objavljuje ministar nadležan za poslove finansija, a služi za obračun i plaćanje doprinosa počev od prvog januara godine za koju se doprinosi utvrđuju i plaćaju.
 
-###### Član 39 – **Službeni glasnik RS, broj 86/2019
+###### Član 39
 
 <a id="cl39-st1"></a>Kada je period za koji se obračunava doprinos kraći od mesec dana, a ispunjeni su uslovi za primenu najniže mesečne osnovice doprinosa, obračun doprinosa se vrši na srazmerni iznos najniže mesečne osnovice doprinosa.
 
@@ -424,9 +420,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl44-st3"></a>Doprinos za osiguranje za slučaj nezaposlenosti plaća se iz osnovice po stopi od 0,75%.
 
-#### ***Službeni glasnik RS, broj 95/2018
+#### **Službeni glasnik RS, broj 57/2014
 
-###### Član 45 – ****Službeni glasnik RS, broj 138/2022
+###### Član 45 – ***Službeni glasnik RS, broj 95/2018
 
 <a id="cl45-st1"></a>Poslodavac – pravno lice, preduzetnik, preduzetnik paušalac ili preduzetnik poljoprivrednik, koji zaposli novo lice ima pravo na povraćaj dela plaćenih doprinosa za obavezno socijalno osiguranje, na teret zaposlenog i na teret poslodavca, po osnovu zarade za novozaposleno lice, isplaćene zaključno sa 31. decembrom 2028. godine.
 
@@ -482,9 +478,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl45b-st7"></a>Način i postupak primene odredaba ovog člana sporazumno uređuju ministar nadležan za poslove finansija, ministar nadležan za poslove rada, zapošljavanja i socijalne politike i ministar nadležan za poslove zdravlja.
 
-#### **Službeni glasnik RS, broj 52/2011
-
-###### Član 45v – ***Službeni glasnik RS, broj 80/2026
+###### Član 45v – **Službeni glasnik RS, broj 52/2011
 
 <a id="cl45v-st1"></a>Poslodavac – pravno lice koje se u smislu zakona kojim se uređuje računovodstvo razvrstava u mikro i mala pravna lica, kao i preduzetnik, preduzetnik paušalac ili preduzetnik poljoprivrednik, koji zasnuje radni odnos sa najmanje dva nova lica, ima pravo na povraćaj 75% plaćenih doprinosa za obavezno socijalno osiguranje, na teret zaposlenog i na teret poslodavca, po osnovu zarade za novozaposleno lice, isplaćene zaključno sa 31. decembrom 2028. godine.
 
@@ -512,9 +506,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl45v-st13"></a>Obrazac iz stava 8. ovog člana propisuje ministar nadležan za poslove finansija, podzakonskim aktom kojim je propisan obrazac za istovrsnu olakšicu saglasno zakonu kojim se uređuje porez na dohodak građana.
 
-#### ****Službeni glasnik RS, broj 109/2025
+#### ***Službeni glasnik RS, broj 86/2019
 
-###### Član 45g – *****Službeni glasnik RS, broj 80/2026
+###### Član 45g – ****Službeni glasnik RS, broj 109/2025
 
 <a id="cl45g-st1"></a>Poslodavac – novoosnovano privredno društvo, novoosnovani preduzetnik i novoosnovani preduzetnik poljoprivrednik, koji je upisan u registar nadležnog organa, odnosno organizacije, može da ostvari pravo na oslobođenje od plaćanja doprinosa na teret zaposlenog i na teret poslodavca po osnovu zarade osnivača koji su zaposleni u tom privrednom društvu, odnosno po osnovu lične zarade preduzetnika i preduzetnika poljoprivrednika.
 
@@ -558,7 +552,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl45d-st8"></a>Poslodavac koji koristi oslobođenje iz ovog člana, osim u skladu sa odredbom zakona kojim se uređuje porez na dohodak građana koja se odnosi na istu vrstu oslobođenja, po osnovu zasnivanja radnog odnosa sa tim licem nema pravo da za to lice ostvari druge olakšice, uključujući i korišćenje subvencija za zapošljavanje i samozapošljavanje.
 
-###### Član 45đ – **Službeni glasnik RS, broj 153/2020
+###### Član 45đ
 
 <a id="cl45đ-st1"></a>Poslodavac koji zasnuje radni odnos sa licem koje se u skladu sa odredbama st. 5. i 6. ovog člana može smatrati kvalifikovanim novozaposlenim (u daljem tekstu: kvalifikovano novozaposleno lice), oslobađa se obaveze plaćanja doprinosa za obavezno penzijsko i invalidsko osiguranje na teret zaposlenog i na teret poslodavca, za zaradu isplaćenu zaključno sa 31. decembrom 2022. godine.
 
@@ -613,13 +607,11 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl45đ-st22"></a>Poslodavcem u smislu st. 1. i 3. ovog člana smatra se pravno lice, preduzetnik, preduzetnik paušalac, preduzetnik poljoprivrednik, predstavništvo, ogranak stranog pravnog lica i fizičko lice.
 
-#### **Službeni glasnik RS, broj 153/2020
-
-###### Član 45e – ***Službeni glasnik RS, broj 118/2021
+###### Član 45e – **Službeni glasnik RS, broj 153/2020
 
 <a id="cl45e-st1"></a>Proceduru koja se odnosi na plaćanje doprinosa saglasno čl. 45g, 45d, 45đ, 45ž i 45z ovog zakona, sporazumno uređuju ministar nadležan za poslove finansija, ministar nadležan za poslove rada, zapošljavanja, boračka i socijalna pitanja i ministar nadležan za poslove zdravlja.
 
-###### Član 45ž – **Službeni glasnik RS, broj 118/2021
+###### Član 45ž
 
 <a id="cl45ž-st1"></a>Poslodavac koji zasnuje radni odnos sa novozaposlenim licem oslobađa se obaveze plaćanja 100% doprinosa za obavezno penzijsko i invalidsko osiguranje na teret zaposlenog i na teret poslodavca, za zaradu tog novozaposlenog lica, isplaćenu zaključno sa 31. decembrom 2024. godine.
 
@@ -703,9 +695,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl51-st7"></a>Obveznik doprinosa zaposleni koji u smislu zakona kojim se uređuje porez na dohodak građana ostvaruje primanja od lica povezanih sa poslodavcem saglasno članu 13. stav 4. Zakona o porezu na dohodak građana, dužan je da sam obračuna i plati doprinose po stopama iz člana 44. stav 1. ovog zakona, na način koji je za te slučajeve propisan za plaćanje poreza na dohodak građana, po zakonu koji uređuje porez na dohodak građana.
 
-#### **Službeni glasnik RS, broj 47/2013
-
-###### Član 52 – ***Službeni glasnik RS, broj 113/2017
+###### Član 52 – **Službeni glasnik RS, broj 47/2013
 
 <a id="cl52-st1"></a>Ako se zarada isplaćuje u delovima, a prvi deo zarade je manji od najniže mesečne osnovice doprinosa, poslodavac je dužan da prilikom isplate prvog dela zarade, obračuna i plati doprinose na najnižu mesečnu osnovicu doprinosa.
 
@@ -717,7 +707,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl52a-st3"></a>Preduzetnik iz člana 22. stav 1, odnosno poljoprivrednik iz člana 27. stav 1. ovog zakona, kome je osnovica doprinosa oporeziva dobit, dužan je da obračuna i plati doprinose na način propisan za obračunavanje i plaćanje poreza na prihode od samostalne delatnosti na oporezivu dobit, po zakonu kojim se uređuje porez na dohodak građana.
 
-###### Član 53 – **Službeni glasnik RS, broj 108/2013
+###### Član 53
 
 <a id="cl53-st1"></a>Doprinose za osnivača, odnosno člana privrednog društva obračunava i plaća privredno društvo čiji je član.
 
@@ -741,7 +731,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl57-st3"></a>Odredbe st. 1. i 2. ovog člana ne odnose se na samostalne umetnike koji ostvaruju prihod od umetničke delatnosti, za koje se osnovica doprinosa i plaćanje doprinosa utvrđuje u skladu sa čl. 25. i 58a ovog zakona.
 
-###### Član 58 – **Službeni glasnik RS, broj 112/2015
+###### Član 58
 
 <a id="cl58-st1"></a>Za preduzetnike koji porez plaćaju na paušalno utvrđeni prihod, samostalne umetnike, sveštenike, verske službenike i poljoprivrednike iz člana 27. stav 3. ovog zakona, izuzev lica iz člana 65b ovog zakona, obavezu doprinosa utvrđuje rešenjem Poreska uprava.
 
@@ -759,15 +749,13 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl58a-st6"></a>Prijava iz stava 4. ovog člana podnosi se najkasnije do 15. februara naredne za prethodnu godinu, odnosno u roku od 15 dana od dana sticanja statusa samostalnog umetnika, na obrascu koji propisuje ministar nadležan za poslove finansija.
 
-#### **Službeni glasnik RS, broj 62/2006
-
-###### Član 58b – ***Službeni glasnik RS, broj 52/2011
+###### Član 58b – **Službeni glasnik RS, broj 62/2006
 
 <a id="cl58b-st1"></a>Radi utvrđivanja obaveze doprinosa za samostalne umetnike, reprezentativna udruženja u kulturi kod kojih se samostalni umetnici vode na evidenciji dužna su da nadležnoj organizacionoj jedinici Poreske uprave dostave obaveštenje sa podacima o samostalnim umetnicima koji nisu osigurani po drugom osnovu jednom godišnje, najkasnije do 31. januara tekuće godine.
 
 <a id="cl58b-st2"></a>Obaveštenje iz stava 1. ovog člana obavezno sadrži ime i prezime samostalnog umetnika koji nije osiguran po drugom osnovu, adresu i poreski identifikacioni broj.
 
-###### Član 59 – **Službeni glasnik RS, broj 52/2011
+###### Član 59
 
 <a id="cl59-st1"></a>Utvrđivanje obaveze doprinosa za sveštenike i verske službenike, za domaće državljane zaposlene u inostranstvu i za inostrane penzionere vrši Poreska uprava rešenjem, na osnovu podataka o osiguranicima po tom osnovu koje joj dostavlja nadležna organizacija za obavezno socijalno osiguranje.
 
@@ -779,7 +767,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl59a-st3"></a>Razliku između uplaćenih akontacija doprinosa i iznosa konačne obaveze doprinosa utvrđene za prethodnu godinu rešenjem Poreske uprave, samostalni umetnici dužni su da plate u roku od 15 dana od dana dostavljanja prvostepenog rešenja o utvrđivanju konačne obaveze.
 
-###### Član 60 – **Službeni glasnik RS, broj 62/2006
+###### Član 60
 
 <a id="cl60-st1"></a>Doprinosi za lica iz člana 57. stav 2. i za preduzetnike iz člana 58. ovog zakona plaćaju se u roku koji je zakonom koji uređuje porez na dohodak građana utvrđen kao rok za plaćanje poreza po tom osnovu.
 
@@ -789,7 +777,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl60-st4"></a>Doprinosi iz člana 11. ovog zakona plaćaju se istovremeno sa isplatom ugovorene naknade, odnosno do petog u mesecu za prethodni mesec ako se ne ostvaruje ugovorena naknada.
 
-###### Član 61 – **Službeni glasnik RS, broj 94/2024
+###### Član 61
 
 <a id="cl61-st1"></a>Utvrđivanje obaveze doprinosa za lica koja su se uključila u obavezno socijalno osiguranje vrši nadležna organizacija za obavezno socijalno osiguranje, u skladu sa svojim aktom.
 
@@ -829,7 +817,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl64v-st1"></a>Doprinosi za lica iz člana 57. stav 2. ovog zakona, koja u periodu počev od 1. januara 2015. godine zaključno sa 31. decembrom 2022. godine ostvaruju ugovorenu naknadu od lica koje prilikom isplate naknade nije obveznik obračunavanja i plaćanja doprinosa, utvrđuju se rešenjem poreskog organa i plaćaju saglasno odredbama zakona kojim se uređuje porez na dohodak građana, koje se odnose na ugovorenu naknadu na koju se porez plaća samooporezivanjem, ostvarenu u tom periodu.
 
-###### Član 65 – **Službeni glasnik RS, broj 118/2021
+###### Član 65
 
 <a id="cl65-st1"></a>U pogledu utvrđivanja, naplate i povraćaja doprinosa, pravnih lekova, kamate, kaznenih odredbi i drugih pitanja koja nisu uređena ovim zakonom, izuzev odredaba koje se odnose na poreska oslobođenja i olakšice, primenjuju se odgovarajuće odredbe zakona koji uređuje porez na dohodak građana, odnosno zakona koji uređuje poreski postupak i poresku administraciju, ako ovim zakonom pojedina pitanja nisu drukčije uređena.
 
@@ -867,7 +855,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl67-st2"></a>Rešenje o prestanku obaveze plaćanja doprinosa po osnovu buduće ugovorene naknade u toku tekuće godine donosi organizacija za obavezno socijalno osiguranje, u roku od 15 dana od dana podnošenja dokumentovanog zahteva obveznika.
 
-###### Član 68 – **Službeni glasnik RS, broj 95/2018
+###### Član 68
 
 <a id="cl68-st1"></a>Ministar nadležan za poslove finansija, ministar nadležan za poslove rada, zapošljavanja i socijalne politike i ministar nadležan za poslove zdravlja sporazumno bliže uređuju uslove, postupak i način za povraćaj više plaćenog doprinosa i prestanak obaveze plaćanja doprinosa po osnovu ugovorene naknade u toku tekuće godine.
 

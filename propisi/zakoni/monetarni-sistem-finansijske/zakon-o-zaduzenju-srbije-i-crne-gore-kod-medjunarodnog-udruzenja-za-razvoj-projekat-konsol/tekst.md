@@ -16,7 +16,7 @@ o zaduženju Srbije i Crne Gore kod Međunarodnog udruženja za razvoj (Projekat
 
 <a id="cl3-st1"></a>Srbija i Crna Gora obavezuje se da otvori i održava depozitni račun u evrima, u banci prihvatljivoj za Međunarodno udruženje za razvoj, sa isključivom namenom povlačenja sredstava kredita iz člana 1. ovog zakona.*
 
-###### Član 4 – * Službeni list SCG, broj 53/2005
+###### Član 4
 
 <a id="cl4-st1"></a>Republika Srbija će u roku od 30 dana od dana stupanja na snagu ovog zakona dati Srbiji i Crnoj Gori kontragaranciju kojom će garantovati urednu otplatu kredita.
 

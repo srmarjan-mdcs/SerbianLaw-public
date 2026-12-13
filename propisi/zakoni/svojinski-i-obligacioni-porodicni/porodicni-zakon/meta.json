@@ -1,0 +1,69 @@
+{
+  "id": "porodicni-zakon",
+  "naziv": "Porodični zakon",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VI SVOJINSKI I OBLIGACIONI, PORODIČNI I BRAČNI ODNOSI",
+    "15. Brak, porodica i sprečavanje nasilja u porodici"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-02-24"
+    },
+    {
+      "broj": "72/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-09-28"
+    },
+    {
+      "broj": "6/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-01-22"
+    },
+    {
+      "broj": "109/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "109/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/78346cae-e351-4fa4-9244-af7d09d39413",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/78346cae-e351-4fa4-9244-af7d09d39413?lawActId=439358",
+    "pis_guid": "78346cae-e351-4fa4-9244-af7d09d39413",
+    "pis_id": 439358,
+    "verzija_guid": "fee11b36-553b-49f0-a815-9a10c8cdfb99",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/18/7",
+    "glasnici_u_pis": [
+      "18/2005",
+      "72/2011",
+      "6/2015",
+      "109/2025"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe54e8e5c4c3d1cc2bb28ae028cc64bdd228502209a0223aae4774b2b3ce8528",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

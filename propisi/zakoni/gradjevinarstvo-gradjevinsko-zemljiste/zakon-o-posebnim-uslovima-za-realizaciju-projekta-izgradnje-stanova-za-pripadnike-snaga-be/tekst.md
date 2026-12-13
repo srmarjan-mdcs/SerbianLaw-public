@@ -14,7 +14,7 @@ o posebnim uslovima za realizaciju projekta izgradnje stanova za pripadnike snag
 
 <a id="cl1-st3"></a>Donošenjem zakona obezbeđuje se sveukupni razvoj Republike Srbije.
 
-###### Član 2 – **Službeni glasnik RS, broj 52/2021
+###### Član 2
 
 <a id="cl2-st1"></a>Realizacija projekta predstavlja opšti interes od značaja za jačanje Sistema nacionalne bezbednosti Republike Srbije.
 

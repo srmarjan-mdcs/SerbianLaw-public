@@ -10,7 +10,7 @@ o priznavanju sorti poljoprivrednog i šumskog bilja
 
 <a id="cl1-st1"></a>Ovim zakonom se uređuju priznavanje novostvorenih sorti poljoprivrednog i šumskog bilja (u daljem tekstu: novostvorene sorte) i odobravanje uvođenja u proizvodnju stranih sorti poljoprivrednog i šumskog bilja (u daljem tekstu: strane sorte), osim cveća i hortikulturnog bilja.*
 
-###### Član 2 – *Službeni list SRJ, broj 37/2002
+###### Član 2
 
 <a id="cl2-st1"></a>Novostvorena sorta priznaje se, odnosno odobrava se uvođenje strane sorte u proizvodnju ako je ta sorta rezultat selekcije, odnosno ako se biološki razlikuje od druge priznate sorte odnosno strane sorte čije je uvođenje u proizvodnju odobreno, a koja je u procesu priznavanja poslužila kao standardna sorta (u daljem tekstu: standard).
 
@@ -101,7 +101,7 @@ o priznavanju sorti poljoprivrednog i šumskog bilja
 
 <a id="cl13-st2"></a>Dužina trajanja ispitivanja sorti šumskog bilja utvrdiće se po metodi koju propisuje nadležni savezni organ.*
 
-###### Član 14 – *Službeni list SRJ, broj 37/2002
+###### Član 14
 
 <a id="cl14-st1"></a>Ispitivanje sorte u oglednom polju i laboratoriji radi utvrđivanja njenih bioloških osobina, vrši se posebno za svaku kulturu ili grupu kultura po metodi, koju propiše nadležni savezni organ.
 
@@ -159,7 +159,7 @@ o priznavanju sorti poljoprivrednog i šumskog bilja
 
 <a id="cl19-st1"></a>Rešenje o priznavanju novostvorene sorte, odnosno o odobravanju uvođenja u proizvodnju strane sorte i privremenom priznavanju novostvorene sorte povrća, odnosno privremenom odobravanju uvođenja u proizvodnju strane sorte povrća* ili o odbijanju zahteva donosi nadležni savezni organ.
 
-###### Član 20 – *Službeni list SRJ, broj 37/2002
+###### Član 20
 
 <a id="cl20-st1"></a>Sortu za koju je doneto rešenje iz člana 19. ovog zakona, nadležni savezni organ upisuje u registar novostvorenih, odnosno odobrenih stranih sorti.
 
@@ -245,7 +245,7 @@ o priznavanju sorti poljoprivrednog i šumskog bilja
 
 <a id="cl27-st2"></a>Za radnje iz stava 1. ovog člana kazniće se za privredni prestup i odgovorno lice u pravnom licu novčanom kaznom od 20.000* do 200.000* dinara.
 
-###### Član 28 – *Službeni list SRJ, broj 37/2002
+###### Član 28
 
 <a id="cl28-st1"></a>Novčanom kaznom od 100.000* do 1.000.000* dinara kazniće se za prekršaj i:
 
@@ -263,7 +263,7 @@ o priznavanju sorti poljoprivrednog i šumskog bilja
 
 <a id="cl29-st1"></a>Nadležni savezni organ će utvrditi spiskove novostvorenih i stranih sorti poljoprivrednog i šumskog bilja koje su do dana stupanja na snagu ovog zakona priznate, odnosno kojima je odobreno uvođenje u proizvodnju, do 31. decembra 2002. godine.*
 
-###### Član 30 – *Službeni list SRJ, broj 37/2002
+###### Član 30
 
 <a id="cl30-st1"></a>Nadležni savezni organ će utvrditi spisak domaćih i odomaćenih stranih sorti poljoprivrednog i šumskog bilja koje se nalaze opravdano u proizvodnji, u roku od 90 dana od dana stupanja na snagu ovog zakona.
 

@@ -215,7 +215,7 @@ o udžbenicima
 
 <a id="cl14-st6"></a>Priručnik za obrazovanje odraslih može da izdaje i udruženje škola koje realizuje programe osnovnog obrazovanja odraslih.
 
-###### Član 14a – **Službeni glasnik RS, broj 109/2025
+###### Član 14a
 
 <a id="cl14a-st1"></a>Javni izdavač obrazuje autorski tim za pripremu nacionalne čitanke i to pojedinačno za svaki nivo izrade nacionalne čitanke.
 

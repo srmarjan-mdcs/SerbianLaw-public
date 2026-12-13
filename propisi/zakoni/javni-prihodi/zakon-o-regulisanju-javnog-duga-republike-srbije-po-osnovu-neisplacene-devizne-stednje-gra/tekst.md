@@ -161,7 +161,7 @@ o regulisanju javnog duga Republike Srbije po osnovu neisplaćene devizne štedn
 
 <a id="cl16-st7"></a>Na postupak utvrđivanja prava na isplatu devizne štednje shodno se primenjuju odredbe zakona kojim se uređuje opšti upravni postupak, ako ovim zakonom nije drukčije uređeno.
 
-###### Član 17 – **Službeni glasnik RS, broj 144/2020
+###### Član 17
 
 <a id="cl17-st1"></a>Po pravnosnažnosti rešenja iz člana 15. ovog zakona, Uprava će poništiti original štedne knjižice, odnosno original kartice deviznog računa.
 
@@ -169,7 +169,7 @@ o regulisanju javnog duga Republike Srbije po osnovu neisplaćene devizne štedn
 
 <a id="cl17-st3"></a>Istovremeno sa otvaranjem vlasničkog računa iz stava 2. ovog člana, banke deviznom štediši otvaraju namenski devizni račun na koji se, u rokovima dospeća, prenose sredstva u visini dospele rate.
 
-###### Član 18 – **Službeni glasnik RS, broj 52/2019
+###### Član 18
 
 <a id="cl18-st1"></a>Vlada će propisati obrazac prijave potraživanja iz člana 10. stav 3. ovog zakona, način obrade dokumentacije iz člana 12. ovog zakona, način vršenja konverzije štednih uloga u amortizacione obveznice, način njihovog knjigovodstvenog evidentiranja, način upisa amortizacionih obveznica u Centralnom registru, izveštavanja i bliže urediti druga pitanja od značaja za ostvarivanje prava po odredbama ovog zakona.
 

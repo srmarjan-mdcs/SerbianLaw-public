@@ -126,13 +126,13 @@ o kulturi
 
 <a id="cl10-st3"></a>Autonomna pokrajina, odnosno jedinica lokalne samouprave obavezna je da do 1. marta tekuće godine izvesti ministarstvo nadležno za kulturu o aktivnostima realizovanim u okviru plana razvoja kulture, kao i o sredstvima izdvojenim za tu svrhu za prethodnu godinu.
 
-###### Član 11 – **Službeni glasnik RS, broj 6/2020
+###### Član 11
 
 <a id="cl11-st1"></a>Finansiranje ili sufinansiranje kulturnih programa i projekata kao i umetničkih, odnosno stručnih i naučnih istraživanja u kulturi, vrši se na osnovu javnog konkursa, ako ovim zakonom nije drukčije određeno.
 
 <a id="cl11-st2"></a>Konkursi iz stava 1. ovog člana raspisuju se za narednu budžetsku godinu u roku od 60 dana od dana usvajanja budžeta za narednu godinu.
 
-###### Član 11a – **Službeni glasnik RS, broj 47/2021
+###### Član 11a
 
 <a id="cl11a-st1"></a>Republika Srbija, autonomna pokrajina i jedinica lokalne samouprave, mogu odrediti pojedinu manifestaciju ili festival od posebnog značaja za kulturu Republike Srbije, autonomne pokrajine ili jedinice lokalne samouprave.
 
@@ -361,7 +361,7 @@ o kulturi
 
 <a id="cl25a-st3"></a>Obaveza ustanova kulture čiji je osnivač Republika Srbija, autonomna pokrajina, odnosno jedinica lokalne samouprave je da svojim radom doprinesu očuvanju, istraživanju, proučavanju, predstavljanju, prikupljanju i podsticanju domaćeg kulturnog i umetničkog nasleđa kao i domaćeg kulturnog i umetničkog savremenog stvaralaštva.
 
-###### Član 25b – **Službeni glasnik RS, broj 47/2021
+###### Član 25b
 
 <a id="cl25b-st1"></a>U obavljanju svojih poslova ustanova kulture je obavezna da koristi jedinstvena softverska rešenja i da omogući dostupnost i razmenu podataka.
 
@@ -532,13 +532,13 @@ o kulturi
 
 <a id="cl35-st16"></a>U slučaju prenošenja osnivačkih prava na nacionalni savet nacionalne manjine u skladu sa članom 24. stav 3. ovog zakona, aktom o prenošenju osnivačkih prava utvrđuje se način učešća nacionalnog saveta u postupku imenovanja direktora.
 
-##### **Službeni glasnik RS, broj 6/2020
-
-###### Član 36 – ***Službeni glasnik RS, broj 47/2021
+###### Član 36 – **Službeni glasnik RS, broj 6/2020
 
 <a id="cl36-st1"></a>Kandidati za direktore ustanova moraju imati visoko obrazovanje i najmanje pet godina radnog iskustva u kulturi. Ostali uslovi za izbor kandidata za direktora ustanove utvrđuju se statutom ustanove.
 
 <a id="cl36-st2"></a>Kandidat za direktora dužan je da predloži program rada i razvoja ustanove, kao sastavni deo konkursne dokumentacije.
+
+##### **Službeni glasnik RS, broj 6/2020
 
 ###### Član 37 – Vršilac dužnosti direktora
 
@@ -613,7 +613,7 @@ o kulturi
 
 <a id="cl42-st9"></a>Predsedniku i članovima upravnog odbora može pripadati naknada za rad, pod uslovima i prema merilima utvrđenim aktom osnivača.
 
-###### Član 43 – **Službeni glasnik RS, broj 78/2021
+###### Član 43
 
 <a id="cl43-st1"></a>Osnivač može, do imenovanja predsednika i članova upravnog odbora ustanove, da imenuje vršioce dužnosti predsednika i članova upravnog odbora.
 
@@ -683,7 +683,7 @@ o kulturi
 
 <a id="cl46-st9"></a>Predsedniku i članovima nadzornog odbora može pripadati naknada za rad, pod uslovima i prema merilima utvrđenim aktom osnivača.
 
-###### Član 47 – **Službeni glasnik RS, broj 78/2021
+###### Član 47
 
 <a id="cl47-st1"></a>Osnivač može do imenovanja predsednika i članova nadzornog odbora ustanove da imenuje vršioce dužnosti predsednika i članova nadzornog odbora.
 
@@ -798,13 +798,13 @@ o kulturi
 
 <a id="cl56-st7"></a>Rešenje iz stava 1. ovog člana objavljuje se u „Službenom glasniku Republike Srbije”.
 
-##### **Službeni glasnik RS, broj 30/2016
-
-###### Član 57 – ***Službeni glasnik RS, broj 6/2020
+###### Član 57 – **Službeni glasnik RS, broj 30/2016
 
 <a id="cl57-st1"></a>Udruženje u kulturi koje je, u skladu sa ovim zakonom, steklo status reprezentativnog udruženja u kulturi, u naziv udruženja unosi i oznaku: „reprezentativno udruženje u kulturi”.
 
 <a id="cl57-st2"></a>Udruženje u kulturi koje je steklo status reprezentativnog udruženja u kulturi može taj status izgubiti na način na koji je stečen rešenjem ministra, ako prestane da ispunjava uslove potrebne za sticanje reprezentativnosti utvrđene propisom iz člana 56. stav 5. ovog zakona, kao i ako poslove poverene ovim zakonom ne obavlja ili ih obavlja suprotno zakonu.
+
+##### **Službeni glasnik RS, broj 30/2016
 
 ###### Član 58 – Pojam samostalnog umetnika
 

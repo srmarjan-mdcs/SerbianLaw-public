@@ -964,7 +964,7 @@ o veterinarstvu
 
 <a id="cl73-st3"></a>Za registraciju objekata iz člana 72. ovog zakona plaćaju se samo troškovi u skladu sa članom 142. ovog zakona.
 
-###### Član 74 – **Službeni glasnik RS, broj 93/2012
+###### Član 74
 
 <a id="cl74-st1"></a>Podaci iz Registra objekata i Registra odobrenih objekata su javni.
 
@@ -1014,7 +1014,7 @@ o veterinarstvu
 
 <a id="cl78-st4"></a>Za registraciju objekata za izvoz iz člana 72. ovog zakona plaćaju se samo troškovi u skladu sa članom 142. ovog zakona.
 
-###### Član 79 – **Službeni glasnik RS, broj 93/2012
+###### Član 79
 
 <a id="cl79-st1"></a>Zabranjen je izvoz iz objekata koji nisu odobreni za izvoz.
 

@@ -21,7 +21,7 @@ o čeku
 
 <a id="cl2-st2"></a>Ček plativ van zemlje može se prema zakonu mesta plaćanja trasirati na druga lica.
 
-###### Član 3 – *Službeni list SFRJ, broj 12/1965
+###### Član 3
 
 <a id="cl3-st1"></a>Isprava u kojoj ne bi bilo ma kojeg od sastojaka pobrojanih u čl. 1. ili koja nije trasirana prema čl. 2. ovog zakona ne vredi kao ček, osim u slučajevima koji su određeni u sledećim stavovima.
 
@@ -151,7 +151,7 @@ o čeku
 
 <a id="cl17-st7"></a>Trasat koji u slučaju opšteg precrtaja ne isplati ček banci*, nego kome drugom licu, ili koji u slučaju posebnog precrtaja isplati ček kome drugom a ne u precrtaju označenoj banci*, odgovara za prouzrokovanu štetu. Naknada štete ne može biti veća od čekovne svote.
 
-###### Član 18 – *Službeni list SFRJ, broj 12/1965
+###### Član 18
 
 <a id="cl18-st1"></a>Trasant, a i svaki imalac čeka, može zabraniti da se ček isplati u gotovom novcu. Toga radi on mora da na prednjoj strani čeka, preko sloga napiše „samo za obračun” ili drugi kakav izraz koji znači to isto.
 
@@ -216,9 +216,7 @@ o čeku
 
 <a id="cl24-st1"></a>Za sudsko ostvarivanje čekovno-pravnih regresnih zahteva vrede isti propisi o nadležnosti i postupku koji vrede za menično-pravne regresne zahteve.
 
-#### Kaznene odredbe*
-
-###### Član 25 – *Službeni list SFRJ, broj 52/1973
+###### Član 25 – Kaznene odredbe*
 
 <a id="cl25-st1"></a>Novčanom kaznom od 2% do 10% od čekovnog iznosa, a najmanje* 15.000 novih dinara**, kazniće se za prekršaj* preduzeće** ili drugo pravno lice:*
 
@@ -231,9 +229,7 @@ o čeku
 
 <a id="cl25-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se i pojedinac novčanom kaznom od 1% do 5% od čekovnog iznosa, a najmanje* 900 novih dinara**.*
 
-#### *Službeni list SFRJ, broj 52/1973
-
-###### Član 26 – **Službeni list SRJ, broj 46/1996
+###### Član 26 – *Službeni list SFRJ, broj 52/1973
 
 <a id="cl26-st1"></a>Novčanom kaznom od 10% do 20% od nepokrivenog čekovnog iznosa, a najmanje* 15.000 novih dinara**, kazniće se za prekršaj* preduzeće** ili drugo pravno lice:*
 
@@ -246,7 +242,7 @@ o čeku
 
 <a id="cl26-st4"></a>U slučaju iz stava 1. ovog člana trasant je dužan da imaocu čeka naknadi štetu (član 4).*
 
-###### Član 27 – **Službeni list SRJ, broj 46/1996
+###### Član 27 – *Službeni list SFRJ, broj 52/1973
 
 ###### Član 28 – Prelazne i završne odredbe
 
@@ -256,7 +252,7 @@ o čeku
 
 <a id="cl29-st1"></a>Cirkularni ček izdaje se i upotrebljava pod propisanim uslovima.*
 
-###### Član 30 – *Službeni list SRJ, broj 46/1996
+###### Član 30
 
 <a id="cl30-st1"></a>Izuzetno od čl. 2. Zakona o nevažnosti pravnih propisa donetih pre 6. aprila 1941. godine i za vreme neprijateljske okupacije („Službeni list FNRJ” br. 86 od 25. oktobra 1946. godine), za čekove izdate pre stupanja na snagu ovog zakona vrede propisi Čekovnog zakona od 29. novembra 1928. godine.
 

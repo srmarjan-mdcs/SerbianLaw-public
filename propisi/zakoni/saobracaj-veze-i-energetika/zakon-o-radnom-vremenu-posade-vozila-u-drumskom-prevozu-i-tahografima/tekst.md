@@ -144,7 +144,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 - 44) Nekomercijalni prevoz je svaki drumski prevoz, osim javnog prevoza ili prevoza za sopstvene potrebe, za koji se ne prima direktna ili indirektna naknada za obavljanje prevoza, odnosno kojim se direktno ili indirektno ne ostvaruje prihod bilo za lice koje upravlja vozilom ili za druga lica, a koji nije povezan sa profesionalnom ili komercijalnom delatnošću.
 - 45) Drumski prevoz je prevoz putnika ili tereta, koji obuhvata sve aktivnosti vezane za prevoz, uključujući i kretanje praznog vozila, koji se potpuno ili delimično obavlja na javnom putu.
 
-###### Član 3a – **Službeni glasnik RS, broj 96/2025
+###### Član 3a
 
 <a id="cl3a-st1"></a>Na pitanja postupka koja nisu drukčije uređena ovim zakonom primenjuju se odredbe zakona koji uređuje opšti upravni postupak.
 
@@ -276,7 +276,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 
 <a id="cl8-st16"></a>Vreme upravljanja vozilom koje ne spada u oblast primene ovog zakona do mesta preuzimanja, odnosno od mesta predaje vozila na koje se ovaj zakon odnosi, pri čemu se drugo pomenuto vozilo ne nalazi u mestu boravka vozača, niti u uobičajenom mestu rada vozača, evidentira se kao ostalo radno vreme.
 
-###### Član 9 – **Službeni glasnik RS, broj 96/2025
+###### Član 9
 
 <a id="cl9-st1"></a>Član posade vozila ima prava na odgovarajuću zaradu, odnosno naknadu zarade u skladu sa propisima o radu, odnosno u skladu sa propisima kojima se uređuju plate.
 
@@ -358,7 +358,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 
 <a id="cl15-st8"></a>Prevoznik je dužan da nadzornom organu omogući nesmetano vršenje nadzora u prostorijama prevoznika.
 
-###### Član 16 – **Službeni glasnik RS, broj 96/2025
+###### Član 16
 
 <a id="cl16-st1"></a>Vozač može posedovati najviše jednu važeću karticu vozača i ovlašćen je da koristi samo sopstvenu personalizovanu karticu vozača.
 
@@ -884,7 +884,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 
 <a id="cl44-st4"></a>Nadzorni organi su ovlašćeni da sankcionišu, izdaju prekršajni nalog odnosno pokreću prekršajni postupak protiv člana posade vozila i prevoznika za prekršaj odredaba ovog zakona, odnosno AETR sporazuma, koji je uočen na teritoriji Republike Srbije, bez obzira na državu u kojoj je prekršaj učinjen, ako za taj prekršaj član posade vozila, odnosno prevoznik nije prethodno sankcionisan.
 
-###### Član 45 – **Službeni glasnik RS, broj 96/2025
+###### Član 45
 
 <a id="cl45-st1"></a>Izveštaj iz člana 44. sadrži podatke o broju kontrolisanih vozača na putu, broju izvršenih nadzora u prostorijama prevoznika, broju kontrolisanih radnih dana, kao i broju i vrsti otkrivenih prekršaja, razvrstano u zavisnosti od toga da li se radi o prevozu putnika ili tereta.
 
@@ -1167,7 +1167,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 
 <a id="cl55-st3"></a>Novčanom kaznom u fiksnom iznosu od 15.000 dinara kazniće se za prekršaj iz stava 1. ovog člana odgovorno lice u pravnom licu.
 
-###### Član 56 – **Službeni glasnik RS, broj 96/2025
+###### Član 56
 
 <a id="cl56-st1"></a>Novčanom kaznom u fiksnom iznosu od 60.000 dinara kazniće se za prekršaj pravno lice:
 
@@ -1212,7 +1212,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 
 <a id="cl56-st3"></a>Novčanom kaznom u fiksnom iznosu od 10.000 dinara kazniće se za prekršaj iz stava 1. ovog člana odgovorno lice u pravnom licu.
 
-###### Član 57 – **Službeni glasnik RS, broj 96/2025
+###### Član 57
 
 <a id="cl57-st1"></a>Novčanom kaznom u fiksnom iznosu od 30.000 dinara kazniće se za prekršaj pravno lice:
 
@@ -1376,9 +1376,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 - 31) koje ne dostavi prevozniku podatke sa kartice vozača ili mu ne omogući njihovo preuzimanje najkasnije u roku od 28 kalendarskih dana od prethodnog preuzimanja, suprotno članu 18. stav 5. ovog zakona;
 - 32) koje nije podnelo zahtev za izdavanje nove kartice vozača Agenciji u roku od sedam kalendarskih dana od kada je kartica vozača postala oštećena ili neispravna, odnosno izgubljena ili ukradena, suprotno članu 21. stav 1. ovog zakona (član 12. stav 1. Aneksa AETR sporazuma);
 
-#### 33) brisana je (vidi član 33. Zakona - 96/2025-12)
-
-###### Član 61 – **Službeni glasnik RS, broj 96/2025
+###### Član 61 – 33) brisana je (vidi član 33. Zakona - 96/2025-12)
 
 <a id="cl61-st1"></a>Novčanom kaznom u fiksnom iznosu od 10.000 dinara kazniće se za prekršaj fizičko lice:
 
@@ -1416,7 +1414,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 - 32) koje u digitalni tahograf ne unese ili unese netačne ili ne unese pravovremeno podatke o državi početka rada na vozilu, suprotno članu 16. stav 14. ovog zakona (član 12. stav 5.bis. Aneksa AETR sporazuma);
 - 33) koje u digitalni tahograf ne unese ili unese netačne ili ne unese pravovremeno podatke o državi završetka rada na vozilu, suprotno članu 16. stav 14. ovog zakona (član 12. stav 5.bis. Aneksa AETR sporazuma).
 
-###### Član 62 – **Službeni glasnik RS, broj 96/2025
+###### Član 62
 
 <a id="cl62-st1"></a>Novčanom kaznom u iznosu od 200.000 do 500.000 dinara kazniće se za prekršaj pravno lice:
 
@@ -1460,7 +1458,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 
 <a id="cl63-st2"></a>Novčanom kaznom od 10.000 do 30.000 dinara ili radom u javnom interesu u trajanju od 80 do 240 časova kazniće se za prekršaj iz stava 1. ovog člana odgovorno lice u pravnom licu.
 
-###### Član 64 – **Službeni glasnik RS, broj 96/2025
+###### Član 64
 
 <a id="cl64-st1"></a>Novčanom kaznom u iznosu od 50.000 do 80.000 dinara kazniće se za prekršaj pravno lice :
 
@@ -1485,7 +1483,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 - 8) ako poseduje više od jedne važeće kartice radionice, suprotno članu 39. stav 4. ovog zakona.
 - 9) ako ne omogući ili spreči Agenciju da nesmetano preduzme radnje iz člana 51. stav 1. ovog zakona, suprotno članu 51. stav 4. ovog zakona.
 
-###### Član 66 – **Službeni glasnik RS, broj 96/2025
+###### Član 66
 
 <a id="cl66-st1"></a>Novčanom kaznom u iznosu od 30.000 do 50.000 dinara ili radom u javnom interesu u trajanju od najmanje 240 časova kazniće se za prekršaj fizičko lice:
 
@@ -1499,7 +1497,7 @@ o radnom vremenu posade vozila u drumskom prevozu i tahografima
 - 7) ako ponovni postupak kontrole i pregleda tahografa iz člana 51. stav 1. tačka 4) ne obavi na propisan način;
 - 8) ako na zahtev iz člana 51. stav 1. tačka 5) ne zaustavi vršenje poslova radionice pre isteka perioda od 120 minuta.
 
-###### Član 67 – **Službeni glasnik RS, broj 96/2025
+###### Član 67
 
 <a id="cl67-st1"></a>Novčanom kaznom u iznosu od 15.000 do 30.000 dinara ili radom u javnom interesu u trajanju od 120 do 240 časova kazniće se za prekršaj fizičko lice ako ne obavesti Agenciju o promeni podataka sa oglasne table radionice za tahografe, suprotno članu 38. stav 2. tačka 7) ovog zakona.
 

@@ -1117,7 +1117,7 @@ o zaštiti stanovništva od zaraznih bolesti
 - 9) lice obolelo od zarazne bolesti, odnosno ako je nosilac uzročnika zarazne bolesti, ne daje istinite podatke i ne pridržava se određenih mera i uputstava zdravstvene ustanove, odnosno naloga doktora medicine, naročito u pogledu sprečavanja prenošenja zarazne bolesti (član 69);
 - 10) ne postupa po propisima, odlukama ili naredbama koje donose nadležni organi u skladu sa ovim zakonom, a kojima se određuju mere za zaštitu stanovništva od zaraznih bolesti.
 
-###### Član 85a – **Službeni glasnik RS, broj 136/2020
+###### Član 85a
 
 <a id="cl85a-st1"></a>Novčanom kaznom u iznosu od 300.000 dinara kazniće se za prekršaj pravno lice ako ne preduzme radnje i aktivnosti radi primene mera lične zaštite od infekcije, kao i ako ne odredi lice odgovorno za neposrednu primenu tih mera (član 46a stav 2).
 

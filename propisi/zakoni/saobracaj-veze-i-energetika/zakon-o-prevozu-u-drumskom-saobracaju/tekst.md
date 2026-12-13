@@ -41,9 +41,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 16v) „taksi tarifa” je ukupna cena auto-taksi prevoza koju čini zbir pojedinačnih cena, i to cena: za start, po jednom pređenom kilometru, po vremenu čekanja, po dolasku na adresu po pozivu i po komadu prtljaga koji se prevozi, pri čemu se putnici moraju obavestiti pre ulaska u taksi vozilo ukoliko se vrši naplata prevoza prtljaga, koja se određuje u zavisnosti od doba dana ili noći, od dana u nedelji (radni dan, nedelja ili praznik) i područja na kome se vožnja obavlja (teritorija jedne ili više opština ili gradova) i koja je učitana u merni instrument;***
 - 17) "taksimetar" jeste merni instrument koji stalno, za vreme vožnje ili stajanja u toku vožnje, automatski izračunava i pokazuje cenu vožnje, u zavisnosti od pređenog puta i ukupnog trajanja vožnje.**
 
-#### **Službeni glasnik RS, broj 61/2005
-
-###### Član 3 – ***Službeni glasnik RS, broj 31/2011
+###### Član 3 – **Službeni glasnik RS, broj 61/2005
 
 <a id="cl3-st1"></a>Prevoz u drumskom saobraćaju obavlja se vozilima koja ispunjavaju uslove utvrđene propisima o bezbednosti saobraćaja na putevima i propisima o standardima za pojedine vrste vozila.
 
@@ -53,7 +51,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl3-st4"></a>Zabranjeno je, za vreme trajanja isključenja, koristiti vozilo koje je u vršenju inspekcijskog nadzora isključeno iz saobraćaja.*
 
-###### Član 4 – **Službeni glasnik RS, broj 31/2011
+###### Član 4
 
 <a id="cl4-st1"></a>U vozilu kojim se obavlja prevoz u drumskom saobraćaju, osim putničkog automobila privrednih subjekata kojima se obavlja prevoz, putničkog automobila u svojini fizičkog lica kojim to lice vrši prevoz za lične potrebe i putničkog automobila kojim se obavlja auto-taksi prevoz putnika, mora se nalaziti putni nalog za vozilo popunjen na propisan način, potpisan od strane vozača i potpisan i overen od strane ovlašćenog lica.*
 
@@ -167,7 +165,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl15-st2"></a>Vreme polaska iz početne i krajnje autobuske stanice, odnosno autobuskog stajališta i vreme dolaska i polaska na svim autobuskim stanicama i autobuskim stajalištima na liniji, mora biti usklađeno sa vremenom vožnje primerenim za bezbedno odvijanje saobraćaja.*
 
-###### Član 16 – **Službeni glasnik RS, broj 31/2011
+###### Član 16
 
 <a id="cl16-st1"></a>Prevoznik može otpočeti i obavljati linijski prevoz ako ima registrovan i overen red vožnje i dokaz o ispravnosti vozila.**
 
@@ -190,7 +188,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl16-st9"></a>Opština, grad i grad Beograd** uređuje način registracije i overe reda vožnje za gradski i prigradski prevoz.
 
-###### Član 17 – **Službeni glasnik RS, broj 31/2011
+###### Član 17
 
 <a id="cl17-st1"></a>Registraciju i overu reda vožnje za linijski prevoz stvari vrši Ministarstvo sa rokom važenja od najmanje šest meseci.
 
@@ -260,7 +258,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl23-st5"></a>Cena usluge u gradskom i prigradskom prevozu i auto-taksi prevozu utvrđuje se posebnim aktom koji donosi opština, grad i grad Beograd.**
 
-###### Član 24 – **Službeni glasnik RS, broj 31/2011
+###### Član 24
 
 <a id="cl24-st1"></a>Prijem putnika u vozilo i iskrcavanje putnika u linijskom prevozu vrši se na autobuskim stanicama i autobuskim stajalištima koji su uneti u red vožnje.
 
@@ -292,7 +290,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl27-st3"></a>Privredno društvo** koje upravlja autobuskom stanicom dužno je da najkasnije do desetog u mesecu, dostavi* tačan** izveštaj o neobavljanju linijskog prevoza po overenim redovima vožnje, za prethodni mesec, republičkoj inspekciji za drumski saobraćaj.*
 
-###### Član 28 – **Službeni glasnik RS, broj 31/2011
+###### Član 28
 
 <a id="cl28-st1"></a>Privredno društvo** koje upravlja autobuskom stanicom ne može pružati usluge prevozniku koji obavlja prevoz bez registrovanog i overenog reda vožnje, odnosno bez odgovarajuće dozvole za prevoz u međunarodnom drumskom saobraćaju.
 
@@ -300,7 +298,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl28-st3"></a>Privredno društvo koje upravlja autobuskom stanicom i prevoznik, dužni su da zaključe ugovor o pružanju staničnih usluga, sa rokom važenja od godinu dana u međumesnom saobraćaju i sa rokom važenja do isteka važenja dozvole u međunarodnom prevozu, u skladu sa zakonom i opštim uslovima poslovanja autobuskih stanica.**
 
-###### Član 29 – **Službeni glasnik RS, broj 31/2011
+###### Član 29
 
 <a id="cl29-st1"></a>Autobuska stanica mora imati: poslovnu zgradu sa prostorom za prodaju voznih karata i drugih prevoznih isprava i davanje obaveštenja o prevozu; čekaonicu; garderobu i javni sanitarni čvor sa tekućom vodom, kao i prostor za autobuse sa peronima i parkiralište za autobuse i ispunjavati druge propisane uslove.
 
@@ -340,9 +338,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl31-st6"></a>U vanlinijskom prevozu putnika, osim vanlinijskog prevoza iz člana 31a stav 1. ovog zakona, prevoznik mora da ima dokaz o uplati cene vanlinijskog prevoza - vožnje, utvrđene ugovorom iz stava 1. ovog člana, za sve vreme obavljanja prevoza.**
 
-##### **Službeni glasnik RS, broj 62/2006
-
-###### Član 31a – ***Službeni glasnik RS, broj 31/2011
+###### Član 31a – **Službeni glasnik RS, broj 62/2006
 
 <a id="cl31a-st1"></a>Kao vanlinijski prevoz putnika smatra se i prevoz radnika iz mesta stanovanja na posao i sa posla, odnosno đaka i studenata iz mesta stanovanja do škole i iz škole na osnovu pismenog ugovora, sa posebnim* identifikacionim** voznim ispravama (nedeljna, mesečna, godišnja i sl.) i bez primanja drugih putnika.*
 
@@ -358,7 +354,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl31a-st7"></a>Prevoznici koji obavljaju vanlinijski prevoz putnika ne mogu ukrcavati i iskrcavati putnike na autobuskim stajalištima.*
 
-###### Član 32 – **Službeni glasnik RS, broj 31/2011
+###### Član 32
 
 <a id="cl32-st1"></a>U autobusu ** kojim se obavlja vanlinijski prevoz putnika mora se nalaziti primerak ugovora na osnovu koga se obavlja prevoz, opšti uslovi prevoza, spisak putnika za koje je ugovoren prevoz i u donjem desnom uglu vetrobranskog stakla istaknut natpis: "Slobodna vožnja".
 
@@ -501,7 +497,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 6) kontroliše prevozna dokumenta u obavljanju javnog prevoza i prevoza za sopstvene potrebe;*
 - 7) kontroliše ugovore, prevozne isprave i poslovanje naručilaca prevoza, odnosno korisnika prevoza, koji se odnose na prevoz.*
 
-###### Član 44a – **Službeni glasnik RS, broj 31/2011
+###### Član 44a
 
 <a id="cl44a-st1"></a>U vršenju inspekcijskog nadzora republički inspektor za drumski saobraćaj dužan je i ovlašćen da:*
 
@@ -520,9 +516,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 - 7) privremeno oduzme identifikacionu ispravu, kojom je utvrđeno pravo na obavljanje delatnosti, do otklanjanja utvrđene nepravilnosti i izda potvrdu o oduzimanju iste;***
 - 8) izriče i naplaćuje novčane kazne na licu mesta kada je to predviđeno ovim zakonom ili propisom donetim na osnovu ovog zakona.***
 
-#### **Službeni glasnik RS, broj 62/2006
-
-###### Član 44b – ***Službeni glasnik RS, broj 31/2011
+###### Član 44b – **Službeni glasnik RS, broj 62/2006
 
 <a id="cl44b-st1"></a>Poverava se opštinskoj, odnosno gradskoj upravi vršenje poslova inspekcijskog nadzora nad primenom ovog zakona i propisa donetih na osnovu ovog zakona u obavljanju lokalnog prevoza i to: vanlinijskog prevoza putnika, linijskog i vanlinijskog prevoza stvari, prevoza za sopstvene potrebe lica i stvari i autotaksi prevoza. *
 
@@ -532,7 +526,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl44b-st4"></a>Ovlašćeno lice autonomne pokrajine u vršenju poslova inspekcijskog nadzora nad obavljanjem prevoza iz stava 3. ovog člana ima dužnosti i ovlašćenja iz čl. 44. i 44a ovog zakona.**
 
-###### Član 44v – **Službeni glasnik RS, broj 31/2011
+###### Član 44v
 
 <a id="cl44v-st1"></a>Prevoznik, odnosno fizičko ili pravno lice, kome je u vršenju javnog prevoza ili prevoza za sopstvene potrebe isključeno vozilo, dužan je da na mestu parkiranja koje mu je određeno, obezbedi vozilo.*
 
@@ -540,7 +534,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl44v-st3"></a>Način oduzimanja, čuvanja i postupanja sa vozilom iz stava 2. ovog člana propisuje ministar.**
 
-###### Član 44g – **Službeni glasnik RS, broj 62/2006
+###### Član 44g
 
 <a id="cl44g-st1"></a>Privredno društvo, drugo pravno lice, preduzetnik ili fizičko lice čiji objekti ili sredstva ili osoblje, odnosno rad podležu inspekcijskom nadzoru, dužan je da republičkom inspektoru za drumski saobraćaj omogući neometano vršenje inspekcijskog nadzora i da bez odlaganja omogući uvid u zahtevanu dokumentaciju i podatke, kao i nesmetan pristup objektima, sredstvima ili osoblju koji su u vezi sa obavljanjem delatnosti prevoza u drumskom saobraćaju.*
 
@@ -756,7 +750,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl53b-st1"></a>O izvršenju zaštitne mere oduzimanja predmeta iz člana 48. stav 5, člana 52. stav 2. i* člana 53. stav 2.** ovog zakona staraće se republički inspektor za drumski saobraćaj, odnosno ovlašćeno lice opštinske, odnosno gradske uprave, u vršenju poslova inspekcijskog nadzora nad primenom ovog zakona i propisa donetih na osnovu ovog zakona kojima se uređuje lokalni prevoz, koje je privremeno oduzelo vozilo.*
 
-###### Član 53v – **Službeni glasnik RS, broj 31/2011
+###### Član 53v
 
 <a id="cl53v-st1"></a>Novčanom kaznom od 20.000 dinara kazniće se na mestu izvršenja prekršaja pravno lice za prekršaj iz člana 49. stav 1. tač. 1), 2), 3), 4), 5), 6), 7), 8), 9), 10), 11), 13), 22), 31), 33), 43), 44), 45), člana 50. stav 1. tač. 1), 2), 3), 4), 16), 18), 19), 30) i člana 51. stav 1. tač. 1), 2), 3), 4), 8), 9), 11) ovog zakona.*
 

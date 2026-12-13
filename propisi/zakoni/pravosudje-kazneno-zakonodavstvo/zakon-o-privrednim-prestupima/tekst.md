@@ -24,7 +24,7 @@ Glava I.
 
 <a id="cl2-st2"></a>(2) Nije privredni prestup ona povreda propisa o privrednom ili finansijskom poslovanju koja, iako sadrži obeležja privrednog prestupa određena propisom, predstavlja neznatnu društvenu štetnost zbog malog značaja i zbog neznatnosti ili odsutnosti štetnih posledica.*
 
-###### Član 3 – *Službeni list SFRJ, broj 14/1985
+###### Član 3
 
 <a id="cl3-st1"></a>(1) Privredni prestupi određuju se, u granicama ustavom utvrđenih ovlašćenja, zakonima federacije i zakonima republika, odnosno autonomnih pokrajina i uredbama njihovih izvršnih veća donesenim na osnovu zakona (u daljem tekstu: uredbe).
 
@@ -56,7 +56,7 @@ Glava I.
 
 <a id="cl6a-st2"></a>(2) Pojam teritorije Socijalističke Federativne Republike Jugoslavije određuje se u smislu člana 113. stav 1. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
 
-###### Član 7 – *Službeni list SFRJ, broj 14/1985
+###### Član 7
 
 <a id="cl7-st1"></a>Propisom kojim se određuje privredni prestup može se predvideti da sva ili samo neka pravna lica mogu biti odgovorna za taj privredni prestup.
 
@@ -74,7 +74,7 @@ Glava I.
 
 <a id="cl10-st1"></a>Pravno lice koje se nalazi pod stečajem odgovorno je za privredni prestup, bez obzira da li je privredni prestup učinjen pre otvaranja ili u toku stečajnog postupka, ali mu se ne može izreći kazna nego samo zaštitna mera oduzimanja predmeta i oduzimanje imovinske koristi*.
 
-###### Član 11 – *Službeni list SFRJ, broj 14/1985
+###### Član 11
 
 <a id="cl11-st1"></a>Odgovorno lice je odgovorno za privredni prestup ako je privredni prestup izvršen njegovom radnjom ili njegovim propuštanjem dužnog nadzora i ako je ono pri tom postupilo sa umišljajem ili iz nehata, ako propisom kojim je određen privredni prestup nije predviđeno da se privredni prestup može učiniti samo sa umišljajem.
 
@@ -116,9 +116,9 @@ Glava I.
 
 <a id="cl18-st3"></a>(3) Najmanja mera novčane kazne koja se može propisati za odgovorno lice iznosi 2.000** dinara*, a najveća 200.000** dinara*.
 
-##### *Službeni list SRJ, broj 24/1994
+##### (4) Brisan je (vidi član 5. Zakona – 14/1985-601)
 
-###### Član 19 – **Službeni list SRJ, broj 64/2001
+###### Član 19 – *Službeni list SRJ, broj 24/1994
 
 <a id="cl19-st1"></a>Ako u propisu kojim je određen privredni prestup nije propisana najmanja ili najveća mera novčane kazne, ta mera određuje se prema članu 18. st. 1. i 3. ovog zakona.
 
@@ -128,7 +128,7 @@ Glava I.
 
 <a id="cl20-st2"></a>(2) Pri odmeravanju kazne odgovornom licu shodno će se primenjivati odredbe člana 41. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
 
-###### Član 21 – *Službeni list SFRJ, broj 14/1985
+###### Član 21
 
 <a id="cl21-st1"></a>Pri odmeravanju kazne sud će posebno uzeti u obzir da li je pravno lice ili odgovorno lice osuđivano za privredni prestup ili za krivično delo koje je srodno sa privrednim prestupom, da li je raniji privredni prestup, odnosno krivično delo istovrsno sa novim privrednim prestupom i koliko je vremena proteklo od ranije osude.
 
@@ -144,7 +144,7 @@ Glava I.
 
 <a id="cl22-st5"></a>(5) Kazna propisana u članu 18. stav 2. ovog zakona ne može se pooštriti.
 
-###### Član 23 – **Službeni list SRJ, broj 64/2001
+###### Član 23 – *Službeni list SRJ, broj 24/1994
 
 <a id="cl23-st1"></a>(1) Sud može odmeriti kaznu i ispod najmanje mere propisane za pojedini privredni prestup (ublažavanje kazne), kad to predviđa ovaj zakon ili propis kojim je određen privredni prestup, ili ako nađe da postoje naročito olakšavajuće okolnosti.
 
@@ -160,11 +160,11 @@ Glava I.
 
 <a id="cl23a-st3"></a>(3) Posle smrti osuđenog odgovornog lica novčana kazna neće se izvršiti.*
 
-###### Član 24 – *Službeni list SFRJ, broj 14/1985
+###### Član 24
 
 <a id="cl24-st1"></a>Za plaćanje novčane kazne * izrečene pravnom licu koje je posle pravnosnažnosti presude, odnosno rešenja o privrednom prestupu donesenog u skraćenom postupku prestalo da postoji, odgovorno je pravno lice koje je preuzelo imovinu kojom je raspolagalo pravno lice koje je prestalo da postoji – do visine te imovine.
 
-###### Član 25 – *Službeni list SFRJ, broj 14/1985
+###### Član 25
 
 <a id="cl25-st1"></a>(1) Novčane kazne naplaćene od pravnog lica i odgovornog lica pripadaju određenoj društveno-političkoj zajednici republike, odnosno autonomne pokrajine na čijoj se teritoriji nalazi sedište osuđenog pravnog lica, odnosno sedište organa društveno-političke zajednice, drugog državnog organa ili mesne zajednice ako je osuđeno za privredni prestup odgovorno lice u tom organu, odnosno zajednici.
 
@@ -207,7 +207,7 @@ Glava I.
 
 <a id="cl28-st3"></a>4)* zabrana odgovornom licu da vrši određene dužnosti.
 
-###### Član 29 – *Službeni list SFRJ, broj 14/1985
+###### Član 29
 
 <a id="cl29-st1"></a>(1) Sud može učiniocu privrednog prestupa izreći jednu ili više zaštitnih mera kad postoje ovim zakonom predviđeni uslovi za njihovo izricanje.
 
@@ -215,7 +215,7 @@ Glava I.
 
 <a id="cl29-st3"></a>(3) Zaštitne mere javnog objavljivanja presude i* oduzimanja predmeta * mogu se izreći i uz uslovnu osudu.
 
-###### Član 30 – *Službeni list SFRJ, broj 14/1985
+###### Član 30
 
 <a id="cl30-st1"></a>(1) Zaštitnu meru javnog objavljivanja presude sud će izreći ako smatra da bi bilo korisno da se javnost upozna sa presudom, a naročito ako bi objavljivanje presude doprinelo da se otkloni opasnost po život ili zdravlje ljudi ili da se zaštiti sigurnost prometa ili drugi interes privrede.
 
@@ -239,7 +239,7 @@ Glava I.
 
 <a id="cl33-st2"></a>(2) Iznosi iz stava 1. ovog člana naplaćeni za devizne, carinske i spoljnotrgovinske privredne prestupe unose se u budžet federacije.
 
-###### Član 34 – *Službeni list SFRJ, broj 14/1985
+###### Član 34
 
 <a id="cl34-st1"></a>(1) Zaštitna mera zabrane pravnom licu da se bavi određenom privrednom delatnošću sastoji se u zabrani proizvodnje određenih proizvoda ili u zabrani vršenja određenih poslova prometa robe i usluga ili drugih privrednih poslova. U presudi kojom se izriče ta mera navodi se privredna delatnost čije se vršenje zabranjuje pravnom licu.
 
@@ -267,13 +267,13 @@ Glava I.
 
 <a id="cl36-st3"></a>(3) Uslovna osuda ne povlači pravne posledice osude.
 
-###### Član 36a – *Službeni list SFRJ, broj 14/1985
+###### Član 36a
 
 <a id="cl36a-st1"></a>Po isteku jedne godine od dana izvršene ili zastarele kazne, sud može, na molbu osuđenog odgovornog lica, odrediti da prestane pravna posledica osude ako nađe da je osuđeno odgovorno lice to svojim vladanjem zaslužilo.*
 
 ##### ODUZIMANJE IMOVINSKE KORISTI PRIBAVLJENE IZVRŠENJEM PRIVREDNOG PRESTUPA*
 
-###### Član 36b – *Službeni list SFRJ, broj 14/1985
+###### Član 36b
 
 <a id="cl36b-st1"></a>(1) Pravno lice ne može zadržati imovinsku korist pribavljenu privrednim prestupom.*
 
@@ -285,7 +285,7 @@ Glava I.
 
 <a id="cl36b-st5"></a>(5) Ako je saveznim zakonom kojim je određen privredni prestup to propisano, može se umesto oduzimanja imovinske koristi oduzeti razlika u ceni.*
 
-###### Član 36v – *Službeni list SFRJ, broj 14/1985
+###### Član 36v
 
 <a id="cl36v-st1"></a>(1) Oduzeta imovinska korist pribavljena izvršenjem privrednog prestupa pripada društveno-političkoj zajednici saglasno propisu republike, odnosno autonomne pokrajine na čijoj se teritoriji nalazi sedište osuđenog pravnog lica.*
 
@@ -299,23 +299,23 @@ Glava I.
 
 <a id="cl37-st2"></a>(2) Izuzetno od odredbe stava 1. ovog člana, za privredne prestupe u oblasti spoljnotrgovinskog, deviznog i carinskog poslovanja zastarelost gonjenja nastupa kad protekne pet godina od dana izvršenja privrednog prestupa.*
 
-###### Član 38 – *Službeni list SFRJ, broj 14/1985
+###### Član 38
 
 <a id="cl38-st1"></a>Zastarelost izvršenja kazne za privredni prestup nastaje kad proteknu tri godine od dana pravnosnažnosti odluke kojom je ta kazna izrečena*.
 
-###### Član 39 – *Službeni list SFRJ, broj 36/1977
+###### Član 39
 
 <a id="cl39-st1"></a>(1) Zastarelost izvršenja zaštitne mere javnog objavljivanja presude nastaje kad protekne šest meseci, a* zaštitne mere oduzimanja predmeta – kad proteknu tri godine * od dana pravnosnažnosti odluke kojom je ta zaštitna mera izrečena.
 
 <a id="cl39-st2"></a>(2) Zastarelost izvršenja zaštitnih mera zabrane pravnom licu da se bavi određenom privrednom delatnošću i zabrane odgovornom licu da vrši određene dužnosti nastaje kad protekne vreme za koje su te mere izrečene.
 
-###### Član 40 – *Službeni list SFRJ, broj 14/1985
+###### Član 40
 
 <a id="cl40-st1"></a>Za tok i prekid zastarevanja gonjenja, zastarevanja izvršenja kazne ili zaštitnih mera za privredne prestupe, kao i za apsolutnu zastarelost, shodno se primenjuju odredbe čl. 96. i 99. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije o zastarevanju krivičnog gonjenja i zastarevanju izvršenja kazni i mera bezbednosti.
 
 ##### BRISANJE OSUDE I USLOVI ZA DAVANJE PODATAKA IZ EVIDENCIJE O OSUDAMA*
 
-###### Član 41 – *Službeni list SFRJ, broj 14/1985
+###### Član 41
 
 <a id="cl41-st1"></a>(1) Prvostepeni sudovi vode evidenciju o osudama* koje su pravnosnažnim presudama izrečene pravnim licima i odgovornim licima (u daljem tekstu: evidencija).
 
@@ -323,7 +323,7 @@ Glava I.
 
 <a id="cl41-st3"></a>(3) Propise o načinu vođenja evidencije donosi funkcioner koji rukovodi saveznim organom uprave nadležnim za poslove pravosuđa.*
 
-###### Član 42 – *Službeni list SFRJ, broj 14/1985
+###### Član 42
 
 <a id="cl42-st1"></a>(1) Osuda pravnog lica i* odgovornog lica na novčanu kaznu briše se iz evidencije ako osuđeno pravno lice i* odgovorno lice u roku od tri godine od dana pravnosnažnosti presude kojom je izrečena kazna ne učini novi privredni prestup, odnosno ako odgovorno lice ne učini krivično delo koje sadrži obeležja privrednog prestupa.*
 
@@ -335,7 +335,7 @@ Glava I.
 
 <a id="cl42-st5"></a>(5) Osuda kojom je doneta odluka o oslobađanju od kazne briše se iz evidencije ako osuđeni u roku od jedne godine od dana pravnosnažnosti sudske odluke ne učini novi privredni prestup.*
 
-###### Član 43 – *Službeni list SFRJ, broj 14/1985
+###### Član 43
 
 <a id="cl43-st1"></a>(1) Po isteku jedne godine od dana izvršene ili zastarele kazne, sud može, na molbu osuđenog odgovornog lica, odrediti prestanak zaštitne mere zabrane vršenja određene dužnosti, ako nađe da je osuđeno odgovorno lice to svojim vladanjem zaslužilo.
 
@@ -357,13 +357,13 @@ Glava I.
 
 ##### VAŽENJE PROPISA* O PRIVREDNIM PRESTUPIMA
 
-###### Član 45 – *Službeni list SFRJ, broj 36/1977
+###### Član 45
 
 <a id="cl45-st1"></a>(1) Na učinioca privrednog prestupa primenjuju se propisi koji su važili u vreme izvršenja privrednog prestupa.
 
 <a id="cl45-st2"></a>(2) Ako je posle izvršenja privrednog prestupa propis izmenjen jednom ili više puta* primeniće se propis koji je blaži za učinioca.
 
-###### Član 46 – *Službeni list SFRJ, broj 14/1985
+###### Član 46
 
 <a id="cl46-st1"></a>Propis o privrednim prestupima primeniće se na domaća pravna lica i odgovorna lica u tim pravnim licima bez obzira da li je privredni prestup učinjen na teritoriji Socijalističke Federativne Republike Jugoslavije ili van nje.
 
@@ -371,9 +371,7 @@ Glava I.
 
 <a id="cl47-st1"></a>Propis o privrednom prestupu primeniće se na strano pravno lice i odgovorno lice u tom pravnom licu ako je privredni prestup učinjen na teritoriji Socijalističke Federativne Republike Jugoslavije.*
 
-##### (2) Brisan je (vidi član 26. Zakona – 14/1985-601)
-
-###### Član 48 – *Službeni list SFRJ, broj 14/1985
+###### Član 48 – (2) Brisan je (vidi član 26. Zakona – 14/1985-601)
 
 <a id="cl48-st1"></a>(1) Propis o privrednom prestupu republike, odnosno autonomne pokrajine na čijoj je teritoriji učinjen privredni prestup primenjuje se na učinioca privrednog prestupa bez obzira gde mu se za taj privredni prestup sudi.
 
@@ -401,7 +399,7 @@ Glava I.
 
 <a id="cl51-st2"></a>(2) Pokretanje i sprovođenje postupka samo protiv pravnog lica ili samo protiv odgovornog lica moguće je ako postoje zakonski razlozi za gonjenje samo jednog od njih, ili ako se protiv odgovornog lica vodi postupak za krivično delo koje ima obeležja privrednog prestupa.*
 
-###### Član 52 – *Službeni list SFRJ, broj 14/1985
+###### Član 52
 
 ###### Član 53
 
@@ -429,9 +427,7 @@ Glava I.
 
 <a id="cl56-st1"></a>Ako odredbama ovog zakona nije drukčije određeno, u postupku za privredne prestupe shodno će se primenjivati sledeće odredbe Zakona o krivičnom postupku: o osnovnim načelima (čl. 4. do 16. i član 21), o spajanju i razdvajanju postupka (čl. 32. i 33), o prenošenju mesne nadležnosti (član 35. stav 1)**, o posledicama nenadležnosti (čl. 36. i 37), o izuzeću (čl. 39. do 44*), o javnom tužiocu (čl. 47. do 51), o oštećenom (čl. 59. do 66), o braniocu (čl. 67. do 69, 73. i 75), o podnescima i zapisnicima (čl. 76. do 89), o rokovima (čl. 90. do 94), o troškovima krivičnog postupka (čl. 95. do 101), o imovinsko-pravnim zahtevima (čl. 103. do 114), o donošenju i saopštavanju odluka (čl. 115. do 119), o dostavljanju pismena i razmatranju spisa (čl. 120. do 131), o značenju zakonskih izraza i ostale odredbe (čl. 143. i 146), o pozivu i dovođenju okrivljenog (čl. 183. i 184), o pretresanju (čl. 206. do 210), o privremenom oduzimanju predmeta (čl. 212.** do 215), o ispitivanju okrivljenog (čl. 218. do 224), o saslušanju svedoka (čl. 225. do 237), o uviđaju (čl. 238. do 240), o veštačenju (čl. 241. do 251, 258. i 260), o pripremama za glavni pretres (čl. 279, 281** do 286), o glavnom pretresu (čl. 287. do 296, 298, 303,** 304, 306, 308. do 337 i 339. do 344), o presudi (čl. 345. do 350, 352. i 354. do 358*), o redovnim pravnim lekovima (čl. 361. do 371, 376. do 390. i 394. do 399), o ponavljanju postupka (čl. 400. do 409. i 411), o zahtevu za zaštitu zakonitosti (čl. 419. do 424), o postupku za primenu mera bezbednosti (čl. 500, 501, 503. i 504), i o postupku izdavanja poternica i objave (član 550)**.
 
-##### *Službeni list SFRJ, broj 36/1977
-
-###### Član 57 – **Službeni list SFRJ, broj 14/1985
+###### Član 57 – *Službeni list SFRJ, broj 36/1977
 
 <a id="cl57-st1"></a>U smislu ovog zakona:
 
@@ -461,9 +457,7 @@ Glava I.
 
 <a id="cl59-st4"></a>(4) U veću sastavljenom od trojice sudija prvostepeni sudovi odlučuju o žalbama protiv rešenja određenog sudije i drugih rešenja kad je to određeno ovim zakonom, donose odluke van glavnog pretresa i stavljaju predloge u slučajevima predviđenim u zakonu.
 
-##### *Službeni list SRJ, broj 24/1994
-
-###### Član 60 – **Službeni list SRJ, broj 64/2001
+###### Član 60 – *Službeni list SRJ, broj 24/1994
 
 <a id="cl60-st1"></a>(1) Sudovi u drugom stepenu sude u veću sastavljenom od dvojice sudija, od kojih je jedan predsednik veća, i jednog sudije-porotnika.
 
@@ -486,7 +480,7 @@ Glava I.
 
 <a id="cl63-st1"></a>U veću sastavljenom od tri sudije Savezni sud odlučuje o određivanju i* prenošenju mesne nadležnosti (čl. 72. i 73*) i rešava o sukobu nadležnosti (član 74).
 
-###### Član 64 – *Službeni list SFRJ, broj 14/1985
+###### Član 64
 
 <a id="cl64-st1"></a>Predsednik suda, predsednik veća i sudije pojedinci odlučuju u slučajevima predviđenim u ovom zakonu.
 
@@ -514,11 +508,11 @@ Glava I.
 
 <a id="cl69-st1"></a>Ako se za privredni prestup sudi stranom pravnom licu, odnosno odgovornom licu u tom pravnom licu, mesno nadležan je sud na čijem se području u Jugoslaviji nalazi predstavništvo * tog pravnog lica, odnosno sud na čijem je području prevoznim sredstvom učinjen privredni prestup.
 
-###### Član 70 – *Službeni list SFRJ, broj 14/1985
+###### Član 70
 
 <a id="cl70-st1"></a>Ako odgovorno lice u stranom pravnom licu na području na kome se ne nalazi predstavništvo * tog pravnog lica izvrši privredni prestup koji je predviđen propisom republike, odnosno autonomne pokrajine na čijoj se teritoriji nalazi to područje, a nije predviđen propisom republike, odnosno autonomne pokrajine na čijoj se teritoriji nalazi predstavništvo, odnosno jedinica, mesno nadležan je sud na čijem je području izvršen privredni prestup.
 
-###### Član 71 – *Službeni list SFRJ, broj 14/1985
+###### Član 71
 
 <a id="cl71-st1"></a>(1) Posle zakazivanja glavnog pretresa, sud se ne može po službenoj dužnosti oglasiti mesno nenadležnim.
 
@@ -584,7 +578,7 @@ Glava I.
 
 <a id="cl79-st1"></a>Predstavnik okrivljenog stranog pravnog lica je lice koje upravlja predstavništvom * tog pravnog lica u Jugoslaviji, ako za predstavnika stranog pravnog lica ne bude određeno drugo lice.
 
-###### Član 80 – *Službeni list SFRJ, broj 14/1985
+###### Član 80
 
 <a id="cl80-st1"></a>(1) Predstavnik okrivljenog pravnog lica ne može biti lice koje je u istoj stvari pozvano kao svedok.
 
@@ -596,19 +590,19 @@ Glava I.
 
 <a id="cl80-st5"></a>(5)* Sud pred kojim se vodi postupak dužan je da uvek upozori okrivljeno pravno lice, odnosno predstavništvo * okrivljenog stranog pravnog lica u Jugoslaviji, ako je njegov predstavnik u isto vreme i odgovorno lice protiv koga se u istoj stvari vodi postupak za privredni prestup.
 
-###### Član 81 – *Službeni list SFRJ, broj 14/1985
+###### Član 81
 
 <a id="cl81-st1"></a>(1) Svi pozivi, saopštenja i druga pismena, pa i kada se upućuju predstavniku okrivljenog pravnog lica, dostavljaju se pravnom licu, odnosno predstavništvu * okrivljenog stranog pravnog lica.
 
 <a id="cl81-st2"></a>(2) Ako je potrebno da se pozove predstavnik okrivljenog pravnog lica, a sudu koji vodi postupak nije poznato ko je predstavnik, zatražiće od okrivljenog pravnog lica, odnosno od predstavništva * okrivljenog stranog pravnog lica u Jugoslaviji da odredi* predstavnika.
 
-###### Član 82 – *Službeni list SFRJ, broj 14/1985
+###### Član 82
 
 <a id="cl82-st1"></a>Ako okrivljeno pravno lice, odnosno predstavništvo * okrivljenog stranog pravnog lica na poziv suda koji vodi postupak (član 80. stav 3. i član 81. stav 2) ne odredi predstavnika, rešenjem tog suda kazniće se pravno lice novčanom kaznom do 10.000*** dinara**. Ako i posle te kazne ne bude određen predstavnik, za svako dalje nepostupanje po nalogu suda pravno lice će se kazniti i novčanom kaznom do 20.000*** dinara**.
 
-##### **Službeni list SRJ, broj 24/1994
+##### *Službeni list SFRJ, broj 14/1985
 
-###### Član 83 – ***Službeni list SRJ, broj 64/2001
+###### Član 83 – **Službeni list SRJ, broj 24/1994
 
 <a id="cl83-st1"></a>Ako uredno pozvani predstavnik okrivljenog pravnog lica neopravdano izostane, sud koji vodi postupak može narediti da se on prinudno dovede.
 
@@ -664,7 +658,7 @@ Glava I.
 
 <a id="cl89-st5"></a>(5) Ako viši javni tužilac u roku iz stava 4. ovog člana ne pokrene postupak za privredni prestup određen saveznim zakonom za čije su izvršavanje odgovorni savezni organi, po isteku tog roka postupak može pokrenuti savezni javni tužilac u daljem roku od tri meseca.*
 
-###### Član 90 – *Službeni list SFRJ, broj 14/1985
+###### Član 90
 
 <a id="cl90-st1"></a>(1) Ako javni tužilac smatra da prijava ne pruža dovoljno osnova da može odlučiti da li će pokrenuti postupak za privredni prestup, ili ako je javni tužilac saznao samo to da je izvršen privredni prestup, može od nadležnog organa inspekcije zahtevati da prikupi potrebna obaveštenja i da preduzme druge mere radi otkrivanja učinioca privrednog prestupa i obezbeđenja dokaza. Javni tužilac može uvek tražiti od organa inspekcije da ga obavesti o merama koje je preduzeo.
 
@@ -702,7 +696,7 @@ Glava I.
 
 <a id="cl92-st7"></a>(7) Radi razjašnjenja pojedinih tehničkih ili drugih stručnih pitanja koja se postavljaju u vezi sa pribavljenim dokazima ili prilikom ispitivanja okrivljenog odgovornog lica ili predstavnika okrivljenog pravnog lica ili preduzimanja drugih istražnih radnji, određeni sudija može pozvati stručno lice koje će mu o tim pitanjima davati potrebna obaveštenja. Ako su stranke prisutne, mogu tražiti da stručno lice pruži bliža objašnjenja. U slučaju potrebe, određeni sudija može tražiti objašnjenja i od odgovarajuće stručne ustanove.
 
-###### Član 93 – *Službeni list SFRJ, broj 14/1985
+###### Član 93
 
 <a id="cl93-st1"></a>Lica koja prisustvuju istražnim radnjama mogu da predlože određenom sudiji da, radi razjašnjenja stvari, postavi određena pitanja predstavniku okrivljenog pravnog lica i okrivljenom odgovornom licu, svedoku ili veštaku, a po dozvoli sudije, mogu i neposredno da postavljaju pitanja. Ta lica mogu zahtevati da se u zapisnik unesu i njihove primedbe u pogledu izvršenja pojedinih radnji, a mogu predlagati i izvođnje pojedinih dokaza.
 
@@ -712,7 +706,7 @@ Glava I.
 
 <a id="cl94-st2"></a>(2) Okrivljeno odgovorno lice pitaće se za ime i prezime, ime jednog od roditelja,* mesto rođenja, godine života, školsku spremu, zanimanje i dužnost koju obavlja u pravnom licu u vreme izvršenja privrednog prestupa*, prebivalište, da li je, kad i zašto osuđivano, da li se protiv njega vodi postupak za krivično delo ili za koji drugi privredni prestup i kakve su mu imovinske i porodične prilike.
 
-###### Član 95 – *Službeni list SFRJ, broj 14/1985
+###### Član 95
 
 <a id="cl95-st1"></a>Ako je radi uspešnog izvršenja pojedinih istražnih radnji sudiji potrebna pomoć organa unutrašnjih poslova ili drugog državnog organa, oni su dužni na njegov zahtev, da mu tu pomoć pruže.
 
@@ -728,9 +722,9 @@ Glava I.
 
 <a id="cl97-st3"></a>(3) Ako javni tužilac ili njegov zamenik narušava red, sudija će o tome obavestiti nadležnog javnog tužioca.
 
-##### *Službeni list SRJ, broj 24/1994
+##### (4) Brisan je (vidi član 39. Zakona – 14/1985-601)
 
-###### Član 98 – **Službeni list SRJ, broj 64/2001
+###### Član 98 – *Službeni list SRJ, broj 24/1994
 
 <a id="cl98-st1"></a>(1) Predmeti koji se po ovom zakonu ili po propisu o privrednom prestupu imaju oduzeti ili koji mogu poslužiti kao dokaz u postupku za privredne prestupe, privremeno će se oduzeti i predati na čuvanje sudu ili će se na drugi način odrediti njihovo čuvanje.
 
@@ -740,11 +734,11 @@ Glava I.
 
 <a id="cl98-st4"></a>(4) Ovlašćeni organ inspekcije može oduzeti predmete navedene u stavu 1. ovog člana kad postupa po čl. 87. i 88. ovog zakona ili kad izvršava nalog suda.
 
-###### Član 98a – **Službeni list SRJ, broj 64/2001
+###### Član 98a – *Službeni list SRJ, broj 24/1994
 
 <a id="cl98a-st1"></a>O žalbi protiv rešenja o novčanoj kazni iz člana 97. stav 1. i člana 98. stav 3. ovog zakona odlučuje nadležni sud u veću (član 59. stav 4).*
 
-###### Član 99 – *Službeni list SFRJ, broj 14/1985
+###### Član 99
 
 <a id="cl99-st1"></a>(1) Tužilac, predstavnik okrivljenog pravnog lica i okrivljeno odgovorno lice mogu pritužbom da se obrate predsedniku suda u slučaju odugovlačenja ili drugih nepravilnosti u vezi sa sprovođenjem istražnih radnji.
 
@@ -766,7 +760,7 @@ Glava I.
 
 <a id="cl101-st2"></a>(2) U optužnom predlogu navodi se i kratak opis privrednog prestupa, označenje suda pred kojim će se održati glavni pretres, koje dokaze treba izvesti na glavnom pretresu i predlog da se okrivljeno pravno lice, odnosno okrivljeno odgovorno lice osudi po zakonu. Ako je to potrebno, u optužni predlog unose se i razlozi kojima se utvrđuje osnovanost optužbe.
 
-###### Član 102 – *Službeni list SFRJ, broj 14/1985
+###### Član 102
 
 <a id="cl102-st1"></a>Kad sud primi optužni predlog, predsednik veća, odnosno sudija pojedinac će prethodno ispitati da li je sud nadležan, da li treba sprovesti pojedine istražne radnje ili dopuniti sprovedene istražne radnje i da li postoje uslovi za odbacivanje optužnog predloga.
 
@@ -867,7 +861,7 @@ Glava I.
 
 <a id="cl115-st1"></a>Kad sud nađe da treba oduzeti imovinsku korist od okrivljenog pravnog lica (član 36b*) a postupak bi se znatnije odugovlačio zbog utvrđivanja njenog iznosa, u presudi će doneti odluku o oduzimanju* imovinske koristi bez naznačenja iznosa, s tim što će o tom iznosu naknadno odlučiti posebnim rešenjem.
 
-###### Član 116 – *Službeni list SFRJ, broj 14/1985
+###### Član 116
 
 <a id="cl116-st1"></a>(1) U presudi kojom se okrivljeni oglašavaju odgovornim* sud će izreći:
 
@@ -886,7 +880,7 @@ Glava I.
 
 <a id="cl116-st5"></a>(2) U presudi se naznačuje rok u kome se novčana kazna ima platiti.
 
-###### Član 117 – *Službeni list SFRJ, broj 14/1985
+###### Član 117
 
 <a id="cl117-st1"></a>(1) Okrivljeno odgovorno lice može se osuditi da naknadi samo one troškove postupka koje je prouzrokovalo svojom krivicom.
 
@@ -938,11 +932,11 @@ Glava I.
 
 <a id="cl125-st1"></a>Osim slučaja predviđenog u članu 387. stav 1. Zakona o krivičnom postupku, drugostepeni sud može preinačiti odluku prvostepenog suda i ako* nađe da je prvostepeni sud pogrešno ocenio isprave ili dokaze koje nije sam izveo, a odluka prvostepenog suda je zasnovana na tim dokazima.
 
-###### Član 126 – *Službeni list SFRJ, broj 14/1985
+###### Član 126
 
 <a id="cl126-st1"></a>Tužilac može na sednici veća u celini ili delimično odustati od optužbe ili izmeniti optužni predlog u korist okrivljenog. Ako je javni tužilac odustao od optužbe u celini, predsednik veća će o tome obavestiti oštećenog iz člana 50. stav 2. ovog zakona* i pozvati ga da se u roku od osam dana izjasni da li hoće da produži gonjenje.
 
-###### Član 127 – *Službeni list SFRJ, broj 14/1985
+###### Član 127
 
 <a id="cl127-st1"></a>Protiv odluke drugostepenog suda nije dozvoljena žalba.
 
@@ -962,7 +956,7 @@ Glava I.
 
 <a id="cl130-st1"></a>Protiv pravnosnažne sudske odluke kojom je povređen ovaj zakon ili propis o privrednom prestupu, kao i protiv sudskog postupka koji je prethodio pravnosnažnoj sudskoj odluci, nadležni javni tužilac, može* podići zahtev za zaštitu zakonitosti.
 
-###### Član 131 – *Službeni list SFRJ, broj 14/1985
+###### Član 131
 
 <a id="cl131-st1"></a>(1) O zahtevu za zaštitu zakonitosti rešava sud određen republičkim, odnosno pokrajinskim zakonom**.
 
@@ -970,9 +964,7 @@ Glava I.
 
 <a id="cl131-st3"></a>(3) Sud iz stava 1. ovog člana rešava o zahtevu za zaštitu zakonitosti i kad je odlukom tog suda povređen i savezni i republički, odnosno pokrajinski propis*. Protiv presude tog suda može se, zbog povrede ovog zakona** ili saveznog propisa o privrednom prestupu, podići zahtev za zaštitu zakonitosti o kome rešava Savezni sud.
 
-##### *Službeni list SFRJ, broj 36/1977
-
-###### Član 132 – **Službeni list SFRJ, broj 14/1985
+###### Član 132 – *Službeni list SFRJ, broj 36/1977
 
 <a id="cl132-st1"></a>(1) Zahtev za zaštitu zakonitosti o kome rešava Savezni sud podiže savezni javni tužilac.*
 
@@ -980,11 +972,11 @@ Glava I.
 
 <a id="cl132-st3"></a>(3)* Ako nadležan javni tužilac u republici, odnosno autonomnoj pokrajini nije podigao zahtev za zaštitu zakonitosti zbog povrede ovog zakona* ili saveznog propisa o privrednom prestupu zato što je našao da nema osnova za to, taj zahtev može podići savezni javni tužilac pred Saveznim sudom.
 
-###### Član 133 – *Službeni list SFRJ, broj 14/1985
+###### Član 133
 
 <a id="cl133-st1"></a>Zahtev za zaštitu zakonitosti može podići javni tužilac u roku od šest meseci* od dana kad je strankama dostavljena odluka protiv koje je dozvoljeno podizanje zahteva, odnosno u roku od šest meseci* od dana kad je stranci saopštena odluka republičkog, odnosno pokrajinskog javnog tužioca da nije našao osnov za podizanje zahteva za zaštitu zakonitosti (član 132).
 
-###### Član 134 – *Službeni list SFRJ, broj 14/1985
+###### Član 134
 
 <a id="cl134-st1"></a>Savezni sud može zahtevati od suda nadležnog za izvršenje da odloži izvršenje odluke, odnosno da prekine već započeto izvršenje do donošenja odluke o podignutom zahtevu.
 
@@ -1000,15 +992,13 @@ Glava I.
 
 <a id="cl135-st4"></a>(4) U skraćenom postupku ne mogu se izreći zaštitne mere, osim zaštine mere oduzimanja predmeta i ** mere oduzimanja imovinske koristi.**
 
-##### ***Službeni list SRJ, broj 24/1994
+##### **Službeni list SFRJ, broj 14/1985
 
-###### Član 136 – ****Službeni list SRJ, broj 64/2001
+###### Član 136 – ***Službeni list SRJ, broj 24/1994
 
 <a id="cl136-st1"></a>U skraćenom postupku može se odlučiti i o imovinskopravnom zahtevu, ako zahtev ne prelazi 10.000** dinara*.
 
-##### *Službeni list SRJ, broj 24/1994
-
-###### Član 137 – **Službeni list SRJ, broj 64/2001
+###### Član 137 – *Službeni list SRJ, broj 24/1994
 
 <a id="cl137-st1"></a>(1) Protiv rešenja o privrednom prestupu donetog u skraćenom postupku ovlašćena lica mogu izjaviti žalbu u roku od osam dana od dana dostavljanja prepisa rešenja.*
 
@@ -1016,7 +1006,7 @@ Glava I.
 
 <a id="cl137-st3"></a>(3) Ako drugostepeni sud, odlučujući o žalbi, ukine rešenje o privrednom prestupu doneto u skraćenom postupku, odrediće da se sprovede redovan postupak.*
 
-###### Član 138 – *Službeni list SFRJ, broj 14/1985
+###### Član 138
 
 ###### Član 139
 
@@ -1082,7 +1072,7 @@ Glava I.
 
 <a id="cl148-st2"></a>(2) Pravnosnažna odluka izvršava se kad je izvršeno njeno dostavljanje i kada za izvršenje ne postoje zakonske smetnje. Ako nije izjavljena žalba ili su se stranke odrekle ili odustale od žalbe, odluka je izvršna protekom roka za žalbu, odnosno od dana odricanja ili odustanka od izjavljene žalbe.*
 
-###### Član 149 – *Službeni list SFRJ, broj 14/1985
+###### Član 149
 
 <a id="cl149-st1"></a>Ako je protiv prvostepene odluke kojom je izrečena novčana kazna ili zaština mera izjavljena žalba, ne može se pristupiti izvršenju odluke pre nego što okrivljenom bude dostavljena drugostepena odluka.
 

@@ -107,7 +107,7 @@ o fiskalizaciji
 
 <a id="cl6-st10"></a>Oblik i sadržaj registra elemenata elektronskih fiskalnih uređaja, moguće vrste elektronskih fiskalnih uređaja, način njihovog korišćenja i odobravanja njihovih elemenata, okolnosti koje mogu dovesti do automatske obustave rada bezbednosnog elementa elektronskog fiskalnog uređaja, postupak ponovne upotrebe bezbednosnog elementa elektronskog fiskalnog uređaja po automatskoj obustavi njegovog rada, pojedinosti alternativnog načina pristupa stalnoj internet vezi, način uvida u podatke dostavljene Poreskoj upravi, bliže uređuje Vlada.
 
-###### Član 7 – **Službeni glasnik RS, broj 138/2022
+###### Član 7
 
 <a id="cl7-st1"></a>Obveznik fiskalizacije dužan je da koristi bezbednosni element za potpisivanje fiskalnih računa za potrebe sprovođenja postupka fiskalizacije i potvrde identiteta prilikom razmene podataka i informacija sa Poreskom upravom.
 

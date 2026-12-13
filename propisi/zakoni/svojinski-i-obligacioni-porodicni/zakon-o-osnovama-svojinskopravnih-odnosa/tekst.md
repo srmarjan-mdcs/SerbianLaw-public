@@ -12,7 +12,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl1-st1"></a>Fizička i pravna lica mogu imati pravo svojine na pokretnim i nepokretnim stvarima.
 
-###### Član 2 – *Službeni list SRJ, broj 29/1996
+###### Član 2
 
 ###### Član 3
 
@@ -20,13 +20,13 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl3-st2"></a>Svako je dužan da se uzdržava od povrede prava svojine drugog lica.
 
-###### Član 4 – *Službeni list SRJ, broj 29/1996
+###### Član 4
 
 <a id="cl4-st1"></a>Vlasnik ostvaruje pravo svojine u skladu sa prirodom i namenom stvari .
 
 <a id="cl4-st2"></a>Zabranjeno je vršenje prava svojine protivno cilju zbog koga je zakonom ustanovljeno ili priznato .
 
-###### Član 5 – *Službeni list SRJ, broj 29/1996
+###### Član 5
 
 <a id="cl5-st1"></a>Vlasnik nepokretnosti dužan je da se pri korišćenju nepokretnosti uzdržava od radnji i da otklanja uzroke koji potiču od njegove nepokretnosti, kojima se otežava korišćenje drugih nepokretnosti (prenošenje dima, neprijatnih mirisa, toplote, čađi, potresa, buke, oticanja otpadnih voda i sl.) preko mere koja je uobičajena s obzirom na prirodu i namenu nepokretnosti i na mesne prilike, ili kojima se prouzrokuje znatnija šteta.
 
@@ -38,17 +38,17 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl6-st2"></a>Zabranjeno je vršenje prava iz stava 1. ovog člana protivno cilju zbog koga su zakonom ustanovljena ili priznata .
 
-###### Član 7 – *Službeni list SRJ, broj 29/1996
+###### Član 7
 
 <a id="cl7-st1"></a>Sticanje, zaštita i prestanak prava svojine, prava službenosti, prava stvarnog tereta i prava zaloge uređuju se zakonom *.
 
-###### Član 8 – *Službeni list SRJ, broj 29/1996
+###### Član 8
 
 <a id="cl8-st1"></a>Pravo svojine se može oduzeti ili ograničiti u skladu sa ustavom i zakonom.*
 
 #### 1. Predmet prava svojine
 
-###### Član 9 – *Službeni list SRJ, broj 29/1996
+###### Član 9
 
 <a id="cl9-st1"></a>Fizička i pravna lica mogu imati pravo svojine na stambenim zgradama, stanovima, poslovnim zgradama, poslovnim prostorijama, poljoprivrednom zemljištu i drugim nepokretnostima, osim na prirodnim bogatstvima koja su u državnoj svojini.
 
@@ -70,7 +70,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl14-st3"></a>U slučaju prodaje suvlasničkog dela ostali suvlasnici imaju pravo preče kupovine samo ako je to određeno zakonom.
 
-###### Član 15 – *Službeni list SRJ, broj 29/1996
+###### Član 15
 
 <a id="cl15-st1"></a>Suvlasnici imaju pravo da zajednički upravljaju stvarju.
 
@@ -104,7 +104,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl17-st1"></a>Susvojina postoji i na nepodeljenoj stvari čiji su delovi u različitim oblicima svojine.
 
-###### Član 18 – *Službeni list SRJ, broj 29/1996
+###### Član 18
 
 <a id="cl18-st1"></a>U slučajevima i pod uslovima određenim zakonom može postojati pravo zajedničke svojine.
 
@@ -150,7 +150,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl24-st2"></a>U slučaju iz stava 1. ovog člana vlasnik zemljišta ima pravo da za vreme od tri godine od dana saznanja za završenu izgradnju, ali najkasnije u vreme od deset godina od završene izgradnje, traži da mu graditelj naknadi vrednost zemljišta u visini njegove prometne cene u vreme donošenja sudske odluke.
 
-###### Član 25 – *Službeni list SRJ, broj 29/1996
+###### Član 25
 
 <a id="cl25-st1"></a>Ako je graditelj znao da gradi na tuđem zemljištu ili ako to nije znao a vlasnik se tome odmah usprotivio, vlasnik zemljišta može tražiti da mu pripadne pravo svojine na građevinski objekat ili da graditelj poruši građevinski objekat i vrati mu zemljište u prvobitno stanje ili da mu graditelj isplati prometnu cenu zemljišta.
 
@@ -326,7 +326,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl46-st3"></a>Napuštena nepokretnost prelazi u državnu svojinu u trenutku njenog napuštanja.
 
-###### Član 47 – *Službeni list SRJ, broj 29/1996
+###### Član 47
 
 <a id="cl47-st1"></a>Pravo svojine prestaje propašću stvari.
 
@@ -368,7 +368,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl53-st3"></a>Na zahtev vlasnika poslužnog dobra, nadležni državni organ utvrđuje i odgovarajuću naknadu koju je vlasnik povlasnog dobra dužan da plati vlasniku poslužnog dobra.
 
-###### Član 54 – *Službeni list SFRJ, broj 36/1990
+###### Član 54
 
 <a id="cl54-st1"></a>Stvarna službenost stiče se održajem kada je vlasnik povlasnog dobra faktički ostvarivao službenost za vreme od 20 godina a vlasnik poslužnog dobra se tome nije protivio.
 
@@ -446,7 +446,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl73-st1"></a>Naslednik postaje držalac u trenutku otvaranja nasleđa, bez obzira na to kada je stekao faktičku vlast na stvari.
 
-###### Član 74 – *Službeni list SRJ, broj 29/1996
+###### Član 74
 
 <a id="cl74-st1"></a>Državina se gubi kada držalac prestane da vrši faktičku vlast na stvari.
 
@@ -488,7 +488,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl82-st1"></a>Strana fizička i pravna lica mogu sticati pravo svojine na pokretnim stvarima kao i domaća lica.
 
-###### Član 82a – *Službeni list SRJ, broj 29/1996
+###### Član 82a
 
 <a id="cl82a-st1"></a>Strana fizička i pravna lica koja obavljaju delatnost u Saveznoj Republici Jugoslaviji mogu, pod uslovima uzajamnosti, sticati pravo svojine na nepokretnostima na teritoriji Savezne Republike Jugoslavije koje su im neophodne za obavljanje te delatnosti.
 
@@ -496,13 +496,11 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl82a-st3"></a>Izuzetno od odredaba st. 1. i 2. ovog člana, saveznim zakonom može se predvideti da strano fizičko i pravno lice ne mogu sticati pravo svojine na nepokretnostima koje se nalaze na određenim područjima u Saveznoj Republici Jugoslaviji.
 
-##### *Službeni list SFRJ, broj 36/1990
-
-###### Član 82b – **Službeni list SRJ, broj 29/1996
+###### Član 82b – *Službeni list SFRJ, broj 36/1990
 
 <a id="cl82b-st1"></a>Strano fizičko lice može na teritoriji Savezne Republike Jugoslavije, pod uslovima uzajamnosti, sticati pravo svojine na nepokretnostima nasleđivanjem kao i državljanin Savezne Republike Jugoslavije.
 
-###### Član 82v – **Službeni list SRJ, broj 29/1996
+###### Član 82v – *Službeni list SFRJ, broj 36/1990
 
 <a id="cl82v-st1"></a>Ugovor o sticanju prava svojine na nepokretnosti u smislu člana 82a ovog zakona može se overiti ako su ispunjeni uslovi za sticanje prava svojine iz tog člana.
 
@@ -512,15 +510,15 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl82v-st4"></a>Savezni organ nadležan za poslove trgovine daje mišljenje o tome da li je ona vrsta nepokretnosti koja se stiče ugovorom iz stava 1. ovog člana neophodna za obavljanje delatnosti stranog fizičkog ili pravnog lica.
 
-###### Član 82g – **Službeni list SRJ, broj 29/1996
+###### Član 82g – *Službeni list SFRJ, broj 36/1990
 
 <a id="cl82g-st1"></a>Organ nadležan za upis prava na nepokretnostima dužan je da podatke o izvršenom upisu prava svojine stranog lica iz čl. 82a i 82b ovog zakona, u roku od 15 dana od izvršenog upisa, dostavi saveznom organu nadležnom za poslove pravde, koji o tome vodi evidenciju.
 
-###### Član 82d – *Službeni list SRJ, broj 29/1996
+###### Član 82d
 
 <a id="cl82d-st1"></a>Strana fizička i pravna lica mogu pravnim poslom prenositi prava svojine na domaće lice, kao i na strano lice koje može sticati pravo svojine.
 
-###### Član 83 – *Službeni list SRJ, broj 29/1996
+###### Član 83
 
 <a id="cl83-st1"></a>Stranim državama za potrebe njihovih diplomatskih i konzularnih predstavništava, kao i organizacijama i specijalizovanim agencijama Organizacije ujedinjenih nacija mogu se, uz prethodnu saglasnost saveznog organa nadležnog za poslove pravde, prodavati zgrade i stanovi za službene potrebe, kao i građevinska zemljišta u svrhu izgradnje takvih zgrada.
 
@@ -538,17 +536,17 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl85a-st5"></a>Dugoročni zakup u pogledu koga je izvršen upis ima pravno dejstvo i prema docnijem sticaocu.
 
-###### Član 85b – **Službeni list SRJ, broj 29/1996
+###### Član 85b – *Službeni list SFRJ, broj 36/1990
 
 <a id="cl85b-st1"></a>Odredbe ovog zakona primenjuju se i na strana fizička i pravna lica, ako saveznim zakonom nije drukčije određeno.
 
 ##### MERODAVNO PRAVO U SLUČAJU SUKOBA REPUBLIČKIH ZAKONA
 
-###### Član 86 – *Službeni list SRJ, broj 29/1996
+###### Član 86
 
 <a id="cl86-st1"></a>Za formu pravnog posla koji se odnosi na svojinsko-pravne odnose na nepokretnosti merodavno je pravo republike na čijoj se teritoriji nalazi nepokretnost.
 
-###### Član 87 – *Službeni list SRJ, broj 29/1996
+###### Član 87
 
 <a id="cl87-st1"></a>Za prava i obaveze iz svojinsko-pravnih odnosa na nepokretnosti merodavno je pravo republike na čijoj se teritoriji nalazi nepokretnost.
 
@@ -556,7 +554,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl87-st3"></a>Za prava i obaveze iz svojinsko-pravnih odnosa na pokretnoj stvari koja se upisuje u javnu knjigu, od trenutka upisa merodavno je pravo republike na čijoj se teritoriji vodi ta javna knjiga.
 
-###### Član 88 – *Službeni list SRJ, broj 29/1996
+###### Član 88
 
 <a id="cl88-st1"></a>Ako fizičko ili pravno lice ima nepokretnosti na teritoriji više republika za određivanje maksimuma nepokretnosti na kojima postoji pravo svojine merodavno je pravo republike koje je za njega povoljnije, s tim da na teritoriji pojedine republike ne može imati više od maksimuma nepokretnosti na kome postoji pravo svojine propisano za tu republiku .
 

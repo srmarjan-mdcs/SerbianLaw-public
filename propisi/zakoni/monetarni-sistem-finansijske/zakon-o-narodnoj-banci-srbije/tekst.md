@@ -54,9 +54,7 @@ o Narodnoj banci Srbije
 - 14) obavlja zakonom, odnosno ugovorom utvrđene poslove za Republiku Srbiju ne ugrožavajući pritom samostalnost i nezavisnost iz člana 2. ovog zakona;
 - 15) obavlja druge poslove iz svoje nadležnosti, u skladu sa zakonom.
 
-#### **Službeni glasnik RS, broj 44/2018
-
-###### Član 5 – ***Službeni glasnik RS, broj 19/2025
+###### Član 5 – **Službeni glasnik RS, broj 44/2018
 
 <a id="cl5-st1"></a>Narodna banka Srbije je pravno lice.
 
@@ -140,9 +138,7 @@ o Narodnoj banci Srbije
 
 <a id="cl14-st3"></a>Izvršni odbor utvrđuje referentnu kamatnu stopu i druge kamatne stope koje Narodna banka Srbije primenjuje u sprovođenju monetarne politike, kao i način utvrđivanja kamatnih stopa Narodne banke Srbije.
 
-#### **Službeni glasnik RS, broj 76/2012
-
-###### Član 15 – ***Službeni glasnik RS, broj 44/2018
+###### Član 15 – **Službeni glasnik RS, broj 76/2012
 
 <a id="cl15-st1"></a>Izvršni odbor, u skladu sa zakonom, donosi propise i druge opšte akte u oblasti kontrolne i nadzorne funkcije nad licima koja obavljaju delatnosti iz člana 4. tač. 6) do 10) ovog zakona (u daljem tekstu: finansijske institucije), kao i u oblastima zaštite prava i interesa korisnika usluga iz tačke 11) tog člana, izdavanja i oduzimanja ovlašćenja za menjačke poslove i kontrole iz tačke 13a) tog člana, sprečavanja pranja novca i finansiranja terorizma i ograničavanja raspolaganja imovinom u cilju sprečavanja terorizma i širenja oružja za masovno uništenje iz tačke 13v) tog člana.
 
@@ -150,9 +146,7 @@ o Narodnoj banci Srbije
 
 <a id="cl15-st3"></a>Izvršni odbor rešenjem odlučuje i o davanju i oduzimanju platnim institucijama dozvola za pružanje platnih usluga, o davanju i oduzimanju institucijama elektronskog novca dozvola za izdavanje tog novca, kao i o davanju i oduzimanju dozvola za pružanje usluga povezanih s virtuelnim valutama.
 
-#### **Službeni glasnik RS, broj 44/2018
-
-###### Član 15a – ***Službeni glasnik RS, broj 19/2025
+###### Član 15a – **Službeni glasnik RS, broj 44/2018
 
 <a id="cl15a-st1"></a>Izvršni odbor donosi propise i druge opšte akte u oblasti restrukturiranja banaka u skladu sa zakonom kojim se uređuju banke.
 
@@ -192,7 +186,7 @@ o Narodnoj banci Srbije
 
 <a id="cl18-st2"></a>Propisi iz stava 1. tačka 3) ovog člana objavljuju se u „Službenom glasniku Republike Srbije”.
 
-###### Član 19 – **Službeni glasnik RS, broj 44/2018
+###### Član 19
 
 <a id="cl19-st1"></a>Guvernera bira Narodna skupština na predlog predsednika Republike Srbije.
 
@@ -225,9 +219,7 @@ o Narodnoj banci Srbije
 
 <a id="cl20-st8"></a>Guverner je dužan da u svemu postupa u skladu s propisima kojima se uređuje sprečavanje sukoba interesa pri vršenju javnih funkcija.
 
-#### **Službeni glasnik RS, broj 106/2012
-
-###### Član 21 – ***Službeni glasnik RS, broj 19/2025
+###### Član 21 – **Službeni glasnik RS, broj 106/2012
 
 <a id="cl21-st1"></a>Viceguvernere bira Narodna skupština, na predlog guvernera.
 
@@ -241,9 +233,7 @@ o Narodnoj banci Srbije
 
 <a id="cl21-st6"></a>Guverner, na početku svog mandata, imenuje viceguvernera koji ga, kad je guverner sprečen da vrši svoju funkciju, zamenjuje sa istim pravima i dužnostima.
 
-#### **Službeni glasnik RS, broj 76/2012
-
-###### Član 21a – ***Službeni glasnik RS, broj 106/2012
+###### Član 21a – **Službeni glasnik RS, broj 76/2012
 
 ###### Član 21b
 
@@ -290,7 +280,7 @@ o Narodnoj banci Srbije
 
 <a id="cl23-st2"></a>Savet po potrebi, a najmanje dva puta godišnje, Narodnoj skupštini podnosi izveštaj o svom radu.
 
-###### Član 24 – **Službeni glasnik RS, broj 19/2025
+###### Član 24
 
 <a id="cl24-st1"></a>Guverner je dužan da najmanje jednom u tri meseca Savetu dostavi izveštaj o sprovođenju monetarne politike, kao i o nadzoru nad finansijskim institucijama i davanju i oduzimanju dozvola iz člana 59. ovog zakona.
 
@@ -298,9 +288,7 @@ o Narodnoj banci Srbije
 
 <a id="cl24-st3"></a>Radi obavljanja poslova iz člana 23. ovog zakona, Savet može od Izvršnog odbora i guvernera zahtevati da mu dostave odgovarajuću dokumentaciju i podatke koji su nastali u radu Narodne banke Srbije.
 
-#### **Službeni glasnik RS, broj 14/2015
-
-###### Član 25 – ***Službeni glasnik RS, broj 44/2018
+###### Član 25 – **Službeni glasnik RS, broj 14/2015
 
 <a id="cl25-st1"></a>Sednice Saveta održavaju se po potrebi, a najmanje jednom u dva meseca.
 
@@ -312,7 +300,7 @@ o Narodnoj banci Srbije
 
 <a id="cl25-st5"></a>Savet donosi poslovnik o svom radu, kojim se naročito uređuju način sazivanja i održavanja sednica, pitanja koja se razmatraju na sednicama i druga pitanja u vezi s radom Saveta.
 
-###### Član 25a – **Službeni glasnik RS, broj 19/2025
+###### Član 25a
 
 <a id="cl25a-st1"></a>Radi efikasnijeg obavljanja poslova Saveta iz člana 23. stav 1. tač. 5) do 13) ovog zakona – obrazuje se Odbor za reviziju, kao stalno radno telo Saveta.
 
@@ -338,7 +326,7 @@ o Narodnoj banci Srbije
 
 <a id="cl26-st4"></a>Izuzetno od stava 1. ovog člana, ako bi članu Saveta prestala funkcija istekom mandata ili podnošenjem ostavke, a u tom slučaju nakon ovog prestanka funkcije Savet ne bi imao više od dva člana – tom članu Saveta funkcija ne prestaje istekom mandata, odnosno podnošenjem ostavke, već izborom novog člana Saveta. Ako novi član Saveta ne bude izabran u narednih šest meseci od isteka mandata ili podnošenja ostavke – članu Saveta kome je istekao mandat ili koji je podneo ostavku u svakom slučaju prestaje funkcija istekom tih šest meseci.
 
-###### Član 27 – **Službeni glasnik RS, broj 19/2025
+###### Član 27
 
 <a id="cl27-st1"></a>Funkcioneri ostavku podnose Narodnoj skupštini i dužni su da o podnetoj ostavci bez odlaganja obaveste Savet.
 
@@ -374,15 +362,13 @@ o Narodnoj banci Srbije
 
 <a id="cl28-st8"></a>Protiv odluke o razrešenju, funkcioner Narodne banke Srbije može podneti žalbu Ustavnom sudu, u roku od 30 dana od dana objavljivanja ove odluke u „Službenom glasniku Republike Srbije”.
 
-#### **Službeni glasnik RS, broj 106/2012
-
-###### Član 29 – ***Službeni glasnik RS, broj 44/2018
+###### Član 29 – **Službeni glasnik RS, broj 106/2012
 
 <a id="cl29-st1"></a>Funkcioner Narodne banke Srbije se posle prestanka funkcije, u periodu od šest meseci, ne može zaposliti ili na drugi način radno angažovati u finansijskoj instituciji, ili drugom pravnom licu nad kojim Narodna banka Srbije vrši nadzor ili s kojim sarađuje u obavljanju svojih funkcija.
 
 <a id="cl29-st2"></a>Guverner i viceguverneri imaju pravo na naknadu u slučaju isteka mandata, prestanka funkcije zbog podnošenja ostavke ili razrešenja s funkcije iz razloga utvrđenih u članu 28. stav 1. tačka 3) ovog zakona, i to u visini od 80% zarade isplaćene u mesecu pre isteka mandata, odnosno donošenja odluke o razrešenju – do zasnivanja radnog odnosa, a najduže šest meseci od prestanka funkcije.
 
-###### Član 30 – **Službeni glasnik RS, broj 44/2018
+###### Član 30
 
 ###### Član 31
 
@@ -495,7 +481,7 @@ o Narodnoj banci Srbije
 - 3) uslove i način zamene efektivnog stranog novca u devize i deviza u efektivni strani novac, zamene efektivnog stranog novca, odnosno deviza u jednoj valuti za efektivni strani novac, odnosno devize u drugoj valuti, kao i zamene oštećenog i vanopticajnog efektivnog stranog novca;
 - 4) druge mere iz deviznog poslovanja radi ostvarivanja utvrđene politike kursa dinara.
 
-###### Član 46 – **Službeni glasnik RS, broj 14/2015
+###### Član 46
 
 <a id="cl46-st1"></a>Narodna banka Srbije može, u skladu sa utvrđenom monetarnom politikom, bankama propisati obavezu da drže određeni iznos u devizama na računu kod Narodne banke Srbije ili kod stranih banaka.
 
@@ -659,15 +645,15 @@ o Narodnoj banci Srbije
 
 <a id="cl63-st5"></a>Narodna banka Srbije vodi evidenciju o izdatim dozvolama iz stava 1. ovog člana. Ova evidencija je javna knjiga i vodi se u elektronskom obliku, a dostupna je na Internet prezentaciji Narodne banke Srbije.
 
-#### ***Službeni glasnik RS, broj 44/2018
+#### **Službeni glasnik RS, broj 76/2012
 
-###### Član 64 – ****Službeni glasnik RS, broj 19/2025
+###### Član 64 – ***Službeni glasnik RS, broj 44/2018
 
 <a id="cl64-st1"></a>Pri vršenju nadzora nad finansijskim institucijama Narodna banka Srbije ima pravo uvida u poslovne knjige i drugu dokumentaciju finansijskih institucija, kao i lica koja su s njima povezana imovinskim, upravljačkim ili poslovnim odnosima.
 
 <a id="cl64-st2"></a>Narodna banka Srbije propisuje bliže uslove i način vršenja kontrolne funkcije, u skladu sa ovim i drugim zakonom.
 
-###### Član 65 – **Službeni glasnik RS, broj 76/2012
+###### Član 65
 
 <a id="cl65-st1"></a>Radi unapređenja svoje kontrolne funkcije, Narodna banka Srbije sarađuje sa stranim institucijama i domaćim organima i institucijama nadležnim za nadzor u oblasti finansijskog poslovanja.
 
@@ -727,7 +713,7 @@ o Narodnoj banci Srbije
 
 <a id="cl69-st2"></a>Radi bezbednosti informacionih sistema iz stava 1. ovog člana, Narodna banka Srbije razvija posebna aplikativna rešenja i propisuje uslove pod kojima i način na koji razmenjuje podatke s finansijskim institucijama, drugim pravnim licima i preduzetnicima, uključujući i razmenu podataka i dokumenata u vezi s transakcijama na osnovu kojih se vrše plaćanja koja se odnose na isporuku dobara i pružanje usluga.
 
-###### Član 70 – **Službeni glasnik RS, broj 19/2025
+###### Član 70
 
 <a id="cl70-st1"></a>Narodna banka Srbije sastavlja bilanse i izveštaje na osnovu podataka dobijenih od pravnih lica i preduzetnika, sopstvenih baza podataka i automatizovanih informacionih sistema, u skladu sa zakonom.
 
@@ -904,7 +890,7 @@ o Narodnoj banci Srbije
 
 <a id="cl85-st8"></a>Guverner opštim aktom utvrđuje bliže uslove i način primene zabrane zapošljavanja iz stava 5. ovog člana, u zavisnosti od poslova koje zaposleni obavlja i drugih kriterijuma od značaja za primenu te zabrane sa aspekta poslova i funkcija Narodne banke Srbije, bliže uslove za obračun troškova za razvoj zaposlenog i obračun i isplatu naknade iz stava 6. ovog člana, kao i način sprovođenja obaveze obaveštavanja iz stava 7. ovog člana.
 
-###### Član 86 – **Službeni glasnik RS, broj 19/2025
+###### Član 86
 
 <a id="cl86-st1"></a>Narodna banka Srbije, u skladu s propisima, stara se o arhivskoj građi, odnosno arhivskom materijalu nastalim u radu Narodne banke Srbije i u radu organa i organizacija čiji je ona pravni sledbenik, kao i o drugoj arhivskoj građi, odnosno arhivskom materijalu čiji je imalac.
 

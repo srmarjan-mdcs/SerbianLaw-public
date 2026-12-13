@@ -2112,9 +2112,7 @@ o zaštiti prirode
 - 10) ne obavlja stručne poslove iz okvira svoje delatnosti iz člana 102. stav 1. tač. 8), 13), 16) i 19) ovog zakona;
 - 11) ne pribavi saglasnost nadležnog organa na plan za zaštitu prirodnih dobara za period od tri godine na godišnji plan za zaštitu prirodnih dobara (član 104. stav 2).
 
-#### **Službeni glasnik RS, broj 14/2016
-
-###### Član 128 – ***Službeni glasnik RS, broj 71/2021
+###### Član 128 – **Službeni glasnik RS, broj 14/2016
 
 <a id="cl128-st1"></a>Novčanom kaznom od 5.000 do 150.000 dinara kazniće se za prekršaj fizičko lice ako ne postupi po nalogu čuvara zaštićenog područja ili ga omete u vršenju njegovih ovlašćenja ili na drugi način postupa protivno pravilima o unutrašnjem redu (član 56. stav 4).
 

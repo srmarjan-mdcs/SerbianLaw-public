@@ -16,7 +16,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl1-st2"></a>(2) Srbija i Crna Gora* će poštovati i sprovoditi sudske odluke Međunarodnog krivičnog tribunala i ukazivati pravnu pomoć njegovim istražnim i sudskim organima.
 
-###### Član 2 – *Službeni list SCG, broj 16/2003
+###### Član 2
 
 <a id="cl2-st1"></a>(1) Međunarodni krivični tribunal je sud obrazovan od strane Saveta bezbednosti Organizacije ujedinjenih nacija, te se u saradnji Savezne Republike Jugoslavije sa tim tribunalom ne primenjuju opšta pravila i propisi koji regulišu saradnju sa stranim državama u oblasti pravosuđa.
 
@@ -30,7 +30,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl3-st3"></a>(3) Saradnja sa Međunarodnim krivičnim tribunalom odvija se na srpskom jeziku ili na jednom od jezika Međunarodnog krivičnog tribunala, uz prevod na srpski jezik.
 
-###### Član 4 – *Službeni list SCG, broj 16/2003
+###### Član 4
 
 <a id="cl4-st1"></a>(1) Zahtev za saradnju ili izvršenje odluka Međunarodnog krivičnog tribunala usvojiće se ako je zasnovan na odredbama Statuta i Pravila o postupku i dokazima Međunarodnog krivičnog suda.
 
@@ -38,19 +38,19 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl4-st3"></a>(3) Ako Savet ministara ili vlada države članice oceni da bi ispunjenje zahteva ugrozilo suverenitet ili interese bezbednosti državne zajednice, naložiće Ministarstvu spoljnih poslova, odnosno ministarstvu nadležnom za poslove pravde države članice da o tome obavesti Međunarodni krivični tribunal i uloži prigovor prema Pravilima o postupku i dokazima.*
 
-###### Član 5 – *Službeni list SCG, broj 16/2003
+###### Član 5
 
 <a id="cl5-st1"></a>(1) Mesna nadležnost sudova u postupku saradnje sa Međunarodnim krivičnim tribunalom je delegirana nadležnost Okružnog suda u Beogradu za teritoriju države članice države Srbije*, odnosno Višeg suda u Podgorici za teritoriju države članice države Crne Gore* (u daljem tekstu: nadležni sud).
 
 <a id="cl5-st2"></a>(2) Mesna nadležnost drugih državnih organa koji postupaju po zahtevu za saradnju Međunarodnog krivičnog tribunala određuje se prema pravilima koja važe za određivanje nadležnosti u postupku u kojem se obavlja radnja kojom se ostvaruje saradnja.
 
-###### Član 6 – *Službeni list SCG, broj 16/2003
+###### Član 6
 
 <a id="cl6-st1"></a>(1) Postupak po ovom zakonu je hitan.
 
 <a id="cl6-st2"></a>(2) Sudovi, tužilaštva i drugi državni organi izvestiće Ministarstvo spoljnih poslova* o preduzetim radnjama ili izvršenju zahteva Međunarodnog krivičnog tribunala, kao i o smetnjama nastalim u toku postupanja, odmah, a najkasnije u roku od tri dana.
 
-###### Član 7 – *Službeni list SCG, broj 16/2003
+###### Član 7
 
 <a id="cl7-st1"></a>(1) Odlukom Saveta ministara i vlada država članica* obrazovaće se Nacionalni savet Savezne Republike Jugoslavije za saradnju sa Međunarodnim tribunalom za krivično gonjenje lica odgovornih za teška kršenja međunarodnog humanitarnog prava počinjena na teritoriji bivše Jugoslavije od 1991. godine (u daljem tekstu: Nacionalni savet).
 
@@ -58,7 +58,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl7-st3"></a>(3) Savet ministara* može imenovati posmatrača Srbije i Crne Gore* pri Međunarodnom krivičnom tribunalu.
 
-###### Član 8 – *Službeni list SCG, broj 16/2003
+###### Član 8
 
 <a id="cl8-st1"></a>(1) Međunarodni krivični tribunal može imati kancelariju na teritoriji Srbije i Crne Gore*.
 
@@ -66,7 +66,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 ### II. OVLAŠĆENJA MEĐUNARODNOG KRIVIČNOG TRIBUNALA ZA PREDUZIMANJE ISTRAŽNIH RADNJI U SRBIJI I CRNOJ GORI*
 
-###### Član 9 – *Službeni list SCG, broj 16/2003
+###### Član 9
 
 <a id="cl9-st1"></a>(1) Istražni organi i tužilac Međunarodnog krivičnog tribunala mogu na teritoriji Srbije i Crne Gore*, radi otkrivanja krivičnog dela iz svoje nadležnosti, preduzimati sledeće radnje:
 
@@ -75,7 +75,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 - 3) prikupljanje materijalnih dokaza;
 - 4) razgledanje i prepisivanje isprava, uključujući i one koje sačine ili prikupe pravosudni organi Srbije i Crne Gore* i drugi državni organi o povredama međunarodnog humanitarnog prava.
 
-###### Član 10 – *Službeni list SCG, broj 16/2003
+###### Član 10
 
 <a id="cl10-st1"></a>(1) U vršenju radnji iz prethodnog člana, predstavnici Međunarodnog krivičnog tribunala ne mogu primenjivati prinudne mere kojima se ograničavaju prava i slobode građana Srbije i Crne Gore* i drugih lica na njenoj teritoriji, niti postupati suprotno standardima međunarodnog prava.
 
@@ -83,7 +83,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl10-st3"></a>(3) Organi Međunarodnog krivičnog tribunala u vršenju radnji iz člana 9. ne mogu postupati suprotno propisima Srbije i Crne Gore*, niti na način koji bi mogao da šteti njenom suverenitetu ili interesu nacionalne bezbednosti.
 
-###### Član 11 – *Službeni list SCG, broj 16/2003
+###### Član 11
 
 <a id="cl11-st1"></a>O oslobađanju svedoka i osumnjičenih dužnosti čuvanja državne, vojne ili službene tajne i o dostavljanju i razgledanju spisa koji se odnose na državnu, vojnu ili službenu tajnu, odlučuje Savet ministara, odnosno vlada drževe članice.*
 
@@ -105,7 +105,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl13-st4"></a>(4) Na sednicu veća iz stava 2. ovog člana pozivaju se nadležni javni odnosno državni tužilac, okrivljeni i njegov branilac, koji mogu izneti svoje razloge i predloge povodom zahteva Međunarodnog krivičnog tribunala za ustupanje krivičnog postupka. Sednica veća održaće se i ako pozvane strane nisu prisutne, kao i u slučaju ako je okrivljeni u bekstvu ili je nedostupan sudu.
 
-###### Član 14 – *Službeni list SCG, broj 16/2003
+###### Član 14
 
 <a id="cl14-st1"></a>(1) Na rešenje o ustupanju krivičnog postupka Međunarodnom krivičnom tribunalu nadležni javni odnosno državni tužilac, okrivljeni i njegov branilac mogu izjaviti žalbu u roku od osam dana. Žalba zadržava izvršenje rešenja.
 
@@ -117,7 +117,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl14-st5"></a>(5) Ako nema smetnji iz člana 3. st. 1. i 2. ovog zakona, ministarstvo države članice nadležno za poslove pravde* će spise predmeta dostaviti Međunarodnom krivičnom tribunalu.
 
-###### Član 15 – *Službeni list SCG, broj 16/2003
+###### Član 15
 
 <a id="cl15-st1"></a>(1) Krivični postupak pred domaćim sudom, za koji je dozvoljeno ustupanje Međunarodnom krivičnom tribunalu, obustaviće se.
 
@@ -125,11 +125,11 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl15-st3"></a>(3) Kada je presuda suda u Srbiji i Crnoj Gori* za krivično delo za koje je ustupljeno gonjenje postala pravnosnažna, neće se izvršiti, a ako je izvršenje u toku, biće prekinuto danom predaje okrivljenog Međunarodnom krivičnom tribunalu.
 
-###### Član 16 – *Službeni list SCG, broj 16/2003
+###### Član 16
 
 <a id="cl16-st1"></a>(1) Optuženom o čijoj je krivici odlučio Međunarodni krivični tribunal ne može se za isto krivično delo suditi u Srbiji i Crnoj Gori*.
 
-###### Član 17 – *Službeni list SCG, broj 16/2003
+###### Član 17
 
 <a id="cl17-st1"></a>(1) Pravnosnažno i izvršno rešenje kojim je utvrđeno da su ispunjene pretpostavke za ustupanje krivičnog postupka Međunarodnom krivičnom tribunalu dostavlja se Ministarstvu spoljnih poslova*.
 
@@ -143,11 +143,11 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl18-st2"></a>(2) Nadležni organi država članica* donose odluku o predaji okrivljenih Međunarodnom krivičnom tribunalu.
 
-###### Član 19 – *Službeni list SCG, broj 16/2003
+###### Član 19
 
 <a id="cl19-st1"></a>(1) Zahtev za predaju, zajedno sa potvrđenom optužnicom i naredbom za lišenje slobode, podnosi se Ministarstvo spoljnih poslova*, koje ih dostavlja na postupak nadležnom sudu.
 
-###### Član 20 – *Službeni list SCG, broj 16/2003
+###### Član 20
 
 <a id="cl20-st1"></a>(1) U postupku za predaju, okrivljeni mora imati branioca.
 
@@ -223,7 +223,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl32-st2"></a>(2) Predstavnicima Međunarodnog krivičnog tribunala omogućiće se prisustvo pri obavljanju radnji iz stava 1. ovog člana, kao i da pri tome postavljaju pitanja, daju predloge i obavljaju druge radnje vezane za postupak.
 
-###### Član 33 – *Službeni list SCG, broj 16/2003
+###### Član 33
 
 <a id="cl33-st1"></a>(1) Na zahtev Međunarodnog krivičnog tribunala, Ministarstvo spoljnih poslova* odobriće tranzit okrivljenog, svedoka i drugih lica preko teritorije Srbije i Crne Gore*.
 
@@ -231,7 +231,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 ### VI. IZVRŠENJE PRESUDA MEĐUNARODNOG KRIVIČNOG TRIBUNALA NA TERITORIJI SRBIJE I CRNE GORE*
 
-###### Član 34 – *Službeni list SCG, broj 16/2003
+###### Član 34
 
 <a id="cl34-st1"></a>(1) Pravnosnažna presuda Međunarodnog krivičnog tribunala može se izvršiti u Srbiji i Crnoj Gori. Ministarstvo spoljnih poslova obavestiće Međunarodni krivični tribunal o spremnosti Srbije i Crne Gore da prihvati osuđenike na izdržavanje zatvorske kazne.*
 
@@ -239,7 +239,7 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl34-st3"></a>(3) Međunarodnom krivičnom tribunalu omogućiće se nadzor nad izvršenjem kazne.
 
-###### Član 35 – *Službeni list SCG, broj 16/2003
+###### Član 35
 
 <a id="cl35-st1"></a>(1) Kada se prema propisima Srbije i Crne Gore*, steknu uslovi za pomilovanje, ublažavanje kazne ili uslovni otpust, o tome će se obavestiti Međunarodni krivični tribunal, radi donošenja odgovarajuće odluke.
 
@@ -249,17 +249,17 @@ o saradnji Srbije i Crne Gore* sa Međunarodnim tribunalom za krivično gonjenje
 
 <a id="cl36-st1"></a>(1) Za lice koje se dobrovoljno preda Međunarodnom krivičnom tribunalu, Savet ministara i vlada države članice* čiji je okrivljeni državljanin, daće neophodne garancije Međunarodnom krivičnom tribunalu da se to lice brani sa slobode.
 
-###### Član 37 – *Službeni list SCG, broj 16/2003
+###### Član 37
 
 <a id="cl37-st1"></a>(1) Ministarstvo spoljnih poslova* može od Međunarodnog krivičnog tribunala zatražiti naknadu troškova nastalih za Srbiju i Crnu Goru* u vezi sa saradnjom sa Međunarodnim krivičnim tribunalom, obavljenom na njegov zahtev.
 
-###### Član 38 – *Službeni list SCG, broj 16/2003
+###### Član 38
 
 <a id="cl38-st1"></a>(1) Sudije, tužilac i registrator Međunarodnog krivičnog tribunala uživaju u Srbiji i Crnoj Gori* imunitet i povlastice predviđene za diplomatske predstavnike.
 
 <a id="cl38-st2"></a>(2) Službenici Kancelarije i drugi predstavnici Međunarodnog krivičnog tribunala uživaju imunitete i povlastice koje se priznaju prema međunarodnom pravu.
 
-###### Član 39 – *Službeni list SCG, broj 16/2003
+###### Član 39
 
 ###### Član 40
 

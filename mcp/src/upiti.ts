@@ -2,7 +2,7 @@
 // ne tumači propise.
 
 import { ftsUpit, normalizuj, sinonimiUpita } from "./normalizacija";
-import { lazniVektor, normalizujVektor, pretraziVektore, vektorskiIndeks } from "./vektori";
+import { lazniVektor, normalizujVektor, otisakVektora, pretraziVektore, vektorskiIndeks } from "./vektori";
 
 export interface KorpusEnv {
   KORPUS: D1Database;
@@ -147,10 +147,16 @@ export async function stanjeBaze(env: KorpusEnv) {
   const db = env.KORPUS;
   const m = await metaBaze(db);
   const { akti, glasnici } = await aktiIGlasnici(db);
+  const vektori = await otisakVektora(db);
   return {
     ...(await stanje(db)),
     izgradjeno: m.izgradjeno ?? null,
     git_commit: m.git_commit ?? null,
+    // izdanje: sajt (stanje.json), tekst u D1 i vektori moraju imati isti otisak (skripte/objavi.py)
+    otisak_korpusa: m.otisak_korpusa ?? null,
+    otisak_ulaza: m.otisak_ulaza ?? null,
+    otisak_vektora: vektori,
+    vektori_uskladjeni: m.otisak_korpusa != null && vektori === m.otisak_korpusa,
     pracenje_glasnika: m.pracenje_glasnika ?? null,
     pracenje_napomena: m.pracenje_glasnika
       ? `Službeni glasnik je pregledan zaključno sa br. ${m.pracenje_glasnika}.`

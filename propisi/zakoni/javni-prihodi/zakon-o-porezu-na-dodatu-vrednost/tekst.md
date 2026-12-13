@@ -69,9 +69,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl4-st10"></a>Ministar nadležan za poslove finansija (u daljem tekstu: ministar) bliže uređuje kriterijume na osnovu kojih se određuje kada se predaja dobara na osnovu ugovora o lizingu, odnosno zakupu smatra prometom dobara iz stava 3. tačka 2a) ovog člana, kao i šta se smatra uzimanjem dobara koja su deo poslovne imovine poreskog obveznika i svakim drugim prometom bez naknade iz stava 4. ovog člana.
 
-#### ***Službeni glasnik RS, broj 83/2015
+#### **Službeni glasnik RS, broj 93/2012
 
-###### Član 5 – ****Službeni glasnik RS, broj 153/2020
+###### Član 5 – ***Službeni glasnik RS, broj 83/2015
 
 <a id="cl5-st1"></a>Promet usluga, u smislu ovog zakona, su svi poslovi i radnje u okviru obavljanja delatnosti koji nisu promet dobara iz člana 4. ovog zakona.
 
@@ -102,9 +102,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl5-st9"></a>Ministar bliže uređuje šta se smatra upotrebom dobara i pružanjem usluga iz stava 4. ovog člana.
 
-#### **Službeni glasnik RS, broj 93/2012
-
-###### Član 6 – ***Službeni glasnik RS, broj 153/2020
+###### Član 6 – **Službeni glasnik RS, broj 93/2012
 
 <a id="cl6-st1"></a>Smatra se da promet dobara i usluga, u smislu ovog zakona, nije izvršen kod:
 
@@ -127,9 +125,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl6-st8"></a>Ministar bliže uređuje postupak zamene dobara u garantnom roku, šta se smatra prenosom celokupne ili dela imovine, sa ili bez naknade, ili kao ulog, iz stava 1. tačka 1), kao i šta se smatra uobičajenim količinama poslovnih uzoraka, reklamnim materijalom i drugim poklonima manje vrednosti iz stava 1. tač. 3) i 4) ovog člana.
 
-#### **Službeni glasnik RS, broj 83/2015
-
-###### Član 6a – ***Službeni glasnik RS, broj 94/2024
+###### Član 6a – **Službeni glasnik RS, broj 83/2015
 
 <a id="cl6a-st1"></a>Smatra se da, u smislu ovog zakona, promet dobara i usluga koji vrši davalac koncesije koncesionaru, odnosno koncesionar davaocu koncesije u okviru realizacije ugovora o javno-privatnom partnerstvu sa elementima koncesije, zaključenog u skladu sa zakonom kojim se uređuju javno-privatno partnerstvo i koncesije, nije izvršen, ako su davalac koncesije i koncesionar obveznici PDV koji bi, u slučaju kada bi se taj promet smatrao izvršenim, imali u potpunosti pravo na odbitak prethodnog poreza u skladu sa ovim zakonom.
 
@@ -151,7 +147,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl7a-st6"></a>Vrednosnim vaučerom ne smatra se instrument koji imaocu daje pravo na popust pri nabavci dobara, odnosno usluga, a koji ne uključuje pravo na nabavku dobara, odnosno usluga, kao ni prevozne karte, ulaznice, poštanske marke i sl.
 
-###### Član 7b – **Službeni glasnik RS, broj 153/2020
+###### Član 7b
 
 <a id="cl7b-st1"></a>Svaki prenos jednonamenskog vrednosnog vaučera koji izvrši poreski obveznik u svoje ime smatra se isporukom dobara, odnosno pružanjem usluga na koje se vrednosni vaučer odnosi. Stvarna isporuka dobara ili stvarno pružanje usluga u zamenu za jednonamenski vrednosni vaučer, koji je isporučilac prihvatio kao naknadu ili deo naknade, ne smatraju se nezavisnom transakcijom.
 
@@ -185,9 +181,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl8-st8"></a>Obveznikom se smatra i otvoreni investicioni fond, odnosno alternativni investicioni fond, koji nema svojstvo pravnog lica, a koji je upisan u odgovarajući registar u skladu sa zakonom.
 
-#### ***Službeni glasnik RS, broj 108/2016
+#### **Službeni glasnik RS, broj 83/2015
 
-###### Član 9 – ****Službeni glasnik RS, broj 153/2020
+###### Član 9 – ***Službeni glasnik RS, broj 108/2016
 
 <a id="cl9-st1"></a>Republika i njeni organi, organi teritorijalne autonomije i lokalne samouprave, kao i pravna lica osnovana zakonom, odnosno aktom organa Republike, teritorijalne autonomije ili lokalne samouprave u cilju obavljanja poslova državne uprave ili lokalne samouprave (u daljem tekstu: Republika, organi i pravna lica), nisu obveznici u smislu ovog zakona ako obavljaju promet dobara i usluga iz delokruga organa, odnosno u cilju obavljanja poslova državne uprave ili lokalne samouprave.
 
@@ -426,9 +422,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl17-st9"></a>Ministar bliže uređuje način utvrđivanja poreske osnovice.
 
-#### ****Službeni glasnik RS, broj 153/2020
+#### ***Službeni glasnik RS, broj 83/2015
 
-###### Član 17a – *****Službeni glasnik RS, broj 138/2022
+###### Član 17a – ****Službeni glasnik RS, broj 153/2020
 
 <a id="cl17a-st1"></a>Osnovica za promet dobara, odnosno usluga u zamenu za višenamenski vrednosni vaučer je naknada plaćena za višenamenski vrednosni vaučer, a ako nema informacija o toj naknadi, osnovica je novčana vrednost navedena na samom višenamenskom vrednosnom vaučeru ili u povezanoj dokumentaciji, bez PDV koji se odnosi na isporučena dobra, odnosno pružene usluge.
 
@@ -1071,9 +1067,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl38-st8"></a>Poreski organ vodi evidenciju o svim obveznicima PDV kojima su izdate potvrde o izvršenom evidentiranju za PDV.
 
-#### ****Službeni glasnik RS, broj 94/2024
+#### ***Službeni glasnik RS, broj 153/2020
 
-###### Član 38a – *****Službeni glasnik RS, broj 80/2026
+###### Član 38a – ****Službeni glasnik RS, broj 94/2024
 
 <a id="cl38a-st1"></a>Na zahtev obveznika koji u prethodnih 12 meseci nije ostvario ukupan promet veći od 8.000.000 dinara, uključujući i obveznika iz člana 33. stav 5. i člana 34. stav 8. ovog zakona, za prestanak obaveze plaćanja PDV, poreski organ sprovodi postupak i ako su ispunjeni uslovi za brisanje iz evidencije za PDV izdaje potvrdu o brisanju iz te evidencije.
 
@@ -1109,9 +1105,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl40-st3"></a>Popisnu listu iz stava 1. tačka 1) ovog člana obveznik podnosi na dan podnošenja poreske prijave iz stava 2. ovog člana.
 
-#### **Službeni glasnik RS, broj 153/2020
-
-###### Član 41 – ***Službeni glasnik RS, broj 94/2024
+###### Član 41 – **Službeni glasnik RS, broj 153/2020
 
 <a id="cl41-st1"></a>Ministar propisuje obrazac evidencione prijave i postupak evidentiranja i brisanja iz evidencije obveznika za PDV, uključujući i obrasce potvrda o izvršenom evidentiranju i brisanju iz evidencije za PDV, kao i sadržinu popisne liste iz člana 40. stav 3. ovog zakona.
 
@@ -1152,9 +1146,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl42-st11"></a>Korisnik sistema elektronskih faktura određen zakonom kojim se uređuje elektronsko fakturisanje sačinjava interni račun iz stava 10. ovog člana u sistemu elektronskih faktura određenog tim zakonom.
 
-#### ***Službeni glasnik RS, broj 94/2024
+#### **Službeni glasnik RS, broj 153/2020
 
-###### Član 43 – ****Službeni glasnik RS, broj 109/2025
+###### Član 43 – ***Službeni glasnik RS, broj 94/2024
 
 <a id="cl43-st1"></a>Račun iz člana 42. stav 1. ovog zakona je i dokument o obračunu koji izdaje obveznik kao primalac dobara i usluga, kojim se obračunava naknada za promet dobara i usluga, ako:
 
@@ -1223,9 +1217,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl48-st10"></a>Ministar bliže uređuje način i postupak promene poreskog perioda iz stava 5. ovog člana i prestanka odobrenog poreskog perioda iz st. 6. i 7. ovog člana.
 
-#### ****Službeni glasnik RS, broj 94/2024
+#### ***Službeni glasnik RS, broj 83/2015
 
-###### Član 49 – *****Službeni glasnik RS, broj 80/2026
+###### Član 49 – ****Službeni glasnik RS, broj 94/2024
 
 <a id="cl49-st1"></a>Obveznik je dužan da obračunava PDV za odgovarajući poreski period na osnovu prometa dobara i usluga u tom periodu, ako je za njih, u skladu sa ovim zakonom nastala poreska obaveza, a obveznik je istovremeno i poreski dužnik.
 
@@ -1241,7 +1235,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl49-st7"></a>Izuzetno od odredbe stava 1. ovog člana, u slučaju prevoza putnika autobusima, koji vrše strani obveznici ako se prelazi državna granica, nadležni carinski organ obračunava PDV za svaki prevoz (u daljem tekstu: pojedinačno oporezivanje prevoza), pod uslovom uzajamnosti.
 
-###### Član 49a – **Službeni glasnik RS, broj 109/2025
+###### Član 49a
 
 <a id="cl49a-st1"></a>Preliminarna poreska prijava predstavlja skup podataka koji se odnose na promet dobara, promet usluga, uvoz dobara i druge transakcije i aktivnosti koje utiču na iznos poreske obaveze obveznika PDV.
 
@@ -1276,9 +1270,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl50-st11"></a>Na radnju iz stava 9. ovog člana shodno se primenjuju odredbe zakona kojim se uređuju poreski postupak i poreska administracija koje se odnose na postojanje krivičnog dela ili prekršaja u slučaju podnošenja izmenjene poreske prijave.
 
-#### ***Službeni glasnik RS, broj 94/2024
+#### **Službeni glasnik RS, broj 83/2015
 
-###### Član 50a – ****Službeni glasnik RS, broj 80/2026
+###### Član 50a – ***Službeni glasnik RS, broj 94/2024
 
 <a id="cl50a-st1"></a>Obveznik PDV podnosi poresku prijavu sa preliminarnom poreskom prijavom koja predstavlja prilog poreskoj prijavi.
 

@@ -323,7 +323,7 @@ o bankama
 
 <a id="cl15-st6"></a>Narodna banka Srbije može propisati bliže uslove i način dobijanja preliminarnog odobrenja.
 
-###### Član 16 – **Službeni glasnik RS, broj 19/2025
+###### Član 16
 
 <a id="cl16-st1"></a>Narodna banka Srbije odbiće zahtev iz člana 15. stav 1. ovog zakona ako:
 
@@ -336,7 +336,7 @@ o bankama
 
 <a id="cl16-st2"></a>Ako u postupku odlučivanja po zahtevu iz člana 15. stav 1. ovog zakona proceni da predloženi član upravnog ili izvršnog odbora banke nema odgovarajuće kvalifikacije ili iskustvo, odnosno poslovnu reputaciju, odnosno da lice iz člana 15. stav 1. tačka 6a) ovog zakona nema dobru poslovnu reputaciju, Narodna banka Srbije će o tome obavestiti osnivače banke i od njih zahtevati da u roku koji ona odredi od dana dostavljanja tog obaveštenja predlože drugog člana upravnog, odnosno izvršnog odbora banke, kao i da joj za to lice dostave podatke iz člana 15. stav 1. tačka 6) ovog zakona. Ako osnivači ne postupe po njenom zahtevu ili ako proceni da predloženi član upravnog ili izvršnog odbora banke nema odgovarajuće kvalifikacije ili iskustvo, odnosno poslovnu reputaciju – Narodna banka Srbije će odbiti zahtev iz člana 15. stav 1. ovog zakona.
 
-###### Član 17 – **Službeni glasnik RS, broj 19/2025
+###### Član 17
 
 <a id="cl17-st1"></a>Ako se posle davanja preliminarnog odobrenja promene podaci ili dokumenti iz člana 15. stav 1. ovog zakona, osnivači banke dužni su da o tome bez odlaganja obaveste Narodnu banku Srbije.
 
@@ -1658,7 +1658,7 @@ o bankama
 
 <a id="cl102-st8"></a>Narodna banka Srbije može propisati bliže uslove i način vršenja kontrole iz ovog člana.
 
-###### Član 102a – **Službeni glasnik RS, broj 19/2025
+###### Član 102a
 
 ###### Član 103 – Lica ovlašćena za neposrednu kontrolu
 
@@ -2740,7 +2740,7 @@ o bankama
 
 <a id="cl128nj-st8"></a>Narodna banka Srbije bliže propisuje uslove i način vršenja otpisa i konverzije obaveza banke u restrukturiranju, kao i uslove korišćenja sredstava obezbeđenih za restrukturiranje za namene iz stava 7. ovog člana.
 
-###### Član 128o – **Službeni glasnik RS, broj 19/2025
+###### Član 128o
 
 <a id="cl128o-st1"></a>Banka je dužna da u svakom trenutku ispunjava propisani minimalni zahtev za kapitalom i podobnim obavezama.
 
@@ -2759,7 +2759,7 @@ o bankama
 
 <a id="cl128o-st5"></a>Narodna banka Srbije propisuje bliže uslove obračuna minimalnog zahteva za kapitalom i podobnim obavezama, kao i uslove pod kojima se podobne obaveze uključuju u izračunavanje minimalnog zahteva za kapital i podobne obaveze, a može propisati i dodatne kriterijume na osnovu kojih se utvrđuje taj zahtev.
 
-###### Član 128p – **Službeni glasnik RS, broj 19/2025
+###### Član 128p
 
 <a id="cl128p-st1"></a>Ako se primenjuje instrument raspodele gubitaka, Narodna banka Srbije je dužna da, na osnovu nezavisne procene iz člana 128z ovog zakona, utvrdi ukupan zbir sledećih iznosa:
 
@@ -2802,7 +2802,7 @@ o bankama
 
 <a id="cl128r-st7"></a>Pre vršenja otpisa ili konverzije iz stava 4. tačka 4) ovog člana, Narodna banka Srbije smanjuje ili konvertuje glavnicu instrumenata iz tač. 2) i 3) tog stava ako ti instrumenti već nisu konvertovani, a uslovima pod kojima su izdati, odnosno pribavljeni je predviđeno da se glavnica instrumenta smanjuje, odnosno da se vrši njihova konverzija u akcije ili druge vlasničke instrumente kada nastupe određene okolnosti povezane s finansijskim stanjem, solventnošću ili nivoima kapitala banke.
 
-###### Član 128s – **Službeni glasnik RS, broj 19/2025
+###### Član 128s
 
 <a id="cl128s-st1"></a>Ako Narodna banka Srbije primeni instrument raspodele gubitaka radi dokapitalizacije banke u skladu s članom 128nj stav 1. tačka 1) ovog zakona, upravni odbor banke, odnosno posebna uprava iz člana 128k ovog zakona dužni su da, u roku od mesec dana od dana primene tog instrumenta, izrade plan reorganizacije poslovanja i dostave ga Narodnoj banci Srbije.
 
@@ -3210,7 +3210,7 @@ o bankama
 - 4) u roku od 60 dana od dana prijema urednog zahteva lica iz člana 94. stav 1. ovog zakona ne odluči o tom zahtevu (član 94. stav 2);
 - 5) ne odluči po zahtevima iz člana 89. stav 4, člana 91. stav 2, člana 100. stav 4, člana 132. stav 4. i člana 133. stav 6. ovog zakona u rokovima propisanim tim članovima.
 
-###### Član 139a – **Službeni glasnik RS, broj 19/2025
+###### Član 139a
 
 <a id="cl139a-st1"></a>Novčanom kaznom od 100.000 do 150.000 dinara kazniće se za prekršaj privremeni upravnik ako Narodnoj banci Srbije ne dostavi izveštaj o finansijskom stanju banke i radnjama koje je izvršio (član 115. stav 7).
 
@@ -3260,7 +3260,7 @@ o bankama
 
 <a id="cl140a-st3"></a>Uz kaznu za prekršaj iz stava 2. ovog člana može se izreći i zaštitna mera zabrane obavljanja određenih dužnosti odgovornom licu u trajanju od tri meseca do jedne godine i zaštitna mera javnog objavljivanja presude.
 
-###### Član 141 – **Službeni glasnik RS, broj 14/2015
+###### Član 141
 
 <a id="cl141-st1"></a>Novčanom kaznom od 10.000 do 50.000 dinara kazniće se za prekršaj fizičko lice ako:
 

@@ -2290,7 +2290,7 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl126-st5"></a>U slučaju privremene odsutnosti ili sprečenosti direktora da obavlja dužnost, zamenjuje ga nastavnik, vaspitač ili stručni saradnik u ustanovi na osnovu ovlašćenja direktora, odnosno organa upravljanja, u skladu sa zakonom.
 
-###### Član 127 – **Službeni glasnik RS, broj 92/2023
+###### Član 127
 
 <a id="cl127-st1"></a>Izuzetno, direktor može da obavlja i poslove nastavnika, vaspitača i stručnog saradnika, u skladu sa rešenjem ministra.
 
@@ -3546,7 +3546,7 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl193-st6"></a>Novčanom kaznom u iznosu od 5.000 do 150.000 dinara kazniće se za prekršaj odgovorno lice visokoškolske ustanove za prekršaj iz stava 5. ovog člana.
 
-###### Član 194 – **Službeni glasnik RS, broj 92/2023
+###### Član 194
 
 <a id="cl194-st1"></a>Novčanom kaznom od 10.000 do 100.000 dinara kazniće se za prekršaj roditelj, odnosno drugi zakonski zastupnik za povredu obaveze iz člana 84. ovog zakona.
 
@@ -3701,8 +3701,6 @@ o osnovama sistema obrazovanja i vaspitanja
 - 1) završnog ispita na kraju osnovnog obrazovanja i vaspitanja počev od školske 2025/2026. godine;
 - 2) opšte, umetničke i stručne mature počev od školske 2028/2029. godine;
 - 3) završnog ispita u srednjem obrazovanju i vaspitanju počev od školske 2022/2023. godine.
-
-<a id="izm-129-2021-cl50-st4"></a>**Službeni glasnik RS, broj 19/2025
 
 ###### Član 51
 

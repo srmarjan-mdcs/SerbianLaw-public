@@ -92,7 +92,7 @@ o naučnoistraživačkoj delatnosti
 
 <a id="cl27g-st13"></a>Direktor se imenuje na četiri godine, sa mogućnošću još jednog izbora.*
 
-###### Član 27d – **Službeni glasnik RS, broj 112/2015
+###### Član 27d
 
 <a id="cl27d-st1"></a>Opšti akti Centra su: Statut, pravilnik o radu i drugi opšti akti.*
 

@@ -270,7 +270,7 @@ o prometu eksplozivnih materija
 
 <a id="cl34-st3"></a>Za radnje iz stava 1. tač. 2. i 5. ovog člana kazniće se za privredni prestup i odgovorno lice u organu društveno-političke zajednice, drugom državnom organu ili mesnoj zajednici novčanom kaznom od 20.000 dinara* do 200.000 dinara*.
 
-###### Član 35 – *Službeni list SRJ, broj 68/2002
+###### Član 35
 
 <a id="cl35-st1"></a>Novčanom kaznom od 100.000 do 1.000.000 dinara* kazniće se za prekršaj organizacija udruženog rada ili drugo pravno lice:
 

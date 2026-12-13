@@ -17,7 +17,7 @@ o izmirivanju obaveza Savezne Republike Jugoslavije na ime opšteg povećanja ka
 - 1) u saveznim budžetima u ukupnom iznosu od 345.666.160 dinara kao protivvrednost za 5.891.200 evra;
 - 2) od sredstava zajma po osnovu Zakona o potvrđivanju Sporazuma između Savezne vlade Savezne Republike Jugoslavije i Vlade Švajcarske Konfederacije u vezi sa finansiranjem upisa kapitala Savezne Republike Jugoslavije u Evropsku banku za obnovu i razvoj (“Službeni list SRJ – Međunarodni ugovori”, br. 3/2000*) u iznosu od 4.628.800 evra na ime uplatnih akcija čija su plaćanja dospela 1998, 1999. i 2000. godine, odnosno uplatnih akcija čije plaćanje dospeva 2001. godine.
 
-###### Član 3 – *Službeni list SRJ, broj 3/2001
+###### Član 3
 
 <a id="cl3-st1"></a>Obaveze iz člana 2. ovog zakona izvršiće se:
 

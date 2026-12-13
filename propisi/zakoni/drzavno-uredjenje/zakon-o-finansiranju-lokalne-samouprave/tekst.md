@@ -232,7 +232,7 @@ Usklađeni najviši iznosi lokalne komunalne takse za držanje motornih drumskih
 
 <a id="cl15v-st31"></a>U slučaju da jedinica lokalne samouprave propiše više iznose ove takse od iznosa propisanih u stavu 1. ovog člana, primenjivaće se najviši iznosi propisani ovim zakonom.
 
-###### Član 16 – **Službeni glasnik RS, broj 112/2026
+###### Član 16
 
 <a id="cl16-st1"></a>Firma, u smislu ovog zakona, jeste svaki istaknuti naziv ili ime koje upućuje na to da pravno ili fizičko lice obavlja određenu delatnost.
 

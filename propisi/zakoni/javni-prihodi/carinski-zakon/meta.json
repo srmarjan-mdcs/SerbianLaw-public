@@ -1,0 +1,76 @@
+{
+  "id": "carinski-zakon",
+  "naziv": "Carinski zakon",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-08"
+    },
+    {
+      "broj": "91/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-12-24"
+    },
+    {
+      "broj": "144/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-11-27"
+    },
+    {
+      "broj": "118/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-09"
+    },
+    {
+      "broj": "138/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "138/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dfc2e7a2-e448-4740-9f86-f6fdb5197849",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dfc2e7a2-e448-4740-9f86-f6fdb5197849?lawActId=434768",
+    "pis_guid": "dfc2e7a2-e448-4740-9f86-f6fdb5197849",
+    "pis_id": 434768,
+    "verzija_guid": "3435600C-BE91-434B-8044-B3EE7FA0BAFF",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2018/95/2",
+    "glasnici_u_pis": [
+      "95/2018",
+      "91/2019",
+      "144/2020",
+      "118/2021",
+      "138/2022"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e297d6e82b17c7248e120df01ffba97205452f22ae6ea03b02e8dbe7ffbda83c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -10,7 +10,7 @@ o prikupljanju i dostavljanju podataka o izvršenim zločinima protiv čovečnos
 
 <a id="cl1-st1"></a>Ko prikuplja podatke i stvari ili raspolaže podacima i stvarima kojima se mogu dokazivati zločini protiv čovečnosti i međunarodnog prava propisani u Glavi XVI Krivičnog zakona Savezne Republike Jugoslavije, a koji su izvršeni na delovima teritorije bivše Socijalističke Federativne Republike Jugoslavije počev od 1990. godine kao i na teritoriji Savezne Republike Jugoslavije za vreme agresije NATO-a*, dužan je da te podatke i stvari stavi na uvid, odnosno dostavi Komitetu za prikupljanje podataka o izvršenim zločinima protiv čovečnosti i međunarodnog prava (u daljem tekstu: Komitet).
 
-###### Član 2 – *Službeni list SRJ, broj 44/1999
+###### Član 2
 
 <a id="cl2-st1"></a>Lice koje ima saznanje o izvršenim zločinima iz člana 1. ovog zakona može dati izjavu Komitetu.
 

@@ -159,7 +159,7 @@ o Vojsci Srbije
 
 <a id="cl13-st5"></a>Pored prava i obaveza propisanih ovim zakonom državljani Republike Srbije – učenici i kadeti vojnoškolskih ustanova koji se školuju za vojne dužnosti i lica na drugom stručnom osposobljavanju za oficire i podoficire imaju prava i obaveza u skladu sa propisima kojima se uređuje vojno školstvo i pravilima kojima se uređuje služba u Vojsci Srbije.
 
-###### Član 14 – **Službeni glasnik RS, broj 10/2015
+###### Član 14
 
 <a id="cl14-st1"></a>Vojnom licu je zabranjeno prisustvovanje skupovima političkih stranaka u uniformi i svaka politička aktivnost izuzev korišćenja aktivnog biračkog prava.
 
@@ -171,11 +171,11 @@ o Vojsci Srbije
 
 <a id="cl14-st5"></a>Profesionalnim pripadnicima Vojske Srbije nije dopušteno pravo na štrajk.
 
-###### Član 14a – **Službeni glasnik RS, broj 10/2015
+###### Član 14a
 
 <a id="cl14a-st1"></a>Profesionalnom pripadniku Vojske Srbije može se, uz prethodnu saglasnost ministra odbrane, odobriti učešće u aktivnostima udruženja kojima se ostvaruju sledeći ciljevi: reforma sistema odbrane i Vojske Srbije, usklađivanje propisa sa opšteprihvaćenim standardima i propisima Evropske unije, izgradnja strategije odbrane i Doktrine Vojske Srbije kojom se utvrđuju sastav, organizacija i formacija Vojske Srbije; operativna i funkcionalna sposobnost, upotreba i popuna Vojske Srbije; pripravnost i mobilizacija; opremljenost naoružanjem i vojnom opremom; komandovanje i rukovođenje u Vojsci Srbije i upravljanje sistemom odbrane; učešće u multinacionalnim operacijama i unutrašnji odnosi u Vojsci Srbije.
 
-###### Član 15 – **Službeni glasnik RS, broj 10/2015
+###### Član 15
 
 <a id="cl15-st1"></a>Prilikom stupanja na službu u Vojsci Srbije lice koje stupa na služenje vojnog roka pod oružjem i lice koje se prima u profesionalnu vojnu službu polažu zakletvu, koja glasi: „Ja ( ime i prezime), zaklinjem se svojom čašću, da ću čuvati i braniti nezavisnost, suverenost i teritorijalnu celovitost Republike Srbije”.
 
@@ -234,9 +234,7 @@ o Vojsci Srbije
 
 <a id="cl18-st3"></a>Ministar odbrane može ovlastiti za obavljanje poslova iz stava 1. tačka 6. ovog člana ovlašćene rukovodioce u Ministarstvu odbrane.
 
-##### **Službeni glasnik RS, broj 10/2015
-
-###### Član 19 – ***Službeni glasnik RS, broj 36/2018
+###### Član 19 – **Službeni glasnik RS, broj 10/2015
 
 <a id="cl19-st1"></a>Načelnik Generalštaba Vojske Srbije komanduje Vojskom Srbije u skladu sa zakonom, odlukama predsednika Republike Srbije i aktima komandovanja.
 
@@ -261,9 +259,9 @@ o Vojsci Srbije
 
 <a id="cl19-st5"></a>Za izvršavanje akata koje donosi predsednik Republike, odnosno ministar odbrane i poslova komandovanja Vojskom Srbije, kao i drugih poslova utvrđenih zakonom, načelnik Generalštaba donosi pravila, naredbe, uputstva, direktive, odluke i naređenja.
 
-##### ***Službeni glasnik RS, broj 36/2018
+##### **Službeni glasnik RS, broj 10/2015
 
-###### Član 20 – ****Službeni glasnik RS, broj 109/2025
+###### Član 20 – ***Službeni glasnik RS, broj 36/2018
 
 <a id="cl20-st1"></a>Prema odnosima u službi pripadnici Vojske Srbije mogu biti pretpostavljeni i potčinjeni, a prema činovima i dužnostima – stariji i mlađi.
 
@@ -453,9 +451,9 @@ o Vojsci Srbije
 
 <a id="cl39-st3"></a>Akt o prijemu u profesionalnu vojnu službu lica koje ne ispunjava uslove iz stava 1. ovog člana ništav je.
 
-##### ***Službeni glasnik RS, broj 94/2019
+##### **Službeni glasnik RS, broj 10/2015
 
-###### Član 40 – ****Službeni glasnik RS, broj 109/2025
+###### Član 40 – ***Službeni glasnik RS, broj 94/2019
 
 <a id="cl40-st1"></a>Profesionalno vojno lice postaje se danom stupanja u službu – na osnovu akta nadležnog organa, odnosno ugovora.
 
@@ -467,15 +465,13 @@ o Vojsci Srbije
 
 <a id="cl40-st5"></a>Vlada uređuje način i uslove prijema u profesionalnu vojnu službu, na predlog ministra odbrane.
 
-###### Član 41 – **Službeni glasnik RS, broj 94/2019
+###### Član 41
 
 <a id="cl41-st1"></a>Podoficir koji je stekao visoko vojno obrazovanje sa danom završetka školovanja proizvodi se u čin potporučnika i od tog dana postaje oficir.
 
 <a id="cl41-st2"></a>Podoficir koji je stekao odgovarajuće visoko obrazovanje predviđeno elementima formacijskih mesta utvrđenih formacijom može se do navršene 45 godine života proizvesti u čin potporučnika pod uslovima i na način koji propiše Vlada, na predlog ministra odbrane.
 
-##### ***Službeni glasnik RS, broj 36/2018
-
-###### Član 42 – ****Službeni glasnik RS, broj 94/2019
+###### Član 42 – ***Službeni glasnik RS, broj 36/2018
 
 <a id="cl42-st1"></a>Državljanin Republike Srbije koji ispunjava opšte uslove za prijem u profesionalnu vojnu službu može biti primljen u službu u Vojsci Srbije, radi popune komandi, jedinica i ustanova Vojske Srbije na određeno vreme do tri godine.
 
@@ -497,7 +493,7 @@ o Vojsci Srbije
 
 <a id="cl43-st3"></a>Lice kome prestane profesionalna vojna služba na određeno vreme može biti proizvedeno u čin rezervnog oficira, odnosno rezervnog podoficira koji je imalo za vreme te službe, ako je imalo povoljnu ocenu u službi.
 
-###### Član 44 – **Službeni glasnik RS, broj 94/2019
+###### Član 44
 
 <a id="cl44-st1"></a>U svojstvu profesionalnog vojnika po ugovoru, u službu u Vojsci Srbije prima se lice na određeno vreme odnosno na neodređeno vreme, pod uslovom da pored opštih uslova za prijem u profesionalnu vojnu službu ispunjava i posebne uslove.
 
@@ -570,7 +566,7 @@ o Vojsci Srbije
 
 <a id="cl50-st3"></a>Vojno lice može postati član stranog stručnog udruženja ili međunarodne organizacije, uz saglasnost ministra odbrane ili lica koje on ovlasti.
 
-###### Član 51 – **Službeni glasnik RS, broj 10/2015
+###### Član 51
 
 <a id="cl51-st1"></a>Profesionalna vojna lica imaju vojnu legitimaciju kojom dokazuju identitet i svojstvo vojnog lica.
 
@@ -642,13 +638,13 @@ o Vojsci Srbije
 
 <a id="cl53-st12"></a>Vlada uređuje policijske mere i radnje i policijska ovlašćenja ovlašćenih službenih lica Vojne policije, kao i izgled, izdavanje, korišćenje i uništavanje posebne službene legitimacije i značke ovlašćenih službenih lica Vojne policije, na predlog ministra odbrane.
 
-###### Član 53a – **Službeni glasnik RS, broj 36/2018
+###### Član 53a
 
 <a id="cl53a-st1"></a>Unutrašnju kontrolu rada pripadnika Vojne policije u pogledu zakonitosti primene policijskih ovlašćenja, mera i radnji vrši posebna organizaciona jedinica koja se obrazuje u sastavu Uprave Vojne policije (u daljem tekstu: Unutrašnja kontrola Vojne policije).
 
 <a id="cl53a-st2"></a>Vojnopolicijskog inspektora kao starešinu organizacione jedinice iz stava 1. ovog člana postavlja i razrešava ministar odbrane, na predlog načelnika Generalštaba.
 
-###### Član 53b – **Službeni glasnik RS, broj 36/2018
+###### Član 53b
 
 <a id="cl53b-st1"></a>Pripadnici Vojne policije su dužni da vojnopolicijskom inspektoru omoguće da izvrši kontrolu i da mu u tome pruže potrebnu stručnu pomoć.
 
@@ -670,7 +666,7 @@ o Vojsci Srbije
 
 <a id="cl53b-st7"></a>U vršenju kontrole rada Vojne policije, vojnopolicijski inspektor i pripadnici Unutrašnje kontrole Vojne policije preduzimaju potrebne radnje, utvrđuju činjenično stanje i prikupljaju dokaze.
 
-###### Član 53v – **Službeni glasnik RS, broj 36/2018
+###### Član 53v
 
 <a id="cl53v-st1"></a>Način, postupak i ovlašćenja za vršenje unutrašnje kontrole rada Vojne policije i postupanje po pritužbama na rad Vojne policije bliže uređuje ministar odbrane, u skladu sa propisima o unutrašnjoj kontroli propisanoj za vojnopolicijska ovlašćenja.
 
@@ -712,7 +708,7 @@ o Vojsci Srbije
 - 6) četiri godine u činu pukovnika;
 - 7) tri godine u činovima generala.
 
-###### Član 57 – **Službeni glasnik RS, broj 94/2019
+###### Član 57
 
 <a id="cl57-st1"></a>Podoficir koji ispunjava opšte uslove za unapređenje može se unaprediti u viši čin kad u činu koji ima provede najmanje četiri godine.
 
@@ -814,9 +810,7 @@ o Vojsci Srbije
 
 <a id="cl69-st8"></a>Saglasnost za postavljenje ili određivanje za zastupnika iz st. 6. i 7. ovog člana daje načelnik Generalštaba ili starešina koga on ovlasti za formacijsko mesto u Vojsci Srbije, odnosno ministar odbrane ili lice koje on ovlasti za formacijsko mesto van Vojske Srbije.
 
-##### **Službeni glasnik RS, broj 36/2018
-
-###### Član 70 – ***Službeni glasnik RS, broj 109/2025
+###### Član 70 – **Službeni glasnik RS, broj 36/2018
 
 <a id="cl70-st1"></a>Za postavljenje na dužnosti po ratnoj formaciji, odredbe člana 69. ovog zakona primenjuju se i na rezervne oficire i rezervne podoficire.
 
@@ -848,7 +842,7 @@ o Vojsci Srbije
 
 <a id="cl72-st6"></a>Privremeno upućivanje profesionalnog vojnog lica po potrebi službe u drugu komandu, jedinicu ili ustanovu Vojske Srbije, odnosno u drugi državni organ ili pravno lice može trajati najduže godinu dana u toku tri godine.
 
-###### Član 72a – **Službeni glasnik RS, broj 36/2018
+###### Član 72a
 
 <a id="cl72a-st1"></a>Profesionalnom vojnom licu ministar odbrane može odobriti rad u strukturama međunarodne organizacije ili regionalne inicijative na osnovu konkursa, u skladu sa zakonom i međunarodnim ugovorom zaključenim sa tom međunarodnom organizacijom ili regionalnom inicijativom.
 
@@ -862,7 +856,7 @@ o Vojsci Srbije
 
 <a id="cl72a-st6"></a>Za vreme rada iz stava 1. ovog člana, profesionalno vojno lice na službi je u Vojsci Srbije.
 
-###### Član 72b – **Službeni glasnik RS, broj 36/2018
+###### Član 72b
 
 <a id="cl72b-st1"></a>Supružnik premeštenog oficira, odnosno podoficira kome prestane radni odnos na neodređeno vreme zbog premeštaja, a u mestu u kome je oficir, odnosno podoficir premešten nema mogućnosti da se zaposli, ima pravo na penzijsko i invalidsko osiguranje i po prestanku tog zaposlenja uključivanjem u obavezno osiguranje, kao i na naknadu zbog prestanka zaposlenja.
 
@@ -1074,7 +1068,7 @@ o Vojsci Srbije
 
 <a id="cl90-st5"></a>Profesionalnom vojnom licu kome je ministar odbrane, na osnovu zaključenog međunarodnog ugovora, odobrio rad u inostranstvu ili međunarodnoj organizaciji, odnosno regionalnoj inicijativi, pripadaju plata i druge naknade iz stava 2. ovog člana, ako ta prava ne ostvaruje na osnovu bilateralnih ugovora ili ugovora zaključenih sa međunarodnom organizacijom ili regionalnom inicijativom.
 
-###### Član 90a – **Službeni glasnik RS, broj 36/2018
+###### Član 90a
 
 <a id="cl90a-st1"></a>Profesionalni pripadnik Vojske Srbije može biti upućen na rad u inostranstvo na osnovu izvršavanja obaveza preuzetih zaključenim međunarodnim ugovorom, uz njegovu saglasnost.
 
@@ -1194,7 +1188,7 @@ o Vojsci Srbije
 
 <a id="cl97-st5"></a>Profesionalno vojno lice koje ima radno vreme, u smislu stava 1. ovog člana, ima sva prava kao da radi sa punim radnim vremenom.
 
-###### Član 98 – **Službeni glasnik RS, broj 36/2018
+###### Član 98
 
 <a id="cl98-st1"></a>Profesionalno vojno lice je dužno da radi duže od punog radnog vremena kad potrebe službe to zahtevaju, uz pisani nalog nadležnog starešine.
 
@@ -1202,7 +1196,7 @@ o Vojsci Srbije
 
 <a id="cl98-st3"></a>Izuzetno od odredbe stava 2. ovog člana, profesionalno vojno lice je dužno da radi i duže u slučajevima: naređenih mera pripravnosti; vanrednog i ratnog stanja; za vreme vežbovnih aktivnosti; za vreme službe dežurstva; u prilikama koje zahtevaju da se produži započeti rad čije bi obustavljanje ili prekidanje imalo štetne posledice za operativnu sposobnost komande, jedinice ili ustanove Vojske Srbije, ili bi nanelo znatnu materijalnu štetu ili ugrozilo život i zdravlje vojnih lica i drugih građana i pri realizaciji aktivnosti, u skladu sa prihvaćenim međunarodnim obavezama Republike Srbije, o čemu odluku donosi nadležni starešina operativnog nivoa komandovanja, odnosno pomoćnik ministra odbrane za lica iz svog sastava.
 
-###### Član 99 – **Službeni glasnik RS, broj 10/2015
+###### Član 99
 
 <a id="cl99-st1"></a>Radno vreme između 22 časa i šest časova narednog dana smatra se noćnim radnim vremenom, a služba u to vreme – službom noću.
 
@@ -1258,9 +1252,7 @@ o Vojsci Srbije
 
 <a id="cl104-st5"></a>Profesionalno vojno lice ima pravo na dvanaestinu godišnjeg odmora (srazmeran deo) za mesec dana rada u kalendarskoj godini, ako u kalendarskoj godini u kojoj je primljeno u službu i u kalendarskoj godini u kojoj mu prestaje služba nema šest meseci neprekidnog rada.
 
-##### **Službeni glasnik RS, broj 36/2018
-
-###### Član 105 – ***Službeni glasnik RS, broj 94/2019
+###### Član 105 – **Službeni glasnik RS, broj 36/2018
 
 <a id="cl105-st1"></a>Ako je korišćenje godišnjeg odmora, odnosno njegovog dela započeto krajem kalendarske godine, nastavlja se bez prekida i u narednoj godini.
 
@@ -1347,9 +1339,9 @@ o Vojsci Srbije
 
 <a id="cl110-st6"></a>Profesionalna vojna služba prestaje i oficiru, odnosno podoficiru koji je upućen na pripravnički staž ako do isteka pripravničkog staža ne položi pripravnički ispit uz obavezu da nadoknadi troškove školovanja, odnosno stipendiranja, u skladu sa ovim zakonom.
 
-##### ***Službeni glasnik RS, broj 36/2018
+##### **Službeni glasnik RS, broj 10/2015
 
-###### Član 111 – ****Službeni glasnik RS, broj 109/2025
+###### Član 111 – ***Službeni glasnik RS, broj 36/2018
 
 <a id="cl111-st1"></a>Oficir, odnosno podoficir kome služba prestaje zbog potrebe službe može se uputiti na prekvalifikaciju za civilna zanimanja ili poslove.
 
@@ -1378,7 +1370,7 @@ o Vojsci Srbije
 
 <a id="cl112-st4"></a>Profesionalnom vojniku po ugovoru na određeno vreme služba u Vojsci Srbije prestaje po sili zakona kada navrši 40 godina penzijskog staža i 53 godine života, sa pravom na penziju.
 
-###### Član 113 – **Službeni glasnik RS, broj 109/2025
+###### Član 113
 
 <a id="cl113-st1"></a>Ako u slučaju prestanka službe u Vojsci Srbije na osnovu člana 110. stav 1. tačka 5. i člana 112. stav 3. tačka 5. ovog zakona u ponovljenom postupku ili po zahtevu za zaštitu zakonitosti postupak bude obustavljen, ili ako lice bude oslobođeno od optužbe, ili ako optužba bude odbijena ili odbačena, ili ako bude izrečena kazna blaža od kazne gubitka čina, smatraće se da služba nije ni prestala.
 
@@ -1406,9 +1398,7 @@ o Vojsci Srbije
 
 <a id="cl116-st5"></a>Akt o prestanku službe na zahtev profesionalnog vojnog lica mora biti donet u roku od 30 dana od dana podnošenja zahteva.
 
-##### **Službeni glasnik RS, broj 10/2015
-
-###### Član 117 – ***Službeni glasnik RS, broj 109/2025
+###### Član 117 – **Službeni glasnik RS, broj 10/2015
 
 <a id="cl117-st1"></a>Profesionalnom vojnom licu služba u Vojsci Srbije prestaje na osnovu akta o prestanku profesionalne vojne službe.
 
@@ -1559,9 +1549,7 @@ o Vojsci Srbije
 - 10) ako je pri zasnivanju radnog odnosa, odnosno nakon zasnivanja radnog odnosa dalo neistinite podatke ili prećutalo podatke značajne za obavljanje poslova radi kojih je primljeno u službu, odnosno raspoređeno na novo radno mesto;
 - 11) ako ne položi stručni ispit.
 
-##### **Službeni glasnik RS, broj 36/2018
-
-###### Član 130 – ***Službeni glasnik RS, broj 109/2025
+###### Član 130 – **Službeni glasnik RS, broj 36/2018
 
 <a id="cl130-st1"></a>Civilnom licu na službi u Vojsci Srbije čije se radno mesto ukida ili se smanjuje broj izvršilaca na jednom radnom mestu prestaje služba uz pravo na jednokratnu otpremninu u visini od 12 bruto plata koje bi ostvarilo u poslednjem mesecu pre prestanka službe, osim ako ispunjava uslove za ostvarivanje prava na penziju prema propisima o penzijskom i invalidskom osiguranju.
 
@@ -1578,7 +1566,7 @@ o Vojsci Srbije
 - 5) ako mu je izrečena mera bezbednosti ili zaštitna mera u trajanju dužem od šest meseci i zbog toga mora da bude odsutno sa rada – danom početka primene te mere;
 - 6) njegovom smrću.
 
-###### Član 132 – **Službeni glasnik RS, broj 109/2025
+###### Član 132
 
 ###### Član 133
 
@@ -1632,7 +1620,7 @@ o Vojsci Srbije
 
 <a id="cl136-st2"></a>Ministar odbrane određuje lica koja rešavaju o upravnim stvarima profesionalnih pripadnika Vojske Srbije raspoređenih van Vojske Srbije, u smislu odredaba čl. 141. i 142. ovog zakona.
 
-###### Član 137 – **Službeni glasnik RS, broj 109/2025
+###### Član 137
 
 <a id="cl137-st1"></a>Načelnik Generalštaba pored poslova iz člana 19. ovog zakona, odnosno starešine komandi, jedinica ili ustanova Vojske Srbije koje on odredi:
 
@@ -1640,9 +1628,7 @@ o Vojsci Srbije
 - 2) proizvodi u početni čin podoficira na službi u Vojsci Srbije;
 - 3) rešava o raspoređivanju, određivanju plate, prestanku službe u Vojsci Srbije i drugim odnosima u službi civilnih lica na službi u Vojsci Srbije.
 
-##### **Službeni glasnik RS, broj 10/2015
-
-###### Član 138 – ***Službeni glasnik RS, broj 109/2025
+###### Član 138 – **Službeni glasnik RS, broj 10/2015
 
 ###### Član 139
 
@@ -1662,7 +1648,7 @@ o Vojsci Srbije
 
 <a id="cl141-st4"></a>Žalba profesionalnog pripadnika Vojske Srbije protiv akata o premeštaju, postavljenju, stavljanju na raspolaganje i udaljenju od dužnosti ne zadržava njihovo izvršenje.
 
-###### Član 142 – **Službeni glasnik RS, broj 36/2018
+###### Član 142
 
 <a id="cl142-st1"></a>Za donošenje rešenja u upravnom postupku mesno je nadležan starešina komande, jedinice ili ustanove u kojoj se lice o čijem se pravu, odnosno obavezi rešava nalazi u službi, a za lica kojima je prestala služba, starešina komande, jedinice ili ustanove Vojske Srbije u kojoj se lice nalazilo na dan prestanka službe, odnosno sledbenik komande, jedinice ili ustanove Vojske Srbije koja je prestala da postoji.
 
@@ -1791,7 +1777,7 @@ o Vojsci Srbije
 
 <a id="cl152-st5"></a>Disciplinska kazna iz stava 2. tačka 7. ovog člana povlači i gubitak službe oficira podoficira, odnosno profesionalnog vojnika po ugovoru na neodređeno vreme.
 
-###### Član 153 – **Službeni glasnik RS, broj 109/2025
+###### Član 153
 
 <a id="cl153-st1"></a>Civilnom licu na službi u Vojsci Srbije mogu se izreći sledeće disciplinske mere:
 
@@ -1823,7 +1809,7 @@ o Vojsci Srbije
 - 3) oduzimanje čina;
 - 4) zabrana udaljenja iz posebnih prostorija u vojnom objektu do 30 dana.
 
-###### Član 154a – **Službeni glasnik RS, broj 109/2025
+###### Član 154a
 
 <a id="cl154a-st1"></a>Vojniku na služenju vojnog roka mogu se izreći sledeće disciplinske mere:
 
@@ -1854,13 +1840,13 @@ o Vojsci Srbije
 
 <a id="cl155-st2"></a>Disciplinska mera iz stava 1. tačka 5. ovog člana povlači i gubitak čina.
 
-###### Član 155a – **Službeni glasnik RS, broj 10/2015
+###### Član 155a
 
 <a id="cl155a-st1"></a>Pri odlučivanju o odgovornosti vojnika, vojnika u rezervi, kadeta vojne visokoškolske ustanove, učenika vojnih škola i slušaoca škole za rezervne oficire zbog dela koje se prema odredbama Krivičnog zakonika može raspraviti u disciplinskom postupku, kao i pri odlučivanju o njihovoj odgovornosti za prekršaj kada se u prekršajnom postupku predmet ustupi nadležnom vojnom disciplinskom sudu, učiniocu (osim lica koje u vreme izvršenja dela, odnosno prekršaja nije navršilo 18 godina života) može se izreći disciplinska kazna zabrana udaljenja iz posebnih prostorija u vojnom objektu do 60 dana ako nijedna od disciplinskih mera predviđenih u čl. 154. i 155. ovog zakona ne bi odgovarala težini povrede ili stepenu njegove odgovornosti.
 
 <a id="cl155a-st2"></a>Pri odlučivanju o odgovornosti profesionalnih vojnih lica zbog dela koje se prema odredbama Krivičnog zakonika može raspraviti u disciplinskom postupku, kao i pri odlučivanju o njihovoj odgovornosti za prekršaj kada se u prekršajnom postupku predmet ustupi nadležnom vojnom disciplinskom sudu, učiniocu se može izreći disciplinska kazna zabrana udaljenja iz posebnih prostorija u vojnom objektu do 60 dana ako nijedna od disciplinskih mera i kazni predviđenih u članu 152. ovog zakona ne bi odgovarala težini povrede ili stepenu njegove odgovornosti.
 
-###### Član 156 – **Službeni glasnik RS, broj 10/2015
+###### Član 156
 
 <a id="cl156-st1"></a>Vreme zabrana postavljanja, unapređivanja, napredovanja, raspoređivanja i izlaska iz kasarne ili drugog objekta se računa od dana pravnosnažnosti odluke kojom je izrečena disciplinska sankcija.
 
@@ -1904,7 +1890,7 @@ o Vojsci Srbije
 
 <a id="cl161-st3"></a>Vojni disciplinski sudovi obrazuju se pri Ministarstvu odbrane, sa sedištem u Beogradu, Nišu i Novom Sadu.
 
-###### Član 162 – **Službeni glasnik RS, broj 94/2019
+###### Član 162
 
 <a id="cl162-st1"></a>Po žalbi na odluku vojnog disciplinskog suda odlučuje Viši vojni disciplinski sud.
 
@@ -1954,7 +1940,7 @@ o Vojsci Srbije
 
 <a id="cl167-st2"></a>Žalba zadržava izvršenje disciplinske sankcije.
 
-###### Član 168 – **Službeni glasnik RS, broj 88/2015 (Odluka US)
+###### Član 168
 
 <a id="cl168-st1"></a>Predsednik Republike, na predlog načelnika Generalštaba može smanjiti, ublažiti ili oprostiti svaku disciplinsku sankciju u roku od šest meseci od dana pravnosnažnosti odluke kojom je izrečena disciplinska sankcija.
 

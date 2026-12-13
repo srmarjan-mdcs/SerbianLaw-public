@@ -16,13 +16,11 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl1-st2"></a>Ovaj zakon sadrži i pravila o nadležnosti sudova i drugih organa Savezne Republike Jugoslavije* za raspravljanje odnosa iz stava 1. ovog člana, pravila postupka i pravila za priznavanje i izvršenje stranih sudskih i arbitražnih odluka.
 
-###### Član 2 – *Službeni list SRJ” broj 46/1996
+###### Član 2
 
 <a id="cl2-st1"></a>Ako u ovom zakonu nema odredbe o pravu merodavnom za* neki odnos iz člana 1. stav 1. ovog zakona, shodno se primenjuju odredbe i načela ovog zakona, načela pravnog poretka Savezne Republike Jugoslavije** i načela međunarodnog privatnog prava.
 
-#### *Službeni list SFRJ, broj 72/1982
-
-###### Član 3 – **Službeni list SRJ, broj 46/1996
+###### Član 3 – *Službeni list SFRJ, broj 72/1982
 
 <a id="cl3-st1"></a>Odredbe ovog zakona ne primenjuju se na odnose iz člana 1. ovog zakona ako su regulisani drugim saveznim zakonom ili međunarodnim ugovorima.
 
@@ -30,17 +28,17 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl4-st1"></a>Ne primenjuje se pravo strane države ako bi njegovo dejstvo bilo suprotno Ustavom SRJ* utvrđenim osnovama društvenog uređenja.
 
-###### Član 5 – *Službeni list SRJ” broj 46/1996
+###### Član 5
 
 <a id="cl5-st1"></a>Ne primenjuje se pravo strane države koje bi bilo merodavno po odredbama ovog ili drugog saveznog zakona ako bi njegovo primenjivanje imalo za cilj izbegavanje primenjivanja prava Savezne Republike Jugoslavije.*
 
-###### Član 6 – *Službeni list SRJ” broj 46/1996
+###### Član 6
 
 <a id="cl6-st1"></a>Ako bi po odredbama ovog zakona trebalo primeniti pravo strane države, uzimaju se u obzir njegova pravila o određivanju merodavnog prava.
 
 <a id="cl6-st2"></a>Ako pravila strane države o određivanju merodavnog prava uzvraćaju na pravo Savezne Republike Jugoslavije*, primeniće se pravo Savezne Republike Jugoslavije*, ne uzimajući u obzir pravila o određivanju merodavnog prava.
 
-###### Član 7 – *Službeni list SRJ” broj 46/1996
+###### Član 7
 
 <a id="cl7-st1"></a>Ako ovim ili drugim saveznim zakonom nije drukčije određeno, smatra se da su pravni posao i pravna radnja u pogledu oblika punovažni ako su punovažni bilo po pravu mesta gde je pravni posao zaključen, odnosno pravna radnja preduzeta bilo po pravu koje je merodavno za sadržinu pravnog posla, odnosno pravne radnje.
 
@@ -66,7 +64,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl11-st3"></a>Ako lice iz stava 2. ovog člana nema prebivalište ni u jednoj od država čiji je državljanin, za primenjivanje ovog zakona smatra se da ima državljanstvo one države čiji je državljanin i s kojom je u najbližoj vezi.
 
-###### Član 12 – *Službeni list SRJ” broj 46/1996
+###### Član 12
 
 <a id="cl12-st1"></a>Ako lice nema državljanstvo ili se njegovo državljanstvo ne može utvrditi, merodavno pravo određuje se prema njegovom prebivalištu.
 
@@ -74,7 +72,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl12-st3"></a>Ako se ni boravište lica iz stava 1. ovog člana ne može utvrditi, merodavno je pravo Savezne Republike Jugoslavije*.
 
-###### Član 13 – *Službeni list SRJ” broj 46/1996
+###### Član 13
 
 <a id="cl13-st1"></a>Sud ili drugi nadležni organ će po službenoj dužnosti utvrditi sadržinu stranog merodavnog prava.
 
@@ -102,9 +100,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl15-st3"></a>Odredba stava 2. ovog člana primenjuje se i u pogledu zaštite imovine odsutnog stranog državljanina i lica bez državljanstva koja se nalazi* na teritoriji Savezne Republike Jugoslavije**.
 
-#### *Službeni list SFRJ, broj 72/1982
-
-###### Član 16 – **Službeni list SRJ” broj 46/1996
+###### Član 16 – *Službeni list SFRJ, broj 72/1982
 
 <a id="cl16-st1"></a>Za proglašenje nestalog lica umrlim merodavno je pravo države čiji je državljanin bilo to lice u vreme nestanka.
 
@@ -122,7 +118,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl18-st3"></a>Za odnose iz stava 1. ovog člana na prevoznim sredstvima, merodavno je pravo države čiju državnu pripadnost imaju ta sredstva, ako propisima Savezne Republike Jugoslavije* nije drukčije određeno.
 
-###### Član 19 – *Službeni list SRJ” broj 46/1996
+###### Član 19
 
 <a id="cl19-st1"></a>Za ugovor merodavno je pravo koje su izabrale ugovorne strane, ako ovim zakonom ili međunarodnim ugovorom nije drukčije određeno.
 
@@ -217,13 +213,13 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl31-st2"></a>Opozivanje testamenta je punovažno u pogledu oblika ako je taj oblik punovažan po bilo kom pravu prema kome je, u skladu sa odredbama stava 1. ovog člana, testament mogao biti punovažno sastavljen.
 
-###### Član 32 – *Službeni list SRJ” broj 46/1996
+###### Član 32
 
 <a id="cl32-st1"></a>U pogledu uslova za zaključenje braka merodavno je, za svako lice, pravo države čiji je ono državljanin u vreme stupanja u brak.
 
 <a id="cl32-st2"></a>I kad postoje uslovi za zaključenje braka po pravu države čiji je državljanin lice koje želi da zaključi brak pred nadležnim organima Savezne Republike Jugoslavije* neće se dozvoliti zaključenje braka ako, u pogledu tog lica, postoje po pravu Savezne Republike Jugoslavije* smetnje koje se odnose na postojanje ranijeg braka, srodstvo i nesposobnost za rasuđivanje.
 
-###### Član 33 – *Službeni list SRJ” broj 46/1996
+###### Član 33
 
 <a id="cl33-st1"></a>Za formu braka merodavno je pravo mesta u kome se brak zaključuje.
 
@@ -241,7 +237,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl35-st4"></a>Ako je jedan od bračnih drugova jugoslovenski državljanin* koji nema prebivalište u Saveznoj Republici Jugoslaviji*, a brak se ne bi mogao razvesti po pravu određenom u stavu 2. ovog člana, za razvod braka merodavno je pravo Savezne Republike Jugoslavije*.
 
-###### Član 36 – *Službeni list SRJ” broj 46/1996
+###### Član 36
 
 <a id="cl36-st1"></a>Za lične i zakonske imovinske odnose bračnih drugova merodavno je pravo države čiji su oni državljani.
 
@@ -251,7 +247,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl36-st4"></a>Ako se merodavno pravo ne može odrediti prema st. 1. do 3. ovog člana, merodavno je pravo Savezne Republike Jugoslavije*.
 
-###### Član 37 – *Službeni list SRJ” broj 46/1996
+###### Član 37
 
 <a id="cl37-st1"></a>Za ugovorne imovinske odnose bračnih drugova merodavno je pravo koje je u vreme zaključenja ugovora bilo merodavno za lične i zakonske imovinske odnose.
 
@@ -281,7 +277,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl40-st4"></a>Za odnose između roditelja i dece koji nisu predviđeni u st. 1. do 3. ovog člana merodavno je pravo države čiji je državljanin dete.
 
-###### Član 41 – *Službeni list SRJ” broj 46/1996
+###### Član 41
 
 <a id="cl41-st1"></a>Za priznavanje, utvrđivanje ili osporavanje očinstva, odnosno materinstva merodavno je pravo države čiji je državljanin u vreme rođenja deteta bilo lice čije se očinstvo, odnosno materinstvo priznaje, utvrđuje ili osporava.
 
@@ -297,7 +293,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl43-st3"></a>Za pristanak deteta, drugog lica ili državnog organa za pozakonjenje, merodavno je pravo države čiji je državljanin dete.
 
-###### Član 44 – *Službeni list SRJ” broj 46/1996
+###### Član 44
 
 <a id="cl44-st1"></a>Za uslove zasnivanja usvojenja i prestanka usvojenja merodavno je pravo države čiji su državljani usvojilac i usvojenik.
 
@@ -319,7 +315,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 #### 1. Nadležnost suda i drugih organa Savezne Republike Jugoslavije* u stvarima s međunarodnim elementom
 
-###### Član 46 – *Službeni list SRJ” broj 46/1996
+###### Član 46
 
 <a id="cl46-st1"></a>Nadležnost suda Savezne Republike Jugoslavije** postoji ako tuženi ima prebivalište, odnosno sedište u Saveznoj Republici Jugoslaviji**.
 
@@ -331,19 +327,15 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl46-st5"></a>Kad se o pravnom odnosu odlučuje u vanparničnom postupku, nadležnost suda Savezne Republike Jugoslavije** postoji ako lice prema kome je podnesen zahtev ima prebivalište, odnosno sedište u Saveznoj Republici Jugoslaviji,** a kad u postupku učestvuje samo jedno lice – ako to lice ima prebivalište, odnosno sedište u Saveznoj Republici Jugoslaviji**, osim ako ovim zakonom nije drukčije određeno.
 
-<a id="cl46-st6"></a>*Službeni list SFRJ, broj 72/1982
-
-<a id="cl46-st7"></a>**Službeni list SRJ” broj 46/1996.
-
-###### Član 47
+###### Član 47 – *Službeni list SFRJ, broj 72/1982
 
 <a id="cl47-st1"></a>Isključiva nadležnost suda Savezne Republike Jugoslavije* postoji kad je to ovim ili drugim saveznim zakonom izričito određeno.
 
-###### Član 48 – *Službeni list SRJ” broj 46/1996
+###### Član 48
 
 <a id="cl48-st1"></a>Ako u stranoj državi postoji nadležnost stranog suda u sporovima protiv jugoslovenskih državljana* po kriterijumima o nadležnosti kojih nema u odredbama o nadležnosti suda Savezne Republike Jugoslavije*, ti kriterijumi će biti merodavni za postojanje nadležnosti suda Savezne Republike Jugoslavije* u sporovima u kojima je tuženi državljanin te strane države.
 
-###### Član 49 – *Službeni list SRJ” broj 46/1996
+###### Član 49
 
 <a id="cl49-st1"></a>Stranke se mogu sporazumeti o nadležnosti stranog suda samo ako je bar jedna od njih strani državljanin ili pravno lice sa sedištem u inostranstvu, a nije u pitanju spor za koji postoji, po odredbama ovog ili drugog saveznog zakona, isključiva nadležnost suda Savezne Republike Jugoslavije*.
 
@@ -351,65 +343,63 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl49-st3"></a>Odredbe st. 1. i 2. ovog člana ne primenjuju se kad je u pitanju nadležnost u stvarima iz čl. 61. do 70. ovog zakona.
 
-###### Član 50 – *Službeni list SRJ” broj 46/1996
+###### Član 50
 
 <a id="cl50-st1"></a>Kad nadležnost suda Savezne Republike Jugoslavije* zavisi od pristanka tuženog da sudi sud Savezne Republike Jugoslavije,* smatra se da je tuženi dao pristanak podnošenjem odgovora na tužbu, odnosno prigovora na platni nalog, a nije osporio nadležnost, ili se upustio u raspravljanje.
 
-###### Član 51 – *Službeni list SRJ” broj 46/1996
+###### Član 51
 
 <a id="cl51-st1"></a>Kad je odredbama ovog zakona nadležnost suda Savezne Republike Jugoslavije* određena pod pretpostavkom da parnična stranka ima jugoslovensko državljanstvo,* ta nadležnost postoji i za lica bez državljanstva koja imaju prebivalište u Saveznoj Republici Jugoslaviji.*
 
 <a id="cl51-st2"></a>Odredba stava 1. ovog člana shodno se primenjuje i na nadležnost drugih organa Savezne Republike Jugoslavije*.
 
-###### Član 52 – *Službeni list SRJ” broj 46/1996
+###### Član 52
 
 <a id="cl52-st1"></a>U sporovima protiv jugoslovenskih državljana** koji žive u inostranstvu, gde su ih na službu ili na rad uputili državni organ* preduzeće ili drugo pravno lice** nadležnost suda Savezne Republike Jugoslavije** postoji ako su oni imali prebivalište u Saveznoj Republici Jugoslaviji**.
 
-##### *Službeni list SFRJ, broj 72/1982
-
-###### Član 53 – **Službeni list SRJ” broj 46/1996
+###### Član 53 – *Službeni list SFRJ, broj 72/1982
 
 <a id="cl53-st1"></a>U sporovima o vanugovornoj odgovornosti za štetu nadležnost suda Savezne Republike Jugoslavije* postoji ako ta nadležnost postoji po odredbama člana 46. i čl. 50. do 52. ovog zakona ili ako je šteta nastala na teritoriji Savezne Republike Jugoslavije.*
 
 <a id="cl53-st2"></a>Odredba stava 1. ovog člana primenjivaće se i u sporovima protiv zajednice osiguranja imovine i lica radi naknade štete trećim licima na osnovu propisa o neposrednoj odgovornosti te zajednice, kao i u sporovima o regresnim zahtevima po osnovu naknade štete protiv regresnih dužnika.
 
-###### Član 54 – *Službeni list SRJ” broj 46/1996
+###### Član 54
 
 <a id="cl54-st1"></a>U sporovima o imovinskopravnim zahtevima nadležnost suda Savezne Republike Jugoslavije* postoji ako se na teritoriji Savezne Republike Jugoslavije* nalazi imovina tuženog ili predmet koji se tužbom traži.
 
 <a id="cl54-st2"></a>Nadležnost suda Savezne Republike Jugoslavije* postoji i u sporovima zbog obaveza nastalih za vreme boravka tuženog u Saveznoj Republici Jugoslaviji*.
 
-###### Član 55 – *Službeni list SRJ” broj 46/1996
+###### Član 55
 
 <a id="cl55-st1"></a>U sporovima protiv fizičkog ili pravnog lica koje ima sedište u inostranstvu, za obaveze koje su nastale u Saveznoj Republici Jugoslaviji* ili koje se moraju izvršiti na teritoriji Savezne Republike Jugoslavije* nadležnost suda Savezne Republike Jugoslavije* postoji ako to lice ima na teritoriji Savezne Republike Jugoslavije* svoje predstavništvo ili zastupništvo ili ako je u Saveznoj Republici Jugoslaviji* sedište pravnog lica kome* je povereno vršenje njegovih poslova.
 
-###### Član 56 – *Službeni list SRJ” broj 46/1996
+###### Član 56
 
 <a id="cl56-st1"></a>Isključiva nadležnost suda Savezne Republike Jugoslavije* postoji * u sporovima o pravu svojine i o drugim stvarnim pravima na nepokretnosti *, u sporovima zbog smetanja poseda na nepokretnosti, kao i u sporovima nastalim iz zakupnih ili najamnih odnosa u pogledu nepokretnosti, ili iz ugovora o korišćenju stana ili poslovnih prostorija, ako se nepokretnost nalazi na teritoriji Savezne Republike Jugoslavije*.
 
-###### Član 57 – *Službeni list SRJ” broj 46/1996
+###### Član 57
 
 <a id="cl57-st1"></a>U sporovima zbog smetanja poseda na pokretnim stvarima nadležnost suda Savezne Republike Jugoslavije* postoji po odredbama člana 46. i čl. 50. i 51. ovog zakona ili ako je na teritoriji Savezne Republike Jugoslavije* nastalo smetanje.
 
-###### Član 58 – *Službeni list SRJ” broj 46/1996
+###### Član 58
 
 <a id="cl58-st1"></a>U sporovima o pravu svojine, založnom pravu i drugim pravima na vazduhoplovu, pomorskom brodu i brodu unutrašnje plovidbe, kao i o zakupnim odnosima u pogledu vazduhoplova i broda, nadležnost suda Savezne Republike Jugoslavije postoji i kad se na teritoriji Savezne Republike Jugoslavije vodi upisnik u koji je vazduhoplov, odnosno brod upisan.*
 
 <a id="cl58-st2"></a>U sporovima zbog smetanja poseda* na vazduhoplovu i brodu iz stava 1. ovog člana nadležnost suda Savezne Republike Jugoslavije* postoji i kad se na teritoriji Savezne Republike Jugoslavije* vodi upisnik u koji je vazduhoplov, odnosno brod upisan, ili kad je na teritoriji Savezne Republike Jugoslavije* nastalo smetanje.
 
-###### Član 59 – *Službeni list SRJ” broj 46/1996
+###### Član 59
 
 <a id="cl59-st1"></a>U sporovima o imovinskim odnosima bračnih drugova u pogledu imovine u Saveznoj Republici Jugoslaviji* nadležnost suda Savezne Republike Jugoslavije* postoji i kad tuženi nema prebivalište u Saveznoj Republici Jugoslaviji,* a tužilac u vreme podnošenja tužbe ima prebivalište ili boravište u Saveznoj Republici Jugoslaviji*.
 
 <a id="cl59-st2"></a>Ako se pretežni deo imovine nalazi u Saveznoj Republici Jugoslaviji,* a drugi deo u inostranstvu, sud Savezne Republike Jugoslavije* može odlučivati o imovini koja se nalazi u inostranstvu samo u sporu u kome se odlučuje i o imovini u Saveznoj Republici Jugoslaviji,* i to samo ako tuženi pristaje da sudi sud Savezne Republike Jugoslavije*.
 
-###### Član 60 – *Službeni list SRJ” broj 46/1996
+###### Član 60
 
 <a id="cl60-st1"></a>Odredbama člana 59. ovog zakona ne dira se u odredbe o isključivoj nadležnosti sudova Savezne Republike Jugoslavije* u imovinskopravnim sporovima.
 
 <a id="cl60-st2"></a>Nadležnost suda Savezne Republike Jugoslavije* u sporovima o imovinskim odnosima bračnih drugova po odredbama ovog zakona postoji bez obzira na to da li brak traje ili je prestao, ili je utvrđeno da brak ne postoji.
 
-###### Član 61 – *Službeni list SRJ” broj 46/1996
+###### Član 61
 
 <a id="cl61-st1"></a>Nadležnost suda Savezne Republike Jugoslavije* postoji u sporovima radi utvrđivanja postojanja ili nepostojanja braka, poništaja braka ili razvoda braka (bračni sporovi) i kad tuženi nema prebivalište u Saveznoj Republici Jugoslaviji*:
 
@@ -419,15 +409,15 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl61-st2"></a>Ako je tuženi bračni drug jugoslovenski državljanin* i ima prebivalište u Saveznoj Republici Jugoslaviji,* nadležnost suda Savezne Republike Jugoslavije* je isključiva.
 
-###### Član 62 – *Službeni list SRJ” broj 46/1996
+###### Član 62
 
 <a id="cl62-st1"></a>Nadležnost suda Savezne Republike Jugoslavije* u sporovima iz člana 61. ovog zakona postoji i kad su bračni drugovi strani državljani koji su imali poslednje zajedničko prebivalište u Saveznoj Republici Jugoslaviji* ili kad tužilac ima prebivalište u Saveznoj Republici Jugoslaviji,* ali samo ako u tim slučajevima tuženi pristaje da sudi sud Savezne Republike Jugoslavije* i ako je po propisima države čiji su državljani bračni drugovi dopuštena ta nadležnost.
 
-###### Član 63 – *Službeni list SRJ” broj 46/1996
+###### Član 63
 
 <a id="cl63-st1"></a>U sporovima za razvod braka nadležnost suda* Savezne Republike Jugoslavije** postoji i ako je tužilac jugoslovenski državljanin**, a pravo države čiji bi sud bio nadležan ne predviđa ustanovu razvoda braka.
 
-###### Član 64 – **Službeni list SRJ” broj 46/1996
+###### Član 64 – *Službeni list SFRJ, broj 72/1982
 
 <a id="cl64-st1"></a>U sporovima za utvrđivanje ili osporavanje očinstva ili materinstva nadležnost suda Savezne Republike Jugoslavije* postoji i kad tuženi nema prebivalište u Saveznoj Republici Jugoslaviji* i to:
 
@@ -436,11 +426,11 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl64-st2"></a>Ako je tužba podnesena protiv deteta koje je jugoslovenski državljanin* i ima prebivalište, odnosno boravište u Saveznoj Republici Jugoslaviji,* nadležnost suda Savezne Republike Jugoslavije* je isključiva.
 
-###### Član 65 – *Službeni list SRJ” broj 46/1996
+###### Član 65
 
 <a id="cl65-st1"></a>Nadležnost suda Savezne Republike Jugoslavije* u sporovima iz člana 64. ovog zakona postoji i kad su stranke strani državljani ako tužilac ili jedan od tužilaca ima prebivalište u Saveznoj Republici Jugoslaviji,* ali samo ako tuženi pristaje da sudi sud Savezne Republike Jugoslavije* i ako je po propisima države čiji je on državljanin dopuštena ta nadležnost.
 
-###### Član 66 – *Službeni list SRJ” broj 46/1996
+###### Član 66
 
 <a id="cl66-st1"></a>Nadležnost suda Savezne Republike Jugoslavije* postoji u sporovima o čuvanju, podizanju i vaspitanju dece koja su pod roditeljskim staranjem i kad tuženi nema prebivalište u Saveznoj Republici Jugoslaviji,* ako su oba roditelja državljani Savezne Republike Jugoslavije.*
 
@@ -448,7 +438,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl66-st3"></a>Odredbe st. 1. i 2. ovog člana, kao i odredbe člana 46. ovog zakona, shodno se primenjuju i na određivanje nadležnosti drugih organa Savezne Republike Jugoslavije* kad odlučuju o čuvanju, podizanju i vaspitanju dece pod roditeljskim staranjem.
 
-###### Član 67 – *Službeni list SRJ” broj 46/1996
+###### Član 67
 
 <a id="cl67-st1"></a>Nadležnost suda Savezne Republike Jugoslavije* u sporovima o zakonskom izdržavanju dece postoji i kad tuženi nema prebivalište u Saveznoj Republici Jugoslaviji*:
 
@@ -460,21 +450,21 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl67-st3"></a>Nadležnost suda Savezne Republike Jugoslavije* u sporovima o zakonskom izdržavanju između bračnih drugova i između bivših bračnih drugova postoji i ako su bračni drugovi imali svoje poslednje zajedničko prebivalište u Saveznoj Republici Jugoslaviji,* a tužilac u vreme suđenja i dalje ima prebivalište u Saveznoj Republici Jugoslaviji*.
 
-###### Član 68 – *Službeni list SRJ” broj 46/1996
+###### Član 68
 
 <a id="cl68-st1"></a>Nadležnost suda Savezne Republike Jugoslavije* u sporovima o zakonskom izdržavanju postoji i ako tuženi ima imovinu u Saveznoj Republici Jugoslaviji* iz koje se može naplatiti izdržavanje.
 
-###### Član 69 – *Službeni list SRJ” broj 46/1996
+###### Član 69
 
 <a id="cl69-st1"></a>Prilikom odlučivanja o lišenju i vraćanju roditeljskog prava, produženju roditeljskog prava, stavljanju roditelja u položaj staraoca u pogledu upravljanja dečijom imovinom, oglašenju deteta rođenim u braku, kao i prilikom odlučivanja o drugim stvarima koje se odnose na lično stanje i odnose između roditelja i dece, nadležnost suda Savezne Republike Jugoslavije* postoji i kad ne postoje pretpostavke iz člana 46. stav 4. ovog zakona ako su podnosilac zahteva i lice prema kome se podnosi zahtev jugoslovenski državljani,* odnosno kad u postupku učestvuje samo jedno lice ako je to lice državljanin Savezne Republike Jugoslavije*.
 
-###### Član 70 – *Službeni list SRJ” broj 46/1996
+###### Član 70
 
 <a id="cl70-st1"></a>Za davanje dozvole za stupanje u brak nadležnost suda Savezne Republike Jugoslavije* postoji ako je podnosilac zahteva jugoslovenski državljanin,* odnosno ako je jedan od podnosilaca zahteva jugoslovenski državljanin,* bez obzira na to gde lica koja žele da stupe u brak imaju prebivališta.
 
 <a id="cl70-st2"></a>Nadležnost suda Savezne Republike Jugoslavije* je isključiva ako je maloletnik koji traži dozvolu za stupanje u brak jugoslovenski državljanin*, odnosno ako su oba lica koja žele da stupe u brak jugoslovenski državljani,* a brak se zaključuje u inostranstvu.
 
-###### Član 71 – *Službeni list SRJ” broj 46/1996
+###### Član 71
 
 <a id="cl71-st1"></a>Za raspravljanje nepokretne zaostavštine jugoslovenskih državljana* postoji isključiva nadležnost suda Savezne Republike Jugoslavije* ako se ta zaostavština nalazi u Saveznoj Republici Jugoslaviji.*
 
@@ -484,7 +474,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl71-st4"></a>Odredbe st. 1. do 3. ovog člana odnose se i na nadležnost u sporovima iz naslednopravnih odnosa i na sporove o potraživanjima poverilaca prema zaostavštini.
 
-###### Član 72 – *Službeni list SRJ” broj 46/1996
+###### Član 72
 
 <a id="cl72-st1"></a>Za raspravljanje nepokretne zaostavštine stranog državljanina postoji isključiva nadležnost suda Savezne Republike Jugoslavije* ako se nepokretnosti nalaze u Saveznoj Republici Jugoslaviji.*
 
@@ -494,7 +484,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl72-st4"></a>Kad ne postoji nadležnost suda Savezne Republike Jugoslavije* za raspravljanje zaostavštine stranog državljanina, sud može odrediti mere za obezbeđenje zaostavštine i za zaštitu prava prema zaostavštini koja se nalazi u Saveznoj Republici Jugoslaviji*.
 
-###### Član 73 – *Službeni list SRJ” broj 46/1996
+###### Član 73
 
 <a id="cl73-st1"></a>Za raspravljanje nepokretne zaostavštine lica bez državljanstva, lica čije se državljanstvo ne može utvrditi ili lica koje ima status izbeglice, isključiva nadležnost suda Savezne Republike Jugoslavije* postoji ako se nepokretnost nalazi na teritoriji Savezne Republike Jugoslavije*.
 
@@ -504,7 +494,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl73-st4"></a>Ako ostavilac nije imao prebivalište u Saveznoj Republici Jugoslaviji,* shodno će se primenjivati odredbe koje važe za raspravljanje zaostavštine stranog državljanina, podrazumevajući pod stranom državom državu u kojoj je ostavilac u vreme smrti imao prebivalište.
 
-###### Član 74 – *Službeni list SRJ” broj 46/1996
+###### Član 74
 
 <a id="cl74-st1"></a>Organ Savezne Republike Jugoslavije* je isključivo nadležan da odlučuje o usvojenju i o prestanku usvojenja lica koje je jugoslovenski državljanin* i ima prebivalište u Saveznoj Republici Jugoslaviji*.
 
@@ -512,21 +502,21 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl74-st3"></a>Kad bračni drugovi zajednički usvajaju, za nadležnost organa Savezne Republike Jugoslavije* dovoljno je da je jedan od bračnih drugova jugoslovenski državljanin* i da ima prebivalište u Saveznoj Republici Jugoslaviji*.
 
-###### Član 75 – *Službeni list SRJ” broj 46/1996
+###### Član 75
 
 <a id="cl75-st1"></a>Organ Savezne Republike Jugoslavije* isključivo je nadležan u stvarima starateljstva jugoslovenskih državljana,* bez obzira na to gde imaju prebivalište, ako ovim zakonom nije drukčije određeno.
 
-###### Član 76 – *Službeni list SRJ” broj 46/1996
+###### Član 76
 
 <a id="cl76-st1"></a>Organ Savezne Republike Jugoslavije* neće doneti odluku i preduzimati mere u stvarima starateljstva jugoslovenskog državljanina* koji ima prebivalište u inostranstvu ako utvrdi da je organ nadležan po pravu strane države doneo odluku ili preduzeo mere kojima je obezbeđena zaštita ličnosti, prava i interesa jugoslovenskog državljanina*.
 
-###### Član 77 – *Službeni list SRJ” broj 46/1996
+###### Član 77
 
 <a id="cl77-st1"></a>Organ Savezne Republike Jugoslavije* preduzeće neophodne privremene mere radi zaštite ličnosti, prava i interesa stranog državljanina koji se nalazi ili ima imovinu u Saveznoj Republici Jugoslaviji,* o čemu će obavestiti organ države čiji je državljanin to lice.
 
 <a id="cl77-st2"></a>Organ Savezne Republike Jugoslavije* doneće odluku i preduzeće mere u stvarima starateljstva stranog državljanina koji ima prebivalište u Saveznoj Republici Jugoslaviji* ako zaštitu njegove ličnosti, prava i interesa nije obezbedio organ države čiji je on državljanin.
 
-###### Član 78 – *Službeni list SRJ” broj 46/1996
+###### Član 78
 
 <a id="cl78-st1"></a>Sud Savezne Republike Jugoslavije* isključivo je nadležan za proglašenje nestalog jugoslovenskog državljanina* umrlim, bez obzira na to gde je imao prebivalište.
 
@@ -544,7 +534,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl79-st4"></a>Za stranačku sposobnost stranog pravnog lica merodavno je pravo predviđeno u članu 17. ovog zakona.
 
-###### Član 80 – *Službeni list SRJ” broj 46/1996
+###### Član 80
 
 <a id="cl80-st1"></a>Sud Savezne Republike Jugoslavije* prekinuće postupak na zahtev stranke ako je u toku spor pred stranim sudom u istoj pravnoj stvari i između istih stranaka, i to:
 
@@ -552,11 +542,11 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 - 2) ako je u pitanju spor za čije suđenje ne postoji isključiva nadležnost suda Savezne Republike Jugoslavije*;
 - 3) ako postoji uzajamnost.
 
-###### Član 81 – *Službeni list SRJ” broj 46/1996
+###### Član 81
 
 <a id="cl81-st1"></a>Za ocenu nadležnosti suda Savezne Republike Jugoslavije* od značaja su činjenice koje postoje u vreme u koje parnica počinje da teče.
 
-###### Član 82 – *Službeni list SRJ” broj 46/1996
+###### Član 82
 
 <a id="cl82-st1"></a>Kad strani državljanin ili lice bez državljanstva koje nema prebivalište u Saveznoj Republici Jugoslaviji* pokreće parnicu pred sudom Savezne Republike Jugoslavije*, dužan je da tuženom, na njegov zahtev, obezbedi parnične troškove.
 
@@ -564,7 +554,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl82-st3"></a>Obezbeđenje parničnih troškova daje se u novcu, ali sud može odobriti da se obezbeđenje daje i u drugom pogodnom obliku.
 
-###### Član 83 – *Službeni list SRJ” broj 46/1996
+###### Član 83
 
 <a id="cl83-st1"></a>Tuženi nema pravo na obezbeđenje parničnih troškova:
 
@@ -576,7 +566,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl83-st2"></a>U slučaju sumnje da li su jugoslovenski državljani,* u smislu tačke 1. stav 1. ovog člana, dužni da daju obezbeđenje u državi čiji je državljanin tužilac, objašnjenje daje savezni organ nadležan za poslove pravde*.
 
-###### Član 84 – *Službeni list SRJ” broj 46/1996
+###### Član 84
 
 <a id="cl84-st1"></a>Sud će u rešenju kojim se usvaja zahtev za obezbeđenje parničnih troškova odrediti iznos obezbeđenja i rok u kome se obezbeđenje mora dati, a upozoriće tužioca na posledice koje zakon predviđa ako ne bude dokazano da je obezbeđenje dato u određenom roku.
 
@@ -606,7 +596,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl86-st3"></a>Stranom sudskom odlukom smatra se i odluka drugog organa koja je u državi u kojoj je donesena izjednačena sa sudskom odlukom, odnosno sudskim poravnanjem ako se njome regulišu odnosi predviđeni u članu 1. ovog zakona.
 
-###### Član 87 – *Službeni list SRJ” broj 46/1996
+###### Član 87
 
 <a id="cl87-st1"></a>Strana sudska odluka priznaće se ako je podnosilac zahteva za priznanje uz tu odluku podneo i potvrdu nadležnog stranog suda, odnosno drugog organa o pravnosnažnosti te odluke po pravu države u kojoj je donesena.
 
@@ -616,23 +606,23 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl88-st2"></a>Naročito će se smatrati da lice protiv koga je donesena strana sudska odluka nije moglo učestvovati u postupku zbog toga što mu poziv, tužba ili rešenje kojim je započet postupak nije bilo lično dostavljeno, odnosno što uopšte nije ni pokušano lično dostavljanje, osim ako se na bilo koji način upustilo u raspravljanje o glavnoj stvari u prvostepenom postupku.
 
-###### Član 89 – *Službeni list SRJ” broj 46/1996
+###### Član 89
 
 <a id="cl89-st1"></a>Strana sudska odluka neće se priznati ako u odnosnoj stvari postoji isključiva nadležnost suda ili drugog organa Savezne Republike Jugoslavije.*
 
 <a id="cl89-st2"></a>Ako tuženi traži priznanje strane sudske odluke koja je donesena u bračnom sporu ili ako to traži tužilac, a tuženi se ne protivi, isključiva nadležnost suda Savezne Republike Jugoslavije* nije smetnja za priznanje te odluke.
 
-###### Član 90 – *Službeni list SRJ” broj 46/1996
+###### Član 90
 
 <a id="cl90-st1"></a>Strana sudska odluka neće se priznati ako je u istoj stvari sud ili drugi organ Savezne Republike Jugoslavije* doneo pravnosnažnu odluku ili ako je u Saveznoj Republici Jugoslaviji* priznata neka druga strana sudska odluka koja je donesena u istoj stvari.
 
 <a id="cl90-st2"></a>Sud će zastati sa priznanjem strane sudske odluke ako je pred sudom Savezne Republike Jugoslavije* u toku ranije pokrenuta parnica u istoj pravnoj stvari i među istim strankama, i to do pravnosnažnog okončanja te parnice.
 
-###### Član 91 – *Službeni list SRJ” broj 46/1996
+###### Član 91
 
 <a id="cl91-st1"></a>Strana sudska odluka neće se priznati ako je u suprotnosti sa Ustavom SRJ* utvrđenim osnovama društvenog uređenja.
 
-###### Član 92 – *Službeni list SRJ” broj 46/1996
+###### Član 92
 
 <a id="cl92-st1"></a>Strana sudska odluka neće se priznati ako ne postoji uzajamnost.
 
@@ -640,17 +630,17 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl92-st3"></a>Postojanje uzajamnosti u pogledu priznanja strane sudske odluke pretpostavlja se dok se suprotno ne dokaže, a u slučaju sumnje u postojanje te uzajamnosti, objašnjenje daje savezni organ nadležan za poslove pravde*.
 
-###### Član 93 – *Službeni list SRJ” broj 46/1996
+###### Član 93
 
 <a id="cl93-st1"></a>Ako je pri odlučivanju o ličnom stanju (statusu) jugoslovenskih državljana* trebalo po ovom zakonu primeniti pravo Savezne Republike Jugoslavije,* strana sudska odluka priznaće se i kad je primenjeno strano pravo ako ta odluka bitno ne odstupa od prava Savezne Republike Jugoslavije* koje se primenjuje na takav odnos.
 
-###### Član 94 – *Službeni list SRJ” broj 46/1996
+###### Član 94
 
 <a id="cl94-st1"></a>Odluke stranih sudova koje se odnose na lično stanje (status) državljanina države čija je odluka u pitanju priznaju se u Saveznoj Republici Jugoslaviji* bez preispitivanja od strane suda po članu 89. i čl. 91. i 92. ovog zakona.
 
 <a id="cl94-st2"></a>Ako nadležni organ Savezne Republike Jugoslavije* smatra da se strana sudska odluka odnosi na lično stanje (status) jugoslovenskih državljana,* takva odluka da bi bila priznata, podleže preispitivanju po odredbama čl. 87. do 92. ovog zakona.
 
-###### Član 95 – *Službeni list SRJ” broj 46/1996
+###### Član 95
 
 <a id="cl95-st1"></a>Ako se strana sudska odluka odnosi na lično stanje (status) stranaca koji nisu državljani države koja je donela tu odluku, odluka će se priznati samo ako ispunjava uslove za priznanje u državi čiji su državljani odnosna lica.
 
@@ -684,19 +674,19 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl102-st1"></a>Jugoslovenski državljani* mogu u inostranstvu zaključiti brak pred ovlašćenim konzularnim predstavništvom ili diplomatskim predstavništvom Savezne Republike Jugoslavije* koje vrši konzularne poslove ako se tome ne protivi država u kojoj se nalazi predstavništvo Savezne Republike Jugoslavije* ili ako je to predviđeno međunarodnim ugovorom.
 
-###### Član 103 – *Službeni list SRJ” broj 46/1996
+###### Član 103
 
 <a id="cl103-st1"></a>Poslove starateljstva za jugoslovenske državljane* koji se nalaze u inostranstvu vrši konzularno predstavništvo ili diplomatsko predstavništvo Savezne Republike Jugoslavije* koje vrši konzularne poslove ako se tome ne protivi država u kojoj se nalazi predstavništvo Savezne Republike Jugoslavije*, ili ako je to predviđeno međunarodnim ugovorom.
 
-###### Član 104 – *Službeni list SRJ” broj 46/1996
+###### Član 104
 
 <a id="cl104-st1"></a>Jugoslovenskom državljaninu* može u inostranstvu sastaviti testament, po odredbama koje važe za sastavljanje sudskog testamenta, konzularno predstavništvo ili diplomatsko predstavništvo Savezne Republike Jugoslavije* koje vrši konzularne poslove.
 
-###### Član 105 – *Službeni list SRJ” broj 46/1996
+###### Član 105
 
 <a id="cl105-st1"></a>Konzularna predstavništva Savezne Republike Jugoslavije* ili diplomatska predstavništva Savezne Republike Jugoslavije* u inostranstvu koja vrše konzularne poslove mogu vršiti overu potpisa, rukopisa i prepisa u skladu sa međunarodnim ugovorima i propisima zemalja prijema.
 
-###### Član 106 – *Službeni list SRJ” broj 46/1996
+###### Član 106
 
 <a id="cl106-st1"></a>Uverenje o saveznim, republičkim i pokrajinskim propisima koji važe ili koji su važili u Saveznoj Republici Jugoslaviji,* radi njihove upotrebe pred organima strane države, izdaje savezni organ nadležan za poslove pravde*.
 
@@ -718,6 +708,6 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 - 4) odredba člana 29. Osnovnog zakona o starateljstvu („Službeni list SFRJ”, broj br. 16/65);
 - 5) odredbe čl. 187. i 188. Zakona o nasleđivanju („Službeni list SFRJ”, broj br. 42/65).
 
-###### Član 109 – *Službeni list SFRJ, broj 72/1982
+###### Član 109
 
 <a id="cl109-st1"></a>Ovaj zakon stupa na snagu 1. januara 1983. godine.

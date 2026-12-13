@@ -88,7 +88,7 @@ o faktoringu
 
 <a id="cl7-st10"></a>Komisija propisuje bliže uslove i način izdavanja odobrenja.
 
-###### Član 8 – **Službeni glasnik RS, broj 109/2025
+###### Član 8
 
 <a id="cl8-st1"></a>Odobrenje za obavljanje posla faktoringa prestaje da važi:
 

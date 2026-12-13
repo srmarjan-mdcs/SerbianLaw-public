@@ -1,0 +1,62 @@
+{
+  "id": "ustavni-zakon-za-sprovodjenje-akta-o-promeni-ustava-republike-srbije",
+  "naziv": "Ustavni zakon za sprovođenje Akta o promeni Ustava Republike Srbije",
+  "vrsta": "ustavni_zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "1. Ustav"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2021",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2021-11-30"
+    },
+    {
+      "broj": "16/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "16/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/45e7e5d1-24a8-4972-bdaa-68976d4bcd64",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/45e7e5d1-24a8-4972-bdaa-68976d4bcd64?lawActId=433096",
+    "pis_guid": "45e7e5d1-24a8-4972-bdaa-68976d4bcd64",
+    "pis_id": 433096,
+    "verzija_guid": "59088B1B-008F-4ACA-933E-EEDD93D89E18",
+    "eli": "/eli/rep/sgrs/skupstina/ustavnizakon/2021/115/1",
+    "glasnici_u_pis": [
+      "115/2021",
+      "16/2022"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6a4b6c6a264b8ac4483428d2e4396461d382540b3429e7fd33a6864dbff70fbc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[16/2022].datum_objave"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 115/2021; registar: 115/2021, 16/2022"
+    }
+  ]
+}

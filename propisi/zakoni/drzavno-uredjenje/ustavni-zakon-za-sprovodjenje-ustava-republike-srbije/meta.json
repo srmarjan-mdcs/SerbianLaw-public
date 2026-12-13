@@ -1,0 +1,48 @@
+{
+  "id": "ustavni-zakon-za-sprovodjenje-ustava-republike-srbije",
+  "naziv": "Ustavni zakon za sprovođenje Ustava Republike Srbije",
+  "vrsta": "ustavni_zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "1. Ustav"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "98/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-11-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "98/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9d901768-beaf-4864-8579-6f499017d8f8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9d901768-beaf-4864-8579-6f499017d8f8?lawActId=416304",
+    "pis_guid": "9d901768-beaf-4864-8579-6f499017d8f8",
+    "pis_id": 416304,
+    "verzija_guid": "DA5EECCA-63D3-4615-96F0-1EC11BDDBD57",
+    "eli": "/eli/rep/sgrs/skupstina/ustav/2006/98/2",
+    "glasnici_u_pis": [
+      "98/2006"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "75a58aa3fe728d41e139e3bf57215e3fc569da404318e917e95400b886818aee",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  }
+}

@@ -54,7 +54,7 @@ Odlukom Saveznog ustavnog suda IU br. 180/2002, 205/2002 i 256/2002 ("Službeni 
 
 <a id="cl5-st2"></a>Ugovor iz stava 1. ovog člana zaključuje se u roku do 90 dana od dana kada banka iz tog stava donese odluku o emisiji akcija iz člana 4. ovog zakona.
 
-###### Član 6 – *Službeni list SRJ, broj 7/2003 (Odluka SUS)
+###### Član 6
 
 <a id="cl6-st1"></a>Ako je nad bankom iz člana 3. stav 1. ovog zakona pokrenut ili okončan postupak stečaja, odnosno likvidacije – pravna lica, odnosno njihovi pravni sledbenici za čije je obaveze ta banka garantovala prema poveriocima Pariskog kluba oslobađaju se obaveza prema tim poveriocima i stupaju u obaveze prema republikama članicama pojedinačno, odnosno republičkim ministarstvima za privatizaciju na čijoj je teritoriji njihovo sedište.
 
@@ -74,7 +74,7 @@ Odlukom Saveznog ustavnog suda IU br. 180/2002, 205/2002 i 256/2002 ("Službeni 
 
 <a id="cl8-st5"></a>Sredstva iz stava 4. ovog člana službe isključivo za otplatu obaveza Savezne Republike Juoslavije prema poveriocima Pariskog kluba u skladu sa Zakonom, odnosno za otplatu obaveza Savezne Republike Jugoslavije prema poveriocima Londonskog kluba u skladu sa ugovorom zaključenim između Savezne Republike Jugoslavije i poverilaca Londonskog kluba.
 
-###### Član 9 – *Službeni list SRJ, broj 7/2003 (Odluka SUS)
+###### Član 9
 
 <a id="cl9-st1"></a>Domaće pravno lice koje je do dana stupanja na snagu Zakona prevremeno platilo obaveze prema inostranstvu u Saveznoj Republici Jugoslaviji, oslobađa se tih obaveza, koje preuzima republika članica na čijoj je teritoriji sedište tog pravnog lica.
 

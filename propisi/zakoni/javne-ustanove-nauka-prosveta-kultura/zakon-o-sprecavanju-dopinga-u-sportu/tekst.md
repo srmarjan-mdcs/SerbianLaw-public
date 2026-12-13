@@ -198,7 +198,7 @@ o sprečavanju dopinga u sportu
 
 <a id="cl16-st3"></a>Mere iz stava 1. tač. 3)–5) ovog člana neće biti izrečene ako lice koje je optuženo za povredu antidoping pravila dokaže da nije krivo, odnosno da kod njega nije bilo namere ili nepažnje.
 
-###### Član 17 – **Službeni glasnik RS, broj 63/2026
+###### Član 17
 
 <a id="cl17-st1"></a>Nijedno lice kome je izrečena mera zbog povrede antidoping pravila ne može, za vreme trajanja mere, učestvovati u bilo kom svojstvu i u bilo kom sportu, na sportskim priredbama ili u aktivnostima (izuzev u ovlašćenim programima antidoping obrazovanja i rehabilitacije) u ingerenciji ovlašćenih antidoping organizacija, kao i onih koje organizuju ili dozvoljavaju organizacije u oblasti sporta u Republici Srbiji, osim ako je pravilima Svetskog antidoping kodeksa i nadležnih međunarodnih sportskih saveza drugačije određeno.
 
@@ -507,7 +507,7 @@ o sprečavanju dopinga u sportu
 
 <a id="cl40-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u nacionalnoj sportskoj asocijaciji, odnosno sportskoj organizaciji i drugom pravnom licu u iznosu od 50.000 do 150.000 dinara.
 
-###### Član 41 – **Službeni glasnik RS, broj 63/2026
+###### Član 41
 
 <a id="cl41-st1"></a>Novčanom kaznom od 50.000 do 150.000 dinara kazniće se za prekršaj fizičko lice:
 

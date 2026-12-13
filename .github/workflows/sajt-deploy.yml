@@ -2,18 +2,13 @@ name: Sajt deploy
 
 # Cloudflare Pages projekat "serbianlaw": statika iz sajt/izgradi.py + Pages funkcija
 # /api/v1/* (service binding na Worker serbianlaw-mcp; ključ je tajna SAJT_KLJUC na Pages-u).
-# Pokreće se ručno ili posle izmene korpusa/sajta na main grani.
+# Izdanje korpusa (sajt + D1 tekst + vektori + Worker) objavljuje se zajedno, sa laptopa:
+# mcp/skripte/objavi.py. Ovaj workflow je samo ručni, za izmenu izgleda sajta bez novog
+# korpusa, i odbija deploy ako korpus sajta nije isto izdanje kao produkcijska baza
+# (otisak_korpusa u dist/stanje.json ≠ /api/v1/stanje), da sajt i baza ne bi bili neusklađeni.
 # Potrebni GitHub Secrets (environment cloudflare): CLOUDFLARE_API_TOKEN (+ Pages Edit), CLOUDFLARE_ACCOUNT_ID.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "propisi/**"
-      - "kolizije/**"
-      - "sajt/**"
-      - "mcp/skripte/izgradi_indeks.py"
-      - "mcp/podaci/**"
 
 concurrency: sajt-deploy
 
@@ -50,6 +45,20 @@ jobs:
         run: python3 -m unittest testovi.test_sajt -v
       - name: Izgradi sajt
         run: python3 sajt/izgradi.py
+      - name: Isto izdanje korpusa kao produkcijska baza
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request
+          s = json.load(open("sajt/dist/stanje.json", encoding="utf-8"))
+          with urllib.request.urlopen(os.environ["ADRESA_SAJTA"].rstrip("/") + "/api/v1/stanje", timeout=30) as o:
+              b = json.load(o)
+          kljucevi = ("otisak_korpusa", "otisak_ulaza")
+          sajt, baza = [tuple(x.get(k) for k in kljucevi) for x in (s, b)]
+          print(f"sajt: {sajt}\nbaza: {baza}")
+          if None in sajt or sajt != baza:
+              sys.exit("Korpus sajta nije isto izdanje kao produkcijska baza: objavi izdanje sa "
+                       "mcp/skripte/objavi.py (sajt, D1 i vektori zajedno).")
+          PY
       - name: Pages deploy
         working-directory: sajt
         run: ../mcp/node_modules/.bin/wrangler pages deploy --project-name lawgika --branch main

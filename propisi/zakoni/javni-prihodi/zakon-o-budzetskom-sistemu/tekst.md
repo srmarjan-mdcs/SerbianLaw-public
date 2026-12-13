@@ -599,9 +599,9 @@ o budžetskom sistemu
 - 2) pružanje detaljnog objašnjenja o usklađenosti navedenih srednjoročnih ciljeva sa fiskalnim principima i pravilima utvrđenim ovim zakonom;
 - 3) procena održivosti fiskalne politike.
 
-#### Procedure u donošenju Fiskalne strategije
+#### ***Službeni glasnik RS, broj 95/2018
 
-###### Član 27g – **Službeni glasnik RS, broj 93/2012
+###### Član 27g – Procedure u donošenju Fiskalne strategije
 
 <a id="cl27g-st1"></a>Nacrt Fiskalne strategije priprema ministar i podnosi Fiskalnom savetu radi davanja mišljenja.
 
@@ -617,9 +617,9 @@ o budžetskom sistemu
 
 <a id="cl27g-st7"></a>Ukoliko Vlada, na predlog ministra odluči da izmeni i dopuni Fiskalnu strategiju na osnovu preporuka koje je dao odbor Narodne skupštine nadležan za finansije, republički budžet i kontrolu trošenja javnih sredstava takve izmene i dopune unose se u revidiranu Fiskalnu strategiju, koja se dostavlja tom odboru pre upućivanja predloga budžeta za narednu godinu.
 
-#### Sadržaj Fiskalne strategije
+#### ****Službeni glasnik RS, broj 138/2022
 
-###### Član 27d – **Službeni glasnik RS, broj 93/2012
+###### Član 27d – Sadržaj Fiskalne strategije
 
 <a id="cl27d-st1"></a>Fiskalna strategija sadrži:
 
@@ -1184,7 +1184,7 @@ o budžetskom sistemu
 
 <a id="cl51-st2"></a>Plan izvršenja budžeta predstavlja pregled planiranih prihoda i primanja korisnika budžetskih sredstava prema izvoru finansiranja i pregled planiranih rashoda i izdataka.
 
-###### Član 52 – **Službeni glasnik RS, broj 99/2016
+###### Član 52
 
 <a id="cl52-st1"></a>Korisnik budžetskih sredstava, koji određeni rashod i izdatak izvršava iz sredstava budžeta i iz drugih prihoda, obavezan je da izmirenje tog rashoda i izdatka prvo vrši iz prihoda iz tih drugih izvora.
 
@@ -1439,7 +1439,7 @@ o budžetskom sistemu
 
 <a id="cl68-st2"></a>Vlada određuje lice odgovorno za funkcionisanje celokupnog sistema finansijskog upravljanja fondovima Evropske unije, za transfer sredstava Evropske unije, kao i sredstava za finansiranje učešća Republike Srbije u sprovođenju finansijske pomoći Evropske unije.
 
-###### Član 68a – **Službeni glasnik RS, broj 93/2012
+###### Član 68a
 
 <a id="cl68a-st1"></a>Korisnici budžetskih sredstava odgovorni su za pravilno planiranje, u skladu s predviđenom dinamikom sprovođenja, iznosa rashoda za finansiranje učešća Republike Srbije u sprovođenju finansijske pomoći Evropske unije, a kada su sredstva finansijske pomoći Evropske unije data na upravljanje Republici Srbiji, u skladu sa međunarodnim sporazumom između Republike Srbije i Evropske unije, odgovorni su i za pravilno planiranje iznosa rashoda koji će se finansirati iz finansijske pomoći Evropske unije.
 
@@ -1656,7 +1656,7 @@ o budžetskom sistemu
 
 <a id="cl79-st5"></a>Formu i sadržaj godišnjih finansijskih izveštaja, dodatnih napomena, objašnjenja i obrazloženja iz st. 1. i 2. ovog člana uređuje ministar.
 
-###### Član 79a – **Službeni glasnik RS, broj 94/2024
+###### Član 79a
 
 <a id="cl79a-st1"></a>Republička direkcija za imovinu Republike Srbije dužna je da do 31. marta tekuće godine dostavi Ministarstvu – Upravi za trezor objedinjeni izveštaj o strukturi i vrednosti imovine Republike Srbije za prethodnu godinu.
 
@@ -1821,7 +1821,7 @@ o budžetskom sistemu
 
 <a id="cl92b-st6"></a>U slučaju da mandat člana Fiskalnog saveta istekne pre okončanja postupka izbora, član Fiskalnog sveta nastavlja sa radom u skladu sa ovim zakonom do okončanja postupka izbora.
 
-###### Član 92v – **Službeni glasnik RS, broj 80/2026
+###### Član 92v
 
 <a id="cl92v-st1"></a>Za člana Fiskalnog saveta može biti izabrano lice koje je državljanin Republike Srbije, koje ne vrši javnu funkciju, nije osuđivano i koje ima:
 
@@ -1883,7 +1883,7 @@ o budžetskom sistemu
 - 5) procenjuje ima li osnova za aktiviranje bilo koje od odredbi za izuzetne okolnosti i kolika je verovatnoća da će Vladin plan prilagođavanja omogućiti povratak na poštovanje fiskalnih pravila;
 - 6) proverava adekvatnost ekonomskih klasifikacija, uključujući pravilnu klasifikaciju kapitalnih izdataka, kako bi se obezbedilo ispravno merenje kvantitativnih fiskalnih ciljeva.
 
-###### Član 92ž – **Službeni glasnik RS, broj 93/2012
+###### Član 92ž
 
 <a id="cl92ž-st1"></a>Fiskalni savet obavlja sledeće zadatke:
 
@@ -1899,9 +1899,7 @@ o budžetskom sistemu
 
 <a id="cl92ž-st4"></a>Fiskalni savet podnosi analize iz stava 1. tačka 2) ovog člana Narodnoj skupštini u roku od 15 dana od datuma pod kojim je Vlada podnela Narodnoj skupštini revidiranu Fiskalnu strategiju, odnosno predlog zakona o budžetu Republike Srbije ili predlog rebalansa.
 
-#### **Službeni glasnik RS, broj 93/2012
-
-###### Član 92z – ***Službeni glasnik RS, broj 138/2022
+###### Član 92z – **Službeni glasnik RS, broj 93/2012
 
 <a id="cl92z-st1"></a>Fiskalni savet može u bilo kom trenutku, na svoju inicijativu ili na zahtev, dati savet Vladi o pitanjima koja se odnose na fiskalnu politiku i upravljanje javnim finansijama.
 
@@ -1946,13 +1944,13 @@ o budžetskom sistemu
 
 <a id="cl92k-st3"></a>Način obavljanja poslova, organizaciona struktura službi i sistematizacija radnih mesta bliže se uređuju aktom Fiskalnog saveta, uz prethodnu saglasnost nadležnog odbora Narodne skupštine.
 
-###### Član 92l – **Službeni glasnik RS, broj 99/2016
+###### Član 92l
 
 <a id="cl92l-st1"></a>Stručnom službom sa specijalnim savetnicima i fiskalnim analitičarima rukovodi glavni ekonomista.
 
 <a id="cl92l-st2"></a>Za glavnog ekonomistu može biti imenovano lice koje je državljanin Republike Srbije, koje ispunjava opšte uslove za rad u državnim organima, koje poseduje fakultetsku diplomu iz oblasti ekonomije, finansija, računovodstva ili neke druge relevantne oblasti, najmanje devet godina radnog iskustva u oblasti makroekonomije, fiskalne politike, javnih finansija, računovodstva i objavljene naučne radove iz tih oblasti.
 
-###### Član 92lj – **Službeni glasnik RS, broj 99/2016
+###### Član 92lj
 
 <a id="cl92lj-st1"></a>Poslove specijalnog savetnika obavlja lice koje je državljanin Republike Srbije, koje ne vrši javnu funkciju, nije osuđivano i koje ima:
 
@@ -1964,9 +1962,7 @@ o budžetskom sistemu
 
 <a id="cl92lj-st3"></a>Poslove fiskalnog analitičara obavlja lice koje ispunjava opšte uslove za rad u državnim organima, koje je master ekonomije ili diplomirani ekonomista, koje ima položen državni stručni ispit i najmanje tri godine radnog iskustva u oblasti javnih finansija, fiskalne politike, finansijske analize i računovodstva.
 
-#### **Službeni glasnik RS, broj 99/2016
-
-###### Član 92m – ***Službeni glasnik RS, broj 80/2026
+###### Član 92m – **Službeni glasnik RS, broj 99/2016
 
 <a id="cl92m-st1"></a>Fiskalni savet može angažovati spoljne stručnjake, radi obavljanja određenih poslova iz svoje nadležnosti.
 
@@ -1994,7 +1990,7 @@ o budžetskom sistemu
 
 <a id="cl92nj-st4"></a>Predsednik Fiskalnog saveta i članovi Fiskalnog saveta imaju pravo na naknadu u visini njima pripadajuće osnovne plate iz st. 1. i 2. ovog člana, ukoliko nisu u radnom odnosu u Fiskalnom savetu.
 
-###### Član 92o – **Službeni glasnik RS, broj 101/2010
+###### Član 92o
 
 <a id="cl92o-st1"></a>Glavni ekonomista ima pravo na osnovnu platu u visini od 90 procenata plate koja je određena za članove Fiskalnog saveta.
 
@@ -2002,9 +1998,7 @@ o budžetskom sistemu
 
 <a id="cl92o-st3"></a>Glavni ekonomista ima pravo na naknadu u visini njemu pripadajuće osnovne plate iz stava 1. ovog člana, ukoliko nije u radnom odnosu u Fiskalnom savetu.
 
-#### **Službeni glasnik RS, broj 101/2010
-
-###### Član 92p – ***Službeni glasnik RS, broj 99/2016
+###### Član 92p – **Službeni glasnik RS, broj 101/2010
 
 <a id="cl92p-st1"></a>Sekretar Fiskalnog saveta ima pravo na osnovnu platu u visini plate sekretara ministarstva.
 
@@ -2028,7 +2022,7 @@ o budžetskom sistemu
 
 <a id="cl92r-st8"></a>U pogledu drugih primanja i prava fiskalnog analitičara primenjuju se odredbe zakona koje uređuju ova prava za državne službenike i nameštenike, osim ako ovim zakonom nije drukčije propisano.
 
-###### Član 92s – ***Službeni glasnik RS, broj 99/2016
+###### Član 92s – **Službeni glasnik RS, broj 101/2010
 
 <a id="cl92s-st1"></a>Lice koje radi u službi Fiskalnog saveta ima radnopravni položaj državnog službenika na izvršilačkom radnom mestu ili nameštenika, osim ako ovim zakonom nije drukčije propisano.
 
@@ -2343,9 +2337,7 @@ o budžetskom sistemu
 
 <a id="cl112-st2"></a>Odredbe ovog zakona, u delu koji se odnosi na pripremu srednjoročnih planova, primenjuju se u postupku pripreme i donošenja zakona o budžetu Republike Srbije za sva ministarstva za 2011. godinu, a postupnim uvođenjem za ostale korisnike budžetskih sredstava.
 
-#### **Službeni glasnik RS, broj 113/2017
-
-###### Član 112a – ***Službeni glasnik RS, broj 80/2026
+###### Član 112a – **Službeni glasnik RS, broj 113/2017
 
 <a id="cl112a-st1"></a>U cilju obezbeđenja kontinuiranog unapređenja programske strukture budžeta i mehanizama koji se odnose na metodološki pristup za usklađivanje kapitalnih izdataka sa procesom izrade budžeta, ministar obrazuje Savet za unapređenje programske strukture budžeta (u daljem tekstu: Savet).
 
@@ -2399,8 +2391,6 @@ o budžetskom sistemu
 
 <a id="izm-73-2010-cl43-st4"></a>Podzakonski akt iz člana 30. ovog zakona doneće se u roku od 60 dana od dana stupanja na snagu ovog zakona, podzakonski akti iz čl. 4, 5, 32, 33. i 34. ovog zakona doneće se u roku od šest meseci od dana stupanja na snagu ovog zakona .
 
-<a id="izm-73-2010-cl43-st5"></a>**Službeni glasnik RS, broj 94/2024
-
 ###### Član 44
 
 <a id="izm-73-2010-cl44-st1"></a>Odredbe propisa i drugih opštih akata koji su stupili na snagu pre stupanja na snagu ovog zakona, u delu koji se odnosi na Memorandum o budžetu i ekonomskoj i fiskalnoj politici, počev od 1. januara 2011. godine, shodno će se primenjivati na Izveštaj o fiskalnoj strategiji, ukoliko nisu u suprotnosti sa ovim zakonom.
@@ -2444,8 +2434,6 @@ o budžetskom sistemu
 <a id="izm-93-2012-cl47-st4"></a>Prihodi koje ostvare organizacione jedinice Ministarstva odbrane i Vojske Srbije, koje se bave delatnošću istraživanja, edukacije, razvoja, modernizacije, remonta, proizvodnje i prometa, ispitivanja, kontrole kvaliteta i kodifikacije naoružanja i vojne opreme, kao i metrološkom delatnošću, zadržavaju karakter sopstvenih prihoda, s tim što u 2013. godini predstavljaju opšti prihod budžeta Republike Srbije.
 
 <a id="izm-93-2012-cl47-st5"></a>Ministar bliže uređuje način izveštavanja o uplati i korišćenju sopstvenih prihoda korisnika iz st. 2, 3. i 4. ovog člana.
-
-<a id="izm-93-2012-cl47-st6"></a>**Službeni glasnik RS, broj 103/2015
 
 ###### Član 48
 

@@ -446,7 +446,7 @@ o radnim odnosima u državnim organima
 
 <a id="cl59-st10"></a>Za povrede iz stava 1. ovog člana mogu se izreći disciplinska mera novčana kazna u visini od 20% do 35% od plate isplaćene za mesec u kome je odluka doneta, u trajanju od tri do šest meseci, ili disciplinska mera prestanak radnog odnosa.*
 
-###### Član 60 – **Službeni glasnik RS, broj 49/2005 (Odluka US)
+###### Član 60
 
 <a id="cl60-st1"></a>Disciplinski postupak protiv zaposlenog vodi i disciplinsku meru izriče funkcioner koji rukovodi državnim organom.*
 

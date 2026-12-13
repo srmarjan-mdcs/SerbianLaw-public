@@ -534,7 +534,7 @@ o Ustavnom sudu
 - 14) odbija predlog za utvrđivanje neustavnosti ili nezakonitosti;
 - 15) odbija zahtev za utvrđivanje neustavnosti ili nezakonitosti opšteg akta iz inicijative povodom koje je doneto rešenje o pokretanju postupka.
 
-###### Član 46 – **Službeni glasnik RS, broj 10/2023
+###### Član 46
 
 <a id="cl46-st1"></a>Ustavni sud rešenjem:
 
@@ -567,7 +567,7 @@ o Ustavnom sudu
 
 <a id="cl47-st2"></a>Ustavni sud donosi zaključke i u drugim slučajevima kada u skladu sa odredbama ovog zakona i Poslovnika ne donosi odluku, odnosno rešenje.
 
-###### Član 48 – **Službeni glasnik RS, broj 10/2023
+###### Član 48
 
 <a id="cl48-st1"></a>Odluke, rešenja i zaključci Ustavnog suda sadrže: uvod, izreku i obrazloženje.
 
@@ -854,9 +854,7 @@ o Ustavnom sudu
 
 <a id="cl89-st4"></a>Odluka Ustavnog suda kojom je uvažena ustavna žalba ima pravno dejstvo od dana dostavljanja učesnicima u postupku.
 
-##### (Odluka US)
-
-###### Član 90 – ***Službeni glasnik RS, broj 103/2015
+###### Član 90 – (Odluka US)
 
 ###### Član 91
 

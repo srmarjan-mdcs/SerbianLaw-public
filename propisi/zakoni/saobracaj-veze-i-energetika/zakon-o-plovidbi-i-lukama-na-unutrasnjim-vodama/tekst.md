@@ -241,9 +241,9 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl13-st8"></a>Održavanje propisanih tehničkih karakteristika plovnog puta iz stava 1. tačka 1) ovog člana koje se vrši bagerovanjem, kao i obavljanje poslova pripreme zimovnika za početak zimskog perioda, Direkcija za vodne puteve vrši kao poslove sezonskog karaktera.
 
-##### ***Službeni glasnik RS, broj 92/2016
+##### **Službeni glasnik RS, broj 18/2015
 
-###### Član 14 – ****Službeni glasnik RS, broj 41/2018
+###### Član 14 – ***Službeni glasnik RS, broj 92/2016
 
 <a id="cl14-st1"></a>Poslove tehničkog održavanja međunarodnih i međudržavnih vodnih puteva iz člana 13. ovog zakona vrši Direkcija za vodne puteve, koja za izvođenje radova u okviru obavljanja poslova tehničkog održavanja međunarodnih i međudržavnih vodnih puteva iz člana 13. stav 1. tač. 1)–5) ovog zakona, može da angažuje privredna društva koja ispunjavaju propisane uslove.
 
@@ -297,7 +297,7 @@ o plovidbi i lukama na unutrašnjim vodama
 - 2) brisana je (vidi član 7. Zakona - 18/2015-7)
 - 3) vodi evidenciju izdatih akata iz tačke 1) ovog stava.
 
-###### Član 18 – **Službeni glasnik RS, broj 41/2018
+###### Član 18
 
 <a id="cl18-st1"></a>Direkcija može da pruža usluge vezane za izradu projektne dokumentacije, obeležavanje prepreka i objekata na vodnom putu i izvođenje hidrografskih snimanja za komercijalne potrebe korisnika.
 
@@ -472,9 +472,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl37-st6"></a>Pre početka izvođenja radova na međunarodnim i međudržavnim vodnim putevima koji ne podležu izdavanju akata u ostvarivanju prava na izgradnju u skladu sa zakonom kojim se uređuje planiranje i izgradnja, potrebno je pribaviti nautičku saglasnost koju izdaje nadležna lučka kapetanija i saglasnost koju izdaje Direkcija.
 
-##### **Službeni glasnik RS, broj 92/2016
-
-###### Član 37a – ***Službeni glasnik RS, broj 41/2018
+###### Član 37a – **Službeni glasnik RS, broj 92/2016
 
 <a id="cl37a-st1"></a>Pre početka izrade tehničke dokumentacije za izgradnju luka i pristaništa, odnosno pristana u skladu sa odredbama zakona kojim se uređuje planiranje i izgradnja, potrebno je pribaviti uslove za projektovanje koje izdaje ministarstvo, odnosno Agencija za upravljanje lukama, u zavisnosti od procenjene vrednosti izgradnje lučkih građevina i objekata u skladu sa članom 216a stav 1. ovog zakona, nautičke uslove za projektovanje koje izdaje lučka kapetanija, kao i uslove za projektovanje koji se odnose na vodne puteve koje izdaje Direkcija.
 
@@ -484,9 +482,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl37a-st4"></a>Lokacijski uslovi u skladu sa odredbama zakona kojim se uređuje planiranje i izgradnja, izdaju se lučkom operateru koji je stekao odobrenje za obavljanje lučke delatnosti, odnosno lučku koncesiju u skladu sa odredbama ovog zakona.
 
-##### **Službeni glasnik RS, broj 41/2018
-
-###### Član 38 – ***Službeni glasnik RS, broj 52/2021
+###### Član 38 – **Službeni glasnik RS, broj 41/2018
 
 <a id="cl38-st1"></a>Delove obale i vodnog prostora na kojima se mogu graditi hidrotehnički objekti (brodske prevodnice, plovni kanali, obaloutvrde, naperi, paralelne građevine sa traverzama, pregrade, pragovi, kaskade, ševroni, kejski zidovi i mostovi) i marine, postavljati plutajući objekti, plutajući objekti za snabdevanje brodova gorivom i privezišta za čamce, kao i uslove i način postavljanja plutajućih objekata i privezišta za čamce, određuje nadležni organ lokalne samouprave u skladu sa zakonom kojim se uređuje lokalna samouprava.
 
@@ -498,15 +494,15 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl38-st5"></a>U slučaju iz stava 4. ovog člana, mesto koje je određeno za postavljanje plutajućeg objekta za ukrcavanje i iskrcavanje putnika mora da bude obuhvaćeno lučkim područjem.
 
-##### ***Službeni glasnik RS, broj 41/2018
+##### **Službeni glasnik RS, broj 92/2016
 
-###### Član 39 – ****Službeni glasnik RS, broj 52/2021
+###### Član 39 – ***Službeni glasnik RS, broj 41/2018
 
 <a id="cl39-st1"></a>Investitor, upravljač ili vlasnik objekta ili sredstva koje predstavlja stalnu ili privremenu prepreku na vodnom putu (mostovi, kablovi, cevovodi, potonuli objekti i slično), dužan je da, u roku određenom od inspektora bezbednosti plovidbe, postavi i održava svetla i znakove za obeležavanje te prepreke, a po potrebi i da tu prepreku ukloni sa vodnog puta.
 
 <a id="cl39-st2"></a>Ako lice iz stava 1. ovog člana ne postavi propisano svetlo ili drugi znak ili ako postavljeno svetlo ili drugi znak ne održava u ispravnom stanju ili ne ukloni prepreku, Direkcija, odnosno ovlašćeno pravno lice za tehničko održavanje državnih vodnih puteva, odnosno ovlašćeno pravno lice za tehničko održavanje državnih vodnih puteva na teritoriji autonomne pokrajine, po nalogu lučke kapetanije, a na teret tog lica, postaviće propisano svetlo ili drugi znak, odnosno neispravno svetlo ili drugi znak će dovesti u ispravno stanje ili ukloniti prepreke.
 
-###### Član 39a – **Službeni glasnik RS, broj 41/2018
+###### Član 39a
 
 <a id="cl39a-st1"></a>Na vodnom putu može se izvoditi ronjenje radi obavljanja poslova pripreme, odnosno izvođenja radova, na osnovu odobrenja lučke kapetanije.
 
@@ -909,7 +905,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl83-st2"></a>Brodovi za prevoz opasne robe u skladu sa odredbama Evropskog sporazuma o međunarodnom prevozu opasnog tereta na unutrašnjim plovnim putevima – ADN, kao i druge vrste brodova u skladu sa odredbama međunarodnih sporazuma, pored zahteva propisanih Tehničkim pravilima, moraju da ispunjavaju zahteve utvrđene pravilima za klasifikaciju brodova donetim od priznatih klasifikacionih društava.
 
-###### Član 84 – **Službeni glasnik RS, broj 18/2015
+###### Član 84
 
 <a id="cl84-st1"></a>Sposobnost broda za plovidbu utvrđuje se vršenjem tehničkog nadzora kojim se utvrđuje da brod odgovara zahtevima Tehničkih pravila .
 
@@ -935,7 +931,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl87-st2"></a>Obavezi vršenja osnovnog pregleda ne podleže brod kome je Uprava u skladu sa članom 104. stav 3. ovog zakona priznala Svedočanstvo Unije za unutrašnju plovidbu koje je nadležni organ zemlje članice Evropske unije izdao u skladu sa propisom Evropske unije kojim se uređuju tehnički zahtevi za brodove unutrašnje plovidbe, odnosno ispravu o sposobnosti broda za plovidbu koja je izdata u skladu sa propisima Centralne komisije za plovidbu Rajnom.
 
-###### Član 88 – **Službeni glasnik RS, broj 18/2015
+###### Član 88
 
 <a id="cl88-st1"></a>Redovnim pregledom utvrđuje se da li stanje broda odgovara odredbama Tehničkih pravila .
 
@@ -953,7 +949,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl89-st2"></a>Dobrovoljni pregled vrši se na zahtev brodara između dva redovna pregleda broda.
 
-###### Član 90 – **Službeni glasnik RS, broj 18/2015
+###### Član 90
 
 <a id="cl90-st1"></a>Tehnička pravila naročito sadrže:
 
@@ -994,7 +990,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl90v-st3"></a>Lice iz stava 1. ovog člana koje je podnelo zahtev za vršenje tehničkog nadzora nad postojećim brodom, dužno je da pripremi materijal, trup, uređaje, mašine i opremu broda za vršenje tehničkog nadzora.
 
-###### Član 90g – **Službeni glasnik RS, broj 18/2015
+###### Član 90g
 
 <a id="cl90g-st1"></a>Redovni pregled vrši se na suvom, osim kada se utvrdi da se isti može obaviti i na vodi.
 
@@ -1021,7 +1017,7 @@ o plovidbi i lukama na unutrašnjim vodama
 - 3) dostavu specifikacije predviđenih radova popravke ili obnove, na osnovu snimljenih podataka o istrošenjima i drugih nedostataka;
 - 4) pripremu za određene probe na trupu, uređajima i instalacijama.
 
-###### Član 90e – **Službeni glasnik RS, broj 18/2015
+###### Član 90e
 
 <a id="cl90e-st1"></a>Priprema trupa broda za vršenje redovnog pregleda obuhvata:
 
@@ -1112,7 +1108,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl90l-st5"></a>Obim vanrednog pregleda treba da bude takav da se sa sigurnošću može utvrditi da je brod sposoban za plovidbu za vreme za koje se odlaže redovni, odnosno vanredni pregled.
 
-###### Član 90lj – **Službeni glasnik RS, broj 9/2020
+###### Član 90lj
 
 <a id="cl90lj-st1"></a>Uprava izdaje odobrenje za rad domaćim proizvođačima opreme brodova unutrašnje plovidbe, privrednim društvima koja pružaju usluge merenja debljina limova oplate na brodovima, ispitivanja vodonepropusnosti, podvodnih pregleda brodova, kao i pregleda i ispitivanja brodskih mašina i pripadajućih uređaja i opreme (u daljem tekstu: uslužna privredna društva), odnosno ispitnim institucijama za obavljanje usluga specijalnih merenja na brodu, ispitivanja materijala, mašina, opreme i uređaja koji se ugrađuju na brodove ili kojima se opremaju brodovi.
 
@@ -1286,9 +1282,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl106-st9"></a>Upisnik se vodi u elektronskom obliku i dostupan je na internet stranici ministarstva.
 
-##### ***Službeni glasnik RS, broj 92/2016
-
-###### Član 106a – ****Službeni glasnik RS, broj 9/2020
+###### Član 106a – ***Službeni glasnik RS, broj 92/2016
 
 <a id="cl106a-st1"></a>Po isteku roka važenja, svedočanstvo o sposobnosti broda za plovidbu se obnavlja za isti period važenja, posle izvršenog redovnog pregleda radi utvrđivanja usklađenosti broda sa Tehničkim pravilima.
 
@@ -1318,7 +1312,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl106v-st3"></a>Uprava donosi rešenje o povlačenju važećeg svedočanstva o sposobnosti broda za plovidbu koje je izdala ili obnovila, ako brod više nije usklađen sa tehničkim pravilima navedenima u svedočanstvu o sposobnosti broda za plovidbu.
 
-###### Član 106g – **Službeni glasnik RS, broj 9/2020
+###### Član 106g
 
 <a id="cl106g-st1"></a>U slučaju većih popravki ili prepravki koje utiču na usklađenost broda sa Tehničkim pravilima u pogledu njegove konstrukcione čvrstoće, plovidbe, mogućnosti manevrisanja ili njegovih posebnih karakteristika, na tom brodu mora da se izvrši tehnički pregled pre nastavka plovidbe.
 
@@ -1425,7 +1419,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl119-st1"></a>Važenje svedočanstva o sposobnosti teretnog uređaja i opreme obnavlja se svake četvrte godine ili najkasnije svake pete godine, redovnim pregledom.
 
-###### Član 120 – **Službeni glasnik RS, broj 41/2018
+###### Član 120
 
 <a id="cl120-st1"></a>Važenje svedočanstva o baždarenju za teretne brodove traje 10 godina, a za ostale brodove 15 godina od dana izdavanja. Važenje svedočanstva o baždarenju produžava se za 10, odnosno 15 godina, ako se utvrdi da podaci o istisnini ili nosivosti odgovaraju stanju na brodu.
 
@@ -1473,7 +1467,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl124-st3"></a>Vlasnik privrednog društva, odnosno preduzetnik iz stava 2. ovog člana, dužan je da obezbedi da se plovilo iz stava 2. ovog člana koristi isključivo izvan plovnog puta.
 
-###### Član 125 – **Službeni glasnik RS, broj 52/2021
+###### Član 125
 
 <a id="cl125-st1"></a>Sposobnost čamca i plovećeg tela za plovidbu, odnosno plutajućeg objekta za plutanje utvrđuje se tehničkim nadzorom kojim se utvrđuje da čamac, ploveće telo, odnosno plutajući objekat odgovara zahtevima Tehničkih pravila za čamce, ploveća tela i plutajuće objekte.
 
@@ -1674,7 +1668,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl131-st3"></a>Ministar propisuje najmanji broj članova posade za bezbednu plovidbu koje moraju imati brodovi i druga plovila trgovačke mornarice, zvanja i ovlašćenja o osposobljenosti koje moraju da imaju ti članovi posade, načine funkcionisanja plovidbe i maksimalno trajanje plovidbe, periode odmora za svaki način funkcionisanja plovidbe, uslove za promenu ili ponavljanje načina funkcionisanja, kao i rokove čuvanja tahografskih zapisa.
 
-###### Član 132 – **Službeni glasnik RS, broj 41/2018
+###### Član 132
 
 <a id="cl132-st1"></a>Član posade broda unutrašnje plovidbe koji vrši poslove kojima se obezbeđuje plovidba, može da bude lice koje je steklo odgovarajuće zvanje i koje za vršenje poslova tog zvanja na brodu ima odgovarajuće ovlašćenje, kao i pripravnik za sticanje zvanja.
 
@@ -1830,7 +1824,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl134-st8"></a>Ministar, uz saglasnost ministra nadležnog za poslove zdravlja, propisuje uslove u pogledu zdravstvene sposobnosti članova posade brodova i drugih plovila, uslove koje zdravstvena ustanova za vršenje zdravstvenih pregleda članova posade brodova mora da ispunjava u pogledu kadrova, prostora i opreme, program i bliže uslove za sprovođenje kursa za sticanje znanja potrebnog za vršenje zdravstvenih pregleda članova posade, obrazac uverenja o zdravstvenoj sposobnosti članova posade, odnosno kartona izvršenog zdravstvenog pregleda članova posade, kao i uslove i način vršenja zdravstvenog nadzora.
 
-###### Član 134a – **Službeni glasnik RS, broj 41/2018
+###### Član 134a
 
 <a id="cl134a-st1"></a>Zdravstveni pregled može da bude redovni i nadzorni.
 
@@ -1862,7 +1856,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl134a-st15"></a>Pod sistemom javnog zdravlja iz stava 14. ovog člana podrazumevaju se zdravstvene ustanove, odnosno privatna praksa, koje ispunjavaju uslove za vršenje zdravstvenih pregleda članova posade brodova u skladu sa zakonom.
 
-###### Član 135 – **Službeni glasnik RS, broj 9/2020
+###### Član 135
 
 <a id="cl135-st1"></a>Član posade mora da vrši poslove na brodu u skladu sa pravilima navigacije, na način koji omogućava bezbednost plovidbe, koji ne oštećuje brod ili teret na njemu i ne ugrožava bezbednost putnika na brodu ili ostalih članova posade i životnu sredinu od zagađivanja štetnim predmetima ili materijama od strane broda.
 
@@ -1886,7 +1880,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl136-st8"></a>Brodarska knjižica se izdaje sa rokom važenja od deset godina.
 
-###### Član 137 – **Službeni glasnik RS, broj 52/2021
+###### Član 137
 
 <a id="cl137-st1"></a>Ako brodar iskrca sa broda člana posade van luke u kojoj je sedište brodara, brodar je dužan da mu obezbedi povratak u mesto prebivališta, odnosno boravišta (u daljem tekstu: povratno putovanje).
 
@@ -2179,7 +2173,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl171-st5"></a>Ministar propisuje način ispitivanja plovidbenih nezgoda plovila.
 
-###### Član 172 – **Službeni glasnik RS, broj 92/2016
+###### Član 172
 
 <a id="cl172-st1"></a>U slučaju plovidbene nezgode u kojoj je nastala smrt ili teža telesna povreda lica, gubitak ili oštećenje imovine većeg obima, zapovednik plovila dužan je da:
 
@@ -2430,7 +2424,7 @@ o plovidbi i lukama na unutrašnjim vodama
 - 5) vodi upisnik lučkih operatera kojima je data lučka koncesija;
 - 6) utvrđuje postojanje otežanih uslova plovidbe (vodostaj koji onemogućava bezbedno odvijanje plovidbe, ledostaj i sl.) koji mogu, u zavisnosti od utvrđene raspoloživosti flote plovila domaće zastave za prevoz nafte i derivata nafte, da ugroze snabdevanje tržišta naftom i derivatima nafte iz uvoza, na osnovu čega donosi odluku o odobravanju pristajanja brodova koji viju stranu zastavu u pristaništa.
 
-###### Član 208 – **Službeni glasnik RS, broj 52/2021
+###### Član 208
 
 <a id="cl208-st1"></a>U okviru svoje delatnosti Agencija obavlja i sledeće poslove:
 
@@ -2475,9 +2469,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl211-st3"></a>Izuzetno, strana plovila mogu uplovljavati u putnička pristaništa i pristaništa iz člana 237b ovog zakona koja ispunjavaju uslove da budu otvorena za međunarodni saobraćaj.
 
-##### **Službeni glasnik RS, broj 18/2015
-
-###### Član 212 – ***Službeni glasnik RS, broj 92/2016
+###### Član 212 – **Službeni glasnik RS, broj 18/2015
 
 <a id="cl212-st1"></a>U lukama svim plovilima, njihovim vlasnicima, odnosno korisnicima i drugim licima koja obavljaju određene privredne aktivnosti u luci moraju se obezbediti jednaki uslovi korišćenja luke bez diskriminacije u odnosu na državnu pripadnost plovila, državljanstvo, prebivalište ili sedište pravnog ili fizičkog lica ili u odnosu na visinu lučkih taksi i naknada.
 
@@ -2513,9 +2505,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl214-st8"></a>Postupak izdavanja odobrenja, odnosno dodele lučke koncesije u slučaju iz stava 7. ovog člana, sprovodi se u skladu sa odredbama ovog zakona i zakona kojim se uređuje javno-privatno partnerstvo i koncesije u delu kojim se uređuje institucionalno javno-privatno partnerstvo.
 
-##### **Službeni glasnik RS, broj 92/2016
-
-###### Član 214a – ***Službeni glasnik RS, broj 52/2021
+###### Član 214a – **Službeni glasnik RS, broj 92/2016
 
 <a id="cl214a-st1"></a>Vlada na predlog ministarstva utvrđuje lučko područje za svaku luku, odnosno pristanište u skladu sa Strategijom, dokumentima prostornog i urbanističkog planiranja i planskim dokumentima koji se odnose na upravljanje vodama.
 
@@ -2543,9 +2533,9 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl214a-st13"></a>Lučko područje marine mogu da čine cele ili delovi katastarskih parcela.
 
-##### ****Službeni glasnik RS, broj 9/2020
+##### ***Službeni glasnik RS, broj 41/2018
 
-###### Član 214b – *****Službeni glasnik RS, broj 52/2021
+###### Član 214b – ****Službeni glasnik RS, broj 9/2020
 
 <a id="cl214b-st1"></a>Katastarske parcele neizgrađenog građevinskog zemljišta za koje je utvrđeno da čine lučko područje u skladu sa članom 214a ovog zakona, postaju svojina Republike Srbije, po sprovedenom postupku eksproprijacije, odnosno administrativnog prenosa u skladu sa zakonom kojim se uređuje eksproprijacija.
 
@@ -2571,7 +2561,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl214b-st12"></a>Odobrenje za obavljanje lučke delatnosti izdaje se u roku ne dužem od 12 meseci od dana podnošenja pisma o zainteresovanosti iz stava 5. ovog člana i dokumentacije iz člana 214v ovog zakona.
 
-###### Član 214v – **Službeni glasnik RS, broj 92/2016
+###### Član 214v
 
 <a id="cl214v-st1"></a>Prethodna analiza osnovnih faktora iz člana 214a stav 8. ovog zakona naročito sadrži: analizu potrebnih količina robe koji opravdavaju izgradnju nove luke ili pristaništa, odnosno proširivanje postojeće luke; varijantna rešenja lučkog područja; vrste lučkih delatnosti i potrebne lučke infrastrukture i suprastrukture za koje se planira davanje odobrenja, odnosno lučke koncesije; analizu postojeće i potrebne drumske i železničke infrastrukture koja će omogućiti nesmetano obavljanje lučke delatnosti i način obezbeđivanja ove infrastrukture; procenu uticaja na životnu sredinu.
 
@@ -2647,9 +2637,9 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl216a-st14"></a>Ministar propisuje vrste podataka, metodologiju i način prikazivanja rezultata poslovanja koji su vezani za lučko poslovanje, kao i rokove za izveštavanje.
 
-##### ***Službeni glasnik RS, broj 9/2020
+##### **Službeni glasnik RS, broj 41/2018
 
-###### Član 217 – ****Službeni glasnik RS, broj 52/2021
+###### Član 217 – ***Službeni glasnik RS, broj 9/2020
 
 <a id="cl217-st1"></a>Lučki operater koji je u procesu privatizacije, odnosno svojinske transformacije stekao pravo svojine na celini ili određenom delu lučke suprastrukture ili lučke infrastrukture, koja se nalazi na lučkom području luke, odnosno pristaništa, a što se utvrđuje na osnovu ugovora o privatizaciji, odnosno uvidom u odgovarajuću dokumentaciju iz postupka kojim je sproveden proces svojinske transformacije i uvidom u zemljišne knjige, odnosno katastar nepokretnosti, kao i lučki operater iz člana 214. stav 5. ovog zakona, može da obavlja lučku delatnost i bez odobrenja iz člana 216. ovog zakona.
 
@@ -2667,9 +2657,9 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl217-st8"></a>Protiv rešenja iz stava 7. ovog člana može se izjaviti žalba u roku od 15 dana od dana prijema rešenja o kojoj u drugom stepenu rešava ministar.
 
-##### ***Službeni glasnik RS, broj 41/2018
+##### **Službeni glasnik RS, broj 92/2016
 
-###### Član 218 – ****Službeni glasnik RS, broj 9/2020
+###### Član 218 – ***Službeni glasnik RS, broj 41/2018
 
 <a id="cl218-st1"></a>Odobrenje za obavljanje lučke delatnosti može se dati sa pravom zakupa izgrađene lučke infrastrukture i suprastrukture na kojima Agencija ima pravo korišćenja i bez tog prava, kao i sa pravom službenosti građenja objekata lučke infrastrukture i/ili suprastrukture na lučkom zemljištu ili bez tog prava.
 
@@ -2695,9 +2685,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl218-st12"></a>Ako se odobrenje za obavljanje lučke delatnosti daje sa pravom zakupa izgrađene lučke infrastrukture i suprastrukture, odnosno sa pravom službenosti građenja objekata lučke infrastrukture i/ili suprastrukture na lučkom zemljištu, ugovori o zakupu, odnosno zasnivanju prava službenosti građenja su sastavni deo ugovora iz člana 216a stav 4. ovog zakona.
 
-##### **Službeni glasnik RS, broj 41/2018
-
-###### Član 218a – ***Službeni glasnik RS, broj 9/2020
+###### Član 218a – **Službeni glasnik RS, broj 41/2018
 
 <a id="cl218a-st1"></a>U ugovoru o zasnivanju prava službenosti građenja koji je sastavni deo ugovora iz člana 216a stav 4. ovog zakona mora da bude naznačeno da izgradnja u rokovima koji se utvrde odobrenjem za obavljanje lučke delatnosti i koji moraju da budu fiksni, predstavlja bitan element ugovora, odnosno da će se ugovor smatrati raskinutim po sili zakona ako se izgradnja ne izvrši u ugovorenim rokovima, bez obaveze Agencije da lučkom operateru kao nosiocu prava službenosti građenja naknadi vrednost radova.
 
@@ -2713,13 +2701,13 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl218a-st7"></a>Prava i obaveze vezane za odobrenje iz člana 216. stav 1. ovog zakona Agencija i lučki operater utvrđuju ugovorom iz člana 216a stav 4. ovog zakona.
 
-###### Član 219 – ***Službeni glasnik RS, broj 9/2020
+###### Član 219 – **Službeni glasnik RS, broj 41/2018
 
 <a id="cl219-st1"></a>Odobrenjem se određuje lučka delatnost, kao i katastarske parcele koje čine lučko zemljište u sastavu lučkog područja na kojima lučki operater obavlja svoju delatnost i utvrđuju se zahtevi u pogledu bezbednosti, redovnosti, kontinuiteta, vrste i kvaliteta usluga, obaveza poštovanja lučkih tarifa, plaćanja naknada i naknade za operativnu upotrebu luke, odnosno pristaništa kao dobra u opštoj upotrebi, kao i rok na koji se odobrenje izdaje.
 
 <a id="cl219-st2"></a>Odobrenje iz stava 1. ovog člana, koje se izdaje za rad lučkim operaterima u lukama može se izdati najduže sa rokom trajanja od 25 godina. Rok važenja datog odobrenja zavisi od vrste lučke delatnosti za koje se odobrenje traži kao i investicija u infrastrukturne i/ili suprastrukturne objekte koje lučki operater ima nameru da izgradi.
 
-###### Član 220 – **Službeni glasnik RS, broj 9/2020
+###### Član 220
 
 <a id="cl220-st1"></a>Odobrenje za obavljanje lučkih delatnosti daje se na osnovu prethodno sprovedenog postupka za javno prikupljanje ponuda.
 
@@ -2739,7 +2727,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl220-st5"></a>Odluka o javnom prikupljanju ponuda objavljuje se u sredstvima javnog informisanja.
 
-###### Član 221 – **Službeni glasnik RS, broj 52/2021
+###### Član 221
 
 <a id="cl221-st1"></a>Podnosilac ponude iz člana 220. stav 1. ovog zakona pored dokaza da ispunjava uslove iz člana 216a stav 3. ovog zakona, mora da dostavi i:
 
@@ -2755,7 +2743,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl221-st4"></a>Kada se najpovoljnija ponuda bira na osnovu kriterijuma ekonomski najpovoljnije ponude, Agencija u odluci o javnom prikupljanju ponuda navodi sve elemente kriterijuma za izbor ponude čiju primenu predviđa u odnosu na značaj koji im daje određivanjem niza maksimalnih vrednosti u odgovarajućem rasponu ili, ako to iz opravdanih razloga nije moguće, po značaju od najvažnijeg prema manje važnom.
 
-###### Član 222 – **Službeni glasnik RS, broj 52/2021
+###### Član 222
 
 <a id="cl222-st1"></a>Pre izdavanja odobrenja Agencija će utvrditi da podnosilac ponude uredno izvršava sve finansijske obaveze prema Republici Srbiji, da protiv njega nije pokrenut stečajni postupak ili postupak likvidacije, kao i da protiv odgovornih lica nije doneta pravosnažna osuđujuća presuda za dela iz oblasti privrednog kriminala, krivična dela protiv zdravlja ljudi, krivična dela protiv života i tela, kao i krivična dela protiv javnog reda i mira, za koja je zaprećena kazna zatvora od pet godina ili teža kazna.
 
@@ -2814,9 +2802,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl225a-st9"></a>Protiv odobrenja iz stava 7. ovog člana može se izjaviti žalba u roku od 15 dana od dana prijema odobrenja o kojoj u drugom stepenu rešava ministar.
 
-##### ***Službeni glasnik RS, broj 41/2018
-
-###### Član 225b – ****Službeni glasnik RS, broj 9/2020
+###### Član 225b – ***Službeni glasnik RS, broj 41/2018
 
 <a id="cl225b-st1"></a>Lučki operater iz člana 214. st. 3. i 5. ovog zakona, stečena prava i obaveze iz člana 214. stav 3, člana 217. i člana 230. stav 1. ovog zakona može da ustupi trećem licu (u daljem tekstu: prijemnik), pod uslovima propisanim ovim zakonom, zakonom kojim se uređuju obligacioni odnosi, odnosno zakonom kojim se uređuju privredna društva, po prethodno pribavljenoj saglasnosti Agencije.
 
@@ -2834,9 +2820,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl225b-st8"></a>Po isteku roka na koji je izdato odobrenje, na prijemnika se ne primenjuju odredbe člana 217. i člana 230. stav 1. ovog zakona.
 
-##### **Službeni glasnik RS, broj 92/2016
-
-###### Član 226 – ***Službeni glasnik RS, broj 9/2020
+###### Član 226 – **Službeni glasnik RS, broj 92/2016
 
 <a id="cl226-st1"></a>Agencija je dužna da vodi upisnik lučkih operatera kojima je izdato odobrenje.
 
@@ -2878,7 +2862,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl227-st11"></a>Pored načela propisanih zakonom kojim se uređuje javno-privatno partnerstvo i koncesije, ministarstvo je dužno da prilikom sprovođenja postupka davanja lučkih koncesija u odnosu na sva pravna lica poštuje načela slobode kretanja robe i slobode poslovnog nastanjivanja.
 
-###### Član 227a – **Službeni glasnik RS, broj 9/2020
+###### Član 227a
 
 <a id="cl227a-st1"></a>Rok na koji se daju lučke koncesije iz člana 227. ovog zakona zavisi od vrste lučke koncesije, a najduže:
 
@@ -2907,9 +2891,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl227b-st9"></a>Na postupak za davanje lučkih koncesija na predlog zainteresovanih lica za realizaciju određene lučke koncesije primenjuje se zakon kojim je uređeno javno-privatno partnerstvo i koncesije.
 
-##### **Službeni glasnik RS, broj 41/2018
-
-###### Član 227v – ***Službeni glasnik RS, broj 9/2020
+###### Član 227v – **Službeni glasnik RS, broj 41/2018
 
 <a id="cl227v-st1"></a>Ministarstvo pokreće postupak za davanje lučkih koncesija iz člana 227. ovog zakona pripremom predloga za donošenje koncesionog akta koji dostavlja Komisiji za javno-privatno partnerstvo koja je osnovana u skladu sa zakonom kojim je uređeno javno-privatno partnerstvo i koncesije, radi davanja mišljenja i ocene da li konkretni projekat može da se realizuje u formi javno-privatnog partnerstva sa elementima koncesije.
 
@@ -2925,7 +2907,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl227v-st7"></a>Po donošenju koncesionog akta ministarstvo pokreće postupak davanja koncesija iz člana 227. ovog zakona, objavljivanjem javnog poziva u skladu sa zakonom kojim je uređeno javno-privatno partnerstvo i koncesije.
 
-###### Član 227g – **Službeni glasnik RS, broj 9/2020
+###### Član 227g
 
 <a id="cl227g-st1"></a>Za davanje koncesije za usluge, kada se koncesija daje za obavljanje lučke usluge, postupak izbora privatnog partnera sprovodi se u skladu sa zakonom kojim je uređeno javno-privatno partnerstvo i koncesije.
 
@@ -2946,7 +2928,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl227d-st2"></a>Na bankarsku garanciju za ozbiljnost ponude iz stava 1. tačka 4) ovog člana, primenjuje se zakon kojim je uređeno javno-privatno partnerstvo i koncesije.
 
-###### Član 227đ – **Službeni glasnik RS, broj 52/2021
+###### Član 227đ
 
 <a id="cl227đ-st1"></a>Kriterijum na kome ministarstvo zasniva izbor najpovoljnije ponude su:
 
@@ -2955,7 +2937,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl227đ-st2"></a>Kada se najpovoljnija ponuda bira na osnovu kriterijuma ekonomski najpovoljnije ponude, ministarstvo u konkursnoj dokumentaciji navodi sve elemente kriterijuma za izbor ponude čiju primenu predviđa u odnosu na značaj koji im daje određivanjem niza maksimalnih vrednosti u odgovarajućem rasponu ili, ako to iz opravdanih razloga nije moguće, po značaju od najvažnijeg prema manje važnom.
 
-###### Član 227e – **Službeni glasnik RS, broj 9/2020
+###### Član 227e
 
 <a id="cl227e-st1"></a>Nakon sprovedenog postupka javnog poziva ministarstvo donosi odluku o izboru ponude za koju će ponuditi potpisivanje javnog ugovora o koncesiji (u daljem tekstu: ugovor o lučkoj koncesiji) u skladu sa zakonom kojim je uređeno javno-privatno partnerstvo i koncesije.
 
@@ -2967,7 +2949,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl227e-st5"></a>Pre zaključenja ugovora o lučkoj koncesiji koncesionar je dužan da ministarstvu dostavi dokaz da je registrovan u Republici Srbiji za obavljanje lučke delatnosti.
 
-###### Član 227ž – **Službeni glasnik RS, broj 9/2020
+###### Član 227ž
 
 <a id="cl227ž-st1"></a>Koncesiona naknada za lučke koncesije iz člana 227. ovog zakona sastoji se od stalnog i varijabilnog dela.
 
@@ -2979,11 +2961,11 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl227ž-st5"></a>Koncesiona naknada iz stava 1. ovog člana je prihod budžeta Republike Srbije .
 
-###### Član 227z – **Službeni glasnik RS, broj 9/2020
+###### Član 227z
 
 <a id="cl227z-st1"></a>Za davanje koncesije za javne radove, kada se koncesija daje za izgradnju lučkih građevina i objekata, ministarstvo može, bez sprovođenja novog postupka davanja koncesije, koncesionaru koji obavlja te radove dodeliti dodatne radove koji nisu bili uključeni u početno razmatrani projekat koncesije ili u osnovni ugovor o lučkoj koncesiji, a koji su zbog nepredviđenih okolnosti postali neophodni za izvođenje radova, u skladu sa odgovarajućim odredbama propisa kojima se uređuju javne nabavke.
 
-###### Član 227i – **Službeni glasnik RS, broj 9/2020
+###### Član 227i
 
 <a id="cl227i-st1"></a>Ministarstvo će najmanje jednom godišnje zatražiti periodične izveštaje od koncesionara o njegovom radu, aktivnostima i ispunjenju obaveza u skladu sa ugovorom o lučkoj koncesiji i o tome obavestiti ministarstvo nadležno za poslove finansija .
 
@@ -2997,9 +2979,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl227i-st6"></a>Na sva pitanja koja se odnose na lučke koncesije koja nisu predmet uređenja ovog zakona, primenjuju se odredbe zakona kojim se uređuje javno-privatno partnerstvo i koncesije.
 
-##### **Službeni glasnik RS, broj 9/2020
-
-###### Član 227j – ***Službeni glasnik RS, broj 52/2021
+###### Član 227j – **Službeni glasnik RS, broj 9/2020
 
 <a id="cl227j-st1"></a>Nakon utvrđivanja lučkog područja i izbora lučkog operatera u skladu sa odredbama ovog zakona, na izgradnju objekata lučke infrastrukture i lučke suprastrukture primenjuju se odredbe zakona kojim se uređuje planiranje i izgradnja, zakona kojim se uređuju javne nabavke, zakona kojim se uređuje javno-privatno partnerstvo i koncesije, kao i zakona kojim se uređuje energetika u odnosu na terminale za opasni teret u sastavu luke, terminale za snabdevanje broda pogonskim gorivom i pristaništa za posebne namene za pretovar i skladištenje nafte, derivata nafte, utečnjenog naftnog gasa ili utečnjenog prirodnog gasa.
 
@@ -3055,9 +3035,9 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl229g-st11"></a>Agencija na godišnjem nivou određuje i javno objavljuje koeficijente iz stava 2. ovog člana.
 
-##### ***Službeni glasnik RS, broj 41/2018
+##### **Službeni glasnik RS, broj 92/2016
 
-###### Član 229d – ****Službeni glasnik RS, broj 52/2021
+###### Član 229d – ***Službeni glasnik RS, broj 41/2018
 
 ###### Član 229đ – Finansijska transparentnost luka
 
@@ -3091,7 +3071,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl230-st1"></a>Lučki operater iz člana 217. stav 1. ovog zakona ne plaća naknadu iz člana 229g ovog zakona.
 
-###### Član 231 – **Službeni glasnik RS, broj 52/2021
+###### Član 231
 
 <a id="cl231-st1"></a>Strana i domaća plovila, strani i domaći lučki operateri i korisnici luke, odnosno pristaništa izjednačeni su u pogledu obaveze plaćanja i visine lučkih i pristanišnih naknada.
 
@@ -3137,7 +3117,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl236-st3"></a>Na osnivanje i rad vojnih pristaništa primenjuju se odredbe propisa kojima se uređuje odbrana i Vojska Srbije.
 
-###### Član 237 – **Službeni glasnik RS, broj 92/2016
+###### Član 237
 
 <a id="cl237-st1"></a>Odobrenje za obavljanje delatnosti u pristaništu za posebne namene može se dati najduže na deset godina.
 
@@ -3177,7 +3157,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl237a-st4"></a>Na naplatu lučkih naknada i taksi u putničkim pristaništima otvorenim za međunarodni saobraćaj primenjuju se odredbe ovog zakona.
 
-###### Član 237b – **Službeni glasnik RS, broj 41/2018
+###### Član 237b
 
 <a id="cl237b-st1"></a>U pristaništima za posebne namene koja se osnivaju za skladištenje obaveznih rezervi nafte i derivata nafte, delatnost pretovara i skladištenja obaveznih rezervi nafte i derivata nafte u skladištima u javnoj svojini obavljaju energetski subjekti i Republička direkcija za robne rezerve koji ove poslove obavljaju kao poverene poslove u skladu sa ugovorom o skladištenju zaključenim sa ministarstvom nadležnim za poslove energetike, odnosno drugi skladištari koji su zaključili ugovor o skladištenju sa ministarstvom nadležnim za poslove energetike, u skladu sa odredbama zakona kojim se uređuju robne rezerve.
 
@@ -3187,7 +3167,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl237b-st4"></a>Protiv rešenja iz stava 3. ovog člana može se izjaviti žalba u roku od 15 dana od dana prijema rešenja o kojoj u drugom stepenu rešava ministar.
 
-###### Član 238 – **Službeni glasnik RS, broj 9/2020
+###### Član 238
 
 <a id="cl238-st1"></a>U pristaništa za posebne namene mogu da uplovljavaju samo plovila koja vrše aktivnosti u skladu sa posebnom namenom pristaništa.
 
@@ -3209,9 +3189,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl239-st7"></a>Na naplatu lučkih naknada i taksi u pristaništima za sopstvene potrebe primenjuju se odredbe ovog zakona.
 
-##### **Službeni glasnik RS, broj 92/2016
-
-###### Član 240 – ***Službeni glasnik RS, broj 9/2020
+###### Član 240 – **Službeni glasnik RS, broj 92/2016
 
 <a id="cl240-st1"></a>Privremeno pretovarno mesto je mesto na kome će se odlagati i dalje otpremati određena vrste robe.
 
@@ -3275,7 +3253,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl246-st4"></a>Službena legitimacija inspektora uređuje se zakonom kojim se uređuje inspekcijski nadzor.
 
-###### Član 247 – **Službeni glasnik RS, broj 41/2018
+###### Član 247
 
 <a id="cl247-st1"></a>U vršenju nadzora inspektor izdaje naređenja i izriče zabrane pismenim rešenjem.
 
@@ -3449,7 +3427,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl265-st2"></a>Za radnje iz stava 1. ovog člana kazniće se i odgovorno lice u privrednom društvu ili drugom pravnom licu novčanom kaznom od 30.000,00 do 200.000,00 dinara.
 
-###### Član 266 – **Službeni glasnik RS, broj 18/2015
+###### Član 266
 
 <a id="cl266-st1"></a>Novčanom kaznom od 50.000,00 do 2.000.000,00 dinara kazniće se za privredni prestup privredno društvo ili drugo pravno lice:
 
@@ -3509,7 +3487,7 @@ o plovidbi i lukama na unutrašnjim vodama
 
 <a id="cl267-st4"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice u privrednom društvu ili drugom pravnom licu novčanom kaznom od 30.000,00 do 150.000,00 dinara.
 
-###### Član 268 – ***Službeni glasnik RS, broj 52/2021
+###### Član 268
 
 <a id="cl268-st1"></a>Novčanom kaznom od 100.000,00 do 2.000.000,00 dinara kazniće se za prekršaj ovlašćeno pravno lice za tehničko održavanje državnih vodnih puteva, odnosno ovlašćeno pravno lice za tehničko održavanje državnih vodnih puteva na teritoriji autonomne pokrajine:
 
@@ -3561,9 +3539,7 @@ o plovidbi i lukama na unutrašnjim vodama
 - 19) ako plovi u području obavezne primene VTS-a, a ne koristi propisane usluge i informacije VTS-a (član 195);
 - 20) ako uplovi sa stranim nuklearnim brodom u unutrašnje vode, odnosno domaću luku bez odobrenja ministarstva (član 243).
 
-##### **Službeni glasnik RS, broj 41/2018
-
-###### Član 271 – ***Službeni glasnik RS, broj 52/2021
+###### Član 271 – **Službeni glasnik RS, broj 41/2018
 
 <a id="cl271-st1"></a>Novčanom kaznom od 30.000,00 do 150.000,00 dinara kazniće se za prekršaj zapovednik broda ili lice koje ga zamenjuje:
 
@@ -3601,7 +3577,7 @@ o plovidbi i lukama na unutrašnjim vodama
 - 27) ako saopšti netačne podatke RIS centru o plovilu i putovanju (član 187. stav 1);
 - 28) ako plovi u području obavezne primene VTS-a, a ne koristi propisane usluge i informacije VTS-a (član 195).
 
-###### Član 272 – ***Službeni glasnik RS, broj 52/2021
+###### Član 272 – **Službeni glasnik RS, broj 41/2018
 
 <a id="cl272-st1"></a>Novčanom kaznom od 15.000,00 do 150.000,00 dinara kazniće se za prekršaj zapovednik broda, odnosno zapovednik stranog broda ili lice koje ga zamenjuje ako brod koji dolazi iz inostranstva komunicira sa drugim brodovima, organima, organizacijama i drugim pravnim, odnosno fizičkim licima na kopnu pre nego što od lučke kapetanije, dobije odobrenje za slobodnu komunikaciju sa obalom (član 46. stav 1).
 
@@ -3657,7 +3633,7 @@ o plovidbi i lukama na unutrašnjim vodama
 - 9) ako ne postupa u skladu sa nalozima koje donosi lučka kapetanija (član 170. stav 2);
 - 10) ako vlasnik plovila nema isprave i knjige iz člana 128. i ne postupa u skladu sa nalozima koje donosi lučka kapetanija iz člana 170. stav 2) ovog zakona.
 
-###### Član 277 – **Službeni glasnik RS, broj 41/2018
+###### Član 277
 
 <a id="cl277-st1"></a>Novčanom kaznom od 20.000,00 do 100.000,00 dinara kazniće se za prekršaj fizičko lice:
 
@@ -3674,7 +3650,7 @@ o plovidbi i lukama na unutrašnjim vodama
 - 4) ako stavi u plovidbu plovilo i pored izrečene mere zabrane, ne preduzme mere ili ne preduzme mere u određenom roku koje je naložio inspektor bezbednosti plovidbe (član 247. stav 1);
 - 5) koji je vlasnik broda ako izvrši radnju iz člana 267. stav 1. tač. 5), 16), 17), 18) i 21) ovog zakona.
 
-###### Član 277a – **Službeni glasnik RS, broj 52/2021
+###### Član 277a
 
 <a id="cl277a-st1"></a>Novčanom kaznom od 10.000 dinara kazniće se za prekršaj zapovednik broda, odnosno zapovednik stranog broda ili lice koje ga zamenjuje:
 

@@ -86,7 +86,7 @@ o pribavljanju i dodeli stanova i stambenih zajmova za potrebe kadrova i povrata
 
 <a id="cl15-st2"></a>Na stanu u svojini SRJ pribavljenom po osnovu ovog zakona može se steći pravo svojine, pod uslovima i na način utvrđen saveznim zakonom kojim se uređuje imovina Savezne Republike Jugoslavije.*
 
-###### Član 16 – *Službeni list SRJ, broj 74/1999
+###### Član 16
 
 <a id="cl16-st1"></a>Evidenciju o korišćenju sredstava iz člana 11. ovog zakona vodi savezno ministarstvo nadležno za poslove imovine Savezne Republike Jugoslavije, odnosno nadležna savezna organizacija.
 

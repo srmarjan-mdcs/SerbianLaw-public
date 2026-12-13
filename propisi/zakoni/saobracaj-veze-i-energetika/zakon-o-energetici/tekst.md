@@ -318,7 +318,7 @@ o energetici
 
 <a id="cl8a-st5"></a>Bliži sadržaj plana iz stava 1. ovog člana i smernice za određivanje ciljeva iz stava 2. tačka 2) ovog člana, način izrade i izveštavanja utvrđuje se propisom koje donosi Ministarstvo.
 
-###### Član 8b – **Službeni glasnik RS, broj 94/2024
+###### Član 8b
 
 <a id="cl8b-st1"></a>Sprovođenje Integrisanog nacionalnog energetskog i klimatskog plana prati Ministarstvo i o njegovoj realizaciji svake druge godine priprema izveštaj.
 
@@ -790,7 +790,7 @@ o energetici
 
 <a id="cl21-st2"></a>Licenca nije potrebna Ministarstvu i organu nadležnom za robne rezerve za obavljanje energetskih delatnosti iz člana 16. tač. 18) i 19) ovog zakona, a koje se obavljaju u skladu sa ovim zakonom i zakonom kojim se uređuju robne rezerve.
 
-###### Član 22 – **Službeni glasnik RS, broj 94/2024
+###### Član 22
 
 <a id="cl22-st1"></a>Licenca se izdaje ako su ispunjeni sledeći uslovi:
 
@@ -818,7 +818,7 @@ o energetici
 
 <a id="cl22-st8"></a>Dokaz o ispunjenosti uslova iz stava 1. tač. 3) i 4) i stava 4. ovog člana je zapisnik o inspekcijskom nadzoru nadležnog inspektora u kome je konstatovano da nisu utvrđene nezakonitosti.
 
-###### Član 23 – **Službeni glasnik RS, broj 94/2024
+###### Član 23
 
 <a id="cl23-st1"></a>Licenca je neprenosiva.
 
@@ -871,7 +871,7 @@ o energetici
 
 <a id="cl25-st8"></a>Protiv rešenja iz st. 2. i 4. ovog člana može se izjaviti žalba Ministru odnosno gradskom, odnosno opštinskom veću u slučaju toplotne energije u roku od osam dana od dana dostavljanja rešenja.
 
-###### Član 26 – **Službeni glasnik RS, broj 94/2024
+###### Član 26
 
 <a id="cl26-st1"></a>Ako bi prestanak rada energetskog subjekta kome je privremeno oduzeta licenca mogao da ugrozi redovno i sigurno snabdevanje energijom, živote i zdravlje ljudi ili da prouzrokuje teške poremećaje u privredi, Agencija može, po pribavljenom mišljenju Ministarstva i nadležne inspekcije rešenjem o privremenom oduzimanju licence iz člana 25. stav 2. ovog zakona odobriti energetskom subjektu da nastavi obavljanje energetske delatnosti do obezbeđenja uslova za otklanjanje štetnih posledica prestankom rada energetskog subjekta, ali ne duže od roka utvrđenog rešenjem o privremenom oduzimanju licence.
 
@@ -1377,7 +1377,7 @@ o energetici
 
 <a id="cl50-st14"></a>Agencija je dužna da metodologije iz stava 1. ovog člana objavljuje u „Službenom glasniku Republike Srbije”.
 
-###### Član 51 – **Službeni glasnik RS, broj 94/2024
+###### Član 51
 
 <a id="cl51-st1"></a>Agencija donosi pravila:
 
@@ -1400,7 +1400,7 @@ o energetici
 
 <a id="cl51-st6"></a>Agencija je dužna da pravila i akta iz stava 1. i stava 4. tač. 1) i 3) ovog člana objavljuje u „Službenom glasniku Republike Srbije.
 
-###### Član 52 – **Službeni glasnik RS, broj 94/2024
+###### Član 52
 
 <a id="cl52-st1"></a>Agencija određuje:
 
@@ -1441,7 +1441,7 @@ o energetici
 
 <a id="cl53-st3"></a>Plan razvoja sistema iz stava 1. tač. 14), 14a), 15) i 15a) donosi se sa planom investicija, pri čemu se plan investicija donosi svake godine za period od tri godine.
 
-###### Član 54 – **Službeni glasnik RS, broj 94/2024
+###### Član 54
 
 <a id="cl54-st1"></a>Agencija odlučuje po žalbama protiv:
 
@@ -1458,7 +1458,7 @@ o energetici
 
 <a id="cl54-st4"></a>Akt Agencije u slučaju iz stava 3. tačka 2) ovog člana, ne isključuje pravo nezadovoljne stranke da zaštitu prava mogu ostvariti vansudskim putem ili pred nadležnim sudom.
 
-###### Član 55 – **Službeni glasnik RS, broj 94/2024
+###### Član 55
 
 <a id="cl55-st1"></a>Agencija daje mišljenje:
 
@@ -1509,7 +1509,7 @@ o energetici
 - 18z) obavlja i druge poslove u vezi sa projektima od interesa za Energetsku zajednicu (PECI) u skladu sa propisom iz člana 37a stav 2. ovog zakona.
 - 19) odlučuje o drugim pitanjima utvrđenim ovim zakonom.
 
-###### Član 57 – **Službeni glasnik RS, broj 94/2024
+###### Član 57
 
 <a id="cl57-st1"></a>Agencija obezbeđuje nediskriminatorni pristup sistemima, kao i efektivnu konkurenciju i efikasno funkcionisanje tržišta električne energije i prirodnog gasa, kroz praćenje:
 
@@ -1798,7 +1798,7 @@ o energetici
 
 <a id="cl64ž-st8"></a>Predsednik, odnosno član Republičke komisije u odnosu na kojeg postoji razlog razrešenja iz stava 2. tačka 7) ovog člana, obavlja funkciju do razrešenja, odnosno izbora novog predsednika ili člana Republičke komisije.
 
-###### Član 64z – **Službeni glasnik RS, broj 94/2024
+###### Član 64z
 
 <a id="cl64z-st1"></a>Način organizacije rada Republičke komisije bliže se uređuje poslovnikom o radu.
 
@@ -2206,9 +2206,7 @@ o energetici
 
 <a id="cl109-st7"></a>Odredbe člana 136. st. 10. i 11. ovog zakona koji se odnose na mogućnost utvrđivanje prodajne cena električne energije za nadoknadu gubitaka u distributivnom sistemu primenjuju se i na prenosni sistem.
 
-#### **Službeni glasnik RS, broj 62/2023
-
-###### Član 110 – ***Službeni glasnik RS, broj 94/2024
+###### Član 110 – **Službeni glasnik RS, broj 62/2023
 
 <a id="cl110-st1"></a>Operator prenosnog sistema ne može ni da kupuje ni da prodaje električnu energiju osim za obezbeđivanje pomoćnih usluga, balansiranje sistema, obezbeđivanje sigurnog rada sistema i za nadoknadu gubitaka u prenosnom sistemu.
 
@@ -2230,7 +2228,7 @@ o energetici
 - 2) sadrži sve investicije za koje je doneta odluka o realizaciji i koje su u toku, kao i investicije koje će se realizovati u periodu od naredne tri godine;
 - 3) odredi rokove za realizaciju svih investicionih projekata.
 
-###### Član 112 – **Službeni glasnik RS, broj 94/2024
+###### Član 112
 
 <a id="cl112-st1"></a>Operator prenosnog sistema je dužan da prati adekvatnost proizvodnje na osnovu evropske analize adekvatnosti sistema i da pri izradi plana iz člana 111. stav 1. ovog zakona, uradi nacionalnu analizu adekvatnosti proizvodnje i prenosnog sistema za očekivani razvoj potrošnje i razmene električne energije sa drugim operatorima prenosnih sistema (u daljem tekstu: nacionalna analiza adekvatnosti), predvidi dinamiku razvoja potrošnje i proizvodnje, uzimajući u obzir evropsku analizu adekvatnosti sistema i regionalni investicioni plan.
 
@@ -2526,7 +2524,7 @@ o energetici
 
 <a id="cl119-st5"></a>Uslovi i način izdavanja odobrenja za priključenje na prenosni sistem, odobrena snaga i uslovi za promenu odobrene snage bliže se uređuje propisom o uslovima isporuke i snabdevanja električnom energijom.
 
-###### Član 120 – **Službeni glasnik RS, broj 94/2024
+###### Član 120
 
 <a id="cl120-st1"></a>Odobrenje za priključenje objekta izdaje se rešenjem u upravnom postupku u pismenoj formi na zahtev lica čiji se objekat priključuje, a po kumulativnom ispunjenju sledećih uslova:
 
@@ -2548,7 +2546,7 @@ o energetici
 
 <a id="cl121-st2"></a>Tehnički i drugi uslovi priključenja na prenosni sistem određuju se u skladu sa ovim zakonom, propisom iz člana 214. ovog zakona, zakonom kojim se uređuje korišćenje obnovljivih izvora energije, mrežnim pravilima za priključenje, procedurom iz člana 117. stav 2. ovog zakona, pravilima za priključenje objekata na prenosni sistem iz člana 117. stav 3. ovog zakona, tehničkim i drugim propisima.
 
-###### Član 122 – **Službeni glasnik RS, broj 94/2024
+###### Član 122
 
 <a id="cl122-st1"></a>Troškove priključenja utvrđuje operator prenosnog sistema, u skladu sa Metodologijom za utvrđivanje troškova priključenja koju donosi Agencija.
 
@@ -2621,7 +2619,7 @@ o energetici
 
 <a id="cl126a-st4"></a>Operator prenosnog sistema dostavlja regionalnom koordinacionom centru sve informacije koje su mu neophodne za izvršenje poslova iz stava 1. ovog člana.
 
-###### Član 126b – **Službeni glasnik RS, broj 94/2024
+###### Član 126b
 
 <a id="cl126b-st1"></a>Operator prenosnog sistema u saradnji sa drugim operatorima prenosnih sistema u regionu za rad sistema definiše postupak za donošenje i reviziju koordinisanih aktivnosti i preporuka koje su predložili regionalni koordinacioni centri.
 
@@ -2813,7 +2811,7 @@ o energetici
 
 <a id="cl136-st13"></a>U slučaju da se kupac, odnosno proizvođač protivi preuzimanju mernih uređaja, merno razvodnih ormana, odnosno priključnih vodova, instalacija i opreme u merno razvodnom ormanu i drugih uređaja, operator distributivnog sistema električne energije ima pravo da iste zameni ili izmesti o svom trošku.
 
-###### Član 137 – **Službeni glasnik RS, broj 94/2024
+###### Član 137
 
 <a id="cl137-st1"></a>Operator distributivnog sistema električne energije ne može ni da kupuje ni da prodaje električnu energiju, osim kupovine električne energije za nadoknadu gubitaka u distributivnom sistemu.
 
@@ -2965,7 +2963,7 @@ o energetici
 
 <a id="cl140-st10"></a>Bliži uslovi izdavanja odobrenja za priključenje na distributivni sistem iz st. 7, 8. i 9. ovog člana uređuju se propisom o uslovima isporuke i snabdevanja električnom energijom.
 
-###### Član 141 – **Službeni glasnik RS, broj 94/2024
+###### Član 141
 
 <a id="cl141-st1"></a>Postupak priključenja elektrane pokreće se podnošenjem zahteva za izradu studije priključenja operatoru distributivnog sistema. Studija priključenja nije potrebna za elektrane instalisane snage manje od 50 kW.
 
@@ -3741,7 +3739,7 @@ o energetici
 
 <a id="cl171-st10"></a>Operator prenosnog sistema je odgovoran za uspostavljanje i sprovođenje balansne odgovornosti učesnika na tržištu električne energije.
 
-###### Član 172 – **Službeni glasnik RS, broj 94/2024
+###### Član 172
 
 <a id="cl172-st1"></a>Operator prenosnog sistema i operator distributivnog sistema ne mogu preuzeti balansnu odgovornost za drugog učesnika na tržištu.
 
@@ -4364,7 +4362,7 @@ o energetici
 
 <a id="cl190-st10"></a>Garantovani snabdevač je dužan da postupa u skladu sa zakonom kojim se uređuju obnovljivi izvori energije, kao i energetska efikasnost.
 
-###### Član 191 – **Službeni glasnik RS, broj 94/2024
+###### Član 191
 
 <a id="cl191-st1"></a>Garantovani snabdevač iz člana 190. stav 1. ovog zakona određuje se na osnovu sprovedenog postupka javnog tendera i bira se na period od najduže pet godina.
 
@@ -4460,7 +4458,7 @@ o energetici
 
 <a id="cl195-st2"></a>Aktom iz člana 214. ovog zakona uređuje se bliža sadržina računa iz tačke 9) ovog člana.
 
-###### Član 196 – **Službeni glasnik RS, broj 94/2024
+###### Član 196
 
 <a id="cl196-st1"></a>Snabdevač električnom energijom je dužan da u ili uz račun za prodatu električnu energiju ili na drugi prigodan način kupcu obezbedi uvid u podatke o udelu svih vrsta izvora energije u ukupno prodatoj električnoj energiji tog snabdevača u prethodnoj godini na razumljiv i na nacionalnom nivou jasno uporediv način kao i o preduzetim merama i načinu, odnosno efektima preduzetih aktivnosti za povećanje energetske efikasnosti i za zaštitu životne sredine za proizvodne kapacitete iz kojih je nabavljena električna energija.
 
@@ -4551,7 +4549,7 @@ o energetici
 - 5) potrošnja električne energije preko mernog uređaja na kome su oštećene ili nedostaju plombe operatora sistema i/ili na kome je krajnji kupac oštetio žig propisan zakonom o metrologiji, uz uslov da organ nadležan za poslove metrologije, po sprovedenoj metrološkoj ekspertizi, utvrdi da rezultati merenja predmetnim mernim uređajem nisu u okviru propisanih granica najveće dozvoljene greške.
 - 6) samovlasna zamena uređaja .
 
-###### Član 199 – **Službeni glasnik RS, broj 94/2024
+###### Član 199
 
 <a id="cl199-st1"></a>Neovlašćenu potrošnju utvrđuje operator prenosnog, odnosno distributivnog sistema u postupku redovne ili vanredne kontrole mernog mesta.
 
@@ -4573,7 +4571,7 @@ o energetici
 
 <a id="cl199-st10"></a>Način utvrđivanja neovlašćene potrošnje i sadržina zapisnika, uređuje se Pravilima o radu.
 
-###### Član 200 – **Službeni glasnik RS, broj 94/2024
+###### Član 200
 
 <a id="cl200-st1"></a>U slučaju neovlašćene potrošnje, operator prenosnog, odnosno distributivnog sistema, izvršiće obračun neovlašćeno utrošene električne energije, izdati i dostaviti licu koje je neovlašćeno trošilo električnu energiju račun, za period od dana kada je izvršena poslednja redovna, odnosno vanredna kontrola mernog mesta do dana kada je utvrđeno neovlašćeno korišćenje električne energije, u skladu sa metodologijom za obračun neovlašćeno utrošene električne energije, koju donosi Agencija.
 
@@ -4631,7 +4629,7 @@ o energetici
 
 <a id="cl202-st8"></a>Snabdevač je dužan da o osnovanosti prigovora, kao i u slučaju naknadnog izmirenja obaveze kupca, bez odlaganja obavesti operatora prenosnog, odnosno distributivnog sistema, a operator prenosnog, odnosno distributivnog sistema je dužan da nastavi isporuku električne energije, bez odlaganja, a najkasnije u roku od 24 časa, uz obavezno prisustvo kupca.
 
-###### Član 203 – **Službeni glasnik RS, broj 94/2024
+###### Član 203
 
 <a id="cl203-st1"></a>Zbog neizvršenih obaveza za isporučenu električnu energiju ne može se obustaviti isporuka električne energije kupcima za objekte čiji bi prekid rada doveo do neposredne opasnosti po život i zdravlje ljudi i za objekte od posebnog interesa za privredu i život ljudi i odbranu zemlje.
 
@@ -4664,7 +4662,7 @@ o energetici
 
 <a id="cl204-st5"></a>U slučaju obustave isporuke električne energije iz člana 201. stav 1. ovog zakona, ugovor o snabdevanju prestaje ukoliko je obustava trajala duže od jedne godine, nezavisno od toga da li je objekat krajnjeg kupca isključen, uz obavezu snabdevača da krajnjeg kupca obavesti 15 dana unapred o roku kada ističe godinu dana od obustave isporuke uz upozorenje da će nakon isteka tog roka prestati ugovor o snabdevanju.
 
-###### Član 205 – **Službeni glasnik RS, broj 94/2024
+###### Član 205
 
 <a id="cl205-st1"></a>Krajnji kupac, odnosno lice čiji je objekat isključen sa sistema ima pravo prigovora operatoru prenosnog, odnosno distributivnog sistema.
 
@@ -4967,7 +4965,7 @@ o energetici
 
 <a id="cl218-st14"></a>Zahtev za prisustvo predstavnika operatora sistema podnosi se najkasnije pet dana pre započinjanja planiranih aktivnosti.
 
-###### Član 218a – **Službeni glasnik RS, broj 94/2024
+###### Član 218a
 
 <a id="cl218a-st1"></a>U zaštitnom pojasu ispod, iznad ili pored elektroenergetskog objekta može se ozakoniti objekat koji je predmet ozakonjenja, ako objekat nije u suprotnosti sa planskim aktom, namenom zemljišta, propisima o izgradnji objekata, uslovima propisanim zakonom ili tehničkim normativima i drugim propisima.
 

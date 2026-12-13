@@ -16,7 +16,7 @@ o javno-privatnom partnerstvu i koncesijama
 
 <a id="cl2-st2"></a>Na javno-privatna partnerstva koja se sprovode u skladu sa posebnim pravilima postupka međunarodnih organizacija, primenjuju se odredbe ovog zakona, osim odredaba koje se odnose na postupak dodele javnih ugovora.
 
-###### Član 3 – **Službeni glasnik RS, broj 104/2016
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj zakon se ne primenjuje na javno-privatna partnerstva, sa ili bez elemenata koncesije, ako bi:
 

@@ -266,9 +266,7 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 
 <a id="cl15-st4"></a>Ministar bliže propisuje uslove, način i obrazac zahteva za ostvarivanje prava na premiju za mleko.
 
-##### **Službeni glasnik RS, broj 35/2023
-
-###### Član 16 – ***Službeni glasnik RS, broj 92/2023
+###### Član 16 – **Službeni glasnik RS, broj 35/2023
 
 <a id="cl16-st1"></a>Ako korisnik premije za mleko ostvaruje pravo na premiju preko pravnog lica ili preduzetnika, to pravno lice, odnosno preduzetnik dužan je da sredstva ostvarena po tom osnovu isplati korisniku premije za mleko na njegov namenski račun, najkasnije u roku od tri dana od dana uplate tih sredstava.
 
@@ -332,7 +330,7 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 
 <a id="cl19-st6"></a>Ministar bliže propisuje za koju vrstu biljne proizvodnje, za koje kulture i pod kojim uslovima se mogu ostvariti proizvodno vezani podsticaji, visinu podsticaja, kao i način ostvarivanja prava na proizvodno vezane podsticaje i obrazac zahteva za ostvarivanje tih podsticaja.
 
-###### Član 19a – **Službeni glasnik RS, broj 92/2023
+###### Član 19a
 
 <a id="cl19a-st1"></a>Radi ostvarivanja prava na podsticaje za biljnu proizvodnju lice koje obrađuje poljoprivredno zemljište koje nije u njegovom vlasništvu može ministarstvu prijaviti katastarske parcele koje obrađuje, a koje nisu upisane u njegovom poljoprivrednom gazdinstvu.
 

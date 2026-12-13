@@ -693,7 +693,7 @@ o preuzimanju akcionarskih društava
 
 <a id="cl47-st6"></a>Za radnje iz stava 4. ovog člana kazniće se za prekršaj fizičko lice novčanom kaznom od 20.000 do 40.000 dinara.
 
-###### Član 48 – **Službeni glasnik RS, broj 108/2016
+###### Član 48
 
 <a id="cl48-st1"></a>Novčanom kaznom od 40.000 do 50.000 dinara kazniće se za prekršaj fizičko lice – član odbora direktora, odnosno nadzornog odbora, odnosno izvršnog i upravnog odbora kod banaka ciljnog društva ako:
 

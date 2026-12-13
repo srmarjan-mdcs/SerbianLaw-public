@@ -37,6 +37,7 @@ sys.path.insert(0, str(MCP / "skripte"))
 sys.path.insert(0, str(ROOT / "alati"))
 
 from normalizacija import normalizuj, u_latinicu  # noqa: E402
+from otisak import otisak_stavova  # noqa: E402
 try:  # posle PR #9 parser je alati/ingest.py
     from ingest import anchor_id as sidro  # noqa: E402
 except ImportError:
@@ -49,7 +50,7 @@ EMBEDDING_DIM = 1024  # @cf/baai/bge-m3
 
 # Položaj akta u hijerarhiji (samo za sortiranje i prikaz; pravi model je
 # parcijalni poredak u lean/SerbianLaw/Osnove/Akt.lean).
-POLOZAJ = {"ustav": 1, "zakon": 3, "uredba": 4, "pravilnik": 5, "odluka": 5}
+POLOZAJ = {"ustav": 1, "ustavni_zakon": 2, "zakon": 3, "zakonik": 3, "uredba": 4, "pravilnik": 5, "odluka": 5}
 
 
 # --------------------------------------------------------------------------- šema
@@ -448,6 +449,24 @@ def ref_u_id(r: dict) -> str:
     return osnova
 
 
+# ulazi indeksa i sajta: isto izdanje znači iste git stabla ovih putanja (ne samo isti tekst stavova)
+ULAZI = ("propisi", "registar", "kolizije", "lean", "mcp/podaci", "mcp/skripte/izgradi_indeks.py", "alati/ingest.py")
+
+
+def otisak_ulaza() -> str | None:
+    """SHA-256 nad git objektima ulaza (HEAD:<putanja>); sa sufiksom „+izmene“ ako radni
+    direktorijum ima neusnimljene izmene u njima (takav build se ne objavljuje)."""
+    try:
+        objekti = subprocess.run(["git", "rev-parse", *(f"HEAD:{u}" for u in ULAZI)], cwd=ROOT,
+                                 capture_output=True, text=True, check=True).stdout.split()
+        izmene = subprocess.run(["git", "status", "--porcelain", "--", *ULAZI], cwd=ROOT,
+                                capture_output=True, text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    h = hashlib.sha256("\n".join(objekti).encode()).hexdigest()
+    return h + ("+izmene" if izmene else "")
+
+
 def git_commit() -> str | None:
     try:
         return subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True,
@@ -701,6 +720,10 @@ def main() -> int:
         "ocene_llm_bez_ocene": str(ocena_stanje["bez_ocene"]),
         "izgradjeno": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
         "git_commit": git_commit(),
+        # isti otisak upisuje vektori_lokalno.py u vektori_meta; objavi.py i /api/v1/stanje ih porede
+        "otisak_korpusa": otisak_stavova(stavovi_emb),
+        # sajt i baza iz istih ulaza (i nalazi, registar, Lean), ne samo isti tekst
+        "otisak_ulaza": otisak_ulaza(),
         "embedding_model": "@cf/baai/bge-m3",
         "embedding_dim": str(EMBEDDING_DIM),
         "napomena": "Prečišćeni tekstovi su nezvanični; merodavan je tekst objavljen u Službenom glasniku RS.",
@@ -774,6 +797,9 @@ def main() -> int:
     nerazreseno = sum(1 for u in upucivanja if not u["cilj_id"])
     stat = {
         "stanje": meta_rows_stanje,
+        "otisak_korpusa": meta_rows["otisak_korpusa"],
+        "otisak_ulaza": meta_rows["otisak_ulaza"],
+        "git_commit": meta_rows["git_commit"],
         "akata": len(akti),
         "clanova": sum(1 for o in odredbe if o["nivo"] == "clan"),
         "stavova": sum(1 for o in odredbe if o["nivo"] == "stav"),

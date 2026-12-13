@@ -208,7 +208,7 @@ o vanparničnom postupku
 
 <a id="cl30a-st3"></a>(3) Sud odlučuje o celishodnosti poveravanja javnom beležniku da sprovodi pojedine postupke i da preduzima pojedine procesne radnje iz sudske nadležnosti.
 
-###### Član 30b – **Službeni glasnik RS, broj 6/2015
+###### Član 30b
 
 <a id="cl30b-st1"></a>(1) Rešenje kojim se javnom beležniku poverava sprovođenje postupka ili preduzimanje pojedine procesne radnje donosi sudija kojem je dodeljen predmet.
 
@@ -348,7 +348,7 @@ o vanparničnom postupku
 
 <a id="cl40-st3"></a>(3) U rešenju kojim se lice delimično lišava poslovne sposobnosti, sud je dužan da na osnovu rezultata medicinskog veštačenja odredi vrstu poslova koje to lice može samostalno preduzimati pored poslova na koje je zakonom ovlašćeno, a posebno da odredi da li je to lice sposobno da vrši izborno pravo.
 
-###### Član 40a – **Službeni glasnik RS, broj 14/2022
+###### Član 40a
 
 <a id="cl40a-st1"></a>(1) Protiv rešenja o lišenju poslovne sposobnosti, lice koje je lišeno poslovne sposobnosti može izjaviti žalbu bez obzira na stanje svog mentalnog zdravlja u roku od osam dana od dana kada mu je rešenje dostavljeno.
 

@@ -16,7 +16,7 @@ o načinu i uslovima priznavanja prava i vraćanju zemljišta koje je prešlo u 
 
 <a id="cl1-st5"></a>Kad zemljište iz stava 1. ovog člana ima status neizgrađenog gradskog građevinskog zemljišta, raniji sopstvenik tog zemljišta ima pravo na naknadu (u obliku i visini) koja pripada ranijem sopstveniku gradskog građevinskog zeljmišta za oduzeto neizgrađeno gradsko građevinsko zemljište, po zakonu kojim se uređuje građevinsko zemljište, ako mu naknada za to zemljište već nije isplaćena.**
 
-###### Član 2 – **Službeni glasnik RS, broj 42/1998
+###### Član 2
 
 <a id="cl2-st1"></a>Postupak po zahtevu za vraćenje zemljišta (u daljem tekstu: zahtev) vodi i rešenje donosi komisija koju obrazuje ministar poljoprivrede, šumarstva i vodoprivrede na predlog skupštine opštine (u daljem tekstu: komisija).
 

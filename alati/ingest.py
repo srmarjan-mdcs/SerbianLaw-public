@@ -59,6 +59,9 @@ NAPOMENA_RE = re.compile(r"^(?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\
 # napomena izdavača PIS-a („NAPOMENA IZDAVAČA: Prestao je da važi stav 1. …“, ponekad sa oznakom fusnote „1NAPOMENA…“)
 NAPOMENA_IZDAVACA_RE = re.compile(r"^\d*\**\s*NAPOMENA IZDAVAČA\s*:")
 # napomena spojena sa naslovom sledećeg člana: „Brisan je (vidi član 45. Zakona - 24/2018-95)Pravo na …“
+# fusnota PIS-a o izmeni („**Službeni glasnik RS, broj 24/2018“) na kraju člana; ispred sledećeg
+# člana ne sme postati njegov naslov
+FUSNOTA_GLASNIK_RE = re.compile(r"^\*+\s*Službeni (?:glasnik|list)\b[^*]*$")
 NAPOMENA_SPOJENA_RE = re.compile(r"^((?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\b[^()]*\([Vv]idi[^()]*\)\.?)\s*([A-ZČĆŠŽĐ].*)$")
 # oznaka opsega članova ispred napomene („Čl. 153-177đ“, „Čl. 178. do 182.“, „Čl. 28. i 29.“):
 # izdvaja se samo kad odmah iza nje sledi napomena
@@ -163,6 +166,10 @@ def parse(text: str) -> dict:
     for i, b in enumerate(blocks):
         if CLAN_RE.match(b):
             poslednji = CLAN_RE.match(b).group(1)
+        if (FUSNOTA_GLASNIK_RE.match(b) and poslednji is not None and i + 1 < len(blocks)
+                and CLAN_RE.match(blocks[i + 1])):
+            napomene.append({"posle_clana": poslednji, "tekst": b})
+            continue
         if NAPOMENA_RE.match(b) or NAPOMENA_IZDAVACA_RE.match(b) or (CLAN_OPSEG_RE.match(b) and i + 1 < len(blocks)
                                     and NAPOMENA_RE.match(blocks[i + 1])):
             napomene.append({"posle_clana": poslednji, "tekst": b})
@@ -297,8 +304,45 @@ def parse(text: str) -> dict:
                 clan = {"broj": broj, "samostalni_clan": seg_meta, "stavovi": stavovi}
             clanovi.append(clan)
             pending_headings = [x for x in trailing if x != NAPOMENA_MESTO]
+    clanovi = ukloni_prazne_duplikate(clanovi, napomene)
     return {"uvod": uvod, "sluzbeni_glasnik": glasnik_osnovni, "clanovi": clanovi,
             "napomene_redakcije": napomene}
+
+
+# stav koji je samo upućivanje redakcije, npr. „(vidi Odluku US - 65/2014-99)“
+SAMO_VIDI_RE = re.compile(r"^\(?\s*[Vv]idi\b[^()]*\)?\.?$")
+
+
+def _prazan(c: dict) -> bool:
+    return all(SAMO_VIDI_RE.match(st["tekst"]) and not st["tacke"] for st in c["stavovi"])
+
+
+def ukloni_prazne_duplikate(clanovi: list[dict], napomene: list[dict]) -> list[dict]:
+    """Dva uzastopna člana istog broja u istom delu teksta, od kojih je jedan samo napomena
+    PIS-a, jedan su član:
+      * „Član 134a / Brisan je član 134a … (vidi …) / Član 134a / <novi tekst>“ ili
+        „Član 13. / (vidi Odluku US …) / Član 13. / <tekst>“: ostaje drugi (važeći tekst);
+      * „Član 3a / <tekst> / Član 3a. / Prestao je da važi (vidi …)“: ostaje drugi (član je
+        prestao da važi, pa je bez stavova), a raniji tekst ide u napomene;
+      * isti član ponovljen doslovno (isti stavovi): ostaje jedan.
+    Uklonjeni stavovi idu u `napomene_redakcije`, da se ništa ne izgubi."""
+    out: list[dict] = []
+    for c in clanovi:
+        p = out[-1] if out else None
+        if (p is None or p["broj"] != c["broj"]
+                or p.get("samostalni_clan") != c.get("samostalni_clan")):
+            out.append(c)
+            continue
+        if p["stavovi"] == c["stavovi"]:
+            continue
+        if _prazan(p) or _prazan(c):
+            napomene.extend({"posle_clana": p["broj"], "tekst": st["tekst"]} for st in p["stavovi"])
+            if _prazan(p) and "samostalni_clan" not in c and not c.get("naslov") and p.get("naslov"):
+                c = {**c, "naslov": p["naslov"]}
+            out[-1] = c
+            continue
+        out.append(c)
+    return out
 
 
 def anchor_id(clan: dict, stav_idx: int) -> str:

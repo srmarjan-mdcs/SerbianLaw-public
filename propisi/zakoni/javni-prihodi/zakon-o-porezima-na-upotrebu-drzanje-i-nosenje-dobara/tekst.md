@@ -18,7 +18,7 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 - 4) porez na upotrebu vazduhoplova ;
 - 5) porez na registrovano oružje.
 
-###### Član 1a – **Službeni glasnik RS, broj 101/2010
+###### Član 1a
 
 <a id="cl1a-st1"></a>Porezi iz člana 1. ovog zakona prihod su budžeta Republike Srbije.
 
@@ -30,9 +30,7 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 <a id="cl2-st2"></a>Putničkim vozilom, odnosno motociklom, odnosno motociklom sa bočnim sedištem, odnosno teškim triciklom, smatraju se putničko vozilo, odnosno motocikl, odnosno motocikl sa bočnim sedištem, odnosno teški tricikl (u daljem tekstu: motorno vozilo), prema propisima kojima se uređuje bezbednost saobraćaja na putevima.
 
-#### **Službeni glasnik RS, broj 24/2011
-
-###### Član 3 – ***Službeni glasnik RS, broj 112/2015
+###### Član 3 – **Službeni glasnik RS, broj 24/2011
 
 <a id="cl3-st1"></a>Obveznik poreza iz člana 2. ovog zakona je pravno i fizičko lice na čije se ime motorno vozilo registruje, ako ovim zakonom nije drukčije određeno.
 
@@ -150,17 +148,15 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 <a id="cl5a-st4"></a>Ako vlasnik vozila kod čije registracije je ostvareno pravo na umanjenje poreza iz člana 5. stav 3. ovog zakona, pre isteka važenja registracije prestane da tim vozilom obavlja auto-taksi prevoz, odnosno obuku kandidata za vozače, dužan je da za period od dana prestanka obavljanja te delatnosti tim vozilom do isteka perioda na koji je vozilo registrovano, plati pripadajući iznos poreza na upotrebu motornih vozila koji se utvrđuje u odnosu na razliku propisanog iznosa poreza za to vozilo iz člana 4. ovog zakona na dan registracije i plaćenog umanjenog iznosa poreza, u srazmeri sa tim periodom.
 
-#### **Službeni glasnik RS, broj 101/2010
-
-###### Član 5b – ***Službeni glasnik RS, broj 112/2015
+###### Član 5b – **Službeni glasnik RS, broj 101/2010
 
 <a id="cl5b-st1"></a>Porez na upotrebu motornih vozila obveznik obračunava i uplaćuje na propisani račun za uplatu javnih prihoda.
 
 <a id="cl5b-st2"></a>Dokaz o plaćenom porezu na upotrebu motornih vozila u propisanom iznosu i dokaz o plaćenom porezu u slučaju iz člana 5a stav 4. ovog zakona podnosi se, uz zahtev za izdavanje saobraćajne dozvole, odnosno registracione nalepnice, motornog vozila za koje se porez plaća.
 
-#### ***Službeni glasnik RS, broj 112/2015
+#### **Službeni glasnik RS, broj 101/2010
 
-###### Član 6 – ****Službeni glasnik RS, broj 86/2019
+###### Član 6 – ***Službeni glasnik RS, broj 112/2015
 
 <a id="cl6-st1"></a>Registracija vozila ne može se vršiti bez dokaza o plaćenom porezu na upotrebu motornih vozila i dokaza o plaćenom porezu u slučaju iz člana 5a stav 4. ovog člana, u propisanom iznosu.
 
@@ -172,7 +168,7 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 ### III. POREZ NA UPOTREBU PLOVILA
 
-###### Član 13 – **Službeni glasnik RS, broj 101/2010
+###### Član 13
 
 <a id="cl13-st1"></a>Porez na upotrebu plovila plaća se na čamce, brodove i jahte, sa motornim pogonom, kao i na plutajuće objekte – ugostiteljske objekte (u daljem tekstu: plovilo).
 
@@ -182,13 +178,11 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 <a id="cl13a-st1"></a>Poreska obaveza nastaje kod upisa plovila u upisnik i kod svakog produžavanja važnosti brodskog svedočanstva, odnosno plovidbene dozvole, odnosno plutajuće dozvole (u daljem tekstu: upis plovila u upisnik) koje se vrši u skladu sa propisima kojima se uređuju plovidba i luke na unutrašnjim vodama, ako ovim zakonom nije drukčije propisano.
 
-#### **Službeni glasnik RS, broj 101/2010
-
-###### Član 14 – ***Službeni glasnik RS, broj 112/2015
+###### Član 14 – **Službeni glasnik RS, broj 101/2010
 
 <a id="cl14-st1"></a>Obveznik poreza iz člana 13. ovog zakona je pravno i fizičko lice na čije ime se plovilo upisuje u odgovarajući upisnik, odnosno produžava važnost brodskog svedočanstva, odnosno plovidbene dozvole, odnosno plutajuće dozvole u skladu sa propisima, ako ovim zakonom nije drukčije određeno.
 
-###### Član 15 – **Službeni glasnik RS, broj 101/2010
+###### Član 15
 
 <a id="cl15-st1"></a>Porez na upotrebu plovila plaća se, i to:
 
@@ -396,9 +390,9 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 - 2) 20% – kod plovila preko osam do 10 navršenih godina starosti;
 - 3) 30% – kod plovila preko 10 navršenih godina starosti.
 
-#### ***Službeni glasnik RS, broj 101/2010
+#### **Službeni glasnik RS, broj 31/2009
 
-###### Član 15a – ****Službeni glasnik RS, broj 118/2025
+###### Član 15a – ***Službeni glasnik RS, broj 101/2010
 
 <a id="cl15a-st1"></a>Porez na upotrebu plovila ne plaća se na brodove i na plutajuće objekte – ugostiteljske objekte, koji obvezniku neposredno služe za obavljanje njegove registrovane delatnosti.
 
@@ -416,9 +410,7 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 <a id="cl16-st4"></a>Dokazom da brod, odnosno plutajući objekat – ugostiteljski objekat, poreskom obvezniku neposredno služi za obavljanje njegove registrovane delatnosti, smatraju se overena kopija dokumenta na osnovu koga je izvršena registracija, odnosno izvod o registrovanom podatku, izdat od nadležnog organa koji sadrži delatnost poreskog obveznika, za čije obavljanje je potrebno posedovanje plovila, sa priloženom overenom izjavom poreskog obveznika, odnosno njegovog ovlašćenog lica, o broju i vrsti, odnosno vrstama brodova u skladu sa članom 15. ovog zakona, odnosno broju i površini plutajućih objekata – ugostiteljskih objekata, koji obvezniku neposredno služe za obavljanje njegove registrovane delatnosti, sa naznakom vrste te delatnosti. Overe, odnosno izvod, ne mogu biti stariji od šest meseci u odnosu na dan podnošenja zahteva iz stava 2. ovog člana.
 
-#### **Službeni glasnik RS, broj 101/2010
-
-###### Član 16a – ***Službeni glasnik RS, broj 112/2015
+###### Član 16a – **Službeni glasnik RS, broj 101/2010
 
 <a id="cl16a-st1"></a>Plaćeni porez na upotrebu plovila, za plovilo koje je uništeno, odnosno brisano iz upisnika, odnosno otuđeno, pre isteka važnosti brodskog svedočanstva, odnosno plovidbene dozvole, odnosno plutajuće dozvole, odnosno za plovilo za koje nadležnom organu nisu pruženi dokazi iz člana 16. stav 4. ovog zakona o ispunjenju uslova za ostvarivanje prava iz člana 15a ovog zakona, ne smatra se više ili pogrešno plaćenim porezom, u smislu zakona kojim se uređuju poreski postupak i poreska administracija.
 
@@ -481,9 +473,9 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 <a id="cl19-st11"></a>Porez na upotrebu vazduhoplova ne plaća se na vazduhoplove na motorni pogon koji se koriste za sport, a vlasništvo su Vazduhoplovnog saveza Srbije ili njegovih članova (klubova i sportista) koji poseduju potvrdu o članstvu izdatu od tog saveza.
 
-#### ***Službeni glasnik RS, broj 101/2010
+#### **Službeni glasnik RS, broj 31/2009
 
-###### Član 20 – ****Službeni glasnik RS, broj 118/2025
+###### Član 20 – ***Službeni glasnik RS, broj 101/2010
 
 <a id="cl20-st1"></a>Porez na upotrebu vazduhoplova obveznik obračunava i uplaćuje na propisani uplatni račun javnih prihoda.
 
@@ -491,9 +483,7 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 <a id="cl20-st3"></a>Upis vazduhoplova u registar, odnosno produženje važenja potvrde o proveri plovidbenosti, može se izvršiti samo uz dokaz o plaćenom porezu iz stava 2. ovog člana.
 
-#### **Službeni glasnik RS, broj 101/2010
-
-###### Član 20a – ***Službeni glasnik RS, broj 112/2015
+###### Član 20a – **Službeni glasnik RS, broj 101/2010
 
 <a id="cl20a-st1"></a>Plaćeni porez na upotrebu vazduhoplova, za vazduhoplov koji je uništen, odnosno brisan iz registra, odnosno otuđen, pre isteka važenja potvrde o proveri plovidbenosti, odnosno za koji nadležnom organu nisu pruženi dokazi o ispunjenju uslova za ostvarivanje prava iz člana 19. stav 4. ovog zakona, ne smatra se više ili pogrešno plaćenim porezom, u smislu zakona kojim se uređuju poreski postupak i poreska administracija.
 
@@ -513,7 +503,7 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 <a id="cl21-st2"></a>Registrovano oružje, u smislu stava 1. ovog člana, jeste oružje za koje je nadležni organ izdao ispravu (oružni list, odnosno dozvolu i sl.) za držanje, ili za držanje i nošenje oružja, ili za nošenje oružja, u skladu sa zakonom kojim se uređuju oružje i municija, odnosno ispravu u skladu sa zakonom koji je važio do dana početka primene zakona kojim se uređuju oružje i municija čija važnost nije prestala.
 
-###### Član 22 – **Službeni glasnik RS, broj 86/2019
+###### Član 22
 
 <a id="cl22-st1"></a>Obaveza plaćanja poreza na registrovano oružje nastaje danom registracije oružja iz člana 21. ovog zakona.
 
@@ -545,9 +535,7 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 <a id="cl24-st7"></a>Izuzetno od stava 1. ovog člana, obveznik poreza za više komada registrovanog oružja za ličnu bezbednost kome je izdata isprava za nošenje oružja, porez na registrovano oružje plaća u godišnjem iznosu, jednakom zbiru iznosa iz stava 1. tačka 4) ovog člana (za jedan komad registrovanog oružja na koje se porez plaća) i iznosa iz stava 1. tačka 3) ovog člana za svaki naredni komad registrovanog oružja na koji se porez plaća.
 
-#### **Službeni glasnik RS, broj 86/2019
-
-###### Član 24a – ***Službeni glasnik RS, broj 118/2025
+###### Član 24a – **Službeni glasnik RS, broj 86/2019
 
 <a id="cl24a-st1"></a>Na registrovano oružje iz člana 21. ovog zakona za koje je u toku kalendarske godine nastala poreska obaveza, porez na registrovano oružje za tu godinu utvrđuje se i plaća u pripadajućem iznosu u odnosu na iznos poreza iz člana 24. ovog zakona, koji je srazmeran periodu od nastanka poreske obaveze do isteka te kalendarske godine.
 
@@ -571,7 +559,7 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 <a id="cl24a-st8"></a>U slučaju neosnovane prijave nestanka registrovanog oružja zbog koje porez nije utvrđen i plaćen za period iz stava 6. ovog člana, obveznik je dužan da plati pripadajući neutvrđeni porez za svaku godinu obuhvaćenu tim periodom, sa kamatom koja se obračunava počev od 1. januara svake od tih godina, u skladu sa zakonom kojim se uređuju poreski postupak i poreska administracija.
 
-###### Član 25 – **Službeni glasnik RS, broj 86/2019
+###### Član 25
 
 <a id="cl25-st1"></a>Porez na registrovano oružje ne plaća se na:
 
@@ -582,7 +570,7 @@ Usklađeni dinarski iznosi poreza na upotrebu, držanje i nošenje dobara ("Slu�
 
 <a id="cl25-st2"></a>Oslobođenje za streljačku organizaciju primenjuje se samo za oružje koje je trajno smešteno u skladištu ili drugim obezbeđenim prostorijama organizacije.
 
-###### Član 26 – **Službeni glasnik RS, broj 31/2009
+###### Član 26
 
 <a id="cl26-st1"></a>Porez na registrovano oružje utvrđuje rešenjem nadležni poreski organ, na osnovu podataka koje Poreskoj upravi, za oružje iz člana 21. ovog zakona, dostavlja republički organ uprave nadležan za unutrašnje poslove koji je izdao ispravu o registrovanju oružja (u daljem tekstu: republički organ nadležan za unutrašnje poslove).
 

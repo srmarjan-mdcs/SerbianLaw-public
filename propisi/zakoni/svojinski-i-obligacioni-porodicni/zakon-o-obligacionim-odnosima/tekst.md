@@ -22,27 +22,21 @@ Sadržina zakona*
 
 <a id="cl1-st1"></a>Ovim zakonom uređuju se obligacioni odnosi koji nastaju iz ugovora, prouzrokovanja štete, sticanja bez osnova, poslovodstva bez naloga, jednostrane izjave volje i drugih zakonom utvrđenih činjenica.*
 
-#### Strane u obligacionim odnosima*
+#### *Službeni list SRJ, broj 31/1993
 
-###### Član 2 – *Službeni list SRJ, broj 31/1993
+###### Član 2 – Strane u obligacionim odnosima*
 
 <a id="cl2-st1"></a>Strane u obligacionim odnosima mogu biti fizička i pravna lica.*
 
 <a id="cl2-st2"></a>*Službeni list SRJ, broj 31/1993
 
-#### Autonomija volje*
-
-###### Član 10 – *Službeni list SRJ, broj 31/1993
+###### Član 10 – Autonomija volje*
 
 <a id="cl10-st1"></a>Strane u obligacionim odnosima su slobodne, u granicama prinudnih propisa, javnog poretka i dobrih običaja, da svoje odnose urede po svojoj volji.*
 
-#### Ravnopravnost strana*
-
-###### Član 11 – *Službeni list SRJ, broj 31/1993
+###### Član 11 – Ravnopravnost strana*
 
 <a id="cl11-st1"></a>Strane u obligacionom odnosu su ravnopravne.*
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 12 – Načelo savesnosti i poštenja
 
@@ -96,15 +90,11 @@ Sadržina zakona*
 
 <a id="cl21-st2"></a>(2) Na obligacione odnose se primenjuju uzanse ako su strane* u obligacionim odnosima ugovorile* njihovu primenu ili ako iz okolnosti proizilazi da su njihovu primenu htele*.
 
-#### Postupanje u skladu sa * opštim aktima
-
-###### Član 22 – *Službeni list SRJ, broj 31/1993
+###### Član 22 – Postupanje u skladu sa * opštim aktima
 
 <a id="cl22-st1"></a>(1) Pravna lica* u zasnivanju obligacionog odnosa postupaju u skladu sa svojim * opštim aktima.
 
 <a id="cl22-st2"></a>(2) Ali, ugovor koji je zaključen ili druga pravna radnja koja je preduzeta suprotno tim aktima ostaje na snazi, osim ako je za to druga strana znala ili morala znati ili ako je ovim zakonom drukčije određeno.
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 23 – Primena drugih saveznih zakona
 
@@ -1186,17 +1176,15 @@ Sadržina zakona*
 
 <a id="cl169-st3"></a>Odsek 4.
 
-#### Odgovornost preduzeća*
+#### *Službeni list SRJ, broj 31/1993
 
-###### Član 170 – *Službeni list SRJ, broj 31/1993
+###### Član 170 – Odgovornost preduzeća*
 
 <a id="cl170-st1"></a>(1) Za štetu koju zaposleni* u radu ili u vezi sa radom prouzrokuje trećem licu odgovara preduzeće u kome* je zaposleni* radio u trenutku prouzrokovanja štete, osim ako dokaže da je zaposleni* u datim okolnostima postupao onako kako je trebalo.
 
 <a id="cl170-st2"></a>(2) Oštećenik ima pravo zahtevati naknadu štete i neposredno od radnika ako je štetu prouzrokovao namerno.
 
 <a id="cl170-st3"></a>(3) Odredbom stava 1. ovog člana ne dira se u pravila o odgovornosti za štetu koja potiče od opasne stvari ili opasne delatnosti.
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 171 – Odgovornost drugih lica
 
@@ -5201,13 +5189,9 @@ Sadržina zakona*
 
 <a id="cl727-st1"></a>Nemaju nikakvog pravnog dejstva objave istaknute u prostorijama ugostitelja kojima se isključuje, ograničava ili uslovljava njihova odgovornost za stvari koje su gosti doneli.
 
-#### Pravo zadržavanja*
-
-###### Član 728 – *Službeni list SRJ, broj 31/1993
+###### Član 728 – Pravo zadržavanja*
 
 <a id="cl728-st1"></a>Ugostitelj koji primi goste na noćenje ima* pravo zadržati stvari koje su gosti doneli, do potpune naplate potraživanja za smeštaj i ostale usluge.
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 729 – Proširenje primene odredaba o ugostiteljskoj ostavi
 
@@ -7867,9 +7851,7 @@ Sadržina zakona*
 
 <a id="cl1104-st1"></a>Na zastarelost prava i obaveza primenjuje se pravo koje je merodavno za sadržinu tih prava i obaveza.
 
-#### Obligacioni odnosi nastali van SRJ*
-
-###### Član 1105 – *Službeni list SRJ, broj 31/1993
+###### Član 1105 – Obligacioni odnosi nastali van SRJ*
 
 <a id="cl1105-st1"></a>Na prava i obaveze koje nisu nastale na teritoriji Savezne Republike Jugoslavije*, ukoliko učesnici obligacionih odnosa nisu izabrali merodavno pravo, primenjuje se pravo republike, * na čijoj se teritoriji ta prava i obaveze ostvaruju, a ako se prava i obaveze ostvaruju na teritoriji više republika, * ili se ostvaruju van Savezne Republike Jugoslavije*, merodavno je pravo republike, * koje je u najbližoj vezi sa ugovorom, odnosno drugim obligacionim odnosom.
 

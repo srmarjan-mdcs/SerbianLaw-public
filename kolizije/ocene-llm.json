@@ -323,6 +323,38 @@
    }
   },
   {
+   "id": "H-05fe7ba8",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex specialis",
+   "obrazlozenje": "Obe odredbe nalažu organima da dostave podatke organu JLS, ali čl. 159b st. 1 ZPPPA važi uopšteno za sve izvorne prihode (30 dana), dok čl. 9 st. 1 Zakona o porezima na imovinu posebno za porez na imovinu propisuje 15 dana; za podatke o porezu na imovinu primenjuje se poseban rok.",
+   "formalizabilno": true,
+   "model": "lokalna Claude sesija",
+   "odredbe": [
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-159b/st-1",
+    "zakon-o-porezima-na-imovinu/cl-9/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-159b/st-1": "405fc954ca2c1997",
+    "zakon-o-porezima-na-imovinu/cl-9/st-1": "4a29ae49ac7b136f"
+   }
+  },
+  {
+   "id": "H-06864d27",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Žalba Vladi iz čl. 24 st. 6 Zakona o oznakama geografskog porekla odnosi se na zaključak u postupku registracije oznake porekla, a žalba iz čl. 144 st. 2 ZPPPA na zaključak u postupku prinudne naplate poreza; različiti postupci, pa rokovi 15 i 8 dana postoje uporedo.",
+   "formalizabilno": true,
+   "model": "lokalna Claude sesija",
+   "odredbe": [
+    "zakon-o-oznakama-geografskog-porekla/cl-24/st-6",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-oznakama-geografskog-porekla/cl-24/st-6": "8e8fe2b210760ae4",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2": "33bddb80e104c6aa"
+   }
+  },
+  {
    "id": "H-06c7d61a",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -1379,6 +1411,22 @@
    }
   },
   {
+   "id": "H-250803d6",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 54 st. 5 Zakona o oznakama geografskog porekla uređuje žalbu na zaključak u postupku pred Zavodom za intelektualnu svojinu, a čl. 144 st. 2 ZPPPA žalbu na zaključak poreskog organa u poreskom izvršenju; isti izraz, različita materija.",
+   "formalizabilno": true,
+   "model": "lokalna Claude sesija",
+   "odredbe": [
+    "zakon-o-oznakama-geografskog-porekla/cl-54/st-5",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-oznakama-geografskog-porekla/cl-54/st-5": "7b317db247d4364d",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2": "33bddb80e104c6aa"
+   }
+  },
+  {
    "id": "H-26290d9e",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -1520,6 +1568,22 @@
    "tekst_hash": {
     "zakon-o-posebnim-postupcima-radi-realizacije-projekta-revitalizacije-i-razvoja-lokacije-u/cl-6/st-7": "b78100f3d211f1a5",
     "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-izdavanja-gra/cl-15/st-10": "fa46f49f5f1d6290"
+   }
+  },
+  {
+   "id": "H-2a19c061",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Rok od 15 dana iz čl. 49 st. 5 Zakona o oznakama geografskog porekla važi za zaključke o oznakama porekla (žalba Vladi), dok je rok od osam dana iz čl. 144 st. 2 ZPPPA vezan za zaključak u poreskoj prinudnoj naplati; postupci se ne preklapaju.",
+   "formalizabilno": true,
+   "model": "lokalna Claude sesija",
+   "odredbe": [
+    "zakon-o-oznakama-geografskog-porekla/cl-49/st-5",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-oznakama-geografskog-porekla/cl-49/st-5": "7b317db247d4364d",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2": "33bddb80e104c6aa"
    }
   },
   {
@@ -2483,6 +2547,22 @@
    }
   },
   {
+   "id": "H-430b6e08",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 40 st. 5 Zakona o oznakama geografskog porekla i čl. 144 st. 2 ZPPPA liče samo po formulaciji o žalbi na zaključak; prvi se tiče zaštite oznake geografskog porekla, drugi naplate poreskog duga, pa nema iste činjenice na koju bi se primenila oba roka.",
+   "formalizabilno": true,
+   "model": "lokalna Claude sesija",
+   "odredbe": [
+    "zakon-o-oznakama-geografskog-porekla/cl-40/st-5",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-oznakama-geografskog-porekla/cl-40/st-5": "7b317db247d4364d",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2": "33bddb80e104c6aa"
+   }
+  },
+  {
    "id": "H-4363ba19",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -2944,6 +3024,22 @@
    "tekst_hash": {
     "zakon-o-bankama/cl-131/st-4": "23a7259176fcb9aa",
     "zakon-o-osiguranju/cl-66/st-3": "35d17cb70b19187b"
+   }
+  },
+  {
+   "id": "H-50f7aae9",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Zaključak iz čl. 26 Zakona o oznakama geografskog porekla donosi se u postupku za oznaku porekla i žali se Vladi u roku od 15 dana; čl. 144 st. 2 ZPPPA se odnosi na zaključak poreskog organa u izvršenju, sa rokom od osam dana. Različiti organi i predmeti.",
+   "formalizabilno": true,
+   "model": "lokalna Claude sesija",
+   "odredbe": [
+    "zakon-o-oznakama-geografskog-porekla/cl-26/st-5",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-oznakama-geografskog-porekla/cl-26/st-5": "7b317db247d4364d",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2": "33bddb80e104c6aa"
    }
   },
   {
@@ -5187,6 +5283,22 @@
    }
   },
   {
+   "id": "H-9b27cf61",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 33 st. 4 Zakona o sredstvima za zaštitu bilja odnosi se na distributere upisane u Registar distributera i uvoznika, a čl. 23 st. 2 Zakona o zdravlju bilja na pružaoce usluga u oblasti zdravlja bilja; različiti subjekti i registri, pa rokovi od 30 i 15 dana ne kolidiraju.",
+   "formalizabilno": true,
+   "model": "lokalna Claude sesija",
+   "odredbe": [
+    "zakon-o-sredstvima-za-zastitu-bilja/cl-33/st-4",
+    "zakon-o-zdravlju-bilja/cl-23/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-sredstvima-za-zastitu-bilja/cl-33/st-4": "1d71467d3c536720",
+    "zakon-o-zdravlju-bilja/cl-23/st-2": "37830b8502f7b1e7"
+   }
+  },
+  {
    "id": "H-9b4b8ed8",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -5875,6 +5987,22 @@
    }
   },
   {
+   "id": "H-aef5ed80",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 44 st. 4 Zakona o oznakama geografskog porekla (žalba Vladi, 15 dana) i čl. 144 st. 2 ZPPPA (žalba na zaključak u prinudnoj naplati, osam dana) uređuju pravne lekove u nepovezanim postupcima; poreski postupak nije postupak zaštite oznaka.",
+   "formalizabilno": true,
+   "model": "lokalna Claude sesija",
+   "odredbe": [
+    "zakon-o-oznakama-geografskog-porekla/cl-44/st-4",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-oznakama-geografskog-porekla/cl-44/st-4": "f191ddf9d128a2fc",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2": "33bddb80e104c6aa"
+   }
+  },
+  {
    "id": "H-af991fa6",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
@@ -5920,6 +6048,22 @@
    "tekst_hash": {
     "zakon-o-drzavnim-sluzbenicima/cl-37/st-2": "970572928429f3c8",
     "zakon-o-lokalnoj-samoupravi/cl-54/st-2": "0945eafc4b6fcb85"
+   }
+  },
+  {
+   "id": "H-b1355e3f",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Žalba na zaključak iz čl. 38 st. 6 Zakona o oznakama geografskog porekla tiče se odobrenja ili registracije u oblasti intelektualne svojine, a čl. 144 st. 2 ZPPPA poreskog izvršenja; ista reč „zaključak“, ali drugi subjekti i drugi postupak.",
+   "formalizabilno": true,
+   "model": "lokalna Claude sesija",
+   "odredbe": [
+    "zakon-o-oznakama-geografskog-porekla/cl-38/st-6",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-oznakama-geografskog-porekla/cl-38/st-6": "8e8fe2b210760ae4",
+    "zakon-o-poreskom-postupku-i-poreskoj-administraciji/cl-144/st-2": "33bddb80e104c6aa"
    }
   },
   {

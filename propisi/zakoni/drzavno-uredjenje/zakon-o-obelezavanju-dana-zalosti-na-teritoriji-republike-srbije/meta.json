@@ -1,0 +1,61 @@
+{
+  "id": "zakon-o-obelezavanju-dana-zalosti-na-teritoriji-republike-srbije",
+  "naziv": "Zakon o obeležavanju dana žalosti na teritoriji Republike Srbije",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "4. Državni i drugi praznici, godišnjice i dani koji se posebno obeležavaju"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "30/2010",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2010-05-07"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6dbce5a8-26ea-4608-a8da-e23b1671f5a3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6dbce5a8-26ea-4608-a8da-e23b1671f5a3?lawActId=364185",
+    "pis_guid": "6dbce5a8-26ea-4608-a8da-e23b1671f5a3",
+    "pis_id": 364185,
+    "verzija_guid": "97AFE722-2AE3-4F99-8466-54B9BFD2203E",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/2005/101/3",
+    "glasnici_u_pis": [
+      "101/2005",
+      "30/2010"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f94c946555f5717f4410ed34e8f772494be767813555a3a3beeb43aa229858ec",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "spojeni_pasusi",
+      "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"
+    }
+  ]
+}

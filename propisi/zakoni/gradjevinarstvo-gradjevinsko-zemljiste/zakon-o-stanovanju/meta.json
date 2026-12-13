@@ -1,0 +1,166 @@
+{
+  "id": "zakon-o-stanovanju",
+  "naziv": "Zakon o stanovanju",
+  "vrsta": "zakon",
+  "donosilac": null,
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "3. Stanovanje i održavanje stambenih zgrada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/1992",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1992-07-25"
+    },
+    {
+      "broj": "76/1992",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1992-10-22"
+    },
+    {
+      "broj": "84/1992",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1992-11-23"
+    },
+    {
+      "broj": "33/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-05-04"
+    },
+    {
+      "broj": "53/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-07-16"
+    },
+    {
+      "broj": "67/1993",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1993-08-30"
+    },
+    {
+      "broj": "46/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-11"
+    },
+    {
+      "broj": "47/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-14"
+    },
+    {
+      "broj": "48/1994",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1994-07-20"
+    },
+    {
+      "broj": "44/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1995-11-27"
+    },
+    {
+      "broj": "49/1995",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1995-11-24"
+    },
+    {
+      "broj": "16/1997",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1997-04-16"
+    },
+    {
+      "broj": "46/1998",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "1998-12-29"
+    },
+    {
+      "broj": "26/2001",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2001-04-20"
+    },
+    {
+      "broj": "101/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-11-21"
+    },
+    {
+      "broj": "99/2011",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2011-12-27"
+    },
+    {
+      "broj": "104/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-12-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f8551d94-8aa5-46d1-a651-658b4c3d4c42",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f8551d94-8aa5-46d1-a651-658b4c3d4c42?lawActId=419754",
+    "pis_guid": "f8551d94-8aa5-46d1-a651-658b4c3d4c42",
+    "pis_id": 419754,
+    "verzija_guid": "4CDE156E-7287-4AB0-823A-49B6302DACB0",
+    "eli": "/eli/rep/sgrs/skupstina/zakon/1992/50/4",
+    "glasnici_u_pis": [
+      "50/1992",
+      "76/1992",
+      "84/1992",
+      "33/1993",
+      "53/1993",
+      "67/1993",
+      "46/1994",
+      "47/1994",
+      "48/1994",
+      "44/1995",
+      "49/1995",
+      "16/1997",
+      "46/1998",
+      "26/2001",
+      "101/2005",
+      "99/2011",
+      "104/2016"
+    ],
+    "preuzeto": "2026-12-12",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "12d6612a62b871655ee6d8e04d64e286ce9b0e523de89541e24b88ffc7d27ebc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_zakona.py",
+    "izvor_metapodataka": "registar/akti.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 26 brojeva članova: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …"
+    }
+  ]
+}

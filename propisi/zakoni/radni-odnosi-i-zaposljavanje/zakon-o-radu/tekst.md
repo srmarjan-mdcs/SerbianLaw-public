@@ -513,7 +513,7 @@ o radu
 
 <a id="cl55-st6"></a>Poslodavac je dužan da vodi dnevnu evidenciju o prekovremenom radu zaposlenih.
 
-###### Član 56 – **Službeni glasnik RS, broj 113/2017
+###### Član 56
 
 <a id="cl56-st1"></a>Poslodavac je dužan da obavesti zaposlene o rasporedu i promeni rasporeda radnog vremena najmanje pet dana unapred, osim u slučaju uvođenja prekovremenog rada.
 
@@ -974,7 +974,7 @@ o radu
 
 <a id="cl108-st5"></a>Osnovicu za obračun uvećane zarade čini osnovna zarada utvrđena u skladu sa zakonom, opštim aktom i ugovorom o radu.
 
-###### Član 109 – **Službeni glasnik RS, broj 75/2014
+###### Član 109
 
 <a id="cl109-st1"></a>Pripravnik ima pravo na zaradu najmanje u visini 80% osnovne zarade za poslove za koje je zaključio ugovor o radu, kao i na naknadu troškova i druga primanja, u skladu sa opštim aktom i ugovorom o radu.
 
@@ -1045,7 +1045,7 @@ o radu
 
 <a id="cl116-st3"></a>Pre davanja saglasnosti iz stava 2. ovog člana, ministar će zatražiti mišljenje reprezentativnog sindikata grane ili delatnosti osnovanog na nivou Republike.
 
-###### Član 117 – **Službeni glasnik RS, broj 75/2014
+###### Član 117
 
 <a id="cl117-st1"></a>Zaposleni ima pravo na naknadu zarade u visini utvrđenoj opštim aktom i ugovorom o radu za vreme prekida rada do koga je došlo naredbom nadležnog državnog organa ili nadležnog organa poslodavca zbog neobezbeđivanja bezbednosti i zaštite života i zdravlja na radu, koja je uslov daljeg obavljanja rada bez ugrožavanja života i zdravlja zaposlenih i drugih lica, i u drugim slučajevima, u skladu sa zakonom.
 
@@ -1665,7 +1665,7 @@ o radu
 
 <a id="cl180-st3"></a>Upozorenje se dostavlja zaposlenom na način propisan za dostavljanje rešenja o otkazu ugovora o radu iz člana 185. ovog zakona.
 
-###### Član 180a – **Službeni glasnik RS, broj 113/2017
+###### Član 180a
 
 <a id="cl180a-st1"></a>Poslodavac može zaposlenom iz člana 179. stav 1. tačka 1) ovog zakona da otkaže ugovor o radu ili izrekne neku od mera iz člana 179a ovog zakona, ako mu je prethodno dao pisano obaveštenje u vezi sa nedostacima u njegovom radu, uputstvima i primerenim rokom za poboljšanje rada, a zaposleni ne poboljša rad u ostavljenom roku.
 
@@ -1730,7 +1730,7 @@ o radu
 
 <a id="cl187-st3"></a>Rešenje o otkazu ugovora o radu ništavo je ako je na dan donošenja rešenja o otkazu ugovora o radu poslodavcu bilo poznato postojanje okolnosti iz stava 1. ovog člana ili ako zaposleni u roku od 30 dana od dana prestanka radnog odnosa obavesti poslodavca o postojanju okolnosti iz stava 1. ovog člana i o tome dostavi odgovarajuću potvrdu ovlašćenog lekara ili drugog nadležnog organa.
 
-###### Član 188 – **Službeni glasnik RS, broj 75/2014
+###### Član 188
 
 <a id="cl188-st1"></a>Poslodavac ne može da otkaže ugovor o radu, niti na drugi način da stavi u nepovoljan položaj zaposlenog zbog njegovog statusa ili aktivnosti u svojstvu predstavnika zaposlenih, članstva u sindikatu ili učešća u sindikalnim aktivnostima.
 
@@ -2448,7 +2448,7 @@ o radu
 
 <a id="cl275-st3"></a>Novčanom kaznom od 20.000 do 40.000 dinara kazniće se za prekršaj iz stava 1. ovog člana odgovorno lice u pravnom licu.
 
-###### Član 276 – **Službeni glasnik RS, broj 113/2017
+###### Član 276
 
 <a id="cl276-st1"></a>Novčanom kaznom od 150.000 do 300.000 dinara kazniće se za prekršaj poslodavac sa svojstvom pravnog lica, a preduzetnik sa kaznom od 50.000 do 150.000 dinara:
 
@@ -2463,7 +2463,7 @@ o radu
 
 <a id="cl276-st2"></a>Novčanom kaznom od 10.000 do 20.000 dinara kazniće se za prekršaj iz stava 1. ovog člana odgovorno lice u pravnom licu, odnosno zastupnik pravnog lica.
 
-###### Član 276a – **Službeni glasnik RS, broj 113/2017
+###### Član 276a
 
 <a id="cl276a-st1"></a>Propuštanje propisanog roka za podnošenje jedinstvene prijave na obavezno socijalno osiguranje (član 35. stav 2), predstavlja prekršaj za koji se izriče novčana kazna propisana članom 31. Zakona o Centralnom registru obaveznog socijalnog osiguranja („Službeni glasnik RS”, br. 30/10, 44/14 – dr. zakon i 116/14).
 

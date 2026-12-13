@@ -98,6 +98,19 @@ class IzborISlug(unittest.TestCase):
         self.assertEqual(len(izbor), 5)
         self.assertEqual([r["vrsta"] for r in izbor[:2]], ["Закон", "Закон"])
 
+    def test_vrsta_akta_sa_pridevom_i_mesovitim_pismom(self):
+        for pis_vrsta, kljuc in [("Закон", "zakon"), ("Царински закон", "zakon"), ("Породични закон", "zakon"),
+                                 ("Зaкoн", "zakon"), ("Законик", "zakonik"), ("Кривични законик", "zakonik"),
+                                 ("Уставни закон", "ustavni_zakon"), ("Устав", "ustav"), ("Уредбa", "uredba"),
+                                 ("Правилник", "pravilnik")]:
+            self.assertEqual(pis.vrsta_akta(pis_vrsta), kljuc, pis_vrsta)
+
+    def test_izbor_zakona_po_kljucu_vrste(self):
+        redovi = [{"guid": f"g{i}", "vrsta": v, "naziv": v, "oblast_id": 1, "oblast_put": ["РЕПУБЛИЧКИ ПРОПИСИ"]}
+                  for i, v in enumerate(["Царински закон", "Кривични законик", "Зaкoн", "Уставни закон", "Уредба"])]
+        izbor = pis.izaberi(redovi, list(pis.VRSTE_ZAKONA))
+        self.assertEqual({r["guid"] for r in izbor}, {"g0", "g1", "g2", "g3"})
+
     def test_slug(self):
         self.assertEqual(pis.latinica("Закон о држављанству"), "Zakon o državljanstvu")
         self.assertEqual(pis.slug("Закон о избору председника Републике"), "zakon-o-izboru-predsednika-republike")

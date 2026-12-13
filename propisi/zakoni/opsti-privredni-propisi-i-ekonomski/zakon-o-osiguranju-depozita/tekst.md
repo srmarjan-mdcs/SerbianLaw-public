@@ -93,7 +93,7 @@ o osiguranju depozita
 
 <a id="cl6-st5"></a>Sredstva fonda za osiguranje depozita ne mogu biti predmet izvršenja, prinudne naplate niti se na njima može uspostaviti zaloga.
 
-###### Član 7 – **Službeni glasnik RS, broj 94/2024
+###### Član 7
 
 <a id="cl7-st1"></a>Agencija je dužna da sredstva fonda za osiguranje depozita drži na posebnim depozitnim računima otvorenim kod Narodne banke Srbije.
 
@@ -155,7 +155,7 @@ o osiguranju depozita
 - 2) ulaganja Agencije u osnovna sredstva i nematerijalnu imovinu;
 - 3) troškova otplate pozajmljenih sredstava fonda.
 
-###### Član 13 – **Službeni glasnik RS, broj 94/2024
+###### Član 13
 
 <a id="cl13-st1"></a>Ako sredstva fonda za osiguranje depozita nisu dovoljna za isplatu osiguranih iznosa ili za druge namene utvrđene u članu 6. ovog zakona, dopunska sredstva obezbeđuju se naplatom vanredne premije, na osnovu odluke Agencije.
 

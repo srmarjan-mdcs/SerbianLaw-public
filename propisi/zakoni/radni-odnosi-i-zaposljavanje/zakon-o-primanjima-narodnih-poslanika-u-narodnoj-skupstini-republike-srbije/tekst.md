@@ -46,7 +46,7 @@ o primanjima narodnih poslanika u Narodnoj skupštini Republike Srbije*
 
 <a id="cl5-st3"></a>Narodni poslanik koji ostvaruje zaradu od samostalne delatnosti i zemljoradnik ima pravo na nagradu u iznosu koji odredi Odbor za administrativna i mandatno-imunitetna pitanja*, a najviše do iznosa plate** narodnog poslanika koji je na stalnom radu u Skupštini.
 
-###### Član 6 – **Službeni glasnik RS, broj 68/1991
+###### Član 6
 
 ###### Član 7
 
@@ -70,7 +70,7 @@ o primanjima narodnih poslanika u Narodnoj skupštini Republike Srbije*
 
 <a id="cl10-st3"></a>Posebnom odlukom Odbora za administrativna i mandatno-imunitetna pitanja* odrediće se broj dnevnica i drugi troškovi u zavisnosti od udaljenosti prebivališta narodnog poslanika od Beograda.
 
-###### Član 11 – **Službeni glasnik RS, broj 68/1991
+###### Član 11
 
 <a id="cl11-st1"></a>Dnevnica za službeni put u zemlji pripada narodnom poslaniku kada po službenom zadatku, na osnovu izdatog putnog naloga, treba van mesta stanovanja da obavi određeni posao za potrebe Skupštine ili odbora Skupštine čiji je član.
 

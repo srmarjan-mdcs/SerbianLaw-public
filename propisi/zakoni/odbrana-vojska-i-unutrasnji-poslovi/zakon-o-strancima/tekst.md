@@ -580,7 +580,7 @@ o strancima
   - (2) Lični dokument koji se prilaže uz zahtev mora važiti najmanje tri meseca duže od perioda na koji se traži odobrenje privremenog boravka.
   - (3) Bliže uslove za odobrenje privremenog boravka, izgled zahteva za odobrenje privremenog boravka i izgled obrasca dozvole za privremeni boravak propisuje ministar nadležan za unutrašnje poslove.
 
-###### Član 43a – **Službeni glasnik RS, broj 62/2023
+###### Član 43a
 
 <a id="cl43a-st1"></a>Dokaze iz člana 43. stav (1) tač. 2) i 4) ovog zakona ne prilaže stranac koji je član uže porodice državljanina Republike Srbije i stranac koji se zapošljava, kao i članovi uže porodice stranca koji se zapošljava.
 

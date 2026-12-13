@@ -71,7 +71,7 @@ Prestao je da važi član 10. ovog zakona danom početka primene Zakona o zaposl
 
 <a id="cl5-st5"></a>Za zaposlene iz člana 1. tačka 4) ovog zakona, osnovicu za obračun dodatka na platu čini osnovna plata iz člana 2. stav 4. ovog zakona uvećana za radni učinak.
 
-###### Član 6 – **Službeni glasnik RS, broj 99/2014
+###### Član 6
 
 <a id="cl6-st1"></a>Plata utvrđena u smislu člana 2. ovog zakona isplaćuje se za rad u punom radnom vremenu, odnosno radnom vremenu koje se smatra punim.
 
@@ -151,7 +151,7 @@ Prestao je da važi član 10. ovog zakona danom početka primene Zakona o zaposl
 
 <a id="cl12-st3"></a>Elementi za obračun i isplatu plata iz stava 2. ovog člana utvrđuju se opštim aktom poslodavca.
 
-###### Član 13 – **Službeni glasnik RS, broj 55/2013
+###### Član 13
 
 <a id="cl13-st1"></a>Za izabrano, imenovano i postavljeno lice i zaposlenog koji za puno radno vreme, do primene koeficijenata prema čl. 7, 8. i 9. ovog zakona, ostvaruje platu uvećanu po osnovu dodatka za ishranu u toku rada i mesečnog iznosa regresa za godišnji odmor utvrđenog aktom Vlade, u većem iznosu od plate obračunate po odredbama ovog zakona, isplata plate vršiće se u zatečenom iznosu sve dok plata koja mu pripada po odredbama ovog zakona ne dostigne taj iznos, a najduže do 31. decembra 2001. godine.
 

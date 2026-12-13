@@ -18,7 +18,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl2-st2"></a>Društveno-političke zajednice, preko saveta, komisija ili drugih društvenih tela za bezbednost saobraćaja, dužne su da posebnu pažnju posvete razvijanju preventive, ostvarivanju koordinacije i podsticanju saradnje na unapređivanju bezbednosti saobraćaja i proučavanju pojedinih pitanja iz te oblasti.
 
-###### Član 3 – *Službeni list SFRJ, broj 29/1990
+###### Član 3
 
 <a id="cl3-st1"></a>Učesnici u saobraćaju dužni su da razvijaju humane odnose među ljudima radi zaštite zdravlja i života drugih lica, a naročito dece, invalida, starih i nemoćnih lica, i da se staraju o zaštiti životne sredine.
 
@@ -36,7 +36,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl4-st5"></a>Samoupravne interesne zajednice, organizacije i organi koji upravljaju javnim putevima dužni su da obezbede sredstva i da sa preduzećima* planiraju radove na održavanju puteva, tako da se obezbede uslovi za trajan, bezbedan i nesmetan saobraćaj na javnim putevima.
 
-###### Član 5 – *Službeni list SFRJ, broj 29/1990
+###### Član 5
 
 <a id="cl5-st1"></a>Preduzeća* i druge samoupravne organizacije, odnosno zajednice i organi koji školuju ili obučavaju kandidate za vozače motornih vozila dužni su da obuku izvode na način koji će obezbediti da kandidati nauče i usvoje pravila saobraćaja i etiku u saobraćaju, ovladaju tehnikom upravljanja vozilom i steknu ostala znanja i veštine potrebne za bezbedno učestvovanje u saobraćaju.
 
@@ -44,17 +44,17 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl5-st3"></a>Preduzeća* i druge samoupravne organizacije, odnosno zajednice i organi koji se bave javnim informisanjem, kad se u obavljanju svojih redovnih delatnosti bave pitanjima iz oblasti bezbednosti saobraćaja, nastojaće da doprinose vaspitanju stanovništva radi podizanja opšte saobraćajne kulture.
 
-###### Član 6 – *Službeni list SFRJ, broj 29/1990
+###### Član 6
 
 <a id="cl6-st1"></a>Preduzeća* i druge samoupravne organizacije, odnosno zajednice, kao i pojedinci koji samostalno obavljaju delatnost ličnim radom sredstvima u svojini građana, kad proizvode, održavaju, popravljaju ili prepravljaju vozila ili stavljaju u promet vozila, uređaje, rezervne delove i opremu za vozila, dužni su da vozila, uređaje, delove i opremu proizvode, stavljaju u promet, održavaju, odnosno popravljaju prema propisanim uslovima neophodnim za bezbedno učestvovanje vozila u saobraćaju na putevima.
 
-###### Član 7 – *Službeni list SFRJ, broj 29/1990
+###### Član 7
 
 <a id="cl7-st1"></a>Preduzeća* i druge samoupravne organizacije, odnosno zajednice i organi dužni su da se staraju o tome da vozači njihovih vozila ispunjavaju propisane zdravstvene i druge uslove neophodne za bezbedno upravljanje vozilima.
 
 <a id="cl7-st2"></a>Preduzeća* i druge samoupravne organizacije, odnosno zajednice, organi i pojedinci koji koriste vozila u saobraćaju na putevima dužni su da preduzimaju potrebne mere da njihova vozila budu ispravna i da imaju propisane uređaje i opremu.
 
-###### Član 8 – *Službeni list SFRJ, broj 29/1990
+###### Član 8
 
 <a id="cl8-st1"></a>Samoupravne interesne zajednice, preduzeća* i druge organizacije i organi koji se staraju o javnim putevima i održavaju ih dužni su da organizuju i trajno vrše kontrolu nad stanjem i održavanjem javnih puteva i objekata na njima, nad postavljanjem saobraćajnih znakova i nad obezbeđivanjem uslova za bezbedan i nesmetan saobraćaj na javnim putevima.
 
@@ -62,7 +62,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl8-st3"></a>Preduzeća* i druge samoupravne organizacije i organi koji vrše javni prevoz i prevoz za sopstvene potrebe, organizacije udruženog rada i druge samoupravne organizacije i organi koji školuju ili obučavaju kandidate za vozače vozila na motorni pogon i organizacije kod kojih se polažu vozački ispiti dužni su da organizuju i trajno vrše kontrolu nad ispunjavanjem propisanih uslova rada vozača ili vozača instruktora, uslova za obučavanje kandidata za vozača vozila na motorni pogon i vozača koji polažu vozački ispit, nad tehničkom ispravnošću vozila i nad ispunjavanjem uslova predviđenih drugim propisima od kojih zavisi bezbednost saobraćaja na putevima.
 
-###### Član 9 – *Službeni list SFRJ, broj 29/1990
+###### Član 9
 
 <a id="cl9-st1"></a>Saobraćaj na javnom putu može da se ograniči ili zabrani samo kad je to neophodno radi sprečavanja ili otklanjanja opasnosti za učesnike u saobraćaju, sprečavanja oštećenja javnog puta ili izvođenja radova na javnom putu.
 
@@ -210,13 +210,11 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl22-st2"></a>Preduzeća* i druga pravna lica** iz stava 1. ovog člana dužni su da po završetku radova uklone sa javnog puta ostatke materijala, sredstva rada, saobraćajne znakove, branike i druge predmete koje su postavili prilikom izvođenja radova.
 
-#### *Službeni list SFRJ, broj 29/1990
-
-###### Član 22a – **Službeni list SFRJ, broj 11/1991
+###### Član 22a – *Službeni list SFRJ, broj 29/1990
 
 <a id="cl22a-st1"></a>Naplata naknade za korišćenje auto-puteva, njihovih delova ili pojedinih objekata (mostovi, tuneli i dr.) mora se organizovati tako da se obezbedi protok vozila bez zastoja.*
 
-###### Član 23 – *Službeni list SFRJ, broj 11/1991
+###### Član 23
 
 <a id="cl23-st1"></a>U slučaju prekida ili ugrožavanja saobraćaja na javnom putu zbog smetova, odronjavanja ili klizanja terena ili drugih uzroka, kao i u slučaju oštećenja kolovoza koja u većoj meri ugrožavaju bezbednost saobraćaja, moraju se odmah preduzeti mere za otklanjanje smetnji i uspostavljanje bezbednog saobraćaja.
 
@@ -226,7 +224,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl24-st2"></a>Samoupravne interesne zajednice za puteve, zajednice za puteve, odnosno preduzeća* i druge organizacije koje se staraju o putevima i koje ih održavaju dužne su da, istovremeno sa obaveštavanjem javnosti, dostavljaju Auto-moto savezu Jugoslavije podatke o prohodnosti javnih puteva koji su mu potrebni u vršenju javnih ovlašćenja utvrđenih saveznim zakonom.
 
-###### Član 25 – *Službeni list SFRJ, broj 29/1990
+###### Član 25
 
 <a id="cl25-st1"></a>Ako je saobraćaj motornih vozila na javnom putu van naselja vrlo gust, ukrštanje tog puta sa drugim putem mora da bude van nivoa.
 
@@ -607,7 +605,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl72-st3"></a>Vozač može da zaustavi ili parkira vozilo na mestima koja se nalaze na sredini kolovoza samo ako su ta mesta obeležena odgovarajućim saobraćajnim znakom ili oznakom na kolovozu.
 
-###### Član 73 – *Službeni list SFRJ, broj 63/1988
+###### Član 73
 
 <a id="cl73-st1"></a>Na zaustavljenom ili parkiranom vozilu ne smeju da se otvaraju vrata ako se time ometa kretanje drugih učesnika u saobraćaju ili ako se ugrožava bezbednost saobraćaja.
 
@@ -688,7 +686,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl83-st3"></a>Krutom vezom ne sme da se vuče vozilo na motorni pogon koje nema ispravan uređaj za upravljanje niti vozilo na motorni pogon teže od vučnog vozila, ako mu je neispravna radna* kočnica.
 
-###### Član 84 – *Službeni list SFRJ, broj 63/1988
+###### Član 84
 
 <a id="cl84-st1"></a>Ako se vozilo na motorni pogon vuče pomoću užeta ili krute veze, lice koje upravlja vučenim vozilom mora da ima odgovarajuću dozvolu za upravljanje vozilom one kategorije kojoj pripada vozilo koje se vuče.
 
@@ -744,7 +742,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl90-st2"></a>Umesto svetala iz stava 1. ovog člana, mogu da se upotrebljavaju reflektujuće materije.
 
-###### Član 91 – *Službeni list SFRJ”, broj 63/1988
+###### Član 91
 
 <a id="cl91-st1"></a>Za osvetljavanje puta vozač vozila na motorni pogon, po pravilu, upotrebljava velika svetla.
 
@@ -1214,19 +1212,19 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl153-st5"></a>Nadležni organ koji je obavešten o saobraćajnoj nezgodi u kojoj je neko lice bilo povređeno dužan je da o tome odmah obavesti najbliže zdravstveno preduzeće*.
 
-###### Član 154 – *Službeni list SFRJ, broj 29/1990
+###### Član 154
 
 <a id="cl154-st1"></a>Vozač koji se zatekne ili naiđe na mesto saobraćajne nezgode dužan je da na zahtev ovlašćenog lica preveze lice povređeno u saobraćajnoj nezgodi do najbližeg zdravstvenog preduzeća*.
 
 <a id="cl154-st2"></a>Vozač je dužan da postupi po odredbi stava 1. ovog člana i pre dolaska ovlašćenog lica, osim ako se nezgoda dogodila na mestu na kome se može očekivati brzi dolazak vozila hitne pomoći ili ako vozač zaključi da se nestručnim i neodgovarajućim načinom prevoza stanje povređenog lica može pogoršati.
 
-###### Član 155 – *Službeni list SFRJ, broj 29/1990
+###### Član 155
 
 <a id="cl155-st1"></a>Ako je zdravstveno preduzeće* obavešteno o saobraćajnoj nezgodi ili je primilo na lečenje lice povređeno u saobraćajnoj nezgodi, dužno je da o tome odmah obavesti nadležn organ unutrašnjih poslova.
 
 <a id="cl155-st2"></a>Ako lice povređeno u saobraćajnoj nezgodi umre od zadobijenih povreda ili ako postoji opravdana sumnja da je kod vozača usled povrede došlo do smanjenja psihičke ili fizičke sposobnosti za upravljanje vozilom na motorni pogon ili tramvajem, zdravstveno preduzeće* dužno je da o tome odmah obavesti nadležni organ unutrašnjih poslova.
 
-###### Član 156 – *Službeni list SFRJ, broj 29/1990
+###### Član 156
 
 <a id="cl156-st1"></a>Ovlašćena lica dužna su da izađu na mesto saobraćajne nezgode u kojoj ima poginulih ili povređenih lica ili je nastala veća materijalna šteta i da sačine zapisnik o uviđaju.
 
@@ -1312,7 +1310,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl165-st4"></a>O položenom vozačkom ispitu izdaje se uverenje.
 
-###### Član 166 – *Službeni list SFRJ, broj 11/1991
+###### Član 166
 
 <a id="cl166-st1"></a>Kandidat za vozača koji se priprema za polaganje vozačkog ispita može, radi osposobljavanja, i pre položenog vozačkog ispita da upravlja na putu motornim vozilom one kategorije za koju priprema ispit ako vozilom upravlja pod nadzorom vozača instruktora.
 
@@ -1404,7 +1402,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl173-st6"></a>Izuzetno od odredbe stava 3. ovog člana, vozačka dozvola se može izdati ili se njeno važenje može ograničiti i na rokove kraće od rokova utvrđenih u tom stavu na osnovu nalaza i mišljenja zdravstvenog preduzeća* u uverenju o zdravstvenoj sposobnosti lica.
 
-###### Član 174 – *Službeni list SFRJ, broj 29/1990
+###### Član 174
 
 <a id="cl174-st1"></a>U vozačku dozvolu upisuju se sve kategorije vozila kojima vozač ima pravo da upravlja prema odredbama člana 172. ovog zakona.
 
@@ -1488,13 +1486,13 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl185-st2"></a>Zdravstvene preglede kandidata za vozača i vozača vrše zdravstvena preduzeća* koja su osposobljena i opremljena tako da mogu uspešno da izvrše te preglede.
 
-###### Član 186 – *Službeni list SFRJ, broj 29/1990
+###### Član 186
 
 <a id="cl186-st1"></a>Na kontrolni zdravstveni pregled upućuje se vozač motornog vozila za koga se osnovano posumnja da iz zdravstvenih razloga više nije sposoban da sigurno upravlja motornim vozilima onih kategorija za koje mu je izdata vozačka dozvola.
 
 <a id="cl186-st2"></a>Zahtev za upućivanje na kontrolni zdravstveni pregled može da podnese svaki organ nadležan za kontrolu saobraćaja na putu, javno tužilaštvo, sud, sudija za prekršaje, kao i preduzeće* i druga organizacija ili organ u kome je vozač zaposlen u svojstvu vozača. Upućivanje na kontrolni zdravstveni pregled vrši organ kod koga se vozač vodi u evidenciji.
 
-###### Član 187 – *Službeni list SFRJ, broj 29/1990
+###### Član 187
 
 <a id="cl187-st1"></a>Preduzeća* i druge organizacije i organi, kao i privatni auto-prevoznici koji zapošljavaju vozače ne smeju da dozvole da njihovim motornim vozilima upravlja vozač koji se nije podvrgao kontrolnom zdravstvenom pregledu na koji je upućen.
 
@@ -1648,7 +1646,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl205-st3"></a>Privremena registracija vozila, odnosno produženje privremene registracije vozila vrši se svake godine.*
 
-###### Član 206 – *Službeni list SFRJ, broj 11/1991
+###### Član 206
 
 <a id="cl206-st1"></a>Za privremeno registrovano vozilo izdaje se potvrda o privremenoj registraciji i registarske tablice.
 
@@ -1666,7 +1664,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl207-st4"></a>O izvršenom tehničkom pregledu motornih i priključnih vozila vodi se evidencija.
 
-###### Član 208 – *Službeni list SFRJ, broj 63/1988
+###### Član 208
 
 <a id="cl208-st1"></a>Preduzeće* i druga organizacija ili organ koji vrši tehnički pregled motornih i priključnih vozila mora biti osposobljeno i opremljeno tako da može uspešno da izvrši taj pregled.
 
@@ -1694,7 +1692,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl211-st3"></a>Vozaču ili vozaču instruktoru koji se ne podvrgne kontrolnom zdravstvenom pregledu na koji je upućen, vozačka dozvola će se oduzeti dok se ne podvrgne tom pregledu.
 
-###### Član 212 – *Službeni list SFRJ, broj 29/1989
+###### Član 212
 
 <a id="cl212-st1"></a>Ovlašćeno lice će na licu mesta privremeno oduzeti vozačku dozvolu i isključiti iz saobraćaja vozača koga zatekne da upravlja vozilom ili da pokušava da upravlja vozilom ako je očigledno da je vozač u takvom psihofizičkom stanju (umor, bolest, dejstvo opojnih droga ili lekova na kojima je označeno da se ne smeju upotrebljavati pre i za vreme vožnje) da nije sposoban da bezbedno upravlja vozilom.
 
@@ -1738,7 +1736,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl214-st4"></a>Mere iz člana 213. stav 1. i člana 214. stava 1. ovog zakona izvršavaju nadležni organi u republici, odnosno autonomnoj pokrajini.
 
-###### Član 215 – *Službeni list SFRJ, broj 11/1991
+###### Član 215
 
 <a id="cl215-st1"></a>Vozač kome je zabrana upravljanja motornim vozilom upisana u vozačku dozvolu (član 210), vozač kome je vozačka dozvola oduzeta na osnovu člana 211. st. 1. i 3. ovog zakona, vozač kome je vozačka dozvola privremeno oduzeta na licu mesta na osnovu člana 212. ovog zakona, kao i vozač kome je vozačka dozvola zadržana na osnovu člana 214. st. 1. i 3. ovog zakona, ne sme u saobraćaju na putu da upravlja motornim vozilom za vreme trajanja zabrane, odnosno za vreme za koje mu je vozačka dozvola oduzeta ili zadržana.
 
@@ -1793,9 +1791,9 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl221-st2"></a>Odgovorno lice u preduzeću,* samoupravnoj interesnoj zajednici ili drugom pravnom licu kazniće se za privredni prestup iz stava 1. ovog člana novčanom kaznom od 20.000 do 200.000 dinara.****
 
-#### ***Službeni list SRJ, broj 3/2002
+#### ** Službeni list SRJ, broj 28/1996
 
-###### Član 222 – ****Službeni glasnik RS, broj 101/2005
+###### Član 222 – ***Službeni list SRJ, broj 3/2002
 
 <a id="cl222-st1"></a>Novčanom kaznom od 100.000 do 1.000.000 dinara**** kazniće se za prekršaj preduzeće,** samoupravna interesna zajednica ili drugo pravno lice:
 
@@ -1883,9 +1881,9 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl222-st40"></a>Novčanom kaznom od 6.000 do 60.000 dinara**** kazniće se za prekršaj iz stava 1. ovog člana i odgovorno lice u organu društveno-političke zajednice ili drugom državnom organu.
 
-#### **Službeni list SRJ, broj 3/2002
+#### *Službeni list SRJ, broj 28/1996
 
-###### Član 223 – ****Službeni glasnik RS, broj 101/2005
+###### Član 223 – **Službeni list SRJ, broj 3/2002
 
 <a id="cl223-st1"></a>Novčanom kaznom od 60.000 do 600.000 dinara**** kazniće se za prekršaj preduzeće,** samoupravna interesna zajednica ili drugo pravno lice:
 
@@ -1928,7 +1926,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl223-st10"></a>Novčanom kaznom od od 3.000 do 30.000 dinara**** kazniće se za prekršaj iz stava 1. ovog člana i odgovorno lice u organu društveno-političke zajednice ili drugom državnom organu.
 
-###### Član 224 – ****Službeni glasnik RS, broj 101/2005
+###### Član 224 – **Službeni list SRJ, broj 3/2002
 
 ###### Član 225
 
@@ -1938,7 +1936,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl225-st3"></a>Za prekršaj iz stava 1. ovog člana koji je učinjen iz materijalne zainteresovanosti, učiniocu se pored novčane kazne može izreći i kazna zatvora u trajanju do 30 dana.
 
-###### Član 226 – ***Službeni glasnik RS, broj 101/2005
+###### Član 226 – **Službeni list SRJ, broj 3/2002
 
 <a id="cl226-st1"></a>Novčanom kaznom od 5.000 do 25.000 dinara*** ili kaznom zatvora do 60 dana kazniće se za prekršaj:
 
@@ -2007,7 +2005,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl226-st14"></a>Za prekršaje za koje se može ili mora izreći zaštitna mera zabrane upravljanja motornim vozilom vozaču koji u saobraćaju na putu upravlja skupom vozila uz kaznu će se izreći i zaštitna mera zabrane upravljanja motornim vozilom one kategorije u koju spadaju vučna motorna vozila.
 
-###### Član 227 – ***Službeni glasnik RS, broj 101/2005
+###### Član 227
 
 <a id="cl227-st1"></a>Novčanom kaznom od 3.000 do 20.000 dinara*** ili kaznom zatvora do 30 dana kazniće se za prekršaj:
 
@@ -2047,9 +2045,9 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl227-st3"></a>Za prekršaj iz stava 1. ovog člana, ako je učinilac prekršaja vozač motornog vozila, a prekršajem je izazvana opasnost za drugog učesnika u saobraćaju ili prouzrokovana saobraćajna nezgoda, može se izreći i zaštitna mera zabrane upravljanja motornim vozilom u trajanju od 30 dana do šest meseci.
 
-#### **Službeni list SRJ”, broj 3/2002
+#### *Službeni list SRJ”, broj 28/1996
 
-###### Član 228 – ***Službeni glasnik RS”, broj 101/2005
+###### Član 228 – **Službeni list SRJ”, broj 3/2002
 
 <a id="cl228-st1"></a>Novčanom kaznom od 3.000 dinara**** kazniće se na licu mesta za prekršaj:
 
@@ -2104,7 +2102,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl228-st9"></a>Za prekršaj iz stava 1. ovog člana kojim je izazvana neposredna opasnost za drugog učesnika u saobraćaju ili prouzrokovana saobraćajna nezgoda, vozaču se može izreći zaštitna mera zabrane upravljanja motornim vozilom u trajanju od 30 dana do 6 meseci.
 
-###### Član 229 – ****Službeni glasnik RS, broj 101/2005
+###### Član 229
 
 <a id="cl229-st1"></a>Novčanom kaznom od 2.000 dinara*** kazniće se na licu mesta za prekršaj:
 
@@ -2148,9 +2146,9 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl229-st3"></a>Za prekršaj iz stava 1. ovog člana kojim je izazvana neposredna opasnost za drugog učesnika u saobraćaju ili prouzrokovana saobraćajna nezgoda, vozaču motornog vozila može se izreći i zaštitna mera zabrane upravljanja motornim vozilom u trajanju od 30 dana do tri meseca.
 
-#### **Službeni list SRJ, broj 3/2002
+#### *Službeni list SRJ, broj 28/1996
 
-###### Član 230 – ***Službeni glasnik RS, broj 101/2005
+###### Član 230 – **Službeni list SRJ, broj 3/2002
 
 <a id="cl230-st1"></a>Novčanom kaznom od 1.000 dinara*** kazniće se na licu mesta za prekršaj:
 
@@ -2187,7 +2185,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl230-st3"></a>Za prekršaj iz stava 1. ovog člana kojim je izazvana neposredna opasnost za drugog učesnika u saobraćaju ili prouzrokovana saobraćajna nezgoda, vozaču motornog vozila može se izreći i zaštitna mera zabrane upravljanja motornim vozilom u trajanju od 30 dana do dva meseca.
 
-###### Član 231 – ***Službeni glasnik RS, broj 101/2005
+###### Član 231 – **Službeni list SRJ, broj 3/2002
 
 <a id="cl231-st1"></a>Novčanom kaznom od 500 dinara*** kazniće se na licu mesta za prekršaj:
 
@@ -2203,7 +2201,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl231-st6"></a>Ako je prekršajem iz stava 1. ovog člana izazvana neposredna opasnost za drugog učesnika u saobraćaju ili prouzrokovana saobraćajna nezgoda, učinilac će se kazniti novčanom kaznom od 1.500 do 15.000 dinara.***
 
-###### Član 232 – ***Službeni glasnik RS, broj 101/2005
+###### Član 232 – **Službeni list SRJ, broj 3/2002
 
 <a id="cl232-st1"></a>Novčanu kaznu na licu mesta naplaćuje radnik nadležnog organa za poslove kontrole i regulisanja saobraćaja na putevima.
 
@@ -2315,6 +2313,6 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl245-st4"></a>Odredbe stava 3. člana 147. * primenjivaće se od 1. januara 1990. godine.
 
-###### Član 246 – *Službeni list SFRJ, broj 11/1991
+###### Član 246
 
 <a id="cl246-st1"></a>Ovaj zakon stupa na snagu šezdeset dana od dana objavljivanja u „Službenom listu SFRJ”.

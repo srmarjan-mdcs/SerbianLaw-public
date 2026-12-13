@@ -864,9 +864,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl37-st5"></a>Po zahtevu iz stava 2. ovog člana Uprava donosi rešenje u roku od 15 dana od dana prijema zahteva, koje je konačno u upravnom postupku.
 
-##### **Službeni glasnik RS, broj 91/2019
-
-###### Član 37a – ***Službeni glasnik RS, broj 92/2023
+###### Član 37a – **Službeni glasnik RS, broj 91/2019
 
 <a id="cl37a-st1"></a>Upis u Evidencionu listu o markama duvanskih proizvoda čiji se promet obavlja po posebnom postupku vrši se na zahtev privrednog subjekta koji je upisan u Registar privrednih subjekata koji obavljaju promet duvanskih proizvoda po posebnom postupku.
 
@@ -1005,7 +1003,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl44-st2"></a>Kod isporuke duvanskih proizvoda trgovcima na malo, odnosno trgovcima na veliko duvanskim proizvodima iz stava 1. ovog člana zabranjena je bilo kakva diskriminacija u pogledu vrste i količine duvanskih proizvoda.
 
-###### Član 44a – **Službeni glasnik RS, broj 92/2023
+###### Član 44a
 
 <a id="cl44a-st1"></a>Trgovac na veliko duvanskim proizvodima dužan je da pri svakoj promeni iznosa akcize na cigarete, uključujući i promenu minimalne akcize na cigarete, u skladu sa propisima kojima se reguliše oblast akciza, na dan primene novog iznosa akcize izvrši popis zatečenih zaliha cigareta (u paklicama) u svim skladištima, kao i sačini izveštaj o obimu prodaje cigareta svim trgovcima na malo u polugodištu koje prethodi promeni iznosa akcize i da izveštaj i popisnu listu dostavi Upravi u roku od 15 dana od dana izvršenog popisa.
 
@@ -1390,7 +1388,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl64g-st6"></a>Godina u kojoj je privredni subjekt brisan na zahtev iz Registra privrednih subjekata koji obavljaju promet duvanskih proizvoda po posebnom postupku, smatra se proteklom godinom, bez obzira kada je u toku godine brisan iz tog registra.
 
-###### Član 64d – **Službeni glasnik RS, broj 92/2023
+###### Član 64d
 
 <a id="cl64d-st1"></a>Izuzetno od odredbe člana 36. stav 3. ovog zakona i člana 58. stav 6. ovog zakona proizvođač duvanskih proizvoda, odnosno uvoznik duvanskih proizvoda iz člana 2. tačka 11) ovog zakona promet duvanskih proizvoda po posebnom postupku, obavlja po odredbama čl. 64b, 64v i 64g ovog zakona.
 
@@ -1570,19 +1568,17 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl68-st3"></a>Akt o određivanju maloprodajnih cena duvanskih proizvoda iz stava 1. ovog člana na objavljivanje dostavlja proizvođač, odnosno uvoznik duvanskih proizvoda, sa dokazom da je Upravi izvršena prijava te cene, koji snosi i troškove objavljivanja.
 
-#### Delatnost proizvodnje, obrade, prerade i prometa duvana, obrađenog duvana, odnosno prerađenog duvana kao i proizvodnje i prometa duvanskih i srodnih proizvoda u slobodnim zonama
+#### **Službeni glasnik RS, broj 95/2010
 
-###### Član 68a – **Službeni glasnik RS, broj 92/2023
+###### Član 68a – Delatnost proizvodnje, obrade, prerade i prometa duvana, obrađenog duvana, odnosno prerađenog duvana kao i proizvodnje i prometa duvanskih i srodnih proizvoda u slobodnim zonama
 
 <a id="cl68a-st1"></a>Delatnost proizvodnje, obrade, prerade i prometa duvana, obrađenog duvana, odnosno prerađenog duvana, kao i proizvodnje i prometa duvanskih i srodnih proizvoda u slobodnim zonama, vrši se u skladu sa odredbama ovog zakona.
 
-#### Smeštanje duvanskih proizvoda u carinsko skladište
+#### **Službeni glasnik RS, broj 92/2023
 
-###### Član 68b – **Službeni glasnik RS, broj 92/2023
+###### Član 68b – Smeštanje duvanskih proizvoda u carinsko skladište
 
 <a id="cl68b-st1"></a>Smeštanje duvanskih proizvoda u carinsko skladište radi prodaje u avionima i brodovima, odnosno radi snabdevanja aviona i brodova koji saobraćaju na međunarodnim linijama, odnosno u slobodne carinske prodavnice, kao i radi prodaje diplomatskim i konzularnim predstavništvima i diplomatskom i konzularnom osoblju, vrši se u skladu propisima kojima se uređuje oblast carine, odnosno spoljne trgovine, propisima kojima se uređuje oblast akciza, kao i odredbama ovog zakona.
-
-#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 68v – Proizvodnja duvana za naučno-istraživačke ili obrazovne svrhe
 
