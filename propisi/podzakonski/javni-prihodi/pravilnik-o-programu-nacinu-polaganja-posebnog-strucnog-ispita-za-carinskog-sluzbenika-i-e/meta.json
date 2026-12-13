@@ -1,0 +1,89 @@
+{
+  "id": "pravilnik-o-programu-nacinu-polaganja-posebnog-strucnog-ispita-za-carinskog-sluzbenika-i-e",
+  "naziv": "Pravilnik o programu, načinu polaganja posebnog stručnog ispita za carinskog službenika i evidenciji o položenim ispitima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-sluzbi",
+      "clanovi": [
+        "81",
+        "83"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-12"
+    },
+    {
+      "broj": "24/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-19"
+    },
+    {
+      "broj": "36/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-03-18"
+    },
+    {
+      "broj": "41/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-03-25"
+    },
+    {
+      "broj": "68/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9dfda67c-1950-4247-aa25-fad7fea73341",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9dfda67c-1950-4247-aa25-fad7fea73341?lawActId=435892",
+    "pis_guid": "9dfda67c-1950-4247-aa25-fad7fea73341",
+    "pis_id": 435892,
+    "verzija_guid": "19BE6866-4C26-4F84-895F-264072DBDAFD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/50/8",
+    "glasnici_u_pis": [
+      "50/2019",
+      "24/2021",
+      "36/2022",
+      "41/2022",
+      "68/2023"
+    ],
+    "preuzeto": "2026-12-13",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9587323480c509111475bd2a68c88d6c55506ce391fd0190a980c6079c59ee8c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

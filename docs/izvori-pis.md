@@ -174,3 +174,30 @@ i AI servisa):
 Elektronski glasnik i arhiva su prema opisu PIS-a plaćeni. Koristimo samo
 besplatni registar i tekstove važećih propisa; uslove korišćenja
 (`/static/termsOfService`) treba pročitati pre talasa 2.
+## Podzakonski akti (talas 3)
+
+Pun registar (`pis.py detalji --vrste sve`, 11–12. 12. 2026) ima 14.018 akata sa HTML tekstom, od
+toga 12.147 podzakonskih (3.869 odluka, 3.732 pravilnika, 2.099 uredbi, 591 obaveštenje, 370
+rešenja …). Pun `akti.jsonl` (~56 MB) ostaje lokalno; u repo ide sažet
+`registar/podzakonski.jsonl` (bez istorije veza, sa osnovom donošenja iz PIS-a):
+
+```bash
+python alati/uvoz_podzakonskih.py registar --iz ../SerbianLaw-public/registar/akti.jsonl
+python alati/uvoz_podzakonskih.py redosled            # zakoni po broju podzakonskih akata
+python alati/uvoz_podzakonskih.py uvezi --osnov carinski-zakon --osnov zakon-o-javnim-nabavkama
+```
+
+Osnov donošenja u PIS-u ima 5.353 podzakonska akta, od toga 5.117 uz zakon koji je već u korpusu.
+Akti idu u `propisi/podzakonski/<oblast>/<id>/`; meta.json dobija `donosilac`, `polozaj`
+(konstruktor `Polozaj` iz Lean-a) i `osnov_donosenja` (zakon + članovi iz uvoda). `proveri_korpus.py`
+proverava *lex superior* (osnov mora biti viši akt) i upozorava kad član osnova ne postoji u
+važećem tekstu zakona. Ishod po aktu: `registar/podzakonski-uvoz.json`.
+
+Redosled (predlog): (1) carina i javne nabavke (vertikalni presek, MCP testovi), (2) uredbe i
+pravilnici uz kičmene zakone (poreski postupak, PDV, porez na dohodak, ZUP, rad, budžetski sistem),
+(3) po zakonima sa najviše uredbi i pravilnika (planiranje i izgradnja, obrazovanje, zaštita
+prirode, vazdušni saobraćaj, energetika, elektronske komunikacije, metrologija), (4) opšti akti
+NBS i regulatora, (5) ostalo. Pojedinačni akti (rešenja o imenovanju, obaveštenja o stupanju
+ugovora na snagu, akti Vlade o osnivanju i sl.) ostaju samo u registru. Akti bez članova
+(odluke sa tačkama 1, 2 … ili I, II …) traže strukturu sa tačkom kao osnovnom jedinicom; to je
+sledeći korak parsera.

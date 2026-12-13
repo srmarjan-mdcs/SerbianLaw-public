@@ -71,7 +71,8 @@ IZVORI_NALAZA = {
     "heuristika": "Predlog pretrage: slični stavovi sa različitim brojem ili modalnošću; još nije ocenjen.",
 }
 ULOGE = {"visa": "Viša norma", "niza": "Niža norma", "prva": "Prva odredba", "druga": "Druga odredba", "odredba": "Odredba"}
-VRSTE_AKATA = {"ustav": "Ustav", "ustavni_zakon": "Ustavni zakoni", "zakon": "Zakoni", "zakonik": "Zakonici", "uredba": "Uredbe", "pravilnik": "Pravilnici", "odluka": "Odluke"}
+VRSTE_AKATA = {"ustav": "Ustav", "ustavni_zakon": "Ustavni zakoni", "zakon": "Zakoni", "zakonik": "Zakonici", "uredba": "Uredbe", "pravilnik": "Pravilnici", "odluka": "Odluke",
+               "uputstvo": "Uputstva", "naredba": "Naredbe", "kodeks": "Kodeksi"}
 MESECI = ["januar", "februar", "mart", "april", "maj", "jun", "jul", "avgust", "septembar", "oktobar", "novembar", "decembar"]
 
 e = html.escape
@@ -160,6 +161,14 @@ class Korpus:
         self.nalazi = {n["id"]: n for n in q("SELECT * FROM nalazi ORDER BY izvor DESC, id")}
         self.nalazi_odredbe = q("SELECT * FROM nalazi_odredbe")
         self.lean = q("SELECT * FROM lean_reference")
+        # podzakonski akt → osnov donošenja i obrnuto (baza izgrađena pre ove tabele je nema)
+        imaosnov = db.execute("SELECT 1 FROM sqlite_master WHERE name = 'osnov_donosenja'").fetchone()
+        self.osnov: dict[str, list[dict]] = defaultdict(list)
+        self.na_osnovu: dict[str, list[str]] = defaultdict(list)
+        for o in q("SELECT * FROM osnov_donosenja ORDER BY rowid") if imaosnov else []:
+            self.osnov[o["akt_id"]].append(o)
+            if o["osnov_akt"]:
+                self.na_osnovu[o["osnov_akt"]].append(o["akt_id"])
         self.ocene: dict[str, list[dict]] = defaultdict(list)
         for f in sorted((ROOT / "kolizije" / "ocene").glob("*/*.json")):
             self.ocene[f.parent.name].append(json.loads(f.read_text(encoding="utf-8")))
@@ -584,12 +593,13 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
     }
     eli = f'<span class="eli" title="European Legislation Identifier">ELI <code>{e(a["eli"])}</code></span>' if a["eli"] else ""
     pis = f'<a href="{e(a["pis_url"] or a["izvor_url"])}" rel="noopener">Akt u PIS-u</a>'
+    hijerarhija = osnov_akta(k, akt_id)
     telo = f"""
 <nav class="putanja mali" aria-label="Putanja"><a href="/propisi/">Propisi</a> › {e(VRSTE_AKATA.get(a['vrsta'], a['vrsta']))}</nav>
 <h1 class="serif">{e(a['naziv'])}</h1>
 <p class="meta-akta">{e(glasnik_oznaka(gl))} <span class="znacka {'zeleno' if a['status'] == 'važeći' else 'sivo'}">{e((a['status'] or '').capitalize())}</span>
 <span>{e(a['vrsta_teksta'] or 'tekst')} zaključno sa {e(a['verzija'])}</span> {pis} {eli}</p>
-<div class="alati-akta red">
+{hijerarhija}<div class="alati-akta red">
 <label class="red">Tekst na dan <input type="date" id="datum" data-akt="{e(akt_id)}"></label>
 <details class="istorija"><summary class="dugme">Istorija objavljivanja</summary><ul>{objave}</ul></details>
 </div>
@@ -604,6 +614,32 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
 """
     return strana(k, a["naziv"], telo, "propisi", opis=f"{a['naziv']}, {glasnik_oznaka(gl)}: tekst po članovima.",
                   putanja=f"/propisi/{akt_id}/")
+
+
+def osnov_akta(k: Korpus, akt_id: str) -> str:
+    """Hijerarhija oko akta: na osnovu čega je podzakonski akt donet (sa linkom na član zakona)
+    i koji su podzakonski akti iz korpusa doneti na osnovu ovog akta."""
+    delovi = []
+    stavke = []
+    for o in k.osnov.get(akt_id, []):
+        if o["osnov_akt"] in k.akti:
+            v = k.akti[o["osnov_akt"]]
+            clanovi = [c.strip() for c in (o["clanovi"] or "").split(",") if c.strip()]
+            linkovi = ", ".join(
+                f'<a href="{e(url_odredbe(v["id"] + "/cl-" + c))}">{e(c)}</a>'
+                if f'{v["id"]}/cl-{c}' in k.odredbe else e(c) for c in clanovi)
+            stavke.append(f'<li><a href="/propisi/{e(v["id"])}/">{e(v["naziv"])}</a>'
+                          f'{" – čl. " + linkovi if linkovi else ""}</li>')
+        elif o["naziv"]:
+            stavke.append(f'<li>{e(o["naziv"])} <span class="sivo">(van korpusa)</span></li>')
+    if stavke:
+        delovi.append(f'<details class="hijerarhija" open><summary>Doneto na osnovu</summary><ul>{"".join(stavke)}</ul></details>')
+    izvedeni = sorted(set(k.na_osnovu.get(akt_id, [])), key=lambda i: (k.akti[i]["polozaj"], k.akti[i]["naziv"]))
+    if izvedeni:
+        lista = "".join(f'<li><a href="/propisi/{e(i)}/">{e(k.akti[i]["naziv"])}</a></li>' for i in izvedeni if i in k.akti)
+        delovi.append(f'<details class="hijerarhija"><summary>Podzakonski akti doneti na osnovu ovog akta '
+                      f'({len(izvedeni)})</summary><ul>{lista}</ul></details>')
+    return "".join(delovi)
 
 
 def odredbe_ocene(k: Korpus, o: dict) -> str:
