@@ -152,8 +152,9 @@ export async function stanjeBaze(env: KorpusEnv) {
     ...(await stanje(db)),
     izgradjeno: m.izgradjeno ?? null,
     git_commit: m.git_commit ?? null,
-    // izdanje: sajt (dist/izdanje.json), tekst u D1 i vektori moraju imati isti otisak (skripte/objavi.py)
+    // izdanje: sajt (stanje.json), tekst u D1 i vektori moraju imati isti otisak (skripte/objavi.py)
     otisak_korpusa: m.otisak_korpusa ?? null,
+    otisak_ulaza: m.otisak_ulaza ?? null,
     otisak_vektora: vektori,
     vektori_uskladjeni: m.otisak_korpusa != null && vektori === m.otisak_korpusa,
     pracenje_glasnika: m.pracenje_glasnika ?? null,

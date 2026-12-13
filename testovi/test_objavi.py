@@ -27,12 +27,12 @@ class Otisak(unittest.TestCase):
 
 
 class Izgradnja(unittest.TestCase):
-    def _pokreni(self, otisci):
+    def _pokreni(self, otisci, ulazi="u1"):
         d = Path(tempfile.mkdtemp())
         (d / "mcp" / "build").mkdir(parents=True)
         (d / "sajt" / "dist").mkdir(parents=True)
         for ime, o in zip(["mcp/build/statistika.json", "mcp/build/vektori_statistika.json", "sajt/dist/stanje.json"], otisci):
-            (d / ime).write_text(json.dumps({"otisak_korpusa": o}), encoding="utf-8")
+            (d / ime).write_text(json.dumps({"otisak_korpusa": o, "otisak_ulaza": ulazi}), encoding="utf-8")
         with mock.patch.object(objavi, "pokreni"), mock.patch.object(objavi, "BUILD", d / "mcp" / "build"), \
                 mock.patch.object(objavi, "ROOT", d):
             return objavi.izgradi("python")
@@ -45,6 +45,25 @@ class Izgradnja(unittest.TestCase):
             self._pokreni(["abc", "abd", "abc"])
         with self.assertRaises(objavi.Neuspeh):
             self._pokreni(["abc", "abc", None])
+
+    def test_neusnimljene_izmene_ulaza_zaustavljaju_objavu(self):
+        with self.assertRaises(objavi.Neuspeh):
+            self._pokreni(["abc", "abc", "abc"], ulazi="u1+izmene")
+
+    def test_grana_samo_na_suvo(self):
+        self.assertEqual(objavi.main(["--dozvoli-granu"]), 2)
+
+    def test_neocekivana_greska_posle_bookmarka_vraca_bazu(self):
+        with mock.patch.object(objavi, "proveri_git", return_value="c0ffee"), \
+                mock.patch.object(objavi, "izgradi", return_value="abc"), \
+                mock.patch.object(objavi.pun_d1, "bookmark", return_value="bm1"), \
+                mock.patch.object(objavi.pun_d1, "zapisi_povratak"), \
+                mock.patch.object(objavi.pun_d1, "main", return_value=0), \
+                mock.patch.object(objavi, "d1_otisci", side_effect=KeyError("results")), \
+                mock.patch.object(objavi, "vrati") as vrati, \
+                mock.patch.object(objavi.Path, "exists", return_value=True):
+            self.assertEqual(objavi.main([]), 1)
+        vrati.assert_called_once_with("bm1", None, False)
 
     def test_neuspeh_vraca_bazu_i_worker(self):
         with mock.patch.object(objavi, "proveri_git", return_value="c0ffee"), \

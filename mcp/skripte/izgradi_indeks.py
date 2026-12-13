@@ -449,6 +449,24 @@ def ref_u_id(r: dict) -> str:
     return osnova
 
 
+# ulazi indeksa i sajta: isto izdanje znači iste git stabla ovih putanja (ne samo isti tekst stavova)
+ULAZI = ("propisi", "registar", "kolizije", "lean", "mcp/podaci", "mcp/skripte/izgradi_indeks.py", "alati/ingest.py")
+
+
+def otisak_ulaza() -> str | None:
+    """SHA-256 nad git objektima ulaza (HEAD:<putanja>); sa sufiksom „+izmene“ ako radni
+    direktorijum ima neusnimljene izmene u njima (takav build se ne objavljuje)."""
+    try:
+        objekti = subprocess.run(["git", "rev-parse", *(f"HEAD:{u}" for u in ULAZI)], cwd=ROOT,
+                                 capture_output=True, text=True, check=True).stdout.split()
+        izmene = subprocess.run(["git", "status", "--porcelain", "--", *ULAZI], cwd=ROOT,
+                                capture_output=True, text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    h = hashlib.sha256("\n".join(objekti).encode()).hexdigest()
+    return h + ("+izmene" if izmene else "")
+
+
 def git_commit() -> str | None:
     try:
         return subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True,
@@ -704,6 +722,8 @@ def main() -> int:
         "git_commit": git_commit(),
         # isti otisak upisuje vektori_lokalno.py u vektori_meta; objavi.py i /api/v1/stanje ih porede
         "otisak_korpusa": otisak_stavova(stavovi_emb),
+        # sajt i baza iz istih ulaza (i nalazi, registar, Lean), ne samo isti tekst
+        "otisak_ulaza": otisak_ulaza(),
         "embedding_model": "@cf/baai/bge-m3",
         "embedding_dim": str(EMBEDDING_DIM),
         "napomena": "Prečišćeni tekstovi su nezvanični; merodavan je tekst objavljen u Službenom glasniku RS.",
@@ -778,6 +798,7 @@ def main() -> int:
     stat = {
         "stanje": meta_rows_stanje,
         "otisak_korpusa": meta_rows["otisak_korpusa"],
+        "otisak_ulaza": meta_rows["otisak_ulaza"],
         "git_commit": meta_rows["git_commit"],
         "akata": len(akti),
         "clanova": sum(1 for o in odredbe if o["nivo"] == "clan"),

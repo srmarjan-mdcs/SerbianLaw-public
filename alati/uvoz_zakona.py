@@ -181,7 +181,8 @@ def napravi_meta(r: dict, html: Path, izv: Path, uvod: list[str], probl: list[di
 
 
 # „… текст. Члан 3. Надлежни орган …“ i „… Чл. 1. до 80. Престали су …“ usred reda
-SPOJENI_CLAN_RE = re.compile(r"(?<=\S)[ \t]+((?:Члан \d+[а-ш]?\.|Чл\. \d+[а-ш]?\.? (?:до|и|-|–) \d+[а-ш]?\.?)\**)[ \t]+")
+_SLOVO = "[а-шђјљњћџ]"  # slovna oznaka člana („Члан 12ђ.“)
+SPOJENI_CLAN_RE = re.compile(rf"(?<=\S)[ \t]+((?:Члан \d+{_SLOVO}?\.|Чл\. \d+{_SLOVO}?\.? (?:до|и|-|–) \d+{_SLOVO}?\.?)\**)[ \t]+")
 
 
 def razdvoji_spojene_clanove(tekst: str) -> str:

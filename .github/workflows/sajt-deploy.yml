@@ -49,11 +49,13 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, os, sys, urllib.request
-          sajt = json.load(open("sajt/dist/stanje.json", encoding="utf-8")).get("otisak_korpusa")
+          s = json.load(open("sajt/dist/stanje.json", encoding="utf-8"))
           with urllib.request.urlopen(os.environ["ADRESA_SAJTA"].rstrip("/") + "/api/v1/stanje", timeout=30) as o:
-              baza = json.load(o).get("otisak_korpusa")
+              b = json.load(o)
+          kljucevi = ("otisak_korpusa", "otisak_ulaza")
+          sajt, baza = [tuple(x.get(k) for k in kljucevi) for x in (s, b)]
           print(f"sajt: {sajt}\nbaza: {baza}")
-          if not sajt or sajt != baza:
+          if None in sajt or sajt != baza:
               sys.exit("Korpus sajta nije isto izdanje kao produkcijska baza: objavi izdanje sa "
                        "mcp/skripte/objavi.py (sajt, D1 i vektori zajedno).")
           PY

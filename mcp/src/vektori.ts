@@ -63,8 +63,14 @@ async function procitajMeta(db: D1Database): Promise<Record<string, string> | nu
 
 /** Otisak izdanja korpusa iz kojeg su vektori (vektori_meta.otisak_korpusa), null ako ga nema. */
 export async function otisakVektora(db: D1Database): Promise<string | null> {
-  const meta = await procitajMeta(db);
-  return meta?.otisak_korpusa ?? null;
+  try {
+    const r = await db.prepare("SELECT vrednost FROM vektori_meta WHERE kljuc = 'otisak_korpusa'")
+      .first<{ vrednost: string }>();
+    return r?.vrednost ?? null;
+  } catch (e) {
+    if (String(e).includes("no such table")) return null;
+    throw e;
+  }
 }
 
 async function ucitaj(db: D1Database, meta: Record<string, string>): Promise<VektorskiIndeks> {

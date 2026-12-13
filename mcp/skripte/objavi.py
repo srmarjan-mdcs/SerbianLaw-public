@@ -85,6 +85,10 @@ def otisak_iz_json(putanja: Path) -> str | None:
     return json.loads(putanja.read_text(encoding="utf-8")).get("otisak_korpusa")
 
 
+def ulazi_iz_json(putanja: Path) -> str | None:
+    return json.loads(putanja.read_text(encoding="utf-8")).get("otisak_ulaza")
+
+
 def izgradi(python_vektori: str) -> str:
     korak("Izgradnja indeksa, vektora i sajta")
     pokreni([sys.executable, str(MCP / "skripte" / "izgradi_indeks.py")])
@@ -99,6 +103,9 @@ def izgradi(python_vektori: str) -> str:
         print(f"  {k}: {v}")
     if None in otisci.values() or len(set(otisci.values())) != 1:
         raise Neuspeh("otisci izgradnje se razlikuju: sajt, tekst i vektori nisu iz istog izdanja")
+    ulazi = {ulazi_iz_json(BUILD / "statistika.json"), ulazi_iz_json(ROOT / "sajt" / "dist" / "stanje.json")}
+    if len(ulazi) != 1 or None in ulazi or any("+izmene" in u for u in ulazi):
+        raise Neuspeh(f"otisak ulaza sajta i indeksa nije isti ili ima neusnimljenih izmena: {ulazi}")
     return next(iter(otisci.values()))
 
 
@@ -164,6 +171,9 @@ def main(argv=None) -> int:
     ap.add_argument("--bez-workera", action="store_true", help="ne deploy-uj Worker (samo podaci i sajt)")
     ap.add_argument("--cekaj-min", type=int, default=7)
     a = ap.parse_args(argv)
+    if a.dozvoli_granu and not a.suvo:
+        print("GREŠKA: --dozvoli-granu samo uz --suvo (u produkciju ide samo origin/main)", file=sys.stderr)
+        return 2
 
     if not a.suvo and not (MCP / "node_modules" / ".bin").exists():
         print("GREŠKA: nema mcp/node_modules; prvo `npm ci` u mcp/", file=sys.stderr)
@@ -181,7 +191,10 @@ def main(argv=None) -> int:
         bookmark = pun_d1.bookmark(BAZA)
         pun_d1.zapisi_povratak(BAZA, bookmark)
         for fajl in ("korpus.sql", "vektori.sql"):
-            if pun_d1.main([BAZA, str(BUILD / fajl), "--remote"]) != 0:
+            r = pun_d1.main([BAZA, str(BUILD / fajl), "--remote"])
+            # pun_d1 beleži sopstveni bookmark pred svaki fajl; za ručni povratak važi onaj pre izdanja
+            pun_d1.zapisi_povratak(BAZA, bookmark)
+            if r != 0:
                 raise Neuspeh(f"punjenje {fajl} nije uspelo")
         tekst, vektori = d1_otisci()
         if not (tekst == vektori == otisak):
@@ -197,8 +210,8 @@ def main(argv=None) -> int:
         # iz sajt/ (kao u CI-u): wrangler tamo nalazi functions/ i pages_build_output_dir = "dist"
         pokreni([wrangler_bin(), "pages", "deploy", "--project-name", PAGES_PROJEKAT, "--branch", "main",
                  "--commit-hash", commit], cwd=ROOT / "sajt")
-    except (Neuspeh, SystemExit, KeyboardInterrupt) as e:
-        print(f"\nGREŠKA: {e}", file=sys.stderr)
+    except (Exception, SystemExit, KeyboardInterrupt) as e:  # svaka greška posle bookmark-a vraća izdanje
+        print(f"\nGREŠKA: {e!r}", file=sys.stderr)
         if not a.suvo:
             vrati(bookmark, worker_verzija, worker_promenjen)
         return 1
