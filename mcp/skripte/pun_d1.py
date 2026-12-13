@@ -10,7 +10,8 @@ na pola ostavio bazu bez dela podataka. Zato:
   2. deli fajl na delove od --mb MB (skripte/podeli_sql.py, granica ispred naredbe);
   3. pre prvog dela (samo --remote) briše stare tabele naredbu po naredbu
      (`DROP TABLE` iz zaglavlja prvog dela), a veliku tabelu, ako DROP prekorači
-     vremensko ograničenje D1, prvo prazni u serijama: ceo DROP velike baze u istom
+     vremensko ograničenje D1, prvo prazni (u serijama, a FTS5 bez sadržaja sa
+     `delete-all`): ceo DROP velike baze u istom
      uvozu sa 100 MB INSERT-a padao je sa „D1 DB storage operation exceeded timeout“;
   4. delove uvozi redom; neuspeo deo ponavlja do --pokusaja puta (D1 uvoz jednog
      fajla je atomski: posle greške baza je kao pre tog dela);
@@ -77,28 +78,47 @@ def izvrsi(baza: str, sql: str, pokusaja: int = 3) -> dict | None:
     for p in range(1, pokusaja + 1):
         r = wrangler(["d1", "execute", baza, "--remote", "--json", "--command", sql], capture_output=True)
         if r.returncode == 0:
-            return json.loads(r.stdout[r.stdout.find("["):])[-1]
+            try:
+                return json.loads(r.stdout[r.stdout.index("["):])[-1]
+            except (ValueError, IndexError):
+                pass  # neočekivan izlaz računamo kao neuspeh pokušaja
         print(f"  pokušaj {p}/{pokusaja} nije uspeo: {sql[:60]}\n  {(r.stdout + r.stderr).strip()[-300:]}",
               file=sys.stderr, flush=True)
-        time.sleep(10 * p)
+        if p < pokusaja:
+            time.sleep(10 * p)
     return None
 
 
+def postoji(baza: str, tabela: str) -> bool | None:
+    r = izvrsi(baza, f"SELECT 1 AS ima FROM sqlite_master WHERE name = '{tabela}'")
+    return None if r is None else bool(r.get("results"))
+
+
 def obrisi_tabele(baza: str, prvi_deo: Path) -> bool:
-    """DROP TABLE iz zaglavlja prvog dela, jedna po jedna; kad DROP ne uspe, tabela se prazni
-    u serijama (DELETE … LIMIT preko rowid-a), pa se ponovo briše."""
+    """DROP TABLE iz zaglavlja prvog dela, jedna po jedna. Kad DROP ne uspe (a tabela je i dalje tu),
+    tabela se prvo prazni: obična u serijama (DELETE … LIMIT preko rowid-a), FTS5 bez sadržaja
+    (content='') naredbom 'delete-all', jer DELETE nad njom SQLite ne dozvoljava; pa se ponovo briše."""
     with prvi_deo.open(encoding="utf-8") as f:
         zaglavlje = f.read(64_000)
     for t in DROP_RE.findall(zaglavlje):
         print(f"  DROP {t}", flush=True)
         if izvrsi(baza, f"DROP TABLE IF EXISTS {t}", pokusaja=1) is not None:
             continue
-        while True:
-            r = izvrsi(baza, f"DELETE FROM {t} WHERE rowid IN (SELECT rowid FROM {t} LIMIT {SERIJA})")
-            if r is None:
+        ima = postoji(baza, t)  # DROP je možda uspeo na serveru iako je klijent dobio grešku
+        if ima is None:
+            return False
+        if not ima:
+            continue
+        if re.search(rf"^CREATE VIRTUAL TABLE {t} USING fts5\(", zaglavlje, re.M):
+            if izvrsi(baza, f"INSERT INTO {t}({t}) VALUES('delete-all')") is None:
                 return False
-            if not r.get("meta", {}).get("changes"):
-                break
+        else:
+            while True:
+                r = izvrsi(baza, f"DELETE FROM {t} WHERE rowid IN (SELECT rowid FROM {t} LIMIT {SERIJA})")
+                if r is None:
+                    return False
+                if not r.get("meta", {}).get("changes"):
+                    break
         if izvrsi(baza, f"DROP TABLE IF EXISTS {t}") is None:
             return False
     return True

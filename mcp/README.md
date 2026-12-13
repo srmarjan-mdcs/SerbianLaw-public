@@ -191,7 +191,8 @@ Punjenje D1 (`skripte/pun_d1.py`, i u workflow-u): `korpus.sql` za sve zakone
 ima ~725 MB, a wrangler ne čita fajl veći od ~512 MB, pa se fajl deli na delove
 od 50 MB i uvozi redom. Stare tabele se pre toga brišu jedna po jedna (velika, ako
 `DROP` prekorači vreme D1, prvo se prazni u serijama), a deo koji padne ponavlja se
-do 3 puta, jer je uvoz jednog dela atomski. Uvoz u celini nije atomski,
+do 3 puta (D1 uvoz jednog fajla se ne primenjuje delimično; ako bi deo ipak bio
+uvezen uprkos grešci, ponovljeni pokušaj pada na duplim ključevima i baza se vraća). Uvoz u celini nije atomski,
 zato skripta pre punjenja beleži D1 Time Travel bookmark (u Summary pokretanja i
 u `build/serbianlaw-korpus-povratak.txt`); ako neki deo padne, sa
 `--vrati-na-gresku` vraća bazu na njega. Ručni povratak:
