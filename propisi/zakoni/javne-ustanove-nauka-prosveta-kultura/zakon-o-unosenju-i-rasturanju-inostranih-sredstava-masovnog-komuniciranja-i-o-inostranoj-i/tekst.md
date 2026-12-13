@@ -503,7 +503,7 @@ o unošenju i rasturanju inostranih sredstava masovnog komuniciranja i o inostra
 
 <a id="cl66-st3"></a>Pojedinac koji učini prekršaj iz stava 1. ovog člana kazniće se novčanom kaznom od 900 do 9.000 novih dinara* ili kaznom zatvora do dva meseca.
 
-###### Član 67 – *Službeni list SRJ, broj 28/1996
+###### Član 67
 
 <a id="cl67-st1"></a>Novčanom kaznom od 900 do 9.000 novih dinara* kazniće se za prekršaj pojedinac:
 

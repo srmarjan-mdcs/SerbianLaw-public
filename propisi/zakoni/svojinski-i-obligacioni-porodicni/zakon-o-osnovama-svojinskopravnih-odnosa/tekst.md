@@ -54,8 +54,6 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl9-st2"></a>Fizička i pravna lica mogu imati pravo svojine i na pojedinim dobrima u opštoj upotrebi i na gradskom građevinskom zemljištu, u skladu sa zakonom, kao i na šumama i šumskom zemljištu - u granicama utvrđenim zakonom.
 
-<a id="cl9-st3"></a>*Službeni list SRJ, broj 29/1996
-
 ###### Član 13
 
 <a id="cl13-st1"></a>Više lica imaju pravo susvojine na nepodeljenoj stvari kada je deo svakog od njih određen srazmerno prema celini (idealni deo).
@@ -496,11 +494,11 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl82a-st3"></a>Izuzetno od odredaba st. 1. i 2. ovog člana, saveznim zakonom može se predvideti da strano fizičko i pravno lice ne mogu sticati pravo svojine na nepokretnostima koje se nalaze na određenim područjima u Saveznoj Republici Jugoslaviji.
 
-###### Član 82b – *Službeni list SFRJ, broj 36/1990
+###### Član 82b
 
 <a id="cl82b-st1"></a>Strano fizičko lice može na teritoriji Savezne Republike Jugoslavije, pod uslovima uzajamnosti, sticati pravo svojine na nepokretnostima nasleđivanjem kao i državljanin Savezne Republike Jugoslavije.
 
-###### Član 82v – *Službeni list SFRJ, broj 36/1990
+###### Član 82v
 
 <a id="cl82v-st1"></a>Ugovor o sticanju prava svojine na nepokretnosti u smislu člana 82a ovog zakona može se overiti ako su ispunjeni uslovi za sticanje prava svojine iz tog člana.
 
@@ -510,7 +508,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl82v-st4"></a>Savezni organ nadležan za poslove trgovine daje mišljenje o tome da li je ona vrsta nepokretnosti koja se stiče ugovorom iz stava 1. ovog člana neophodna za obavljanje delatnosti stranog fizičkog ili pravnog lica.
 
-###### Član 82g – *Službeni list SFRJ, broj 36/1990
+###### Član 82g
 
 <a id="cl82g-st1"></a>Organ nadležan za upis prava na nepokretnostima dužan je da podatke o izvršenom upisu prava svojine stranog lica iz čl. 82a i 82b ovog zakona, u roku od 15 dana od izvršenog upisa, dostavi saveznom organu nadležnom za poslove pravde, koji o tome vodi evidenciju.
 
@@ -521,8 +519,6 @@ o osnovama svojinskopravnih odnosa
 ###### Član 83
 
 <a id="cl83-st1"></a>Stranim državama za potrebe njihovih diplomatskih i konzularnih predstavništava, kao i organizacijama i specijalizovanim agencijama Organizacije ujedinjenih nacija mogu se, uz prethodnu saglasnost saveznog organa nadležnog za poslove pravde, prodavati zgrade i stanovi za službene potrebe, kao i građevinska zemljišta u svrhu izgradnje takvih zgrada.
-
-<a id="cl83-st2"></a>*Službeni list SRJ, broj 29/1996
 
 ###### Član 85a
 
@@ -536,7 +532,7 @@ o osnovama svojinskopravnih odnosa
 
 <a id="cl85a-st5"></a>Dugoročni zakup u pogledu koga je izvršen upis ima pravno dejstvo i prema docnijem sticaocu.
 
-###### Član 85b – *Službeni list SFRJ, broj 36/1990
+###### Član 85b
 
 <a id="cl85b-st1"></a>Odredbe ovog zakona primenjuju se i na strana fizička i pravna lica, ako saveznim zakonom nije drukčije određeno.
 

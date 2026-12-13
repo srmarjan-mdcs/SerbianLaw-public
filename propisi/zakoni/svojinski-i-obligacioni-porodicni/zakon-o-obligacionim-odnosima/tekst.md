@@ -28,8 +28,6 @@ Sadržina zakona*
 
 <a id="cl2-st1"></a>Strane u obligacionim odnosima mogu biti fizička i pravna lica.*
 
-<a id="cl2-st2"></a>*Službeni list SRJ, broj 31/1993
-
 ###### Član 10 – Autonomija volje*
 
 <a id="cl10-st1"></a>Strane u obligacionim odnosima su slobodne, u granicama prinudnih propisa, javnog poretka i dobrih običaja, da svoje odnose urede po svojoj volji.*
@@ -2837,8 +2835,6 @@ Sadržina zakona*
 ###### Član 395 – Valuta obaveze
 
 <a id="cl395-st1"></a>Ako novčana obaveza glasi na plaćanje u nekoj stranoj valuti ili zlatu, njeno ispunjenje se može zahtevati u domaćem novcu prema kursu koji važi u trenutku ispunjenja obaveze.*
-
-<a id="cl395-st2"></a>*Službeni list SRJ, broj 31/1993
 
 ###### Član 396
 

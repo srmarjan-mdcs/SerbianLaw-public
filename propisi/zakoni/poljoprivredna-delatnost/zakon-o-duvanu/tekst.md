@@ -864,7 +864,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl37-st5"></a>Po zahtevu iz stava 2. ovog člana Uprava donosi rešenje u roku od 15 dana od dana prijema zahteva, koje je konačno u upravnom postupku.
 
-###### Član 37a – **Službeni glasnik RS, broj 91/2019
+###### Član 37a
 
 <a id="cl37a-st1"></a>Upis u Evidencionu listu o markama duvanskih proizvoda čiji se promet obavlja po posebnom postupku vrši se na zahtev privrednog subjekta koji je upisan u Registar privrednih subjekata koji obavljaju promet duvanskih proizvoda po posebnom postupku.
 

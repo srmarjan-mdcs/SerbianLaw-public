@@ -253,8 +253,6 @@ ZAKON o pravu na besplatne akcije i novčanu naknadu koju građani ostvaruju u p
 
 <a id="cl16-st4"></a>Novčana naknada isplaćuje se nosiocima prava na način i u rokovima propisanim aktom Vlade.
 
-<a id="cl16-st5"></a>**Službeni glasnik RS, broj 112/2015
-
 ###### Član 17
 
 ### IV. PRENOS AKCIJA BEZ NAKNADE GRAĐANIMA

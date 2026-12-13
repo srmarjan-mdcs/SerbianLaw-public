@@ -97,7 +97,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl12-st2"></a>Radom u smislu stava 1. tačka 2) ovog člana smatra se i predstavljanje i zastupanje privrednih društava od strane njihovih osnivača, odnosno članova na osnovu upisa u registar nadležne organizacije .
 
-###### Član 13 – **Službeni glasnik RS, broj 73/2018
+###### Član 13
 
 <a id="cl13-st1"></a>Osiguranici poljoprivrednici su lica koja se bave poljoprivrednom delatnošću kao nosioci poljoprivrednog domaćinstva, članovi poljoprivrednog domaćinstva, nosioci porodičnog poljoprivrednog gazdinstva, članovi porodičnog poljoprivrednog gazdinstva ili članovi mešovitog domaćinstva, ako nisu osiguranici zaposleni, osiguranici samostalnih delatnosti, korisnici penzije ili nisu na školovanju. Poljoprivrednim domaćinstvom, porodičnim poljoprivrednim gazdinstvom, odnosno mešovitim domaćinstvom, u smislu ovog zakona, smatra se zajednica života, privređivanja i trošenja prihoda, bez obzira na srodstvo između njegovih članova, na poljoprivrednom domaćinstvu, odnosno gazdinstvu sa najmanje 0,5 hektara poljoprivrednog zemljišta, odnosno sa manje od 0,5 hektara poljoprivrednog zemljišta, drugog zemljišta ili građevinske celine na kojem se obavlja stočarska, povrtarska ili vinogradarska proizvodnja, uzgoj ribe, gajenje pečuraka, puževa, pčela i drugi uzgoj ili gajenje.
 
@@ -125,7 +125,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl14-st7"></a>Izuzetno od člana 10. stav 2. ovog zakona, svojstvo osiguranika poljoprivrednika ne prestaje u slučaju obavljanja poslova iz člana 12. stav 1. tač. 3) i 3a) ovog zakona.
 
-###### Član 15 – **Službeni glasnik RS, broj 86/2019
+###### Član 15
 
 <a id="cl15-st1"></a>Lica koja nisu obavezno osigurana u smislu ovog zakona, odnosno nisu korisnici prava na penziju mogu se uključiti u obavezno osiguranje i obezbediti prava iz ovog osiguranja pod uslovima, u obimu i na način predviđen ovim zakonom.
 
@@ -466,7 +466,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl42-st3"></a>Izuzetno, stav 2. ovog člana ne odnosi se na zaposlene iz stava 1. tač. 4a) i 6) ovog člana.
 
-###### Član 43 – **Službeni glasnik RS, broj 75/2014
+###### Član 43
 
 <a id="cl43-st1"></a>Osiguranik iz člana 42. tač. 1)–4) i tač. 5) i 6) ovog zakona, kome prestane zaposlenje s pravom na penziju pre ispunjenja uslova iz člana 19. ovog zakona, stiče pravo na starosnu penziju ako je navršio najmanje 55 godina života i 25 godina staža osiguranja, od čega najmanje 15 godina efektivno provedenih na radnim mestima na kojima se staž osiguranja računa sa uvećanim trajanjem, u organu iz člana 42. ovog zakona.
 
@@ -582,7 +582,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl55-st4"></a>Radna mesta odnosno poslovi, kao i stepeni uvećanja staža osiguranja iz st. 1. do 3. ovog člana, podležu reviziji najdocnije po isteku 10 godina od dana njihovog utvrđivanja.
 
-###### Član 56 – **Službeni glasnik RS, broj 75/2014
+###### Član 56
 
 <a id="cl56-st1"></a>Radna mesta, odnosno poslove lica iz člana 55. stav 2. ovog zakona, kao i stepen uvećanja staža osiguranja utvrđuje nadležni ministar u skladu sa zakonom, odnosno direktor Bezbednosno-informativne agencije, sporazumno sa ministrom nadležnim za poslove penzijskog i invalidskog osiguranja.
 
@@ -787,7 +787,7 @@ o penzijskom i invalidskom osiguranju
 - 3) supružnik iz razvedenog braka, ako mu je sudskom presudom utvrđeno pravo na izdržavanje;
 - 4) vanbračni partner posle prestanka zajednice života vanbračnih partnera, ako mu je sudskom presudom utvrđeno pravo na izdržavanje.
 
-###### Član 72 – **Službeni glasnik RS, broj 86/2019
+###### Član 72
 
 <a id="cl72-st1"></a>Kao najmanji osnov za određivanje porodične penzije uzima se starosna penzija, prevremena starosna penzija umrlog osiguranika, odnosno korisnika prava, određena za penzijski staž od 20 godina.
 
@@ -831,7 +831,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl77-st1"></a>Osiguraniku koji je ostvario pravo na inostranu penziju pripada iznos u visini razlike do najnižeg iznosa penzije ako mu je iznos penzije, utvrđen po ovom zakonu, i inostrane penzije obračunate prema važećem deviznom kursu na dan ostvarivanja prava, manji od iznosa najniže penzije određene prema članu 76. ovog zakona.
 
-###### Član 78 – **Službeni glasnik RS, broj 101/2010
+###### Član 78
 
 <a id="cl78-st1"></a>Najviši iznos penzije određuje se tako što lični koeficijent ne može iznositi više od 3,8.
 
@@ -917,7 +917,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl82a-st4"></a>Izuzetno od stava 1. ovog člana, osiguranici iz člana 12. stav 1. tačka 1) ovog zakona koji obavljaju delatnost u skladu sa zakonom kojim se uređuje rad privatnih preduzetnika, osiguranici iz člana 14. stav 5. ovog zakona i osiguranici koji su izabrana, imenovana ili postavljena lica, kao i lica koja su hranitelji u skladu sa zakonom, pravo na starosnu penziju ili prevremenu starosnu penziju mogu ostvariti ispunjenjem uslova za sticanje prava na starosnu penziju ili prevremenu starosnu penziju.
 
-###### Član 83 – **Službeni glasnik RS, broj 75/2014
+###### Član 83
 
 ###### Član 84
 
@@ -1166,7 +1166,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl117-st6"></a>Ako se korisniku porodične penzije, zbog zaposlenja, odnosno obavljanja delatnosti po osnovu koje je obavezno osiguran ili zbog korišćenja starosne, prevremene starosne penzije ili invalidske penzije, ne isplaćuje porodična penzija koja mu pripada, ostalim članovima uže porodice isplaćuje se za to vreme porodična penzija u visini koja se određuje kao da korisnik penzije nema pravo na porodičnu penziju.
 
-###### Član 118 – **Službeni glasnik RS, broj 101/2010
+###### Član 118
 
 <a id="cl118-st1"></a>Pravo na porodičnu penziju prestaje članu porodice koji usled nastale promene više ne ispunjava uslove za sticanje i korišćenje tog prava.
 
@@ -1572,9 +1572,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl171-st4"></a>Isplata novčane pomoći iz stava 3. ovog člana vrši se u iznosu koji utvrdi Vlada, vodeći računa o bilansnim mogućnostima Fonda.
 
-#### **Službeni glasnik RS, broj 101/2010
-
-###### Član 172 – ***Službeni glasnik RS, broj 73/2018
+###### Član 172
 
 <a id="cl172-st1"></a>Sopstveni prihodi fonda koji ostaju po izmirenju obaveza iz člana 171. ovog zakona koriste se za ulaganja u hartije od vrednosti, za plasman kod poslovnih banaka i druge namene, radi ostvarivanja dobiti.
 

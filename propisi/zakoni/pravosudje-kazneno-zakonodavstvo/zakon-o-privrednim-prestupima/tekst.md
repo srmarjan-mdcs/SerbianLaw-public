@@ -116,9 +116,7 @@ Glava I.
 
 <a id="cl18-st3"></a>(3) Najmanja mera novčane kazne koja se može propisati za odgovorno lice iznosi 2.000** dinara*, a najveća 200.000** dinara*.
 
-##### (4) Brisan je (vidi član 5. Zakona – 14/1985-601)
-
-###### Član 19 – *Službeni list SRJ, broj 24/1994
+###### Član 19 – (4) Brisan je (vidi član 5. Zakona – 14/1985-601)
 
 <a id="cl19-st1"></a>Ako u propisu kojim je određen privredni prestup nije propisana najmanja ili najveća mera novčane kazne, ta mera određuje se prema članu 18. st. 1. i 3. ovog zakona.
 
@@ -144,7 +142,7 @@ Glava I.
 
 <a id="cl22-st5"></a>(5) Kazna propisana u članu 18. stav 2. ovog zakona ne može se pooštriti.
 
-###### Član 23 – *Službeni list SRJ, broj 24/1994
+###### Član 23
 
 <a id="cl23-st1"></a>(1) Sud može odmeriti kaznu i ispod najmanje mere propisane za pojedini privredni prestup (ublažavanje kazne), kad to predviđa ovaj zakon ili propis kojim je određen privredni prestup, ili ako nađe da postoje naročito olakšavajuće okolnosti.
 
@@ -427,7 +425,7 @@ Glava I.
 
 <a id="cl56-st1"></a>Ako odredbama ovog zakona nije drukčije određeno, u postupku za privredne prestupe shodno će se primenjivati sledeće odredbe Zakona o krivičnom postupku: o osnovnim načelima (čl. 4. do 16. i član 21), o spajanju i razdvajanju postupka (čl. 32. i 33), o prenošenju mesne nadležnosti (član 35. stav 1)**, o posledicama nenadležnosti (čl. 36. i 37), o izuzeću (čl. 39. do 44*), o javnom tužiocu (čl. 47. do 51), o oštećenom (čl. 59. do 66), o braniocu (čl. 67. do 69, 73. i 75), o podnescima i zapisnicima (čl. 76. do 89), o rokovima (čl. 90. do 94), o troškovima krivičnog postupka (čl. 95. do 101), o imovinsko-pravnim zahtevima (čl. 103. do 114), o donošenju i saopštavanju odluka (čl. 115. do 119), o dostavljanju pismena i razmatranju spisa (čl. 120. do 131), o značenju zakonskih izraza i ostale odredbe (čl. 143. i 146), o pozivu i dovođenju okrivljenog (čl. 183. i 184), o pretresanju (čl. 206. do 210), o privremenom oduzimanju predmeta (čl. 212.** do 215), o ispitivanju okrivljenog (čl. 218. do 224), o saslušanju svedoka (čl. 225. do 237), o uviđaju (čl. 238. do 240), o veštačenju (čl. 241. do 251, 258. i 260), o pripremama za glavni pretres (čl. 279, 281** do 286), o glavnom pretresu (čl. 287. do 296, 298, 303,** 304, 306, 308. do 337 i 339. do 344), o presudi (čl. 345. do 350, 352. i 354. do 358*), o redovnim pravnim lekovima (čl. 361. do 371, 376. do 390. i 394. do 399), o ponavljanju postupka (čl. 400. do 409. i 411), o zahtevu za zaštitu zakonitosti (čl. 419. do 424), o postupku za primenu mera bezbednosti (čl. 500, 501, 503. i 504), i o postupku izdavanja poternica i objave (član 550)**.
 
-###### Član 57 – *Službeni list SFRJ, broj 36/1977
+###### Član 57
 
 <a id="cl57-st1"></a>U smislu ovog zakona:
 
@@ -457,7 +455,7 @@ Glava I.
 
 <a id="cl59-st4"></a>(4) U veću sastavljenom od trojice sudija prvostepeni sudovi odlučuju o žalbama protiv rešenja određenog sudije i drugih rešenja kad je to određeno ovim zakonom, donose odluke van glavnog pretresa i stavljaju predloge u slučajevima predviđenim u zakonu.
 
-###### Član 60 – *Službeni list SRJ, broj 24/1994
+###### Član 60
 
 <a id="cl60-st1"></a>(1) Sudovi u drugom stepenu sude u veću sastavljenom od dvojice sudija, od kojih je jedan predsednik veća, i jednog sudije-porotnika.
 
@@ -600,9 +598,7 @@ Glava I.
 
 <a id="cl82-st1"></a>Ako okrivljeno pravno lice, odnosno predstavništvo * okrivljenog stranog pravnog lica na poziv suda koji vodi postupak (član 80. stav 3. i član 81. stav 2) ne odredi predstavnika, rešenjem tog suda kazniće se pravno lice novčanom kaznom do 10.000*** dinara**. Ako i posle te kazne ne bude određen predstavnik, za svako dalje nepostupanje po nalogu suda pravno lice će se kazniti i novčanom kaznom do 20.000*** dinara**.
 
-##### *Službeni list SFRJ, broj 14/1985
-
-###### Član 83 – **Službeni list SRJ, broj 24/1994
+###### Član 83
 
 <a id="cl83-st1"></a>Ako uredno pozvani predstavnik okrivljenog pravnog lica neopravdano izostane, sud koji vodi postupak može narediti da se on prinudno dovede.
 
@@ -722,9 +718,7 @@ Glava I.
 
 <a id="cl97-st3"></a>(3) Ako javni tužilac ili njegov zamenik narušava red, sudija će o tome obavestiti nadležnog javnog tužioca.
 
-##### (4) Brisan je (vidi član 39. Zakona – 14/1985-601)
-
-###### Član 98 – *Službeni list SRJ, broj 24/1994
+###### Član 98 – (4) Brisan je (vidi član 39. Zakona – 14/1985-601)
 
 <a id="cl98-st1"></a>(1) Predmeti koji se po ovom zakonu ili po propisu o privrednom prestupu imaju oduzeti ili koji mogu poslužiti kao dokaz u postupku za privredne prestupe, privremeno će se oduzeti i predati na čuvanje sudu ili će se na drugi način odrediti njihovo čuvanje.
 
@@ -734,7 +728,7 @@ Glava I.
 
 <a id="cl98-st4"></a>(4) Ovlašćeni organ inspekcije može oduzeti predmete navedene u stavu 1. ovog člana kad postupa po čl. 87. i 88. ovog zakona ili kad izvršava nalog suda.
 
-###### Član 98a – *Službeni list SRJ, broj 24/1994
+###### Član 98a
 
 <a id="cl98a-st1"></a>O žalbi protiv rešenja o novčanoj kazni iz člana 97. stav 1. i člana 98. stav 3. ovog zakona odlučuje nadležni sud u veću (član 59. stav 4).*
 
@@ -964,7 +958,7 @@ Glava I.
 
 <a id="cl131-st3"></a>(3) Sud iz stava 1. ovog člana rešava o zahtevu za zaštitu zakonitosti i kad je odlukom tog suda povređen i savezni i republički, odnosno pokrajinski propis*. Protiv presude tog suda može se, zbog povrede ovog zakona** ili saveznog propisa o privrednom prestupu, podići zahtev za zaštitu zakonitosti o kome rešava Savezni sud.
 
-###### Član 132 – *Službeni list SFRJ, broj 36/1977
+###### Član 132
 
 <a id="cl132-st1"></a>(1) Zahtev za zaštitu zakonitosti o kome rešava Savezni sud podiže savezni javni tužilac.*
 
@@ -992,13 +986,11 @@ Glava I.
 
 <a id="cl135-st4"></a>(4) U skraćenom postupku ne mogu se izreći zaštitne mere, osim zaštine mere oduzimanja predmeta i ** mere oduzimanja imovinske koristi.**
 
-##### **Službeni list SFRJ, broj 14/1985
-
-###### Član 136 – ***Službeni list SRJ, broj 24/1994
+###### Član 136
 
 <a id="cl136-st1"></a>U skraćenom postupku može se odlučiti i o imovinskopravnom zahtevu, ako zahtev ne prelazi 10.000** dinara*.
 
-###### Član 137 – *Službeni list SRJ, broj 24/1994
+###### Član 137
 
 <a id="cl137-st1"></a>(1) Protiv rešenja o privrednom prestupu donetog u skraćenom postupku ovlašćena lica mogu izjaviti žalbu u roku od osam dana od dana dostavljanja prepisa rešenja.*
 

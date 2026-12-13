@@ -25,7 +25,7 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 - 5) „konzularne takse“ jesu takse koje se plaćaju za spise i radnje diplomatsko-konzularnih predstavništava Republike Srbije*; ***
 - 6) „elektronsko plaćanje” je plaćanje koje se vrši preko sistema elektronske uprave ili korišćenjem drugog elektronskog sistema koji je tehnički i funkcionalno povezan sa sistemom elektronske uprave tako da obezbeđuje elektronsko prikupljanje i evidentiranje podataka o plaćanju u realnom vremenu (u daljem tekstu: „elektronski sistemˮ).***
 
-###### Član 2 – **Službeni glasnik RS, broj 138/2022
+###### Član 2
 
 <a id="cl2-st1"></a>Za spise i radnje u upravnim stvarima, kao i za druge spise i radnje kod organa, plaćaju se takse po odredbama ovog zakona.*
 
@@ -75,7 +75,7 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 
 <a id="cl4-st10"></a>DKP je dužan da o naplaćenoj taksi u gotovom novcu i o izdatim potvrdama iz stava ** 8***. ovog člana vodi evidenciju.**
 
-###### Član 4a – **Službeni glasnik RS, broj 5/2009
+###### Član 4a
 
 <a id="cl4a-st1"></a>Obveznik koji kod DKP podnese zahtev za pokretanje postupka za izdavanje spisa, odnosno za izvršenje radnje, za koje se, po odredbama ovog zakona, plaća konzularna taksa, taksu za spise i radnje uplaćuje u propisanom iznosu, na devizni račun DKP u zemlji u kojoj je zahtev podnet, osim u slučaju iz člana 16. stav 2. ovog zakona.*
 
@@ -129,9 +129,7 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 
 <a id="cl10-st6"></a>Izuzetno od stava 5. ovog člana, u slučaju elektronskog plaćanja takse, dokazom o uplati takse smatra se podatak o izvršenoj uplati takse sadržan u elektronskom sistemu, u koji organ vrši uvid po službenoj dužnosti.****
 
-#### **Službeni glasnik RS, broj 50/2011
-
-###### Član 11 – ***Službeni glasnik RS, broj 94/2024
+###### Član 11
 
 <a id="cl11-st1"></a>Taksa se plaća u propisanom iznosu za zahtev i za spise i radnje koje se u vezi sa tim zahtevom donose, odnosno vrše, ako ovim zakonom nije drukčije propisano*.
 
@@ -229,9 +227,7 @@ Usklađeni dinarski iznosi iz Tarife republičkih administrativnih taksi ("Služ
 - 1) spise i radnje koji se odnose na zaštitu prava državljana Republike Srbije u inostranstvu i na zastupanje državljana Republike Srbije povodom mera koje su protivne međunarodnim ugovorima ili načelima međunarodnog prava, odnosno međunarodnim običajima;*
 - 2) vize iz kurtoazije, odnosno za vize koje se izdaju na strane diplomatske pasoše, službene pasoše i pasoše koje izdaju međunarodne organizacije koje priznaje Republika Srbija, pod uslovom uzajamnosti.*
 
-#### *6Službeni glasnik RS, broj 138/2022
-
-###### Član 20 – *7Službeni glasnik RS, broj 92/2023
+###### Član 20
 
 <a id="cl20-st1"></a>Ako je postupak pokrenut na zahtev više obveznika, od kojih su neki oslobođeni plaćanja takse, taksu u tom postupku plaća obveznik koji nije oslobođen plaćanja takse.
 

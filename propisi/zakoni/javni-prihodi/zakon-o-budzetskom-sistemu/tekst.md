@@ -640,12 +640,6 @@ o budžetskom sistemu
 - 1) mišljenje Fiskalnog saveta o nacrtu Fiskalne strategije;
 - 2) mišljenje Narodne banke Srbije o nacrtu Fiskalne strategije.
 
-<a id="cl27d-st4"></a>**Službeni glasnik RS, broj 138/2022
-
-<a id="cl27d-st5"></a>***Službeni glasnik RS, broj 94/2024
-
-<a id="cl27d-st6"></a>****Službeni glasnik RS, broj 80/2026
-
 ###### Član 27đ
 
 ###### Član 27e – Fiskalna pravila
@@ -932,10 +926,6 @@ o budžetskom sistemu
 - 6) način na koji će korisnici u predlogu finansijskog plana iskazati rashode i izdatke;
 - 7) način na koji će korisnici u obrazloženju predloga finansijskog plana iskazati rodnu analizu rashoda i izdataka;
 - 8) način na koji će korisnici u predlogu finansijskog plana iskazati rashode i izdatke koji se odnose na zaštitu i unapređenje životne sredine.
-
-<a id="cl35-st3"></a>**Službeni glasnik RS, broj 103/2015
-
-<a id="cl35-st4"></a>***Službeni glasnik RS, broj 94/2024
 
 ###### Član 36
 
@@ -1238,8 +1228,6 @@ o budžetskom sistemu
 
 <a id="cl54a-st3"></a>Vlada će, na predlog Ministarstva, bliže urediti sadržinu, način pripreme i ocene, kao i praćenje sprovođenja i izveštavanje o realizaciji kapitalnih projekata.
 
-<a id="cl54a-st4"></a>**Službeni glasnik RS, broj 103/2015
-
 ###### Član 55
 
 ###### Član 56 – Upravljanje preuzetim obavezama
@@ -1486,8 +1474,6 @@ o budžetskom sistemu
 <a id="cl70-st4"></a>Rešenje o upotrebi sredstava stalne budžetske rezerve donosi Vlada, na predlog ministra, odnosno nadležni izvršni organ lokalne vlasti, na predlog lokalnog organa uprave nadležnog za finansije.
 
 <a id="cl70-st5"></a>Izveštaj o korišćenju sredstava stalne budžetske rezerve dostavlja se Narodnoj skupštini, odnosno skupštini lokalne vlasti, uz završni račun budžeta.
-
-<a id="cl70-st6"></a>**Službeni glasnik RS, broj 101/2010
 
 ###### Član 70a
 
@@ -1899,7 +1885,7 @@ o budžetskom sistemu
 
 <a id="cl92ž-st4"></a>Fiskalni savet podnosi analize iz stava 1. tačka 2) ovog člana Narodnoj skupštini u roku od 15 dana od datuma pod kojim je Vlada podnela Narodnoj skupštini revidiranu Fiskalnu strategiju, odnosno predlog zakona o budžetu Republike Srbije ili predlog rebalansa.
 
-###### Član 92z – **Službeni glasnik RS, broj 93/2012
+###### Član 92z
 
 <a id="cl92z-st1"></a>Fiskalni savet može u bilo kom trenutku, na svoju inicijativu ili na zahtev, dati savet Vladi o pitanjima koja se odnose na fiskalnu politiku i upravljanje javnim finansijama.
 
@@ -1962,7 +1948,7 @@ o budžetskom sistemu
 
 <a id="cl92lj-st3"></a>Poslove fiskalnog analitičara obavlja lice koje ispunjava opšte uslove za rad u državnim organima, koje je master ekonomije ili diplomirani ekonomista, koje ima položen državni stručni ispit i najmanje tri godine radnog iskustva u oblasti javnih finansija, fiskalne politike, finansijske analize i računovodstva.
 
-###### Član 92m – **Službeni glasnik RS, broj 99/2016
+###### Član 92m
 
 <a id="cl92m-st1"></a>Fiskalni savet može angažovati spoljne stručnjake, radi obavljanja određenih poslova iz svoje nadležnosti.
 
@@ -1998,7 +1984,7 @@ o budžetskom sistemu
 
 <a id="cl92o-st3"></a>Glavni ekonomista ima pravo na naknadu u visini njemu pripadajuće osnovne plate iz stava 1. ovog člana, ukoliko nije u radnom odnosu u Fiskalnom savetu.
 
-###### Član 92p – **Službeni glasnik RS, broj 101/2010
+###### Član 92p
 
 <a id="cl92p-st1"></a>Sekretar Fiskalnog saveta ima pravo na osnovnu platu u visini plate sekretara ministarstva.
 
@@ -2022,7 +2008,7 @@ o budžetskom sistemu
 
 <a id="cl92r-st8"></a>U pogledu drugih primanja i prava fiskalnog analitičara primenjuju se odredbe zakona koje uređuju ova prava za državne službenike i nameštenike, osim ako ovim zakonom nije drukčije propisano.
 
-###### Član 92s – **Službeni glasnik RS, broj 101/2010
+###### Član 92s
 
 <a id="cl92s-st1"></a>Lice koje radi u službi Fiskalnog saveta ima radnopravni položaj državnog službenika na izvršilačkom radnom mestu ili nameštenika, osim ako ovim zakonom nije drukčije propisano.
 
@@ -2253,9 +2239,7 @@ o budžetskom sistemu
 - 11) ukoliko ne uspostavi i ne obezbedi uslove za adekvatno funkcionisanje interne revizije u skladu sa članom 82. stav 2. ovog zakona, a na način propisan podzakonskim aktom iz člana 82. stav 14. ovog zakona;
 - 12) ne dostavi izveštaj o funkcionisanju sistema interne revizije u skladu sa članom 82. stav 14. ovog zakona.
 
-#### *****Službeni glasnik RS, broj 94/2024
-
-###### Član 103a – *6Službeni glasnik RS, broj 80/2026
+###### Član 103a
 
 <a id="cl103a-st1"></a>Novčanom kaznom u iznosu od 100.000 do 2.000.000 dinara kazniće se za prekršaj pravno lice, drugi korisnik javnih sredstava, ukoliko ne otvori podračun iz člana 2. tačka 49) ovog zakona kod Uprave za trezor, ako se nalazi na spisku iz člana 8. ovog zakona i uključen je u sistem konsolidovanog računa trezora.
 
@@ -2337,7 +2321,7 @@ o budžetskom sistemu
 
 <a id="cl112-st2"></a>Odredbe ovog zakona, u delu koji se odnosi na pripremu srednjoročnih planova, primenjuju se u postupku pripreme i donošenja zakona o budžetu Republike Srbije za sva ministarstva za 2011. godinu, a postupnim uvođenjem za ostale korisnike budžetskih sredstava.
 
-###### Član 112a – **Službeni glasnik RS, broj 113/2017
+###### Član 112a
 
 <a id="cl112a-st1"></a>U cilju obezbeđenja kontinuiranog unapređenja programske strukture budžeta i mehanizama koji se odnose na metodološki pristup za usklađivanje kapitalnih izdataka sa procesom izrade budžeta, ministar obrazuje Savet za unapređenje programske strukture budžeta (u daljem tekstu: Savet).
 

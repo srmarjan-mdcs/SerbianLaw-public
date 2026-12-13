@@ -251,5 +251,13 @@ class NapomeneTest(unittest.TestCase):
         self.assertIn({"posle_clana": "1", "tekst": "**Službeni glasnik RS, broj 24/2021"},
                       doc["napomene_redakcije"])
 
+    def test_fusnote_glasnika_na_kraju_clana_su_napomene(self):
+        doc = ing.parse("ZAKON\n„Službeni glasnik RS“, br. 1/2020\nČlan 1.\nPrvi stav.*\nDrugi stav.**\n"
+                        "**Službeni glasnik RS, broj 24/2021\n***Službeni glasnik RS, broj 5/2023\n"
+                        "Član 2.\nTreći stav.\n")
+        self.assertEqual([s["tekst"] for s in doc["clanovi"][0]["stavovi"]], ["Prvi stav.*", "Drugi stav.**"])
+        self.assertEqual([n["tekst"] for n in doc["napomene_redakcije"] if n["posle_clana"] == "1"],
+                         ["**Službeni glasnik RS, broj 24/2021", "***Službeni glasnik RS, broj 5/2023"])
+
 if __name__ == "__main__":
     unittest.main()

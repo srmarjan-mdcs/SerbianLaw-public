@@ -144,15 +144,20 @@ def vrati(bookmark: str | None, worker_verzija: str | None, worker_promenjen: bo
             print("  Worker: prethodna verzija nije poznata; ručno: npx wrangler rollback")
 
 
+def procitaj_json(url: str) -> dict:
+    # Cloudflare odbija podrazumevani „Python-urllib“ User-Agent sa 403, pa šaljemo svoj
+    zahtev = urllib.request.Request(url, headers={"User-Agent": "serbianlaw-objavi/1.0", "Cache-Control": "no-cache"})
+    with urllib.request.urlopen(zahtev, timeout=30) as o:
+        return json.load(o)
+
+
 def sacekaj_sajt(otisak: str, minuta: int) -> bool:
     korak(f"Provera sajta {ADRESA} (do {minuta} min, Worker kešira stanje)")
     rok = time.time() + minuta * 60
     while time.time() < rok:
         try:
-            with urllib.request.urlopen(f"{ADRESA}/api/v1/stanje", timeout=30) as o:
-                s = json.load(o)
-            with urllib.request.urlopen(f"{ADRESA}/stanje.json", timeout=30) as o:
-                sajt = json.load(o).get("otisak_korpusa")
+            s = procitaj_json(f"{ADRESA}/api/v1/stanje")
+            sajt = procitaj_json(f"{ADRESA}/stanje.json").get("otisak_korpusa")
             print(f"  api: {s.get('otisak_korpusa')}, vektori usklađeni: {s.get('vektori_uskladjeni')}, sajt: {sajt}")
             if s.get("otisak_korpusa") == otisak == sajt and s.get("vektori_uskladjeni"):
                 return True

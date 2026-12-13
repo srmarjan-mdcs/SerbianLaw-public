@@ -132,8 +132,6 @@ o Agenciji za privredne registre
 
 <a id="cl8-st4"></a>Na statut, godišnji program rada, program razvoja, godišnji finansijski plan i godišnji izveštaj o finansijskom poslovanju saglasnost daje Vlada.**
 
-<a id="cl8-st5"></a>**Službeni glasnik RS, broj 99/2011
-
 ###### Član 9
 
 ###### Član 10 – Direktor

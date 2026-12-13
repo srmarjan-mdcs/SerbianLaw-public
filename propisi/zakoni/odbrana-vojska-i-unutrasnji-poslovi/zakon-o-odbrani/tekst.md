@@ -61,7 +61,7 @@ o odbrani
 - 23) multinacionalne operacije su aktivnosti koje se preduzimaju u okviru sistema kolektivne bezbednosti i sistema kolektivne odbrane, u skladu s međunarodnim pravom i potvrđenim međunarodnim ugovorima;
 - 24) standard odbrane Republike Srbije (SORS) je dokument koji se donosi u propisanom postupku za specifične potrebe odbrane i sadrži tehničke specifikacije ili kriterijume kojima se obezbeđuje da materijali, proizvodi, procesi ili usluge odgovaraju nameni i kvalitetu.
 
-###### Član 5 – **Službeni glasnik RS, broj 10/2015
+###### Član 5
 
 <a id="cl5-st1"></a>Odbrana zemlje se ostvaruje:
 
@@ -264,7 +264,7 @@ o odbrani
 
 <a id="cl14-st5"></a>Propisi iz st. 3. i 4. ovog člana objavljuju se u „Službenom vojnom listu”, na način koji propiše ministar odbrane.
 
-###### Član 14a – **Službeni glasnik RS, broj 10/2015
+###### Član 14a
 
 <a id="cl14a-st1"></a>Ministarstvo odbrane ima svoj znak i druga obeležja.
 
@@ -547,7 +547,7 @@ o odbrani
 
 <a id="cl39-st2"></a>U izvršavanju zadataka iz stava 1. ovog člana, policijske i vojne snage su potčinjene starešini Vojske Srbije koga ovlasti predsednik Republike, na zajednički predlog ministra unutrašnjih poslova i ministra odbrane.
 
-###### Član 40 – **Službeni glasnik RS, broj 10/2015
+###### Član 40
 
 <a id="cl40-st1"></a>U slučaju ugrožavanja mira i bezbednosti u svetu, pripadnici Vojske Srbije u skladu sa zakonom i odlukom Narodne skupštine, mogu biti upućeni u multinacionalne operacije van granica Republike Srbije.
 
@@ -721,7 +721,7 @@ o odbrani
 
 <a id="cl62-st3"></a>Ostala privredna društva, druga pravna lica i preduzetnici imaju obavezu da iz svog delokruga, na zahtev Ministarstva odbrane, dostavljaju podatke od značaja za odbranu.
 
-###### Član 63 – **Službeni glasnik RS, broj 10/2015
+###### Član 63
 
 <a id="cl63-st1"></a>Odredbe ovog zakona o materijalnoj obavezi građana odnose se i na obaveze pravnih lica i preduzetnika.
 
@@ -1169,7 +1169,7 @@ o odbrani
 
 <a id="cl108-st2"></a>Kancelarijsko poslovanje u Ministarstvu odbrane i Vojsci Srbije uređuje Vlada.
 
-###### Član 108a – **Službeni glasnik RS, broj 10/2015
+###### Član 108a
 
 <a id="cl108a-st1"></a>Odredbe ovog zakona o pravima, obavezama i odgovornosti zaposlenih u Ministarstvu odbrane jednako se odnose na žene i muškarce.
 

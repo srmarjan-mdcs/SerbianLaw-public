@@ -18,7 +18,7 @@ o organizaciji i nadležnosti državnih organa u postupku za ratne zločine
 - 2) teška kršenja međunarodnog humanitarnog prava izvršena na teritoriji bivše Jugoslavije od 1. januara 1991. godine koja su navedena u Statutu Međunarodnog krivičnog suda za bivšu Jugoslaviju ;
 - 3) krivično delo pomoć učiniocu posle izvršenog krivičnog dela iz člana 333. Krivičnog zakonika, ako je izvršeno u vezi sa krivičnim delima iz tač. 1) i 2) ovog člana.
 
-###### Član 3 – **Službeni glasnik RS, broj 101/2007
+###### Član 3
 
 <a id="cl3-st1"></a>Državni organi Republike Srbije određeni ovim zakonom nadležni su za vođenje postupka za krivična dela iz člana 2. ovog zakona, koja su izvršena na teritoriji bivše Socijalističke Federativne Republike Jugoslavije, bez obzira na državljanstvo učinioca ili žrtve.
 
@@ -142,7 +142,7 @@ o organizaciji i nadležnosti državnih organa u postupku za ratne zločine
 
 <a id="cl14a-st7"></a>Predstavnici Međunarodnog krivičnog suda za bivšu Jugoslaviju imaju pravo da prisustvuju svim fazama krivičnog postupka pred domaćim sudom i da budu obavešteni o njegovom toku.
 
-###### Član 14b – **Službeni glasnik RS, broj 104/2009
+###### Član 14b
 
 <a id="cl14b-st1"></a>Vreme koje je lice provelo u pritvoru u postupku pred Međunarodnim krivičnim sudom za bivšu Jugoslaviju ne uračunava se u trajanje pritvora koji je u postupku pred domaćim sudom određen u skladu sa odredbama Zakonika o krivičnom postupku.
 

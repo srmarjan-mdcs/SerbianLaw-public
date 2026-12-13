@@ -56,8 +56,6 @@ o „Partizanskoj spomenici 1941”
 
 <a id="cl8-st1"></a>Ko neovlašćeno nosi „Partizansku spomenicu 1941”, kazniće se novčanom kaznom do 5.000 dinara ili zatvorom do petnaest dana.*
 
-<a id="cl8-st2"></a>*Službeni list FNRJ, broj 46/1951
-
 ###### Član 9
 
 <a id="cl9-st1"></a>Ovlašćuje se Ministar narodne odbrane da donese bliže odredbe za izvršenje ovog zakona.

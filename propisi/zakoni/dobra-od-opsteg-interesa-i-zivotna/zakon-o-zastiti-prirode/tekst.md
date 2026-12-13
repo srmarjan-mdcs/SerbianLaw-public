@@ -325,12 +325,6 @@ o zaštiti prirode
 
 <a id="cl12-st7"></a>Novčani iznos na ime kompenzacijskih mera uplaćuje se na račun propisan za uplatu javnih prihoda budžeta Republike Srbije .
 
-<a id="cl12-st8"></a>**Službeni glasnik RS, broj 91/2010
-
-<a id="cl12-st9"></a>***Službeni glasnik RS, broj 14/2016
-
-<a id="cl12-st10"></a>****Službeni glasnik RS, broj 71/2021
-
 ###### Član 13 – Otklanjanje štetnih posledica
 
 <a id="cl13-st1"></a>Ako su projekti ili aktivnosti u prirodi izvedene bez utvrđenih uslova zaštite prirode ili suprotno datim uslovima zaštite prirode, zbog čega su nastala oštećenja prirode i zaštićenih prirodnih dobara, nosilac projekta ili aktivnosti odnosno, korisnik prirodnih resursa, dužan je da bez odlaganja i o svom trošku otkloni štetne posledice svog delovanja, po načelima objektivne odgovornosti.
@@ -2112,7 +2106,7 @@ o zaštiti prirode
 - 10) ne obavlja stručne poslove iz okvira svoje delatnosti iz člana 102. stav 1. tač. 8), 13), 16) i 19) ovog zakona;
 - 11) ne pribavi saglasnost nadležnog organa na plan za zaštitu prirodnih dobara za period od tri godine na godišnji plan za zaštitu prirodnih dobara (član 104. stav 2).
 
-###### Član 128 – **Službeni glasnik RS, broj 14/2016
+###### Član 128
 
 <a id="cl128-st1"></a>Novčanom kaznom od 5.000 do 150.000 dinara kazniće se za prekršaj fizičko lice ako ne postupi po nalogu čuvara zaštićenog područja ili ga omete u vršenju njegovih ovlašćenja ili na drugi način postupa protivno pravilima o unutrašnjem redu (član 56. stav 4).
 

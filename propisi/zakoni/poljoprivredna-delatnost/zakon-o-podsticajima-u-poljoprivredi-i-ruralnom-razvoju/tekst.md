@@ -266,7 +266,7 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 
 <a id="cl15-st4"></a>Ministar bliže propisuje uslove, način i obrazac zahteva za ostvarivanje prava na premiju za mleko.
 
-###### Član 16 – **Službeni glasnik RS, broj 35/2023
+###### Član 16
 
 <a id="cl16-st1"></a>Ako korisnik premije za mleko ostvaruje pravo na premiju preko pravnog lica ili preduzetnika, to pravno lice, odnosno preduzetnik dužan je da sredstva ostvarena po tom osnovu isplati korisniku premije za mleko na njegov namenski račun, najkasnije u roku od tri dana od dana uplate tih sredstava.
 
@@ -457,10 +457,6 @@ o podsticajima u poljoprivredi i ruralnom razvoju
 <a id="cl31-st5"></a>Regresi za troškove skladištenja u javnim skladištima isplaćuju se u minimalnom iznosu od 40% od troškova skladištenja.
 
 <a id="cl31-st6"></a>Ministar bliže propisuje uslove, način i obrasce zahteva za ostvarivanje prava na regrese.
-
-<a id="cl31-st7"></a>**Službeni glasnik RS, broj 103/2015
-
-<a id="cl31-st8"></a>***Službeni glasnik RS, broj 94/2024
 
 ###### Član 32
 

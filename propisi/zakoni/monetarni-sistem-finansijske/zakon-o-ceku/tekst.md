@@ -229,7 +229,7 @@ o čeku
 
 <a id="cl25-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se i pojedinac novčanom kaznom od 1% do 5% od čekovnog iznosa, a najmanje* 900 novih dinara**.*
 
-###### Član 26 – *Službeni list SFRJ, broj 52/1973
+###### Član 26
 
 <a id="cl26-st1"></a>Novčanom kaznom od 10% do 20% od nepokrivenog čekovnog iznosa, a najmanje* 15.000 novih dinara**, kazniće se za prekršaj* preduzeće** ili drugo pravno lice:*
 
@@ -242,7 +242,7 @@ o čeku
 
 <a id="cl26-st4"></a>U slučaju iz stava 1. ovog člana trasant je dužan da imaocu čeka naknadi štetu (član 4).*
 
-###### Član 27 – *Službeni list SFRJ, broj 52/1973
+###### Član 27
 
 ###### Član 28 – Prelazne i završne odredbe
 

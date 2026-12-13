@@ -126,9 +126,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl9-st2"></a>Ostvarivanje prava na poresko oslobođenje za primanja iz stava 1. tač. 10), 11), 12), 13), 28) i 30) ovog člana bliže uređuje ministar nadležan za poslove finansija (u daljem tekstu: ministar).
 
-#### *10Službeni glasnik RS, broj 19/2025
-
-###### Član 9a – *11Službeni glasnik RS, broj 6/2026
+###### Član 9a
 
 ###### Član 9b
 
@@ -198,9 +196,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl13-st5"></a>Zaradom, u smislu ovog zakona, smatraju se i primanja u vezi sa radom kod poslodavca koja po osnovu prava iz radnog odnosa lice ostvari po prestanku radnog odnosa.
 
-#### ***Službeni glasnik RS, broj 47/2013
-
-###### Član 14 – ****Službeni glasnik RS, broj 113/2017
+###### Član 14
 
 <a id="cl14-st1"></a>Zaradom, u smislu ovog zakona, smatraju se i primanja u obliku bonova, hartija od vrednosti, osim akcija stečenih u postupku svojinske transformacije, novčanih potvrda, robe, kao i primanja ostvarena činjenjem ili pružanjem pogodnosti, opraštanjem duga, kao i pokrivanjem rashoda obveznika novčanom nadoknadom ili neposrednim plaćanjem.
 
@@ -279,7 +275,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl15b-st2"></a>Fizičkim licima u smislu stava 1. ovog člana smatraju se i rezidenti Republike koji su upućeni u inostranstvo na stručno osposobljavanje i usavršavanje za potrebe poslodavca u smislu zakona kojim se uređuje upućivanje zaposlenih na privremeni rad u inostranstvo.
 
-###### Član 15v – **Službeni glasnik RS, broj 112/2015
+###### Član 15v
 
 <a id="cl15v-st1"></a>Osnovicu poreza na zarade za novonastanjenog obveznika, za zaradu koju ostvaruje po osnovu radnog odnosa na neodređeno vreme sa kvalifikovanim poslodavcem, pri čemu zasniva radni odnos na radnom mestu za koje postoji potreba da lice ima posebno stručno obrazovanje i za kojim postoji potreba koja se ne može lako zadovoljiti na domaćem tržištu rada, čini osnovica iz člana 15a stav 2. ovog zakona umanjena za 70%.
 
@@ -346,9 +342,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl18-st6"></a>Ministar finansija bliže uređuje ostvarivanje prava na poresko oslobođenje iz stava 1. tač. 7), 10) i 11) ovog člana.
 
-#### **Službeni glasnik RS, broj 86/2019
-
-###### Član 18a – ***Službeni glasnik RS, broj 94/2024
+###### Član 18a
 
 <a id="cl18a-st1"></a>Izuzetno od člana 14. ovog zakona, ne plaća se porez na zarade na primanja zaposlenog po osnovu pogodnosti za čije pružanje, u cilju stvaranja uslova za rekreaciju zaposlenih na radnom mestu, poslodavac ima izdatke za izgradnju prostorija i/ili nabavku opreme za rekreaciju, po osnovu naknade troškova kolektivne rekreacije zaposlenih, odnosno organizovanja sportskih događaja i aktivnosti zaposlenih koje se sprovode u cilju poboljšanja zdravlja zaposlenih i/ili izgradnji boljih odnosa između samih zaposlenih, odnosno zaposlenih i poslodavca.
 
@@ -376,9 +370,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl20-st2"></a>Izuzetno od stava 1. ovog člana, obaveze plaćanja poreza na zarade ostvarene po osnovu radnog angažovanja u Organizaciji ujedinjenih nacija i njenim specijalizovanim agencijama, oslobođena su fizička lica koja su državljani ili rezidenti Republike.
 
-#### **Službeni glasnik RS, broj 135/2004
-
-###### Član 21 – ***Službeni glasnik RS, broj 62/2006
+###### Član 21
 
 <a id="cl21-st1"></a>Ne plaća se porez na zarade osoba sa invaliditetom zaposlenih u preduzeću za radno osposobljavanje i zapošljavanje osoba sa invaliditetom.
 
@@ -427,9 +419,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl21v-st13"></a>Obrazac iz stava 8. ovog člana i njegovu sadržinu propisuje ministar.
 
-#### *****Službeni glasnik RS, broj 109/2025
-
-###### Član 21g – *6Službeni glasnik RS, broj 80/2026
+###### Član 21g
 
 <a id="cl21g-st1"></a>Poslodavac koji na neodređeno vreme zaposli lice sa invaliditetom u skladu sa zakonom koji uređuje sprečavanje diskriminacije lica sa invaliditetom, za koje odgovarajućom pravno-medicinski validnom dokumentacijom dokaže invalidnost, oslobađa se obaveze plaćanja obračunatog i obustavljenog poreza iz zarade tog lica, za period od tri godine od dana zasnivanja radnog odnosa, u skladu sa propisima o kontroli državne pomoći.
 
@@ -443,9 +433,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl21g-st6"></a>Način i postupak primene odredaba ovog člana bliže uređuje ministar.
 
-#### **Službeni glasnik RS, broj 50/2011
-
-###### Član 21d – ***Službeni glasnik RS, broj 47/2013
+###### Član 21d
 
 <a id="cl21d-st1"></a>Poslodavac – pravno lice koje se, u smislu zakona kojim se uređuje računovodstvo, razvrstava u mikro i mala pravna lica, kao i preduzetnik, preduzetnik paušalac ili preduzetnik poljoprivrednik, koji zasnuje radni odnos sa najmanje dva nova lica, ima pravo na povraćaj 75% plaćenog poreza na zaradu za novozaposleno lice, isplaćenu zaključno sa 31. decembrom 2028. godine.
 
@@ -473,9 +461,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl21d-st13"></a>Obrazac iz stava 8. ovog člana i njegovu sadržinu propisuje ministar.
 
-#### ***Službeni glasnik RS, broj 86/2019
-
-###### Član 21đ – ****Službeni glasnik RS, broj 109/2025
+###### Član 21đ
 
 <a id="cl21đ-st1"></a>Poslodavac – novoosnovano privredno društvo, novoosnovani preduzetnik i novoosnovani preduzetnik poljoprivrednik, koji je upisan u registar nadležnog organa, odnosno organizacije, može da ostvari pravo na oslobođenje od plaćanja poreza po osnovu zarade osnivača koji su zaposleni u tom privrednom društvu, odnosno po osnovu lične zarade preduzetnika i preduzetnika poljoprivrednika.
 
@@ -568,7 +554,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl21ž-st21"></a>Poslodavcem u smislu st. 1. i 3. ovog člana smatra se pravno lice, preduzetnik, preduzetnik paušalac, preduzetnik poljoprivrednik, predstavništvo, ogranak stranog pravnog lica i fizičko lice.
 
-###### Član 21z – **Službeni glasnik RS, broj 153/2020
+###### Član 21z
 
 <a id="cl21z-st1"></a>Poslodavac koji zasnuje radni odnos sa novozaposlenim licem, oslobađa se obaveze plaćanja 70% obračunatog i obustavljenog poreza iz zarade novozaposlenog lica, za zaradu isplaćenu zaključno sa 31. decembrom 2024. godine.
 
@@ -658,7 +644,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl35-st2"></a>Način na koji obveznici iz člana 32. ovog zakona, osim preduzetnika paušalaca, u poreskom bilansu iskazuju transferne cene bliže uređuje ministar.
 
-###### Član 35a – **Službeni glasnik RS, broj 113/2017
+###### Član 35a
 
 <a id="cl35a-st1"></a>Amortizacija stalnih sredstava iskazanih u poslovnim knjigama priznaje se kao rashod u iznosu i na način utvrđen zakonom kojim se uređuje porez na dobit pravnih lica i podzakonskim aktom donetim na osnovu tog zakona.
 
@@ -726,7 +712,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl40-st6"></a>Delatnosti iz st. 2. i 3. ovog člana opredeljuju se u skladu sa propisima kojima se uređuje klasifikacija delatnosti.
 
-###### Član 41 – **Službeni glasnik RS, broj 113/2017
+###### Član 41
 
 <a id="cl41-st1"></a>Ako su ispunjeni uslovi iz člana 40. ovog zakona, preduzetnici paušalci se, radi utvrđivanja visine paušalnog prihoda kao osnovice poreza na prihode od samostalne delatnosti, razvrstavaju u grupe i to tako da jednu grupu čine svi preduzetnici paušalci koji obavljaju istu pretežnu delatnost.
 
@@ -956,9 +942,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl61-st3"></a>Dividendom iz stava 1. tačka 2) ovog člana smatra se i preostala neto vrednost imovine otvorenog investicionog fonda, odnosno alternativnog investicionog fonda koji nema svojstvo pravnog lica, koja se nakon raspuštanja tog investicionog fonda raspodeljuje članovima srazmerno njihovim investicionim jedinicama, a koja je iznad dokumentovane nabavne vrednosti tih investicionih jedinica.
 
-#### **Službeni glasnik RS, broj 112/2015
-
-###### Član 61a – ***Službeni glasnik RS, broj 113/2017
+###### Član 61a
 
 <a id="cl61a-st1"></a>Prihod od dividende umanjuje se, pre utvrđivanja poreske osnovice, za iznos godišnje rate prodajne cene po osnovu kupovine društvenog i državnog kapitala, odnosno imovine javnom aukcijom, u smislu propisa kojima se uređuju uslovi i postupak promene vlasništva društvenog, odnosno državnog kapitala, uplaćene pre isplate dividende, a najviše do iznosa isplaćene dividende.
 
@@ -1045,9 +1029,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl72-st4"></a>Obveznik poreza na kapitalni dobitak je svako fizičko lice, uključujući i preduzetnika, koje je izvršilo prenos prava, udela i hartija od vrednosti iz stava 1. ovog člana.
 
-#### ***Službeni glasnik RS, broj 113/2017
-
-###### Član 72a – ****Službeni glasnik RS, broj 153/2020
+###### Član 72a
 
 <a id="cl72a-st1"></a>Kapitalnim dobitkom, odnosno gubitkom u smislu ovog zakona ne smatra se razlika nastala prenosom prava, udela ili hartija od vrednosti, kada:
 
@@ -1064,9 +1046,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl72a-st4"></a>Promena nominalne vrednosti prava, odnosno udela iz stava 1. tačka 5) ovog člana ne smatra se promenom procenta prava, odnosno učešća u kapitalu iz stava 2. ovog člana.
 
-#### *****Službeni glasnik RS, broj 153/2020
-
-###### Član 72b – *6Službeni glasnik RS, broj 118/2021
+###### Član 72b
 
 <a id="cl72b-st1"></a>Prenos računa iz postojećeg u drugi dobrovoljni penzijski fond, koji izvrši fond po nalogu i za račun člana dobrovoljnog penzijskog fonda, u skladu sa zakonom koji uređuje dobrovoljne penzijske fondove i penzijske planove, ne smatra se kapitalnim dobitkom.
 
@@ -1116,9 +1096,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl74-st17"></a>Za hartije od vrednosti kojima se trguje na tržištu kapitala čija je nabavna cena utvrđena kao najniža zabeležena cena iz stava 5, odnosno stava 6. ovog člana, nabavna cena revalorizuje se od narednog dana od dana kad je zabeležena najniža cena po kojoj se trgovalo do dana prenosa.
 
-#### ***Službeni glasnik RS, broj 86/2019
-
-###### Član 75 – ****Službeni glasnik RS, broj 153/2020
+###### Član 75
 
 <a id="cl75-st1"></a>Ako je pravo, udeo ili hartiju od vrednosti obveznik stekao poklonom ili nasleđem, nabavnom cenom iz člana 74. stav 1. ovog zakona smatra se cena po kojoj je poklonodavac, odnosno ostavilac stekao to pravo, udeo ili hartiju od vrednosti, a ako ne može da se utvrdi ta cena onda njihova tržišna vrednost u momentu sticanja tog prava, udela ili hartije od vrednosti od strane poklonodavca, odnosno ostavioca, utvrđena od strane nadležnog poreskog organa.
 
@@ -1158,7 +1136,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl79-st3"></a>Ministar bliže uređuje kriterijume za ostvarivanje prava na poresko oslobođenje iz stava 1. ovog člana.
 
-###### Član 79a – **Službeni glasnik RS, broj 47/2013
+###### Član 79a
 
 <a id="cl79a-st1"></a>Obveznik koji novčana sredstva ostvarena prodajom digitalne imovine u roku od 90 dana od dana prodaje uloži u osnovni kapital privrednog društva rezidenta Republike u skladu sa zakonom kojim se uređuje porez na dobit pravnih lica, odnosno u kapital investicionog fonda osnovanog u skladu sa zakonima kojima se uređuju investicioni fondovi, a čiji se centar poslovnih i investicionih aktivnosti nalazi na teritoriji Republike, oslobađa se 50% poreza na kapitalni dobitak.
 
@@ -1499,9 +1477,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl95-st10"></a>Oblik i sadržaj izveštaja iz stava 9. ovog člana propisuje ministar.
 
-#### *7Službeni glasnik RS, broj 94/2024
-
-###### Član 95a – *8Službeni glasnik RS, broj 109/2025
+###### Član 95a
 
 <a id="cl95a-st1"></a>Obveznik po osnovu prihoda od pružanja ugostiteljskih usluga iz člana 84b koji u toku godine počne da pruža ugostiteljske usluge dužan je da podnese poresku prijavu u roku od 15 dana od dana pravnosnažnosti rešenja kojim se objekat domaće radinosti i seoskog turizma razvrstava u odgovarajuću kategoriju u skladu sa zakonom kojim se uređuje ugostiteljstvo.
 
@@ -1548,7 +1524,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl99-st3"></a>Po osnovu prihoda lica iz člana 100a stav 5. ovog zakona obavezu obračunavanja i plaćanja poreza po odbitku ima domaće pravno lice, kao i deo pravnog lica odnosno poslovna jedinica nerezidentnog pravnog lica iz stava 2. ovog člana, u momentu kada poslodavcu iz druge države isplati iznos za naknadu troškova za rad samo u slučaju kada se porez prethodno ne plati samooporezivanjem saglasno članu 100a stav 5. ovog zakona, bez obzira na to da li je istekao rok iz člana 95. stav 6. i člana 114. stav 1. ovog zakona.
 
-###### Član 100 – **Službeni glasnik RS, broj 153/2020
+###### Član 100
 
 <a id="cl100-st1"></a>Po rešenju nadležnog poreskog organa utvrđuje se i plaća porez na:
 
@@ -1556,9 +1532,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 2) kapitalni dobitak;
 - 2a) prihod po osnovu pružanja ugostiteljskih usluga u skladu sa zakonima kojima se uređuju turizam i ugostiteljstvo.
 
-#### 3) brisana je (vidi član 21. Zakona - 138/2022-281)
-
-###### Član 100a – **Službeni glasnik RS, broj 95/2018
+###### Član 100a – 3) brisana je (vidi član 21. Zakona - 138/2022-281)
 
 <a id="cl100a-st1"></a>Samooporezivanjem utvrđuju se i plaćaju porezi na:
 
@@ -1594,7 +1568,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl101-st1"></a>Porez po odbitku iz člana 99. ovog zakona, za svakog obveznika i za svaki pojedinačno isplaćeni prihod, isplatilac obračunava, obustavlja i uplaćuje na propisani jedinstveni uplatni račun u momentu isplate prihoda, u skladu sa propisima koji važe na dan isplate prihoda, osim ako ovim zakonom nije drukčije propisano.
 
-###### Član 101a – **Službeni glasnik RS, broj 108/2013
+###### Član 101a
 
 ###### Član 102
 
@@ -1608,7 +1582,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl104-st1"></a>Preduzetnik koji vodi poslovne knjige obračunava i naplaćuje porez po odbitku na prihode koje ostvaruje pravno lice u skladu sa zakonom kojim se uređuje porez na dobit pravnih lica.
 
-###### Član 105 – **Službeni glasnik RS, broj 50/2011
+###### Član 105
 
 ###### Član 106
 
@@ -1632,9 +1606,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl107a-st6"></a>Ako nerezidentni obveznik naknadno dostavi nadležnom poreskom organu potvrdu iz stava 2. ovog člana, razlika između iznosa plaćenog poreza iz stava 5. ovog člana i iznosa poreza za koji bi postojala obaveza plaćanja da je obveznik u momentu isplate prihoda raspolagao potvrdom iz stava 2. ovog člana, smatra se više plaćenim porezom.
 
-#### **Službeni glasnik RS, broj 62/2006
-
-###### Član 108 – ***Službeni glasnik RS, broj 18/2010
+###### Član 108
 
 ###### Član 108a – Registar isplatilaca prihoda interpretatorima
 
@@ -1663,10 +1635,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl108a-st10"></a>Žalba protiv rešenja iz stava 9. ovog člana nije dopuštena.
 
 <a id="cl108a-st11"></a>Sadržinu prijave iz stava 3. ovog člana i obaveštenja iz stava 8. ovog člana bliže uređuje ministar.
-
-<a id="cl108a-st12"></a>**Službeni glasnik RS, broj 62/2006
-
-<a id="cl108a-st13"></a>***Službeni glasnik RS, broj 47/2013
 
 ###### Član 108b
 
@@ -1697,14 +1665,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl109-st11"></a>U slučaju kada u toku godine dođe do promene elemenata koji su od značaja za visinu poreske obaveze, poreski organ rešenjem utvrđuje novu poresku obavezu koja se plaća počev za naredni kvartal u odnosu na kvartal u kome je došlo do promene elemenata od značaja za visinu poreske obaveze.
 
 <a id="cl109-st12"></a>U slučaju kada u toku godine prestane da pruža ugostiteljske usluge, obveznik je dužan da izvrši poresku obavezu zaključno za kvartal u kome je prestao da pruža usluge.
-
-<a id="cl109-st13"></a>**Službeni glasnik RS, broj 112/2015
-
-<a id="cl109-st14"></a>***Službeni glasnik RS, broj 95/2018
-
-<a id="cl109-st15"></a>****Službeni glasnik RS, broj 153/2020
-
-<a id="cl109-st16"></a>*****Službeni glasnik RS, broj 118/2021
 
 ###### Član 110
 

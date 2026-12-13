@@ -681,7 +681,7 @@ o komunalnim delatnostima
 
 #### XA DAN KOMUNALNIH DELATNOSTI
 
-###### Član 43a – *Službeni 94/2024
+###### Član 43a
 
 <a id="cl43a-st1"></a>Dan komunalnih delatnosti u Republici Srbiji obeležava se prve subote u septembru mesecu.
 

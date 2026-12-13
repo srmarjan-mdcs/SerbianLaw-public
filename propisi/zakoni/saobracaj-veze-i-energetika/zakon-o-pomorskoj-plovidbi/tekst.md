@@ -282,7 +282,7 @@ o pomorskoj plovidbi
 
 <a id="cl17-st6"></a>Vlada propisuje način postepenog isključivanja iz plovidbe tankera bez dvostruke oplate i uvođenja u plovidbu tankera sa dvostrukom oplatom ili drugim ekvivalentnim zahtevima za gradnju u skladu sa MARPOL Konvencijom i zabranu prevoza teških oblika ulja tankerima sa jednostrukom oplatom.
 
-###### Član 18 – **Službeni glasnik RS, broj 18/2015
+###### Član 18
 
 <a id="cl18-st1"></a>Sposobnost broda za plovidbu prema odredbama člana 17. stav 1. ovog zakona, utvrđuje priznata organizacija vršenjem tehničkog nadzora i dokazuje izdavanjem odgovarajućih brodskih isprava i knjiga u skladu sa odredbama Tehničkih pravila za statutarnu sertifikaciju pomorskih brodova (u daljem tekstu: Tehnička pravila).
 

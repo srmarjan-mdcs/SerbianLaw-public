@@ -532,7 +532,7 @@ o kulturi
 
 <a id="cl35-st16"></a>U slučaju prenošenja osnivačkih prava na nacionalni savet nacionalne manjine u skladu sa članom 24. stav 3. ovog zakona, aktom o prenošenju osnivačkih prava utvrđuje se način učešća nacionalnog saveta u postupku imenovanja direktora.
 
-###### Član 36 – **Službeni glasnik RS, broj 6/2020
+###### Član 36
 
 <a id="cl36-st1"></a>Kandidati za direktore ustanova moraju imati visoko obrazovanje i najmanje pet godina radnog iskustva u kulturi. Ostali uslovi za izbor kandidata za direktora ustanove utvrđuju se statutom ustanove.
 
@@ -798,7 +798,7 @@ o kulturi
 
 <a id="cl56-st7"></a>Rešenje iz stava 1. ovog člana objavljuje se u „Službenom glasniku Republike Srbije”.
 
-###### Član 57 – **Službeni glasnik RS, broj 30/2016
+###### Član 57
 
 <a id="cl57-st1"></a>Udruženje u kulturi koje je, u skladu sa ovim zakonom, steklo status reprezentativnog udruženja u kulturi, u naziv udruženja unosi i oznaku: „reprezentativno udruženje u kulturi”.
 

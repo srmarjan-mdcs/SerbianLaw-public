@@ -376,10 +376,6 @@ o planiranju i izgradnji
 
 <a id="cl8đ-st10"></a>Ministar nadležan za poslove građevinarstva bliže utvrđuje sadržaj izvoda iz projekta .
 
-<a id="cl8đ-st11"></a>**Službeni glasnik RS, broj 83/2018
-
-<a id="cl8đ-st12"></a>***Službeni glasnik RS, broj 9/2020
-
 ###### Član 9
 
 <a id="cl9-st1"></a>II. PROSTORNO I URBANISTIČKO PLANIRANJE
@@ -634,7 +630,7 @@ o planiranju i izgradnji
 
 <a id="cl25-st6"></a>Izuzetno, sprovođenje plana generalne regulacije može se predvideti kroz izradu plana detaljne regulacije i u slučaju kada se utvrdi da je za određeno područje, zbog specifičnosti, neophodna razrada planskog rešenja plana generalne regulacije, iako je data njegova neposredna primena, a u skladu sa opštim pravilima uređenja i građenja koja su sadržana u planu generalne regulacije.
 
-###### Član 26 – **Službeni glasnik RS, broj 83/2018
+###### Član 26
 
 <a id="cl26-st1"></a>Plan generalne regulacije sadrži naročito:
 
@@ -667,7 +663,7 @@ o planiranju i izgradnji
 
 <a id="cl27-st6"></a>Odlukom o izradi planskog dokumenta iz stava 1. ovog člana može se utvrditi period zabrane izgradnje u obuhvatu tog planskog dokumenta, a najduže 12 meseci od dana donošenja te odluke. Ako u propisanom roku plan detaljne regulacije ne bude usvojen, lokacijski uslovi izdaće se u skladu sa članom 57. stav 5. ovog zakona.
 
-###### Član 28 – **Službeni glasnik RS, broj 132/2014
+###### Član 28
 
 <a id="cl28-st1"></a>Plan detaljne regulacije sadrži naročito:
 
@@ -912,7 +908,7 @@ o planiranju i izgradnji
 
 <a id="cl43-st8"></a>Svi planski dokumenti, evidentirani u nacionalnom informacionom sistemu planskih dokumenata, javno su dostupni u elektronskom obliku na internetu bez naknade, osim posebnog priloga koji se odnosi na posebne mere uređenja i pripreme teritorije za potrebe odbrane zemlje.
 
-###### Član 44 – **Službeni glasnik RS, broj 9/2020
+###### Član 44
 
 ###### Član 45
 
@@ -1159,12 +1155,6 @@ o planiranju i izgradnji
 
 <a id="cl53a-st9"></a>Ukoliko se objekti privredno-industrijskog kompleksa iz stava 8. ovog člana nalaze u zaštitnom pojasu linijskih infrastrukturnih objekata, za građenje solarne elektrane do 1 MW pribavljaju se uslovi upravljača linijske infrastrukture.
 
-<a id="cl53a-st10"></a>**Službeni glasnik RS, broj 83/2018
-
-<a id="cl53a-st11"></a>***Službeni glasnik RS, broj 91/2025
-
-<a id="cl53a-st12"></a>****Službeni glasnik RS, broj 80/2026
-
 ###### Član 54
 
 <a id="cl54-st1"></a>Ako planski dokument, odnosno separat, ne sadrži mogućnosti, ograničenja i uslove za izgradnju objekata, odnosno sve uslove za priključenje na komunalnu, saobraćajnu i ostalu infrastrukturu, nadležni organ te uslove pribavlja po službenoj dužnosti, o trošku podnosioca zahteva uz naknadu stvarnih troškova izdavanja. Imaoci javnih ovlašćenja dužni su da te uslove po zahtevu nadležnog organa dostave u roku od 15 dana od dana prijema zahteva.
@@ -1184,9 +1174,7 @@ o planiranju i izgradnji
 
 <a id="cl55-st2"></a>Izuzetno od stava 1. tačka 1) ovog člana, za linijske infrastrukturne objekte ne dostavljaju se podaci o površini katastarske parcele.
 
-##### **Službeni glasnik RS, broj 83/2018
-
-###### Član 56 – ***Službeni glasnik RS, broj 9/2020
+###### Član 56
 
 <a id="cl56-st1"></a>Nadležni organ je dužan da u roku od pet radnih dana od dana pribavljanja svih potrebnih uslova i drugih podataka od imaoca javnih ovlašćenja izda lokacijske uslove.
 
@@ -1204,7 +1192,7 @@ o planiranju i izgradnji
 
 <a id="cl56-st8"></a>Lokacijski uslovi se ne mogu osporavati nakon pravnosnažnosti građevinske dozvole izdate na osnovu tih lokacijskih uslova, odnosno nakon prijave radova u slučaju kada je građevinska dozvola izdata na osnovu izjave investitora iz člana 69. ovog zakona.
 
-###### Član 57 – **Službeni glasnik RS, broj 83/2018
+###### Član 57
 
 <a id="cl57-st1"></a>Lokacijski uslovi se izdaju na osnovu prostornog plana područja posebne namene i prostornog plana jedinice lokalne samouprave, za delove teritorije u obuhvatu plana za koje nije predviđena izrada urbanističkog plana.
 
@@ -1270,9 +1258,7 @@ o planiranju i izgradnji
 
 <a id="cl60-st7"></a>Komisija za planove jedinice lokalne samouprave, odnosno grada, donosi zaključak o mogućnosti izrade urbanističkog projekta kojim se planira visinsko ujednačavanje venaca ili slemena objekata izgrađenih u bloku, u neposrednoj blizini zone intervencije predmetnog bloka, do maksimalno predviđene visine objekta izgrađenog u skladu sa ovim zakonom u tom bloku, pre početka izrade urbanističkog projekta, uz izvod iz planskog dokumenta i prikaza šireg okruženja lokacije.
 
-##### **Službeni glasnik RS, broj 83/2018
-
-###### Član 61 – ***Službeni glasnik RS, broj 9/2020
+###### Član 61
 
 <a id="cl61-st1"></a>Urbanistički projekat se izrađuje za jednu ili više katastarskih parcela na overenom katastarsko-topografskom planu.
 
@@ -1306,7 +1292,7 @@ o planiranju i izgradnji
 
 <a id="cl63-st9"></a>Organ koji je potvrdio urbanistički projekat dužan je da u roku od pet dana od dana potvrđivanja projekta, taj projekat objavi na svojoj internet stranici.
 
-###### Član 63a – **Službeni glasnik RS, broj 83/2018
+###### Član 63a
 
 <a id="cl63a-st1"></a>Urbanistički projekat koji se izrađuje za izgradnju objekata za koje građevinsku dozvolu izdaje ministarstvo nadležno za poslove građevinarstva, odnosno nadležni organ autonomne pokrajine, potvrđuje ministarstvo nadležno za poslove urbanizma, odnosno organ autonomne pokrajine nadležan za poslove urbanizma.
 
@@ -1504,14 +1490,6 @@ o planiranju i izgradnji
 
 <a id="cl70-st24"></a>Pravo trajnog korišćenja parking mesta u otvorenom stambenom bloku i stambenom kompleksu, koje je investitor preneo pravnim poslom trećem licu, može se dalje prometovati i raspolagati u obimu stečenih prava. Ovim pravnim poslom ne stiču se uslovi za upis svojinskih prava u evidenciju nepokretnosti i pravima na njima, ali se pravni posao kojim se prenosi to pravo može upisati kao zabeležba u evidenciju nepokretnosti i pravima na njima.
 
-<a id="cl70-st25"></a>**Službeni glasnik RS, broj 31/2019
-
-<a id="cl70-st26"></a>***Službeni glasnik RS, broj 9/2020
-
-<a id="cl70-st27"></a>****Službeni glasnik RS, broj 62/2023
-
-<a id="cl70-st28"></a>*****Službeni glasnik RS, broj 91/2025
-
 ### IV. GRAĐEVINSKO ZEMLJIŠTE
 
 #### 1. Pojam građevinskog zemljišta
@@ -1601,7 +1579,7 @@ o planiranju i izgradnji
 
 <a id="cl88-st19"></a>Šuma, odnosno šumska površina oštećena ili uništena požarom obnavlja se u skladu sa propisima kojima se uređuju šume i šumsko zemljište.
 
-###### Član 89 – **Službeni glasnik RS, broj 62/2023
+###### Član 89
 
 ###### Član 90 – 4.3. Izgrađeno i neizgrađeno građevinsko zemljište
 
@@ -1722,9 +1700,7 @@ o planiranju i izgradnji
 
 <a id="cl97-st16"></a>Po zahtevu jedinice lokalne samouprave, u cilju realizacije projekta od značaja za lokalni ekonomski razvoj, Vlada Republike Srbije može odobriti visinu doprinosa u drugačijem iznosu od iznosa predviđenog stavom 2. ovog člana.
 
-##### ***Službeni glasnik RS, broj 83/2018
-
-###### Član 98 – ****Službeni glasnik RS, broj 9/2020
+###### Član 98
 
 <a id="cl98-st1"></a>Iznos, način plaćanja doprinosa za uređivanje građevinskog zemljišta i sredstvo obezbeđenja u slučaju plaćanja na rate su sastavni deo rešenja o građevinskoj dozvoli.
 
@@ -2115,8 +2091,6 @@ o planiranju i izgradnji
 
 <a id="cl118a-st5"></a>Elaborat o zaštiti od požara izrađuje lice sa odgovarajućom licencom izdatom u skladu sa propisima kojima se uređuje zaštita od požara.
 
-<a id="cl118a-st6"></a>**Službeni glasnik RS, broj 83/2018
-
 ###### Član 123 – 1.7. Projekat za izvođenje
 
 <a id="cl123-st1"></a>Projekat za izvođenje izrađuje se za potrebe građenja objekata i izvođenja radova, ako je to propisano podzakonskim aktom kojim se bliže uređuje sadržina tehničke dokumentacije.
@@ -2423,9 +2397,7 @@ o planiranju i izgradnji
 
 <a id="cl135-st19"></a>Za objekte za koje građevinsku dozvolu izdaje ministarstvo, odnosno nadležni organ autonomne pokrajine pre izdavanja građevinske dozvole, potrebno je pribaviti izveštaj revizione komisije.
 
-##### ***Službeni glasnik RS, broj 31/2019
-
-###### Član 135a – ****Službeni glasnik RS, broj 62/2023
+###### Član 135a
 
 <a id="cl135a-st1"></a>Građevinska dozvola se izdaje na ime investitora i finansijera ako je uz zahtev za izdavanje priložen ugovor između investitora i finansijera, overen u skladu sa zakonom koji uređuje overu potpisa, u kome se investitor saglasio da nosilac prava i obaveze iz građevinske dozvole bude i finansijer.
 
@@ -2456,7 +2428,7 @@ o planiranju i izgradnji
 
 <a id="cl136-st5"></a>Na rešenje iz stava 3. ovog člana, koje donosi nadležno ministarstvo, odnosno nadležni organ autonomne pokrajine, ne može se izjaviti žalba, ali se tužbom može pokrenuti upravni spor.
 
-###### Član 137 – **Službeni glasnik RS, broj 83/2018
+###### Član 137
 
 <a id="cl137-st1"></a>Građevinska dozvola izdaje se za ceo objekat, odnosno za deo objekta, ako taj deo predstavlja tehničku i funkcionalnu celinu; odnosno za više katastarskih parcela ili delova katastarskih parcela za izgradnju linijskih infrastrukturnih objekata.
 
@@ -2616,7 +2588,7 @@ o planiranju i izgradnji
 
 <a id="cl145-st11"></a>Na rok važenja, izmenu i dostavljanje rešenja iz ovog člana, shodno se primenjuju odredbe o roku važenja, izmeni i dostavljanju rešenja o građevinskoj dozvoli. Za objekte za koje investitor odluči da ne pribavi upotrebnu dozvolu, uz prijavu radova obavezno se navodi i rok završetka objekta, odnosno izvođenja radova.
 
-###### Član 146 – **Službeni glasnik RS, broj 91/2025
+###### Član 146
 
 <a id="cl146-st1"></a>Postavljanje i uklanjanje manjih montažnih objekata privremenog karaktera na javnim i drugim površinama, balon hala sportske namene, nadstrešnica za sklanjanje ljudi u javnom prevozu, objekata za deponovanje i separaciju rečnih agregata i plovila na vodnom zemljištu, obezbeđuje i uređuje jedinica lokalne samouprave.
 
@@ -2797,7 +2769,7 @@ o planiranju i izgradnji
 
 <a id="cl153-st7"></a>Stručni nadzor za izgradnju objekata čiji je investitor pravno lice koje obavlja delatnost od opšteg interesa, a koji služi za obavljanje delatnosti tog pravnog lica, može da vrši i lice koje ispunjava uslove iz stava 3. ovog člana i koje je zaposleno kod tog pravnog lica, bez posedovanja rešenja o ispunjenosti uslova za izradu tehničke dokumentacije iz člana 126. ovog zakona ili izvođenje radova iz člana 150. ovog zakona.
 
-###### Član 153a – **Službeni glasnik RS, broj 62/2023
+###### Član 153a
 
 <a id="cl153a-st1"></a>Ministar nadležan za poslove građevinarstva propisaće na koje objekte se ne primenjuju odredbe ovog zakona o izvođaču radova, odgovornom izvođaču radova, obavezi određivanja stručnog nadzora i tehničkom pregledu objekta.
 
@@ -2907,9 +2879,7 @@ o planiranju i izgradnji
 
 <a id="cl158-st23"></a>Dok traje pregled elaborata iz stava 20. ovog člana ne teku rokovi propisani za izdavanje upotrebne dozvole.
 
-##### **Službeni glasnik RS, broj 9/2020
-
-###### Član 158a – ***Službeni glasnik RS, broj 62/2023
+###### Član 158a
 
 <a id="cl158a-st1"></a>Ako po izdavanju rešenja o upotrebnoj dozvoli, organ nadležan za poslove državnog premera i katastra utvrdi da postoji neusaglašenost podataka između izdatog rešenja o upotrebnoj dozvoli i podataka u elaboratu geodetskih radova, naložiće usaglašavanje ovih podataka pre upisa prava svojine na objektu i posebnim delovima objekta. Organ nadležan za poslove državnog premera i katastra, odmah po utvrđivanju neusaglašenosti podataka, obaveštava o toj činjenici organ nadležan za izdavanje rešenja o upotrebnoj dozvoli, koji po službenoj dužnosti obaveštava investitora i obavezuje ga da u roku od 30 dana od dana prijema obaveštenja podnese zahtev za izmenu upotrebne dozvole i dostavi potrebnu dokumentaciju kako bi se izvršilo usaglašavanje podataka na osnovu činjenica iz dostavljene dokumentacije i izdaje novo odnosno izmenjeno rešenje o upotrebnoj dozvoli.
 
@@ -3339,9 +3309,7 @@ o planiranju i izgradnji
 
 <a id="cl168-st7"></a>Dokaz o skladištenju otpada od građenja i rušenja za objekte za koje se izrađuje Plan upravljanja otpadom od građenja i rušenja, dostavlja se organu koji je izdao rešenje iz stava 3. ovog člana.
 
-#### **Službeni glasnik RS, broj 9/2020
-
-###### Član 168a – ***Službeni glasnik RS, broj 91/2025
+###### Član 168a
 
 <a id="cl168a-st1"></a>Investitor izvođenja radova na uklanjanju objekta odnosno njegovog dela, podnosi prijavu radova u skladu sa članom 148. ovog zakona.
 
@@ -3533,9 +3501,7 @@ o planiranju i izgradnji
 
 <a id="cl176-st11"></a>U registar objedinjene procedure evidentiraju se: rešenja građevinskog inspektora iz stava 3. ovog člana, obaveštenje iz stava 6. ovog člana, prijava iz stava 7. ovog člana i konačna odluka iz stava 8. ovog člana.
 
-##### **Službeni glasnik RS, broj 83/2018
-
-###### Član 177 – ***Službeni glasnik RS, broj 62/2023
+###### Član 177
 
 <a id="cl177-st1"></a>Kad građevinski inspektor u vršenju inspekcijskog nadzora utvrdi da:
 
@@ -3820,7 +3786,7 @@ o planiranju i izgradnji
 
 <a id="cl208-st4"></a>Zahtev za pokretanje prekršajnog postupka iz st. 1-3. ovog člana podnosi nadležni građevinski inspektor.
 
-###### Član 208a – **Službeni glasnik RS, broj 83/2018
+###### Član 208a
 
 <a id="cl208a-st1"></a>Novčanom kaznom od 300.000 do 500.000 dinara kazniće se za prekršaj preduzetnik koji:
 
@@ -3834,7 +3800,7 @@ o planiranju i izgradnji
 
 <a id="cl208a-st3"></a>Zahtev za pokretanje prekršajnog postupka iz st. 1. i 2. ovog člana podnosi nadležni građevinski inspektor.
 
-###### Član 208b – **Službeni glasnik RS, broj 83/2018
+###### Član 208b
 
 <a id="cl208b-st1"></a>Novčanom kaznom od 300.000 do 500.000 dinara kazniće se za prekršaj preduzetnik koji izrađuje tehničku dokumentaciju i/ili izvodi radove, ako ne ispunjava uslove za obavljanje te delatnosti propisane ovim zakonom (čl. 126. i 150).
 
@@ -3865,7 +3831,7 @@ o planiranju i izgradnji
 
 <a id="cl209-st3"></a>Zahtev za pokretanje prekršajnog postupka iz stava 1. tač. 10) i 11 ovog člana podnosi registrator centralne evidencije, iz tačke 3) nadležni urbanistički inspektor, iz tačke 4) nadležni građevinski inspektor, iz tač. 5) i 7) organ nadležan za izdavanje građevinske dozvole za tu vrstu objekta, iz tačke 6) nadležni urbanistički, odnosno građevinski inspektor, a iz tačke 9) nadležni organ Ministarstva.
 
-###### Član 209a – **Službeni glasnik RS, broj 62/2023
+###### Član 209a
 
 <a id="cl209a-st1"></a>Novčanom kaznom od 100.000 do 500.000 dinara kazniće se za prekršaj organ, posebna organizacija, imalac javnih ovlašćenja i druga institucija, izuzev državnog organa, organa autonomne pokrajine i jedinice lokane samouprave, ako ne dostavi uslove za izradu planskog dokumenta (član 47b).
 

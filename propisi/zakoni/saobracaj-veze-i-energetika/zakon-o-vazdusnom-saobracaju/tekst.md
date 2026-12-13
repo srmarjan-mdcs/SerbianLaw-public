@@ -986,8 +986,6 @@ o vazdušnom saobraćaju
 - 8) ispunjava uslove iz propisa o obaveznom osiguranju u saobraćaju;
 - 9) ima poslovni ugled.
 
-<a id="cl77-st3"></a>**Službeni glasnik RS, broj 19/2025
-
 ###### Član 78 – Finansijski uslovi za izdavanje operativne dozvole
 
 <a id="cl78-st1"></a>Privredno društvo koje prvi put podnosi zahtev za izdavanje operativne dozvole dužno je da dokaže da je:
@@ -1191,8 +1189,6 @@ o vazdušnom saobraćaju
 <a id="cl94-st6"></a>Odluku o utvrđivanju ili promeni statusa aerodroma kao aerodroma sa usklađenim redom letenja ili koordinisanog aerodroma, kao i odluku o imenovanju nezavisnog koordinatora, na zahtev operatera aerodroma, donosi Direktorat, uz saglasnost ministarstva nadležnog za poslove saobraćaja.
 
 <a id="cl94-st7"></a>Pravila za određivanje aerodroma sa usklađenim redom letenja, odnosno koordinisanih aerodroma, dodeljivanje slotova i usklađivanje reda letenja, planiranje saobraćaja na aerodromu sa usklađenim redom letenja ili na koordinisanom aerodromu, kao i rad koordinacionog odbora, koordinatora slotova i usklađivača reda letenja u cilju postizanja efikasnog, usklađenog i koordinisanog vazdušnog saobraćaja na aerodromima sa povećanim obimom saobraćaja, propisuje Direktorat.
-
-<a id="cl94-st8"></a>**Službeni glasnik RS, broj 83/2018
 
 ##### b) Posebne delatnosti u vazdušnom saobraćaju koje se obavljaju uz naknadu
 

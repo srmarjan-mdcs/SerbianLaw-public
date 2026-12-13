@@ -81,5 +81,3 @@ o osiguranju
 ###### Član 243ž
 
 <a id="cl243ž-st1"></a>Na postupak privatizacije kapitala u društvima za osiguranje, ako ovim zakonom nije drugačije određeno, primenjuju se odredbe zakona kojim se uređuje privatizacija društvenog i državnog kapitala u preduzećima i drugim pravnim licima*, **.
-
-<a id="cl243ž-st2"></a>**Službeni glasnik RS, broj 101/2007

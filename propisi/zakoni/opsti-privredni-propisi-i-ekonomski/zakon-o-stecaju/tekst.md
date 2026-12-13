@@ -1600,8 +1600,6 @@ o stečaju
 
 <a id="cl123-st3"></a>Ako je stečajni dužnik u poslednjoj godini pre otvaranja stečaja vratio kredit ili zajam licu povezanom sa stečajnim dužnikom u smislu ovog zakona, osim licu koje se u okviru svoje redovne delatnosti bavi davanjem kredita, smatraće se da je izvršio radnju namernog oštećenja poverilaca koja je podobna za pobijanje.
 
-<a id="cl123-st4"></a>**Službeni glasnik RS, broj 113/2017
-
 ###### Član 124
 
 ###### Član 125 – Povezana lica

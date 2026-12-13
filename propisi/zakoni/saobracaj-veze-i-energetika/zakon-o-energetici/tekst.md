@@ -758,8 +758,6 @@ o energetici
 
 <a id="cl19-st8"></a>Rešenje Ministarstva odnosno gradskog, odnosno opštinskog veća u slučaju toplotne energije je konačno i protiv njega se može pokrenuti upravni spor.
 
-<a id="cl19-st9"></a>**Službeni glasnik RS, broj 94/2024
-
 ###### Član 20
 
 <a id="cl20-st1"></a>Licenca se izdaje za svaku energetsku delatnost posebno.
@@ -1042,8 +1040,6 @@ o energetici
 
 <a id="cl35a-st5"></a>Postupci iz stava 1. ovog člana sprovede se u postupku neposrednog odlučivanja u smislu zakona kojim je uređen opšti upravni postupak.
 
-<a id="cl35a-st6"></a>**Službeni glasnik RS, broj 94/2024
-
 ###### Član 35b – Postupanje po zahtevu
 
 <a id="cl35b-st1"></a>Po zahtevu za izdavanje, odnosno izmenu upravnog akta organ nadležan za rešavanje u rokovima propisanom ovim zakonom donosi rešenje u formi elektronskog dokumenta.
@@ -1055,8 +1051,6 @@ o energetici
 <a id="cl35b-st4"></a>Ako podnosilac zahteva u roku od 30 dana od dana objavljivanja rešenja iz stava 3. ovog člana, podnese novi zahtev i postupi u skladu sa rešenjem iz stava 3. ovog člana, smatra se da je odbačen zahtev iz stava 3. ovog člana od početka bio uredan.
 
 <a id="cl35b-st5"></a>Ako podnosilac zahteva u roku od 30 dana od dana objavljivanja rešenja iz stava 3. ovog člana, podnese novi zahtev sa pozivanjem na broj rešenja kojim je raniji zahtev odbačen i otkloni sve utvrđene nedostatke, ne dostavlja ponovo dokumentaciju koja nije imala nedostatke i plaća polovinu propisanog iznosa administrativne takse.
-
-<a id="cl35b-st6"></a>**Službeni glasnik RS, broj 94/2024
 
 ###### Član 35v – Način dostave
 
@@ -1095,8 +1089,6 @@ o energetici
 
 <a id="cl35d-st9"></a>Organ nadležan za rešavanje će na zahtev stranke, u svojim prostorijama, toj stranci izdati kopiju rešenja bez odlaganja, s tim što to uručenje nema dejstvo na računanje rokova u vezi sa dostavom.
 
-<a id="cl35d-st10"></a>**Službeni glasnik RS, broj 94/2024
-
 ###### Član 35đ – Potvrda dostave
 
 <a id="cl35đ-st1"></a>Kada se rešenje dostavlja elektronskim putem, uredna dostava se dokazuje elektronskom potvrdom o prijemu dokumenta (dostavnica).
@@ -1104,8 +1096,6 @@ o energetici
 ###### Član 35e – Elektronska oglasna tabla nadležnog organa
 
 <a id="cl35e-st1"></a>Organ nadležan za rešavanje je dužan da na svojoj internet stranici uspostavi i održava oglasnu tablu, koja služi za potrebe javnog saopštavanja, odnosno objavljivanja rešenja u skladu sa članom 35d ovog zakona, kao i drugih akata koje donese organ nadležan za rešavanje.
-
-<a id="cl35e-st2"></a>**Službeni glasnik RS, broj 94/2024
 
 ###### Član 35ž – Shodna primena propisa
 
@@ -1967,8 +1957,6 @@ o energetici
 
 <a id="cl94-st4"></a>Proizvođač električne energije je dužan da podatke iz stava 2. tačka 13) ovog člana, stavi na raspolaganje Agenciji, operatoru sistema, organu nadležnom za poslove konkurencije i Sekretarijatu Energetske zajednice u skladu sa Ugovorom o osnivanju Energetske zajednice, u cilju provere osnovanosti odluka o angažovanju kapaciteta i ponašanja učesnika na organizovanom tržištu električne energije, aukcijama za raspodelu kapaciteta, bilateralnim tržištima, tržištu pomoćnih usluga i balansnom tržištu.
 
-<a id="cl94-st5"></a>**Službeni glasnik RS, broj 94/2024
-
 ###### Član 95
 
 <a id="cl95-st1"></a>Elektrane iz člana 94. stav 1. ovog zakona koje su priključene na prenosni, odnosno distributivni sistem moraju da budu tehnički osposobljene i pogonski spremne za pružanje pomoćnih usluga u skladu sa pravilima o radu prenosnog, odnosno distributivnog sistema i u skladu sa njihovim specifičnim tehnologijama.
@@ -2206,7 +2194,7 @@ o energetici
 
 <a id="cl109-st7"></a>Odredbe člana 136. st. 10. i 11. ovog zakona koji se odnose na mogućnost utvrđivanje prodajne cena električne energije za nadoknadu gubitaka u distributivnom sistemu primenjuju se i na prenosni sistem.
 
-###### Član 110 – **Službeni glasnik RS, broj 62/2023
+###### Član 110
 
 <a id="cl110-st1"></a>Operator prenosnog sistema ne može ni da kupuje ni da prodaje električnu energiju osim za obezbeđivanje pomoćnih usluga, balansiranje sistema, obezbeđivanje sigurnog rada sistema i za nadoknadu gubitaka u prenosnom sistemu.
 
@@ -5384,8 +5372,6 @@ o energetici
 
 <a id="cl378-st1"></a>Energetski inspektor vrši inspekcijski nadzor nad obavljanjem energetskih delatnosti u skladu sa ovim zakonom, nad objektima za skladištenje i proizvodnju nafte, derivata nafte i biogoriva i proizvodnju toplotne energije koji nisu oprema pod pritiskom, kao i nadzor nad sprovođenjem propisa o formiranju obaveznih i operativnih rezervi, kvalitetom prirodnog gasa i propisa u oblasti toplotne energije, kao energetske delatnosti.
 
-<a id="cl378-st2"></a>**Službeni glasnik RS, broj 94/2024
-
 ###### Član 379
 
 <a id="cl379-st1"></a>Poslove energetskog inspektora može da obavlja lice koje ima stečeno visoko obrazovanje na studijama drugog stepena (diplomske akademske studije – master, specijalističke akademske studije, specijalističke strukovne studije), odnosno na osnovnim studijama u trajanju od najmanje četiri godine, odnosno druge uslove određene zakonom koji uređuje prava i dužnosti državnih službenika, drugim propisom i aktom o unutrašnjem uređenju i sistematizaciji radnih mesta u Ministarstvu.
@@ -5403,8 +5389,6 @@ o energetici
 - 7) da li izvođenje radova na malim kotlovima i pećima na biomasu, toplotnim pumpama, fotonaponskim postrojenjima, solarnim termalnim postrojenjima i plitkim geotermalnim sistemima vrše instalateri koji su sertifikovani u skladu sa ovim zakonom i podzakonskim aktima donetim na osnovu ovog zakona.
 
 <a id="cl380-st2"></a>Energetski inspektor vrši i druge poslove utvrđene zakonom ili propisom donetim na osnovu zakona.
-
-<a id="cl380-st3"></a>**Službeni glasnik RS, broj 94/2024
 
 ###### Član 385 – Ovlašćenja inspektora
 
@@ -5479,8 +5463,6 @@ o energetici
 
 <a id="cl389-st4"></a>Uz kaznu za privredni prestup iz stava 1. tačka 16) ovog člana energetskom subjektu, odnosno drugom pravnom licu može se izreći se i mera privremene zabrane obavljanja delatnosti u trajanju od šest meseci.
 
-<a id="cl389-st5"></a>**Službeni glasnik RS, broj 94/2024
-
 ###### Član 390 – Prekršaji
 
 <a id="cl390-st1"></a>Novčanom kaznom od 500.000 do 2.000.000 dinara kazniće se za prekršaj energetski subjekt, odnosno drugo pravno lice ako:
@@ -5504,8 +5486,6 @@ o energetici
 - 17) ako operator prenosnog sistema ne obavesti u roku do godinu dana od dana stavljanja pod napon elektroenergetskog voda na zakonom propisan način vlasnika preko čije nepokretnosti prelazi elektroenergetski vod.
 
 <a id="cl390-st2"></a>Novčanom kaznom od 50.000 do 100.000 dinara kazniće se za prekršaj iz stava 1. ovog člana odgovorno lice u energetskom subjektu, odnosno u drugom pravnom licu.
-
-<a id="cl390-st3"></a>**Službeni glasnik RS, broj 94/2024
 
 ###### Član 390a
 
@@ -5553,8 +5533,6 @@ o energetici
 - 15) ne izvrši rešenje inspektora i ne obavesti inspektora o otklanjanju nezakonitosti u roku koji je određen rešenjem u smislu ovog zakona (član 385. ovog zakona).
 
 <a id="cl391-st3"></a>Novčanom kaznom od 10.000 do 50.000 dinara kazniće se za prekršaj i odgovorno lice iz čl. 280. ovog zakona.
-
-<a id="cl391-st4"></a>**Službeni glasnik RS, broj 94/2024
 
 ###### Član 391a – Novčane kazne koje izriče Agencija
 

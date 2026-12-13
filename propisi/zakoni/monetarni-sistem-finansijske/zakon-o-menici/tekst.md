@@ -333,7 +333,7 @@ o menici
 - 2) ako je, pre ili posle akceptiranja, otvoren stečaj odnosno*, ** likvidacija* nad imovinom trasata, ili ako on obustavi plaćanje, pa ma ta obustava i ne bila utvrđena sudskom odlukom; ili ako je izvršenje nad njegovom imovinom ostalo bezuspešno;
 - 3) ako je otvoren stečaj odnosno*, ** likvidacija* nad imovinom trasanta menice koja se ne sme podneti na akceptiranje.
 
-###### Član 43 – *Službeni list SFRJ, broj 16/1965
+###### Član 43
 
 <a id="cl43-st1"></a>Delimično ili potpuno odbijanje akceptiranja kao i delimično ili potpuno odbijanje isplate mora se utvrditi javnom ispravom (protest zbog neakceptiranja ili zbog neisplate).
 
@@ -347,7 +347,7 @@ o menici
 
 <a id="cl43-st6"></a>U slučaju stečaja odnosno*, ** likvidacije* otvorene nad imovinom trasata, pre ili posle akceptiranja, kao i u slučaju stečaja otvorenog nad imovinom trasanta menice koja se ne sme podneti na akceptiranje, imalac menice može vršiti regres kad podnese sudsko rešenje o otvaranju stečaja.
 
-###### Član 44 – *Službeni list SFRJ, broj 16/1965
+###### Član 44
 
 <a id="cl44-st1"></a>O odbijanju akceptiranja ili isplate imalac menice mora izvestiti svog indosanta i trasanta u roku od četiri radna dana posle dana protesta, ili posle dana podnošenja menice ako u ovoj postoji odredba „bez troškova”. Ako je protest zamenjen prema propisu člana 77. ovog zakona, rok se računa od dana unošenja izjave o odbijanju u registar protesta.
 
@@ -391,7 +391,7 @@ o menici
 
 <a id="cl47-st2"></a>Ako se regres traži pre dospelosti, od menične svote odbija se eskont po stopi koju određuje Narodna banka Jugoslavije, a koja važi na dan regresa.*
 
-###### Član 48 – *Službeni list SFRJ, broj 16/1965
+###### Član 48
 
 <a id="cl48-st1"></a>Ko je iskupio menicu može zahtevati od onih koji njemu odgovaraju:
 
@@ -570,9 +570,7 @@ o menici
 
 <a id="cl69-st3"></a>Saveznim propisima može se predvideti da se protest podiže i kod preduzeća PTT saobraćaja.***
 
-##### *Službeni list SFRJ, broj 16/1965
-
-###### Član 70 – **Službeni list SFRJ, broj 57/1989
+###### Član 70
 
 <a id="cl70-st1"></a>Kad se podiže protest, protestni organ, u smislu naređenja iz člana 106. ovog zakona, podnosi menicu onome protiv koga se protest traži i poziva ga da izvrši zahtevanu činidbu.
 
@@ -652,7 +650,7 @@ o menici
 - 2) u slučaju prijave u stečaju odnosno*, ** likvidaciji,* od dana svršetka stečajnog postupka, a u slučaju kad se u stečaju odnosno*, ** likvidaciji* ospori prijavljena tražbina, od dana osporenja;
 - 3) u slučaju pozivanja u zaštitu i izveštavanja o podnetoj tužbi, od dana kad se parnica pravosnažno završi.
 
-###### Član 81 – *Službeni list SFRJ, broj 16/1965
+###### Član 81
 
 <a id="cl81-st1"></a>Ako je poverilac u toku poslednja tri meseca pre isteka roka zastarelosti usled prestanka sudskog rada ili usled vojne službe u ratu ili usled više sile (član 53. ovog zakona) bio sprečen u ostvarivanju svojih meničnih prava, zastarelost ne teče dok traje ta sprečenost. Zastarelost takođe ne teče dok traje stečaj nad poveriočevom imovinom. Kad prestanu ove prepreke, zastarelost se ne može završiti pre trideset dana, ukoliko bi njen rok isticao pre toga vremena.
 
@@ -697,13 +695,13 @@ o menici
 
 <a id="cl86-st5"></a>Imalac menice je dužan, ako se potpuno namirio za svoje potraživanje, predati zalagaču, odnosno u njegovu stečajnu masu, izvornu menicu, kao i dobiveni višak. Delimično namirenje mora se zabeležiti na menici.
 
-###### Član 87 – *Službeni list SFRJ, broj 16/1965
+###### Član 87
 
 <a id="cl87-st1"></a>Sticanjem prava na tužbu ili na regres, imalac menice stiče i pravo pridržaja nad dužnikovim novcem, pokretnostima i hartijama** od vrednosti, koji su zakonitim putem došli u njegove ruke ili s kojima može raspolagati. No, pravo pridržaja nad pomenutim predmetima ne može se vršiti ako su dužnik ili treće lice, prilikom uručenja ili pre toga, stavili do znanja imaocu menice da se predmeti daju u naročitu svrhu.
 
 <a id="cl87-st2"></a>Imalac menice može se poslužiti pravom pridržaja i pre nego što mu je tražbina dospela ako je dužnik pao pod stečaj odnosno kad se otvori postupak*, ** likvidacije* ili ako je izvršenje novčanog duga iz njegove imovine ostalo bezuspešno, ili ako je dužnik trgovac koji je obustavio svoja plaćanja. U ovim slučajevima ni stavljanje do znanja da se predmeti daju u naročitu svrhu ne isključuje vršenje prava pridržaja ako su dotični predmeti došli u ruke imaoca menice ili u njegovu vlast raspolaganja pre nego što su nastupile navedene okolnosti ili pre nego što je on za njih saznao.
 
-###### Član 88 – *Službeni list SFRJ, broj 16/1965
+###### Član 88
 
 <a id="cl88-st1"></a>Imalac menice mora po mogućnosti bez odlaganja izvestiti dužnika o vršenju prava pridržaja.
 
@@ -732,7 +730,7 @@ o menici
 
 <a id="cl90-st6"></a>O ovome oglasu sud će izvestiti predlagača i sva u menici imenovana lica.
 
-###### Član 91 – *Službeni list SFRJ, broj 16/1965
+###### Član 91
 
 <a id="cl91-st1"></a>Predlagač amortizacije mora, da bi održao regres protiv trasanta neakceptirane menice, kao i protiv trasanta koji je zabranio podnošenje menice na akceptiranje, u toku roka određenog za podizanje protesta zbog neakceptiranja ili neisplate i u mestu za to određenom, podići protest, podnoseći glavnu sadržinu nestale menice. Protest zamenjuje podnošenje menice na akceptiranje ili na isplatu i podizanje odnosnih protesta. Naknada troškova za taj protest ne može se tražiti.
 
@@ -919,6 +917,6 @@ o menici
 
 <a id="cl114-st2"></a>Funkcioner koji rukovodi saveznim organom uprave nadležnim za poslove finansija** odrediće koje se ustanove imaju smatrati obračunskim zavodima u smislu člana 37. ovog zakona, kao i kurtažu iz člana 51. stav 2. ovog zakona.
 
-###### Član 115 – *Službeni list SFRJ, broj 16/1965
+###### Član 115
 
 <a id="cl115-st1"></a>Ovaj zakon stupa na snagu danom objavljivanja u „Službenom listu FNRJ”.
