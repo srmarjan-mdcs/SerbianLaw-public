@@ -59,9 +59,9 @@ NAPOMENA_RE = re.compile(r"^(?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\
 # napomena izdavača PIS-a („NAPOMENA IZDAVAČA: Prestao je da važi stav 1. …“, ponekad sa oznakom fusnote „1NAPOMENA…“)
 NAPOMENA_IZDAVACA_RE = re.compile(r"^\d*\**\s*NAPOMENA IZDAVAČA\s*:")
 # napomena spojena sa naslovom sledećeg člana: „Brisan je (vidi član 45. Zakona - 24/2018-95)Pravo na …“
-# fusnota PIS-a o izmeni („**Službeni glasnik RS, broj 24/2018“) na kraju člana; ispred sledećeg
+# fusnota PIS-a o izmeni („**Službeni glasnik RS, broj 24/2018“, „*6Službeni …“) na kraju člana; ispred sledećeg
 # člana ne sme postati njegov naslov
-FUSNOTA_GLASNIK_RE = re.compile(r"^\*+\s*Službeni (?:glasnik|list)\b[^*]*$")
+FUSNOTA_GLASNIK_RE = re.compile(r"^\*+\d*\s*Službeni\b[^*]*$")
 NAPOMENA_SPOJENA_RE = re.compile(r"^((?:Brisan[aoei]?|Presta(?:o|la|lo|li|le)) (?:je|su)\b[^()]*\([Vv]idi[^()]*\)\.?)\s*([A-ZČĆŠŽĐ].*)$")
 # oznaka opsega članova ispred napomene („Čl. 153-177đ“, „Čl. 178. do 182.“, „Čl. 28. i 29.“):
 # izdvaja se samo kad odmah iza nje sledi napomena
@@ -166,8 +166,10 @@ def parse(text: str) -> dict:
     for i, b in enumerate(blocks):
         if CLAN_RE.match(b):
             poslednji = CLAN_RE.match(b).group(1)
-        if (FUSNOTA_GLASNIK_RE.match(b) and poslednji is not None and i + 1 < len(blocks)
-                and CLAN_RE.match(blocks[i + 1])):
+        j = i
+        while j < len(blocks) and FUSNOTA_GLASNIK_RE.match(blocks[j]):
+            j += 1  # niz fusnota („**… 24/2018“, „***… 5/2023“) do sledećeg člana
+        if j > i and poslednji is not None and j < len(blocks) and CLAN_RE.match(blocks[j]):
             napomene.append({"posle_clana": poslednji, "tekst": b})
             continue
         if NAPOMENA_RE.match(b) or NAPOMENA_IZDAVACA_RE.match(b) or (CLAN_OPSEG_RE.match(b) and i + 1 < len(blocks)
@@ -305,6 +307,7 @@ def parse(text: str) -> dict:
             clanovi.append(clan)
             pending_headings = [x for x in trailing if x != NAPOMENA_MESTO]
     clanovi = ukloni_prazne_duplikate(clanovi, napomene)
+    clanovi = izdvoj_fusnote_glasnika(clanovi, napomene)
     return {"uvod": uvod, "sluzbeni_glasnik": glasnik_osnovni, "clanovi": clanovi,
             "napomene_redakcije": napomene}
 
@@ -341,6 +344,23 @@ def ukloni_prazne_duplikate(clanovi: list[dict], napomene: list[dict]) -> list[d
                 c = {**c, "naslov": p["naslov"]}
             out[-1] = c
             continue
+        out.append(c)
+    return out
+
+
+def izdvoj_fusnote_glasnika(clanovi: list[dict], napomene: list[dict]) -> list[dict]:
+    """Fusnote PIS-a o izmenama na kraju člana („**Službeni glasnik RS, broj 91/2010“,
+    „***Službeni glasnik RS, broj 14/2016“) nisu stavovi: idu u napomene redakcije.
+    Uklanjaju se samo sa kraja člana, pa se brojevi ostalih stavova ne menjaju."""
+    out = []
+    for c in clanovi:
+        st = c["stavovi"]
+        k = len(st)
+        while k > 1 and FUSNOTA_GLASNIK_RE.match(st[k - 1]["tekst"]) and not st[k - 1]["tacke"]:
+            k -= 1
+        if k < len(st):
+            napomene.extend({"posle_clana": c["broj"], "tekst": s["tekst"]} for s in st[k:])
+            c = {**c, "stavovi": st[:k]}
         out.append(c)
     return out
 

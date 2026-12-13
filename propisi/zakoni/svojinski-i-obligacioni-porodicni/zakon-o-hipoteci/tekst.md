@@ -362,8 +362,6 @@ o hipoteci
 
 <a id="cl31-st10"></a>Akt o otuđenju, odnosno drugom pravnom raspolaganju hipotekovanom nepokretnosti suprotno zabrani iz stava 5. tačka 2) ovog člana, ništav je.*
 
-<a id="cl31-st11"></a>**Službeni glasnik RS, broj 83/2015
-
 ###### Član 32 – Pravo na sastanak
 
 <a id="cl32-st1"></a>Dužnik, odnosno vlasnik nepokretnosti može, u roku od 10 dana od dana dobijanja opomene o prodaji nepokretnosti, zatražiti sastanak sa poveriocem odnosno njegovim predstavnikom, koji je u obavezi da ga primi u svojim prostorijama u toku radnog vremena.

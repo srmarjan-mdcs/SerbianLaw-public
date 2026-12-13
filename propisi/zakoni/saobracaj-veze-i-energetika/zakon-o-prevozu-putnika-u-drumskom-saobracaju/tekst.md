@@ -2071,10 +2071,6 @@ o prevozu putnika u drumskom saobraćaju
 
 <a id="cl169-st9"></a>Za prekršaj iz stava 1. tačka 1) ovog člana obavezno se izriče i zaštitna mera oduzimanja predmeta - vozila koje je upotrebljeno za izvršenje prekršaja.
 
-<a id="cl169-st10"></a>**Službeni glasnik RS, broj 83/2018
-
-<a id="cl169-st11"></a>***Službeni glasnik RS, broj 31/2019
-
 ###### Član 170
 
 <a id="cl170-st1"></a>Novčanom kaznom od 200.000 do 600.000 dinara kazniće se za prekršaj pravno lice ako:

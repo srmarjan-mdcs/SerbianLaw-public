@@ -20,7 +20,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl2-st1"></a>Ako u ovom zakonu nema odredbe o pravu merodavnom za* neki odnos iz člana 1. stav 1. ovog zakona, shodno se primenjuju odredbe i načela ovog zakona, načela pravnog poretka Savezne Republike Jugoslavije** i načela međunarodnog privatnog prava.
 
-###### Član 3 – *Službeni list SFRJ, broj 72/1982
+###### Član 3
 
 <a id="cl3-st1"></a>Odredbe ovog zakona ne primenjuju se na odnose iz člana 1. ovog zakona ako su regulisani drugim saveznim zakonom ili međunarodnim ugovorima.
 
@@ -100,7 +100,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl15-st3"></a>Odredba stava 2. ovog člana primenjuje se i u pogledu zaštite imovine odsutnog stranog državljanina i lica bez državljanstva koja se nalazi* na teritoriji Savezne Republike Jugoslavije**.
 
-###### Član 16 – *Službeni list SFRJ, broj 72/1982
+###### Član 16
 
 <a id="cl16-st1"></a>Za proglašenje nestalog lica umrlim merodavno je pravo države čiji je državljanin bilo to lice u vreme nestanka.
 
@@ -327,7 +327,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl46-st5"></a>Kad se o pravnom odnosu odlučuje u vanparničnom postupku, nadležnost suda Savezne Republike Jugoslavije** postoji ako lice prema kome je podnesen zahtev ima prebivalište, odnosno sedište u Saveznoj Republici Jugoslaviji,** a kad u postupku učestvuje samo jedno lice – ako to lice ima prebivalište, odnosno sedište u Saveznoj Republici Jugoslaviji**, osim ako ovim zakonom nije drukčije određeno.
 
-###### Član 47 – *Službeni list SFRJ, broj 72/1982
+###### Član 47
 
 <a id="cl47-st1"></a>Isključiva nadležnost suda Savezne Republike Jugoslavije* postoji kad je to ovim ili drugim saveznim zakonom izričito određeno.
 
@@ -357,7 +357,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl52-st1"></a>U sporovima protiv jugoslovenskih državljana** koji žive u inostranstvu, gde su ih na službu ili na rad uputili državni organ* preduzeće ili drugo pravno lice** nadležnost suda Savezne Republike Jugoslavije** postoji ako su oni imali prebivalište u Saveznoj Republici Jugoslaviji**.
 
-###### Član 53 – *Službeni list SFRJ, broj 72/1982
+###### Član 53
 
 <a id="cl53-st1"></a>U sporovima o vanugovornoj odgovornosti za štetu nadležnost suda Savezne Republike Jugoslavije* postoji ako ta nadležnost postoji po odredbama člana 46. i čl. 50. do 52. ovog zakona ili ako je šteta nastala na teritoriji Savezne Republike Jugoslavije.*
 
@@ -417,7 +417,7 @@ o rešavanju sukoba zakona sa propisima drugih zemalja *
 
 <a id="cl63-st1"></a>U sporovima za razvod braka nadležnost suda* Savezne Republike Jugoslavije** postoji i ako je tužilac jugoslovenski državljanin**, a pravo države čiji bi sud bio nadležan ne predviđa ustanovu razvoda braka.
 
-###### Član 64 – *Službeni list SFRJ, broj 72/1982
+###### Član 64
 
 <a id="cl64-st1"></a>U sporovima za utvrđivanje ili osporavanje očinstva ili materinstva nadležnost suda Savezne Republike Jugoslavije* postoji i kad tuženi nema prebivalište u Saveznoj Republici Jugoslaviji* i to:
 

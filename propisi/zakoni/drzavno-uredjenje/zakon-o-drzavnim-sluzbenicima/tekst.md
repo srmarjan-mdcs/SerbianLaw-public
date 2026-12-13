@@ -216,8 +216,6 @@ o državnim službenicima
 
 <a id="cl26-st6"></a>Državni organ vodi evidenciju o dodatnom radu državnih službenika i pisanim saglasnostima iz stava 1. ovog člana.
 
-<a id="cl26-st7"></a>**Službeni glasnik RS, broj 95/2018
-
 ###### Član 27
 
 ###### Član 28 – Zabrana osnivanja privrednih društava i javnih službi
@@ -323,8 +321,6 @@ o državnim službenicima
 <a id="cl38-st1"></a>U zvanju savetnika rade se složeni poslovi koji su najčešće precizno određeni i podrazumevaju primenu utvrđenih metoda rada, postupaka ili stručnih tehnika sa jasnim okvirom delovanja, uz povremeni nadzor pretpostavljenog. Poslovi zahtevaju sposobnost da se problemi rešavaju uz pojedinačna uputstva pretpostavljenog, ako je potrebno i uz obraćanje pretpostavljenom kad je problem složen i zahteva dodatno znanje i iskustvo.
 
 <a id="cl38-st2"></a>Za rad na poslovima u zvanju savetnika državni službenik mora da ima stečeno visoko obrazovanje na osnovnim akademskim studijama u obimu od najmanje 240 ESPB bodova, master akademskim studijama, specijalističkim akademskim studijama, specijalističkim strukovnim studijama, master strukovnim studijama, odnosno na osnovnim studijama u trajanju od najmanje četiri godine ili specijalističkim studijama na fakultetu i najmanje jednu godinu radnog iskustva u struci ili najmanje pet godina radnog staža u državnim organima.
-
-<a id="cl38-st3"></a>**Službeni glasnik RS, broj 109/2025
 
 ###### Član 39
 
@@ -1956,8 +1952,6 @@ o državnim službenicima
 <a id="cl161-st5"></a>Državni organi koriste podatke upisane u Centralnu kadrovsku evidenciju za potrebe upravljanja kadrovima i druge potrebe u oblasti radnih odnosa.
 
 <a id="cl161-st6"></a>Služba za upravljanje kadrovima može vršiti obradu podataka upisanih u Centralnu kadrovsku evidenciju u svrhu izvršavanja poslova iz svoje nadležnosti i u skladu sa zakonom koji uređuje zaštitu podataka o ličnosti.
-
-<a id="cl161-st7"></a>**Službeni glasnik RS, broj 95/2018
 
 ###### Član 162
 

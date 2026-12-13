@@ -180,9 +180,7 @@ o fiskalizaciji
 
 <a id="cl12-st6"></a>Mera zabrane vršenja delatnosti obvezniku iz stava 5. ovog člana izriče se odmah.
 
-#### *Službeni
-
-###### Član 13 – **Službeni
+###### Član 13
 
 <a id="cl13-st1"></a>Ako se u postupku nadzora konstatuje povreda ovog zakona ili propisa donetih na osnovu ovog zakona, odnosno nepravilnost u njihovoj primeni, osim povrede za koju se izriče mera iz člana 12. ovog zakona, Poreska uprava donosi rešenje kojim se nalaže obvezniku fiskalizacije da u roku određenom rešenjem otkloni utvrđene povrede ovog zakona ili propisa donetih na osnovu ovog zakona, odnosno nepravilnosti u primeni ovih propisa, osim kod obveznika fiskalizacije kojima je privremeno oduzet PIB.
 

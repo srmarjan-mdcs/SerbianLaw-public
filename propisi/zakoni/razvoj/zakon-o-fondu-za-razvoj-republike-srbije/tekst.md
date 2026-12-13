@@ -83,7 +83,7 @@ o Fondu za razvoj Republike Srbije
 
 <a id="cl7-st6"></a>Fond može slobodna sredstva plasirati za kupovinu prvoklasnih hartija od vrednosti, uz saglasnost Vlade.
 
-###### Član 8 – **Službeni glasnik RS, broj 119/2012
+###### Član 8
 
 <a id="cl8-st1"></a>Fond je dužan da održava osnovni kapital u iznosu od najmanje 10 miliona evra radi stabilnog i sigurnog poslovanja.
 
@@ -182,7 +182,7 @@ o Fondu za razvoj Republike Srbije
 
 <a id="cl16-st2"></a>Upravni odbor Fonda odgovoran je da poslovanje Fonda bude u skladu sa zakonom, aktima Fonda i drugim propisima.
 
-###### Član 17 – **Službeni glasnik RS, broj 119/2012
+###### Član 17
 
 <a id="cl17-st1"></a>Direktora Fonda imenuje i razrešava Vlada.
 

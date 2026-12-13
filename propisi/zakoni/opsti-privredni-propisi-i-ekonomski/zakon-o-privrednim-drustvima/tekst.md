@@ -1005,8 +1005,6 @@ o privrednim društvima
 
 <a id="cl87-st10"></a>Odredbe člana 19. st. 5–8. ovog zakona shodno se primenjuju i na preduzetnika.
 
-<a id="cl87-st11"></a>**Službeni glasnik RS, broj 109/2021
-
 ###### Član 88 – Delatnost preduzetnika
 
 <a id="cl88-st1"></a>Na delatnost preduzetnika shodno se primenjuje član 4. ovog zakona o delatnostima društva.
@@ -3317,12 +3315,6 @@ o privrednim društvima
 <a id="cl287-st5"></a>Izuzetno, u slučaju akcionarskog društva koje nije javno u smislu zakona kojim se uređuje tržište kapitala, ukupna vrednost stečenih sopstvenih akcija društva, koje društvo može zadržati nakon isteka roka iz stava 4. ovog člana, ne može biti veća od 20% osnovnog kapitala.
 
 <a id="cl287-st6"></a>Ako društvo ne raspodeli, ne otuđi, odnosno ne poništi sopstvene akcije u rokovima iz st. 1, 3. i 4. ovog člana, odbor direktora, odnosno nadzorni odbor ako je upravljanje društvom dvodomno u obavezi je da ih, bez posebne odluke skupštine, odmah po isteku roka poništi i po tom osnovu smanji osnovni kapital društva.
-
-<a id="cl287-st7"></a>**Službeni glasnik RS, broj 5/2015
-
-<a id="cl287-st8"></a>***Službeni glasnik RS, broj 44/2018
-
-<a id="cl287-st9"></a>****Službeni glasnik RS, broj 109/2021
 
 ###### Član 288 – Način i postupak otuđenja sopstvenih akcija
 
@@ -6698,8 +6690,6 @@ o privrednim društvima
 - 12) u drugim slučajevima predviđenim zakonom.
 
 <a id="cl546-st2"></a>Razlozi za prinudnu likvidaciju iz člana 19. i čl. 27. i 28. ovog zakona i razlozi iz stava 1. tač. 1), 5), 6) i 10) ovog člana su razlozi koje nije moguće otkloniti.
-
-<a id="cl546-st3"></a>**Službeni glasnik RS, broj 109/2021
 
 ###### Član 547 – Obaveštenje i pokretanje postupka prinudne likvidacije
 

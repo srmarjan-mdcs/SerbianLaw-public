@@ -1839,8 +1839,6 @@ o visokom obrazovanju
 
 <a id="cl113-st6"></a>Bliže uslove u pogledu vođenja, prikupljanja, unosa, ažuriranja, dostupnosti podataka o kojima se vodi evidencija, posebne uslove u pogledu obezbeđivanja integriteta i poverljivosti podataka iz evidencije visokoškolske ustanove u kojoj se ostvaruju studijski programi za potrebe nacionalne bezbednosti kao i druga pitanja od značaja za vođenje evidencija, propisuje ministar.
 
-<a id="cl113-st7"></a>**Službeni glasnik RS, broj 19/2025
-
 ###### Član 118 – Podaci u evidencijama o studentima
 
 <a id="cl118-st1"></a>Podaci o studentima koje visokoškolska ustanova vodi u evidenciji iz člana 113. stav 1. predstavljaju skup ličnih podataka kojima se određuje njihov identitet, obrazovni i socijalni status i potrebna obrazovna, socijalna i zdravstvena podrška.

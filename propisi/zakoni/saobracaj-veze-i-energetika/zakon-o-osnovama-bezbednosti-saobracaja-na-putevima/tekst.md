@@ -210,7 +210,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl22-st2"></a>Preduzeća* i druga pravna lica** iz stava 1. ovog člana dužni su da po završetku radova uklone sa javnog puta ostatke materijala, sredstva rada, saobraćajne znakove, branike i druge predmete koje su postavili prilikom izvođenja radova.
 
-###### Član 22a – *Službeni list SFRJ, broj 29/1990
+###### Član 22a
 
 <a id="cl22a-st1"></a>Naplata naknade za korišćenje auto-puteva, njihovih delova ili pojedinih objekata (mostovi, tuneli i dr.) mora se organizovati tako da se obezbedi protok vozila bez zastoja.*
 
@@ -1791,9 +1791,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl221-st2"></a>Odgovorno lice u preduzeću,* samoupravnoj interesnoj zajednici ili drugom pravnom licu kazniće se za privredni prestup iz stava 1. ovog člana novčanom kaznom od 20.000 do 200.000 dinara.****
 
-#### ** Službeni list SRJ, broj 28/1996
-
-###### Član 222 – ***Službeni list SRJ, broj 3/2002
+###### Član 222
 
 <a id="cl222-st1"></a>Novčanom kaznom od 100.000 do 1.000.000 dinara**** kazniće se za prekršaj preduzeće,** samoupravna interesna zajednica ili drugo pravno lice:
 
@@ -1881,9 +1879,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl222-st40"></a>Novčanom kaznom od 6.000 do 60.000 dinara**** kazniće se za prekršaj iz stava 1. ovog člana i odgovorno lice u organu društveno-političke zajednice ili drugom državnom organu.
 
-#### *Službeni list SRJ, broj 28/1996
-
-###### Član 223 – **Službeni list SRJ, broj 3/2002
+###### Član 223
 
 <a id="cl223-st1"></a>Novčanom kaznom od 60.000 do 600.000 dinara**** kazniće se za prekršaj preduzeće,** samoupravna interesna zajednica ili drugo pravno lice:
 
@@ -1926,7 +1922,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl223-st10"></a>Novčanom kaznom od od 3.000 do 30.000 dinara**** kazniće se za prekršaj iz stava 1. ovog člana i odgovorno lice u organu društveno-političke zajednice ili drugom državnom organu.
 
-###### Član 224 – **Službeni list SRJ, broj 3/2002
+###### Član 224
 
 ###### Član 225
 
@@ -1936,7 +1932,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl225-st3"></a>Za prekršaj iz stava 1. ovog člana koji je učinjen iz materijalne zainteresovanosti, učiniocu se pored novčane kazne može izreći i kazna zatvora u trajanju do 30 dana.
 
-###### Član 226 – **Službeni list SRJ, broj 3/2002
+###### Član 226
 
 <a id="cl226-st1"></a>Novčanom kaznom od 5.000 do 25.000 dinara*** ili kaznom zatvora do 60 dana kazniće se za prekršaj:
 
@@ -2045,9 +2041,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl227-st3"></a>Za prekršaj iz stava 1. ovog člana, ako je učinilac prekršaja vozač motornog vozila, a prekršajem je izazvana opasnost za drugog učesnika u saobraćaju ili prouzrokovana saobraćajna nezgoda, može se izreći i zaštitna mera zabrane upravljanja motornim vozilom u trajanju od 30 dana do šest meseci.
 
-#### *Službeni list SRJ”, broj 28/1996
-
-###### Član 228 – **Službeni list SRJ”, broj 3/2002
+###### Član 228
 
 <a id="cl228-st1"></a>Novčanom kaznom od 3.000 dinara**** kazniće se na licu mesta za prekršaj:
 
@@ -2146,9 +2140,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl229-st3"></a>Za prekršaj iz stava 1. ovog člana kojim je izazvana neposredna opasnost za drugog učesnika u saobraćaju ili prouzrokovana saobraćajna nezgoda, vozaču motornog vozila može se izreći i zaštitna mera zabrane upravljanja motornim vozilom u trajanju od 30 dana do tri meseca.
 
-#### *Službeni list SRJ, broj 28/1996
-
-###### Član 230 – **Službeni list SRJ, broj 3/2002
+###### Član 230
 
 <a id="cl230-st1"></a>Novčanom kaznom od 1.000 dinara*** kazniće se na licu mesta za prekršaj:
 
@@ -2185,7 +2177,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl230-st3"></a>Za prekršaj iz stava 1. ovog člana kojim je izazvana neposredna opasnost za drugog učesnika u saobraćaju ili prouzrokovana saobraćajna nezgoda, vozaču motornog vozila može se izreći i zaštitna mera zabrane upravljanja motornim vozilom u trajanju od 30 dana do dva meseca.
 
-###### Član 231 – **Službeni list SRJ, broj 3/2002
+###### Član 231
 
 <a id="cl231-st1"></a>Novčanom kaznom od 500 dinara*** kazniće se na licu mesta za prekršaj:
 
@@ -2201,7 +2193,7 @@ o osnovama bezbednosti saobraćaja na putevima
 
 <a id="cl231-st6"></a>Ako je prekršajem iz stava 1. ovog člana izazvana neposredna opasnost za drugog učesnika u saobraćaju ili prouzrokovana saobraćajna nezgoda, učinilac će se kazniti novčanom kaznom od 1.500 do 15.000 dinara.***
 
-###### Član 232 – **Službeni list SRJ, broj 3/2002
+###### Član 232
 
 <a id="cl232-st1"></a>Novčanu kaznu na licu mesta naplaćuje radnik nadležnog organa za poslove kontrole i regulisanja saobraćaja na putevima.
 

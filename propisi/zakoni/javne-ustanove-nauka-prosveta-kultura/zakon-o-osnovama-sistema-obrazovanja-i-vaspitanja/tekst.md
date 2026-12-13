@@ -2855,8 +2855,6 @@ o osnovama sistema obrazovanja i vaspitanja
 
 <a id="cl154-st15"></a>Listu nastavnika verske nastave, na predlog tradicionalnih crkava i verskih zajednica, utvrđuje ministar.
 
-<a id="cl154-st16"></a>**Službeni glasnik RS, broj 19/2025
-
 ###### Član 155 – Radni odnos na određeno vreme
 
 <a id="cl155-st1"></a>Radni odnos na određeno vreme u ustanovi zasniva se na osnovu konkursa, sprovedenog na način propisan za zasnivanje radnog odnosa na neodređeno vreme.

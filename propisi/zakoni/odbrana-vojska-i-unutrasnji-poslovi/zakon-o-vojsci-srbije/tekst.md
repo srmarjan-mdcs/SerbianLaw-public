@@ -234,7 +234,7 @@ o Vojsci Srbije
 
 <a id="cl18-st3"></a>Ministar odbrane može ovlastiti za obavljanje poslova iz stava 1. tačka 6. ovog člana ovlašćene rukovodioce u Ministarstvu odbrane.
 
-###### Član 19 – **Službeni glasnik RS, broj 10/2015
+###### Član 19
 
 <a id="cl19-st1"></a>Načelnik Generalštaba Vojske Srbije komanduje Vojskom Srbije u skladu sa zakonom, odlukama predsednika Republike Srbije i aktima komandovanja.
 
@@ -259,9 +259,7 @@ o Vojsci Srbije
 
 <a id="cl19-st5"></a>Za izvršavanje akata koje donosi predsednik Republike, odnosno ministar odbrane i poslova komandovanja Vojskom Srbije, kao i drugih poslova utvrđenih zakonom, načelnik Generalštaba donosi pravila, naredbe, uputstva, direktive, odluke i naređenja.
 
-##### **Službeni glasnik RS, broj 10/2015
-
-###### Član 20 – ***Službeni glasnik RS, broj 36/2018
+###### Član 20
 
 <a id="cl20-st1"></a>Prema odnosima u službi pripadnici Vojske Srbije mogu biti pretpostavljeni i potčinjeni, a prema činovima i dužnostima – stariji i mlađi.
 
@@ -451,9 +449,7 @@ o Vojsci Srbije
 
 <a id="cl39-st3"></a>Akt o prijemu u profesionalnu vojnu službu lica koje ne ispunjava uslove iz stava 1. ovog člana ništav je.
 
-##### **Službeni glasnik RS, broj 10/2015
-
-###### Član 40 – ***Službeni glasnik RS, broj 94/2019
+###### Član 40
 
 <a id="cl40-st1"></a>Profesionalno vojno lice postaje se danom stupanja u službu – na osnovu akta nadležnog organa, odnosno ugovora.
 
@@ -471,7 +467,7 @@ o Vojsci Srbije
 
 <a id="cl41-st2"></a>Podoficir koji je stekao odgovarajuće visoko obrazovanje predviđeno elementima formacijskih mesta utvrđenih formacijom može se do navršene 45 godine života proizvesti u čin potporučnika pod uslovima i na način koji propiše Vlada, na predlog ministra odbrane.
 
-###### Član 42 – ***Službeni glasnik RS, broj 36/2018
+###### Član 42
 
 <a id="cl42-st1"></a>Državljanin Republike Srbije koji ispunjava opšte uslove za prijem u profesionalnu vojnu službu može biti primljen u službu u Vojsci Srbije, radi popune komandi, jedinica i ustanova Vojske Srbije na određeno vreme do tri godine.
 
@@ -810,7 +806,7 @@ o Vojsci Srbije
 
 <a id="cl69-st8"></a>Saglasnost za postavljenje ili određivanje za zastupnika iz st. 6. i 7. ovog člana daje načelnik Generalštaba ili starešina koga on ovlasti za formacijsko mesto u Vojsci Srbije, odnosno ministar odbrane ili lice koje on ovlasti za formacijsko mesto van Vojske Srbije.
 
-###### Član 70 – **Službeni glasnik RS, broj 36/2018
+###### Član 70
 
 <a id="cl70-st1"></a>Za postavljenje na dužnosti po ratnoj formaciji, odredbe člana 69. ovog zakona primenjuju se i na rezervne oficire i rezervne podoficire.
 
@@ -1252,7 +1248,7 @@ o Vojsci Srbije
 
 <a id="cl104-st5"></a>Profesionalno vojno lice ima pravo na dvanaestinu godišnjeg odmora (srazmeran deo) za mesec dana rada u kalendarskoj godini, ako u kalendarskoj godini u kojoj je primljeno u službu i u kalendarskoj godini u kojoj mu prestaje služba nema šest meseci neprekidnog rada.
 
-###### Član 105 – **Službeni glasnik RS, broj 36/2018
+###### Član 105
 
 <a id="cl105-st1"></a>Ako je korišćenje godišnjeg odmora, odnosno njegovog dela započeto krajem kalendarske godine, nastavlja se bez prekida i u narednoj godini.
 
@@ -1339,9 +1335,7 @@ o Vojsci Srbije
 
 <a id="cl110-st6"></a>Profesionalna vojna služba prestaje i oficiru, odnosno podoficiru koji je upućen na pripravnički staž ako do isteka pripravničkog staža ne položi pripravnički ispit uz obavezu da nadoknadi troškove školovanja, odnosno stipendiranja, u skladu sa ovim zakonom.
 
-##### **Službeni glasnik RS, broj 10/2015
-
-###### Član 111 – ***Službeni glasnik RS, broj 36/2018
+###### Član 111
 
 <a id="cl111-st1"></a>Oficir, odnosno podoficir kome služba prestaje zbog potrebe službe može se uputiti na prekvalifikaciju za civilna zanimanja ili poslove.
 
@@ -1398,7 +1392,7 @@ o Vojsci Srbije
 
 <a id="cl116-st5"></a>Akt o prestanku službe na zahtev profesionalnog vojnog lica mora biti donet u roku od 30 dana od dana podnošenja zahteva.
 
-###### Član 117 – **Službeni glasnik RS, broj 10/2015
+###### Član 117
 
 <a id="cl117-st1"></a>Profesionalnom vojnom licu služba u Vojsci Srbije prestaje na osnovu akta o prestanku profesionalne vojne službe.
 
@@ -1549,7 +1543,7 @@ o Vojsci Srbije
 - 10) ako je pri zasnivanju radnog odnosa, odnosno nakon zasnivanja radnog odnosa dalo neistinite podatke ili prećutalo podatke značajne za obavljanje poslova radi kojih je primljeno u službu, odnosno raspoređeno na novo radno mesto;
 - 11) ako ne položi stručni ispit.
 
-###### Član 130 – **Službeni glasnik RS, broj 36/2018
+###### Član 130
 
 <a id="cl130-st1"></a>Civilnom licu na službi u Vojsci Srbije čije se radno mesto ukida ili se smanjuje broj izvršilaca na jednom radnom mestu prestaje služba uz pravo na jednokratnu otpremninu u visini od 12 bruto plata koje bi ostvarilo u poslednjem mesecu pre prestanka službe, osim ako ispunjava uslove za ostvarivanje prava na penziju prema propisima o penzijskom i invalidskom osiguranju.
 
@@ -1628,7 +1622,7 @@ o Vojsci Srbije
 - 2) proizvodi u početni čin podoficira na službi u Vojsci Srbije;
 - 3) rešava o raspoređivanju, određivanju plate, prestanku službe u Vojsci Srbije i drugim odnosima u službi civilnih lica na službi u Vojsci Srbije.
 
-###### Član 138 – **Službeni glasnik RS, broj 10/2015
+###### Član 138
 
 ###### Član 139
 

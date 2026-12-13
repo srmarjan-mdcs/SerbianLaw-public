@@ -2013,9 +2013,7 @@ o sprečavanju pranja novca i finansiranja terorizma
 
 <a id="cl115-st10"></a>U skladu sa stavom 9. ovog člana, a izuzetno od odredaba zakona kojim se uređuje digitalna imovina, za povrede ovog zakona i podzakonskih akata donetih na osnovu ovog zakona Narodna banka Srbije može izreći novčanu kaznu članu uprave, rukovodiocu, ovlašćenom licu i/ili njegovom zameniku kod obveznika iz člana 4. stav 1. tačka 17) ovog zakona u iznosu većem od 1.000.000 dinara, i to do iznosa dvanaestostrukog iznosa prosečne mesečne zarade, odnosno naknade koje je to lice primilo za vršenje ove funkcije u poslednja tri meseca pre donošenja rešenja, odnosno prestanka funkcije kod tog obveznika ako u vreme donošenja rešenja to lice više nije obavljalo funkciju.
 
-#### **Službeni glasnik RS, broj 153/2020
-
-###### Član 115a – ***Službeni glasnik RS, broj 94/2024
+###### Član 115a
 
 <a id="cl115a-st1"></a>Komisija za hartije od vrednosti izriče mere i kazne obvezniku iz člana 4. stav 1. tačka 17) ovog zakona koji pruža usluge povezane s digitalnim tokenima u skladu sa zakonom kojim se uređuje digitalna imovina.
 
@@ -2120,7 +2118,7 @@ o sprečavanju pranja novca i finansiranja terorizma
 
 <a id="cl118-st4"></a>Novčanom kaznom u iznosu od 10.000 do 150.000 dinara kazniće se i odgovorno lice u pravnom licu.
 
-###### Član 119 – ***Službeni glasnik RS, broj 94/2024
+###### Član 119
 
 <a id="cl119-st1"></a>Novčanom kaznom u iznosu od 50.000 do 1.000.000 dinara kazniće se za privredni prestup pravno lice ako:
 

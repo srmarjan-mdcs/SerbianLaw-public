@@ -3229,8 +3229,6 @@ o bankama
 
 <a id="cl139b-st2"></a>Za radnje iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu novčanom kaznom od 50.000 do 150.000 dinara.
 
-<a id="cl139b-st3"></a>**Službeni glasnik RS, broj 19/2025
-
 ###### Član 140
 
 <a id="cl140-st1"></a>Novčanom kaznom od 10.000 do 600.000 dinara kazniće se za prekršaj pravno lice – osnivač banke ako:

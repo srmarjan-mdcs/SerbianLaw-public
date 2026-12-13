@@ -466,8 +466,6 @@ o nacionalnim savetima nacionalnih manjina
 
 <a id="cl27-st4"></a>Predstavnici nacionalnih saveta učestvuju u radu mešovitih međudržavnih tela čiji je zadatak da nadziru sprovođenje bilateralnih međudržavnih sporazuma o zaštiti prava određene nacionalne manjine.
 
-<a id="cl27-st5"></a>**Službeni glasnik RS, broj 47/2018
-
 ###### Član 28
 
 <a id="cl28-st1"></a>Predstavnici nacionalnih manjina, preko Saveta Republike Srbije za nacionalne manjine, učestvuju u postupku zaključivanja, odnosno pristupanja, međunarodnim ili regionalnim sporazumima koji se odnose na položaj i zaštitu prava nacionalnih manjina.

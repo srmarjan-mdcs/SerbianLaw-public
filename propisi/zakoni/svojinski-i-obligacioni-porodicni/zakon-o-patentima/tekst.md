@@ -55,8 +55,6 @@ o patentima
 - 30) podaci o zastupniku su: lično ime i sedište zastupničke kancelarije fizičkog lica, odnosno poslovno ime i sedište pravnog lica, kao i podatak da li zastupnik pruža uslugu u skladu sa zakonom kojim se uređuje elektronska uprava;
 - 31) proizvođač je lice sa sedištem na teritoriji Republike Srbije u čije ime se za potrebe izvoza ili skladištenja proizvodi proizvod iz člana 113. stav 2. ovog zakona ili medicinski proizvod koji sadrži taj proizvod.
 
-<a id="cl2-st2"></a>**Službeni glasnik RS, broj 123/2021
-
 ###### Član 2a – Prikupljanje, obrada i zaštita podataka
 
 <a id="cl2a-st1"></a>Nadležni organ prilikom prikupljanja i obrade podataka o ličnosti postupa u skladu sa zakonom kojim se uređuje zaštita podataka o ličnosti.

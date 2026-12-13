@@ -1265,8 +1265,6 @@ o transportu opasne robe
 
 <a id="cl57-st27"></a>Ministar obrazuje ispitnu komisiju pred kojom kandidat polaže ispit iz st. 3–5. ovog člana. Članovi komisije su predstavnici ministarstva koji imaju iskustvo od najmanje pet godina na poslovima vezanim za transport opasne robe.
 
-<a id="cl57-st28"></a>**Službeni glasnik RS, broj 35/2026
-
 ###### Član 58
 
 ###### Član 59

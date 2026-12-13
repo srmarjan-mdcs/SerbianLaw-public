@@ -45,10 +45,6 @@ o platnom prometu
 
 <a id="cl2-st2"></a>Odredbe ovog zakona koje se odnose na pravna lica primenjuju se i na ogranke stranih privrednih društava koji su osnovani u skladu sa zakonom kojim se uređuje osnivanje privrednih društava.**
 
-<a id="cl2-st3"></a>**Službeni glasnik RS, broj 62/2006
-
-<a id="cl2-st4"></a>***Službeni glasnik RS, broj 31/2011
-
 ###### Član 18
 
 ### XI. PRINUDNA NAPLATA S RAČUNA KLIJENTA
@@ -111,8 +107,6 @@ o platnom prometu
 <a id="cl49-st1"></a>Nalozi iz člana 47. stav 1. tačka 3) ovog zakona izvršavaju se sa računa dužnika kod banke navedene u tim nalozima.*
 
 <a id="cl49-st2"></a>Ako na računu iz stava 1. ovog člana nema sredstava za izvršavanje naloga iz tog stava ili ih nema dovoljno - banka navedena u ovim nalozima podatke iz tih naloga odmah dostavlja Narodnoj banci Srbije, radi izvršenja prinudne naplate s računa dužnika kod banaka na kojima ima sredstava, na način utvrđen u članu 48. ovog zakona.**
-
-<a id="cl49-st3"></a>**Službeni glasnik RS, broj 31/2011
 
 ###### Član 50
 

@@ -83,7 +83,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl4-st10"></a>Podaci iz stava 3. ovog člana ne mogu se precrtavati ili ispravljati.
 
-###### Član 4a – *Službeni list SRJ, broj 74/1999
+###### Član 4a
 
 <a id="cl4a-st1"></a>Pri obavljanju međunarodnog javnog prevoza stvari na osnovu CEMT dozvole, u toj dozvoli moraju biti neizbrisivo upisani sledeći podaci:*
 
@@ -236,7 +236,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl11-st6"></a>Svaki autobus i teretno vozilo iz st. 2. i 3. ovog člana mora imati obezbeđeno parking mesto na prostoru koji je predviđen za parkiranje.*
 
-###### Član 12 – * Službeni list SRJ, broj 44/1999
+###### Član 12
 
 <a id="cl12-st1"></a>U uverenju o osposobljenosti za obavljanje međunarodnog javnog prevoza moraju se nalaziti registarske oznake autobusa i teretnih vozila kojima će se obavljati međunarodni javni prevoz.
 
@@ -283,8 +283,6 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 <a id="cl14-st2"></a>Vozači iz stava 1. ovog člana ne mogu biti lica koja su bila osuđivana* za krivična dela iz oblasti bezbednosti saobraćaja na putevima.
 
 <a id="cl14-st3"></a>Vozači iz stava 1. ovog člana moraju imati licencu vozača.**
-
-<a id="cl14-st4"></a>*Službeni list SRJ, broj 5/1999 (ispr.).
 
 ###### Član 15
 
@@ -366,7 +364,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl21-st10"></a>Rešenje iz st. 6. i 9. ovog člana je konačno.**
 
-###### Član 22 – * Službeni list SRJ, broj 44/1999
+###### Član 22
 
 <a id="cl22-st1"></a>Savezni organ nadležan za poslove saobraćaja dostavlja zahteve za izdavanje bilateralne dozvole domaćem prevozniku za određenu liniju, s prilozima (redom vožnje, cenovnikom i skicom itinerera) nadležnom organu zemlje iz člana 21. stav 6.* ovog zakona.
 
@@ -375,8 +373,6 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 <a id="cl22-st3"></a>Priloge iz st. 1. i 2. ovog člana odobrava savezni organ nadležan za poslove saobraćaja.
 
 <a id="cl22-st4"></a>Rešenje iz stava 2. ovog člana je konačno.**
-
-<a id="cl22-st5"></a>*Službeni list SRJ, broj 5/1999 (ispr.).
 
 ###### Član 23
 
@@ -760,9 +756,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl69-st3"></a>Kaznom iz stava 2. ovog člana kazniće se za prekršaj i vozač stranog prevoznika.
 
-#### *Službeni list SRJ, broj 74/1999
-
-###### Član 70 – **Službeni glasnik RS, broj 101/2005
+###### Član 70
 
 <a id="cl70-st1"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj pravno lice – privredno društvo koje upravlja autobuskom stanicom, ako ne obezbedi prijem i otpremu autobusa i ukrcavanje i iskrcavanje putnika u skladu sa odobrenim redovima vožnje (član 41. stav 2).*
 
@@ -805,7 +799,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl72-st2"></a>Za radnje iz stava 1. ovog člana kazniće se za prekršaj i odgovorno lice kod domaćeg prevoznika novčanom kaznom od ** 10.000 do 30.000*** dinara.**
 
-###### Član 73 – **Službeni glasnik RS, broj 101/2005
+###### Član 73
 
 <a id="cl73-st1"></a>Novčanom kaznom od* 200.000** do 450.000 dinara* kazniće se za prekršaj preduzeće ili drugo pravno lice, odnosno strano pravno lice ako međunarodni prevoz za sopstvene potrebe obavlja bez dozvole u slučaju kada je međunarodnim ugovorom predviđeno da se takav prevoz obavlja na osnovu dozvole ili ako se u autobusu, odnosno teretnom vozilu ne nalazi dokumentacija iz koje se nesumnjivo može utvrditi da je u pitanju međunarodni prevoz za sopstvene potrebe u slučaju kada međunarodnim ugovorom nije predviđena dozvola za obavljanje međunarodnog prevoza za sopstvene potrebe (član 50).
 
@@ -819,7 +813,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 
 <a id="cl74-st2"></a>Izuzetno od odredbe stava 1. ovog člana novčanom kaznom od 5.000 dinara** kazniće se na licu mesta vozač autobusa, odnosno teretnog vozila za prekršaj iz člana 68. * stav 1.***, člana 69. * tač. 1a, 1b i 3,***, člana 71, člana 72. * tač. 1, 2, 2a, 2v, 4, 6. i 8.*** i člana 73.*
 
-###### Član 74a – **Službeni glasnik RS, broj 101/2005
+###### Član 74a
 
 <a id="cl74a-st1"></a>Novčanom kaznom od 250.000 do 500.000 dinara kazniće se za prekršaj domaći prevoznik ili domaće pravno lice, ako se u vozilu kojim se obavlja međunarodni prevoz ne nalazi putni nalog čitko popunjen na propisan način, koji je ovlašćeno lice overilo i potpisalo (član 6a stav 1).*
 

@@ -601,8 +601,6 @@ o preuzimanju akcionarskih društava
 
 <a id="cl41b-st3"></a>Ako punomoćnik iz stava 2. ovog člana nije imenovan odluka će se smatrati dostavljenom objavljivanjem u „Službenom glasniku Republike Srbije”.
 
-<a id="cl41b-st4"></a>**Službeni glasnik RS, broj 108/2016
-
 ###### Član 42
 
 ###### Član 43 – Akti Komisije

@@ -30,7 +30,7 @@ o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama
 
 <a id="cl2-st8"></a>Gledalište, u smislu ovog zakona, jeste uređen prostor na sportskom objektu namenjen za smeštaj gledalaca (tribine), odnosno prostor uz sportski teren namenjen za gledaoce ako objekat nema tribine.
 
-###### Član 3 – **Službeni glasnik RS, broj 111/2009
+###### Član 3
 
 <a id="cl3-st1"></a>Organizator sportske priredbe, u saradnji sa Ministarstvom, dužan je da osigura bezbedno održavanje sportske priredbe i da preduzme mere kojima se predupređuje i onemogućava izbijanje nasilja i nedoličnog ponašanja gledalaca.
 
