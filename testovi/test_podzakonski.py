@@ -80,6 +80,17 @@ class PotpisIPrilozi(unittest.TestCase):
         self.assertNotIn("prilozi", doc)
         self.assertEqual(len(doc["clanovi"][1]["stavovi"]), 3)
 
+    def test_recenica_sa_mestom_i_datumom_u_clanu_ne_sece_akt(self):
+        import ingest
+        tekst = "\n".join([
+            "PRAVILNIK", "o probi", "Član 1.", "Ovim pravilnikom uređuje se registar.",
+            "U Beogradu, 20. oktobra 2020. godine, na osnovu odluke Vlade, osnovan je registar.",
+            "Član 2.", "Ovaj pravilnik stupa na snagu osmog dana.",
+            "U Beogradu, 23. decembra 2025. godine", "Ministar,", "Ime Prezime, s.r."])
+        doc = ingest.parse(tekst, podzakonski=True)
+        self.assertEqual([c["broj"] for c in doc["clanovi"]], ["1", "2"])
+        self.assertEqual(doc["prilozi"][0]["posle_clana"], "2")
+
 
 class Polozaj(unittest.TestCase):
     def test_polozaj_akta(self):

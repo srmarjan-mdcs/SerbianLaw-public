@@ -155,7 +155,7 @@ def popravi_zaglavlja(blocks: list[str]) -> list[str]:
 # „Ministar,“ / „Ime Prezime, s.r.“) i sve posle njega (prilozi, tabele, obrasci, šifarnici) nisu stavovi
 # poslednjeg člana: idu u `prilozi`, bez numeracije stavova (citat „čl. 2 st. 19914“ ne bi bio tačan).
 BROJ_AKTA_RE = re.compile(r"^(?:\d+\s+)?(?:Broj|Br\.|broj)\s*:?\s*[\w\-/. ]{1,60}$")
-MESTO_DATUM_RE = re.compile(r"^U [A-ZČĆŠŽĐ][a-zčćšžđ]+(?: [A-ZČĆŠŽĐa-zčćšžđ]+)?,\s*\d{1,2}\.\s*[a-zčćšžđ]+\s+\d{4}")
+MESTO_DATUM_RE = re.compile(r"^U [A-ZČĆŠŽĐ][a-zčćšžđ]+(?: [A-ZČĆŠŽĐa-zčćšžđ]+)?,\s*\d{1,2}\.\s*[a-zčćšžđ]+\s+\d{4}\.?(?:\s+godine\.?)?,?$")
 
 
 def pocetak_potpisa(linije: list[str]) -> int | None:
