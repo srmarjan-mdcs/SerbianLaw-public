@@ -4,7 +4,7 @@ import { createMcpHandler } from "agents/mcp/server";
 import { napraviServer } from "./mcp";
 import { proveriPristup, type PristupEnv } from "./pristup";
 import * as U from "./upiti";
-import { jePreopterecenje } from "./d1";
+import { jeProlaznaGreska } from "./d1";
 
 export interface Env extends U.KorpusEnv, PristupEnv {
   CORS_ORIGINI?: string; // zarezom odvojeni origin-i sajta
@@ -143,8 +143,9 @@ export default {
     } catch (e) {
       if (e instanceof U.GreskaUpita) return json({ stanje_baze: st, greska: e.kod, poruka: e.message }, e.kod === "nije_pronadjeno" ? 404 : 400, z);
       console.error(JSON.stringify({ dogadjaj: "greska_api", ruta: url.pathname, greska: String((e as Error)?.message ?? e), stek: (e as Error)?.stack }));
-      if (jePreopterecenje(e))
-        return json({ greska: "privremeno_preopterecenje", poruka: "Baza je trenutno preopterećena; ponovite zahtev za nekoliko sekundi." }, 503, { ...z, "retry-after": "5" });
+      // sve prolazne greške D1 (preopterećenje, reset, istek vremena) posle iscrpljenih ponavljanja
+      if (jeProlaznaGreska(e))
+        return json({ greska: "privremeno_nedostupno", poruka: "Baza je trenutno preopterećena ili nedostupna; ponovite zahtev za nekoliko sekundi." }, 503, { ...z, "retry-after": "5" });
       return json({ greska: "interna_greska" }, 500, c);
     }
   },
