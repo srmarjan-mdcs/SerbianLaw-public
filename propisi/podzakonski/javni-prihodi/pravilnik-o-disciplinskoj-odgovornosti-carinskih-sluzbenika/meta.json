@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-disciplinskoj-odgovornosti-carinskih-sluzbenika",
+  "naziv": "Pravilnik o disciplinskoj odgovornosti carinskih službenika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-sluzbi",
+      "clanovi": [
+        "94",
+        "96"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "55/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-08-02"
+    },
+    {
+      "broj": "24/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "24/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1f9e910c-4b79-4366-8ac4-d34c54f72016",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1f9e910c-4b79-4366-8ac4-d34c54f72016?lawActId=431904",
+    "pis_guid": "1f9e910c-4b79-4366-8ac4-d34c54f72016",
+    "pis_id": 431904,
+    "verzija_guid": "4D17A592-3063-4908-9787-E820E4385DDE",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/55/1",
+    "glasnici_u_pis": [
+      "55/2019",
+      "24/2021"
+    ],
+    "preuzeto": "2026-12-13",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ad4bfc3ab7d6eab6c00dd1e92da9f4ce4fb6f25989e001b10f4255ffcba7a5a9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

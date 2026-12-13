@@ -1,7 +1,7 @@
 // Zajednička logika za MCP alate i JSON API. Server vraća tekst i citate,
 // ne tumači propise.
 
-import { ftsUpit, normalizuj, sinonimiUpita } from "./normalizacija";
+import { aktiSinonima, ftsUpit, normalizuj, sinonimiUpita } from "./normalizacija";
 import { lazniVektor, normalizujVektor, otisakVektora, pretraziVektore, vektorskiIndeks } from "./vektori";
 
 export interface KorpusEnv {
@@ -429,14 +429,33 @@ interface Pogodak {
   izvori: string[];
 }
 
+const BOOST_SINONIMA = 1.2;
+
 async function ftsPretraga(db: D1Database, upit: string, aktId: string | undefined, limit: number): Promise<OdredbaRed[]> {
+  // Grupa sinonima vezana za akte (npr. „potpis“ → „izjave birača“ u izbornim zakonima): pogodak iz tih
+  // akata dobija BOOST_SINONIMA u bm25, da slučajno poklapanje reči u drugom propisu (kojih je sve više
+  // kako korpus raste) ne potisne odgovor sa skoro istim skorom.
+  const prednost = aktId ? new Set<string>() : aktiSinonima(upit);
   const run = async (q: string) => {
     const sql =
-      "SELECT o.* FROM odredbe_fts f JOIN odredbe o ON o.rb = f.rowid WHERE odredbe_fts MATCH ?1" +
+      "SELECT o.*, bm25(odredbe_fts, 1.0, 1.5) AS skor_fts FROM odredbe_fts f JOIN odredbe o ON o.rb = f.rowid WHERE odredbe_fts MATCH ?1" +
       (aktId ? " AND o.akt_id = ?3" : "") +
-      " ORDER BY bm25(odredbe_fts, 1.0, 1.5) LIMIT ?2";
-    const st = aktId ? db.prepare(sql).bind(q, limit, aktId) : db.prepare(sql).bind(q, limit);
-    return (await st.all<OdredbaRed>()).results;
+      " ORDER BY skor_fts LIMIT ?2";
+    // boost se računa posle SQL-a, pa se uzima šire: pogodak iz akata grupe sinonima odmah ispod
+    // granice ne sme biti odsečen pre nego što ga boost podigne
+    const sqlLimit = prednost.size ? limit * 3 : limit;
+    const st = aktId ? db.prepare(sql).bind(q, sqlLimit, aktId) : db.prepare(sql).bind(q, sqlLimit);
+    const redovi = (await st.all<OdredbaRed & { skor_fts: number }>()).results;
+    // bm25 je negativan: manji je bolji
+    const skor = (r: OdredbaRed & { skor_fts: number }) => r.skor_fts * (prednost.has(r.akt_id) ? BOOST_SINONIMA : 1);
+    return redovi
+      .map((r, i) => ({ r, i, s: skor(r) }))
+      .sort((a, b) => a.s - b.s || a.i - b.i)
+      .slice(0, limit)
+      .map(({ r }) => {
+        const { skor_fts: _, ...odredba } = r;
+        return odredba as OdredbaRed;
+      });
   };
   const i = ftsUpit(upit, "AND", aktId);
   if (!i) return [];

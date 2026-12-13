@@ -10,7 +10,11 @@ Proverava:
   5. Nema upućivanja na nepostojeći domen `pravno-informacioni-sistem.gov.rs`;
   6. Pokrivenost: svaki zakon iz `registar/akti.jsonl` sa tekstom (pokrivenost `tekst`)
      postoji u `propisi/` ili je u `registar/izostavljeni-akti.json` sa razlogom, a akt
-     sa tog spiska nije istovremeno i u `propisi/`.
+     sa tog spiska nije istovremeno i u `propisi/`;
+  7. Podzakonski akti (`propisi/podzakonski/`): spisak `registar/podzakonski-uvoz.json` i
+     direktorijumi se slažu; `polozaj` je konstruktor `Polozaj` iz Lean-a (ili null); svaki akt iz
+     `osnov_donosenja` postoji u korpusu i hijerarhijski je viši (*lex superior*, `Polozaj.visiOd`);
+     članovi osnova koji ne postoje u važećem tekstu zakona su upozorenje (moguće zastarelo pozivanje).
 """
 from __future__ import annotations
 
@@ -22,6 +26,9 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "alati"))  # radi i kao `import alati.proveri_korpus` iz korena repoa
+from uvoz_podzakonskih import POLOZAJI, polozaj_zakona, visi_od  # noqa: E402
+
 ANCHOR_RE = re.compile(r'<a\s+id="([^"]+)"')
 # akti uvezeni sa ovom oznakom u meta.json („problem“) imaju glasnike iz registra, ne iz zaglavlja teksta
 GLASNIK_OZNAKE = {"glasnik_nije_u_zaglavlju", "glasnik_razlika"}
@@ -52,6 +59,44 @@ def proveri_pokrivenost(koren: Path, u_korpusu: set[str]) -> list[str]:
     return greske
 
 
+def proveri_podzakonske(koren: Path, akti: dict[str, tuple[Path, dict]]) -> tuple[list[str], list[str]]:
+    """(greške, upozorenja) za podzakonske akte; `akti`: id → (direktorijum, meta) za ceo korpus."""
+    greske, upozorenja = [], []
+    uvoz_f = koren / "registar" / "podzakonski-uvoz.json"
+    uvoz = json.loads(uvoz_f.read_text(encoding="utf-8")) if uvoz_f.exists() else {}
+    podz = {i: (d, m) for i, (d, m) in akti.items() if "podzakonski" in d.relative_to(koren / "propisi").parts[:1]}
+    for i, v in uvoz.items():
+        if v["ishod"] == "uvezen" and i not in podz:
+            greske.append(f"podzakonski: {i} je u registar/podzakonski-uvoz.json kao uvezen, a nema ga u propisi/")
+        if v["ishod"] == "izostavljen" and i in podz:
+            greske.append(f"podzakonski: {i} je izostavljen u registar/podzakonski-uvoz.json, a postoji u propisi/")
+    clanovi_cache: dict[str, set[str]] = {}
+    for i, (d, m) in sorted(podz.items()):
+        rel = d.relative_to(koren).as_posix()
+        if uvoz.get(i, {}).get("ishod") != "uvezen":
+            greske.append(f"{rel}: nema ga u registar/podzakonski-uvoz.json (pokreni alati/uvoz_podzakonskih.py)")
+        pol = m.get("polozaj")
+        if pol is not None and pol not in POLOZAJI:
+            greske.append(f"{rel}: polozaj {pol!r} nije konstruktor Polozaj (lean/SerbianLaw/Osnove/Akt.lean)")
+        for o in m.get("osnov_donosenja") or []:
+            if o["akt"] is None:
+                continue
+            if o["akt"] not in akti:
+                greske.append(f"{rel}: osnov donošenja {o['akt']} nije u korpusu")
+                continue
+            vm = akti[o["akt"]][1]
+            vp = vm.get("polozaj") or polozaj_zakona(vm["vrsta"])
+            if pol is not None and not visi_od(vp, pol):
+                greske.append(f"{rel}: osnov donošenja {o['akt']} ({vp}) nije viši od akta ({pol}) – lex superior")
+            if o["akt"] not in clanovi_cache:
+                cl = json.loads((akti[o["akt"]][0] / "clanovi.json").read_text(encoding="utf-8"))
+                clanovi_cache[o["akt"]] = {c["broj"] for c in cl["clanovi"] if "samostalni_clan" not in c}
+            nema = [c for c in o["clanovi"] if c not in clanovi_cache[o["akt"]]]
+            if nema:
+                upozorenja.append(f"{rel}: osnov {o['akt']} čl. {', '.join(nema)} ne postoji u važećem tekstu")
+    return greske, upozorenja
+
+
 def main() -> int:
     errors: list[str] = []
     warnings: list[str] = []
@@ -60,11 +105,15 @@ def main() -> int:
         print("GREŠKA: nije pronađen nijedan propis u propisi/")
         return 1
 
+    u_korpusu: set[str] = set()
+    akti: dict[str, tuple[Path, dict]] = {}
     for meta_path in meta_files:
         d = meta_path.parent
         rel = str(d.relative_to(ROOT))
         meta_raw = meta_path.read_text(encoding="utf-8")
         meta = json.loads(meta_raw)
+        u_korpusu |= {meta["id"], d.name, (meta.get("izvor") or {}).get("pis_guid")} - {None}
+        akti[meta["id"]] = (d, meta)
 
         if "pravno-informacioni-sistem.gov.rs" in meta_raw:
             errors.append(f"{rel}/meta.json: nepostojeći domen .gov.rs (treba .rs)")
@@ -107,11 +156,11 @@ def main() -> int:
         if dup_anchors:
             errors.append(f"{rel}/tekst.md: duplirana HTML sidra ({len(dup_anchors)}): {dup_anchors[:5]}")
 
-    u_korpusu: set[str] = set()
-    for m in meta_files:
-        meta = json.loads(m.read_text(encoding="utf-8"))
-        u_korpusu |= {meta["id"], m.parent.name, (meta.get("izvor") or {}).get("pis_guid")} - {None}
     errors += proveri_pokrivenost(ROOT, u_korpusu)
+    g, u = proveri_podzakonske(ROOT, akti)
+    errors += g
+    for x in u:
+        print("UPOZORENJE", x)
 
     for e in errors:
         print("GREŠKA", e)
