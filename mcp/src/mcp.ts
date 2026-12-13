@@ -5,7 +5,7 @@ import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
 import * as U from "./upiti";
 import { sazmi } from "./sazmi";
-import { jePreopterecenje } from "./d1";
+import { jeProlaznaGreska } from "./d1";
 
 const UPUTSTVO = `SerbianLaw: propisi Republike Srbije (pilot: Ustav i izborni zakoni) sa citatima do člana/stava/tačke.
 Odgovor zasnuj na vraćenim odredbama i navedi citat (oznaka i glasnik). Server ne tumači propise.
@@ -41,13 +41,13 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       if (e instanceof U.GreskaUpita) return { ...odgovor({ stanje, greska: e.kod, poruka: e.message }), isError: true };
       // ostale greške: u log Workera (Observability) i jasna poruka klijentu umesto izuzetka
       console.error(JSON.stringify({ dogadjaj: "greska_alata", alat, greska: String((e as Error)?.message ?? e), stek: (e as Error)?.stack }));
-      const preopterecenje = jePreopterecenje(e);
+      const prolazna = jeProlaznaGreska(e);
       return {
         ...odgovor({
           stanje,
-          greska: preopterecenje ? "privremeno_preopterecenje" : "interna_greska",
-          poruka: preopterecenje
-            ? "Baza je trenutno preopterećena; ponovite isti poziv za nekoliko sekundi."
+          greska: prolazna ? "privremeno_nedostupno" : "interna_greska",
+          poruka: prolazna
+            ? "Baza je trenutno preopterećena ili nedostupna; ponovite isti poziv za nekoliko sekundi."
             : "Interna greška servera; detalji su u logu Workera.",
         }),
         isError: true,
