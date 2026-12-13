@@ -2,6 +2,7 @@
 // ne tumači propise.
 
 import { ftsUpit, normalizuj, sinonimiUpita } from "./normalizacija";
+import { jePreopterecenje, sPonavljanjem } from "./d1";
 import { lazniVektor, normalizujVektor, otisakVektora, pretraziVektore, vektorskiIndeks } from "./vektori";
 
 export interface KorpusEnv {
@@ -125,7 +126,7 @@ const kesStanja = new WeakMap<D1Database, { do: number; vrednost: Promise<Record
 
 function metaBaze(db: D1Database): Promise<Record<string, string | null>> {
   return kesiraj(kesStanja, db, () =>
-    db.prepare("SELECT kljuc, vrednost FROM meta").all<{ kljuc: string; vrednost: string | null }>()
+    sPonavljanjem(() => db.prepare("SELECT kljuc, vrednost FROM meta").all<{ kljuc: string; vrednost: string | null }>())
       .then((r) => Object.fromEntries(r.results.map((x) => [x.kljuc, x.vrednost]))));
 }
 
@@ -184,10 +185,10 @@ const kesAkata = new WeakMap<D1Database, { do: number; vrednost: Promise<AktiIGl
 
 function aktiIGlasnici(db: D1Database): Promise<AktiIGlasnici> {
   return kesiraj(kesAkata, db, async () => {
-      const [a, g] = await db.batch([
+      const [a, g] = await sPonavljanjem(() => db.batch([
         db.prepare("SELECT * FROM akti ORDER BY polozaj, id"),
         db.prepare("SELECT * FROM glasnici ORDER BY akt_id, redosled"),
-      ]);
+      ]));
       const akti = new Map((a.results as unknown as AktRed[]).map((r) => [r.id, r]));
       const glasnici = new Map<string, GlasnikRed[]>();
       for (const r of g.results as unknown as GlasnikRed[]) {
@@ -436,7 +437,7 @@ async function ftsPretraga(db: D1Database, upit: string, aktId: string | undefin
       (aktId ? " AND o.akt_id = ?3" : "") +
       " ORDER BY bm25(odredbe_fts, 1.0, 1.5) LIMIT ?2";
     const st = aktId ? db.prepare(sql).bind(q, limit, aktId) : db.prepare(sql).bind(q, limit);
-    return (await st.all<OdredbaRed>()).results;
+    return (await sPonavljanjem(() => st.all<OdredbaRed>())).results;
   };
   const i = ftsUpit(upit, "AND", aktId);
   if (!i) return [];
@@ -472,7 +473,7 @@ async function vektorskaPretraga(
       throw new Error(`vektori u bazi su iz modela ${ix.model ?? "test (--lazni)"}, a upit iz ${modelUpita ?? "test (--lazni)"}`);
     ids = (await pretraziVektore(env.KORPUS, ix, await vektorUpita(env, upit), Math.min(limit, 50), aktId)).map((r) => r.id);
     if (ids.length === 0) return { redovi: [], semantika };
-    const redovi = (await env.KORPUS.prepare("SELECT * FROM odredbe WHERE id IN (SELECT value FROM json_each(?1))").bind(JSON.stringify(ids)).all<OdredbaRed>()).results;
+    const redovi = (await sPonavljanjem(() => env.KORPUS.prepare("SELECT * FROM odredbe WHERE id IN (SELECT value FROM json_each(?1))").bind(JSON.stringify(ids)).all<OdredbaRed>())).results;
     const po = new Map(redovi.map((r) => [r.id, r]));
     return { redovi: ids.map((id) => po.get(id)).filter((r): r is OdredbaRed => !!r), semantika };
   }
@@ -548,7 +549,10 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
       semantika = v.semantika;
       liste.push(["semanticki", v.redovi]);
     } catch (e) {
-      napomene.push(`Semantička pretraga nije dostupna (${(e as Error).message}); rezultati su samo iz tekstualne pretrage.`);
+      console.error(JSON.stringify({ dogadjaj: "semanticka_pretraga_greska", greska: String((e as Error)?.message ?? e) }));
+      napomene.push(jePreopterecenje(e)
+        ? "Semantička pretraga je trenutno preopterećena (baza je zauzeta učitavanjem indeksa); rezultati su samo iz tekstualne pretrage. Ponovite upit za nekoliko sekundi."
+        : `Semantička pretraga nije dostupna (${(e as Error).message}); rezultati su samo iz tekstualne pretrage.`);
       if (rezim === "semanticki") liste.push(["tekst", await ftsPretraga(env.KORPUS, ulaz.upit, aktId, limit * 2)]);
     }
   }
@@ -575,9 +579,9 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
   const tackePoStavu = new Map<string, OdredbaRed[]>();
   if (stavovi.length) {
     // po indeksu odredbe_clan: čitaju se samo tačke članova iz rezultata
-    const t = (await env.KORPUS.prepare(
+    const t = (await sPonavljanjem(() => env.KORPUS.prepare(
       "SELECT * FROM odredbe WHERE clan_id IN (SELECT value FROM json_each(?1)) AND nivo = 'tacka' ORDER BY rb",
-    ).bind(JSON.stringify([...new Set(stavovi.map((o) => o.clan_id))])).all<OdredbaRed>()).results;
+    ).bind(JSON.stringify([...new Set(stavovi.map((o) => o.clan_id))])).all<OdredbaRed>())).results;
     for (const r of t) {
       const sid = r.id.slice(0, r.id.lastIndexOf("/t-"));
       if (!stavIds.has(sid)) continue;
@@ -882,25 +886,41 @@ export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: 
   if (aktId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id LIKE ?)"); vez.push(aktId + "/%"); }
   if (ulaz.status) { uslovi.push("n.status = ?"); vez.push(ulaz.status); }
   if (ulaz.izvor && ulaz.izvor !== "svi") { uslovi.push("n.izvor = ?"); vez.push(ulaz.izvor); }
-  const nalazi = (await db
-    .prepare(`SELECT * FROM nalazi n${uslovi.length ? " WHERE " + uslovi.join(" AND ") : ""} ORDER BY n.izvor, n.id`)
-    .bind(...vez).all<{ id: string; izvor: string; status: string; vrsta: string; tema: string | null; oblast: string | null; opis: string; dokaz: string | null; dokaz_url: string | null }>()).results;
-  const out = [];
-  for (const n of nalazi) {
-    const od = (await db.prepare("SELECT * FROM nalazi_odredbe WHERE nalaz_id = ?").bind(n.id).all<{ odredba_id: string; uloga: string; verzija: string; tekst_hash: string | null; tekst_hash_aktuelan: number | null }>()).results;
-    out.push({
-      ...n,
-      odredbe: await Promise.all(od.map(async (x) => {
-        const r = await db.prepare("SELECT * FROM odredbe WHERE id = ?").bind(x.odredba_id).first<OdredbaRed>();
-        return {
-          uloga: x.uloga,
-          citat: r ? await citat(db, r) : { id: x.odredba_id },
-          verzija_u_nalazu: x.verzija,
-          tekst_nepromenjen: x.tekst_hash_aktuelan === null ? null : x.tekst_hash_aktuelan === 1,
-        };
-      })),
-    });
+  // Jedan odlazak u D1 (batch od tri upita sa istim uslovima). Ranije je bilo 1 + N + 2M
+  // upita (po nalazu i po odredbi): ceo korpus ~200 upita i ~11 s, a sa više nalaza
+  // i preko limita upita po pozivu Workera.
+  const gde = uslovi.length ? " WHERE " + uslovi.join(" AND ") : "";
+  const izNalaza = `FROM nalazi_odredbe x JOIN nalazi n ON n.id = x.nalaz_id${gde}`;
+  const [nalazi, veze, redovi] = await sPonavljanjem(async () => {
+    const [n, v, r] = await db.batch([
+      db.prepare(`SELECT * FROM nalazi n${gde} ORDER BY n.izvor, n.id`).bind(...vez),
+      db.prepare(`SELECT x.* ${izNalaza} ORDER BY x.rowid`).bind(...vez),
+      db.prepare(`SELECT * FROM odredbe WHERE id IN (SELECT x.odredba_id ${izNalaza})`).bind(...vez),
+    ]);
+    return [
+      n.results as { id: string; izvor: string; status: string; vrsta: string; tema: string | null; oblast: string | null; opis: string; dokaz: string | null; dokaz_url: string | null }[],
+      v.results as { nalaz_id: string; odredba_id: string; uloga: string; verzija: string; tekst_hash: string | null; tekst_hash_aktuelan: number | null }[],
+      r.results as OdredbaRed[],
+    ] as const;
+  });
+  const poId = new Map(redovi.map((r) => [r.id, r]));
+  const poNalazu = new Map<string, typeof veze>();
+  for (const x of veze) {
+    if (!poNalazu.has(x.nalaz_id)) poNalazu.set(x.nalaz_id, []);
+    poNalazu.get(x.nalaz_id)!.push(x);
   }
+  const out = await Promise.all(nalazi.map(async (n) => ({
+    ...n,
+    odredbe: await Promise.all((poNalazu.get(n.id) ?? []).map(async (x) => {
+      const r = poId.get(x.odredba_id);
+      return {
+        uloga: x.uloga,
+        citat: r ? await citat(db, r) : { id: x.odredba_id },
+        verzija_u_nalazu: x.verzija,
+        tekst_nepromenjen: x.tekst_hash_aktuelan === null ? null : x.tekst_hash_aktuelan === 1,
+      };
+    })),
+  })));
   return {
     nalazi: out,
     statusi: {

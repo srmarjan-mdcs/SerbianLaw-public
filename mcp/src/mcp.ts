@@ -5,6 +5,7 @@ import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
 import * as U from "./upiti";
 import { sazmi } from "./sazmi";
+import { jePreopterecenje } from "./d1";
 
 const UPUTSTVO = `SerbianLaw: propisi Republike Srbije (pilot: Ustav i izborni zakoni) sa citatima do člana/stava/tačke.
 Odgovor zasnuj na vraćenim odredbama i navedi citat (oznaka i glasnik). Server ne tumači propise.
@@ -31,13 +32,26 @@ const samoCitanje = { readOnlyHint: true, openWorldHint: false } as const;
 
 export function napraviServer(env: U.KorpusEnv): McpServer {
   // Svaki odgovor nosi stanje ažurnosti baze (datum i poslednji Sl. glasnik).
-  async function bezbedno(fn: () => Promise<unknown>, izostavi?: ReadonlySet<string>) {
-    const stanje = (await U.stanje(env.KORPUS)).opis;
+  async function bezbedno(fn: () => Promise<unknown>, izostavi?: ReadonlySet<string>, alat?: string) {
+    let stanje: string | undefined;
     try {
+      stanje = (await U.stanje(env.KORPUS)).opis;
       return odgovor({ stanje, ...(sazmi(await fn(), izostavi) as object) });
     } catch (e) {
       if (e instanceof U.GreskaUpita) return { ...odgovor({ stanje, greska: e.kod, poruka: e.message }), isError: true };
-      throw e;
+      // ostale greške: u log Workera (Observability) i jasna poruka klijentu umesto izuzetka
+      console.error(JSON.stringify({ dogadjaj: "greska_alata", alat, greska: String((e as Error)?.message ?? e), stek: (e as Error)?.stack }));
+      const preopterecenje = jePreopterecenje(e);
+      return {
+        ...odgovor({
+          stanje,
+          greska: preopterecenje ? "privremeno_preopterecenje" : "interna_greska",
+          poruka: preopterecenje
+            ? "Baza je trenutno preopterećena; ponovite isti poziv za nekoliko sekundi."
+            : "Interna greška servera; detalji su u logu Workera.",
+        }),
+        isError: true,
+      };
     }
   }
 
@@ -51,13 +65,13 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       inputSchema: z.object({}),
       annotations: samoCitanje,
     },
-    async () => bezbedno(() => U.stanjeBaze(env)),
+    async () => bezbedno(() => U.stanjeBaze(env), undefined, "stanje_baze"),
   );
 
   server.registerTool(
     "akti",
     { title: "Akti u korpusu", description: "Spisak propisa u korpusu sa brojevima Službenog glasnika i verzijom teksta.", inputSchema: z.object({}), annotations: samoCitanje },
-    async () => bezbedno(() => U.listaAkata(env)),
+    async () => bezbedno(() => U.listaAkata(env), undefined, "akti"),
   );
 
   server.registerTool(
@@ -77,7 +91,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       }),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.pretrazi(env, { limit: 8, ceo_tekst: 3, ...a, vazenje: true })),
+    async (a) => bezbedno(() => U.pretrazi(env, { limit: 8, ceo_tekst: 3, ...a, vazenje: true }), undefined, "pretrazi"),
   );
 
   server.registerTool(
@@ -98,7 +112,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       const r = await U.procitajOdredbu(env, a);
       // za član je tekst isti kao spoj stavova: ne šalji ga dvaput
       return r.stavovi?.length ? { ...r, tekst: undefined } : r;
-    }, new Set(["stupanje_na_snagu", "glava"])),
+    }, new Set(["stupanje_na_snagu", "glava"]), "procitaj_odredbu"),
   );
 
   server.registerTool(
@@ -109,7 +123,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       inputSchema: z.object(adresa),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.istorija(env, a)),
+    async (a) => bezbedno(() => U.istorija(env, a), undefined, "istorija"),
   );
 
   server.registerTool(
@@ -120,7 +134,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       inputSchema: z.object({ ...adresa, smer: z.enum(["odlazna", "dolazna", "oba"]).optional() }),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.upucivanja(env, a)),
+    async (a) => bezbedno(() => U.upucivanja(env, a), undefined, "upucivanja"),
   );
 
   server.registerTool(
@@ -131,7 +145,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       inputSchema: z.object({ ...adresa, datum }),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.vaziLi(env, a)),
+    async (a) => bezbedno(() => U.vaziLi(env, a), undefined, "vazi_li"),
   );
 
   server.registerTool(
@@ -142,7 +156,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       inputSchema: z.object({ pojam: z.string().min(2).max(100), akt: z.string().optional() }),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.pojmovnik(env, a)),
+    async (a) => bezbedno(() => U.pojmovnik(env, a), undefined, "pojmovnik"),
   );
 
   server.registerTool(
@@ -157,7 +171,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       }),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.kolizije(env, { ...a, izvor: a.izvor ?? "lean" })),
+    async (a) => bezbedno(() => U.kolizije(env, { ...a, izvor: a.izvor ?? "lean" }), undefined, "kolizije"),
   );
 
   server.registerTool(
@@ -168,7 +182,7 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
       inputSchema: z.object(adresa),
       annotations: samoCitanje,
     },
-    async (a) => bezbedno(() => U.proveriFormalno(env, a)),
+    async (a) => bezbedno(() => U.proveriFormalno(env, a), undefined, "proveri_formalno"),
   );
 
   return server;

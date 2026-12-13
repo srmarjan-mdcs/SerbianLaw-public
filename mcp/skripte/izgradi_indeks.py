@@ -185,6 +185,7 @@ CREATE TABLE nalazi_odredbe (
   tekst_hash_aktuelan INTEGER  -- 1 ako se heš poklapa sa tekstom u korpusu
 );
 CREATE INDEX nalazi_odredbe_odr ON nalazi_odredbe(odredba_id);
+CREATE INDEX nalazi_odredbe_nalaz ON nalazi_odredbe(nalaz_id);
 
 CREATE TABLE lean_reference (
   odredba_id TEXT NOT NULL,

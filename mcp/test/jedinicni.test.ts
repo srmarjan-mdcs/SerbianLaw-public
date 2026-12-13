@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
 import { datumiPrimene, NAPOMENA, odlozenaNaDatum, razlikaPoRecima } from "../src/upiti";
 import { sazmi } from "../src/sazmi";
+import { jePreopterecenje, jeProlaznaGreska, sPonavljanjem } from "../src/d1";
 
 describe("normalizacija (isti primeri kao skripte/normalizacija.py)", () => {
   const primeri: [string, string][] = JSON.parse(readFileSync(new URL("./normalizacija.json", import.meta.url), "utf8"));
@@ -151,5 +152,30 @@ describe("spojiMeta", () => {
     expect(spojiMeta({ akti: "[1]" }, "akti")).toBe("[1]");
     expect(spojiMeta({ akti_delova: "3", "akti.0": "[\"a", "akti.1": "\", \"", "akti.2": "b\"]" }, "akti")).toBe('["a", "b"]');
     expect(() => spojiMeta({ akti_delova: "2", "akti.0": "x" }, "akti")).toThrow();
+  });
+});
+
+describe("ponavljanje prolaznih grešaka D1", () => {
+  it("prepoznaje preopterećenje i ostale prolazne greške, ali ne SQL greške", () => {
+    expect(jeProlaznaGreska(new Error("D1_ERROR: D1 DB is overloaded. Requests queued for too long."))).toBe(true);
+    expect(jePreopterecenje(new Error("D1 DB is overloaded. Too many requests queued."))).toBe(true);
+    expect(jeProlaznaGreska(new Error("Network connection lost."))).toBe(true);
+    expect(jeProlaznaGreska(new Error("D1_ERROR: no such table: nalazi"))).toBe(false);
+    expect(jePreopterecenje(new Error("Network connection lost."))).toBe(false);
+  });
+
+  it("ponavlja prolaznu grešku, a SQL grešku odmah prosleđuje", async () => {
+    let n = 0;
+    const r = await sPonavljanjem(async () => {
+      if (++n < 3) throw new Error("D1 DB is overloaded. Requests queued for too long.");
+      return "ok";
+    }, 4, 1);
+    expect([r, n]).toEqual(["ok", 3]);
+    let m = 0;
+    await expect(sPonavljanjem(async () => { m++; throw new Error("no such column: x"); }, 4, 1)).rejects.toThrow("no such column");
+    expect(m).toBe(1);
+    let k = 0;
+    await expect(sPonavljanjem(async () => { k++; throw new Error("D1 DB is overloaded"); }, 3, 1)).rejects.toThrow("overloaded");
+    expect(k).toBe(3);
   });
 });

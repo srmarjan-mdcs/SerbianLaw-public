@@ -4,6 +4,7 @@ import { createMcpHandler } from "agents/mcp/server";
 import { napraviServer } from "./mcp";
 import { proveriPristup, type PristupEnv } from "./pristup";
 import * as U from "./upiti";
+import { jePreopterecenje } from "./d1";
 
 export interface Env extends U.KorpusEnv, PristupEnv {
   CORS_ORIGINI?: string; // zarezom odvojeni origin-i sajta
@@ -129,17 +130,21 @@ export default {
     if (req.method !== "GET") return json({ greska: "metod_nije_dozvoljen" }, 405, c);
     const ruta = RUTE[url.pathname.slice("/api/v1/".length)];
     if (!ruta) return json({ greska: "nije_pronadjeno", rute: POCETNA.api }, 404, c);
-    const st = await U.stanje(env.KORPUS);
-    const z = {
-      ...c,
-      "x-baza-azurirana": st.azurirano ?? "",
-      "x-baza-glasnik": st.najnoviji_glasnik ?? "",
-    };
+    let st: U.Stanje | undefined;
+    let z: Record<string, string> = c;
     try {
+      st = await U.stanje(env.KORPUS);
+      z = {
+        ...c,
+        "x-baza-azurirana": st.azurirano ?? "",
+        "x-baza-glasnik": st.najnoviji_glasnik ?? "",
+      };
       return json({ stanje_baze: st, ...(await ruta(env, url.searchParams) as object) }, 200, { ...z, "x-preostalo-danas": String(pristup.preostalo) });
     } catch (e) {
       if (e instanceof U.GreskaUpita) return json({ stanje_baze: st, greska: e.kod, poruka: e.message }, e.kod === "nije_pronadjeno" ? 404 : 400, z);
-      console.error(e);
+      console.error(JSON.stringify({ dogadjaj: "greska_api", ruta: url.pathname, greska: String((e as Error)?.message ?? e), stek: (e as Error)?.stack }));
+      if (jePreopterecenje(e))
+        return json({ greska: "privremeno_preopterecenje", poruka: "Baza je trenutno preopterećena; ponovite zahtev za nekoliko sekundi." }, 503, { ...z, "retry-after": "5" });
       return json({ greska: "interna_greska" }, 500, c);
     }
   },
