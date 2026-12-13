@@ -68,7 +68,7 @@ def oblast_slug(r: dict) -> str:
         s = s.rsplit("-", 1)[0]  # ne seci reč
     while s.rsplit("-", 1)[-1] in VEZNICI and "-" in s:
         s = s.rsplit("-", 1)[0]  # ni završni veznik („…-zakonodavstvo-i“)
-    return ("mu-" + s) if put[0].startswith("МЕЂУНАРОДНИ") else s
+    return ("mu-" + s) if latinica(put[0]).startswith("MEĐUNARODNI") else s
 
 
 def postojeci_akti() -> tuple[set[str], set[str]]:
@@ -228,13 +228,13 @@ def uvezi(r: dict, kes: Path, koren: Path = ZAKONI, dopuna=None) -> tuple[str, l
     tekst = html_u_tekst(html.read_text(encoding="utf-8"))
     spojeni = []
     try:
-        doc = ingest.parse(tekst)
+        doc = ingest.parse(tekst, podzakonski=koren != ZAKONI)
     except StopIteration:
         # HTML bez pasusa: više članova u jednom redu. Zaglavlja članova se izdvajaju u
         # sopstvene redove, a akt ide uz oznaku problema (naslovi mogu ostati spojeni).
         razdvojen = razdvoji_spojene_clanove(tekst)
         try:
-            doc = ingest.parse(razdvojen)
+            doc = ingest.parse(razdvojen, podzakonski=koren != ZAKONI)
         except StopIteration:
             return izostavi(dst, [{"kod": "nema_clanova",
                                    "opis": f"ingest ne nalazi nijedan član ({len(tekst)} znakova)"}])

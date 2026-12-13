@@ -121,10 +121,20 @@ o načinu uzimanja uzoraka robe od strane carinskog organa
 
 <a id="cl14-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 17. juna 2019. godine.
 
-<a id="cl14-st2"></a>Broj 110-00-00348/2019-17
+## Potpis i prilozi (posle člana 14)
 
-<a id="cl14-st3"></a>U Beogradu, 10. juna 2019. godine
+Broj 110-00-00348/2019-17
 
-<a id="cl14-st4"></a>Ministar,
+U Beogradu, 10. juna 2019. godine
 
-<a id="cl14-st5"></a>Siniša Mali, s.r.
+Ministar,
+
+Siniša Mali, s.r.
+
+Prilozi
+
+Prilog 1 - Najmanja količina uzorka
+
+Prilog 2 - Zapisnik o uzimanju uzoraka
+
+Prilog 3 - Nalepnica za uzorke

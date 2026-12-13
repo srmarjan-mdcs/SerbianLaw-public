@@ -18,7 +18,7 @@ Dve komande, obe bez mrežnih zahteva:
              a `proveri_korpus.py` traži da se taj spisak i `propisi/podzakonski/` slažu.
 
 Upotreba:
-    python alati/uvoz_podzakonskih.py registar --iz ../SerbianLaw-public/registar/akti.jsonl
+    python alati/uvoz_podzakonskih.py registar --iz <pun registar: akti.jsonl iz `pis.py detalji --vrste sve`>
     python alati/uvoz_podzakonskih.py uvezi --osnov carinski-zakon --osnov zakon-o-javnim-nabavkama
     python alati/uvoz_podzakonskih.py uvezi --samo uredba-o-carinskim-povlasticama
     python alati/uvoz_podzakonskih.py redosled            # predlog redosleda talasa 3 (po zakonu)
@@ -136,6 +136,7 @@ def genitivi(naziv: str) -> list[str]:
     return out
 
 
+MAX_OPSEG_CLANOVA = 50  # „čl. 10–2025“ je greška u kucanju, ne 2.000 članova: krajevi ostaju, opseg se ne širi
 _CLAN_RE = re.compile(
     r"\b(?:člana|članova|čl\.)\s+(\d+[a-zčćđšž]?)((?:\.?\s*(?:,|i|do|–|-)\s*\d+[a-zčćđšž]?(?![\d)]))*)")
 
@@ -148,7 +149,8 @@ def clanovi_iz_odlomka(t: str) -> list[str]:
         ostatak = m.group(2) or ""
         prethodni = prvi
         for sep, broj in re.findall(r"\.?\s*(,|i|do|–|-)\s*(\d+[a-zčćđšž]?)", ostatak):
-            if sep in ("do", "–", "-") and prethodni.isdigit() and broj.isdigit() and int(broj) > int(prethodni):
+            if (sep in ("do", "–", "-") and prethodni.isdigit() and broj.isdigit()
+                    and 0 < int(broj) - int(prethodni) <= MAX_OPSEG_CLANOVA):
                 out += [str(i) for i in range(int(prethodni) + 1, int(broj) + 1)]
             else:
                 out.append(broj)
@@ -164,7 +166,13 @@ def clanovi_iz_odlomka(t: str) -> list[str]:
 def osnov_iz_uvoda(uvod: list[str], nazivi: dict[str, str]) -> list[dict]:
     """[{akt, clanovi}] iz rečenice „Na osnovu člana … Zakona o …“.
     `nazivi`: genitiv naziva (mala slova) → id akta u korpusu."""
-    recenica = " ".join(b for b in uvod[:3] if b.lower().startswith(("na osnovu", "u skladu sa", "radi")))
+    # ceo uvod do reda sa donosiocem („Vlada donosi“): zaglavlje može imati više redova pre „Na osnovu …“
+    do_donosioca = []
+    for b in uvod:
+        if _DONOSI_RE.match(b.strip()):
+            break
+        do_donosioca.append(b)
+    recenica = " ".join(b for b in do_donosioca if re.match(r"(?i)\s*(?:na osnovu|u skladu sa|radi)\b", b))
     if not recenica:
         return []
     nizak = recenica.lower()
@@ -240,24 +248,53 @@ def napravi_registar(pun: Path) -> list[dict]:
             naziv = (v.get("naziv") or "").split(":")[0].strip()
             if v["tip"] == "osnovDonosenjaPropisa" and not je_zakon(a["vrsta"]):
                 osnov[pid][v["pis_id"]] = naziv
-            elif v["tip"] == "aktKojimaJePropisOsnovDonosenja" and je_zakon(a["vrsta"]):
+            elif v["tip"] == "aktKojimaJePropisOsnovDonosenja":  # i uredba kao osnov pravilnika
                 osnov[v["pis_id"]][pid] = a.get("naziv") or naziv
     out = []
     for a in svi:
-        if je_zakon(a["vrsta"]):
+        if je_zakon(a["vrsta"]) or a.get("pokrivenost") != "tekst":
             continue
         pis = (a.get("izvori") or {}).get("pis") or {}
+        # sažet red (registar je u git-u): latinica, bez URL-ova koji se izvode iz guid-a i id-ja
         out.append({
-            "id": a["id"], "naziv_lat": a.get("naziv_lat") or latinica(a.get("naziv") or ""),
-            "vrsta": a["vrsta"], "eli": a.get("eli"), "oblast": a["oblast"], "oblast_id": a.get("oblast_id"),
-            "glasnik": a["glasnik"], "status": a.get("status"), "prilozi": a.get("prilozi") or [],
-            "izvori": {"pis": {k: pis.get(k) for k in ("guid", "id", "verzija_guid", "url", "tekst")}},
-            "pokrivenost": a.get("pokrivenost"),
-            "osnov_pis": [{"pis_id": p, "naziv": latinica(po_pis[p]["naziv"]) if p in po_pis else latinica(n)}
+            "id": a["id"], "naziv": a.get("naziv_lat") or latinica(a.get("naziv") or ""),
+            "vrsta": a["vrsta"], "eli": a.get("eli"),
+            "oblast_id": a.get("oblast_id"),  # putanja iz registar/pis/oblasti.json
+            "glasnik": [[g["broj"], g.get("uloga")] for g in a["glasnik"]],
+            "pis": [pis.get("guid"), pis.get("id"), pis.get("verzija_guid")],
+            "osnov_pis": [[p, latinica(po_pis[p]["naziv"]) if p in po_pis else latinica(n)]
                           for p, n in sorted(osnov.get(pis.get("id"), {}).items())],
         })
     out.sort(key=lambda r: r["id"])
     return out
+
+
+_PUTEVI: dict[int, list[str]] = {}
+
+
+def put_oblasti(oblast_id: int) -> list[str]:
+    """Putanja oblasti PIS registra (latinica) iz registar/pis/oblasti.json."""
+    if not _PUTEVI:
+        def obidji(cvorovi, put):
+            for c in cvorovi:
+                p = put + [re.sub(r"\s+", " ", latinica(c["name"])).strip()]
+                _PUTEVI[c["id"]] = p
+                obidji(c.get("children") or [], p)
+        obidji(json.loads((ROOT / "registar" / "pis" / "oblasti.json").read_text(encoding="utf-8")), [])
+    return _PUTEVI.get(oblast_id, ["nepoznata oblast"])
+
+
+def raspakuj(r: dict) -> dict:
+    """Sažet red registra → oblik koji očekuje uvoz_zakona (izvori, status, glasnik sa ulogom).
+    U registru su samo akti sa HTML tekstom u PIS-u."""
+    guid, pid, vguid = r["pis"]
+    return {**r, "naziv_lat": r["naziv"], "status": "važeći", "oblast": put_oblasti(r["oblast_id"]),
+            "pokrivenost": "tekst",
+            "glasnik": [{"broj": b, "uloga": u} for b, u in r["glasnik"]],
+            "osnov_pis": [{"pis_id": p, "naziv": n} for p, n in r["osnov_pis"]],
+            "izvori": {"pis": {"guid": guid, "id": pid, "verzija_guid": vguid,
+                               "url": f"https://www.pravno-informacioni-sistem.rs/reg/viewAct/{guid}",
+                               "tekst": f"https://reg.pravno-informacioni-sistem.rs/api/viewAct/{guid}?lawActId={pid}"}}}
 
 
 def osnov_u_korpusu(r: dict, k: dict[str, dict]) -> list[str]:
@@ -309,7 +346,7 @@ def dopuna_meta(k: dict[str, dict], nazivi: dict[str, str]):
 
 
 def uvezi(a) -> int:
-    reg = ucitaj_jsonl(REGISTAR)
+    reg = [raspakuj(r) for r in ucitaj_jsonl(REGISTAR)]
     k = korpus()
     nazivi = nazivi_za_uvod(k)
     u_korpusu = {v["pis_guid"] for v in k.values()} | set(k)
@@ -372,12 +409,11 @@ def main(argv: list[str] | None = None) -> int:
         REGISTAR.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in reg),
                             encoding="utf-8", newline="\n")
         print(f"{len(reg)} podzakonskih akata → {REGISTAR.relative_to(ROOT)}; "
-              f"sa tekstom: {sum(x['pokrivenost'] == 'tekst' for x in reg)}, "
               f"sa osnovom u PIS-u: {sum(bool(x['osnov_pis']) for x in reg)}")
         return 0
     if a.komanda == "uvezi":
         return uvezi(a)
-    reg = ucitaj_jsonl(REGISTAR)
+    reg = [raspakuj(r) for r in ucitaj_jsonl(REGISTAR)]
     for z, n, c in redosled(reg, korpus())[:a.n]:
         print(f"{n:5}  {z}  ({', '.join(f'{v} {k}' for k, v in c.most_common())})")
     return 0

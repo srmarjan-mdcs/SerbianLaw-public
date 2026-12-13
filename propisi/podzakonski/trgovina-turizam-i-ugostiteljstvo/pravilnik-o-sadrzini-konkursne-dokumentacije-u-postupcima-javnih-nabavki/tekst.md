@@ -340,10 +340,12 @@ o sadržini konkursne dokumentacije u postupcima javnih nabavki
 
 <a id="cl18-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl18-st2"></a>Broj 110-00-5/2021-1
+## Potpis i prilozi (posle člana 18)
 
-<a id="cl18-st3"></a>U Beogradu, 10. marta 2021. godine
+Broj 110-00-5/2021-1
 
-<a id="cl18-st4"></a>V.d. direktora,
+U Beogradu, 10. marta 2021. godine
 
-<a id="cl18-st5"></a>Sandra Damčević, s.r.
+V.d. direktora,
+
+Sandra Damčević, s.r.

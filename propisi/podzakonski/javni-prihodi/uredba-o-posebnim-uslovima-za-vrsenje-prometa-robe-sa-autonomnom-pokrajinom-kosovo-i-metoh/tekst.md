@@ -122,12 +122,14 @@ o posebnim uslovima za vršenje prometa robe sa Autonomnom pokrajinom Kosovo i M
 
 <a id="cl15-st1"></a>Ova uredba stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 17. juna 2019. godine.
 
-<a id="cl15-st2"></a>05 broj 110-5877/2019
+## Potpis i prilozi (posle člana 15)
 
-<a id="cl15-st3"></a>U Beogradu, 13. juna 2019. godine
+05 broj 110-5877/2019
 
-<a id="cl15-st4"></a>Vlada
+U Beogradu, 13. juna 2019. godine
 
-<a id="cl15-st5"></a>Predsednik,
+Vlada
 
-<a id="cl15-st6"></a>Ana Brnabić, s.r.
+Predsednik,
+
+Ana Brnabić, s.r.

@@ -150,10 +150,12 @@ o monitoringu nad primenom propisa o javnim nabavkama
 
 <a id="cl13-st1"></a>Ovaj pravilnik stupa na snagu 1. jula 2020. godine.
 
-<a id="cl13-st2"></a>Broj 110-00-11/2020-01
+## Potpis i prilozi (posle člana 13)
 
-<a id="cl13-st3"></a>U Beogradu, 1. jula 2020. godine
+Broj 110-00-11/2020-01
 
-<a id="cl13-st4"></a>V.d. direktora,
+U Beogradu, 1. jula 2020. godine
 
-<a id="cl13-st5"></a>Sandra Damčević, s.r.
+V.d. direktora,
+
+Sandra Damčević, s.r.

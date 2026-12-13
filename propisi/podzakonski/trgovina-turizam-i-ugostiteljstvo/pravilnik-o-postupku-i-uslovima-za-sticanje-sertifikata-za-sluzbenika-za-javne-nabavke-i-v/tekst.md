@@ -158,16 +158,18 @@ o postupku i uslovima za sticanje sertifikata za službenika za javne nabavke i 
 
 <a id="cl10-st1"></a>Ovaj pravilnik stupa na snagu 1. jula 2020. godine.
 
-<a id="cl10-st2"></a>Broj 110-00-15/2020-1
-
-<a id="cl10-st3"></a>U Beogradu, 1. jula 2020. godine
-
-<a id="cl10-st4"></a>V.d. direktora
-
-<a id="cl10-st5"></a>Sandra Damčević, s.r.
-
 ## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o izmenama Pravilnika o o postupku i uslovima za sticanje sertifikata za službenika za javne nabavke i vođenju Registra službenika za javne nabavke ("Sl. glasnik RS", br. 115/2023)
 
 ###### Član 5
 
 <a id="izm-115-2023-cl5-st1"></a>Ovaj pravilnik stupa na snagu 1. januara 2024. godine.
+
+## Potpis i prilozi (posle člana 10)
+
+Broj 110-00-15/2020-1
+
+U Beogradu, 1. jula 2020. godine
+
+V.d. direktora
+
+Sandra Damčević, s.r.

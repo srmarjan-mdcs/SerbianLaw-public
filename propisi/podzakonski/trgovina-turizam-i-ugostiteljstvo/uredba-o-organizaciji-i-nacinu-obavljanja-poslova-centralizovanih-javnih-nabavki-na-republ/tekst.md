@@ -191,12 +191,14 @@ o organizaciji i načinu obavljanja poslova centralizovanih javnih nabavki na re
 
 <a id="cl17-st1"></a>Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl17-st2"></a>05 broj 110-2547/2023
+## Potpis i prilozi (posle člana 17)
 
-<a id="cl17-st3"></a>U Beogradu, 30. marta 2023. godine
+05 broj 110-2547/2023
 
-<a id="cl17-st4"></a>Vlada
+U Beogradu, 30. marta 2023. godine
 
-<a id="cl17-st5"></a>Predsednik,
+Vlada
 
-<a id="cl17-st6"></a>Ana Brnabić, s.r.
+Predsednik,
+
+Ana Brnabić, s.r.

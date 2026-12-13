@@ -634,9 +634,10 @@ def osnov_akta(k: Korpus, akt_id: str) -> str:
             stavke.append(f'<li>{e(o["naziv"])} <span class="sivo">(van korpusa)</span></li>')
     if stavke:
         delovi.append(f'<details class="hijerarhija" open><summary>Doneto na osnovu</summary><ul>{"".join(stavke)}</ul></details>')
-    izvedeni = sorted(set(k.na_osnovu.get(akt_id, [])), key=lambda i: (k.akti[i]["polozaj"], k.akti[i]["naziv"]))
+    izvedeni = sorted((i for i in set(k.na_osnovu.get(akt_id, [])) if i in k.akti),
+                      key=lambda i: (k.akti[i]["polozaj"], k.akti[i]["naziv"]))
     if izvedeni:
-        lista = "".join(f'<li><a href="/propisi/{e(i)}/">{e(k.akti[i]["naziv"])}</a></li>' for i in izvedeni if i in k.akti)
+        lista = "".join(f'<li><a href="/propisi/{e(i)}/">{e(k.akti[i]["naziv"])}</a></li>' for i in izvedeni)
         delovi.append(f'<details class="hijerarhija"><summary>Podzakonski akti doneti na osnovu ovog akta '
                       f'({len(izvedeni)})</summary><ul>{lista}</ul></details>')
     return "".join(delovi)

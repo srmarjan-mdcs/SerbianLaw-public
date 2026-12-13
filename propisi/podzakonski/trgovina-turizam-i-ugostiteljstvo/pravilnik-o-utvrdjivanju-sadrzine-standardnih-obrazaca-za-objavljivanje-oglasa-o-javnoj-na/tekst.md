@@ -42,10 +42,48 @@ o utvrđivanju sadržine standardnih obrazaca za objavljivanje oglasa o javnoj n
 
 <a id="cl3-st1"></a>Ovaj pravilnik stupa na snagu 1. jula 2020. godine.
 
-<a id="cl3-st2"></a>Broj 110-00-13/2020-1
+## Potpis i prilozi (posle člana 3)
 
-<a id="cl3-st3"></a>U Beogradu, 1. jula 2020. godine
+Broj 110-00-13/2020-1
 
-<a id="cl3-st4"></a>V.d. direktora,
+U Beogradu, 1. jula 2020. godine
 
-<a id="cl3-st5"></a>Sandra Damčević, s.r.
+V.d. direktora,
+
+Sandra Damčević, s.r.
+
+Prilozi
+
+Prilog 1 - Prethodno informativno obaveštenje
+
+Prilog 2 - Javni poziv
+
+Prilog 3 - Obaveštenje o dodeli ugovora, obustavi postupka ili poništenju postupka
+
+Prilog 4 - Periodično indikativno obaveštenje
+
+Prolog 5 - Javni poziv - sektorska nabavka
+
+Prilog 6 - Obaveštenje o dodeli ugovora, obustavi postupka ili poništenju postupka - sektorska nabavka
+
+Prilog 7 - Obaveštenje o uspostavljanju sistema kvalifikacije
+
+Prilog 8 - Obaveštenje na profilu naručioca
+
+Prilog 9 - Obaveštenje o konkursu za dizajn
+
+Prilog 10 - Obaveštenje o rezultatima konkursa za dizajn
+
+Prilog 11 - Ispravka- obaveštenje o izmenama ili dodatnim informacijama
+
+Prilog 12- Obaveštenje za dobrovoljnu prethodnu transparentnost
+
+Prilog 13 - Obaveštenje o izmeni ugovora
+
+Prilog 14 - Obaveštenje za društvene i druge posebne usluge
+
+Prilog 15 - Obaveštenje za društvene i druge posebne usluge - sektorska nabavka
+
+Prilog 16 - Obaveštenje o sprovođenju pregovaračkog postupka bez objavljivanja javnog poziva
+
+Prilog 17 - Obaveštenje o podnetom zahtevu za zaštitu prava

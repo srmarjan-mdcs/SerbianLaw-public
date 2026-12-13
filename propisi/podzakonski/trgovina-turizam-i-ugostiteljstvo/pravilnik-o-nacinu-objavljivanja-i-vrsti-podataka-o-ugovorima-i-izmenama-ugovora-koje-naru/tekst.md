@@ -117,10 +117,12 @@ o načinu objavljivanja i vrsti podataka o ugovorima i izmenama ugovora koje nar
 
 <a id="cl8-st1"></a>Ovaj pravilnik stupa na snagu 1. januara 2024. godine.
 
-<a id="cl8-st2"></a>Broj 110-00-18/2023
+## Potpis i prilozi (posle člana 8)
 
-<a id="cl8-st3"></a>U Beogradu, 18. decembra 2023. godine
+Broj 110-00-18/2023
 
-<a id="cl8-st4"></a>Direktor,
+U Beogradu, 18. decembra 2023. godine
 
-<a id="cl8-st5"></a>Sandra Damčević, s.r.
+Direktor,
+
+Sandra Damčević, s.r.

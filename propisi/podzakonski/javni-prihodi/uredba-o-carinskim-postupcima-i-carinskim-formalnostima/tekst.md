@@ -5146,16 +5146,6 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl475-st1"></a>Ova uredba stupa na snagu osmog dana od objavljivanja u „Službenom glasniku Republike Srbijeˮ, a primenjuje se od 17. juna 2019. godine.
 
-<a id="cl475-st2"></a>05 broj 110-5348/2019
-
-<a id="cl475-st3"></a>U Beogradu, 30. maja 2019. godine
-
-<a id="cl475-st4"></a>Vlada
-
-<a id="cl475-st5"></a>Predsednik,
-
-<a id="cl475-st6"></a>Ana Brnabić, s.r.
-
 ## Odredbe koje nisu unete u prečišćen tekst: Uredba o izmenama i dopunama Uredbe o carinskim postupcima i carinskim formalnostima ("Sl. glasnik RS", br. 144/2022)
 
 ###### Član 23
@@ -5281,3 +5271,15 @@ o carinskim postupcima i carinskim formalnostima
 <a id="izm-117-2023-cl56-st43"></a>Prilog 37 - Uverenje o oslobođenju od polaganja obezbeđenja
 
 <a id="izm-117-2023-cl56-st44"></a>Prilog 38 - Napomene za popunjavanje uverenja o zajedničkom obezbeđenju i uverenja o oslobođenju od polaganja obezbeđenja
+
+## Potpis i prilozi (posle člana 475)
+
+05 broj 110-5348/2019
+
+U Beogradu, 30. maja 2019. godine
+
+Vlada
+
+Predsednik,
+
+Ana Brnabić, s.r.

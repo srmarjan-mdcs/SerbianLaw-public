@@ -93,10 +93,12 @@ o sadržini Registra ponuđača i dokumentaciji koja se podnosi uz prijavu za re
 
 <a id="cl12-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. marta 2020. godine.
 
-<a id="cl12-st2"></a>01 broj 110-00-78/2020
+## Potpis i prilozi (posle člana 12)
 
-<a id="cl12-st3"></a>U Beogradu, 20. februara 2020. godine
+01 broj 110-00-78/2020
 
-<a id="cl12-st4"></a>Ministar,
+U Beogradu, 20. februara 2020. godine
 
-<a id="cl12-st5"></a>Siniša Mali, s.r.
+Ministar,
+
+Siniša Mali, s.r.

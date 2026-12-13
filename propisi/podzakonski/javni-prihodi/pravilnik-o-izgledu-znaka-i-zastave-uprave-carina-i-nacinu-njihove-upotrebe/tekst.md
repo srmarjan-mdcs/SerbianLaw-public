@@ -158,14 +158,6 @@ o izgledu znaka i zastave Uprave carina i načinu njihove upotrebe
 
 <a id="cl17-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl17-st2"></a>Broj 110-00-00366/2019-08
-
-<a id="cl17-st3"></a>U Beogradu, 5. septembra 2019. godine
-
-<a id="cl17-st4"></a>Ministar,
-
-<a id="cl17-st5"></a>Siniša Mali, s.r.
-
 ## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o izmenama i dopunama Pravilnika o izgledu znaka i zastave Uprave carina i načinu njihove upotrebe ("Sl. glasnik RS", br. 24/2021)
 
 ###### Član 6
@@ -177,3 +169,13 @@ o izgledu znaka i zastave Uprave carina i načinu njihove upotrebe
 ###### Član 7
 
 <a id="izm-24-2021-cl7-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Potpis i prilozi (posle člana 17)
+
+Broj 110-00-00366/2019-08
+
+U Beogradu, 5. septembra 2019. godine
+
+Ministar,
+
+Siniša Mali, s.r.

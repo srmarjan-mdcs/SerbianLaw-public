@@ -26,6 +26,9 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "alati"))  # radi i kao `import alati.proveri_korpus` iz korena repoa
+from uvoz_podzakonskih import POLOZAJI, polozaj_zakona, visi_od  # noqa: E402
+
 ANCHOR_RE = re.compile(r'<a\s+id="([^"]+)"')
 # akti uvezeni sa ovom oznakom u meta.json („problem“) imaju glasnike iz registra, ne iz zaglavlja teksta
 GLASNIK_OZNAKE = {"glasnik_nije_u_zaglavlju", "glasnik_razlika"}
@@ -58,7 +61,6 @@ def proveri_pokrivenost(koren: Path, u_korpusu: set[str]) -> list[str]:
 
 def proveri_podzakonske(koren: Path, akti: dict[str, tuple[Path, dict]]) -> tuple[list[str], list[str]]:
     """(greške, upozorenja) za podzakonske akte; `akti`: id → (direktorijum, meta) za ceo korpus."""
-    from uvoz_podzakonskih import POLOZAJI, polozaj_zakona, visi_od
     greske, upozorenja = [], []
     uvoz_f = koren / "registar" / "podzakonski-uvoz.json"
     uvoz = json.loads(uvoz_f.read_text(encoding="utf-8")) if uvoz_f.exists() else {}
@@ -103,11 +105,15 @@ def main() -> int:
         print("GREŠKA: nije pronađen nijedan propis u propisi/")
         return 1
 
+    u_korpusu: set[str] = set()
+    akti: dict[str, tuple[Path, dict]] = {}
     for meta_path in meta_files:
         d = meta_path.parent
         rel = str(d.relative_to(ROOT))
         meta_raw = meta_path.read_text(encoding="utf-8")
         meta = json.loads(meta_raw)
+        u_korpusu |= {meta["id"], d.name, (meta.get("izvor") or {}).get("pis_guid")} - {None}
+        akti[meta["id"]] = (d, meta)
 
         if "pravno-informacioni-sistem.gov.rs" in meta_raw:
             errors.append(f"{rel}/meta.json: nepostojeći domen .gov.rs (treba .rs)")
@@ -150,15 +156,7 @@ def main() -> int:
         if dup_anchors:
             errors.append(f"{rel}/tekst.md: duplirana HTML sidra ({len(dup_anchors)}): {dup_anchors[:5]}")
 
-    u_korpusu: set[str] = set()
-    for m in meta_files:
-        meta = json.loads(m.read_text(encoding="utf-8"))
-        u_korpusu |= {meta["id"], m.parent.name, (meta.get("izvor") or {}).get("pis_guid")} - {None}
     errors += proveri_pokrivenost(ROOT, u_korpusu)
-    akti = {}
-    for m in meta_files:
-        meta = json.loads(m.read_text(encoding="utf-8"))
-        akti[meta["id"]] = (m.parent, meta)
     g, u = proveri_podzakonske(ROOT, akti)
     errors += g
     for x in u:

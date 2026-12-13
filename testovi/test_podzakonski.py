@@ -43,6 +43,8 @@ class Uvod(unittest.TestCase):
                                               "čl. 49, 50, 64, člana 152a stav 4. i čl. 81. i 83. "),
                          ["6", "18", "49", "50", "64", "152a", "81", "83"])
         self.assertEqual(P.clanovi_iz_odlomka("čl. 10. do 12."), ["10", "11", "12"])
+        # greška u kucanju ne pravi hiljade članova: ostaju samo krajevi
+        self.assertEqual(P.clanovi_iz_odlomka("čl. 10–2025"), ["10", "2025"])
 
     def test_osnov_iz_uvoda(self):
         self.assertEqual(P.osnov_iz_uvoda(UVOD_UREDBE, NAZIVI),
@@ -50,6 +52,33 @@ class Uvod(unittest.TestCase):
         uvod = ["Na osnovu čl. 81. i 83. Zakona o carinskoj službi („Službeni glasnik RS”, broj 95/18), "
                 "na predlog direktora Uprave carina,", "Ministar finansija donosi"]
         self.assertEqual(P.osnov_iz_uvoda(uvod, NAZIVI), [{"akt": "zakon-o-carinskoj-sluzbi", "clanovi": ["81", "83"]}])
+        # više redova zaglavlja pre „Na osnovu …“
+        dugo = ["MINISTARSTVO FINANSIJA", "Uprava carina", "Prečišćen tekst", "Napomena redakcije"] + UVOD_UREDBE
+        self.assertEqual(P.osnov_iz_uvoda(dugo, NAZIVI)[0], {"akt": "carinski-zakon", "clanovi": ["248"]})
+
+
+class PotpisIPrilozi(unittest.TestCase):
+    def test_potpis_i_tabela_posle_poslednjeg_clana_nisu_stavovi(self):
+        import ingest
+        tekst = "\n".join([
+            "PRAVILNIK", "o probi", "Član 1.", "Ovim pravilnikom uređuje se proba.",
+            "Član 2.", "Ovaj pravilnik stupa na snagu osmog dana.",
+            "Broj 110-00-123/2025-01", "U Beogradu, 23. decembra 2025. godine", "Ministar,", "Ime Prezime, s.r.",
+            "Prilog 1", "Šifra", "GC34-8", "Opis"])
+        doc = ingest.parse(tekst)
+        self.assertEqual([len(c["stavovi"]) for c in doc["clanovi"]], [1, 1])
+        self.assertEqual(doc["prilozi"][0]["posle_clana"], "2")
+        self.assertEqual(doc["prilozi"][0]["tekst"][:2], ["Broj 110-00-123/2025-01", "U Beogradu, 23. decembra 2025. godine"])
+        self.assertIn("GC34-8", doc["prilozi"][0]["tekst"])
+
+    def test_potpis_ugovora_usred_zakona_ostaje(self):
+        import ingest
+        tekst = "\n".join([
+            "ZAKON", "o potvrđivanju ugovora", "Član 1.", "Potvrđuje se ugovor.", "Član 2.", "Tekst ugovora.",
+            "U Beogradu, 10. septembra 2021. godine", "BANKA:", "Član 3.", "Ovaj zakon stupa na snagu."])
+        doc = ingest.parse(tekst)
+        self.assertNotIn("prilozi", doc)
+        self.assertEqual(len(doc["clanovi"][1]["stavovi"]), 3)
 
 
 class Polozaj(unittest.TestCase):

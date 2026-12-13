@@ -100,10 +100,12 @@ o načinu vršenja unutrašnje kontrole
 
 <a id="cl12-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl12-st2"></a>Broj 110-00-00324/2019-08
+## Potpis i prilozi (posle člana 12)
 
-<a id="cl12-st3"></a>U Beogradu, 13. juna 2019. godine
+Broj 110-00-00324/2019-08
 
-<a id="cl12-st4"></a>Ministar,
+U Beogradu, 13. juna 2019. godine
 
-<a id="cl12-st5"></a>Siniša Mali, s.r.
+Ministar,
+
+Siniša Mali, s.r.

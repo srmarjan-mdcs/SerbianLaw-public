@@ -565,313 +565,386 @@ o javnim nabavkama u oblasti odbrane i bezbednosti
 
 <a id="cl40-st1"></a>Ova uredba stupa na snagu 1. jula 2020. godine, a odredba člana 15. stav 6. ove uredbe primenjuje se od dana pristupanja Republike Srbije Evropskoj uniji.
 
-<a id="cl40-st2"></a>05 broj 110-5374/2020
+## Potpis i prilozi (posle člana 40)
 
-<a id="cl40-st3"></a>U Beogradu, 1. jula 2020. godine
+05 broj 110-5374/2020
 
-<a id="cl40-st4"></a>Vlada
+U Beogradu, 1. jula 2020. godine
 
-<a id="cl40-st5"></a>Predsednik,
+Vlada
 
-<a id="cl40-st6"></a>Ana Brnabić, s.r.
+Predsednik,
 
-<a id="cl40-st7"></a>PRILOG 1
+Ana Brnabić, s.r.
 
-<a id="cl40-st8"></a>SPISAK USLUGA
+PRILOG 1
 
-<a id="cl40-st9"></a>1.A – SPISAK USLUGA
+SPISAK USLUGA
 
-<a id="cl40-st10"></a>Kategorija br.
+1.A – SPISAK USLUGA
 
-<a id="cl40-st11"></a>Predmet
+Kategorija br.
 
-<a id="cl40-st12"></a>CPV oznaka
+Predmet
 
-<a id="cl40-st13"></a>1
+CPV oznaka
 
-<a id="cl40-st14"></a>Usluge održavanja i popravki
+1
 
-<a id="cl40-st15"></a>50000000-5, od 50100000-6 do 50884000-5 (osim od 50310000-1 do 50324200-4 i 50116510-9,
+Usluge održavanja i popravki
 
-<a id="cl40-st16"></a>50190000-3, 50229000-6, 50243000-0) i od 51000000-9 do 51900000-1
+50000000-5, od 50100000-6 do 50884000-5 (osim od 50310000-1 do 50324200-4 i 50116510-9,
 
-<a id="cl40-st17"></a>2
+50190000-3, 50229000-6, 50243000-0) i od 51000000-9 do 51900000-1
 
-<a id="cl40-st18"></a>Usluge povezane sa inostranom vojnom pomoći
+2
 
-<a id="cl40-st19"></a>75211300-1
+Usluge povezane sa inostranom vojnom pomoći
 
-<a id="cl40-st20"></a>3
+75211300-1
 
-<a id="cl40-st21"></a>Odbrambene usluge, usluge vojne odbrane i usluge civilne odbrane
+3
 
-<a id="cl40-st22"></a>75220000-4, 75221000-1, 7522000-8
+Odbrambene usluge, usluge vojne odbrane i usluge civilne odbrane
 
-<a id="cl40-st23"></a>4
+75220000-4, 75221000-1, 7522000-8
 
-<a id="cl40-st24"></a>Usluge istrage i obezbeđenja
+4
 
-<a id="cl40-st25"></a>Od 79700000-1 do 79720000-7
+Usluge istrage i obezbeđenja
 
-<a id="cl40-st26"></a>5
+Od 79700000-1 do 79720000-7
 
-<a id="cl40-st27"></a>Usluge kopnenog transporta
+5
 
-<a id="cl40-st28"></a>60000000-8, od 60100000-9 do 60183000-4 (osim 60160000-7, 60161000-4) i od 64120000-3 do 64121200-2
+Usluge kopnenog transporta
 
-<a id="cl40-st29"></a>6
+60000000-8, od 60100000-9 do 60183000-4 (osim 60160000-7, 60161000-4) i od 64120000-3 do 64121200-2
 
-<a id="cl40-st30"></a>Usluge vazdušnog transporta putnika i tereta, osim transporta pošte
+6
 
-<a id="cl40-st31"></a>60400000-2, od 60410000-5 do 60424120-3 (osim 60411000-2, 60421000-5), od 60440000-4 do 60445000-9 i 60500000-3
+Usluge vazdušnog transporta putnika i tereta, osim transporta pošte
 
-<a id="cl40-st32"></a>7
+60400000-2, od 60410000-5 do 60424120-3 (osim 60411000-2, 60421000-5), od 60440000-4 do 60445000-9 i 60500000-3
 
-<a id="cl40-st33"></a>Kopneni i vazdušni transport pošte
+7
 
-<a id="cl40-st34"></a>60160000-7, 60161000-4, 60411000-2, 60421000-5
+Kopneni i vazdušni transport pošte
 
-<a id="cl40-st35"></a>8
+60160000-7, 60161000-4, 60411000-2, 60421000-5
 
-<a id="cl40-st36"></a>Usluge železničkog transporta
+8
 
-<a id="cl40-st37"></a>Od 60200000-0 do 60220000-6
+Usluge železničkog transporta
 
-<a id="cl40-st38"></a>9
+Od 60200000-0 do 60220000-6
 
-<a id="cl40-st39"></a>Usluge transporta vodnim putevima
+9
 
-<a id="cl40-st40"></a>Od 60600000-4 do 60653000-0 i od 63727000-1 do 63727200-3
+Usluge transporta vodnim putevima
 
-<a id="cl40-st41"></a>10
+Od 60600000-4 do 60653000-0 i od 63727000-1 do 63727200-3
 
-<a id="cl40-st42"></a>Prateće i pomoćne usluge transporta
+10
 
-<a id="cl40-st43"></a>Od 63100000-0 do 63111000-0, od 63120000-6 do 63121100-4, 63122000-0, 63512000-1 i od 63520000-0 do 6370000-6
+Prateće i pomoćne usluge transporta
 
-<a id="cl40-st44"></a>11
+Od 63100000-0 do 63111000-0, od 63120000-6 do 63121100-4, 63122000-0, 63512000-1 i od 63520000-0 do 6370000-6
 
-<a id="cl40-st45"></a>Telekomunikacione usluge
+11
 
-<a id="cl40-st46"></a>Od 64200000-8 do 64228200-2, 72318000-7 i od 72700000-7 do 72720000-3
+Telekomunikacione usluge
 
-<a id="cl40-st47"></a>12
+Od 64200000-8 do 64228200-2, 72318000-7 i od 72700000-7 do 72720000-3
 
-<a id="cl40-st48"></a>Finansijske usluge: Usluge osiguranja
+12
 
-<a id="cl40-st49"></a>Od 66500000-5 do 66720000-3
+Finansijske usluge: Usluge osiguranja
 
-<a id="cl40-st50"></a>13
+Od 66500000-5 do 66720000-3
 
-<a id="cl40-st51"></a>Računarske i srodne usluge
+13
 
-<a id="cl40-st52"></a>Od 50310000-1 do 50324200-4, od 72000000-5 do 72920000-5 (osim 72318000-7 i od 72700000-7 do 72720000-3), 79342410-4, 9342410-4
+Računarske i srodne usluge
 
-<a id="cl40-st53"></a>14
+Od 50310000-1 do 50324200-4, od 72000000-5 do 72920000-5 (osim 72318000-7 i od 72700000-7 do 72720000-3), 79342410-4, 9342410-4
 
-<a id="cl40-st54"></a>Usluge istraživanja i razvoja1 i evaluacioni testovi
+14
 
-<a id="cl40-st55"></a>Od 73000000-2 do 73436000-7
+Usluge istraživanja i razvoja1 i evaluacioni testovi
 
-<a id="cl40-st56"></a>15
+Od 73000000-2 do 73436000-7
 
-<a id="cl40-st57"></a>Računovodstvene, revizorske i knjigovodstvene usluge
+15
 
-<a id="cl40-st58"></a>Od 79210000-9 do 79212500-8
+Računovodstvene, revizorske i knjigovodstvene usluge
 
-<a id="cl40-st59"></a>16
+Od 79210000-9 do 79212500-8
 
-<a id="cl40-st60"></a>Savetodavne usluge u menadžmentu2 i srodne usluge
+16
 
-<a id="cl40-st61"></a>Od 73200000-4 do 73220000-0, od 79400000-8 do 79421200-3 i 79342000-3, 79342100-4, 79342300-6, 79342320-2,
+Savetodavne usluge u menadžmentu2 i srodne usluge
 
-<a id="cl40-st62"></a>79342321-9, 79910000-6, 79991000-7, 98362000-8
+Od 73200000-4 do 73220000-0, od 79400000-8 do 79421200-3 i 79342000-3, 79342100-4, 79342300-6, 79342320-2,
 
-<a id="cl40-st63"></a>17
+79342321-9, 79910000-6, 79991000-7, 98362000-8
 
-<a id="cl40-st64"></a>Arhitektonske usluge; inženjerske usluge i integrisane inženjerske usluge; usluge prostornog planiranja i pejzažne arhitekture; srodne naučne i tehničke savetodavne usluge; usluge tehničkog ispitivanja i analize
+17
 
-<a id="cl40-st65"></a>Od 71000000-8 do 71900000-7 (osim 71550000-8) i 79994000-8
+Arhitektonske usluge; inženjerske usluge i integrisane inženjerske usluge; usluge prostornog planiranja i pejzažne arhitekture; srodne naučne i tehničke savetodavne usluge; usluge tehničkog ispitivanja i analize
 
-<a id="cl40-st66"></a>18
+Od 71000000-8 do 71900000-7 (osim 71550000-8) i 79994000-8
 
-<a id="cl40-st67"></a>Usluge čišćenja zgrada i usluge upravljanja nekretninama
+18
 
-<a id="cl40-st68"></a>Od 70300000-4 do 70340000-6 i od 90900000-6 do 90924000-0
+Usluge čišćenja zgrada i usluge upravljanja nekretninama
 
-<a id="cl40-st69"></a>19
+Od 70300000-4 do 70340000-6 i od 90900000-6 do 90924000-0
 
-<a id="cl40-st70"></a>Usluge kanalizacije i uklanjanja otpada; sanitarne i slične usluge
+19
 
-<a id="cl40-st71"></a>Od 90400000-1 do 90743200-9 (osim 90712200-3), od 90910000-9 do 90920000-2 i 50190000-3, 50229000-6, 50243000-0
+Usluge kanalizacije i uklanjanja otpada; sanitarne i slične usluge
 
-<a id="cl40-st72"></a>20
+Od 90400000-1 do 90743200-9 (osim 90712200-3), od 90910000-9 do 90920000-2 i 50190000-3, 50229000-6, 50243000-0
 
-<a id="cl40-st73"></a>Usluge obuke i simulacije u oblasti odbrane i bezbednosti
+20
 
-<a id="cl40-st74"></a>80330000-6, 80600000-0, 80610000-3, 80620000-6, 80630000-9, 80640000-2, 80650000-5, 80660000-8
+Usluge obuke i simulacije u oblasti odbrane i bezbednosti
 
-<a id="cl40-st75"></a>1 Osim usluga istraživanja i razvoja iz člana 12. stav 1. tačka 12) Zakona o javnim nabavkama.
+80330000-6, 80600000-0, 80610000-3, 80620000-6, 80630000-9, 80640000-2, 80650000-5, 80660000-8
 
-<a id="cl40-st76"></a>2 Osim usluga arbitraže i mirenja.
+1 Osim usluga istraživanja i razvoja iz člana 12. stav 1. tačka 12) Zakona o javnim nabavkama.
 
-<a id="cl40-st77"></a>1.B. – SPISAK USLUGA
+2 Osim usluga arbitraže i mirenja.
 
-<a id="cl40-st78"></a>Kategorija br.
+1.B. – SPISAK USLUGA
 
-<a id="cl40-st79"></a>Predmet
+Kategorija br.
 
-<a id="cl40-st80"></a>CPV oznaka
+Predmet
 
-<a id="cl40-st81"></a>21
+CPV oznaka
 
-<a id="cl40-st82"></a>Usluge hotela i restorana
+21
 
-<a id="cl40-st83"></a>Od 55100000-1 do 55524000-9 i od 98340000-8 do 98341100-6
+Usluge hotela i restorana
 
-<a id="cl40-st84"></a>22
+Od 55100000-1 do 55524000-9 i od 98340000-8 do 98341100-6
 
-<a id="cl40-st85"></a>Prateće i pomoćne transportne usluge
+22
 
-<a id="cl40-st86"></a>Od 63000000-9 do 63734000-3 (osim 63711200-8, 63712700-0, 63712710-3) i od 63727000-1 do 63727200-3 i 98361000-1
+Prateće i pomoćne transportne usluge
 
-<a id="cl40-st87"></a>23
+Od 63000000-9 do 63734000-3 (osim 63711200-8, 63712700-0, 63712710-3) i od 63727000-1 do 63727200-3 i 98361000-1
 
-<a id="cl40-st88"></a>Pravne usluge
+23
 
-<a id="cl40-st89"></a>Od 79100000-5 do 79140000-7
+Pravne usluge
 
-<a id="cl40-st90"></a>24
+Od 79100000-5 do 79140000-7
 
-<a id="cl40-st91"></a>Usluge posredovanja kod zapošljavanja i angažovanja osoblja, osim ugovora o radu
+24
 
-<a id="cl40-st92"></a>Od 79600000-0 do 79635000-4 (osim 79611000-0, 79632000-3, 79633000-0) i od 98500000-8 do 98514000-9
+Usluge posredovanja kod zapošljavanja i angažovanja osoblja, osim ugovora o radu
 
-<a id="cl40-st93"></a>25
+Od 79600000-0 do 79635000-4 (osim 79611000-0, 79632000-3, 79633000-0) i od 98500000-8 do 98514000-9
 
-<a id="cl40-st94"></a>Zdravstvene i socijalne usluge
+25
 
-<a id="cl40-st95"></a>79611000-0 i od 85000000-9 do 85323000-9 (osim 85321000-5, 85322000-2)
+Zdravstvene i socijalne usluge
 
-<a id="cl40-st96"></a>26
+79611000-0 i od 85000000-9 do 85323000-9 (osim 85321000-5, 85322000-2)
 
-<a id="cl40-st97"></a>Ostale usluge
+26
 
-<a id="cl40-st98"></a>PRILOG 2
+Ostale usluge
 
-<a id="cl40-st99"></a>SADRŽINA OGLASA O JAVNOJ NABAVCI U OBLASTI ODBRANE I BEZBEDNOSTI
+PRILOG 2
 
-<a id="cl40-st100"></a>2.A – PRETHODNO INFORMATIVNO OBAVEŠTENJE
+SADRŽINA OGLASA O JAVNOJ NABAVCI U OBLASTI ODBRANE I BEZBEDNOSTI
 
-<a id="cl40-st101"></a>2.A.1 – Podaci koje sadrži prethodno informativno obaveštenje
+2.A – PRETHODNO INFORMATIVNO OBAVEŠTENJE
 
-- 1) Naziv, PIB, adresa koja uključuje NSTJ oznake, telefonski broj, broj telefaksa, elektronska pošta i internet stranica naručioca i, kada se razlikuje, službe od koje se mogu dobiti dodatne informacije.
-- 2) Vrsta naručioca i njegova osnovna delatnost.
-- 3) Po potrebi, naznaka da je naručilac telo za centralizovane nabavke ili da se primenjuje neki drugi oblik zajedničke nabavke.
-- 4) Po potrebi, podatak o tome da li je pravo učešća rezervisano za privredne subjekte iz člana 37. stava 1. Zakona o javnim nabavkama (u daljem tekstu: Zakon) ili se ugovor o javnoj nabavci izvršava u okviru programa zaštitnog zapošljavanja.
-- 5) U slučaju ugovora o javnoj nabavci:
-  - (1) radova: vrsta i obim radova i mesto izvođenja; kada su radovi podeljeni u partije, bitne karakteristike tih partija; ako je moguće, procena troškova predloženih radova; CPV oznake;
-  - (2) dobara: vrsta i količina ili vrednost dobara koji će se nabavljati; CPV oznake;
-  - (3) usluga: ukupna vrednost u svakoj od kategorija usluga; CPV oznake.
-- 6) Okvirni datum za pokretanje postupaka javne nabavke za ugovor ili ugovore, a u slučaju ugovora o javnoj nabavci usluga prema kategoriji.
-- 7) Po potrebi, podatak o tome da li je uključen okvirni sporazum.
-- 8) Sve druge relevantne informacije.
-- 9) Datum slanja obaveštenja ili slanja obaveštenja na profilu naručioca.
+2.A.1 – Podaci koje sadrži prethodno informativno obaveštenje
 
-<a id="cl40-st102"></a>2.A.2 – Podaci koje sadrži obaveštenje na profilu naručioca
+1) Naziv, PIB, adresa koja uključuje NSTJ oznake, telefonski broj, broj telefaksa, elektronska pošta i internet stranica naručioca i, kada se razlikuje, službe od koje se mogu dobiti dodatne informacije.
 
-- 1) Naziv, PIB, adresa koja uključuje NSTJ oznake, telefonski broj, broj telefaksa, elektronska pošta i internet stranica naručioca i, kada se razlikuje, službe od koje se mogu dobiti dodatne informacije.
-- 2) Vrsta naručioca i njegova osnovna delatnost.
-- 3) Po potrebi, naznaka da je naručilac telo za centralizovane nabavke ili da se primenjuje neki drugi oblik zajedničke nabavke.
-- 4) CPV oznake.
-- 5) Internet stranica „profila naručioca” (URL).
-- 6) Datum slanja obaveštenja.
+2) Vrsta naručioca i njegova osnovna delatnost.
 
-<a id="cl40-st103"></a>2.B – JAVNI POZIV
+3) Po potrebi, naznaka da je naručilac telo za centralizovane nabavke ili da se primenjuje neki drugi oblik zajedničke nabavke.
 
-- 1) Naziv, PIB, adresa koja uključuje NSTJ oznake, telefonski broj, broj telefaksa, elektronska pošta i internet stranica naručioca i, kada se razlikuje, službe od koje se mogu dobiti dodatne informacije.
-- 2) Vrsta naručioca i njegova osnovna delatnost.
-- 3) Po potrebi, podatak o tome da li je pravo učešća rezervisano za privredne subjekte iz člana 37. stava 1. Zakona ili se ugovor o javnoj nabavci izvršava u okviru programa zaštitnog zapošljavanja.
-- 4) Vrsta postupka javne nabavke; po potrebi, razlozi za primenu skraćenih rokova iz razloga opravdane hitnosti (u restriktivnom postupku i pregovaračkom postupku sa objavljivanjem javnog poziva).
-- 5) Po potrebi, podatak o tome da li je uključen okvirni sporazum.
-- 6) Vrsta ugovora o javnoj nabavci.
-- 7) NSTJ oznaka za glavno mesto izvođenja radova ili NSTJ oznaka za glavno mesto isporuke dobara ili pružanja usluga; ako je predmet nabavke podeljen u partije, taj podatak se navodi za svaku partiju.
-- 8) U slučaju ugovora o javnoj nabavci
-  - (1) radova:
+4) Po potrebi, podatak o tome da li je pravo učešća rezervisano za privredne subjekte iz člana 37. stava 1. Zakona o javnim nabavkama (u daljem tekstu: Zakon) ili se ugovor o javnoj nabavci izvršava u okviru programa zaštitnog zapošljavanja.
 
-<a id="cl40-st104"></a>– vrsta, obim i opšta priroda radova. Navod o opciji za dalje nabavke radova i, ako je moguće, procenjeno vreme koje je na raspolaganju za korišćenje tih opcija, kao i broj mogućih produženja. Ako su radovi podeljeni u partije, veličina različitih partija; CPV oznake;
+5) U slučaju ugovora o javnoj nabavci:
 
-<a id="cl40-st105"></a>– informacije o svrsi radova ili ugovora ako ugovor obuhvata i izradu projekata;
+(1) radova: vrsta i obim radova i mesto izvođenja; kada su radovi podeljeni u partije, bitne karakteristike tih partija; ako je moguće, procena troškova predloženih radova; CPV oznake;
 
-<a id="cl40-st106"></a>– u slučaju okvirnog sporazuma, podatak o planiranom trajanju okvirnog sporazuma i po potrebi, razlozi za svako trajanje duže od sedam godina; ukupna procenjena vrednost radova za celo vreme trajanja okvirnog sporazuma i, ako je to moguće, podatak o vrednosti ili obimu i učestalosti ugovora koji se dodeljuju na osnovu okvirnog sporazuma,
+(2) dobara: vrsta i količina ili vrednost dobara koji će se nabavljati; CPV oznake;
 
-<a id="cl40-st107"></a>(2) dobara:
+(3) usluga: ukupna vrednost u svakoj od kategorija usluga; CPV oznake.
 
-<a id="cl40-st108"></a>– vrsta dobara koje je potrebno isporučiti, navod da li se radi o kupovini, zakupu, lizingu dobara ili kupovini na rate ili bilo kakvoj kombinaciji navedenog. Količina dobara koja treba isporučiti, uključujući sve opcije za dalje nabavke dobara i procenjeno vreme koje je na raspolaganju za korišćenje tih opcija, kao i broj mogućih produženja, ako ih ima; CPV oznake;
+6) Okvirni datum za pokretanje postupaka javne nabavke za ugovor ili ugovore, a u slučaju ugovora o javnoj nabavci usluga prema kategoriji.
 
-<a id="cl40-st109"></a>– u slučaju ugovora koji se ponavljaju, ako je poznato, procenjeno vreme objavljivanja daljih javnih poziva za dobra koja treba nabaviti;
+7) Po potrebi, podatak o tome da li je uključen okvirni sporazum.
 
-<a id="cl40-st110"></a>– u slučaju okvirnog sporazuma, podatak o planiranom trajanju okvirnog sporazuma, i po potrebi, razlozi za svako trajanje duže od sedam godina; ukupna procenjena vrednost dobara za celo vreme trajanja okvirnog sporazuma i, ako je to moguće, podatak o vrednosti ili obimu i učestalosti ugovora koji se dodeljuju na osnovu okvirnog sporazuma,
+8) Sve druge relevantne informacije.
 
-<a id="cl40-st111"></a>(3) usluga:
+9) Datum slanja obaveštenja ili slanja obaveštenja na profilu naručioca.
 
-<a id="cl40-st112"></a>– kategorija i opis usluge. Obim usluga koje će se pružati, uključujući sve opcije za dalje nabavke usluga i, ako je moguće, procenjeno vreme koje je na raspolaganju za korišćenje tih opcija, kao i broj mogućih produženja. U slučaju ugovora koji se ponavljaju, ako je poznato, procenjeno vreme objavljivanja daljih javnih poziva za usluge koja treba nabaviti; CPV oznake;
+2.A.2 – Podaci koje sadrži obaveštenje na profilu naručioca
 
-<a id="cl40-st113"></a>– u slučaju okvirnog sporazuma, podatak o planiranom trajanju okvirnog sporazuma, i po potrebi, razlozi za svako trajanje duže od sedam godina; ukupna procenjena vrednost usluga za celo vreme trajanja okvirnog sporazuma i, ako je to moguće, podatak o vrednosti i učestalosti ugovora koji se dodeljuju na osnovu okvirnog sporazuma;
+1) Naziv, PIB, adresa koja uključuje NSTJ oznake, telefonski broj, broj telefaksa, elektronska pošta i internet stranica naručioca i, kada se razlikuje, službe od koje se mogu dobiti dodatne informacije.
 
-<a id="cl40-st114"></a>– podatak o tome da li je pružanje usluga rezervisano za određenu profesiju na osnovu zakona ili propisa. Upućivanje na relevantni zakon ili propis;
+2) Vrsta naručioca i njegova osnovna delatnost.
 
-<a id="cl40-st115"></a>– naznaku da li pravna lica treba da navedu imena i stručne kvalifikacije osoblja koje će biti odgovorno za obavljanje usluge.
+3) Po potrebi, naznaka da je naručilac telo za centralizovane nabavke ili da se primenjuje neki drugi oblik zajedničke nabavke.
 
-- 9) Kada je predmet nabavke oblikovan po partijama, podatak o mogućnosti podnošenja ponude za jednu, za nekoliko ili za sve partije; podatak o svim eventualnim ograničenjima broja partija koje mogu biti dodeljene jednom ponuđaču.
-- 10) Navođenje da li je dozvoljeno ili zabranjeno podnošenje varijanti.
-- 11) Ako je primenjivo, posebni zahtevi u vezi podizvođenja.
-- 12) Rok isporuke, izvođenja ili pružanja dobara, radova ili usluga ili trajanje ugovora o javnoj nabavci; ako je to moguće, rok početka radova ili rok početka isporuke dobara ili pružanje usluga.
-- 13) Ako je primenjivo, uslovi za izvršenje ugovora.
-- 14) Krajnji datum za podnošenje prijava.
-- 15) Adresa na koju se prijave šalju.
-- 16) Jezik ili jezici na kojima se prijave sastavljaju.
-- 17) Ako je primenjivo, eventualno potrebni depoziti i garancije.
-- 18) Glavni uslovi u vezi sa finansiranjem i plaćanjem i/ili upućivanje na odredbe koje sadrže te uslove.
-- 19) Po potrebi, pravni oblik u koji će u slučaju udruživanja povezati grupa privrednih subjekata kojoj je ugovor dodeljen.
-- 20) Osnovi za isključenje privrednih subjekata i, ako je primenjivo, podizvođača iz postupka javne nabavke i dokumenti kojima privredni subjekt dokazuje da ne postoje okolnosti koje dovode do isključenja. Kriterijumi za izbor privrednog subjekta i dokumenti kojima privredni subjekt dokazuje ispunjenost kriterijuma, ako je primenjivo, i za podizvođača. Ako je primenjivo, minimalni nivo(i) eventualno zahtevanih finansijskih i ekonomskih kapaciteta i tehničkog i stručnog kapaciteta koji se zahtevaju od privrednog subjekta i, ako je primenjivo, podizvođača.
-- 21) U slučaju okvirnog sporazuma: broj i, po potrebi, predloženi maksimalni broj privrednih subjekata za učešće u okvirnom sporazumu.
-- 22) U slučaju konkurentnog dijaloga ili pregovaračkog postupka sa objavljivanjem javnog poziva, podatak, po potrebi, o korišćenju uzastopnih faza kako bi se postepeno smanjio broj ponuda o kojima će se pregovarati ili rešenja o kojima će se raspravljati.
-- 23) U slučaju restriktivnog postupka, konkurentnog dijaloga ili pregovaračkog postupka sa objavljivanjem javnog poziva, kada se koristi opcija smanjivanja broja kandidata koji će biti pozvani da podnesu ponude ili da učestvuju u dijalogu: minimalan i, po potrebi, predloženi maksimalan broj kandidata i objektivni i nediskriminatorski kriterijumi ili pravila koji će se primeniti za izbor tih kandidata.
-- 24) Kriterijumi koji će se koristiti za dodelu ugovora. Osim kada je ekonomski najpovoljnija ponuda identifikovana isključivo na osnovu cene, kriterijumi koji predstavljaju ekonomski najpovoljniju ponudu, kao i njihovi ponderi ili, po potrebi, redosled važnosti tih kriterijuma navode se ako nisu navedeni u konkursnoj dokumentaciji ili, u slučaju konkurentnog dijaloga, u opisnoj dokumentaciji.
-- 25) Naziv i adresa tela nadležnog za zaštitu prava. Precizne informacije o rokovima za zaštitu prava ili ako je potrebno, naziv, adresa, telefonski broj, broj telefaksa, adresa elektronske pošte službe od koje se mogu dobiti te informacije.
-- 26) Ako je primenjivo, datum(i) objavljivanje prethodnog informativnog obaveštenja ili navod da nije bilo objavljivanja.
-- 27) Datum slanja poziva.
+4) CPV oznake.
 
-<a id="cl40-st116"></a>2.V – OBAVEŠTENJE O DODELI UGOVORA, OBUSTAVI POSTUPKA ILI PONIŠTENJU POSTUPKA
+5) Internet stranica „profila naručioca” (URL).
 
-- 1) Naziv, PIB, adresa koja uključuje NSTJ oznake, telefonski broj, broj telefaksa, elektronska pošta i internet stranica naručioca i, kada se razlikuje, službe od koje se mogu dobiti dodatne informacije.
-- 2) Vrsta naručioca i njegova osnovna delatnost.
-- 3) Vrsta postupka javne nabavke.
-- 4) U slučaju ugovora o javnoj nabavci:
-  - (1) radova: vrsta i obim radova.
-  - (2) dobara: vrsta i količina dobara, ako je primenjivo, prema dobavljaču; CPV oznake.
-  - (3) usluga: kategorija i opis usluge, CPV oznake, količina usluga.
-- 5) Datum zaključenja ugovora ili okvirnog(ih) sporazuma nakon odluke o dodeli ugovora ili okvirnog sporazuma.
-- 6) Kriterijum za dodelu.
-- 7) Broj primljenih ponuda u pogledu svakog dodeljenog ugovora, uključujući:
-  - (1) broj primljenih ponuda od privrednih subjekata koji su mala i srednja preduzeća;
-  - (2) broj primljenih ponuda iz države članice Evropske unije ili treće države;
-  - (3) broj ponuda primljenih elektronskim putem.
-- 8) Za svaki dodeljeni ugovor, naziv, adresu sa NSTJ oznakom, broj telefaksa, adresu elektronske pošte i internet stranicu izabranog(ih) ponuđača, uključujući:
-  - (1) podatak o tome da li je izabrani ponuđač malo i srednje preduzeće;
-  - (2) podatak o tome da li je ugovor dodeljen grupi privrednih subjekata (zajedničko ulaganje, konzorcijum ili dr.).
-- 9) Vrednost svakog dodeljenog ugovora ili najviše ponude i najniže ponude uzetih u obzir pri dodeli jednog ili više ugovora.
-- 10) Po potrebi, vrednost i deo ugovora koji je ili će biti podugovoren trećim stranama.
-- 11) Po potrebi, podaci o nedodeljivanju ugovora.
-  - (1) Nije dostavljena nijedna ponuda ili nijedna prijava;
-  - (2) Sve ponude su neprihvatljive;
-  - (3) Drugi razlog za obustavu ili poništenje postupka.
-- 12) Ako je primenjivo, razlozi za trajanje okvirnog sporazuma duže od sedam godina.
-- 13) Obrazloženje odluke naručioca da dodeli ugovor o javnoj nabavci bez objavljivanja javnog poziva.
-  - (1) U slučaju pregovaračkog postupka javne nabavke bez objavljivanja javnog poziva, navod o pravnom osnovu iz ove uredbe i obrazloženje posebnih slučajeva i okolnosti koji opravdavaju njegovu primenu.
-  - (2) U slučaju nabavke usluga iz Priloga 1.B – SPISAK USLUGA ove uredbe, navod o pravnom osnovu iz ove uredbe i obrazloženje zaključenja takvog ugovora.
-  - (3) Ako je primenjivo, navod o pravnom osnovu iz Zakona i obrazloženje zaključenja ugovora na osnovu izuzeća od primene Zakona.
-- 14) Naziv i adresa tela nadležnog za zaštitu prava. Precizne informacije o rokovima za zaštitu prava ili, ako je potrebno, naziv, adresa, telefonski broj, broj telefaksa, adresa elektronske pošte službe od koje se mogu dobiti te informacije.
-- 15) Datum objavljivanja javnog poziva na koji se odnosi ovo obaveštenje.
-- 16) Datum slanja obaveštenja.
+6) Datum slanja obaveštenja.
+
+2.B – JAVNI POZIV
+
+1) Naziv, PIB, adresa koja uključuje NSTJ oznake, telefonski broj, broj telefaksa, elektronska pošta i internet stranica naručioca i, kada se razlikuje, službe od koje se mogu dobiti dodatne informacije.
+
+2) Vrsta naručioca i njegova osnovna delatnost.
+
+3) Po potrebi, podatak o tome da li je pravo učešća rezervisano za privredne subjekte iz člana 37. stava 1. Zakona ili se ugovor o javnoj nabavci izvršava u okviru programa zaštitnog zapošljavanja.
+
+4) Vrsta postupka javne nabavke; po potrebi, razlozi za primenu skraćenih rokova iz razloga opravdane hitnosti (u restriktivnom postupku i pregovaračkom postupku sa objavljivanjem javnog poziva).
+
+5) Po potrebi, podatak o tome da li je uključen okvirni sporazum.
+
+6) Vrsta ugovora o javnoj nabavci.
+
+7) NSTJ oznaka za glavno mesto izvođenja radova ili NSTJ oznaka za glavno mesto isporuke dobara ili pružanja usluga; ako je predmet nabavke podeljen u partije, taj podatak se navodi za svaku partiju.
+
+8) U slučaju ugovora o javnoj nabavci
+
+(1) radova:
+
+– vrsta, obim i opšta priroda radova. Navod o opciji za dalje nabavke radova i, ako je moguće, procenjeno vreme koje je na raspolaganju za korišćenje tih opcija, kao i broj mogućih produženja. Ako su radovi podeljeni u partije, veličina različitih partija; CPV oznake;
+
+– informacije o svrsi radova ili ugovora ako ugovor obuhvata i izradu projekata;
+
+– u slučaju okvirnog sporazuma, podatak o planiranom trajanju okvirnog sporazuma i po potrebi, razlozi za svako trajanje duže od sedam godina; ukupna procenjena vrednost radova za celo vreme trajanja okvirnog sporazuma i, ako je to moguće, podatak o vrednosti ili obimu i učestalosti ugovora koji se dodeljuju na osnovu okvirnog sporazuma,
+
+(2) dobara:
+
+– vrsta dobara koje je potrebno isporučiti, navod da li se radi o kupovini, zakupu, lizingu dobara ili kupovini na rate ili bilo kakvoj kombinaciji navedenog. Količina dobara koja treba isporučiti, uključujući sve opcije za dalje nabavke dobara i procenjeno vreme koje je na raspolaganju za korišćenje tih opcija, kao i broj mogućih produženja, ako ih ima; CPV oznake;
+
+– u slučaju ugovora koji se ponavljaju, ako je poznato, procenjeno vreme objavljivanja daljih javnih poziva za dobra koja treba nabaviti;
+
+– u slučaju okvirnog sporazuma, podatak o planiranom trajanju okvirnog sporazuma, i po potrebi, razlozi za svako trajanje duže od sedam godina; ukupna procenjena vrednost dobara za celo vreme trajanja okvirnog sporazuma i, ako je to moguće, podatak o vrednosti ili obimu i učestalosti ugovora koji se dodeljuju na osnovu okvirnog sporazuma,
+
+(3) usluga:
+
+– kategorija i opis usluge. Obim usluga koje će se pružati, uključujući sve opcije za dalje nabavke usluga i, ako je moguće, procenjeno vreme koje je na raspolaganju za korišćenje tih opcija, kao i broj mogućih produženja. U slučaju ugovora koji se ponavljaju, ako je poznato, procenjeno vreme objavljivanja daljih javnih poziva za usluge koja treba nabaviti; CPV oznake;
+
+– u slučaju okvirnog sporazuma, podatak o planiranom trajanju okvirnog sporazuma, i po potrebi, razlozi za svako trajanje duže od sedam godina; ukupna procenjena vrednost usluga za celo vreme trajanja okvirnog sporazuma i, ako je to moguće, podatak o vrednosti i učestalosti ugovora koji se dodeljuju na osnovu okvirnog sporazuma;
+
+– podatak o tome da li je pružanje usluga rezervisano za određenu profesiju na osnovu zakona ili propisa. Upućivanje na relevantni zakon ili propis;
+
+– naznaku da li pravna lica treba da navedu imena i stručne kvalifikacije osoblja koje će biti odgovorno za obavljanje usluge.
+
+9) Kada je predmet nabavke oblikovan po partijama, podatak o mogućnosti podnošenja ponude za jednu, za nekoliko ili za sve partije; podatak o svim eventualnim ograničenjima broja partija koje mogu biti dodeljene jednom ponuđaču.
+
+10) Navođenje da li je dozvoljeno ili zabranjeno podnošenje varijanti.
+
+11) Ako je primenjivo, posebni zahtevi u vezi podizvođenja.
+
+12) Rok isporuke, izvođenja ili pružanja dobara, radova ili usluga ili trajanje ugovora o javnoj nabavci; ako je to moguće, rok početka radova ili rok početka isporuke dobara ili pružanje usluga.
+
+13) Ako je primenjivo, uslovi za izvršenje ugovora.
+
+14) Krajnji datum za podnošenje prijava.
+
+15) Adresa na koju se prijave šalju.
+
+16) Jezik ili jezici na kojima se prijave sastavljaju.
+
+17) Ako je primenjivo, eventualno potrebni depoziti i garancije.
+
+18) Glavni uslovi u vezi sa finansiranjem i plaćanjem i/ili upućivanje na odredbe koje sadrže te uslove.
+
+19) Po potrebi, pravni oblik u koji će u slučaju udruživanja povezati grupa privrednih subjekata kojoj je ugovor dodeljen.
+
+20) Osnovi za isključenje privrednih subjekata i, ako je primenjivo, podizvođača iz postupka javne nabavke i dokumenti kojima privredni subjekt dokazuje da ne postoje okolnosti koje dovode do isključenja. Kriterijumi za izbor privrednog subjekta i dokumenti kojima privredni subjekt dokazuje ispunjenost kriterijuma, ako je primenjivo, i za podizvođača. Ako je primenjivo, minimalni nivo(i) eventualno zahtevanih finansijskih i ekonomskih kapaciteta i tehničkog i stručnog kapaciteta koji se zahtevaju od privrednog subjekta i, ako je primenjivo, podizvođača.
+
+21) U slučaju okvirnog sporazuma: broj i, po potrebi, predloženi maksimalni broj privrednih subjekata za učešće u okvirnom sporazumu.
+
+22) U slučaju konkurentnog dijaloga ili pregovaračkog postupka sa objavljivanjem javnog poziva, podatak, po potrebi, o korišćenju uzastopnih faza kako bi se postepeno smanjio broj ponuda o kojima će se pregovarati ili rešenja o kojima će se raspravljati.
+
+23) U slučaju restriktivnog postupka, konkurentnog dijaloga ili pregovaračkog postupka sa objavljivanjem javnog poziva, kada se koristi opcija smanjivanja broja kandidata koji će biti pozvani da podnesu ponude ili da učestvuju u dijalogu: minimalan i, po potrebi, predloženi maksimalan broj kandidata i objektivni i nediskriminatorski kriterijumi ili pravila koji će se primeniti za izbor tih kandidata.
+
+24) Kriterijumi koji će se koristiti za dodelu ugovora. Osim kada je ekonomski najpovoljnija ponuda identifikovana isključivo na osnovu cene, kriterijumi koji predstavljaju ekonomski najpovoljniju ponudu, kao i njihovi ponderi ili, po potrebi, redosled važnosti tih kriterijuma navode se ako nisu navedeni u konkursnoj dokumentaciji ili, u slučaju konkurentnog dijaloga, u opisnoj dokumentaciji.
+
+25) Naziv i adresa tela nadležnog za zaštitu prava. Precizne informacije o rokovima za zaštitu prava ili ako je potrebno, naziv, adresa, telefonski broj, broj telefaksa, adresa elektronske pošte službe od koje se mogu dobiti te informacije.
+
+26) Ako je primenjivo, datum(i) objavljivanje prethodnog informativnog obaveštenja ili navod da nije bilo objavljivanja.
+
+27) Datum slanja poziva.
+
+2.V – OBAVEŠTENJE O DODELI UGOVORA, OBUSTAVI POSTUPKA ILI PONIŠTENJU POSTUPKA
+
+1) Naziv, PIB, adresa koja uključuje NSTJ oznake, telefonski broj, broj telefaksa, elektronska pošta i internet stranica naručioca i, kada se razlikuje, službe od koje se mogu dobiti dodatne informacije.
+
+2) Vrsta naručioca i njegova osnovna delatnost.
+
+3) Vrsta postupka javne nabavke.
+
+4) U slučaju ugovora o javnoj nabavci:
+
+(1) radova: vrsta i obim radova.
+
+(2) dobara: vrsta i količina dobara, ako je primenjivo, prema dobavljaču; CPV oznake.
+
+(3) usluga: kategorija i opis usluge, CPV oznake, količina usluga.
+
+5) Datum zaključenja ugovora ili okvirnog(ih) sporazuma nakon odluke o dodeli ugovora ili okvirnog sporazuma.
+
+6) Kriterijum za dodelu.
+
+7) Broj primljenih ponuda u pogledu svakog dodeljenog ugovora, uključujući:
+
+(1) broj primljenih ponuda od privrednih subjekata koji su mala i srednja preduzeća;
+
+(2) broj primljenih ponuda iz države članice Evropske unije ili treće države;
+
+(3) broj ponuda primljenih elektronskim putem.
+
+8) Za svaki dodeljeni ugovor, naziv, adresu sa NSTJ oznakom, broj telefaksa, adresu elektronske pošte i internet stranicu izabranog(ih) ponuđača, uključujući:
+
+(1) podatak o tome da li je izabrani ponuđač malo i srednje preduzeće;
+
+(2) podatak o tome da li je ugovor dodeljen grupi privrednih subjekata (zajedničko ulaganje, konzorcijum ili dr.).
+
+9) Vrednost svakog dodeljenog ugovora ili najviše ponude i najniže ponude uzetih u obzir pri dodeli jednog ili više ugovora.
+
+10) Po potrebi, vrednost i deo ugovora koji je ili će biti podugovoren trećim stranama.
+
+11) Po potrebi, podaci o nedodeljivanju ugovora.
+
+(1) Nije dostavljena nijedna ponuda ili nijedna prijava;
+
+(2) Sve ponude su neprihvatljive;
+
+(3) Drugi razlog za obustavu ili poništenje postupka.
+
+12) Ako je primenjivo, razlozi za trajanje okvirnog sporazuma duže od sedam godina.
+
+13) Obrazloženje odluke naručioca da dodeli ugovor o javnoj nabavci bez objavljivanja javnog poziva.
+
+(1) U slučaju pregovaračkog postupka javne nabavke bez objavljivanja javnog poziva, navod o pravnom osnovu iz ove uredbe i obrazloženje posebnih slučajeva i okolnosti koji opravdavaju njegovu primenu.
+
+(2) U slučaju nabavke usluga iz Priloga 1.B – SPISAK USLUGA ove uredbe, navod o pravnom osnovu iz ove uredbe i obrazloženje zaključenja takvog ugovora.
+
+(3) Ako je primenjivo, navod o pravnom osnovu iz Zakona i obrazloženje zaključenja ugovora na osnovu izuzeća od primene Zakona.
+
+14) Naziv i adresa tela nadležnog za zaštitu prava. Precizne informacije o rokovima za zaštitu prava ili, ako je potrebno, naziv, adresa, telefonski broj, broj telefaksa, adresa elektronske pošte službe od koje se mogu dobiti te informacije.
+
+15) Datum objavljivanja javnog poziva na koji se odnosi ovo obaveštenje.
+
+16) Datum slanja obaveštenja.

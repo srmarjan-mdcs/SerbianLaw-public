@@ -257,16 +257,38 @@ o programu, načinu polaganja posebnog stručnog ispita za carinskog službenika
 
 <a id="cl28-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl28-st2"></a>Broj 110-00-325/2019-08
+## Potpis i prilozi (posle člana 28)
 
-<a id="cl28-st3"></a>U Beogradu, 9. jula 2019. godine
+Broj 110-00-325/2019-08
 
-<a id="cl28-st4"></a>Ministar,
+U Beogradu, 9. jula 2019. godine
 
-<a id="cl28-st5"></a>Siniša Mali, s.r.
+Ministar,
 
-<a id="cl28-st6"></a>Prilozi
+Siniša Mali, s.r.
 
-<a id="cl28-st7"></a>Pravilnikom o izmenama Pravilnika o programu, načinu polaganja posebnog stručnog ispita za carinskog službenika i evidenciji o položenim ispitima ("Službeni glasnik RS", broj 36/2022) Prilog 1 zamenjuje se novim Prilogom 1 (vidi član 4. Pravilnika – 36/2022-23 i Ispravku – 41/2022-61).
+Prilozi
 
-<a id="cl28-st8"></a>Pravilnikom o izmenama i dopunama Pravilnika o programu, načinu polaganja posebnog stručnog ispita za carinskog službenika i evidenciji o položenim ispitima ("Službeni glasnik RS", broj 68/2023) prilozi 1, 6a, 6b, 7a i 7b zamenjeni su novim prilozima 1, 6a, 6b, 7a i 7b (vidi član 3. Pravilnika – 68/2023-5).
+Pravilnikom o izmenama Pravilnika o programu, načinu polaganja posebnog stručnog ispita za carinskog službenika i evidenciji o položenim ispitima ("Službeni glasnik RS", broj 36/2022) Prilog 1 zamenjuje se novim Prilogom 1 (vidi član 4. Pravilnika – 36/2022-23 i Ispravku – 41/2022-61).
+
+Pravilnikom o izmenama i dopunama Pravilnika o programu, načinu polaganja posebnog stručnog ispita za carinskog službenika i evidenciji o položenim ispitima ("Službeni glasnik RS", broj 68/2023) prilozi 1, 6a, 6b, 7a i 7b zamenjeni su novim prilozima 1, 6a, 6b, 7a i 7b (vidi član 3. Pravilnika – 68/2023-5).
+
+Prilog 1 - Program posebnog stručnog ispita za carinske službenike
+
+Prilog 2 - Nalog za upućivanje carinskog službenika na obuku u Centar za stručno osposobljavanje i usavršavanje
+
+Prilog 3 - Dnevnik rada praktične obuke
+
+Prilog 4 - Potvrda o obavljenoj praktičnoj obuci za polaganje posebnog stručnog ispita za carinskog službenika
+
+Prilog 5 - Prijava za polaganje posebnog stručnog ispita za carinskog službenika
+
+Prilog 6a - Pojedinačni zapisnik o polaganju posebnog stručnog ispita za carinskog službenika za kandidata sa srednjim obrazovanjem
+
+Prilog 6b - Pojedinačni zapisnik o polaganju posebnog stručnog ispita za carinskog službenika za kandidata sa visokim obrazovanjem
+
+Prilog 7a - Zbirni zapisnik o polaganju posebnog stručnog ispita za kandidate sa srednjim obrazovanjem
+
+Prilog 7b - Zbirni zapisnik o polaganju posebnog stručnog ispita za kandidate sa visokim obrazovanjem
+
+Prilog 8 - Uverenje o položenom posebnom stručnom ispitu za carinskog službenika

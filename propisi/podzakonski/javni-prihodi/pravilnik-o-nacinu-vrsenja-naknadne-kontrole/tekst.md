@@ -96,10 +96,20 @@ o načinu vršenja naknadne kontrole
 
 <a id="cl9-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl9-st2"></a>Broj 110-00-368/2019-08
+## Potpis i prilozi (posle člana 9)
 
-<a id="cl9-st3"></a>U Beogradu, 20. juna 2019. godine
+Broj 110-00-368/2019-08
 
-<a id="cl9-st4"></a>Ministar,
+U Beogradu, 20. juna 2019. godine
 
-<a id="cl9-st5"></a>Siniša Mali, s.r.
+Ministar,
+
+Siniša Mali, s.r.
+
+Prilozi
+
+Prilog 1 - Nalog za vršenje naknadne kontrole
+
+Prilog 2A - Obrazac zapisnika o izvršenoj naknadnoj kontroli kod pravnog lica
+
+Prilog 2 B - Obrazac zapisnika o izvršenoj naknadnoj kontroli kod fizičkog lica

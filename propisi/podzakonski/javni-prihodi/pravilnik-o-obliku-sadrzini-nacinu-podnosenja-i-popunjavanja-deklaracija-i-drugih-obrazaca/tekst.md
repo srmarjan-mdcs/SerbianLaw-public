@@ -250,14 +250,6 @@ o obliku, sadržini, načinu podnošenja i popunjavanja deklaracija i drugih obr
 
 <a id="cl15-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 17. juna 2019. godine.
 
-<a id="cl15-st2"></a>Broj 110-00-393/2019-17
-
-<a id="cl15-st3"></a>U Beogradu, 12. juna 2019. godine
-
-<a id="cl15-st4"></a>Ministar,
-
-<a id="cl15-st5"></a>Siniša Mali, s.r.
-
 ## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o izmeni Pravilnika o obliku, sadržini, načinu podnošenja i popunjavanja deklaracije i drugih obrazaca u carinskom postupku ("Sl. glasnik RS", br. 66/2021)
 
 ###### Član 2
@@ -459,3 +451,13 @@ o obliku, sadržini, načinu podnošenja i popunjavanja deklaracija i drugih obr
 <a id="izm-54-2026-cl3-st57"></a>Prilog 27 - Sažeta deklaracija za privremeni smeštaj
 
 <a id="izm-54-2026-cl3-st58"></a>Prilog 28 - Obaveštenje o tranzitu
+
+## Potpis i prilozi (posle člana 15)
+
+Broj 110-00-393/2019-17
+
+U Beogradu, 12. juna 2019. godine
+
+Ministar,
+
+Siniša Mali, s.r.

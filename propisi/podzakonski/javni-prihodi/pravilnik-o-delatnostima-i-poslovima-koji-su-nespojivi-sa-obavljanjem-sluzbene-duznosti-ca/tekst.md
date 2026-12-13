@@ -34,10 +34,12 @@ o delatnostima i poslovima koji su nespojivi sa obavljanjem službene dužnosti 
 
 <a id="cl5-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u ,,Službenom glasniku Republike Srbije”.
 
-<a id="cl5-st2"></a>Broj 110-00-00337/2019-08
+## Potpis i prilozi (posle člana 5)
 
-<a id="cl5-st3"></a>U Beogradu, 12. jula 2019. godine
+Broj 110-00-00337/2019-08
 
-<a id="cl5-st4"></a>Ministar,
+U Beogradu, 12. jula 2019. godine
 
-<a id="cl5-st5"></a>Siniša Mali, s.r.
+Ministar,
+
+Siniša Mali, s.r.

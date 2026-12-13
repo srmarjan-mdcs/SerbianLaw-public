@@ -253,12 +253,14 @@ o načelima za unutrašnje uređenje i sistematizaciju radnih mesta u Upravi car
 
 <a id="cl32-st1"></a>Ova uredba stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.
 
-<a id="cl32-st2"></a>05 broj 110-3376/2019
+## Potpis i prilozi (posle člana 32)
 
-<a id="cl32-st3"></a>U Beogradu, 4. aprila 2019. godine
+05 broj 110-3376/2019
 
-<a id="cl32-st4"></a>Vlada
+U Beogradu, 4. aprila 2019. godine
 
-<a id="cl32-st5"></a>Predsednik,
+Vlada
 
-<a id="cl32-st6"></a>Ana Brnabić, s.r.
+Predsednik,
+
+Ana Brnabić, s.r.

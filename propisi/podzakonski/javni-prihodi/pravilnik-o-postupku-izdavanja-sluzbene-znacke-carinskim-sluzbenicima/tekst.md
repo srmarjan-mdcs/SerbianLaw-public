@@ -131,14 +131,6 @@ o postupku izdavanja službene značke carinskim službenicima
 
 <a id="cl16-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl16-st2"></a>Broj 110-00-00353/2019-08
-
-<a id="cl16-st3"></a>U Beogradu, 5. septembra 2019. godine
-
-<a id="cl16-st4"></a>Ministar,
-
-<a id="cl16-st5"></a>Siniša Mali, s.r.
-
 ## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o izmenama i dopuni Pravilnika o postupku izdavanja službene značke carinskim službenicima ("Sl. glasnik RS", br. 24/2021)
 
 ###### Član 3
@@ -160,3 +152,13 @@ o postupku izdavanja službene značke carinskim službenicima
 ###### Član 7
 
 <a id="izm-118-2025-cl7-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Potpis i prilozi (posle člana 16)
+
+Broj 110-00-00353/2019-08
+
+U Beogradu, 5. septembra 2019. godine
+
+Ministar,
+
+Siniša Mali, s.r.

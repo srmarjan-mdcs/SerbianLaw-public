@@ -69,10 +69,12 @@ o načinu vršenja nadzora nad izvršenjem ugovora o javnim nabavkama
 
 <a id="cl9-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ, a primenjuje se od 1. januara 2024. godine.
 
-<a id="cl9-st2"></a>Broj 000374870 2023 10520 026 008 012 001
+## Potpis i prilozi (posle člana 9)
 
-<a id="cl9-st3"></a>U Beogradu, 1. decembra 2023. godine
+Broj 000374870 2023 10520 026 008 012 001
 
-<a id="cl9-st4"></a>Ministar,
+U Beogradu, 1. decembra 2023. godine
 
-<a id="cl9-st5"></a>Siniša Mali, s.r.
+Ministar,
+
+Siniša Mali, s.r.

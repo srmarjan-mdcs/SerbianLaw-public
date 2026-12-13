@@ -104,10 +104,12 @@ o postupku otvaranja ponuda
 
 <a id="cl11-st1"></a>Ovaj pravilnik stupa na snagu 1. jula 2020. godine.
 
-<a id="cl11-st2"></a>Broj 110-00-10/2020-1
+## Potpis i prilozi (posle člana 11)
 
-<a id="cl11-st3"></a>U Beogradu, 1. jula 2020. godine
+Broj 110-00-10/2020-1
 
-<a id="cl11-st4"></a>V.d. direktora,
+U Beogradu, 1. jula 2020. godine
 
-<a id="cl11-st5"></a>Sandra Damčević, s.r.
+V.d. direktora,
+
+Sandra Damčević, s.r.

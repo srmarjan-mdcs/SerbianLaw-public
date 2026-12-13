@@ -34,10 +34,12 @@ o vrstama dobara i usluga za koje su naručioci u obavezi da primenjuju ekološk
 
 <a id="cl4-st1"></a>Ovaj pravilnik stupa na snagu 1. januara 2026. godine.
 
-<a id="cl4-st2"></a>Broj 110-00-10/2025-01
+## Potpis i prilozi (posle člana 4)
 
-<a id="cl4-st3"></a>U Beogradu, 22. decembra 2025. godine
+Broj 110-00-10/2025-01
 
-<a id="cl4-st4"></a>Direktor,
+U Beogradu, 22. decembra 2025. godine
 
-<a id="cl4-st5"></a>Sandra Damčević, s.r.
+Direktor,
+
+Sandra Damčević, s.r.

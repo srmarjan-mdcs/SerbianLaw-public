@@ -179,10 +179,11 @@ besplatni registar i tekstove važećih propisa; uslove korišćenja
 Pun registar (`pis.py detalji --vrste sve`, 11–12. 12. 2026) ima 14.018 akata sa HTML tekstom, od
 toga 12.147 podzakonskih (3.869 odluka, 3.732 pravilnika, 2.099 uredbi, 591 obaveštenje, 370
 rešenja …). Pun `akti.jsonl` (~56 MB) ostaje lokalno; u repo ide sažet
-`registar/podzakonski.jsonl` (bez istorije veza, sa osnovom donošenja iz PIS-a):
+`registar/podzakonski.jsonl` (~6 MB: latinica, oblast po id-ju iz `registar/pis/oblasti.json`, bez
+istorije veza i izvedenih URL-ova, sa osnovom donošenja iz PIS-a):
 
 ```bash
-python alati/uvoz_podzakonskih.py registar --iz ../SerbianLaw-public/registar/akti.jsonl
+python alati/uvoz_podzakonskih.py registar --iz <pun registar: akti.jsonl iz `pis.py detalji --vrste sve`>
 python alati/uvoz_podzakonskih.py redosled            # zakoni po broju podzakonskih akata
 python alati/uvoz_podzakonskih.py uvezi --osnov carinski-zakon --osnov zakon-o-javnim-nabavkama
 ```
@@ -192,6 +193,11 @@ Akti idu u `propisi/podzakonski/<oblast>/<id>/`; meta.json dobija `donosilac`, `
 (konstruktor `Polozaj` iz Lean-a) i `osnov_donosenja` (zakon + članovi iz uvoda). `proveri_korpus.py`
 proverava *lex superior* (osnov mora biti viši akt) i upozorava kad član osnova ne postoji u
 važećem tekstu zakona. Ishod po aktu: `registar/podzakonski-uvoz.json`.
+
+Potpisni blok („Broj …“, „U Beogradu, <datum>“, „Ministar,“) i sve posle njega (prilozi, tabele,
+obrasci, šifarnici) `ingest.py` kod podzakonskih akata izdvaja u `clanovi.json → prilozi`, bez
+numeracije stavova i bez vektora. Kod zakona se potpis traži samo u poslednjem članu, jer zakon o
+potvrđivanju ima potpis ugovora usred teksta. Prikaz priloga na sajtu i u bazi je sledeći korak.
 
 Redosled (predlog): (1) carina i javne nabavke (vertikalni presek, MCP testovi), (2) uredbe i
 pravilnici uz kičmene zakone (poreski postupak, PDV, porez na dohodak, ZUP, rad, budžetski sistem),

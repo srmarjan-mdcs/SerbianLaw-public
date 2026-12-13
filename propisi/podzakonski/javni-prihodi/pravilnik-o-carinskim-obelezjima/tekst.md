@@ -101,10 +101,12 @@ o carinskim obeležjima
 
 <a id="cl11-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl11-st2"></a>Broj 110-00-392/2019-08
+## Potpis i prilozi (posle člana 11)
 
-<a id="cl11-st3"></a>U Beogradu, 28. juna 2019. godine
+Broj 110-00-392/2019-08
 
-<a id="cl11-st4"></a>Ministar,
+U Beogradu, 28. juna 2019. godine
 
-<a id="cl11-st5"></a>Siniša Mali, s.r.
+Ministar,
+
+Siniša Mali, s.r.

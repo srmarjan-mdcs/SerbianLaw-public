@@ -116,10 +116,22 @@ ponašanja carinskih službenika
 
 <a id="cl20-st1"></a>Ovaj kodeks stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl20-st2"></a>Broj 110-00-00355/2019-08
+## Potpis i prilozi (posle člana 20)
 
-<a id="cl20-st3"></a>U Beogradu, 15. avgusta 2019. godine
+Broj 110-00-00355/2019-08
 
-<a id="cl20-st4"></a>Ministar,
+U Beogradu, 15. avgusta 2019. godine
 
-<a id="cl20-st5"></a>Siniša Mali, s.r.
+Ministar,
+
+Siniša Mali, s.r.
+
+Prilozi
+
+Obrazac 1 - Izjava o izrečenim krivičnim sankcijama
+
+Obrazac 2 - Izveštaj o učinjenoj ponudi/datom poklonu
+
+Obrazac 3 - Izjava o sukobu interesa
+
+Obrazac 4 - Izjava o upoznavanju sa pravilima ponašanja carinskih službenika

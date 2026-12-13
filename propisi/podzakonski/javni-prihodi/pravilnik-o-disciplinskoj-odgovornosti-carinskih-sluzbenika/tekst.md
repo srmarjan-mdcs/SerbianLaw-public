@@ -265,14 +265,6 @@ o disciplinskoj odgovornosti carinskih službenika
 
 <a id="cl35-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, izuzev odredaba čl. 19–32, koje se primenjuju od 1. jula 2020. godine.
 
-<a id="cl35-st2"></a>Broj 110-00-00373/2019-08
-
-<a id="cl35-st3"></a>U Beogradu, 26. jula 2019. godine
-
-<a id="cl35-st4"></a>Ministar,
-
-<a id="cl35-st5"></a>Siniša Mali, s.r.
-
 ## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o izmenama i dopuni Pravilnika o disciplinskoj odgovornosti carinskih službenika ("Sl. glasnik RS", br. 24/2021)
 
 ###### Član 4
@@ -290,3 +282,13 @@ o disciplinskoj odgovornosti carinskih službenika
 <a id="izm-24-2021-cl5-st4"></a>Obrazac 2. - Zapisnik o utvrđivanju alkoholisanosti zaposlenog u Upravi carina
 
 <a id="izm-24-2021-cl5-st5"></a>Obrazac 3. - Uput za uzimanje biološkog materijala za utvrđivanje koncentracije alkohola ili drugih narkotičkih sredstava u organizmu
+
+## Potpis i prilozi (posle člana 35)
+
+Broj 110-00-00373/2019-08
+
+U Beogradu, 26. jula 2019. godine
+
+Ministar,
+
+Siniša Mali, s.r.

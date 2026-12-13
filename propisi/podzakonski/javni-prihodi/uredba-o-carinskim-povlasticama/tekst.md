@@ -386,12 +386,14 @@ o carinskim povlasticama
 
 <a id="cl28-st1"></a>Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 17. juna 2019. godine.
 
-<a id="cl28-st2"></a>05 broj 110-5342/2019
+## Potpis i prilozi (posle člana 28)
 
-<a id="cl28-st3"></a>U Beogradu, 30. maja 2019. godine
+05 broj 110-5342/2019
 
-<a id="cl28-st4"></a>Vlada
+U Beogradu, 30. maja 2019. godine
 
-<a id="cl28-st5"></a>Predsednik,
+Vlada
 
-<a id="cl28-st6"></a>Ana Brnabić, s.r.
+Predsednik,
+
+Ana Brnabić, s.r.

@@ -145,14 +145,6 @@ o službenim legitimacijama carinskih službenika
 
 <a id="cl15-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl15-st2"></a>Broj 3639637/2025
-
-<a id="cl15-st3"></a>U Beogradu, 23. septembra 2025. godine
-
-<a id="cl15-st4"></a>Ministar,
-
-<a id="cl15-st5"></a>Siniša Mali, s.r.
-
 ## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o dopuni Pravilnika o službenim legitimacijama carinskih službenika ("Sl. glasnik RS", br. 52/2026)
 
 ###### Član 2
@@ -182,3 +174,13 @@ o službenim legitimacijama carinskih službenika
 <a id="izm-52-2026-cl4-st8"></a>Obrazac 6 - Prijava nestanka službene legitimacije
 
 <a id="izm-52-2026-cl4-st9"></a>Obrazac 7- Povratnica
+
+## Potpis i prilozi (posle člana 15)
+
+Broj 3639637/2025
+
+U Beogradu, 23. septembra 2025. godine
+
+Ministar,
+
+Siniša Mali, s.r.

@@ -270,10 +270,12 @@ o službenoj odeći i načinu upotrebe i trajanju službene odeće carinskih slu
 
 <a id="cl35-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-<a id="cl35-st2"></a>Broj 3167679/2024
+## Potpis i prilozi (posle člana 35)
 
-<a id="cl35-st3"></a>U Beogradu, 18. novembra 2024. godine
+Broj 3167679/2024
 
-<a id="cl35-st4"></a>Ministar,
+U Beogradu, 18. novembra 2024. godine
 
-<a id="cl35-st5"></a>Siniša Mali, s.r.
+Ministar,
+
+Siniša Mali, s.r.

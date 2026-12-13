@@ -306,10 +306,20 @@ o programu i sadržini posebnog stručnog ispita, izdavanju i oduzimanju dozvola
 
 <a id="cl25-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ, a primenjuje se od 17. juna 2019. godine.
 
-<a id="cl25-st2"></a>Broj 110-00-00333/2019-17
+## Potpis i prilozi (posle člana 25)
 
-<a id="cl25-st3"></a>U Beogradu, 7. juna 2019. godine
+Broj 110-00-00333/2019-17
 
-<a id="cl25-st4"></a>Ministar,
+U Beogradu, 7. juna 2019. godine
 
-<a id="cl25-st5"></a>Siniša Mali, s.r.
+Ministar,
+
+Siniša Mali, s.r.
+
+Prilozi
+
+Prilog 1 - Prijava za polaganje ispita za carinskog zastupnika
+
+Prilog 2 - Uverenje o položenom ispitu za zastupanje u carinskom postupku
+
+Prilog 3 - Dozvola za carinsko zastupanje
