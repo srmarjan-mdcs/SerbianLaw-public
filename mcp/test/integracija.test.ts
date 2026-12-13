@@ -1,6 +1,6 @@
 // Integracioni testovi nad pokrenutim Workerom (wrangler dev --env lokalno).
 // Pokreće ih skripte/test_lokalno.sh; bez SERBIANLAW_URL se preskaču.
-import { describe, expect, it } from "vitest";
+import { beforeAll, describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 
 const BASE = process.env.SERBIANLAW_URL;
@@ -221,8 +221,18 @@ d("MCP", () => {
 d("semantička pretraga iz D1 (test vektori)", () => {
   // test vektori: upit identičan tekstu stava daje isti vektor, pa mora biti prvi
   // čita se tek u testu: describe.skip i dalje izvršava telo pri prikupljanju
-  const stav = (id: string) => readFileSync(new URL("../build/stavovi.jsonl", import.meta.url), "utf8")
-    .trim().split("\n").map((l) => JSON.parse(l)).find((x: any) => x.odredba_id === id);
+  // stavovi.jsonl celog korpusa ima ~390 MB: čita se jednom, a JSON se parsira samo za red sa traženim ID-jem
+  let linije: string[] | undefined;
+  const stav = (id: string) => {
+    linije ??= readFileSync(new URL("../build/stavovi.jsonl", import.meta.url), "utf8").trim().split("\n");
+    const kljuc = JSON.stringify(id);
+    return linije.filter((l) => l.includes(kljuc)).map((l) => JSON.parse(l)).find((x: any) => x.odredba_id === id);
+  };
+  // prvi semantički upit u izolatu učitava ceo indeks (660 hiljada vektora iz R2 ili D1); to se ne
+  // meri u 5 s pojedinačnog testa, nego jednom ovde, sa dužim rokom
+  beforeAll(async () => {
+    await alat("pretrazi", { upit: "zagrevanje indeksa", rezim: "semanticki", limit: 1 });
+  }, 120_000);
   it("tačan pogodak je prvi, izvor je d1", async () => {
     const s = stav("zinp/cl-60/st-2");
     const r = await alat("pretrazi", { upit: s.tekst, rezim: "semanticki", limit: 5 });
