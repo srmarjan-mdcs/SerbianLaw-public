@@ -40,11 +40,14 @@ const R2_VERZIJA = 1;
 /** Čita fajl koji pravi r2_indeks u skripte/vektori_zajednicko.py. Delovi su poravnati na 8 B,
  *  pa su nizovi pogledi na isti bafer (bez kopiranja). */
 export function citajR2Indeks(buf: ArrayBuffer, meta: Record<string, string>): VektorskiIndeks {
+  if (buf.byteLength < 12) throw new Error(`R2 indeks: fajl ima samo ${buf.byteLength} B`);
   const dv = new DataView(buf);
   const magija = new TextDecoder().decode(new Uint8Array(buf, 0, 4));
   if (magija !== R2_MAGIJA) throw new Error("R2 indeks: pogrešan početak fajla");
   if (dv.getUint32(4, true) !== R2_VERZIJA) throw new Error(`R2 indeks: verzija ${dv.getUint32(4, true)}, očekivano ${R2_VERZIJA}`);
-  const z = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 12, dv.getUint32(8, true)))) as {
+  const duzinaZaglavlja = dv.getUint32(8, true);
+  if (12 + duzinaZaglavlja > buf.byteLength) throw new Error(`R2 indeks: zaglavlje (${duzinaZaglavlja} B) je duže od fajla (${buf.byteLength} B)`);
+  const z = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 12, duzinaZaglavlja))) as {
     format: string; izgradjeno: string; broj: number; dim: number; proj_bitova: number;
     delovi: Record<string, [number, number]>;
   };
@@ -74,9 +77,22 @@ export function citajR2Indeks(buf: ArrayBuffer, meta: Record<string, string>): V
 }
 
 async function ucitajIzR2(r2: R2Bucket, meta: Record<string, string>): Promise<VektorskiIndeks | null> {
-  const obj = await r2.get(meta.r2_kljuc);
-  if (!obj) return null;
-  return citajR2Indeks(await obj.arrayBuffer(), meta);
+  // jedno ponavljanje posle kratke pauze: prolazna greška R2 bi inače odmah značila spor
+  // put kroz D1 (~80 upita); oštećen objekat (citajR2Indeks) se ne ponavlja
+  let buf: ArrayBuffer | null = null;
+  for (let pokusaj = 1; ; pokusaj++) {
+    try {
+      const obj = await r2.get(meta.r2_kljuc);
+      if (!obj) return null;
+      buf = await obj.arrayBuffer();
+      break;
+    } catch (e) {
+      if (pokusaj >= 2) throw e;
+      console.warn(JSON.stringify({ dogadjaj: "r2_ponavljanje", kljuc: meta.r2_kljuc, greska: String((e as Error)?.message ?? e) }));
+      await new Promise((r) => setTimeout(r, 200));
+    }
+  }
+  return citajR2Indeks(buf, meta);
 }
 
 function uBajtove(x: unknown): Uint8Array {

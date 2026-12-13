@@ -211,6 +211,12 @@ sys.stdout.write(json.dumps({"hex": b.hex(), "mu0": float(mu[0]), "w_poslednji":
     expect(ix.bitovi.buffer).toBe(bajtovi.buffer);
   });
 
+  it("oštećen ili skraćen objekat daje jasnu grešku", () => {
+    expect(() => citajR2Indeks(new ArrayBuffer(5), meta)).toThrow("samo 5 B");
+    expect(() => citajR2Indeks(bajtovi.slice(0, 40).buffer, meta)).toThrow("duže od fajla");
+    expect(() => citajR2Indeks(bajtovi.slice(0, bajtovi.length - 16).buffer, meta)).toThrow("neispravan deo");
+  });
+
   it("odbija objekat iz drugog izdanja nego što kaže D1", () => {
     expect(() => citajR2Indeks(bajtovi.buffer, { ...meta, izgradjeno: "2026-12-14T00:00:00+00:00" })).toThrow("nije izdanje iz D1");
   });
