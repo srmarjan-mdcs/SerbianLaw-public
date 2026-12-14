@@ -17,7 +17,8 @@ Vektori se računaju na laptopu (bge-m3), pa se izdanje objavljuje odavde, ne iz
 Ako bilo koji korak od 3. do 5. padne, baza se vraća na bookmark, a Worker na
 prethodnu verziju, pa sajt, baza i Worker ostaju na starom izdanju.
 Na kraju se čeka da /api/v1/stanje na sajtu pokaže novi otisak (Worker kešira
-stanje do 5 min).
+stanje do 5 min), pa se iz R2 brišu indeksi starijih izdanja osim poslednja tri
+(--zadrzi-r2).
 
 Upotreba (iz mcp/, posle `npm ci`):
     python skripte/objavi.py --suvo                       # samo izgradnja i provera otisaka
@@ -131,6 +132,41 @@ def posalji_r2_indeks() -> None:
         raise Neuspeh(f"slanje vektorskog indeksa u R2 ({kljuc}) nije uspelo")
 
 
+R2_ISTORIJA = "vektori/istorija.json"  # ključevi objavljenih indeksa, od najstarijeg
+
+
+def ocisti_r2(novi_kljuc: str, zadrzi: int) -> list[str]:
+    """Posle uspešne objave: briše indekse starijih izdanja iz R2, osim poslednjih `zadrzi`
+    (povratak D1 na bookmark prethodnog izdanja i dalje nalazi svoj indeks). Spisak objavljenih
+    ključeva je u R2 (R2_ISTORIJA), jer wrangler nema listanje objekata. Vraća obrisane ključeve.
+    Ne koristi R2 lifecycle pravilo po starosti: ono bi obrisalo i tekući indeks kad korpus miruje."""
+    r = pun_d1.wrangler(["r2", "object", "get", f"{R2_BUCKET}/{R2_ISTORIJA}", "--pipe", "--remote"], capture_output=True)
+    kljucevi: list[str] = []
+    if r.returncode == 0:
+        try:
+            kljucevi = list(json.loads(r.stdout[r.stdout.find("{"):])["kljucevi"])
+        except (ValueError, KeyError, TypeError):
+            print("  UPOZORENJE: istorija indeksa u R2 nije čitljiva; počinje se iznova", file=sys.stderr)
+    if novi_kljuc in kljucevi:
+        kljucevi.remove(novi_kljuc)
+    kljucevi.append(novi_kljuc)
+    stari, ostaju = kljucevi[:-zadrzi], kljucevi[-zadrzi:]
+    obrisani, neobrisani = [], []
+    for k in stari:
+        d = pun_d1.wrangler(["r2", "object", "delete", f"{R2_BUCKET}/{k}", "--remote"], capture_output=True)
+        (obrisani if d.returncode == 0 else neobrisani).append(k)
+    # neobrisani ostaju u spisku, pa ih briše sledeća objava
+    istorija = BUILD / "vektori_istorija.json"
+    istorija.write_text(json.dumps({"kljucevi": neobrisani + ostaju}, indent=1) + "\n", encoding="utf-8")
+    w = pun_d1.wrangler(["r2", "object", "put", f"{R2_BUCKET}/{R2_ISTORIJA}", "--file", str(istorija),
+                         "--content-type", "application/json", "--remote"], capture_output=True)
+    if w.returncode != 0:
+        print("  UPOZORENJE: istorija indeksa nije upisana u R2", file=sys.stderr)
+    print(f"  R2: zadržano {len(ostaju)} izdanja, obrisano {len(obrisani)}"
+          + (f", nije obrisano {len(neobrisani)}" if neobrisani else ""))
+    return obrisani
+
+
 def tekuca_verzija_workera() -> str | None:
     r = pun_d1.wrangler(["deployments", "list", "--json"], capture_output=True)
     try:
@@ -187,7 +223,11 @@ def main(argv=None) -> int:
     ap.add_argument("--dozvoli-granu", action="store_true", help="dozvoli HEAD koji nije origin/main (proba)")
     ap.add_argument("--bez-workera", action="store_true", help="ne deploy-uj Worker (samo podaci i sajt)")
     ap.add_argument("--cekaj-min", type=int, default=7)
+    ap.add_argument("--zadrzi-r2", type=int, default=3, help="koliko poslednjih indeksa izdanja ostaje u R2 (najmanje 2)")
     a = ap.parse_args(argv)
+    if a.zadrzi_r2 < 2:
+        print("GREŠKA: --zadrzi-r2 najmanje 2 (tekuće i prethodno izdanje, za povratak)", file=sys.stderr)
+        return 2
     if a.dozvoli_granu and not a.suvo:
         print("GREŠKA: --dozvoli-granu samo uz --suvo (u produkciju ide samo origin/main)", file=sys.stderr)
         return 2
@@ -240,6 +280,12 @@ def main(argv=None) -> int:
         print("UPOZORENJE: sajt još ne pokazuje novo izdanje; proveri /api/v1/stanje i /stanje.json", file=sys.stderr)
         return 3
     print("\nIzdanje objavljeno: sajt, D1 i vektori imaju isti otisak.")
+    korak(f"R2: čišćenje starih indeksa (ostaje poslednjih {a.zadrzi_r2})")
+    try:
+        kljuc = json.loads((BUILD / "vektori_statistika.json").read_text(encoding="utf-8"))["r2_kljuc"]
+        ocisti_r2(kljuc, a.zadrzi_r2)
+    except Exception as e:  # izdanje je objavljeno; čišćenje se ponavlja pri sledećoj objavi
+        print(f"  UPOZORENJE: čišćenje R2 nije uspelo: {e!r}", file=sys.stderr)
     return 0
 
 

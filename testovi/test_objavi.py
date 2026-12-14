@@ -93,5 +93,47 @@ class Izgradnja(unittest.TestCase):
         vrati.assert_called_once_with(None, None, False)
 
 
+class CiscenjeR2(unittest.TestCase):
+    def _pokreni(self, istorija, novi, zadrzi=3, neuspeli=()):
+        pozivi = []
+
+        def wrangler(args, **kw):
+            pozivi.append(args)
+            if args[:3] == ["r2", "object", "get"]:
+                if istorija is None:
+                    return mock.Mock(returncode=1, stdout="")
+                return mock.Mock(returncode=0, stdout="upozorenje wranglera\n" + json.dumps({"kljucevi": istorija}))
+            if args[:3] == ["r2", "object", "delete"]:
+                return mock.Mock(returncode=1 if args[3].endswith(neuspeli) and neuspeli else 0, stdout="")
+            return mock.Mock(returncode=0, stdout="")
+
+        d = Path(tempfile.mkdtemp())
+        with mock.patch.object(objavi.pun_d1, "wrangler", side_effect=wrangler), mock.patch.object(objavi, "BUILD", d):
+            obrisani = objavi.ocisti_r2(novi, zadrzi)
+        upisano = json.loads((d / "vektori_istorija.json").read_text(encoding="utf-8"))["kljucevi"]
+        return obrisani, upisano, pozivi
+
+    def test_prva_objava_bez_istorije(self):
+        obrisani, upisano, _ = self._pokreni(None, "v/a.bin")
+        self.assertEqual((obrisani, upisano), ([], ["v/a.bin"]))
+
+    def test_cuva_poslednja_tri(self):
+        obrisani, upisano, pozivi = self._pokreni(["v/1", "v/2", "v/3", "v/4"], "v/5")
+        self.assertEqual(obrisani, ["v/1", "v/2"])
+        self.assertEqual(upisano, ["v/3", "v/4", "v/5"])
+        self.assertNotIn(["r2", "object", "delete", "serbianlaw-vektori/v/5", "--remote"], pozivi)
+
+    def test_ponovljena_objava_istog_kljuca_ne_brise_ga(self):
+        obrisani, upisano, _ = self._pokreni(["v/1", "v/2", "v/3"], "v/2")
+        self.assertEqual((obrisani, upisano), ([], ["v/1", "v/3", "v/2"]))
+
+    def test_neobrisan_ostaje_u_istoriji(self):
+        obrisani, upisano, _ = self._pokreni(["v/1", "v/2", "v/3"], "v/4", neuspeli=("v/1",))
+        self.assertEqual((obrisani, upisano), ([], ["v/1", "v/2", "v/3", "v/4"]))
+
+    def test_zadrzi_najmanje_dva(self):
+        self.assertEqual(objavi.main(["--zadrzi-r2", "1"]), 2)
+
+
 if __name__ == "__main__":
     unittest.main()
