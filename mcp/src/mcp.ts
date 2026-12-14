@@ -138,6 +138,25 @@ export function napraviServer(env: U.KorpusEnv): McpServer {
   );
 
   server.registerTool(
+    "upucivanja_izvodi",
+    {
+      title: "Upućivanja na druge propise (izvodi)",
+      description:
+        "Za pitanja „na koje druge zakone/propise upućuje akt (ili član) i za šta“: kratki izvodi (rečenica sa upućivanjem) grupisani po cilju, " +
+        "sa oznakom člana i stava i verzijom teksta, umesto punih tekstova. Obuhvata i opšta upućivanja bez broja člana („zakon kojim se uređuje …“). " +
+        "Ceo tekst odredbe daje procitaj_odredbu. Graf upućivanja sa brojem člana (odlazna i dolazna) daje upucivanja.",
+      inputSchema: z.object({
+        ...adresa,
+        samo_shodno: z.boolean().optional().describe("samo shodna primena"),
+        cilj: z.string().max(100).optional().describe("deo naziva cilja, npr. „parnični“"),
+        limit: z.coerce.number().int().min(1).max(200).optional().describe("podrazumevano 60"),
+      }),
+      annotations: samoCitanje,
+    },
+    async (a) => bezbedno(() => U.upucivanjaIzvodi(env, a), undefined, "upucivanja_izvodi"),
+  );
+
+  server.registerTool(
     "vazi_li",
     {
       title: "Važi li na datum",

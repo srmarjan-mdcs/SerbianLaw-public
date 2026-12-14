@@ -5,6 +5,7 @@ import { citajR2Indeks } from "../src/vektori";
 import { aktiSinonima, ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
 import { datumiPrimene, NAPOMENA, odlozenaNaDatum, opsegPrefiksa, razlikaPoRecima } from "../src/upiti";
 import { sazmi } from "../src/sazmi";
+import { izvuciIzvode } from "../src/izvodi";
 import { jePreopterecenje, jeProlaznaGreska, sPonavljanjem } from "../src/d1";
 
 describe("normalizacija (isti primeri kao skripte/normalizacija.py)", () => {
@@ -244,5 +245,37 @@ describe("„počinje sa“ bez LIKE (D1 odbija LIKE obrazac duži od 50 bajtova
       const kod = readFileSync(new URL(`../src/${f}`, import.meta.url), "utf8").split("\n").filter((l) => !l.trim().startsWith("//")).join("\n");
       expect(kod, f).not.toMatch(/\b(LIKE|GLOB)\s+\?/);
     }
+  });
+});
+
+describe("izvodi upućivanja na druge propise", () => {
+  const ZIO = "Zakon o izvršenju i obezbeđenju";
+  it("opšte upućivanje bez broja člana, sa shodnom primenom", () => {
+    const r = izvuciIzvode("U izvršnom postupku i postupku obezbeđenja shodno se primenjuje zakon kojim se uređuje parnični postupak, ako ovim ili drugim zakonom nije drugačije određeno.", ZIO);
+    expect(r).toHaveLength(1);
+    expect(r[0]).toMatchObject({ cilj: "zakon kojim se uređuje parnični postupak", shodno: true });
+  });
+  it("padež i „kojima“ daju isti normalizovan cilj; izvod je samo rečenica sa upućivanjem", () => {
+    const r = izvuciIzvode("Javni izvršitelji su isključivo nadležni za izvršenje rešenja. Na postupak prinudnog izvršenja shodno se primenjuju odredbe zakona kojima se uređuje naplata sudskih taksi.", ZIO);
+    expect(r.map((x) => x.cilj)).toEqual(["zakon kojim se uređuje naplata sudskih taksi"]);
+    expect(r[0].izvod.startsWith("Na postupak prinudnog izvršenja")).toBe(true);
+  });
+  it("rep cilja se seče na „i odredbe ovog zakona“", () => {
+    const r = izvuciIzvode("Na postupak obezbeđenja shodno se primenjuju odredbe zakona kojim se uređuje parnični postupak i odredbe ovog zakona, ako odredbama ovog dela zakona nije drukčije određeno.", ZIO);
+    expect(r[0].cilj).toBe("zakon kojim se uređuje parnični postupak");
+  });
+  it("naziv akta i neposredna primena (bez „shodno“)", () => {
+    const r = izvuciIzvode("Potraživanja zastarevaju u skladu sa Zakonom o obligacionim odnosima.");
+    expect(r[0]).toMatchObject({ cilj: "zakon o obligacionim odnosima", izraz: "Zakonom o obligacionim odnosima", shodno: false });
+  });
+  it("upućivanje na isti akt se izostavlja", () => {
+    expect(izvuciIzvode("Odredbe ovog zakona o prigovoru shodno se primenjuju i na žalbu.", ZIO)).toEqual([]);
+    expect(izvuciIzvode("Ovo pravo uređuje Zakon o izvršenju i obezbeđenju.", ZIO)).toEqual([]);
+  });
+  it("dugačka rečenica se skraćuje oko izraza", () => {
+    const duga = "A".repeat(400) + " primenjuje se zakon kojim se uređuje hipoteka " + "B".repeat(400) + ".";
+    const r = izvuciIzvode(duga);
+    expect(r[0].izvod.length).toBeLessThanOrEqual(282);
+    expect(r[0].izvod).toContain("zakon kojim se uređuje hipoteka");
   });
 });
