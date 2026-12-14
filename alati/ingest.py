@@ -151,7 +151,25 @@ def popravi_zaglavlja(blocks: list[str]) -> list[str]:
     return out
 
 
-def parse(text: str) -> dict:
+# Potpisni blok na kraju podzakonskog akta („Broj 110-00-…“ / „U Beogradu, 23. decembra 2025. godine“ /
+# „Ministar,“ / „Ime Prezime, s.r.“) i sve posle njega (prilozi, tabele, obrasci, šifarnici) nisu stavovi
+# poslednjeg člana: idu u `prilozi`, bez numeracije stavova (citat „čl. 2 st. 19914“ ne bi bio tačan).
+BROJ_AKTA_RE = re.compile(r"^(?:\d+\s+)?(?:Broj|Br\.|broj)\s*:?\s*[\w\-/. ]{1,60}$")
+MESTO_DATUM_RE = re.compile(r"^U [A-ZČĆŠŽĐ][a-zčćšžđ]+(?: [A-ZČĆŠŽĐa-zčćšžđ]+)?,\s*\d{1,2}\.\s*[a-zčćšžđ]+\s+\d{4}\.?(?:\s+godine\.?)?,?$")
+
+
+def pocetak_potpisa(linije: list[str]) -> int | None:
+    """Indeks reda gde počinje potpisni blok („Broj …“ pa „U Beogradu, <datum>“), ili None."""
+    for i, b in enumerate(linije):
+        if MESTO_DATUM_RE.match(b):
+            return i - 1 if i > 0 and BROJ_AKTA_RE.match(linije[i - 1]) else i
+    return None
+
+
+def parse(text: str, podzakonski: bool = False) -> dict:
+    """`podzakonski`: potpisni blok bilo gde u osnovnom tekstu završava akt; sve posle njega (i
+    „članovi“ iz tabela priloga, npr. „Član 154.“ u šifarniku) ide u `prilozi`. Kod zakona se
+    gleda samo poslednji član, jer zakon o potvrđivanju ima potpis ugovora usred teksta."""
     # Ulaz ima jedan pasus po liniji; normalizujemo CRLF i pismo.
     text = u_latinicu(text.replace("\r\n", "\n").replace("\r", "\n"))
     blocks = popravi_zaglavlja([b.strip() for b in re.split(r"\n\s*\n|\n", text) if b.strip()])
@@ -231,6 +249,7 @@ def parse(text: str) -> dict:
     segments.append((cur_meta, cur))
 
     clanovi = []
+    prilozi: list[dict] = []
     struktura = {"deo": None, "glava": None, "odeljak": None, "pododeljak": None}
     for seg_meta, seg in segments:
         # pronađi indekse članova
@@ -242,7 +261,11 @@ def parse(text: str) -> dict:
             end = idx[n + 1] if n + 1 < len(idx) else len(seg)
             bodies.append((k, seg[k + 1 : end]))
         pending_headings = [x for x in pre if x != NAPOMENA_MESTO]
+        kraj_akta = False
         for k, body in bodies:
+            if kraj_akta:
+                prilozi[-1]["tekst"] += [x for x in [seg[k]] + body if x != NAPOMENA_MESTO]
+                continue
             # trailing heading kandidati na kraju tela pripadaju sledećem članu
             j = len(body)
             if seg_meta is None:
@@ -252,6 +275,13 @@ def parse(text: str) -> dict:
                 if j == 0 and body and NAPOMENA_MESTO not in body:
                     j = 1
             content, trailing = body[:j], body[j:]
+            # samo poslednji član segmenta: potpis ugovora unutar zakona o potvrđivanju ostaje u tekstu
+            p = pocetak_potpisa(content) if k == idx[-1] or (podzakonski and seg_meta is None) else None
+            if p is not None and p > 0:
+                prilozi.append({"posle_clana": CLAN_RE.match(seg[k]).group(1),
+                                "tekst": [x for x in content[p:] + trailing if x != NAPOMENA_MESTO]})
+                content, trailing = content[:p], []
+                kraj_akta = podzakonski and seg_meta is None
             naslov = None
             hs = pending_headings
             if hs and seg_meta is None:
@@ -308,8 +338,11 @@ def parse(text: str) -> dict:
             pending_headings = [x for x in trailing if x != NAPOMENA_MESTO]
     clanovi = ukloni_prazne_duplikate(clanovi, napomene)
     clanovi = izdvoj_fusnote_glasnika(clanovi, napomene)
-    return {"uvod": uvod, "sluzbeni_glasnik": glasnik_osnovni, "clanovi": clanovi,
-            "napomene_redakcije": napomene}
+    doc = {"uvod": uvod, "sluzbeni_glasnik": glasnik_osnovni, "clanovi": clanovi,
+           "napomene_redakcije": napomene}
+    if prilozi:
+        doc["prilozi"] = prilozi
+    return doc
 
 
 # stav koji je samo upućivanje redakcije, npr. „(vidi Odluku US - 65/2014-99)“
@@ -407,6 +440,10 @@ def to_markdown(doc: dict) -> str:
                         out.append(f"  - {pt['tekst'] if isinstance(pt, dict) else pt}")
             if s["tacke"]:
                 out.append("")
+    for pr in doc.get("prilozi", []):
+        out += [f"## Potpis i prilozi (posle člana {pr['posle_clana']})", ""]
+        for x in pr["tekst"]:
+            out += [x, ""]
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -447,10 +484,11 @@ def main() -> None:
 
 def obradi(src: Path, dst: Path) -> dict:
     """izvorni.txt (+ meta.json u dst) → dst/clanovi.json i dst/tekst.md; vraća razloženi akt."""
-    doc = parse(src.read_text(encoding="utf-8"))
     meta_path = dst / "meta.json"
-    if meta_path.exists():
-        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else None
+    podzakonski = bool(meta) and meta.get("vrsta") not in ("ustav", "ustavni_zakon", "zakon", "zakonik")
+    doc = parse(src.read_text(encoding="utf-8"), podzakonski=podzakonski)
+    if meta:
         assign_ids(doc, meta["id"])
         doc = {"akt": meta["id"], "verzija": meta["verzija"]["zakljucno_sa"], **doc}
     dst.mkdir(parents=True, exist_ok=True)

@@ -51,6 +51,9 @@ EMBEDDING_DIM = 1024  # @cf/baai/bge-m3
 # Položaj akta u hijerarhiji (samo za sortiranje i prikaz; pravi model je
 # parcijalni poredak u lean/SerbianLaw/Osnove/Akt.lean).
 POLOZAJ = {"ustav": 1, "ustavni_zakon": 2, "zakon": 3, "zakonik": 3, "uredba": 4, "pravilnik": 5, "odluka": 5}
+# Rang za redosled iz položaja podzakonskog akta u hijerarhiji (meta.json → polozaj, konstruktor
+# `Polozaj` iz lean/SerbianLaw/Osnove/Akt.lean); kad položaj nije poznat, rang po vrsti.
+RANG_POLOZAJA = {"uredba": 4, "odlukaVlade": 4, "pravilnik": 5, "opstiAktRegulatora": 5}
 
 
 # --------------------------------------------------------------------------- šema
@@ -67,6 +70,7 @@ DROP TABLE IF EXISTS pojmovi;
 DROP TABLE IF EXISTS nalazi;
 DROP TABLE IF EXISTS nalazi_odredbe;
 DROP TABLE IF EXISTS lean_reference;
+DROP TABLE IF EXISTS osnov_donosenja;
 
 CREATE TABLE meta (kljuc TEXT PRIMARY KEY, vrednost TEXT);
 
@@ -196,6 +200,17 @@ CREATE TABLE lean_reference (
   tekst_hash_aktuelan INTEGER
 );
 CREATE INDEX lean_reference_odr ON lean_reference(odredba_id);
+
+-- Podzakonski akt → viši akt na osnovu kog je donet (meta.json → osnov_donosenja; lex superior).
+CREATE TABLE osnov_donosenja (
+  akt_id TEXT NOT NULL,      -- podzakonski akt
+  osnov_akt TEXT,            -- akt u korpusu (NULL: van korpusa, tada je naziv)
+  naziv TEXT,
+  clanovi TEXT,              -- članovi osnova iz uvoda akta, razdvojeni zarezom
+  izvor TEXT NOT NULL        -- pis | uvod | pis,uvod
+);
+CREATE INDEX osnov_donosenja_akt ON osnov_donosenja(akt_id);
+CREATE INDEX osnov_donosenja_osnov ON osnov_donosenja(osnov_akt);
 """
 
 # --------------------------------------------------------------------------- pomoćno
@@ -489,6 +504,7 @@ def main() -> int:
 
     akti: list[dict] = []
     glasnici: list[dict] = []
+    osnov: list[dict] = []
     odredbe: list[dict] = []
     verzije: list[dict] = []
     fts: list[tuple[int, str, str]] = []
@@ -513,13 +529,18 @@ def main() -> int:
         pis_url = pis.get((normalizuj(vrsta), normalizuj(meta["naziv"])))
         akti.append({
             "id": akt_id, "naziv": meta["naziv"], "naziv_norm": normalizuj(meta["naziv"]),
-            "skraceno": meta.get("skraceno"), "vrsta": vrsta, "polozaj": POLOZAJ.get(vrsta, 9),
+            "skraceno": meta.get("skraceno"), "vrsta": vrsta,
+            "polozaj": RANG_POLOZAJA.get(meta.get("polozaj")) or POLOZAJ.get(vrsta, 9),
             "donosilac": meta.get("donosilac"), "oblast": ", ".join(meta.get("oblast", [])),
             "status": meta.get("status"), "verzija": meta["verzija"]["zakljucno_sa"],
             "vrsta_teksta": meta["verzija"].get("vrsta_teksta"), "eli": meta.get("eli") or meta["izvor"].get("eli"),
             "pis_url": pis_url, "izvor_url": meta["izvor"]["url"], "preuzeto": meta["izvor"]["preuzeto"],
             "putanja": meta_path.parent.relative_to(ROOT).as_posix(),
         })
+
+        for o in meta.get("osnov_donosenja") or []:
+            osnov.append({"akt_id": akt_id, "osnov_akt": o["akt"], "naziv": o.get("naziv"),
+                          "clanovi": ", ".join(o["clanovi"]) or None, "izvor": ",".join(o["izvor"])})
 
         # --- glasnici i stupanje na snagu
         osnovni = [c for c in clanovi["clanovi"] if "samostalni_clan" not in c]
@@ -779,6 +800,8 @@ def main() -> int:
     ins("nalazi_odredbe", nalazi_odr, list(nalazi_odr[0].keys()))
     if lean_ref:
         ins("lean_reference", lean_ref, list(lean_ref[0].keys()))
+    if osnov:
+        ins("osnov_donosenja", osnov, ["akt_id", "osnov_akt", "naziv", "clanovi", "izvor"])
     sql = "\n".join(linije) + "\n"
     (BUILD / "korpus.sql").write_text(sql, encoding="utf-8", newline="\n")
 

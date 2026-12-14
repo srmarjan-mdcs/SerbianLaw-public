@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sluzbenoj-odeci-i-nacinu-upotrebe-i-trajanju-sluzbene-odece-carinskih-sluzbeni",
+  "naziv": "Pravilnik o službenoj odeći i načinu upotrebe i trajanju službene odeće carinskih službenika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-sluzbi",
+      "clanovi": [
+        "25"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "91/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-11-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "91/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ffc865b7-8df7-45c4-8608-3d702c2d6339",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ffc865b7-8df7-45c4-8608-3d702c2d6339?lawActId=437790",
+    "pis_guid": "ffc865b7-8df7-45c4-8608-3d702c2d6339",
+    "pis_id": 437790,
+    "verzija_guid": "ebbd9230-168c-40c9-8ab0-10df4b510aad",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/91/3",
+    "glasnici_u_pis": [
+      "91/2024"
+    ],
+    "preuzeto": "2026-12-13",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f46d3313e984e907d72f1866954955f499ade942f344d812d52965057dcf7cac",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}
