@@ -1,0 +1,77 @@
+{
+  "id": "uredba-o-uslovima-i-nacinu-za-primenu-mera-za-zastitu-prava-intelektualne-svojine-na-grani",
+  "naziv": "Uredba o uslovima i načinu za primenu mera za zaštitu prava intelektualne svojine na granici",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "carinski-zakon",
+      "clanovi": [
+        "257"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-31"
+    },
+    {
+      "broj": "144/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "144/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1b97a856-076e-4576-9293-54f976ceed88",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1b97a856-076e-4576-9293-54f976ceed88?lawActId=434918",
+    "pis_guid": "1b97a856-076e-4576-9293-54f976ceed88",
+    "pis_id": 434918,
+    "verzija_guid": "64DB07AD-41F3-4ECB-A036-8CD3FD5889A2",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2019/38/2",
+    "glasnici_u_pis": [
+      "38/2019",
+      "144/2022"
+    ],
+    "preuzeto": "2026-12-13",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "380e538af85fcde84bca164497902952fc18812ad5417c1a2e36b62cf836483f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

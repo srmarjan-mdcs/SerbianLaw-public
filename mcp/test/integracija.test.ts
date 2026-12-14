@@ -238,7 +238,7 @@ d("semantička pretraga iz D1 (test vektori)", () => {
     const r = await alat("pretrazi", { upit: s.tekst, rezim: "semanticki", limit: 5 });
     expect(r.semantika).toBe("d1");
     expect(r.rezultati[0].citat.id).toBe("zinp/cl-60/st-2");
-  });
+  }, 30_000); // prvi semantički upit hladno učitava vektore iz lokalnog D1; na CI-u je prešao 5 s
   it("indeks se čita iz R2 (test_lokalno.sh ga stavlja u lokalni R2), sa istim pogotkom", async () => {
     const s = stav("zinp/cl-60/st-2");
     const j = await (await api(`/api/v1/pretraga?q=${encodeURIComponent(s.tekst.slice(0, 400))}&rezim=semanticki&limit=5`)).json() as any;
@@ -251,7 +251,7 @@ d("semantička pretraga iz D1 (test vektori)", () => {
       expect(r.rezultati.length, akt).toBeGreaterThan(0);
       expect(r.rezultati.every((x: any) => x.citat.akt === akt), akt).toBe(true);
     }
-  });
+  }, 30_000);
   it("API: vektori=vectorize bez Vectorize-a daje napomenu, ne grešku", async () => {
     const j = await (await api("/api/v1/pretraga?q=izbori&vektori=vectorize")).json() as any;
     expect(j.napomene.join(" ")).toContain("Semantička pretraga nije dostupna");

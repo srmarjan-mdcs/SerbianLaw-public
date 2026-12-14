@@ -35,6 +35,14 @@ export function sinonimiReci(rec: string, aktId?: string): string[] {
     .flatMap((g) => g.izrazi);
 }
 
+/** Akti na koje se odnosi grupa sinonima pokrenuta upitom (npr. „potpis“ → izborni zakoni).
+ * Pogodak iz tih akata je verovatniji odgovor nego slučajno poklapanje reči u drugom propisu. */
+export function aktiSinonima(upit: string): Set<string> {
+  const reci = normalizuj(upit).split(" ");
+  return new Set(GRUPE.filter((g) => g.akti && reci.some((r) => g.koreni.some((k) => r.startsWith(k))))
+    .flatMap((g) => g.akti!));
+}
+
 /** Svi zamenski izrazi za upit, prirodnim tekstom (za embedding upita i izbor tačke). */
 export function sinonimiUpita(upit: string, aktId?: string): string[] {
   return [...new Set(normalizuj(upit).split(" ").flatMap((r) => sinonimiReci(r, aktId)))];

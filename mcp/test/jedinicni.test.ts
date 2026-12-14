@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { citajR2Indeks } from "../src/vektori";
-import { ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
+import { aktiSinonima, ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
 import { datumiPrimene, NAPOMENA, odlozenaNaDatum, razlikaPoRecima } from "../src/upiti";
 import { sazmi } from "../src/sazmi";
 import { jePreopterecenje, jeProlaznaGreska, sPonavljanjem } from "../src/d1";
@@ -33,6 +33,10 @@ describe("FTS upit: sinonimi i pomoćne reči", () => {
   it("sinonim: potpis → izjave birača", () => {
     expect(ftsUpit("broj potpisa")).toBe('("potpi"* OR ("izja"* AND "bira"* AND "podrza"*) OR ("izja"* AND "bira"*))');
     expect(sinonimiUpita("потписи подршке")).toEqual(["izjava birača da podržava", "izjave birača"]);
+  });
+  it("akti grupe sinonima dobijaju prednost u rangiranju", () => {
+    expect([...aktiSinonima("broj potpisa za kandidata")].sort()).toEqual(["zinp", "zipr", "zjbs", "zli"]);
+    expect(aktiSinonima("rok za žalbu").size).toBe(0);
   });
   it("sinonim ograničen na akte ne važi za pretragu drugog akta", () => {
     expect(ftsUpit("elektronski potpis", "AND", "zoo")).toBe('"elektrons"* AND "potp"*');
