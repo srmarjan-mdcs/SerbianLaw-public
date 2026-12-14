@@ -13,6 +13,9 @@ for f in korpus vektori; do
   python3 skripte/pun_d1.py serbianlaw-korpus build/$f.sql --lokalno > /dev/null
 done
 npx wrangler d1 execute serbianlaw-pristup --env lokalno --local --file sql/pristup.sql -y > /dev/null
+# vektorski indeks u lokalni R2 (kao objavi.py u produkciji); testovi proveravaju da se čita odatle
+R2_KLJUC=$(python3 -c "import json; print(json.load(open('build/vektori_statistika.json'))['r2_kljuc'])")
+npx wrangler r2 object put "serbianlaw-vektori/$R2_KLJUC" --file build/vektori_indeks.bin --env lokalno --local > /dev/null
 
 kljuc() { # id limit → ispisuje ključ, upisuje heš
   local izlaz; izlaz=$(node skripte/novi_kljuc.mjs "$1" "$2" test)

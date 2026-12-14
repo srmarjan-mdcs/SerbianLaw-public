@@ -28,6 +28,71 @@ export interface VektorskiIndeks {
   proj: { mu: Float32Array; w: Float32Array } | null;
   akti: Uint16Array;     // indeks akta po vektoru
   aktiImena: string[];
+  /** Odakle je učitan: jedan objekat iz R2 ili blokovi iz D1 (rezerva). */
+  izvor: "r2" | "d1";
+}
+
+// ------------------------------------------------------------------ indeks iz R2
+
+const R2_MAGIJA = "SLVI";
+const R2_VERZIJA = 1;
+
+/** Čita fajl koji pravi r2_indeks u skripte/vektori_zajednicko.py. Delovi su poravnati na 8 B,
+ *  pa su nizovi pogledi na isti bafer (bez kopiranja). */
+export function citajR2Indeks(buf: ArrayBuffer, meta: Record<string, string>): VektorskiIndeks {
+  if (buf.byteLength < 12) throw new Error(`R2 indeks: fajl ima samo ${buf.byteLength} B`);
+  const dv = new DataView(buf);
+  const magija = new TextDecoder().decode(new Uint8Array(buf, 0, 4));
+  if (magija !== R2_MAGIJA) throw new Error("R2 indeks: pogrešan početak fajla");
+  if (dv.getUint32(4, true) !== R2_VERZIJA) throw new Error(`R2 indeks: verzija ${dv.getUint32(4, true)}, očekivano ${R2_VERZIJA}`);
+  const duzinaZaglavlja = dv.getUint32(8, true);
+  if (12 + duzinaZaglavlja > buf.byteLength) throw new Error(`R2 indeks: zaglavlje (${duzinaZaglavlja} B) je duže od fajla (${buf.byteLength} B)`);
+  const z = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 12, duzinaZaglavlja))) as {
+    format: string; izgradjeno: string; broj: number; dim: number; proj_bitova: number;
+    delovi: Record<string, [number, number]>;
+  };
+  // objekat mora biti isto izdanje kao vektori_meta (i tabela vektori za int8) u D1
+  if (z.izgradjeno !== meta.izgradjeno || z.broj !== Number(meta.broj) || z.format !== meta.format)
+    throw new Error(`R2 indeks (${z.izgradjeno}, ${z.broj}) nije izdanje iz D1 (${meta.izgradjeno}, ${meta.broj})`);
+  if (z.dim !== DIM) throw new Error(`R2 indeks ima ${z.dim} dimenzija, očekivano ${DIM}`);
+  const reci = z.proj_bitova ? z.proj_bitova / 32 : RECI;
+  const deo = (ime: string, bajtova: number): [number, number] => {
+    const d = z.delovi[ime];
+    if (!d || d[1] !== bajtova || d[0] % 8 || d[0] + d[1] > buf.byteLength) throw new Error(`R2 indeks: neispravan deo ${ime}`);
+    return d;
+  };
+  const [ob, lb] = deo("bitovi", z.broj * reci * 4);
+  const [oa] = deo("akti", z.broj * 2);
+  let proj: VektorskiIndeks["proj"] = null;
+  if (z.proj_bitova) {
+    const [om] = deo("mu", DIM * 4);
+    const [ow] = deo("w", z.proj_bitova * DIM * 4);
+    proj = { mu: new Float32Array(buf, om, DIM), w: new Float32Array(buf, ow, z.proj_bitova * DIM) };
+  }
+  return {
+    izgradjeno: z.izgradjeno, model: meta.workers_ai_model ?? null, broj: z.broj, reci,
+    bitovi: new Uint32Array(buf, ob, lb / 4), proj, akti: new Uint16Array(buf, oa, z.broj),
+    aktiImena: JSON.parse(spojiMeta(meta, "akti")), izvor: "r2",
+  };
+}
+
+async function ucitajIzR2(r2: R2Bucket, meta: Record<string, string>): Promise<VektorskiIndeks | null> {
+  // jedno ponavljanje posle kratke pauze: prolazna greška R2 bi inače odmah značila spor
+  // put kroz D1 (~80 upita); oštećen objekat (citajR2Indeks) se ne ponavlja
+  let buf: ArrayBuffer | null = null;
+  for (let pokusaj = 1; ; pokusaj++) {
+    try {
+      const obj = await r2.get(meta.r2_kljuc);
+      if (!obj) return null;
+      buf = await obj.arrayBuffer();
+      break;
+    } catch (e) {
+      if (pokusaj >= 2) throw e;
+      console.warn(JSON.stringify({ dogadjaj: "r2_ponavljanje", kljuc: meta.r2_kljuc, greska: String((e as Error)?.message ?? e) }));
+      await new Promise((r) => setTimeout(r, 200));
+    }
+  }
+  return citajR2Indeks(buf, meta);
 }
 
 function uBajtove(x: unknown): Uint8Array {
@@ -112,11 +177,13 @@ async function ucitaj(db: D1Database, meta: Record<string, string>): Promise<Vek
       aktiBajtovi.set(uBajtove(b.akti), b.od_ord * 2); // uint16, little-endian
     }
   }
-  return { izgradjeno: meta.izgradjeno, model: meta.workers_ai_model ?? null, broj, reci, bitovi, proj, akti, aktiImena: JSON.parse(spojiMeta(meta, "akti")) };
+  return { izgradjeno: meta.izgradjeno, model: meta.workers_ai_model ?? null, broj, reci, bitovi, proj, akti, aktiImena: JSON.parse(spojiMeta(meta, "akti")), izvor: "d1" };
 }
 
-/** Indeks iz D1 (null ako vektori nisu učitani u bazu). Ponovo se čita samo kad se promeni u bazi. */
-export function vektorskiIndeks(db: D1Database): Promise<VektorskiIndeks | null> {
+/** Indeks za pretragu (null ako vektori nisu učitani u bazu). Izdanje određuje vektori_meta u D1;
+ *  sam indeks (~23 MB) se čita iz R2 ako je objekat tu, inače iz blokova u D1. Ponovo se čita samo
+ *  kad se izdanje u bazi promeni. */
+export function vektorskiIndeks(db: D1Database, r2?: R2Bucket): Promise<VektorskiIndeks | null> {
   const sada = Date.now();
   const s = kes.get(db);
   if (s && s.proveraDo > sada) return s.indeks;
@@ -131,9 +198,20 @@ export function vektorskiIndeks(db: D1Database): Promise<VektorskiIndeks | null>
       const stari = await s.indeks.catch(() => null);
       if (stari) return stari;
     }
+    if (meta.format !== FORMAT)
+      throw new Error(`vektori u bazi su formata ${meta.format ?? "1"}, a Worker očekuje ${FORMAT}; ponovo pokrenuti skripte/vektori_lokalno.py`);
     const t0 = Date.now();
-    const ix = await ucitaj(db, meta);
-    console.log(JSON.stringify({ dogadjaj: "vektorski_indeks_ucitan", vektora: ix.broj, ms: Date.now() - t0 }));
+    let ix: VektorskiIndeks | null = null;
+    if (r2 && meta.r2_kljuc) {
+      try {
+        ix = await ucitajIzR2(r2, meta);
+        if (!ix) console.warn(JSON.stringify({ dogadjaj: "r2_indeks_nema", kljuc: meta.r2_kljuc }));
+      } catch (e) {
+        console.error(JSON.stringify({ dogadjaj: "r2_indeks_greska", kljuc: meta.r2_kljuc, greska: String((e as Error)?.message ?? e) }));
+      }
+    }
+    ix ??= await ucitaj(db, meta);
+    console.log(JSON.stringify({ dogadjaj: "vektorski_indeks_ucitan", izvor: ix.izvor, vektora: ix.broj, ms: Date.now() - t0 }));
     return ix;
   })();
   const zapis = { proveraDo: sada + PROVERA_MS, izgradjeno: null as string | null, indeks };

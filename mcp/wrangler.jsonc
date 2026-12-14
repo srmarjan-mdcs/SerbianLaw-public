@@ -26,6 +26,11 @@
     }
   ],
 
+  // Vektorski indeks za pretragu (~23 MB) u jednom objektu: Worker ga čita jednim GET-om po hladnom
+  // izolatu umesto ~80 upita u D1 (koji su pri paralelnim zahtevima zagušivali D1). Objekat šalje
+  // skripte/objavi.py pre punjenja D1; ključ je u vektori_meta.r2_kljuc. Bez objekta: rezerva iz D1.
+  "r2_buckets": [{ "binding": "VEKTORI_R2", "bucket_name": "serbianlaw-vektori" }],
+
   // Vektor upita: @cf/baai/bge-m3 (isti model kojim se na laptopu prave vektori stavova u D1).
   // Vectorize nije obavezan; za poređenje dodati:
   //   "vectorize": [{ "binding": "VEKTORI", "index_name": "serbianlaw-stavovi", "remote": true }],
@@ -65,6 +70,7 @@
         { "binding": "KORPUS", "database_name": "serbianlaw-korpus", "database_id": "00000000-0000-0000-0000-000000000001" },
         { "binding": "PRISTUP", "database_name": "serbianlaw-pristup", "database_id": "00000000-0000-0000-0000-000000000002" }
       ],
+      "r2_buckets": [{ "binding": "VEKTORI_R2", "bucket_name": "serbianlaw-vektori" }],
       "ratelimits": [
         { "name": "RL_KLJUC", "namespace_id": "71001", "simple": { "limit": 60, "period": 60 } },
         { "name": "RL_IP", "namespace_id": "71002", "simple": { "limit": 20, "period": 60 } },

@@ -8,6 +8,8 @@ import { lazniVektor, normalizujVektor, otisakVektora, pretraziVektore, vektorsk
 export interface KorpusEnv {
   KORPUS: D1Database;
   VEKTORI?: VectorizeIndex;
+  /** R2 bucket serbianlaw-vektori: vektorski indeks u jednom objektu (vektori_meta.r2_kljuc). */
+  VEKTORI_R2?: R2Bucket;
   AI?: Ai;
   /** Mora biti isti model kojim su napravljeni vektori (skripte/vektori.py --model). */
   EMBEDDING_MODEL?: string;
@@ -479,9 +481,9 @@ async function vektorUpita(env: KorpusEnv, upit: string): Promise<Float32Array> 
 
 async function vektorskaPretraga(
   env: KorpusEnv, upit: string, aktId: string | undefined, limit: number, zeljena?: Semantika,
-): Promise<{ redovi: OdredbaRed[]; semantika: Semantika }> {
+): Promise<{ redovi: OdredbaRed[]; semantika: Semantika; indeks?: "r2" | "d1" }> {
   const zeljenaSem = zeljena ?? (env.SEMANTIKA === "vectorize" ? "vectorize" : undefined);
-  const ix = zeljenaSem === "vectorize" ? null : await vektorskiIndeks(env.KORPUS);
+  const ix = zeljenaSem === "vectorize" ? null : await vektorskiIndeks(env.KORPUS, env.VEKTORI_R2);
   const semantika: Semantika = zeljenaSem ?? (ix ? "d1" : "vectorize");
   let ids: string[];
   if (semantika === "d1") {
@@ -491,10 +493,10 @@ async function vektorskaPretraga(
     if (modelUpita !== undefined && ix.model !== modelUpita)
       throw new Error(`vektori u bazi su iz modela ${ix.model ?? "test (--lazni)"}, a upit iz ${modelUpita ?? "test (--lazni)"}`);
     ids = (await pretraziVektore(env.KORPUS, ix, await vektorUpita(env, upit), Math.min(limit, 50), aktId)).map((r) => r.id);
-    if (ids.length === 0) return { redovi: [], semantika };
+    if (ids.length === 0) return { redovi: [], semantika, indeks: ix.izvor };
     const redovi = (await sPonavljanjem(() => env.KORPUS.prepare("SELECT * FROM odredbe WHERE id IN (SELECT value FROM json_each(?1))").bind(JSON.stringify(ids)).all<OdredbaRed>())).results;
     const po = new Map(redovi.map((r) => [r.id, r]));
-    return { redovi: ids.map((id) => po.get(id)).filter((r): r is OdredbaRed => !!r), semantika };
+    return { redovi: ids.map((id) => po.get(id)).filter((r): r is OdredbaRed => !!r), semantika, indeks: ix.izvor };
   }
   if (!env.VEKTORI) throw new Error("Vectorize nije povezan");
   const res = await env.VEKTORI.query(await vektorUpita(env, upit), {
@@ -557,6 +559,7 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
   const napomene: string[] = [];
   const liste: [string, OdredbaRed[]][] = [];
   let semantika: Semantika | null = null;
+  let indeks: "r2" | "d1" | undefined;
 
   if (rezim !== "semanticki") liste.push(["tekst", await ftsPretraga(env.KORPUS, ulaz.upit, aktId, limit * 2)]);
   if (rezim !== "tekst") {
@@ -566,6 +569,7 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
       const upitV = sin.length ? `${ulaz.upit} (${sin.join("; ")})` : ulaz.upit;
       const v = await vektorskaPretraga(env, upitV, aktId, limit * 2, ulaz.semantika);
       semantika = v.semantika;
+      indeks = v.indeks;
       liste.push(["semanticki", v.redovi]);
     } catch (e) {
       console.error(JSON.stringify({ dogadjaj: "semanticka_pretraga_greska", greska: String((e as Error)?.message ?? e) }));
@@ -646,6 +650,8 @@ export async function pretrazi(env: KorpusEnv, ulaz: PretragaUlaz) {
     upit: ulaz.upit,
     rezim,
     semantika,
+    // odakle je vektorski indeks učitan u ovaj izolat (r2 | d1), za dijagnostiku
+    vektorski_indeks: indeks,
     rezultati,
     vazenje_akata: vazenje,
     napomene,
