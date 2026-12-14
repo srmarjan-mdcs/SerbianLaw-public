@@ -68,7 +68,7 @@ def oblast_slug(r: dict) -> str:
         s = s.rsplit("-", 1)[0]  # ne seci reč
     while s.rsplit("-", 1)[-1] in VEZNICI and "-" in s:
         s = s.rsplit("-", 1)[0]  # ni završni veznik („…-zakonodavstvo-i“)
-    return ("mu-" + s) if put[0].startswith("МЕЂУНАРОДНИ") else s
+    return ("mu-" + s) if latinica(put[0]).startswith("MEĐUNARODNI") else s
 
 
 def postojeci_akti() -> tuple[set[str], set[str]]:
@@ -217,22 +217,24 @@ def uzorak(redovi: list[dict], n: int) -> list[dict]:
     return izabrani
 
 
-def uvezi(r: dict, kes: Path) -> tuple[str, list[dict], Path]:
-    """Vraća (ishod, problemi, direktorijum); ishod je 'cist', 'problem' ili 'izostavljen'."""
-    dst = ZAKONI / oblast_slug(r) / r["id"]
+def uvezi(r: dict, kes: Path, koren: Path = ZAKONI, dopuna=None) -> tuple[str, list[dict], Path]:
+    """Vraća (ishod, problemi, direktorijum); ishod je 'cist', 'problem' ili 'izostavljen'.
+    `koren`: `propisi/zakoni` ili `propisi/podzakonski`; `dopuna(meta, r, doc)` dopunjuje meta.json
+    (podzakonski akti: donosilac, položaj u hijerarhiji, osnov donošenja)."""
+    dst = koren / oblast_slug(r) / r["id"]
     html = kes / "pis" / "tekstovi" / f"{r['izvori']['pis']['guid']}.html"
     if not html.exists():
         return izostavi(dst, [{"kod": "nema_kesa", "opis": f"nema {html.name} u kešu"}])
     tekst = html_u_tekst(html.read_text(encoding="utf-8"))
     spojeni = []
     try:
-        doc = ingest.parse(tekst)
+        doc = ingest.parse(tekst, podzakonski=koren != ZAKONI)
     except StopIteration:
         # HTML bez pasusa: više članova u jednom redu. Zaglavlja članova se izdvajaju u
         # sopstvene redove, a akt ide uz oznaku problema (naslovi mogu ostati spojeni).
         razdvojen = razdvoji_spojene_clanove(tekst)
         try:
-            doc = ingest.parse(razdvojen)
+            doc = ingest.parse(razdvojen, podzakonski=koren != ZAKONI)
         except StopIteration:
             return izostavi(dst, [{"kod": "nema_clanova",
                                    "opis": f"ingest ne nalazi nijedan član ({len(tekst)} znakova)"}])
@@ -248,6 +250,8 @@ def uvezi(r: dict, kes: Path) -> tuple[str, list[dict], Path]:
     izv = dst / "izvorni.txt"
     izv.write_text(tekst, encoding="utf-8", newline="\n")  # isto što i pis_tekst.konvertuj
     meta = napravi_meta(r, html, izv, doc["uvod"], probl)
+    if dopuna:
+        meta = dopuna(meta, r, doc)
     if (stara.get("izvor") or {}).get("sha256_izvorni_txt") == meta["izvor"]["sha256_izvorni_txt"]:
         # isti tekst: datum preuzimanja ostaje (keš se osvežava, a tekst nije novi)
         meta["izvor"]["preuzeto"] = stara["izvor"].get("preuzeto", meta["izvor"]["preuzeto"])

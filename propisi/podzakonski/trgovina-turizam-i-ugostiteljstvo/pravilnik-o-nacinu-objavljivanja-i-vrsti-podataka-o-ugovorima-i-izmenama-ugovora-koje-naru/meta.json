@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-objavljivanja-i-vrsti-podataka-o-ugovorima-i-izmenama-ugovora-koje-naru",
+  "naziv": "Pravilnik o načinu objavljivanja i vrsti podataka o ugovorima i izmenama ugovora koje naručioci objavljuju na Portalu javnih nabavki",
+  "vrsta": "pravilnik",
+  "donosilac": "Kancelarija za javne nabavke",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-javnim-nabavkama",
+      "clanovi": [
+        "152a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XI TRGOVINA, TURIZAM I UGOSTITELjSTVO",
+    "1. Trgovina, javne nabavke i zaštita potrošača"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-12-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a3f47aeb-48d3-4f25-85c2-6a593662a696",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a3f47aeb-48d3-4f25-85c2-6a593662a696?lawActId=436611",
+    "pis_guid": "a3f47aeb-48d3-4f25-85c2-6a593662a696",
+    "pis_id": 436611,
+    "verzija_guid": "DE6768A9-40DA-4C3C-843A-3F4D8D0D4FD2",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2023/115/4",
+    "glasnici_u_pis": [
+      "115/2023"
+    ],
+    "preuzeto": "2026-12-13",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fd113a75be58964e874c6a20587108cd433ab55f861320b12e9ab6f676ebb336",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

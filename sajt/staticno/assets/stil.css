@@ -123,6 +123,9 @@ mark { background: #FDEBB8; color: inherit; padding: 0 2px; border-radius: 2px; 
 /* stranica akta */
 .putanja { margin-top: 16px; color: var(--sivo); }
 .meta-akta { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: 14px; color: #3F4A5A; }
+.hijerarhija { font-size: 14px; margin: 6px 0; }
+.hijerarhija summary { cursor: pointer; color: #3F4A5A; }
+.hijerarhija ul { margin: 4px 0 0 18px; padding: 0; }
 .eli code { background: var(--povrsina); border: 1px solid var(--linija); border-radius: 6px; padding: 1px 6px; }
 .alati-akta { margin: 12px 0 4px; font-size: 15px; font-weight: 500; }
 .istorija { position: relative; }

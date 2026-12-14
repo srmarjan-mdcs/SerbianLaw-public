@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-vrsenja-naknadne-kontrole",
+  "naziv": "Pravilnik o načinu vršenja naknadne kontrole",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-carinskoj-sluzbi",
+      "clanovi": [
+        "51"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "48/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ccc9c1ee-5281-497d-ba85-8e7b5a807d81",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ccc9c1ee-5281-497d-ba85-8e7b5a807d81?lawActId=428699",
+    "pis_guid": "ccc9c1ee-5281-497d-ba85-8e7b5a807d81",
+    "pis_id": 428699,
+    "verzija_guid": "30072940-B563-4970-928F-5C19803639D3",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/48/1",
+    "glasnici_u_pis": [
+      "48/2019"
+    ],
+    "preuzeto": "2026-12-13",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1e0ccbbfa0fdeb84f688791337c2f5c198c4c06f2baa537ddcf37f61ab0c3ee3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}
