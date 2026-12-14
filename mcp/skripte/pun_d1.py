@@ -41,6 +41,10 @@ PODELI = MCP / "skripte" / "podeli_sql.py"
 def wrangler(args: list[str], **kw) -> subprocess.CompletedProcess:
     # na Windows-u je npx zapravo npx.cmd, koji subprocess bez shell=True ne nalazi sam
     npx = shutil.which("npx") or "npx"
+    # wrangler piše UTF-8 (emoji, ćirilica); bez encoding-a Windows čita izlaz kao cp1252 i
+    # nit čitača pada sa UnicodeDecodeError (viđeno u čišćenju R2 u objavi.py)
+    kw.setdefault("encoding", "utf-8")
+    kw.setdefault("errors", "replace")
     return subprocess.run([npx, "wrangler", *args], cwd=MCP, text=True, **kw)
 
 
