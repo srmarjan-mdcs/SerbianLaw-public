@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { citajR2Indeks } from "../src/vektori";
 import { aktiSinonima, ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
-import { datumiPrimene, NAPOMENA, odlozenaNaDatum, razlikaPoRecima } from "../src/upiti";
+import { datumiPrimene, NAPOMENA, odlozenaNaDatum, opsegPrefiksa, razlikaPoRecima } from "../src/upiti";
 import { sazmi } from "../src/sazmi";
 import { jePreopterecenje, jeProlaznaGreska, sPonavljanjem } from "../src/d1";
 
@@ -223,5 +223,26 @@ sys.stdout.write(json.dumps({"hex": b.hex(), "mu0": float(mu[0]), "w_poslednji":
 
   it("odbija objekat iz drugog izdanja nego što kaže D1", () => {
     expect(() => citajR2Indeks(bajtovi.buffer, { ...meta, izgradjeno: "2026-12-14T00:00:00+00:00" })).toThrow("nije izdanje iz D1");
+  });
+});
+
+describe("„počinje sa“ bez LIKE (D1 odbija LIKE obrazac duži od 50 bajtova)", () => {
+  const akt = "zakon-o-poreskom-postupku-i-poreskoj-administraciji";
+  it("opseg obuhvata tačno ID-jeve ispod prefiksa", () => {
+    const [od, doP] = opsegPrefiksa(akt + "/");
+    const u = (id: string) => id >= od && id < doP;
+    expect(u(`${akt}/cl-173a`)).toBe(true);
+    expect(u(`${akt}/cl-1/st-2/t-3`)).toBe(true);
+    expect(u(akt)).toBe(false);
+    expect(u(`${akt}-dodatak/cl-1`)).toBe(false);
+    const [od2, do2] = opsegPrefiksa(`${akt}/cl-17/`);
+    expect(`${akt}/cl-17/st-1` >= od2 && `${akt}/cl-17/st-1` < do2).toBe(true);
+    expect(`${akt}/cl-173a` >= od2 && `${akt}/cl-173a` < do2).toBe(false);
+  });
+  it("upiti Workera ne koriste LIKE ni GLOB", () => {
+    for (const f of ["upiti.ts", "vektori.ts", "pristup.ts", "index.ts", "mcp.ts"]) {
+      const kod = readFileSync(new URL(`../src/${f}`, import.meta.url), "utf8").split("\n").filter((l) => !l.trim().startsWith("//")).join("\n");
+      expect(kod, f).not.toMatch(/\b(LIKE|GLOB)\s+\?/);
+    }
   });
 });

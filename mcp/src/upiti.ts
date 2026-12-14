@@ -839,24 +839,33 @@ export async function razlika(env: KorpusEnv, ulaz: { id: string; od: string; do
   return { citat: await citat(db, o), od: ulaz.od, do: ulaz.do, razlika: razlikaPoRecima(a.tekst, b.tekst), napomena: NAPOMENA };
 }
 
+// D1 odbija LIKE/GLOB obrazac duži od 50 bajtova („LIKE or GLOB pattern too complex“), a ID-jevi
+// akata su često duži (npr. zakon-o-poreskom-postupku-i-poreskoj-administraciji/). Zato se
+// „počinje sa“ piše kao opseg: kolona >= 'x/' AND kolona < 'x0' ('0' je znak posle '/'),
+// što uz to koristi indeks. Ne koristiti LIKE sa ID-jem u obrascu.
+export function opsegPrefiksa(prefiks: string): [string, string] {
+  const posle = prefiks.slice(0, -1) + String.fromCharCode(prefiks.charCodeAt(prefiks.length - 1) + 1);
+  return [prefiks, posle];
+}
+
 export async function upucivanja(env: KorpusEnv, adresa: AdresaOdredbe & { smer?: "odlazna" | "dolazna" | "oba" }) {
   const db = env.KORPUS;
   const o = await odredba(db, await odrediId(db, adresa));
   const smer = adresa.smer ?? "oba";
-  const prefiks = o.id + "/%";
+  const [od, doP] = opsegPrefiksa(o.id + "/");
   type U = { izvor_id: string; cilj_id: string | null; cilj_akt: string | null; cilj_clan: string; cilj_stav: number | null; cilj_tacka: number | null; izraz: string; nacin: string };
   const odlazna = smer === "dolazna" ? [] : (await db
-    .prepare("SELECT * FROM upucivanja WHERE izvor_id = ?1 OR izvor_id LIKE ?2 LIMIT 200")
-    .bind(o.id, prefiks).all<U>()).results;
+    .prepare("SELECT * FROM upucivanja WHERE izvor_id = ?1 OR (izvor_id >= ?2 AND izvor_id < ?3) LIMIT 200")
+    .bind(o.id, od, doP).all<U>()).results;
   const [clanAkt, clanBroj] = [o.akt_id, o.clan];
   const ceoClan = o.nivo === "clan" && !o.samostalni_glasnik;
   const dolazna = smer === "odlazna" ? [] : (await db
     .prepare(
-      "SELECT * FROM upucivanja WHERE cilj_id = ?1 OR cilj_id LIKE ?2" +
-      (ceoClan ? " OR (cilj_akt = ?3 AND cilj_clan = ?4 AND cilj_id IS NULL)" : "") +
+      "SELECT * FROM upucivanja WHERE cilj_id = ?1 OR (cilj_id >= ?2 AND cilj_id < ?3)" +
+      (ceoClan ? " OR (cilj_akt = ?4 AND cilj_clan = ?5 AND cilj_id IS NULL)" : "") +
       " LIMIT 200",
     )
-    .bind(...(ceoClan ? [o.id, prefiks, clanAkt, clanBroj] : [o.id, prefiks])).all<U>()).results;
+    .bind(...(ceoClan ? [o.id, od, doP, clanAkt, clanBroj] : [o.id, od, doP])).all<U>()).results;
   const opis = async (id: string | null) => {
     if (!id) return null;
     const r = await db.prepare("SELECT * FROM odredbe WHERE id = ?").bind(id).first<OdredbaRed>();
@@ -887,10 +896,11 @@ export async function pojmovnik(env: KorpusEnv, ulaz: { pojam: string; akt?: str
   const redovi = (await db
     .prepare(
       "SELECT p.pojam, p.definicija, p.vrsta, o.* FROM pojmovi p JOIN odredbe o ON o.id = p.odredba_id " +
-      "WHERE (p.pojam_norm = ?1 OR p.pojam_norm LIKE ?2)" + (aktId ? " AND o.akt_id = ?3" : "") +
+      // instr umesto LIKE '%…%': D1 odbija LIKE obrazac duži od 50 bajtova
+      "WHERE (p.pojam_norm = ?1 OR instr(p.pojam_norm, ?2) > 0)" + (aktId ? " AND o.akt_id = ?3" : "") +
       " ORDER BY (p.pojam_norm = ?1) DESC, o.akt_id LIMIT 30",
     )
-    .bind(...(aktId ? [n, `%${n}%`, aktId] : [n, `%${n}%`]))
+    .bind(...(aktId ? [n, n, aktId] : [n, n]))
     .all<OdredbaRed & { pojam: string; definicija: string; vrsta: string }>()).results;
   return {
     pojam: ulaz.pojam,
@@ -907,8 +917,8 @@ export async function kolizije(env: KorpusEnv, ulaz: AdresaOdredbe & { status?: 
   else if (ulaz.akt) aktId = (await nadjiAkt(db, ulaz.akt)).id;
   const uslovi: string[] = [];
   const vez: unknown[] = [];
-  if (filterId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id = ? OR odredba_id LIKE ?)"); vez.push(filterId, filterId + "/%"); }
-  if (aktId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id LIKE ?)"); vez.push(aktId + "/%"); }
+  if (filterId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id = ? OR (odredba_id >= ? AND odredba_id < ?))"); vez.push(filterId, ...opsegPrefiksa(filterId + "/")); }
+  if (aktId) { uslovi.push("n.id IN (SELECT nalaz_id FROM nalazi_odredbe WHERE odredba_id >= ? AND odredba_id < ?)"); vez.push(...opsegPrefiksa(aktId + "/")); }
   if (ulaz.status) { uslovi.push("n.status = ?"); vez.push(ulaz.status); }
   if (ulaz.izvor && ulaz.izvor !== "svi") { uslovi.push("n.izvor = ?"); vez.push(ulaz.izvor); }
   // Jedan odlazak u D1 (batch od tri upita sa istim uslovima). Ranije je bilo 1 + N + 2M
@@ -971,20 +981,20 @@ export async function proveriFormalno(env: KorpusEnv, adresa: AdresaOdredbe) {
   let prefiks: string;
   if (adresa.id || adresa.clan) {
     o = await odredba(db, await odrediId(db, adresa));
-    prefiks = o.id + "/%";
+    prefiks = o.id + "/";
   } else if (adresa.akt) {
     akt = await nadjiAkt(db, adresa.akt);
-    prefiks = akt.id + "/%";
+    prefiks = akt.id + "/";
   } else {
     throw new GreskaUpita("neispravan_unos", "Navedite odredbu (`id` ili `akt` + `clan`) ili `akt`.");
   }
   const exactId = o ? o.id : akt!.id;
   const reference = (await db
-    .prepare("SELECT * FROM lean_reference WHERE odredba_id = ? OR odredba_id LIKE ? ORDER BY odredba_id, lokacija")
-    .bind(exactId, prefiks).all<{ odredba_id: string; lokacija: string; url: string; verzija: string; tekst_hash: string | null; tekst_hash_aktuelan: number | null }>()).results;
+    .prepare("SELECT * FROM lean_reference WHERE odredba_id = ? OR (odredba_id >= ? AND odredba_id < ?) ORDER BY odredba_id, lokacija")
+    .bind(exactId, ...opsegPrefiksa(prefiks)).all<{ odredba_id: string; lokacija: string; url: string; verzija: string; tekst_hash: string | null; tekst_hash_aktuelan: number | null }>()).results;
   const nalazi = (await db
-    .prepare("SELECT DISTINCT n.* FROM nalazi n JOIN nalazi_odredbe x ON x.nalaz_id = n.id WHERE n.izvor = 'lean' AND (x.odredba_id = ? OR x.odredba_id LIKE ?) ORDER BY n.id")
-    .bind(exactId, prefiks).all<{ id: string; status: string; opis: string; dokaz: string; dokaz_url: string }>()).results;
+    .prepare("SELECT DISTINCT n.* FROM nalazi n JOIN nalazi_odredbe x ON x.nalaz_id = n.id WHERE n.izvor = 'lean' AND (x.odredba_id = ? OR (x.odredba_id >= ? AND x.odredba_id < ?)) ORDER BY n.id")
+    .bind(exactId, ...opsegPrefiksa(prefiks)).all<{ id: string; status: string; opis: string; dokaz: string; dokaz_url: string }>()).results;
   const zastarelo = reference.some((r) => r.tekst_hash_aktuelan === 0);
   const predmet = o ? "Odredba" : "Akt";
   return {
