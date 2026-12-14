@@ -5,6 +5,8 @@
 // Format bez projekcije (proj_bitova = 0): u memoriji je pun binarni vektor, korak 2 se preskače.
 // Format pravi skripte/vektori_lokalno.py (vidi skripte/vektori_zajednicko.py).
 
+import { sPonavljanjem } from "./d1";
+
 export const DIM = 1024;
 const RECI = DIM / 32;               // uint32 reči po punom binarnom vektoru
 export const KANDIDATA = 300;
@@ -12,7 +14,9 @@ export const KANDIDATA1 = 2000;      // iz projekcije (skripte/oceni_projekciju.
 export const FORMAT = "3";           // verzija formata tabela (skripte/vektori_lokalno.py)
 const PROVERA_MS = 5 * 60_000;       // koliko često se proverava da li je indeks u bazi promenjen
 const PROVERA_PRAZNO_MS = 15_000;   // kad vektora nema u bazi
-const BLOKOVA_PO_UPITU = 100;
+// 32 bloka (~260 KB) po upitu: ceo indeks (660 hiljada vektora, ~21 MB) je ~80 kratkih upita
+// umesto ~26 dugih, pa upiti drugih izolata ne čekaju predugo iza njih u redu D1.
+const BLOKOVA_PO_UPITU = 32;
 
 export interface VektorskiIndeks {
   izgradjeno: string;
@@ -53,7 +57,7 @@ export function spojiMeta(meta: Record<string, string>, kljuc: string): string {
 
 async function procitajMeta(db: D1Database): Promise<Record<string, string> | null> {
   try {
-    const r = await db.prepare("SELECT kljuc, vrednost FROM vektori_meta").all<{ kljuc: string; vrednost: string }>();
+    const r = await sPonavljanjem(() => db.prepare("SELECT kljuc, vrednost FROM vektori_meta").all<{ kljuc: string; vrednost: string }>());
     return Object.fromEntries(r.results.map((x) => [x.kljuc, x.vrednost]));
   } catch (e) {
     if (String(e).includes("no such table")) return null;
@@ -64,8 +68,8 @@ async function procitajMeta(db: D1Database): Promise<Record<string, string> | nu
 /** Otisak izdanja korpusa iz kojeg su vektori (vektori_meta.otisak_korpusa), null ako ga nema. */
 export async function otisakVektora(db: D1Database): Promise<string | null> {
   try {
-    const r = await db.prepare("SELECT vrednost FROM vektori_meta WHERE kljuc = 'otisak_korpusa'")
-      .first<{ vrednost: string }>();
+    const r = await sPonavljanjem(() => db.prepare("SELECT vrednost FROM vektori_meta WHERE kljuc = 'otisak_korpusa'")
+      .first<{ vrednost: string }>());
     return r?.vrednost ?? null;
   } catch (e) {
     if (String(e).includes("no such table")) return null;
@@ -82,7 +86,7 @@ async function ucitaj(db: D1Database, meta: Record<string, string>): Promise<Vek
   const reci = projBitova ? projBitova / 32 : RECI;
   let proj: VektorskiIndeks["proj"] = null;
   if (projBitova) {
-    const r = (await db.prepare("SELECT red, w FROM vektori_projekcija ORDER BY red").all<{ red: number; w: unknown }>()).results;
+    const r = (await sPonavljanjem(() => db.prepare("SELECT red, w FROM vektori_projekcija ORDER BY red").all<{ red: number; w: unknown }>())).results;
     const mu = new Float32Array(DIM);
     const w = new Float32Array(projBitova * DIM);
     for (const x of r) {
@@ -98,10 +102,10 @@ async function ucitaj(db: D1Database, meta: Record<string, string>): Promise<Vek
   const akti = new Uint16Array(broj);
   const aktiBajtovi = new Uint8Array(akti.buffer);
   for (let od = 0; ; od += BLOKOVA_PO_UPITU) {
-    const r = await db
+    const r = await sPonavljanjem(() => db
       .prepare("SELECT od_ord, broj, bitovi, akti FROM vektori_blokovi WHERE blok >= ?1 AND blok < ?2 ORDER BY blok")
       .bind(od, od + BLOKOVA_PO_UPITU)
-      .all<{ od_ord: number; broj: number; bitovi: unknown; akti: unknown }>();
+      .all<{ od_ord: number; broj: number; bitovi: unknown; akti: unknown }>());
     if (r.results.length === 0) break;
     for (const b of r.results) {
       bajtovi.set(uBajtove(b.bitovi), b.od_ord * reci * 4);
@@ -127,7 +131,10 @@ export function vektorskiIndeks(db: D1Database): Promise<VektorskiIndeks | null>
       const stari = await s.indeks.catch(() => null);
       if (stari) return stari;
     }
-    return ucitaj(db, meta);
+    const t0 = Date.now();
+    const ix = await ucitaj(db, meta);
+    console.log(JSON.stringify({ dogadjaj: "vektorski_indeks_ucitan", vektora: ix.broj, ms: Date.now() - t0 }));
+    return ix;
   })();
   const zapis = { proveraDo: sada + PROVERA_MS, izgradjeno: null as string | null, indeks };
   indeks.then(
@@ -210,10 +217,10 @@ export function hammingKandidati(ix: VektorskiIndeks, upit: ArrayLike<number>, n
 async function suziPunimBinarnim(db: D1Database, upit: ArrayLike<number>, kand: number[], n: number): Promise<number[]> {
   if (kand.length <= n) return kand;
   const q = uBinarno(upit);
-  const r = (await db
+  const r = (await sPonavljanjem(() => db
     .prepare("SELECT ord, bitovi FROM vektori WHERE ord IN (SELECT value FROM json_each(?1))")
     .bind(JSON.stringify(kand))
-    .all<{ ord: number; bitovi: unknown }>()).results;
+    .all<{ ord: number; bitovi: unknown }>())).results;
   const ord = r.map((x) => x.ord);
   const rast = Uint16Array.from(r, (x) => {
     const b = uBajtove(x.bitovi);
@@ -233,10 +240,10 @@ export async function pretraziVektore(db: D1Database, ix: VektorskiIndeks, upit:
   let kand = hammingKandidati(ix, upit, ix.proj ? Math.max(KANDIDATA1, n) : n, akt);
   if (ix.proj) kand = await suziPunimBinarnim(db, upit, kand, n);
   if (kand.length === 0) return [];
-  const redovi = (await db
+  const redovi = (await sPonavljanjem(() => db
     .prepare("SELECT ord, odredba_id, skala, int8 FROM vektori WHERE ord IN (SELECT value FROM json_each(?1))")
     .bind(JSON.stringify(kand))
-    .all<{ ord: number; odredba_id: string; skala: number; int8: unknown }>()).results;
+    .all<{ ord: number; odredba_id: string; skala: number; int8: unknown }>())).results;
   return redovi
     .map((r) => {
       const b = uBajtove(r.int8);

@@ -127,12 +127,15 @@ def napravi_raspored(pitanja: list[tuple[str, str]], varijante: list[str], ponav
     return plan
 
 
-def parsiraj_stream_json(stdout: str) -> tuple[dict | None, dict[str, int], list[str]]:
+def parsiraj_stream_json(stdout: str) -> tuple[dict | None, dict[str, int], list[str], list[dict]]:
     """Čita NDJSON iz `--output-format stream-json --verbose`: poslednji `result`
-    događaj, broj `tool_use` poziva po imenu alata i URL-ove iz WebFetch/WebSearch."""
+    događaj, broj `tool_use` poziva po imenu alata, URL-ove iz WebFetch/WebSearch
+    i neuspele pozive alata (`tool_result` sa `is_error`: alat, argumenti, tekst greške)."""
     rezultat = None
     alati: Counter[str] = Counter()
     web_urlovi: list[str] = []
+    pozivi: dict[str, dict] = {}
+    greske_alata: list[dict] = []
     for linija in stdout.splitlines():
         linija = linija.strip()
         if not linija:
@@ -146,15 +149,22 @@ def parsiraj_stream_json(stdout: str) -> tuple[dict | None, dict[str, int], list
         msg = ev.get("message") if isinstance(ev.get("message"), dict) else None
         if msg and isinstance(msg.get("content"), list):
             for blok in msg["content"]:
+                if isinstance(blok, dict) and blok.get("type") == "tool_result" and blok.get("is_error"):
+                    poziv = pozivi.get(str(blok.get("tool_use_id")), {})
+                    sadrzaj = blok.get("content")
+                    if isinstance(sadrzaj, list):
+                        sadrzaj = " ".join(str(d.get("text", "")) for d in sadrzaj if isinstance(d, dict))
+                    greske_alata.append({**poziv, "greska": str(sadrzaj)[:1000]})
                 if isinstance(blok, dict) and blok.get("type") == "tool_use":
                     ime = str(blok.get("name") or "")
                     alati[ime] += 1
+                    pozivi[str(blok.get("id"))] = {"alat": ime, "argumenti": blok.get("input")}
                     inp = blok.get("input") or {}
                     if isinstance(inp, dict):
                         for k in ("url", "query"):
                             if inp.get(k):
                                 web_urlovi.append(str(inp[k]))
-    return rezultat, dict(alati), web_urlovi
+    return rezultat, dict(alati), web_urlovi, greske_alata
 
 
 def pokreni_jedan(stavka: dict, args: argparse.Namespace, mcp_cfg: Path, claude_exe: str) -> dict:
@@ -190,7 +200,7 @@ def pokreni_jedan(stavka: dict, args: argparse.Namespace, mcp_cfg: Path, claude_
     if p.returncode != 0:
         return {**stavka, "greska": (p.stderr or p.stdout)[-500:], "trajanje_s": trajanje_s}
 
-    data, alati, web_urlovi = parsiraj_stream_json(p.stdout)
+    data, alati, web_urlovi, greske_alata = parsiraj_stream_json(p.stdout)
     if not data:
         return {**stavka, "greska": "Nema `result` događaja u stream-json izlazu", "trajanje_s": trajanje_s}
 
@@ -217,6 +227,7 @@ def pokreni_jedan(stavka: dict, args: argparse.Namespace, mcp_cfg: Path, claude_
         "potezi": data.get("num_turns"),
         "alati": alati,
         "poziva_alata": sum(alati.values()),
+        "greske_alata": greske_alata,
         "nevazece": nevazece_razlog,
         "ulazni_tok": in_tok,
         "izlazni_tok": out_tok,
