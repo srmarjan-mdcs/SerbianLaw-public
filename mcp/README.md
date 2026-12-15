@@ -24,6 +24,7 @@ Pilot: Ustav i četiri izborna zakona (5 akata, 590 članova, 1.861 stav).
 | `istorija` | `/api/v1/istorija?akt=` ili `?id=` | objavljivanja, stupanje na snagu (izvedeno iz teksta, sa izvorom), verzije odredbe |
 | — | `/api/v1/razlika?id=&od=&do=` | razlika dve verzije odredbe po rečima |
 | `upucivanja` | `/api/v1/upucivanja?id=&smer=` | odlazna i dolazna upućivanja (graf) |
+| `upucivanja_izvodi` | `/api/v1/upucivanja-izvodi?akt=` (ili `id`, `akt`+`clan`) `&samo_shodno=1&cilj=&limit=` | na koje druge propise akt ili član upućuje: kratki izvodi grupisani po cilju, sa oznakom člana/stava i verzijom teksta (vidi niže) |
 | `pojmovnik` | `/api/v1/pojmovi?q=` | definicije i skraćenice („u daljem tekstu“) |
 | `kolizije` | `/api/v1/nalazi?id=&akt=&status=&izvor=` | Lean nalazi (sa teoremom) i heuristički kandidati (MCP podrazumevano `izvor=lean`, JSON API podrazumevano `svi`) |
 | `proveri_formalno` | `/api/v1/formalno?id=` (ili `?akt=`) | Lean reference na odredbu ili ceo akt, dokazani nalazi i da li je dokaz vezan za aktuelni tekst |
@@ -238,6 +239,40 @@ odgovore alata), pa cenu određuje **broj poteza × veličina odgovora**. Zato:
   ELI, PIS veza), bez ponovljene napomene i skora, JSON bez uvlačenja; puni oblik
   i dalje daje JSON API;
 * opisi alata i uputstvo su kraći.
+
+## Upućivanja: puni tekst ili izvodi
+
+Za pitanje „na koje druge zakone upućuje akt i za šta“ postoje dve putanje.
+Podrazumevana se ne menja; `upucivanja_izvodi` je dodatna, optimizovana opcija.
+
+| | `upucivanja` + `procitaj_odredbu` / `pretrazi` (podrazumevano) | `upucivanja_izvodi` (optimizovano) |
+|---|---|---|
+| Šta vraća | graf upućivanja sa brojem člana (odlazna i dolazna); tekst se čita posebno | jednu rečenicu po upućivanju (do 280 znakova), grupisano po cilju, uz oznaku člana i stava, `shodno` i verziju teksta akta |
+| Opšta upućivanja bez broja člana („zakon kojim se uređuje parnični postupak“) | nisu u grafu; model ih traži tekstualnom pretragom i čita cele stavove | obuhvaćena (izdvaja se iz teksta pri upitu) |
+| Dolazna upućivanja (ko upućuje na ovaj akt) | da | ne |
+| Obim | jedna odredba po pozivu | ceo akt, član ili stav u jednom pozivu |
+| Veličina odgovora | ceo tekst stava po pogotku | za ceo ZIO 35 izvoda, ~6 KB teksta |
+
+Prednosti izvoda: manje poteza i manje tokena za iscrpna pitanja o
+upućivanjima, svaki izvod nosi tačan citat (član, stav), a grupisanje po cilju
+je već urađeno.
+
+Mane i ograničenja:
+
+* Izdvajanje je pravilima (regex), ne razumevanjem teksta: hvata „zakon /
+  propis / uredba / pravilnik kojim se uređuje …“ i „Zakon o …“. Ne hvata
+  upućivanja bez tih reči (npr. „prema pravilima upravnog postupka“) ni „u
+  skladu sa zakonom“ bez naziva.
+* Naziv cilja je normalizovan iz teksta („zakon kojim se uređuje parnični
+  postupak“), ne razrešen na akt u korpusu; `cilj_akt` je popunjen samo kad se
+  naziv „Zakon o …“ tačno poklapa sa aktom u korpusu.
+* Izvod je jedna rečenica: uslovi iz susednih rečenica ili stavova se ne vide.
+  Za tumačenje ili doslovan citat celog stava treba `procitaj_odredbu({ ids })`.
+* Rep naziva se seče na „i odredbe ovog zakona“, „ako“, „osim“ i sl.; gde u
+  izvornom tekstu nedostaje zarez, naziv cilja može biti predugačak (izvod je i
+  tada tačan).
+
+Brojke iz A/B merenja dodaju se posle ponovljenog testa.
 
 ## Ograničenja pilota
 

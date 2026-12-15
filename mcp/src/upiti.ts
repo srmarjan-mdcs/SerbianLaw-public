@@ -3,6 +3,7 @@
 
 import { aktiSinonima, ftsUpit, normalizuj, sinonimiUpita } from "./normalizacija";
 import { jePreopterecenje, sPonavljanjem } from "./d1";
+import { izvuciIzvode } from "./izvodi";
 import { lazniVektor, normalizujVektor, otisakVektora, pretraziVektore, vektorskiIndeks } from "./vektori";
 
 export interface KorpusEnv {
@@ -883,6 +884,123 @@ export async function upucivanja(env: KorpusEnv, adresa: AdresaOdredbe & { smer?
     dolazna: await Promise.all(dolazna.map(sredi)),
     napomene: [
       "Upućivanja su izvučena iz teksta pravilima (regex). nacin: izricito = akt je naveden u tekstu; pretpostavljeno = isti akt jer drugi nije naveden; spoljni = akt nije u korpusu.",
+    ],
+    napomena: NAPOMENA,
+  };
+}
+
+// --------------------------------------------------------------------------- upućivanja: izvodi
+
+export interface IzvodiUlaz extends AdresaOdredbe {
+  /** samo rečenice sa „shodno“ */
+  samo_shodno?: boolean;
+  /** deo naziva cilja, npr. „parnični“ */
+  cilj?: string;
+  /** najviše izvoda (podrazumevano 60) */
+  limit?: number;
+}
+
+function kratkaOznaka(o: Pick<OdredbaRed, "clan" | "stav" | "tacka" | "samostalni_glasnik">): string {
+  let s = o.samostalni_glasnik ? `sam. čl. ${o.clan} (izm. ${o.samostalni_glasnik})` : `čl. ${o.clan}`;
+  if (o.stav) s += ` st. ${o.stav}`;
+  if (o.tacka) s += ` tač. ${o.tacka}`;
+  return s;
+}
+
+/**
+ * Optimizovana putanja za pitanja „na koje druge propise upućuje akt (ili član)“: umesto punih tekstova
+ * vraća kratke izvode (rečenicu sa upućivanjem) grupisane po cilju, uz tačnu oznaku člana i stava i
+ * verziju teksta akta. Obuhvata i opšta upućivanja bez broja člana („zakon kojim se uređuje …“), koja
+ * graf `upucivanja` nema, i upućivanja sa brojem člana na druge akte iz grafa.
+ */
+export async function upucivanjaIzvodi(env: KorpusEnv, ulaz: IzvodiUlaz) {
+  const db = env.KORPUS;
+  if (!ulaz.akt && !ulaz.id) throw new GreskaUpita("neispravan_unos", "Navedite `akt` (ceo akt) ili `id` / `akt`+`clan` (jedan član ili stav).");
+  let akt: AktRed;
+  let prefiks: string | undefined;
+  if (ulaz.id || ulaz.clan) {
+    prefiks = await odrediId(db, ulaz);
+    akt = await nadjiAkt(db, prefiks.split("/")[0]);
+  } else {
+    akt = await nadjiAkt(db, ulaz.akt!);
+  }
+  const limit = Math.min(Math.max(ulaz.limit ?? 60, 1), 200);
+  // stav nosi i tekst svojih tačaka; tačka kao adresa: njen stav
+  const stavPrefiks = prefiks?.replace(/\/t-\d+$/, "");
+  const [od, doP] = stavPrefiks ? opsegPrefiksa(stavPrefiks + "/") : ["", ""];
+  const redovi = (await sPonavljanjem(() => db
+    .prepare(
+      "SELECT id, akt_id, clan, stav, tacka, samostalni_glasnik, tekst FROM odredbe WHERE akt_id = ?1 AND nivo = 'stav'" +
+      (stavPrefiks ? " AND (id = ?2 OR (id >= ?3 AND id < ?4))" : "") +
+      // grubo predfiltriranje; tačno izdvajanje radi izvuciIzvode
+      " AND (instr(tekst, 'akon') > 0 OR instr(tekst, 'ropis') > 0 OR instr(tekst, 'redb') > 0 OR instr(tekst, 'ravilnik') > 0)" +
+      " ORDER BY rb",
+    )
+    .bind(...(stavPrefiks ? [akt.id, stavPrefiks, od, doP] : [akt.id]))
+    .all<OdredbaRed>())).results;
+
+  const filterCilj = ulaz.cilj ? normalizuj(ulaz.cilj) : undefined;
+  type Stavka = { id: string; oznaka: string; izvod: string; shodno: boolean };
+  const grupe = new Map<string, { cilj: string; shodno: boolean; odredbe: Stavka[] }>();
+  let ukupno = 0;
+  let odseceno = false;
+  for (const r of redovi) {
+    for (const iz of izvuciIzvode(r.tekst, akt.naziv)) {
+      if (ulaz.samo_shodno && !iz.shodno) continue;
+      if (filterCilj && !normalizuj(iz.cilj).includes(filterCilj)) continue;
+      if (ukupno >= limit) { odseceno = true; continue; }
+      ukupno++;
+      const g = grupe.get(iz.cilj) ?? { cilj: iz.cilj, shodno: false, odredbe: [] };
+      g.shodno ||= iz.shodno;
+      g.odredbe.push({ id: r.id, oznaka: kratkaOznaka(r), izvod: iz.izvod, shodno: iz.shodno });
+      grupe.set(iz.cilj, g);
+    }
+  }
+
+  // upućivanja sa brojem člana na druge akte (graf); samo kratko, bez teksta
+  const [gOd, gDo] = opsegPrefiksa((stavPrefiks ?? akt.id) + "/");
+  const graf = ulaz.samo_shodno ? [] : (await sPonavljanjem(() => db
+    .prepare(
+      "SELECT izvor_id, cilj_akt, cilj_clan, cilj_stav, cilj_tacka, cilj_id, izraz, nacin FROM upucivanja " +
+      "WHERE (izvor_id = ?1 OR (izvor_id >= ?2 AND izvor_id < ?3)) AND nacin IN ('izricito', 'spoljni') AND (cilj_akt IS NULL OR cilj_akt != ?4) LIMIT 100",
+    )
+    .bind(stavPrefiks ?? akt.id, gOd, gDo, akt.id)
+    .all<{ izvor_id: string; cilj_akt: string | null; cilj_clan: string; cilj_stav: number | null; cilj_tacka: number | null; cilj_id: string | null; izraz: string; nacin: string }>()))
+    .results.filter((u) => !filterCilj || normalizuj(u.izraz).includes(filterCilj));
+
+  // „zakon o X“ koji je u korpusu: dodaj id akta da se može odmah čitati
+  const { akti, glasnici } = await aktiIGlasnici(db);
+  // graf je pravilima razrešio naziv u akt; zadrži samo gde se naziv tog akta zaista vidi u izrazu
+  // (npr. „Carinski zakon“ ne sme da se poklopi sa svakim „Zakona …“)
+  const grafProveren = graf.map((u) => {
+    if (!u.cilj_akt) return u;
+    const a = akti.get(u.cilj_akt);
+    const potvrdjen = !!a && normalizuj(u.izraz).includes(normalizuj(a.naziv).replace(/^zakon /, "").trim() || "\u0000");
+    return potvrdjen ? u : { ...u, cilj_akt: null, cilj_id: null };
+  });
+  const poNazivu = new Map([...akti.values()].map((a) => [normalizuj(a.naziv), a.id]));
+  const sortirane = [...grupe.values()].sort((a, b) => Number(b.shodno) - Number(a.shodno) || b.odredbe.length - a.odredbe.length);
+  return {
+    akt: {
+      id: akt.id,
+      naziv: akt.naziv,
+      glasnik: glasnikOznaka(glasnici.get(akt.id) ?? []),
+      verzija_teksta: `${akt.vrsta_teksta ?? "tekst"} zaključno sa br. ${akt.verzija}`,
+      pis_url: akt.pis_url,
+    },
+    obuhvat: stavPrefiks ?? "ceo akt",
+    ukupno_izvoda: ukupno,
+    odseceno,
+    upucivanja: sortirane.map((g) => ({ ...g, cilj_akt: poNazivu.get(normalizuj(g.cilj)) ?? null })),
+    sa_brojem_clana: grafProveren.map((u) => ({
+      izvor: u.izvor_id,
+      izraz: u.izraz,
+      cilj_akt: u.cilj_akt,
+      cilj: u.cilj_id ?? [u.cilj_clan && `čl. ${u.cilj_clan}`, u.cilj_stav && `st. ${u.cilj_stav}`].filter(Boolean).join(" "),
+    })),
+    napomene: [
+      "Izvodi su rečenice sa upućivanjem, izdvojene pravilima iz teksta stava; ceo tekst daje procitaj_odredbu({ ids }).",
+      "Obuhvaćeno: „zakon/propis/uredba/pravilnik kojim se uređuje …“ i „Zakon o …“. Nisu obuhvaćena upućivanja bez reči zakon/propis (npr. „prema pravilima upravnog postupka“) ni „u skladu sa zakonom“ bez naziva.",
     ],
     napomena: NAPOMENA,
   };
