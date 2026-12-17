@@ -1,6 +1,6 @@
 {
  "generisano_alatom": "alati/oceni_kandidate.py",
- "azurirano": "2026-12-12",
+ "azurirano": "2026-12-17",
  "ocene": [
   {
    "id": "H-002e0d2f",
@@ -1712,6 +1712,22 @@
    "tekst_hash": {
     "zakon-o-komunalnoj-miliciji/cl-16/st-2": "692c378d39d19f4b",
     "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-61/st-2": "41249bdce9324c19"
+   }
+  },
+  {
+   "id": "H-2fb2d89c",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex specialis",
+   "obrazlozenje": "Rok za uređenje zahteva za upis prenosa prava, licence ili zaloge je dva meseca za patente (čl. 49 st. 2 Zakona o patentima) i 30 dana za industrijski dizajn (čl. 54 st. 2 Zakona o pravnoj zaštiti industrijskog dizajna); svaki zakon uređuje svoj registar, pa razliku razrešava lex specialis, iako je usklađivanje poželjno.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-5",
+   "odredbe": [
+    "zakon-o-patentima/cl-49/st-2",
+    "zakon-o-pravnoj-zastiti-industrijskog-dizajna/cl-54/st-2"
+   ],
+   "tekst_hash": {
+    "zakon-o-patentima/cl-49/st-2": "68a447103db681ec",
+    "zakon-o-pravnoj-zastiti-industrijskog-dizajna/cl-54/st-2": "c7894f683f3fc9f0"
    }
   },
   {
@@ -5891,6 +5907,22 @@
    }
   },
   {
+   "id": "H-ac5a1f87",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Komisija za hartije od vrednosti odlučuje o dozvoli za robnu berzu za 60 dana (čl. 4 st. 2 Zakona o robnim berzama), a o dozvoli za investiciono društvo za šest meseci (čl. 151 st. 1 Zakona o tržištu kapitala); predmeti dozvole su različiti.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-5",
+   "odredbe": [
+    "zakon-o-robnim-berzama/cl-4/st-2",
+    "zakon-o-trzistu-kapitala/cl-151/st-1"
+   ],
+   "tekst_hash": {
+    "zakon-o-robnim-berzama/cl-4/st-2": "0c7ef5b06dd90acf",
+    "zakon-o-trzistu-kapitala/cl-151/st-1": "12bb54f339894a7b"
+   }
+  },
+  {
    "id": "H-acfc5028",
    "ocena": "razlika-dopustena",
    "pravilo": "lex superior",
@@ -6544,6 +6576,22 @@
    "tekst_hash": {
     "zakon-o-predmetima-od-dragocenih-metala/cl-19/st-5": "3fd9bfc58359721e",
     "zakon-o-vodama/cl-205/st-3": "1f8619aef3df5b9a"
+   }
+  },
+  {
+   "id": "H-c27aa63d",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Rok NBS od 60 dana za saglasnost za sticanje vlasništva u banci (čl. 94 st. 2 Zakona o bankama) i rok od četiri meseca za dozvolu za rad platnog sistema (čl. 151 st. 5 Zakona o platnim uslugama) odnose se na različite zahteve.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-5",
+   "odredbe": [
+    "zakon-o-bankama/cl-94/st-2",
+    "zakon-o-platnim-uslugama/cl-151/st-5"
+   ],
+   "tekst_hash": {
+    "zakon-o-bankama/cl-94/st-2": "3a6e133b4d076cc6",
+    "zakon-o-platnim-uslugama/cl-151/st-5": "2e027fa1c5dc6ac1"
    }
   },
   {
@@ -7632,6 +7680,22 @@
    "tekst_hash": {
     "zakon-o-obavljanju-savetodavnih-i-strucnih-poslova-u-oblasti-poljoprivrede/cl-17/st-5": "126faa94c2401ee2",
     "zakon-o-vinu/cl-12/st-6": "3177d62594b26f96"
+   }
+  },
+  {
+   "id": "H-e39bc9a3",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Rok za obnavljanje licence procenitelja nepokretnosti (čl. 11 st. 6 Zakona o proceniteljima vrednosti nepokretnosti) i za produženje licence ovlašćenog revizora (čl. 7 st. 6 Zakona o reviziji) tiču se različitih profesija i licenci.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-5",
+   "odredbe": [
+    "zakon-o-proceniteljima-vrednosti-nepokretnosti/cl-11/st-6",
+    "zakon-o-reviziji/cl-7/st-6"
+   ],
+   "tekst_hash": {
+    "zakon-o-proceniteljima-vrednosti-nepokretnosti/cl-11/st-6": "50cdc3dee4fc2161",
+    "zakon-o-reviziji/cl-7/st-6": "64f70422ea19929c"
    }
   },
   {

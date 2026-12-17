@@ -38,4 +38,5 @@ CI (`provera.yml`) pada ako je ovaj korak preskočen za nove ili izmenjene kandi
    python3 alati/oceni_kandidate.py stanje
    ```
    Ako `stanje` kaže da još parova čeka ocenu, ponovi od koraka 1 (`pripremi`) dok ne bude 0.
-5. Commit `kolizije/ocene-llm.json` zajedno sa izmenom korpusa (`kolizije/rad/` ne ide u git).
+5. Osveži Lean modul brojčanih kandidata (bez LLM-a): `python3 alati/lean_brojcani.py`.
+6. Commit `kolizije/ocene-llm.json`, `kolizije/lean-brojcani.json` i `lean/SerbianLaw/Kolizije/Brojcani.lean` zajedno sa izmenom korpusa (`kolizije/rad/` ne ide u git).

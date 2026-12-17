@@ -35,6 +35,8 @@ U pretrazi su matični zakoni i Ustav (649 akata, 127.465 stavova). Van pretrage
 
 Unutar zakona se izostavljaju kaznene odredbe (različite kazne u različitim zakonima nisu kolizija),
 prelazne i završne odredbe i rokovi za stupanje na snagu, primenu i podzakonske akte.
+Izostavljaju se i prilozi koje je ingest ostavio u poslednjem članu zakona (Prostorni plan RS, tarife taksi,
+prilozi i obrasci: oko 8.700 „stavova“ u 14 zakona), od prvog naslova priloga do kraja člana.
 
 ## Kandidati (korak 1)
 
@@ -43,10 +45,17 @@ prelazne i završne odredbe i rokovi za stupanje na snagu, primenu i podzakonske
    (isti kao produkcioni MCP) umesto TF-IDF-a.
 2. **Signal** (par bez signala nije kandidat):
    - `vrednost`: ista veličina u istom kontekstu („N dana od dana dostavljanja rešenja“), a različit
-     broj; dani, radni dani, meseci, godine, sati, %, dinari, evri; brojevi i ciframa i rečima;
+     broj; dani, radni dani, meseci, godine, sati, %, dinari, evri; brojevi i ciframa i rečima. Dani,
+     meseci i godine su jedna veličina (trajanje u danima, tolerancija 2 %), pa se „tri meseca“ poredi sa
+     „60 dana“, a „12 meseci“ je isto što i „jedna godina“;
    - `modalnost`: kosinus ≥ 0,7, a jedna odredba dopušta ili nalaže („može“, „dužan je“), druga isključuje
      („ne može“, „nije dužan“).
-3. **Odnos**: `vertikalni` (Ustav ↔ zakon, *lex superior*) ili `horizontalni` (zakon ↔ zakon,
+3. **Ista materija** (deterministički filter): par sa signalom se odbacuje kad je očigledno da odredbe
+   ne uređuju istu stvar: obe se odnose na akt iz svog zakona („rešenje iz stava 1. ovog člana“), obe
+   navode različitu inspekciju, ili su obe uslovi radnog iskustva za zvanja i funkcije. Na 511 ranije
+   ocenjenih kandidata filter je odbacio 263 (256 „nije ista materija“, 7 „razlika dopuštena“, nijednu
+   koliziju). Broj odbačenih po razlogu je u `obuhvat.odbaceno_parova`.
+4. **Odnos**: `vertikalni` (Ustav ↔ zakon, *lex superior*) ili `horizontalni` (zakon ↔ zakon,
    *lex specialis* / *lex posterior*; `noviji` je akt sa novijim brojem Sl. glasnika). Strane para se
    ređaju po hijerarhiji, pa po oznaci odredbe, nikad po datumu izmene akta.
 
@@ -55,7 +64,7 @@ pojedinačni stav poslednji put menjan, pa *lex posterior* po aktu ne mora da va
 ulazu za ocenu). *Lex specialis* se ne određuje automatski, nego ga procenjuje ocena. Ustav je u pretrazi, ali
 prvo pokretanje nema vertikalnih kandidata, pa grana *lex superior* još nije proverena na stvarnim podacima.
 Podzakonski akti još nisu u korpusu, pa odnos zakon ↔ podzakonski akt nije pokriven.
-4. **Oznaka** `H-xxxxxxxx` je heš para odredbi: ne menja se kada se korpus dopuni, pa se na nju
+5. **Oznaka** `H-xxxxxxxx` je heš para odredbi: ne menja se kada se korpus dopuni, pa se na nju
    mogu vezati LLM ocene i stručne ocene.
 
 Rezultat je deterministički (fiksne verzije u `alati/requirements-kolizije.txt`); traje 3 do 8 minuta.
@@ -90,3 +99,10 @@ Na sajtu: `nije-ista-materija` se ne prikazuje; ostalo nosi oznaku „LLM ocena�
 Formalizabilni nalazi (rokovi, pragovi, iznosi) za koje LLM kaže da je ista materija prevode se u
 Lean po uzoru na `Kolizije/Pilot.lean`: vrednosti vezane za član, verziju i heš teksta, dokaz da su
 opsezi saglasni ili ne, i koje pravilo kolizije razrešava odnos. Ostali nalazi ostaju „LLM ocena“.
+
+Brojčani kandidati se prevode automatski, bez LLM-a: `python3 alati/lean_brojcani.py` za svaki kandidat sa
+važećom ocenom `razlika-dopustena` ili `kolizija` i `formalizabilno: true` izdvaja vrednosti iz teksta
+(isto kao brojčani signal) i piše `lean/SerbianLaw/Kolizije/Brojcani.lean` (reference, vrednosti, teorema
+`razlicito` sa dokazom `decide`, pravilo iz ocene) i `kolizije/lean-brojcani.json`. Lean potvrđuje da
+razlika u vrednostima postoji; pravilo razrešavanja je ocena, ne dokaz. CI proverava da su oba fajla ažurna
+(`--proveri`), a `lake build` proverava dokaze.
