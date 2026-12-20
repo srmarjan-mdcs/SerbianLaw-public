@@ -92,6 +92,16 @@ class PotpisIPrilozi(unittest.TestCase):
         self.assertEqual(doc["prilozi"][0]["posle_clana"], "2")
 
 
+
+class UvodIzTeksta(unittest.TestCase):
+    def test_do_prvog_clana(self):
+        t = "Na osnovu člana 42. Zakona o Vladi\nVlada donosi\nUREDBU\nČlan 1.\nTekst."
+        self.assertEqual(P.uvod_iz_teksta(t), ["Na osnovu člana 42. Zakona o Vladi", "Vlada donosi", "UREDBU"])
+
+    def test_akt_bez_clanova(self):
+        t = "\n".join(["Na osnovu člana 42. Zakona o Vladi", "Vlada donosi", "ODLUKU"] + [f"{i}. Tačka" for i in range(60)])
+        self.assertEqual(len(P.uvod_iz_teksta(t)), P.MAX_REDOVA_UVODA)
+
 class Polozaj(unittest.TestCase):
     def test_polozaj_akta(self):
         self.assertEqual(P.polozaj_akta("uredba", "/eli/rep/sgrs/vlada/uredba/2019/38/1", "Vlada"), "uredba")

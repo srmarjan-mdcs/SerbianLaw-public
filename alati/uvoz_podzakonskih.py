@@ -21,6 +21,7 @@ Upotreba:
     python alati/uvoz_podzakonskih.py registar --iz <pun registar: akti.jsonl iz `pis.py detalji --vrste sve`>
     python alati/uvoz_podzakonskih.py uvezi --osnov carinski-zakon --osnov zakon-o-javnim-nabavkama
     python alati/uvoz_podzakonskih.py uvezi --samo uredba-o-carinskim-povlasticama
+    python alati/uvoz_podzakonskih.py osnovi              # osnov iz uvoda svih akata u kešu
     python alati/uvoz_podzakonskih.py redosled            # predlog redosleda talasa 3 (po zakonu)
 
 Akti bez podele na članove (odluke sa tačkama 1, 2 … ili I, II …, uputstva, objave) se za sada
@@ -44,6 +45,8 @@ from pis import latinica  # noqa: E402
 PODZAKONSKI = ROOT / "propisi" / "podzakonski"
 REGISTAR = ROOT / "registar" / "podzakonski.jsonl"
 UVOZ = ROOT / "registar" / "podzakonski-uvoz.json"
+OSNOVI = ROOT / "registar" / "podzakonski-osnov.json"
+MAX_REDOVA_UVODA = 40
 VRSTE_ZAKONA = {"ustav", "ustavni_zakon", "zakon", "zakonik"}
 
 
@@ -297,18 +300,62 @@ def raspakuj(r: dict) -> dict:
                                "tekst": f"https://reg.pravno-informacioni-sistem.rs/api/viewAct/{guid}?lawActId={pid}"}}}
 
 
-def osnov_u_korpusu(r: dict, k: dict[str, dict]) -> list[str]:
+def osnov_u_korpusu(r: dict, k: dict[str, dict], uvodi: dict[str, list] | None = None) -> list[str]:
+    """Akti iz korpusa na osnovu kojih je `r` donet: PIS veza, pa uvod akta (`osnovi`), bez ponavljanja."""
     po_pis = {a["pis_id"]: i for i, a in k.items() if a["pis_id"]}
-    return [po_pis[o["pis_id"]] for o in r.get("osnov_pis") or [] if o["pis_id"] in po_pis]
+    iz_pis = [po_pis[o["pis_id"]] for o in r.get("osnov_pis") or [] if o["pis_id"] in po_pis]
+    iz_uvoda = [akt for akt, _ in (uvodi or {}).get(r["id"], []) if akt in k]
+    return list(dict.fromkeys(iz_pis + iz_uvoda))
 
 
-def redosled(reg: list[dict], k: dict[str, dict]) -> list[tuple[str, int, Counter]]:
+def ucitaj_osnove() -> dict[str, list]:
+    """registar/podzakonski-osnov.json: id → [[akt, [članovi]], …] iz uvoda (komanda `osnovi`)."""
+    return json.loads(OSNOVI.read_text(encoding="utf-8"))["akti"] if OSNOVI.exists() else {}
+
+
+def uvod_iz_teksta(tekst: str) -> list[str]:
+    """Redovi pre prvog člana (ili prvih MAX_REDOVA_UVODA kod akata bez članova)."""
+    redovi = [b.strip() for b in tekst.splitlines() if b.strip()]
+    for i, b in enumerate(redovi[:MAX_REDOVA_UVODA]):
+        if re.match(r"^Član\s+\d", b):
+            return redovi[:i]
+    return redovi[:MAX_REDOVA_UVODA]
+
+
+def osnovi(reg: list[dict], k: dict[str, dict], kes: Path) -> dict:
+    """Osnov donošenja iz uvoda svih podzakonskih akata sa tekstom u kešu (PIS ga beleži za manje od pola)."""
+    nazivi = nazivi_za_uvod(k)
+    akti, zbir = {}, Counter()
+    for r in reg:
+        if r.get("pokrivenost") != "tekst":
+            continue
+        html = kes / "pis" / "tekstovi" / f"{r['izvori']['pis']['guid']}.html"
+        if not html.exists():
+            zbir["nema_kesa"] += 1
+            continue
+        zbir["procitano"] += 1
+        o = osnov_iz_uvoda(uvod_iz_teksta(uvoz_zakona.html_u_tekst(html.read_text(encoding="utf-8"))), nazivi)
+        if not o:
+            continue
+        akti[r["id"]] = [[x["akt"], x["clanovi"]] for x in o]
+        zbir["sa_osnovom_iz_uvoda"] += 1
+        pis = set(osnov_u_korpusu(r, k))
+        if not pis:
+            zbir["novi_osnov_bez_pis"] += 1
+        elif not pis & {x["akt"] for x in o}:
+            zbir["razlicito_od_pis"] += 1
+    return {"opis": "Osnov donošenja iz uvoda akta („Na osnovu člana … Zakona o …“), samo akti iz korpusa; "
+                    "pravi alati/uvoz_podzakonskih.py osnovi",
+            "zbir": dict(sorted(zbir.items())), "akti": dict(sorted(akti.items()))}
+
+
+def redosled(reg: list[dict], k: dict[str, dict], uvodi: dict[str, list] | None = None) -> list[tuple[str, int, Counter]]:
     """Zakoni iz korpusa po broju podzakonskih akata sa tekstom koji su doneti na osnovu njih."""
     po_zakonu: dict[str, Counter] = defaultdict(Counter)
     for r in reg:
         if r.get("pokrivenost") != "tekst":
             continue
-        for z in set(osnov_u_korpusu(r, k)):
+        for z in set(osnov_u_korpusu(r, k, uvodi)):
             po_zakonu[z][r["vrsta"]] += 1
     return sorted(((z, sum(c.values()), c) for z, c in po_zakonu.items()), key=lambda x: (-x[1], x[0]))
 
@@ -358,7 +405,8 @@ def uvezi(a) -> int:
         if nepoznati:
             print(f"nema u korpusu: {', '.join(nepoznati)}", file=sys.stderr)
             return 2
-        izbor = [r for r in izbor if set(osnov_u_korpusu(r, k)) & set(a.osnov)]
+        uvodi = ucitaj_osnove()
+        izbor = [r for r in izbor if set(osnov_u_korpusu(r, k, uvodi)) & set(a.osnov)]
     if a.vrste:
         izbor = [r for r in izbor if r["vrsta"] in a.vrste]
     if not (a.samo or a.osnov):
@@ -400,6 +448,8 @@ def main(argv: list[str] | None = None) -> int:
     u.add_argument("--samo", action="append", help="id podzakonskog akta (može više puta)")
     u.add_argument("--vrste", type=lambda s: s.split(","), help="npr. uredba,pravilnik")
     u.add_argument("--kes", type=Path, default=uvoz_zakona.PODRAZUMEVANI_KES)
+    s = sub.add_parser("osnovi", help="osnov donošenja iz uvoda svih akata u kešu → registar/podzakonski-osnov.json")
+    s.add_argument("--kes", type=Path, default=uvoz_zakona.PODRAZUMEVANI_KES)
     o = sub.add_parser("redosled", help="zakoni iz korpusa po broju podzakonskih akata")
     o.add_argument("--n", type=int, default=40)
     a = ap.parse_args(argv)
@@ -414,7 +464,15 @@ def main(argv: list[str] | None = None) -> int:
     if a.komanda == "uvezi":
         return uvezi(a)
     reg = [raspakuj(r) for r in ucitaj_jsonl(REGISTAR)]
-    for z, n, c in redosled(reg, korpus())[:a.n]:
+    if a.komanda == "osnovi":
+        if not (a.kes / "pis" / "tekstovi").is_dir():
+            print(f"nema keša: {a.kes / 'pis' / 'tekstovi'}", file=sys.stderr)
+            return 2
+        izlaz = osnovi(reg, korpus(), a.kes)
+        OSNOVI.write_text(json.dumps(izlaz, ensure_ascii=False, indent=0) + "\n", encoding="utf-8", newline="\n")
+        print(", ".join(f"{k}: {v}" for k, v in izlaz["zbir"].items()) + f" → {OSNOVI.relative_to(ROOT)}")
+        return 0
+    for z, n, c in redosled(reg, korpus(), ucitaj_osnove())[:a.n]:
         print(f"{n:5}  {z}  ({', '.join(f'{v} {k}' for k, v in c.most_common())})")
     return 0
 
