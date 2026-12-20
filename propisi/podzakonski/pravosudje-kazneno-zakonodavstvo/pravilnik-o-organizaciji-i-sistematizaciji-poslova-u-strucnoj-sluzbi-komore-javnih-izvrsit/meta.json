@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-organizaciji-i-sistematizaciji-poslova-u-strucnoj-sluzbi-komore-javnih-izvrsit",
+  "naziv": "Pravilnik o organizaciji i sistematizaciji poslova u Stručnoj službi Komore javnih izvršitelja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "11. Postupci u oblasti građanskog prava, upravni i ostali postupci"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "49/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "49/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ae01ca9d-cd2d-4687-a434-a9dfa139877e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ae01ca9d-cd2d-4687-a434-a9dfa139877e?lawActId=426202",
+    "pis_guid": "ae01ca9d-cd2d-4687-a434-a9dfa139877e",
+    "pis_id": 426202,
+    "verzija_guid": "A21BC6FB-DA56-4F7D-9214-8C3870371AB9",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2018/49/1",
+    "glasnici_u_pis": [
+      "49/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a302f16842ebde00e83840b913e20613836097bd42b2d348deb04cd5bad7ef27",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

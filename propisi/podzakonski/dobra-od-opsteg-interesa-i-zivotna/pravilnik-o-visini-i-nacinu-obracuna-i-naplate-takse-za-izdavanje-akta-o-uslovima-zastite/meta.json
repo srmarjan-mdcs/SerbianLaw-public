@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-visini-i-nacinu-obracuna-i-naplate-takse-za-izdavanje-akta-o-uslovima-zastite",
+  "naziv": "Pravilnik o visini i načinu obračuna i naplate takse za izdavanje akta o uslovima zaštite prirode",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "17"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "X DOBRA OD OPŠTEG INTERESA I ŽIVOTNA SREDINA",
+    "12. Zaštita prirode"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "110/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "110/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3692e9f3-bf47-4ced-8b5e-93e2108f4e6b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3692e9f3-bf47-4ced-8b5e-93e2108f4e6b?lawActId=423319",
+    "pis_guid": "3692e9f3-bf47-4ced-8b5e-93e2108f4e6b",
+    "pis_id": 423319,
+    "verzija_guid": "3623510F-B42D-4460-A61A-6633E5D515F4",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2013/110/5",
+    "glasnici_u_pis": [
+      "110/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "5aef1ffa370a318dbbabb37a0ca95eae533146b65861b97898679fff71ce9862",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-nacinu-obracunavanja-sadrzini-i-nacinu-vodjenja-evidencije-i-obliku-i-sadrzini",
+  "naziv": "Pravilnik o načinu obračunavanja, sadržini i načinu vođenja evidencije i obliku i sadržini poreske prijave poreza na premije neživotnih osiguranja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-premije-nezivotnih-osiguranja",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "17",
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "95/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-10-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e0e1c183-6e33-40da-85eb-661713e35f74",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e0e1c183-6e33-40da-85eb-661713e35f74?lawActId=440685",
+    "pis_guid": "e0e1c183-6e33-40da-85eb-661713e35f74",
+    "pis_id": 440685,
+    "verzija_guid": "bd9f05bd-43c0-419b-9d92-046d0fd20d18",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/95/2",
+    "glasnici_u_pis": [
+      "95/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eb7e9dc01005b3447760a4a3e2ac04424d730c1b0ed4c5e0f6af6c1c801af30a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

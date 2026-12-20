@@ -1,0 +1,73 @@
+{
+  "id": "uredba-o-preventivnim-merama-za-bezbedan-i-zdrav-rad-usled-rizika-od-eksplozivnih-atmosfer",
+  "naziv": "Uredba o preventivnim merama za bezbedan i zdrav rad usled rizika od eksplozivnih atmosfera",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "ustav-rs",
+      "clanovi": [
+        "123"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-10-23"
+    },
+    {
+      "broj": "12/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-02-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fe094937-88d1-401f-8332-da22b181b29b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fe094937-88d1-401f-8332-da22b181b29b?lawActId=410242",
+    "pis_guid": "fe094937-88d1-401f-8332-da22b181b29b",
+    "pis_id": 410242,
+    "verzija_guid": "C746F993-3203-4592-B41A-7D9E42214E58",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2012/101/2",
+    "glasnici_u_pis": [
+      "101/2012",
+      "12/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a4edd07d4ec217f9664e541766282d1bb42477f08b9a2893e9f8a5e5e679b226",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

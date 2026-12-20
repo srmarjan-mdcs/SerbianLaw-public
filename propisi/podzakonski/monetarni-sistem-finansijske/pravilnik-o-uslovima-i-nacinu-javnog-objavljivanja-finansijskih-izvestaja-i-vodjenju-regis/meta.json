@@ -1,0 +1,74 @@
+{
+  "id": "pravilnik-o-uslovima-i-nacinu-javnog-objavljivanja-finansijskih-izvestaja-i-vodjenju-regis",
+  "naziv": "Pravilnik o uslovima i načinu javnog objavljivanja finansijskih izveštaja i vođenju Registra finansijskih izveštaja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "50"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "142/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-11-25"
+    },
+    {
+      "broj": "139/2022",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2022-12-16"
+    },
+    {
+      "broj": "97/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "97/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0241d02e-a718-49ce-b4f4-d3e2aa44700e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0241d02e-a718-49ce-b4f4-d3e2aa44700e?lawActId=437918",
+    "pis_guid": "0241d02e-a718-49ce-b4f4-d3e2aa44700e",
+    "pis_id": 437918,
+    "verzija_guid": "d7b3a2d5-906f-4e21-9e71-68b93f384a83",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/142/1",
+    "glasnici_u_pis": [
+      "142/2020",
+      "139/2022",
+      "97/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "cb9e87e7abde6596a54fb8e394a01c26764f8b67f49f00c622deab9bbfc935b9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

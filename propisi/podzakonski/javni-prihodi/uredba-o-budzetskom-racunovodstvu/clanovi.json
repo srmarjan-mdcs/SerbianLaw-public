@@ -1,0 +1,790 @@
+{
+ "akt": "uredba-o-budzetskom-racunovodstvu",
+ "verzija": "3/2025",
+ "uvod": [
+  "Na osnovu člana 62. stav 1. Zakona o budžetskom sistemu („Službeni glasnik RS\", br. 9/2002 i 87/2002),",
+  "Vlada Republike Srbije donosi",
+  "UREDBU",
+  "o budžetskom računovodstvu",
+  "\"Službeni glasnik RS\", br. 125 od 17. decembra 2003, 12 od 10. februara 2006, 27 od 13. marta 2020, 3 od 10. januara 2025."
+ ],
+ "sluzbeni_glasnik": [
+  "125/2003",
+  "12/2006",
+  "27/2020",
+  "3/2025"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovom uredbom bliže se uređuje budžetsko računovodstvo i sistem glavne knjige *.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-1/st-1"
+    },
+    {
+     "tekst": "Pod budžetskim računovodstvom, u smislu ove uredbe, podrazumevaju se uslovi i način vođenja poslovnih knjiga, sastavljanje, prikazivanje, dostavljanje i objavljivanje finansijskih izveštaja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-1/st-2"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba primenjuje se na budžet Republike Srbije, budžete autonomnih pokrajina i jedinica lokalne samouprave, kao i na njihove direktne i indirektne korisnike budžetskih sredstava (u daljem tekstu: korisnici budžetskih sredstava), Republički fond za zdravstveno osiguranje, Republički fond za penzijsko i invalidsko osiguranje, Fond za socijalno osiguranje vojnih osiguranika i Nacionalnu službu za zapošljavanje (u daljem tekstu: organizacije za obavezno socijalno osiguranje), kao i na korisnike sredstava Republičkog fonda za zdravstveno osiguranje.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-2/st-1"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnici budžetskih sredstava i organizacije za obavezno socijalno osiguranje, kao i korisnici sredstava Republičkog fonda za zdravstveno osiguranje, dužni su da vođenje poslovnih knjiga, sastavljanje, prikazivanje, dostavljanje i objavljivanje finansijskih izveštaja, vrše u skladu sa ovom uredbom i drugim propisima kojima se uređuje ova oblast.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-3/st-1"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": "Definicije",
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Termini koji se koriste u ovoj uredbi imaju sledeće značenje:",
+     "tacke": [
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-1",
+       "tekst": "1) Međunarodni računovodstveni standardi za javni sektor jesu Međunarodni računovodstveni standardi za javni sektor (International Public Sector Accounting Standards – IPSAS), koje objavljuje Odbor za međunarodne računovodstvene standarde za javni sektor (International Public Sector Accounting Standards Board – IPSASB), organizacioni deo Međunarodne federacije računovođa (International Federation of Accountants –IFAC);*"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-2",
+       "tekst": "2) Međunarodni standardi revizije koji obuhvataju Komitet za Međunarodnu praksu revizije (IAPC) i Međunarodna organizacija institucija za vrhovnu reviziju (INTOSAI);"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-3",
+       "tekst": "3) Gotovinska osnova (načelo računovodstvenog obuhvatanja prihoda i rashoda u trenutku naplate, odnosno plaćanja) jeste osnova za vođenje budžetskog računovodstva, po kojoj se transakcije i ostali događaji priznaju u momentu prijema odnosno isplate sredstava, kao što je definisano gotovinskom osnovom Međunarodnih računovodstvenih standarda za javni sektor, u delu koji se odnosi na gotovinsku osnovu;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-4",
+       "tekst": "4) Gotovina predstavlja gotovinska sredstva na raspolaganju i depozite u bankarskim institucijama, koji se mogu povući na zahtev;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-5",
+       "tekst": "5) Gotovinski ekvivalenti jesu kratkoročni visoko likvidni plasmani koji se mogu lako konvertovati u poznate sume novca uz minimalan rizik promene vrednosti;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-6",
+       "tekst": "6) Obračunska osnova (načelo računovodstvenog obuhvatanja događaja u trenutku njihovog nastanka) jeste osnova za vođenje bu-džetskog računovodstva, po kojoj se transakcije i ostali događaji priznaju u momentu nastanka transakcije i događaji evidentiraju u računovodstvenoj evidenciji i prikazuju u finansijskim izve-štajima za period na koji se odnose;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-7",
+       "tekst": "7) Obrazloženje sadrži informacije o * odabranim računovodstvenim politikama i detaljne informacije o pojedi-nim transakcijama i događajima, kao i dodatne informacije koje se ne prikazuju u samom finansijskom izveštaju, a koje su potrebene u smislu realnog prikazivanja gotovinskih priliva i odliva i salda gotovinskih sredstava korisnika budžetskih sredstava i organizacija obaveznog socijalnog osiguranja;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-8",
+       "tekst": "8) Stručno lice je lice koje u cilju profesionalnog usavršavanja pohađa obuke, stručne kurseve, seminare i predavanja u skladu sa načinom i programom stručnog osposobljavanja za vođenje poslovnih knjiga, sastavljanje i prezentaciju finansijskih izveštaja i u skladu sa Međunarodnim računovodstvenim standardima za javni sektor i koje nije kažnjavano za krivična dela koja ga čine nepodobnim za obavljanje poslova iz oblasti računovodstva;**"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-9",
+       "tekst": "9) brisana je (vidi član 1. Uredbe - 3/2025-133)"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-10",
+       "tekst": "10) dnevnik je poslovna knjiga u kojoj se hronološki evidentiraju sve nastale poslovne promene;*"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-11",
+       "tekst": "11) glavna knjiga trezora je poslovna knjiga skupa svih računa koja se vodi po sistemu dvojnog knjigovodstva za budžet Republike Srbije, budžete autonomnih pokrajina i jedinica lokalne samouprave, u kojoj se sistematski obuhvataju stanja i evidentiraju sve promene na imovini, obavezama, kapitalu, prihodima i rashodima;*"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1/t-12",
+       "tekst": "12) pomoćne knjige i evidencije su analitičke evidencije koje se vode sa ciljem da se obezbede podaci u vezi sa praćenjem stanja i kretanja imovine, obaveza, kapitala, prihoda i primanja i rashoda i izdataka.*"
+      }
+     ],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-4/st-1"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Osnova za vođenje budžetskog računovodstva",
+   "deo": null,
+   "glava": "II. OSNOVA ZA VOĐENJE BUDŽETSKOG RAČUNOVODSTVA I FINANSIJSKOG IZVEŠTAVANJA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Osnova za vođenje budžetskog računovodstva jeste gotovinska osnova.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-5/st-1"
+    },
+    {
+     "tekst": "Transakcije i ostali događaji evidentiraju se u trenutku kada se gotovinska sredstva prime, odnosno isplate.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-5/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, primljena sredstva od donacija, humanitarne pomoći i finansijske pomoći Evropske unije u devizama, evidentiraju se kao prihod u momentu konvertovanja i uplate tih sredstava u dinarima na propisani uplatni račun javnog prihoda, odnosno u momentu evidentiranja dinarske protivvrednosti plaćanja izvršenog u devizama iz sredstava donacija, humanitarne pomoći i finansijske pomoći Evropske unije preko podračuna izvršenja budžeta Republike Srbije, odnosno lokalne vlasti, organizacija obaveznog socijalnog osiguranja i korisnika sredstava Republičkog fonda za zdravstveno osiguranje.**",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-5/st-3"
+    },
+    {
+     "tekst": "Finansijski izveštaji pripremaju se na principima ** Međunarodnih računovodstvenih standarda za javni sektor.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-5/st-4"
+    },
+    {
+     "tekst": "Finansijski izveštaji na gotovinskoj osnovi sadrže informacije o izvoru sredstava prikupljenih u toku određenog perioda, nameni za koju su sredstva iskorišćena i saldu gotovinskih sredstava, na dan izveštavanja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-5/st-5"
+    },
+    {
+     "tekst": "Korisnici budžetskih sredstava i organizacije obaveznog socijalnog osiguranja, kao i korisnici sredstava Republičkog fonda za zdravstveno osiguranje,** mogu voditi računovodstvene evidencije i prema obračunskoj osnovi za potrebe internog izveštavanja, pod uslovom da se finansijski izveštaji izrađuju na gotovinskoj osnovi radi konsolidovanog izveštavanja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-5/st-6"
+    },
+    {
+     "tekst": "Finansijsku imovinu korisnici budžetskih sredstava, organizacije obaveznog socijalnog osiguranja i korisnici sredstava Republičkog fonda za zdravstveno osiguranje u svojim poslovnim knjigama evidentiraju prema nabavnoj vrednosti.**",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-5/st-7"
+    },
+    {
+     "tekst": "Nepokretnosti, opremu i ostala osnovna sredstva*,**, korisnici budžetskih sredstava, organizacije obaveznog socijalnog osiguranja i korisnici sredstava Republičkog* fonda** za zdravstveno osiguranje u svojim poslovnim knjigama evidentiraju prema nabavnoj vrednosti umanjenoj za ispravku vrednosti po osnovu amortizacije.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-5/st-8"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-5"
+  },
+  {
+   "broj": "5a",
+   "naslov": null,
+   "deo": null,
+   "glava": "IIa FINANSIJSKO IZVEŠTAVANJE*",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Finansijsko izveštavanje, u smislu ove uredbe, vrši se periodično i godišnje.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-5a/st-1"
+    },
+    {
+     "tekst": "Periodični i godišnji finansijski izveštaji sastavljaju se i podnose u skladu sa pravilnikom kojim se uređuje priprema, sastavljanje i podnošenje finansijskih izveštaja korisnika budžetskih sredstava, organizacija za obavezno socijalno osiguranje, korisnika sredstava Republičkog fonda za zdravstveno osiguranje i budžetskih fondova.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-5a/st-2"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-5a"
+  },
+  {
+   "broj": "6",
+   "naslov": "Periodično izveštavanje*",
+   "deo": null,
+   "glava": "IIa FINANSIJSKO IZVEŠTAVANJE*",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Indirektni korisnici budžetskih sredstava sastavljaju tromesečno periodične finansijske izveštaje o izvršenju budžeta i dostavljaju nadležnom direktnom korisniku u roku od deset dana po isteku tromesečja, za potrebe planiranja i kontrole izvršenja budžeta.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-6/st-1"
+    },
+    {
+     "tekst": "Finansijske izveštaje iz stava 1. ovog člana direktni korisnici usklađuju sa podacima sadržanim u glavnoj knjizi trezora i podacima iz svojih evidencija, vrše konsolidaciju podataka i dostavljaju organu uprave nadležnom za poslove finansija, u roku od 20 dana po isteku tromesečja.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-6/st-2"
+    },
+    {
+     "tekst": "Korisnici sredstava Republičkog fonda za zdravstveno osiguranje sastavljaju tromesečno periodične finansijske izveštaje o izvršenju svojih finansijskih planova i dostavljaju ih Republičkom fondu za zdravstveno osiguranje, u roku od deset dana po isteku tromesečja, za potrebe planiranja i kontrole izvršenja finansijskog plana.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-6/st-3"
+    },
+    {
+     "tekst": "Organizacije za obavezno socijalno osiguranje sastavljaju tromesečno periodične finansijske izveštaje o izvršenju finansijskih planova, a Republički fond za zdravstveno osiguranje vrši konsolidaciju izveštaja iz stava 3. ovog člana i sastavlja konsolidovani izveštaj, koje dostavljaju Ministarstvu finansija – Upravi za trezor u roku od 20 dana po isteku tromesečja.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-6/st-4"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "IIa FINANSIJSKO IZVEŠTAVANJE*",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Godišnje izveštavanje*",
+   "deo": null,
+   "glava": "IIa FINANSIJSKO IZVEŠTAVANJE*",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Indirektni korisnici budžetskih sredstava sastavljaju godišnje finansijske izveštaje na osnovu podataka iz svojih računovodstvenih evidencija.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-8/st-1"
+    },
+    {
+     "tekst": "Godišnji finansijski izveštaji direktnih korisnika budžetskih sredstava predstavljaju konsolidovane finansijske izveštaje, odnosno uključuju podatke iz svojih računovodstvenih evidencija i podatke iz godišnjih finansijskih izveštaja njihovih indirektnih korisnika budžetskih sredstava.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-8/st-2"
+    },
+    {
+     "tekst": "Završni račun organizacija za obavezno socijalno osiguranje sastavlja se na osnovu podataka iz njihovih računovodstvenih evidencija, a završni račun Republičkog fonda za zdravstveno osiguranje sastavlja se na osnovu konsolidovanih podataka iz godišnjih izveštaja korisnika sredstava koji se nalaze u njegovoj nadležnosti.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-8/st-3"
+    },
+    {
+     "tekst": "Završni računi budžeta Republike Srbije i budžeta autonomnih pokrajina i jedinica lokalne samouprave sastavljaju se na osnovu podataka iz glavne knjige trezora i podataka iz konsolidovanih godišnjih finansijskih izveštaja direktnih korisnika budžetskih sredstava.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-8/st-4"
+    },
+    {
+     "tekst": "Konsolidovani izveštaj grada, odnosno grada Beograda je konsolidovani izveštaj završnog računa budžeta grada, odnosno grada Beograda i završnih računa budžeta gradskih opština u njegovom sastavu.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-8/st-5"
+    },
+    {
+     "tekst": "Konsolidovani izveštaj Republike Srbije sastavlja se na osnovu konsolidovanih podataka iz završnog računa budžeta Republike Srbije, završnih računa organizacija za obavezno socijalno osiguranje, konsolidovanog izveštaja Republičkog fonda za zdravstveno osiguranje, završnih računa budžeta autonomnih pokrajina, završnih računa budžeta opština i konsolidovanih izveštaja gradova i grada Beograda.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-8/st-6"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": "Poslovne knjige",
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poslovne knjige su sveobuhvatne evidencije o finansijskim transakcijama korisnika budžetskih sredstava i organizacija obaveznog socijalnog osiguranja, kao i korisnika sredstava Republičkog* fonda** za zdravstveno osiguranje,* uključujući stanje i promene na imovini, potraživanjima, obavezama, izvorima finansiranja, rashodima, izdacima, prihodima i primanjima.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-9/st-1"
+    },
+    {
+     "tekst": "Poslovne knjige vode se po sistemu dvojnog knjigovodstva, hronološki, uredno i ažurno, u skladu sa strukturom konta koja je propisana pravilnikom kojim se uređuje standardni klasifikacioni okvir i kontni plan za budžetski sistem.**",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-9/st-2"
+    },
+    {
+     "tekst": "Poslovne knjige vode se u slobodnim listovima ili elektronskom obliku.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-9/st-3"
+    },
+    {
+     "tekst": "Ako se poslovne knjige vode u elektronskom obliku, korisnici budžetskih sredstava i organizacije obaveznog socijalnog osiguranja, kao i korisnici sredstava Republičkog* fonda** za zdravstveno osiguranje,* su u obavezi** da koriste softver koji obezbeđuje očuvanje podataka o svim proknjiženim transakcijama, omogućava funkcionisanje sistema internih računovodstvenih kontrola i onemogućava brisanje proknjiženih poslovnih promena.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-9/st-4"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrste poslovnih knjiga koje se vode jesu: dnevnik, glavne knjige i pomoćne knjige i evidencije.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-10/st-1"
+    },
+    {
+     "tekst": "Sistem glavne knjige čine: glavna knjiga trezora, glavna knjiga direktnih i indirektnih korisnika i glavne knjige organizacija za obavezno socijalno osiguranje, kao i korisnika sredstava Republičkog fonda za zdravstveno osiguranje*.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-10/st-2"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Glavna knjiga trezora",
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Glavnu knjigu trezora za budžet Republike Srbije vodi Ministarstvo finansija – Uprava za trezor, a za budžete autonomnih pokrajina i jedinica lokalne samouprave lokalni organ uprave nadležan za finansije.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-11/st-1"
+    },
+    {
+     "tekst": "Glavna knjiga trezora sadrži sintetizovane* računovodstvene evidencije za svakog direktnog i indirektnog korisnika kao i za organizacije obaveznog socijalnog osiguranja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-11/st-2"
+    },
+    {
+     "tekst": "Glavna knjiga trezora jeste osnova za pripremanje * finansijskih izveštaja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-11/st-3"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": "Glavna knjiga direktnih i indirektnih korisnika",
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Direktni i indirektni korisnici budžetskih sredstava koji svoje finansijsko poslovanje obavljaju preko svojih podračuna, vode glavnu knjigu i izrađuju finansijske izveštaje propisane pravilnikom kojim se uređuje priprema, sastavljanje i podnošenje finansijskih izveštaja korisnika budžetskih sredstava, organizacija za obavezno socijalno osiguranje, korisnika sredstava Republičkog fonda za zdravstveno osiguranje i budžetskih fondova.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-12/st-1"
+    },
+    {
+     "tekst": "Direktni i indirektni korisnici budžetskih sredstava koji svoje finansijsko poslovanje ne obavljaju preko svojih podračuna, vode samo pomoćne knjige i evidencije.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-12/st-2"
+    },
+    {
+     "tekst": "Podaci iz glavnih knjiga direktnih i indirektnih korisnika sintetizuju se i knjiže u glavnoj knjizi trezora na osnovu periodičnih izveštaja i završnih računa.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-12/st-3"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Glavna knjiga organizacija obaveznog socijalnog osiguranja",
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organizacije obaveznog socijalnog osiguranja, kao i korisnici sredstava Republičkog fonda za zdravstveno osiguranje,* vode glavnu knjigu.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-13/st-1"
+    },
+    {
+     "tekst": "Podaci iz glavnih knjiga organizacija obaveznog socijalnog osiguranja sintetizuju se i knjiže u glavnoj knjizi trezora Republike Srbije* na osnovu periodičnih izveštaja i završnih računa.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-13/st-2"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": "Pomoćne knjige i evidencije",
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vrste pomoćnih knjiga i evidencija jesu:",
+     "tacke": [
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1/t-1",
+       "tekst": "1) Pomoćna knjiga kupaca koja obezbeđuje detaljne podatke o svim potraživanjima od kupaca;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1/t-2",
+       "tekst": "2) Pomoćna knjiga dobavljača koja obezbeđuje detaljne podatke o svim obavezama prema dobavljačima;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1/t-3",
+       "tekst": "3) Pomoćna knjiga osnovnih sredstava koja obezbeđuje detaljne podatke o svim osnovnim sredstavima definisanim Pravilnikom o nomenklaturi nematerijalnih ulaganja i osnovnih sredstava sa stopama amortizacije („Službeni list SRJ”, br. 17/97 i 24/2000);"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1/t-4",
+       "tekst": "4) Pomoćna knjiga zaliha koja obezbeđuje detaljne podatke o svim promenama na zalihama, ako je to ekonomski opravdano i uravnoteženo sa vrednošću tih zaliha;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1/t-5",
+       "tekst": "5) Pomoćna knjiga plata koja obezbeđuje detaljne podatke iz obračuna o svim pojedinačnim isplatama za svakog zaposlenog;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1/t-6",
+       "tekst": "6) Pomoćna evidencija izvršenih isplata koja obezbeđuje detaljne podatke o svim rashodima i izdacima;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1/t-7",
+       "tekst": "7) Pomoćna evidencija ostvarenih priliva koja obezbeđuje detaljne podatke o svim prihodima i primanjima;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1/t-8",
+       "tekst": "8) Pomoćna evidencija plasmana koja obezbeđuje detaljne podatke o svim kratkoročnim i dugoročnim plasmanima;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1/t-9",
+       "tekst": "9) Pomoćna evidencija duga koja obezbeđuje detaljne podatke o svim kratkoročnim i dugoročnim instrumentima duga;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1/t-10",
+       "tekst": "10) Ostale pomoćne knjige i evidencije – ako je potrebno (blagajna gotovine, blagajna benzinskih bonova, evidencije donacija i sl.)."
+      }
+     ],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-14/st-1"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poslovne knjige iz člana 10. ove uredbe imaju karakter javnih isprava.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-15/st-1"
+    },
+    {
+     "tekst": "Poslovne knjige vode se i finansijski izveštaji sastavljaju, za period od jedne budžetske godine.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-15/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana pojedine pomoćne knjige mogu se voditi za period duži od jedne budžetske godine.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-15/st-3"
+    },
+    {
+     "tekst": "Poslovne knjige otvaraju se na početku budžetske godine ili u toku godine po osnivanju novog korisnika budžetskih sredstava, odnosno organizacija obaveznog socijalnog osiguranja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-15/st-4"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Računovodstvene isprave",
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Računovodstvena isprava je javna isprava koja predstavlja pisani dokument ili elektronski zapis o nastaloj poslovnoj promeni, koja obuhvata sve podatke potrebne za knjiženje u poslovnim knjigama tako da se iz računovodstvene isprave nedvosmisleno može saznati osnov, vrsta i sadržaj poslovne promene.**",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-16/st-1"
+    },
+    {
+     "tekst": "Faktura (račun) kao računovodstvena isprava sastavljena i dostavljena u elektronskom obliku mora biti potvrđena od strane odgovornog lica koje svojim potpisom ili drugom identifikacionom oznakom potvrđuje njenu verodostojnost u skladu sa zakonom.**",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-16/st-2"
+    },
+    {
+     "tekst": "Knjiženja u poslovnim knjigama vrše se na osnovu validnih računovodstvenih dokumenata o nastaloj poslovnoj promeni i drugom događaju.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-16/st-3"
+    },
+    {
+     "tekst": "Računovodstvena isprava sastavlja se u potrebnom broju primeraka, na mestu i u vreme nastanka poslovnog događaja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-16/st-4"
+    },
+    {
+     "tekst": "Računovodstvena isprava mora biti potpisana od strane lica koje je ispravu sastavilo, lica koje je ispravu kontrolisalo i lica odgovornog za nastalu poslovnu promenu i drugi događaj i dostavljena na knjiženje narednog dana, a najkasnije u roku od dva dana od dana nastanka poslovne promene i drugog događaja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-16/st-5"
+    },
+    {
+     "tekst": "Lica odgovorna za sastavljanje i kontrolu računovodstvenih isprava svojim potpisom na ispravi garantuju da je istinita i da verno prikazuje poslovnu promenu.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-16/st-6"
+    },
+    {
+     "tekst": "Korisnici budžetskih sredstava i organizacije obaveznog socijalnog osiguranja, kao i korisnici sredstava Republičkog* fonda** za zdravstveno osiguranje,* internim opštim aktom definišu: organizaciju računovodstvenog sistema; interne računovodstvene kontrolne postupke; lica koja su odgovorna za zakonitost, ispravnost i sastavljanje isprava o poslovnoj promeni i drugom događaju; kretanje računovodstvenih isprava kao i rokove za njihovo dostavljanje.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-16/st-7"
+    },
+    {
+     "tekst": "Funkcije lica iz stava 9. ovog člana ne mogu se poklapati.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-16/st-8"
+    },
+    {
+     "tekst": "Računovodstvene isprave knjiže se istog dana, a najkasnije narednog dana od dana dobijanja računovodstvene isprave.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-16/st-9"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": "Zaključivanje poslovnih knjiga i čuvanje računovodstvenih isprava",
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poslovne knjige zaključuju se posle sprovedenih evidencija svih ekonomskih transakcija i obračuna na kraju budžetske godine, odnosno u toku budžetske godine, u slučaju statusnih promena, prestanka poslovanja i drugim slučajevima.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-17/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana, poslovne knjige koje se koriste više od jedne godine zaključuju se po prestanku njihovog korišćenja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-17/st-2"
+    },
+    {
+     "tekst": "Poslovne knjige zaključuju se najkasnije do roka dostavljanja finansijskih izveštaja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-17/st-3"
+    },
+    {
+     "tekst": "Računovodstvene isprave i poslovne knjige čuvaju se u poslovnim prostorijama korisnika budžetskih sredstava i organizacija obaveznog socijalnog osiguranja, kao i korisnika sredstava Republičkog fonda za zdravstveno osiguranje,* sa sledećim vremenom čuvanja:",
+     "tacke": [
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-17/st-4/t-1",
+       "tekst": "1) 50 godina – finansijski izveštaji;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-17/st-4/t-2",
+       "tekst": "2) 10 godina – dnevnik, glavne knjige, pomoćne knjige i evidencije;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-17/st-4/t-3",
+       "tekst": "3) 5 godina – izvorna dokumentacija i prateća dokumentacija;"
+      },
+      {
+       "id": "uredba-o-budzetskom-racunovodstvu/cl-17/st-4/t-4",
+       "tekst": "4) trajno – evidencije o zaradama."
+      }
+     ],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-17/st-4"
+    },
+    {
+     "tekst": "Vreme čuvanja iz stava 4. ovog člana počinje poslednjeg dana budžetske godine na koju se računovodstvena isprava odnosi.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-17/st-5"
+    },
+    {
+     "tekst": "Finasijski izveštaji, poslovne knjige i računovodstvene isprave čuvaju se u originalu ili drugom obliku arhiviranja, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-17/st-6"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": "Usklađivanje poslovnih knjiga, popis imovine i obaveza i usaglašavanje potraživanja i obaveza",
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usklađivanje evidencija i stanja glavne knjige sa dnevnikom, kao i pomoćnih knjiga i evidencija sa glavnom knjigom, vrši se pre popisa imovine i obaveza i pre pripreme finansijskih izveštaja.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-18/st-1"
+    },
+    {
+     "tekst": "Usklađivanje stanja imovine i obaveza u knjigovodstvenoj evidenciji korisnika budžetskih sredstava i organizacija obaveznog socijalnog osiguranja, kao i korisnika sredstava Republičkog* fonda** za zdravstveno osiguranje,* sa stvarnim stanjem koje se uređuje popisom, vrši se na kraju budžetske godine, sa stanjem na dan 31. decembra tekuće godine.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-18/st-2"
+    },
+    {
+     "tekst": "Izuzetno od stava 2. ovog člana, internim opštim aktom može se predvideti i duži period za obavljanje popisa knjiga, filmova, fotosa, arhivske građe i drugo, ali ne duži od pet godina.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-18/st-3"
+    },
+    {
+     "tekst": "Korisnici budžetskih sredstava i organizacije za obavezno socijalno osiguranje, kao i korisnici sredstava Republičkog fonda za zdravstveno osiguranje, su u obavezi da izvrše usaglašavanje finansijskih plasmana, potraživanja i obaveza na dan 31. decembra.**",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-18/st-4"
+    },
+    {
+     "tekst": "Poverilac je dužan da dostavi svom dužniku popis nenaplaćenih potraživanja do 25. januara tekuće godine sa stanjem na dan 31. decembra prethodne godine**, a dužnik je obavezan da u roku od pet dana od dana prijema popisa neizmirenih obaveza, proveri svoju obavezu i o tome obavesti poverioca.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-18/st-5"
+    },
+    {
+     "tekst": "Način i rokovi vršenja popisa i usklađivanje knjigovodstvenog stanja sa stvarnim stanjem obavljaju se u skladu sa pravilnikom kojim se uređuju način i rokovi vršenja popisa imovine i obaveza korisnika budžetskih sredstava Republike Srbije i usklađivanje knjigovodstvenog stanja sa stvarnim stanjem.**",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-18/st-6"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": "Uslovi za vođenje poslovnih knjiga",
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": "**Službeni glasnik RS, broj 27/2020",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Vođenje poslovnih knjiga, pripremu, podnošenje i objavljivanje finansijskih izveštaja korisnika budžetskih sredstava i organizacija obaveznog socijalnog osiguranja, kao i korisnika sredstava Republičkog fonda za zdravstveno osiguranje, obavlja stručno lice iz člana 4. tačka 8) ove uredbe.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-19/st-1"
+    },
+    {
+     "tekst": "Uslovi za osposobljavanje stručnih lica bliže se uređuju na način i u skladu sa programom iz člana 4. tačka 8) ove uredbe koji donosi ministar nadležan za poslove finansija, na predlog Komisije za praćenje primene Međunarodnih računovodstvenih standarda za javni sektor, u skladu sa zakonom kojim se uređuje budžetski sistem.*",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-19/st-2"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. POSLOVNE KNJIGE I RAČUNOVODSTVENE ISPRAVE",
+   "odeljak": "**Službeni glasnik RS, broj 27/2020",
+   "pododeljak": null,
+   "stavovi": [],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. ZAVRŠNA ODREDBA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije\".",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/cl-21/st-1"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/cl-21"
+  },
+  {
+   "broj": "20",
+   "samostalni_clan": {
+    "naslov": "Uredba o izmenama i dopunama Uredbe o budžetskom računovodstvu",
+    "sluzbeni_glasnik": [
+     "27/2020"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Odredbe člana 15. ove uredbe koje se odnose na fakturu (račun) kao računovodstvenu ispravu u elektronskom obliku primenjivaće se počev od 1. jula 2021. godine.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/izm-27-2020/cl-20/st-1"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/izm-27-2020/cl-20"
+  },
+  {
+   "broj": "21",
+   "samostalni_clan": {
+    "naslov": "Uredba o izmenama i dopunama Uredbe o budžetskom računovodstvu",
+    "sluzbeni_glasnik": [
+     "27/2020"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "uredba-o-budzetskom-racunovodstvu/izm-27-2020/cl-21/st-1"
+    }
+   ],
+   "id": "uredba-o-budzetskom-racunovodstvu/izm-27-2020/cl-21"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "5",
+   "tekst": "Brisani su raniji st. 5. i 6. (vidi član 5. Uredbe - 27/2020-12)"
+  },
+  {
+   "posle_clana": "7",
+   "tekst": "Brisan je (vidi član 8. Uredbe - 27/2020-12)"
+  },
+  {
+   "posle_clana": "9",
+   "tekst": "**Službeni glasnik RS, broj 27/2020"
+  },
+  {
+   "posle_clana": "12",
+   "tekst": "Brisan je raniji stav 3. (vidi član 13. Uredbe - 27/2020-12)"
+  },
+  {
+   "posle_clana": "16",
+   "tekst": "Brisani su raniji st. 4. i 5. (vidi član 15. Uredbe - 27/2020-12)"
+  },
+  {
+   "posle_clana": "16",
+   "tekst": "NAPOMENA IZDAVAČA: Odredbe člana 15. Uredbe o izmenama i dopunama Uredbe o budžetskom računovodstvu (\"Službeni glasnik RS\", broj 27/2020), kojim je izmenjen član 16. Uredbe o budžetskom računovodstvu, a koje se odnose na fakturu (račun) kao računovodstvenu ispravu u elektronskom obliku primenjivaće se počev od 1. jula 2021. godine (vidi član 20. Uredbe 27/2020-12)."
+  },
+  {
+   "posle_clana": "19",
+   "tekst": "Brisana je Glava IV. KAZNENE ODREDBE (vidi član 19. Uredbe - 27/2020-12)"
+  },
+  {
+   "posle_clana": "20",
+   "tekst": "Brisan je (vidi član 19. Uredbe - 27/2020-12)"
+  },
+  {
+   "posle_clana": "16",
+   "tekst": "**Službeni glasnik RS, broj 27/2020"
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "21",
+   "tekst": [
+    "05 broj 42-8177/2003-1",
+    "U Beogradu, 11. decembra 2003. godine",
+    "Vlada Republike Srbije",
+    "Potpredsednik,",
+    "Jožef Kasa, s.r."
+   ]
+  }
+ ]
+}

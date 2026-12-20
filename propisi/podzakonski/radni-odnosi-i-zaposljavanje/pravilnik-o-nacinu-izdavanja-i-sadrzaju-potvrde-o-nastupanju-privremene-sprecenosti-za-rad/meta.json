@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-nacinu-izdavanja-i-sadrzaju-potvrde-o-nastupanju-privremene-sprecenosti-za-rad",
+  "naziv": "Pravilnik o načinu izdavanja i sadržaju potvrde o nastupanju privremene sprečenosti za rad zaposlenog u smislu propisa o zdravstvenom osiguranju",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "178"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "1/2002",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2002-01-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2002",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/86f6e573-9f7e-458c-8c41-e5b2bf129894",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/86f6e573-9f7e-458c-8c41-e5b2bf129894?lawActId=410235",
+    "pis_guid": "86f6e573-9f7e-458c-8c41-e5b2bf129894",
+    "pis_id": 410235,
+    "verzija_guid": "86BF97C8-956F-45DB-997E-BDEC61443E52",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2002/1/4",
+    "glasnici_u_pis": [
+      "1/2002"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9831c99d3120a31ac973e22623dfcad6d3bf515b1656b5c2a332708e4c8edf79",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

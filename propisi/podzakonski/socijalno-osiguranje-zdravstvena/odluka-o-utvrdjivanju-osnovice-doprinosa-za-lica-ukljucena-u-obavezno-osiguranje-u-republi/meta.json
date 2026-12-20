@@ -1,0 +1,93 @@
+{
+  "id": "odluka-o-utvrdjivanju-osnovice-doprinosa-za-lica-ukljucena-u-obavezno-osiguranje-u-republi",
+  "naziv": "Odluka o utvrđivanju osnovice doprinosa za lica uključena u obavezno osiguranje u Republičkom fondu za penzijsko i invalidsko osiguranje",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "160"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-doprinosima-za-obavezno-socijalno-osiguranje",
+      "clanovi": [
+        "29",
+        "37"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "9/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-02-02"
+    },
+    {
+      "broj": "37/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-05-29"
+    },
+    {
+      "broj": "117/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "117/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c939d140-4fc9-4adb-a764-841a2ac39124",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c939d140-4fc9-4adb-a764-841a2ac39124?lawActId=439500",
+    "pis_guid": "c939d140-4fc9-4adb-a764-841a2ac39124",
+    "pis_id": 439500,
+    "verzija_guid": "81d6bf8f-034b-428a-94eb-e319e8bf4c01",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2018/9/1",
+    "glasnici_u_pis": [
+      "9/2018",
+      "37/2019",
+      "117/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d8d56838265da4dd3ef811aa45a63f04af98ac5029e9e2dc7498633b567f73a5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

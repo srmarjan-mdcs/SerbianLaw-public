@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-krivicnih-dela-za-ciju-osudu-drzavni-sluzbenik-postaje-nedostojan",
+  "naziv": "Pravilnik o utvrđivanju krivičnih dela za čiju osudu državni službenik postaje nedostojan za obavljanje poslova, odnosno vršenje dužnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Visoki službenički savet",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "131"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2ad03e8e-bb42-4c50-bdc5-997a59226758",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/2ad03e8e-bb42-4c50-bdc5-997a59226758?lawActId=428172",
+    "pis_guid": "2ad03e8e-bb42-4c50-bdc5-997a59226758",
+    "pis_id": 428172,
+    "verzija_guid": "578832DF-6C71-4F71-B754-5524EB9A8425",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2019/26/1",
+    "glasnici_u_pis": [
+      "26/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e591bca6d09b16d7a39f39c7508adca7c9afaf7d066f95a24fb9c9cd432d67c1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

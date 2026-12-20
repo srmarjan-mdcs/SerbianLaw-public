@@ -1,0 +1,67 @@
+{
+  "id": "uputstvo-o-metodologiji-za-pracenje-i-analiziranje-stanja-u-vezi-sa-odlivom-kadrova-i-njeg",
+  "naziv": "Uputstvo o metodologiji za praćenje i analiziranje stanja u vezi sa odlivom kadrova i njegovim uticajem na rad organa državne uprave",
+  "vrsta": "uputstvo",
+  "donosilac": "Direktor Službe za upravljanje kadrovima",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "158"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-04-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0f7dfb5f-50ba-4241-9300-3861be155c8c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/0f7dfb5f-50ba-4241-9300-3861be155c8c?lawActId=428241",
+    "pis_guid": "0f7dfb5f-50ba-4241-9300-3861be155c8c",
+    "pis_id": 428241,
+    "verzija_guid": "9740F00D-78F0-47D9-A9F1-887ADD6C1C1A",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/uputstvo/2019/28/1",
+    "glasnici_u_pis": [
+      "28/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6b702d9d33f3e851fde4f98d83c47d5ac7647310c1515b5177b4074d3d0229c5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,712 @@
+{
+ "akt": "pravilnik-o-poreskom-identifikacionom-broju",
+ "verzija": "44/2018",
+ "uvod": [
+  "Na osnovu člana 26. stav 5, člana 27. stav 3. i člana 29. stav 4. Zakona o poreskom postupku i poreskoj administraciji („Službeni glasnik RS”, br. 80/2002, 84/2002 i 23/2003),",
+  "Ministar finansija i ekonomije donosi",
+  "PRAVILNIK",
+  "o poreskom identifikacionom broju",
+  "“Službeni glasnik RS”, br. 57 od 30. maja 2003, 68 od 4. jula 2003, 32 od 5. maja 2009, 48 od 16. jula 2010, 44 od 8. juna 2018 - dr. zakon"
+ ],
+ "sluzbeni_glasnik": [
+  "57/2003",
+  "68/2003",
+  "32/2009",
+  "48/2010",
+  "44/2018"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom uređuju se postupak, način i rokovi određivanja poreskog identifikacionog broja (u daljem tekstu: PIB), sadržaj i oblik prijave za registraciju poreskog obveznika i dokaza o izvršenoj registraciji poreskog obveznika, sadržaj i način vođenja jedinstvenog registra poreskih obveznika kojima je određen i dodeljen PIB i određuju drugi akti od značaja za poreski postupak u koje se unosi PIB.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-1/st-1"
+    },
+    {
+     "tekst": "Ovim pravilnikom uređuju se i postupak, sadržaj i način dostavljanja obaveštenja Poreskoj upravi iz člana 29. Zakona o poreskom postupku i poreskoj administraciji – „Službeni glasnik RS”, br. 80/02, 84/02 – ispravka, 23/03 – ispravka, 70/03, 55/04, 61/05, 85/05 – dr. zakon, 62/06 – dr. zakon, 61/07, 20/09 i 72/09 – dr. zakon (u daljem tekstu: Zakon).",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Postupak, način i rokovi određivanja i dodeljivanja PIB-a",
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "PIB se određuje i dodeljuje u Centrali Poreske uprave za sve poreske obveznike u Republici.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-1"
+    },
+    {
+     "tekst": "Odredbe ovog pravilnika primenjuju se i na pravna lica, preduzetnike i druge subjekte za čiju je registraciju nadležna Agencija za privredne registre (u daljem tekstu: Agencija), ako Pravilnikom o dodeli poreskog identifikacionog broja pravnim licima, preduzetnicima i drugim subjektima za čiju je registraciju nadležna Agencija za privredne registre (’Službeni glasnik RS’, broj 32/09) nije drukčije određeno.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-2"
+    },
+    {
+     "tekst": "Poreskim obveznicima, za čiju registraciju nije nadležna Agencija, PIB se određuje i dodeljuje na osnovu prijave za registraciju, koja se podnosi Poreskoj upravi, odnosno po službenoj dužnosti, u slučajevima propisanim zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-3"
+    },
+    {
+     "tekst": "PIB se jedinstveno označava u numeričkom obliku.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-4"
+    },
+    {
+     "tekst": "PIB za poreske obveznike – pravna lica, preduzetnike, stalne poslovne jedinice nerezidentnog pravnog lica i nerezidentna fizička lica, sastoji se od devet cifara, koji čine:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-5/t-1",
+       "tekst": "1) redni broj registracije poreskog obveznika (osam numeričkih cifara);"
+      },
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-5/t-2",
+       "tekst": "2) kontrolni broj (jedna numerička cifra)."
+      }
+     ],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-5"
+    },
+    {
+     "tekst": "Redni brojevi registracije poreskih obveznika počinju od broja 10000001 i završavaju se brojem 99999999.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-6"
+    },
+    {
+     "tekst": "PIB se određuje tako da prvih osam cifara čine redni broj registracije poreskog obveznika, a poslednja cifra je kontrolni broj.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-7"
+    },
+    {
+     "tekst": "Kontrolni broj računa se za niz od osam numeričkih cifara po međunarodnom standardu ISO 7064, MODUL (11,10).",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-8"
+    },
+    {
+     "tekst": "PIB za rezidentna fizička lica koja nisu preduzetnici i za obveznike poreza i doprinosa na prihode od poljoprivrede i šumarstva, sastoji se od 13 cifara i predstavlja jedinstveni matični broj građana (u daljem tekstu: JMBG) dodeljen od strane Ministarstva unutrašnjih poslova, u skladu sa zakonom.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-9"
+    },
+    {
+     "tekst": "Za lica iz stava 9. ovog člana kojima nije određen JMBG, na zahtev nadležne organizacione jedinice Poreske uprave, nadležan organ određuje JMBG i o tome obaveštava organizacionu jedinicu Poreske uprave, u roku od pet radnih dana od dana prijema zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-10"
+    },
+    {
+     "tekst": "Uz zahtev iz stava 10. ovog člana, dostavljaju se podaci o licu za koje se traži određivanje JMBG (ime i prezime, ime jednog od roditelja, dan, mesec i godina rođenja i adresa prebivališta).",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2/st-11"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poreskom obvezniku određuje se i dodeljuje jedinstven i jedini PIB koji se koristi u poreskom postupku i platnom prometu.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ako su jednom poreskom obvezniku dodeljena dva ili više PIB-a i izdate potvrde o izvršenoj registraciji ili je jedan isti PIB dodeljen različitim poreskim obveznicima, Centrala Poreske uprave, po službenoj dužnosti ili na zahtev stranke, u poreskom postupku, rešenjem poništava više određene PIB-ove ili isti PIB koji je dodeljen različitim poreskim obveznicima, odnosno poništava potvrde o izvršenoj registraciji, u skladu sa ovim pravilnikom .",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-4/st-1"
+    },
+    {
+     "tekst": "Rešenje iz stava 1. ovog člana dostavlja se poreskom obvezniku preko nadležne organizacione jedinice Poreske uprave .",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-4/st-2"
+    },
+    {
+     "tekst": "PIB koji je poništen iz razloga navedenih u stavu 1. ovog člana ne može se dodeliti drugom poreskom obvezniku.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-4/st-3"
+    },
+    {
+     "tekst": "Centrala Poreske uprave vodi evidenciju o poništenim PIB-ovima, odnosno potvrdama o izvršenoj registraciji iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-4/st-4"
+    },
+    {
+     "tekst": "Ako je isti PIB dodeljen različitim poreskim obveznicima, poništava se potvrda o izvršenoj registraciji onog poreskog obveznika kome je PIB dodeljen kasnije.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-4/st-5"
+    },
+    {
+     "tekst": "U slučaju iz stava 5. ovog člana, poreskom obvezniku čiji je PIB poništen, određuje se i dodeljuje novi PIB i o tome izdaje potvrda o izvršenoj registraciji.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-4/st-6"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Prijava za registraciju poreskih obveznika",
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centrala Poreske uprave poreskim obveznicima za čiju registraciju nije nadležna Agencija određuje i dodeljuje PIB i vrši registraciju poreskih obveznika na osnovu prijave za registraciju ili po službenoj dužnosti na Obrascu PR-1 – Prijava za registraciju pravnog lica i poslovnih jedinica, Obrascu PR-2 – Prijava za registraciju preduzetnika i Obrascu PR-3 – Prijava za registraciju fizičkog lica nerezidenta, koji su odštampani uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-5/st-1"
+    },
+    {
+     "tekst": "Prijavu za registraciju na Obrascu PR-1 podnose: rezidentno pravno lice; državni organ i organizacija; organ i organizacija teritorijalne autonomije ili lokalne samouprave bez svojstva pravnog lica; stalna poslovna jedinica nerezidentnog pravnog lica; nerezidentno pravno lice i sva ostala rezidentna i nerezidentna lica koja nemaju svojstvo fizičkog lica, odnosno preduzetnika za čiju registraciju nije nadležna Agencija.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-5/st-2"
+    },
+    {
+     "tekst": "Prijavu za registraciju na Obrascu PR-2 podnosi rezidentni preduzetnik za čiju registraciju nije nadležna Agencija.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-5/st-3"
+    },
+    {
+     "tekst": "Prijavu za registraciju na Obrascu PR-3 podnosi nerezidentno fizičko lice.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-5/st-4"
+    },
+    {
+     "tekst": "Ako poreski obveznik – pravno lice ili preduzetnik, prilikom podnošenja prijave za registraciju, posle prvog upisa u odgovarajući registar, ne raspolaže svim podacima koji se unose u prijavu (matični broj radnje ili brojevi računa kod banaka), podnosi prijavu za registraciju sa raspoloživim podacima.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-5/st-5"
+    },
+    {
+     "tekst": "Po pribavljanju podataka kojima poreski obveznik ne raspolaže prilikom podnošenja prijave za registraciju, u skladu sa Zakonom, dužan je da u roku od pet radnih dana od dana njihovog pribavljanja podnese Poreskoj upravi odgovarajuću prijavu o izmenama i dopunama podataka, u skladu sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-5/st-6"
+    },
+    {
+     "tekst": "Centrala Poreske uprave određuje i dodeljuje PIB, po službenoj dužnosti, na osnovu prijave za registraciju iz stava 1. ovog člana koju podnosi nadležna organizaciona jedinica Poreske uprave na osnovu raspoloživih podataka, odnosno faktičkih okolnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-5/st-7"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podatke o promenama registrovanim nakon registracije osnivanja privrednih subjekata u registar Agencije, u smislu propisa o registraciji privrednih subjekata, kao i podatke o brisanju privrednih subjekata iz registra Agencije, Agencija dostavlja Poreskoj upravi u elektronskoj ili pisanoj formi, najkasnije u roku od 48 časova od registracije.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6/st-1"
+    },
+    {
+     "tekst": "Promene podataka koje nisu predmet registracije u Agenciji poreski obveznik je dužan da prijavi Poreskoj upravi u roku od pet radnih dana od dana nastanka promene.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6/st-2"
+    },
+    {
+     "tekst": "Poreski obveznici, za čiju registraciju nije nadležna Agencija, imaju obavezu da, o pokretanju postupka brisanja, odnosno o registraciji brisanja iz nadležnog registra, podnesu prijavu Poreskoj upravi.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6/st-3"
+    },
+    {
+     "tekst": "Prijavu brisanja poreskog obveznika iz stava 3. ovog člana Poreskoj upravi podnosi i nadležna organizaciona jedinica Poreske uprave, kao i stalne poslovne jedinice nerezidentnog pravnog lica.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6/st-4"
+    },
+    {
+     "tekst": "Nastale promene obveznik podnosi na Obrascu PPR-1 – Prijava za promenu – dopunu podataka o registraciji pravnog lica i poslovnih jedinica, Obrascu PPR-2 – Prijava za promenu – dopunu podataka o registraciji preduzetnika i Obrascu PPR-3 – Prijava za promenu – dopunu podataka o registraciji fizičkog lica nerezidenta.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6/st-5"
+    },
+    {
+     "tekst": "U slučajevima iz st. 3, 4. i 5. ovog člana, Centrala Poreske uprave dužna je da, u roku od pet radnih dana od dana prijema podataka ili prijave, izda potvrdu o odjavi registracije na Obrascu PO – Potvrda o odjavi registracije iz jedinstvenog registra poreskih obveznika i istu evidentira u jedinstvenom registru poreskih obveznika.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6/st-6"
+    },
+    {
+     "tekst": "Prijavu iz stava 5. ovog člana podnosi i:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6/st-7/t-1",
+       "tekst": "1) poreski obveznik nad kojim je otvoren postupak stečaja/likvidacije za čiju registraciju nije nadležna Agencija;"
+      },
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6/st-7/t-2",
+       "tekst": "2) nadležna organizaciona jedinica Poreske uprave u slučaju brisanja pravnog lica i radnje preduzetnika, kao i stalne poslovne jedinice nerezidentnog pravnog lica iz odgovarajućeg registra od strane organa nadležnog za vođenje registra."
+      }
+     ],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6/st-7"
+    },
+    {
+     "tekst": "Potvrda iz stava 6. ovog člana dostavlja se nadležnoj organizacionoj jedinici Poreske uprave, u roku od dva radna dana od dana izdavanja, koja je dužna da kopiju potvrde dostavi nosiocu platnog prometa kod kojeg obveznik ima otvorene račune.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6/st-8"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Dokaz o izvršenoj registraciji",
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po izvršenoj registraciji Poreska uprava izdaje poreskom obvezniku potvrdu o dodeljenom PIB-u i izvršenoj registraciji na Obrascu REG – Potvrda o izvršenoj registraciji, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-7/st-1"
+    },
+    {
+     "tekst": "Ako Poreska uprava dodeli PIB poreskom obvezniku i izvrši registraciju na osnovu prijave poreskog obveznika, dužna je da izda potvrdu iz stava 1. ovog člana odmah .",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-7/st-2"
+    },
+    {
+     "tekst": "Potvrda iz stava 1. ovog člana dostavlja se poreskom obvezniku, preko nadležne organizacione jedinice Poreske uprave, o čemu se vodi posebna evidencija.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-7/st-3"
+    },
+    {
+     "tekst": "Ako Poreska uprava dodeli PIB poreskom obvezniku i izvrši registraciju po službenoj dužnosti, obaveštava poreskog obveznika, preko nadležne organizacione jedinice Poreske uprave, o dodeli PIB-a, a potvrdu o izvršenoj registraciji izdaje posle podnošenja prijave iz člana 5. stav 1. ovog pravilnika od strane poreskog obveznika.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-7/st-4"
+    },
+    {
+     "tekst": "Poreskom obvezniku izdaje se duplikat potvrde iz stava 1. ovog člana, na njegov pismeni i obrazloženi zahtev, u roku iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-7/st-5"
+    },
+    {
+     "tekst": "Centrala Poreske uprave vodi evidenciju o izdatim duplikatima potvrda iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-7/st-6"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Sadržaj i način vođenja jedinstvenog registra poreskih obveznika",
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Centrala Poreske uprave vodi u elektronskoj formi jedinstveni registar poreskih obveznika kojima je dodeljen i određen PIB i izdata potvrda o izvršenoj registraciji (u daljem tekstu: Registar).",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-8/st-1"
+    },
+    {
+     "tekst": "Registar sadrži naročito: naziv, odnosno ime i prezime poreskog obveznika; podatke o sedištu, odnosno prebivalištu poreskog obveznika; PIB; matični broj i pretežnu šifru delatnosti poreskog obveznika.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-8/st-2"
+    },
+    {
+     "tekst": "Registar vode ovlašćena lica u Centrali Poreske uprave, koja određuje direktor Poreske uprave.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-8/st-3"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Registar mora biti ažuran.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-9/st-1"
+    },
+    {
+     "tekst": "Ažuriranje Registra vrše ovlašćena lica iz člana 8. stav 3. ovog pravilnika, na osnovu podataka iz prijava iz člana 6. ovog pravilnika, kao i podataka iz službenih evidencija.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-9/st-2"
+    },
+    {
+     "tekst": "Ažuriranje Registra vrši se odmah, a najkasnije u roku od pet radnih dana od dana prijema prijave iz člana 6. ovog pravilnika ili od dana pribavljanja podataka po službenoj dužnosti, odnosno u poreskom postupku.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-9/st-3"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pravo pristupa Registru imaju službena lica Poreske uprave koja učestvuju u poreskom postupku.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": "Drugi akti u koje se unosi PIB",
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pored akata i dokumenata propisanih u članu 26. stav 12. Zakona, PIB se obavezno unosi u:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-11/st-1/t-1",
+       "tekst": "1) jedinstvenu carinsku ispravu (JCI) i Evidencionu jedinstvenu carinsku ispravu;"
+      },
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-11/st-1/t-2",
+       "tekst": "2) propisanu poresku prijavu;"
+      },
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-11/st-1/t-3",
+       "tekst": "3) Brisana je (vidi član 6. Pravilnika – 32/2009-35)"
+      },
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-11/st-1/t-4",
+       "tekst": "4) fakturu;"
+      },
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-11/st-1/t-5",
+       "tekst": "5) fiskalni isečak;"
+      },
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-11/st-1/t-6",
+       "tekst": "6) svaki instrument platnog prometa kojim se nosiocu platnog prometa nalaže da obavi bilo koju transakciju u platnom prometu;"
+      },
+      {
+       "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-11/st-1/t-7",
+       "tekst": "7) evidenciju prodavca o prodatoj robi kupcima sa teritorije AP Kosovo i Metohija i evidenciju kupaca o kupljenim proizvodima sa teritorije AP Kosovo i Metohija, propisane Uputstvom o načinu sprovođenja postupka izdavanja i overe poreskih izjava, kao i o načinu praćenja i kontrole prometa robe sa AP Kosovo i Metohija („Službeni glasnik RS”, broj 54/2001)."
+      }
+     ],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-11/st-1"
+    },
+    {
+     "tekst": "U akte iz stava 1. tačka 4). ovog člana unose se PIB kupca i PIB prodavca.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-11/st-2"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poreska uprava, po službenoj dužnosti, podatke o dodeljenim PIB-ovima dostavlja u elektronskoj formi organu nadležnom za upis u odgovarajući javni registar.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-12/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": "Postupak, sadržaj i način dostavljanja obaveštenja od značaja za utvrđivanje poreza",
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ nadležan za upis u odgovarajući javni registar, izuzev Agencije, dužan je da Centrali Poreske uprave, po izvršenom upisu u registar subjekta upisa, promena upisa ili brisanja subjekta upisa iz registra, dostavi obaveštenje na Obrascu OPR-1 – Obaveštenje od značaja za utvrđivanje javnih prihoda za pravna lica, Obrascu OPR-2 – Obaveštenje od značaja za utvrđivanje javnih prihoda za preduzetnika i Obrascu OPR-3 – Obaveštenje od značaja za utvrđivanje javnih prihoda za fizičko lice nerezidenta, koji su odštampani uz ovaj pravilnik i čine njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-13/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organ nadležan za upis u odgovarajući javni registar, izuzev Agencije, u smislu ovog pravilnika, jeste nadležni sud, državni organ, nadležna jedinica lokalne samouprave, profesionalna komora, udruženje i savez, kao i svaki drugi organ i organizacija kojima su zakonom povereni poslovi vođenja javnog registra.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-14/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Podaci koji se, u skladu sa odredbama ovog pravilnika, dostavljaju Poreskoj upravi mogu se dostaviti i u elektronskoj formi.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-15/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": "Prelazne i završne odredbe",
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Organi iz člana 14. ovog pravilnika dužni su da, u skladu sa članom 13. ovog pravilnika, dostave Poreskoj upravi podatke sa stanjem na dan početka primene ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-16/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Poreskim obveznicima kojima je, do dana početka primene ovog pravilnika, Republička uprava javnih prihoda, odnosno Poreska uprava odredila PIB i izdala potvrdu o izvršenoj registraciji na osnovu akata direktora Republičke uprave javnih prihoda donetih na osnovu ovlašćenja iz člana 7. Zakona o kontroli, utvrđivanju i naplati javnih prihoda („Službeni glasnik RS”, br. 76/91, 20/93, 37/93, 39/93, 53/93, 67/93, 45/94, 52/96, 42/98, 33/99, 52/2000 i 34/2001), odnosno akata direktora Poreske uprave donetih u skladu sa Zakonom, ne određuje se novi PIB i ne izdaje se nova potvrda o izvršenoj registraciji.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-17/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": "**Službeni glasnik RS, broj 48/2010",
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. jula 2003. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-18/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/cl-18"
+  },
+  {
+   "broj": "2",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmeni i dopuni pravilnika o poreskom identifikacionom broju",
+    "sluzbeni_glasnik": [
+     "68/2003"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Odredba člana 11. stav 1. tačka 6) Pravilnika o poreskom identifikacionom broju („Službeni glasnik RS”, broj 57/2003) primenjuje se od 1. januara 2004. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-68-2003/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-68-2003/cl-2"
+  },
+  {
+   "broj": "3",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmeni i dopuni pravilnika o poreskom identifikacionom broju",
+    "sluzbeni_glasnik": [
+     "68/2003"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-68-2003/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-68-2003/cl-3"
+  },
+  {
+   "broj": "10",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama i dopunama Pravilnika o poreskom identifikacionom broju",
+    "sluzbeni_glasnik": [
+     "32/2009"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Postupci registracije poreskih obveznika započeti do dana stupanja na snagu ovog pravilnika, okončaće se po propisima po kojima su i započeti.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-10/st-1"
+    },
+    {
+     "tekst": "Poreska uprava će na osnovu preuzetih podataka od organa nadležnih za upis u odgovarajući javni registar odmah, a najkasnije u roku od tri dana od dana stupanja na snagu ovog pravilnika, uskladiti jedinstveni registar poreskih obveznika.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-10/st-2"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-10"
+  },
+  {
+   "broj": "11",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmenama i dopunama Pravilnika o poreskom identifikacionom broju",
+    "sluzbeni_glasnik": [
+     "32/2009"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-1"
+    },
+    {
+     "tekst": "Prilozi",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-2"
+    },
+    {
+     "tekst": "Obrazac PR-1 - Prijava za registraciju pravnog lica i poslovnih jedinica",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-3"
+    },
+    {
+     "tekst": "Obrazac PR-2 - Prijava za registraciju preduzetnika",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-4"
+    },
+    {
+     "tekst": "Obrazac PR-3 - Prijava za registraciju fizičkog lica nerecezenta",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-5"
+    },
+    {
+     "tekst": "Obrazac PPR-1 - Prijava za pomenu - dopunu podataka o registraciji pravnog lica i poslovnih jedinica",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-6"
+    },
+    {
+     "tekst": "Obrazac PPR-2 - Prijava za pomenu - dopunu podataka o registraciji preduzetnika",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-7"
+    },
+    {
+     "tekst": "Obrazac PPR-3 - Prijava za pomenu - dopunu podataka o registraciji fizičkog lica preduzetnika",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-8"
+    },
+    {
+     "tekst": "Obrazac OPR-1 - Obaveštenje od značaja za utvrđivanje javnih prihoda za pravna lica",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-9"
+    },
+    {
+     "tekst": "Obrazac OPR-2 - Obaveštenje od značaja za utvrđivanje javnih prihoda za preduzetnike",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-10"
+    },
+    {
+     "tekst": "Obrazac OPR-3 - Obaveštenje od značaja za utvrđivanje javnih prihoda za fizičko lice nerecezenta",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-11"
+    },
+    {
+     "tekst": "Obrazac PER - Potvrda o izvršenoj registraciji",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-12"
+    },
+    {
+     "tekst": "Obrazac PO - Potvrda o odjavi registracije iz jedinstvenog registra poreskih obveznika",
+     "tacke": [],
+     "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11/st-13"
+    }
+   ],
+   "id": "pravilnik-o-poreskom-identifikacionom-broju/izm-32-2009/cl-11"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "2",
+   "tekst": "**Službeni glasnik RS, broj 48/2010"
+  },
+  {
+   "posle_clana": "10",
+   "tekst": "Brisani su st. 2. i 3. (vidi član 1. Pravilnika – 68/2003-2)."
+  },
+  {
+   "posle_clana": "11",
+   "tekst": "**Službeni glasnik RS, broj 48/2010"
+  },
+  {
+   "posle_clana": "11",
+   "tekst": "NAPOMENA IZDAVAČA: Danom početka primene Zakona o izmenama i dopunama Zakona o privrednim društvima („Službeni glasnik RS“, broj 44/2018), odnosno 1. oktobra 2018. godine prestaju da važe odredbe ovog pravilnika, u obrascima, u delu u kom se ustanovljava obaveza upotrebe pečata u poslovanju društava i preduzetnika (vidi član 160. Zakona - 44/2018-27)."
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "18",
+   "tekst": [
+    "Broj 110-00-133",
+    "U Beogradu, 28. maja 2003. godine",
+    "Ministar,",
+    "Božidar Đelić, s.r."
+   ]
+  }
+ ]
+}

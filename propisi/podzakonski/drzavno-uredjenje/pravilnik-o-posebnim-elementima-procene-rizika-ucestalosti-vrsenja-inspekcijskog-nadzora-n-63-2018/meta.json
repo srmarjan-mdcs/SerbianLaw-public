@@ -1,0 +1,69 @@
+{
+  "id": "pravilnik-o-posebnim-elementima-procene-rizika-ucestalosti-vrsenja-inspekcijskog-nadzora-n-63-2018",
+  "naziv": "Pravilnik o posebnim elementima procene rizika, učestalosti vršenja inspekcijskog nadzora na osnovu procene rizika i posebnim elementima plana inspekcijskog nadzora u oblasti obrazovanja i vaspitanja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-inspekcijskom-nadzoru",
+      "clanovi": [
+        "9",
+        "10"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.2 Upravna inspekcija i inspekcijski nadzor"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-08-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/119a0a0e-4f26-4095-8bc3-cf07bbcebd89",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/119a0a0e-4f26-4095-8bc3-cf07bbcebd89?lawActId=426534",
+    "pis_guid": "119a0a0e-4f26-4095-8bc3-cf07bbcebd89",
+    "pis_id": 426534,
+    "verzija_guid": "4BBE2A95-975B-493A-A4F4-A1392A833C79",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/63/9",
+    "glasnici_u_pis": [
+      "63/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fcce0dbc6f9f633216cf5424affa2799dea02207d863ee0d8d04823fb2ccb3e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

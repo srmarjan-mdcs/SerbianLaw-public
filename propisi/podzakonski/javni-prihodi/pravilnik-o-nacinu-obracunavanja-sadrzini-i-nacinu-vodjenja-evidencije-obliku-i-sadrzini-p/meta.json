@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-nacinu-obracunavanja-sadrzini-i-nacinu-vodjenja-evidencije-obliku-i-sadrzini-p",
+  "naziv": "Pravilnik o načinu obračunavanja, sadržini i načinu vođenja evidencije, obliku i sadržini poreske prijave poreza na premije neživotnih osiguranja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-premije-nezivotnih-osiguranja",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/37b00cdf-2838-4b3b-81a8-c0ab7c68bcec",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/37b00cdf-2838-4b3b-81a8-c0ab7c68bcec?lawActId=392646",
+    "pis_guid": "37b00cdf-2838-4b3b-81a8-c0ab7c68bcec",
+    "pis_id": 392646,
+    "verzija_guid": "BD95781F-5873-4902-8FBB-0AA6CF900A19",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/14/2",
+    "glasnici_u_pis": [
+      "14/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "745d8427cd2a9a8e623eb793c9b58610f74f60bf956472ca3ec60d380e8be58f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

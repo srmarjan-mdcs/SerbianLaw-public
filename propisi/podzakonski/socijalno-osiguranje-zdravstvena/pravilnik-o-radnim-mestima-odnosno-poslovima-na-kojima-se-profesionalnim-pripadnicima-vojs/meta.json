@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-radnim-mestima-odnosno-poslovima-na-kojima-se-profesionalnim-pripadnicima-vojs",
+  "naziv": "Pravilnik o radnim mestima, odnosno poslovima na kojima se profesionalnim pripadnicima Vojske Srbije staž osiguranja računa sa uvećanim trajanjem",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "55",
+        "56"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-02-13"
+    },
+    {
+      "broj": "14/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-02-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/208c9a82-27e4-44c0-9b31-9fc731d525cc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/208c9a82-27e4-44c0-9b31-9fc731d525cc?lawActId=421816",
+    "pis_guid": "208c9a82-27e4-44c0-9b31-9fc731d525cc",
+    "pis_id": 421816,
+    "verzija_guid": "51DCED40-FECA-46CB-9500-CBA0B0E92B96",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/18/1",
+    "glasnici_u_pis": [
+      "18/2015",
+      "14/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c09b7a5e749e2bd39120cc2f4bada5f60b470f81335d1850aa1ac2b09f1ad10e",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

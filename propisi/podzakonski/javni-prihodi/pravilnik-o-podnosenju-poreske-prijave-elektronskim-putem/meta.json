@@ -1,0 +1,88 @@
+{
+  "id": "pravilnik-o-podnosenju-poreske-prijave-elektronskim-putem",
+  "naziv": "Pravilnik o podnošenju poreske prijave elektronskim putem",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "113/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-20"
+    },
+    {
+      "broj": "104/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-28"
+    },
+    {
+      "broj": "99/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-10-22"
+    },
+    {
+      "broj": "30/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-03-27"
+    },
+    {
+      "broj": "95/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "95/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a644b8c1-186b-4cb3-900f-7c61a73a2064",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a644b8c1-186b-4cb3-900f-7c61a73a2064?lawActId=440681",
+    "pis_guid": "a644b8c1-186b-4cb3-900f-7c61a73a2064",
+    "pis_id": 440681,
+    "verzija_guid": "f10f3aca-b8f7-447b-a46f-7879b7936a38",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/113/2",
+    "glasnici_u_pis": [
+      "113/2013",
+      "104/2018",
+      "99/2021",
+      "30/2026",
+      "95/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c938c79c8a84064f10f2b135ab8e790a67d6b2b5f8d8fba6b1573b707e140fcf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

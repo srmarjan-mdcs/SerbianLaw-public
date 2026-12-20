@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-utvrdjivanja-vrednosti-likvidacionog-ostatka-za-potrebe-odre",
+  "naziv": "Pravilnik o načinu i postupku utvrđivanja vrednosti likvidacionog ostatka za potrebe određivanja iznosa dividende koju ostvaruju članovi privrednog društva u likvidaciji",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i privrede",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dobit-pravnih-lica",
+      "clanovi": [
+        "35"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "122/2012",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2012-12-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "122/2012",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9bc078f6-29ff-4038-b223-3f103de2fa82",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9bc078f6-29ff-4038-b223-3f103de2fa82?lawActId=418664",
+    "pis_guid": "9bc078f6-29ff-4038-b223-3f103de2fa82",
+    "pis_id": 418664,
+    "verzija_guid": "15DBA6A5-7E85-46FF-8B12-F5BBB617E5B0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2012/122/5",
+    "glasnici_u_pis": [
+      "122/2012"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e9f1df51b0b167bc38c529ceb7bb5751494ddca30f1b173e65db62fc19cc37e1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

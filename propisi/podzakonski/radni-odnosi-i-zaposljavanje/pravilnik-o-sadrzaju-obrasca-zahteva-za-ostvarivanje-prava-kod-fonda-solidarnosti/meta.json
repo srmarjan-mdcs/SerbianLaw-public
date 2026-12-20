@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-sadrzaju-obrasca-zahteva-za-ostvarivanje-prava-kod-fonda-solidarnosti",
+  "naziv": "Pravilnik o sadržaju obrasca zahteva za ostvarivanje prava kod fonda solidarnosti",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "140"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2005",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2005-04-08"
+    },
+    {
+      "broj": "78/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-11-01"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7c5ea8b1-ea49-458a-aee2-975482f6a22d",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7c5ea8b1-ea49-458a-aee2-975482f6a22d?lawActId=429254",
+    "pis_guid": "7c5ea8b1-ea49-458a-aee2-975482f6a22d",
+    "pis_id": 429254,
+    "verzija_guid": "34ECBF57-568D-49FB-BB98-9611C69F3CC1",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2005/31/3",
+    "glasnici_u_pis": [
+      "31/2005",
+      "78/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ad2ceaff8d6e93a20beb0385417b1d99d02cbe5ee526b39614eb92101b95bc07",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

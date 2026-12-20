@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-sadrzini-prijave-za-upis-u-registar-isplatilaca-prihoda-po-osnovu-estradnih-pr",
+  "naziv": "Pravilnik o sadržini prijave za upis u Registar isplatilaca prihoda po osnovu estradnih programa zabavne i narodne muzike i drugih zabavnih programa i sadržini obaveštenja o zaključenim ugovorima o izvođenju tih programa",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dohodak-gradjana",
+      "clanovi": [
+        "108a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "139/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-30"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fafe2202-1b5b-4a5b-999d-fe5089777038",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fafe2202-1b5b-4a5b-999d-fe5089777038?lawActId=427157",
+    "pis_guid": "fafe2202-1b5b-4a5b-999d-fe5089777038",
+    "pis_id": 427157,
+    "verzija_guid": "54DFFE52-39E1-461C-A996-E7A2229CABE6",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2004/139/4",
+    "glasnici_u_pis": [
+      "139/2004",
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e02461ec660cea82e4f690df4e4f8a638a94d9d7f66805efcbcbb7688b8375fc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

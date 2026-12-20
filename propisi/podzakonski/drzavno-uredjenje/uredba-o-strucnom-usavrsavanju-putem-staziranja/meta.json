@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-strucnom-usavrsavanju-putem-staziranja",
+  "naziv": "Uredba o stručnom usavršavanju putem stažiranja",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "97l"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-03-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "15/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/92d54f5f-656e-408e-9e4c-a2172a672ea3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/92d54f5f-656e-408e-9e4c-a2172a672ea3?lawActId=427961",
+    "pis_guid": "92d54f5f-656e-408e-9e4c-a2172a672ea3",
+    "pis_id": 427961,
+    "verzija_guid": "0859A39A-9AA3-4B5A-96AA-72B31CDBDB12",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2019/15/4",
+    "glasnici_u_pis": [
+      "15/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "75d98a2cf65177792fb4abe69ebe97d770d99682c465cccde2e0ad9c5dfb76ec",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

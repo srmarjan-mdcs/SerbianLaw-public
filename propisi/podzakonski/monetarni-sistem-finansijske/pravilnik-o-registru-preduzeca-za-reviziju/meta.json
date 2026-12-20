@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-registru-preduzeca-za-reviziju",
+  "naziv": "Pravilnik o Registru preduzeća za reviziju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "25/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-04-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "25/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ca7e5bb5-6d8c-4dd1-a909-31573239fa8c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ca7e5bb5-6d8c-4dd1-a909-31573239fa8c?lawActId=385832",
+    "pis_guid": "ca7e5bb5-6d8c-4dd1-a909-31573239fa8c",
+    "pis_id": 385832,
+    "verzija_guid": "58841DA1-38F4-4E1C-9266-7D518E82B538",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/25/1",
+    "glasnici_u_pis": [
+      "25/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a4574bc97839bbdc9bba37a731c44590cff403e1c3f659ee477828b5e075714d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

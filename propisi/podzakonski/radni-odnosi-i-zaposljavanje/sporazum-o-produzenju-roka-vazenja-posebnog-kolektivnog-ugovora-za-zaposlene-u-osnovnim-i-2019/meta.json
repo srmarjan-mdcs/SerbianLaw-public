@@ -1,0 +1,68 @@
+{
+  "id": "sporazum-o-produzenju-roka-vazenja-posebnog-kolektivnog-ugovora-za-zaposlene-u-osnovnim-i-2019",
+  "naziv": "Sporazum o produženju roka važenja Posebnog kolektivnog ugovora za zaposlene u osnovnim i srednjim školama i domovima učenika",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "263"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-02-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "8/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/68cbd2e9-6be8-486a-a37e-494d9ba09c8e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/68cbd2e9-6be8-486a-a37e-494d9ba09c8e?lawActId=427812",
+    "pis_guid": "68cbd2e9-6be8-486a-a37e-494d9ba09c8e",
+    "pis_id": 427812,
+    "verzija_guid": "1C20AAAC-6CBB-4595-8E84-89430C5DC9B1",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/sporazum/2019/8/1",
+    "glasnici_u_pis": [
+      "8/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fc3b22940b0e5e4dafd9ed48cbd2e814ccf371d58ddce3b8f5e1756842f27d4c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

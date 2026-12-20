@@ -1,0 +1,77 @@
+{
+  "id": "pravilnik-o-zajednickim-kriterijumima-za-organizovanje-i-standardima-i-metodoloskim-uputst",
+  "naziv": "Pravilnik o zajedničkim kriterijumima za organizovanje i standardima i metodološkim uputstvima za postupanje i izveštavanje interne revizije u javnom sektoru",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "82"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "99/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    },
+    {
+      "broj": "106/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-05"
+    },
+    {
+      "broj": "84/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "84/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/298f09a4-6425-4411-af98-ff4889d91a9b",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/298f09a4-6425-4411-af98-ff4889d91a9b?lawActId=436121",
+    "pis_guid": "298f09a4-6425-4411-af98-ff4889d91a9b",
+    "pis_id": 436121,
+    "verzija_guid": "14CB83F5-7A6C-4CDA-ABD1-38CB3E57A533",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/99/2",
+    "glasnici_u_pis": [
+      "99/2011",
+      "106/2013",
+      "84/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "8cd8509fc790394059982f02511169bb506c5d3ceb96dc99f467acd450993ddb",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[99/2011].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

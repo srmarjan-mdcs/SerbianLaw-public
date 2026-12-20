@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-merama-za-bezbedan-i-zdrav-rad-zaposlene-zene-za-vreme-trudnoce-porodilje-i-za",
+  "naziv": "Pravilnik o merama za bezbedan i zdrav rad zaposlene žene za vreme trudnoće, porodilje i zaposlene koja doji dete",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
+      "clanovi": [
+        "6"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "102/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-20"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "102/2016",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/65df3cdb-e94c-424d-9bbc-4e1cbb373504",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/65df3cdb-e94c-424d-9bbc-4e1cbb373504?lawActId=419491",
+    "pis_guid": "65df3cdb-e94c-424d-9bbc-4e1cbb373504",
+    "pis_id": 419491,
+    "verzija_guid": "B8209077-F417-46D4-986D-8E7E94615CAE",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/102/3",
+    "glasnici_u_pis": [
+      "102/2016"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dc9addbf4a127630cde6b5862951919ba3cc76704b4acfd1ed3d5777161d263f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "poseban-kolektivni-ugovor-za-zaposlene-u-ustanovama-predskolskog-vaspitanja-i-obrazovanja",
+  "naziv": "Poseban kolektivni ugovor za zaposlene u ustanovama predškolskog vaspitanja i obrazovanja čiji je osnivač Republika Srbija, autonomna pokrajina i jedinica lokalne samouprave",
+  "vrsta": "poseban",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "246"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-07-07"
+    },
+    {
+      "broj": "6/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-01-27"
+    },
+    {
+      "broj": "88/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-19"
+    },
+    {
+      "broj": "101/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "101/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b8966b0e-7f53-492b-b324-90d808af90f1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b8966b0e-7f53-492b-b324-90d808af90f1?lawActId=440742",
+    "pis_guid": "b8966b0e-7f53-492b-b324-90d808af90f1",
+    "pis_id": 440742,
+    "verzija_guid": "78f2559a-ee4a-43b1-9a19-6ff3aaaf0e16",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/kolektivniugovor/2020/97/2",
+    "glasnici_u_pis": [
+      "97/2020",
+      "6/2023",
+      "88/2023",
+      "101/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a22f31f4e3a1d8a3fd952abc13253a90d8284633ccaa6404d04d504d7dad102d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "sporazum-o-produzenju-roka-vazenja-posebnog-kolektivnog-ugovora-za-visoko-obrazovanje-2020",
+  "naziv": "Sporazum o produženju roka važenja Posebnog kolektivnog ugovora za visoko obrazovanje",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "263"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "152/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-12-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "152/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/de49cc5a-addd-4faa-84b0-4711e3a99871",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/de49cc5a-addd-4faa-84b0-4711e3a99871?lawActId=431309",
+    "pis_guid": "de49cc5a-addd-4faa-84b0-4711e3a99871",
+    "pis_id": 431309,
+    "verzija_guid": "0D821110-1086-49E3-8A45-F4C122103EB6",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/sporazum/2020/152/1",
+    "glasnici_u_pis": [
+      "152/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0e0abc1567f1cc58a2f534d7c46a8e18865bed95c674ea632b0b6c673828d7ad",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "kratak_tekst",
+      "opis": "izvorni tekst ima 978 znakova"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

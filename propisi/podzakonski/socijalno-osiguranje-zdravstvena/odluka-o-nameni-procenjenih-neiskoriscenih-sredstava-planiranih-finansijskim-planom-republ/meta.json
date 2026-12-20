@@ -1,0 +1,87 @@
+{
+  "id": "odluka-o-nameni-procenjenih-neiskoriscenih-sredstava-planiranih-finansijskim-planom-republ",
+  "naziv": "Odluka o nameni procenjenih neiskorišćenih sredstava planiranih Finansijskim planom Republičkog fonda za penzijsko i invalidsko osiguranje za 2026. godinu za društveni standard korisnika penzija za finansiranje međugeneracijske solidarnosti i društvene inkluzije korisnika penzija",
+  "vrsta": "odluka",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "160",
+        "171"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Republičkog fonda za penzijsko i invalidsko osiguranje",
+      "pis_id": 432181,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Pravilnik o društvenom standardu korisnika penzija Republičkog fonda za penzijsko i invalidsko osiguranje",
+      "pis_id": 439381,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "82/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-09-04"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "82/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ca63ae95-b0f0-433a-bcc5-b8f9b4a0bfa8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ca63ae95-b0f0-433a-bcc5-b8f9b4a0bfa8?lawActId=440599",
+    "pis_guid": "ca63ae95-b0f0-433a-bcc5-b8f9b4a0bfa8",
+    "pis_id": 440599,
+    "verzija_guid": "47c487bc-5004-4fc0-8d91-2245be296cd2",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2026/82/4",
+    "glasnici_u_pis": [
+      "82/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "edeffa7e3f62568ad869ca5ec94e02652943df63629ba1014fab6b4dbb87c0ce",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

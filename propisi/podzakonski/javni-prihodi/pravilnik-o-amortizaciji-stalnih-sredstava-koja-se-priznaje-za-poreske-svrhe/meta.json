@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-amortizaciji-stalnih-sredstava-koja-se-priznaje-za-poreske-svrhe",
+  "naziv": "Pravilnik o amortizaciji stalnih sredstava koja se priznaje za poreske svrhe",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dobit-pravnih-lica",
+      "clanovi": [
+        "10b"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "93/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "93/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/dfcc3803-f221-49df-83ff-75936485dacf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/dfcc3803-f221-49df-83ff-75936485dacf?lawActId=429553",
+    "pis_guid": "dfcc3803-f221-49df-83ff-75936485dacf",
+    "pis_id": 429553,
+    "verzija_guid": "5C20DED4-52CF-4B47-B881-13CC222B5342",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/93/2",
+    "glasnici_u_pis": [
+      "93/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "345227842f241821b8ac2091a0aa05d15789a2cc66eefa9566fad7d255a762a6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

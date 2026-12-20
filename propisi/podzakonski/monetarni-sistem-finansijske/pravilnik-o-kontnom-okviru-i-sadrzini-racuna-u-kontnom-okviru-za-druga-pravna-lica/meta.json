@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-kontnom-okviru-i-sadrzini-racuna-u-kontnom-okviru-za-druga-pravna-lica",
+  "naziv": "Pravilnik o Kontnom okviru i sadržini računa u Kontnom okviru za druga pravna lica",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "14"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cda25f47-9028-44c3-b3ae-3c0184a1f6e8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cda25f47-9028-44c3-b3ae-3c0184a1f6e8?lawActId=430592",
+    "pis_guid": "cda25f47-9028-44c3-b3ae-3c0184a1f6e8",
+    "pis_id": 430592,
+    "verzija_guid": "440E099B-8E84-4884-9985-E0D36A45E1DD",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/89/2",
+    "glasnici_u_pis": [
+      "89/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b3ed850b3f868efe2372bb102efe9aff8bd45906a1e08fd98a64831faff99f2c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

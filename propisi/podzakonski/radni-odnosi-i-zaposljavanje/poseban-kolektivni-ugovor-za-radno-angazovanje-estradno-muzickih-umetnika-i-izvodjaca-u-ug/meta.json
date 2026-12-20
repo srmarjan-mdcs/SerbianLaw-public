@@ -1,0 +1,73 @@
+{
+  "id": "poseban-kolektivni-ugovor-za-radno-angazovanje-estradno-muzickih-umetnika-i-izvodjaca-u-ug",
+  "naziv": "Poseban kolektivni ugovor za radno angažovanje estradno-muzičkih umetnika i izvođača u ugostiteljstvu",
+  "vrsta": "poseban",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "246"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "119/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "119/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/07de539b-fa7c-4cb7-9800-903e4f7e0c0e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/07de539b-fa7c-4cb7-9800-903e4f7e0c0e?lawActId=436712",
+    "pis_guid": "07de539b-fa7c-4cb7-9800-903e4f7e0c0e",
+    "pis_id": 436712,
+    "verzija_guid": "2DD7A5D4-8E78-404D-B9BA-E45BCD5B7C0B",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/kolektivniugovor/2023/119/1",
+    "glasnici_u_pis": [
+      "119/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "965d1e96d4d26532bc932057023a37a9b9856c429341668dd892c45221d327e8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[119/2023].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

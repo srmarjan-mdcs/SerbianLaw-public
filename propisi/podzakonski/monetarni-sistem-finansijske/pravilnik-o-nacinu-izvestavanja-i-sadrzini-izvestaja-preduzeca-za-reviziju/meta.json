@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-izvestavanja-i-sadrzini-izvestaja-preduzeca-za-reviziju",
+  "naziv": "Pravilnik o načinu izveštavanja i sadržini izveštaja preduzeća za reviziju",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "47a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "20/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-03-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "20/2010",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3dbc6b0a-0b76-401f-8b54-db7d43397511",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/3dbc6b0a-0b76-401f-8b54-db7d43397511?lawActId=385833",
+    "pis_guid": "3dbc6b0a-0b76-401f-8b54-db7d43397511",
+    "pis_id": 385833,
+    "verzija_guid": "5A04B066-4BC8-464E-9712-7EA5A89DB8C4",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/20/1",
+    "glasnici_u_pis": [
+      "20/2010"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6a96c618addc6156e19ef462f3395b09157c359abc3a3a84f28d454f75f10af6",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

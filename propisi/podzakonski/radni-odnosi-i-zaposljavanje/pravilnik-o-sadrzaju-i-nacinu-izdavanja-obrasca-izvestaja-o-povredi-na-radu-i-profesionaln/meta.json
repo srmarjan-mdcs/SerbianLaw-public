@@ -1,0 +1,104 @@
+{
+  "id": "pravilnik-o-sadrzaju-i-nacinu-izdavanja-obrasca-izvestaja-o-povredi-na-radu-i-profesionaln",
+  "naziv": "Pravilnik o sadržaju i načinu izdavanja obrasca izveštaja o povredi na radu i profesionalnom oboljenju",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
+      "clanovi": [
+        "51"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o bezbednosti i zdravlju na radu",
+      "pis_id": 424563,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-08-29"
+    },
+    {
+      "broj": "84/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-10-02"
+    },
+    {
+      "broj": "4/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-01-22"
+    },
+    {
+      "broj": "106/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-12-31"
+    },
+    {
+      "broj": "14/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "14/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/704c6c8a-542c-4ac2-93eb-4d2898621aa2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/704c6c8a-542c-4ac2-93eb-4d2898621aa2?lawActId=427944",
+    "pis_guid": "704c6c8a-542c-4ac2-93eb-4d2898621aa2",
+    "pis_id": 427944,
+    "verzija_guid": "5F8306CE-E277-49F5-B09F-A08C69F453DE",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/72/9",
+    "glasnici_u_pis": [
+      "72/2006",
+      "84/2006",
+      "4/2016",
+      "106/2018",
+      "14/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "99b1f31d877597bb1dffd1dfdaa1c9110f51ad84dea38d43cf3932f726623470",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

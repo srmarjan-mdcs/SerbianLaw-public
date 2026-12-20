@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-preventivnim-merama-za-bezbedan-i-zdrav-rad-pri-izlaganju-karcinogenim-mutagen",
+  "naziv": "Pravilnik o preventivnim merama za bezbedan i zdrav rad pri izlaganju karcinogenim, mutagenim ili reproduktivno toksičnim materijama",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-10-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e8cd59b5-6594-4ca0-8631-dda91177a40a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e8cd59b5-6594-4ca0-8631-dda91177a40a?lawActId=439125",
+    "pis_guid": "e8cd59b5-6594-4ca0-8631-dda91177a40a",
+    "pis_id": 439125,
+    "verzija_guid": "05cc297d-01d7-4e44-a3fb-0a47a1c998e6",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/92/1",
+    "glasnici_u_pis": [
+      "92/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "89a0f3b0ab22ba44431d7e9729f1d75e909e0a7813bc1e22b1a8277331563f7d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-izgledu-znacke-i-odgovarajuce-vrste-odece-obuce-i-opreme-inspektora-rada",
+  "naziv": "Pravilnik o izgledu značke i odgovarajuće vrste odeće, obuće i opreme inspektora rada",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
+      "clanovi": [
+        "93"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "76/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-09-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "76/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/1ea8b768-9a96-4381-b1aa-77ae8a7a31f1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/1ea8b768-9a96-4381-b1aa-77ae8a7a31f1?lawActId=437565",
+    "pis_guid": "1ea8b768-9a96-4381-b1aa-77ae8a7a31f1",
+    "pis_id": 437565,
+    "verzija_guid": "e068270b-e778-4131-bdce-fbffa044e0b2",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2024/76/7",
+    "glasnici_u_pis": [
+      "76/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9e4985620154b3a4be893c45936ee189d2f2d973b3c9873a1f18d569978460f3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

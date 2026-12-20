@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-sadrzini-i-formi-obrazaca-finansijskih-izvestaja-i-sadrzini-i-formi-obrasca-st",
+  "naziv": "Pravilnik o sadržini i formi obrazaca finansijskih izveštaja i sadržini i formi obrasca Statističkog izveštaja za druga pravna lica",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "89/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "89/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d78dbf7e-dccb-4290-a2d7-780ae4b5c924",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d78dbf7e-dccb-4290-a2d7-780ae4b5c924?lawActId=430596",
+    "pis_guid": "d78dbf7e-dccb-4290-a2d7-780ae4b5c924",
+    "pis_id": 430596,
+    "verzija_guid": "45E28793-49AE-4439-B64C-3C50ED9ED1F9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/89/7",
+    "glasnici_u_pis": [
+      "89/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "998f5de2a2d93fb60ad09fe9d71dae324669b2a39e0ebe2b891754c54b2c8f36",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

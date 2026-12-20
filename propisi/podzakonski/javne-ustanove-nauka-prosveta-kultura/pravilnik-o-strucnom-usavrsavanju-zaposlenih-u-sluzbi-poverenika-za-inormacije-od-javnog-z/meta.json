@@ -1,0 +1,77 @@
+{
+  "id": "pravilnik-o-strucnom-usavrsavanju-zaposlenih-u-sluzbi-poverenika-za-inormacije-od-javnog-z",
+  "naziv": "Pravilnik o stručnom usavršavanju zaposlenih u Službi Poverenika za inormacije od javnog značaja",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-slobodnom-pristupu-informacijama-od-javnog-znacaja",
+      "clanovi": [
+        "34"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "96",
+        "97"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XV JAVNE USTANOVE, NAUKA, PROSVETA, KULTURA, INFORMISANjE I SPORT",
+    "9. Informisanje i oglašavanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-04-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a0810ff9-4704-464a-abcf-51ca91e99582",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a0810ff9-4704-464a-abcf-51ca91e99582?lawActId=388712",
+    "pis_guid": "a0810ff9-4704-464a-abcf-51ca91e99582",
+    "pis_id": 388712,
+    "verzija_guid": "8E8B9587-524C-4138-A8EE-9DEA22466F16",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2007/33/1",
+    "glasnici_u_pis": [
+      "33/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "728638bb414c897bd36357af4d8def5159f993dae278b25fec2f4fe793ab3516",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "pravilnik-o-preventivnim-merama-za-bezbedan-i-zdrav-rad-na-visini",
+  "naziv": "Pravilnik o preventivnim merama za bezbedan i zdrav rad na visini",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-01-17"
+    },
+    {
+      "broj": "38/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-04-25"
+    },
+    {
+      "broj": "118/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-26"
+    },
+    {
+      "broj": "57/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d7686f7-60fe-45e1-97fe-f3f794bab1ff",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d7686f7-60fe-45e1-97fe-f3f794bab1ff?lawActId=440281",
+    "pis_guid": "4d7686f7-60fe-45e1-97fe-f3f794bab1ff",
+    "pis_id": 440281,
+    "verzija_guid": "8904dc89-9bde-4251-8f62-70e0c544ee4f",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/5/1",
+    "glasnici_u_pis": [
+      "5/2025",
+      "38/2025",
+      "118/2025",
+      "57/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6720893b15b46caec6e54ceee71d8bc04e5ec3c2fc41ddb528168e3bebb42c38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

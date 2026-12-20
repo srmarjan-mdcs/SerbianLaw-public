@@ -1,0 +1,68 @@
+{
+  "id": "poseban-kolektivni-ugovor-za-javna-preduzeca-u-komunalnoj-delatnosti-grada-vranja",
+  "naziv": "Poseban kolektivni ugovor za javna preduzeća u komunalnoj delatnosti grada Vranja",
+  "vrsta": "poseban",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "246"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "65/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-08-02"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "65/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/67893721-075b-4ef1-9f01-2a2edfb1f601",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/67893721-075b-4ef1-9f01-2a2edfb1f601?lawActId=437470",
+    "pis_guid": "67893721-075b-4ef1-9f01-2a2edfb1f601",
+    "pis_id": 437470,
+    "verzija_guid": "d4a2e9fa-6580-4015-b960-c4667de0b8ce",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/kolektivniugovor/2024/65/1",
+    "glasnici_u_pis": [
+      "65/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a2e62c387bc2a7382634697ddbaade1e531121f20fc05cf5e5cafff0f275d457",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

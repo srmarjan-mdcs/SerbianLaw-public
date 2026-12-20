@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-referentnim-vrednostima-emisija-gasova-sa-efektom-staklene-baste-za-proizvodne",
+  "naziv": "Pravilnik o referentnim vrednostima emisija gasova sa efektom staklene bašte  za proizvodne procese, odnosno aktivnosti u vezi sa porezom na emisije gasova sa efektom staklene bašte",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar zaštite životne sredine",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-emisije-gasova-sa-efektom-staklene-baste",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-07-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "62/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7898e919-3b43-4da7-a6d1-e181f9374605",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7898e919-3b43-4da7-a6d1-e181f9374605?lawActId=440329",
+    "pis_guid": "7898e919-3b43-4da7-a6d1-e181f9374605",
+    "pis_id": 440329,
+    "verzija_guid": "a3da9960-d374-4919-a333-f8020925e1d7",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2026/62/1",
+    "glasnici_u_pis": [
+      "62/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "143c97ccaa2ebcc63dbf6c01f451e13ee9f1ec1361dbefdbf1eca1aebf7b28fc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

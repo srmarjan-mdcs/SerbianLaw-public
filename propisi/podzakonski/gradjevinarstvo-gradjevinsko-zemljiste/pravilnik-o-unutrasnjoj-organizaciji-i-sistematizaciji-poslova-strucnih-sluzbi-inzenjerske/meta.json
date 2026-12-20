@@ -1,0 +1,77 @@
+{
+  "id": "pravilnik-o-unutrasnjoj-organizaciji-i-sistematizaciji-poslova-strucnih-sluzbi-inzenjerske",
+  "naziv": "Pravilnik o unutrašnjoj organizaciji i sistematizaciji poslova stručnih službi Inženjerske komore Srbije",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Inženjerske komore Srbije",
+      "pis_id": 438687,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/44954268-266f-4458-bceb-f8ecd5144778",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/44954268-266f-4458-bceb-f8ecd5144778?lawActId=439588",
+    "pis_guid": "44954268-266f-4458-bceb-f8ecd5144778",
+    "pis_id": 439588,
+    "verzija_guid": "dfddcdea-b83c-4b4f-9f1f-abc9a3016ef9",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2025/120/2",
+    "glasnici_u_pis": [
+      "120/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "2fb4352509a304bc03bd112b8b3e530af786ca905100567a23fee3e69ef288c2",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

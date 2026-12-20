@@ -1,0 +1,101 @@
+{
+  "id": "pravilnik-o-popunjavanju-izvrsilackih-radnih-mesta-i-polozaja-u-administrativnoj-kancelari",
+  "naziv": "Pravilnik o popunjavanju izvršilačkih radnih mesta i položaja u Administrativnoj kancelariji Visokog saveta sudstva",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "61",
+        "75"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Odluka o organizaciji i radu Administrativne kancelarije Visokog saveta sudstva",
+      "pis_id": 408038,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Poslovnik o radu Visokog saveta sudstva",
+      "pis_id": 437155,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "III PRAVOSUĐE, KAZNENO ZAKONODAVSTVO I POSTUPCI",
+    "1. Sud"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-11-01"
+    },
+    {
+      "broj": "130/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-12-29"
+    },
+    {
+      "broj": "90/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-09-18"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/527eae92-a7f5-4e7f-b2b4-18a2596ce8b2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/527eae92-a7f5-4e7f-b2b4-18a2596ce8b2?lawActId=440642",
+    "pis_guid": "527eae92-a7f5-4e7f-b2b4-18a2596ce8b2",
+    "pis_id": 440642,
+    "verzija_guid": "903065f1-1275-4202-83c0-bb24514bba38",
+    "eli": "/eli/rep/sgrs/pravosudje/pravilnik/2019/78/1",
+    "glasnici_u_pis": [
+      "78/2019",
+      "130/2021",
+      "90/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "abea682784553bc815a48dea9e0c75f03f05de6fcbb46868a14b789f91bc7818",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

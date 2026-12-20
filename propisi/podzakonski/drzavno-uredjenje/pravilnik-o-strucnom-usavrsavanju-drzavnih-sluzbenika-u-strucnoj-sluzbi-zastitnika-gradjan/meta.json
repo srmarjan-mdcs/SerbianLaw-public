@@ -1,0 +1,89 @@
+{
+  "id": "pravilnik-o-strucnom-usavrsavanju-drzavnih-sluzbenika-u-strucnoj-sluzbi-zastitnika-gradjan",
+  "naziv": "Pravilnik o stručnom usavršavanju državnih službenika u Stručnoj službi Zaštitnika građana",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zastitniku-gradjana",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "3",
+        "96",
+        "97"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Odluka o obrazovanju i radu Stručne službe Zaštitnika građana",
+      "pis_id": 439798,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "10. Zaštitnik građana"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-01-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/02a6ae44-8850-49cd-be04-dc80c1672e77",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/02a6ae44-8850-49cd-be04-dc80c1672e77?lawActId=433395",
+    "pis_guid": "02a6ae44-8850-49cd-be04-dc80c1672e77",
+    "pis_id": 433395,
+    "verzija_guid": "FE06C894-6D87-4CA6-9EF2-90D1ACBF098C",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2022/3/1",
+    "glasnici_u_pis": [
+      "3/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "386cfcbb7c9482085c72acf2860dbffa20e3db90ae4e74c4a428ad4fe4934458",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

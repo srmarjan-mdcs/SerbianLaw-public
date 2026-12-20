@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-ostvarivanju-prava-na-poreska-izuzimanja-za-primanja-po-osnovu-pomoci-zbog-uni",
+  "naziv": "Pravilnik o ostvarivanju prava na poreska izuzimanja za primanja po osnovu pomoći zbog uništenja ili oštećenja imovine, organizovane socijalne i humanitarne pomoći, stipendija i kredita učenika i studenata, hranarina sportista amatera i prava na poresko oslobođenje za primanja po osnovu solidarne pomoći za slučaj bolesti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i ekonomije",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dohodak-gradjana",
+      "clanovi": [
+        "9",
+        "18"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2001",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2001-05-31"
+    },
+    {
+      "broj": "5/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-01-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "5/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e50035e-11c8-4f92-98c2-2bdf3bb542d4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e50035e-11c8-4f92-98c2-2bdf3bb542d4?lawActId=323619",
+    "pis_guid": "7e50035e-11c8-4f92-98c2-2bdf3bb542d4",
+    "pis_id": 323619,
+    "verzija_guid": "6DEFB0E9-5B47-440B-82A7-44E3B1A5E507",
+    "eli": null,
+    "glasnici_u_pis": [
+      "31/2001",
+      "5/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "225baff616a7e718e1215b508ddfa631b8e632442c49c43bd0ce2a77b0f9c376",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

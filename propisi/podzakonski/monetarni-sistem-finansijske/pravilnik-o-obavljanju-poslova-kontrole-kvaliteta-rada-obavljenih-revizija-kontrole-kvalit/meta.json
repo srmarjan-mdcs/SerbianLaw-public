@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-obavljanju-poslova-kontrole-kvaliteta-rada-obavljenih-revizija-kontrole-kvalit",
+  "naziv": "Pravilnik o obavljanju poslova kontrole kvaliteta rada obavljenih revizija, kontrole kvaliteta rada društava za reviziju, samostalnih revizora i licenciranih ovlašćenih revizora",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-reviziji",
+      "clanovi": [
+        "75"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "64/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-05-05"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/275984c7-35b5-41f0-adf7-82ddd1fcbf0e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/275984c7-35b5-41f0-adf7-82ddd1fcbf0e?lawActId=430357",
+    "pis_guid": "275984c7-35b5-41f0-adf7-82ddd1fcbf0e",
+    "pis_id": 430357,
+    "verzija_guid": "5FB2A78F-2719-4E0F-8F3C-C758EDFA82AC",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/64/2",
+    "glasnici_u_pis": [
+      "64/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3dd553b7202dac3332886c86288c7de1f7b5874b14c0d4e6ba5077d6e3a9bf18",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

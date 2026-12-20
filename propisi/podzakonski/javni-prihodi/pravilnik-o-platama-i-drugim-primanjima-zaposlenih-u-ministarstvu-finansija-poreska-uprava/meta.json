@@ -1,0 +1,93 @@
+{
+  "id": "pravilnik-o-platama-i-drugim-primanjima-zaposlenih-u-ministarstvu-finansija-poreska-uprava",
+  "naziv": "Pravilnik o platama i drugim primanjima zaposlenih u Ministarstvu finansija – Poreska uprava",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnoj-upravi",
+      "clanovi": [
+        "15"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "167",
+        "169t",
+        "169p"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-06-19"
+    },
+    {
+      "broj": "78/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-05-29"
+    },
+    {
+      "broj": "48/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-05-31"
+    },
+    {
+      "broj": "57/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/239e0b27-72f1-4976-8846-c6e84f88d869",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/239e0b27-72f1-4976-8846-c6e84f88d869?lawActId=440288",
+    "pis_guid": "239e0b27-72f1-4976-8846-c6e84f88d869",
+    "pis_id": 440288,
+    "verzija_guid": "7f04ed7b-774e-41aa-a137-c43c935efd3a",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/43/1",
+    "glasnici_u_pis": [
+      "43/2019",
+      "78/2020",
+      "48/2024",
+      "57/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d225706b96d736623dae57b9ab2f0ce535f5b5b0acdbc0bc74cf3667325aa720",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

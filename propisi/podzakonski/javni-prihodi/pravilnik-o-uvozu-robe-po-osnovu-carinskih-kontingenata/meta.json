@@ -1,0 +1,94 @@
+{
+  "id": "pravilnik-o-uvozu-robe-po-osnovu-carinskih-kontingenata",
+  "naziv": "Pravilnik o uvozu robe po osnovu carinskih kontingenata",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "carinski-zakon",
+      "clanovi": [
+        "397"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "1. Carine i druge uvozne dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-01-13"
+    },
+    {
+      "broj": "53/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-06-23"
+    },
+    {
+      "broj": "58/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-07-07"
+    },
+    {
+      "broj": "67/2006",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2006-08-04"
+    },
+    {
+      "broj": "27/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-03-16"
+    },
+    {
+      "broj": "74/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-08-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "74/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4d89faca-22cf-42f5-9296-7a0c1974e79a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4d89faca-22cf-42f5-9296-7a0c1974e79a?lawActId=427210",
+    "pis_guid": "4d89faca-22cf-42f5-9296-7a0c1974e79a",
+    "pis_id": 427210,
+    "verzija_guid": "5019E010-6770-4F75-BAC1-0204BFB55506",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/3/2",
+    "glasnici_u_pis": [
+      "3/2006",
+      "53/2006",
+      "58/2006",
+      "67/2006",
+      "27/2007",
+      "74/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b89cd3a7f39fa83bd64e9adbd05fb2a71c2b2704e378bb652c074f58a3e76fdf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

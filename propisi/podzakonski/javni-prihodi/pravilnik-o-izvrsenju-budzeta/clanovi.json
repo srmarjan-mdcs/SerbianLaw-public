@@ -1,0 +1,1782 @@
+{
+ "akt": "pravilnik-o-izvrsenju-budzeta",
+ "verzija": "121/2026",
+ "uvod": [
+  "Na osnovu člana 53. stav 4, člana 58. stav 4. i člana 96. Zakona o budžetskom sistemu („Službeni glasnik RS”, br. 54/09, 73/10, 101/10, 101/11, 93/12, 62/13, 63/13 – ispravka, 108/13, 142/14, 68/15 – dr. zakon, 103/15, 99/16, 113/17, 95/18, 31/19, 72/19, 149/20, 118/21, 118/21 – dr. zakon, 138/22, 92/23 i 94/24),",
+  "Ministar finansija donosi",
+  "PRAVILNIK",
+  "o izvršenju budžeta",
+  "\"Službeni glasnik RS\", br. 103 od 24. decembra 2024, 95 od 31. oktobra 2025, 118 od 26. decembra 2025, 121 od 4. decembra 2026."
+ ],
+ "sluzbeni_glasnik": [
+  "103/2024",
+  "95/2025",
+  "118/2025",
+  "121/2026"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se procesi i postupci funkcionisanja izvršenja budžeta, koji se sprovode kroz Sistem za pripremu, izvršenje, računovodstvo i izveštavanje (u daljem tekstu: Sistem), koji se vodi u Ministarstvu finansija – Upravi za trezor (u daljem tekstu: Uprava za trezor), a kojima se evidentiraju ostvareni prihodi i primanja i izvršavaju rashodi i izdaci korisnika budžetskih sredstava Republike Srbije i korisnika budžetskih sredstava autonomnih pokrajina i jedinica lokalne samouprave, utvrđeni zakonom o budžetu Republike Srbije, odlukom o budžetu autonomnih pokrajina i jedinica lokalne samouprave, odnosno aktom o privremenom finansiranju.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-1/st-1"
+    },
+    {
+     "tekst": "Sistem obuhvata postupke i procedure za promenu aproprijacija, postupke i procedure za promenu kvota, način nastanka obaveze, izveštavanje o preuzetim obavezama, evidentiranje i promenu preuzetih obaveza, kao i način plaćanja koja se vrše iz budžeta Republike Srbije, odnosno budžeta autonomnih pokrajina i jedinica lokalne samouprave.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-1/st-2"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pojedini izrazi u ovom pravilniku imaju sledeće značenje:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-1"
+    },
+    {
+     "tekst": "– Korisnik je korisnik budžetskih sredstava Republike Srbije i korisnik budžetskih sredstava autonomnih pokrajina i jedinica lokalne samouprave (u daljem tekstu: Korisnik) koji ostvaruje prihode i primanja i izvršava rashode i izdatke, utvrđene zakonom o budžetu Republike Srbije, odlukom o budžetu autonomnih pokrajina i jedinica lokalne samouprave, odnosno aktom o privremenom finansiranju, korišćenjem namenske komunikacione mreže Uprave za trezor za pristup Sistemu u skladu sa odredbama ovog pravilnika;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-2"
+    },
+    {
+     "tekst": "– Lokalna vlast su autonomne pokrajine i jedinice lokalne samouprave;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-3"
+    },
+    {
+     "tekst": "– Lokalni administrator/Administrator JLV je ovlašćeno fizičko lice Korisnika koje ima pravo i pristup svim ovlašćenjima za rad u Sistemu i pravo upravljanja i dodeljivanja svih korisničkih naloga i njihovim pravima pristupa Sistemu za tog korisnika i eventualno za drugog korisnika;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-4"
+    },
+    {
+     "tekst": "– Korisnički nalog je pravo pristupa Sistemu za ovlašćeno fizičko lice Korisnika;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-5"
+    },
+    {
+     "tekst": "– Evidencija šifarnika je pregled šifri jedinstvene budžetske klasifikkacije i platnog prometa;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-6"
+    },
+    {
+     "tekst": "– Evidencija korisnika je pregled korisnika koji su uključeni u konsolidovani račun trezora Republike Srbije i konsolidovani račun trezora lokalne vlasti, koji ostvaruju prihode i primanja i izvršavaju rashode i izdatke, utvrđene zakonom o budžetu Republike Srbije, odlukom o budžetu lokalne vlasti, odnosno aktom o privremenom finansiranju, kroz Sistem, u skladu sa odredbama ovog pravilnika;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-7"
+    },
+    {
+     "tekst": "– Evidencija računa korisnika je pregled svih evidencionih računa na kojima se evidentiraju izvršeni rashodi i izdaci, kao i ostvareni prihodi i primanja korisnika u toku budžetske godine;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-8"
+    },
+    {
+     "tekst": "– Evidencija računa pravnih i fizičkih lica je pregled računa primaoca sredstava kojima korisnici vrše plaćanja;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-9"
+    },
+    {
+     "tekst": "– Evidencija aproprijacija je pregled aproprijacija korisnika utvrđenih zakonom o budžetu Republike Srbije, odlukom o budžetu loklane vlasti, odnosno aktom o privremenom finansiranju, kao i promena tih aproprijacija za budžetsku godinu;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-10"
+    },
+    {
+     "tekst": "– Evidencija kvota je pregled kvota korisnika za određeni vremenski period i promena tih kvota za budžetsku godinu;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-11"
+    },
+    {
+     "tekst": "– Evidencija ugovora je pregled podataka o pokrenutim postupcima javnih nabavki i sklopljenim ugovorima korisnika;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-12"
+    },
+    {
+     "tekst": "– Evidencija preuzetih obaveza korisnika sadrži pregled podataka o obavezama koje je preuzeo Korisnik, na osnovu podnetih zahteva za preuzimanje obaveza;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-13"
+    },
+    {
+     "tekst": "– Evidencija plaćanja sadrži pregled podnetih i izvršenih zahteva za plaćanje;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-14"
+    },
+    {
+     "tekst": "– Evidencioni račun je račun korisnika budžetskih sredstava u okviru sistema izvršenja budžeta Republike Srbije, odnosno lokalne vlasti, na kome se evidentiraju izvršeni rashodi i izdaci, kao i ostvareni prihodi i primanja tog korisnika, za sve transakcije preko računa izvršenja budžeta Republike Srbije, odnosno lokalne vlasti, a koji ne učestvuje u platnom prometu;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-15"
+    },
+    {
+     "tekst": "– Evidencioni podračun za uplatu javnih prihoda i primanja je račun iz grupe 845, propisan u skladu sa pravilnikom kojim se uređuje plan podračuna konsolidovanog računa trezor, na koji se uplaćuju i evidentiraju javni prihodi i primanja koje ostvaruju korisnici;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-16"
+    },
+    {
+     "tekst": "– Plaćanje predstavlja realizaciju naloga za plaćanje na osnovu unetog zahteva za preuzimanje obaveze i zahteva za plaćanje u Sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-2/st-17"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": "I. OSNOVNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Evidencija šifarnika sadrži šifarnike za budžet Republike Srbije i šifarnike za budžet lokalne vlasti.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-1"
+    },
+    {
+     "tekst": "Evidencija šifarnika za budžet Republike Srbije sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-2/t-1",
+       "tekst": "1) šifarnik jedinstvene budžetske klasifikacije (ekonomska klasifikacija prihoda i primanja, ekonomska klasifikacija rashoda i izdataka, organizaciona klasifikacija, funkcionalna klasifikacija, programska klasifikacija i klasifikacija prema izvorima finansiranja);"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-2/t-2",
+       "tekst": "2) šifarnik podekonomske klasifikacije za prihode, primanja, rashode i izdatke;"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-2/t-3",
+       "tekst": "3) šifarnik platnog prometa (šifre plaćanja, banaka, valuta, trezora i kursna lista)."
+      }
+     ],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-2"
+    },
+    {
+     "tekst": "Ministarstvo finansija i Uprava za trezor održavaju i ažuriraju podatke o šifarnicima iz stava 2. tač. 1) i 3) ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-3"
+    },
+    {
+     "tekst": "Korisnik budžetskih sredstava Republike Srbije otvara i ažurira šifarnike iz stava 2. tačka 2) ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-4"
+    },
+    {
+     "tekst": "Evidencija šifarnika za budžet lokalne vlasti sadrži:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-5/t-1",
+       "tekst": "1) šifarnik ekonomske klasifikacije prihoda i primanja, ekonomske klasifikacije rashoda i izdataka, funkcionalne klasifikacije i klasifikacije prema izvorima finansiranja;"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-5/t-2",
+       "tekst": "2) šifarnik uniformnih programa i programskih aktivnosti za jedinice lokalne samouprave propisane uputstvom Ministarstva finansija kojim je propisana izrada programskog budžeta;"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-5/t-3",
+       "tekst": "3) šifarnik programskih aktivnosti za autonomne pokrajine koji utvrđuju nadležni organ autonomne pokrajine i Ministarstvo finansija;"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-5/t-4",
+       "tekst": "4) šifarnik organizacione klasifikacije i projektne strukture;"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-5/t-5",
+       "tekst": "5) šifarnik podekonomske klasifikacije za prihode, primanja, rashode i izdatke;"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-5/t-6",
+       "tekst": "6) šifarnik platnog prometa (šifre plaćanja, banaka, valuta, trezora i kursna lista)."
+      }
+     ],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-5"
+    },
+    {
+     "tekst": "Uprava za trezor ažurira i održava podatke o šifarnicima iz stava 5. tač. 1) i 6) ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-6"
+    },
+    {
+     "tekst": "Ministarstvo finansija i Uprava za trezor održavaju i ažuriraju podatke o šifarnicima iz stava 5. tačka 2) ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-7"
+    },
+    {
+     "tekst": "Korisnik budžetskih sredstava lokalne vlasti otvara i ažurira podatke o šifarnicima iz stava 5. tač. 3), 4) i 5) ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-3/st-8"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. PRISTUP SISTEMU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Postupak za pristup Sistemu sadržan je u Prilogu 1 – Procedura za pristup sistemu, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-4/st-1"
+    },
+    {
+     "tekst": "Korisnik podnosi Upravi za trezor zahtev za otvaranje korisničkog naloga za rad lokalnog administratora/administratora JLV u Sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-4/st-2"
+    },
+    {
+     "tekst": "Zahtev iz stava 2. ovog člana Korisnik podnosi na Prilogu 1.1 – Ovlašćenje lokalnom administratoru / administratoru JLV za rad u sistemu za pripremu, izvršenje, računovodstvo i izveštavanje, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-4/st-3"
+    },
+    {
+     "tekst": "Uprava za trezor dostavlja Korisniku, elektronskim putem, odobrenje za pristup Sistemu, na adresu elektronske pošte navedenu u obrascu iz stava 3. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-4/st-4"
+    },
+    {
+     "tekst": "Korisnik može da dostavi i zahtev za kreiranje korisničkog naloga za rad u ime drugog korisnika na Prilogu 1.2 – Zahtev za kreiranje korisničkog naloga za rad u sistemu za pripremu, izvršenje, računovodstvo i izveštavanje, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-4/st-5"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. PRISTUP SISTEMU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnički nalog sa ovlašćenjima za sprovođenje transakcija direktnog korisnika budžetskih sredstava sadrži ovlašćenja za pregled transakcija i indirektnog korisnika budžetskih sredstava koji je u nadležnosti tog direktnog korisnika budžetskih sredstava.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-5/st-1"
+    },
+    {
+     "tekst": "Korisnički nalog sa ovlašćenjima za sprovođenje transakcija indirektnog korisnika budžetskih sredstava sadrži ovlašćenja za pristup podacima samo tog korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-5/st-2"
+    },
+    {
+     "tekst": "Korisnički nalog može imati ovlašćenje za pristup podacima više Korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-5/st-3"
+    },
+    {
+     "tekst": "Korisnički nalog sa ovlašćenjima za sprovođenje transakcija kod nosioca budžeta lokalne vlasti sadrži ovlašćenja za pregled transakcija svih korisnika budžetskih sredstava koji su u njegovoj nadležnosti.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-5/st-4"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": "II. PRISTUP SISTEMU",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uprava za trezor će onemogućiti pristup Sistemu na osnovu zahteva Korisnika, najkasnije u roku od 24 časa od prijema zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-6/st-1"
+    },
+    {
+     "tekst": "Izuzetno, Uprava za trezor može korisničkom nalogu, bez podnošenja zahteva, onemogućiti pristup Sistemu u slučajevima postojanja sumnje da je došlo do:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-6/st-2"
+    },
+    {
+     "tekst": "– zloupotrebe ovlašćenja od strane imaoca korisničkog naloga i/ili",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-6/st-3"
+    },
+    {
+     "tekst": "– zloupotrebe od strane neovlašćenog lica.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-6/st-4"
+    },
+    {
+     "tekst": "U slučaju postupanja iz stava 2. ovog člana Uprava za trezor, bez odlaganja, obaveštava Korisnika, u cilju vršenja provera.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-6/st-5"
+    },
+    {
+     "tekst": "Uprava za trezor će omogućiti pristup Sistemu na osnovu pisane potvrde Korisnika da nije došlo do slučajeva iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-6/st-6"
+    },
+    {
+     "tekst": "Opoziv korisničkog naloga vrši Uprava za trezor na osnovu zahteva koji dostavlja Korisnik na Prilogu 1.3 – Zahtev za opoziv korisničkog naloga, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-6/st-7"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": "III. EVIDENCIONI RAČUNI",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Sistem sadrži evidencione račune. Evidencioni računi ne učestvuju u platnom prometu.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-1"
+    },
+    {
+     "tekst": "Struktura broja evidencionog računa sastoji se od organizacione šifre korisnika, izvora finansiranja i rednog broja evidencionog računa.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-2"
+    },
+    {
+     "tekst": "Na evidencionom računu za izvor finansiranja 01 – Opšti prihodi i primanja budžeta evidentiraju se:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-3"
+    },
+    {
+     "tekst": "– izvršene transakcije plaćanja od strane korisnika;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-4"
+    },
+    {
+     "tekst": "– refundacije rashoda i izdataka.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-5"
+    },
+    {
+     "tekst": "Za izvor finansiranja 01 – Opšti prihodi i primanja budžeta uslov za izvršavanje rashoda i izdataka je raspoloživa aproprijacija rashoda. Početno stanje na evidencionom računu izvora 01 u svakoj godini iznosi 0 (nula). Po izvršenim transakcijama plaćanja u toku godine na evidencionom računu izvora 01 iskazuje se negativan saldo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-6"
+    },
+    {
+     "tekst": "Za ostale izvore finansiranja korisnik može da ima više evidencionih računa po istom izvoru finansiranja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-7"
+    },
+    {
+     "tekst": "Na evidencionim računima ostalih izvora finansiranja evidentiraju se:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-8"
+    },
+    {
+     "tekst": "– ostvareni prihodi i primanja korisnika;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-9"
+    },
+    {
+     "tekst": "– izvršene transakcije plaćanja od strane korisnika;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-10"
+    },
+    {
+     "tekst": "– refundacije rashoda i izdataka.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-11"
+    },
+    {
+     "tekst": "Uslov za evidentiranje prihoda i primanja na evidencionim računima ostalih izvora finansiranja je otvorena aproprijacija prihoda. Uslov za izvršenje rashoda i izdataka iz ostalih izvora finansiranja je raspoloživi saldo na evidencionom računu i raspoloživa aproprijacija rashoda. Po izvršenim transakcijama plaćanja u toku godine na evidencionim računima ostalih izvora finansiranja saldo ne može da bude negativan.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-12"
+    },
+    {
+     "tekst": "U toku budžetske godine može se izvršiti preraspodela sredstava sa jednog na drugi evidencioni račun, u okviru istog izvora finansiranja, i to za sledeće izvore finansiranja:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-13"
+    },
+    {
+     "tekst": "– izvor 03 – Socijalni doprinosi,",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-14"
+    },
+    {
+     "tekst": "– izvor 10 – Primanja od domaćih zaduživanja,",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-15"
+    },
+    {
+     "tekst": "– izvor 11 – Primanja od inostranih zaduživanja,",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-16"
+    },
+    {
+     "tekst": "– izvor 13 – Neraspoređeni višak prihoda i primanja iz ranijih godina,",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-17"
+    },
+    {
+     "tekst": "– izvor 14 – Neutrošena sredstva od privatizacije iz ranijih godina,",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-18"
+    },
+    {
+     "tekst": "– izvor 15 – Neutrošena sredstva donacija, pomoći i transfera iz ranijih godina i",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-19"
+    },
+    {
+     "tekst": "– izvor 17 – Neutrošena sredstva transfera od drugih nivoa vlasti.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-20"
+    },
+    {
+     "tekst": "Ukoliko korisnik budžetskih sredstava Republike Srbije sredstva prenosi korisniku budžetskih sredstava Republike Srbije koji nije u njegovoj nadležnosti, pored unetog zahteva u sistem, Korisnik dostavlja Upravi za trezor, popunjen Prilog 2.1 – Zahtev za preraspodelu stanja evidencionih računa, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-21"
+    },
+    {
+     "tekst": "Evidencioni računi za izvore finansiranja iz stava 8. ovog člana mogu da imaju početno stanje koje proističe iz neutrošenih sredstava prethodne godine.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-22"
+    },
+    {
+     "tekst": "Otvaranje evidencionog računa, preraspodela sredstava i prenos neutrošenih sredstava iz prethodne godine vrši se u skladu sa procedurom opisanom u Prilogu 2 – Procedura za evidencione račune, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-7/st-23"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. APROPRIJACIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Sistem se učitavaju aproprijacije utvrđene zakonom o budžetu Republike Srbije, zakonom o izmenama i dopunama zakona o budžetu Republike Srbije, odnosno aktom o privremenom finansiranju Republike Srbije, odlukom o budžetu lokalne vlasti, odlukom o izmenama i dopunama odluke o budžetu lokalne vlasti, odnosno aktom o privremenom finansiranju lokalne vlasti, kao i evidentiranje promena na aproprijacijama tokom budžetske godine.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-8/st-1"
+    },
+    {
+     "tekst": "Postupci koji se odnose na evidentiranje i promene aproprijacija sadržani su u Prilogu 3 – Procedura za evidentiranje i promenu aproprijacija, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-8/st-2"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. APROPRIJACIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Po donošenju zakona o budžetu Republike Srbije, zakona o izmenama i dopunama zakona o budžetu Republike Srbije, odnosno akta o privremenom finansiranju Republike Srbije, odluke o budžetu lokalne vlasti, odluke o izmenama i dopunama odluke o budžetu lokalne vlasti, odnosno akta o privremenom finansiranju lokalne vlasti, Ministarstvo finansija, odnosno lokalni organ uprave nadležan za finansije, učitava i verifikuje utvrđene aproprijacije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-9/st-1"
+    },
+    {
+     "tekst": "U roku od 30 dana od dana stupanja na snagu zakona o budžetu Republike Srbije, odnosno akta o privremenom finansiranju Republike Srbije, odluke o budžetu lokalne vlasti, odnosno akta o privremenom finansiranju lokalne vlasti, direktni korisnik budžetskih sredstava vrši raspodelu sredstava svojim indirektnim korisnicima budžetskih sredstava u okviru svojih odobrenih aproprijacija i o tome obaveštavava svakog indirektnog korisnika.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-9/st-2"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. APROPRIJACIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Promene u aproprijacijama mogu se izvršiti u slučaju:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-10/st-1"
+    },
+    {
+     "tekst": "– donošenja zakona o izmenama i dopunama zakona o budžetu Republike Srbije;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-10/st-2"
+    },
+    {
+     "tekst": "– donošenjem odluke o izmenama i dopunama odluke o budžetu lokalne vlasti;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-10/st-3"
+    },
+    {
+     "tekst": "– donošenjem akta o izmenama i dopunama akta o privremenom finansiranju Republike Srbije;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-10/st-4"
+    },
+    {
+     "tekst": "– donošenjem akta o izmenama i dopunama akta o privremenom finansiranju lokalne vlasti;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-10/st-5"
+    },
+    {
+     "tekst": "– korišćenja sredstava budžetske rezerve;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-10/st-6"
+    },
+    {
+     "tekst": "– prenosa aproprijacija čiji se iznos ne može iskoristiti u tekuću budžetsku rezervu;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-10/st-7"
+    },
+    {
+     "tekst": "– preusmeravanja aproprijacija odobrenih direktnom korisniku u iznosu do 10% vrednosti aproprijacije za rashod i izdatak čiji se iznos umanjuje;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-10/st-8"
+    },
+    {
+     "tekst": "– ostvarenja prihoda iz drugih izvora finansiranja izuzev izvora 01 – Opšti prihodi i primanja budžeta;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-10/st-9"
+    },
+    {
+     "tekst": "– prinudne naplate.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-10/st-10"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-10"
+  },
+  {
+   "broj": "11",
+   "naslov": null,
+   "deo": null,
+   "glava": "IV. APROPRIJACIJE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik podnosi zahtev za promenu aproprijacije koji obavezno sadrži sledeće elemente:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-11/st-1"
+    },
+    {
+     "tekst": "– broj zahteva;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-11/st-2"
+    },
+    {
+     "tekst": "– tip zahteva;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-11/st-3"
+    },
+    {
+     "tekst": "– datum kreiranja;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-11/st-4"
+    },
+    {
+     "tekst": "– datum promene;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-11/st-5"
+    },
+    {
+     "tekst": "– opis;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-11/st-6"
+    },
+    {
+     "tekst": "– osnov promene;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-11/st-7"
+    },
+    {
+     "tekst": "– iznos u korist, iznos na teret.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-11/st-8"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-11"
+  },
+  {
+   "broj": "12",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PLANIRANJE LIKVIDNOSTI BUDŽETA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uprava za trezor planira budžetsku likvidnost gotovinskih tokova budžeta Republike Srbije za budžetsku godinu na osnovu planova izvršenja budžeta koje priprema korisnik budžetskih sredstava Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-12/st-1"
+    },
+    {
+     "tekst": "Plan izvršenja budžeta za korisnike budžetskih sredstava Republike Srbije sadrži planirane prihode i primanja, rashode i izdatke na trećem nivou ekonomske klasifikacije, raspoređene na mesečnom nivou, do kraja budžetske godine, za sve izvore finansiranja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-12/st-2"
+    },
+    {
+     "tekst": "Po donošenju zakona o budžetu Republike Srbije, odnosno akta o privremenom finansiranju Republike Srbije i evidentiranja aproprijacija u Sistemu, Uprava za trezor utvrđuje korisnicima budžetskih sredstava Republike Srbije kvote za januar.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-12/st-3"
+    },
+    {
+     "tekst": "Korisnik budžetskih sredstava Republike Srbije, nakon dodeljenih kvota za januar, kroz Sistem dostavljaju plan izvršenja budžeta svakog meseca, najkasnije do 5. u mesecu.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-12/st-4"
+    },
+    {
+     "tekst": "Direktnim korisnicima budžetskih sredstava Republike Srbije koji imaju svoje indirektne korisnike budžetskih sredstava uključene u Sistem, rok za unos planova produžava se za dva radna dana radi provere i korekcije planova indirektnih korisnika budžetskih sredstava.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-12/st-5"
+    },
+    {
+     "tekst": "Ukoliko rok iz stava 4. ovog člana ističe u neradan dan, plan izvršenja budžeta se dostavlja najkasnije prvog narednog radnog dana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-12/st-6"
+    },
+    {
+     "tekst": "Korisnik budžetskih sredstava Republike Srbije može korigovati ranije dostavljene planove izvršenja budžeta za naredne mesece.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-12/st-7"
+    },
+    {
+     "tekst": "Izuzetno, Uprava za trezor može zahtevati od korisnika budžetskih sredstava Republike Srbije da sačine i dostave planove izvršenja budžeta, sa sadržajem i u rokovima utvrđenim posebnim obaveštenjem Uprave za trezor.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-12/st-8"
+    },
+    {
+     "tekst": "U slučaju donošenja zakona o izmenama i dopunama zakona o budžetu Republike Srbije, vrši se usklađivanje plana izvršenja budžeta prema posebnom obaveštenju koje dostavlja Uprava za trezor.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-12/st-9"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-12"
+  },
+  {
+   "broj": "13",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PLANIRANJE LIKVIDNOSTI BUDŽETA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uprava za trezor za korisnike budžetskih sredstava Republike Srbije utvrđuje kvote najkasnije do 15. u mesecu za naredni mesec.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-13/st-1"
+    },
+    {
+     "tekst": "Izuzetno od stava 1. ovog člana Uprava za trezor može utvrditi kvote i nakon roka iz stava 1. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-13/st-2"
+    },
+    {
+     "tekst": "Lokalni organ uprave nadležan za finansije utvrđuje kvote za korisnike lokalne vlasti najkasnije prvog radnog dana za tekući mesec.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-13/st-3"
+    },
+    {
+     "tekst": "Kvote se utvrđuju na mesečnom nivou do kraja budžetske godine na trećem nivou ekonomske klasifikacije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-13/st-4"
+    },
+    {
+     "tekst": "Ograničenje potrošnje aproprijacija odnosi se samo na izvor finansiranja 01 – Opšti prihodi i primanja budžeta.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-13/st-5"
+    },
+    {
+     "tekst": "Korisnik može da vrši plaćanja do visine rashoda i izdataka koji su utvrđeni kvotama za određeni vremenski period.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-13/st-6"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-13"
+  },
+  {
+   "broj": "14",
+   "naslov": null,
+   "deo": null,
+   "glava": "V. PLANIRANJE LIKVIDNOSTI BUDŽETA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik dostavlja zahtev za promenu kvota kroz Sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-1"
+    },
+    {
+     "tekst": "Zahtev iz stava 1. ovog člana obavezno sadrži sledeće:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-2"
+    },
+    {
+     "tekst": "– broj zahteva;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-3"
+    },
+    {
+     "tekst": "– tip zahteva;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-4"
+    },
+    {
+     "tekst": "– period kvote;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-5"
+    },
+    {
+     "tekst": "– datum kreiranja;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-6"
+    },
+    {
+     "tekst": "– datum primene;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-7"
+    },
+    {
+     "tekst": "– opis;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-8"
+    },
+    {
+     "tekst": "– razlog promene;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-9"
+    },
+    {
+     "tekst": "– ukupan iznos umanjenja/uvećanja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-10"
+    },
+    {
+     "tekst": "Sadržaj i procedure za podnošenje zahteva za promenu kvota dati su u Prilogu 4 – Procedura za evidentiranje i promenu kvota, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-11"
+    },
+    {
+     "tekst": "Uz zahtev za promenu kvota Korisnik je dužan da dostavi potpisan i overen dopis u kojem navodi razlog promene i dokumentaciju na osnovu kojih se ta promena kvota zahteva.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-12"
+    },
+    {
+     "tekst": "Prilikom odlučivanja o zahtevu za promenu kvota Uprava za trezor, odnosno lokalni organ uprave nadležan za finansije rukovodi se projekcijom prihoda i primanja budžeta, izvršenjem budžeta Korisnika iz prethodnog perioda, kao i razlozima, pozivom na propis i dokumentacijom iz stava 4. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-13"
+    },
+    {
+     "tekst": "Zahtev za promenu kvota indirektnog korisnika budžetskih sredstava odobrava nadležni direktni korisnik budžetskih sredstava.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-14"
+    },
+    {
+     "tekst": "Promene kvota koje nastaju kao posledica promene, preusmeravanja ili kreiranja aproprijacije po odluci Vlade ili ministra finansija za korisnike budžetskih sredstava Republike Srbije, Uprava za trezor će sprovesti u skladu sa donetom odlukom.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-15"
+    },
+    {
+     "tekst": "Izuzetno, zahtev za promenu kvota korisnika budžetskih sredstava Republike Srbije, koji se odnosi na ekonomske klasifikacije navedene u članu 18. stav 4. ovog pravilnika, odobrava se bez razmatranja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-14/st-16"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-14"
+  },
+  {
+   "broj": "15",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik u Sistem unosi preuzetu obavezu, sa podacima o iznosima i rokovima za plaćanje preuzete obaveze.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-15/st-1"
+    },
+    {
+     "tekst": "Obaveze koje preuzima Korisnik moraju biti u skladu sa raspoloživim aproprijacijama.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-15/st-2"
+    },
+    {
+     "tekst": "Postupci koji se odnose na kreiranje i promene zahteva za preuzimanje obaveza i plaćanja sadržani su u Prilogu 5 – Procedura za evidentiranje i promenu preuzetih obaveza i plaćanja, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-15/st-3"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-15"
+  },
+  {
+   "broj": "16",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik u Sistemu kreira zahtev za preuzimanje obaveze.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-1"
+    },
+    {
+     "tekst": "Za kreiranje zahteva za preuzimanje obaveze neophodno je da račun primaoca sredstava bude evidentiran u spisku računa pravnih, odnosno fizičkih lica u Sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-2"
+    },
+    {
+     "tekst": "Zahtev za preuzimanje obaveze obavezno sadrži sledeće elemente:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-3"
+    },
+    {
+     "tekst": "– tip zahteva;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-4"
+    },
+    {
+     "tekst": "– naziv primaoca sredstava;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-5"
+    },
+    {
+     "tekst": "– račun primaoca sredstava;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-6"
+    },
+    {
+     "tekst": "– broj, datum i vrstu računovodstveno-finansijskog dokumenta;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-7"
+    },
+    {
+     "tekst": "– datum dospeća;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-8"
+    },
+    {
+     "tekst": "– iznos preuzete obaveze.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-9"
+    },
+    {
+     "tekst": "Nakon kreiranja zahteva za preuzimanje obaveze, u Sistemu se rezerviše potreban iznos sredstava na aproprijaciji i kvoti, pri čemu se istovremeno smanjuje i iznos raspoložive aproprijacije i kvote za izvor finansiranja 01 – opšti prihodi i primanja iz budžeta, odnosno raspoloživog iznosa na evidencionom računu za ostale izvore finansiranja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-10"
+    },
+    {
+     "tekst": "Zahtev za preuzimanje obaveze u Sistemu može se menjati ili otkazati.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-11"
+    },
+    {
+     "tekst": "U slučaju da za izvršenje određenog plaćanja nije postojao pravni osnov, Korisnik je obavezan da odmah zatraži povraćaj sredstava u budžet Republike Srbije, odnosno budžet lokalne vlasti.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-16/st-12"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-16"
+  },
+  {
+   "broj": "17",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Plaćanja se vrše iz sredstva budžeta ili iz sredstava ostalih prihoda i primanja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-17/st-1"
+    },
+    {
+     "tekst": "U slučaju da je plaćanje jedne obaveze potrebno izvršiti iz sredstava budžeta i iz sredstava ostalih prihoda i primanja, plaćanje se izvršava prvo iz sredstava ostalih prihoda i primanja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-17/st-2"
+    },
+    {
+     "tekst": "Izvršena plaćanja smanjuju saldo na računu izvršenja budžeta Republike Srbije, odnosno računu izvršenja budžeta lokalne vlasti.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-17/st-3"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-17"
+  },
+  {
+   "broj": "18",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik budžetskih sredstva Republike Srbije zahteve za plaćanje obaveze u iznosu od minimalno 100.000,00 dinara i višim iznosima, za koju se plaćanje izvršava sa izvora finansiranja 01 – Opšti prihodi i primanja budžeta, unosi u Sistem najkasnije pet radnih dana pre očekivanog datuma plaćanja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-1"
+    },
+    {
+     "tekst": "Zahteve za plaćanje obaveza u iznosima nižem od minimalnog iznosa iz stava 1. ovog člana, kao i zahteve za koje se plaćanja izvršavaju sa ostalih izvora finansiranja, korisnik budžetskih sredstva Republike Srbije unosi u Sistem najkasnije jedan radni dan pre očekivanog datuma plaćanja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-2"
+    },
+    {
+     "tekst": "Zahtev za plaćanje iz st. 1. i 2. ovog člana mora biti u potpunosti u skladu sa unetim zahtevom za preuzimanje obaveze.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-3"
+    },
+    {
+     "tekst": "Korisnik budžetskih sredstva Republike Srbije u Sistem unosi zahtev za preuzimanje obaveze i zahtev za plaćanje sa rokom dospeća koji je kraći od pet radnih dana od datuma kreiranja zahteva za plaćanje, za sledeće ekonomske klasifikacije:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-4"
+    },
+    {
+     "tekst": "– rashodi po osnovu otplate javnog duga Republike Srbije (kategorije 44 i 61);",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-5"
+    },
+    {
+     "tekst": "– rashodi za zaposlene (kategorija 41);",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-6"
+    },
+    {
+     "tekst": "– troškovi putovanja (grupa 422);",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-7"
+    },
+    {
+     "tekst": "– tekuće dotacije organizacijama za obavezno socijalno osiguranje (grupa 464);",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-8"
+    },
+    {
+     "tekst": "– tekući transferi ostalim nivoima vlasti (grupa 463);",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-9"
+    },
+    {
+     "tekst": "– naknade za socijalnu zaštitu iz budžeta (grupa 472);",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-10"
+    },
+    {
+     "tekst": "– porezi, obavezne takse, kazne, penali (grupa 482);",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-11"
+    },
+    {
+     "tekst": "– plaćanja na osnovu prinudne naplate (grupe 483 i 485);",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-12"
+    },
+    {
+     "tekst": "– sva plaćanja u korist računa Narodne banke Srbije – 880.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-13"
+    },
+    {
+     "tekst": "Izuzetno od st. 1. i 2. ovog člana, zahtev za preuzimanje obaveze i zahtev za plaćanje koji proističu iz promene, preusmeravanja ili kreiranja aproprijacije po odluci Vlade ili ministra finansija, mogu se uneti u kraćem roku.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-14"
+    },
+    {
+     "tekst": "Nalozi za plaćanje koji proističu iz zahteva za plaćanje iz stava 5. ovog člana izvršiće se u skladu sa donetom odlukom.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-15"
+    },
+    {
+     "tekst": "Postupci koji se odnose na kreiranje i promene zahteva za plaćanje sadržani su u Prilogu 5 – Procedura za evidentiranje i promenu preuzetih obaveza i plaćanja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-18/st-16"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-18"
+  },
+  {
+   "broj": "19",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik budžetskih sredstva Republike Srbije može podneti zahtev za odobravanje kraćeg roka od pet radnih dana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-19/st-1"
+    },
+    {
+     "tekst": "Zahtev iz stava 1. ovog člana direktni korisnik budžetskih sredstava Republike Srbije dostavlja Upravi za trezor na realizaciju.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-19/st-2"
+    },
+    {
+     "tekst": "Zahtev iz stava 1. ovog člana indirektni korisnik budžetskih sredstava Republike Srbije podnosi svom nadređenom direktnom korisniku budžetskih sredstava Republike Srbije koji po razmatranju i odlučivanju zahtev dostavlja Upravi za trezor na realizaciju.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-19/st-3"
+    },
+    {
+     "tekst": "Zahtev iz stava 1. ovog člana podnosi se na Prilogu 5.1 – Zahtev za odobravanje kraćeg roka za preuzimanje obaveza i plaćanja za korisnike budžetskih sredstava Republike Srbije u sistem za pripremu, izvršenje, računovodstvo i izveštavanje, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-19/st-4"
+    },
+    {
+     "tekst": "Direktni korisnik budžetskih sredstava Republike Srbije dostavlja Upravi za trezor jedan zbirni zahtev iz stava 3. ovog člana za sve svoje indirektne korisnike budžetskih sredstava Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-19/st-5"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-19"
+  },
+  {
+   "broj": "20",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Zahtev za plaćanje obavezno sadrži sledeće elemente:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-20/st-1"
+    },
+    {
+     "tekst": "– jedinstveni broj zahteva za plaćanje;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-20/st-2"
+    },
+    {
+     "tekst": "– datum kreiranja zahteva;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-20/st-3"
+    },
+    {
+     "tekst": "– ukupan iznos sredstava;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-20/st-4"
+    },
+    {
+     "tekst": "– očekivani datum plaćanja;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-20/st-5"
+    },
+    {
+     "tekst": "– elemente naloga za prenos (račun odobrenja, model i poziv na broj odobrenja, šifru plaćanja i svrhu plaćanja).",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-20/st-6"
+    },
+    {
+     "tekst": "Korisnik može otkazati zahtev za plaćanje do momenta slanja naloga za plaćanje u platni promet, pri čemu se obavezno unosi razlog otkazivanja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-20/st-7"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-20"
+  },
+  {
+   "broj": "21",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom kreiranja zahteva za preuzimanje obaveze i zahteva za plaćanje Sistem kreira poziv na broj zaduženja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-21/st-1"
+    },
+    {
+     "tekst": "Poziv na broj zaduženja iz stava 1. ovog člana sastoji se od šest delova, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-21/st-2/t-1",
+       "tekst": "1) dvocifreni kontrolni broj po modelu 97,"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-21/st-2/t-2",
+       "tekst": "2) petocifreni jedinstveni broj korisnika javnih sredstava (JBKJS),"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-21/st-2/t-3",
+       "tekst": "3) četvorocifrena oznaka programa,"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-21/st-2/t-4",
+       "tekst": "4) četvorocifrena oznaka programske aktivnosti/projekta,"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-21/st-2/t-5",
+       "tekst": "5) šestocifreni broj ekonomske klasifikacije,"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-21/st-2/t-6",
+       "tekst": "6) dvocifreni broj izvora finansiranja."
+      }
+     ],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-21/st-2"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-21"
+  },
+  {
+   "broj": "22",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U Sistemu se vrši kontrola ispravnosti zahteva za plaćanje.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-22/st-1"
+    },
+    {
+     "tekst": "U slučaju da nalog za plaćanje bude odbijen u platnom prometu, Korisnik otkazuje ili menja postojeći zahtev za plaćanje.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-22/st-2"
+    },
+    {
+     "tekst": "Ukoliko otkaže zahtev za plaćanje i zahtev za preuzimanje obaveze, Korisnik kreira nove zahteve u skladu sa ovim pravilnikom.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-22/st-3"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-22"
+  },
+  {
+   "broj": "23",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik budžetskih sredstva Republike Srbije unosi u Sistem zahtev za preuzimanje obaveze i zahtev za plaćanje u dinarskoj protivvrednosti u slučaju plaćanja deviznih obaveza prema inostranstvu, prenosa deviza u Republici Srbiji, kao i obezbeđenja efektivnog stranog novca, a kada je potrebno obezbediti sredstva iz dinarskih sredstava kupovinom kod Narodne banke Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-23/st-1"
+    },
+    {
+     "tekst": "Zahteve iz stava 1. ovog člana direktni korisnik budžetskih sredstva Republike Srbije unosi najkasnije do 13.00 časova, na dan očekivanog plaćanja Narodnoj banci Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-23/st-2"
+    },
+    {
+     "tekst": "Indirektni korisnik budžetskih sredstva Republike Srbije i korisnik budžetskih sredstava lokalne vlasti zahteve iz stava 1. ovog člana unose u Sistem najkasnije do 12.00 časova, na dan očekivanog plaćanja Narodnoj banci Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-23/st-3"
+    },
+    {
+     "tekst": "Kada treba izvršiti plaćanje u dinarima po osnovu programa i projekata koji se finansiraju iz finansijske pomoći Evropske unije, Korisnik unosi zahtev za preuzimanje obaveze u Sistem na dan očekivanog plaćanja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-23/st-4"
+    },
+    {
+     "tekst": "Nalog za plaćanje obaveze koji proističe iz zahteva za plaćanje podnetog u skladu sa st. 1, 2. i 3. ovog člana, izvršava se istog dana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-23/st-5"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-23"
+  },
+  {
+   "broj": "24",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Uprava za trezor, kroz Sistem, Korisnicima obezbeđuje svakog dana izvode o izvršenim transakcijama od prethodnog dana.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-24/st-1"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-24"
+  },
+  {
+   "broj": "25",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik budžetskih sredstava Republike Srbije koji samostalno vrši obračun primanja zaposlenih, dostavlja Upravi za trezor, radi učitavanja podataka u Sistem, overenu dokumentaciju obračunatih primanja zaposlenih i podatke.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-25/st-1"
+    },
+    {
+     "tekst": "Korisnik budžetskih sredstava Republike Srbije, za koga Uprava za trezor vrši centralizovan obračun primanja zaposlenih, dostavlja Upravi za trezor, radi učitavanja podataka u Sistem, overenu dokumentaciju obračunatih primanja zaposlenih.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-25/st-2"
+    },
+    {
+     "tekst": "Korisnik budžetskih sredstava lokalne vlasti, podatke o primanjima zaposlenih samostalno učitava u Sistem.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-25/st-3"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-25"
+  },
+  {
+   "broj": "26",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prinudna naplata se vrši sa računa izvršenja budžeta Republike Srbije, odnosno lokalne vlasti, na teret aproprijacija Korisnika namenjenih za novčane kazne i penale po rešenju sudova (483000) ili naknade štete za povrede ili štetu nanetu od strane državnih organa (485000), a saglasno Zakonu o budžetskom sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-26/st-1"
+    },
+    {
+     "tekst": "Prinudnu naplatu iz stava 1. ovog člana vrši Uprava za trezor na osnovu naloga Narodne banke Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-26/st-2"
+    },
+    {
+     "tekst": "Preusmeravanje aproprijacija se ne može vršiti sa aproprijacija namenjenih za finansiranje plata i penzija, za otplatu duga i datih garancija i izvršavanje rashoda i izdataka iz sredstava donacija, za finansiranje učešća Republike Srbije, odnosno lokalne vlasti u sprovođenju finansijske pomoći Evropske unije, aproprijacije koje se finansiraju iz finansijske pomoći Evropske unije kada su ista data na upravljanje Republici Srbiji, odnosno lokalnoj vlasti, sredstva samodoprinosa, prihodi od privatizacije, kao i sredstva čije je izvršenje izuzeto zakonom, odnosno aktom Vlade.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-26/st-3"
+    },
+    {
+     "tekst": "Prinudna naplata koja se odnosi na Korisnika može se sprovesti do iznosa 50% ukupnog obima sredstava opredeljenog tom budžetskom korisniku.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-26/st-4"
+    },
+    {
+     "tekst": "U slučaju da je iskorišćena ukupna aproprijacija namenjena za izvršenje prinudne naplate, Uprava za trezor, odnosno lokalni organ uprave nadležan za finansije vrši preusmeravanje aproprijacija i postupa po proceduri datoj u Prilogu 3 – Procedura za evidentiranje i promenu aproprijacija.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-26/st-5"
+    },
+    {
+     "tekst": "Iznos za koji se vrši preusmeravanje aproprijacija iz stava 5. ovog člana, nije ograničen u iznosu do 10%.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-26/st-6"
+    },
+    {
+     "tekst": "Na način iz stava 5. ovog člana Uprava za trezor, odnosno lokalni organ uprave nadležan za finansije postupa i u slučaju kada je ukupna godišnja aproprijacija za izvršenje prinudne naplate opredeljena direktnom korisniku budžetskih sredstava iskorišćena, a taj korisnik dostavi Upravi za trezor, odnosno lokalnom organu uprave nadležanom za finansije predlog iznosa štete koji je potrebno platiti po osnovu zaključenog vansudskog poravnanja ili izvršnog rešenja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-26/st-7"
+    },
+    {
+     "tekst": "Po izvršenom preusmeravanju aproprijacija za direktne korisnike budžetskih sredstava Republike Srbije, Uprava za trezor, odnosno lokalni organ uprave nadležan za finansije vrši i preusmeravanje kvota, radi izvršenja naloga prinudne naplate.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-26/st-8"
+    },
+    {
+     "tekst": "Lokalni organ uprave nadležan za finansije odgovoran je za obezbeđivanje sredstava na aproprijacijama, odnosno kvoti namenjenoj za izvršenje prinudne naplate.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-26/st-9"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-26"
+  },
+  {
+   "broj": "27",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Nad indirektnim korisnikom budžetskih sredstava, prinudna naplata sprovodi se na teret aproprijacija u okviru glave u budžetu, koja se odnosi na tu vrstu indirektnih korisnika budžetskih sredstava.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-27/st-1"
+    },
+    {
+     "tekst": "U slučaju da na ekonomskim klasifikacijama 483000 ili 485000, nema dovoljan iznos sredstava za izvršenje prinudne naplate, direktni korisnik budžetskih sredstava obavezan je da istog dana, a najkasnije narednog radnog dana od dana unosa osnova za izvršavanje prinudne naplate u sistem izvršenja budžeta, obezbedi sredstva za indirektnog korisnika budžetskih sredstava na čiji teret se izvršava prinudna naplata. Postupa se po proceduri datoj u Prilogu 3 – Procedura za evidentiranje i promenu aproprijacija.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-27/st-2"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-27"
+  },
+  {
+   "broj": "28",
+   "naslov": null,
+   "deo": null,
+   "glava": "VI. UPRAVLJANJE PREUZETIM OBAVEZAMA I PLAĆANJIMA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Identifikacione podatke za plaćanje (naziv, odnosno ime i prezime, adresa, broj izvršnog rešenja, broj tekućeg računa poverioca i dr.), po osnovu naloga za prinudnu naplatu, obezbeđuje Narodna banka Srbije kroz naloge za plaćanje koje formira i prosleđuje Upravi za trezor elektronskim putem.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-28/st-1"
+    },
+    {
+     "tekst": "Identifikacioni podaci iz stava 1. ovog člana omogućavaju da se u Sistemu sravnjivanje stavki prinudne naplate izvrši automatski.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-28/st-2"
+    },
+    {
+     "tekst": "U slučaju kada Narodna banka Srbije ne može da identifikuje korisnika budžetskih sredstava Republike Srbije, odnosno lokalne vlasti, na koga se prinudna naplata odnosi (u rešenju je kao dužnik navedena Republika Srbija, odnosno autonomna pokrajina, grad ili opština), takve isplate se evidentiraju na teret aproprijacija Ministarstva finansija, odnosno razdela gradske/opštinske uprave ili lokalnog organa uprave nadležnog za finansije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-28/st-3"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-28"
+  },
+  {
+   "broj": "29",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. EVIDENTIRANJE PRIHODA I PRIMANJA I RASHODA I IZDATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za uplate koje nemaju karakter prihoda i primanja (povraćaji, refundacije, obustave i dr.) u korist računa izvršenja budžeta Republike Srbije, odnosno lokalne vlasti Korisnik je dužan da uplatiocu dostavi instrukciju za plaćanje koja obavezno sadrži poziv na broj odobrenja, po modelu 97.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-29/st-1"
+    },
+    {
+     "tekst": "Struktura elemenata poziva na broj odobrenja sastoji se od šest delova, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-29/st-2/t-1",
+       "tekst": "1) dvocifreni kontrolni broj po modelu 97,"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-29/st-2/t-2",
+       "tekst": "2) petocifreni jedinstveni broj korisnika javnih sredstava (JBKJS),"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-29/st-2/t-3",
+       "tekst": "3) četvorocifrena oznaka programa,"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-29/st-2/t-4",
+       "tekst": "4) četvorocifrena oznaka programske aktivnosti/projekta,"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-29/st-2/t-5",
+       "tekst": "5) šestocifreni broj ekonomske klasifikacije,"
+      },
+      {
+       "id": "pravilnik-o-izvrsenju-budzeta/cl-29/st-2/t-6",
+       "tekst": "6) dvocifreni broj izvora finansiranja."
+      }
+     ],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-29/st-2"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-29"
+  },
+  {
+   "broj": "30",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. EVIDENTIRANJE PRIHODA I PRIMANJA I RASHODA I IZDATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvršena uplata prihoda i primanja koja nema sve potrebne elemente u nalogu za plaćanje u Sistemu se evidentira se kao neprepoznata stavka – uplata (u daljem tekstu: uplata).",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-30/st-1"
+    },
+    {
+     "tekst": "Korisnik kome je uplata u Sistemu dodeljena, uplatu sravnjuje na odgovarajuću aproprijaciju ili istu odbija ukoliko utvrdi da se uplata ne odnosi na njega.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-30/st-2"
+    },
+    {
+     "tekst": "U slučaju iz stava 2. ovog člana i u slučaju kada se ne može utvrditi Korisnik na kojeg se odnosi uplata, Uprava za trezor, odnosno lokalni organ uprave nadležan za finansije, u odeljku „Oglasna tabla”, omogućava svim Korisnicima pregled svih tih uplata.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-30/st-3"
+    },
+    {
+     "tekst": "Ukoliko Korisnik utvrdi da se uplata odnosi na njega, kroz Sistem obaveštava Upravu za trezor, odnosno lokalni organ uprave nadležan za finansije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-30/st-4"
+    },
+    {
+     "tekst": "Uprava za trezor, odnosno lokalni organ uprave nadležan za finansije dodeljuje uplatu tom korisniku.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-30/st-5"
+    },
+    {
+     "tekst": "Korisnik iz st. 2. i 5. ovog člana dužan je da istog dana, a najkasnije u roku od pet radnih dana od dana dodele uplate, izvrši sravnjenje u Sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-30/st-6"
+    },
+    {
+     "tekst": "Ukoliko Korisnik ne postupi u skladu sa stavom 6. ovog člana, radnje iz tog stava će preduzeti Uprava za trezor, odnosno lokalni organ uprave nadležan za finansije i uplatu evidentirati kao prihod budžeta.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-30/st-7"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-30"
+  },
+  {
+   "broj": "31",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. EVIDENTIRANJE PRIHODA I PRIMANJA I RASHODA I IZDATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Izvršeno plaćanje koje nema sve potrebne elemente u nalogu za plaćanje u Sistemu se evidentira kao nesravnjena stavka – isplata (u daljem tekstu: Isplata).",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-31/st-1"
+    },
+    {
+     "tekst": "Sistem omogućava svim korisnicima pregled svih Isplata u odeljku „neprepoznate stavke” – isplate.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-31/st-2"
+    },
+    {
+     "tekst": "Korisnik koji utvrdi da se Isplata odnosi na njega, kroz Sistem obaveštava Upravu za trezor, odnosno lokalni organ uprave nadležan za finansije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-31/st-3"
+    },
+    {
+     "tekst": "Uprava za trezor, odnosno lokalni organ uprave nadležan za finansije dodeljuje Isplatu tom korisniku.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-31/st-4"
+    },
+    {
+     "tekst": "Korisnik je dužan da istog dana, a najkasnije u roku od pet radnih dana od dana dodele isplate, izvrši sravnjenje u Sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-31/st-5"
+    },
+    {
+     "tekst": "Za sravnjenje Isplate iz stava 5. ovog člana, uslov je da Korisnik ima raspoloživa sredstva na aproprijaciji i raspoloživa sredstva na evidencionom računu za ostale izvore finansiranja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-31/st-6"
+    },
+    {
+     "tekst": "Ukoliko Korisnik ne postupi u skladu sa stavom 5. ovog člana, radnje iz tog stava će sprovesti Uprava za trezor, odnosno lokalni organ uprave nadležan za finansije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-31/st-7"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-31"
+  },
+  {
+   "broj": "32",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. EVIDENTIRANJE PRIHODA I PRIMANJA I RASHODA I IZDATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Za ostvarivanje prihoda i primanja, Uprava za trezor otvara Korisniku evidencioni podračun za uplatu javnih prihoda i primanja.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-32/st-1"
+    },
+    {
+     "tekst": "Postupak otvaranja podračuna iz stava 1. ovog člana i struktura poziva na broj odobrenja za uplate na predmetni podračun, propisani su pravilnikom kojim se uređuju uslovi i način vođenja računa za uplatu javnih prihoda i raspored sredstava sa tih računa u Upravi za trezor.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-32/st-2"
+    },
+    {
+     "tekst": "Ostvareni prihodi i primanja iz stava 2. ovog člana, evidentiraju se na odgovarajućem evidencionom računu Korisnika u Sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-32/st-3"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-32"
+  },
+  {
+   "broj": "33",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. EVIDENTIRANJE PRIHODA I PRIMANJA I RASHODA I IZDATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Preknjižavanjem rashoda i izdataka mogu se menjati: funkcionalna, ekonomska i podekonomska klasifikacija, izvor finansiranja, redni broj evidencionog računa, program, projekat i iznos.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-33/st-1"
+    },
+    {
+     "tekst": "Korisnik kreira zahtev za preknjižavanje u Sistemu.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-33/st-2"
+    },
+    {
+     "tekst": "Zahtev iz stava 2. ovog člana obavezno sadrži sledeće elemente:",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-33/st-3"
+    },
+    {
+     "tekst": "– broj dokumenta na osnovu koga je izvršeno plaćanje;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-33/st-4"
+    },
+    {
+     "tekst": "– naziv i broj računa primaoca sredstava;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-33/st-5"
+    },
+    {
+     "tekst": "– razlog preknjižavanja;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-33/st-6"
+    },
+    {
+     "tekst": "– ukupan iznos obaveze sa zahtevanim elementima klasifikacije izvršenog plaćanja po preuzetoj obavezi koja se preknjižava;",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-33/st-7"
+    },
+    {
+     "tekst": "– iznos obaveze sa zahtevanim elementima klasifikacije na koju se izvršava preknjižavanje.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-33/st-8"
+    },
+    {
+     "tekst": "Preknjižavanje iz ovog člana vrši se po proceduri datoj u Prilogu 6 – Procedura za preknjižavanje rashoda i izdataka, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-33/st-9"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-33"
+  },
+  {
+   "broj": "34",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. EVIDENTIRANJE PRIHODA I PRIMANJA I RASHODA I IZDATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Korisnik je dužan da čuva izveštaje o svim izvršenim transakcijama u Sistemu, sa priloženom originalnom dokumentacijom koja je korišćena za te transakcije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-34/st-1"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-34"
+  },
+  {
+   "broj": "35",
+   "naslov": null,
+   "deo": null,
+   "glava": "VII. EVIDENTIRANJE PRIHODA I PRIMANJA I RASHODA I IZDATAKA",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju kada je uplata sredstava pogrešno izvršena Korisniku ili je uplaćen veći iznos sredstava u odnosu na ugovoreni, rešenje o povraćaju, odnosno preknjižavanju sredstava, u skladu sa Zakonom o budžetskom sistemu, donosi direktni korisnik budžetskih sredstava Republike Srbije, odnosno lokalni organ uprave nadležan za finansije, za sebe i svoje indirektne korisnike budžetskih sredstava.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-35/st-1"
+    },
+    {
+     "tekst": "Izuzetno, rešenje iz stava 1. ovog člana može doneti indirektni korisnik budžetskih sredstava Republike Srbije ukoliko je ovlašćen za to od strane nadležnog direktnog korisnika budžetskih sredstava Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-35/st-2"
+    },
+    {
+     "tekst": "Rešenje iz st. 1. i 2. ovog člana dostavlja se Upravi za trezor, na izvršenje.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-35/st-3"
+    },
+    {
+     "tekst": "Ukoliko na evidencionom računu i prihodnoj aproprijaciji sa koje treba da se izvrši povraćaj, odnosno preknjižavanje, ne postoji dovoljan iznos sredstava za njegovo izvršenje, Uprava za trezor obaveštava donosioca da je neophodno, u roku od dva dana od dana prijema obaveštenja, obezbediti sredstva na evidencionom računu i prihodnoj apoprijaciji.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-35/st-4"
+    },
+    {
+     "tekst": "Ukoliko je rešenje doneo indirektni korisnik budžetskih sredstava iz stava 2. ovog člana, Uprava za trezor će istovremeno obavestiti i njegovog nadležnog direktnog korisnika budžetskih sredstava Republike Srbije.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-35/st-5"
+    },
+    {
+     "tekst": "Uprava za trezor izvršava rešenje u skladu sa rokovima propisanim pravilnikom kojim se uređuju uslovi i način vođenja računa za uplatu javnih prihoda i raspored sredstava sa tih računa u Upravi za trezor.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-35/st-6"
+    },
+    {
+     "tekst": "U slučaju greške u platnom prometu, pružalac platnih usluga koji je načinio grešku podnosi Upravi za trezor zahtev za povraćaj pogrešno doznačenih sredstava, u skladu sa odredbama zakona kojim se uređuju uslovi i način pružanja platnih usluga, elektronski novac, platni sistemi i nadzor nad primenom odredaba ovog zakona i pravilnika kojim se propisuje način i postupak obavljanja platnog prometa u dinarima preko podračuna korisnika javnih sredstava, računa za uplatu javnih prihoda i drugih podračuna uključenih u sistem konsolidovanog računa trezora koji se vode kod Uprave za trezor.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-35/st-7"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-35"
+  },
+  {
+   "broj": "36",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Danom stupanja na snagu ovog pravilnika prestaju da važe Pravilnik o sistemu izvršenja budžeta Republike Srbije („Službeni glasnik RS”, br. 144/22 i 95/24) i Pravilnik o sistemu izvršenja budžeta autonomnih pokrajina i jedinica lokalne samouprave („Službeni glasnik RS”, broj 154/20).",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-36/st-1"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-36"
+  },
+  {
+   "broj": "37",
+   "naslov": null,
+   "deo": null,
+   "glava": "VIII. ZAVRŠNE ODREDBE",
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu 1. januara 2025. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/cl-37/st-1"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/cl-37"
+  },
+  {
+   "broj": "2",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmeni Pravilnika o izvršenju budžeta",
+    "sluzbeni_glasnik": [
+     "95/2025"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-95-2025/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/izm-95-2025/cl-2"
+  },
+  {
+   "broj": "2",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o dopunama Pravilnika o izvršenju budžeta",
+    "sluzbeni_glasnik": [
+     "118/2025"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu 1. januara 2026. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-118-2025/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/izm-118-2025/cl-2"
+  },
+  {
+   "broj": "2",
+   "samostalni_clan": {
+    "naslov": "Pravilnik o izmeni Pravilnika o izvršenju budžeta",
+    "sluzbeni_glasnik": [
+     "121/2026"
+    ]
+   },
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2/st-1"
+    },
+    {
+     "tekst": "Prilozi",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2/st-2"
+    },
+    {
+     "tekst": "Pravilnikom o izmeni Pravilnika o izvršenju budžeta (\"Službeni glasnik RS\", broj 95/2025) izvršena je izmena u Prilogu 5 (vidi član 1. Pravilnika - 95/2025-27).",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2/st-3"
+    },
+    {
+     "tekst": "Pravilnikom o izmeni Pravilnika o izvršenju budžeta (\"Službeni glasnik RS\", broj 121/2026) izvršena je izmena u Prilogu 5 (vidi član 1. Pravilnika - 121/2026-28).",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2/st-4"
+    },
+    {
+     "tekst": "Prilogu 1 – Procedura za pristup sistemu",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2/st-5"
+    },
+    {
+     "tekst": "Prilogu 2 – Procedura za evidencione račune",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2/st-6"
+    },
+    {
+     "tekst": "Prilogu 3 – Procedura za evidentiranje i promenu aproprijacija",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2/st-7"
+    },
+    {
+     "tekst": "Prilogu 4 – Procedura za evidentiranje i promenu kvota",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2/st-8"
+    },
+    {
+     "tekst": "Prilogu 5 – Procedura za evidentiranje i promenu preuzetih obaveza i plaćanja",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2/st-9"
+    },
+    {
+     "tekst": "Prilogu 6 – Procedura za preknjižavanje rashoda i izdataka",
+     "tacke": [],
+     "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2/st-10"
+    }
+   ],
+   "id": "pravilnik-o-izvrsenju-budzeta/izm-121-2026/cl-2"
+  }
+ ],
+ "napomene_redakcije": [
+  {
+   "posle_clana": "2",
+   "tekst": "NAPOMENA IZDAVAČA:"
+  }
+ ],
+ "prilozi": [
+  {
+   "posle_clana": "37",
+   "tekst": [
+    "Broj 3451540 2024 10523 011 000 000 001",
+    "U Beogradu, 18. decembra 2024. godine",
+    "Ministar,",
+    "Siniša Mali, s.r."
+   ]
+  }
+ ]
+}

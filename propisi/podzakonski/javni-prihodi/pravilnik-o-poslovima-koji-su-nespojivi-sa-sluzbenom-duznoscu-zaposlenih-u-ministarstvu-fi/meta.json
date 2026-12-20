@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-poslovima-koji-su-nespojivi-sa-sluzbenom-duznoscu-zaposlenih-u-ministarstvu-fi",
+  "naziv": "Pravilnik o poslovima koji su nespojivi sa službenom dužnošću zaposlenih u Ministarstvu finansija – Poreskoj upravi",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "167",
+        "169u"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "26/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-04-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "26/2011",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f85fb3a2-a37d-401b-9860-7f1d60dcc9df",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f85fb3a2-a37d-401b-9860-7f1d60dcc9df?lawActId=416500",
+    "pis_guid": "f85fb3a2-a37d-401b-9860-7f1d60dcc9df",
+    "pis_id": 416500,
+    "verzija_guid": "259D2AF3-3DF4-4876-BCB5-52A8093897EC",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2011/26/1",
+    "glasnici_u_pis": [
+      "26/2011"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ae4103378b254aae559d3ed3cb0dea8bfa5f2e747fb1b3f55f0fdf4bb3504f8a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

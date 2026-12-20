@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-preventivnim-merama-za-bezbedan-i-zdrav-rad-na-radnom-mestu",
+  "naziv": "Pravilnik o preventivnim merama za bezbedan i zdrav rad na radnom mestu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rada i socijalne politike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o bezbednosti i zdravlju na radu",
+      "pis_id": 424563,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "21/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-03-27"
+    },
+    {
+      "broj": "1/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-01-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "1/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/374918ff-617c-490e-b51a-7ee10cbdfa62",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/374918ff-617c-490e-b51a-7ee10cbdfa62?lawActId=427620",
+    "pis_guid": "374918ff-617c-490e-b51a-7ee10cbdfa62",
+    "pis_id": 427620,
+    "verzija_guid": "DD9EC04A-B000-47CB-8E59-E4F8500CA123",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/21/2",
+    "glasnici_u_pis": [
+      "21/2009",
+      "1/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7addfefbed8b56d8af3badb3a4b231383c743840c4f54ce861632e7ec16d27d0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

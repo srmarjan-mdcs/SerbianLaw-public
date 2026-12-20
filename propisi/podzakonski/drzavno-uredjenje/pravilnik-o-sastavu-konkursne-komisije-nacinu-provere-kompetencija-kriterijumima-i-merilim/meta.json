@@ -1,0 +1,78 @@
+{
+  "id": "pravilnik-o-sastavu-konkursne-komisije-nacinu-provere-kompetencija-kriterijumima-i-merilim",
+  "naziv": "Pravilnik o sastavu konkursne komisije, načinu provere kompetencija, kriterijumima i merilima za izbor na položaje i izvršilačka radna mesta u Vrhovnom kasacionom sudu",
+  "vrsta": "pravilnik",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "75"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Uredba o internom i javnom konkursu za popunjavanje radnih mesta u državnim organima",
+      "pis_id": 439787,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "35/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-05-21"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/db424769-6ccf-4c66-9b3b-d0bd4afd1eeb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/db424769-6ccf-4c66-9b3b-d0bd4afd1eeb?lawActId=428398",
+    "pis_guid": "db424769-6ccf-4c66-9b3b-d0bd4afd1eeb",
+    "pis_id": 428398,
+    "verzija_guid": "4009F24A-E3B2-400C-8633-5F21C41FE77D",
+    "eli": "/eli/rep/sgrs/pravosudje/pravilnik/2019/35/1",
+    "glasnici_u_pis": [
+      "35/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b02e549eba81b4a1faf1706149b7a9738958733736cc74c803c76f77c614c16",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

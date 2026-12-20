@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-postupku-sa-pokretnim-stvarima-oduzetim-u-toku-poreske-kontrole",
+  "naziv": "Pravilnik o postupku sa pokretnim stvarima oduzetim u toku poreske kontrole",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i ekonomije",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "134"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "123/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-12-14"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "123/2003",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f93bd1a8-51c1-4c3b-b6e9-03099aa534fb",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f93bd1a8-51c1-4c3b-b6e9-03099aa534fb?lawActId=416511",
+    "pis_guid": "f93bd1a8-51c1-4c3b-b6e9-03099aa534fb",
+    "pis_id": 416511,
+    "verzija_guid": "AF846C5E-6016-4B50-817B-80FD92F23FD4",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2003/123/1",
+    "glasnici_u_pis": [
+      "123/2003"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a9b68b1513132fb418dc410dac97fbec25529bd9687ce8440be330aa774d707d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

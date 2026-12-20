@@ -1,0 +1,290 @@
+{
+ "akt": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa",
+ "verzija": "96/2021",
+ "uvod": [
+  "Na osnovu člana 7. stav 2. Zakona o fiskalizaciji („Službeni glasnik RS”, broj 153/20),",
+  "Ministar finansija donosi",
+  "PRAVILNIK",
+  "o uslovima i proceduri izdavanja i načinu korišćenja bezbednosnog elementa",
+  "\"Službeni glasnik RS\", br. 31 od 31. marta 2021, 96 od 8. oktobra 2021."
+ ],
+ "sluzbeni_glasnik": [
+  "31/2021",
+  "96/2021"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom uređuju se uslovi i procedura za izdavanje, kao i način korišćenja bezbednosnog elementa iz člana 7. stav 1. Zakona o fiskalizaciji („Službeni glasnik RS”, broj 153/20 – u daljem tekstu: Zakon).",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bezbednosni element, u smislu člana 7. stav 1. Zakona, je hardverski ili softverski element koji Poreska uprava izdaje obvezniku fiskalizacije, radi:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-2/st-1/t-1",
+       "tekst": "1) potvrde autentičnosti obveznika fiskalizacije;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-2/st-1/t-2",
+       "tekst": "2) digitalnog potpisivanja fiskalnih računa posredstvom elektronskog sertifikata bez obzira na postojanje veze sa internetom;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-2/st-1/t-3",
+       "tekst": "3) očuvanja integriteta podataka o fiskalnim računima prilikom slanja u Sistem za upravljanje fiskalizacijom na osnovu kriptografije javnog ključa;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-2/st-1/t-4",
+       "tekst": "4) verifikacije fiskalnih računa."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-2/st-1"
+    },
+    {
+     "tekst": "Račun koji je izdat bez korišćenja bezbednosnog elementa, ne može se smatrati fiskalnim računom u smislu člana 5. stav 1. Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-2/st-2"
+    },
+    {
+     "tekst": "Bezbednosni element je personalizovan za obveznika fiskalizacije, za konkretan poslovni prostor i poslovnu prostoriju i ne može da se koristi od strane neovlašćenog lica, u drugom poslovnom prostoru i poslovnoj prostoriji, odnosno u okviru neodgovarajućeg elektronskog fiskalnog uređaja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-2/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bezbednosni element ima brojače koji se posle svake transakcije uvećavaju, i to:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3/st-1/t-1",
+       "tekst": "1) brojač po jedinstvenom rednom broju fiskalnog računa;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3/st-1/t-2",
+       "tekst": "2) brojače po jedinstvenom rednom broju fiskalnog računa po vrsti računa i po tipu transakcije;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3/st-1/t-3",
+       "tekst": "3) brojač prometa i poreza po poreskim stopama;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3/st-1/t-4",
+       "tekst": "4) brojač po ukupnoj vrednosti evidentiranog prometa i ukupnom iznosu poreza."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3/st-1"
+    },
+    {
+     "tekst": "Nakon svake transakcije u bezbednosnom elementu se uvećava:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3/st-2/t-1",
+       "tekst": "1) ukupan broj računa koji su potpisani elektronskim sertifikatom;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3/st-2/t-2",
+       "tekst": "2) ukupan broj računa po vrsti računa i po vrsti transakcija, koji su potpisani elektronskim sertifikatom;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3/st-2/t-3",
+       "tekst": "3) ukupna vrednost prometa i poreza po poreskim stopama;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3/st-2/t-4",
+       "tekst": "4) ukupna vrednost evidentiranog prometa i ukupni iznos poreza."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-3"
+  },
+  {
+   "broj": "4",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bezbednosni element može biti u sledećim oblicima:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-4/st-1/t-1",
+       "tekst": "1) pametna kartica;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-4/st-1/t-2",
+       "tekst": "2) pametna SD kartica;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-4/st-1/t-3",
+       "tekst": "3) USB token;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-4/st-1/t-4",
+       "tekst": "4) zaštićeni fajl u odgovarajućem formatu (npr. pfx – personal exchange format)."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-4/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Elektronski sertifikat u okviru bezbednosnog elementa služi da reprodukuje digitalni potpis obveznika fiskalizacije prilikom izdavanja svakog fiskalnog računa, kao i da reprodukuje zaštićenu lozinku obveznika fiskalizacije prilikom povezivanja sa Sistemom za upravljanje fiskalizacijom Poreske uprave.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bezbednosni element se izdaje obvezniku fiskalizacije na osnovu prijave za izdavanje bezbednosnog elementa, podnete Poreskoj upravi.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-6/st-1"
+    },
+    {
+     "tekst": "U prijavu iz stava 1. ovog člana unose se sledeći podaci:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-6/st-2/t-1",
+       "tekst": "1) tehnička specifikacija bezbednosnog elementa i način preuzimanja bezbednosnog elementa;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-6/st-2/t-2",
+       "tekst": "2) broj bezbednosnih elemenata."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-6/st-2"
+    },
+    {
+     "tekst": "Poreska uprava u roku od sedam dana od dana podnošenja prijave generiše bezbednosne elemente, odnosno bezbednosni element, obaveštava obveznika fisklaizacije da može isti da preuzme i izdaje bezbednosne elemente, odnosno bezbednosni element uz potvrdu o preuzimanju.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-6/st-3"
+    },
+    {
+     "tekst": "Prijava iz stava 2. ovog člana podnosi se u elektronskom obliku preko portala Poreske uprave, a potvrda iz stava 3. ovog člana se lično uručuje ovlašćenom licu obveznika fiskalizacije prilikom preuzimanja bezbednosnog elementa.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-6/st-4"
+    },
+    {
+     "tekst": "Poreska uprava vodi evidenciju bezbednosnih elemenata izdatih na osnovu prijava iz stava 2. ovog člana.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-6/st-5"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Bezbednosni element se izdaje obvezniku fiskalizacije sa vremenski ograničenim elektronskim sertifikatom, i to sa rokom trajanja od najmanje godinu dana, a najviše četiri godine, od dana donošenja rešenja iz člana 6. stav 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-7/st-1"
+    },
+    {
+     "tekst": "Po isteku roka trajanja elektronskog sertifikata, bezbednosni element se više ne može koristiti, ali obveznik fiskalizacije može podneti nov zahtev iz člana 6. stav 1. ovog pravilnika za izdavanje novog bezbednosnog elementa, u roku od 30 dana pre isteka roka važenja važećeg bezbednosnog elementa.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U slučaju krađe, odnosno oštećenja ili uništenja bezbednosnog elementa usled više sile (poplava, požar, zemljotres i sl.), odnosno usled drugih okolnosti, obveznik fiskalizacije je dužan da u roku od tri dana od nastanka tih okolnosti obvesti Poresku upravu radi deaktivacije, elektronski, putem portala Poreske uprave.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-8/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”, a primenjuje se od 1. jula 2021. godine.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-i-proceduri-izdavanja-i-nacinu-koriscenja-bezbednosnog-elementa/cl-9"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "9",
+   "tekst": [
+    "Broj 110-00-150/2021-04",
+    "U Beogradu, 26. marta 2021. godine",
+    "Ministar,",
+    "Siniša Mali, s.r."
+   ]
+  }
+ ]
+}

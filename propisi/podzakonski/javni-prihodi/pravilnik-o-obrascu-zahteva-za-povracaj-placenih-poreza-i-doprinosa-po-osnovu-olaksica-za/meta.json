@@ -1,0 +1,71 @@
+{
+  "id": "pravilnik-o-obrascu-zahteva-za-povracaj-placenih-poreza-i-doprinosa-po-osnovu-olaksica-za",
+  "naziv": "Pravilnik o obrascu zahteva za povraćaj plaćenih poreza i doprinosa po osnovu olakšica za zapošljavanje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-doprinosima-za-obavezno-socijalno-osiguranje",
+      "clanovi": [
+        "45",
+        "45v"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-porezu-na-dohodak-gradjana",
+      "clanovi": [
+        "21v",
+        "21d"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "3/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-01-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "3/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c279a00a-58c1-40d2-a771-3686a9d4a916",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c279a00a-58c1-40d2-a771-3686a9d4a916?lawActId=429712",
+    "pis_guid": "c279a00a-58c1-40d2-a771-3686a9d4a916",
+    "pis_id": 429712,
+    "verzija_guid": "F050DCB8-082D-44FA-991A-55A12A466808",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/3/1",
+    "glasnici_u_pis": [
+      "3/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "79fba587872ef6980903b40c5c81d93ef965e91ae8aa69aa19e3066176f9ca62",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}
