@@ -2,9 +2,16 @@
   "id": "pravilnik-o-visini-i-nacinu-placanja-taksi-za-pruzanje-usluga-iz-nadleznosti-regulatornog",
   "naziv": "Pravilnik o visini i načinu plaćanja taksi za pružanje usluga iz nadležnosti Regulatornog tela za elektronske komunikacije i poštanske usluge",
   "vrsta": "pravilnik",
-  "donosilac": null,
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
   "polozaj": null,
   "osnov_donosenja": [
+    {
+      "akt": "pravilnik-o-metodologiji-i-nacinu-utvrdjivanja-troskova-pruzanja-javne-usluge",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
     {
       "akt": "zakon-o-elektronskim-komunikacijama",
       "clanovi": [
@@ -21,15 +28,6 @@
       "izvor": [
         "pis",
         "uvod"
-      ]
-    },
-    {
-      "akt": null,
-      "naziv": "Pravilnik o metodologiji i načinu utvrđivanja troškova pružanja javne usluge",
-      "pis_id": 418450,
-      "clanovi": [],
-      "izvor": [
-        "pis"
       ]
     }
   ],
@@ -92,9 +90,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
   },
   "problem": [

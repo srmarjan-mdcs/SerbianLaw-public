@@ -2,8 +2,8 @@
   "id": "pravilnik-o-blizim-kriterijumima-i-uslovima-za-ukljucivanje-zaposlenog-u-obuke-za-potrebe",
   "naziv": "Pravilnik o bližim kriterijumima i uslovima za uključivanje zaposlenog u obuke za potrebe poslodavca radi sticanja dodatnih znanja i veština",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-zaposljavanju-i-osiguranju-za-slucaj-nezaposlenosti",
@@ -68,15 +68,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

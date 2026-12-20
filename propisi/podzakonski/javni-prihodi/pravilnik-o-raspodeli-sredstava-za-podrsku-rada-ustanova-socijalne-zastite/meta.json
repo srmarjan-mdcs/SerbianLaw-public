@@ -2,8 +2,8 @@
   "id": "pravilnik-o-raspodeli-sredstava-za-podrsku-rada-ustanova-socijalne-zastite",
   "naziv": "Pravilnik o raspodeli sredstava za podršku rada ustanova socijalne zaštite",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-igrama-na-srecu",
@@ -62,15 +62,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

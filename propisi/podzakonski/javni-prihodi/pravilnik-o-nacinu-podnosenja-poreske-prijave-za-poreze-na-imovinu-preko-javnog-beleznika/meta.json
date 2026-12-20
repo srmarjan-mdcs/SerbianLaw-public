@@ -2,8 +2,8 @@
   "id": "pravilnik-o-nacinu-podnosenja-poreske-prijave-za-poreze-na-imovinu-preko-javnog-beleznika",
   "naziv": "Pravilnik o načinu podnošenja poreske prijave za poreze na imovinu preko javnog beležnika",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar finansija i ministar pravde, zajednički",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
@@ -53,15 +53,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

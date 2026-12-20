@@ -2,7 +2,7 @@
   "id": "pravilnik-o-strucnom-usavrsavanju-zaposlenih-u-sluzbi-poverenika-za-inormacije-od-javnog-z",
   "naziv": "Pravilnik o stručnom usavršavanju zaposlenih u Službi Poverenika za inormacije od javnog značaja",
   "vrsta": "pravilnik",
-  "donosilac": null,
+  "donosilac": "Poverenik za informacije od javnog značaja",
   "polozaj": null,
   "osnov_donosenja": [
     {
@@ -63,9 +63,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
   },
   "problem": [

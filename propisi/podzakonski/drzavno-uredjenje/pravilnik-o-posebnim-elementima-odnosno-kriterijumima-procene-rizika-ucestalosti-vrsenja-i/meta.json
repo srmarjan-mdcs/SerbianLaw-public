@@ -2,8 +2,8 @@
   "id": "pravilnik-o-posebnim-elementima-odnosno-kriterijumima-procene-rizika-ucestalosti-vrsenja-i",
   "naziv": "Pravilnik o posebnim elementima, odnosno kriterijumima procene rizika, učestalosti vršenja inspekcijskog nadzora na osnovu procene rizika i posebnim elementima plana inspekcijskog nadzora u oblasti inspekcije za poslove državnih puteva",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar građevinarstva, saobraćaja i infrastrukture",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-inspekcijskom-nadzoru",
@@ -55,15 +55,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

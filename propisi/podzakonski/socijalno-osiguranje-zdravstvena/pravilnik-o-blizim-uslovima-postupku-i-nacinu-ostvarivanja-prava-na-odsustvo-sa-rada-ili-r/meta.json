@@ -2,8 +2,8 @@
   "id": "pravilnik-o-blizim-uslovima-postupku-i-nacinu-ostvarivanja-prava-na-odsustvo-sa-rada-ili-r",
   "naziv": "Pravilnik o bližim uslovima, postupku i načinu ostvarivanja prava na odsustvo sa rada ili rada sa polovinom punog radnog vremena radi posebne nege deteta",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-finansijskoj-podrsci-porodici-sa-decom",
@@ -62,15 +62,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

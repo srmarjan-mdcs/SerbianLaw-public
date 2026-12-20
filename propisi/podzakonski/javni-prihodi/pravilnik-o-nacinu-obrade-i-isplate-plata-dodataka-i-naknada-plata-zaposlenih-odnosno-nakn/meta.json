@@ -2,8 +2,8 @@
   "id": "pravilnik-o-nacinu-obrade-i-isplate-plata-dodataka-i-naknada-plata-zaposlenih-odnosno-nakn",
   "naziv": "Pravilnik o načinu obrade i isplate plata, dodataka i naknada plata zaposlenih, odnosno naknada lica angažovanih po ugovoru kod indirektnih korisnika budžetskih sredstava za oblast osnovnog i srednjeg obrazovanja",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar za ekonomske odnose sa inostranstvom",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-budzetskom-sistemu",
@@ -64,15 +64,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

@@ -2,8 +2,8 @@
   "id": "pravilnik-o-uslovima-nacinu-i-postupku-za-ostvarivanje-prava-na-refakciju-placene-akcize-n",
   "naziv": "Pravilnik o uslovima, načinu i postupku za ostvarivanje prava na refakciju plaćene akcize na motorno gorivo koje se koristi za poljoprivredne svrhe",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar finansija i Ministar poljoprivrede, šumarstva i vodoprivrede",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-vladi",
@@ -65,15 +65,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

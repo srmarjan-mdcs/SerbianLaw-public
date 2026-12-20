@@ -107,16 +107,25 @@ def polozaj_akta(vrsta: str, eli: str | None, donosilac: str | None) -> str | No
 
 # --------------------------------------------------------------------------- uvod akta
 
-_DONOSI_RE = re.compile(r"^(?P<d>[A-ZČĆŠŽĐ][^.,;]{2,150}?)\s+(?:donosi|donela je|doneo je|doneli su|je donela|je doneo"
-                        r"|objavljuje|utvrđuje|propisuje)$")
+_DONOSI_RE = re.compile(r"^(?P<d>[A-ZČĆŠŽĐ].{2,300}?)[\s,]+(?:sporazumno\s+)?(?:donosi|donose|donela je|doneo je"
+                        r"|doneli su|je donela|je doneo|usvaja|objavljuje|utvrđuje|propisuje)[.:]?$")
+# dodatak posle naziva donosioca: „…, na 5. sednici održanoj …“, „…, uz saglasnost …“, „…, koji je na osnovu …“
+_DODATAK_DONOSIOCA_RE = re.compile(r",?\s+(?:na\s+(?:[\w.\-]+\s+){0,4}?sednic|uz saglasnost|koj[ia] je|kojom je"
+                                   r"|sporazumno).*$")
 
 
 def donosilac(uvod: list[str]) -> str | None:
-    """„Ministar finansija donosi“ → „Ministar finansija“ (prvi takav red uvoda)."""
-    for b in uvod:
-        m = _DONOSI_RE.match(b.strip())
-        if m:
-            return re.sub(r",.*$", "", m.group("d")).strip()  # „Nadzorni odbor JP …, na 5. sednici …“
+    """„Ministar finansija donosi“ → „Ministar finansija“ (prvi takav red uvoda; red koji se završava
+    zarezom spaja se sa sledećim: „Komisija …, na 5. sednici …,“ / „donosi“)."""
+    redovi = [b.strip() for b in uvod]
+    for i, b in enumerate(redovi):
+        if b.startswith(("Na osnovu", "U skladu sa")):
+            continue
+        kandidati = [b] + ([b + " " + redovi[i + 1]] if b.endswith(",") and i + 1 < len(redovi) else [])
+        for k in kandidati:
+            m = _DONOSI_RE.match(k)
+            if m:
+                return _DODATAK_DONOSIOCA_RE.sub("", m.group("d")).strip(" ,")
     return None
 
 
@@ -172,7 +181,7 @@ def osnov_iz_uvoda(uvod: list[str], nazivi: dict[str, str]) -> list[dict]:
     # ceo uvod do reda sa donosiocem („Vlada donosi“): zaglavlje može imati više redova pre „Na osnovu …“
     do_donosioca = []
     for b in uvod:
-        if _DONOSI_RE.match(b.strip()):
+        if _DONOSI_RE.match(b.strip()) and not re.match(r"(?i)\s*(?:na osnovu|u skladu sa|radi)\b", b):
             break
         do_donosioca.append(b)
     recenica = " ".join(b for b in do_donosioca if re.match(r"(?i)\s*(?:na osnovu|u skladu sa|radi)\b", b))
@@ -377,7 +386,8 @@ def dopuna_meta(k: dict[str, dict], nazivi: dict[str, str]):
     def dopuni(meta: dict, r: dict, doc: dict) -> dict:
         uvod = doc["uvod"]
         d = donosilac(uvod)
-        iz_uvoda = {o["akt"]: o["clanovi"] for o in osnov_iz_uvoda(uvod, nazivi)}
+        # bez samog akta: uvod prečišćenog teksta ili izmene navodi i naziv akta
+        iz_uvoda = {o["akt"]: o["clanovi"] for o in osnov_iz_uvoda(uvod, nazivi) if o["akt"] != meta["id"]}
         iz_pis = osnov_u_korpusu(r, k)
         osnov = []
         for akt in list(dict.fromkeys(iz_pis + list(iz_uvoda))):
@@ -387,6 +397,8 @@ def dopuna_meta(k: dict[str, dict], nazivi: dict[str, str]):
                for o in r.get("osnov_pis") or [] if o["pis_id"] not in {k[a]["pis_id"] for a in iz_pis}]
         nova = {}
         for kljuc, v in meta.items():
+            if kljuc in ("polozaj", "osnov_donosenja"):  # ponovni prolaz (`dopuni`): računaju se iznova
+                continue
             nova[kljuc] = v
             if kljuc == "donosilac":
                 nova["donosilac"] = d
@@ -449,6 +461,36 @@ def uvezi(a) -> int:
     return 0
 
 
+def dopuni_postojece() -> Counter:
+    """Ponovo računa donosioca, položaj i osnov donošenja za već uvezene akte iz njihovog izvorni.txt
+    (bez keša): posle izmene pravila u ovom alatu."""
+    reg = {r["id"]: raspakuj(r) for r in ucitaj_jsonl(REGISTAR)}
+    k = korpus()
+    dopuni = dopuna_meta(k, nazivi_za_uvod(k))
+    zbir = Counter()
+    for id_, u in json.loads(UVOZ.read_text(encoding="utf-8")).items():
+        if u["ishod"] != "uvezen":
+            continue
+        dst = ROOT / u["direktorijum"]
+        mp = dst / "meta.json"
+        meta = json.loads(mp.read_text(encoding="utf-8"))
+        doc = uvoz_zakona.ingest.parse((dst / "izvorni.txt").read_text(encoding="utf-8"), podzakonski=True)
+        stara = json.loads(json.dumps(meta))
+        meta["problem"] = [p for p in meta.get("problem", []) if p["kod"] != "polozaj_nepoznat"]
+        if not meta["problem"]:
+            del meta["problem"]
+        if meta.get("donosilac") is None and "donosilac" not in meta["uvoz"]["nedostaje"]:
+            meta["uvoz"]["nedostaje"].append("donosilac")
+        nova = dopuni(meta, reg[id_], doc)
+        if "problem" in nova:  # problem ostaje na kraju, kao pri uvozu
+            nova["problem"] = nova.pop("problem")
+        if nova != stara:
+            mp.write_text(json.dumps(nova, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+            zbir["izmenjeno"] += 1
+        zbir["polozaj:" + str(nova["polozaj"])] += 1
+    return zbir
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="komanda", required=True)
@@ -461,6 +503,7 @@ def main(argv: list[str] | None = None) -> int:
     u.add_argument("--kes", type=Path, default=uvoz_zakona.PODRAZUMEVANI_KES)
     s = sub.add_parser("osnovi", help="osnov donošenja iz uvoda svih akata u kešu → registar/podzakonski-osnov.json")
     s.add_argument("--kes", type=Path, default=uvoz_zakona.PODRAZUMEVANI_KES)
+    sub.add_parser("dopuni", help="donosilac/položaj/osnov ponovo za uvezene akte (iz izvorni.txt, bez keša)")
     o = sub.add_parser("redosled", help="zakoni iz korpusa po broju podzakonskih akata")
     o.add_argument("--n", type=int, default=40)
     a = ap.parse_args(argv)
@@ -474,6 +517,9 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if a.komanda == "uvezi":
         return uvezi(a)
+    if a.komanda == "dopuni":
+        print(", ".join(f"{k}: {v}" for k, v in sorted(dopuni_postojece().items())))
+        return 0
     reg = [raspakuj(r) for r in ucitaj_jsonl(REGISTAR)]
     if a.komanda == "osnovi":
         if not (a.kes / "pis" / "tekstovi").is_dir():

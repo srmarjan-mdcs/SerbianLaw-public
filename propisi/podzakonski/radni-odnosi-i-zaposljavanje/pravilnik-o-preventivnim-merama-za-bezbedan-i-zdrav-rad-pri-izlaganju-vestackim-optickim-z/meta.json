@@ -2,8 +2,8 @@
   "id": "pravilnik-o-preventivnim-merama-za-bezbedan-i-zdrav-rad-pri-izlaganju-vestackim-optickim-z",
   "naziv": "Pravilnik o preventivnim merama za bezbedan i zdrav rad pri izlaganju veštačkim optičkim zračenjima",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar rada, zapošljavanja i socijalne politike",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
@@ -67,15 +67,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

@@ -2,8 +2,8 @@
   "id": "pravilnik-o-dodeli-poreskog-identifikacionog-broja-pravnim-licima-preduzetnicima-i-drugim",
   "naziv": "Pravilnik o dodeli poreskog identifikacionog broja pravnim licima, preduzetnicima i drugim subjektima za čiju je registraciju nadležna Agencija za privredne registre",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar finansija i ministar ekonomije i regionalnog razvoja",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-vladi",
@@ -111,7 +111,6 @@
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
     "nedostaje": [
-      "donosilac",
       "sluzbeni_glasnik[32/2009].datum_objave",
       "sluzbeni_glasnik[70/2010].datum_objave",
       "sluzbeni_glasnik[6/2012].datum_objave",
@@ -131,10 +130,6 @@
     {
       "kod": "glasnik_nije_u_zaglavlju",
       "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
-    },
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
     }
   ]
 }

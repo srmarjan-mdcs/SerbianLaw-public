@@ -2,8 +2,8 @@
   "id": "pravilnik-o-uslovima-postupku-i-nacinu-za-povracaj-vise-placenog-doprinosa-za-obavezno-soc",
   "naziv": "Pravilnik o uslovima, postupku i načinu za povraćaj više plaćenog doprinosa za obavezno socijalno osiguranje i prestanku obaveze plaćanja doprinosa po osnovu ugovorene naknade u toku tekuće godine",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar finansija, ministar za rad, zapošljavanje, boračka i socijalna pitanja i ministar zdravlja",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-doprinosima-za-obavezno-socijalno-osiguranje",
@@ -54,15 +54,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

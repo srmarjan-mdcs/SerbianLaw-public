@@ -2,9 +2,16 @@
   "id": "odluka-o-nameni-nerealizovanih-sredstava-za-rad-komisija-za-prijem-i-obradu-prijava-korisn",
   "naziv": "Odluka o nameni nerealizovanih sredstava za rad komisija za prijem i obradu prijava korisnika penzija za korišćenje rehabilitacije u zdravstveno-stacionarnim ustanovama i banjsko-klimatskim lečilištima planiranim Finansijskim planom Republičkog fonda za penzijsko i invalidsko osiguranje za 2026. godinu za finansiranje međugeneracijske solidarnosti i društvene inkluzije korisnika penzija",
   "vrsta": "odluka",
-  "donosilac": null,
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje",
   "polozaj": null,
   "osnov_donosenja": [
+    {
+      "akt": "statut-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
     {
       "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
       "clanovi": [
@@ -17,18 +24,7 @@
       ]
     },
     {
-      "akt": null,
-      "naziv": "Statut Republičkog fonda za penzijsko i invalidsko osiguranje",
-      "pis_id": 432181,
-      "clanovi": [],
-      "izvor": [
-        "pis"
-      ]
-    },
-    {
-      "akt": null,
-      "naziv": "Pravilnik o društvenom standardu korisnika penzija Republičkog fonda za penzijsko i invalidsko osiguranje",
-      "pis_id": 439381,
+      "akt": "pravilnik-o-drustvenom-standardu-korisnika-penzija-republickog-fonda-za-penzijsko-i-invali",
       "clanovi": [],
       "izvor": [
         "pis"
@@ -73,9 +69,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
   },
   "problem": [

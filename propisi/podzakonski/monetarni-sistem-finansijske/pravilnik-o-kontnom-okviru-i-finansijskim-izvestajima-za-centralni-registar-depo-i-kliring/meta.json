@@ -2,8 +2,8 @@
   "id": "pravilnik-o-kontnom-okviru-i-finansijskim-izvestajima-za-centralni-registar-depo-i-kliring",
   "naziv": "Pravilnik o Kontnom okviru i finansijskim izveštajima za Centralni registar, depo i kliring hartija od vrednosti",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-racunovodstvu",
@@ -78,15 +78,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

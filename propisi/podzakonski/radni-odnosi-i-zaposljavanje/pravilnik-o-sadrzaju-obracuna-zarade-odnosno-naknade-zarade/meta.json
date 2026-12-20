@@ -2,8 +2,8 @@
   "id": "pravilnik-o-sadrzaju-obracuna-zarade-odnosno-naknade-zarade",
   "naziv": "Pravilnik o sadržaju obračuna zarade, odnosno naknade zarade",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-radu",
@@ -53,19 +53,13 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
   },
   "problem": [
     {
       "kod": "glasnik_razlika",
       "opis": "zaglavlje teksta: 90/2014, 44/2018; registar: 90/2014"
-    },
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
     }
   ]
 }

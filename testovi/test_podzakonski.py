@@ -32,6 +32,18 @@ class Uvod(unittest.TestCase):
         self.assertEqual(P.donosilac(["Na osnovu …", "Kancelarija za javne nabavke donosi", "PRAVILNIK"]),
                          "Kancelarija za javne nabavke")
         self.assertIsNone(P.donosilac(["Na osnovu …", "PRAVILNIK"]))
+        for red, ocekivano in [
+                ("Ministar za rad, zapošljavanje, boračka i socijalna pitanja donosi",
+                 "Ministar za rad, zapošljavanje, boračka i socijalna pitanja"),
+                ("Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje, na sednici održanoj "
+                 "26. maja 2021. godine, doneo je", "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje"),
+                ("Ministar finansija i ministar zdravlja sporazumno donose", "Ministar finansija i ministar zdravlja"),
+                ("Poverenik za zaštitu ravnopravnosti, uz saglasnost Narodne skupštine, donosi",
+                 "Poverenik za zaštitu ravnopravnosti")]:
+            self.assertEqual(P.donosilac(["Na osnovu …", red, "PRAVILNIK"]), ocekivano)
+        # red koji se završava zarezom nastavlja se u sledećem
+        self.assertEqual(P.donosilac(["Komisija za hartije od vrednosti, na 5. sednici, kojom je predsedavao X,",
+                                      "donosi"]), "Komisija za hartije od vrednosti")
 
     def test_genitivi(self):
         self.assertEqual(P.genitivi("Carinski zakon"), ["Carinskog zakona"])

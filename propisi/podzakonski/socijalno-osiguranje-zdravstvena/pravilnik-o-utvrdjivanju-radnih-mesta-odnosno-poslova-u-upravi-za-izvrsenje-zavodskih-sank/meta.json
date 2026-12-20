@@ -2,8 +2,8 @@
   "id": "pravilnik-o-utvrdjivanju-radnih-mesta-odnosno-poslova-u-upravi-za-izvrsenje-zavodskih-sank",
   "naziv": "Pravilnik o utvrđivanju radnih mesta, odnosno poslova u Upravi za izvršenje zavodskih sankcija na kojima se staž osiguranja računa sa uvećanim trajanjem",
   "vrsta": "pravilnik",
-  "donosilac": null,
-  "polozaj": null,
+  "donosilac": "Ministar pravde i ministar rada, zapošljavanja i socijalne politike",
+  "polozaj": "pravilnik",
   "osnov_donosenja": [
     {
       "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
@@ -68,15 +68,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+  }
 }

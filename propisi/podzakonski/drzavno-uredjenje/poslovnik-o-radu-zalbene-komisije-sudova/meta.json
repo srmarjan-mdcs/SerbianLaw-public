@@ -2,7 +2,7 @@
   "id": "poslovnik-o-radu-zalbene-komisije-sudova",
   "naziv": "Poslovnik o radu Žalbene komisije sudova",
   "vrsta": "poslovnik",
-  "donosilac": null,
+  "donosilac": "Žalbena komisija sudova",
   "polozaj": null,
   "osnov_donosenja": [
     {
@@ -69,9 +69,7 @@
     "alat": "alati/uvoz_podzakonskih.py",
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
-    "nedostaje": [
-      "donosilac"
-    ],
+    "nedostaje": [],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
   },
   "problem": [

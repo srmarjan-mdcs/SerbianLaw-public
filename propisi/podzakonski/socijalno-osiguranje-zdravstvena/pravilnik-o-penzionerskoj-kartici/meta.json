@@ -2,9 +2,16 @@
   "id": "pravilnik-o-penzionerskoj-kartici",
   "naziv": "Pravilnik o Penzionerskoj kartici",
   "vrsta": "pravilnik",
-  "donosilac": null,
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje",
   "polozaj": null,
   "osnov_donosenja": [
+    {
+      "akt": "statut-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
     {
       "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
       "clanovi": [
@@ -14,15 +21,6 @@
       "izvor": [
         "pis",
         "uvod"
-      ]
-    },
-    {
-      "akt": null,
-      "naziv": "Statut Republičkog fonda za penzijsko i invalidsko osiguranje",
-      "pis_id": 432181,
-      "clanovi": [],
-      "izvor": [
-        "pis"
       ]
     }
   ],
@@ -79,7 +77,6 @@
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
     "nedostaje": [
-      "donosilac",
       "sluzbeni_glasnik[73/2026].datum_objave"
     ],
     "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
