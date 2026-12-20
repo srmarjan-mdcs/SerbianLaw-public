@@ -39,6 +39,8 @@ jobs:
           cache: npm
           cache-dependency-path: mcp/package-lock.json
       - run: npm ci
+      # jedinicni.test.ts poredi vektorsku pretragu sa numpy referencom (kao u provera.yml)
+      - run: pip install "numpy>=1.26"
       - run: npm run tipovi && npm test
       - name: Šema pristupa (serbianlaw-pristup, ne briše ključeve)
         if: inputs.korak == 'worker-i-sema-pristupa'
