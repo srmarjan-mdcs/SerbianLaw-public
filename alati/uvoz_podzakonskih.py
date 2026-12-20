@@ -181,6 +181,8 @@ def osnov_iz_uvoda(uvod: list[str], nazivi: dict[str, str]) -> list[dict]:
     nizak = recenica.lower()
     pogodci = []
     for gen, akt in nazivi.items():
+        if gen not in nizak:  # brzo odbacivanje: regex samo za nazive koji se javljaju
+            continue
         for m in re.finditer(r"(?<![\wčćšžđ])" + re.escape(gen) + r"(?![\wčćšžđ])", nizak):
             pogodci.append((m.start(), m.end(), akt))
     # duži naziv ima prednost nad kraćim koji počinje na istom mestu ili je u njemu
@@ -334,7 +336,7 @@ def osnovi(reg: list[dict], k: dict[str, dict], kes: Path) -> dict:
             zbir["nema_kesa"] += 1
             continue
         zbir["procitano"] += 1
-        o = osnov_iz_uvoda(uvod_iz_teksta(uvoz_zakona.html_u_tekst(html.read_text(encoding="utf-8"))), nazivi)
+        o = osnov_iz_uvoda(uvod_iz_teksta(latinica(uvoz_zakona.html_u_tekst(html.read_text(encoding="utf-8")))), nazivi)
         if not o:
             continue
         akti[r["id"]] = [[x["akt"], x["clanovi"]] for x in o]
