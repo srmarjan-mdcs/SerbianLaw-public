@@ -114,8 +114,24 @@ class UvodIzTeksta(unittest.TestCase):
         t = "\n".join(["Na osnovu člana 42. Zakona o Vladi", "Vlada donosi", "ODLUKU"] + [f"{i}. Tačka" for i in range(60)])
         self.assertEqual(len(P.uvod_iz_teksta(t)), P.MAX_REDOVA_UVODA)
 
+    def test_prilog_bez_potpisa_posle_zavrsnog_clana(self):
+        import ingest
+        izv = (ROOT / "propisi/podzakonski/javni-prihodi/uredba-o-blizim-uslovima-kriterijumima-i-elementima-za-"
+               "pausalno-oporezivanje-obveznika-por/izvorni.txt")
+        if not izv.exists():
+            self.skipTest("akt nije u korpusu")
+        tekst = izv.read_text(encoding="utf-8")
+        doc = ingest.parse(tekst, podzakonski=True)
+        self.assertEqual(len(doc["clanovi"][-1]["stavovi"]), 1)  # samostalni čl. 3; ranije 2.456 stavova
+        self.assertEqual(doc["prilozi"][-1]["tekst"][0], "PRILOG 1")
+        zakon = ingest.parse(tekst)  # zakon: naslov priloga bez potpisa ostaje u članu (kao do sada)
+        self.assertIn("PRILOG 1", [s["tekst"] for s in zakon["clanovi"][-1]["stavovi"]])
+
 class Polozaj(unittest.TestCase):
     def test_polozaj_akta(self):
+        self.assertEqual(P.polozaj_akta("pravilnik", "", "Savet Regulatornog tela za elektronske komunikacije i "
+                                        "poštanske usluge"), "opstiAktRegulatora")
+        self.assertEqual(P.polozaj_akta("pravilnik", "", "Direktor Nacionalne akademije za javnu upravu"), "pravilnik")
         self.assertEqual(P.polozaj_akta("uredba", "/eli/rep/sgrs/vlada/uredba/2019/38/1", "Vlada"), "uredba")
         self.assertEqual(P.polozaj_akta("odluka", "/eli/rep/sgrs/vlada/odluka/2020/85/1", "Vlada"), "odlukaVlade")
         self.assertEqual(P.polozaj_akta("pravilnik", "/eli/rep/sgrs/ministarstva/pravilnik/2019/42/1",

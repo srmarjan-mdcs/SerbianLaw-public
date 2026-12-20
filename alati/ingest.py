@@ -158,11 +158,18 @@ BROJ_AKTA_RE = re.compile(r"^(?:\d+\s+)?(?:Broj|Br\.|broj)\s*:?\s*[\w\-/. ]{1,60
 MESTO_DATUM_RE = re.compile(r"^U [A-ZČĆŠŽĐ][a-zčćšžđ]+(?: [A-ZČĆŠŽĐa-zčćšžđ]+)?,\s*\d{1,2}\.\s*[a-zčćšžđ]+\s+\d{4}\.?(?:\s+godine\.?)?,?$")
 
 
-def pocetak_potpisa(linije: list[str]) -> int | None:
-    """Indeks reda gde počinje potpisni blok („Broj …“ pa „U Beogradu, <datum>“), ili None."""
+# prilog odmah posle završnog člana, bez potpisnog bloka (PIS često izostavlja potpis): „PRILOG 1“
+PRILOG_RE = re.compile(r"^PRILOG(?:\s+(?:BR\.\s*)?[\dIVX]+)?\.?$")
+
+
+def pocetak_potpisa(linije: list[str], prilog: bool = False) -> int | None:
+    """Indeks reda gde počinje potpisni blok („Broj …“ pa „U Beogradu, <datum>“), ili None.
+    `prilog`: i samostalan naslov „PRILOG 1“ (podzakonski akti, samo u poslednjem članu segmenta)."""
     for i, b in enumerate(linije):
         if MESTO_DATUM_RE.match(b):
             return i - 1 if i > 0 and BROJ_AKTA_RE.match(linije[i - 1]) else i
+        if prilog and PRILOG_RE.match(b):
+            return i
     return None
 
 
@@ -276,7 +283,8 @@ def parse(text: str, podzakonski: bool = False) -> dict:
                     j = 1
             content, trailing = body[:j], body[j:]
             # samo poslednji član segmenta: potpis ugovora unutar zakona o potvrđivanju ostaje u tekstu
-            p = pocetak_potpisa(content) if k == idx[-1] or (podzakonski and seg_meta is None) else None
+            p = (pocetak_potpisa(content, prilog=podzakonski and k == idx[-1]) if k == idx[-1] or (podzakonski and seg_meta is None)
+                 else None)
             if p is not None and p > 0:
                 prilozi.append({"posle_clana": CLAN_RE.match(seg[k]).group(1),
                                 "tekst": [x for x in content[p:] + trailing if x != NAPOMENA_MESTO]})

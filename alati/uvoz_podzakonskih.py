@@ -83,11 +83,12 @@ def polozaj_zakona(vrsta: str) -> str | None:
 # Donosioci čiji su opšti akti na nivou pravilnika (organi državne uprave: ministar, organ uprave u
 # sastavu ministarstva, posebna organizacija; Zakon o državnoj upravi čl. 15–17) ili regulatora.
 _ORGAN_UPRAVE_RE = re.compile(
-    r"^(?:Ministar|Ministarstvo|Direktor (?:Uprave|Republičkog|Poreske)|Uprava |Kancelarija za javne nabavke"
+    r"^(?:Ministar|Ministarstvo|Direktor (?:Uprave|Republičkog|Poreske|Nacionalne akademije za javnu upravu)|Uprava |Kancelarija za javne nabavke"
     r"|Republički (?:zavod|sekretarijat|geodetski)|Republička direkcija|Direkcija )")
 _REGULATOR_RE = re.compile(
-    r"^(?:Narodna banka Srbije|Guverner|Izvršni odbor Narodne banke|Savet guvernera|Agencija za energetiku"
+    r"^(?:Savet )?(?:Narodna banka Srbije|Guverner|Izvršni odbor Narodne banke|Savet guvernera|Agencija za energetiku"
     r"|Regulatorno telo za elektronske medije|Regulatorno telo za elektronske komunikacije"
+    r"|Regulatornog tela za elektronske (?:medije|komunikacije)"
     r"|Komisija za hartije od vrednosti|Komisija za zaštitu konkurencije)")
 _VRSTE_PRAVILNIKA = {"pravilnik", "naredba", "uputstvo", "kodeks"}
 
@@ -319,13 +320,13 @@ def osnov_u_korpusu(r: dict, k: dict[str, dict], uvodi: dict[str, list] | None =
     return list(dict.fromkeys(iz_pis + iz_uvoda))
 
 
-_PO_PIS: dict[int, tuple[dict, dict]] = {}
+_PO_PIS: list = [None, {}]  # poslednji korpus i njegova mapa pis_id → id
 
 
 def _po_pis(k: dict[str, dict]) -> dict:
-    if id(k) not in _PO_PIS or _PO_PIS[id(k)][0] is not k:
-        _PO_PIS[id(k)] = (k, {a["pis_id"]: i for i, a in k.items() if a["pis_id"]})
-    return _PO_PIS[id(k)][1]
+    if _PO_PIS[0] is not k:
+        _PO_PIS[:] = [k, {a["pis_id"]: i for i, a in k.items() if a["pis_id"]}]
+    return _PO_PIS[1]
 
 
 def ucitaj_osnove() -> dict[str, list]:
@@ -389,12 +390,19 @@ def dopuna_meta(k: dict[str, dict], nazivi: dict[str, str]):
         # bez samog akta: uvod prečišćenog teksta ili izmene navodi i naziv akta
         iz_uvoda = {o["akt"]: o["clanovi"] for o in osnov_iz_uvoda(uvod, nazivi) if o["akt"] != meta["id"]}
         iz_pis = osnov_u_korpusu(r, k)
+        polozaj = polozaj_akta(r["vrsta"], r.get("eli"), d)
+        # uvod i PIS navode i akte istog ili nižeg ranga („u skladu sa Pravilnikom o metodologiji …“): to nije
+        # osnov donošenja (lex superior), pa se samo beleži u `uvoz.pominje_akte_istog_ili_nizeg_ranga`
+        pominje = sorted(a for a in set(iz_uvoda) | set(iz_pis) if polozaj and k[a]["polozaj"]
+                         and not visi_od(k[a]["polozaj"], polozaj))
+        iz_uvoda = {a: c for a, c in iz_uvoda.items() if a not in pominje}
+        iz_pis = [a for a in iz_pis if a not in pominje]
         osnov = []
         for akt in list(dict.fromkeys(iz_pis + list(iz_uvoda))):
             izvor = (["pis"] if akt in iz_pis else []) + (["uvod"] if akt in iz_uvoda else [])
             osnov.append({"akt": akt, "clanovi": iz_uvoda.get(akt, []), "izvor": izvor})
         van = [{"akt": None, "naziv": o["naziv"], "pis_id": o["pis_id"], "clanovi": [], "izvor": ["pis"]}
-               for o in r.get("osnov_pis") or [] if o["pis_id"] not in {k[a]["pis_id"] for a in iz_pis}]
+               for o in r.get("osnov_pis") or [] if o["pis_id"] not in _po_pis(k)]
         nova = {}
         for kljuc, v in meta.items():
             if kljuc in ("polozaj", "osnov_donosenja"):  # ponovni prolaz (`dopuni`): računaju se iznova
@@ -402,12 +410,17 @@ def dopuna_meta(k: dict[str, dict], nazivi: dict[str, str]):
             nova[kljuc] = v
             if kljuc == "donosilac":
                 nova["donosilac"] = d
-                nova["polozaj"] = polozaj_akta(r["vrsta"], r.get("eli"), d)
+                nova["polozaj"] = polozaj
                 nova["osnov_donosenja"] = osnov + van
         nova["uvoz"] = {**meta["uvoz"], "alat": "alati/uvoz_podzakonskih.py",
                         "izvor_metapodataka": "registar/podzakonski.jsonl",
                         "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
-                        "nedostaje": [n for n in meta["uvoz"]["nedostaje"] if n != "donosilac" or d is None]}
+                        "nedostaje": [n for n in meta["uvoz"]["nedostaje"] if n != "donosilac" or d is None]
+                                     + (["donosilac"] if d is None and "donosilac" not in meta["uvoz"]["nedostaje"]
+                                        else [])}
+        nova["uvoz"].pop("pominje_akte_istog_ili_nizeg_ranga", None)
+        if pominje:
+            nova["uvoz"]["pominje_akte_istog_ili_nizeg_ranga"] = pominje
         if nova["polozaj"] is None:
             nova.setdefault("problem", []).append(
                 {"kod": "polozaj_nepoznat", "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"})
@@ -479,8 +492,6 @@ def dopuni_postojece() -> Counter:
         meta["problem"] = [p for p in meta.get("problem", []) if p["kod"] != "polozaj_nepoznat"]
         if not meta["problem"]:
             del meta["problem"]
-        if meta.get("donosilac") is None and "donosilac" not in meta["uvoz"]["nedostaje"]:
-            meta["uvoz"]["nedostaje"].append("donosilac")
         nova = dopuni(meta, reg[id_], doc)
         if "problem" in nova:  # problem ostaje na kraju, kao pri uvozu
             nova["problem"] = nova.pop("problem")

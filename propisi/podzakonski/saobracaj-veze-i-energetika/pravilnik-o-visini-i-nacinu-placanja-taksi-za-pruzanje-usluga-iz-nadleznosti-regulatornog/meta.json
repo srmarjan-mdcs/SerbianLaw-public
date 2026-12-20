@@ -3,15 +3,8 @@
   "naziv": "Pravilnik o visini i načinu plaćanja taksi za pružanje usluga iz nadležnosti Regulatornog tela za elektronske komunikacije i poštanske usluge",
   "vrsta": "pravilnik",
   "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
-  "polozaj": null,
+  "polozaj": "opstiAktRegulatora",
   "osnov_donosenja": [
-    {
-      "akt": "pravilnik-o-metodologiji-i-nacinu-utvrdjivanja-troskova-pruzanja-javne-usluge",
-      "clanovi": [],
-      "izvor": [
-        "pis"
-      ]
-    },
     {
       "akt": "zakon-o-elektronskim-komunikacijama",
       "clanovi": [
@@ -91,16 +84,15 @@
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
     "nedostaje": [],
-    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "pravilnik-o-metodologiji-i-nacinu-utvrdjivanja-troskova-pruzanja-javne-usluge"
+    ]
   },
   "problem": [
     {
       "kod": "glasnik_razlika",
       "opis": "zaglavlje teksta: 92/2024, 95/2024, 77/2025, 40/2026, 87/2026; registar: 92/2024, 95/2024, 77/2025, 40/2026"
-    },
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
     }
   ]
 }

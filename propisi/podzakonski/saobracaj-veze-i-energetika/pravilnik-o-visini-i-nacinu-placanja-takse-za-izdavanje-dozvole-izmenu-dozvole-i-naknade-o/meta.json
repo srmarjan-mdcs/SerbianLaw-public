@@ -3,15 +3,8 @@
   "naziv": "Pravilnik o visini i načinu plaćanja takse za izdavanje dozvole, izmenu dozvole i naknade operativnih troškova za obavljanje poštanskih usluga",
   "vrsta": "pravilnik",
   "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
-  "polozaj": null,
+  "polozaj": "opstiAktRegulatora",
   "osnov_donosenja": [
-    {
-      "akt": "pravilnik-o-metodologiji-i-nacinu-utvrdjivanja-troskova-pruzanja-javne-usluge",
-      "clanovi": [],
-      "izvor": [
-        "pis"
-      ]
-    },
     {
       "akt": "zakon-o-postanskim-uslugama",
       "clanovi": [
@@ -70,12 +63,9 @@
     "izvor_metapodataka": "registar/podzakonski.jsonl",
     "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
     "nedostaje": [],
-    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
-  },
-  "problem": [
-    {
-      "kod": "polozaj_nepoznat",
-      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
-    }
-  ]
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "pravilnik-o-metodologiji-i-nacinu-utvrdjivanja-troskova-pruzanja-javne-usluge"
+    ]
+  }
 }

@@ -818,8 +818,104 @@ o radu stručnih službi Inženjerske komore Srbije
 
 <a id="cl83-st3"></a>Veljko Bojović, s.r.
 
-<a id="cl83-st4"></a>PRILOG 1
+## Potpis i prilozi (posle člana 83)
 
-<a id="cl83-st5"></a>PREGLED BROJA BODOVA PO RADNIM MESTIMA, A PREMA PRAVILNIKU O UNUTRAŠNJOJ ORGANIZACIJI I SISTEMATIZACIJI POSLOVA STRUČNIH SLUŽBI INŽENJERSKE KOMORE SRBIJE
+PRILOG 1
 
-<a id="cl83-st6"></a>Br.
+PREGLED BROJA BODOVA PO RADNIM MESTIMA, A PREMA PRAVILNIKU O UNUTRAŠNJOJ ORGANIZACIJI I SISTEMATIZACIJI POSLOVA STRUČNIH SLUŽBI INŽENJERSKE KOMORE SRBIJE
+
+Br.
+
+NAZIV RADNOG MESTA
+
+BROJ BODOVA
+
+1
+
+Rukovodilac stručnih službi
+
+2,50
+
+2
+
+Šef kabineta i PR menadžer
+
+2,25
+
+3
+
+Savetnik – samostalni izvršilac
+
+2,25
+
+4
+
+Šef stručne službe
+
+2,20
+
+5
+
+Koordinator
+
+2,00
+
+6
+
+Samostalni stručni saradnik
+
+1,90
+
+7
+
+Stručni saradnik
+
+1,70
+
+8
+
+Saradnik
+
+1,50
+
+9
+
+Knjigoviđa
+
+1,50
+
+10
+
+Referent
+
+1,30
+
+11
+
+Poslovni sekretar
+
+1,30
+
+12
+
+Vozač
+
+1,30
+
+13
+
+Radnik na opštim poslovima
+
+1,00
+
+14
+
+Radnik na kurirskim poslovima i poslovima obezbeđenja
+
+1,00
+
+15
+
+Radnik na pomoćnim poslovima
+
+1,00
