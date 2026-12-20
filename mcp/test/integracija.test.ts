@@ -77,7 +77,7 @@ d("MCP", () => {
   it("lista alata", async () => {
     const r = await mcp("tools/list");
     const imena = r.result.tools.map((t: any) => t.name);
-    for (const a of ["stanje_baze", "pretrazi", "procitaj_odredbu", "istorija", "upucivanja", "vazi_li", "kolizije", "proveri_formalno", "pojmovnik"])
+    for (const a of ["stanje_baze", "pretrazi", "procitaj_odredbu", "istorija", "upucivanja", "upucivanja_izvodi", "vazi_li", "kolizije", "proveri_formalno", "pojmovnik"])
       expect(imena).toContain(a);
   });
   it("pretraga ćirilicom nalazi Ustav čl. 52", async () => {
@@ -150,6 +150,27 @@ d("MCP", () => {
   it("upućivanja: dolazna na Ustav čl. 28", async () => {
     const r = await alat("upucivanja", { id: "ustav-rs/cl-28", smer: "dolazna" });
     expect(r.dolazna.some((u: any) => u.izvor.id === "ustav-rs/cl-202/st-4")).toBe(true);
+  });
+  it("upucivanja_izvodi: shodna primena drugih zakona u ZIO, izvodi umesto punih tekstova", async () => {
+    const r = await alat("upucivanja_izvodi", { akt: "zakon-o-izvrsenju-i-obezbedjenju", samo_shodno: true });
+    expect(r.isError).toBe(false);
+    const cilj = (c: string) => r.upucivanja.find((g: any) => g.cilj === c);
+    expect(cilj("zakon kojim se uređuje parnični postupak").odredbe.map((o: any) => o.id))
+      .toEqual(expect.arrayContaining(["zakon-o-izvrsenju-i-obezbedjenju/cl-39/st-1", "zakon-o-izvrsenju-i-obezbedjenju/cl-426/st-1"]));
+    expect(cilj("zakon kojim se uređuje naplata sudskih taksi").odredbe[0]).toMatchObject({ id: "zakon-o-izvrsenju-i-obezbedjenju/cl-4/st-4", oznaka: "čl. 4 st. 4", shodno: true });
+    expect(r.akt.verzija_teksta).toMatch(/zaključno sa br\./);
+    // nijedan izvod nije ceo stav duži od 282 znaka
+    expect(r.upucivanja.flatMap((g: any) => g.odredbe).every((o: any) => o.izvod.length <= 282)).toBe(true);
+  });
+  it("upucivanja_izvodi: jedan član i filter cilja", async () => {
+    const r = await alat("upucivanja_izvodi", { akt: "zakon-o-izvrsenju-i-obezbedjenju", clan: "43", cilj: "beležništvo" });
+    expect(r.obuhvat).toBe("zakon-o-izvrsenju-i-obezbedjenju/cl-43");
+    expect(r.upucivanja.map((g: any) => g.cilj)).toEqual(["zakon kojim se uređuje javno beležništvo"]);
+  });
+  it("upucivanja_izvodi: bez akta je greška unosa", async () => {
+    const r = await alat("upucivanja_izvodi", {});
+    expect(r.isError).toBe(true);
+    expect(r.greska).toBe("neispravan_unos");
   });
   it("kolizije: K-0006 je anomalija sa teoremom", async () => {
     const r = await alat("kolizije", { id: "zinp/cl-140/st-2" });
@@ -277,7 +298,7 @@ d("JSON API", () => {
   });
   it("pretraga, nalazi, formalno, upućivanja, istorija, pojmovi, vazi", async () => {
     for (const p of ["pretraga?q=birački+spisak", "nalazi?status=anomalija", "formalno?id=zinp/cl-128/st-1",
-      "upucivanja?id=zjbs/cl-22d/st-7", "istorija?akt=ustav-rs", "pojmovi?q=koalicija", "vazi?akt=zinp&datum=2027-06-01"])
+      "upucivanja?id=zjbs/cl-22d/st-7", "upucivanja-izvodi?akt=zli&samo_shodno=1", "istorija?akt=ustav-rs", "pojmovi?q=koalicija", "vazi?akt=zinp&datum=2027-06-01"])
       expect((await api("/api/v1/" + p)).status, p).toBe(200);
   });
   it("razlika traži postojeće verzije", async () => {

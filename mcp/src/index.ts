@@ -75,6 +75,9 @@ const RUTE: Record<string, (env: Env, p: URLSearchParams) => Promise<unknown>> =
     const smer = p.get("smer") as "odlazna" | "dolazna" | "oba" | null;
     return U.upucivanja(env, { ...adresa(p), smer: smer ?? undefined });
   },
+  "upucivanja-izvodi": (env, p) => U.upucivanjaIzvodi(env, {
+    ...adresa(p), samo_shodno: p.get("samo_shodno") === "1", cilj: p.get("cilj") ?? undefined, limit: broj(p.get("limit")),
+  }),
   pojmovi: (env, p) => U.pojmovnik(env, { pojam: p.get("q") ?? p.get("pojam") ?? "", akt: p.get("akt") ?? undefined }),
   nalazi: (env, p) => {
     const izvor = p.get("izvor") as "lean" | "llm" | "heuristika" | "svi" | null;
