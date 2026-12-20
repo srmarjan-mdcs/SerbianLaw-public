@@ -304,10 +304,19 @@ def raspakuj(r: dict) -> dict:
 
 def osnov_u_korpusu(r: dict, k: dict[str, dict], uvodi: dict[str, list] | None = None) -> list[str]:
     """Akti iz korpusa na osnovu kojih je `r` donet: PIS veza, pa uvod akta (`osnovi`), bez ponavljanja."""
-    po_pis = {a["pis_id"]: i for i, a in k.items() if a["pis_id"]}
+    po_pis = _po_pis(k)
     iz_pis = [po_pis[o["pis_id"]] for o in r.get("osnov_pis") or [] if o["pis_id"] in po_pis]
     iz_uvoda = [akt for akt, _ in (uvodi or {}).get(r["id"], []) if akt in k]
     return list(dict.fromkeys(iz_pis + iz_uvoda))
+
+
+_PO_PIS: dict[int, tuple[dict, dict]] = {}
+
+
+def _po_pis(k: dict[str, dict]) -> dict:
+    if id(k) not in _PO_PIS or _PO_PIS[id(k)][0] is not k:
+        _PO_PIS[id(k)] = (k, {a["pis_id"]: i for i, a in k.items() if a["pis_id"]})
+    return _PO_PIS[id(k)][1]
 
 
 def ucitaj_osnove() -> dict[str, list]:
@@ -402,12 +411,12 @@ def uvezi(a) -> int:
     izbor = [r for r in reg if r.get("pokrivenost") == "tekst"]
     if a.samo:
         izbor = [r for r in izbor if r["id"] in a.samo]
+    uvodi = ucitaj_osnove()
     if a.osnov:
         nepoznati = sorted(set(a.osnov) - set(k))
         if nepoznati:
             print(f"nema u korpusu: {', '.join(nepoznati)}", file=sys.stderr)
             return 2
-        uvodi = ucitaj_osnove()
         izbor = [r for r in izbor if set(osnov_u_korpusu(r, k, uvodi)) & set(a.osnov)]
     if a.vrste:
         izbor = [r for r in izbor if r["vrsta"] in a.vrste]
@@ -424,7 +433,7 @@ def uvezi(a) -> int:
         ishod, probl, dst = uvoz_zakona.uvezi(r, a.kes, koren=PODZAKONSKI, dopuna=dopuni)
         zbir[ishod] += 1
         unos = {"ishod": "izostavljen" if ishod == "izostavljen" else "uvezen", "vrsta": r["vrsta"],
-                "osnov": osnov_u_korpusu(r, k)}
+                "osnov": osnov_u_korpusu(r, k, uvodi)}
         if ishod == "izostavljen":
             unos |= {"kod": probl[0]["kod"], "opis": probl[0]["opis"]}
         else:
