@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-popunjavanju-izvrsilackih-radnih-mesta-u-republickom-javnom-pravobranilastvu",
+  "naziv": "Pravilnik o popunjavanju izvršilačkih radnih mesta u Republičkom javnom pravobranilaštvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Republički javni pravobranilac",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "3",
+        "6",
+        "61"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "30/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c01e8468-98dc-4ec1-b56e-74c6569ac8e8",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c01e8468-98dc-4ec1-b56e-74c6569ac8e8?lawActId=422117",
+    "pis_guid": "c01e8468-98dc-4ec1-b56e-74c6569ac8e8",
+    "pis_id": 422117,
+    "verzija_guid": "E754E4B2-5F8C-4524-BCF4-62290A699C9C",
+    "eli": "/eli/rep/sgrs/pravosudje/pravilnik/2007/30/1",
+    "glasnici_u_pis": [
+      "30/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "4c1b93c6e00a4d6a79b14948843646e486301f89278cfe24bd2bf892ab66d2d3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-poreskoj-prijavi-o-obracunatim-doprinosima-za-obavezno-socijalno-osiguranje-za",
+  "naziv": "Pravilnik o poreskoj prijavi o obračunatim doprinosima za obavezno socijalno osiguranje za osnivače, odnosno članove privrednog društva",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "14/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-22"
+    },
+    {
+      "broj": "18/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-03-03"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5b3a4d6c-28fe-43f1-a881-05d7ca90b414",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5b3a4d6c-28fe-43f1-a881-05d7ca90b414?lawActId=438282",
+    "pis_guid": "5b3a4d6c-28fe-43f1-a881-05d7ca90b414",
+    "pis_id": 438282,
+    "verzija_guid": "d547a122-21d8-40b1-a4eb-93eb0a4e710d",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/14/1",
+    "glasnici_u_pis": [
+      "14/2016",
+      "18/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a6a676b9ccf683e3f8ecdfcf93fe24b22b546339f58d4ee614d9c18936822c53",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

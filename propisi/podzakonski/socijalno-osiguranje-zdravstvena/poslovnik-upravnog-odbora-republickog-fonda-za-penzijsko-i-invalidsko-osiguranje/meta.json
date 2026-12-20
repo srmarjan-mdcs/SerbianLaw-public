@@ -1,0 +1,81 @@
+{
+  "id": "poslovnik-upravnog-odbora-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+  "naziv": "Poslovnik Upravnog odbora Republičkog fonda za penzijsko  i invalidsko osiguranje",
+  "vrsta": "poslovnik",
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "159",
+        "160"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "31/2008",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2008-03-28"
+    },
+    {
+      "broj": "108/2014",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2014-10-10"
+    },
+    {
+      "broj": "64/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-06-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "64/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c98d7231-a77c-448c-a017-3faef53e1c72",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c98d7231-a77c-448c-a017-3faef53e1c72?lawActId=432413",
+    "pis_guid": "c98d7231-a77c-448c-a017-3faef53e1c72",
+    "pis_id": 432413,
+    "verzija_guid": "46F1D92D-1895-4EA2-9AEE-63739A14143F",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/poslovnik/2008/31/1",
+    "glasnici_u_pis": [
+      "31/2008",
+      "108/2014",
+      "64/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "a3804d49a3514f98ba530082a59f859c89289b48d196c2b91229dde82262aa3f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

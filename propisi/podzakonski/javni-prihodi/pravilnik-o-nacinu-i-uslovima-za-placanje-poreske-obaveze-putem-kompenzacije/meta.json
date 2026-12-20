@@ -1,0 +1,66 @@
+{
+  "id": "pravilnik-o-nacinu-i-uslovima-za-placanje-poreske-obaveze-putem-kompenzacije",
+  "naziv": "Pravilnik o načinu i uslovima za plaćanje poreske obaveze putem kompenzacije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i ekonomije",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "67"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-06-20"
+    },
+    {
+      "broj": "44/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "44/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7eeb1824-8d29-4eaa-9c7a-c49faecfecc6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7eeb1824-8d29-4eaa-9c7a-c49faecfecc6?lawActId=427138",
+    "pis_guid": "7eeb1824-8d29-4eaa-9c7a-c49faecfecc6",
+    "pis_id": 427138,
+    "verzija_guid": "C240B577-9364-4CB6-BEF2-045A54EA4EE0",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2003/63/2",
+    "glasnici_u_pis": [
+      "63/2003",
+      "44/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9c5b89136e5f8901f8f3c8d29694654fb1ffadbe2d90134f192a8dbb188e0f87",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

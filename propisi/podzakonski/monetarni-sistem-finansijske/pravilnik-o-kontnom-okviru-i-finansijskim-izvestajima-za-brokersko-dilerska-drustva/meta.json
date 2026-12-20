@@ -1,0 +1,84 @@
+{
+  "id": "pravilnik-o-kontnom-okviru-i-finansijskim-izvestajima-za-brokersko-dilerska-drustva",
+  "naziv": "Pravilnik o Kontnom okviru i finansijskim izveštajima za brokersko-dilerska društva",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-racunovodstvu",
+      "clanovi": [
+        "14",
+        "30"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-trzistu-kapitala",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o tržištu kapitala",
+      "pis_id": 431321,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "139/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-11-19"
+    },
+    {
+      "broj": "75/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-07-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ba1783a3-3648-4817-a8aa-9ac760dc138f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ba1783a3-3648-4817-a8aa-9ac760dc138f?lawActId=432574",
+    "pis_guid": "ba1783a3-3648-4817-a8aa-9ac760dc138f",
+    "pis_id": 432574,
+    "verzija_guid": "85BE64B6-7E19-4CF1-BD89-B44190E5F5A4",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/139/3",
+    "glasnici_u_pis": [
+      "139/2020",
+      "75/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1d99ef62c5fbe28a013887671a9c7247205398754232da10a38ba4df0c4a4c29",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

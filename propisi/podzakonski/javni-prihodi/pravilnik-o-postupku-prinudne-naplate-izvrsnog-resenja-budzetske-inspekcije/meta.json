@@ -1,0 +1,68 @@
+{
+  "id": "pravilnik-o-postupku-prinudne-naplate-izvrsnog-resenja-budzetske-inspekcije",
+  "naziv": "Pravilnik o postupku prinudne naplate izvršnog rešenja budžetske inspekcije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-budzetskoj-inspekciji",
+      "clanovi": [
+        "27"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "2/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-01-13"
+    },
+    {
+      "broj": "78/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-08-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8257cae5-b73d-4786-852b-9addd8ffa7b1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8257cae5-b73d-4786-852b-9addd8ffa7b1?lawActId=440496",
+    "pis_guid": "8257cae5-b73d-4786-852b-9addd8ffa7b1",
+    "pis_id": 440496,
+    "verzija_guid": "2c9a9ebc-9511-4692-9b24-9ad2c07c165b",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/2/1",
+    "glasnici_u_pis": [
+      "2/2023",
+      "78/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "79136acc50840ae03fcf7a491a83bbbcf23619b172b4bb6e351afe1cbbbf11a7",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

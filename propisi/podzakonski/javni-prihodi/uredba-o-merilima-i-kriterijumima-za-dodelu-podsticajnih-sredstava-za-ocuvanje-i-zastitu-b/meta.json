@@ -1,0 +1,91 @@
+{
+  "id": "uredba-o-merilima-i-kriterijumima-za-dodelu-podsticajnih-sredstava-za-ocuvanje-i-zastitu-b",
+  "naziv": "Uredba o merilima i kriterijumima za dodelu podsticajnih sredstava za očuvanje i zaštitu biološke, predeone i geološke raznovrsnosti u 2026. godini",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-nacionalnim-parkovima",
+      "clanovi": [
+        "24"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zastiti-prirode",
+      "clanovi": [
+        "108"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetu-republike-srbije-za-2026-godinu",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "6/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-01-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "6/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/809e07ab-7c66-42aa-affd-029b71b58d2a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/809e07ab-7c66-42aa-affd-029b71b58d2a?lawActId=439642",
+    "pis_guid": "809e07ab-7c66-42aa-affd-029b71b58d2a",
+    "pis_id": 439642,
+    "verzija_guid": "d19d994b-903e-49d5-8ca4-dbfed110a32d",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2026/6/2",
+    "glasnici_u_pis": [
+      "6/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "73558cc53fcfd1ebc09f46ddec6eb8c6a98342c28edd29bc9c67f4eb33befdb5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

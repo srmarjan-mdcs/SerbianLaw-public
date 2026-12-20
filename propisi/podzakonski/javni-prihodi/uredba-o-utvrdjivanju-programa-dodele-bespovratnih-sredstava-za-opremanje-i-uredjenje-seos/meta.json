@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-utvrdjivanju-programa-dodele-bespovratnih-sredstava-za-opremanje-i-uredjenje-seos",
+  "naziv": "Uredba o utvrđivanju Programa dodele bespovratnih sredstava za opremanje i uređenje seoskih domova u selima na teritoriji Republike Srbije za 2026. godinu",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetu-republike-srbije-za-2026-godinu",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-02-06"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "12/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9be8c022-f037-46d6-b71b-1befc4aef95a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9be8c022-f037-46d6-b71b-1befc4aef95a?lawActId=439704",
+    "pis_guid": "9be8c022-f037-46d6-b71b-1befc4aef95a",
+    "pis_id": 439704,
+    "verzija_guid": "ec509abf-a971-4803-812f-80319b7357e6",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2026/12/2",
+    "glasnici_u_pis": [
+      "12/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "38d4021ff4da329453efcde9a5546d77a106be01b7ebce0e3ed968dbee571d61",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

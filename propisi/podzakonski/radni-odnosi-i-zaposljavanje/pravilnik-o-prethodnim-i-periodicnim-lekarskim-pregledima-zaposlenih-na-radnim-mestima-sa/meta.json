@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-prethodnim-i-periodicnim-lekarskim-pregledima-zaposlenih-na-radnim-mestima-sa",
+  "naziv": "Pravilnik o prethodnim i periodičnim lekarskim pregledima zaposlenih na radnim mestima sa povećanim rizikom",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rada i socijalne politike i ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
+      "clanovi": [
+        "43"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-12-17"
+    },
+    {
+      "broj": "93/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-10-14"
+    },
+    {
+      "broj": "53/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-05-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a2a5c7ac-ec15-44c4-8e8f-d3c6dee04b03",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a2a5c7ac-ec15-44c4-8e8f-d3c6dee04b03?lawActId=423115",
+    "pis_guid": "a2a5c7ac-ec15-44c4-8e8f-d3c6dee04b03",
+    "pis_id": 423115,
+    "verzija_guid": "1C746AA0-ABF9-4A50-B283-9C1C7C3C3334",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2007/120/1",
+    "glasnici_u_pis": [
+      "120/2007",
+      "93/2008",
+      "53/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "18f07da5e8b96069e16dcc7cfedd64ec741dd1c1d1891366ae87b76f84d4e2cf",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

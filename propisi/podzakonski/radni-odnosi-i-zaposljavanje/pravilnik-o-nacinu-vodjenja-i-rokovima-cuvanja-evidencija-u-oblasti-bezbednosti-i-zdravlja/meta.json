@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-nacinu-vodjenja-i-rokovima-cuvanja-evidencija-u-oblasti-bezbednosti-i-zdravlja",
+  "naziv": "Pravilnik o načinu vođenja i rokovima čuvanja evidencija u oblasti bezbednosti i zdravlja na radu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
+      "clanovi": [
+        "62"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "5/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-01-17"
+    },
+    {
+      "broj": "38/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-04-25"
+    },
+    {
+      "broj": "118/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-12-26"
+    },
+    {
+      "broj": "57/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-06-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "57/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a18826e3-ac45-45f1-b417-4ddbfa5c674f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a18826e3-ac45-45f1-b417-4ddbfa5c674f?lawActId=440291",
+    "pis_guid": "a18826e3-ac45-45f1-b417-4ddbfa5c674f",
+    "pis_id": 440291,
+    "verzija_guid": "2007de80-f3b4-48ba-be65-480736eb79e5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/5/2",
+    "glasnici_u_pis": [
+      "5/2025",
+      "38/2025",
+      "118/2025",
+      "57/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "dd3eec7766c089fa3cd5e21a147ea83fdfcbb9325c2b7f9b51e2769b2d8283c0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "pravilnik-o-sadrzaju-obracuna-zarade-odnosno-naknade-zarade",
+  "naziv": "Pravilnik o sadržaju obračuna zarade, odnosno naknade zarade",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za rad, zapošljavanje, boračka i socijalna pitanja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "121"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "1. Radni odnosi, zaštita na radu i evidencije u oblasti rada"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "90/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-08-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "90/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/89957d60-f5bf-4b7e-80a1-bc37150c16ae",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/89957d60-f5bf-4b7e-80a1-bc37150c16ae?lawActId=427174",
+    "pis_guid": "89957d60-f5bf-4b7e-80a1-bc37150c16ae",
+    "pis_id": 427174,
+    "verzija_guid": "2E2D6052-D345-4AE4-A671-60E477B5A5E4",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2014/90/1",
+    "glasnici_u_pis": [
+      "90/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b4d84fd05039e7eef16e645c4b359b260704cb13399fb833431620c5ef9d2a85",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 90/2014, 44/2018; registar: 90/2014"
+    }
+  ]
+}

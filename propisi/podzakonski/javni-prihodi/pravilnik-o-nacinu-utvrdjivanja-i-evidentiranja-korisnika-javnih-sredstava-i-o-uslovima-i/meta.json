@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-nacinu-utvrdjivanja-i-evidentiranja-korisnika-javnih-sredstava-i-o-uslovima-i",
+  "naziv": "Pravilnik o načinu utvrđivanja i evidentiranja korisnika javnih sredstava i o uslovima i načinu za otvaranje i ukidanje podračuna konsolidovanog računa trezora kod Uprave za trezor",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "96"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "11/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-02-10"
+    },
+    {
+      "broj": "84/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-10-05"
+    },
+    {
+      "broj": "103/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-12-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "103/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b0c209bf-c80f-43d7-8201-5a24645e79e0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/b0c209bf-c80f-43d7-8201-5a24645e79e0?lawActId=438032",
+    "pis_guid": "b0c209bf-c80f-43d7-8201-5a24645e79e0",
+    "pis_id": 438032,
+    "verzija_guid": "e6bf8dc2-8dcb-440e-bda1-1ecaf407d437",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/11/1",
+    "glasnici_u_pis": [
+      "11/2023",
+      "84/2023",
+      "103/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "920fe0163a5ba244294aa8711fe86ea43326fb86dc0df9c6db8269d9f02fe4ad",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

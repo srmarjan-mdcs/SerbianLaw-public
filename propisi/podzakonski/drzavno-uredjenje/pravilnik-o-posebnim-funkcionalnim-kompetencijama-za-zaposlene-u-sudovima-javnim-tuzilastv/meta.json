@@ -1,0 +1,79 @@
+{
+  "id": "pravilnik-o-posebnim-funkcionalnim-kompetencijama-za-zaposlene-u-sudovima-javnim-tuzilastv",
+  "naziv": "Pravilnik o posebnim funkcionalnim kompetencijama za zaposlene u sudovima, javnim tužilaštvima i Državnom pravobranilaštvu",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "44g"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uredba-o-odredjivanju-kompetencija-za-rad-drzavnih-sluzbenika",
+      "clanovi": [
+        "33"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Uredba o određivanju kompetencija za rad državnih službenika",
+      "pis_id": 427687,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-03-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "18/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6bd380bb-7b82-452e-84c5-01cb3ee61853",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6bd380bb-7b82-452e-84c5-01cb3ee61853?lawActId=428014",
+    "pis_guid": "6bd380bb-7b82-452e-84c5-01cb3ee61853",
+    "pis_id": 428014,
+    "verzija_guid": "EBD8E216-CDF0-4D1D-B3BE-9DAA71950EDA",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/18/9",
+    "glasnici_u_pis": [
+      "18/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "319caa98c73aea8997172b16ab0607780118b2d5f36e8a0a8878a4f2e430e2d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "sporazum-o-produzenju-roka-vazenja-posebnog-kolektivnog-ugovora-za-policijske-sluzbenike-2025",
+  "naziv": "Sporazum o produženju roka važenja Posebnog kolektivnog ugovora za policijske službenike",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/234f4fdc-2ec0-4169-9f54-94c05022fdaf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/234f4fdc-2ec0-4169-9f54-94c05022fdaf?lawActId=439595",
+    "pis_guid": "234f4fdc-2ec0-4169-9f54-94c05022fdaf",
+    "pis_id": 439595,
+    "verzija_guid": "74f97fd7-f9d2-4104-aaea-d7c8a2f00871",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/sporazum/2025/120/1",
+    "glasnici_u_pis": [
+      "120/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7877bb6a0e779d5c400312c91a5566773dce867f7bc4d4e70f984f01a873aa3d",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

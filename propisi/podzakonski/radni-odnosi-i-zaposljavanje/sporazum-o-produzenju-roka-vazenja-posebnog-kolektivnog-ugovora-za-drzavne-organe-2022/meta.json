@@ -1,0 +1,76 @@
+{
+  "id": "sporazum-o-produzenju-roka-vazenja-posebnog-kolektivnog-ugovora-za-drzavne-organe-2022",
+  "naziv": "Sporazum o produženju roka važenja Posebnog kolektivnog ugovora za državne organe",
+  "vrsta": "sporazum",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-04-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2022",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/51c881eb-3185-4a3d-84fd-c16ef22be2c9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/51c881eb-3185-4a3d-84fd-c16ef22be2c9?lawActId=433944",
+    "pis_guid": "51c881eb-3185-4a3d-84fd-c16ef22be2c9",
+    "pis_id": 433944,
+    "verzija_guid": "17AEBA45-3B84-499B-926F-58261F7E80C6",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/sporazum/2022/51/1",
+    "glasnici_u_pis": [
+      "51/2022"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aca65aa0a61eb60187353551a792bf637a39b4c7222f8f36fef544bac610c54c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

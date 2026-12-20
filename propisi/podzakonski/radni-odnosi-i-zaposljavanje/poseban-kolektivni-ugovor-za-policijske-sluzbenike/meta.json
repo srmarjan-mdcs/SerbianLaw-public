@@ -1,0 +1,92 @@
+{
+  "id": "poseban-kolektivni-ugovor-za-policijske-sluzbenike",
+  "naziv": "Poseban kolektivni ugovor za policijske službenike",
+  "vrsta": "poseban",
+  "donosilac": null,
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-policiji",
+      "clanovi": [
+        "250"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "4"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "6. Kolektivni ugovori"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "62/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-08-30"
+    },
+    {
+      "broj": "62/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-04-29"
+    },
+    {
+      "broj": "81/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-08-16"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c55cde00-2c09-4bf0-ac43-20735d141e0e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c55cde00-2c09-4bf0-ac43-20735d141e0e?lawActId=432641",
+    "pis_guid": "c55cde00-2c09-4bf0-ac43-20735d141e0e",
+    "pis_id": 432641,
+    "verzija_guid": "18BA8085-F4DB-4215-A8BE-1D2F3EE9C949",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/kolektivniugovor/2019/62/1",
+    "glasnici_u_pis": [
+      "62/2019",
+      "62/2020",
+      "81/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fc0123360868e6ae7e50f9bd0f1c73b7534018daa6a95e69923cf00bdc30921a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

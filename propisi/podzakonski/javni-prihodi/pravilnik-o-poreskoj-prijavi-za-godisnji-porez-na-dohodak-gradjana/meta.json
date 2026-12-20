@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-poreskoj-prijavi-za-godisnji-porez-na-dohodak-gradjana",
+  "naziv": "Pravilnik o poreskoj prijavi za godišnji porez na dohodak građana",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-03-29"
+    },
+    {
+      "broj": "30/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-03-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "30/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/98eab17c-99d9-4b43-a223-1d1b0d1067f1",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/98eab17c-99d9-4b43-a223-1d1b0d1067f1?lawActId=439913",
+    "pis_guid": "98eab17c-99d9-4b43-a223-1d1b0d1067f1",
+    "pis_id": 439913,
+    "verzija_guid": "6adb2ffc-59b7-4844-9ae5-c1258549c72d",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2023/24/1",
+    "glasnici_u_pis": [
+      "24/2023",
+      "30/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "6cb9f2d899c3a85bf1ad310f822765b82f6e12d3030ed1090b243c0eb9de33ee",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

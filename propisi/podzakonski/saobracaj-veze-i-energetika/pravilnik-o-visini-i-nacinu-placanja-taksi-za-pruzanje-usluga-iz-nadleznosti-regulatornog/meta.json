@@ -1,0 +1,98 @@
+{
+  "id": "pravilnik-o-visini-i-nacinu-placanja-taksi-za-pruzanje-usluga-iz-nadleznosti-regulatornog",
+  "naziv": "Pravilnik o visini i načinu plaćanja taksi za pružanje usluga iz nadležnosti Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "vrsta": "pravilnik",
+  "donosilac": "Savet Regulatornog tela za elektronske komunikacije i poštanske usluge",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-elektronskim-komunikacijama",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "6. Elektronske komunikacije i PTT saobraćaj"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "92/2024",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2024-11-22"
+    },
+    {
+      "broj": "95/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-11-29"
+    },
+    {
+      "broj": "77/2025",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2025-09-05"
+    },
+    {
+      "broj": "40/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-04-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "40/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/aa1da10a-47af-48f2-b354-eced9d86f813",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/aa1da10a-47af-48f2-b354-eced9d86f813?lawActId=440628",
+    "pis_guid": "aa1da10a-47af-48f2-b354-eced9d86f813",
+    "pis_id": 440628,
+    "verzija_guid": "7b4ddd43-186c-4aad-b6b8-7c30c1fadff6",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2024/92/1",
+    "glasnici_u_pis": [
+      "92/2024",
+      "95/2024",
+      "77/2025",
+      "40/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "710e9d8c4b8cc5ab7122aa756074b8152f1663732a774f54dabf66928cf83110",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
+    "pominje_akte_istog_ili_nizeg_ranga": [
+      "pravilnik-o-metodologiji-i-nacinu-utvrdjivanja-troskova-pruzanja-javne-usluge"
+    ]
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 92/2024, 95/2024, 77/2025, 40/2026, 87/2026; registar: 92/2024, 95/2024, 77/2025, 40/2026"
+    }
+  ]
+}

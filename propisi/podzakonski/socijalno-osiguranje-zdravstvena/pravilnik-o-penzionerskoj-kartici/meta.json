@@ -1,0 +1,94 @@
+{
+  "id": "pravilnik-o-penzionerskoj-kartici",
+  "naziv": "Pravilnik o Penzionerskoj kartici",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "statut-republickog-fonda-za-penzijsko-i-invalidsko-osiguranje",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "160",
+        "130a"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "18/2023",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2023-03-03"
+    },
+    {
+      "broj": "82/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-09-26"
+    },
+    {
+      "broj": "73/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "73/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9c81a665-2baf-4c28-a25d-a92055d7ab18",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9c81a665-2baf-4c28-a25d-a92055d7ab18?lawActId=440467",
+    "pis_guid": "9c81a665-2baf-4c28-a25d-a92055d7ab18",
+    "pis_id": 440467,
+    "verzija_guid": "12b21613-03ff-4075-9075-b7b1cdaf12f4",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2023/18/2",
+    "glasnici_u_pis": [
+      "18/2023",
+      "82/2023",
+      "73/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b8f4f1664a69bce34b126f915b7a88bdc6ef9341dca51258610847217de93f8",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "sluzbeni_glasnik[73/2026].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 18/2023, 82/2023; registar: 18/2023, 82/2023, 73/2026"
+    },
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

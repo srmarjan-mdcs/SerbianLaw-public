@@ -1,0 +1,79 @@
+{
+  "id": "uredba-o-uslovima-kriterijumima-i-nacinu-dodele-sredstava-podsticaja-za-dekarbonizaciju-i",
+  "naziv": "Uredba o uslovima, kriterijumima i načinu dodele sredstava podsticaja za dekarbonizaciju i rokovima i načinu izveštavanja o korišćenju tih sredstava",
+  "vrsta": "uredba",
+  "donosilac": null,
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-porezu-na-emisije-gasova-sa-efektom-staklene-baste",
+      "clanovi": [
+        "7"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "51/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": null
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "51/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/48538fd2-d5cc-4938-8127-d9fab94d3429",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/48538fd2-d5cc-4938-8127-d9fab94d3429?lawActId=440183",
+    "pis_guid": "48538fd2-d5cc-4938-8127-d9fab94d3429",
+    "pis_id": 440183,
+    "verzija_guid": "5a2070c8-edbc-4461-91b9-f89420492353",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2026/51/3",
+    "glasnici_u_pis": [
+      "51/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ca4c30075423a48e3e3a4435f244cdebad84eff81d61f3a17727ff0943bbb423",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [
+      "donosilac",
+      "sluzbeni_glasnik[51/2026].datum_objave"
+    ],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_nije_u_zaglavlju",
+      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
+    }
+  ]
+}

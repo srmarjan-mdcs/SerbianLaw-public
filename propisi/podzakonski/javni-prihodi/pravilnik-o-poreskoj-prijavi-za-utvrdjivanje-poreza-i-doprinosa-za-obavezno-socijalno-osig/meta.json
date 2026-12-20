@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-poreskoj-prijavi-za-utvrdjivanje-poreza-i-doprinosa-za-obavezno-socijalno-osig",
+  "naziv": "Pravilnik o poreskoj prijavi za utvrđivanje poreza i doprinosa za obavezno socijalno osiguranje samooporezivanjem na prihode od samostalne delatnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "101/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-12-16"
+    },
+    {
+      "broj": "7/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-01-31"
+    },
+    {
+      "broj": "53/2020",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2020-04-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "53/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/5b5cfaf9-4c66-4d03-9c96-62a86e72d35e",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/5b5cfaf9-4c66-4d03-9c96-62a86e72d35e?lawActId=430256",
+    "pis_guid": "5b5cfaf9-4c66-4d03-9c96-62a86e72d35e",
+    "pis_id": 430256,
+    "verzija_guid": "5308DB12-56DE-4EF3-9A63-94CAC306C902",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/101/3",
+    "glasnici_u_pis": [
+      "101/2016",
+      "7/2017",
+      "53/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "7b2cd09596a5cda6fc75e68007b49e9c558f7d34c10461b32716f0d05a5b1dbe",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

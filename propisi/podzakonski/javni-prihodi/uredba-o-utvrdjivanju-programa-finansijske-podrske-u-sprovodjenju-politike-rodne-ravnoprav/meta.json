@@ -1,0 +1,71 @@
+{
+  "id": "uredba-o-utvrdjivanju-programa-finansijske-podrske-u-sprovodjenju-politike-rodne-ravnoprav",
+  "naziv": "Uredba o utvrđivanju Programa finansijske podrške u sprovođenju politike rodne ravnopravnosti za jedinice lokalne samouprave u Republici Srbiji u 2026. godini",
+  "vrsta": "uredba",
+  "donosilac": "Vlada",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "42"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-budzetu-republike-srbije-za-2026-godinu",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "36/2026",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2026-04-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "36/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a466d849-395c-495d-bfdc-ef64479d42d0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a466d849-395c-495d-bfdc-ef64479d42d0?lawActId=439996",
+    "pis_guid": "a466d849-395c-495d-bfdc-ef64479d42d0",
+    "pis_id": 439996,
+    "verzija_guid": "59ce5575-c100-455a-97ce-9f10f066c142",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2026/36/2",
+    "glasnici_u_pis": [
+      "36/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "34ab346effc60996604b12dfd56799ec0cc5381df9c849d30c6aceb607a7b1ba",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

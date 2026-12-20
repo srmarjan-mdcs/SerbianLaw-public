@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzini-vrsti-podataka-i-nacinu-vodjenja-registra-prodavaca-tecnog-naftnog-ga",
+  "naziv": "Pravilnik o sadržini, vrsti podataka i načinu vođenja Registra prodavaca tečnog naftnog gasa za pogon motornih vozila",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-akcizama",
+      "clanovi": [
+        "30"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "63/2007",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2007-06-09"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8114aa28-0f59-4bab-9683-2e76b284a62c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8114aa28-0f59-4bab-9683-2e76b284a62c?lawActId=424382",
+    "pis_guid": "8114aa28-0f59-4bab-9683-2e76b284a62c",
+    "pis_id": 424382,
+    "verzija_guid": "1AB5CF5D-5EF3-47BC-89BF-6400CD0F00B9",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2007/63/11",
+    "glasnici_u_pis": [
+      "63/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "0386497e9f38d5c5c7264e49e744b6da570d1d29bfc9704508f80abe01cc051b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

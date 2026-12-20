@@ -1,0 +1,84 @@
+{
+  "id": "pravilnik-o-uslovima-za-obavljanje-poslova-depozitara-otvorenog-investicionog-fonda-sa-jav",
+  "naziv": "Pravilnik o uslovima za obavljanje poslova depozitara otvorenog investicionog fonda sa javnom ponudom",
+  "vrsta": "pravilnik",
+  "donosilac": "Komisija za hartije od vrednosti",
+  "polozaj": "opstiAktRegulatora",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-legalizaciji-isprava-u-medjunarodnom-prometu",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-reviziji",
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    },
+    {
+      "akt": "zakon-o-otvorenim-investicionim-fondovima-sa-javnom-ponudom",
+      "clanovi": [
+        "115",
+        "132"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Zakon o zaštiti poslovne tajne",
+      "pis_id": 424337,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "7. Hartije od vrednosti i digitalna imovina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "61/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-04-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "61/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/71208feb-c119-441d-9cd4-ac6e005e34f3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/71208feb-c119-441d-9cd4-ac6e005e34f3?lawActId=430319",
+    "pis_guid": "71208feb-c119-441d-9cd4-ac6e005e34f3",
+    "pis_id": 430319,
+    "verzija_guid": "B8591525-1BD1-4C35-8EDD-8CEE02173B08",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2020/61/4",
+    "glasnici_u_pis": [
+      "61/2020"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fb4067614aa06b3e0cb1e1191138a17cf4806c4efc3c95fe09208662c2347ec0",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

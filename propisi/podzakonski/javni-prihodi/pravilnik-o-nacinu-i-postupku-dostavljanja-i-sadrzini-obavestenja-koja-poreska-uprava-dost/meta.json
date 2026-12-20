@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-dostavljanja-i-sadrzini-obavestenja-koja-poreska-uprava-dost",
+  "naziv": "Pravilnik o načinu i postupku dostavljanja i sadržini obaveštenja koja Poreska uprava dostavlja Agenciji za privredne registre",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "104/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-12-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "104/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bbd2c14c-84fe-47ce-adf3-49d5e69ae4a6",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bbd2c14c-84fe-47ce-adf3-49d5e69ae4a6?lawActId=427522",
+    "pis_guid": "bbd2c14c-84fe-47ce-adf3-49d5e69ae4a6",
+    "pis_id": 427522,
+    "verzija_guid": "5E820B53-BC0E-4DFB-8073-194D5BE91C76",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/104/4",
+    "glasnici_u_pis": [
+      "104/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "9ce42b820ff1124423053f4c6b3231b0d046d6dbbef89014fa745a84dc2eb059",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

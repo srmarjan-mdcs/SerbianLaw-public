@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-izgledu-sudskih-taksenih-maraka-postupku-izrade-distribuciji-i-raspolaganju-su",
+  "naziv": "Pravilnik o izgledu sudskih taksenih maraka, postupku izrade, distribuciji i raspolaganju sudskim taksenim markama",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-sudskim-taksama",
+      "clanovi": [
+        "48"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "3. Takse i druge dažbine"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "15/2016",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2016-02-25"
+    },
+    {
+      "broj": "68/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-08-11"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "68/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7e76f3d8-f295-4cb0-9b01-ce37c5809f72",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/7e76f3d8-f295-4cb0-9b01-ce37c5809f72?lawActId=435896",
+    "pis_guid": "7e76f3d8-f295-4cb0-9b01-ce37c5809f72",
+    "pis_id": 435896,
+    "verzija_guid": "EA5999F3-F587-4543-96D8-8E5AB687FA96",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2016/15/1",
+    "glasnici_u_pis": [
+      "15/2016",
+      "68/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "fe92752403bee5cf0e4fd5ad14698973971c3bb5d8474107bc6f5cd745fe7c5b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

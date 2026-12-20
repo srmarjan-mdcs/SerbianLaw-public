@@ -1,0 +1,105 @@
+{
+  "id": "pravilnik-o-sadrzaju-poreske-prijave-za-obracun-poreza-na-dobit-po-odbitku-na-prihode-i-na",
+  "naziv": "Pravilnik o sadržaju poreske prijave za obračun poreza na dobit po odbitku na prihode i naknade koje ostvaruju nerezidentna i rezidentna pravna lica",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-porezu-na-dobit-pravnih-lica",
+      "clanovi": [
+        "40"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "97/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-11-28"
+    },
+    {
+      "broj": "111/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-12-29"
+    },
+    {
+      "broj": "14/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-22"
+    },
+    {
+      "broj": "15/2016",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2016-02-25"
+    },
+    {
+      "broj": "20/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-03-16"
+    },
+    {
+      "broj": "27/2021",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2021-03-24"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "27/2021",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ae80e14e-43f2-4442-b7cc-f0e0112c727a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/ae80e14e-43f2-4442-b7cc-f0e0112c727a?lawActId=431917",
+    "pis_guid": "ae80e14e-43f2-4442-b7cc-f0e0112c727a",
+    "pis_id": 431917,
+    "verzija_guid": "2ADF63FE-2D42-42CE-A76D-19180338BEC5",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/97/1",
+    "glasnici_u_pis": [
+      "97/2015",
+      "111/2015",
+      "14/2016",
+      "15/2016",
+      "20/2018",
+      "27/2021"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "df5c3e30f81bfa7fe38108f35ada65bd063071c734bbb62ea8e3ec944f84a16f",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "uredba-o-nacinu-isplate-neisplacenih-penzija-i-novcanih-naknada-u-republickom-fondu-za-pen",
+  "naziv": "Uredba o načinu isplate neisplaćenih penzija i novčanih naknada u Republičkom fondu za penzijsko i invalidsko osiguranje zaposlenih",
+  "vrsta": "uredba",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-vladi",
+      "clanovi": [
+        "2"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IX OPŠTI PRIVREDNI PROPISI I EKONOMSKI ODNOSI SA INOSTRANSTVOM",
+    "12. Otklanjanje posledica sankcija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "38/1999",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "1999-08-25"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "38/1999",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/47b4829f-89a6-4b6a-95d9-a55e62bb0c17",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/47b4829f-89a6-4b6a-95d9-a55e62bb0c17?lawActId=225294",
+    "pis_guid": "47b4829f-89a6-4b6a-95d9-a55e62bb0c17",
+    "pis_id": 225294,
+    "verzija_guid": "07E5DBA8-01AF-4979-BFA7-F41F3328D0DA",
+    "eli": "/eli/rep/sgrs/vlada/uredba/1999/38/3",
+    "glasnici_u_pis": [
+      "38/1999"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "40fec1fdeff1bf33dd3a2436c67147a63a23a9141a5375bfe253a5cb5b4c3f6a",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

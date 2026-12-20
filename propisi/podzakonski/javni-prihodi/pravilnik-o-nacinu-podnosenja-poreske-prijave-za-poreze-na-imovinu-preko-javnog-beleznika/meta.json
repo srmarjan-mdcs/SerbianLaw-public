@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-podnosenja-poreske-prijave-za-poreze-na-imovinu-preko-javnog-beleznika",
+  "naziv": "Pravilnik o načinu podnošenja poreske prijave za poreze na imovinu preko javnog beležnika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija i ministar pravde, zajednički",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2018",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2018-06-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/705b3309-9eb4-41df-8094-e24c18094d01",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/705b3309-9eb4-41df-8094-e24c18094d01?lawActId=426241",
+    "pis_guid": "705b3309-9eb4-41df-8094-e24c18094d01",
+    "pis_id": 426241,
+    "verzija_guid": "09F2D06B-B38F-4DF9-AC13-66C989676C6E",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2018/50/1",
+    "glasnici_u_pis": [
+      "50/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "46e5cf87ba3899e6694cf34f11f94bfbf9c0eafdc83a72643f184aa0a5151dc9",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

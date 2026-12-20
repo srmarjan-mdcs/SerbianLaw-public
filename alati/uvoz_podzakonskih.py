@@ -21,6 +21,7 @@ Upotreba:
     python alati/uvoz_podzakonskih.py registar --iz <pun registar: akti.jsonl iz `pis.py detalji --vrste sve`>
     python alati/uvoz_podzakonskih.py uvezi --osnov carinski-zakon --osnov zakon-o-javnim-nabavkama
     python alati/uvoz_podzakonskih.py uvezi --samo uredba-o-carinskim-povlasticama
+    python alati/uvoz_podzakonskih.py osnovi              # osnov iz uvoda svih akata u kešu
     python alati/uvoz_podzakonskih.py redosled            # predlog redosleda talasa 3 (po zakonu)
 
 Akti bez podele na članove (odluke sa tačkama 1, 2 … ili I, II …, uputstva, objave) se za sada
@@ -44,6 +45,8 @@ from pis import latinica  # noqa: E402
 PODZAKONSKI = ROOT / "propisi" / "podzakonski"
 REGISTAR = ROOT / "registar" / "podzakonski.jsonl"
 UVOZ = ROOT / "registar" / "podzakonski-uvoz.json"
+OSNOVI = ROOT / "registar" / "podzakonski-osnov.json"
+MAX_REDOVA_UVODA = 40
 VRSTE_ZAKONA = {"ustav", "ustavni_zakon", "zakon", "zakonik"}
 
 
@@ -80,11 +83,12 @@ def polozaj_zakona(vrsta: str) -> str | None:
 # Donosioci čiji su opšti akti na nivou pravilnika (organi državne uprave: ministar, organ uprave u
 # sastavu ministarstva, posebna organizacija; Zakon o državnoj upravi čl. 15–17) ili regulatora.
 _ORGAN_UPRAVE_RE = re.compile(
-    r"^(?:Ministar|Ministarstvo|Direktor (?:Uprave|Republičkog|Poreske)|Uprava |Kancelarija za javne nabavke"
+    r"^(?:Ministar|Ministarstvo|Direktor (?:Uprave|Republičkog|Poreske|Nacionalne akademije za javnu upravu)|Uprava |Kancelarija za javne nabavke"
     r"|Republički (?:zavod|sekretarijat|geodetski)|Republička direkcija|Direkcija )")
 _REGULATOR_RE = re.compile(
-    r"^(?:Narodna banka Srbije|Guverner|Izvršni odbor Narodne banke|Savet guvernera|Agencija za energetiku"
+    r"^(?:Savet )?(?:Narodna banka Srbije|Guverner|Izvršni odbor Narodne banke|Savet guvernera|Agencija za energetiku"
     r"|Regulatorno telo za elektronske medije|Regulatorno telo za elektronske komunikacije"
+    r"|Regulatornog tela za elektronske (?:medije|komunikacije)"
     r"|Komisija za hartije od vrednosti|Komisija za zaštitu konkurencije)")
 _VRSTE_PRAVILNIKA = {"pravilnik", "naredba", "uputstvo", "kodeks"}
 
@@ -104,16 +108,25 @@ def polozaj_akta(vrsta: str, eli: str | None, donosilac: str | None) -> str | No
 
 # --------------------------------------------------------------------------- uvod akta
 
-_DONOSI_RE = re.compile(r"^(?P<d>[A-ZČĆŠŽĐ][^.,;]{2,150}?)\s+(?:donosi|donela je|doneo je|doneli su|je donela|je doneo"
-                        r"|objavljuje|utvrđuje|propisuje)$")
+_DONOSI_RE = re.compile(r"^(?P<d>[A-ZČĆŠŽĐ].{2,300}?)[\s,]+(?:sporazumno\s+)?(?:donosi|donose|donela je|doneo je"
+                        r"|doneli su|je donela|je doneo|usvaja|objavljuje|utvrđuje|propisuje)[.:]?$")
+# dodatak posle naziva donosioca: „…, na 5. sednici održanoj …“, „…, uz saglasnost …“, „…, koji je na osnovu …“
+_DODATAK_DONOSIOCA_RE = re.compile(r",?\s+(?:na\s+(?:[\w.\-]+\s+){0,4}?sednic|uz saglasnost|koj[ia] je|kojom je"
+                                   r"|sporazumno).*$")
 
 
 def donosilac(uvod: list[str]) -> str | None:
-    """„Ministar finansija donosi“ → „Ministar finansija“ (prvi takav red uvoda)."""
-    for b in uvod:
-        m = _DONOSI_RE.match(b.strip())
-        if m:
-            return re.sub(r",.*$", "", m.group("d")).strip()  # „Nadzorni odbor JP …, na 5. sednici …“
+    """„Ministar finansija donosi“ → „Ministar finansija“ (prvi takav red uvoda; red koji se završava
+    zarezom spaja se sa sledećim: „Komisija …, na 5. sednici …,“ / „donosi“)."""
+    redovi = [b.strip() for b in uvod]
+    for i, b in enumerate(redovi):
+        if b.startswith(("Na osnovu", "U skladu sa")):
+            continue
+        kandidati = [b] + ([b + " " + redovi[i + 1]] if b.endswith(",") and i + 1 < len(redovi) else [])
+        for k in kandidati:
+            m = _DONOSI_RE.match(k)
+            if m:
+                return _DODATAK_DONOSIOCA_RE.sub("", m.group("d")).strip(" ,")
     return None
 
 
@@ -169,7 +182,7 @@ def osnov_iz_uvoda(uvod: list[str], nazivi: dict[str, str]) -> list[dict]:
     # ceo uvod do reda sa donosiocem („Vlada donosi“): zaglavlje može imati više redova pre „Na osnovu …“
     do_donosioca = []
     for b in uvod:
-        if _DONOSI_RE.match(b.strip()):
+        if _DONOSI_RE.match(b.strip()) and not re.match(r"(?i)\s*(?:na osnovu|u skladu sa|radi)\b", b):
             break
         do_donosioca.append(b)
     recenica = " ".join(b for b in do_donosioca if re.match(r"(?i)\s*(?:na osnovu|u skladu sa|radi)\b", b))
@@ -178,6 +191,8 @@ def osnov_iz_uvoda(uvod: list[str], nazivi: dict[str, str]) -> list[dict]:
     nizak = recenica.lower()
     pogodci = []
     for gen, akt in nazivi.items():
+        if gen not in nizak:  # brzo odbacivanje: regex samo za nazive koji se javljaju
+            continue
         for m in re.finditer(r"(?<![\wčćšžđ])" + re.escape(gen) + r"(?![\wčćšžđ])", nizak):
             pogodci.append((m.start(), m.end(), akt))
     # duži naziv ima prednost nad kraćim koji počinje na istom mestu ili je u njemu
@@ -297,18 +312,71 @@ def raspakuj(r: dict) -> dict:
                                "tekst": f"https://reg.pravno-informacioni-sistem.rs/api/viewAct/{guid}?lawActId={pid}"}}}
 
 
-def osnov_u_korpusu(r: dict, k: dict[str, dict]) -> list[str]:
-    po_pis = {a["pis_id"]: i for i, a in k.items() if a["pis_id"]}
-    return [po_pis[o["pis_id"]] for o in r.get("osnov_pis") or [] if o["pis_id"] in po_pis]
+def osnov_u_korpusu(r: dict, k: dict[str, dict], uvodi: dict[str, list] | None = None) -> list[str]:
+    """Akti iz korpusa na osnovu kojih je `r` donet: PIS veza, pa uvod akta (`osnovi`), bez ponavljanja."""
+    po_pis = _po_pis(k)
+    iz_pis = [po_pis[o["pis_id"]] for o in r.get("osnov_pis") or [] if o["pis_id"] in po_pis]
+    iz_uvoda = [akt for akt, _ in (uvodi or {}).get(r["id"], []) if akt in k]
+    return list(dict.fromkeys(iz_pis + iz_uvoda))
 
 
-def redosled(reg: list[dict], k: dict[str, dict]) -> list[tuple[str, int, Counter]]:
+_PO_PIS: list = [None, {}]  # poslednji korpus i njegova mapa pis_id → id
+
+
+def _po_pis(k: dict[str, dict]) -> dict:
+    if _PO_PIS[0] is not k:
+        _PO_PIS[:] = [k, {a["pis_id"]: i for i, a in k.items() if a["pis_id"]}]
+    return _PO_PIS[1]
+
+
+def ucitaj_osnove() -> dict[str, list]:
+    """registar/podzakonski-osnov.json: id → [[akt, [članovi]], …] iz uvoda (komanda `osnovi`)."""
+    return json.loads(OSNOVI.read_text(encoding="utf-8"))["akti"] if OSNOVI.exists() else {}
+
+
+def uvod_iz_teksta(tekst: str) -> list[str]:
+    """Redovi pre prvog člana (ili prvih MAX_REDOVA_UVODA kod akata bez članova)."""
+    redovi = [b.strip() for b in tekst.splitlines() if b.strip()]
+    for i, b in enumerate(redovi[:MAX_REDOVA_UVODA]):
+        if re.match(r"^Član\s+\d", b):
+            return redovi[:i]
+    return redovi[:MAX_REDOVA_UVODA]
+
+
+def osnovi(reg: list[dict], k: dict[str, dict], kes: Path) -> dict:
+    """Osnov donošenja iz uvoda svih podzakonskih akata sa tekstom u kešu (PIS ga beleži za manje od pola)."""
+    nazivi = nazivi_za_uvod(k)
+    akti, zbir = {}, Counter()
+    for r in reg:
+        if r.get("pokrivenost") != "tekst":
+            continue
+        html = kes / "pis" / "tekstovi" / f"{r['izvori']['pis']['guid']}.html"
+        if not html.exists():
+            zbir["nema_kesa"] += 1
+            continue
+        zbir["procitano"] += 1
+        o = osnov_iz_uvoda(uvod_iz_teksta(latinica(uvoz_zakona.html_u_tekst(html.read_text(encoding="utf-8")))), nazivi)
+        if not o:
+            continue
+        akti[r["id"]] = [[x["akt"], x["clanovi"]] for x in o]
+        zbir["sa_osnovom_iz_uvoda"] += 1
+        pis = set(osnov_u_korpusu(r, k))
+        if not pis:
+            zbir["novi_osnov_bez_pis"] += 1
+        elif not pis & {x["akt"] for x in o}:
+            zbir["razlicito_od_pis"] += 1
+    return {"opis": "Osnov donošenja iz uvoda akta („Na osnovu člana … Zakona o …“), samo akti iz korpusa; "
+                    "pravi alati/uvoz_podzakonskih.py osnovi",
+            "zbir": dict(sorted(zbir.items())), "akti": dict(sorted(akti.items()))}
+
+
+def redosled(reg: list[dict], k: dict[str, dict], uvodi: dict[str, list] | None = None) -> list[tuple[str, int, Counter]]:
     """Zakoni iz korpusa po broju podzakonskih akata sa tekstom koji su doneti na osnovu njih."""
     po_zakonu: dict[str, Counter] = defaultdict(Counter)
     for r in reg:
         if r.get("pokrivenost") != "tekst":
             continue
-        for z in set(osnov_u_korpusu(r, k)):
+        for z in set(osnov_u_korpusu(r, k, uvodi)):
             po_zakonu[z][r["vrsta"]] += 1
     return sorted(((z, sum(c.values()), c) for z, c in po_zakonu.items()), key=lambda x: (-x[1], x[0]))
 
@@ -319,25 +387,40 @@ def dopuna_meta(k: dict[str, dict], nazivi: dict[str, str]):
     def dopuni(meta: dict, r: dict, doc: dict) -> dict:
         uvod = doc["uvod"]
         d = donosilac(uvod)
-        iz_uvoda = {o["akt"]: o["clanovi"] for o in osnov_iz_uvoda(uvod, nazivi)}
+        # bez samog akta: uvod prečišćenog teksta ili izmene navodi i naziv akta
+        iz_uvoda = {o["akt"]: o["clanovi"] for o in osnov_iz_uvoda(uvod, nazivi) if o["akt"] != meta["id"]}
         iz_pis = osnov_u_korpusu(r, k)
+        polozaj = polozaj_akta(r["vrsta"], r.get("eli"), d)
+        # uvod i PIS navode i akte istog ili nižeg ranga („u skladu sa Pravilnikom o metodologiji …“): to nije
+        # osnov donošenja (lex superior), pa se samo beleži u `uvoz.pominje_akte_istog_ili_nizeg_ranga`
+        pominje = sorted(a for a in set(iz_uvoda) | set(iz_pis) if polozaj and k[a]["polozaj"]
+                         and not visi_od(k[a]["polozaj"], polozaj))
+        iz_uvoda = {a: c for a, c in iz_uvoda.items() if a not in pominje}
+        iz_pis = [a for a in iz_pis if a not in pominje]
         osnov = []
         for akt in list(dict.fromkeys(iz_pis + list(iz_uvoda))):
             izvor = (["pis"] if akt in iz_pis else []) + (["uvod"] if akt in iz_uvoda else [])
             osnov.append({"akt": akt, "clanovi": iz_uvoda.get(akt, []), "izvor": izvor})
         van = [{"akt": None, "naziv": o["naziv"], "pis_id": o["pis_id"], "clanovi": [], "izvor": ["pis"]}
-               for o in r.get("osnov_pis") or [] if o["pis_id"] not in {k[a]["pis_id"] for a in iz_pis}]
+               for o in r.get("osnov_pis") or [] if o["pis_id"] not in _po_pis(k)]
         nova = {}
         for kljuc, v in meta.items():
+            if kljuc in ("polozaj", "osnov_donosenja"):  # ponovni prolaz (`dopuni`): računaju se iznova
+                continue
             nova[kljuc] = v
             if kljuc == "donosilac":
                 nova["donosilac"] = d
-                nova["polozaj"] = polozaj_akta(r["vrsta"], r.get("eli"), d)
+                nova["polozaj"] = polozaj
                 nova["osnov_donosenja"] = osnov + van
         nova["uvoz"] = {**meta["uvoz"], "alat": "alati/uvoz_podzakonskih.py",
                         "izvor_metapodataka": "registar/podzakonski.jsonl",
                         "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)",
-                        "nedostaje": [n for n in meta["uvoz"]["nedostaje"] if n != "donosilac" or d is None]}
+                        "nedostaje": [n for n in meta["uvoz"]["nedostaje"] if n != "donosilac" or d is None]
+                                     + (["donosilac"] if d is None and "donosilac" not in meta["uvoz"]["nedostaje"]
+                                        else [])}
+        nova["uvoz"].pop("pominje_akte_istog_ili_nizeg_ranga", None)
+        if pominje:
+            nova["uvoz"]["pominje_akte_istog_ili_nizeg_ranga"] = pominje
         if nova["polozaj"] is None:
             nova.setdefault("problem", []).append(
                 {"kod": "polozaj_nepoznat", "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"})
@@ -353,12 +436,13 @@ def uvezi(a) -> int:
     izbor = [r for r in reg if r.get("pokrivenost") == "tekst"]
     if a.samo:
         izbor = [r for r in izbor if r["id"] in a.samo]
+    uvodi = ucitaj_osnove()
     if a.osnov:
         nepoznati = sorted(set(a.osnov) - set(k))
         if nepoznati:
             print(f"nema u korpusu: {', '.join(nepoznati)}", file=sys.stderr)
             return 2
-        izbor = [r for r in izbor if set(osnov_u_korpusu(r, k)) & set(a.osnov)]
+        izbor = [r for r in izbor if set(osnov_u_korpusu(r, k, uvodi)) & set(a.osnov)]
     if a.vrste:
         izbor = [r for r in izbor if r["vrsta"] in a.vrste]
     if not (a.samo or a.osnov):
@@ -374,7 +458,7 @@ def uvezi(a) -> int:
         ishod, probl, dst = uvoz_zakona.uvezi(r, a.kes, koren=PODZAKONSKI, dopuna=dopuni)
         zbir[ishod] += 1
         unos = {"ishod": "izostavljen" if ishod == "izostavljen" else "uvezen", "vrsta": r["vrsta"],
-                "osnov": osnov_u_korpusu(r, k)}
+                "osnov": osnov_u_korpusu(r, k, uvodi)}
         if ishod == "izostavljen":
             unos |= {"kod": probl[0]["kod"], "opis": probl[0]["opis"]}
         else:
@@ -390,6 +474,34 @@ def uvezi(a) -> int:
     return 0
 
 
+def dopuni_postojece() -> Counter:
+    """Ponovo računa donosioca, položaj i osnov donošenja za već uvezene akte iz njihovog izvorni.txt
+    (bez keša): posle izmene pravila u ovom alatu."""
+    reg = {r["id"]: raspakuj(r) for r in ucitaj_jsonl(REGISTAR)}
+    k = korpus()
+    dopuni = dopuna_meta(k, nazivi_za_uvod(k))
+    zbir = Counter()
+    for id_, u in json.loads(UVOZ.read_text(encoding="utf-8")).items():
+        if u["ishod"] != "uvezen":
+            continue
+        dst = ROOT / u["direktorijum"]
+        mp = dst / "meta.json"
+        meta = json.loads(mp.read_text(encoding="utf-8"))
+        doc = uvoz_zakona.ingest.parse((dst / "izvorni.txt").read_text(encoding="utf-8"), podzakonski=True)
+        stara = json.loads(json.dumps(meta))
+        meta["problem"] = [p for p in meta.get("problem", []) if p["kod"] != "polozaj_nepoznat"]
+        if not meta["problem"]:
+            del meta["problem"]
+        nova = dopuni(meta, reg[id_], doc)
+        if "problem" in nova:  # problem ostaje na kraju, kao pri uvozu
+            nova["problem"] = nova.pop("problem")
+        if nova != stara:
+            mp.write_text(json.dumps(nova, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+            zbir["izmenjeno"] += 1
+        zbir["polozaj:" + str(nova["polozaj"])] += 1
+    return zbir
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="komanda", required=True)
@@ -400,6 +512,9 @@ def main(argv: list[str] | None = None) -> int:
     u.add_argument("--samo", action="append", help="id podzakonskog akta (može više puta)")
     u.add_argument("--vrste", type=lambda s: s.split(","), help="npr. uredba,pravilnik")
     u.add_argument("--kes", type=Path, default=uvoz_zakona.PODRAZUMEVANI_KES)
+    s = sub.add_parser("osnovi", help="osnov donošenja iz uvoda svih akata u kešu → registar/podzakonski-osnov.json")
+    s.add_argument("--kes", type=Path, default=uvoz_zakona.PODRAZUMEVANI_KES)
+    sub.add_parser("dopuni", help="donosilac/položaj/osnov ponovo za uvezene akte (iz izvorni.txt, bez keša)")
     o = sub.add_parser("redosled", help="zakoni iz korpusa po broju podzakonskih akata")
     o.add_argument("--n", type=int, default=40)
     a = ap.parse_args(argv)
@@ -413,8 +528,19 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if a.komanda == "uvezi":
         return uvezi(a)
+    if a.komanda == "dopuni":
+        print(", ".join(f"{k}: {v}" for k, v in sorted(dopuni_postojece().items())))
+        return 0
     reg = [raspakuj(r) for r in ucitaj_jsonl(REGISTAR)]
-    for z, n, c in redosled(reg, korpus())[:a.n]:
+    if a.komanda == "osnovi":
+        if not (a.kes / "pis" / "tekstovi").is_dir():
+            print(f"nema keša: {a.kes / 'pis' / 'tekstovi'}", file=sys.stderr)
+            return 2
+        izlaz = osnovi(reg, korpus(), a.kes)
+        OSNOVI.write_text(json.dumps(izlaz, ensure_ascii=False, indent=0) + "\n", encoding="utf-8", newline="\n")
+        print(", ".join(f"{k}: {v}" for k, v in izlaz["zbir"].items()) + f" → {OSNOVI.relative_to(ROOT)}")
+        return 0
+    for z, n, c in redosled(reg, korpus(), ucitaj_osnove())[:a.n]:
         print(f"{n:5}  {z}  ({', '.join(f'{v} {k}' for k, v in c.most_common())})")
     return 0
 

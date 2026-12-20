@@ -1,0 +1,88 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-obavljanja-platnog-prometa-u-okviru-sistema-konsolidovanog-r",
+  "naziv": "Pravilnik o načinu i postupku obavljanja platnog prometa u okviru sistema konsolidovanog računa trezora za devizna sredstva",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "96"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "13/2017",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2017-02-24"
+    },
+    {
+      "broj": "51/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-07-19"
+    },
+    {
+      "broj": "26/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-04-06"
+    },
+    {
+      "broj": "45/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-05-15"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "45/2026",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fda3bcf4-6fb0-40fe-9c06-b44e70c1359c",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/fda3bcf4-6fb0-40fe-9c06-b44e70c1359c?lawActId=440113",
+    "pis_guid": "fda3bcf4-6fb0-40fe-9c06-b44e70c1359c",
+    "pis_id": 440113,
+    "verzija_guid": "bb348006-eba6-4c4e-8eea-f1d5fef0a325",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2017/13/1",
+    "glasnici_u_pis": [
+      "13/2017",
+      "51/2019",
+      "26/2023",
+      "45/2026"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "377f0bf6a19ae5e853e6d5dff004f7ec70b06473279fc6b2ad068741cdac68cc",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "rupe_u_numeraciji",
+      "opis": "nedostaje 3 brojeva članova: 18, 22, 42"
+    }
+  ]
+}

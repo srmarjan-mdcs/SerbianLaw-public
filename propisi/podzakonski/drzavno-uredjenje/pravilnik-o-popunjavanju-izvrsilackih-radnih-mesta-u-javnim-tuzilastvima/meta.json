@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-popunjavanju-izvrsilackih-radnih-mesta-u-javnim-tuzilastvima",
+  "naziv": "Pravilnik o popunjavanju izvršilačkih radnih mesta u javnim tužilaštvima",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar pravde",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "61"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "11. Državna uprava, upravna inspekcija i inspekcijski nadzor",
+    "11.1 Državna uprava"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2010",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2010-06-25"
+    },
+    {
+      "broj": "92/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-10-13"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "92/2017",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bf9a166e-3b52-4b78-91fe-774d6320122f",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bf9a166e-3b52-4b78-91fe-774d6320122f?lawActId=422115",
+    "pis_guid": "bf9a166e-3b52-4b78-91fe-774d6320122f",
+    "pis_id": 422115,
+    "verzija_guid": "05BD75B5-52FF-4F79-883B-BB7C2F566EF8",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2010/43/3",
+    "glasnici_u_pis": [
+      "43/2010",
+      "92/2017"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "68a1871fed50a6771f22c6c37437288ae7a5b2165a40fbabcb920a4e1a396278",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

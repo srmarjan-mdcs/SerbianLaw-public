@@ -1,0 +1,65 @@
+{
+  "id": "program-polaganja-ispita-za-sticanje-profesionalnog-zvanja-ovlasceni-revizor",
+  "naziv": "Program polaganja ispita za sticanje profesionalnog zvanja ovlašćeni revizor",
+  "vrsta": "program",
+  "donosilac": "Savet Komore ovlašćenih revizora",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-reviziji",
+      "clanovi": [
+        "8"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "V MONETARNI SISTEM, FINANSIJSKE ORGANIZACIJE I FINANSIJSKO POSLOVANjE",
+    "4. Računovodstvo i revizija"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "28/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-03-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "28/2014",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/822077a1-12b3-44e1-8431-f1fad75dca60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/822077a1-12b3-44e1-8431-f1fad75dca60?lawActId=289720",
+    "pis_guid": "822077a1-12b3-44e1-8431-f1fad75dca60",
+    "pis_id": 289720,
+    "verzija_guid": "2AEA66B4-8C69-4CC2-B722-41650C273E08",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/ostalo/2014/28/1",
+    "glasnici_u_pis": [
+      "28/2014"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "34a69c7306ca7bddfa1a2a39277ad019918f6b446ed62cc988c02ed17125874b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

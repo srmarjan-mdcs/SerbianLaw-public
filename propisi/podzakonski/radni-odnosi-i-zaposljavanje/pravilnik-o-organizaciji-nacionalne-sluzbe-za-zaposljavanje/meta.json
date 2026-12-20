@@ -1,0 +1,72 @@
+{
+  "id": "pravilnik-o-organizaciji-nacionalne-sluzbe-za-zaposljavanje",
+  "naziv": "Pravilnik o organizaciji Nacionalne službe za zapošljavanje",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Nacionalne službe za zapošljavanje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zaposljavanju-i-osiguranju-za-slucaj-nezaposlenosti",
+      "clanovi": [
+        "64"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "VII RADNI ODNOSI I ZAPOŠLjAVANjE",
+    "3. Zapošljavanje i upućivanje zaposlenih na privremeni rad u inostranstvo"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "19/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-02-27"
+    },
+    {
+      "broj": "35/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-03-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "35/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c9ba3b34-f82c-4b04-841d-9c4d3b207892",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c9ba3b34-f82c-4b04-841d-9c4d3b207892?lawActId=418538",
+    "pis_guid": "c9ba3b34-f82c-4b04-841d-9c4d3b207892",
+    "pis_id": 418538,
+    "verzija_guid": "CA88A9DA-CE8E-4B4B-87D8-5CEB586968B9",
+    "eli": "/eli/rep/sgrs/ostalidonosioci/pravilnik/2004/19/1",
+    "glasnici_u_pis": [
+      "19/2004",
+      "35/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "c1a579e8f3b5bbd02fd40630bf5b92927457b22915f8b15201f6f40b5d7fbb47",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

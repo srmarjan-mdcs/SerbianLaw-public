@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-telesnih-ostecenja",
+  "naziv": "Pravilnik o utvrđivanju telesnih oštećenja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar za socijalna pitanja i ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "38"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "105/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-10-28"
+    },
+    {
+      "broj": "120/2008",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2008-12-29"
+    },
+    {
+      "broj": "63/2023",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2023-07-28"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "63/2023",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/892376e5-a404-4ffc-ab07-d36692bb23f5",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/892376e5-a404-4ffc-ab07-d36692bb23f5?lawActId=435814",
+    "pis_guid": "892376e5-a404-4ffc-ab07-d36692bb23f5",
+    "pis_id": 435814,
+    "verzija_guid": "76DFA899-98E1-42E5-A759-46FD1399132D",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2003/105/6",
+    "glasnici_u_pis": [
+      "105/2003",
+      "120/2008",
+      "63/2023"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aca66895753009f467ecdfa27f381efb67b2853b3571fafc555f9a4e8946c200",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

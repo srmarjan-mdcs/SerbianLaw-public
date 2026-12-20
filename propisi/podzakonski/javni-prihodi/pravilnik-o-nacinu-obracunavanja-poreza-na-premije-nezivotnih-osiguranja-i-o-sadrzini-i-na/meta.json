@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-obracunavanja-poreza-na-premije-nezivotnih-osiguranja-i-o-sadrzini-i-na",
+  "naziv": "Pravilnik o načinu obračunavanja poreza na premije neživotnih osiguranja i o sadržini i načinu vođenja evidencije koja obezbeđuje vršenje kontrole obračuna i plaćanja poreza na premije neživotnih osiguranja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-premije-nezivotnih-osiguranja",
+      "clanovi": [
+        "9"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "140/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-12-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "140/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cfd2bb65-c544-4e90-992b-a0d1cf47b8c4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cfd2bb65-c544-4e90-992b-a0d1cf47b8c4?lawActId=418665",
+    "pis_guid": "cfd2bb65-c544-4e90-992b-a0d1cf47b8c4",
+    "pis_id": 418665,
+    "verzija_guid": "57859D89-4AE6-4AF8-A08B-10B7374E6E56",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2004/140/9",
+    "glasnici_u_pis": [
+      "140/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "afa2024395f535b4e19b9f8976e0a9b3072a510649a91d27df7cfe576a6ba51c",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

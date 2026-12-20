@@ -1,0 +1,75 @@
+{
+  "id": "pravilnik-o-radu-strucnih-sluzbi-inzenjerske-komore-srbije",
+  "naziv": "Pravilnik o radu stručnih službi Inženjerske komore Srbije",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Inženjerske komore Srbije",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-radu",
+      "clanovi": [
+        "3"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Inženjerske komore Srbije",
+      "pis_id": 438687,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XII GRAĐEVINARSTVO, GRAĐEVINSKO ZEMLjIŠTE I KOMUNALNOSTAMBENE DELATNOSTI",
+    "1. Planiranje i izgradnja"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "120/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "120/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/661b52de-1a71-4610-a564-127d49254ddc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/661b52de-1a71-4610-a564-127d49254ddc?lawActId=439587",
+    "pis_guid": "661b52de-1a71-4610-a564-127d49254ddc",
+    "pis_id": 439587,
+    "verzija_guid": "68c66bcc-cea7-4ab1-b3b6-a2f7df2fe76c",
+    "eli": "/eli/rep/sgrs/drugeorganizacije/pravilnik/2025/120/1",
+    "glasnici_u_pis": [
+      "120/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ea7bc5dc240734fd523323c7acf64a926573ac18d4a36af8588d67f76cffe2f5",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

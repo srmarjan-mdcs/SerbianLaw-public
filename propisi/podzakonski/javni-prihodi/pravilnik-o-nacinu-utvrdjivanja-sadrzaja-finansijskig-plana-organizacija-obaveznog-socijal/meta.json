@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-nacinu-utvrdjivanja-sadrzaja-finansijskig-plana-organizacija-obaveznog-socijal",
+  "naziv": "Pravilnik o načinu utvrđivanja sadržaja finansijskig plana organizacija obaveznog socijalnog osiguranja",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "10"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "81/2004",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2004-07-17"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "81/2004",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/31c75517-9053-4cce-95f0-031fd36caed4",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/31c75517-9053-4cce-95f0-031fd36caed4?lawActId=418466",
+    "pis_guid": "31c75517-9053-4cce-95f0-031fd36caed4",
+    "pis_id": 418466,
+    "verzija_guid": "80AE7F26-4B26-4CE7-9920-AC4585946E2E",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2004/81/1",
+    "glasnici_u_pis": [
+      "81/2004"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "ea1fbeebb321889638c8377aa81e0723a142b1c089d6cfb72c6da5bec199fb63",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "pravilnik-o-racunovodstvenim-politikama-korisnika-budzetskih-sredstava-i-korisnika-sredsta",
+  "naziv": "Pravilnik o računovodstvenim politikama korisnika budžetskih sredstava i korisnika sredstava organizacija za obavezno socijalno osiguranje",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-budzetskom-sistemu",
+      "clanovi": [
+        "75"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "6. Finansiranje nadležnosti države i teritorijalnih jedinica",
+    "1. Budžetski sistem i budžet"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "78/2025",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2025-09-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "78/2025",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/c215a24b-d5b5-4f32-afa7-8f69dc598584",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/c215a24b-d5b5-4f32-afa7-8f69dc598584?lawActId=439009",
+    "pis_guid": "c215a24b-d5b5-4f32-afa7-8f69dc598584",
+    "pis_id": 439009,
+    "verzija_guid": "c3d9a99c-e344-4a31-a3e7-e9d41a44d292",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2025/78/2",
+    "glasnici_u_pis": [
+      "78/2025"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3c38e97a6a8b6e283ac64d2014897eadb4f1cb87393dc77309a4657d1c14d640",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

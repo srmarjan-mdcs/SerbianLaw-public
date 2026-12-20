@@ -1,0 +1,82 @@
+{
+  "id": "odluka-o-utvrdjivanju-svojstva-osiguranika-i-obavezi-placanja-doprinosa-za-penzijsko-i-inv",
+  "naziv": "Odluka o utvrđivanju svojstva osiguranika i obavezi plaćanja doprinosa za penzijsko i invalidsko osiguranje",
+  "vrsta": "odluka",
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "138",
+        "160"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-doprinosima-za-obavezno-socijalno-osiguranje",
+      "clanovi": [
+        "63"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "43/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-06-14"
+    },
+    {
+      "broj": "48/2018",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2018-06-22"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2018",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4f000df5-f9bb-4990-91c2-ff0b7f650ad7",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/4f000df5-f9bb-4990-91c2-ff0b7f650ad7?lawActId=426198",
+    "pis_guid": "4f000df5-f9bb-4990-91c2-ff0b7f650ad7",
+    "pis_id": 426198,
+    "verzija_guid": "BC0EA12B-CAB8-4EFD-A21C-722AAEF5E04D",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2011/43/1",
+    "glasnici_u_pis": [
+      "43/2011",
+      "48/2018"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "aa0e75d48455cdf7370eb8ef2830211fbfc5f46f4e6ec706c3d490afe9247391",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

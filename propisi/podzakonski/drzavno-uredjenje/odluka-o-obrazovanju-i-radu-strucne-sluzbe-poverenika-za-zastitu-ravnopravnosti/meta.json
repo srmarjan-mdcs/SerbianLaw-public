@@ -1,0 +1,81 @@
+{
+  "id": "odluka-o-obrazovanju-i-radu-strucne-sluzbe-poverenika-za-zastitu-ravnopravnosti",
+  "naziv": "Odluka o obrazovanju i radu stručne službe Poverenika za zaštitu ravnopravnosti",
+  "vrsta": "odluka",
+  "donosilac": "Poverenik za zaštitu ravnopravnosti",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-zabrani-diskriminacije",
+      "clanovi": [
+        "32"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-drzavnim-sluzbenicima",
+      "clanovi": [
+        "44"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "I DRŽAVNO UREĐENjE",
+    "15. Zaštita ljudskih prava i prava pripadnika nacionalnih manjina"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "8/2011",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2011-02-11"
+    },
+    {
+      "broj": "32/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-04-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "32/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/926d78fc-bb56-4a98-bf87-df8753c159e2",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/926d78fc-bb56-4a98-bf87-df8753c159e2?lawActId=427037",
+    "pis_guid": "926d78fc-bb56-4a98-bf87-df8753c159e2",
+    "pis_id": 427037,
+    "verzija_guid": "04BF6E47-C872-409C-A18B-5218DB3A7A89",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/odluka/2011/8/1",
+    "glasnici_u_pis": [
+      "8/2011",
+      "32/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "1595fc5752041e4ef5a2645478262965a1244c9e5245ed9f772e45925f472346",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

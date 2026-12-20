@@ -1,0 +1,81 @@
+{
+  "id": "pravilnik-o-utvrdjivanju-osnovice-na-koju-se-obracunava-i-placa-doprinos-za-obavezno-zdrav",
+  "naziv": "Pravilnik o utvrđivanju osnovice na koju se obračunava i plaća doprinos za obavezno zdravstveno osiguranje za lica uključena u obavezno zdravstveno osiguranje",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog zavoda za zdravstveno osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-doprinosima-za-obavezno-socijalno-osiguranje",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-zdravstvenom-osiguranju",
+      "clanovi": [
+        "205"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "9. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "24/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-03-21"
+    },
+    {
+      "broj": "33/2007",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2007-04-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "33/2007",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d66ba58e-8d04-474d-80aa-593c8f439f29",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/d66ba58e-8d04-474d-80aa-593c8f439f29?lawActId=427087",
+    "pis_guid": "d66ba58e-8d04-474d-80aa-593c8f439f29",
+    "pis_id": 427087,
+    "verzija_guid": "07AC29B7-6A5B-43D4-9660-7C1BC87420D7",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2006/24/1",
+    "glasnici_u_pis": [
+      "24/2006",
+      "33/2007"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "bc9bc5967bb188550d216c92cce9d12af7920d25316726f6e380a88e374538f4",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

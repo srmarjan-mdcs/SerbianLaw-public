@@ -1,0 +1,73 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-obracunavanja-i-placanja-doprinosa-za-obavezno-socijalno-osi",
+  "naziv": "Pravilnik o načinu i postupku obračunavanja i plaćanja doprinosa za obavezno socijalno osiguranje za pripravnike i novozaposlena lica mlađa od 30 godina",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija, ministar rada, zapošljavanja i socijalne politike i ministar zdravlja",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-doprinosima-za-obavezno-socijalno-osiguranje",
+      "clanovi": [
+        "45a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "9. Doprinosi za obavezno socijalno osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "72/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-08-29"
+    },
+    {
+      "broj": "74/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-08-21"
+    },
+    {
+      "broj": "118/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-12-30"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "118/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/57c4c756-3827-4d3d-b3cf-6698eca33e60",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/57c4c756-3827-4d3d-b3cf-6698eca33e60?lawActId=427086",
+    "pis_guid": "57c4c756-3827-4d3d-b3cf-6698eca33e60",
+    "pis_id": 427086,
+    "verzija_guid": "F5C98841-BDAF-4500-AE5D-8FBA82F30764",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/72/2",
+    "glasnici_u_pis": [
+      "72/2006",
+      "74/2013",
+      "118/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f0cf804e94ce0af0dca03ef1deb8e92c3fda2465a61c3bb447c523c457ab74f3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

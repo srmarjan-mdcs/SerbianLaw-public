@@ -1,0 +1,60 @@
+{
+  "id": "pravilnik-o-ostvarivanju-prava-na-poresko-oslobodjenje-za-primanja-zaposlenog-po-osnovu-so",
+  "naziv": "Pravilnik o ostvarivanju prava na poresko oslobođenje za primanja zaposlenog po osnovu sopstvenih akcija koje stekne bez naknade ili po povlašćenoj ceni",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dohodak-gradjana",
+      "clanovi": [
+        "18"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "50/2019",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2019-07-12"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "50/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a1a62ea9-99d3-4880-841a-3f307b782edf",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a1a62ea9-99d3-4880-841a-3f307b782edf?lawActId=428740",
+    "pis_guid": "a1a62ea9-99d3-4880-841a-3f307b782edf",
+    "pis_id": 428740,
+    "verzija_guid": "BA73911C-3221-4CF5-B4FE-B4D1435EE38A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2019/50/4",
+    "glasnici_u_pis": [
+      "50/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "e15991d09178d80da348ead1c4106da1f18f709a27060aa1f9c7bde7af524bde",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-iskazivanja-prihoda-i-rashoda-radi-utvrdjivanja-dobiti-koju-stalna-posl",
+  "naziv": "Pravilnik o načinu iskazivanja prihoda i rashoda radi utvrđivanja dobiti koju stalna poslovna jedinica nerezidentnog obveznika ostvari na teritoriji Republike Srbije",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dobit-pravnih-lica",
+      "clanovi": [
+        "63"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2015",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2015-05-08"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "41/2015",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bb670d69-89e7-4d8f-9ad4-ce810747e4fc",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/bb670d69-89e7-4d8f-9ad4-ce810747e4fc?lawActId=422014",
+    "pis_guid": "bb670d69-89e7-4d8f-9ad4-ce810747e4fc",
+    "pis_id": 422014,
+    "verzija_guid": "B8FD52D7-C6C2-442F-A111-0263724F6AD6",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2015/41/1",
+    "glasnici_u_pis": [
+      "41/2015"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "b3b9d70b2d65fe300e173b5e64fab10fed9a166d30ce05b01208506b2c3d4701",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

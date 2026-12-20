@@ -1,0 +1,73 @@
+{
+  "id": "uredba-o-blizim-uslovima-za-odlaganje-placanja-poreskog-duga",
+  "naziv": "Uredba o bližim uslovima za odlaganje plaćanja poreskog duga",
+  "vrsta": "uredba",
+  "donosilac": "Vlada Republike Srbije",
+  "polozaj": "uredba",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-poreskom-postupku-i-poreskoj-administraciji",
+      "clanovi": [
+        "73"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "53/2003",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2003-05-20"
+    },
+    {
+      "broj": "61/2004",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2004-06-01"
+    },
+    {
+      "broj": "71/2005",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2005-08-19"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "71/2005",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a9f585e5-c1e0-46a7-9ac1-f1df29b210f0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/a9f585e5-c1e0-46a7-9ac1-f1df29b210f0?lawActId=422031",
+    "pis_guid": "a9f585e5-c1e0-46a7-9ac1-f1df29b210f0",
+    "pis_id": 422031,
+    "verzija_guid": "9F18010C-50EB-46D6-87CC-3AC315F64F98",
+    "eli": "/eli/rep/sgrs/vlada/uredba/2003/53/1",
+    "glasnici_u_pis": [
+      "53/2003",
+      "61/2004",
+      "71/2005"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f11fc31baabe9ff2925384a29c075cb9eafd2fce289cfeffa7e974d6b0ff3007",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

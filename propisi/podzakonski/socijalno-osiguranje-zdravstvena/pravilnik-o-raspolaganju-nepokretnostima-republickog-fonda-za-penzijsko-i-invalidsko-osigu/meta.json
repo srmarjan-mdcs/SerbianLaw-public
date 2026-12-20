@@ -1,0 +1,89 @@
+{
+  "id": "pravilnik-o-raspolaganju-nepokretnostima-republickog-fonda-za-penzijsko-i-invalidsko-osigu",
+  "naziv": "Pravilnik o raspolaganju nepokretnostima Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "vrsta": "pravilnik",
+  "donosilac": "Upravni odbor Republičkog fonda za penzijsko i invalidsko osiguranje",
+  "polozaj": null,
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "clanovi": [
+        "160"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": null,
+      "naziv": "Statut Republičkog fonda za penzijsko i invalidsko osiguranje",
+      "pis_id": 420178,
+      "clanovi": [],
+      "izvor": [
+        "pis"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XVI SOCIJALNO OSIGURANjE, ZDRAVSTVENA, SOCIJALNA I BORAČKA ZAŠTITA",
+    "1. Penzijsko i invalidsko osiguranje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "33/2014",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2014-03-24"
+    },
+    {
+      "broj": "56/2015",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2015-06-26"
+    },
+    {
+      "broj": "23/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-03-29"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "23/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f5e2d92b-cfd5-449e-96f3-f4c5416ce0b0",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/f5e2d92b-cfd5-449e-96f3-f4c5416ce0b0?lawActId=428124",
+    "pis_guid": "f5e2d92b-cfd5-449e-96f3-f4c5416ce0b0",
+    "pis_id": 428124,
+    "verzija_guid": "38040240-B5D6-4B7A-8727-2E9D5B4636A2",
+    "eli": "/eli/rep/sgrs/drugidrzavniorganiorganizacije/pravilnik/2014/33/1",
+    "glasnici_u_pis": [
+      "33/2014",
+      "56/2015",
+      "23/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "eb88c573c73819c93496bf24e5e00ffe8081ed46b282a04a8e488dd0af40f6d1",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "polozaj_nepoznat",
+      "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"
+    }
+  ]
+}

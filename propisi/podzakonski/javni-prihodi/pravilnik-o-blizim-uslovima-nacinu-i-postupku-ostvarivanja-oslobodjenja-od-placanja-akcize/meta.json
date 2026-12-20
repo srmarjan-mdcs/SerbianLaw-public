@@ -1,0 +1,94 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-nacinu-i-postupku-ostvarivanja-oslobodjenja-od-placanja-akcize",
+  "naziv": "Pravilnik o bližim uslovima, načinu i postupku ostvarivanja oslobođenja od plaćanja akcize na proizvode koje proizvođač, odnosno uvoznik prodaje diplomatskim i konzularnim predstavništvima i međunarodnim organizacijama, kao i na derivate nafte, biogoriva i biotečnosti koji se prodaju na osnovu međunarodnog ugovora",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-akcizama",
+      "clanovi": [
+        "19"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "41/2009",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2009-06-02"
+    },
+    {
+      "broj": "56/2013",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2013-06-28"
+    },
+    {
+      "broj": "90/2017",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2017-10-06"
+    },
+    {
+      "broj": "3/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-01-19"
+    },
+    {
+      "broj": "75/2019",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2019-10-23"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "75/2019",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e0406f5c-d9ec-4a63-897a-6a7c1f68bd4a",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e0406f5c-d9ec-4a63-897a-6a7c1f68bd4a?lawActId=429204",
+    "pis_guid": "e0406f5c-d9ec-4a63-897a-6a7c1f68bd4a",
+    "pis_id": 429204,
+    "verzija_guid": "FDE5CEF4-6F88-4B44-A9E5-3956D82EF0AF",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2009/41/2",
+    "glasnici_u_pis": [
+      "41/2009",
+      "56/2013",
+      "90/2017",
+      "3/2019",
+      "75/2019"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "131453dbc70f7ca16bf579839304d93397ccaa21eb2c863f97c62beb7d1abc38",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  },
+  "problem": [
+    {
+      "kod": "glasnik_razlika",
+      "opis": "zaglavlje teksta: 41/2009, 56/2013, 90/2017, 3/2019, 3/2019, 75/2019; registar: 41/2009, 56/2013, 90/2017, 3/2019, 75/2019"
+    }
+  ]
+}

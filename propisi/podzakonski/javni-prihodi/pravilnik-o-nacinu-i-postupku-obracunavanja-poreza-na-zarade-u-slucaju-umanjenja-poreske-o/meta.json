@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-nacinu-i-postupku-obracunavanja-poreza-na-zarade-u-slucaju-umanjenja-poreske-o",
+  "naziv": "Pravilnik o načinu i postupku obračunavanja poreza na zarade u slučaju umanjenja poreske osnovice",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar finansija",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-porezu-na-dohodak-gradjana",
+      "clanovi": [
+        "15a"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "IV JAVNI PRIHODI",
+    "2. Porezi i akcize"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "115/2013",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2013-12-26"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "115/2013",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cc00af73-38af-483f-b155-525fc23ac741",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/cc00af73-38af-483f-b155-525fc23ac741?lawActId=421549",
+    "pis_guid": "cc00af73-38af-483f-b155-525fc23ac741",
+    "pis_id": 421549,
+    "verzija_guid": "2CE70C20-606E-4252-8F9A-97A80F15BA8A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2013/115/1",
+    "glasnici_u_pis": [
+      "115/2013"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "d1831cd858ac08ffd291a8bd0c1a432109d674c9534d294bd5423ab2ebba1c5b",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}
