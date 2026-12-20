@@ -34,6 +34,8 @@ class TestKandidatiKorpus(unittest.TestCase):
         self.assertTrue(kk.iste_vrednosti(godina[k], meseci[k]))
         self.assertEqual(kk.trajanje_tekst(tri_meseca[next(iter(tri_meseca))].pop()), "3 mes.")
         self.assertEqual(kk.trajanje_tekst(60.0), "60 dana")
+        self.assertFalse(kk.iste_vrednosti({50.0}, {51.0}, "%"))  # tolerancija važi samo za trajanje
+        self.assertTrue(kk.iste_vrednosti({50.0}, {50.0}, "%"))
 
     def test_odbacivanje_razlicite_materije(self):
         self.assertEqual(kk.razlog_odbacivanja(

@@ -81,13 +81,16 @@ def izdvoj() -> list[dict]:
         if o.get("tekst_hash") != {k["prva"]["id"]: norm_hash(a["tekst"]), k["druga"]["id"]: norm_hash(b["tekst"])}:
             continue  # ocena ne važi za tekući tekst
         ka, kb = kk.kolicine(a["tekst"].lower()), kk.kolicine(b["tekst"].lower())
-        razlike = [key for key in sorted(set(ka) & set(kb)) if not kk.iste_vrednosti(ka[key], kb[key])]
+        razlike = [key for key in sorted(set(ka) & set(kb)) if not kk.iste_vrednosti(ka[key], kb[key], key[0])]
         if not razlike:
             continue  # razlika nije u brojčanom signalu (npr. samo modalnost)
         jed, ctx = razlike[0]
-        va = sorted(ceo_broj(v, jed) for v in ka[(jed, ctx)])
-        vb = sorted(ceo_broj(v, jed) for v in kb[(jed, ctx)])
-        if None in va or None in vb or va == vb:
+        va = [ceo_broj(v, jed) for v in ka[(jed, ctx)]]
+        vb = [ceo_broj(v, jed) for v in kb[(jed, ctx)]]
+        if None in va or None in vb:
+            continue  # vrednost nije ceo broj u skali: Lean bi je zaokružio
+        va, vb = sorted(va), sorted(vb)
+        if va == vb:
             continue
         out.append({
             "id": k["id"], "ocena": o["ocena"], "pravilo": o["pravilo"],

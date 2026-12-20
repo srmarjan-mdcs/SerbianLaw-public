@@ -147,8 +147,11 @@ def kolicine(tekst: str) -> dict[tuple[str, str], set[float]]:
     return out
 
 
-def iste_vrednosti(a: set[float], b: set[float]) -> bool:
-    """Skupovi vrednosti su isti do na TOLERANCIJU (1 mesec ≈ 30 dana, 12 meseci = 1 godina)."""
+def iste_vrednosti(a: set[float], b: set[float], jed: str = "trajanje") -> bool:
+    """Isti skupovi vrednosti. Za trajanje do na TOLERANCIJU (1 mesec ≈ 30 dana, 12 meseci = 1 godina);
+    za ostale jedinice (%, dinari, evri, sati, radni dani) samo tačna jednakost: 50 % ≠ 51 %."""
+    if jed != "trajanje":
+        return a == b
     if len(a) != len(b):
         return False
     return all(abs(x - y) <= TOLERANCIJA * max(abs(x), abs(y)) for x, y in zip(sorted(a), sorted(b)))
@@ -263,6 +266,7 @@ def oblast_akta(meta_path: Path) -> str:
 def ucitaj(ogranici: set[str] | None = None):
     akti, stavovi, izuzeto = {}, [], defaultdict(int)
     nazivi: dict[str, str] = {}
+    prilog_stavova = 0  # „stavovi“ priloga spojenih sa poslednjim članom, van pretrage
     for meta_path in sorted((ROOT / "propisi").glob("**/meta.json")):
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
         if ogranici and meta["id"] not in ogranici:
@@ -285,7 +289,7 @@ def ucitaj(ogranici: set[str] | None = None):
         for c in osnovni:
             svi = c.get("stavovi", [])
             if c is osnovni[-1] and (p := pocetak_priloga(svi)) is not None:
-                izuzeto["prilog-stavova"] += len(svi) - p
+                prilog_stavova += len(svi) - p
                 svi = svi[:p]
             for st in svi:
                 tekst = " ".join([st["tekst"]] + [t["tekst"] for t in st["tacke"]])
@@ -293,7 +297,7 @@ def ucitaj(ogranici: set[str] | None = None):
                         or _ZAVRSNO_STAV.search(tekst)):
                     continue
                 stavovi.append({"id": st["id"], "akt": meta["id"], "tekst": tekst})
-    return akti, stavovi, dict(izuzeto), nazivi
+    return akti, stavovi, dict(izuzeto), nazivi, prilog_stavova
 
 
 # Prilog spojen sa poslednjim članom (plan, tarifa, obrasci): ingest za zakone izdvaja u `prilozi` samo deo
@@ -433,11 +437,12 @@ def main(argv: list[str] | None = None) -> int:
 
     if a.akti and a.izlaz == IZLAZ:
         ap.error("--akti zahteva --izlaz (inače bi delimičan rezultat prepisao kolizije/kandidati-korpus.json)")
-    akti, stavovi, izuzeto, nazivi = ucitaj(set(a.akti.split(",")) if a.akti else None)
+    akti, stavovi, izuzeto, nazivi, prilog_stavova = ucitaj(set(a.akti.split(",")) if a.akti else None)
     ids = [s["id"] for s in stavovi]
     akt = [s["akt"] for s in stavovi]
     low = [s["tekst"].lower() for s in stavovi]
-    print(f"{len(akti)} akata, {len(stavovi)} stavova u pretrazi; izuzeto akata: {izuzeto}", file=sys.stderr)
+    print(f"{len(akti)} akata, {len(stavovi)} stavova u pretrazi; izuzeto akata: {izuzeto}; "
+          f"stavova priloga: {prilog_stavova}", file=sys.stderr)
     if a.vektori:
         parovi = susedi_vektori(a.vektori, ids, akt, a.prag, a.suseda)
         metoda = "bge-m3"
@@ -458,7 +463,7 @@ def main(argv: list[str] | None = None) -> int:
         ki = kol.setdefault(i, kolicine(low[i]))
         kj = kol.setdefault(j, kolicine(low[j]))
         for key in sorted(set(ki) & set(kj)):
-            if not iste_vrednosti(ki[key], kj[key]):
+            if not iste_vrednosti(ki[key], kj[key], key[0]):
                 razlike.append((key, ki[key], kj[key], fraza_konteksta(low[i], *key)))
         if razlike:
             signali.append("vrednost")
@@ -512,6 +517,7 @@ def main(argv: list[str] | None = None) -> int:
         "metoda": metoda,
         "prag_slicnosti": a.prag,
         "obuhvat": {"akata": len(akti), "stavova": len(stavovi), "izuzeto_akata": izuzeto,
+                    "izuzeto_prilog_stavova": prilog_stavova,
                     "odbaceno_parova": dict(sorted(odbaceno.items()))},
         "po_oblasti": dict(sorted(po_oblasti.items())),
         "nazivi_oblasti": dict(sorted(nazivi.items())),
