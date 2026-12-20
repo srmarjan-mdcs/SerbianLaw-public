@@ -120,8 +120,20 @@ def _koren(r: str) -> str:
     return r[:5]
 
 
+# Trajanje u danima: „tri meseca“, „90 dana“ i „godinu“ se porede kao ista veličina.
+# Mesec i godina su prosečni (365,25 / 12), pa se vrednosti porede sa tolerancijom (TOLERANCIJA).
+DANA = {"dan": 1.0, "mesec": 365.25 / 12, "godina": 365.25}
+TOLERANCIJA = 0.02
+
+
+def osnovna_jedinica(jed: str) -> str:
+    return "trajanje" if jed in DANA else jed
+
+
 def kolicine(tekst: str) -> dict[tuple[str, str], set[float]]:
-    """{(jedinica, kontekst): {vrednosti}}; kontekst su korenovi reči posle veličine."""
+    """{(jedinica, kontekst): {vrednosti}}; kontekst su korenovi reči posle veličine.
+
+    Dani, meseci i godine su jedna jedinica, „trajanje“, sa vrednošću u danima."""
     out: dict[tuple[str, str], set[float]] = defaultdict(set)
     for jed, r in _KOL:
         for m in r.finditer(tekst):
@@ -130,8 +142,52 @@ def kolicine(tekst: str) -> dict[tuple[str, str], set[float]]:
             reci = [w for w in m.group(2).lower().split() if w not in _STOP][:3]
             if not reci:
                 continue
-            out[(jed, " ".join(_koren(w) for w in reci))].add(_broj(m.group(1)))
+            v = _broj(m.group(1)) * DANA.get(jed, 1.0)
+            out[(osnovna_jedinica(jed), " ".join(_koren(w) for w in reci))].add(round(v, 4))
     return out
+
+
+def iste_vrednosti(a: set[float], b: set[float], jed: str = "trajanje") -> bool:
+    """Isti skupovi vrednosti. Za trajanje do na TOLERANCIJU (1 mesec ≈ 30 dana, 12 meseci = 1 godina);
+    za ostale jedinice (%, dinari, evri, sati, radni dani) samo tačna jednakost: 50 % ≠ 51 %."""
+    if jed != "trajanje":
+        return a == b
+    if len(a) != len(b):
+        return False
+    return all(abs(x - y) <= TOLERANCIJA * max(abs(x), abs(y)) for x, y in zip(sorted(a), sorted(b)))
+
+
+# --------------------------------------------------------------------------- filter iste materije
+# Par sa signalom se odbacuje kad je očigledno da dve odredbe ne uređuju istu stvar. Pravila su izvedena iz
+# ranijih ocena (kolizije/ocene-llm.json): od 511 kandidata odbacuju 263, od toga 256 „nije ista materija“,
+# 7 „razlika dopuštena“ i nijednu koliziju.
+#   * `interno`:   obe odredbe se odnose na akt iz svog zakona („rešenje iz stava 1. ovog člana“), pa su to
+#                  dva različita rešenja ili postupka, svaki po svom zakonu;
+#   * `inspekcija`: obe navode inspektora, a različitog („turističkog“ ↔ „vodnog“);
+#   * `iskustvo`:  uslovi radnog iskustva za zvanja i funkcije: različita radna mesta, ne isto pitanje.
+_INTERNO = re.compile(r"\b(?:iz|u|po|na osnovu)\s+(?:st\.|stava|člana|čl\.|tačke|tač\.)\s*[\d.\s,i-]+(?:\.\s*)?"
+                      r"(?:do\s+[\d.]+\s*)?ovog\s+(?:člana|zakona)", re.I)
+_INSPEKTOR = re.compile(r"(\w+)\s+inspektor", re.I)
+_NE_VRSTA_INSPEKTORA = {"na", "rešenje", "rešenja", "protiv", "koji", "da", "i", "je", "ili", "nadležni", "nadležnog",
+                        "nadležnom"}
+_ISKUSTVO = re.compile(r"radnog iskustva|radno iskustvo", re.I)
+
+
+def vrste_inspektora(tekst: str) -> set[str]:
+    return {m.group(1)[:6] for m in _INSPEKTOR.finditer(tekst.lower())
+            if m.group(1) not in _NE_VRSTA_INSPEKTORA}
+
+
+def razlog_odbacivanja(a: str, b: str) -> str | None:
+    """Zašto par sa signalom NIJE kandidat (različita materija), ili None."""
+    if _INTERNO.search(a) and _INTERNO.search(b):
+        return "interno"
+    ia, ib = vrste_inspektora(a), vrste_inspektora(b)
+    if ia and ib and not (ia & ib):
+        return "inspekcija"
+    if _ISKUSTVO.search(a) and _ISKUSTVO.search(b):
+        return "iskustvo"
+    return None
 
 
 # samo glagolski oblici; „dozvoljeni iznos“ i sl. nisu modalnost
@@ -210,6 +266,7 @@ def oblast_akta(meta_path: Path) -> str:
 def ucitaj(ogranici: set[str] | None = None):
     akti, stavovi, izuzeto = {}, [], defaultdict(int)
     nazivi: dict[str, str] = {}
+    prilog_stavova = 0  # „stavovi“ priloga spojenih sa poslednjim članom, van pretrage
     for meta_path in sorted((ROOT / "propisi").glob("**/meta.json")):
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
         if ogranici and meta["id"] not in ogranici:
@@ -228,16 +285,35 @@ def ucitaj(ogranici: set[str] | None = None):
                             "oblast": oblast_akta(meta_path), "glasnik": poslednji, "datum": datum,
                             "verzija": meta["verzija"]["zakljucno_sa"]}
         cl = json.loads((meta_path.parent / "clanovi.json").read_text(encoding="utf-8"))
-        for c in cl["clanovi"]:
-            if "samostalni_clan" in c:
-                continue
-            for st in c.get("stavovi", []):
+        osnovni = [c for c in cl["clanovi"] if "samostalni_clan" not in c]
+        for c in osnovni:
+            svi = c.get("stavovi", [])
+            if c is osnovni[-1] and (p := pocetak_priloga(svi)) is not None:
+                prilog_stavova += len(svi) - p
+                svi = svi[:p]
+            for st in svi:
                 tekst = " ".join([st["tekst"]] + [t["tekst"] for t in st["tacke"]])
                 if (len(tekst) < MIN_DUZINA or kazneni(c, tekst) or _PRELAZNO.search(c.get("glava") or "")
                         or _ZAVRSNO_STAV.search(tekst)):
                     continue
                 stavovi.append({"id": st["id"], "akt": meta["id"], "tekst": tekst})
-    return akti, stavovi, dict(izuzeto), nazivi
+    return akti, stavovi, dict(izuzeto), nazivi, prilog_stavova
+
+
+# Prilog spojen sa poslednjim članom (plan, tarifa, obrasci): ingest za zakone izdvaja u `prilozi` samo deo
+# posle potpisa, pa je npr. ceo Prostorni plan RS „čl. 12 st. 2–7038“. Takvi „stavovi“ nisu odredbe i ne
+# ulaze u pretragu kolizija (dok se ne izdvoje u ingestu): od prvog naslova priloga do kraja člana.
+_PRILOG = re.compile(r"^(?:prilog|obrazac)\b|^(?:taksena )?tarifa\b", re.I)
+
+
+def pocetak_priloga(stavovi: list[dict]) -> int | None:
+    """Indeks stava poslednjeg člana gde počinje prilog (naslov „Prilog 1“, „TARIFA …“ ili ceo red velikim
+    slovima, kao „PROSTORNI PLAN REPUBLIKE SRBIJE …“), ili None."""
+    for i, st in enumerate(stavovi[1:], 1):
+        t = st["tekst"].strip()
+        if len(t) < 120 and (_PRILOG.match(t) or (t.isupper() and len(t) > 10)):
+            return i
+    return None
 
 
 def _opsezi_akata(akt: list[str]):
@@ -317,19 +393,32 @@ def opis_vrednosti(razlike) -> str:
     delovi = []
     for _key, va, vb, fraza in razlike[:2]:
         f = lambda vs: " / ".join(fmt(v) for v in sorted(vs))  # noqa: E731
+        if _key[0] == "trajanje":
+            f = lambda vs: " / ".join(trajanje_tekst(v) for v in sorted(vs))  # noqa: E731
         delovi.append(f"različita vrednost ({fraza}): {f(va)} ↔ {f(vb)}")
     out = "; ".join(delovi)
     return out[:1].upper() + out[1:]
 
 
+def trajanje_tekst(dana: float) -> str:
+    """Trajanje u danima nazad u čitljiv oblik: 365,25 → „1 god.“, 91,3 → „3 mes.“, 60 → „60 dana“."""
+    for jed, d in (("god.", DANA["godina"]), ("mes.", DANA["mesec"])):
+        n = dana / d
+        if n >= 1 and abs(n - round(n)) < 1e-6:
+            return f"{fmt(round(n))} {jed}"
+    return f"{fmt(dana)} dana"
+
+
 def fraza_konteksta(tekst: str, jed: str, ctx: str) -> str:
     """„dana od dana prijema rešenja“: jedinica sa rečima posle nje, kako stoji u tekstu."""
     for j, r in _KOL:
-        if j != jed:
+        if osnovna_jedinica(j) != jed:
             continue
         for m in r.finditer(tekst):
             reci = [w for w in m.group(2).lower().split() if w not in _STOP][:3]
             if " ".join(_koren(w) for w in reci) == ctx:
+                if jed == "trajanje":  # jedinica je uz vrednost („3 mes.“, „60 dana“)
+                    return m.group(2).strip()
                 jedinica = m.group(0)[len(m.group(1)):len(m.group(0)) - len(m.group(2))].strip(" )")
                 return f"{jedinica} {m.group(2).strip()}"
     return jed
@@ -348,11 +437,12 @@ def main(argv: list[str] | None = None) -> int:
 
     if a.akti and a.izlaz == IZLAZ:
         ap.error("--akti zahteva --izlaz (inače bi delimičan rezultat prepisao kolizije/kandidati-korpus.json)")
-    akti, stavovi, izuzeto, nazivi = ucitaj(set(a.akti.split(",")) if a.akti else None)
+    akti, stavovi, izuzeto, nazivi, prilog_stavova = ucitaj(set(a.akti.split(",")) if a.akti else None)
     ids = [s["id"] for s in stavovi]
     akt = [s["akt"] for s in stavovi]
     low = [s["tekst"].lower() for s in stavovi]
-    print(f"{len(akti)} akata, {len(stavovi)} stavova u pretrazi; izuzeto akata: {izuzeto}", file=sys.stderr)
+    print(f"{len(akti)} akata, {len(stavovi)} stavova u pretrazi; izuzeto akata: {izuzeto}; "
+          f"stavova priloga: {prilog_stavova}", file=sys.stderr)
     if a.vektori:
         parovi = susedi_vektori(a.vektori, ids, akt, a.prag, a.suseda)
         metoda = "bge-m3"
@@ -363,6 +453,7 @@ def main(argv: list[str] | None = None) -> int:
 
     kol = {}
     mod = {}
+    odbaceno: dict[str, int] = defaultdict(int)
     kandidati = []
     for (i, j), sl in sorted(parovi.items()):
         si, sj = stavovi[i], stavovi[j]
@@ -372,7 +463,7 @@ def main(argv: list[str] | None = None) -> int:
         ki = kol.setdefault(i, kolicine(low[i]))
         kj = kol.setdefault(j, kolicine(low[j]))
         for key in sorted(set(ki) & set(kj)):
-            if ki[key] != kj[key]:
+            if not iste_vrednosti(ki[key], kj[key], key[0]):
                 razlike.append((key, ki[key], kj[key], fraza_konteksta(low[i], *key)))
         if razlike:
             signali.append("vrednost")
@@ -382,6 +473,10 @@ def main(argv: list[str] | None = None) -> int:
                           or ("zabrana" in mj and "zabrana" not in mi and "dozvola" in mi)):
             signali.append("modalnost")
         if not signali:
+            continue
+        razlog = razlog_odbacivanja(low[i], low[j])
+        if razlog:
+            odbaceno[razlog] += 1
             continue
 
         ai, aj = akti[si["akt"]], akti[sj["akt"]]
@@ -421,7 +516,9 @@ def main(argv: list[str] | None = None) -> int:
         "generisano_alatom": "alati/kandidati_korpus.py",
         "metoda": metoda,
         "prag_slicnosti": a.prag,
-        "obuhvat": {"akata": len(akti), "stavova": len(stavovi), "izuzeto_akata": izuzeto},
+        "obuhvat": {"akata": len(akti), "stavova": len(stavovi), "izuzeto_akata": izuzeto,
+                    "izuzeto_prilog_stavova": prilog_stavova,
+                    "odbaceno_parova": dict(sorted(odbaceno.items()))},
         "po_oblasti": dict(sorted(po_oblasti.items())),
         "nazivi_oblasti": dict(sorted(nazivi.items())),
         "napomena": ("noviji = akt sa novijim brojem Sl. glasnika (po aktu, ne po odredbi: datum izmene pojedinačnog "

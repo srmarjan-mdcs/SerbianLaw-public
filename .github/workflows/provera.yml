@@ -57,6 +57,8 @@ jobs:
         run: |
           if [ -n "${{ github.base_ref }}" ]; then osnova="origin/${{ github.base_ref }}"; else osnova="HEAD^"; fi
           python3 alati/oceni_kandidate.py proveri --osnova "$osnova"
+      - name: Lean modul brojčanih kandidata je ažuran
+        run: python3 alati/lean_brojcani.py --proveri
 
   lean:
     runs-on: ubuntu-latest

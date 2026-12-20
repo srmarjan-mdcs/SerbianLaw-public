@@ -20,6 +20,44 @@ class TestKandidatiKorpus(unittest.TestCase):
         self.assertEqual(set(a), set(c))
         self.assertNotEqual(a, c)
 
+    def test_trajanje_u_razlicitim_jedinicama(self):
+        tri_meseca = kk.kolicine("odlučuje u roku od tri meseca od dana prijema urednog zahteva.")
+        sezdeset = kk.kolicine("odlučuje u roku od 60 dana od dana prijema urednog zahteva.")
+        devedeset = kk.kolicine("odlučuje u roku od 90 dana od dana prijema urednog zahteva.")
+        self.assertEqual(set(tri_meseca), set(sezdeset))  # ista veličina: trajanje
+        k = next(iter(tri_meseca))
+        self.assertFalse(kk.iste_vrednosti(tri_meseca[k], sezdeset[k]))
+        self.assertTrue(kk.iste_vrednosti(tri_meseca[k], devedeset[k]))  # 3 meseca ≈ 90 dana
+        godina = kk.kolicine("u roku od jedne godine od dana objavljivanja podatka")
+        meseci = kk.kolicine("u roku od 12 meseci od dana objavljivanja podatka")
+        k = next(iter(godina))
+        self.assertTrue(kk.iste_vrednosti(godina[k], meseci[k]))
+        self.assertEqual(kk.trajanje_tekst(tri_meseca[next(iter(tri_meseca))].pop()), "3 mes.")
+        self.assertEqual(kk.trajanje_tekst(60.0), "60 dana")
+        self.assertFalse(kk.iste_vrednosti({50.0}, {51.0}, "%"))  # tolerancija važi samo za trajanje
+        self.assertTrue(kk.iste_vrednosti({50.0}, {50.0}, "%"))
+
+    def test_odbacivanje_razlicite_materije(self):
+        self.assertEqual(kk.razlog_odbacivanja(
+            "protiv rešenja iz stava 1. ovog člana može se izjaviti žalba u roku od osam dana",
+            "na rešenje iz st. 2. i 3. ovog člana može se izjaviti žalba u roku od 15 dana"), "interno")
+        self.assertEqual(kk.razlog_odbacivanja(
+            "protiv rešenja turističkog inspektora može se izjaviti žalba ministru",
+            "protiv rešenja vodnog inspektora može se izjaviti žalba ministru"), "inspekcija")
+        self.assertEqual(kk.razlog_odbacivanja(
+            "i najmanje pet godina radnog iskustva u struci", "i najmanje tri godine radnog iskustva u struci"),
+            "iskustvo")
+        self.assertIsNone(kk.razlog_odbacivanja(
+            "o zahtevu narodna banka srbije odlučuje u roku od 90 dana",
+            "o zahtevu narodna banka srbije odlučuje u roku od 60 dana"))
+
+    def test_prilog_u_poslednjem_clanu(self):
+        st = [{"tekst": t} for t in ("Ovaj zakon stupa na snagu osmog dana od dana objavljivanja.",
+                                     "PROSTORNI PLAN REPUBLIKE SRBIJE OD 2010. DO 2020. GODINE", "Tekst plana.")]
+        self.assertEqual(kk.pocetak_priloga(st), 1)
+        self.assertEqual(kk.pocetak_priloga([{"tekst": "Ovaj zakon stupa na snagu."}, {"tekst": "Prilog 1"}]), 1)
+        self.assertIsNone(kk.pocetak_priloga([{"tekst": "Prvi stav."}, {"tekst": "Drugi stav, običan tekst."}]))
+
     def test_kalendarska_godina_nije_trajanje(self):
         self.assertEqual(kk.kolicine("do 31. decembra 2025 godine primenjuje se"), {})
 
