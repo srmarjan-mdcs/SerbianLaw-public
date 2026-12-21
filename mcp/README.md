@@ -272,7 +272,28 @@ Mane i ograničenja:
   izvornom tekstu nedostaje zarez, naziv cilja može biti predugačak (izvod je i
   tada tačan).
 
-Brojke iz A/B merenja dodaju se posle ponovljenog testa.
+### A/B merenje (runda 6, 21. 12. 2026)
+
+Pitanje: „Na koje druge zakone upućuje Zakon o izvršenju i obezbeđenju za shodnu
+primenu, i za koja pitanja? Navedi tačne citate.“ Po 2 pokretanja po grani, isti
+model i podešavanja kao u rundi 5; modelu nije sugerisano koju akciju da koristi.
+Grana A je sa MCP serverom, grana B bez njega (pretraga i čitanje veba).
+
+| | A, runda 5 (bez akcije) | A, runda 6 (sa akcijom) | B, runda 6 |
+|---|---|---|---|
+| Cena po pokretanju | $0,54 i $0,46 | $0,38 i $0,29 | $0,29 i $0,31 |
+| Ukupno tokena | 208k i 172k | oko 91k | 69k i 89k |
+| Trajanje | oko 20 s | 20 i 21 s | 139 i 132 s |
+| Tri ključne odredbe (čl. 4 st. 4, 39, 426) | da | da, oba puta | da, oba puta |
+
+- A je oba puta sam izabrao `upucivanja_izvodi` (odgovor 2,0 KB) i cena je pala
+  za 30–37 %, a tokeni za oko polovinu.
+- Model je posle izvoda ipak pretraživao „shodno“ (odgovor 33 KB, oko trećine svih
+  bajtova koje je A dobio), tj. izvodi ga nisu ubedili da je spisak potpun. Ostatak
+  uštede je u toj proveri.
+- Tačnost je proverena prema ključu za tri izričite odredbe o shodnoj primeni;
+  slepa ocena celih odgovora nije rađena. B je u jednom ponavljanju dodao i duži
+  spisak neposrednih upućivanja koja nisu shodna primena, A ih je pominjao kratko.
 
 ## Ograničenja pilota
 
