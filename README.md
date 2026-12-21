@@ -88,7 +88,7 @@ nije sukob dve norme).
 |---|---|---|
 | K-0001 | Ustav 52/1 ↔ ZINP 3/1 | **saglasno** – dokazano: svako kome Ustav garantuje izborno pravo ima ga i po ZINP |
 | K-0002 | Ustav 52/1 ↔ ZINP 3/2 | ZINP je **širi** (delimično lišeni poslovne sposobnosti) – proširenje garancije, ne kolizija |
-| K-0003 | Ustav 52/1 ↔ ZLI 3/1 | ZLI je **uži** (prebivalište u JLS) – kandidat za pravnu ocenu |
+| K-0003 | Ustav 52/1 ↔ ZLI 3/1 | **dopuštena razlika** – ZLI dodaje prebivalište u JLS, koje ne oduzima izborno pravo nego određuje gde se ostvaruje (Ustav čl. 176 st. 1, čl. 52 st. 3) |
 | K-0004 | Ustav 101/1 ↔ ZINP 60/2 | **saglasno** – dokazano: svaki dopušten dan glasanja je u roku od 60 dana |
 | K-0005 | Ustav 114/2 ↔ ZIPR 10/4, 22/1 | **zavisi od tumačenja** „okončanja“ izbora: ako se računa i ponovno glasanje, ZIPR dopušta prekoračenje roka od 60 dana (kontraprimer sa rokovima iz čl. 22 st. 1: prvo glasanje 60. dana, ponovno 74. dana) |
 | K-0006 | ZINP 128/1, 140/2 | **anomalija (nemonotonost manjinskog praga)** – dokazano: zbog bonusa +35% samo ispod 3%, manjinska lista prelaskom cenzusa (2.999 → 3.000 glasova na 100.000 birača) gubi 3 mandata zbog jednog glasa više |

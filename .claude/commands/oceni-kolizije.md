@@ -27,6 +27,13 @@ CI (`provera.yml`) pada ako je ovaj korak preskočen za nove ili izmenjene kandi
      - `nije-ista-materija`: odredbe samo liče po formulaciji, a uređuju različite postupke, organe, subjekte ili
        predmete (najčešći slučaj; npr. rok za žalbu u dva različita upravna postupka).
      Budi strog: `kolizija` samo kada bi primena jedne odredbe na istu činjenicu značila kršenje druge.
+     **Dodatni uslov u nižoj normi** (Ustav ili opšti zakon ne pominje uslov koji niža norma uvodi): razlikuj
+     uslov koji *oduzima ili sužava* pravo (neko ko ga po višoj normi ima, po nižoj ga uopšte nema) od uslova koji
+     samo određuje *gde, kada ili kako* se pravo ostvaruje (prebivalište u jedinici čiji se organi biraju,
+     nadležnost, rok, postupak). Za drugu vrstu proveri da li ga viša norma sama predviđa ili upućuje na zakon
+     (npr. čl. 176 st. 1 Ustava: lokalnu samoupravu ostvaruju građani; čl. 52 st. 3: izborno pravo se štiti u skladu
+     sa zakonom); ako da, ocena je `razlika-dopustena` sa pravilom `lex superior` i navodom te odredbe, a ne
+     `kolizija`. Samo uslov koji pravo oduzima može biti `kolizija` sa višom normom.
    - `pravilo`: `lex superior`, `lex specialis`, `lex posterior`, `izuzetak` ili `nijedno`.
    - `obrazlozenje`: jedna ili dve rečenice na srpskom (latinica), sa oznakama odredbi (npr. „čl. 19 st. 2 Zakona o …“). Svaki par se ocenjuje pojedinačno, bez šablona: `upisi` odbija obrazloženje koje se (bez brojeva, navoda i zagrada) javlja više od 3 puta u bazi.
      Prikazuje se na sajtu kao „LLM ocena“.

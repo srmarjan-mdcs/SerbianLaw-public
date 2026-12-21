@@ -94,6 +94,15 @@ treba oceniti zaostatak koji postoji pre uvođenja ovog koraka (514 kandidata, 1
 
 Na sajtu: `nije-ista-materija` se ne prikazuje; ostalo nosi oznaku „LLM ocena“ (nije dokaz ni pravno mišljenje).
 
+### Dodatni uslov u nižoj normi
+
+Kad niža norma uvodi uslov koga u višoj nema, to nije samo po sebi kolizija. Uslov koji pravo *oduzima*
+(lice koje ga po Ustavu ima, po zakonu ga nema) jeste kandidat za koliziju. Uslov koji samo određuje *gde, kada
+ili kako* se pravo ostvaruje (prebivalište, nadležnost, rok, postupak) proverava se prema višem aktu: ako ga on
+sam predviđa ili upućuje na zakon, razlika je dopuštena (*lex superior* ne ruši nižu normu). Primer: K-0003,
+prebivalište iz čl. 3 st. 1 ZLI prema čl. 52 st. 1 Ustava, uz čl. 176 st. 1 i čl. 52 st. 3 Ustava. Isto merilo
+važi za LLM ocenu (`.claude/commands/oceni-kolizije.md`) i za status nalaza u `Kolizije/Pilot.lean`.
+
 ## Lean (korak 2)
 
 Formalizabilni nalazi (rokovi, pragovi, iznosi) za koje LLM kaže da je ista materija prevode se u

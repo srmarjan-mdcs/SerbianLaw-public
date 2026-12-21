@@ -402,10 +402,10 @@ def strana_pretraga(k: Korpus, nedelje: list[dict]) -> str:
 </section>"""
     broj = defaultdict(int)
     for n in k.nalazi.values():
-        if n["izvor"] == "lean":
-            broj[n["status"]] += 1
+        broj[n["status"]] += 1
     plocice = "".join(
-        f'<a class="plocica {STATUSI.get(s, (s, "sivo"))[1]}" href="/nalazi/#lean"><b>{c}</b><span>{e(STATUSI.get(s, (s,))[0].lower())}</span></a>'
+        f'<a class="plocica {STATUSI.get(s, (s, "sivo"))[1]}" href="/nalazi/#{"oblasti" if s.startswith("llm") or s == "kandidat" else "lean"}">'
+        f'<b>{c}</b><span>{e(oznaka_plocice(s))}</span></a>'
         for s, c in sorted(broj.items(), key=lambda x: list(STATUSI).index(x[0]) if x[0] in STATUSI else 99)
     )
     telo = f"""
@@ -437,12 +437,18 @@ def strana_pretraga(k: Korpus, nedelje: list[dict]) -> str:
 <section class="kartica" aria-labelledby="nal-n">
 <h2 id="nal-n">Nalazi usklađenosti</h2>
 <div class="plocice">{plocice}</div>
-<p class="mali sivo">Svaki nalaz ima citate odredbi i Lean teoremu. <a href="/nalazi/">Svi nalazi</a></p>
+<p class="mali sivo">Svaki nalaz ima citate obe odredbe; potvrđeni imaju Lean teoremu, a ostale je ocenio jezički model. <a href="/nalazi/">Svi nalazi</a></p>
 </section>
 </aside>
 </div>
 """
     return strana(k, NAZIV, telo, "pretraga", putanja="/")
+
+
+def oznaka_plocice(status: str) -> str:
+    """„Saglasno“ → „saglasno“, ali „LLM: dopuštena razlika“ ostaje sa velikim LLM."""
+    t = STATUSI.get(status, (status,))[0]
+    return t if t.startswith("LLM") else t.lower()
 
 
 def strana_propisi(k: Korpus) -> str:
@@ -737,7 +743,7 @@ def strana_nalazi(k: Korpus) -> str:
 pretraga predlaže parove sličnih odredbi iz različitih zakona sa različitim rokom, pragom, iznosom ili modalnošću,
 jezički model ih ocenjuje, a Lean potvrđuje ili opovrgava gde je moguće.
 Van pretrage su zakoni o potvrđivanju međunarodnih ugovora, budžeti i pojedinačni finansijski zakoni (krediti, garancije) i kaznene odredbe;
-podzakonski akti još nisu u korpusu. „Noviji“ akt znači noviji broj Sl. glasnika za ceo akt, ne za pojedinačnu odredbu.
+podzakonski akti su u korpusu, ali još nisu u pretrazi kolizija. „Noviji“ akt znači noviji broj Sl. glasnika za ceo akt, ne za pojedinačnu odredbu.
 Nalaz je činjenica o tekstu, ne pravno mišljenje.</p>
 {stanje_ocene}
 <ul class="mali sivo">{''.join(f'<li><b>{e(naziv)}</b>: {e(IZVORI_NALAZA[izv])}</li>' for izv, naziv in
