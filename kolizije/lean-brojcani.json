@@ -3,39 +3,6 @@
  "napomena": "Lean potvrđuje da se izdvojene vrednosti razlikuju; pravilo razrešavanja je iz LLM ocene. Vrednosti: trajanje u 1/16 dana, ostalo u stotim delovima jedinice.",
  "parovi": [
   {
-   "id": "H-00a23b33",
-   "ocena": "razlika-dopustena",
-   "pravilo": "lex specialis",
-   "jedinica": "trajanje",
-   "skala": 16,
-   "kontekst": "od dana dostavljanja odluke",
-   "prva": {
-    "id": "zakon-o-ustavnom-sudu/cl-99/st-1",
-    "akt": "zakon-o-ustavnom-sudu",
-    "clan": "99",
-    "stav": 1,
-    "tacka": 0,
-    "verzija": "63/2026",
-    "tekst_hash": "03913b2bd4cd",
-    "vrednosti": [
-     480
-    ]
-   },
-   "druga": {
-    "id": "zakon-o-visokom-savetu-sudstva/cl-57/st-1",
-    "akt": "zakon-o-visokom-savetu-sudstva",
-    "clan": "57",
-    "stav": 1,
-    "tacka": 0,
-    "verzija": "10/2023",
-    "tekst_hash": "10261f6713ed",
-    "vrednosti": [
-     240
-    ]
-   },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_00a23b33.razlicito"
-  },
-  {
    "id": "H-0223ed90",
    "ocena": "razlika-dopustena",
    "pravilo": "lex posterior",
@@ -135,39 +102,6 @@
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_0ef34d6e.razlicito"
   },
   {
-   "id": "H-2fb2d89c",
-   "ocena": "razlika-dopustena",
-   "pravilo": "lex specialis",
-   "jedinica": "trajanje",
-   "skala": 16,
-   "kontekst": "od dana prijema poziva",
-   "prva": {
-    "id": "zakon-o-patentima/cl-49/st-2",
-    "akt": "zakon-o-patentima",
-    "clan": "49",
-    "stav": 2,
-    "tacka": 0,
-    "verzija": "123/2021",
-    "tekst_hash": "68a447103db6",
-    "vrednosti": [
-     974
-    ]
-   },
-   "druga": {
-    "id": "zakon-o-pravnoj-zastiti-industrijskog-dizajna/cl-54/st-2",
-    "akt": "zakon-o-pravnoj-zastiti-industrijskog-dizajna",
-    "clan": "54",
-    "stav": 2,
-    "tacka": 0,
-    "verzija": "44/2018",
-    "tekst_hash": "c7894f683f3f",
-    "vrednosti": [
-     480
-    ]
-   },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_2fb2d89c.razlicito"
-  },
-  {
    "id": "H-35dd92b7",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
@@ -201,37 +135,37 @@
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_35dd92b7.razlicito"
   },
   {
-   "id": "H-499d7544",
+   "id": "H-3f60db52",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
    "jedinica": "trajanje",
    "skala": 16,
-   "kontekst": "od dana dostavljanja odluke",
+   "kontekst": "pre pozivanja",
    "prva": {
-    "id": "zakon-o-ustavnom-sudu/cl-99/st-1",
-    "akt": "zakon-o-ustavnom-sudu",
-    "clan": "99",
+    "id": "zakon-o-civilnoj-sluzbi/cl-53/st-1",
+    "akt": "zakon-o-civilnoj-sluzbi",
+    "clan": "53",
     "stav": 1,
     "tacka": 0,
-    "verzija": "63/2026",
-    "tekst_hash": "03913b2bd4cd",
+    "verzija": "88/2009",
+    "tekst_hash": "ad6206e7b32c",
     "vrednosti": [
-     480
+     1461
     ]
    },
    "druga": {
-    "id": "zakon-o-visokom-savetu-tuzilastva/cl-57/st-1",
-    "akt": "zakon-o-visokom-savetu-tuzilastva",
-    "clan": "57",
+    "id": "zakon-o-vojnoj-radnoj-i-materijalnoj-obavezi/cl-68/st-1",
+    "akt": "zakon-o-vojnoj-radnoj-i-materijalnoj-obavezi",
+    "clan": "68",
     "stav": 1,
     "tacka": 0,
-    "verzija": "56/2026",
-    "tekst_hash": "5ce116d99544",
+    "verzija": "36/2018",
+    "tekst_hash": "40d157b3df43",
     "vrednosti": [
-     240
+     5844
     ]
    },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_499d7544.razlicito"
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_3f60db52.razlicito"
   },
   {
    "id": "H-52ed8c32",
@@ -298,40 +232,6 @@
     ]
    },
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_6b69d3b3.razlicito"
-  },
-  {
-   "id": "H-70855387",
-   "ocena": "razlika-dopustena",
-   "pravilo": "lex specialis",
-   "jedinica": "trajanje",
-   "skala": 16,
-   "kontekst": "od izrečene disciplinske kazne za težu",
-   "prva": {
-    "id": "zakon-o-carinskoj-sluzbi/cl-98/st-2",
-    "akt": "zakon-o-carinskoj-sluzbi",
-    "clan": "98",
-    "stav": 2,
-    "tacka": 0,
-    "verzija": "35/2026",
-    "tekst_hash": "920ae4979697",
-    "vrednosti": [
-     23376
-    ]
-   },
-   "druga": {
-    "id": "zakon-o-drzavnim-sluzbenicima/cl-119/st-2",
-    "akt": "zakon-o-drzavnim-sluzbenicima",
-    "clan": "119",
-    "stav": 2,
-    "tacka": 0,
-    "verzija": "80/2026",
-    "tekst_hash": "73171ef3466e",
-    "vrednosti": [
-     11688,
-     23376
-    ]
-   },
-   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_70855387.razlicito"
   },
   {
    "id": "H-8be32a6c",
@@ -499,6 +399,39 @@
     ]
    },
    "dokaz": "SerbianLaw.Kolizije.Brojcani.H_e29da997.razlicito"
+  },
+  {
+   "id": "H-f90a09d3",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex specialis",
+   "jedinica": "trajanje",
+   "skala": 16,
+   "kontekst": "od dana dostavljanja rešenja",
+   "prva": {
+    "id": "zakon-o-bezbednosti-i-zdravlju-na-radu/cl-98/st-2",
+    "akt": "zakon-o-bezbednosti-i-zdravlju-na-radu",
+    "clan": "98",
+    "stav": 2,
+    "tacka": 0,
+    "verzija": "35/2023",
+    "tekst_hash": "c59c57c5b2d6",
+    "vrednosti": [
+     240
+    ]
+   },
+   "druga": {
+    "id": "zakon-o-radu/cl-272/st-1",
+    "akt": "zakon-o-radu",
+    "clan": "272",
+    "stav": 1,
+    "tacka": 0,
+    "verzija": "109/2025",
+    "tekst_hash": "dab105c88dca",
+    "vrednosti": [
+     128
+    ]
+   },
+   "dokaz": "SerbianLaw.Kolizije.Brojcani.H_f90a09d3.razlicito"
   }
  ]
 }

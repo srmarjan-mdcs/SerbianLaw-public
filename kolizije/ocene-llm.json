@@ -1,6 +1,6 @@
 {
  "generisano_alatom": "alati/oceni_kandidate.py",
- "azurirano": "2026-12-17",
+ "azurirano": "2026-12-21",
  "ocene": [
   {
    "id": "H-002e0d2f",
@@ -36,11 +36,11 @@
   },
   {
    "id": "H-00a23b33",
-   "ocena": "razlika-dopustena",
-   "pravilo": "lex specialis",
-   "obrazlozenje": "Za žalbu Ustavnom sudu protiv odluke o prestanku funkcije člana Visokog saveta sudstva čl. 57 st. 1 Zakona o VSS propisuje 15 dana, a čl. 99 st. 1 Zakona o Ustavnom sudu 30 dana za sudije, predsednike sudova i tužioce; poseban rok za članove Saveta (lex specialis).",
-   "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 99 st. 1 Zakona o Ustavnom sudu (30 dana) nabraja sudije, predsednike sudova i nosioce javnotužilačke funkcije, a čl. 57 st. 1 Zakona o Visokom savetu sudstva (15 dana) uređuje prestanak funkcije člana Saveta. Članstvo u Savetu nije sudijska funkcija, pa se dva roka ne odnose na istu odluku.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-ustavnom-sudu/cl-99/st-1",
     "zakon-o-visokom-savetu-sudstva/cl-57/st-1"
@@ -134,9 +134,9 @@
    "id": "H-0223ed90",
    "ocena": "razlika-dopustena",
    "pravilo": "lex posterior",
-   "obrazlozenje": "Rokovi za brisanje reda vožnje iz registra u starom Zakonu o prevozu u drumskom saobraćaju zamenjeni su odredbama Zakona o prevozu putnika iz 2015; primenjuje se noviji zakon. Proveriti status stare odredbe.",
+   "obrazlozenje": "Uslove za brisanje reda vožnje iz registra sada određuje čl. 74 st. 1 Zakona o prevozu putnika u drumskom saobraćaju. Čl. 20 st. 1 starog Zakona o prevozu u drumskom saobraćaju prestao je da važi u delu o prevozu putnika na osnovu čl. 181 st. 1 novog zakona.",
    "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-74/st-1",
     "zakon-o-prevozu-u-drumskom-saobracaju/cl-20/st-1"
@@ -550,9 +550,9 @@
    "id": "H-0ef34d6e",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
-   "obrazlozenje": "Zakon o Razvojnom fondu AP Vojvodine kao poseban zakon propisuje niži prag (5%) za značajne poslove fonda u odnosu na opšti prag od 30% po Zakonu o privrednim društvima.",
+   "obrazlozenje": "Razvojni fond AP Vojvodine je društvo sa ograničenom odgovornošću (čl. 2 Zakona o Razvojnom fondu), pa na njega deluju oba praga: od 5% nadležan je nadzorni odbor (čl. 14 st. 3), a od 30% potrebno je i odobrenje skupštine (čl. 470 i 473 Zakona o privrednim društvima). Niži prag dodaje kontrolu, ne isključuje viši.",
    "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-privrednim-drustvima/cl-470/st-1",
     "zakon-o-razvojnom-fondu-autonomne-pokrajine-vojvodine/cl-14/st-3"
@@ -806,9 +806,9 @@
    "id": "H-149ab10e",
    "ocena": "razlika-dopustena",
    "pravilo": "lex superior",
-   "obrazlozenje": "ZIPR čl. 3 st. 1 koristi isti krug birača kao ZINP: obuhvata sve kojima čl. 52 Ustava garantuje pravo, uz šire priznanje licima delimično lišenim poslovne sposobnosti.",
+   "obrazlozenje": "ZIPR čl. 3 st. 1 ima isti krug birača kao ZINP. U odnosu na čl. 52 st. 1 Ustava dopušten je pod pretpostavkom da lice pod produženim roditeljskim pravom (čl. 85 Porodičnog zakona) nije poslovno sposobno; bez nje bi uslov nekome oduzimao pravo koje Ustav garantuje.",
    "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "ustav-rs/cl-52/st-1",
     "zipr/cl-3/st-1"
@@ -1716,11 +1716,11 @@
   },
   {
    "id": "H-2fb2d89c",
-   "ocena": "razlika-dopustena",
-   "pravilo": "lex specialis",
-   "obrazlozenje": "Rok za uređenje zahteva za upis prenosa prava, licence ili zaloge je dva meseca za patente (čl. 49 st. 2 Zakona o patentima) i 30 dana za industrijski dizajn (čl. 54 st. 2 Zakona o pravnoj zaštiti industrijskog dizajna); svaki zakon uređuje svoj registar, pa razliku razrešava lex specialis, iako je usklađivanje poželjno.",
-   "formalizabilno": true,
-   "model": "claude-opus-5-5",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Dva meseca iz čl. 49 st. 2 Zakona o patentima važe za upis u registar patenata, a 30 dana iz čl. 54 st. 2 Zakona o pravnoj zaštiti industrijskog dizajna za registar dizajna. Nijedan od ta dva zakona nije opšti prema drugom i isti zahtev ne može potpasti pod oba.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-patentima/cl-49/st-2",
     "zakon-o-pravnoj-zastiti-industrijskog-dizajna/cl-54/st-2"
@@ -1798,9 +1798,9 @@
    "id": "H-3116eb18",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
-   "obrazlozenje": "Poseban linijski prevoz (sme da koristi stajališta) i vanlinijski prevoz (ne sme) su različite vrste prevoza; nema sukoba.",
+   "obrazlozenje": "Poseban linijski prevoz sme da koristi autobuska stajališta (čl. 84 st. 6 Zakona o prevozu putnika u drumskom saobraćaju), a vanlinijski ne sme (čl. 31a st. 7 starog Zakona o prevozu u drumskom saobraćaju). To su različite vrste prevoza, a zabranu za vanlinijski prevoz zadržao je i novi zakon u čl. 79 st. 5.",
    "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-84/st-6",
     "zakon-o-prevozu-u-drumskom-saobracaju/cl-31a/st-7"
@@ -1830,9 +1830,9 @@
    "id": "H-3287c669",
    "ocena": "razlika-dopustena",
    "pravilo": "lex superior",
-   "obrazlozenje": "ZINP čl. 3 st. 1 ne sužava čl. 52 Ustava: isključuje samo lica potpuno lišena poslovne sposobnosti, a delimično lišenima daje pravo pod uslovima iz čl. 3 st. 2 (Lean nalazi K-0001, K-0002).",
+   "obrazlozenje": "ZINP čl. 3 st. 1 isključuje lica potpuno lišena poslovne sposobnosti, što prati uslov „poslovno sposoban“ iz čl. 52 st. 1 Ustava. Isključenje lica pod produženim roditeljskim pravom oduzima pravo, a ne uređuje njegovo ostvarivanje; saglasno je Ustavu samo ako se uzme da ta lica nisu poslovno sposobna (pretpostavka Lean nalaza K-0001). Ona se oslanja na čl. 85 Porodičnog zakona, koji to ne kaže izričito, pa je potrebna stručna ocena.",
    "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "ustav-rs/cl-52/st-1",
     "zinp/cl-3/st-1"
@@ -1942,9 +1942,9 @@
    "id": "H-35dd92b7",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
-   "obrazlozenje": "Zakon o energetici kao poseban zakon spušta prag za značajne poslove operatora sistema na 10% u odnosu na opšti prag od 30% po Zakonu o privrednim društvima.",
+   "obrazlozenje": "Čl. 64b st. 3 Zakona o energetici definiše imovinu velike vrednosti (10%) samo za akte operatora mreža na koje saglasnost daje Republička komisija. Opšti prag od 30% iz čl. 470 st. 1 Zakona o privrednim društvima i dalje određuje kada odlučuje skupština, pa se obaveze sabiraju.",
    "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-energetici/cl-64b/st-3",
     "zakon-o-privrednim-drustvima/cl-470/st-1"
@@ -2022,9 +2022,9 @@
    "id": "H-3684069d",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
-   "obrazlozenje": "Poseban zakon dopušta sporazum o naknadi van postupka do donošenja rešenja, a Zakon o eksproprijaciji ga zabranjuje tek posle prvostepenog rešenja. Periodi se ne preklapaju, pa nema sukoba.",
-   "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "obrazlozenje": "Poseban zakon o stanovima za snage bezbednosti (čl. 16 st. 4) dopušta sporazum o naknadi van postupka do donošenja rešenja, a čl. 57 st. 4 Zakona o eksproprijaciji ga zabranjuje tek posle prvostepenog rešenja. Periodi se ne preklapaju, pa nema sukoba.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-eksproprijaciji/cl-57/st-4",
     "zakon-o-posebnim-uslovima-za-realizaciju-projekta-izgradnje-stanova-za-pripadnike-snaga-be/cl-16/st-4"
@@ -2388,11 +2388,11 @@
   },
   {
    "id": "H-3f60db52",
-   "ocena": "nije-ista-materija",
-   "pravilo": "nijedno",
-   "obrazlozenje": "Naknada iz čl. 53 st. 1 Zakona o civilnoj službi pripada licima u rezervnom sastavu civilne službe, a iz čl. 68 st. 1 Zakona o vojnoj, radnoj i materijalnoj obavezi pripadnicima rezervnog sastava pozvanim na vojnu obavezu. Dva različita režima službe, pa različita osnovica za naknadu (tri prema 12 meseci) nije sukob.",
-   "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija, pojedinačna ponovna ocena)",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex specialis",
+   "obrazlozenje": "Lice u rezervnom sastavu je i ono koje je izvršilo civilnu službu (čl. 4 st. 6 Zakona o vojnoj, radnoj i materijalnoj obavezi), pa krug lica nije odvojen: čl. 68 st. 1 tog zakona daje naknadu prema proseku 12 meseci, a čl. 53 st. 1 Zakona o civilnoj službi prema proseku tri meseca. Čl. 68 ustupa mesto posebnom zakonu, a Zakon o civilnoj službi je poseban za rezervni sastav iz civilne službe. Kako i čl. 53 sadrži istu klauzulu o posebnom zakonu, preporučljivo je usklađivanje.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-civilnoj-sluzbi/cl-53/st-1",
     "zakon-o-vojnoj-radnoj-i-materijalnoj-obavezi/cl-68/st-1"
@@ -2756,11 +2756,11 @@
   },
   {
    "id": "H-499d7544",
-   "ocena": "razlika-dopustena",
-   "pravilo": "lex specialis",
-   "obrazlozenje": "Za žalbu protiv odluke o prestanku funkcije člana Visokog saveta tužilaštva čl. 57 st. 1 Zakona o VST propisuje 15 dana, a čl. 99 st. 1 Zakona o Ustavnom sudu 30 dana za nosioce javnotužilačke funkcije; poseban rok za članove Saveta.",
-   "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Rok od 15 dana iz čl. 57 st. 1 Zakona o Visokom savetu tužilaštva važi za prestanak članstva u Savetu. Čl. 99 st. 1 Zakona o Ustavnom sudu (30 dana) odnosi se na prestanak javnotužilačke, odnosno sudijske funkcije i članove Saveta ne pominje.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-ustavnom-sudu/cl-99/st-1",
     "zakon-o-visokom-savetu-tuzilastva/cl-57/st-1"
@@ -3110,9 +3110,9 @@
    "id": "H-52ed8c32",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
-   "obrazlozenje": "Zakon o upravljanju privrednim društvima u vlasništvu Republike Srbije kao poseban zakon spušta prag za posebno značajne poslove na 10% (opšti prag po Zakonu o privrednim društvima je 30%).",
+   "obrazlozenje": "Prag od 10% iz čl. 18 st. 3 Zakona o upravljanju privrednim društvima koja su u vlasništvu Republike Srbije određuje kada je potrebna saglasnost Vlade, a prag od 30% iz čl. 470 st. 1 Zakona o privrednim društvima kada odlučuje skupština. Pravila se primenjuju uporedo: iznad 30% potrebno je oboje (čl. 1 st. 2 posebnog zakona upućuje na opšti).",
    "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-privrednim-drustvima/cl-470/st-1",
     "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije/cl-18/st-3"
@@ -3318,9 +3318,9 @@
    "id": "H-56d9170e",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
-   "obrazlozenje": "Prag od 5% iz čl. 14 st. 3 Zakona o Razvojnom fondu Autonomne pokrajine Vojvodine određuje nadležnost nadzornog odbora Razvojnog fonda AP Vojvodine, a prag od 10% iz čl. 18 st. 3 Zakona o upravljanju privrednim društvima koja su u vlasništvu Republike Srbije pojam imovine velike vrednosti društava kapitala u vlasništvu Republike. Fond nije takvo društvo, pa nema zajedničkog adresata.",
+   "obrazlozenje": "Prag od 10% iz čl. 18 st. 3 Zakona o upravljanju privrednim društvima koja su u vlasništvu Republike Srbije važi za društva u kojima Republika ima više od 50% kapitala ili kontrolu (čl. 3 st. 1). U Razvojnom fondu AP Vojvodine Republika ima 21,89% (čl. 2 st. 6 Zakona o Razvojnom fondu), pa za njega važi samo prag od 5% iz čl. 14 st. 3.",
    "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija, pojedinačna ponovna ocena)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-razvojnom-fondu-autonomne-pokrajine-vojvodine/cl-14/st-3",
     "zakon-o-upravljanju-privrednim-drustvima-koja-su-u-vlasnistvu-republike-srbije/cl-18/st-3"
@@ -3430,9 +3430,9 @@
    "id": "H-5b982287",
    "ocena": "razlika-dopustena",
    "pravilo": "lex superior",
-   "obrazlozenje": "ZLI čl. 3 st. 1 traži prebivalište u jedinici lokalne samouprave, čega u čl. 52 st. 1 Ustava nema; uslov ne oduzima izborno pravo nego određuje gde se ostvaruje, što Ustav sam omogućava (čl. 176 st. 1, čl. 52 st. 3), pa je razlika dopuštena (Lean nalaz K-0003).",
+   "obrazlozenje": "ZLI čl. 3 st. 1 traži prebivalište u jedinici lokalne samouprave, čega u čl. 52 st. 1 Ustava nema; uslov ne oduzima izborno pravo nego određuje gde se ostvaruje, što Ustav sam omogućava (čl. 176 st. 1, čl. 52 st. 3), pa je razlika dopuštena (Lean nalaz K-0003). Za isključenje lica pod produženim roditeljskim pravom važi ista rezerva kao za ZINP čl. 3.",
    "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija, ponovna ocena po pravilu o dodatnom uslovu)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "ustav-rs/cl-52/st-1",
     "zli/cl-3/st-1"
@@ -3846,9 +3846,9 @@
    "id": "H-6b69d3b3",
    "ocena": "razlika-dopustena",
    "pravilo": "lex posterior",
-   "obrazlozenje": "Stari Zakon o prevozu u drumskom saobraćaju (8 dana) zamenjen je u delu prevoza putnika Zakonom o prevozu putnika u drumskom saobraćaju iz 2015. (15 dana); primenjuje se noviji zakon. Proveriti da li je stara odredba formalno prestala da važi.",
+   "obrazlozenje": "Čl. 181 st. 1 Zakona o prevozu putnika u drumskom saobraćaju izričito je stavio van snage Zakon o prevozu u drumskom saobraćaju, osim odredaba o prevozu stvari. Za prevoz putnika zato važi 15 dana iz čl. 164 st. 2, a ne osam dana iz čl. 47 st. 3 starog zakona.",
    "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-prevozu-putnika-u-drumskom-saobracaju/cl-164/st-2",
     "zakon-o-prevozu-u-drumskom-saobracaju/cl-47/st-3"
@@ -3974,9 +3974,9 @@
    "id": "H-70855387",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
-   "obrazlozenje": "Isti rokovi za brisanje (2 godine za lakšu, 4 za težu povredu) u Zakonu o carinskoj službi i Zakonu o državnim službenicima; carinski zakon je poseban, a vrednosti se ne razlikuju suštinski.",
-   "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "obrazlozenje": "Carinski službenik je državni službenik (čl. 2 st. 2 Zakona o carinskoj službi), ali razlike u rokovima nema: i čl. 98 st. 2 tog zakona i čl. 119 st. 2 Zakona o državnim službenicima brišu kaznu posle dve godine za lakšu i četiri godine za težu povredu. Signal je nastao zbog drugačijeg redosleda reči.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-carinskoj-sluzbi/cl-98/st-2",
     "zakon-o-drzavnim-sluzbenicima/cl-119/st-2"
@@ -5382,9 +5382,9 @@
    "id": "H-9d05d9bb",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
-   "obrazlozenje": "Poseban zakon o eksproprijaciji za određeni projekat produžava rok za poništaj rešenja na 5 godina u odnosu na opšta 3 godine po Zakonu o eksproprijaciji; lex specialis.",
+   "obrazlozenje": "Za magistralni gasovod granica Bugarske – granica Mađarske rok posle koga raniji sopstvenik može tražiti poništaj eksproprijacije je pet godina (čl. 9 st. 3 posebnog zakona), umesto opšte tri godine iz čl. 36 st. 3 Zakona o eksproprijaciji. Poseban zakon važi samo za taj projekat.",
    "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-eksproprijaciji/cl-36/st-3",
     "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-pribavljanja-2013/cl-9/st-3"
@@ -5398,9 +5398,9 @@
    "id": "H-9da20965",
    "ocena": "razlika-dopustena",
    "pravilo": "izuzetak",
-   "obrazlozenje": "Zakon o sprečavanju pranja novca dopušta sudu da reši upravnu stvar, osim kod rešenja Narodne banke Srbije; Zakon o zaštiti korisnika finansijskih usluga isključuje to za rešenja NBS. Odredbe su usklađene izuzetkom.",
-   "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "obrazlozenje": "Čl. 104b st. 4 Zakona o sprečavanju pranja novca dopušta sudu da sam reši upravnu stvar, ali izričito izuzima rešenja Narodne banke Srbije. Čl. 62 st. 11 Zakona o zaštiti korisnika finansijskih usluga isključuje to upravo za rešenja NBS, pa se odredbe slažu.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-sprecavanju-pranja-novca-i-finansiranja-terorizma/cl-104b/st-4",
     "zakon-o-zastiti-korisnika-finansijskih-usluga/cl-62/st-11"
@@ -5542,9 +5542,9 @@
    "id": "H-a08ebfc6",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
-   "obrazlozenje": "Zakon za projekat Beograd na vodi dopušta sporazum o naknadi do donošenja rešenja, a Zakon o eksproprijaciji zabranjuje ga posle prvostepenog rešenja. Periodi se ne preklapaju.",
-   "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "obrazlozenje": "Čl. 12 st. 2 zakona za projekat „Beograd na vodi“ dozvoljava strankama sporazum o naknadi dok rešenje ne bude doneto; zabrana iz čl. 57 st. 4 Zakona o eksproprijaciji počinje tek od prvostepenog rešenja.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-eksproprijaciji/cl-57/st-4",
     "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-eksproprijacije-i-izdavanja-gra/cl-12/st-2"
@@ -6390,9 +6390,9 @@
    "id": "H-bb412a48",
    "ocena": "razlika-dopustena",
    "pravilo": "lex specialis",
-   "obrazlozenje": "Poseban zakon za auto-put E-761 dopušta sporazum o naknadi do donošenja rešenja, a Zakon o eksproprijaciji zabranjuje ga posle prvostepenog rešenja. Periodi se ne preklapaju.",
-   "formalizabilno": true,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "obrazlozenje": "Za auto-put E-761 sporazum van postupka moguć je od predloga do rešenja o eksproprijaciji (čl. 13 st. 2 posebnog zakona). Čl. 57 st. 4 Zakona o eksproprijaciji uređuje vreme posle prvostepenog rešenja, dakle narednu fazu.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-eksproprijaciji/cl-57/st-4",
     "zakon-o-utvrdjivanju-javnog-interesa-i-posebnim-postupcima-radi-realizacije-projekta-izgra/cl-13/st-2"
@@ -7302,9 +7302,9 @@
    "id": "H-d8ce9de2",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
-   "obrazlozenje": "Pomoć mladima (čl. 6 st. 2 Zakona o Privremenom registru državljana Republike Srbije od 16 do 29 godina kojima se uplaćuje novčana pomoć za ublažavanje posledica pandemije bolesti COVID-19 izazvane virusom SARS-CoV-2) i dopunska pomoć punoletnim građanima (čl. 6 st. 9 Zakona o Privremenom registru punoletnih državljana Republike Srbije kojima se uplaćuje novčana pomoć za ublažavanje posledica pandemije bolesti COVID-19 izazvane virusom SARS-CoV-2) isplaćuju se po različitim zakonima i za različite krugove primalaca.",
+   "obrazlozenje": "Pomoć od 100 evra za lica od 16 do 29 godina i dopunska pomoć od 20 evra za punoletne građane (čl. 6 st. 2, odnosno čl. 6 st. 9 dva zakona o privremenim registrima) su odvojene isplate. Lice od 18 do 29 godina može potpasti pod oba zakona, ali se iznosi ne isključuju.",
    "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija, pojedinačna ponovna ocena)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-privremenom-registru-drzavljana-republike-srbije-od-16-do-29-godina-kojima-se-upla-2022/cl-6/st-2",
     "zakon-o-privremenom-registru-punoletnih-drzavljana-republike-srbije-kojima-se-uplacuje-nov/cl-6/st-9"
@@ -7702,9 +7702,9 @@
    "id": "H-e4b81003",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
-   "obrazlozenje": "Rok drugostepenog suda iz čl. 136 st. 7 Zakona o javnom informisanju i medijima važi za medijske sporove (objavljivanje informacije, odgovora, ispravke), a iz čl. 32 st. 5 Zakona o kinematografiji za sporove koje uređuje zakon o kinematografiji. Različite vrste parnica, pa kraći rok od tri dana ne dolazi u dodir sa rokovima medijskog zakona.",
+   "obrazlozenje": "Čl. 136 st. 7 Zakona o javnom informisanju i medijima određuje rok za žalbu u medijskim parnicama, a čl. 32 st. 5 Zakona o kinematografiji rok u hitnom postupku za zabranu prikazivanja filma na predlog javnog tužioca. To su različiti sudski postupci.",
    "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija, pojedinačna ponovna ocena)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-javnom-informisanju-i-medijima/cl-136/st-7",
     "zakon-o-kinematografiji/cl-32/st-5"
@@ -7830,9 +7830,9 @@
    "id": "H-e955a68a",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
-   "obrazlozenje": "Ovde se upoređuju žalbeni rok u akciznom postupku (čl. 39g st. 6 Zakona o akcizama) i rok za žalbu protiv rešenja iz st. 4 do 6 člana o legalizaciji i izgradnji (čl. 145 st. 7 Zakona o planiranju i izgradnji). Nema iste upravne stvari, pa različiti rokovi (15 i osam dana) nisu kolizija.",
+   "obrazlozenje": "Čl. 39g st. 6 Zakona o akcizama uređuje žalbu u akciznom postupku (15 dana), a čl. 145 st. 7 Zakona o planiranju i izgradnji žalbu na rešenje o odobrenju za izvođenje radova (osam dana). Upravne stvari su različite.",
    "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija, pojedinačna ponovna ocena)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-akcizama/cl-39g/st-6",
     "zakon-o-planiranju-i-izgradnji/cl-145/st-7"
@@ -8276,11 +8276,11 @@
   },
   {
    "id": "H-f90a09d3",
-   "ocena": "nije-ista-materija",
-   "pravilo": "nijedno",
-   "obrazlozenje": "Žalba od 15 dana iz čl. 98 st. 2 Zakona o bezbednosti i zdravlju na radu odnosi se na rešenja inspektora rada u oblasti bezbednosti i zdravlja na radu, a žalba od osam dana iz čl. 272 st. 1 Zakona o radu na rešenja inspektora rada o radnim odnosima. Isti inspektor, ali različite oblasti nadzora, a svaka ima sopstveni rok.",
-   "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija, pojedinačna ponovna ocena)",
+   "ocena": "razlika-dopustena",
+   "pravilo": "lex specialis",
+   "obrazlozenje": "Isti organ (inspektor rada) i isto pravno sredstvo: opšti rok za žalbu je osam dana (čl. 272 st. 1 Zakona o radu), a za rešenja iz bezbednosti i zdravlja na radu 15 dana (čl. 98 st. 2 Zakona o bezbednosti i zdravlju na radu). Poseban zakon važi za mere naložene po njemu, pa rok zavisi od toga po kom zakonu je rešenje doneto.",
+   "formalizabilno": true,
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-bezbednosti-i-zdravlju-na-radu/cl-98/st-2",
     "zakon-o-radu/cl-272/st-1"
@@ -8342,9 +8342,9 @@
    "id": "H-f9721802",
    "ocena": "nije-ista-materija",
    "pravilo": "nijedno",
-   "obrazlozenje": "čl. 71 st. 4 Zakona o lokalnim izborima se odnosi na pravno sredstvo kada skupština ne odluči o mandatu odbornika; čl. 32 st. 5 Zakona o kinematografiji je rok u kinematografskom sporu. Nema zajedničke situacije.",
+   "obrazlozenje": "Čl. 71 st. 4 Zakona o lokalnim izborima odnosi se na pravno sredstvo kada skupština ne odluči o mandatu odbornika, a čl. 32 st. 5 Zakona o kinematografiji na žalbu u postupku zabrane prikazivanja filma. Nema zajedničke situacije.",
    "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija, pojedinačna ponovna ocena)",
+   "model": "claude-opus-5-6 (ponovna ocena uz okolne odredbe, 21. 12. 2026)",
    "odredbe": [
     "zakon-o-kinematografiji/cl-32/st-5",
     "zli/cl-71/st-4"
