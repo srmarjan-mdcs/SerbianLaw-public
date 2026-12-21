@@ -3429,10 +3429,10 @@
   {
    "id": "H-5b982287",
    "ocena": "razlika-dopustena",
-   "pravilo": "lex specialis",
-   "obrazlozenje": "ZLI čl. 3 st. 1 dodaje uslov prebivališta u jedinici lokalne samouprave, što je uže od teksta čl. 52 Ustava, ali svojstveno lokalnim izborima; prima facie ograničenje za pravnu ocenu (Lean nalaz K-0003).",
+   "pravilo": "lex superior",
+   "obrazlozenje": "ZLI čl. 3 st. 1 traži prebivalište u jedinici lokalne samouprave, čega u čl. 52 st. 1 Ustava nema; uslov ne oduzima izborno pravo nego određuje gde se ostvaruje, što Ustav sam omogućava (čl. 176 st. 1, čl. 52 st. 3), pa je razlika dopuštena (Lean nalaz K-0003).",
    "formalizabilno": false,
-   "model": "claude-opus-5-5 (lokalna sesija)",
+   "model": "claude-opus-5-5 (lokalna sesija, ponovna ocena po pravilu o dodatnom uslovu)",
    "odredbe": [
     "ustav-rs/cl-52/st-1",
     "zli/cl-3/st-1"
