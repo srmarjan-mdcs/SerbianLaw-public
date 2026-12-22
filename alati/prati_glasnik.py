@@ -56,16 +56,25 @@ IZOSTAVLJENI = REGISTAR / "izostavljeni-akti.json"
 PODESAVANJA = REGISTAR / "pracenje.json"
 IZVESTAJI = REGISTAR / "pracenje"
 NIJE_U_REGISTRU = "nije u registru važećih propisa"
-BROJ_RE = re.compile(r"(\d{1,3})/(\d{4})(?!\d)")
+BROJ_RE = re.compile(r"(\d{1,3})/(\d{4,5})(?!\d)")
 # Popis sa manje akata od ovog udela starog znači nepotpun odgovor, ne masovno ukidanje propisa.
 NAJMANJI_UDEO = 0.98
 
 
 # --------------------------------------------------------------------------- poređenje popisa
 
+def _godina(g: str) -> str:
+    """PIS ponekad ima cifru viška u godini („124/20026-6“): tada najkasnija moguća godina bez jedne cifre."""
+    if len(g) == 4:
+        return g
+    moguce = [x for i in range(len(g)) if 1945 <= int(x := g[:i] + g[i + 1:]) <= dt.date.today().year]
+    return max(moguce, default=g[:4])
+
+
 def brojevi(glasnik: list[str]) -> list[str]:
     """[„47/2023-3“, „129/2026-24“] → [„47/2023“, „129/2026“], bez ponavljanja, istim redom."""
-    return list(dict.fromkeys(f"{int(m.group(1))}/{m.group(2)}" for g in glasnik if (m := BROJ_RE.match(g.strip()))))
+    return list(dict.fromkeys(f"{int(m.group(1))}/{_godina(m.group(2))}"
+                              for g in glasnik if (m := BROJ_RE.match(g.strip()))))
 
 
 def kljuc_broja(b: str) -> tuple[int, int]:
@@ -311,8 +320,15 @@ class Primena:
             if nov_dst != dst:
                 shutil.rmtree(nov_dst)
             self._vrati(dst, pre)
+            if stari_doc["verzija"] == dog["verzija"]:  # preuzet posle popisa, pa je popis bio stariji od teksta
+                return dog | {"ishod": "vec-u-korpusu"}
             return dog | {"ishod": "ceka", "razlog": "prečišćeni tekst u PIS-u još nije ažuriran"}
         nov_doc = json.loads((nov_dst / "clanovi.json").read_text(encoding="utf-8"))
+        if stari_doc["verzija"] == nov_doc["verzija"]:  # PIS je ispravio tekst iste verzije: nije izmena propisa
+            if istorija.IME in pre:
+                (nov_dst / istorija.IME).write_bytes(pre[istorija.IME])
+            return dog | {"ishod": "ispravljen-tekst", "dir": nov_dst.relative_to(ROOT).as_posix(),
+                          "clanovi": istorija.uporedi(stari_doc, nov_doc), "problemi": [p["kod"] for p in probl]}
         linija = vremenska_linija(d, stari_meta["izvor"].get("pis_id"), stari_doc["verzija"], nov_doc["verzija"])
         stara_ist = json.loads(pre[istorija.IME]) if istorija.IME in pre else None
         ist = istorija.dopuni(stara_ist, stari_doc, nov_doc, linija)
@@ -470,7 +486,8 @@ def _clanovi(ids: list[str], akt: str) -> str:
 
 NASLOVI = [("nova-verzija", "Nove verzije akata u korpusu"), ("nov", "Novi akti u korpusu"),
            ("ceka", "Čekaju sledeće praćenje"), ("uklonjen", "Nestali iz registra važećih propisa (proveriti)"),
-           ("izostavljen", "Novi akti koji ne mogu da se razlože na članove"),
+           ("izostavljen", "Akti bez podele na članove (samo u registru)"),
+           ("ispravljen-tekst", "Ispravljen tekst iste verzije"), ("vec-u-korpusu", "Već obrađeni"),
            ("samo-pdf", "Samo u PDF-u (nisu preuzeti)"), ("samo-registar", "Upisani samo u registar")]
 
 
@@ -494,6 +511,8 @@ def izvestaj_md(iz: dict) -> str:
                        ("; ".join(delovi) or "tekst članova je isti")
                 if d["medjuverzije"]:
                     red += f"; tekst međuverzije nije dostupan ({', '.join(d['medjuverzije'])})"
+            elif kod == "ispravljen-tekst":
+                red += f": čl. {_clanovi(d['clanovi']['izmenjen'], d['id'])}"
             elif kod == "nov":
                 red += f": {d['clanova']} članova, primena od {d['vazi_od'] or 'nepoznatog dana'}"
             elif d.get("razlog"):

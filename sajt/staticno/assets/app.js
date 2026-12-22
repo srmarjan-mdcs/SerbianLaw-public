@@ -286,7 +286,7 @@ function pokreniDatum() {
       // važeća verzija je ona bez vazi_do; raniji tekst stava sadrži i tačke, pa se spisak tačaka krije
       const ranija = !!ver?.vazi_do, nema = !ver && nijePostojala(lista, datum);
       el.textContent = ranija ? ver.tekst : nema ? "(Ova odredba na izabrani dan nije postojala.)" : original.get(id);
-      el.style.whiteSpace = ranija ? "pre-line" : "";
+      el.classList.toggle("raniji-tekst", ranija);
       const tacke = el.parentElement.querySelector("ol.tacke");
       if (tacke) tacke.hidden = ranija || nema;
       el.closest(".stav").classList.toggle("izmenjen", ranija || nema);

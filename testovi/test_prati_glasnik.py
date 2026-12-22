@@ -26,8 +26,11 @@ def akt(verzija, clanovi):
 
 class Popis(unittest.TestCase):
     def test_brojevi(self):
-        self.assertEqual(pg.brojevi(["47/2023-3", "129/2026-24", "129/2026-30", "82/20269", "bez broja"]),
-                         ["47/2023", "129/2026"])
+        self.assertEqual(pg.brojevi(["47/2023-3", "129/2026-24", "129/2026-30", "bez broja"]), ["47/2023", "129/2026"])
+
+    def test_godina_sa_cifrom_viska(self):  # stvarne greške u registru PIS-a
+        self.assertEqual(pg.brojevi(["66/23020-10", "124/20026-6", "82/20269-11", "75/20232-3"]),
+                         ["66/2020", "124/2026", "82/2026", "75/2023"])
 
     def test_poredjenje(self):
         stari = [red("a", ["1/2020-3"]), red("a", ["1/2020-3"], oblast=2), red("b", ["2/2020-3"]), red("c", ["3/2020-1"])]
