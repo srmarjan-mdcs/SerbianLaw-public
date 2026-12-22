@@ -26,20 +26,6 @@ structure BrojcaniPar where
   pravilo : Option Pravilo
   deriving Repr
 
-namespace H_00a23b33
-
-/-- H-00a23b33: Zakon o Ustavnom sudu, čl. 99 st. 1 ↔ Zakon o Visokom savetu sudstva, čl. 57 st. 1 (od dana dostavljanja odluke). -/
-def par : BrojcaniPar where
-  prva := { akt := "zakon-o-ustavnom-sudu", clan := "99", stav := 1, tacka := 0, verzija := "63/2026", tekstHash := some "03913b2bd4cd" }
-  druga := { akt := "zakon-o-visokom-savetu-sudstva", clan := "57", stav := 1, tacka := 0, verzija := "10/2023", tekstHash := some "10261f6713ed" }
-  jedinica := "trajanje"
-  vrednostiPrve := [480]
-  vrednostiDruge := [240]
-  pravilo := some .lexSpecialis
-
-theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
-end H_00a23b33
-
 namespace H_0223ed90
 
 /-- H-0223ed90: Zakon o prevozu putnika u drumskom saobraćaju, čl. 74 st. 1 ↔ Zakon o prevozu u drumskom saobraćaju, čl. 20 st. 1 (od dana početka važenja reda vožnje). -/
@@ -82,20 +68,6 @@ def par : BrojcaniPar where
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
 end H_0ef34d6e
 
-namespace H_2fb2d89c
-
-/-- H-2fb2d89c: Zakon o patentima, čl. 49 st. 2 ↔ Zakon o pravnoj zaštiti industrijskog dizajna, čl. 54 st. 2 (od dana prijema poziva). -/
-def par : BrojcaniPar where
-  prva := { akt := "zakon-o-patentima", clan := "49", stav := 2, tacka := 0, verzija := "123/2021", tekstHash := some "68a447103db6" }
-  druga := { akt := "zakon-o-pravnoj-zastiti-industrijskog-dizajna", clan := "54", stav := 2, tacka := 0, verzija := "44/2018", tekstHash := some "c7894f683f3f" }
-  jedinica := "trajanje"
-  vrednostiPrve := [974]
-  vrednostiDruge := [480]
-  pravilo := some .lexSpecialis
-
-theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
-end H_2fb2d89c
-
 namespace H_35dd92b7
 
 /-- H-35dd92b7: Zakon o energetici, čl. 64b st. 3 ↔ Zakon o privrednim društvima, čl. 470 st. 1 (% ili više od knjigovodstvene vrednosti ukupne). -/
@@ -110,19 +82,19 @@ def par : BrojcaniPar where
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
 end H_35dd92b7
 
-namespace H_499d7544
+namespace H_3f60db52
 
-/-- H-499d7544: Zakon o Ustavnom sudu, čl. 99 st. 1 ↔ Zakon o Visokom savetu tužilaštva, čl. 57 st. 1 (od dana dostavljanja odluke). -/
+/-- H-3f60db52: Zakon o civilnoj službi, čl. 53 st. 1 ↔ Zakon o vojnoj, radnoj i materijalnoj obavezi, čl. 68 st. 1 (pre pozivanja). -/
 def par : BrojcaniPar where
-  prva := { akt := "zakon-o-ustavnom-sudu", clan := "99", stav := 1, tacka := 0, verzija := "63/2026", tekstHash := some "03913b2bd4cd" }
-  druga := { akt := "zakon-o-visokom-savetu-tuzilastva", clan := "57", stav := 1, tacka := 0, verzija := "56/2026", tekstHash := some "5ce116d99544" }
+  prva := { akt := "zakon-o-civilnoj-sluzbi", clan := "53", stav := 1, tacka := 0, verzija := "88/2009", tekstHash := some "ad6206e7b32c" }
+  druga := { akt := "zakon-o-vojnoj-radnoj-i-materijalnoj-obavezi", clan := "68", stav := 1, tacka := 0, verzija := "36/2018", tekstHash := some "40d157b3df43" }
   jedinica := "trajanje"
-  vrednostiPrve := [480]
-  vrednostiDruge := [240]
+  vrednostiPrve := [1461]
+  vrednostiDruge := [5844]
   pravilo := some .lexSpecialis
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
-end H_499d7544
+end H_3f60db52
 
 namespace H_52ed8c32
 
@@ -151,20 +123,6 @@ def par : BrojcaniPar where
 
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
 end H_6b69d3b3
-
-namespace H_70855387
-
-/-- H-70855387: Zakon o carinskoj službi, čl. 98 st. 2 ↔ Zakon o državnim službenicima, čl. 119 st. 2 (od izrečene disciplinske kazne za težu). -/
-def par : BrojcaniPar where
-  prva := { akt := "zakon-o-carinskoj-sluzbi", clan := "98", stav := 2, tacka := 0, verzija := "35/2026", tekstHash := some "920ae4979697" }
-  druga := { akt := "zakon-o-drzavnim-sluzbenicima", clan := "119", stav := 2, tacka := 0, verzija := "80/2026", tekstHash := some "73171ef3466e" }
-  jedinica := "trajanje"
-  vrednostiPrve := [23376]
-  vrednostiDruge := [11688, 23376]
-  pravilo := some .lexSpecialis
-
-theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
-end H_70855387
 
 namespace H_8be32a6c
 
@@ -236,7 +194,21 @@ def par : BrojcaniPar where
 theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
 end H_e29da997
 
+namespace H_f90a09d3
+
+/-- H-f90a09d3: Zakon o bezbednosti i zdravlju na radu, čl. 98 st. 2 ↔ Zakon o radu, čl. 272 st. 1 (od dana dostavljanja rešenja). -/
+def par : BrojcaniPar where
+  prva := { akt := "zakon-o-bezbednosti-i-zdravlju-na-radu", clan := "98", stav := 2, tacka := 0, verzija := "35/2023", tekstHash := some "c59c57c5b2d6" }
+  druga := { akt := "zakon-o-radu", clan := "272", stav := 1, tacka := 0, verzija := "109/2025", tekstHash := some "dab105c88dca" }
+  jedinica := "trajanje"
+  vrednostiPrve := [240]
+  vrednostiDruge := [128]
+  pravilo := some .lexSpecialis
+
+theorem razlicito : par.vrednostiPrve ≠ par.vrednostiDruge := by decide
+end H_f90a09d3
+
 /-- Svi brojčani parovi, za izvoz i proveru. -/
-def svi : List BrojcaniPar := [H_00a23b33.par, H_0223ed90.par, H_05fe7ba8.par, H_0ef34d6e.par, H_2fb2d89c.par, H_35dd92b7.par, H_499d7544.par, H_52ed8c32.par, H_6b69d3b3.par, H_70855387.par, H_8be32a6c.par, H_9d05d9bb.par, H_d305d723.par, H_e007b2e5.par, H_e29da997.par]
+def svi : List BrojcaniPar := [H_0223ed90.par, H_05fe7ba8.par, H_0ef34d6e.par, H_35dd92b7.par, H_3f60db52.par, H_52ed8c32.par, H_6b69d3b3.par, H_8be32a6c.par, H_9d05d9bb.par, H_d305d723.par, H_e007b2e5.par, H_e29da997.par, H_f90a09d3.par]
 
 end SerbianLaw.Kolizije.Brojcani
