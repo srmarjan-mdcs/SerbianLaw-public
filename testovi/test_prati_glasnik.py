@@ -109,6 +109,17 @@ class Istorija(unittest.TestCase):
         self.assertEqual(ranije["z/cl-2/st-1"][0]["vazi_do"], "2026-12-10")  # posle toga tekst nije poznat
         self.assertEqual(vazece["z/cl-2"], {"vazi_od": "2026-12-26", "tacno": 0})
 
+    def test_obrisan_stav_i_clan_imaju_dan_od_kog_ih_nema(self):
+        ist = istorija.dopuni(istorija.dopuni(None, self.A, self.B, self.AB), self.B, self.C, self.BC)
+        ranije, _ = istorija.verzije_odredaba(ist, self.C)
+        self.assertEqual([v["nema_od"] for v in ranije["z/cl-2/st-1"]], [None, None])
+        self.assertEqual([v["nema_od"] for v in ranije["z/cl-2/st-2"]], [None, "2027-02-01"])  # obrisan tek u C
+        self.assertEqual([v["nema_od"] for v in ranije["z/cl-3/st-1"]], ["2026-12-26"])
+        linija = [self.AB[0], {"verzija": "125/2026", "vazi_od": "2026-12-10"}, self.AB[1]]
+        ranije, _ = istorija.verzije_odredaba(istorija.dopuni(None, self.A, self.B, linija), self.B)
+        brisan = ranije["z/cl-3/st-1"][0]
+        self.assertEqual((brisan["vazi_do"], brisan["nema_od"]), ("2026-12-10", "2026-12-26"))
+
     def test_provera_hvata_neslaganje(self):
         ist = istorija.dopuni(None, self.A, self.B, self.AB)
         self.assertTrue(istorija.proveri(ist, self.C))

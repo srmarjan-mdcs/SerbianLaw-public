@@ -119,7 +119,9 @@ def proveri(ist: dict, clanovi: dict) -> list[str]:
 def verzije_odredaba(ist: dict, novi: dict) -> tuple[dict[str, list[dict]], dict[str, dict]]:
     """Za indeks: (ranije, vazece).
 
-    ranije: id stava ili tačke → [{verzija, vazi_od, vazi_do, tekst, tacno}] za svaki raniji tekst;
+    ranije: id stava ili tačke → [{verzija, vazi_od, vazi_do, tekst, tacno, nema_od}] za svaki raniji tekst;
+    `nema_od` je dan od kog tog stava ili tačke pouzdano nema u aktu (inače null). Kasniji je od `vazi_do`
+    ako je između bila verzija čiji tekst nemamo.
     vazece: id člana → {"vazi_od", "tacno"} za sadašnji tekst. `tacno` = 1 kad je tekst zaista počeo da
     važi tog dana (član je tada izmenjen ili dodat, bez nepoznate verzije između)."""
     v = ist["verzije"]
@@ -133,17 +135,31 @@ def verzije_odredaba(ist: dict, novi: dict) -> tuple[dict[str, list[dict]], dict
         i = max(promene)
         return {"vazi_od": v[i]["vazi_od"], "tacno": int(v[i - 1].get("preuzeta", True) and v[i]["vazi_od"] is not None)}
 
+    def delovi(clan: dict | None) -> set[str]:
+        return {i for s in (clan or {"stavovi": []})["stavovi"] for i in [s["id"], *(t["id"] for t in s["tacke"])]}
+
+    novi_po_id = {c["id"]: c for c in novi["clanovi"]}
+
+    def zamena(k: int) -> dict | None:
+        """Član iz verzije koja je zamenila zapis `k`: njegov sledeći raniji tekst ili važeći tekst."""
+        c = ist["clanovi"][k]
+        if c["promena"] == "brisan":
+            return None
+        return next((x["clan"] for x in ist["clanovi"][k + 1:] if x["id"] == c["id"] and "clan" in x), novi_po_id.get(c["id"]))
+
     ranije: dict[str, list[dict]] = {}
-    for c in ist["clanovi"]:
+    for k, c in enumerate(ist["clanovi"]):
         if c["promena"] == "dodat":
             continue
         p = pocetak(c["id"], redni[c["verzija"]])
         red = {"verzija": c["verzija"], "vazi_od": p["vazi_od"], "vazi_do": c["vazi_do"], "tacno": p["tacno"]}
+        ostaje, prestaje = delovi(zamena(k)), v[redni[c["zamenila"]]]["vazi_od"]
         for s in c["clan"]["stavovi"]:
             ranije.setdefault(s["id"], []).append(
-                {**red, "tekst": "\n".join([s["tekst"]] + [t["tekst"] for t in s["tacke"]])})
+                {**red, "nema_od": None if s["id"] in ostaje else prestaje, "tekst": "\n".join([s["tekst"]] + [t["tekst"] for t in s["tacke"]])})
             for t in s["tacke"]:
-                ranije.setdefault(t["id"], []).append({**red, "tekst": t["tekst"]})
+                ranije.setdefault(t["id"], []).append(
+                    {**red, "nema_od": None if t["id"] in ostaje else prestaje, "tekst": t["tekst"]})
     promenjeni = {c["id"] for c in ist["clanovi"]}
     vazece = {c["id"]: (pocetak(c["id"], len(v) - 1) if c["id"] in promenjeni
                         else {"vazi_od": v[0]["vazi_od"], "tacno": 0}) for c in novi["clanovi"]}

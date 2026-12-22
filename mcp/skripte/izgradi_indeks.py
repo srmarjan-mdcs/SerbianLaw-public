@@ -131,13 +131,14 @@ CREATE INDEX odredbe_akt ON odredbe(akt_id, rb);
 
 -- Verzije teksta odredbe: važeći tekst i, za akte menjane od početka praćenja glasnika, raniji tekst
 -- (i odredaba kojih više nema u aktu). vazi_od_tacno = 0 znači „najkasnije od“; vazi_do je prvi dan
--- kada tekst više ne važi.
+-- kada tekst više ne važi. nema_od je dan od kog odredbe pouzdano nema u aktu (NULL: ostala je ili se ne zna).
 CREATE TABLE verzije (
   odredba_id TEXT NOT NULL,
   verzija TEXT NOT NULL,
   vazi_od TEXT,
   vazi_od_tacno INTEGER NOT NULL DEFAULT 0,
   vazi_do TEXT,
+  nema_od TEXT,
   tekst_hash TEXT NOT NULL,
   tekst TEXT,               -- NULL: isti kao odredbe.tekst (važeća verzija), da se tekst ne čuva dvaput
   PRIMARY KEY (odredba_id, verzija)
@@ -595,7 +596,7 @@ def main() -> int:
             for oid, redovi in ranije.items():
                 for r in redovi:
                     verzije.append({"odredba_id": oid, "verzija": r["verzija"], "vazi_od": r["vazi_od"],
-                                    "vazi_od_tacno": r["tacno"], "vazi_do": r["vazi_do"],
+                                    "vazi_od_tacno": r["tacno"], "vazi_do": r["vazi_do"], "nema_od": r["nema_od"],
                                     "tekst_hash": norm_hash(r["tekst"]), "tekst": r["tekst"]})
 
         # --- odredbe
@@ -620,7 +621,7 @@ def main() -> int:
                 fts_naslov = f"{naslov or ''} samostalni clan {sam_gl}" if sam_gl else (naslov or "")
                 fts.append((rb, normalizuj(tekst), normalizuj(fts_naslov)))
                 verzije.append({"odredba_id": st["id"], "verzija": verzija, "vazi_od": od_clana["vazi_od"],
-                                "vazi_od_tacno": od_clana["tacno"], "vazi_do": None, "tekst_hash": norm_hash(tekst), "tekst": None})
+                                "vazi_od_tacno": od_clana["tacno"], "vazi_do": None, "nema_od": None, "tekst_hash": norm_hash(tekst), "tekst": None})
                 pojmovi.extend(izvuci_pojmove(st, c))
                 sirove_upuc.append((st["id"], akt_id, st["tekst"]))
                 naziv_akta = meta["naziv"]
@@ -636,7 +637,7 @@ def main() -> int:
                                     "naslov": naslov, "glava": c.get("glava"), "tekst": t["tekst"], "sidro": sidro(c, si), "vektor_id": None})
                     tekst_po_id[t["id"]] = t["tekst"]
                     verzije.append({"odredba_id": t["id"], "verzija": verzija, "vazi_od": od_clana["vazi_od"],
-                                    "vazi_od_tacno": od_clana["tacno"], "vazi_do": None, "tekst_hash": norm_hash(t["tekst"]),
+                                    "vazi_od_tacno": od_clana["tacno"], "vazi_do": None, "nema_od": None, "tekst_hash": norm_hash(t["tekst"]),
                                     "tekst": None})
                     sirove_upuc.append((t["id"], akt_id, t["tekst"]))
 

@@ -403,6 +403,8 @@ interface VerzijaRed {
   vazi_od: string | null;
   vazi_od_tacno: number;
   vazi_do: string | null;
+  /** Dan od kog odredbe pouzdano nema u aktu; null: ostala je ili se ne zna. */
+  nema_od?: string | null;
   tekst_hash: string;
   /** NULL: isti kao važeći tekst odredbe. */
   tekst: string | null;
@@ -410,12 +412,12 @@ interface VerzijaRed {
 
 /** Sve verzije datih odredbi i njihovih delova (član → stavovi i tačke, i oni kojih više nema u aktu). */
 async function verzijeOdredaba(db: D1Database, ids: string[]): Promise<Map<string, VerzijaRed[]>> {
-  const redovi = (await db.prepare(
-    "SELECT v.odredba_id, v.verzija, v.vazi_od, v.vazi_od_tacno, v.vazi_do, v.tekst_hash, v.tekst FROM json_each(?1) j " +
+  const redovi = (await sPonavljanjem(() => db.prepare(
+    "SELECT v.* FROM json_each(?1) j " +
     // CROSS JOIN zadržava redosled: bez njega SQLite čita celu tabelu verzije umesto dva opsega indeksa
     "CROSS JOIN verzije v ON v.odredba_id = j.value OR (v.odredba_id >= j.value || '/' AND v.odredba_id < j.value || '0') " +
     "ORDER BY v.odredba_id, v.vazi_od DESC",
-  ).bind(JSON.stringify(ids)).all<VerzijaRed>()).results;
+  ).bind(JSON.stringify(ids)).all<VerzijaRed>())).results;
   const out = new Map<string, VerzijaRed[]>();
   for (const v of redovi) {
     const l = out.get(v.odredba_id) ?? [];
@@ -426,17 +428,25 @@ async function verzijeOdredaba(db: D1Database, ids: string[]): Promise<Map<strin
 }
 
 /** Verzija koja važi na dan (interval [vazi_od, vazi_do)); `poznato` = false kad je tekst na taj dan nepoznat. */
-export function verzijaNaDan<T extends { vazi_od: string | null; vazi_od_tacno: number; vazi_do: string | null }>(
+export function verzijaNaDan<T extends { vazi_od: string | null; vazi_od_tacno: number; vazi_do: string | null; nema_od?: string | null }>(
   lista: T[], datum: string,
 ): { verzija: T | null; poznato: boolean } {
   const v = lista.find((x) => (x.vazi_od === null || x.vazi_od <= datum) && (x.vazi_do === null || datum < x.vazi_do));
   if (v) return { verzija: v, poznato: v.vazi_od !== null };
+  if (!lista.length) return { verzija: null, poznato: false };
+  // posle brisanja: odredbe nema, osim ako je kasnije ponovo dodata, a dan dodavanja nije tačno poznat
+  const pre = lista.filter((x) => x.vazi_od !== null && x.vazi_od <= datum);
+  const posle = lista.filter((x) => x.vazi_od !== null && x.vazi_od > datum);
+  if (pre.length) {
+    const poslednja = pre.reduce((a, b) => ((a.vazi_do ?? "") >= (b.vazi_do ?? "") ? a : b));
+    return { verzija: null, poznato: !!poslednja.nema_od && poslednja.nema_od <= datum && posle.every((x) => x.vazi_od_tacno === 1) };
+  }
   // pre prve poznate verzije: odredba nije postojala samo ako je tačno poznato kada je nastala
   const prva = lista.reduce((a, b) => ((a.vazi_od ?? "") <= (b.vazi_od ?? "") ? a : b));
   return { verzija: null, poznato: !!prva.vazi_od && datum < prva.vazi_od && prva.vazi_od_tacno === 1 };
 }
 
-function bezTeksta({ odredba_id: _o, tekst: _t, ...ostatak }: VerzijaRed) {
+function bezTeksta({ odredba_id: _o, tekst: _t, nema_od: _n, ...ostatak }: VerzijaRed) {
   return ostatak;
 }
 
@@ -452,7 +462,7 @@ interface NaDan {
 const brojStava = (id: string) => Number(id.match(/\/st-(\d+)$/)?.[1] ?? 0);
 
 /** Tekst odredbe na dan, samo za odredbe koje imaju raniju verziju; inače null (važi pravilo po aktu). */
-function odredbaNaDan(o: OdredbaRed, sve: Map<string, VerzijaRed[]>, vazeci: Map<string, string>, datum: string): NaDan | null {
+export function odredbaNaDan(o: Pick<OdredbaRed, "id" | "nivo">, sve: Map<string, VerzijaRed[]>, vazeci: Map<string, string>, datum: string): NaDan | null {
   const delovi = o.nivo === "clan"
     ? [...sve.keys()].filter((id) => id.startsWith(o.id + "/") && /\/st-\d+$/.test(id)).sort((a, b) => brojStava(a) - brojStava(b))
     : [o.id];

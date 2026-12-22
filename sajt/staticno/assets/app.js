@@ -237,7 +237,7 @@ function vazenje(a, datum) {
   const ist = (a.istorija ?? []).find((v) => (!v.vazi_od || v.vazi_od <= datum) && v.vazi_do && datum < v.vazi_do);
   if (ist && ist.vazi_od)
     return ist.preuzeta
-      ? { status: "ranija_verzija", tekst: `Prikazan je raniji tekst (zaključno sa ${ist.verzija}), koji ${datum === danas() ? "važi" : "je važio"} do izmene na snazi od ${datumSr(ist.vazi_do)}. Izmenjeni stavovi su označeni; članovi koji su kasnije izostavljeni nisu prikazani.` }
+      ? { status: "ranija_verzija", tekst: `Prikazan je raniji tekst (zaključno sa ${ist.verzija}), koji ${datum === danas() ? "važi" : "je važio"} do izmene na snazi od ${datumSr(ist.vazi_do)}. Izmenjeni stavovi su označeni; članovi i stavovi koji su kasnije izostavljeni nisu prikazani.` }
       : { status: "tekst_za_datum_nije_u_korpusu", tekst: `Tekst koji je važio tog dana (zaključno sa ${ist.verzija}) nije u bazi; prikazan je kasniji tekst.` };
   const odlozena = gl.some((g) => g.primena_napomena) ? " Neke odredbe imaju odloženu primenu (vidi „Istorija objavljivanja“)." : "";
   if (vaziOd && datum >= vaziOd) {

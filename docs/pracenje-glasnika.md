@@ -40,5 +40,7 @@ Ograničenja:
 - Tekst ranijih verzija PIS ne daje bez pretplate, pa istorija počinje od stanja korpusa sa brojem 120/2026.
 - Ako je akt između dva praćenja menjan više puta, tekst međuverzije se ne može dobiti
   (`"preuzeta": false`); za taj period se odgovara da tekst nije poznat. Zato praćenje treba da bude redovno.
+- Obrisani stav, tačka ili član ima `nema_od`, dan od kog ga pouzdano nema u aktu; posle tog dana ostatak člana
+  se čita normalno, a tokom nepoznate međuverzije se odgovara da tekst nije poznat.
 - Verzija je na nivou adrese: kad se umetne nov stav, sledeći stavovi menjaju broj, pa se vode kao izmenjeni.
 - Odložena primena pojedinih članova unutar jedne izmene nije u intervalima; vidi `odlozena_primena` u API-ju.

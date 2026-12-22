@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { citajR2Indeks } from "../src/vektori";
 import { aktiSinonima, ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
-import { datumiPrimene, NAPOMENA, odlozenaNaDatum, opsegPrefiksa, razlikaPoRecima, verzijaNaDan } from "../src/upiti";
+import { datumiPrimene, NAPOMENA, odlozenaNaDatum, odredbaNaDan, opsegPrefiksa, razlikaPoRecima, verzijaNaDan } from "../src/upiti";
 import { sazmi } from "../src/sazmi";
 import { izvuciIzvode } from "../src/izvodi";
 import { jePreopterecenje, jeProlaznaGreska, sPonavljanjem } from "../src/d1";
@@ -89,6 +89,24 @@ describe("verzija odredbe na dan", () => {
   it("između dve poznate verzije može biti nepoznata međuverzija", () => {
     const posle = { ...nova, vazi_od: "2027-01-10", vazi_od_tacno: 0 };
     expect(verzijaNaDan([posle, stara], "2027-01-01")).toEqual({ verzija: null, poznato: false });
+  });
+  it("obrisana odredba: posle brisanja je nema, a tokom nepoznate međuverzije se ne zna", () => {
+    const brisana = { ...stara, nema_od: "2027-01-10" };
+    expect(verzijaNaDan([brisana], "2026-12-25").verzija).toBe(brisana);
+    expect(verzijaNaDan([brisana], "2027-01-01")).toEqual({ verzija: null, poznato: false });
+    expect(verzijaNaDan([brisana], "2027-01-10")).toEqual({ verzija: null, poznato: true });
+  });
+  it("prazna lista verzija", () => expect(verzijaNaDan([], "2027-01-01")).toEqual({ verzija: null, poznato: false }));
+  it("član iz kog je obrisan stav ima poznat važeći tekst", () => {
+    const red = (id: string, r: object) => ({ odredba_id: id, verzija: "71/2026", tekst_hash: "", tekst: "staro", ...stara, ...r });
+    const sve = new Map([
+      ["z/cl-1/st-1", [red("z/cl-1/st-1", { ...nova, verzija: "123/2026", tekst: null }), red("z/cl-1/st-1", {})]],
+      ["z/cl-1/st-2", [red("z/cl-1/st-2", { nema_od: "2026-12-26" })]],
+    ]);
+    const vazeci = new Map([["z/cl-1/st-1", "novo"]]);
+    const o = { id: "z/cl-1", nivo: "clan" } as const;
+    expect(odredbaNaDan(o, sve, vazeci, "2027-01-05")).toMatchObject({ poznato: true, tekst: "novo", ranija: null });
+    expect(odredbaNaDan(o, sve, vazeci, "2026-12-01")).toMatchObject({ poznato: true, tekst: "staro\nstaro" });
   });
 });
 
