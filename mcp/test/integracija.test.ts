@@ -207,6 +207,12 @@ d("MCP", () => {
     const s = await alat("procitaj_odredbu", { akt: "zinp", clan: "60", stav: "2" });
     expect(s.tekst).toContain("45");
   });
+  it("procitaj_odredbu: član iz kog su izmenom obrisani stavovi ima poznat važeći tekst", async () => {
+    const id = "pravilnik-o-porezu-na-dodatu-vrednost/izm-71-2026/cl-19";
+    const r = await alat("procitaj_odredbu", { id, datum: "2027-01-05" });
+    expect(r.vazenje.status).toBe("na_snazi");
+    expect(r.stavovi.map((s: any) => s.id)).toEqual([`${id}/st-1`]);
+  });
   it("kolizije: MCP podrazumevano vraća samo Lean nalaze, a izvor=svi i one koje Lean nije potvrdio", async () => {
     const lean = await alat("kolizije", { akt: "zinp" });
     expect(lean.nalazi.length).toBeGreaterThan(0);

@@ -157,6 +157,7 @@ h2.odeljak.deo { font-size: 15px; color: var(--tekst); }
 .tacke li:target { background: #F4F7FC; }
 .alatke-stava { display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; margin: -2px 0 8px; }
 .stav.izmenjen p { background: var(--zuto-poz); }
+.stav p.raniji-tekst { white-space: pre-line; }
 .veze { margin-top: 6px; font-size: 14px; }
 .veze summary { cursor: pointer; color: var(--akcenat); min-height: 36px; display: flex; align-items: center; }
 .veze-telo { background: #FAFAF8; border-radius: 10px; padding: 8px 14px; }

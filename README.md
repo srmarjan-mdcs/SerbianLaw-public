@@ -126,6 +126,9 @@ python3 alati/kandidati_kolizija.py
 
 ## Ažuriranje baze
 
+Nove brojeve Sl. glasnika preuzima i upisuje kao nove verzije `python3 alati/prati_glasnik.py sve`
+(u Claude sesiji: `/prati-glasnik`), vidi [docs/pracenje-glasnika.md](docs/pracenje-glasnika.md).
+
 Posle svake izmene korpusa (novi akt, novi broj Sl. glasnika):
 
 1. obrada i provera: `alati/ingest.py`, `alati/proveri_korpus.py`, `alati/proveri_reference.py`;

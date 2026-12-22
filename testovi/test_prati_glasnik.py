@@ -1,0 +1,133 @@
+"""Testovi bez mreže za `alati/prati_glasnik.py` i `alati/istorija.py`."""
+from __future__ import annotations
+
+import copy
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "alati"))
+
+import istorija  # noqa: E402
+import prati_glasnik as pg  # noqa: E402
+
+
+def red(guid, glasnik, naziv="Закон о нечему", oblast=1, hier="1", href=None):
+    return {"guid": guid, "href": href or f"x/viewAct/{guid}", "hijerarhija": hier, "vrsta": "Закон",
+            "naziv": naziv, "glasnik": glasnik, "oblast_id": oblast, "oblast_put": ["РЕПУБЛИЧКИ ПРОПИСИ"]}
+
+
+def akt(verzija, clanovi):
+    return {"akt": "z", "verzija": verzija, "clanovi": [
+        {"id": f"z/cl-{b}", "broj": b, "naslov": None,
+         "stavovi": [{"id": f"z/cl-{b}/st-{i}", "tekst": t, "tacke": []} for i, t in enumerate(st, 1)]}
+        for b, st in clanovi.items()]}
+
+
+class Popis(unittest.TestCase):
+    def test_brojevi(self):
+        self.assertEqual(pg.brojevi(["47/2023-3", "129/2026-24", "129/2026-30", "bez broja"]), ["47/2023", "129/2026"])
+
+    def test_godina_sa_cifrom_viska(self):  # stvarne greške u registru PIS-a
+        self.assertEqual(pg.brojevi(["66/23020-10", "124/20026-6", "82/20269-11", "75/20232-3"]),
+                         ["66/2020", "124/2026", "82/2026", "75/2023"])
+
+    def test_poredjenje(self):
+        stari = [red("a", ["1/2020-3"]), red("a", ["1/2020-3"], oblast=2), red("b", ["2/2020-3"]), red("c", ["3/2020-1"])]
+        novi = [red("a", ["1/2020-3", "129/2026-5"]), red("a", ["1/2020-3", "129/2026-5"], oblast=2),
+                red("b", ["2/2020-4"]), red("d", ["129/2026-9"]), red(None, ["129/2026-1"], href="x/viewPdf/7")]
+        r = pg.uporedi_popise(stari, novi)
+        self.assertEqual([(a["guid"], a["brojevi"]) for a in r["izmenjeni"]], [("a", ["129/2026"])])  # jednom, bez promene strane
+        self.assertEqual([a["guid"] for a in r["novi"]], ["d", None])
+        self.assertEqual([a["guid"] for a in r["uklonjeni"]], ["c"])
+        self.assertEqual(pg.najnoviji_broj(novi), "129/2026")
+
+    def test_akt_koji_ceka_ponovo_se_nalazi(self):
+        stari = [red("a", ["1/2020-3"]), red("b", ["2/2020-3"])]
+        novi = [red("a", ["1/2020-3", "129/2026-5"]), red("b", ["2/2020-3", "128/2026-5"]), red("d", ["129/2026-9"])]
+        upisan = pg.spoji_popis(stari, novi, {"a", "d"})
+        r = pg.uporedi_popise(upisan, novi)
+        self.assertEqual([a["guid"] for a in r["izmenjeni"]], ["a"])
+        self.assertEqual([a["guid"] for a in r["novi"]], ["d"])
+        self.assertEqual(r["uklonjeni"], [])
+
+
+class VremenskaLinija(unittest.TestCase):
+    D = {"izvori": {"pis": {"id": 13}},
+         "verzije": [{"pis_id": 10, "primena_od": "2024-01-01"}, {"pis_id": 11, "primena_od": "2026-08-01"},
+                     {"pis_id": 12, "primena_od": "2026-12-10"}, {"pis_id": 13, "primena_od": "2026-12-26"}],
+         "prethodne_verzije": [{"pis_id": "12", "naziv": "З: 1/2024-3, 71/2026-1, 125/2026-4"},
+                               {"pis_id": "11", "naziv": "З: 1/2024-3, 71/2026-1"}, {"pis_id": "10", "naziv": "З: 1/2024-3"}]}
+
+    def test_od_stare_do_nove_sa_medjuverzijom(self):
+        self.assertEqual(pg.vremenska_linija(self.D, 11, "71/2026", "129/2026"), [
+            {"verzija": "71/2026", "vazi_od": "2026-08-01"}, {"verzija": "125/2026", "vazi_od": "2026-12-10"},
+            {"verzija": "129/2026", "vazi_od": "2026-12-26"}])
+
+    def test_bez_istorije_u_pis_u(self):
+        d = {**self.D, "verzije": [], "prethodne_verzije": []}
+        self.assertEqual(pg.vremenska_linija(d, 11, "71/2026", "129/2026"),
+                         [{"verzija": "71/2026", "vazi_od": None}, {"verzija": "129/2026", "vazi_od": None}])
+
+    def test_datum_ne_ide_unazad(self):
+        d = copy.deepcopy(self.D)
+        d["verzije"][3]["primena_od"] = "2026-12-01"
+        self.assertEqual(pg.vremenska_linija(d, 11, "71/2026", "129/2026")[-1]["vazi_od"], "2026-12-10")
+
+
+class Istorija(unittest.TestCase):
+    A = akt("71/2026", {"1": ["prvi"], "2": ["rok je 8 dana", "drugi stav"], "3": ["treći"]})
+    B = akt("129/2026", {"1": ["prvi"], "2": ["rok je 15 dana", "drugi stav"], "4": ["četvrti"]})
+    C = akt("130/2026", {"1": ["prvi "], "2": ["rok je 30 dana"], "4": ["četvrti"]})
+    AB = [{"verzija": "71/2026", "vazi_od": "2026-08-01"}, {"verzija": "129/2026", "vazi_od": "2026-12-26"}]
+    BC = [{"verzija": "129/2026", "vazi_od": "2026-12-26"}, {"verzija": "130/2026", "vazi_od": "2027-02-01"}]
+
+    def test_cuva_samo_izmenjene_i_brisane(self):
+        ist = istorija.dopuni(None, self.A, self.B, self.AB)
+        self.assertEqual([(c["id"], c["promena"]) for c in ist["clanovi"]],
+                         [("z/cl-2", "izmenjen"), ("z/cl-3", "brisan"), ("z/cl-4", "dodat")])
+        self.assertEqual(ist["clanovi"][0]["clan"]["stavovi"][0]["tekst"], "rok je 8 dana")
+        self.assertEqual(istorija.proveri(ist, self.B), [])
+
+    def test_dve_izmene_zaredom(self):
+        ist = istorija.dopuni(istorija.dopuni(None, self.A, self.B, self.AB), self.B, self.C, self.BC)
+        self.assertEqual(istorija.proveri(ist, self.C), [])
+        ranije, vazece = istorija.verzije_odredaba(ist, self.C)
+        self.assertEqual([(v["verzija"], v["vazi_od"], v["vazi_do"], v["tacno"], v["tekst"]) for v in ranije["z/cl-2/st-1"]],
+                         [("71/2026", "2026-08-01", "2026-12-26", 0, "rok je 8 dana"),
+                          ("129/2026", "2026-12-26", "2027-02-01", 1, "rok je 15 dana")])
+        self.assertEqual(vazece["z/cl-1"], {"vazi_od": "2026-08-01", "tacno": 0})  # nepromenjen kroz obe
+        self.assertEqual(vazece["z/cl-2"], {"vazi_od": "2027-02-01", "tacno": 1})
+        self.assertEqual(vazece["z/cl-4"], {"vazi_od": "2026-12-26", "tacno": 1})
+
+    def test_medjuverzija_ciji_tekst_nemamo(self):
+        linija = [self.AB[0], {"verzija": "125/2026", "vazi_od": "2026-12-10"}, self.AB[1]]
+        ist = istorija.dopuni(None, self.A, self.B, linija)
+        self.assertEqual(istorija.proveri(ist, self.B), [])
+        self.assertIs(ist["verzije"][1]["preuzeta"], False)
+        ranije, vazece = istorija.verzije_odredaba(ist, self.B)
+        self.assertEqual(ranije["z/cl-2/st-1"][0]["vazi_do"], "2026-12-10")  # posle toga tekst nije poznat
+        self.assertEqual(vazece["z/cl-2"], {"vazi_od": "2026-12-26", "tacno": 0})
+
+    def test_obrisan_stav_i_clan_imaju_dan_od_kog_ih_nema(self):
+        ist = istorija.dopuni(istorija.dopuni(None, self.A, self.B, self.AB), self.B, self.C, self.BC)
+        ranije, _ = istorija.verzije_odredaba(ist, self.C)
+        self.assertEqual([v["nema_od"] for v in ranije["z/cl-2/st-1"]], [None, None])
+        self.assertEqual([v["nema_od"] for v in ranije["z/cl-2/st-2"]], [None, "2027-02-01"])  # obrisan tek u C
+        self.assertEqual([v["nema_od"] for v in ranije["z/cl-3/st-1"]], ["2026-12-26"])
+        linija = [self.AB[0], {"verzija": "125/2026", "vazi_od": "2026-12-10"}, self.AB[1]]
+        ranije, _ = istorija.verzije_odredaba(istorija.dopuni(None, self.A, self.B, linija), self.B)
+        brisan = ranije["z/cl-3/st-1"][0]
+        self.assertEqual((brisan["vazi_do"], brisan["nema_od"]), ("2026-12-10", "2026-12-26"))
+
+    def test_provera_hvata_neslaganje(self):
+        ist = istorija.dopuni(None, self.A, self.B, self.AB)
+        self.assertTrue(istorija.proveri(ist, self.C))
+        ist["verzije"][0]["vazi_do"] = "2026-12-01"
+        self.assertTrue(istorija.proveri(ist, self.B))
+        with self.assertRaises(ValueError):
+            istorija.dopuni(ist, self.C, self.B, self.BC)
+
+
+if __name__ == "__main__":
+    unittest.main()

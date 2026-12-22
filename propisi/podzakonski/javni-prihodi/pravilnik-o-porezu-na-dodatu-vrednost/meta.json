@@ -163,19 +163,25 @@
       "opis": null,
       "uloga": "izmene",
       "datum_objave": "2026-07-31"
+    },
+    {
+      "broj": "123/2026",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2026-12-11"
     }
   ],
   "verzija": {
-    "zakljucno_sa": "71/2026",
+    "zakljucno_sa": "123/2026",
     "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
   },
   "izvor": {
     "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
     "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/9201252a-5683-40ab-84e9-e08aebc8acf5",
-    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9201252a-5683-40ab-84e9-e08aebc8acf5?lawActId=440435",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/9201252a-5683-40ab-84e9-e08aebc8acf5?lawActId=440923",
     "pis_guid": "9201252a-5683-40ab-84e9-e08aebc8acf5",
-    "pis_id": 440435,
-    "verzija_guid": "0e8c3662-b6ae-493b-9e8d-7bf7d1c5b952",
+    "pis_id": 440923,
+    "verzija_guid": "b978ce6d-f91d-480e-834e-38a0b60438fd",
     "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2021/37/1",
     "glasnici_u_pis": [
       "37/2021",
@@ -195,11 +201,12 @@
       "101/2024",
       "107/2024",
       "30/2026",
-      "71/2026"
+      "71/2026",
+      "123/2026"
     ],
-    "preuzeto": "2026-12-11",
+    "preuzeto": "2026-12-22",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "5cb0e99d9d75bd806cf7368ac2e38d7ff1cb68b3949c2909e9f64206a388237b",
+    "sha256_izvorni_txt": "2b78bd08348c12b71f9308d0606d035da3a96757911651e903c5668984e0ca31",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
@@ -216,7 +223,7 @@
     },
     {
       "kod": "glasnik_razlika",
-      "opis": "zaglavlje teksta: 37/2021, 64/2021, 127/2021, 49/2022, 59/2022, 7/2023, 15/2023, 60/2023, 96/2023, 116/2023, 29/2024, 65/2024, 73/2024, 101/2024, 107/2024, 30/2026, 71/2026; registar: 37/2021, 64/2021, 127/2021, 49/2022, 59/2022, 7/2023, 7/2023, 15/2023, 60/2023, 96/2023, 116/2023, 29/2024, 65/2024, 73/2024, 101/2024, 107/2024, 30/2026, 71/2026"
+      "opis": "zaglavlje teksta: 37/2021, 64/2021, 127/2021, 49/2022, 59/2022, 7/2023, 15/2023, 60/2023, 96/2023, 116/2023, 29/2024, 65/2024, 73/2024, 101/2024, 107/2024, 30/2026, 71/2026, 123/2026; registar: 37/2021, 64/2021, 127/2021, 49/2022, 59/2022, 7/2023, 7/2023, 15/2023, 60/2023, 96/2023, 116/2023, 29/2024, 65/2024, 73/2024, 101/2024, 107/2024, 30/2026, 71/2026, 123/2026"
     }
   ]
 }

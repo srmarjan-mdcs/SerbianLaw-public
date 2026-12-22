@@ -27,6 +27,7 @@ propisi/                       kanonski korpus
     meta.json                  identitet, vrsta, Sl. glasnici, verzija, izvor, sha256
     izvorni.txt                prečišćeni tekst iz PIS-a (ćirilica, pasus po liniji)
     clanovi.json               član/stav/tačka/podtačka sa identifikatorima
+    istorija.json              raniji tekst izmenjenih članova (samo akti menjani od početka praćenja)
     tekst.md                   čitljiv prikaz sa jedinstvenim sidrima za citiranje
 alati/
   ingest.py                    izvorni.txt → clanovi.json + tekst.md (latinica, deterministički)
@@ -65,13 +66,13 @@ sistema (`/eli/rep/sgrs/...`).
 
 * `meta.json → sluzbeni_glasnik` je istorija objavljivanja (osnovni tekst + izmene),
   a `verzija.zakljucno_sa` oznaka važećeg prečišćenog teksta.
-* Nova verzija = `alati/izvori/pis_tekst.py preuzmi` + ponovno pokretanje `ingest.py`;
-  git diff nad `clanovi.json` pokazuje tačno koji su stavovi izmenjeni.
+* Nove brojeve prati `alati/prati_glasnik.py`: upisuje novi tekst u `clanovi.json`, a raniji tekst
+  izmenjenih članova u `istorija.json` sa intervalima važenja. Opis i ograničenja:
+  [pracenje-glasnika.md](pracenje-glasnika.md).
 * Svaka Lean `Referenca` može nositi `tekstHash` (SHA-256 prefiks normalizovanog
   teksta stava), pa `proveri_reference.py --lean` (preko `lake exe izvezi-reference`)
   razlikuje stvarnu izmenu citirane odredbe od izmene drugog člana istog zakona.
-* Sledeći korak: automatsko praćenje novih brojeva Sl. glasnika i temporalno
-  praćenje verzija na nivou odredbi radi upita „šta je važilo na dan X“.
+* Upit „šta je važilo na dan X“ radi za izmene posle broja 120/2026, od kada se glasnik prati.
 
 ## Format korpusa
 

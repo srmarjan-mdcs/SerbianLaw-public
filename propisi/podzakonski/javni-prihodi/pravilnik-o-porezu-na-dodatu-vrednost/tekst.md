@@ -6,13 +6,17 @@ PRAVILNIK
 
 o porezu na dodatu vrednost
 
-"Službeni glasnik RS", br. 37 od 14. aprila 2021, 64 od 25. juna 2021, 127 od 24. decembra 2021, 49 od 21. aprila 2022, 59 od 20. maja 2022, 7 od 31. januara 2023, 15 od 24. februara 2023, 60 od 21. jula 2023, 96 od 2. novembra 2023, 116 od 26. decembra 2023, 29 od 3. aprila 2024, 65 od 2. avgusta 2024, 73 od 30. avgusta 2024, 101 od 20. decembra 2024, 107 od 30. decembra 2024, 30 od 27. marta 2026, 71 od 31. jula 2026.
+"Službeni glasnik RS", br. 37 od 14. aprila 2021, 64 od 25. juna 2021, 127 od 24. decembra 2021, 49 od 21. aprila 2022, 59 od 20. maja 2022, 7 od 31. januara 2023, 15 od 24. februara 2023, 60 od 21. jula 2023, 96 od 2. novembra 2023, 116 od 26. decembra 2023, 29 od 3. aprila 2024, 65 od 2. avgusta 2024, 73 od 30. avgusta 2024, 101 od 20. decembra 2024, 107 od 30. decembra 2024, 30 od 27. marta 2026, 71 od 31. jula 2026, 123 od 11. decembra 2026.
+
+Pravilnik o izmenama i dopunama Pravilnika o porezu na dodatu vrednost ("Službeni glasnik RS", broj 71/2026) stupio je na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ, a primenjivaće se počev za poreski period januar 2027. godine, odnosno januar–mart 2027. godine, osim čl. 2, 3. i 4. ovog pravilnika koji će se primenjivati od 1. septembra 2026. godine i člana 18. ovog pravilnika koji će se primenjivati od 1. januara 2027. godine (vidi član 19. Pravilnika - 71/2026-273) (tekst Pravilnika pre izmena i dopuna iz broja 71/2026 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
+
+Pravilnik o izmenama i dopunama Pravilnika o porezu na dodatu vrednost ("Službeni glasnik RS", broj 123/2026) stupio je na snagu osmog dana objavljivanja u „Službenom glasniku Republike Srbijeˮ, a primenjivaće se počev za poreski period januar 2027. godine, odnosno januar–mart 2027. godine, osim člana 1. st. 1. i 3. i člana 20. ovog pravilnika koji će se primenjivati od dana stupanja na snagu ovog pravilnika i člana 1. st. 2. i 4. i čl. 2, 3, 4, 5, 25, 26, 27, 29. i 30. ovog pravilnika koji će se primenjivati od 1. januara 2027. godine (vidi član 31. Pravilnika - 123/2026-15) (tekst Pravilnika pre izmena i dopuna iz broja 123/2026 možete pogledati sa desne strane u delu "Verzije prečišćenog teksta").
 
 ### I. UVODNA ODREDBA
 
 ###### Član 1
 
-<a id="cl1-st1"></a>Ovim pravilnikom bliže se uređuju određena pitanja, rešenja, odnosno pojmovi iz Zakona o porezu na dodatu vrednost („Službeni glasnik RS”, br. 84/04, 86/04 – ispravka, 61/05, 61/07, 93/12, 108/13, 68/14 – dr. zakon, 142/14, 83/15, 108/16, 113/17, 30/18, 72/19, 153/20, 138/22, 94/24 i 109/25 – u daljem tekstu: Zakon), a naročito:
+<a id="cl1-st1"></a>Ovim pravilnikom bliže se uređuju određena pitanja, rešenja, odnosno pojmovi iz Zakona o porezu na dodatu vrednost („Službeni glasnik RS”, br. 84/04, 86/04 – ispravka, 61/05, 61/07, 93/12, 108/13, 68/14 – dr. zakon, 142/14, 83/15, 108/16, 113/17, 30/18, 72/19, 153/20, 138/22, 94/24 i 109/25 i 80/2026 – u daljem tekstu: Zakon), a naročito:
 
 - 1) kriterijumi na osnovu kojih se određuje kada se predaja dobara na osnovu ugovora o lizingu, odnosno zakupu smatra prometom dobara iz člana 4. stav 3. tačka 2a) Zakona;
 - 2) uzimanje dobara koja su deo poslovne imovine poreskog obveznika i svaki drugi promet bez naknade iz člana 4. stav 4. Zakona;
@@ -45,13 +49,14 @@ o porezu na dodatu vrednost
 - 29) polovna dobra, umetnička dela, kolekcionarska dobra i antikviteti iz člana 36. Zakona;
 - 30) naplata potraživanja za svrhu nastanka poreske obaveze iz člana 36a Zakona;
 - 31) način i postupak dostavljanja obaveštenja o opredeljenju za obračunavanje PDV za promet investicionog zlata, sadržina računa i evidencije iz člana 36b Zakona;
-- 32) evidenciona prijava i postupak evidentiranja i brisanja iz evidencije obveznika PDV iz čl. 38. i 38a Zakona;
+- 32) obrazac evidencione prijave, postupak evidentiranja i brisanja iz evidencije obveznika PDV i obrasce potvrda o izvršenom evidentiranju i brisanju iz evidencije o PDV iz čl. 38. i 38a Zakona;
 - 33) sadržina popisne liste koju sačinjava obveznik PDV koji je podneo zahtev za brisanje iz evidencije za PDV iz člana 40. stav 3. Zakona;
 - 34) slučajevi u kojima nema obaveze izdavanja računa ili mogu da se izostave pojedini podaci u računu, odnosno da se predvide dodatna pojednostavljenja u vezi sa izdavanjem računa iz člana 42. Zakona;
 - 35) oblik, sadržina i način vođenja evidencije iz člana 46. stav 1. Zakona;
-- 36) način i postupak promene poreskog perioda iz člana 48. stav 5. Zakona;
+- 36) način i postupak promene poreskog perioda i prestanka odobrenog poreskog perioda iz člana 48. st. 5, 6. i 7. Zakona;
 - 36a) oblik, sadržina, kao i način sačinjavanja i dostavljanja preliminarne poreske prijave iz člana 49a stav 1. Zakona;
 - 37) oblik i sadržina poreske prijave iz člana 50. stav 1. Zakona;
+- 37a) način obaveštavanja poreskog organa i oblik i sadržinu obaveštenja iz člana 51a stav 2. Zakona;
 - 38) postupak ostvarivanja prava na povraćaj PDV iz člana 52. stav 1. Zakona;
 - 39) postupak i uslovi za povraćaj PDV umesto poreskog kredita iz člana 52. stav 3. Zakona;
 - 40) način i postupak refakcije i refundacije PDV iz čl. 53–56a Zakona;
@@ -281,27 +286,32 @@ o porezu na dodatu vrednost
 
 ###### Član 24
 
-<a id="cl24-st1"></a>Dobrima i uslugama iz oblasti građevinarstva, u smislu člana 10. stav 2. tačka 3) Zakona, smatraju se dobra i usluge čiji se promet vrši u skladu sa članom 4. stav 1. i stav 3. tačka 6) i članom 5. stav 1. i stav 3. tačka 3) Zakona, u okviru obavljanja delatnosti iz sledećih grupa Klasifikacije delatnosti koje su propisane Uredbom o klasifikaciji delatnosti („Službeni glasnik RS”, broj 54/10), u vrednosti većoj od 500.000 dinara, bez PDV, i to:
+<a id="cl24-st1"></a>Dobrima i uslugama iz oblasti građevinarstva, u smislu člana 10. stav 2. tačka 3) Zakona, smatraju se dobra i usluge čiji se promet vrši u skladu sa članom 4. stav 1. i stav 3. tačka 6) i članom 5. stav 1. i stav 3. tačka 3) Zakona, u okviru obavljanja delatnosti iz sledećih grupa Klasifikacije delatnosti koje su propisane Uredbom o klasifikaciji delatnosti („Službeni glasnik RS”, broj 91/26), u vrednosti većoj od 500.000 dinara, bez PDV, i to:
 
-- 1) 41.20 Izgradnja stambenih i nestambenih zgrada;
+- 1) 41.00 Izgradnja stambenih i nestambenih zgrada;
 - 2) 42.11 Izgradnja puteva i autoputeva;
 - 3) 42.12 Izgradnja železničkih pruga i podzemnih železnica;
 - 4) 42.13 Izgradnja mostova i tunela;
 - 5) 42.21 Izgradnja cevovoda;
 - 6) 42.22 Izgradnja električnih i telekomunikacionih vodova;
 - 7) 42.91 Izgradnja hidrotehničkih objekata;
-- 8) 42.99 Izgradnja ostalih nepomenutih građevina;
+- 8) 42.99 Izgradnja ostalih građevinskih objekata neklasifikovana na drugom mestu;
 - 9) 43.11 Rušenje objekata;
 - 10) 43.12 Priprema gradilišta;
 - 11) 43.21 Postavljanje električnih instalacija;
-- 12) 43.22 Postavljanje vodovodnih, kanalizacionih, grejnih i klimatizacionih sistema;
-- 13) 43.29 Ostali instalacioni radovi u građevinarstvu;
-- 14) 43.31 Malterisanje;
-- 15) 43.32 Ugradnja stolarije;
-- 16) 43.33 Postavljanje podnih i zidnih obloga;
-- 17) 43.34 Bojenje i zastakljivanje;
-- 18) 43.91 Krovni radovi;
-- 19) 43.99 Ostali nepomenuti specifični građevinski radovi.
+- 12) 43.22 Postavljanje vodovodnih, grejnih i klimatizacionih sistema;
+- 13) 43.23 Postavljanje izolacije;
+- 14) 43.24 Ostali instalacioni radovi u građevinarstvu;
+- 15) 43.31 Malterisanje;
+- 16) 43.32 Ugradnja stolarije;
+- 17) 43.33 Postavljanje podnih i zidnih obloga;
+- 18) 43.34 Bojenje i zastakljivanje;
+- 19) 43.35 Ostali završni građevinski radovi (postavljanje montažnih metalnih ploča, čeličnih delova, profila itd, radovi na ugradnji ornamenata na zgradama, oblaganje spoljnih zidova i postavljanje fasadnih zidova);
+- 20) 43.41 Delatnost izgradnje krovova;
+- 21) 43.42 Ostale specijalizovane građevinske delatnosti u izgradnji zgrada;
+- 22) 43.50 Specijalizovane građevinske delatnosti u izgradnji ostalih građevina;
+- 23) 43.91 Delatnosti zidanja opekom i kamenom;
+- 24) 43.99 Ostale specijalizovane građevinske delatnosti neklasifikovane na drugom mestu.
 
 <a id="cl24-st2"></a>Kada obveznik PDV obavlja aktivnosti iz stava 1. ovog člana, nezavisno od toga da li je registrovan za obavljanje tih aktivnosti u skladu sa zakonom, po nalogu naručioca, od sopstvenog materijala, pod uslovom da se ne radi samo o dodacima ili drugim sporednim materijalima, smatra se da obveznik PDV, u skladu sa članom 4. stav 1. i stav 3. tačka 6) Zakona, vrši promet dobara iz oblasti građevinarstva iz člana 10. stav 2. tačka 3) Zakona.
 
@@ -353,33 +363,35 @@ o porezu na dodatu vrednost
 
 <a id="cl28-st1"></a>Lice iz člana 27. stav 1. ovog pravilnika podnosi zahtev za odobravanje poreskog punomoćstva Poreskoj upravi – Centrali, na Obrascu ZOPPPDV – Zahtev za odobravanje poreskog punomoćstva za porez na dodatu vrednost, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.
 
-<a id="cl28-st2"></a>Zahtev iz stava 1. ovog člana sadrži naročito podatke o:
+<a id="cl28-st2"></a>Zahtev iz stava 1. ovog člana podnosi se u elektronskom obliku preko portala Poreske uprave.
+
+<a id="cl28-st3"></a>Zahtev iz stava 1. ovog člana sadrži naročito podatke o:
 
 - 1) nazivu, odnosno imenu i prezimenu i PIB-u, odnosno EBS-u stranog lica;
 - 2) imenu i prezimenu odgovornog lica u stranom pravnom licu;
 - 3) adresi sedišta, odnosno prebivališta stranog lica;
-- 4) broju pod kojim je strano lice evidentirano za obavezu plaćanja PDV, odnosno drugog oblika poreza na potrošnju u državi u kojoj ima sedište, odnosno prebivalište i nazivu nadležnog organa;
+- 4) nazivu organa i broju pod kojim je strano lice evidentirano za obavezu plaćanja PDV, odnosno drugog oblika poreza na potrošnju u državi u kojoj ima sedište, odnosno prebivalište;
+- 4a) ID broju i nazivu registracionog organa stranog lica;
 - 5) nazivu, odnosno imenu i prezimenu punomoćnika;
 - 6) imenu i prezimenu odgovornog lica u pravnom licu – punomoćniku;
 - 7) adresi sedišta, odnosno prebivališta punomoćnika;
 - 8) PIB-u, odnosno JMBG-u punomoćnika;
-- 9) JMBG-u, a u nedostatku JMBG-a broju pasoša odgovornog lica u pravnom licu – punomoćniku;
-- 10) mestu i datumu podnošenja zahteva.
+- 9) JMBG-u, a u nedostatku JMBG-a broju pasoša odgovornog lica u pravnom licu – punomoćniku.
 
-<a id="cl28-st3"></a>Uz zahtev iz stava 1. ovog člana podnosi se:
+<a id="cl28-st4"></a>Uz zahtev iz stava 1. ovog člana podnosi se:
 
 - 1) dokaz o prebivalištu, odnosno sedištu lica kojem je strano lice dalo punomoćje iz člana 27. stav 1. tačka 6) ovog pravilnika;
 - 2) dokaz o neosuđivanosti za poresko krivično delo;
 - 3) dokument kojim se potvrđuje da je strano lice obveznik PDV, odnosno drugog oblika poreza na potrošnju u državi u kojoj ima sedište, odnosno prebivalište;
 - 4) punomoćje iz člana 27. stav 1. tačka 6) ovog pravilnika.
 
-<a id="cl28-st4"></a>Poreska uprava – Centrala rešenjem odlučuje o zahtevu za odobravanje poreskog punomoćstva u roku od 15 dana od dana podnošenja zahteva.
+<a id="cl28-st5"></a>Poreska uprava – Centrala rešenjem odlučuje o zahtevu za odobravanje poreskog punomoćstva u roku od 15 dana od dana podnošenja zahteva.
 
 ###### Član 29
 
 <a id="cl29-st1"></a>U slučaju opoziva, odnosno otkaza punomoćja, lice čije je punomoćstvo prestalo opozivom, odnosno otkazom dostavlja nadležnom poreskom organu obaveštenje o opozivu, odnosno otkazu punomoćja.
 
-<a id="cl29-st2"></a>Obaveštenje iz stava 1. ovog člana dostavlja se na Obrascu OOPPPDV – Obaveštenje o opozivu, odnosno otkazu poreskog punomoćstva za porez na dodatu vrednost, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.
+<a id="cl29-st2"></a>Obaveštenje iz stava 1. ovog člana dostavlja se u elektronskom obliku preko portala Poreske uprave, na Obrascu OOPPPDV – Obaveštenje o opozivu, odnosno otkazu poreskog punomoćstva za porez na dodatu vrednost, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.
 
 <a id="cl29-st3"></a>Obaveštenje iz stava 1. ovog člana sadrži naročito podatke o:
 
@@ -387,13 +399,12 @@ o porezu na dodatu vrednost
 - 2) nazivu, odnosno imenu i prezimenu i PIB-u, odnosno EBS-u stranog lica;
 - 3) imenu i prezimenu odgovornog lica u stranom pravnom licu;
 - 4) adresi sedišta, odnosno prebivališta stranog lica;
-- 5) broju pod kojim je strano lice evidentirano za obavezu plaćanja PDV, odnosno drugog oblika poreza na potrošnju u državi u kojoj ima sedište, odnosno prebivalište i nazivu nadležnog organa;
+- 5) nazivu organa i broju pod kojim je strano lice evidentirano za obavezu plaćanja PDV, odnosno drugog oblika poreza na potrošnju u državi u kojoj ima sedište, odnosno prebivalište;
 - 6) nazivu, odnosno imenu i prezimenu punomoćnika;
 - 7) imenu i prezimenu odgovornog lica u pravnom licu – punomoćniku;
 - 8) adresi sedišta, odnosno prebivališta punomoćnika;
 - 9) PIB-u, odnosno JMBG-u punomoćnika;
-- 10) JMBG-u, a u nedostatku JMBG-a broju pasoša odgovornog lica u pravnom licu – punomoćniku;
-- 11) mestu i datumu.
+- 10) JMBG-u, a u nedostatku JMBG-a broju pasoša odgovornog lica u pravnom licu – punomoćniku.
 
 <a id="cl29-st4"></a>Uz obaveštenje iz stava 1. ovog člana dostavlja se i dokaz o opozivu, odnosno otkazu punomoćja.
 
@@ -2894,17 +2905,21 @@ o porezu na dodatu vrednost
 
 ###### Član 208
 
-<a id="cl208-st1"></a>Ako se nakon podnošenja evidencione prijave promene podaci iskazani u evidencionoj prijavi, a koji su od značaja za oporezivanje, obveznik PDV obaveštava Poresku upravu o nastalim promenama u elektronskom obliku preko portala Poreske uprave.
+<a id="cl208-st1"></a>Ako se nakon podnošenja evidencione prijave promene podaci iskazani u evidencionoj prijavi, a koji su od značaja za oporezivanje, obveznik PDV obaveštava Poresku upravu o nastalim promenama u roku od pet dana od dana nastanka promene.
 
-<a id="cl208-st2"></a>Podacima od značaja za oporezivanje iz stava 1. ovog člana smatraju se podaci o identifikaciji podnosioca evidencione prijave, iznosu ukupnog prometa, bez PDV, kao i podaci o poreskom punomoćniku.
+<a id="cl208-st2"></a>Obaveštenje iz stava 1. ovog člana dostavlja se u elektronskom obliku preko portala Poreske uprave, na Obrascu OIEPPDV – Obaveštenje o izmeni podataka u evidencionoj prijavi poreza na dodatu vrednost, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.
 
-<a id="cl208-st3"></a>Obveznik PDV obaveštava Poresku upravu o promeni iznosa ukupnog prometa, bez PDV, u slučaju kada zbog promene tog iznosa dolazi do promene poreskog perioda, u elektronskom obliku preko portala Poreske uprave.
+<a id="cl208-st3"></a>Podacima od značaja za oporezivanje iz stava 1. ovog člana smatraju se podaci o identifikaciji podnosioca evidencione prijave, iznosu ukupnog prometa, bez PDV, kao i podaci o poreskom punomoćniku.
+
+<a id="cl208-st4"></a>Obveznik PDV obaveštava Poresku upravu o promeni iznosa ukupnog prometa, bez PDV, u slučaju kada zbog promene tog iznosa dolazi do promene poreskog perioda .
+
+<a id="cl208-st5"></a>Obveznik PDV može da izmeni i druge podatke iskazane u evidencionoj prijavi dostavljanjem obaveštenja iz stava 1. ovog člana.
 
 ### XXVIII. OBLIK, SADRŽINA I NAČIN VOĐENJA EVIDENCIJE O PDV
 
 ###### Član 209
 
-<a id="cl209-st1"></a>Obveznik PDV je dužan da, saglasno članu 46. stav 1. Zakona, radi pravilnog obračunavanja i plaćanja PDV, vodi evidenciju na način koji omogućava kontrolu obračunavanja i plaćanja PDV u svakom poreskom periodu.
+<a id="cl209-st1"></a>Obveznik PDV je dužan da, saglasno članu 46. stav 1. Zakona, radi pravilnog obračunavanja i plaćanja PDV, vodi evidenciju na način koji omogućava kontrolu obračunavanja i plaćanja PDV, za svaki poreski period.
 
 <a id="cl209-st2"></a>Obveznik PDV je dužan da u evidenciji iz stava 1. ovog člana (u daljem tekstu: evidencija) obezbedi podatke o transakcijama, aktivnostima, odnosno drugim poslovnim promenama, a naročito podatke koji se odnose na promet dobara i usluga koji je obveznik PDV izvršio, odnosno koji mu je izvršen, računima ili drugim dokumentima koja služe kao računi u skladu sa Zakonom (u daljem tekstu: račun), internim računima odnosno dokumentima kojima se potvrđuje poslovna promena (npr. ugovor o osiguranju, ugovor o zakupu zaključen sa fizičkim licem, ugovor o autorskom delu, ugovor o delu itd.), kao i druge podatke od značaja za pravilno obračunavanje PDV.
 
@@ -2937,13 +2952,15 @@ o porezu na dodatu vrednost
 
 <a id="cl210-st2"></a>Podaci o prometu dobara i usluga koji vrši obveznik PDV i drugim transakcijama u vezi sa tim prometom (izmena osnovice, naknade i vrednosti tog prometa, naplaćeni avans i smanjenje avansa), evidentiraju se na osnovu izvršenih transakcija.
 
-<a id="cl210-st3"></a>Podaci o prometu dobara i usluga koji je obvezniku PDV izvršio drugi obveznik PDV ili lice koje nije obveznik PDV (strano ili domaće lice) za koji obveznik PDV nije poreski dužnik u skladu sa Zakonom i transakcijama u vezi sa tim prometom (izmena osnovice, naknade i vrednosti tog prometa, plaćeni avans i smanjenje avansa), evidentiraju se na osnovu računa, odnosno drugog dokumenta kojim se dokazuje poslovna promena.
+<a id="cl210-st3"></a>Podaci o prometu dobara i usluga koji je obvezniku PDV izvršio drugi obveznik PDV ili lice koje nije obveznik PDV (strano ili domaće lice) za koji obveznik PDV nije poreski dužnik u skladu sa Zakonom i transakcijama u vezi sa tim prometom (izmena osnovice, naknade i vrednosti tog prometa, plaćeni avans i smanjenje avansa), evidentiraju se na osnovu računa, odnosno drugog dokumenta kojim se dokazuje poslovna promena, primljenih zaključno sa danom koji prethodi danu podnošenja poreske prijave za poreski period, a najkasnije 10. dana kalendarskog meseca koji sledi poreskom periodu za koji se podnosi poreska prijava.
 
 <a id="cl210-st4"></a>Podaci o prometu dobara i usluga koji je obvezniku PDV izvršio drugi obveznik PDV ili strano lice koje nije obveznik PDV u Republici za koji je obveznik PDV poreski dužnik u skladu sa Zakonom i transakcijama u vezi sa tim prometom (izmena osnovice, naknade i vrednosti tog prometa, plaćeni avans i smanjenja avansa), evidentiraju se na osnovu izvršenih transakcija.
 
 <a id="cl210-st5"></a>Drugi podaci od značaja za pravilno obračunavanje i plaćanje PDV evidentiraju se na osnovu poslovnih promena koje utiču na pravilno obračunavanje i plaćanje PDV.
 
-<a id="cl210-st6"></a>Podacima za koje ne postoji obaveza evidentiranja u skladu sa ovim pravilnikom smatraju se podaci o zaradama, odnosno platama lica u radnom odnosu kod obveznika PDV, prometu dobara, odnosno usluga koji se vrši bez naknade, a koji se ne izjednačava sa prometom uz naknadu, kamatama zbog neblagovremenog plaćanja, naknadi štete, novčanim donacijama, troškovima po osnovu računa koji ne glase na obveznika PDV i drugi podaci koji nisu od značaja za pravilno obračunavanje i plaćanje PDV.
+<a id="cl210-st6"></a>Evidentiranje podataka vrši se i po osnovu storniranja računa i drugih dokumenata.
+
+<a id="cl210-st7"></a>Podacima za koje ne postoji obaveza evidentiranja u skladu sa ovim pravilnikom smatraju se podaci o zaradama, odnosno platama lica u radnom odnosu kod obveznika PDV, prometu dobara, odnosno usluga koji se vrši bez naknade, a koji se ne izjednačava sa prometom uz naknadu, kamatama zbog neblagovremenog plaćanja, naknadi štete, novčanim donacijama, troškovima po osnovu računa koji ne glase na obveznika PDV i drugi podaci koji nisu od značaja za pravilno obračunavanje i plaćanje PDV.
 
 ###### Član 211
 
@@ -3007,7 +3024,7 @@ o porezu na dodatu vrednost
 - 4) naknadi ili delu naknade naplaćenom pre izvršenog prometa (avans);
 - 5) smanjenju avansa.
 
-<a id="cl215-st2"></a>Evidencija iz stava 1. ovog člana vodi se po grupama transakcija koje su oslobođene PDV sa pravom na odbitak prethodnog poreza na osnovu iste odredbe Zakona.
+<a id="cl215-st2"></a>Evidencija iz stava 1. ovog člana vodi se po grupama transakcija koje su oslobođene PDV sa pravom na odbitak prethodnog poreza na osnovu iste odredbe Zakona (npr. član 24. stav 1. tačka 1) Zakona, član 24. stav 1. tačka 2) Zakona, član 24. stav 1. tačka 17) Zakona i član 61. Zakona kod otpremanja dobara sa teritorije Republike van APKM na teritoriju APKM).
 
 ###### Član 216
 
@@ -3019,7 +3036,7 @@ o porezu na dodatu vrednost
 - 4) naknadi ili delu naknade naplaćenom pre izvršenog prometa (avans);
 - 5) smanjenju avansa.
 
-<a id="cl216-st2"></a>Evidencija iz stava 1. ovog člana vodi se po grupama transakcija koje su oslobođene PDV bez prava na odbitak prethodnog poreza na osnovu iste odredbe Zakona.
+<a id="cl216-st2"></a>Evidencija iz stava 1. ovog člana vodi se po grupama transakcija koje su oslobođene PDV bez prava na odbitak prethodnog poreza na osnovu iste odredbe Zakona (npr. član 25. stav 1. tačka 1) Zakona, član 25. stav 2. tačka 1) Zakona i član 25. stav 2. tačka 19) Zakona).
 
 ###### Član 217
 
@@ -3113,9 +3130,11 @@ o porezu na dodatu vrednost
 - 4) povećanja srazmernog poreskog odbitka u poslednjem poreskom periodu kalendarske godine ili poslednjem poreskom periodu;
 - 5) sticanja prava na odbitak prethodnog poreza kod evidentiranja za obavezu plaćanja PDV;
 - 6) PDV iskazanog u avansnom računu u slučaju iz člana 28. stav 9. Zakona;
-- 7) druge promene koja dovodi do povećanja odbitka prethodnog poreza, osim po osnovu storniranja.
+- 7) druge promene koja dovodi do povećanja odbitka prethodnog poreza, osim po osnovu storniranja (npr. PDV iskazan u avansnom računu u slučaju iz člana 28. stav 8. Zakona).
 
-<a id="cl220b-st2"></a>Evidencija iz člana 212. stav 1. tačka 10) ovog pravilnika, koja se odnosi na ispravke odbitka prethodnog poreza – smanjenje, sadrži podatke o smanjenju prethodnog poreza po osnovu:
+<a id="cl220b-st2"></a>Obveznik PDV koji nije iskazao prethodni porez za poreski period za koji je stekao pravo na odbitak prethodnog poreza ne vrši ispravku – povećanje odbitka prethodnog poreza, već prethodni porez može da iskaže u izmenjenoj poreskoj prijavi za poreski period za koji je stekao pravo na odbitak tog prethodnog poreza, koju podnosi u skladu sa zakonom kojim se uređuju poreski postupak i poreska administracija.
+
+<a id="cl220b-st3"></a>Evidencija iz člana 212. stav 1. tačka 10) ovog pravilnika, koja se odnosi na ispravke odbitka prethodnog poreza – smanjenje, sadrži podatke o smanjenju prethodnog poreza po osnovu:
 
 - 1) prestanka uslova za ostvarivanje prava na odbitak prethodnog poreza za opremu i objekte za vršenje delatnosti, odnosno ulaganja u objekte za vršenje delatnosti;
 - 2) odluke poreskog organa;
@@ -3133,7 +3152,7 @@ o porezu na dodatu vrednost
 
 <a id="cl221-st3"></a>Objektima za vršenje delatnosti iz stava 1. ovog člana smatraju se dobra iz člana 153. stav 2. ovog pravilnika.
 
-<a id="cl221-st4"></a>Ulaganjima u objekte iz stava 1. ovog člana smatraju se dobra iz člana 153. stav 3. ovog pravilnika.
+<a id="cl221-st4"></a>Ulaganjima u objekte iz stava 1. ovog člana smatraju se ulaganja iz člana 153. stav 3. ovog pravilnika.
 
 ###### Član 222
 
@@ -3290,7 +3309,7 @@ o porezu na dodatu vrednost
 - 2) datum prometa poljoprivrednih i šumskih proizvoda, odnosno poljoprivrednih usluga;
 - 3) iznos izvršenog prometa, bez pripadajućih obaveza, uključujući povećanje, odnosno smanjenje;
 - 4) datum plaćanja i iznos koji se odnosi na plaćene poljoprivredne i šumske proizvode, odnosno poljoprivredne usluge, uključujući povećanje, odnosno smanjenje;
-- 5) datum plaćanja i iznos pdv nadoknade plaćene poljoprivredniku, uključujući povećanje, odnosno smanjenje.
+- 5) datum plaćanja i iznos PDV nadoknade plaćene poljoprivredniku, uključujući povećanje, odnosno smanjenje.
 
 ###### Član 233
 
@@ -3304,7 +3323,10 @@ o porezu na dodatu vrednost
 - 6) momentu izmene uslova koji su važili za ostvarivanje prava na odbitak prethodnog poreza za opremu i objekte za vršenje delatnosti, odnosno ulaganja u objekte za vršenje delatnosti;
 - 7) iznosu ispravke odbitka prethodnog poreza za opremu i objekte za vršenje delatnosti, odnosno ulaganja u objekte za vršenje delatnosti;
 - 8) iznosu prethodnog poreza po osnovu naknadnog sticanja prava na odbitak prethodnog poreza za opremu i objekte za vršenje delatnosti, odnosno ulaganja u objekte za vršenje delatnosti;
-- 9) datumu prometa opreme i objekata za vršenje delatnosti, odnosno datumu usluge ulaganja u objekat za vršenje delatnosti drugog lica.
+- 9) datumu prometa opreme i objekata za vršenje delatnosti, odnosno datumu usluge ulaganja u objekat za vršenje delatnosti drugog lica i poreskom tretmanu tog prometa;
+- 10) iznosu naknade, odnosno vrednosti prometa iz tačke 9) ovog stava.
+
+<a id="cl233-st2"></a>Ako za promet iz tačke 9) ovog stava postoji obaveza obračunavanja PDV u skladu sa Zakonom evidentira se podatak o iznosu naknade, odnosno vrednosti, bez PDV, i podatak o iznosu PDV.
 
 ###### Član 234
 
@@ -3403,15 +3425,19 @@ o porezu na dodatu vrednost
 
 <a id="cl238-st4"></a>Zahtev iz stava 3. ovog člana može se podneti u roku za podnošenje poreske prijave za poreski period i predstavlja odgovarajuću radnju obveznika PDV u sistemu elektronskih faktura.
 
-<a id="cl238-st5"></a>Obveznik PDV dostavlja poreskom organu preliminarnu poresku prijavu iz sistema elektronskih faktura u roku za podnošenje poreske prijave za poreski period.
+<a id="cl238-st5"></a>Ako posle sačinjavanja preliminarne poreske prijave za poreski period obveznik PDV podnese novi zahtev za sačinjavanje preliminarne poreske prijave u roku iz stava 4. ovog člana, preliminarna poreska prijava sačinjena na osnovu novog zahteva dovodi do automatskog poništavanja prethodno sačinjene preliminarne poreske prijave.
 
-<a id="cl238-st6"></a>Ako posle sačinjavanja preliminarne poreske prijave za poreski period, a pre dostavljanja te preliminarne poreske prijave poreskom organu, obveznik PDV podnese novi zahtev za sačinjavanje preliminarne poreske prijave u roku iz stava 4. ovog člana, preliminarna poreska prijava sačinjena na osnovu novog zahteva dovodi do automatskog poništavanja prethodno sačinjene preliminarne poreske prijave.
+<a id="cl238-st6"></a>Obveznik PDV dostavlja poreskom organu preliminarnu poresku prijavu iz sistema elektronskih faktura u roku za podnošenje poreske prijave za poreski period.
 
-<a id="cl238-st7"></a>Posle podnošenja poreske prijave, odnosno po isteku roka za podnošenje poreske prijave za određeni poreski period, obveznik PDV ne može podneti zahtev za sačinjavanje preliminarne poreske prijave za taj poreski period.
+<a id="cl238-st7"></a>Izuzetno od stava 5. ovog člana, obveznik PDV koji je poreskom organu dostavio preliminarnu poresku prijavu, tog dana ne može podneti novi zahtev za sačinjavanje preliminarne poreske prijave.
 
-<a id="cl238-st8"></a>Preliminarna poreska prijava ne sačinjava se za poreski period u kojem je otpočeta PDV aktivnost, odnosno poreski period u kojem je prestala PDV aktivnost obveznika PDV.
+<a id="cl238-st8"></a>Posle podnošenja poreske prijave, odnosno po isteku roka za podnošenje poreske prijave za određeni poreski period, obveznik PDV ne može podneti zahtev za sačinjavanje preliminarne poreske prijave za taj poreski period.
 
-<a id="cl238-st9"></a>Preliminarna poreska prijava ne može se menjati.
+<a id="cl238-st9"></a>Preliminarna poreska prijava ne sačinjava se za poreski period u kojem je otpočeta PDV aktivnost, odnosno poreski period u kojem je prestala PDV aktivnost obveznika PDV.
+
+<a id="cl238-st10"></a>Poreskim periodom u kojem je otpočeta PDV aktivnost, odnosno poreskim periodom u kojem je prestala PDV aktivnost obveznika PDV, isključivo za svrhu primene pravila koja se odnose na sačinjavanje preliminarne poreske prijave, smatra se poreski period u kojem je obveznik PDV opredelio status subjekta u smislu da je obveznik PDV, odnosno da nije obveznik PDV, u skladu sa propisima kojima se uređuje elektronsko fakturisanje.
+
+<a id="cl238-st11"></a>Preliminarna poreska prijava ne može se menjati.
 
 ###### Član 239
 
@@ -3419,7 +3445,7 @@ o porezu na dodatu vrednost
 
 <a id="cl239-st2"></a>Preliminarna poreska prijava koja nije sačinjena i dostavljena poreskom organu na dan podnošenja poreske prijave ne može biti prilog poreskoj prijavi.
 
-<a id="cl239-st3"></a>Poreska prijava čiji je prilog preliminarna poreska prijava je poreska prijava koju obveznik PDV prvi put blagovremeno podnosi u skladu Zakonom.
+<a id="cl239-st3"></a>Poreska prijava čiji je prilog preliminarna poreska prijava je poreska prijava koju obveznik PDV prvi put blagovremeno podnosi u skladu sa Zakonom.
 
 <a id="cl239-st4"></a>Ako obveznik PDV nije podneo poresku prijavu u propisanom roku, preliminarna poreska prijava dostavlja se poreskom organu na njegov zahtev.
 
@@ -3469,7 +3495,7 @@ o porezu na dodatu vrednost
 - 1) u polje 1.1 – prvi prenos prava raspolaganja na novoizgrađenim građevinskim objektima, unose se podaci o iznosu osnovice i obračunatom PDV za prvi prenos prava raspolaganja na novoizgrađenim građevinskim objektima, ekonomski deljivim celinama u okviru novoizgrađenih građevinskih objekata i vlasničkim udelima na tim dobrima, za koji je poreski dužnik obveznik PDV koji vrši taj promet. U ovo polje ne unose se podaci o prvom prenosu prava raspolaganja na hipotekovanim nepokretnostima kod realizacije hipoteke u skladu sa zakonom kojim se uređuje hipoteka i prvom prenosu prava raspolaganja na predmetnim dobrima nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
 - 2) u polje 1.2 – promet dobara i usluga, osim iz polja 1.1, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga za koji je poreski dužnik obveznik PDV koji vrši taj promet, osim iz tačke 1) ovog stava, uključujući i podatke o iznosu osnovice i obračunatom PDV za promet dobara i usluga za koji je propisan poseban postupak oporezivanja u skladu sa Zakonom, podatke po osnovu izdatog računa za usluge iz člana 5. stav 3. tačka 1) Zakona, usluge neposredno povezane sa tim uslugama i usluge tehničke podrške prilikom korišćenja softvera, hardvera i druge opreme na određeni vremenski period, ako je po osnovu tog računa nastala poreska obaveza u smislu člana 16. tačka 2a) Zakona, kao i podatke o obračunatom PDV u skladu sa članom 10. stav 2. tačka 6) i stav 4. Zakona;
 - 3) u polje 1.3 – prenos prava raspolaganja na građevinskim objektima za koji obveznik PDV koji vrši taj promet nije poreski dužnik, unosi se podatak o iznosu osnovice za prenos prava raspolaganja na građevinskim objektima, ekonomski deljivim celinama u okviru građevinskih objekata i vlasničkim udelima na tim dobrima, u slučaju kada je ugovorom na osnovu kojeg se vrši promet tih dobara, zaključenim između obveznika PDV, predviđeno da će se na taj promet obračunati PDV, pod uslovom da sticalac obračunati PDV može u potpunosti odbiti kao prethodni porez, kao i za prvi prenos prava raspolaganja na hipotekovanim nepokretnostima kod realizacije hipoteke u skladu sa zakonom kojim se uređuje hipoteka i prvi prenos prava raspolaganja na predmetnim dobrima nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
-- 4) u polje 1.4 – promet dobara i usluga za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz polja 1.3, unosi se podatak o iznosu osnovice za promet za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz tačke 3) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
+- 4) u polje 1.4 – promet dobara i usluga za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz polja 1.3, unosi se podatak o iznosu osnovice za promet za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz tačke 3) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom ;
 - 5) u polje 1.5 – povećanje osnovice, odnosno PDV, unose se podaci o iznosu:
   - (1) za koji je povećana osnovica za promet dobara i usluga iz tač. 1)–4) ovog stava,
   - (2) za koji je povećan PDV za promet iz tač. 1) i 2) ovog stava;
@@ -3489,7 +3515,7 @@ o porezu na dodatu vrednost
 
 - 1) u polje 2.1 – prenos prava raspolaganja na građevinskim objektima, unose se podaci o iznosu osnovice i obračunatom PDV za prenos prava raspolaganja na građevinskim objektima, ekonomski deljivim celinama u okviru građevinskih objekata i vlasničkim udelima na tim dobrima u slučaju kada je ugovorom na osnovu kojeg se vrši promet tih dobara, zaključenim između obveznika PDV, predviđeno da će se na taj promet obračunati PDV, pod uslovom da sticalac obračunati PDV može u potpunosti odbiti kao prethodni porez, za prvi prenos prava raspolaganja na hipotekovanim nepokretnostima kod realizacije hipoteke u skladu sa zakonom kojim se uređuje hipoteka i prvi prenos prava raspolaganja na predmetnim dobrima nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV, kao i za prvi prenos prava raspolaganja na tim dobrima koji obvezniku PDV vrši strano lice koje nije obveznik PDV u Republici;
 - 2) u polje 2.2 – promet dobara i usluga koji u Republici vrši strano lice koje nije obveznik PDV, osim iz polja 2.1, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga koji u Republici vrši strano lice koje nije obveznik PDV, osim iz tačke 1) ovog stava, uključujući i podatke po osnovu računa stranog lica za usluge iz člana 5. stav 3. tačka 1) Zakona, usluge neposredno povezane sa tim uslugama i usluge tehničke podrške prilikom korišćenja softvera, hardvera i druge opreme na određeni vremenski period, ako je po osnovu tog računa nastala poreska obaveza u smislu člana 16. tačka 2a) Zakona;
-- 3) u polje 2.3 – promet dobara i usluga, osim iz polja 2.1 i 2.2, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga, osim iz tač. 1) i 2) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
+- 3) u polje 2.3 – promet dobara i usluga, osim iz polja 2.1 i 2.2, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga, osim iz tač. 1) i 2) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom ;
 - 4) u polje 2.4 – povećanje osnovice, odnosno PDV, unose se podaci o iznosu za koji je povećana osnovica, odnosno obračunati PDV;
 - 5) u polje 2.5 – smanjenje osnovice, odnosno PDV, unose se podaci o iznosu za koji je smanjena osnovica, odnosno obračunati PDV;
 - 6) u polje 2.6 – ukupna osnovica i obračunati PDV (2.1 + 2.2 + 2.3 + 2.4 – 2.5), unose se podaci o iznosu ukupne osnovice i obračunatom PDV za promet dobara i usluga iz tač. 1)–5) ovog stava;
@@ -3590,7 +3616,7 @@ o porezu na dodatu vrednost
 - 2) u polje 11.2 – poreski kredit, unosi se podatak o iznosu poreskog kredita ako je razlika između iznosa ukupno obračunatog PDV za poreski period iz polja 9.7 i ukupnog iznosa PDV koji se može odbiti kao prethodni porez iz polja 10.9 negativan broj. U tom slučaju, kao podatak o iznosu poreske obaveze u polju 11.1 unosi se 0 („nula”), a podatak o iznosu poreskog kredita unosi se sa predznakom „minus”;
 - 3) u polje 11.3 – iznos za povraćaj, ne unosi se podatak.
 
-<a id="cl246-st5"></a>U delu V. Obrasca PPP PDV polja 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7 i 10.9 mogu biti sa predznakom „minus”.
+<a id="cl246-st5"></a>U delu V. Obrasca PPP PDV polja 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 10.1, 10.2 i 10.9 mogu biti sa predznakom „minus”.
 
 ###### Član 247
 
@@ -3605,9 +3631,9 @@ o porezu na dodatu vrednost
 - 1) u polje 1.1 – prvi prenos prava raspolaganja na novoizgrađenim građevinskim objektima, unose se podaci o iznosu osnovice i obračunatom PDV za prvi prenos prava raspolaganja na novoizgrađenim građevinskim objektima, ekonomski deljivim celinama u okviru novoizgrađenih građevinskih objekata i vlasničkim udelima na tim dobrima, za koji je poreski dužnik obveznik PDV koji vrši taj promet. U ovo polje ne unose se podaci o prvom prenosu prava raspolaganja na hipotekovanim nepokretnostima kod realizacije hipoteke u skladu sa zakonom kojim se uređuje hipoteka i prvom prenosu prava raspolaganja na predmetnim dobrima nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
 - 2) u polje 1.2 – promet dobara i usluga, osim iz polja 1.1, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga za koji je poreski dužnik obveznik PDV koji vrši taj promet, osim iz tačke 1) ovog stava, uključujući i podatke o iznosu osnovice i obračunatom PDV za promet dobara i usluga za koji je propisan poseban postupak oporezivanja u skladu sa Zakonom, podatke po osnovu izdatog računa za usluge iz člana 5. stav 3. tačka 1) Zakona, usluge neposredno povezane sa tim uslugama i usluge tehničke podrške prilikom korišćenja softvera, hardvera i druge opreme na određeni vremenski period, ako je po osnovu tog računa nastala poreska obaveza u smislu člana 16. tačka 2a) Zakona, kao i podatke o obračunatom PDV u skladu sa članom 10. stav 2. tačka 6) i stav 4. Zakona;
 - 3) u polje 1.3 – prenos prava raspolaganja na građevinskim objektima za koji obveznik PDV koji vrši taj promet nije poreski dužnik, unosi se podatak o iznosu osnovice za prenos prava raspolaganja na građevinskim objektima, ekonomski deljivim celinama u okviru građevinskih objekata i vlasničkim udelima na tim dobrima, u slučaju kada je ugovorom na osnovu kojeg se vrši promet tih dobara, zaključenim između obveznika PDV, predviđeno da će se na taj promet obračunati PDV, pod uslovom da sticalac obračunati PDV može u potpunosti odbiti kao prethodni porez, kao i za prvi prenos prava raspolaganja na hipotekovanim nepokretnostima kod realizacije hipoteke u skladu sa zakonom kojim se uređuje hipoteka i prvi prenos prava raspolaganja na predmetnim dobrima nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
-- 4) u polje 1.4 – promet dobara i usluga za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz polja 1.3, unosi se podatak o iznosu osnovice za promet za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz tačke 3) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
+- 4) u polje 1.4 – promet dobara i usluga za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz polja 1.3, unosi se podatak o iznosu osnovice za promet za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz tačke 3) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom ;
 - 5) u polje 1.5 – povećanje osnovice, odnosno PDV, unose se podaci o iznosu:
-  - (1) za koji je povećana osnovica za promet dobara i usluga iz tač. 1):4) ovog stava,
+  - (1) za koji je povećana osnovica za promet dobara i usluga iz tač. 1) - 4) ovog stava,
   - (2) za koji je povećan PDV za promet iz tač. 1) i 2) ovog stava;
 - 6) u polje 1.6 – smanjenje osnovice, odnosno PDV, unose se podaci o iznosu:
   - (1) za koji je smanjena osnovica za promet dobara i usluga iz tač. 1)–4) ovog stava,
@@ -3623,7 +3649,7 @@ o porezu na dodatu vrednost
 
 - 1) u polje 2.1 – prenos prava raspolaganja na građevinskim objektima, unose se podaci o iznosu osnovice i obračunatom PDV za prenos prava raspolaganja na građevinskim objektima, ekonomski deljivim celinama u okviru građevinskih objekata i vlasničkim udelima na tim dobrima u slučaju kada je ugovorom na osnovu kojeg se vrši promet tih dobara, zaključenim između obveznika PDV, predviđeno da će se na taj promet obračunati PDV, pod uslovom da sticalac obračunati PDV može u potpunosti odbiti kao prethodni porez, za prvi prenos prava raspolaganja na hipotekovanim nepokretnostima kod realizacije hipoteke u skladu sa zakonom kojim se uređuje hipoteka i prvi prenos prava raspolaganja na predmetnim dobrima nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV, kao i za prvi prenos prava raspolaganja na tim dobrima koji obvezniku PDV vrši strano lice koje nije obveznik PDV u Republici;
 - 2) u polje 2.2 – promet dobara i usluga koji u Republici vrši strano lice koje nije obveznik PDV, osim iz polja 2.1, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga koji u Republici vrši strano lice koje nije obveznik PDV, osim iz tačke 1) ovog stava, uključujući i podatke po osnovu računa stranog lica za usluge iz člana 5. stav 3. tačka 1) Zakona, usluge neposredno povezane sa tim uslugama i usluge tehničke podrške prilikom korišćenja softvera, hardvera i druge opreme na određeni vremenski period, ako je po osnovu tog računa nastala poreska obaveza u smislu člana 16. tačka 2a) Zakona;
-- 3) u polje 2.3 – promet dobara i usluga, osim iz polja 2.1 i 2.2, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga, osim iz tač. 1) i 2) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
+- 3) u polje 2.3 – promet dobara i usluga, osim iz polja 2.1 i 2.2, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga, osim iz tač. 1) i 2) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom ;
 - 4) u polje 2.4 – povećanje osnovice, odnosno PDV, unose se podaci o iznosu za koji je povećana osnovica, odnosno obračunati PDV;
 - 5) u polje 2.5 – smanjenje osnovice, odnosno PDV, unose se podaci o iznosu za koji je smanjena osnovica, odnosno obračunati PDV;
 - 6) u polje 2.7 – naknada ili deo naknade koji je plaćen pre izvršenog prometa i PDV obračunat po tom osnovu (avans), unose se podaci o iznosu osnovice i obračunatom PDV po osnovu plaćenog avansa;
@@ -3721,12 +3747,16 @@ o porezu na dodatu vrednost
 
 <a id="cl258a-st2"></a>Obvezniku PDV kojem je odobrena promena poreskog perioda iz stava 1. ovog člana poreski organ dostavlja potvrdu u elektronskom obliku u poresko sanduče preko portala Poreske uprave.
 
-<a id="cl258a-st3"></a>Ako je poreski organ odobrio promenu poreskog perioda iz stava 1. ovog člana, odobreni poreski period traje najviše 12 meseci.
-
-<a id="cl258a-st4"></a>Ako je potvrda kojom je odobrena promena poreskog perioda iz stava 1. ovog člana dostavljena podnosiocu zahteva:
+<a id="cl258a-st3"></a>Ako je potvrda kojom je odobrena promena poreskog perioda iz stava 1. ovog člana dostavljena podnosiocu zahteva:
 
 - 1) zaključno sa 20. januarom tekuće godine, za obveznika PDV – podnosioca zahteva poreski period je kalendarski mesec počev za poreski period januar tekuće godine;
 - 2) posle 20. januara tekuće godine, za obveznika PDV – podnosioca zahteva poreski period je kalendarski mesec počev za poreski period april tekuće godine.
+
+<a id="cl258a-st4"></a>Obveznik PDV kojem je odobrena promena poreskog perioda u kalendarski mesec ne podnosi zahtev za produženje odobrenog poreskog perioda.
+
+<a id="cl258a-st5"></a>Odobreni poreski period – kalendarski mesec traje do isteka naredne kalendarske godine u odnosu na godinu u kojoj je obveznik PDV podneo zahtev poreskom organu za prestanak odobrenog poreskog perioda.
+
+<a id="cl258a-st6"></a>Zahtev iz stava 5. ovog člana podnosi se počev od 20. decembra zaključno sa 31. decembrom tekuće godine.
 
 ### XXX. OBLIK I SADRŽINA PORESKE PRIJAVE PDV
 
@@ -3799,7 +3829,7 @@ o porezu na dodatu vrednost
   - (1) oznaka 1 – redovna poreska prijava,
   - (2) oznaka 2 – poreska prijava po službenoj dužnosti,
   - (3) oznaka 3 – samoprijavljivanje dospele poreske obaveze,
-  - (4) oznaka 4 – poreska prijava po nalogu klontrole,
+  - (4) oznaka 4 – poreska prijava po nalogu kontrole,
   - (5) oznaka 6 – redovna poreska prijava sa odobrenim odloženim rokom podnošenja;
 - 2) u polje 1.2 – oznaka poreskog perioda, unosi se oznaka poreskog perioda, i to:
   - (1) oznaka 1 – kalendarski mesec u kalendarskoj godini,
@@ -3862,7 +3892,7 @@ o porezu na dodatu vrednost
 <a id="cl263-st6"></a>U delu VI. Obrasca PP PDV iskazuju se dopunski podaci o poreskom obvezniku za kojeg se podnosi poreska prijava, i to:
 
 - 1) u polje 6.2 – posebna obeležja koja se odnose na poreski period, unosi se odgovarajuća oznaka poreskog perioda poreskog obveznika, i to:
-  - (1) oznaka 1 – kalendarski mesec, ako je za poreskog obveznika poreski period kalendarski mesec,
+  - (1) oznaka 1 – kalendarski mesec, ako je za poreskog obveznika poreski period kalendarski mesec, odnosno ako se poreska prijava podnosi za poreskog dužnika koji nije obveznik PDV,
   - (2) oznaka 2 – kalendarsko tromesečje, ako je za poreskog obveznika poreski period kalendarsko tromesečje;
 - 2) u polje 6.3 – pretežni izvoznik, unosi se odgovarajuća oznaka o tome da li je poreski obveznik pretežni izvoznik, i to:
   - (1) oznaka 1 – pretežni izvoznik, ako je poreski obveznik pretežni izvoznik;
@@ -3875,7 +3905,7 @@ o porezu na dodatu vrednost
 - 1) u polje 1.1 – prvi prenos prava raspolaganja na novoizgrađenim građevinskim objektima, unose se podaci o iznosu osnovice i obračunatom PDV za prvi prenos prava raspolaganja na novoizgrađenim građevinskim objektima, ekonomski deljivim celinama u okviru novoizgrađenih građevinskih objekata i vlasničkim udelima na tim dobrima, za koji je poreski dužnik obveznik PDV koji vrši taj promet. U ovo polje ne unose se podaci o prvom prenosu prava raspolaganja na hipotekovanim nepokretnostima kod realizacije hipoteke u skladu sa zakonom kojim se uređuje hipoteka i prvom prenosu prava raspolaganja na predmetnim dobrima nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
 - 2) u polje 1.2 – promet dobara i usluga, osim iz polja 1.1, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga za koji je poreski dužnik obveznik PDV koji vrši taj promet, osim iz tačke 1) ovog stava, uključujući i podatke o iznosu osnovice i obračunatom PDV za promet dobara i usluga za koji je propisan poseban postupak oporezivanja u skladu sa Zakonom, podatke po osnovu izdatog računa za usluge iz člana 5. stav 3. tačka 1) Zakona, usluge neposredno povezane sa tim uslugama i usluge tehničke podrške prilikom korišćenja softvera, hardvera i druge opreme na određeni vremenski period, ako je po osnovu tog računa nastala poreska obaveza u smislu člana 16. tačka 2a) Zakona, kao i podatke o obračunatom PDV u skladu sa članom 10. stav 2. tačka 6) i stav 4. Zakona;
 - 3) u polje 1.3 – prenos prava raspolaganja na građevinskim objektima za koji obveznik PDV koji vrši taj promet nije poreski dužnik, unosi se podatak o iznosu osnovice za prenos prava raspolaganja na građevinskim objektima, ekonomski deljivim celinama u okviru građevinskih objekata i vlasničkim udelima na tim dobrima, u slučaju kada je ugovorom na osnovu kojeg se vrši promet tih dobara, zaključenim između obveznika PDV, predviđeno da će se na taj promet obračunati PDV, pod uslovom da sticalac obračunati PDV može u potpunosti odbiti kao prethodni porez, kao i za prvi prenos prava raspolaganja na hipotekovanim nepokretnostima kod realizacije hipoteke u skladu sa zakonom kojim se uređuje hipoteka i prvi prenos prava raspolaganja na predmetnim dobrima nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
-- 4) u polje 1.4 – promet dobara i usluga za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz polja 1.3, unosi se podatak o iznosu osnovice za promet za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz tačke 3) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
+- 4) u polje 1.4 – promet dobara i usluga za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz polja 1.3, unosi se podatak o iznosu osnovice za promet za koji obveznik PDV koji vrši taj promet nije poreski dužnik, osim iz tačke 3) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom ;
 - 5) u polje 1.5 – povećanje osnovice, odnosno PDV, unose se podaci o iznosu:
   - (1) za koji je povećana osnovica za promet dobara i usluga iz tač. 1)–4) ovog stava,
   - (2) za koji je povećan PDV za promet iz tač. 1) i 2) ovog stava;
@@ -3895,7 +3925,7 @@ o porezu na dodatu vrednost
 
 - 1) u polje 2.1 – prenos prava raspolaganja na građevinskim objektima, unose se podaci o iznosu osnovice i obračunatom PDV za prenos prava raspolaganja na građevinskim objektima, ekonomski deljivim celinama u okviru građevinskih objekata i vlasničkim udelima na tim dobrima u slučaju kada je ugovorom na osnovu kojeg se vrši promet tih dobara, zaključenim između obveznika PDV, predviđeno da će se na taj promet obračunati PDV, pod uslovom da sticalac obračunati PDV može u potpunosti odbiti kao prethodni porez, za prvi prenos prava raspolaganja na hipotekovanim nepokretnostima kod realizacije hipoteke u skladu sa zakonom kojim se uređuje hipoteka i prvi prenos prava raspolaganja na predmetnim dobrima nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV, kao i za prvi prenos prava raspolaganja na tim dobrima koji obvezniku PDV vrši strano lice koje nije obveznik PDV u Republici;
 - 2) u polje 2.2 – promet dobara i usluga koji u Republici vrši strano lice koje nije obveznik PDV, osim iz polja 2.1, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga koji u Republici vrši strano lice koje nije obveznik PDV, osim iz tačke 1) ovog stava, uključujući i podatke po osnovu računa stranog lica za usluge iz člana 5. stav 3. tačka 1) Zakona, usluge neposredno povezane sa tim uslugama i usluge tehničke podrške prilikom korišćenja softvera, hardvera i druge opreme na određeni vremenski period, ako je po osnovu tog računa nastala poreska obaveza u smislu člana 16. tačka 2a) Zakona;
-- 3) u polje 2.3 – promet dobara i usluga, osim iz polja 2.1 i 2.2, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga, osim iz tač. 1) i 2) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom, izvršen drugom obvezniku PDV;
+- 3) u polje 2.3 – promet dobara i usluga, osim iz polja 2.1 i 2.2, unose se podaci o iznosu osnovice i obračunatom PDV za promet dobara i usluga, osim iz tač. 1) i 2) ovog stava, i to za: promet sekundarnih sirovina i usluga koje su neposredno povezane sa tim dobrima, promet dobara i usluga iz oblasti građevinarstva, promet električne energije i prirodnog gasa koji se isporučuju preko prenosne, transportne i distributivne mreže licu koje je ta dobra nabavilo radi dalje prodaje, promet investicionog zlata, promet predmeta založnog prava kod realizacije ugovora o zalozi u skladu sa zakonom kojim se uređuje založno pravo na pokretnim stvarima i promet dobara (pokretnih stvari) i usluga nad kojima se sprovodi izvršenje u izvršnom postupku u skladu sa zakonom ;
 - 4) u polje 2.4 – povećanje osnovice, odnosno PDV, unose se podaci o iznosu za koji je povećana osnovica, odnosno obračunati PDV;
 - 5) u polje 2.5 – smanjenje osnovice, odnosno PDV, unose se podaci o iznosu za koji je smanjena osnovica, odnosno obračunati PDV;
 - 6) u polje 2.6 – ukupna osnovica i obračunati PDV (2.1 + 2.2 + 2.3 + 2.4 – 2.5), unose se podaci o iznosu ukupne osnovice i obračunatom PDV za promet dobara i usluga iz tač. 1)–5) ovog stava;
@@ -3923,7 +3953,7 @@ o porezu na dodatu vrednost
 
 <a id="cl263-st13"></a>Deo VIII. Obrasca PP PDV, u kojem se iskazuju podaci o nabavci dobara i usluga i PDV, sastoji se od tri odeljka označenih red. br. 6, 7. i 8.
 
-<a id="cl263-st14"></a>Odeljak 6. Nabavka dobara i usluga, osim uvoza, odnosno dopremanja dobara i nabavke od poljoprivrednika, sastoji se od šest pododeljaka, i to: pododelj. 6a, 6b, 6v, 6g, 6d i 6đ.
+<a id="cl263-st14"></a>Odeljak 6. Nabavka dobara i usluga, osim uvoza, odnosno dopremanja dobara i nabavke od poljoprivrednika, sastoji se od šest pododeljaka, i to: sedam pododeljaka, i to: pododelj. 6a, 6b, 6v, 6g, 6d, 6đ i 6e.
 
 <a id="cl263-st15"></a>U pododeljak 6a Nabavka dobara i usluga u Republici od obveznika PDV – promet za koji je poreski dužnik isporučilac dobara, odnosno pružalac usluga, unose se podaci o iznosu osnovice i obračunatom PDV, i to:
 
@@ -3950,7 +3980,7 @@ o porezu na dodatu vrednost
 
 <a id="cl263-st17"></a>U pododeljak 6v Sticanje celokupne, odnosno dela imovine u skladu sa članom 6. stav 1. tačka 1) Zakona i nabavka dobara i usluga u skladu sa članom 6a Zakona, uključujući i povećanje, odnosno smanjenje, unosi se podatak o iznosu ukupne naknade, odnosno vrednosti stečene celokupne, odnosno dela imovine u skladu sa članom 6. stav 1. tačka 1) Zakona i nabavke dobara i usluga u skladu sa članom 6a Zakona, uvećanom za iznos povećanja, odnosno umanjenom za iznos smanjenja.
 
-<a id="cl263-st18"></a>U pododeljak 6g Nabavka dobara i usluga u Republici od obveznika PDV, osim nabavke iz pododelj. 6a, 6b i 6v, uključujući i povećanje, odnosno smanjenje, unosi se podatak o iznosu ukupne naknade, odnosno vrednosti nabavke dobara i usluga u Republici od obveznika PDV, osim nabavke iz st. 15–17. ovog člana, uvećanom za iznos povećanja, odnosno umanjenom za iznos smanjenja.
+<a id="cl263-st18"></a>U pododeljak 6g Nabavka dobara i usluga u Republici od obveznika PDV, osim nabavke iz pododelj. 6a, 6b i 6v, uključujući i povećanje, odnosno smanjenje, unosi se podatak o iznosu ukupne naknade, odnosno vrednosti nabavke dobara i usluga u Republici od obveznika PDV, osim nabavke iz st. 15–17. ovog člana (nabavka dobara i usluga za čiji je promet propisano poresko oslobođenje sa pravom, odnosno bez prava na odbitak prethodnog poreza, nabavka dobara i usluga čiji promet ne podleže PDV i nabavka dobara i usluga za čiji je promet propisan poseban postupak oporezivanja u skladu sa čl. 35. i 36. Zakona), uvećanom za iznos povećanja, odnosno umanjenom za iznos smanjenja.
 
 <a id="cl263-st19"></a>U pododeljak 6d Nabavka dobara i usluga u Republici od stranih lica koja nisu obveznici PDV – promet za koji ne postoji obaveza obračunavanja PDV, uključujući i povećanje, odnosno smanjenje, unosi se podatak o iznosu ukupne naknade, odnosno vrednosti nabavke dobara i usluga u Republici od stranih lica koja nisu obveznici PDV – promet za koji ne postoji obaveza obračunavanja PDV, uvećanom za iznos povećanja, odnosno umanjenom za iznos smanjenja.
 
@@ -3958,17 +3988,19 @@ o porezu na dodatu vrednost
 
 <a id="cl263-st21"></a>U pododeljak 6e Nabavka dobara i usluga van Republike, uključujući i povećanje, odnosno smanjenje, unosi se podatak o iznosu ukupne naknade, odnosno vrednosti nabavke dobara i usluga van Republike, uvećanom za iznos povećanja, odnosno umanjenom za iznos smanjenja.
 
-<a id="cl263-st22"></a>U odeljak 7. PDV za uvoz, odnosno dopremanje dobara stavljenih u slobodan promet u skladu sa carinskim propisima, unose se podaci o iznosu plaćenog PDV, i to:
+<a id="cl263-st22"></a>U odeljak 6. Nabavka dobara i usluga, osim uvoza, odnosno dopremanja dobara i nabavke od poljoprivrednika, unose se podaci na osnovu računa, odnosno drugog dokumenta kojim se dokazuje poslovna promena, primljenih zaključno sa danom koji prethodi danu podnošenja poreske prijave za poreski period, a najkasnije 10. dana kalendarskog meseca koji sledi poreskom periodu za koji se podnosi poreska prijava.
+
+<a id="cl263-st23"></a>U odeljak 7. PDV za uvoz, odnosno dopremanje dobara stavljenih u slobodan promet u skladu sa carinskim propisima, unose se podaci o iznosu plaćenog PDV, i to:
 
 - 1) u polje 7.1 – plaćeni PDV po opštoj stopi, uključujući i po osnovu povećanja, unosi se podatak o iznosu plaćenog PDV po opštoj stopi, uključujući i plaćeni PDV po osnovu povećanja;
 - 2) u polje 7.2 – plaćeni PDV po posebnoj stopi, uključujući i po osnovu povećanja, unosi se podatak o iznosu plaćenog PDV po posebnoj stopi, uključujući i plaćeni PDV po osnovu povećanja;
 - 3) u polje 7.3 – ukupno plaćeni PDV (7.1 + 7.2), unosi se podatak o iznosu ukupno plaćenog PDV iz tač. 1) i 2) ovog stava.
 
-<a id="cl263-st23"></a>U odeljak 8. PDV nadoknada plaćena poljoprivredniku, uključujući i povećanje, unosi se podatak o iznosu PDV nadoknade plaćene poljoprivredniku, uključujući i povećanje.
+<a id="cl263-st24"></a>U odeljak 8. PDV nadoknada plaćena poljoprivredniku, uključujući i povećanje, unosi se podatak o iznosu PDV nadoknade plaćene poljoprivredniku, uključujući i povećanje.
 
-<a id="cl263-st24"></a>Deo IX. Obrasca PP PDV, u kojem se iskazuju podaci o utvrđivanju poreske obaveze za poreski period i korekcijama PDV za prethodne poreske periode, sastoji se od četiri odeljka označenih red. br. 9, 10, 11. i 12.
+<a id="cl263-st25"></a>Deo IX. Obrasca PP PDV, u kojem se iskazuju podaci o utvrđivanju poreske obaveze za poreski period i korekcijama PDV za prethodne poreske periode, sastoji se od četiri odeljka označenih red. br. 9, 10, 11. i 12.
 
-<a id="cl263-st25"></a>U odeljak 9. Ukupan promet dobara i usluga i ukupno obračunati PDV, unose se podaci o ukupnom prometu dobara i usluga i ukupno obračunatom PDV, i to:
+<a id="cl263-st26"></a>U odeljak 9. Ukupan promet dobara i usluga i ukupno obračunati PDV, unose se podaci o ukupnom prometu dobara i usluga i ukupno obračunatom PDV, i to:
 
 - 1) u polje 9.1 – ukupan promet dobara i usluga po opštoj stopi (1.7), unosi se podatak o iznosu ukupne osnovice za promet dobara i usluga po opštoj stopi;
 - 2) u polje 9.2 – ukupno obračunati PDV po opštoj stopi (1.10 + 2.9), unosi se podatak o iznosu ukupno obračunatog PDV po opštoj stopi;
@@ -3978,7 +4010,7 @@ o porezu na dodatu vrednost
 - 6) u polje 9.6 – ukupan promet dobara i usluga (3.1 + 4.1 + 9.1 + 9.3), unosi se podatak o iznosu ukupnog prometa dobara i usluga;
 - 7) u polje 9.7 – ukupno obračunati PDV (9.2 + 9.4), unosi se podatak o iznosu ukupno obračunatog PDV.
 
-<a id="cl263-st26"></a>U odeljak 10. PDV koji se može odbiti kao prethodni porez i ispravke odbitka prethodnog poreza, unose se podaci o PDV koji se može odbiti kao prethodni porez i ispravkama odbitka prethodnog poreza, i to:
+<a id="cl263-st27"></a>U odeljak 10. PDV koji se može odbiti kao prethodni porez i ispravke odbitka prethodnog poreza, unose se podaci o PDV koji se može odbiti kao prethodni porez i ispravkama odbitka prethodnog poreza, i to:
 
 - 1) u polje 10.1 – PDV iskazan u računu obveznika PDV – prethodnog učesnika u prometu, unosi se podatak o iznosu PDV iskazanog u računu obveznika PDV – prethodnog učesnika u prometu, koji se može odbiti kao prethodni porez;
 - 2) u polje 10.2 – PDV obračunat za promet za koji je poreski dužnik obveznik PDV – primalac, unosi se podatak o iznosu PDV obračunatom za promet za koji je poreski dužnik obveznik PDV – primalac, koji se može odbiti kao prethodni porez;
@@ -3990,15 +4022,15 @@ o porezu na dodatu vrednost
 - 8) u polje 10.8 – ispravka odbitka – smanjenje PDV nadoknade plaćene poljoprivredniku, unosi se podatak o iznosu ispravke odbitka – smanjenja PDV nadoknade plaćene poljoprivredniku;
 - 9) u polje 10.9 – ukupan iznos PDV koji se može odbiti kao prethodni porez (10.1 + 10.2 + 10.3 – 10.4 + 10.5 – 10.6 + 10.7 – 10.8), unosi se podatak o ukupnom iznosu PDV koji se može odbiti kao prethodni porez.
 
-<a id="cl263-st27"></a>U odeljak 11. Poreska obaveza za poreski period, unose se podaci o iznosu poreske obaveze za poreski period, i to:
+<a id="cl263-st28"></a>U odeljak 11. Poreska obaveza za poreski period, unose se podaci o iznosu poreske obaveze za poreski period, i to:
 
 - 1) u polje 11.1 – iznos poreske obaveze (9.7–10.9), unosi se podatak o iznosu poreske obaveze za poreski period, ako je razlika između iznosa ukupno obračunatog PDV iz polja 9.7 i ukupnog iznosa PDV koji se može odbiti kao prethodni porez iz polja 10.9 pozitivan broj. U tom slučaju, kao podatak o iznosu poreskog kredita u polju 11.2 unosi se 0 („nula”);
 - 2) u polje 11.2 – poreski kredit, unosi se podatak o iznosu poreskog kredita, ako je razlika između iznosa ukupno obračunatog PDV za poreski period iz polja 9.7 i ukupnog iznosa PDV koji se može odbiti kao prethodni porez iz polja 10.9 negativan broj. U tom slučaju, kao podatak o iznosu poreske obaveze u polju 11.1 unosi se 0 („nula”), a podatak o iznosu poreskog kredita unosi se sa predznakom „minus”;
 - 3) u polje 11.3 – iznos za povraćaj, unosi se podatak o iznosu iz polja 11.2, ako se obveznik PDV opredelio za povraćaj. Ovaj podatak iskazuje se sa predznakom „minus”.
 
-<a id="cl263-st28"></a>U odeljak 12. Korekcije PDV za prethodne poreske periode, unosi se podatak ukupnom iznosu korekcija PDV za prethodne poreske periode iz Obrasca Prilog 4.
+<a id="cl263-st29"></a>U odeljak 12. Korekcije PDV za prethodne poreske periode, unosi se podatak ukupnom iznosu korekcija PDV za prethodne poreske periode iz Obrasca Prilog 4.
 
-<a id="cl263-st29"></a>U Obrascu PP PDV polja 1.7, 1.10, 2.6, 2.9, 3.1, 3.2, 4.1, 4.2, 5.1, 5.2, 5.3, 5.4, 5.5, 6a.5, 6a.8, 6b.6, 6b.9, pododelj. 6v, 6g, 6d, 6đ i 6e i polja 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7 i 10.9 mogu biti sa predznakom „minus”.
+<a id="cl263-st30"></a>U Obrascu PP PDV polja 1.7, 1.10, 2.6, 2.9, 3.1, 3.2, 4.1, 4.2, 5.1, 5.2, 5.3, 5.4, 5.5, 6a.5, 6a.8, 6b.6, 6b.9, pododelj. 6v, 6g, 6d, 6đ i 6e i polja 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 10.1, 10.2 i 10.9 mogu biti sa predznakom „minus”.
 
 ###### Član 263a
 
@@ -4008,6 +4040,23 @@ o porezu na dodatu vrednost
 - 2) u polje 9.4 unosi se podatak o iznosu ukupno obračunatog PDV po posebnoj stopi;
 - 3) u polje 9.7 unosi se podatak o iznosu ukupno obračunatog PDV;
 - 4) u polje 11.1 unosi se podatak o iznosu poreske obaveze.
+
+###### Član 263b
+
+<a id="cl263b-st1"></a>Ako obveznik PDV ne podnese poresku prijavu u propisanom roku, uključujući i obveznika PDV kojem je privremeno oduzet PIB u skladu sa propisima kojima se uređuju poreski postupak i poreska administracija, poreski organ podnosi poresku prijavu po službenoj dužnosti na osnovu preliminarne poreske prijave u skladu sa Zakonom.
+
+<a id="cl263b-st2"></a>U poreskoj prijavi po službenoj dužnosti iz stava 1. ovog člana iskazuju se isključivo podaci o obračunatom PDV na sledeći način:
+
+- 1) u poljima 1.1, 1.2, 1.5, 1.8, 2.1, 2.2, 2.3, 2.4 i 2.7 iskazuju se iznosi preuzeti iz preliminarne poreske prijave;
+- 2) u poljima 1.6, 1.9, 2.5 i 2.8 iskazuje se „0” (nula);
+- 3) u poljima 1.7, 1.10, 2.6, 2.9, 9.2, 9.4 i 9.7 iskazuju se iznosi dobijeni sabiranjem.
+- 4) u polje 11.1 iskazuje se iznos preuzet iz polja 9.7.
+
+###### Član 263v
+
+<a id="cl263v-st1"></a>Ako je poreski organ podneo poresku prijavu po službenoj dužnosti, obveznik PDV može da podnese izmenjenu poresku prijavu.
+
+<a id="cl263v-st2"></a>U izmenjenoj poreskoj prijavi, nezavisno od toga da li je prvobitnu poresku prijavu podneo obveznik PDV ili poreski organ po službenoj dužnosti, iskazuju se podaci relevantni na dan podnošenja prvobitne poreske prijave.
 
 ###### Član 264
 
@@ -4019,6 +4068,10 @@ o porezu na dodatu vrednost
 - 4) u polje 4. – ukupno (1 + 2 + 3), unosi se podatak o ukupnom iznosu naknade, odnosno vrednosti prometa opreme i objekata za vršenje delatnosti i ulaganja u objekte iz tač. 1)–3) ovog stava.
 
 <a id="cl264-st2"></a>Ako za promet iz stava 1. ovog člana postoji obaveza obračunavanja PDV u skladu sa Zakonom, iznos naknade, odnosno vrednosti iskazuje se bez PDV.
+
+<a id="cl264-st3"></a>U Obrascu Prilog 2, u polje 4. – ukupno (1 + 2 + 3), obveznik PDV unosi iznos „0” (nula), ako u odgovarajućim poljima tog obrasca ne iskazuje druge iznose.
+
+<a id="cl264-st4"></a>Opremom i objektima za vršenje delatnosti, čiji se promet vrši sa ili bez naknade, smatraju se dobra određena članom 153. st. 1. i 2. ovog pravilnika, a ulaganjima u objekte smatra se usluga ulaganja u objekte za vršenje delatnosti drugog lica određenih članom 153. stav 3. ovog pravilnika za koju obveznik PDV naplaćuje naknadu.
 
 ###### Član 264a
 
@@ -4044,16 +4097,21 @@ o porezu na dodatu vrednost
 
 ###### Član 264b
 
-<a id="cl264b-st1"></a>U Obrazac Prilog 4 obveznik PDV unosi podatke o korekcijama PDV za prethodne poreske periode, i to:
+<a id="cl264b-st1"></a>U Obrazac Prilog 4 obveznik PDV, uključujući i strano lice koje je bilo dužno da se evidentira za obavezu plaćanja PDV u skladu sa Zakonom unosi podatke o korekcijama PDV za prethodne poreske periode, i to:
 
 - 1) u polje: redni broj, unosi se podatak o rednom broju korekcije;
 - 2) u polje: godina, unosi se podatak o godini kojoj pripada poreski period za koji se vrši korekcija;
+- 2a) u polje: oznaka poreskog perioda, unosi se oznaka poreskog perioda, i to:
+  - (1) oznaka 1 – kalendarski mesec,
+  - (2) oznaka 2 – kalendarsko tromesečje;
 - 3) u polje: poreski period, unosi se podatak o konkretnom poreskom periodu – kalendarskom mesecu ili kalendarskom tromesečju za koji se vrši korekcija;
 - 4) u polje: oznaka polja, unosi se podatak o oznaci polja odgovarajućeg Obrasca PP PDV na koje se odnosi korekcija;
 - 5) u polje: iznos PDV po opštoj stopi, unosi se podatak o iznosu korekcije PDV po opštoj stopi;
 - 6) u polje: iznos PDV po posebnoj stopi, unosi se podatak o iznosu korekcije PDV po posebnoj stopi;
 - 7) u polje: ukupan iznos PDV, unosi se podatak o ukupnom iznosu korekcije PDV po opštoj i posebnoj stopi za konkretan poreski period;
 - 8) u polje: ukupno, unosi se podatak o ukupnom iznosu korekcije PDV.
+
+<a id="cl264b-st2"></a>Prethodnim poreskim periodima iz stava 1. ovog člana smatraju se poreski periodi koji prethode danu podnošenja evidencione prijave PDV, uključujući i poreski period u kojem je podneta evidenciona prijava PDV.
 
 ###### Član 264v
 
@@ -4073,9 +4131,13 @@ o porezu na dodatu vrednost
 
 ###### Član 265
 
-<a id="cl265-st1"></a>Obveznik iz člana 38a st. 1. i 2. Zakona podnosi Poreskoj upravi zahtev za brisanje iz evidencije obveznika PDV u kalendarskom mesecu u kojem je prestao da obavlja PDV aktivnost u elektronskom obliku preko portala Poreske uprave.
+<a id="cl265-st1"></a>Obveznik PDV iz člana 38a st. 1. i 7. Zakona podnosi poreskom organu zahtev za brisanje iz evidencije obveznika PDV u roku od pet dana od dana prestanka obavljanja PDV aktivnosti, koji obavezno sadrži podatak o datumu prestanka obavljanja PDV aktivnosti.
 
-<a id="cl265-st2"></a>Zahtev iz stava 1. ovog člana podnosi se na Obrascu ZBPDV – Zahtev za brisanje iz evidencije obveznika PDV, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.
+<a id="cl265-st2"></a>Zahtev iz stava 1. ovog člana podnosi se u elektronskom obliku preko portala Poreske uprave, na Obrascu ZBPDV – Zahtev za brisanje iz evidencije obveznika PDV, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.
+
+<a id="cl265-st3"></a>U slučaju kada obveznik PDV prestaje da postoji usled statusne promene u skladu sa zakonom kojim se uređuju privredna društva, pravni sledbenik tog obveznika PDV dostavlja obaveštenje poreskom organu o sprovedenoj statusnoj promeni u roku od pet dana od dana sprovedene statusne promene, koje obavezno sadrži podatak o datumu sprovođenja statusne promene.
+
+<a id="cl265-st4"></a>Obaveštenje iz stava 3. ovog člana dostavlja se u elektronskom obliku preko portala Poreske uprave.
 
 ###### Član 266
 
@@ -4306,7 +4368,7 @@ o porezu na dodatu vrednost
 
 <a id="cl276-st7"></a>Izjava kupca stana da kupuje prvi stan iz stava 5. tačka 7) ovog člana daje se na Obrascu IKPS PDV – Izjava kupca stana da kupuje prvi stan, koji je odštampan uz ovaj pravilnik i čini njegov sastavni deo.
 
-<a id="cl276-st8"></a>Nadležni poreski organ iz stava 3. ovog člana, po sprovedenom postupku kontrole ispunjenosti uslova za ostvarivanje prava na refundaciju PDV, rešenjem odlučuje o zahtevu u roku od 30 dana od dana podnošenja zahteva, a u roku od 15 dana od dana dostavljanja rešenja vrši se refundacija PDV.
+<a id="cl276-st8"></a>Nadležni poreski organ iz stava 3. ovog člana, po sprovedenom postupku kontrole ispunjenosti uslova za ostvarivanje prava na refundaciju PDV, rešenjem odlučuje o zahtevu u roku od 30 dana od dana podnošenja zahteva, a u roku od 15 dana od dana donošenja rešenja vrši se refundacija PDV.
 
 <a id="cl276-st9"></a>Na sve što nije posebno propisano za refundaciju PDV shodno se primenjuju pravila propisana za refakciju PDV.
 
@@ -4478,61 +4540,75 @@ o porezu na dodatu vrednost
 
 <a id="izm-71-2026-cl19-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ, a primenjivaće se počev za poreski period januar 2027. godine, odnosno januar–mart 2027. godine, osim čl. 2, 3. i 4. ovog pravilnika koji će se primenjivati od 1. septembra 2026. godine i člana 18. ovog pravilnika koji će se primenjivati od 1. januara 2027. godine.
 
-<a id="izm-71-2026-cl19-st2"></a>Prilozi
+## Odredbe koje nisu unete u prečišćen tekst: Pravilnik o izmenama i dopunama Pravilnika o porezu na dodatu vrednost ("Sl. glasnik RS", br. 123/2026)
 
-<a id="izm-71-2026-cl19-st3"></a>Pravilnikom o izmenama Pravilnika o porezu na dodatu vrednost ("Službeni glasnik RS", broj 96/2023) Obrazac EZPPPDV – Evidencija zahteva putnika za povraćaj PDV zamenjen je novim obrascem (vidi član 2. Pravilnika - 96/2023-133).
+###### Član 30
 
-<a id="izm-71-2026-cl19-st4"></a>Pravilnikom o izmenama i dopunama Pravilnika o porezu na dodatu vrednost ("Službeni glasnik RS", broj 71/2026) Obrazac PPPDV – Poreska prijava poreza na dodatu vrednost zamenjen je novim obrascem PP PDV – Poreska prijava poreza na dodatu vrednost, obrasci PPP PDV – Preliminarna poreska prijava poreza na dodatu vrednost, Obrazac Prilog 1 – Podaci o osnovici, odnosno naknadi i PDV iz sistema elektronskih faktura, dodati su novi obrasci Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte (koji čini deo preliminarne poreske prijave poreza na dodatu vrednost), Obrazac Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte (koji čini deo poreske prijave poreza na dodatu vrednost), Obrazac Prilog 3 – Obaveštenje o nabavci sekundarnih sirovina, usluga koje su neposredno povezane sa tim dobrima, poljoprivrednih i šumskih proizvoda i poljoprivrednih usluga za ____. godinu i Obrazac Prilog 4 – Korekcije PDV za prethodne poreske periode, a dosadašnji obrasci Obrazac REF 1 – Zahtev stranog obveznika za refakciju, Obrazac REF 2 – Zahtev humanitarne organizacije za refakciju, Obrazac REF 3 – Zahtev tradicionalne crkve, odnosno verske zajednice za refakciju, Obrazac REF 4 – Zahtev diplomatskog i konzularnog predstavništva, odnosno međunarodne organizacije za refakciju i Obrazac RFN – Zahtev kupca prvog stana za refundaciju PDV zamenjeni su novim obrascima REF 1 – Zahtev stranog obveznika za refakciju, Obrascem REF 2 – Zahtev humanitarne organizacije za refakciju, Obrascem REF 3 – Zahtev tradicionalne crkve, odnosno verske zajednice za refakciju, Obrascem REF 4 – Zahtev diplomatskog i konzularnog predstavništva, odnosno međunarodne organizacije za refakciju i Obrascem RFN – Zahtev kupca prvog stana za refundaciju PDV (vidi član 18. Pravilnika – 71/2026-273).
+<a id="izm-123-2026-cl30-st1"></a>Ako je za promet dobara ili usluga, koji se vrši od 1. januara 2027. godine, naplaćena, odnosno plaćena naknada ili deo naknade zaključno sa 31. decembrom 2026. godine, na taj promet primenjuju se propisi koji važe na dan 31. decembra 2026. godine.
 
-<a id="izm-71-2026-cl19-st5"></a>Obrazac ZOPPPDV - Zahtev za odobravanje poreskog punomoćstva za porez na dodatu vrednost
+###### Član 31
 
-<a id="izm-71-2026-cl19-st6"></a>Obrazac OOPPPDV - Obaveštenje o opozivu, odnosno otkazu poreskog punomoćstva za porez na dodatu vrednost
+<a id="izm-123-2026-cl31-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ, a primenjivaće se počev za poreski period januar 2027. godine, odnosno januar–mart 2027. godine, osim člana 1. st. 1. i 3. i člana 20. ovog pravilnika koji će se primenjivati od dana stupanja na snagu ovog pravilnika i člana 1. st. 2. i 4. i čl. 2, 3, 4, 5, 25, 26, 27, 29. i 30. ovog pravilnika koji će se primenjivati od 1. januara 2027. godine.
 
-<a id="izm-71-2026-cl19-st7"></a>Obrazac PII - Potvrda o izvršenom izvozu
+<a id="izm-123-2026-cl31-st2"></a>Prilozi
 
-<a id="izm-71-2026-cl19-st8"></a>Obrazac ZPPPDV - Zahtev putnika za povraćaj PDV
+<a id="izm-123-2026-cl31-st3"></a>Pravilnikom o izmenama Pravilnika o porezu na dodatu vrednost ("Službeni glasnik RS", broj 96/2023) Obrazac EZPPPDV – Evidencija zahteva putnika za povraćaj PDV zamenjen je novim obrascem (vidi član 2. Pravilnika - 96/2023-133).
 
-<a id="izm-71-2026-cl19-st9"></a>Obrazac SNPDV - Službeni nalog za nabavku dobara i usluga i uvoz dobara, bez PDV
+<a id="izm-123-2026-cl31-st4"></a>Pravilnikom o izmenama i dopunama Pravilnika o porezu na dodatu vrednost ("Službeni glasnik RS", broj 71/2026) Obrazac PPPDV – Poreska prijava poreza na dodatu vrednost zamenjen je novim obrascem PP PDV – Poreska prijava poreza na dodatu vrednost, obrasci PPP PDV – Preliminarna poreska prijava poreza na dodatu vrednost, Obrazac Prilog 1 – Podaci o osnovici, odnosno naknadi i PDV iz sistema elektronskih faktura, dodati su novi obrasci Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte (koji čini deo preliminarne poreske prijave poreza na dodatu vrednost), Obrazac Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte (koji čini deo poreske prijave poreza na dodatu vrednost), Obrazac Prilog 3 – Obaveštenje o nabavci sekundarnih sirovina, usluga koje su neposredno povezane sa tim dobrima, poljoprivrednih i šumskih proizvoda i poljoprivrednih usluga za ____. godinu i Obrazac Prilog 4 – Korekcije PDV za prethodne poreske periode, a dosadašnji obrasci Obrazac REF 1 – Zahtev stranog obveznika za refakciju, Obrazac REF 2 – Zahtev humanitarne organizacije za refakciju, Obrazac REF 3 – Zahtev tradicionalne crkve, odnosno verske zajednice za refakciju, Obrazac REF 4 – Zahtev diplomatskog i konzularnog predstavništva, odnosno međunarodne organizacije za refakciju i Obrazac RFN – Zahtev kupca prvog stana za refundaciju PDV zamenjeni su novim obrascima REF 1 – Zahtev stranog obveznika za refakciju, Obrascem REF 2 – Zahtev humanitarne organizacije za refakciju, Obrascem REF 3 – Zahtev tradicionalne crkve, odnosno verske zajednice za refakciju, Obrascem REF 4 – Zahtev diplomatskog i konzularnog predstavništva, odnosno međunarodne organizacije za refakciju i Obrascem RFN – Zahtev kupca prvog stana za refundaciju PDV (vidi član 18. Pravilnika – 71/2026-273).
 
-<a id="izm-71-2026-cl19-st10"></a>Obrazac LNPDV - Nalog za nabavku dobara i usluga i uvoz dobara, bez PDV, za lične potrebe nosioca prava
+<a id="izm-123-2026-cl31-st5"></a>Pravilnikom o izmenama i dopunama Pravilnika o porezu na dodatu vrednost ("Službeni glasnik RS", broj 123/2026) Obrazac ZOPPPDV – Zahtev za odobravanje poreskog punomoćstva za porez na dodatu vrednost i Obrazac OOPPPDV – Obaveštenje o opozivu, odnosno otkazu poreskog punomoćstva za porez na dodatu vrednost, Obrazac Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte, koji čini preliminarnu poresku prijavu, Obrazac Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte, koji predstavlja sastavni deo poreske prijave, i Obrazac Prilog 4 – Korekcije PDV za prethodne poreske periode, zamenjeni su novim Obrascima ZOPPPDV – Zahtev za odobravanje poreskog punomoćstva za porez na dodatu vrednost i Obrascem OOPPPDV – Obaveštenje o opozivu, odnosno otkazu poreskog punomoćstva za porez na dodatu vrednost, Obrascem Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte, koji čini preliminarnu poresku prijavu, Obrascem Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte, koji predstavlja sastavni deo poreske prijave, i Obrascem Prilog 4 – Korekcije PDV za prethodne poreske periode. Obrazac OIEPPDV – Obaveštenje o izmeni podataka u evidencionoj prijavi poreza na dodatu vrednost je dodat (vidi čl. 27-29. Pravilnika –123/2026-15)
 
-<a id="izm-71-2026-cl19-st11"></a>Obrazac EPPDV - Prijava za evidentiranje obveznika poreza na dodatu vrednost
+<a id="izm-123-2026-cl31-st6"></a>Obrazac ZOPPPDV - Zahtev za odobravanje poreskog punomoćstva za porez na dodatu vrednost
 
-<a id="izm-71-2026-cl19-st12"></a>Obrazac PEPDV - Potvrda o izvršenom evidentiranju PDV
+<a id="izm-123-2026-cl31-st7"></a>Obrazac OOPPPDV - Obaveštenje o opozivu, odnosno otkazu poreskog punomoćstva za porez na dodatu vrednost
 
-<a id="izm-71-2026-cl19-st13"></a>Obrazac EZPPPDV - Evidencija zahteva putnika za povraćaj PDV
+<a id="izm-123-2026-cl31-st8"></a>Obrazac PII - Potvrda o izvršenom izvozu
 
-<a id="izm-71-2026-cl19-st14"></a>Obrazac POPVD - Pregled obračuna PDV za poreskli period od _____ do ____ 20__. godine
+<a id="izm-123-2026-cl31-st9"></a>Obrazac ZPPPDV - Zahtev putnika za povraćaj PDV
 
-<a id="izm-71-2026-cl19-st15"></a>Obrazac PP PDV - Poreska prijava poreza na dodatu vrednost
+<a id="izm-123-2026-cl31-st10"></a>Obrazac SNPDV - Službeni nalog za nabavku dobara i usluga i uvoz dobara, bez PDV
 
-<a id="izm-71-2026-cl19-st16"></a>Obrazac ZBPDV - Zahtev za brisanje iz evidencije obveznika PDV
+<a id="izm-123-2026-cl31-st11"></a>Obrazac LNPDV - Nalog za nabavku dobara i usluga i uvoz dobara, bez PDV, za lične potrebe nosioca prava
 
-<a id="izm-71-2026-cl19-st17"></a>Obrazac PBPDV - Potvrda o brisanju iz evidencije obveznika PDV
+<a id="izm-123-2026-cl31-st12"></a>Obrazac EPPDV - Prijava za evidentiranje obveznika poreza na dodatu vrednost
 
-<a id="izm-71-2026-cl19-st18"></a>Obrazac REF 1 - Zahtev stranog obveznika za refakciju
+<a id="izm-123-2026-cl31-st13"></a>Obrazac PEPDV - Potvrda o izvršenom evidentiranju PDV
 
-<a id="izm-71-2026-cl19-st19"></a>Obrazac REF 2 - Zahtev humanitarne organizacije za refakciju
+<a id="izm-123-2026-cl31-st14"></a>Obrazac EZPPPDV - Evidencija zahteva putnika za povraćaj PDV
 
-<a id="izm-71-2026-cl19-st20"></a>Obrazac REF 3 - Zahtev tradicionalne crkve, odnosno verske zajednice za refakciju
+<a id="izm-123-2026-cl31-st15"></a>Obrazac POPVD - Pregled obračuna PDV za poreskli period od _____ do ____ 20__. godine
 
-<a id="izm-71-2026-cl19-st21"></a>Obrazac REF 4 - Zahtev diplomatskog i konzularnog predstavništva, odnosno međunarodne organizacije za refakciju
+<a id="izm-123-2026-cl31-st16"></a>Obrazac PP PDV - Poreska prijava poreza na dodatu vrednost
 
-<a id="izm-71-2026-cl19-st22"></a>Obrazac RFN - Zahtev kupca prvog stana za refundaciju PDV
+<a id="izm-123-2026-cl31-st17"></a>Obrazac ZBPDV - Zahtev za brisanje iz evidencije obveznika PDV
 
-<a id="izm-71-2026-cl19-st23"></a>Obrazac IKPS - PDV - Izjava kupca stana da kupuje prvi stan
+<a id="izm-123-2026-cl31-st18"></a>Obrazac PBPDV - Potvrda o brisanju iz evidencije obveznika PDV
 
-<a id="izm-71-2026-cl19-st24"></a>Obrazac PPP PDV – Preliminarna poreska prijava poreza na dodatu vrednost
+<a id="izm-123-2026-cl31-st19"></a>Obrazac REF 1 - Zahtev stranog obveznika za refakciju
 
-<a id="izm-71-2026-cl19-st25"></a>Obrazac Prilog 1 – Podaci o osnovici, odnosno naknadi i PDV iz sistema elektronskih faktura
+<a id="izm-123-2026-cl31-st20"></a>Obrazac REF 2 - Zahtev humanitarne organizacije za refakciju
 
-<a id="izm-71-2026-cl19-st26"></a>Obrazac Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte (koji čini deo preliminarne poreske prijave poreza na dodatu vrednost)
+<a id="izm-123-2026-cl31-st21"></a>Obrazac REF 3 - Zahtev tradicionalne crkve, odnosno verske zajednice za refakciju
 
-<a id="izm-71-2026-cl19-st27"></a>Obrazac Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte (koji čini deo poreske prijave poreza na dodatu vrednost)
+<a id="izm-123-2026-cl31-st22"></a>Obrazac REF 4 - Zahtev diplomatskog i konzularnog predstavništva, odnosno međunarodne organizacije za refakciju
 
-<a id="izm-71-2026-cl19-st28"></a>Obrazac Prilog 3 – Obaveštenje o nabavci sekundarnih sirovina, usluga koje su neposredno povezane sa tim dobrima, poljoprivrednih i šumskih proizvoda i poljoprivrednih usluga za ____. godinu
+<a id="izm-123-2026-cl31-st23"></a>Obrazac RFN - Zahtev kupca prvog stana za refundaciju PDV
 
-<a id="izm-71-2026-cl19-st29"></a>Obrazac Prilog 4 – Korekcije PDV za prethodne poreske periode
+<a id="izm-123-2026-cl31-st24"></a>Obrazac IKPS - PDV - Izjava kupca stana da kupuje prvi stan
+
+<a id="izm-123-2026-cl31-st25"></a>Obrazac PPP PDV – Preliminarna poreska prijava poreza na dodatu vrednost
+
+<a id="izm-123-2026-cl31-st26"></a>Obrazac Prilog 1 – Podaci o osnovici, odnosno naknadi i PDV iz sistema elektronskih faktura
+
+<a id="izm-123-2026-cl31-st27"></a>Obrazac Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte (koji čini deo preliminarne poreske prijave poreza na dodatu vrednost)
+
+<a id="izm-123-2026-cl31-st28"></a>Obrazac Prilog 2 – Promet opreme i objekata za vršenje delatnosti i ulaganja u objekte (koji čini deo poreske prijave poreza na dodatu vrednost)
+
+<a id="izm-123-2026-cl31-st29"></a>Obrazac Prilog 3 – Obaveštenje o nabavci sekundarnih sirovina, usluga koje su neposredno povezane sa tim dobrima, poljoprivrednih i šumskih proizvoda i poljoprivrednih usluga za ____. godinu
+
+<a id="izm-123-2026-cl31-st30"></a>Obrazac Prilog 4 – Korekcije PDV za prethodne poreske periode
+
+<a id="izm-123-2026-cl31-st31"></a>Obrazac OIEPPDV – Obaveštenje o izmeni podataka u evidencionoj prijavi poreza na dodatu vrednost
 
 ## Potpis i prilozi (posle člana 282)
 
