@@ -234,18 +234,29 @@ function vazenje(a, datum) {
   if (pocetak && datum < pocetak)
     return { status: "akt_nije_bio_na_snazi", tekst: `${a.naziv} (${prvi.broj}) ${prvi.stupanje_na_snagu ? "stupio je na snagu" : "objavljen je"} ${datumSr(pocetak)}, posle izabranog datuma.` };
   const vaziOd = poslednji?.broj === a.verzija ? poslednji.stupanje_na_snagu : null;
+  const ist = (a.istorija ?? []).find((v) => (!v.vazi_od || v.vazi_od <= datum) && v.vazi_do && datum < v.vazi_do);
+  if (ist && ist.vazi_od)
+    return ist.preuzeta
+      ? { status: "ranija_verzija", tekst: `Prikazan je raniji tekst (zaključno sa ${ist.verzija}), koji ${datum === danas() ? "važi" : "je važio"} do izmene na snazi od ${datumSr(ist.vazi_do)}. Izmenjeni stavovi su označeni; članovi koji su kasnije izostavljeni nisu prikazani.` }
+      : { status: "tekst_za_datum_nije_u_korpusu", tekst: `Tekst koji je važio tog dana (zaključno sa ${ist.verzija}) nije u bazi; prikazan je kasniji tekst.` };
   const odlozena = gl.some((g) => g.primena_napomena) ? " Neke odredbe imaju odloženu primenu (vidi „Istorija objavljivanja“)." : "";
   if (vaziOd && datum >= vaziOd) {
     const posle = datum > a.preuzeto ? ` Izabrani datum je posle preuzimanja teksta (${datumSr(a.preuzeto)}); kasnije izmene nisu u bazi.` : "";
     return { status: "na_snazi", tekst: `Prikazani tekst (zaključno sa ${a.verzija}) važi najkasnije od ${datumSr(vaziOd)}.${posle}${odlozena}` };
   }
   if (vaziOd && datum < vaziOd)
-    return { status: "tekst_za_datum_nije_u_korpusu", tekst: `Akt je tada bio na snazi, ali prikazani tekst važi tek od ${datumSr(vaziOd)}. Ranije verzije još nisu u bazi, pa je tekst na izabrani dan mogao biti drugačiji.` };
+    return { status: "tekst_za_datum_nije_u_korpusu", tekst: `Akt je tada bio na snazi, ali prikazani tekst važi tek od ${datumSr(vaziOd)}. Raniji tekst nije u bazi, pa je tekst na izabrani dan mogao biti drugačiji.` };
   return { status: "nepoznato", tekst: `Datum stupanja na snagu poslednje izmene (${a.verzija}) nije u bazi, pa se ne može utvrditi da li prikazani tekst važi ${datumSr(datum)}.` };
 }
 
 function verzijaNaDan(lista, datum) {
   return lista.find((v) => (v.vazi_od ?? "0000") <= datum && (!v.vazi_do || datum < v.vazi_do)) ?? null;
+}
+
+/** Odredba nije postojala: datum je pre dana kada je tačno poznato da je nastala. */
+function nijePostojala(lista, datum) {
+  const prva = lista.reduce((x, y) => ((x.vazi_od ?? "") <= (y.vazi_od ?? "") ? x : y));
+  return !!prva.vazi_od && !!prva.vazi_od_tacno && datum < prva.vazi_od;
 }
 
 function pokreniDatum() {
@@ -272,8 +283,13 @@ function pokreniDatum() {
       if (!el) continue;
       if (!original.has(id)) original.set(id, el.textContent);
       const ver = verzijaNaDan(lista, datum);
-      el.textContent = ver ? ver.tekst : original.get(id);
-      el.closest(".stav").classList.toggle("izmenjen", !!ver && ver.tekst !== original.get(id));
+      // važeća verzija je ona bez vazi_do; raniji tekst stava sadrži i tačke, pa se spisak tačaka krije
+      const ranija = !!ver?.vazi_do, nema = !ver && nijePostojala(lista, datum);
+      el.textContent = ranija ? ver.tekst : nema ? "(Ova odredba na izabrani dan nije postojala.)" : original.get(id);
+      el.style.whiteSpace = ranija ? "pre-line" : "";
+      const tacke = el.parentElement.querySelector("ol.tacke");
+      if (tacke) tacke.hidden = ranija || nema;
+      el.closest(".stav").classList.toggle("izmenjen", ranija || nema);
     }
   };
   const izUrl = new URLSearchParams(location.search).get("datum") ?? "";

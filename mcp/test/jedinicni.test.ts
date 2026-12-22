@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { citajR2Indeks } from "../src/vektori";
 import { aktiSinonima, ftsUpit, normalizuj, sinonimiUpita } from "../src/normalizacija";
-import { datumiPrimene, NAPOMENA, odlozenaNaDatum, opsegPrefiksa, razlikaPoRecima } from "../src/upiti";
+import { datumiPrimene, NAPOMENA, odlozenaNaDatum, opsegPrefiksa, razlikaPoRecima, verzijaNaDan } from "../src/upiti";
 import { sazmi } from "../src/sazmi";
 import { izvuciIzvode } from "../src/izvodi";
 import { jePreopterecenje, jeProlaznaGreska, sPonavljanjem } from "../src/d1";
@@ -72,6 +72,23 @@ describe("sažet MCP odgovor", () => {
     expect(sazmi({ rezultati: [{ citat: c, skor: 1, tekst: null }], napomena: NAPOMENA })).toEqual({
       rezultati: [{ citat: { id: "a/cl-1", akt: "a", oznaka: "A, član 1.", glasnik: "br. 1/2020", eli: "/eli", url: "https://p" }, tekst: null }],
     });
+  });
+});
+
+describe("verzija odredbe na dan", () => {
+  const stara = { vazi_od: "2026-08-01", vazi_od_tacno: 0, vazi_do: "2026-12-26" };
+  const nova = { vazi_od: "2026-12-26", vazi_od_tacno: 1, vazi_do: null };
+  it("interval je poluotvoren: na dan primene važi novi tekst", () => {
+    expect(verzijaNaDan([nova, stara], "2026-12-25").verzija).toBe(stara);
+    expect(verzijaNaDan([nova, stara], "2026-12-26").verzija).toBe(nova);
+  });
+  it("pre prve poznate verzije tekst je nepoznat, osim kad je odredba tada tek dodata", () => {
+    expect(verzijaNaDan([nova, stara], "2026-07-01")).toEqual({ verzija: null, poznato: false });
+    expect(verzijaNaDan([nova], "2026-12-25")).toEqual({ verzija: null, poznato: true });
+  });
+  it("između dve poznate verzije može biti nepoznata međuverzija", () => {
+    const posle = { ...nova, vazi_od: "2027-01-10", vazi_od_tacno: 0 };
+    expect(verzijaNaDan([posle, stara], "2027-01-01")).toEqual({ verzija: null, poznato: false });
   });
 });
 

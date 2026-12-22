@@ -38,6 +38,8 @@ SAJT = Path(__file__).resolve().parent
 ROOT = SAJT.parent
 MCP = ROOT / "mcp"
 DIST = SAJT / "dist"
+sys.path.insert(0, str(ROOT / "alati"))
+import istorija  # noqa: E402
 GITHUB = "https://github.com/srmarjan-mdcs/SerbianLaw-public"
 MCP_ADRESA = os.environ.get("MCP_ADRESA") or "https://serbianlaw-mcp.lawgika.workers.dev/mcp"
 
@@ -591,11 +593,17 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
         f"{' · na snazi od ' + e(datum_sr(g['stupanje_na_snagu'])) if g['stupanje_na_snagu'] else ''}"
         f"{'<br><span class=\"sivo mali\">Odložena primena: ' + e(g['primena_napomena']) + '</span>' if g['primena_napomena'] else ''}</li>"
         for g in gl)
+    ist = istorija.ucitaj(ROOT / a["putanja"])
     podaci = {
         "akt": akt_id, "naziv": a["naziv"], "verzija": a["verzija"], "preuzeto": a["preuzeto"],
         "glasnici": [{k2: g[k2] for k2 in ("broj", "datum_objave", "stupanje_na_snagu", "primena_napomena")} for g in gl],
-        "verzije": {i: [{x: v[x] for x in ("verzija", "vazi_od", "vazi_do", "tekst")} for v in vs]
-                    for i, vs in k.verzije.items() if i.startswith(akt_id + "/") and len(vs) > 1},
+        # verzije akta od početka praćenja glasnika (preuzeta = false: tekst te verzije nemamo)
+        "istorija": [{"verzija": v["verzija"], "vazi_od": v["vazi_od"], "vazi_do": v["vazi_do"],
+                      "preuzeta": v.get("preuzeta", True)} for v in ist["verzije"]] if ist else [],
+        # stavovi sa ranijim tekstom ili dodati od početka praćenja (tačan dan nastanka)
+        "verzije": {i: [{x: v[x] for x in ("verzija", "vazi_od", "vazi_od_tacno", "vazi_do", "tekst")} for v in vs]
+                    for i, vs in k.verzije.items() if i.startswith(akt_id + "/") and k.odredbe[i]["nivo"] == "stav"
+                    and (len(vs) > 1 or vs[0]["vazi_od_tacno"])},
     }
     eli = f'<span class="eli" title="European Legislation Identifier">ELI <code>{e(a["eli"])}</code></span>' if a["eli"] else ""
     pis = f'<a href="{e(a["pis_url"] or a["izvor_url"])}" rel="noopener">Akt u PIS-u</a>'

@@ -14,7 +14,9 @@ Proverava:
   7. Podzakonski akti (`propisi/podzakonski/`): spisak `registar/podzakonski-uvoz.json` i
      direktorijumi se slažu; `polozaj` je konstruktor `Polozaj` iz Lean-a (ili null); svaki akt iz
      `osnov_donosenja` postoji u korpusu i hijerarhijski je viši (*lex superior*, `Polozaj.visiOd`);
-     članovi osnova koji ne postoje u važećem tekstu zakona su upozorenje (moguće zastarelo pozivanje).
+     članovi osnova koji ne postoje u važećem tekstu zakona su upozorenje (moguće zastarelo pozivanje);
+  8. `istorija.json` (raniji tekst izmenjenih članova): verzije se nastavljaju jedna na drugu, a
+     poslednja je ona iz `clanovi.json`.
 """
 from __future__ import annotations
 
@@ -27,6 +29,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "alati"))  # radi i kao `import alati.proveri_korpus` iz korena repoa
+import istorija  # noqa: E402
 from uvoz_podzakonskih import POLOZAJI, polozaj_zakona, visi_od  # noqa: E402
 
 ANCHOR_RE = re.compile(r'<a\s+id="([^"]+)"')
@@ -149,6 +152,9 @@ def main() -> int:
         dup_ids = [k for k, v in Counter(ids).items() if v > 1]
         if dup_ids:
             errors.append(f"{rel}/clanovi.json: duplirani ID-jevi ({len(dup_ids)}): {dup_ids[:5]}")
+
+        if ist := istorija.ucitaj(d):
+            errors += [f"{rel}/istorija.json: {x}" for x in istorija.proveri(ist, cl)]
 
         md_text = (d / "tekst.md").read_text(encoding="utf-8")
         anchors = ANCHOR_RE.findall(md_text)

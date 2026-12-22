@@ -3,6 +3,7 @@
 
 Ulaz (samo fajlovi iz repozitorijuma):
   propisi/**/meta.json, propisi/**/clanovi.json   kanonski korpus
+  propisi/**/istorija.json                        raniji tekst izmenjenih članova (alati/prati_glasnik.py)
   registar/pis/popis.jsonl                        PIS veze (GUID → URL)
   kolizije/kandidati.json                         heuristički kandidati, izborni pilot (korak 1)
   kolizije/kandidati-korpus.json                  heuristički kandidati, ceo korpus (korak 1)
@@ -37,6 +38,7 @@ sys.path.insert(0, str(MCP / "skripte"))
 sys.path.insert(0, str(ROOT / "alati"))
 
 from normalizacija import normalizuj, u_latinicu  # noqa: E402
+import istorija  # noqa: E402
 from otisak import otisak_stavova  # noqa: E402
 try:  # posle PR #9 parser je alati/ingest.py
     from ingest import anchor_id as sidro  # noqa: E402
@@ -127,8 +129,9 @@ CREATE TABLE odredbe (
 CREATE INDEX odredbe_clan ON odredbe(clan_id);
 CREATE INDEX odredbe_akt ON odredbe(akt_id, rb);
 
--- Verzije teksta odredbe. Pilot ima samo prečišćeni tekst zaključno sa
--- poslednjim glasnikom; vazi_od_tacno = 0 znači „najkasnije od“.
+-- Verzije teksta odredbe: važeći tekst i, za akte menjane od početka praćenja glasnika, raniji tekst
+-- (i odredaba kojih više nema u aktu). vazi_od_tacno = 0 znači „najkasnije od“; vazi_do je prvi dan
+-- kada tekst više ne važi.
 CREATE TABLE verzije (
   odredba_id TEXT NOT NULL,
   verzija TEXT NOT NULL,
@@ -584,8 +587,20 @@ def main() -> int:
         verzija = meta["verzija"]["zakljucno_sa"]
         vazi_od = poslednji["stupanje_na_snagu"] if poslednji["broj"] == verzija else None
 
+        # --- raniji tekst izmenjenih članova
+        ist = istorija.ucitaj(meta_path.parent)
+        vazece: dict[str, dict] = {}
+        if ist:
+            ranije, vazece = istorija.verzije_odredaba(ist, clanovi)
+            for oid, redovi in ranije.items():
+                for r in redovi:
+                    verzije.append({"odredba_id": oid, "verzija": r["verzija"], "vazi_od": r["vazi_od"],
+                                    "vazi_od_tacno": r["tacno"], "vazi_do": r["vazi_do"],
+                                    "tekst_hash": norm_hash(r["tekst"]), "tekst": r["tekst"]})
+
         # --- odredbe
         for c in clanovi["clanovi"]:
+            od_clana = vazece.get(c["id"], {"vazi_od": vazi_od, "tacno": 0})
             sam_gl = c["samostalni_clan"]["sluzbeni_glasnik"][0] if "samostalni_clan" in c else None
             naslov = c.get("naslov") or (c["samostalni_clan"]["naslov"] if sam_gl else None)
             clan_tekst = "\n".join(tekst_stava(st) for st in c["stavovi"])
@@ -604,8 +619,8 @@ def main() -> int:
                 tekst_po_id[st["id"]] = tekst
                 fts_naslov = f"{naslov or ''} samostalni clan {sam_gl}" if sam_gl else (naslov or "")
                 fts.append((rb, normalizuj(tekst), normalizuj(fts_naslov)))
-                verzije.append({"odredba_id": st["id"], "verzija": verzija, "vazi_od": vazi_od,
-                                "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(tekst), "tekst": None})
+                verzije.append({"odredba_id": st["id"], "verzija": verzija, "vazi_od": od_clana["vazi_od"],
+                                "vazi_od_tacno": od_clana["tacno"], "vazi_do": None, "tekst_hash": norm_hash(tekst), "tekst": None})
                 pojmovi.extend(izvuci_pojmove(st, c))
                 sirove_upuc.append((st["id"], akt_id, st["tekst"]))
                 naziv_akta = meta["naziv"]
@@ -620,8 +635,8 @@ def main() -> int:
                                     "clan": c["broj"], "stav": si, "tacka": ti, "samostalni_glasnik": sam_gl,
                                     "naslov": naslov, "glava": c.get("glava"), "tekst": t["tekst"], "sidro": sidro(c, si), "vektor_id": None})
                     tekst_po_id[t["id"]] = t["tekst"]
-                    verzije.append({"odredba_id": t["id"], "verzija": verzija, "vazi_od": vazi_od,
-                                    "vazi_od_tacno": 0, "vazi_do": None, "tekst_hash": norm_hash(t["tekst"]),
+                    verzije.append({"odredba_id": t["id"], "verzija": verzija, "vazi_od": od_clana["vazi_od"],
+                                    "vazi_od_tacno": od_clana["tacno"], "vazi_do": None, "tekst_hash": norm_hash(t["tekst"]),
                                     "tekst": None})
                     sirove_upuc.append((t["id"], akt_id, t["tekst"]))
 

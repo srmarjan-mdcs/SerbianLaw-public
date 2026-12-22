@@ -348,7 +348,7 @@ async function vazenjeAkta(db: D1Database, aktId: string, datum: string): Promis
       ...osnova,
       status: "tekst_za_datum_nije_u_korpusu",
       tekst_iz_korpusa_vazi: null,
-      obrazlozenje: `Akt je bio na snazi, ali tekst u korpusu važi tek od ${vaziOd}. Ranije verzije još nisu u korpusu, pa tekst na traženi dan može biti drugačiji.`,
+      obrazlozenje: `Akt je bio na snazi, ali tekst u korpusu važi tek od ${vaziOd}. Raniji tekst nije u korpusu za sve odredbe, pa tekst na traženi dan može biti drugačiji.`,
     };
   }
   return {
@@ -393,6 +393,95 @@ export function odlozenaNaDatum(odlozena: Vazenje["odlozena_primena"], datum: st
 async function vazenjeUkratko(db: D1Database, aktId: string, datum: string) {
   const v = await vazenjeAkta(db, aktId, datum);
   return { status: v.status, tekst_vazi_od: v.tekst_vazi_od, obrazlozenje: v.obrazlozenje };
+}
+
+// --------------------------------------------------------------------------- tekst na dan
+
+interface VerzijaRed {
+  odredba_id: string;
+  verzija: string;
+  vazi_od: string | null;
+  vazi_od_tacno: number;
+  vazi_do: string | null;
+  tekst_hash: string;
+  /** NULL: isti kao važeći tekst odredbe. */
+  tekst: string | null;
+}
+
+/** Sve verzije datih odredbi i njihovih delova (član → stavovi i tačke, i oni kojih više nema u aktu). */
+async function verzijeOdredaba(db: D1Database, ids: string[]): Promise<Map<string, VerzijaRed[]>> {
+  const redovi = (await db.prepare(
+    "SELECT v.odredba_id, v.verzija, v.vazi_od, v.vazi_od_tacno, v.vazi_do, v.tekst_hash, v.tekst FROM json_each(?1) j " +
+    // CROSS JOIN zadržava redosled: bez njega SQLite čita celu tabelu verzije umesto dva opsega indeksa
+    "CROSS JOIN verzije v ON v.odredba_id = j.value OR (v.odredba_id >= j.value || '/' AND v.odredba_id < j.value || '0') " +
+    "ORDER BY v.odredba_id, v.vazi_od DESC",
+  ).bind(JSON.stringify(ids)).all<VerzijaRed>()).results;
+  const out = new Map<string, VerzijaRed[]>();
+  for (const v of redovi) {
+    const l = out.get(v.odredba_id) ?? [];
+    if (!l.some((x) => x.verzija === v.verzija)) l.push(v);
+    out.set(v.odredba_id, l);
+  }
+  return out;
+}
+
+/** Verzija koja važi na dan (interval [vazi_od, vazi_do)); `poznato` = false kad je tekst na taj dan nepoznat. */
+export function verzijaNaDan<T extends { vazi_od: string | null; vazi_od_tacno: number; vazi_do: string | null }>(
+  lista: T[], datum: string,
+): { verzija: T | null; poznato: boolean } {
+  const v = lista.find((x) => (x.vazi_od === null || x.vazi_od <= datum) && (x.vazi_do === null || datum < x.vazi_do));
+  if (v) return { verzija: v, poznato: v.vazi_od !== null };
+  // pre prve poznate verzije: odredba nije postojala samo ako je tačno poznato kada je nastala
+  const prva = lista.reduce((a, b) => ((a.vazi_od ?? "") <= (b.vazi_od ?? "") ? a : b));
+  return { verzija: null, poznato: !!prva.vazi_od && datum < prva.vazi_od && prva.vazi_od_tacno === 1 };
+}
+
+function bezTeksta({ odredba_id: _o, tekst: _t, ...ostatak }: VerzijaRed) {
+  return ostatak;
+}
+
+interface NaDan {
+  /** Da li je tekst na traženi dan poznat iz verzija u korpusu. */
+  poznato: boolean;
+  tekst: string | null;
+  stavovi: { id: string; stav: number | null; tekst: string }[];
+  /** Verzija (glasnik) po kojoj je tekst naveden, ako je ranija od važeće. */
+  ranija: VerzijaRed | null;
+}
+
+const brojStava = (id: string) => Number(id.match(/\/st-(\d+)$/)?.[1] ?? 0);
+
+/** Tekst odredbe na dan, samo za odredbe koje imaju raniju verziju; inače null (važi pravilo po aktu). */
+function odredbaNaDan(o: OdredbaRed, sve: Map<string, VerzijaRed[]>, vazeci: Map<string, string>, datum: string): NaDan | null {
+  const delovi = o.nivo === "clan"
+    ? [...sve.keys()].filter((id) => id.startsWith(o.id + "/") && /\/st-\d+$/.test(id)).sort((a, b) => brojStava(a) - brojStava(b))
+    : [o.id];
+  const liste = delovi.map((id) => sve.get(id) ?? []);
+  if (!liste.some((l) => l.some((v) => v.tekst !== null || v.vazi_od_tacno === 1))) return null;
+  const izbor = delovi.map((id, i) => ({ id, ...verzijaNaDan(liste[i], datum) }));
+  const poznato = izbor.every((x) => x.poznato);
+  const vaze = izbor.filter((x) => x.verzija);
+  const stavovi = vaze.map((x) => ({ id: x.id, stav: brojStava(x.id) || null, tekst: x.verzija!.tekst ?? vazeci.get(x.id) ?? "" }));
+  return {
+    poznato,
+    tekst: poznato && stavovi.length ? stavovi.map((s) => s.tekst).join("\n") : null,
+    stavovi: poznato ? stavovi : [],
+    ranija: vaze.find((x) => x.verzija!.tekst !== null)?.verzija ?? null,
+  };
+}
+
+function obrazlozenjeNaDan(n: NaDan, datum: string): { status: Vazenje["status"]; tekst_iz_korpusa_vazi: boolean | null; obrazlozenje: string } {
+  if (!n.poznato)
+    return { status: "tekst_za_datum_nije_u_korpusu", tekst_iz_korpusa_vazi: null,
+      obrazlozenje: `Ova odredba je menjana, a njen tekst na dan ${datum} nije u korpusu.` };
+  if (n.tekst === null)
+    return { status: "akt_nije_bio_na_snazi", tekst_iz_korpusa_vazi: false,
+      obrazlozenje: `Ova odredba nije postojala u aktu na dan ${datum}.` };
+  if (n.ranija)
+    return { status: "na_snazi", tekst_iz_korpusa_vazi: true,
+      obrazlozenje: `Na dan ${datum} važio je raniji tekst ove odredbe (zaključno sa ${n.ranija.verzija}), koji prestaje da važi ${n.ranija.vazi_do}; naveden je taj tekst.` };
+  return { status: "na_snazi", tekst_iz_korpusa_vazi: true,
+    obrazlozenje: `Tekst ove odredbe u korpusu važio je i na dan ${datum}.` };
 }
 
 // --------------------------------------------------------------------------- alati
@@ -665,18 +754,25 @@ export async function procitajOdredbu(env: KorpusEnv, adresa: AdresaOdredbe & { 
   const datum = proveriDatum(adresa.datum);
   const id = await odrediId(db, adresa);
   const o = await odredba(db, id);
-  const vazenje = await vazenjeAkta(db, o.akt_id, datum);
-  let delovi: unknown[] = [];
+  let vazenje = await vazenjeAkta(db, o.akt_id, datum);
+  let delovi: { id: string; stav: number | null; tekst: string }[] = [];
   if (o.nivo === "clan") {
     const stavovi = (await db.prepare("SELECT * FROM odredbe WHERE clan_id = ? AND nivo = 'stav' ORDER BY rb").bind(o.id).all<OdredbaRed>()).results;
     delovi = stavovi.map((s) => ({ id: s.id, stav: s.stav, tekst: s.tekst }));
   }
-  const verzija = await db.prepare("SELECT verzija, vazi_od, vazi_od_tacno, vazi_do, tekst_hash FROM verzije WHERE odredba_id = ? ORDER BY vazi_od DESC").bind(o.id).first();
+  const verzije = await verzijeOdredaba(db, [o.id]);
+  const naDan = odredbaNaDan(o, verzije, new Map([[o.id, o.tekst], ...delovi.map((d): [string, string] => [d.id, d.tekst])]), datum);
+  if (naDan && vazenje.status !== "akt_nije_bio_na_snazi") {
+    vazenje = { ...vazenje, ...obrazlozenjeNaDan(naDan, datum) };
+    if (naDan.poznato && delovi.length) delovi = naDan.stavovi;
+  }
+  const lista = verzije.get(o.id) ?? [];
+  const verzija = lista.length ? bezTeksta(verzijaNaDan(lista, datum).verzija ?? lista[0]) : null;
   return {
     citat: await citat(db, o),
     naslov_clana: o.naslov,
     glava: o.glava,
-    tekst: vazenje.status === "akt_nije_bio_na_snazi" ? null : o.tekst,
+    tekst: vazenje.status === "akt_nije_bio_na_snazi" ? null : naDan?.poznato ? naDan.tekst : o.tekst,
     stavovi: delovi.length ? delovi : undefined,
     verzija,
     vazenje,
@@ -692,12 +788,9 @@ export async function procitajOdredbe(env: KorpusEnv, ulaz: { ids: string[]; dat
   if (!jedinstveni.length) throw new GreskaUpita("neispravan_unos", "Lista `ids` je prazna.");
   const idsJson = JSON.stringify(jedinstveni);
 
-  const [odredbeRedovi, verzijeRedovi] = await Promise.all([
+  const [odredbeRedovi, verzije] = await Promise.all([
     db.prepare("SELECT * FROM odredbe WHERE id IN (SELECT value FROM json_each(?1))").bind(idsJson).all<OdredbaRed>(),
-    db.prepare(
-      "SELECT odredba_id, verzija, vazi_od, vazi_od_tacno, vazi_do, tekst_hash FROM verzije " +
-      "WHERE odredba_id IN (SELECT value FROM json_each(?1)) ORDER BY odredba_id, vazi_od DESC",
-    ).bind(idsJson).all<{ odredba_id: string; verzija: string; vazi_od: string | null; vazi_od_tacno: number; vazi_do: string | null; tekst_hash: string }>(),
+    verzijeOdredaba(db, jedinstveni),
   ]);
 
   const poId = new Map(odredbeRedovi.results.map((o) => [o.id, o]));
@@ -713,14 +806,6 @@ export async function procitajOdredbe(env: KorpusEnv, ulaz: { ids: string[]; dat
     }
   }
 
-  const verzijaPoId = new Map<string, { verzija: string; vazi_od: string | null; vazi_od_tacno: number; vazi_do: string | null; tekst_hash: string }>();
-  for (const v of verzijeRedovi.results) {
-    if (!verzijaPoId.has(v.odredba_id)) {
-      const { odredba_id: _, ...ostatak } = v;
-      verzijaPoId.set(v.odredba_id, ostatak);
-    }
-  }
-
   const vazenje: Record<string, Awaited<ReturnType<typeof vazenjeUkratko>>> = {};
   for (const aktId of new Set([...poId.values()].map((o) => o.akt_id))) {
     vazenje[aktId] = await vazenjeUkratko(db, aktId, datum);
@@ -731,13 +816,20 @@ export async function procitajOdredbe(env: KorpusEnv, ulaz: { ids: string[]; dat
       const o = poId.get(id);
       if (!o) return { id, greska: "nije_pronadjeno" };
       const nijeNaSnazi = vazenje[o.akt_id]?.status === "akt_nije_bio_na_snazi";
-      const delovi = o.nivo === "clan" ? (stavoviPoClanu.get(o.id) ?? []) : [];
+      let delovi = o.nivo === "clan" ? (stavoviPoClanu.get(o.id) ?? []) : [];
+      const naDan = nijeNaSnazi ? null
+        : odredbaNaDan(o, verzije, new Map([[o.id, o.tekst], ...delovi.map((d): [string, string] => [d.id, d.tekst])]), datum);
+      if (naDan?.poznato && delovi.length) delovi = naDan.stavovi;
+      const lista = verzije.get(o.id) ?? [];
+      const verzija = lista.length ? verzijaNaDan(lista, datum).verzija ?? lista[0] : null;
       return {
         citat: await citat(db, o),
         naslov_clana: o.naslov,
-        tekst: nijeNaSnazi ? null : delovi.length ? undefined : o.tekst,
+        tekst: nijeNaSnazi ? null : delovi.length ? undefined : naDan?.poznato ? naDan.tekst : o.tekst,
         stavovi: nijeNaSnazi || !delovi.length ? undefined : delovi,
-        verzija: verzijaPoId.get(o.id) ?? null,
+        verzija: verzija ? bezTeksta(verzija) : null,
+        // samo kad se odredba menjala od početka praćenja: tačnije od važenja po aktu
+        vazenje: naDan ? obrazlozenjeNaDan(naDan, datum) : undefined,
       };
     }),
   );
@@ -758,11 +850,15 @@ export async function vaziLi(env: KorpusEnv, adresa: AdresaOdredbe & { datum?: s
     throw new GreskaUpita("neispravan_unos", "Navedite odredbu (`id` ili `akt` + `clan`) ili samo `akt`.");
   }
   const { akti } = await aktiIGlasnici(db);
+  const poAktu = await vazenjeAkta(db, aktId, datum);
+  const naDan = o && poAktu.status !== "akt_nije_bio_na_snazi"
+    ? odredbaNaDan(o, await verzijeOdredaba(db, [o.id]), new Map([[o.id, o.tekst]]), datum) : null;
   return {
     akt: aktId,
     naziv_akta: akti.get(aktId)!.naziv,
     citat: o ? await citat(db, o) : undefined,
-    ...(await vazenjeAkta(db, aktId, datum)),
+    ...poAktu,
+    ...(naDan ? obrazlozenjeNaDan(naDan, datum) : {}),
     napomena: NAPOMENA,
   };
 }
@@ -795,7 +891,7 @@ export async function istorija(env: KorpusEnv, adresa: AdresaOdredbe) {
     })),
     verzije_odredbe: verzije,
     napomene: [
-      "Korpus u pilotu sadrži samo prečišćeni tekst zaključno sa poslednjim glasnikom; istorija teksta po odredbi popunjava se kada se preuzmu ranije verzije sa PIS-a.",
+      "Raniji tekst odredbe je u korpusu samo za izmene posle početka praćenja Službenog glasnika (decembar 2026, od broja 121/2026).",
       "vazi_od_tacno = 0 znači da tekst važi najkasnije od navedenog datuma (možda i ranije, ako ga poslednja izmena nije menjala).",
     ],
     napomena: NAPOMENA,
