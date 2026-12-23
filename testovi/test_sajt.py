@@ -64,6 +64,22 @@ class TestSajt(unittest.TestCase):
             self.assertIn("Baza ažurirana:", html, p)
             self.assertIn(f"„Sl. glasnik RS“ {stanje['najnoviji_glasnik']}", html, p)
 
+    def test_pregledani_glasnik(self):
+        """Pregledani broj iz registar/pracenje je na svakoj strani i nije stariji od najnovijeg u korpusu."""
+        def kljuc(b):
+            return tuple(int(x) for x in reversed(b.split("/")))
+        izvestaji = [json.loads(p.read_text(encoding="utf-8")) for p in (ROOT / "registar" / "pracenje").glob("*.json")]
+        ocekivan = max((i["do_broja"] for i in izvestaji), key=kljuc)
+        stanje = json.loads((DIST / "stanje.json").read_text(encoding="utf-8"))
+        self.assertEqual(stanje["pracenje_glasnika"], ocekivan)
+        self.assertGreaterEqual(kljuc(ocekivan), kljuc(stanje["najnoviji_glasnik"]))
+        for p, html in self.strane.items():
+            self.assertIn(f"Službeni glasnik pregledan zaključno sa br. {ocekivan}", html, p)
+
+    def test_datum_ocene_bez_duple_tacke(self):
+        html = self.strane[DIST / "nalazi" / "index.html"]
+        self.assertRegex(html, r"Poslednja LLM ocena: \d+\. \d+\. \d{4}\. ")
+
     def test_rss(self):
         kanal = ET.parse(DIST / "novo" / "rss.xml").getroot().find("channel")
         self.assertIsNotNone(kanal)
