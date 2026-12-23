@@ -62,7 +62,8 @@ class TestSajt(unittest.TestCase):
         self.assertTrue(stanje["azurirano"] and stanje["najnoviji_glasnik"])
         for p, html in self.strane.items():
             self.assertIn("Baza ažurirana:", html, p)
-            self.assertIn(f"„Sl. glasnik RS“ {stanje['najnoviji_glasnik']}", html, p)
+            self.assertIn(f"„Sl. glasnik RS“ {stanje.get('pracenje_glasnika') or stanje['najnoviji_glasnik']}", html, p)
+            self.assertNotRegex(html, r"Poslednja LLM ocena: [^<]*\.\.", p)
 
     def test_rss(self):
         kanal = ET.parse(DIST / "novo" / "rss.xml").getroot().find("channel")

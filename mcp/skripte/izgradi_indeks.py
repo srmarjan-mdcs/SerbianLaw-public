@@ -745,6 +745,11 @@ def main() -> int:
     kandidati = kandidati + kandidati_korpus
 
     # --- stanje ažurnosti (prikazuje se u svakom odgovoru servera)
+    def poslednje_pracenje() -> str | None:
+        """`do_broja` iz najnovijeg izveštaja u registar/pracenje/ (None ako praćenja još nije bilo)."""
+        izvestaji = sorted((ROOT / "registar" / "pracenje").glob("*.json"))
+        return json.loads(izvestaji[-1].read_text(encoding="utf-8")).get("do_broja") if izvestaji else None
+
     def kljuc_gl(broj: str) -> tuple[int, int]:
         n, god = broj.split("/")
         return int(god), int(n)
@@ -755,7 +760,8 @@ def main() -> int:
         "najnoviji_glasnik": najnoviji["broj"],
         "najnoviji_glasnik_datum": najnoviji["datum_objave"],
         "najnoviji_glasnik_akt": najnoviji["akt_id"],
-        "pracenje_glasnika": None,
+        # poslednji broj pregledan praćenjem (alati/prati_glasnik.py), i kad nijedan akt nije menjan
+        "pracenje_glasnika": poslednje_pracenje(),
     }
 
     # --- meta
