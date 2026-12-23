@@ -3,6 +3,7 @@
 
 Upotreba:
     python3 alati/ingest.py <izvorni.txt> <izlazni_direktorijum>
+    python3 alati/ingest.py --sve propisi      # svi akti, u više procesa (provera u CI)
 
 Ulaz je `izvorni.txt` koji pravi `alati/izvori/pis_tekst.py`: prečišćen tekst
 iz Pravno-informacionog sistema RS, jedan pasus po liniji, na ćirilici.
@@ -484,7 +485,20 @@ def assign_ids(doc: dict, akt: str) -> None:
             st["tacke"] = tacke_out
 
 
+def obradi_sve(koren: Path) -> int:
+    """Ponovna obrada svih `izvorni.txt` ispod `koren`, u više procesa (CI: rezultat mora biti isti)."""
+    from concurrent.futures import ProcessPoolExecutor
+    izvori = sorted(koren.rglob("izvorni.txt"))
+    with ProcessPoolExecutor() as p:
+        for _ in p.map(obradi, izvori, [i.parent for i in izvori], chunksize=8):
+            pass
+    return len(izvori)
+
+
 def main() -> None:
+    if sys.argv[1:2] == ["--sve"]:
+        print(f"obrađeno akata: {obradi_sve(Path(sys.argv[2]))}")
+        return
     src, dst = Path(sys.argv[1]), Path(sys.argv[2])
     doc = obradi(src, dst)
     print(f"{src}: {len(doc['clanovi'])} članova")

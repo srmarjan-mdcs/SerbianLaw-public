@@ -16,9 +16,7 @@ jobs:
         run: python3 -m unittest discover -s testovi -v
       - name: Ponovna obrada izvornih tekstova (mora dati isti rezultat)
         run: |
-          for d in $(find propisi -name izvorni.txt -printf '%h\n' | sort); do
-            python3 alati/ingest.py "$d/izvorni.txt" "$d"
-          done
+          python3 alati/ingest.py --sve propisi
           git diff --exit-code propisi
       - name: Integritet korpusa (SHA-256, metapodaci, jedinstveni ID-jevi i HTML sidra)
         run: python3 alati/proveri_korpus.py

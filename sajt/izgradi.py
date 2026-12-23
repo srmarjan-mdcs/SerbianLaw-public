@@ -159,6 +159,11 @@ class Korpus:
                    "COALESCE(v.tekst, o.tekst) AS tekst FROM verzije v JOIN odredbe o ON o.id = v.odredba_id "
                    "ORDER BY v.odredba_id, v.vazi_od"):
             self.verzije[v["odredba_id"]].append(v)
+        # stavovi sa ranijim tekstom ili tačnim datumom, po aktu (strana akta ne sme da prolazi kroz ceo korpus)
+        self.verzije_akta: dict[str, dict[str, list[dict]]] = defaultdict(dict)
+        for i, vs in self.verzije.items():
+            if (len(vs) > 1 or vs[0]["vazi_od_tacno"]) and self.odredbe[i]["nivo"] == "stav":
+                self.verzije_akta[i.split("/", 1)[0]][i] = vs
         self.upucivanja = q("SELECT * FROM upucivanja")
         self.nalazi = {n["id"]: n for n in q("SELECT * FROM nalazi ORDER BY izvor DESC, id")}
         self.nalazi_odredbe = q("SELECT * FROM nalazi_odredbe")
@@ -218,7 +223,8 @@ def novosti(k: Korpus) -> list[dict]:
     try:
         izlaz = subprocess.run(
             ["git", "-C", str(ROOT), "log", "--reverse", "--no-renames", "--format=@@%cs", "-p", "--unified=0",
-             "--", "propisi", "kolizije/nalazi-lean.json"],
+             # samo meta.json: izmene celih tekstova korpusa su stotine MB, a ovde se ne koriste
+             "--", ":(glob)propisi/**/meta.json", "kolizije/nalazi-lean.json"],
             capture_output=True, text=True, check=True, encoding="utf-8",
         ).stdout
     except (OSError, subprocess.CalledProcessError):
@@ -602,8 +608,7 @@ def strana_akta(k: Korpus, akt_id: str) -> str:
                       "preuzeta": v.get("preuzeta", True)} for v in ist["verzije"]] if ist else [],
         # stavovi sa ranijim tekstom ili dodati od početka praćenja (tačan dan nastanka)
         "verzije": {i: [{x: v[x] for x in ("verzija", "vazi_od", "vazi_od_tacno", "vazi_do", "tekst")} for v in vs]
-                    for i, vs in k.verzije.items() if i.startswith(akt_id + "/") and k.odredbe[i]["nivo"] == "stav"
-                    and (len(vs) > 1 or vs[0]["vazi_od_tacno"])},
+                    for i, vs in k.verzije_akta.get(akt_id, {}).items()},
     }
     eli = f'<span class="eli" title="European Legislation Identifier">ELI <code>{e(a["eli"])}</code></span>' if a["eli"] else ""
     pis = f'<a href="{e(a["pis_url"] or a["izvor_url"])}" rel="noopener">Akt u PIS-u</a>'
