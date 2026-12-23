@@ -34,7 +34,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REGISTAR = ROOT / "registar" / "potpunost.json"
 sys.path.insert(0, str(ROOT / "alati"))
-from ingest import CLAN_RE, NEUNETE_OSTATAK_RE, NEUNETE_RE, SAMOSTALNI_RE, obradi, parse, popravi_zaglavlja, u_latinicu  # noqa: E402
+from ingest import CLAN_RE, GLASNIK_RE, NEUNETE_OSTATAK_RE, NEUNETE_RE, SAMOSTALNI_RE, obradi, parse, popravi_zaglavlja, split_glasnik, u_latinicu  # noqa: E402
 
 sys.path.insert(0, str(ROOT / "alati" / "izvori"))
 import pis_tekst  # noqa: E402
@@ -45,7 +45,8 @@ NEVIDLJIVE = {"style", "script", "head", "title"}
 BEZ_KRAJA = {"br", "hr", "img", "input", "meta", "link", "col", "wbr", "area", "base", "source"}
 # redakcijski dodaci PIS-a koje konvertor namerno izostavlja (poredi se niz slova i cifara, bez razmaka)
 DOZVOLJENO_RE = re.compile(
-    r"(?:Редакс?цијскипречишћентекст|"
+    r"(?:Реда\w{5,9}преч?ћ?ишћентекст|"  # i sa greškom u kucanju („Редакцисјки“, „прећишћен“)
+    r"Служб\w{4,40}?\d{5,7}(?!\d)|"  # „*Службени гласник РС, бро 135/2004“
     r"(?:Службени(?:гласник|лист)(?:РС|СРС|СРЈ|СЦГ|СФРЈ|ФНРЈ)?|Међународниуговори|Просветнигласник|број|бр|од|и|исправка|др|закон|"
     r"УС|одлука|\d+)+)*", re.I)
 
@@ -71,7 +72,7 @@ class _Vidljivo(HTMLParser):
             return
         nev, sak = self.stek[-1][1:] if self.stek else (False, False)
         klasa = dict(attrs).get("class") or ""
-        self.stek.append((tag, nev or tag in NEVIDLJIVE, sak or "hide-change" in klasa))
+        self.stek.append((tag, nev or tag in NEVIDLJIVE, sak or "hide-change" in klasa or "redakcijskipreciscentekst" in klasa))
 
     def handle_endtag(self, tag):
         for i in range(len(self.stek) - 1, -1, -1):
@@ -100,7 +101,8 @@ def uporedi(html: str, izvorni: str) -> list[str]:
 
     def manjak(od: int, do: int) -> None:
         deo = "".join(z for z, s in zip(izvor[od:do], sakriven[od:do]) if not s)
-        if len(deo) < do - od and len(skriveno := izvor[od:do]) > 80 and "лужбени" not in skriveno:
+        if len(deo) < do - od and pis_tekst.je_sakrivena_odredba(skriveno := izvor[od:do]) \
+                and not DOZVOLJENO_RE.fullmatch(skriveno):
             nalazi.append(f"sakriven tekst koji nije napomena o izmeni: {skriveno[:80]}…")
         if deo and not DOZVOLJENO_RE.fullmatch(deo):
             nalazi.append(f"nedostaje {len(deo)} znakova: {deo[:80]}{'…' if len(deo) > 80 else ''}")
@@ -128,15 +130,30 @@ def _akti() -> list[tuple[str, str]]:
             for m in sorted((ROOT / "propisi").glob("**/meta.json"))]
 
 
+def _bez_izvora(d: str, razlog: str) -> dict:
+    """`tekst` je otisak sadašnjeg teksta: raniji zapis istog teksta (poređen na drugoj mašini) i dalje važi."""
+    return {"bez_izvora": razlog, "tekst": otisak(znaci((Path(d) / "izvorni.txt").read_text(encoding="utf-8")))}
+
+
+def _glasnici(tekst: str) -> list[str]:
+    """Brojevi glasnika iz zaglavlja teksta (verzija akta)."""
+    redovi = u_latinicu("\n".join(tekst.splitlines()[:30])).splitlines()
+    return next((split_glasnik(m.group(1)) for r in redovi if (m := GLASNIK_RE.search(r))), [])
+
+
 def _izmeri(a: tuple[str, str, str]) -> tuple[str, dict, list[str]]:
     id_, d, kes = a
     meta = json.loads((Path(d) / "meta.json").read_text(encoding="utf-8"))
     guid = meta["izvor"].get("pis_guid")
     html = Path(kes) / "pis" / "tekstovi" / f"{guid}.html"
     if not guid or not html.exists():
-        return id_, {"bez_izvora": "PIS stranica nije u kešu"}, []
+        return id_, _bez_izvora(d, "PIS stranica nije u kešu"), []
     izvorni = (Path(d) / "izvorni.txt").read_text(encoding="utf-8")
-    nalazi = uporedi(html.read_text(encoding="utf-8"), izvorni)
+    stranica = html.read_text(encoding="utf-8")
+    nalazi = uporedi(stranica, izvorni)
+    if nalazi and _glasnici(pis_tekst.html_u_tekst(stranica)) != _glasnici(izvorni):
+        # akt je u međuvremenu osvežen (praćenje glasnika), a stranica u kešu je starija
+        return id_, _bez_izvora(d, "stranica u kešu je druga verzija akta"), []
     z = znaci(izvorni)
     return id_, {"otisak": otisak(z), "znakova": len(z)}, nalazi
 
@@ -153,7 +170,7 @@ def izmeri(kes: Path, samo: set[str] | None = None) -> int:
             if nalazi:
                 nepotpuni[id_] = nalazi
                 stanje.pop(id_, None)
-            elif "otisak" in zapis or "otisak" not in stanje.get(id_, {}):
+            elif "otisak" in zapis or stanje.get(id_, {}).get("otisak") != zapis.pop("tekst", None):
                 stanje[id_] = zapis
     redovi = ",\n".join(f" {json.dumps(i, ensure_ascii=False)}: {json.dumps(stanje[i], ensure_ascii=False)}"
                         for i in sorted(stanje))
@@ -180,15 +197,19 @@ def _popravi(a: tuple[str, str, str]) -> tuple[str, str]:
     izv = dst / "izvorni.txt"
     if tekst == izv.read_text(encoding="utf-8"):
         return id_, "isto"
-    if (dst / "istorija.json").exists():
-        return id_, "preskočeno: ima istoriju verzija"
     if uporedi(stranica, tekst):
         return id_, "preskočeno: konverzija nije potpuna"
     stari = json.loads((dst / "clanovi.json").read_text(encoding="utf-8"))
     podzakonski = meta["vrsta"] not in ("ustav", "ustavni_zakon", "zakon", "zakonik")
-    novi = parse(tekst, podzakonski=podzakonski)
+    try:
+        novi = parse(tekst, podzakonski=podzakonski)
+    except StopIteration:
+        return id_, "preskočeno: akt nema članove"
     glasnici = [g["broj"] for g in meta["sluzbeni_glasnik"]]
-    if novi["sluzbeni_glasnik"] not in (glasnici, stari.get("sluzbeni_glasnik")):
+    # akt sa istorijom verzija menja se samo ako je na stranici baš važeća verzija
+    na_stranici = novi["sluzbeni_glasnik"] or []
+    vazeca = na_stranici[-1:] == [meta["verzija"]["zakljucno_sa"]]
+    if not (vazeca or not (dst / "istorija.json").exists() and novi["sluzbeni_glasnik"] == stari.get("sluzbeni_glasnik")):
         return id_, "preskočeno: stranica u kešu je druga verzija akta"
     osnovni = [c["broj"] for c in novi["clanovi"] if "samostalni_clan" not in c]
     if len(osnovni) != len(set(osnovni)) or len(novi["clanovi"]) < len(stari["clanovi"]):

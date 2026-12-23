@@ -33,6 +33,22 @@ class Stranica(unittest.TestCase):
         self.assertIn("nedostaje", potpunost.uporedi(STRANICA, tekst.replace("о избеглицама\n", ""))[0])
         self.assertIn("nema na stranici", potpunost.uporedi(STRANICA, tekst + "Дописан ред.\n")[0])
 
+    def test_napomene_pis_a_nisu_manjak(self):
+        """Redakcijski dodaci, i sa greškom u kucanju, namerno izostaju iz izvorni.txt."""
+        for napomena in ('<p class="redakcijskipreciscentekst">Редакцијски прећишћен текст</p>', "<p>Редакцисјки пречишћен текст</p>",
+                         "<p>*Службени гласник РС, бро 135/2004</p>",
+                         '<p><span class="hide-change">Брисан је (види члан 13. Закона – 90/2007-3)</span></p>'):
+            with self.subTest(napomena):
+                self.assertEqual(potpunost.uporedi(napomena + STRANICA, pis_tekst.html_u_tekst(STRANICA)), [])
+        self.assertTrue(potpunost.uporedi("<p>Службеник полаже испит до 2026</p>" + STRANICA, pis_tekst.html_u_tekst(STRANICA)))
+
+    def test_greskom_sakrivena_odredba_ostaje(self):
+        html = STRANICA + ('<p><span class="hide-change v2-clan-left-2">Опремом и објектима за вршење делатности сматрају се '
+                           "добра одређена чланом 153. овог правилника.</span></p>")
+        self.assertIn("Опремом и објектима", pis_tekst.html_u_tekst(html))
+        self.assertEqual(potpunost.uporedi(html, pis_tekst.html_u_tekst(html)), [])
+        self.assertEqual(len(potpunost.uporedi(html, pis_tekst.html_u_tekst(STRANICA))), 1)
+
     def test_pasus_bez_zatvaranja(self):
         # stariji akti: <p class="clan" /> bez </p>; ranije je više članova padalo u jedan red
         html = ('<p class="clan" /> Члан 3.<p /> Текст трећег члана.<p class="clan" /> Члан 4.<p /> Текст четвртог.'

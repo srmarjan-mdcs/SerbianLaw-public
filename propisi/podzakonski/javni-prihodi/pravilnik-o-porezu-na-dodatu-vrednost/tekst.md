@@ -3733,6 +3733,8 @@ Pravilnik o izmenama i dopunama Pravilnika o porezu na dodatu vrednost ("Službe
 
 <a id="cl249-st3"></a>U Obrascu Prilog 2, u polje 4. – ukupno (1 + 2 + 3), obveznik PDV unosi iznos „0” (nula), ako u odgovarajućim poljima tog obrasca ne iskazuje druge iznose.
 
+<a id="cl249-st4"></a>Opremom i objektima za vršenje delatnosti, čiji se promet vrši sa ili bez naknade, smatraju se dobra određena članom 153. st. 1. i 2. ovog pravilnika, a ulaganjima u objekte smatra se usluga ulaganja u objekte za vršenje delatnosti drugog lica određenih članom 153. stav 3. ovog pravilnika za koju obveznik PDV naplaćuje naknadu.
+
 ###### Član 250
 
 <a id="cl250-st1"></a>U obrascima PPP PDV, Prilog 1 i Prilog 2 iznosi se unose u dinarima, bez decimala.

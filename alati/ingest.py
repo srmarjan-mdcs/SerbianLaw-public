@@ -613,8 +613,8 @@ def obradi(src: Path, dst: Path) -> dict:
         assign_ids(doc, meta["id"])
         doc = {"akt": meta["id"], "verzija": meta["verzija"]["zakljucno_sa"], **doc}
     dst.mkdir(parents=True, exist_ok=True)
-    (dst / "clanovi.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (dst / "tekst.md").write_text(to_markdown(doc), encoding="utf-8")
+    (dst / "clanovi.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (dst / "tekst.md").write_text(to_markdown(doc), encoding="utf-8", newline="\n")
     return doc
 
 

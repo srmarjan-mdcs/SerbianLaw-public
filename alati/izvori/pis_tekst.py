@@ -34,6 +34,21 @@ from pathlib import Path
 P_RE = re.compile(r"<p\b([^>]*)>|</p\s*>", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 SAKRIVENO_RE = re.compile(r'<span[^>]*class="[^"]*hide-change[^"]*"[^>]*>.*?</span>', re.S | re.I)
+# `hide-change` je oznaka napomena o izmeni, ali PIS njome ponegde greškom sakrije i važeću odredbu
+# (Pravilnik o PDV-u, čl. 249): duži sakriven tekst koji ne liči na napomenu ostaje u tekstu
+SAKRIVENA_NAPOMENA_RE = re.compile(r"лужбени|Брисан|Престал|[Вв]иди")
+SAKRIVENO_NAJVISE = 40  # znakova
+
+
+def je_sakrivena_odredba(tekst: str) -> bool:
+    return len(re.sub(r"[\W_]+", "", tekst)) > SAKRIVENO_NAJVISE and not SAKRIVENA_NAPOMENA_RE.search(tekst)
+
+
+def _bez_sakrivenog(sadrzaj: str) -> str:
+    return SAKRIVENO_RE.sub(
+        lambda m: m.group(0) if je_sakrivena_odredba(html.unescape(TAG_RE.sub("", m.group(0)))) else "", sadrzaj)
+
+
 # napomena o izmeni ispod izmenjene odredbe; nije deo teksta propisa
 NAPOMENA_IZMENE_RE = re.compile(r"^\*\s*[„\"]?Службени гласник")
 SAMO_BROJ_GLASNIKA_RE = re.compile(r"[\d/\-–,.*()\sиi]*")
@@ -72,7 +87,7 @@ def _pasusi(telo: str):
 def _van_pasusa(izmedju: str):
     if not TAG_RE.sub("", izmedju).strip():
         return
-    for blok in BLOK_RE.split(SAKRIVENO_RE.sub("", izmedju)):
+    for blok in BLOK_RE.split(_bez_sakrivenog(izmedju)):
         if TAG_RE.sub("", blok).strip():
             yield "", blok
 
@@ -83,7 +98,7 @@ def html_u_tekst(telo: str) -> str:
         if OZNAKA_PRECISCENOG.search(sadrzaj) or OZNAKA_PRECISCENOG.search(atributi):
             continue  # oznaka „Redakcijski prečišćen tekst“ ide u meta.json
         imao_napomenu = bool(SAKRIVENO_RE.search(sadrzaj))
-        sadrzaj = SAKRIVENO_RE.sub("", sadrzaj)
+        sadrzaj = _bez_sakrivenog(sadrzaj)
         sadrzaj = re.sub(r"<br\s*/?>", " ", sadrzaj, flags=re.I)
         t = html.unescape(TAG_RE.sub("", sadrzaj)).replace(" ", " ")
         t = re.sub(r"\s+", " ", t).strip()
