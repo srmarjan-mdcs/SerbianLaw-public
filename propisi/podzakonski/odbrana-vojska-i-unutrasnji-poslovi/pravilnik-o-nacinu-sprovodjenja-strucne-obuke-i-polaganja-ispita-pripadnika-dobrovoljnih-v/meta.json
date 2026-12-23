@@ -1,0 +1,76 @@
+{
+  "id": "pravilnik-o-nacinu-sprovodjenja-strucne-obuke-i-polaganja-ispita-pripadnika-dobrovoljnih-v",
+  "naziv": "Pravilnik o načinu sprovođenja stručne obuke i polaganja ispita pripadnika dobrovoljnih vatrogasnih jedinica",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-dobrovoljnom-vatrogastvu",
+      "clanovi": [
+        "29"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "zakon-o-policiji",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    },
+    {
+      "akt": "uredba-o-strucnom-osposobljavanju-i-usavrsavanju-u-ministarstvu-unutrasnjih-poslova",
+      "clanovi": [],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "13. Zaštita od požara"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "83/2020",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2020-06-10"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "83/2020",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6e75e572-3fb5-4d75-80ee-8f76310460c3",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/6e75e572-3fb5-4d75-80ee-8f76310460c3?lawActId=430500",
+    "pis_guid": "6e75e572-3fb5-4d75-80ee-8f76310460c3",
+    "pis_id": 430500,
+    "verzija_guid": "B88E08AC-29FD-494F-8CB8-8E8DF21C3681",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2020/83/3",
+    "glasnici_u_pis": [
+      "83/2020"
+    ],
+    "preuzeto": "2026-12-23",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "112d56d6bfc6f83706b79d878b770ac3f2d97d3ab1b59950d7810ee858cf4406",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

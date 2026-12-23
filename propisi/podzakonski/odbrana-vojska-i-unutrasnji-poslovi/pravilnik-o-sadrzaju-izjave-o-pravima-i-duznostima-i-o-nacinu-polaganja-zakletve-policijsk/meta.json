@@ -1,0 +1,59 @@
+{
+  "id": "pravilnik-o-sadrzaju-izjave-o-pravima-i-duznostima-i-o-nacinu-polaganja-zakletve-policijsk",
+  "naziv": "Pravilnik o sadržaju izjave o pravima i dužnostima i o načinu polaganja zakletve policijskih službenika",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar unutrašnjih poslova",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-policiji",
+      "clanovi": [
+        "193"
+      ],
+      "izvor": [
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "II ODBRANA, VOJSKA I UNUTRAŠNjI POSLOVI",
+    "4. Policija, javni red i mir i javno okupljanje"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "54/2006",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2006-06-27"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "54/2006",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8b2bc0b4-6472-4766-99cc-71c18eba60dd",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/8b2bc0b4-6472-4766-99cc-71c18eba60dd?lawActId=420107",
+    "pis_guid": "8b2bc0b4-6472-4766-99cc-71c18eba60dd",
+    "pis_id": 420107,
+    "verzija_guid": "5BFE22C0-CB8A-4EA6-B27B-F1486C2A678A",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2006/54/1",
+    "glasnici_u_pis": [
+      "54/2006"
+    ],
+    "preuzeto": "2026-12-23",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "3a4a728c14539f997495eb6bd3febf3cb52fbb42985ec269154f6748ce31f5a3",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

@@ -8,6 +8,7 @@ import subprocess
 import sys
 import unittest
 import xml.etree.ElementTree as ET
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,7 +55,7 @@ class TestSajt(unittest.TestCase):
     def test_jedinstveni_id_na_strani(self):
         for p, html in self.strane.items():
             ids = re.findall(r'\bid="([^"]+)"', html)
-            dupli = {i for i in ids if ids.count(i) > 1}
+            dupli = {i for i, n in Counter(ids).items() if n > 1}
             self.assertFalse(dupli, f"{p}: dupli id {sorted(dupli)[:5]}")
 
     def test_stanje_baze_na_svakoj_strani(self):
@@ -111,8 +112,10 @@ class TestSajt(unittest.TestCase):
             self.assertEqual(rec_akt(n), ocekivano, n)
 
     def test_interni_linkovi(self):
+        provereni: set[str] = set()  # isti linkovi su na hiljadama strana: svaki se proverava jednom
         for p, html in self.strane.items():
-            for href in re.findall(r'href="(/[^"#?]*)', html):
+            for href in set(re.findall(r'href="(/[^"#?]*)', html)) - provereni:
+                provereni.add(href)
                 if href.startswith("/api/"):
                     continue
                 cilj = DIST / href.lstrip("/")
@@ -124,11 +127,13 @@ class TestSajt(unittest.TestCase):
         # glavna strana nalaza i sve strane po oblastima
         strane = sorted((DIST / "nalazi").glob("**/index.html"))
         self.assertGreater(len(strane), 1, "nema strana nalaza po oblastima")
+        sidra: dict[str, set[str]] = {}
         for p in strane:
             nalazi = p.read_text(encoding="utf-8")
-            for akt, sidro in re.findall(r'href="/propisi/([^/]+)/#([^"]+)"', nalazi):
-                html = (DIST / "propisi" / akt / "index.html").read_text(encoding="utf-8")
-                self.assertIn(f'id="{sidro}"', html, f"{p.relative_to(DIST)}: nepostojeće sidro {akt}#{sidro}")
+            for akt, sidro in sorted(set(re.findall(r'href="/propisi/([^/]+)/#([^"]+)"', nalazi))):
+                if akt not in sidra:
+                    sidra[akt] = set(re.findall(r'\bid="([^"]+)"', self.strane[DIST / "propisi" / akt / "index.html"]))
+                self.assertIn(sidro, sidra[akt], f"{p.relative_to(DIST)}: nepostojeće sidro {akt}#{sidro}")
 
     def test_strana_nalaza_prikazuje_stanje_llm_ocene(self):
         nalazi = (DIST / "nalazi" / "index.html").read_text(encoding="utf-8")
