@@ -10,7 +10,7 @@ import { jeProlaznaGreska } from "./d1";
 const UPUTSTVO = `SerbianLaw: propisi Republike Srbije (pilot: Ustav i izborni zakoni) sa citatima do člana/stava/tačke.
 Odgovor zasnuj na vraćenim odredbama i navedi citat (oznaka i glasnik). Server ne tumači propise.
 Obično je dovoljan jedan poziv: pretrazi vraća ceo tekst najboljih stavova, tačku koja odgovara upitu i važenje akata. Za iscrpno nabrajanje koristi rezim="tekst", ceo_tekst=0, limit=50. Za čitanje više članova odjednom prosledi procitaj_odredbu({ ids: [...] }).
-ID odredbe: <akt>/cl-<član>/st-<stav>/t-<tačka> (npr. zinp/cl-60/st-2); član zakona o izmenama: zinp/izm-47-2026/cl-17.
+ID odredbe: <akt>/cl-<član>/st-<stav>/t-<tačka> (npr. zinp/cl-60/st-2); član zakona o izmenama: zinp/izm-47-2026/cl-17; akt bez članova: <akt>/tac-3/st-1 (tačka), <akt>/odl-II (odeljak), <akt>/tekst.
 Akti: ustav-rs, zinp (izbor narodnih poslanika), zli (lokalni izbori), zipr (izbor predsednika Republike), zjbs (jedinstveni birački spisak).
 Datumi GGGG-MM-DD. Polje stanje kaže dokle je baza ažurna; pomeni ga kad odgovaraš o važećem pravu.
 ${U.NAPOMENA}`;

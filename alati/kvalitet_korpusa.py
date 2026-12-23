@@ -99,7 +99,7 @@ def proveri_akt(d: Path) -> tuple[dict, list[tuple[str, str]]]:
     cl_path = d / "clanovi.json"
     doc = json.loads(cl_path.read_text(encoding="utf-8")) if cl_path.exists() else {"clanovi": []}
     clanovi = doc.get("clanovi", [])
-    osn = [c for c in clanovi if "samostalni_clan" not in c]
+    osn = [c for c in clanovi if "samostalni_clan" not in c and "jedinica" not in c]  # tačke i odeljci nisu članovi
 
     if not clanovi:
         nal.append(("bez_clanova", "akt nema članova"))

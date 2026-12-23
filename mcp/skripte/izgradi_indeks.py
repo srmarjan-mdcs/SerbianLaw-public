@@ -38,6 +38,7 @@ sys.path.insert(0, str(MCP / "skripte"))
 sys.path.insert(0, str(ROOT / "alati"))
 
 from normalizacija import normalizuj, u_latinicu  # noqa: E402
+import bez_clanova  # noqa: E402
 import istorija  # noqa: E402
 from otisak import otisak_stavova  # noqa: E402
 from izmene import KORPUS, OPSEG, Otisci, baze_akata, fts_red, naredbe_ins, otisak_seme  # noqa: E402
@@ -318,13 +319,39 @@ STAV_OVOG_CLANA_RE = re.compile(
 )
 
 
+# akti bez članova: „iz tačke 1. ove odluke“, „u tački 2. stav 1. ovog uputstva“, „iz stava 1. ove tačke“
+TACKA_OVOG_AKTA_RE = re.compile(
+    rf"\btačk(?:a|e|i|u|om|ama)\s+(?P<tacke>{_LISTA})(?:\s*(?:stav(?:a|u|om|ova)?|st\.)\s+(?P<stavovi>{_LISTA}))?"
+    r"\s*ov(?:e|og)\s+(?:odluke|naredbe|uputstva|rešenja|zaključka|strategije|programa|plana|preporuke|obaveštenja)\b"
+)
+STAV_OVE_TACKE_RE = re.compile(rf"\bstav(?:a|u|om|ova)?\s+(?P<stavovi>{_LISTA})\s*ove tačke")
+
+
+def upucivanja_na_tacke(izvor_id: str, akt_id: str, tekst: str, jedinica: str) -> list[dict]:
+    osnova = izvor_id.split("/st-")[0].split("/", 1)[1]
+    ciljevi = []
+    if jedinica == "tacka":
+        odeljak = osnova.removeprefix("tac-").rpartition("-")[0]
+        for m in TACKA_OVOG_AKTA_RE.finditer(tekst):
+            for t in rasiri(m.group("tacke")):
+                for s in rasiri(m.group("stavovi")) or [None]:
+                    ciljevi.append((f"{odeljak}-{t}" if odeljak else t, s, m.group(0)))
+        for m in STAV_OVE_TACKE_RE.finditer(tekst):
+            ciljevi += [(osnova.removeprefix("tac-"), s, m.group(0)) for s in rasiri(m.group("stavovi"))]
+    return [{"izvor_id": izvor_id, "cilj_akt": akt_id, "cilj_clan": f"tac-{t}", "cilj_stav": int(s) if s else None,
+             "cilj_tacka": None, "izraz": izraz.strip(), "nacin": "izricito", "_clan_prefiks": None}
+            for t, s, izraz in ciljevi if not s or s.isdigit()]
+
+
 def izvuci_upucivanja(izvor_id: str, akt_id: str, tekst: str, akti_norm: dict[str, str]) -> list[dict]:
     """Upućivanja iz teksta odredbe. U samostalnom članu zakona o izmenama
     „član N“ i „ovog zakona“ označavaju taj zakon o izmenama, ne osnovni zakon."""
     out = []
     clan_izvora = izvor_id.split("/st-")[0]
     izmena = re.match(r"^(?P<akt>[^/]+)/(?P<izm>izm-\d+-\d+)/", izvor_id)
-    for m in STAV_OVOG_CLANA_RE.finditer(tekst):
+    if jedinica := bez_clanova.jedinica_iz_id(izvor_id):
+        out += upucivanja_na_tacke(izvor_id, akt_id, tekst, jedinica)
+    for m in STAV_OVOG_CLANA_RE.finditer(tekst) if not jedinica else ():
         stavovi = [int(x) for x in rasiri(m.group("stavovi")) if x.isdigit()]
         tacke = [int(x) for x in rasiri(m.group("tacke")) if x.isdigit()]
         for st in stavovi:
@@ -349,6 +376,8 @@ def izvuci_upucivanja(izvor_id: str, akt_id: str, tekst: str, akti_norm: dict[st
                 izraz += " " + fraza
                 cilj_akt = nadji_akt_po_nazivu(fraza, akti_norm)
                 nacin = "izricito" if cilj_akt else "spoljni"
+        if jedinica and cilj_akt == akt_id:
+            continue  # akt nema članove: „član 5“ bez naziva akta je član nekog drugog propisa
         clanovi = rasiri(m.group("clanovi"))
         stavovi = [int(s) for s in rasiri(m.group("stavovi")) if s.isdigit()]
         tacke = [int(t) for t in rasiri(m.group("tacke")) if t.isdigit()]
@@ -457,7 +486,8 @@ def ref_u_id(r: dict) -> str:
         broj, god = r["samostalniGlasnik"].split("/")
         osnova = f"{r['akt']}/izm-{broj}-{god}/cl-{r['clan']}"
     else:
-        osnova = f"{r['akt']}/cl-{r['clan']}"
+        # „tac-3“, „odl-II“, „tekst“: osnovna jedinica akta bez članova već nosi svoj prefiks
+        osnova = f"{r['akt']}/{r['clan']}" if bez_clanova.jedinica_iz_id(f"/{r['clan']}") else f"{r['akt']}/cl-{r['clan']}"
     if r.get("stav"):
         osnova += f"/st-{r['stav']}"
         if r.get("tacka"):
@@ -466,7 +496,8 @@ def ref_u_id(r: dict) -> str:
 
 
 # ulazi indeksa i sajta: isto izdanje znači iste git stabla ovih putanja (ne samo isti tekst stavova)
-ULAZI = ("propisi", "registar", "kolizije", "lean", "mcp/podaci", "mcp/skripte/izgradi_indeks.py", "alati/ingest.py")
+ULAZI = ("propisi", "registar", "kolizije", "lean", "mcp/podaci", "mcp/skripte/izgradi_indeks.py", "alati/ingest.py",
+         "alati/bez_clanova.py")
 
 
 def otisak_ulaza() -> str | None:
@@ -621,7 +652,8 @@ def main() -> int:
                 pojmovi.extend(izvuci_pojmove(st, c))
                 sirove_upuc.append((st["id"], akt_id, st["tekst"]))
                 naziv_akta = meta["naziv"]
-                oznaka = f"član {c['broj']}" + (f" ({naslov})" if naslov and not sam_gl else "")
+                oznaka = bez_clanova.naziv_jedinice(c) if "jedinica" in c else f"član {c['broj']}"
+                oznaka += (f" ({naslov})" if naslov and not sam_gl else "")
                 if sam_gl:
                     oznaka = f"samostalni član {c['broj']} izmena {sam_gl}"
                 stavovi_emb.append({"id": vid, "odredba_id": st["id"], "akt": akt_id, "clan": c["broj"],
@@ -650,7 +682,8 @@ def main() -> int:
             cid = None
             prefiks = u.pop("_clan_prefiks", None)
             if u["cilj_akt"]:
-                kand = f"{prefiks or u['cilj_akt']}/cl-{u['cilj_clan']}"
+                oznaka_cilja = u["cilj_clan"] if bez_clanova.jedinica_iz_id(f"/{u['cilj_clan']}") else f"cl-{u['cilj_clan']}"
+                kand = f"{prefiks or u['cilj_akt']}/{oznaka_cilja}"
                 if u["cilj_stav"]:
                     kand += f"/st-{u['cilj_stav']}"
                     if u["cilj_tacka"]:

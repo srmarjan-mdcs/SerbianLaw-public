@@ -25,7 +25,8 @@ import re
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / "izvori"))
+sys.path[:0] = [str(Path(__file__).resolve().parent / "izvori"), str(Path(__file__).resolve().parent)]
+import bez_clanova  # noqa: E402
 from pis import latinica  # noqa: E402
 
 CLAN_RE = re.compile(r"^Član (\d+(?:lj|nj|dž|[a-zčćđšž])?)\.?$")
@@ -352,6 +353,9 @@ def parse(text: str, podzakonski: bool = False) -> dict:
             continue
         blocks.append(b)
 
+    if podzakonski and not any(CLAN_RE.match(b) for b in blocks):
+        return parse_bez_clanova(blocks, napomene)
+
     # Uvod: sve pre prvog člana (proglašenje, preambula, naslov, glasnik)
     first = next(i for i, b in enumerate(blocks) if CLAN_RE.match(b))
     uvod_end = first
@@ -477,6 +481,19 @@ def parse(text: str, podzakonski: bool = False) -> dict:
     return doc
 
 
+def parse_bez_clanova(blocks: list[str], napomene: list[dict]) -> dict:
+    """Akt čija osnovna jedinica nije član (vidi `bez_clanova.py`)."""
+    delovi = bez_clanova.podeli([b for b in blocks if b != NAPOMENA_MESTO], TACKA_RE, PODTACKA_RE, GLASNIK_RE.search)
+    glasnik = next((split_glasnik(m.group(1)) for b in delovi["uvod"] if (m := GLASNIK_RE.search(b))), None)
+    doc = {"uvod": delovi["uvod"], "sluzbeni_glasnik": glasnik, "clanovi": delovi["clanovi"],
+           "napomene_redakcije": napomene}
+    if delovi["nejasno"]:
+        doc["nejasna_numeracija"] = delovi["nejasno"]
+    if delovi["prilog"]:
+        doc["prilozi"] = [{"posle_clana": delovi["clanovi"][-1]["broj"], "tekst": delovi["prilog"]}]
+    return doc
+
+
 # stav koji je samo upućivanje redakcije, npr. „(vidi Odluku US - 65/2014-99)“
 SAMO_VIDI_RE = re.compile(r"^\(?\s*[Vv]idi\b[^()]*\)?\.?$")
 
@@ -535,6 +552,8 @@ def anchor_id(clan: dict, stav_idx: int) -> str:
     if "samostalni_clan" in clan:
         gl = (clan["samostalni_clan"]["sluzbeni_glasnik"] or ["nepoznat"])[0].replace("/", "-")
         return f"izm-{gl}-cl{clan['broj']}-st{stav_idx}"
+    if "jedinica" in clan:
+        return f"{bez_clanova.id_jedinice('', clan)[1:]}-st{stav_idx}"
     return f"cl{clan['broj']}-st{stav_idx}"
 
 
@@ -560,7 +579,7 @@ def to_markdown(doc: dict) -> str:
                     for k2 in ("deo", "glava", "odeljak", "pododeljak")[lvl:]:
                         if k2 != key:
                             last[k2] = None if not c.get(k2) else last.get(k2)
-        title = f"Član {c['broj']}" + (f" – {c['naslov']}" if c.get("naslov") else "")
+        title = bez_clanova.naziv_jedinice(c) + (f" – {c['naslov']}" if c.get("naslov") else "")
         out += [f"###### {title}", ""]
         for n, s in enumerate(c["stavovi"], 1):
             out.append(f"<a id=\"{anchor_id(c, n)}\"></a>{s['tekst']}")
@@ -573,7 +592,8 @@ def to_markdown(doc: dict) -> str:
             if s["tacke"]:
                 out.append("")
     for pr in doc.get("prilozi", []):
-        out += [f"## Potpis i prilozi (posle člana {pr['posle_clana']})", ""]
+        posle = "" if any("jedinica" in c for c in doc["clanovi"]) else f" (posle člana {pr['posle_clana']})"
+        out += [f"## Potpis i prilozi{posle}", ""]
         for x in pr["tekst"]:
             out += [x, ""]
     return "\n".join(out).rstrip() + "\n"
@@ -588,6 +608,8 @@ def assign_ids(doc: dict, akt: str) -> None:
         if "samostalni_clan" in c:
             gl = (c["samostalni_clan"]["sluzbeni_glasnik"] or ["nepoznat"])[0].replace("/", "-")
             base = f"{akt}/izm-{gl}/cl-{c['broj']}"
+        elif "jedinica" in c:
+            base = bez_clanova.id_jedinice(akt, c)
         else:
             base = f"{akt}/cl-{c['broj']}"
         c["id"] = base

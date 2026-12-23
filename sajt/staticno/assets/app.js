@@ -101,10 +101,21 @@ function ucitajIndeksNalaza() {
   return indeksNalaza;
 }
 
+/** „Član 5“; akti bez članova: „Tačka 5“, „Odeljak II, tačka 1“, „Tekst akta“ (kao alati/bez_clanova.py). */
+function nazivJedinice(c) {
+  const deo = c.id.split("/")[1] ?? "";
+  if (deo === "tekst") return "Tekst akta";
+  if (deo.startsWith("odl-")) return `Odeljak ${c.clan}`;
+  if (!deo.startsWith("tac-")) return `Član ${c.clan}`;
+  const crta = c.clan.lastIndexOf("-");
+  return crta < 0 ? `Tačka ${c.clan}` : `Odeljak ${c.clan.slice(0, crta)}, tačka ${c.clan.slice(crta + 1)}`;
+}
+
 function karticaRezultata(r, pref, nalazi, statusi) {
   const c = r.citat;
   const link = `/propisi/${encodeURIComponent(c.akt)}/#${sidro(c.id)}`;
-  const mesto = c.stav ? `Član ${c.clan}, stav ${c.stav}` : `Član ${c.clan}`;
+  const jedinica = nazivJedinice(c);
+  const mesto = c.stav ? `${jedinica}, stav ${c.stav}` : jedinica;
   const zn = (nalazi[c.id] ?? []).map((n) => `<a class="znacka-link" href="/nalazi/#${esc(n.id)}"><span class="znacka">${esc(n.id)}: ${esc((statusi[n.status] ?? n.status).toLowerCase())}</span></a>`).join(" ");
   return `<article class="kartica rezultat">
 <div class="mali sivo">${esc(c.naziv_akta)}</div>
