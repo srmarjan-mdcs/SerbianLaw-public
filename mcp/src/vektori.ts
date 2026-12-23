@@ -74,10 +74,11 @@ export function citajR2Indeks(buf: ArrayBuffer, meta: Record<string, string>): V
     const [ow] = deo("w", z.proj_bitova * DIM * 4);
     proj = { mu: new Float32Array(buf, om, DIM), w: new Float32Array(buf, ow, z.proj_bitova * DIM) };
   }
+  const aktiImena: string[] = JSON.parse(spojiMeta(meta, "akti"));
   return {
     izgradjeno: z.izgradjeno, model: meta.workers_ai_model ?? null, broj: z.broj, reci,
     bitovi: new Uint32Array(buf, ob, lb / 4), proj, akti: new Uint16Array(buf, oa, z.broj),
-    aktiImena: JSON.parse(spojiMeta(meta, "akti")), aktiBaze: citajBaze(meta), izvor: "r2",
+    aktiImena, aktiBaze: citajBaze(meta, aktiImena.length), izvor: "r2",
   };
 }
 
@@ -125,10 +126,12 @@ export function spojiMeta(meta: Record<string, string>, kljuc: string): string {
   return s;
 }
 
-function citajBaze(meta: Record<string, string>): number[] | null {
+/** Početak opsega vektori.ord po aktu; mora ih biti tačno koliko i akata, inače bi ordoviMesta dao NaN. */
+export function citajBaze(meta: Record<string, string>, akata: number): number[] | null {
   if (meta.format === "3") return null;
-  const baze = JSON.parse(spojiMeta(meta, "akti_baze")) as number[];
-  if (!baze.every(Number.isSafeInteger)) throw new Error("vektori_meta: neispravne akti_baze");
+  const baze = JSON.parse(spojiMeta(meta, "akti_baze") ?? "null") as number[] | null;
+  if (!Array.isArray(baze) || baze.length !== akata || !baze.every(Number.isSafeInteger))
+    throw new Error("vektori_meta: neispravne akti_baze");
   return baze;
 }
 
@@ -204,7 +207,8 @@ async function ucitaj(db: D1Database, meta: Record<string, string>): Promise<Vek
       aktiBajtovi.set(uBajtove(b.akti), b.od_ord * 2); // uint16, little-endian
     }
   }
-  return { izgradjeno: meta.izgradjeno, model: meta.workers_ai_model ?? null, broj, reci, bitovi, proj, akti, aktiImena: JSON.parse(spojiMeta(meta, "akti")), aktiBaze: citajBaze(meta), izvor: "d1" };
+  const aktiImena: string[] = JSON.parse(spojiMeta(meta, "akti"));
+  return { izgradjeno: meta.izgradjeno, model: meta.workers_ai_model ?? null, broj, reci, bitovi, proj, akti, aktiImena, aktiBaze: citajBaze(meta, aktiImena.length), izvor: "d1" };
 }
 
 /** Indeks za pretragu (null ako vektori nisu učitani u bazu). Izdanje određuje vektori_meta u D1;

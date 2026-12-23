@@ -237,6 +237,10 @@ promeni `SEMA` u `izgradi_indeks.py` ili `vektori_lokalno.py`, ili sa `--puna`. 
 tabela u šemi mora da se doda i u `izmene.KORPUS` (proverava `testovi/test_izmene.py`),
 a promena kvantizacije vektora traži nov `FORMAT` u `vektori_lokalno.py`.
 
+Kad se menja format vektora, a nov Worker čita i stari (kao 3 → 4), pre objave pokrenuti
+**MCP deploy** sa korakom `samo-worker`. `objavi.py` puni D1 pre Workera, pa bi stari Worker
+do kraja objave na hladnim izolatima padao na tekstualnu pretragu.
+
 Zato **MCP deploy** u Actions više ne puni D1 (samo Worker i šema pristupa), a
 **Sajt deploy** se ne pokreće sam na push: ručno pokretanje odbija sajt čiji
 otisak nije isti kao u produkcijskoj bazi.

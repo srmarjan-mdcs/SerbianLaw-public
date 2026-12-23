@@ -264,6 +264,14 @@ sys.stdout.write(json.dumps({"hex": b.hex(), "mu0": float(mu[0]), "w_poslednji":
     expect(ix.bitovi.buffer).toBe(bajtovi.buffer);
   });
 
+  it("oštećene ili nepotpune akti_baze se odbijaju pri učitavanju", () => {
+    expect(citajR2Indeks(bajtovi.buffer, meta).aktiBaze).toEqual([131072, 0, 262144]);
+    for (const akti_baze of ["[131072,0]", "{}", "null", "[131072,0,1.5]"])
+      expect(() => citajR2Indeks(bajtovi.buffer, { ...meta, akti_baze })).toThrow("akti_baze");
+    const { akti_baze: _, ...bez } = meta;
+    expect(() => citajR2Indeks(bajtovi.buffer, bez)).toThrow("akti_baze");
+  });
+
   it("oštećen ili skraćen objekat daje jasnu grešku", () => {
     expect(() => citajR2Indeks(new ArrayBuffer(5), meta)).toThrow("samo 5 B");
     expect(() => citajR2Indeks(bajtovi.slice(0, 40).buffer, meta)).toThrow("duže od fajla");

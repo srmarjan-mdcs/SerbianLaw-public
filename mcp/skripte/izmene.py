@@ -180,7 +180,7 @@ def _upisa_po_redu(con: sqlite3.Connection, tabela: str) -> int:
 
 def napisi_izmene(con: sqlite3.Connection, deo: Deo, stari: dict[str, tuple[int, dict]], izlaz: Path) -> dict:
     """Piše SQL koji bazu sa otiscima `stari` dovodi na stanje lokalne baze `con`. Vraća broj akata i
-    procenu upisanih redova (bez brisanja, koje D1 takođe broji)."""
+    donju procenu upisanih redova: bez brisanja i bez unutrašnjih tabela FTS indeksa, koje D1 takođe broji."""
     novi = {a: (b, json.loads(o)) for a, b, o in con.execute(f"SELECT akt_id, baza, otisci FROM {deo.otisci}")}
     promenjeni = sorted(a for a in stari.keys() | novi.keys() if stari.get(a) != novi.get(a))
     upisa = 0
@@ -273,7 +273,7 @@ def pripremi(upit: Upit, deo: Deo, build: Path = BUILD) -> Path | None:
     finally:
         con.close()
     print(f"  {deo.ime}: novih akata {s['novih']}, izmenjenih {s['izmenjenih']}, uklonjenih {s['uklonjenih']} "
-          f"od {s['akata']}; upisanih redova oko {s['upisa']:,} (bez brisanja)", flush=True)
+          f"od {s['akata']}; upisanih redova bar {s['upisa']:,} (bez brisanja i unutrašnjih FTS tabela)", flush=True)
     return izlaz
 
 
