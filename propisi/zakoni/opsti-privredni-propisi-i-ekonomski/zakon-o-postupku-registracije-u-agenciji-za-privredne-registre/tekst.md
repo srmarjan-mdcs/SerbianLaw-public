@@ -28,8 +28,6 @@ o postupku registracije u Agenciji za privredne registre
 - 12) korisnička aplikacija jeste aplikativno softversko rešenje namenjeno podnošenju elektronske prijave;
 - 13) zabeležba jeste upis podataka i dokumenata koji su kao takvi propisani kao predmet zabeležbe ili upis podataka i dokumenata koji po oceni registratora predstavljaju činjenice od značaja za pravni promet, a u vezi su sa podacima i dokumentima koji su predmet registracije.
 
-#### **Službeni glasnik RS, broj 105/2021
-
 ###### Član 3 – Načela registracije
 
 <a id="cl3-st1"></a>Postupak registracije zasniva se na načelima:
@@ -66,8 +64,6 @@ o postupku registracije u Agenciji za privredne registre
 - 1) za registraciju prenosa udela u privrednom društvu može biti i sticalac odnosno prenosilac udela;
 - 2) za registraciju ostavke lica ovlašćenog za zastupanje može biti i lice koje daje ostavku;
 - 3) za registraciju razrešenja lica ovlašćenog za zastupanje, ako istovremeno nije imenovano drugo lice ovlašćeno za zastupanje, može biti član društva.
-
-#### **Službeni glasnik RS, broj 105/2021
 
 ###### Član 6 – Pokretanje postupka podnošenjem prijave
 

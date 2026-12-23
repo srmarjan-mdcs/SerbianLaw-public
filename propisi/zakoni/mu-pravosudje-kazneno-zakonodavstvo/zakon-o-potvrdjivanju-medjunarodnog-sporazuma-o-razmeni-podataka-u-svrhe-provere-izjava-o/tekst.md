@@ -444,6 +444,24 @@ o potvrđivanju Međunarodnog sporazuma o razmeni podataka u svrhe provere izjav
 
 - 4. Na zahtev jedne od Strana, depozitar može da sazove sastanak Strana radi razmatranja pitanja koja se tiču tumačenja ili sprovođenja ovog sporazuma.
 
+<a id="cl2-st145"></a>Potpisano 19. marta 2021. godine u Beogradu
+
+<a id="cl2-st146"></a>Kao potvrdu toga, dolepotpisani, propisno ovlašćeni od strane svojih Vlada potpisali su ovaj sporazum
+
+<a id="cl2-st147"></a>G. Vladimir Leposavić
+
+<a id="cl2-st148"></a>Ministar pravde, ljudskih i manjinskih prava
+
+<a id="cl2-st149"></a>Vlada Crne Gore _________________________
+
+<a id="cl2-st150"></a>Gđa. Biljana Ivanovska
+
+<a id="cl2-st151"></a>Predsednik Državne komisije za prevenciju korupcije
+
+<a id="cl2-st152"></a>Republike Severne Makedonije _________________________
+
+<a id="cl2-st153"></a>Gđa. Maja Popović
+
 #### Ministar pravde
 
 ###### Član 3 – Vlada Republike Srbije _________________________

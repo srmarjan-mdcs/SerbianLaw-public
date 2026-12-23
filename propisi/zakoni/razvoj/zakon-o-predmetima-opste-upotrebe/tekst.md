@@ -4,6 +4,8 @@ o predmetima opšte upotrebe
 
 "Službeni glasnik RS", br. 25 od 3. aprila 2019, 14 od 7. februara 2022.
 
+## Deo prvi PREDMETI OPŠTE UPOTREBE
+
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet i cilj
@@ -295,6 +297,8 @@ o predmetima opšte upotrebe
 <a id="cl27-st5"></a>Hitne mere su na snazi sve do prestanka visokog rizika po zdravlje ljudi.
 
 <a id="cl27-st6"></a>Ministar obaveštava javnost o prestanku hitnih mera.
+
+## Deo drugi GRUPE PREDMETA OPŠTE UPOTREBE
 
 ### VII. MATERIJALI I PREDMETI KOJI DOLAZE U KONTAKT SA HRANOM
 
@@ -871,6 +875,8 @@ o predmetima opšte upotrebe
 <a id="cl84-st1"></a>Duvanski proizvodi, pribor za upotrebu duvanskih proizvoda i ambalaža (primarna ambalaža) za pakovanje duvanskih proizvoda, koji se isporučuju na tržište moraju da budu označeni, deklarisani, oglašeni i izloženi u skladu sa zakonima kojima se uređuje oblast duvana i oblast oglašavanja.
 
 <a id="cl84-st2"></a>Informacije o proizvodu i deklaracija moraju biti neizbrisivi, lako uočljivi, čitljivi, razumljivi i napisani na srpskom jeziku.
+
+## Deo treći
 
 ### XIII. SISTEM NADZORA
 

@@ -123,8 +123,6 @@ o zaštiti prirode
 - 78) crvena knjiga je naučnostručna studija ugroženih divljih vrsta raspoređenih po kategorijama ugroženosti i faktorima ugrožavanja;
 - 79) crvena lista je spisak ugroženih divljih vrsta raspoređenih po kategorijama ugroženosti.
 
-#### **Službeni glasnik RS, broj 14/2016
-
 ###### Član 5 – Načela zaštite prirode
 
 <a id="cl5-st1"></a>Osnovna načela zaštite prirode jesu:
@@ -186,8 +184,6 @@ o zaštiti prirode
 <a id="cl8-st5"></a>Nosilac projekta, odnosno pravno lice, preduzetnik i fizičko lice koje koristi prirodne resurse, obavlja građevinske i druge radove, aktivnosti i intervencije u prirodi dužno je da postupa u skladu sa merama zaštite prirode utvrđenim u planovima, osnovama i programima i u skladu sa projektno-tehničkom dokumentacijom, na način da se izbegnu ili na najmanju meru svedu ugrožavanje i oštećenje prirode.
 
 <a id="cl8-st6"></a>Pravno lice, preduzetnik i fizičko lice iz stava 5. ovog člana dužno je da po prestanku radova i aktivnosti izvrši sanaciju, odnosno rekultivaciju u skladu sa ovim zakonom i drugim propisima.
-
-##### ***Službeni glasnik RS, broj 71/2021
 
 ###### Član 9 – Uslovi zaštite prirode
 
@@ -291,8 +287,6 @@ o zaštiti prirode
 
 <a id="cl10-st14"></a>Vlada bliže propisuje postupak, sadržinu, rokove, način sprovođenja ocene prihvatljivosti, uključujući listu potrebne dokumentacije o oceni prihvatljivosti u odnosu na ciljeve očuvanja i celovitost ekološki značajnog područja, način obaveštavanja javnosti, kao i postupak utvrđivanja preovladavajućeg javnog interesa i kompenzacijskih mera.
 
-##### **Službeni glasnik RS, broj 71/2021
-
 ###### Član 11 – Ograničenja ili prekid korišćenja
 
 <a id="cl11-st1"></a>Ako način ili obim korišćenja prirodnih resursa neposredno ugrožava opstanak neke vrste, njenog staništa ili prirodnog ekosistema, ministar nadležan za poslove zaštite životne sredine (u daljem tekstu: ministar) naredbom može ograničiti, privremeno ili trajno obustaviti korišćenje po prethodno pribavljenom mišljenju ministarstva nadležnog za poslove poljoprivrede, šumarstva i vodoprivrede, ministarstva nadležnog za poslove rudarstva i energetike i ministarstva nadležnog za poslove infrastrukture.
@@ -352,8 +346,6 @@ o zaštiti prirode
 <a id="cl15-st5"></a>Prikupljanje podataka i stalno ažuriranje GIS baze podataka obezbeđuje Zavod za zaštitu prirode Srbije u saradnji sa drugim ovlašćenim stručnim i naučnim institucijama.
 
 <a id="cl15-st6"></a>Kartografski prikaz staništa vrsta sastavni je deo planova, osnova i programa iz člana 8. ovog zakona.
-
-##### **Službeni glasnik RS, broj 14/2016
 
 ###### Član 16 – Zaštita tipova staništa
 
@@ -787,8 +779,6 @@ o zaštiti prirode
 
 <a id="cl42-st9"></a>Ministarstvo obaveštava javnost o postupku pokretanja zaštite prirodnog područja I, II i III kategorije i objavljuje izvod iz studije zaštite na veb prezentaciji Ministarstva, na osnovu kog će zainteresovana javnost moći da identifikuje u prostoru definisane granice i režime zaštite.
 
-#### ***Službeni glasnik RS, broj 71/2021
-
 ###### Član 43 – Učešće javnosti
 
 <a id="cl43-st1"></a>O predlogu akta za proglašenje zaštićenog područja predlagač akta obaveštava javnost.
@@ -800,8 +790,6 @@ o zaštiti prirode
 <a id="cl43-st4"></a>Izlaganje akta o proglašenju zaštićenog područja i stručne osnove iz stava 2. ovog člana na javni uvid traje najmanje 20 dana od dana objavljivanja obaveštenja.
 
 <a id="cl43-st5"></a>Ministarstvo u toku javnog uvida na svojoj veb prezentaciji objavljuje stručnu osnovu iz stava 2. ovog člana.
-
-#### **Službeni glasnik RS, broj 71/2021
 
 ###### Član 44 – Sadržaj akta o proglašenju zaštićenog područja
 
@@ -933,8 +921,6 @@ o zaštiti prirode
 <a id="cl54-st8"></a>Javni uvid organizuje i sprovodi upravljač zaštićenog područja i traje 30 dana.
 
 <a id="cl54-st9"></a>U toku trajanja javnog uvida upravljač zaštićenog područja dužan je da organizuje javnu raspravu.
-
-#### **Službeni glasnik RS, broj 71/2021
 
 ###### Član 55 – Prostorni plan područja posebne namene
 
@@ -1182,8 +1168,6 @@ o zaštiti prirode
 - 5) presecati migratorne puteve;
 - 6) prikrivati, držati, uzgajati, trgovati, izvoziti, prevoziti, otuđivati ili na bilo koji način pribavljati i javno izlagati životinje uključujući sve njihove derivate i razvojne oblike.
 
-#### **Službeni glasnik RS, broj 71/2021
-
 ###### Član 75 – Dozvoljene radnje sa strogo zaštićenim divljim vrstama
 
 <a id="cl75-st1"></a>Izuzetno od člana 74. ovog zakona, u slučaju da ne postoji drugo zadovoljavajuće rešenje i da izuzeće nije štetno po opstanak populacija strogo zaštićenih divljih vrsta uključujući i ptice, u povoljnom stanju očuvanja u njihovom prirodnom području rasprostranjenosti, Ministarstvo može dozvoliti radnje radi:
@@ -1245,8 +1229,6 @@ o zaštiti prirode
 <a id="cl78-st4"></a>Iznošenje primeraka strogo zaštićenih i zaštićenih divljih vrsta iz stava 1. ovog člana u naučnoistraživačke svrhe vrši se na osnovu dozvole koju izdaje Ministarstvo, u skladu sa članom 94. ovog zakona.
 
 <a id="cl78-st5"></a>Na rešenje iz stava 1. žalba nije dozvoljena, ali se može pokrenuti upravni spor.
-
-#### **Službeni glasnik RS, broj 14/2016
 
 ###### Član 79 – Zabranjena sredstva za hvatanje i ubijanje divljihživotinja
 
@@ -1703,8 +1685,6 @@ o zaštiti prirode
 
 <a id="cl103-st8"></a>Pokrajinski zavod za zaštitu prirode dostavlja Plan za zaštitu prirodnih dobara za period od tri godine i godišnji plan za zaštitu prirodnih dobara i izveštaj o njihovom ostvarivanju Zavodu za zaštitu prirode Srbije.
 
-#### ***Službeni glasnik RS, broj 71/2021
-
 ###### Član 104 – Planovi zaštite prirodnih dobara
 
 <a id="cl104-st1"></a>Stručni poslovi iz člana 102. ovog zakona obavljaju se na osnovu Plana za zaštitu prirodnih dobara za period od tri godine i godišnjeg plana za zaštitu prirodnih dobara, koje donose organizacije za zaštitu prirode, u skladu sa dokumentima zaštite prirode iz člana 111. ovog zakona.
@@ -1801,8 +1781,6 @@ o zaštiti prirode
 
 <a id="cl111-st2"></a>Program je osnovni instrument za sprovođenje potvrđenih međunarodnih ugovora u oblasti zaštite prirode kojim se određuju dugoročni ciljevi i mere očuvanja biološke i geološke raznovrsnosti i način njihovog sprovođenja.
 
-#### ***Službeni glasnik RS, broj 71/2021
-
 ###### Član 112 – Program zaštite prirode
 
 <a id="cl112-st1"></a>Program donosi Vlada na predlog Ministarstva.
@@ -1888,8 +1866,6 @@ o zaštiti prirode
 
 <a id="cl119-st7"></a>Izuzetno, inspektor može obavestiti nadziranog subjekta o početku inspekcijskog nadzora, ako proceni da je takvo obaveštenje potrebno u cilju obavljanja nadzora.
 
-#### **Službeni glasnik RS, broj 71/2021
-
 ###### Član 119a – Zajedničko telo za sprovođenje nadzora nad prekograničnim prometom i trgovinom divljim vrstama
 
 <a id="cl119a-st1"></a>U vršenju nadzora nad prekograničnim prometom i trgovinom divljim vrstama Ministarstvo sarađuje sa carinskom službom, policijom i republičkim javnim tužilaštvom.
@@ -1969,8 +1945,6 @@ o zaštiti prirode
 
 <a id="cl121-st5"></a>Rešenje inspektora iz stava 1. tač. 1), 7), 10), 11), 16), 19), 20), 21), 22), 23), 23a) i 24), 25), 25a) i 26) ovog člana je konačno, i protiv njega se može voditi upravni spor.
 
-#### **Službeni glasnik RS, broj 14/2016
-
 ###### Član 122 – Obaveštavanje drugih nadležnih organa
 
 <a id="cl122-st1"></a>Ako u toku vršenja inspekcijskog nadzora inspektor oceni da su pored povrede ovog zakona povređeni i drugi zakoni i propisi kojima se uređuju pitanja od značaja za zaštitu prirode ili pojedinog njenog dela, dužan je, pored preduzimanja mera za koje je ovlašćen, da obavesti drugi nadležni organ.
@@ -2037,8 +2011,6 @@ o zaštiti prirode
 <a id="cl125-st5"></a>Za privredni prestup iz stava 1. tač. 5), 5a), 6), 6a), 6b) i 7) ovog člana uz kaznu obavezno se izriče i zaštitna mera trajnog oduzimanja primeraka strogo zaštićenih, zaštićenih i alohtonih vrsta koji su navedeni u poništenim dozvolama i potvrdama, kao i predmeta koji su upotrebljeni ili namenjeni za njihovo izvršenje, odnosno koji su nastali tim izvršenjem.
 
 <a id="cl125-st6"></a>Za privredni prestup iz stava 1. ovog člana može se uz kaznu izreći i zaštitna mera oduzimanja predmeta koji su upotrebljeni ili namenjeni za izvršenje privrednog prestupa, odnosno koji su nastali izvršenjem privrednog prestupa.
-
-#### ***Službeni glasnik RS, broj 71/2021
 
 ###### Član 126 – Prekršaji
 

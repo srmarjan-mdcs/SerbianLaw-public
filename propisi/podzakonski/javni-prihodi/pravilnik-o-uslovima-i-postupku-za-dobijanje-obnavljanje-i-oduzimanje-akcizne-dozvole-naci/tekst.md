@@ -84,8 +84,6 @@ o uslovima i postupku za dobijanje, obnavljanje i oduzimanje akcizne dozvole, na
 
 <a id="cl4-st8"></a>Proizvođač je dužan da u roku važenja rešenja iz stava 3. ovog člana ispunjava uslove propisane ovim pravilnikom za izdavanje akcizne dozvole.
 
-##### ***Službeni glasnik RS, broj 67/2015
-
 ###### Član 5 – 1.2. Obnavljanje akcizne dozvole
 
 <a id="cl5-st1"></a>Akcizna dozvola iz člana 4. stav 3. ovog pravilnika može se obnoviti ako proizvođač ispunjava uslove propisane ovim pravilnikom za njeno izdavanje.
@@ -135,8 +133,6 @@ o uslovima i postupku za dobijanje, obnavljanje i oduzimanje akcizne dozvole, na
 <a id="cl7-st7"></a>Ako je proizvođaču oduzeta akcizna dozvola iz razloga iz stava 1. tačka 3) ovog člana, akciznu dozvolu ne može da dobije ni proizvođač akciznih proizvoda koji je povezano lice sa proizvođačem kome je oduzeta akcizna dozvola, kao ni proizvođač akciznih proizvoda koji je pravni sledbenik proizvođača kome je oduzeta akcizna dozvola, u periodu trajanja postupka stečaja, prethodnog stečajnog postupaka ili postupka likvidacije.
 
 <a id="cl7-st8"></a>Ako je proizvođaču koji ima više akciznih dozvola, oduzeta akcizna dozvola za jedno skladište, akcizna dozvola oduzima se i za ostala akcizna skladišta.
-
-##### **Službeni glasnik RS, broj 67/2015
 
 ###### Član 8 – 1.4. Vođenje evidencije i dostavljanje podataka
 
@@ -194,8 +190,6 @@ o uslovima i postupku za dobijanje, obnavljanje i oduzimanje akcizne dozvole, na
 
 #### 3. Otpremanje akciznih proizvoda u akcizno skladište i otpremanje akciznih proizvoda iz akciznog skladišta
 
-##### **Službeni glasnik RS, broj 64/2013
-
 ###### Član 12 – 3.1. Otpremanje akciznih proizvoda iz proizvodnog pogona, odnosno proizvodnog pogona – akciznog skladišta u drugo akcizno skladište, u fabričkom krugu
 
 <a id="cl12-st1"></a>Otpremanje proizvoda iz proizvodnog pogona, odnosno proizvodnog pogona – akciznog skladišta, radi smeštanja u drugo akcizno skladište, u fabričkom krugu, pod režimom odloženog obračunavanja i plaćanja akcize, vrši se uz prateći dokument kojim se dokazuje da su akcizni proizvodi napustili proizvodni pogon, odnosno proizvodni pogon – akcizno skladište i dopremljeni u drugo akcizno skladište, u fabričkom krugu.
@@ -234,13 +228,9 @@ o uslovima i postupku za dobijanje, obnavljanje i oduzimanje akcizne dozvole, na
 
 <a id="cl14-st7"></a>Nadležna organizaciona jedinica Poreske uprave, na osnovu podataka iz dokumenta iz stava 1. ovog člana vodi evidenciju o svakom akciznom skladištu posebno.
 
-##### ***Službeni glasnik RS, broj 44/2018
-
 ###### Član 15 – 3.3. Otpremanje akciznih proizvoda iz akciznog skladišta u fabričkom krugu u akcizno skladište, van fabričkog kruga
 
 <a id="cl15-st1"></a>Otpremanje akciznih proizvoda iz akciznog skladišta u fabričkom krugu radi smeštanja u akcizno skladište, van fabričkog kruga i obratno, vrši se na način i po postupku iz čl. 13. i 14. ovog pravilnika.
-
-##### **Službeni glasnik RS, broj 64/2013
 
 ###### Član 16 – 3.4. Otpremanje akciznog proizvoda iz jednog u drugo akcizno skladište u fabričkom krugu
 

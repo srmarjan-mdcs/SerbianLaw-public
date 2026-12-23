@@ -4,7 +4,9 @@ o parničnom postupku
 
 "Službeni glasnik RS", br. 72 od 28. septembra 2011, 49 od 5. juna 2013 - US, 74 od 21. avgusta 2013 - US, 55 od 23. maja 2014, 87 od 13. novembra 2018, 18 od 3. marta 2020, 10 od 9. februara 2023 - dr. zakon
 
-#### OSNOVNE ODREDBE
+## Deo prvi: OPŠTE ODREDBE
+
+### Glava I: OSNOVNE ODREDBE
 
 ###### Član 1
 
@@ -87,6 +89,8 @@ o parničnom postupku
 ###### Član 14
 
 <a id="cl14-st1"></a>Stranke preduzimaju parnične radnje u pisanom obliku izvan ročišta, a usmeno na ročištu, ako za pojedine radnje nije zakonom propisan oblik u kome moraju da se preduzmu.
+
+### Glava II: NADLEŽNOST I SASTAV SUDA
 
 #### 1. Zajedničke odredbe
 
@@ -452,7 +456,7 @@ o parničnom postupku
 
 <a id="cl65-st4"></a>Ispravu o sporazumu tužilac mora da priloži uz tužbu, a tuženi uz prigovor nenadležnosti.
 
-##### ISKLJUČENJE I IZUZEĆE
+### Glava III: ISKLJUČENJE I IZUZEĆE
 
 ###### Član 66
 
@@ -532,7 +536,7 @@ o parničnom postupku
 
 <a id="cl73-st2"></a>Sudija porotnik ne može da vrši sudijsku dužnost (isključenje) i ako stalno ili privremeno radi kod preduzetnika ili u pravnom licu koje je stranka u postupku.
 
-##### STRANKE I NJIHOVI ZASTUPNICI
+### Glava IV: STRANKE I NJIHOVI ZASTUPNICI
 
 ###### Član 74
 
@@ -626,7 +630,7 @@ o parničnom postupku
 
 <a id="cl84-st1"></a>Strani državljanin koji nije parnično sposoban po zakonu države čiji je državljanin, a parnično je sposoban po domaćem zakonu, može sam da preduzima radnje u postupku. Zakonski zastupnik može da preduzima radnje u postupku samo dok strani državljanin ne izjavi da sam preuzima vođenje parnice.
 
-##### PUNOMOĆNICI
+### Glava V: PUNOMOĆNICI
 
 ###### Član 85
 
@@ -713,7 +717,7 @@ o parničnom postupku
 
 <a id="cl94-st2"></a>Po otvaranju postupka stečaja ili likvidacije u postupcima koji nastaju povodom stečajnog postupka, kao i u postupcima koji su tekli pre otvaranja stečajnog postupka, a nastavljeni nakon otvaranja navedenih postupaka, punomoćnici moraju da imaju punomoćje koje je izdao stečajni, odnosno likvidacioni upravnik.
 
-##### JEZIK U POSTUPKU
+### Glava VI: JEZIK U POSTUPKU
 
 ###### Član 95
 
@@ -737,7 +741,7 @@ o parničnom postupku
 
 <a id="cl97-st2"></a>Stranke i drugi učesnici u postupku mogu upućivati sudu svoje podneske i na jeziku nacionalnih manjina koji nije u službenoj upotrebi u sudu ako je to u skladu sa zakonom.
 
-##### PODNESCI
+### Glava VII: PODNESCI
 
 ###### Član 98
 
@@ -780,6 +784,8 @@ o parničnom postupku
 <a id="cl101-st5"></a>Ako je podnesak, koji je u ime stranke podneo punomoćnik, odnosno javni pravobranilac ili javni tužilac nerazumljiv ili nepotpun, sud će da ga odbaci.
 
 <a id="cl101-st6"></a>Ako podnesci ili prilozi nisu podneti u dovoljnom broju primeraka, sud će da ih umnoži o trošku stranke koja je propustila obavezu.
+
+### Glava VIII: ROKOVI I ROČIŠTA
 
 #### 1. Rokovi
 
@@ -891,7 +897,7 @@ o parničnom postupku
 
 <a id="cl114-st1"></a>Protiv rešenja kojim se usvaja predlog za vraćanje u pređašnje stanje nije dozvoljena žalba, osim ako je usvojen neblagovremen, nedozvoljen ili neuredan predlog.
 
-##### ZAPISNICI
+### Glava IX: ZAPISNICI
 
 ###### Član 115
 
@@ -971,7 +977,7 @@ o parničnom postupku
 
 <a id="cl123-st5"></a>Zapisnik o većanju i glasanju zatvoriće se u poseban omot. Ovaj zapisnik može da razgleda samo sud koji rešava o pravnom leku u postupku po pravnom leku i u tom slučaju zapisnik će ponovo da se zatvori u poseban omot i na omotu da se naznači da je zapisnik razgledan.
 
-##### DONOŠENJE ODLUKA
+### Glava X: DONOŠENJE ODLUKA
 
 ###### Član 124
 
@@ -1006,6 +1012,8 @@ o parničnom postupku
 <a id="cl127-st1"></a>Pre odlučivanja o glavnoj stvari sud odlučuje da li je potrebno da se dopuni postupak, kao i o drugim prethodnim pitanjima.
 
 <a id="cl127-st2"></a>Ako pri rešavanju o glavnoj stvari treba da se odluči o više zahteva, o svakom zahtevu glasaće se posebno.
+
+### Glava XI: DOSTAVLJANJE PISMENA I RAZMATRANJE SPISA
 
 #### 1. Način dostavljanja
 
@@ -1182,6 +1190,8 @@ o parničnom postupku
 <a id="cl149-st2"></a>Drugim licima koja imaju opravdan interes dozvoliće se radnje iz stava 1. ovog člana u pogledu pojedinih spisa.
 
 <a id="cl149-st3"></a>Kad je postupak u toku, dozvolu za radnje iz st. 1. i 2. ovog člana daje sudija, a kad je postupak okončan, predsednik suda, odnosno zaposleni u sudu koga on odredi.
+
+### Glava XII: TROŠKOVI POSTUPKA
 
 #### 1. Parnični troškovi i troškovi u postupku za obezbeđenje dokaza
 
@@ -1375,7 +1385,7 @@ o parničnom postupku
 
 <a id="cl173-st4"></a>Ako je protivniku stranke koja je oslobođena od plaćanja troškova postupka naloženo da naknadi parnične troškove, a utvrdi se da on nije u stanju da te troškove plati, sud može naknadno da odredi da troškove iz stava 1. ovog člana plati u celini ili delimično stranka koja je oslobođena od plaćanja troškova postupka iz onoga što joj je dosuđeno. Time se ne dira u pravo ove stranke da za ono što je platila traži naknadu od protivnika, s tim što ova stranka ima pravo da traži od protivnika naknadu troškova koje je platila.
 
-##### PRAVNA POMOĆ
+### Glava XIII: PRAVNA POMOĆ
 
 ###### Član 174
 
@@ -1409,7 +1419,7 @@ o parničnom postupku
 
 <a id="cl179-st1"></a>Ako međunarodnim ugovorom nije drugačije predviđeno, zamolnice domaćih sudova za pravnu pomoć dostavljaju se stranim sudovima diplomatskim putem. Zamolnice i prilozi moraju da budu sastavljeni na jeziku zamoljene države ili uz njih mora da bude priložen njihov overeni prevod.
 
-##### POSTUPAK ZA REŠAVANJE SPORNOG PRAVNOG PITANJA
+### Glava XIV: POSTUPAK ZA REŠAVANJE SPORNOG PRAVNOG PITANJA
 
 ###### Član 180
 
@@ -1449,7 +1459,7 @@ o parničnom postupku
 
 <a id="cl185-st1"></a>Ako je Vrhovni kasacioni sud rešio sporno pravno pitanje, stranke u postupku u kome se postavlja isto sporno pravno pitanje nemaju pravo da traže njegovo rešavanje u parnici koja je u toku.
 
-##### NEPOŠTOVANJE PROCESNE DISCIPLINE
+### Glava XV: NEPOŠTOVANJE PROCESNE DISCIPLINE
 
 ###### Član 186
 
@@ -1490,6 +1500,10 @@ o parničnom postupku
 <a id="cl190-st4"></a>Ako kažnjeno pravno lice ne plati novčanu kaznu u roku određenom u rešenju o kažnjavanju, primeniće se odredbe zakona kojim se uređuje odgovornost pravnih lica za krivična dela kojima se uređuje izvršenje novčane kazne.
 
 <a id="cl190-st5"></a>Žalba protiv rešenja o kažnjavanju iz čl. 186, 188. i 189. ovog zakona ne odlaže izvršenje rešenja.
+
+## Deo drugi: TOK POSTUPKA
+
+### Glava XVI: TUŽBA
 
 #### 1. Sadržina tužbe
 
@@ -1629,7 +1643,7 @@ o parničnom postupku
 
 <a id="cl204-st3"></a>Lice koje je od tužioca pribavilo stvar ili pravo o kome teče parnica, može da stupi u parnicu umesto tužioca, na osnovu pismene saglasnosti koju tužilac dostavi sudu.
 
-##### SUPARNIČARI
+### Glava XVII: SUPARNIČARI
 
 ###### Član 205
 
@@ -1680,6 +1694,8 @@ o parničnom postupku
 ###### Član 213
 
 <a id="cl213-st1"></a>Svaki suparničar ima pravo da podnosi predloge koji se tiču toka parnice.
+
+### Glava XVIII: UČEŠĆE TREĆIH LICA U PARNICI
 
 #### 1. Učešće javnog tužioca
 
@@ -1767,7 +1783,7 @@ o parničnom postupku
 
 <a id="cl221-st4"></a>Stranka koja je posredstvom suda obavestila treće lice o parnici, ima pravo da se u naknadnoj parnici u kojoj je obavešteno lice stranka, poziva na intervencijsko dejstvo presude.
 
-##### PREKID I ZASTOJ U POSTUPKU
+### Glava XIX: PREKID I ZASTOJ U POSTUPKU
 
 ###### Član 222
 
@@ -1825,6 +1841,8 @@ o parničnom postupku
 <a id="cl227-st5"></a>Kad sud zastane sa postupkom može da preduzima samo one radnje za koje postoji opasnost od odlaganja.
 
 <a id="cl227-st6"></a>Zastoj postupka ne utiče na rokove za preduzimanje parničnih radnji.
+
+### Glava XX: DOKAZIVANJE
 
 #### 1. Opšte odredbe
 
@@ -2256,7 +2274,7 @@ o parničnom postupku
 
 <a id="cl283-st1"></a>Odredbe ovog zakona o izvođenju dokaza svedočenjem primenjivaće se i prilikom izvođenja dokaza saslušanjem stranaka, ako ovim zakonom nije drugačije određeno.
 
-##### OBEZBEĐENJE DOKAZA
+### Glava XXI: OBEZBEĐENJE DOKAZA
 
 ###### Član 284
 
@@ -2301,6 +2319,8 @@ o parničnom postupku
 <a id="cl288-st2"></a>Ako je parnični postupak u toku, a obezbeđenje dokaza nije izveo parnični sud, zapisnik se dostavlja parničnom sudu.
 
 <a id="cl288-st3"></a>Sud će o izvedenim dokazima da obavesti protivnu stranku, bez odlaganja.
+
+### Glava XXII: PRIPREMANJE GLAVNE RASPRAVE
 
 #### 1. Opšte odredbe
 
@@ -2453,6 +2473,8 @@ o parničnom postupku
 <a id="cl309-st5"></a>Sud će na ročište da pozove stranke, svedoke i veštake koje je na pripremnom ročištu odlučio da pozove na glavnu raspravu.
 
 <a id="cl309-st6"></a>Odredbe člana 303. ovog zakona primeniće se i prilikom zakazivanja ročišta za glavnu raspravu.
+
+### Glava XXIII: GLAVNA RASPRAVA
 
 #### 1. Tok glavne rasprave
 
@@ -2632,7 +2654,7 @@ o parničnom postupku
 
 <a id="cl335-st1"></a>Ovlašćenja za održavanje reda na glavnoj raspravi iz čl. 332. do 334. ovog zakona, predsednik veća ima i na ostalim ročištima.
 
-##### SUDSKO PORAVNANJE
+### Glava XXIV: SUDSKO PORAVNANJE
 
 ###### Član 336
 
@@ -2673,6 +2695,8 @@ o parničnom postupku
 <a id="cl341-st1"></a>Postupak medijacije sprovodi se u skladu sa posebnim zakonom.
 
 <a id="cl341-st2"></a>Sud će da zakaže ročište za glavnu raspravu ukoliko stranke ne reše spor putem medijacije po proteku roka od 30 dana od dana kada stranka obavesti sud da je odustala od medijacije.
+
+### Glava XXV: PRESUDA
 
 #### 1. Opšte odredbe
 
@@ -2899,7 +2923,7 @@ o parničnom postupku
 
 <a id="cl362-st4"></a>O ispravljanju presude sud može da odluči bez izjašnjavanja stranaka.
 
-##### REŠENJE
+### Glava XXVI: REŠENJE
 
 ###### Član 363
 
@@ -2926,6 +2950,8 @@ o parničnom postupku
 ###### Član 366
 
 <a id="cl366-st1"></a>Odredbe člana 345, člana 352. stav 2, člana 353. stav 2, čl. 354. do 358, člana 361. stav 2. i člana 362. ovog zakona shodno se primenjuju i na rešenja.
+
+### Glava XXVII: REDOVNI PRAVNI LEKOVI
 
 #### 1. Žalba protiv presude
 
@@ -3233,6 +3259,8 @@ o parničnom postupku
 
 <a id="cl402-st1"></a>U postupku po žalbi protiv rešenja shodno se primenjuju odredbe ovog zakona koje se odnose na žalbu protiv presude, osim odredbe člana 383. stav 4. ovog zakona, ukoliko ovim zakonom nije drugačije propisano.
 
+### GLAVA XXVIII: VANREDNI PRAVNI LEKOVI
+
 #### 1. Revizija
 
 ###### Član 403
@@ -3499,7 +3527,9 @@ o parničnom postupku
 
 <a id="cl435-st3"></a>Protiv rešenja suda iz st. 1. i 2. ovog člana nije dozvoljena žalba.
 
-##### POSTUPAK U PARNICAMA IZ RADNIH ODNOSA
+## Deo treći: POSEBNI POSTUPCI
+
+### Glava XXIX: POSTUPAK U PARNICAMA IZ RADNIH ODNOSA
 
 ###### Član 436
 
@@ -3533,7 +3563,7 @@ o parničnom postupku
 
 <a id="cl441-st1"></a>Revizija je dozvoljena u parnicama o sporovima o zasnivanju, postojanju i prestanku radnog odnosa.
 
-##### POSTUPAK U PARNICAMA POVODOM KOLEKTIVNIH UGOVORA
+### Glava XXX: POSTUPAK U PARNICAMA POVODOM KOLEKTIVNIH UGOVORA
 
 ###### Član 442
 
@@ -3567,7 +3597,7 @@ o parničnom postupku
 
 <a id="cl447-st1"></a>U parnicama povodom kolektivnih ugovora revizija je dozvoljena.
 
-##### POSTUPAK U PARNICAMA ZBOG SMETANJA DRŽAVINE
+### Glava XXXI: POSTUPAK U PARNICAMA ZBOG SMETANJA DRŽAVINE
 
 ###### Član 448
 
@@ -3613,7 +3643,7 @@ o parničnom postupku
 
 <a id="cl454-st1"></a>Ponavljanje pravnosnažno okončanog postupka zbog smetanja državine dozvoljeno je samo iz razloga propisanih u članu 426. tač. 1) do 3) ovog zakona u roku od 30 dana od pravnosnažnosti rešenja o smetanju državine.
 
-##### IZDAVANJE PLATNOG NALOGA
+### Glava XXXII: IZDAVANJE PLATNOG NALOGA
 
 ###### Član 455
 
@@ -3706,7 +3736,7 @@ o parničnom postupku
 
 <a id="cl466-st2"></a>Prepis ove isprave može da overi ovlašćeni radnik pravnog lica.
 
-##### POSTUPAK U SPOROVIMA MALE VREDNOSTI
+### Glava XXXIII: POSTUPAK U SPOROVIMA MALE VREDNOSTI
 
 ###### Član 467
 
@@ -3797,7 +3827,7 @@ o parničnom postupku
 
 <a id="cl479-st6"></a>Protiv odluke drugostepenog suda nije dozvoljena revizija.
 
-##### POSTUPAK U PRIVREDNIM SPOROVIMA
+### Glava XXXIV: POSTUPAK U PRIVREDNIM SPOROVIMA
 
 ###### Član 480
 
@@ -3848,7 +3878,7 @@ o parničnom postupku
 
 <a id="cl487-st4"></a>U postupku o sporovima male vrednosti u privrednim sporovima tužba se ne dostavlja tuženom na odgovor.
 
-##### POSTUPAK U POTROŠAČKIM SPOROVIMA
+### Glava XXXV: POSTUPAK U POTROŠAČKIM SPOROVIMA
 
 ###### Član 488
 
@@ -3906,7 +3936,7 @@ o parničnom postupku
 
 <a id="cl493-st6"></a>POSTUPAK ZA ZAŠTITU KOLEKTIVNIH PRAVA I INTERESA GRAĐANA
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo četvrti: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 506
 

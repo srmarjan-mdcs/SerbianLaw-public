@@ -516,6 +516,60 @@ o budžetu Republike Srbije za 2020. godinu
 
 <a id="cl1-st248"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
 
+<a id="cl1-st249"></a>9121
+
+<a id="cl1-st250"></a>377.000.000.000
+
+<a id="cl1-st251"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl1-st252"></a>9112–9119
+
+<a id="cl1-st253"></a>9122–9129
+
+<a id="cl1-st254"></a>71.000.000.000
+
+<a id="cl1-st255"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl1-st256"></a>92
+
+<a id="cl1-st257"></a>8.500.000.000
+
+<a id="cl1-st258"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl1-st259"></a>6
+
+<a id="cl1-st260"></a>418.581.887.000
+
+<a id="cl1-st261"></a>Izdaci za otplatu kredita
+
+<a id="cl1-st262"></a>61
+
+<a id="cl1-st263"></a>400.200.000.000
+
+<a id="cl1-st264"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl1-st265"></a>611
+
+<a id="cl1-st266"></a>190.000.000.000
+
+<a id="cl1-st267"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl1-st268"></a>612
+
+<a id="cl1-st269"></a>205.200.000.000
+
+<a id="cl1-st270"></a>Otplata glavnice po garancijama
+
+<a id="cl1-st271"></a>613
+
+<a id="cl1-st272"></a>5.000.000.000
+
+<a id="cl1-st273"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl1-st274"></a>62
+
+<a id="cl1-st275"></a>18.381.887.000
+
 #### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
 ###### Član 2 – 9.861.433.574
@@ -531,6 +585,8 @@ o budžetu Republike Srbije za 2020. godinu
 <a id="cl2-st5"></a>Ukoliko na kraju 2020. godine bude postojala pozajmica sa konsolidovanog računa trezora, u zavisnosti od uslova na finansijskom tržištu, može se preneti u narednu godinu.
 
 <a id="cl2-st6"></a>Ukoliko se u toku godine obezbede primanja od privatizacije ili povoljnijih dugoročnih koncesionalnih zajmova, proporcionalno će se smanjivati drugi kreditni izvori i emisije državnih hartija od vrednosti na domaćem i međunarodnom finansijskom tržištu iz stava 1. ovog člana.
+
+<a id="cl2-st7"></a>Član 3.1
 
 #### A. U 2020. godini izdaće se garancije Republike Srbije do iznosa od 105.120.922.800 dinara (EUR 807.000.000 i KWD 18.000.000), i to:1
 

@@ -6214,6 +6214,54 @@ o potvrđivanju Sektorskog sporazuma između Vlade Republike Srbije i Evropske k
 
 <a id="cl2-st3001"></a>Zahtev za plaćanje br.
 
+<a id="cl2-st3002"></a>Datum prijema zahteva za plaćanje
+
+<a id="cl2-st3003"></a>Datum naloga za plaćanje
+
+<a id="cl2-st3004"></a>Računovodstveno telo IPARD III evro račun
+
+<a id="cl2-st3005"></a>IPARD III agencija
+
+<a id="cl2-st3006"></a>Račun za plaćanje
+
+<a id="cl2-st3007"></a>Iznos troškova prijavljenih u D2 za isplatu (evro)
+
+<a id="cl2-st3008"></a>Broj dana proteklih od prijema zahteva za plaćanje i izdavanja naloga za plaćanje
+
+<a id="cl2-st3009"></a>Komentari i objašnjenja za prekoračenje roka od 6 meseci ako je primenjivo
+
+<a id="cl2-st3010"></a>Datum plaćanja
+
+<a id="cl2-st3011"></a>Iznos plaćanja (evro)
+
+<a id="cl2-st3012"></a>Datum plaćanja
+
+<a id="cl2-st3013"></a>Iznos plaćanja (nacionalna valuta)
+
+<a id="cl2-st3014"></a>1
+
+<a id="cl2-st3015"></a>2
+
+<a id="cl2-st3016"></a>3
+
+<a id="cl2-st3017"></a>4
+
+<a id="cl2-st3018"></a>5
+
+<a id="cl2-st3019"></a>6
+
+<a id="cl2-st3020"></a>7
+
+<a id="cl2-st3021"></a>8
+
+<a id="cl2-st3022"></a>9
+
+<a id="cl2-st3023"></a>10
+
+<a id="cl2-st3024"></a>11
+
+<a id="cl2-st3025"></a>12
+
 #### FINANSIJSKA GODINA 20__ UKUPNO
 
 ###### Član 3 – * Molimo da koristite sledeći format za polja: datum - „DD/MM/GGGG” i iznos - „999.999,99”

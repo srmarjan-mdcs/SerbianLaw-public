@@ -379,6 +379,22 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Mađarske o gra
 
 <a id="cl2-st170"></a>Sačinjen u Reskeu, 22. oktobra 2025. godine, u dva originalna primerka, svaki na srpskom, mađarskom i engleskom jeziku, pri čemu su svi tekstovi podjednako verodostojni. U slučaju razlika u tumačenju, tekst na engleskom jeziku ima prednost.
 
+<a id="cl2-st171"></a>ZA VLADU
+
+<a id="cl2-st172"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st173"></a>___________________________
+
+<a id="cl2-st174"></a>Ivica Dačić
+
+<a id="cl2-st175"></a>potpredsednik Vlade i ministar unutrašnjih poslova
+
+<a id="cl2-st176"></a>ZA VLADU
+
+<a id="cl2-st177"></a>MAĐARSKE
+
+<a id="cl2-st178"></a>___________________________
+
 #### Šandor Pinter
 
 ###### Član 3 – ministar unutrašnjih poslova

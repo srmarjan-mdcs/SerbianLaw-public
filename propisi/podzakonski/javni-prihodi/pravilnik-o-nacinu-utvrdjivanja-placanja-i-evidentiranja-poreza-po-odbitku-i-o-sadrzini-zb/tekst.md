@@ -241,8 +241,6 @@ o načinu utvrđivanja, plaćanja i evidentiranja poreza po odbitku i o sadržin
 
 <a id="cl14-st2"></a>U koloni 4 – Uplatni račun, podaci se unose na red. br. 4. i* 9**.*
 
-##### **Službeni glasnik RS, broj 61/2013
-
 ###### Član 15 – 3.7. Sastavljanje poreske prijave PP OPJ-6
 
 <a id="cl15-st1"></a>U obrazac poreske prijave PP OPJ-6, u koloni 3 isplatilac unosi podatke na sledeći način:

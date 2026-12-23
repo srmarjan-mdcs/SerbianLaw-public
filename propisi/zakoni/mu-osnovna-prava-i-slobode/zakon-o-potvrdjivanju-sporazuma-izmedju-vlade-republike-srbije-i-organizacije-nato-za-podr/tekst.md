@@ -498,6 +498,8 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i organizacije NATO za 
 
 <a id="cl2-st236"></a>L-8302 Capellen,
 
+<a id="cl2-st237"></a>Luksemburg
+
 #### telefon: međunarodni (352) 30 63 6554
 
 ###### Član 3 – faks: međunarodni (352) 30 63 6986

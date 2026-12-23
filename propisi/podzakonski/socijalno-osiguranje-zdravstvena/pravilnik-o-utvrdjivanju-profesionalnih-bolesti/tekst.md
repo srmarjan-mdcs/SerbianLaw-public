@@ -574,7 +574,7 @@ o utvrđivanju profesionalnih bolesti
 
 <a id="cl2-st280"></a>64.
 
-#### Poslovi i radna mesta gde se ostvaruje kontakt sa kancerogenim materijama (Dokaz o izloženosti i dužini trajanja izloženosti)
+#### Maligne bolesti – Poslovi i radna mesta gde se ostvaruje kontakt sa kancerogenim materijama (Dokaz o izloženosti i dužini trajanja izloženosti)
 
 ###### Član 3 – Klinička slika malignog oboljenja prouzrokovanog kancerogenim agensima (hemijski, fizički, biološki) sa IARC liste sigurno dokazanih kancerogena
 

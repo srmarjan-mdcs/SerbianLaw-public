@@ -108,6 +108,10 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Azerb
 
 <a id="cl2-st41"></a>Sačinjeno u Beogradu, 15. februara 2026. godine u 2 (dva) podjednako važeća originalna primerka na srpskom, azerbejdžanskom i engleskom jeziku, pri čemu su svi tekstovi podjednako verodostojni. U slučaju bilo kakvog odstupanja u tumačenju ovog sporazuma, engleski tekst će imati prednost.
 
+<a id="cl2-st42"></a>U ime Vlade Republike Srbije
+
+<a id="cl2-st43"></a>________________________
+
 #### U ime Vlade Republike Azerbejdžan
 
 ###### Član 3 – ______________________

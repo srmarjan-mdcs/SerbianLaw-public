@@ -1760,6 +1760,28 @@ o potvrđivanju Okvirnog sporazuma o zajmu LD 1981 ADD 2 (2026) između Banke za
 
 <a id="cl2-st801"></a>U POTVRDU TOGA, Strane su učinile da ovaj Sporazum bude potpisan u četiri (4) primerka, od kojih je svaki jednako važeći. Jedan (1) primerak zadržava BRSE, a tri (3) Zajmoprimac.
 
+<a id="cl2-st802"></a>Za zajmoprimca
+
+<a id="cl2-st803"></a>Beograd, dana 29. juna 2026. godine
+
+<a id="cl2-st804"></a>_______________________________
+
+<a id="cl2-st805"></a>Ime: Siniša Mali
+
+<a id="cl2-st806"></a>Funkcija: Prvi potpredsednik Vlade i ministar finansija
+
+<a id="cl2-st807"></a>Za BRSE
+
+<a id="cl2-st808"></a>Pariz, dana 23.06.2026. godine
+
+<a id="cl2-st809"></a>___________________________
+
+<a id="cl2-st810"></a>Ime: Cristian TABACARU
+
+<a id="cl2-st811"></a>Funkcija: Direktor OiR
+
+<a id="cl2-st812"></a>__________________________
+
 #### Ime: Andrea BUCCOMINO
 
 ###### Član 3 – Funkcija: Zamenik glavnog pravnog savetnika

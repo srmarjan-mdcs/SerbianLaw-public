@@ -4,7 +4,7 @@ o vazdušnom saobraćaju
 
 „Službeni glasnik RS“, br. 73 od 12. oktobra 2010, 57 od 1. avgusta 2011, 93 od 28. septembra 2012, 45 od 22. maja 2015, 66 od 4. avgusta 2015 - dr. zakon, 83 od 29. oktobra 2018, 9 od 4. februara 2020, 62 od 27. jula 2023, 19 od 6. marta 2025, 63 od 10. jula 2026 - Autentično tumačenje
 
-#### OSNOVNE ODREDBE
+### Glava prva: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
 
@@ -201,8 +201,6 @@ o vazdušnom saobraćaju
 - 69) helidrom je aerodrom ili određena površina na zemlji ili objektu koja je, u potpunosti ili delimično, namenjena za sletanje, poletanje i kretanje helikoptera na zemlji;
 - 70) Cospas-Sarsat je neprofitna međuvladina organizacija koja upravlja globalnim satelitskim sistemom za otkrivanje i lociranje aktiviranih predajnika za slučaj nužde (vazduhoplovnih, plovnih i ličnih) i prosleđuje informacije odgovarajućem spasilačko-koordinacionom centru.
 
-#### ****Službeni glasnik RS, broj 19/2025
-
 ###### Član 4 – Vazdušni prostor Republike Srbije
 
 <a id="cl4-st1"></a>Vazdušni prostor Republike Srbije je prostor iznad teritorije Republike Srbije.
@@ -369,7 +367,7 @@ o vazdušnom saobraćaju
 
 ###### Član 13 – Zabranjene, uslovno zabranjene i opasne zone
 
-#### BEZBEDNOST U VAZDUHOPLOVSTVU (Safety)
+### Glava druga: BEZBEDNOST U VAZDUHOPLOVSTVU (Safety)
 
 ###### Član 14 – Pojam bezbednosti u vazduhoplovstvu
 
@@ -423,8 +421,6 @@ o vazdušnom saobraćaju
 
 <a id="cl17a-st5"></a>Poslodavci su dužni da podstiču svoje zaposlene da, radi opšte dobrobiti, prijave svaki događaj koji smatraju stvarnom i potencijalnom opasnošću za bezbednost vazduhoplovstva, bez bojazni da povodom toga mogu od poslodavca trpeti određene posledice.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 18 – Uvođenje promene u funkcionalni sistem
 
 <a id="cl18-st1"></a>Vazduhoplovni subjekt koji planira uvođenje promene u funkcionalni sistem dužan je da o nameri uvođenja promene obavesti Direktorat, a ako Direktorat oceni da promena može da ima uticaj na bezbednost obavljanja delatnosti ili pružanja usluga ili na obezbeđivanje u vazduhoplovstvu, vazduhoplovni subjekt je dužan da dostavi Direktoratu bezbednosnu argumentaciju i da pribavi njegovo odobrenje za planiranu promenu.
@@ -451,7 +447,7 @@ o vazdušnom saobraćaju
 
 <a id="cl19a-st4"></a>Odredbe st. 1. i 2. ovog člana shodno se primenjuju i na donošenje naredbe u oblasti obezbeđivanja u vazduhoplovstvu.
 
-#### ZAŠTITA VAZDUŠNOG PROSTORA
+### Glava treća: ZAŠTITA VAZDUŠNOG PROSTORA
 
 ###### Član 20 – Sistem zaštite vazdušnog prostora
 
@@ -470,8 +466,6 @@ o vazdušnom saobraćaju
 <a id="cl22-st2"></a>Identifikaciju vazduhoplova u vazdušnom prostoru za potrebe zaštite vazdušnog prostora Republike Srbije vrše nadležne jedinice Vojske Srbije i nadležne jedinice pružaoca usluga u vazdušnoj plovidbi.
 
 <a id="cl22-st3"></a>Identifikacija vazduhoplova vrši se na jedinstven način, a na osnovu sporazuma između ministarstva nadležnog za poslove odbrane i pružaoca usluga u vazdušnoj plovidbi koga ovlasti Vlada.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 23 – Povreda vazdušnog prostora
 
@@ -505,15 +499,17 @@ o vazdušnom saobraćaju
 
 <a id="cl27-st1"></a>Civilno-vojna koordinacija i sistem komunikacije, koji se odvijaju radi zaštite vazdušnog prostora Republike Srbije uređuju se posebnim ugovorima koje zaključuju ministarstvo nadležno za poslove odbrane i vazduhoplovni subjekti.
 
-### I. OSNOVE VAZDUŠNE PLOVIDBE
+### Glava četvrta: VAZDUŠNA PLOVIDBA
+
+#### I. OSNOVE VAZDUŠNE PLOVIDBE
 
 ###### Član 28
 
 <a id="cl28-st1"></a>Vazdušna plovidba obuhvata funkciju upravljanja vazdušnim saobraćajem i skup usluga u vazdušnoj plovidbi, kojima se omogućava bezbedno i efikasno kretanje vazduhoplova na zemlji i u vazduhu.
 
-### II. UPRAVLJANJE VAZDUŠNIM SAOBRAĆAJEM
+#### II. UPRAVLJANJE VAZDUŠNIM SAOBRAĆAJEM
 
-#### 1. Pojam upravljanja vazdušnim saobraćajem
+##### 1. Pojam upravljanja vazdušnim saobraćajem
 
 ###### Član 29
 
@@ -521,7 +517,7 @@ o vazdušnom saobraćaju
 
 <a id="cl29-st2"></a>Upravljanje vazdušnim saobraćajem obuhvata funkcije upravljanja vazdušnim prostorom i upravljanja protokom vazdušnog saobraćaja, a u sebi uključuje i usluge u vazdušnom saobraćaju.
 
-#### 2. Upravljanje vazdušnim prostorom
+##### 2. Upravljanje vazdušnim prostorom
 
 ###### Član 30 – Pojam i sadržina upravljanja vazdušnim prostorom
 
@@ -573,8 +569,6 @@ o vazdušnom saobraćaju
 
 <a id="cl35-st3"></a>Ugovorom se uređuje i razmena podataka o vazdušnom saobraćaju i prostoru koja služi bezbednom razdvajanju vazduhoplova čije vođenje je u nadležnosti ministarstva nadležnog za poslove odbrane i ostalih vazduhoplova.
 
-##### **Službeni glasnik RS, broj 9/2020
-
 ###### Član 36 – Pojam organizacije vazdušnog prostora
 
 <a id="cl36-st1"></a>Organizacija vazdušnog prostora obuhvata podelu vazdušnog prostora na klase, rute vazdušnog saobraćaja, usklađivanje mreže ruta vazdušnog saobraćaja, uspostavljanje funkcionalnih blokova vazdušnog prostora, određivanje vertikalnih i horizontalnih granica vazdušnog prostora koji je u nadležnosti jedinica kontrole letenja i aerodromskih saobraćajnih zona, procedura za instrumentalno letenje, kao i druge poslove kojima se organizuje vazdušni prostor.
@@ -590,8 +584,6 @@ o vazdušnom saobraćaju
 <a id="cl38-st1"></a>Mreža ruta vazdušnog saobraćaja uspostavlja se na regionalnom nivou, saglasno tokovima vazdušnog saobraćaja i zahtevima učesnika u vazdušnom saobraćaju.
 
 <a id="cl38-st2"></a>Mrežu ruta vazdušnog saobraćaja u Republici Srbiji usklađuje pružalac usluga u vazdušnoj plovidbi.
-
-##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 39 – Funkcionalni blok vazdušnog prostora
 
@@ -637,7 +629,7 @@ o vazdušnom saobraćaju
 
 <a id="cl42-st10"></a>Podaci o drugim delovima vazdušnog prostora, zonama i rutama iz stava 1. ovog člana objavljuju se u vazduhoplovnim informativnim proizvodima.
 
-#### 3. Upravljanje protokom vazdušnog saobraćaja
+##### 3. Upravljanje protokom vazdušnog saobraćaja
 
 ###### Član 43
 
@@ -649,9 +641,9 @@ o vazdušnom saobraćaju
 
 <a id="cl43-st4"></a>Upravljanje protokom vazdušnog saobraćaja, upravljanje kapacitetom, mere koje se u tom cilju preduzimaju, koordinacija svih učesnika uključenih u procese upravljanja protokom vazdušnog saobraćaja i njihove bliže obaveze određuju se propisom koji donosi Direktorat.
 
-### III. USLUGE U VAZDUŠNOJ PLOVIDBI
+#### III. USLUGE U VAZDUŠNOJ PLOVIDBI
 
-#### 1. Svrha pružanja usluga u vazdušnoj plovidbi
+##### 1. Svrha pružanja usluga u vazdušnoj plovidbi
 
 ###### Član 44
 
@@ -659,7 +651,7 @@ o vazdušnom saobraćaju
 
 <a id="cl44-st2"></a>Usluge u vazdušnoj plovidbi pruža pružalac usluga u vazdušnoj plovidbi.
 
-#### 2. Vrste usluga u vazdušnoj plovidbi
+##### 2. Vrste usluga u vazdušnoj plovidbi
 
 ###### Član 45
 
@@ -669,17 +661,13 @@ o vazdušnom saobraćaju
 
 <a id="cl45-st3"></a>Usluge informisanja vazduhoplova u letu i usluge uzbunjivanja pružaju se u okviru oblasti informisanja vazduhoplova u letu.
 
-#### 3. Usluge u vazdušnom saobraćaju
-
-##### a) Usluge kontrole letenja
+##### 3. Usluge u vazdušnom saobraćaju – a) Usluge kontrole letenja
 
 ###### Član 46 – Pojam kontrole letenja
 
 <a id="cl46-st1"></a>Kontrola letenja obuhvata niz radnji i postupaka koji se obavljaju radi: sprečavanja međusobnih sudara vazduhoplova u letu i na manevarskim površinama, sprečavanja sudara vazduhoplova i prepreka na manevarskim površinama; obezbeđenja redovnosti i ekspeditivnosti vazdušnog saobraćaja i protoka vazdušnog saobraćaja; identifikacije vazduhoplova i letećih objekata radi obaveštavanja vazduhoplova u letu; koordinacije rada s kontrolama letenja susednih država; izdavanja odobrenja za lansiranje protivgradnih raketa, kao i uzbunjivanja radi pokretanja operacije traganja za vazduhoplovom i spasavanja lica.
 
 <a id="cl46-st2"></a>Način na koji se pružaju usluge kontrole letenja propisuje Direktorat.
-
-##### **Službeni glasnik RS, broj 83/2018
 
 ###### Član 47 – Jedinice kontrole letenja
 
@@ -713,8 +701,6 @@ o vazdušnom saobraćaju
 
 <a id="cl49-st5"></a>Uslove pod kojima se pružaju usluge informisanja vazduhoplova u letu propisuje Direktorat.
 
-##### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 50 – Upotreba izraza pri pružanju usluga informisanja vazduhoplova u letu
 
 ##### v) Usluge uzbunjivanja
@@ -727,7 +713,7 @@ o vazdušnom saobraćaju
 
 <a id="cl51-st3"></a>Način na koji se pružaju usluge uzbunjivanja propisuje Direktorat.
 
-#### 4. Usluge komunikacije, navigacije i nadzora
+##### 4. Usluge komunikacije, navigacije i nadzora
 
 ###### Član 52 – Pojam usluga komunikacije, navigacije i nadzora
 
@@ -749,7 +735,7 @@ o vazdušnom saobraćaju
 
 <a id="cl54-st2"></a>Komunikacioni, navigacioni i nadzorni sistemi, uređaji i oprema moraju da se redovno proveravaju i kalibrišu iz vazduha, u skladu sa propisom iz stava 1. ovog člana.
 
-#### 5. Vazduhoplovne meteorološke usluge
+##### 5. Vazduhoplovne meteorološke usluge
 
 ###### Član 55 – Pojam vazduhoplovnih meteoroloških usluga
 
@@ -783,7 +769,7 @@ o vazdušnom saobraćaju
 
 <a id="cl58-st2"></a>Način obaveštavanja propisuje Direktorat.
 
-#### 6. Usluge vazduhoplovnog informisanja
+##### 6. Usluge vazduhoplovnog informisanja
 
 ###### Član 59 – Pojam usluge vazduhoplovnog informisanja
 
@@ -801,7 +787,7 @@ o vazdušnom saobraćaju
 
 <a id="cl60-st3"></a>Sadržaj i izgled vazduhoplovnih informativnih proizvoda, vrste podataka koji se unose u vazduhoplovne informativne proizvode, izvore podataka, način prikupljanja, dostavljanja i objavljivanja podataka utvrđuju se propisom koji donosi Direktorat.
 
-#### 7. Usluge traganja za vazduhoplovom i spasavanje lica
+##### 7. Usluge traganja za vazduhoplovom i spasavanje lica
 
 ###### Član 61 – Pojam traganja za vazduhoplovom i spasavanja lica
 
@@ -824,8 +810,6 @@ o vazdušnom saobraćaju
 <a id="cl61a-st1"></a>Oblast traganja i spasavanja obuhvata teritoriju Republike Srbije, a može da obuhvati i teritoriju druge države ako je to predviđeno međunarodnim ugovorom zaključenim sa tom državom.
 
 <a id="cl61a-st2"></a>U skladu sa međunarodnim ugovorom, spasilačko-koordinacioni centar iz člana 61. stav 4. ovog zakona i organ strane države nadležan za traganje i spasavanje mogu međusobno pružati pomoć u vidu vazduhoplova, ljudstva, vozila ili opreme radi učešća u operaciji traganja za vazduhoplovom i spasavanja lica na teritoriji te strane države, odnosno na teritoriji Republike Srbije.
-
-##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 62 – Učesnici u traganju za vazduhoplovom i spasavanju lica
 
@@ -863,7 +847,7 @@ o vazdušnom saobraćaju
 
 <a id="cl63-st3"></a>Republika Srbija ima pravo da od korisnika vazduhoplova zahteva vraćanje iznosa koji je isplatila.
 
-### IV. PRUŽANJE USLUGA U VAZDUŠNOJ PLOVIDBI
+#### IV. PRUŽANJE USLUGA U VAZDUŠNOJ PLOVIDBI
 
 ###### Član 64 – Pojam pružaoca usluga u vazdušnoj plovidbi
 
@@ -939,6 +923,8 @@ o vazdušnom saobraćaju
 
 <a id="cl73-st3"></a>Izuzeća od plaćanja naknada iz stava 1. ovog člana, u skladu sa potvrđenim međunarodnim ugovorima, određuje Vlada.
 
+### Glava peta: VAZDUŠNI SAOBRAĆAJ
+
 #### 1. Vrste vazdušnog saobraćaja
 
 ###### Član 74
@@ -1011,8 +997,6 @@ o vazdušnom saobraćaju
 - 2) lokalne letove.
 
 <a id="cl79-st4"></a>U slučajevima iz stava 3. ovog člana izdaje se samo sertifikat vazduhoplovnog operatera, osim ako je ovim zakonom predviđeno da se javni avio-prevoz može obavljati i na osnovu date izjave.
-
-##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 80 – Provera ispunjenosti uslova za izdavanje operativne dozvole
 
@@ -1126,8 +1110,6 @@ o vazdušnom saobraćaju
 
 <a id="cl90-st10"></a>Bliže uslove za proglašenje linije u javnom interesu i definisanje kriterijuma za obavljanje prevoza na liniji u javnom interesu propisuje Vlada, na predlog ministra nadležnog za poslove saobraćaja.
 
-##### **Službeni glasnik RS, broj 9/2020
-
 ###### Član 91 – Obavljanje međunarodnog javnog avio-prevoza s Republikom Srbijom
 
 <a id="cl91-st1"></a>Za obavljanje međunarodnog javnog avio-prevoza s Republikom Srbijom strani avio-prevozilac mora da poseduje odobrenje, izuzev ako je drugačije predviđeno potvrđenim međunarodnim ugovorom.
@@ -1164,8 +1146,6 @@ o vazdušnom saobraćaju
 
 <a id="cl92-st5"></a>Uslove objavljivanja ukupne cene avio-prevoza i elemente te cene koji moraju da budu navedeni, kao i obaveze avio-prevozioca u pogledu pristupa javnosti cenama avio-prevoza, propisuje Direktorat.
 
-##### **Službeni glasnik RS, broj 83/2018
-
 ###### Član 93 – Ograničenje ili obustavljanje javnog avio-prevoza na liniji
 
 <a id="cl93-st1"></a>Direktorat, na predlog ministarstva nadležnog za poslove životne sredine, može da ograniči ili obustavi javni avio-prevoz na liniji ako su njime prekoračene granične vrednosti emisije zagađujućih materija u vazduhu ili granične vrednosti emisije buke u životnoj sredini, naročito ako prevoz u drugim vidovima saobraćaja pruža zadovoljavajući nivo usluga.
@@ -1199,8 +1179,6 @@ o vazdušnom saobraćaju
 <a id="cl95-st2"></a>Potvrdu o ispunjavanju uslova iz stava 1. ovog člana izdaje Direktorat na neodređeno vreme.
 
 <a id="cl95-st3"></a>Za proveru ispunjenosti uslova za obavljanje posebnih delatnosti u vazdušnom saobraćaju visokog rizika plaća se taksa Direktoratu.
-
-##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 96 – Podzakonski propis
 
@@ -1245,6 +1223,8 @@ o vazdušnom saobraćaju
 
 <a id="cl98a-st7"></a>Vrste aktivnosti za čije obavljanje se zahteva posebno odobrenje, kao i uslovi pod kojima se izdaje, menja, suspenduje ili stavlja van snage posebno odobrenje bliže se određuju propisom Direktorata.
 
+### Glava šesta: AERODROMI
+
 #### 1. Korišćenje i podela aerodroma
 
 ###### Član 99 – Korišćenje aerodroma
@@ -1285,8 +1265,6 @@ o vazdušnom saobraćaju
 
 <a id="cl101-st5"></a>VVojnim delom mešovitog aerodroma upravlja ministarstvo nadležno za poslove odbrane.
 
-##### **Službeni glasnik RS, broj 83/2018
-
 ###### Član 102 – Korišćenje civilnog aerodroma za vojne letove
 
 <a id="cl102-st1"></a>Civilni aerodrom ili deo civilnog aerodroma može da se koristi za vojne letove, ako o tome zaključe ugovor operater tog aerodroma i ministarstvo nadležno za poslove odbrane, uz prethodno pribavljeno mišljenje Direktorata o uticaju na bezbednost odvijanja civilnog vazdušnog saobraćaja.
@@ -1320,8 +1298,6 @@ o vazdušnom saobraćaju
 
 <a id="cl105-st2"></a>Izuzetno, operateru aerodroma koji ispunjava uslove iz stava 1. ovog člana, ali u toku godine ne ostvari promet putnika veći od 10.000 i ne ostvari više od 850 operacija povezanih sa prevozom tereta, Direktorat može izdati dozvolu za korišćenje aerodroma.
 
-##### **Službeni glasnik RS, broj 83/2018
-
 ###### Član 106 – Dozvola za korišćenje aerodroma i saglasnost za korišćenje aerodroma
 
 <a id="cl106-st1"></a>Dozvola za korišćenje se izdaje operateru aerodroma koji je namenjen za obavljanje svih vrsta vazdušnog saobraćaja, uključujući i javni avio-prevoz, a nije obuhvaćen članom 105. stav 1. ovog zakona.
@@ -1343,8 +1319,6 @@ o vazdušnom saobraćaju
 <a id="cl107-st4"></a>Uslovi i postupak odobravanja neusaglašenosti iz stava 2. ovog člana, struktura, sadržaj, način vođenja i odobravanja aerodromskog priručnika i uputstva za korišćenje aerodroma, kao i druga dokumentacija koja je potrebna za odlučivanje o zahtevu, bliže se određuju propisom Direktorata.
 
 <a id="cl107-st5"></a>Za proveru ispunjenosti uslova za izdavanje dozvole, odnosno saglasnosti za korišćenje aerodroma, plaća se taksa Direktoratu.
-
-##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 108 – Specifikacija dozvole, odnosno saglasnosti za korišćenje aerodroma
 
@@ -1415,8 +1389,6 @@ o vazdušnom saobraćaju
 
 <a id="cl115-st3"></a>Pre stručne kontrole, nacrt planskog dokumenta za aerodromski kompleks i prostor koji se graniči sa aerodromskim kompleksom, dostavlja se Direktoratu radi pribavljanja mišljenja.
 
-##### **Službeni glasnik RS, broj 83/2018
-
 ###### Član 116 – Potvrda dokumentacije
 
 <a id="cl116-st1"></a>Pre vršenja stručne ili tehničke kontrole, odnosno pre podnošenja zahteva za izdavanje građevinske dozvole, tehnička dokumentacija koja se odnosi na izgradnju, dogradnju i rekonstrukciju aerodroma dostavlja se Direktoratu radi pribavljanja potvrde.
@@ -1440,8 +1412,6 @@ o vazdušnom saobraćaju
 <a id="cl117-st4"></a>Drveće, grmlje i drugo rastinje koje probija površi za ograničenje prepreka ili utiče na optimalan položaj ili karakteristike sredstava za vizuelnu ili nevizuelnu navigaciju mora da se ukloni ili da se ograniči njegova visina na način da ne utiče na bezbednost vazdušnog saobraćaja.
 
 <a id="cl117-st5"></a>Za postupanje po zahtevu za izdavanje saglasnosti iz stava 2. ovog člana plaća se taksa Direktoratu.
-
-##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 118 – Obeležavanje prepreka
 
@@ -1503,8 +1473,6 @@ o vazdušnom saobraćaju
 <a id="cl122-st3"></a>Operater aerodroma je dužan da obezbedi osmatranje kretanja i rasterivanje ptica i drugih životinja na području aerodroma i u njegovoj okolini, da obezbedi prikupljanje informacija od operatera vazduhoplova, aerodromskog osoblja i drugih izvora o prisustvu ptica ili drugih životinja na aerodromu i u njegovoj okolini, da vrši analizu tih informacija, kao i da preduzima druge mere kojima se verovatnoća sudara između ptica i drugih životinja i vazduhoplova svodi na najmanju moguću meru.
 
 <a id="cl122-st4"></a>Direktorat donosi propis kojim se bliže uređuje način na koji se smanjuje opasnost od prisustva ptica i drugih životinja na aerodromu i u njegovoj okolini.
-
-##### **Službeni glasnik RS, broj 83/2018
 
 ###### Član 123 – Zaštita aerodroma od nekontrolisanog pristupa ljudi i životinja
 
@@ -1604,8 +1572,6 @@ o vazdušnom saobraćaju
 
 <a id="cl131-st4"></a>U slučaju iz stava 3. ovog člana, podugovarač ne može ugovorom dalje poveravati njihovo vršenje drugim subjektima.
 
-##### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 132 – Savet avio-prevozilaca koji koriste aerodromske usluge
 
 <a id="cl132-st1"></a>Operater aerodroma na kome redovan avio-prevoz vrše najmanje dva avio-prevozioca dužan je da obrazuje Savet avio-prevozilaca koji koriste aerodromske usluge.
@@ -1613,8 +1579,6 @@ o vazdušnom saobraćaju
 <a id="cl132-st2"></a>Savet iz stava 1. ovog člana zastupa interese korisnika aerodromskih usluga, predlaže poboljšanje uslova pod kojima se koristi aerodrom i odvija vazdušni saobraćaj, razmatra proširenje kapaciteta aerodroma, daje mišljenje o kandidatima za pružanje usluga zemaljskog opsluživanja i samoopsluživanja i daje mišljenje pri dodeli slotova vodeći računa o ravnopravnom položaju avio-prevozilaca koji koriste aerodromske usluge.
 
 <a id="cl132-st3"></a>Način obrazovanja Saveta avio-prevozilaca koji koriste aerodromske usluge i način njegovog rada određuje operater aerodroma uz saglasnost Direktorata.
-
-##### **Službeni glasnik RS, broj 9/2020
 
 ###### Član 133 – Aerodromske naknade
 
@@ -1640,7 +1604,9 @@ o vazdušnom saobraćaju
 
 <a id="cl134-st2"></a>Uslovi i postupak za izdavanje dozvole za korišćenje helidroma i saglasnosti za korišćenje helidroma, uslovi i način pod kojima se menja, suspenduje ili stavlja van snage dozvola za korišćenje helidroma, odnosno saglasnost za korišćenje helidroma, uslovi i postupak za izdavanje privremene dozvole za korišćenje helidroma, uslovi i postupak za prenos dozvole, odnosno saglasnosti za korišćenje helidroma, kao i uslovi pod kojima se helidrom koristi u vazdušnom saobraćaju, bliže se uređuju propisom Direktorata.
 
-### I. KORIŠĆENJE I RAZVRSTAVANJE VAZDUHOPLOVA
+### Glava sedma: VAZDUHOPLOVNI PROIZVODI, DELOVI, UREĐAJI I OPREMA
+
+#### I. KORIŠĆENJE I RAZVRSTAVANJE VAZDUHOPLOVA
 
 ###### Član 135 – Korišćenje vazduhoplova u vazdušnom saobraćaju
 
@@ -1654,9 +1620,9 @@ o vazdušnom saobraćaju
 
 <a id="cl136-st2"></a>Razvrstavanje vojnih vazduhoplova propisuje ministar nadležan za poslove odbrane.
 
-### II. REGISTRI CIVILNIH VAZDUHOPLOVA
+#### II. REGISTRI CIVILNIH VAZDUHOPLOVA
 
-#### 1. Registar vazduhoplova i Evidencija vazduhoplova
+##### 1. Registar vazduhoplova i Evidencija vazduhoplova
 
 ###### Član 137
 
@@ -1666,7 +1632,7 @@ o vazdušnom saobraćaju
 
 <a id="cl137-st3"></a>Evidenciju državnih vazduhoplova iz člana 5. stav 2. ovog zakona, koje Avio-služba Vlade isključivo koristi za prevoz šefova država ili vlada i visokih državnih delegacija, vodi ta služba u skladu sa propisom Vlade.
 
-#### 2. Upis vazduhoplova u Registar vazduhoplova i Evidenciju vazduhoplova
+##### 2. Upis vazduhoplova u Registar vazduhoplova i Evidenciju vazduhoplova
 
 ###### Član 138 – Kategorije vazduhoplova koji se upisuju u Registar i Evidenciju vazduhoplova
 
@@ -1684,8 +1650,6 @@ o vazdušnom saobraćaju
 <a id="cl139-st2"></a>Za upis vazduhoplova koji je izbrisan iz stranog registra radi upisa u Registar vazduhoplova neophodno je da se priloži dokument o plovidbenosti za izvoz koji je izdala vazduhoplovna vlast strane države ili potvrda o plovidbenosti koju izdaje Direktorat na osnovu provere plovidbenosti vazduhoplova.
 
 <a id="cl139-st3"></a>Vazduhoplov koji je uvezen u Republiku Srbiju upisuje se u Registar vazduhoplova pod istim uslovima kao da je proizveden u Republici Srbiji, ako nije bio upisan u strani registar vazduhoplova.
-
-##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 140 – Uverenje o registraciji vazduhoplova
 
@@ -1747,7 +1711,7 @@ o vazdušnom saobraćaju
 
 <a id="cl144-st4"></a>Vlasnik, odnosno korisnik vazduhoplova koji je upisan u Registar vazduhoplova je obavezan da prijavi Direktoratu svaku promenu podataka upisanih u taj registar ako se o tome ne vodi službena evidencija.
 
-#### 3. Državna pripadnost vazduhoplova
+##### 3. Državna pripadnost vazduhoplova
 
 ###### Član 145
 
@@ -1761,13 +1725,13 @@ o vazdušnom saobraćaju
 
 <a id="cl145-st5"></a>Vojni vazduhoplov koji je upisan u Registar vojnih vazduhoplova ima državnu pripadnost Republike Srbije i obavezan je da nosi znake državne pripadnosti i registarske oznake koje propiše ministar nadležan za poslove odbrane.
 
-#### 4. Shodna primena odredaba o Registru vazduhoplova na Evidenciju vazduhoplova
+##### 4. Shodna primena odredaba o Registru vazduhoplova na Evidenciju vazduhoplova
 
 ###### Član 146
 
 <a id="cl146-st1"></a>Odredbe ovog zakona o Registru vazduhoplova shodno se primenjuju na Evidenciju vazduhoplova.
 
-#### 5. Isprave i knjige vazduhoplova u letu
+##### 5. Isprave i knjige vazduhoplova u letu
 
 ###### Član 147
 
@@ -1777,15 +1741,15 @@ o vazdušnom saobraćaju
 
 <a id="cl147-st3"></a>Isprave vazduhoplova moraju biti napisane na srpskom i engleskom jeziku, a knjige vazduhoplova mogu da budu napisane i samo na engleskom jeziku.
 
-#### 6. Isprave i knjige vojnih vazduhoplova
+##### 6. Isprave i knjige vojnih vazduhoplova
 
 ###### Član 148
 
 <a id="cl148-st1"></a>Isprave i knjige vojnih vazduhoplova koje su izdali nadležni vojni organi važe i kad se oni koriste za letove koji se ne smatraju vojnim, ako su izdate prema ovom zakonu.
 
-### III. VAZDUHOPLOVNO-TEHNIČKE ORGANIZACIJE
+#### III. VAZDUHOPLOVNO-TEHNIČKE ORGANIZACIJE
 
-#### 1. Vazduhoplovno-tehničke delatnosti i organizacije
+##### 1. Vazduhoplovno-tehničke delatnosti i organizacije
 
 ###### Član 149 – Pojam vazduhoplovno-tehničkih delatnosti i organizacija
 
@@ -1843,7 +1807,7 @@ o vazdušnom saobraćaju
 
 <a id="cl152a-st4"></a>Operater sistema bespilotnog vazduhoplova je dužan da u slučajevima predviđenim u propisu iz stava 3. ovog člana obezbedi da sistem bespilotnog vazduhoplova prati odgovarajuća deklaracija o usaglašenosti, uključujući upućivanje na odgovarajuću klasu i da je odgovarajuća identifikaciona oznaka klase pričvršćena za bespilotni vazduhoplov.
 
-#### 2. Utvrđivanje tipa vazduhoplovnog proizvoda
+##### 2. Utvrđivanje tipa vazduhoplovnog proizvoda
 
 ###### Član 153 – Ispitivanje tipa vazduhoplovnog proizvoda
 
@@ -1877,7 +1841,7 @@ o vazdušnom saobraćaju
 
 <a id="cl155-st3"></a>Za postupanje po zahtevu za priznavanje stranog dokumenta plaća se taksa Direktoratu.
 
-#### 3. Nalog za plovidbenost
+##### 3. Nalog za plovidbenost
 
 ###### Član 156
 
@@ -1887,9 +1851,9 @@ o vazdušnom saobraćaju
 
 <a id="cl156-st3"></a>Ako korisnik vazduhoplovnog proizvoda ne otkloni grešku u roku, Direktorat može da stavi van snage potvrdu o plovidbenosti, potvrdu o proveri plovidbenosti ili dozvolu za let.
 
-### IV. KONTINUIRANA PLOVIDBENOST VAZDUHOPLOVA
+#### IV. KONTINUIRANA PLOVIDBENOST VAZDUHOPLOVA
 
-#### 1. Kontinuirana plovidbenost vazduhoplova i plovidbenost vazduhoplova
+##### 1. Kontinuirana plovidbenost vazduhoplova i plovidbenost vazduhoplova
 
 ###### Član 157 – Pojam kontinuirane plovidbenosti vazduhoplova
 
@@ -1925,8 +1889,6 @@ o vazdušnom saobraćaju
 
 <a id="cl160-st4"></a>Ako izdavanje potvrde o proveri plovidbenosti vrši Direktorat, za postupanje po zahtevu za izdavanje plaća se taksa Direktoratu.
 
-##### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 161 – Periodični pregled vazduhoplova
 
 ###### Član 162 – Kontrolni pregled
@@ -1941,7 +1903,7 @@ o vazdušnom saobraćaju
 
 <a id="cl163-st4"></a>Dodatni uslovi za uspostavljanje i održavanje kontinuirane plovidbenosti se bliže određuju propisom Direktorata.
 
-#### 2. Program održavanja vazduhoplova
+##### 2. Program održavanja vazduhoplova
 
 ###### Član 164
 
@@ -1951,7 +1913,7 @@ o vazdušnom saobraćaju
 
 <a id="cl164-st3"></a>Za odobrenje programa održavanja vazduhoplova plaća se taksa Direktoratu.
 
-#### 3. Dozvola za let
+##### 3. Dozvola za let
 
 ###### Član 165
 
@@ -1963,13 +1925,13 @@ o vazdušnom saobraćaju
 
 ###### Član 166 – Probni let
 
-#### 4. Podzakonski propis
+##### 4. Podzakonski propis
 
 ###### Član 167
 
 <a id="cl167-st1"></a>Uslovi pod kojima se izdaju, menjaju, suspenduju ili stavljaju van snage potvrda o plovidbenosti i potvrda o proveri plovidbenosti, obrazac potvrde o plovidbenosti i potvrde o proveri plovidbenosti, ograničenja koja se upisuju u potvrdu o plovidbenosti, bliži uslovi pod kojima se obavljaju provere plovidbenosti vazduhoplova i način na koji se one obavljaju , sadržina programa održavanja vazduhoplova i način na koji se program održavanja primenjuje, način utvrđivanja liste minimalne ispravnosti opreme vazduhoplova i liste dozvoljenog odstupanja konfiguracije i uslovi pod kojima se odobravaju uslovi leta i izdaje, menja, suspenduje ili stavlja van snage dozvola za let bliže se određuju propisom Direktorata.
 
-#### 5. Plovidbenost vazduhoplova koji nemaju potvrdu o tipu
+##### 5. Plovidbenost vazduhoplova koji nemaju potvrdu o tipu
 
 ###### Član 168
 
@@ -1979,7 +1941,7 @@ o vazdušnom saobraćaju
 
 <a id="cl168-st3"></a>Za izdavanje i izmenu posebne dozvole za let plaća se taksa Direktorat.
 
-### V. PREGLED STRANOG VAZDUHOPLOVA
+#### V. PREGLED STRANOG VAZDUHOPLOVA
 
 ###### Član 169
 
@@ -1988,6 +1950,8 @@ o vazdušnom saobraćaju
 <a id="cl169-st2"></a>Pregled stranog vazduhoplova odvija se prema procedurama i standardima koje je odredio nadležni organ Evropske unije.
 
 <a id="cl169-st3"></a>Ako postoji opravdana sumnja da isprave i knjige koje se nalaze u vazduhoplovu ili isprave koje poseduje posada vazduhoplova, kao i da vazduhoplov, oprema ili odeljak namenjen za prevoz putnika, prtljaga, pošte i robe nisu u skladu sa odgovarajućim međunarodnim standardima bezbednosti, ovlašćeno lice Direktorata preduzima mere koje je propisao nadležni organ Evropske unije.
+
+### Glava osma: VAZDUHOPLOVNO OSOBLJE
 
 #### 1. Pojam vazduhoplovnog osoblja
 
@@ -2025,13 +1989,9 @@ o vazdušnom saobraćaju
 
 <a id="cl173-st4"></a>Ispitivači i procenjivači iz stava 1. ovog člana imaju pravo na nadoknadu za svoj rad koja se isplaćuje iz takse propisane stavom 3. ovog člana.
 
-##### **Službeni glasnik RS, broj 83/2018
-
 ###### Član 174 – Vazduhoplovno osoblje čiji poslovi posredno utiču na bezbednost vazdušnog saobraćaja
 
 <a id="cl174-st1"></a>Vazduhoplovno osoblje čiji poslovi posredno utiču na bezbednost vazdušnog saobraćaja čine vazduhoplovno-meteorološko osoblje, vatrogasno-spasilačko osoblje, osoblje koje pruža usluge zemaljskog opsluživanja, osoblje koje kontroliše ispravnost površina za kretanje vazduhoplova, aerodromski dispečeri i osoblje obezbeđivanja.
-
-##### **Službeni glasnik RS, broj 9/2020
 
 ###### Član 175 – Potvrda o obučenosti. Sertifikat osoblja obezbeđivanja
 
@@ -2048,8 +2008,6 @@ o vazdušnom saobraćaju
 <a id="cl175-st6"></a>Odredbe čl. 183‒186. ovog zakona shodno se primenjuju na priznavanje obuke i sertifikata osoblja obezbeđivanja stečenih u inostranstvu, kao i na suspenziju i stavljanje van snage sertifikata osoblja obezbeđivanja.
 
 <a id="cl175-st7"></a>Za izdavanje i izmenu sertifikata iz stava 3. ovog člana plaća se taksa Direktoratu.
-
-##### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 176 – Autorizacija
 
@@ -2140,8 +2098,6 @@ o vazdušnom saobraćaju
 
 <a id="cl180-st4"></a>Za izdavanje dozvole za korišćenje uređaja za simuliranje letenja ili druge vrste simulatora za obuku, za izdavanje uverenja o kvalifikaciji, kao i za periodičnu procenu uređaja za simuliranje letenja, plaća se taksa Direktoratu.
 
-##### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 181 – Evidencija centara za obuku vazduhoplovnog osoblja
 
 <a id="cl181-st1"></a>Evidenciju centara za obuku vazduhoplovnog osoblja vodi Direktorat.
@@ -2217,8 +2173,6 @@ o vazdušnom saobraćaju
 <a id="cl189-st3"></a>Za postupanje po zahtevu lekara i zdravstvenih ustanova za izdavanje, produženje, obnovu i izmenu potvrde o pravu na ispitivanje zdravstvene sposobnosti plaća se taksa Direktoratu.
 
 <a id="cl189-st4"></a>Izuzetno od st. 1. i 2. ovog člana, zdravstvena sposobnost padobranaca i pilota paraglajdera može se utvrditi i zdravstvenim pregledima propisanim za vozače motornih vozila, a zdravstvena sposobnost osoblja obezbeđivanja može se utvrditi zdravstvenim pregledima u zdravstvenim ustanovama koje obavljaju delatnost iz oblasti medicine rada, odnosno zdravstvenim pregledima koji se obavljaju u svrhu izdavanja fizičkom licu licence za vršenje poslova privatnog obezbeđenja.
-
-##### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 190 – Evidencija zdravstvenih ustanova i lekara
 
@@ -2342,8 +2296,6 @@ o vazdušnom saobraćaju
 
 <a id="cl199-st7"></a>Operater vazduhoplova u komercijalnom letenju je dužan da obezbedi poštovanje odredbi o radnom vremenu, vremenu letenja, trajanju letačke dužnosti, odmoru i slobodnim danima članova posade vazduhoplova, kao i da vodi evidenciju o tome.
 
-##### **Službeni glasnik RS, broj 62/2023
-
 ###### Član 199a – Radno vreme i pravo na plaćeno odsustvo kontrolora letenja
 
 <a id="cl199a-st1"></a>Radno vreme kontrolora letenja ne može da bude duže od 40 sati nedeljno, s tim da u toku 30 uzastopnih kalendarskih dana ne može da iznosi više od 160 sati.
@@ -2354,7 +2306,7 @@ o vazdušnom saobraćaju
 
 <a id="cl199a-st4"></a>Pružalac usluga u vazdušnoj plovidbi dužan je da obezbedi poštovanje odredbi o radnom vremenu, trajanju smena u toku radnog dana, trajanju neprekidnog rada i dužini dnevnog odmora kontrolora letenja.
 
-##### ZAŠTITA OD BUKE I EMISIJE IZDUVNIH GASOVA
+### Glava deveta: ZAŠTITA OD BUKE I EMISIJE IZDUVNIH GASOVA
 
 ###### Član 200 – Zaštita životne sredine
 
@@ -2382,7 +2334,7 @@ o vazdušnom saobraćaju
 
 <a id="cl203-st7"></a>UDESI I OZBILJNE NEZGODE VAZDUHOPLOVA
 
-##### TRANSPORT OPASNE ROBE VAZDUŠNIM PUTEM
+### Glava deseta: TRANSPORT OPASNE ROBE VAZDUŠNIM PUTEM
 
 ###### Član 204 – Transport opasne robe vazdušnim putem – osnovne odredbe
 
@@ -2411,8 +2363,6 @@ o vazdušnom saobraćaju
 <a id="cl205-st4"></a>U slučaju transporta opasne robe u kojem je Republika Srbija samo država preleta, a pri tome nisu ispunjeni kriterijumi za davanje izuzeća iz stava 3. ovog člana, Direktorat može dati izuzeće na osnovu uverenja da je dostignut odgovarajući nivo bezbednosti u vazdušnom saobraćaju.
 
 <a id="cl205-st5"></a>Rešenje Direktorata kojim se odlučuje o zahtevu za transport opasne robe može da sadrži uslove u pogledu količine opasne robe, načina njenog pakovanja ili druge uslove koje Direktorat smatra neophodnim za bezbedno obavljanje takvog transporta.
-
-##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 206 – Odobrenje koje se izdaje stranom operateru vazduhoplova
 
@@ -2543,7 +2493,7 @@ o vazdušnom saobraćaju
 
 <a id="cl217-st5"></a>Uslove za izdavanje ovlašćenja instruktoru za transport opasne robe u vazdušnom saobraćaju, obrazac tog ovlašćenja, kao i uslove za izdavanje potvrde licu koje obavlja poslove u transportu opasne robe i obrazac potvrde o stručnoj osposobljenosti propisuje Direktorat.
 
-##### OLAKŠICE
+### Glava jedanaesta: OLAKŠICE
 
 ###### Član 218 – Nacionalni program za olakšice u vazdušnom saobraćaju
 
@@ -2569,7 +2519,7 @@ o vazdušnom saobraćaju
 
 <a id="cl219a-st3"></a>U radu Aerodromskog komiteta za olakšice u vazdušnom saobraćaju učestvuju predstavnici Direktorata, ministarstva nadležnog za unutrašnje poslove, ministarstva nadležnog za poslove zdravlja, Bezbednosno-informativne agencije, Uprave carina, operatera aerodroma, kao i avio-prevozilaca koji obavljaju poslove na tom aerodromu.
 
-##### OBEZBEĐIVANJE U VAZDUHOPLOVSTVU
+### Glava dvanaesta: OBEZBEĐIVANJE U VAZDUHOPLOVSTVU
 
 ###### Član 220 – Pojam obezbeđivanja u vazduhoplovstvu i radnje nezakonitog ometanja
 
@@ -2594,8 +2544,6 @@ o vazdušnom saobraćaju
 <a id="cl221-st3"></a>Primenu Nacionalnog programa za obezbeđivanje u vazduhoplovstvu obezbeđuje Direktorat.
 
 <a id="cl221-st4"></a>Na osnovu Nacionalnog programa za obezbeđivanje u vazduhoplovstvu Direktorat donosi i sprovodi Program za kontrolu kvaliteta mera obezbeđivanja u vazduhoplovstvu i Program obuke u oblasti obezbeđivanja u vazduhoplovstvu.
-
-##### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 222 – Nacionalni komitet za obezbeđivanje u vazduhoplovstvu
 
@@ -2623,8 +2571,6 @@ o vazdušnom saobraćaju
 
 <a id="cl224-st5"></a>Za postupanje po zahtevu za izdavanje odobrenja na program za obezbeđivanje u vazduhoplovstvu i za njegove izmene ili dopune plaća se taksa Direktoratu.
 
-##### ***Službeni glasnik RS, broj 9/2020
-
 ###### Član 224a – Mere obezbeđivanja u vazduhoplovstvu i bezbednosna procena rizika
 
 <a id="cl224a-st1"></a>Operateri aerodroma, avio-prevozioci i ostali subjekti određeni Nacionalnim programom za obezbeđivanje u vazduhoplovstvu su dužni da primenjuju osnovne mere obezbeđivanja u vazduhoplovstvu propisane tim programom, koje moraju da budu odgovarajuće, objektivne, nediskriminatorne, nasumične, nepredvidive u sprovođenju i proporcionalne procenjenom riziku.
@@ -2646,8 +2592,6 @@ o vazdušnom saobraćaju
 <a id="cl225-st1"></a>U skladu sa bezbednosnom procenom rizika i po pribavljenoj saglasnosti ministarstva nadležnog za unutrašnje poslove, Bezbednosno-informativne agencije, a u slučaju mešovitih aerodroma i vojnih službi bezbednosti, operater aerodroma je dužan da odredi i razgraniči javnu, kontrolisanu i obezbeđivano-restriktivnu zonu i obeleženi prostor na aerodromu, da odredi službene prolaze i prolaze za putnike i da za to pribavi saglasnost Direktorata.
 
 <a id="cl225-st2"></a>Operater aerodroma iz stava 1. ovog člana je dužan da obeleži službene prolaze i prolaze za putnike i da postavi odgovarajuće znake obaveštenja, upozorenja ili zabrane neovlašćenog pristupa u kontrolisanu i obezbeđivano-restriktivnu zonu.
-
-##### **Službeni glasnik RS, broj 9/2020
 
 ###### Član 226 – Kontrola pristupa, nadgledanje i patroliranje. Pregled obezbeđivanja
 
@@ -2691,8 +2635,6 @@ o vazdušnom saobraćaju
 <a id="cl227-st4"></a>Uslovi pod kojima se izdaje, menja, produžava važenje, suspenduje i stavlja van snage dozvola za obavljanje kontrole pristupa, pregleda obezbeđivanja, nadgledanje i patroliranje, vreme na koje se dozvola izdaje i obrazac dozvole, kao i uslovi za izdavanje, izmenu, produženje važenja, suspenziju i stavljanje van snage odobrenja za sticanje statusa regulisanog agenta, poznatog pošiljaoca i regulisanog snabdevača zaliha namenjenih potrošnji tokom leta, vreme na koje se izdaje odobrenje i obrazac odobrenja bliže se određuju propisom Direktorata.
 
 <a id="cl227-st5"></a>Za postupanje po zahtevu za izdavanje, produženje važenja ili izmenu dozvole za obavljanje kontrole pristupa, pregleda obezbeđivanja, nadgledanje i patroliranje, kao i za izdavanje, produženje važenja ili izmenu odobrenja za sticanje statusa regulisanog agenta, poznatog pošiljaoca i regulisanog snabdevača zaliha namenjenih potrošnji tokom leta, plaća se taksa Direktoratu.
-
-##### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 228 – Obaveze operatera aerodroma i operatera vazduhoplova
 
@@ -2750,8 +2692,6 @@ o vazdušnom saobraćaju
 
 <a id="cl231-st11"></a>Pravno lice koje koristi vozilo za koje je izdat znak identifikacije je dužno da po isteku važenja znaka identifikacije, prestanku korišćenja tog vozila ili na zahtev izdavaoca vrati znak identifikacije izdavaocu, odnosno da u slučaju gubitka znaka identifikacije o tome odmah obavesti izdavaoca.
 
-##### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 231a – Bezbednosna provera
 
 <a id="cl231a-st1"></a>U cilju utvrđivanja postojanja ili nepostojanja bezbednosne smetnje iz člana 231b ovog zakona, ministarstvo nadležno za unutrašnje poslove u saradnji sa nadležnim službama bezbednosti vrši bezbednosnu proveru svih lica kojima se izdaje znak identifikacije.
@@ -2794,8 +2734,6 @@ o vazdušnom saobraćaju
 
 <a id="cl231a-st13"></a>O angažovanju lica iz stava 12. tačka 2) ovog člana, poslodavac obaveštava ministarstvo nadležno za unutrašnje poslove i Bezbednosno-informativnu agenciju.
 
-##### ***vidi Autentično tumačenje - 63/2026-52
-
 ###### Član 231b – Bezbednosna smetnja
 
 <a id="cl231b-st1"></a>Bezbednosna smetnja postoji u sledećim slučajevima:
@@ -2817,8 +2755,6 @@ o vazdušnom saobraćaju
 
 <a id="cl231v-st4"></a>Test mera obezbeđivanja i ispitivanje obezbeđivanja se sprovode u skladu sa zahtevima iz Nacionalnog programa za obezbeđivanje u vazduhoplovstvu i Programa za kontrolu kvaliteta mera obezbeđivanja u vazduhoplovstvu.
 
-##### **Službeni glasnik RS, broj 9/2020
-
 ###### Član 231g – Odgovorni rukovodioci za obezbeđivanje u vazduhoplovstvu
 
 <a id="cl231g-st1"></a>Lice koga vazduhoplovni subjekt, kao poslodavac, namerava da imenuje za odgovornog rukovodioca za obezbeđivanje u vazduhoplovstvu mora da poseduje ovlašćenje koje izdaje Direktorat, na određeno vreme.
@@ -2832,8 +2768,6 @@ o vazdušnom saobraćaju
 <a id="cl231g-st5"></a>Direktorat vodi listu odgovornih rukovodilaca za obezbeđivanje u vazduhoplovstvu.
 
 <a id="cl231g-st6"></a>Bliže uslove za izdavanje, suspenziju i stavljanje van snage ovlašćenja za obavljanje poslova odgovornog rukovodioca za obezbeđivanje u vazduhoplovstvu, kao i rok važenja ovlašćenja propisuje Direktorat.
-
-##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 231d – Obuka iz oblasti obezbeđivanja u vazduhoplovstvu koju organizuju vazduhoplovni subjekti. Instruktori u oblasti obezbeđivanja
 
@@ -2863,13 +2797,15 @@ o vazdušnom saobraćaju
 
 <a id="cl231d-st10"></a>Direktorat vodi listu ovlašćenih instruktora u oblasti obezbeđivanja u vazduhoplovstvu.
 
-### I. MINISTARSTVO NADLEŽNO ZA POSLOVE SAOBRAĆAJA
+### Glava trinaesta: ORGAN I ORGANIZACIJA NADLEŽNI ZA VAZDUŠNI SAOBRAĆAJ
+
+#### I. MINISTARSTVO NADLEŽNO ZA POSLOVE SAOBRAĆAJA
 
 ###### Član 232
 
 <a id="cl232-st1"></a>Ministarstvo nadležno za poslove saobraćaja obavlja poslove državne uprave koji se odnose na oblikovanje i vođenje politike Vlade u oblasti vazdušnog saobraćaja, strategiju razvoja vazdušnog saobraćaja, uređenje sistema vazdušnog saobraćaja, nadzor nad radom Direktorata u vršenju poverenih javnih ovlašćenja i druge poslove koji su određeni ovim i drugim zakonom.
 
-### II. DIREKTORAT CIVILNOG VAZDUHOPLOVSTVA REPUBLIKE SRBIJE
+#### II. DIREKTORAT CIVILNOG VAZDUHOPLOVSTVA REPUBLIKE SRBIJE
 
 ###### Član 233 – Osnivanje i pravni položaj
 
@@ -2947,15 +2883,15 @@ o vazdušnom saobraćaju
 
 <a id="cl241-st3"></a>Sredstva iz stava 1. ovog člana uplaćuju se neposredno na poslovni račun.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 242 – Primena ostalih propisa na Direktorat
 
 <a id="cl242-st1"></a>Na sve što ovim zakonom nije uređeno, u pogledu položaja Direktorata primenjuje se zakon kojim se uređuju javne agencije.
 
 <a id="cl242-st2"></a>Na prava, obaveze i odgovornosti direktora Direktorata, zamenika direktora i zaposlenih u Direktoratu primenjuju se opšti propisi o radu.
 
-### I. NADLEŽNOST I PRIMENA PROPISA
+### Glava četrnaesta: ODIT (PROVERA) I INSPEKCIJSKI NADZOR
+
+#### I. NADLEŽNOST I PRIMENA PROPISA
 
 ###### Član 243
 
@@ -2963,7 +2899,7 @@ o vazdušnom saobraćaju
 
 <a id="cl243-st2"></a>Na sve što ovim zakonom nije uređeno, u pogledu odita (provere) i inspekcijskog nadzora primenjuje se zakon kojim se uređuje opšti upravni postupak, a na inspekcijski nadzor – i zakon kojim se uređuje inspekcijski nadzor.
 
-### II. ODIT (PROVERA)
+#### II. ODIT (PROVERA)
 
 ###### Član 244 – Objekat odita (provere), pojam i vrste odita (provere)
 
@@ -2978,8 +2914,6 @@ o vazdušnom saobraćaju
 <a id="cl244-st5"></a>Za sprovođenje osnovne i periodične provere plaća se taksa Direktoratu, izuzev u slučaju periodične provere koja se finansira u skladu sa potvrđenim međunarodnim ugovorom.
 
 <a id="cl244-st6"></a>Provera se obavlja kao povereni posao državne uprave.
-
-#### **Službeni glasnik RS, broj 83/2018
 
 ###### Član 245 – Program periodične provere
 
@@ -3025,9 +2959,9 @@ o vazdušnom saobraćaju
 
 <a id="cl249-st2"></a>Direktorat propisuje i poslove unutar provere koji mogu da se povere fizičkim ili pravnim licima, bliže uslove koje fizička ili pravna lica moraju da ispune da bi im se izdala dozvola, vreme na koje se dozvola izdaje, bliže uslove pod kojima se menja, suspenduje ili stavlja van snage dozvola i obrazac dozvole.
 
-### III. INSPEKCIJSKI NADZOR
+#### III. INSPEKCIJSKI NADZOR
 
-#### 1. Pojam inspekcijskog nadzora. Vazduhoplovni inspektor
+##### 1. Pojam inspekcijskog nadzora. Vazduhoplovni inspektor
 
 ###### Član 250
 
@@ -3043,7 +2977,7 @@ o vazdušnom saobraćaju
 
 <a id="cl250-st6"></a>Vazduhoplovni inspektor ne može da izrađuje ili učestvuje u izradi planske ili tehničke dokumentacije i tehničkoj kontroli tehničke dokumentacije predmeta inspekcijskog nadzora i da vrši stručni nadzor nad proizvodnjom, izgradnjom, odnosno izvođenjem radova na predmetu inspekcijskog nadzora.
 
-#### 2. Prava i dužnosti vazduhoplovnog inspektora
+##### 2. Prava i dužnosti vazduhoplovnog inspektora
 
 ###### Član 251
 
@@ -3071,7 +3005,7 @@ o vazdušnom saobraćaju
 
 <a id="cl251-st4"></a>Odgovorno lice nadziranog subjekta dužno je da postupi po nalogu vazduhoplovnog inspektora.
 
-#### 3. Ovlašćenja vazduhoplovnog inspektora
+##### 3. Ovlašćenja vazduhoplovnog inspektora
 
 ###### Član 252 – Ovlašćenje da se naloži otklanjanje nepravilnosti
 
@@ -3099,7 +3033,7 @@ o vazdušnom saobraćaju
 - 2) da naloži da centar za obuku izmeni, suspenduje ili stavi van snage potvrdu o obučenosti lica koje spada u vazduhoplovno osoblje čiji poslovi posredno utiču na bezbednost vazdušnog saobraćaja ili da sprovede vanrednu proveru stručne obučenosti tih lica;
 - 3) vanrednu proveru stručne obučenosti ili zdravstvene sposobnosti lica koje spada u vazduhoplovno osoblje čiji poslovi neposredno utiču na bezbednost vazdušnog saobraćaja.
 
-#### 4. Zapisnik o inspekcijskom nadzoru
+##### 4. Zapisnik o inspekcijskom nadzoru
 
 ###### Član 255
 
@@ -3109,7 +3043,7 @@ o vazdušnom saobraćaju
 
 <a id="cl255-st3"></a>Zapisnik se dostavlja nadziranom subjektu.
 
-#### 5. Ostale odredbe o inspekcijskom nadzoru
+##### 5. Ostale odredbe o inspekcijskom nadzoru
 
 ###### Član 256 – Dužnost avio-prevozioca da obezbedi mesto za vazduhoplovnog inspektora
 
@@ -3121,7 +3055,7 @@ o vazdušnom saobraćaju
 
 <a id="cl257-st2"></a>Žalba na rešenje vazduhoplovnog inspektora ne odlaže izvršenje rešenja, s tim da vazduhoplovni inspektor može iz opravdanih razloga odrediti da žalba odlaže izvršenje rešenja.
 
-##### KAZNENE ODREDBE
+### Glava petnaesta: KAZNENE ODREDBE
 
 ###### Član 258 – Prekršaji
 
@@ -3316,8 +3250,6 @@ o vazdušnom saobraćaju
 
 <a id="cl258-st6"></a>Za prekršaj iz stava 4. ovog člana kazniće se i odgovorno lice u pravnom licu novčanom kaznom u fiksnom iznosu od 10.000 dinara.
 
-##### ****Službeni glasnik RS, broj 19/2025
-
 ###### Član 259 – Prekršaji za koje se kažnjava korisnik vazduhoplova
 
 ###### Član 260 – Prekršaji za koje se kažnjava fizičko lice
@@ -3461,7 +3393,7 @@ o vazdušnom saobraćaju
 
 <a id="cl260a-st5"></a>Na sva ostala pitanja koja se tiču prekršajnog postupka primenjuju se odredbe zakona kojim se uređuju prekršaji.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava šesnaesta: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 261 – Agencija za kontrolu letenja Srbije i Crne Gore d.o.o, kao pružalac usluga u azdušnoj plovidbi
 
@@ -3590,3 +3522,7 @@ o vazdušnom saobraćaju
 ###### Član 92
 
 <a id="izm-19-2025-cl92-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbijeˮ.
+
+## Potpis i prilozi (posle člana 270)
+
+ODREDBE ZAKONA KOJE NISU UNETE U "PREČIŠĆEN TEKST" ZAKONA

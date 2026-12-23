@@ -243,8 +243,6 @@ o poljoprivredi i ruralnom razvoju
 
 <a id="cl8g-st4"></a>U slučaju povraćaja isplaćenih sredstava usled nepridržavanja obaveza iz stava 1. tač. 1), 2), 4), 5), 6a) i 6b) ovog člana, kao i utvrđene prevare iz stava 3. ovog člana, zatezna kamata obračunava se od momenta isplate novčanih sredstava primaocu.
 
-#### **Službeni glasnik RS, broj 114/2021
-
 ###### Član 8d – Postupak po žalbi
 
 <a id="cl8d-st1"></a>Protiv rešenja direktora Uprave u postupku ostvarivanja prava na IPARD podsticaje može se izjaviti žalba ministru, u roku od 8 dana od dana dostavljanja rešenja.

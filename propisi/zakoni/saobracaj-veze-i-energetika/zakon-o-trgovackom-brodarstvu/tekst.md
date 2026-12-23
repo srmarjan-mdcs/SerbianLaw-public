@@ -4,7 +4,7 @@ o trgovačkom brodarstvu
 
 "Službeni glasnik RS", br. 96 od 26. novembra 2015, 113 od 17. decembra 2017 - dr. zakon
 
-#### UVODNE ODREDBE
+## Deo prvi: UVODNE ODREDBE
 
 ###### Član 1 – Predmet uređenja
 
@@ -149,6 +149,10 @@ o trgovačkom brodarstvu
 - 116) šteta zbog zakašnjenja u predaji prtljaga je materijalna šteta koja je prouzrokovana iz razloga što prtljag nije uručen putniku u razumnom roku, računajući od dana dolaska broda na kome se prtljag prevozio ili je trebalo da se prevozi, ali ne obuhvata zakašnjenje prouzrokovano obustavom rada, štrajkom ili sličnim događajima.
 
 <a id="cl3-st2"></a>Termini kojima su u ovom zakonu označeni položaji, profesije, odnosno zanimanja, izraženi u gramatičkom muškom rodu, podrazumevaju prirodni muški i ženski rod lica na koje se odnosi.
+
+## Deo drugi: PREVOZ I PRISTUP TRŽIŠTU
+
+### Glava I: PREVOZ
 
 #### 1. Prevoz robe i putnika na unutrašnjim vodnim putevima
 
@@ -365,6 +369,8 @@ o trgovačkom brodarstvu
 - 3) uslovi i pravila plovidbe;
 - 4) najmanji broj članova posade, vreme odmora i slično;
 - 5) porezi.
+
+### Glava II: PRISTUP TRŽIŠTU
 
 #### 1. Uslovi za obavljanje pojedinih delatnosti u unutrašnjoj i pomorskoj plovidbi
 
@@ -696,6 +702,10 @@ o trgovačkom brodarstvu
 - 2) prirodi, obimu, vrednosti, poreklu i odredištu robe ukrcane ili iskrcane na pomorske brodove koji pružaju te usluge;
 - 3) iznosu carina koje se naplaćuju za te usluge.
 
+## Deo treći: PRAVNI STATUS BRODA I STVARNOPRAVNI ODNOSI NA BRODU
+
+### Glava I: PRAVNI STATUS BRODA, SVOJINA I SUSVOJINA NA BRODU
+
 #### 1. Pravni status broda i vrste stvarnih prava na brodu
 
 ###### Član 31
@@ -1024,6 +1034,8 @@ o trgovačkom brodarstvu
 ###### Član 63
 
 <a id="cl63-st1"></a>Na brodu u gradnji može da se uspostavi susvojinski odnos na koji se shodno primenjuju čl. 52–62. ovog zakona.
+
+### Glava II: ZALOŽNA PRAVA NA BRODU
 
 #### 1. Hipoteka na brodu
 
@@ -1810,6 +1822,10 @@ o trgovačkom brodarstvu
 
 <a id="cl166-st1"></a>Izvršno rešenje drugostepenog organa kojim se određuje upis u upisnik brodova dostaviće se zajedno sa spisima nadležnoj lučkoj kapetaniji radi izvršenja upisa, kao i dostavljanja strankama.
 
+## Deo četvrti: ODGOVORNOST, OGRANIČENJE ODGOVORNOSTI I POSTUPAK OGRANIČENJA ODGOVORNOSTI ZA POTRAŽIVANJA U UNUTRAŠNJOJ I POMORSKOJ PLOVIDBI
+
+### Glava I: ODGOVORNOSTI I OGRANIČENJE ODGOVORNOSTI ZA POTRAŽIVANJA U UNUTRAŠNJOJ I POMORSKOJ PLOVIDBI
+
 #### 1. Odgovornost za potraživanja u unutrašnjoj i pomorskoj plovidbi
 
 ###### Član 167
@@ -2034,7 +2050,7 @@ o trgovačkom brodarstvu
 
 <a id="cl184-st1"></a>Na osiguranje iz člana 183. ovog zakona ne primenjuju se čl. 581–583. ovog zakona, osim ako takvo osiguranje nije nekim drugim članom zakona propisano kao obavezno.
 
-##### POSTUPAK OGRANIČENJA ODGOVORNOSTI
+### Glava II: POSTUPAK OGRANIČENJA ODGOVORNOSTI
 
 ###### Član 185
 
@@ -2503,6 +2519,10 @@ o trgovačkom brodarstvu
 <a id="cl238-st1"></a>Odredbe ove glave zakona primenjuju se na nuklearni brod od trenutka njegovog porinuća. U vreme između porinuća i sticanja državne pripadnosti broda smatra se da nuklearni brod iskorišćava vlasnik broda i da vije zastavu države u kojoj je izgrađen.
 
 <a id="cl238-st2"></a>Vlasnik nuklearnog broda iz stava 1. ovog člana smatra se korisnikom nuklearnog broda, ali nema pravo na ograničenje odgovornosti iz člana 229. ovog zakona.
+
+## Deo peti: UGOVORI
+
+### Glava I: UGOVORI O ISKORIŠĆAVANJU BRODOVA
 
 #### 1. Podela ugovora
 
@@ -4936,7 +4956,7 @@ o trgovačkom brodarstvu
 
 <a id="cl508-st1"></a>Zakupac može dati brod u podzakup, samo na osnovu pismenog pristanka zakupodavca.
 
-##### UGOVORI O PLOVIDBENO-AGENCIJSKIM POSLOVIMA
+### Glava II: UGOVORI O PLOVIDBENO-AGENCIJSKIM POSLOVIMA
 
 ###### Član 509
 
@@ -5094,6 +5114,8 @@ o trgovačkom brodarstvu
 <a id="cl521-st3"></a>Iznos brokerske provizije određuje se ugovorom, a u nedostatku takve ugovorne odredbe primenjuje se tarifa iz člana 516. ovog zakona.
 
 <a id="cl521-st4"></a>Broker je dužan da dostavi obračun nalogodavcu odmah nakon izvršenja naloga.
+
+### Glava III: UGOVOR O PLOVIDBENOM OSIGURANJU
 
 #### 1. Zajedničke odredbe
 
@@ -5621,7 +5643,7 @@ o trgovačkom brodarstvu
 
 <a id="cl585-st1"></a>Troškovi osiguranja mogu da se osiguraju jednom ugovorenom vrednosti, a ako vrednost nije ugovorena – jednim osiguranim iznosom zajedno sa predmetom za čije su osiguranje plaćeni ili treba da se plate, pri čemu nije potrebno da se u ugovoru o osiguranju izričito navedu ti troškovi.
 
-##### PLOVIDBENE NEZGODE I VANUGOVORNA ODGOVORNOST
+## Deo šesti: PLOVIDBENE NEZGODE I VANUGOVORNA ODGOVORNOST
 
 ###### Član 586
 
@@ -5633,6 +5655,8 @@ o trgovačkom brodarstvu
 - 2) pojedinačne (partikularne) havarije.
 
 <a id="cl586-st3"></a>Pojedinačne havarije su sve havarije koje ne ispunjavaju uslove da se smatraju zajedničkom havarijom.
+
+### Glava I: PLOVIDBENE NEZGODE
 
 #### 1. Sudar brodova
 
@@ -5898,7 +5922,7 @@ o trgovačkom brodarstvu
 
 <a id="cl623-st2"></a>Ako su ugovorom o prevozu, odnosno prevoznom ispravom isključene odredbe o primeni pravila o zajedničkoj havariji (klauzula „slobodno od zajedničke havarije”), nastali gubici ili štete likvidiraće se kao partikularna havarija.
 
-##### VANUGOVORNA ODGOVORNOST U PLOVIDBI
+### Glava II: VANUGOVORNA ODGOVORNOST U PLOVIDBI
 
 ###### Član 624
 
@@ -5938,7 +5962,9 @@ o trgovačkom brodarstvu
 
 <a id="cl628-st1"></a>Član 627. ovog zakona primenjuje se i na štete koje na unutrašnjim vodama Republike Srbije prouzrokuje brod izlivanjem ili izbacivanjem stvari opasnih i štetnih za životnu sredinu (nafta, otpadna tekuća goriva i njihove mešavine, otpadne vode, druge otpadne stvari i drugi slični predmeti).
 
-##### POTRAŽIVANJA U UNUTRAŠNJOJ PLOVIDBI I POMORSKA POTRAŽIVANJA
+## Deo šesti: ZAUSTAVLJANJE BRODA ZA PLOVIDBENA POTRAŽIVANJA
+
+### Glava I: POTRAŽIVANJA U UNUTRAŠNJOJ PLOVIDBI I POMORSKA POTRAŽIVANJA
 
 ###### Član 629
 
@@ -5983,7 +6009,7 @@ o trgovačkom brodarstvu
 
 <a id="cl630-st4"></a>U slučaju potraživanja iz člana 629. stav 1. tačka 21), sud može da dozvoli zaustavljanje drugog broda ili brodova koji su, u trenutku sprovođenja zaustavljanja broda, u svojini lica koje je odgovorno za potraživanje obezbeđeno hipotekom, odnosno mortgage-om, samo ako utvrdi da potraživanje predlagača obezbeđenja nije dovoljno obezbeđeno postojanjem hipoteke na brodu na kome je ona zasnovana.
 
-##### POSTUPAK ZAUSTAVLJANJA BRODA
+### Glava II: POSTUPAK ZAUSTAVLJANJA BRODA
 
 ###### Član 631
 
@@ -6087,6 +6113,10 @@ o trgovačkom brodarstvu
 
 <a id="cl641-st1"></a>Određivanje mere zaustavljanja broda ne utiče na prava i obaveze stranaka koje proizlaze iz ugovora o prevozu robe ili putnika.
 
+## Deo osmi: IZVRŠENJE I OBEZBEĐENJE NA BRODU I ROBI
+
+### Glava I: NADLEŽNOST SUDA ZA IZVRŠENJE I OBEZBEĐENJE
+
 #### 1. Zajedničke odredbe
 
 ###### Član 642
@@ -6172,6 +6202,8 @@ o trgovačkom brodarstvu
 <a id="cl652-st1"></a>Za odlučivanje o predlogu za izvršenje na osnovu stranih sudskih odluka i za izvršenje mesna nadležnost suda određuje se primenom pravila o mesnoj nadležnosti suda za izvršenje na osnovu odluka domaćih sudova.
 
 <a id="cl652-st2"></a>Odredbe člana 648. ovog zakona primenjuju se i u slučaju kada se obezbeđenje zasnivanjem sudske hipoteke na brodu traži na osnovu strane sudske odluke.
+
+### Glava II: IZVRŠENJE RADI NAMIRENJA NOVČANOG POTRAŽIVANJA NA BRODU
 
 #### 1. Ograničenje izvršenja
 
@@ -6968,7 +7000,7 @@ o trgovačkom brodarstvu
 
 <a id="cl730-st4"></a>Ministar propisuje obrazac svedočanstva o izvršenoj sudskoj prodaji iz stava 3. ovog člana.
 
-##### IZVRŠENJE RADI PREDAJE BRODA
+### Glava III: IZVRŠENJE RADI PREDAJE BRODA
 
 ###### Član 731
 
@@ -6993,6 +7025,8 @@ o trgovačkom brodarstvu
 ###### Član 734
 
 <a id="cl734-st1"></a>Ako se izvršenje predajom broda sprovodi na brodu strane državne pripadnosti, sud će, umesto postupanja u skladu sa članom 658. ovog zakona, preduzeti sve što je potrebno da se strani organ koji vodi upisnik u koji je upisan strani brod na kome se sprovodi izvršenje, obavesti o pokretanju postupka radi predaje broda, ako međunarodnim ugovorom nije drugačije predviđeno.
+
+### Glava IV: OBEZBEĐENJE
 
 #### 1. Obezbeđenje zasnivanjem prinudne sudske hipoteke
 
@@ -7194,7 +7228,9 @@ o trgovačkom brodarstvu
 
 <a id="cl758-st1"></a>Žalba protiv rešenja kojim se određuju privremene mere ne odlaže izvršenje rešenja.
 
-##### O MERODAVNOM PRAVU I O ISKLJUČIVOJ NADLEŽNOSTI SUDOVA REPUBLIKE SRBIJE ZA SPOROVE SA ELEMENTOM INOSTRANOSTI
+## Deo deveti: O MERODAVNOM PRAVU I O ISKLJUČIVOJ NADLEŽNOSTI SUDOVA REPUBLIKE SRBIJE ZA SPOROVE SA ELEMENTOM INOSTRANOSTI, KAO I PRIZNAVANJE I IZVRŠAVANJE SUDSKIH ODLUKA
+
+### Glava I: O MERODAVNOM PRAVU I O ISKLJUČIVOJ NADLEŽNOSTI SUDOVA REPUBLIKE SRBIJE ZA SPOROVE SA ELEMENTOM INOSTRANOSTI
 
 ###### Član 759
 
@@ -7359,7 +7395,7 @@ o trgovačkom brodarstvu
 
 <a id="cl782-st5"></a>Ako predlagač obezbeđenja ne pokrene postupak u roku iz stava 2. ovog člana, domaći sud će odrediti oslobađanje zaustavljenog broda ili položenog obezbeđenja.
 
-##### PRIZNAVANJE I IZVRŠAVANJE SUDSKIH ODLUKA
+### Glava II: PRIZNAVANJE I IZVRŠAVANJE SUDSKIH ODLUKA
 
 ###### Član 783
 
@@ -7368,6 +7404,8 @@ o trgovačkom brodarstvu
 <a id="cl783-st2"></a>Sudske odluke iz stava 1. ovog člana donete u državama koje nisu članice Evropske unije, priznaju se i izvršavaju u Republici Srbiji pod uslovom da su te države potvrdile Lugansku konvenciju o nadležnosti i izvršenju odluka u građanskim i trgovačkim predmetima od 30. oktobra 2007. godine, odnosno Lugansku konvenciju o nadležnosti i izvršenju odluka u građanskim i trgovačkim predmetima od 16. septembra 1988. godine.
 
 <a id="cl783-st3"></a>Na način priznavanja i izvršavanja sudskih odluka iz st. 1. i 2. ovog člana primenjuju se odredbe zakona kojim se uređuje priznavanje i izvršavanje sudskih odluka.
+
+## Deo deseti
 
 ### I. NADZOR
 
@@ -7411,6 +7449,8 @@ o trgovačkom brodarstvu
 
 <a id="cl788-st3"></a>Ako u vršenju nadzora inspektor utvrdi da fizičko ili pravno lice obavlja delatnost pomorske kompanije ili poslovnog menadžera pomorske kompanije bez stečenog odobrenja, zabraniće dalje obavljanje delatnosti.
 
+## Deo jedanaesti
+
 ### I. KAZNENE ODREDBE
 
 #### 1. Prekršaji
@@ -7452,6 +7492,8 @@ o trgovačkom brodarstvu
 - 1) ako stranim brodom vrši kabotažu, odnosno kabotažno tegljenje i potiskivanje bez odobrenja ministarstva (čl. 17. i 460);
 - 2) ako brodu sa kojim se sudario brod kojim zapoveda, iako je to mogao, ne saopšti ime poslednje luke iz koje je isplovio i ime luke u koju plovi (član 596);
 - 3) ako ne unese u brodski dnevnik razloge zbog kojih nije krenuo u pomoć licima u opasnosti i preduzeo njihovo spasavanje, odnosno razloge zbog kojih nije preduzeo spasavanje broda nakon sudara (član 605).
+
+## Deo dvanaesti
 
 ### I. PRELAZNE I ZAVRŠNE ODREDBE
 

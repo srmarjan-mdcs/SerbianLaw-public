@@ -4,7 +4,7 @@ o osiguranju
 
 "Službeni glasnik RS", br. 139 od 18. decembra 2014, 44 od 29. aprila 2021.
 
-#### OSNOVNE ODREDBE
+### Glava I: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
 
@@ -288,13 +288,27 @@ o osiguranju
 
 <a id="cl27-st1"></a>Osnovni kapital akcionarskog društva za osiguranje/reosiguranje ne može biti manji od dinarske protivvrednosti sledećih iznosa, i to za:
 
-- 1) životna osiguranja 3.200.000 evra; 2) pojedine vrste neživotnih osiguranja, osim vrsta osiguranja iz člana 9. tač. od 10) do 15) ovog zakona
+- 1) životna osiguranja
+
+<a id="cl27-st2"></a>3.200.000 evra;
+
+- 2) pojedine vrste neživotnih osiguranja, osim vrsta osiguranja iz člana 9. tač. od 10) do 15) ovog zakona
+
+<a id="cl27-st3"></a>2.200.000 evra;
+
 - 3) sve vrste neživotnih osiguranja ili vrste osiguranja iz člana 9. tač. od 10) do 15) ovog zakona
-- 4) reosiguranje 3.200.000 evra. Pri osnivanju društva iz stava 1. ovog člana, novčani deo osnovnog kapitala čini 100% iznosa iz tog stava, koji se obračunava po srednjem kursu Narodne banke Srbije na dan uplate.
 
-<a id="cl27-st2"></a>Društvo iz stava 1. ovog člana je dužno da u svom poslovanju održava osnovni kapital u visini propisanoj u tom stavu.
+<a id="cl27-st4"></a>3.200.000 evra;
 
-<a id="cl27-st3"></a>Odeljak 3.
+- 4) reosiguranje
+
+<a id="cl27-st5"></a>3.200.000 evra.
+
+<a id="cl27-st6"></a>Pri osnivanju društva iz stava 1. ovog člana, novčani deo osnovnog kapitala čini 100% iznosa iz tog stava, koji se obračunava po srednjem kursu Narodne banke Srbije na dan uplate.
+
+<a id="cl27-st7"></a>Društvo iz stava 1. ovog člana je dužno da u svom poslovanju održava osnovni kapital u visini propisanoj u tom stavu.
+
+<a id="cl27-st8"></a>Odeljak 3.
 
 #### Učešće i povezana lica
 
@@ -449,7 +463,7 @@ o osiguranju
 
 <a id="cl41-st4"></a>Odeljak 5.
 
-#### 1. Dozvola za obavljanje poslova osiguranja
+#### Dozvola za obavljanje poslova osiguranja, osnivačka skupština i upis u registar – 1. Dozvola za obavljanje poslova osiguranja
 
 ###### Član 42 – Zahtev za izdavanje dozvole za rad
 
@@ -1000,7 +1014,7 @@ o osiguranju
 
 <a id="cl81-st7"></a>Odredbe ovog člana ne primenjuju se na društvo za reosiguranje.
 
-##### INFORMACIJE ZA UGOVARAČA OSIGURANJA
+### Glava III: INFORMACIJE ZA UGOVARAČA OSIGURANJA
 
 ###### Član 82 – Informacije za ugovarača osiguranja pre zaključenja ugovora o osiguranju
 
@@ -1054,7 +1068,7 @@ o osiguranju
 
 <a id="cl84-st7"></a>Odeljak 1.
 
-##### Posredovanje u osiguranju
+#### Posredovanje u osiguranju
 
 ###### Član 85 – Poslovi posredovanja u osiguranju i reosiguranju
 
@@ -1196,7 +1210,7 @@ o osiguranju
 
 <a id="cl96-st2"></a>Odeljak 2.
 
-##### Zastupanje u osiguranju
+#### Zastupanje u osiguranju
 
 ###### Član 97 – Poslovi zastupanja u osiguranju
 
@@ -1346,7 +1360,7 @@ o osiguranju
 
 <a id="cl108-st3"></a>Odeljak 3.
 
-##### Zajedničke odredbe
+#### Zajedničke odredbe
 
 ###### Član 109 – Uprava društva za posredovanje/zastupanje u osiguranju i zastupnik u osiguranju
 
@@ -1413,7 +1427,7 @@ o osiguranju
 
 <a id="cl113-st7"></a>Odeljak 1.
 
-##### Premija osiguranja i sredstva osiguranja
+#### Premija osiguranja i sredstva osiguranja
 
 ###### Član 114 – Premija osiguranja
 
@@ -1515,7 +1529,7 @@ o osiguranju
 
 <a id="cl123-st3"></a>Odeljak 2.
 
-##### Adekvatnost kapitala
+#### Adekvatnost kapitala
 
 ###### Član 124 – Garantna rezerva
 
@@ -1658,7 +1672,7 @@ o osiguranju
 
 <a id="cl130-st5"></a>Odeljak 3.
 
-##### Investiranje sredstava osiguranja
+#### Investiranje sredstava osiguranja
 
 ###### Član 131 – Imovina koja se može pribavljati sredstvima tehničkih rezervi
 
@@ -1731,7 +1745,7 @@ o osiguranju
 
 <a id="cl137-st5"></a>Odeljak 4.
 
-#### 1. Vođenje poslovnih knjiga i finansijsko izveštavanje
+#### Poslovne knjige, finansijsko izveštavanje i održavanje likvidnosti – 1. Vođenje poslovnih knjiga i finansijsko izveštavanje
 
 ###### Član 138
 
@@ -2083,7 +2097,7 @@ o osiguranju
 
 <a id="cl174-st1"></a>Narodna banka Srbije može u toku vršenja nadzora u skladu sa ovim zakonom da zahteva da mišljenje ovlašćenog aktuara proveri ovlašćeni aktuar koga ona odredi – ako postoje razlozi za sumnju u ispravnost ovog mišljenja.
 
-##### ČUVANJE POVERLJIVIH PODATAKA
+### Glava VII: ČUVANJE POVERLJIVIH PODATAKA
 
 ###### Član 175 – Obaveza čuvanja poverljivih podataka
 
@@ -2119,7 +2133,7 @@ o osiguranju
 
 <a id="cl176-st5"></a>Posle isteka rokova iz stava 4. ovog člana, podaci iz tog stava se brišu.
 
-##### IZVEŠTAVANJE NARODNE BANKE SRBIJE KOJE VRŠI DRUŠTVO ZA OSIGURANJE
+### Glava VIII: IZVEŠTAVANJE NARODNE BANKE SRBIJE KOJE VRŠI DRUŠTVO ZA OSIGURANJE
 
 ###### Član 177 – Redovno izveštavanje
 
@@ -2167,7 +2181,7 @@ o osiguranju
 
 <a id="cl181-st1"></a>Društvo za osiguranje je dužno da, na zahtev Narodne banke Srbije, dostavlja i druge akte, izveštaje, informacije i podatke koji su značajni za vršenje njenog nadzora, na način i u roku utvrđenim u zahtevu.
 
-##### REVIZIJA FINANSIJSKIH IZVEŠTAJA
+### Glava IX: REVIZIJA FINANSIJSKIH IZVEŠTAJA
 
 ###### Član 182 – Vršenje revizije
 
@@ -2221,7 +2235,7 @@ o osiguranju
 
 <a id="cl186-st5"></a>Odeljak 1.
 
-##### Vršenje nadzora
+#### Vršenje nadzora
 
 ###### Član 187 – Subjekti nadzora i saradnja Narodne banke Srbije s drugim organima i organizacijama
 
@@ -2346,7 +2360,7 @@ o osiguranju
 
 <a id="cl196-st6"></a>Odeljak 2.
 
-#### 1. Vrste mera i novčana kazna
+#### Mere nadzora – 1. Vrste mera i novčana kazna
 
 ###### Član 197
 
@@ -2705,7 +2719,7 @@ o osiguranju
 
 <a id="cl219-st7"></a>Narodna banka Srbije može bliže propisati način vršenja dodatnog nadzora iz ovog člana.
 
-##### PRESTANAK RADA, LIKVIDACIJA I STEČAJ SUBJEKATA NADZORA
+### Glava XI: PRESTANAK RADA, LIKVIDACIJA I STEČAJ SUBJEKATA NADZORA
 
 ###### Član 220 – Razlozi prestanka
 
@@ -2723,7 +2737,7 @@ o osiguranju
 
 <a id="cl221-st3"></a>Lica iz stava 2. ovog člana dužna su da Narodnoj banci Srbije dostave odluku o likvidaciji društva u roku od tri dana od dana donošenja te odluke.
 
-##### PRENOS PORTFELJA OSIGURANJA
+### Glava XII: PRENOS PORTFELJA OSIGURANJA
 
 ###### Član 222 – Zahtev za dobijanje saglasnosti za prenos portfelja osiguranja
 
@@ -2773,6 +2787,8 @@ o osiguranju
 <a id="cl226-st1"></a>Danom prenosa portfelja osiguranja, društvo za osiguranje koje je preuzelo ovaj portfelj postaje strana u ugovorima o osiguranju koji su mu tim prenosom ustupljeni i preuzima sva prava i obaveze iz tih ugovora, a društvo za osiguranje koje prenosi portfelj osiguranja oslobađa se obaveza prema osiguranicima.
 
 <a id="cl226-st2"></a>Prenos portfelja osiguranja za koji nije dobijena saglasnost Narodne banke Srbije nema pravno dejstvo.
+
+### Glava XIII: STATUSNE PROMENE, PROMENA PRAVNE FORME I UDRUŽENJA DRUŠTAVA ZA OSIGURANJE
 
 #### 1. Statusne promene
 
@@ -2834,7 +2850,7 @@ o osiguranju
 
 <a id="cl231-st4"></a>Odeljak 1.
 
-#### 1. Obavljanje poslova osiguranja i reosiguranja
+#### Odredbe koje se primenjuju nakon pristupanja Republike Svetskoj trgovinskoj organizaciji – 1. Obavljanje poslova osiguranja i reosiguranja
 
 ###### Član 232 – Obavljanje poslova osiguranja
 
@@ -2912,7 +2928,7 @@ o osiguranju
 
 <a id="cl237-st4"></a>Odeljak 2.
 
-#### 1. Značenje pojedinih pojmova
+#### Odredbe koje se primenjuju nakon pristupanja Republike Evropskoj uniji – 1. Značenje pojedinih pojmova
 
 ###### Član 238
 
@@ -3486,6 +3502,8 @@ o osiguranju
 - 20) shodnom primenom člana 209. ovog zakona, kao prinudni upravnik, ne dostavi Narodnoj banci Srbije izveštaj o društvu za reosiguranje ili ga ne dostavi u propisanom roku (član 69);
 - 21) kao prinudni upravnik, ne sazove skupštinu društva za osiguranje ili je ne sazove na propisan način (član 210);
 - 22) shodnom primenom člana 210. ovog zakona, kao prinudni upravnik, ne sazove skupštinu društva za reosiguranje ili je ne sazove na propisan način (član 69).
+
+### Glava XVI: PRELAZNE I ZAVRŠNE ODREDBE
 
 #### 1. Prelazne odredbe
 

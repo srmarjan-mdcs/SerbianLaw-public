@@ -9003,7 +9003,7 @@ o potvrđivanju SACE Ugovora o kreditnom aranžmanu u iznosu do 200.000.000 evra
 
 <a id="cl2-st4311"></a>DEUTSCHE BANK S.P.A.
 
-#### Ime: Jihanne Flegeau-Kihal
+#### Potpis: _____________________ – Ime: Jihanne Flegeau-Kihal
 
 ###### Član 3 – Funkcija: Pravni zastupnik
 

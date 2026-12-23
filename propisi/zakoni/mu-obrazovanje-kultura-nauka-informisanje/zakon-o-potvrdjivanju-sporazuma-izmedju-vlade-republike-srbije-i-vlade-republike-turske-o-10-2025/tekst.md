@@ -143,7 +143,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Tursk
 
 <a id="cl2-st34"></a>Sačinjeno u Ankari 18. januara 2022. godine u originalu na srpskom, turskom i engleskom jeziku, pri čemu su svi tekstovi podjednako verodostojni. U slučaju neslaganja u tumačenju ovog sporazuma, preovladaće tekst na engleskom jeziku.
 
-#### Ministar građevinarstva, saobraćaja i infrastrukture
+#### U ime Vlade Republike Srbije – U ime Vlade Republike Turske – Tomislav MOMIROVIĆ – Mahmut OZER – Ministar građevinarstva, saobraćaja i infrastrukture
 
 ###### Član 3 – Ministar za nacionalno obrazovanje Republike Turske
 

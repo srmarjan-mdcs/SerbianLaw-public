@@ -504,6 +504,60 @@ o budžetu Republike Srbije za 2025. godinu
 
 <a id="cl1-st242"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
 
+<a id="cl1-st243"></a>9121
+
+<a id="cl1-st244"></a>240.000.000.000
+
+<a id="cl1-st245"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl1-st246"></a>9112-9119
+
+<a id="cl1-st247"></a>9122-9129
+
+<a id="cl1-st248"></a>360.000.000.000
+
+<a id="cl1-st249"></a>Primanja od prodaje finansijske imovine
+
+<a id="cl1-st250"></a>92
+
+<a id="cl1-st251"></a>6.600.000.000
+
+<a id="cl1-st252"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl1-st253"></a>6
+
+<a id="cl1-st254"></a>521.000.000.000
+
+<a id="cl1-st255"></a>Izdaci za otplatu kredita
+
+<a id="cl1-st256"></a>61
+
+<a id="cl1-st257"></a>501.000.000.000
+
+<a id="cl1-st258"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl1-st259"></a>611
+
+<a id="cl1-st260"></a>280.500.000.000
+
+<a id="cl1-st261"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl1-st262"></a>612
+
+<a id="cl1-st263"></a>218.000.000.000
+
+<a id="cl1-st264"></a>Otplata glavnice po garancijama
+
+<a id="cl1-st265"></a>613
+
+<a id="cl1-st266"></a>2.500.000.000
+
+<a id="cl1-st267"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl1-st268"></a>62
+
+<a id="cl1-st269"></a>20.000.000.000
+
 #### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
 ###### Član 2 – 21.600.000.000
@@ -9116,6 +9170,14 @@ o budžetu Republike Srbije za 2025. godinu
 
 <a id="cl4-st262"></a>–
 
+<a id="cl4-st263"></a>IPA članarine ukupno
+
+<a id="cl4-st264"></a>3.761.854.000
+
+<a id="cl4-st265"></a>25.990.000
+
+<a id="cl4-st266"></a>ukupno
+
 #### 10.740.791.000
 
 ###### Član 5 – 14.077.897.000
@@ -11302,7 +11364,7 @@ o budžetu Republike Srbije za 2025. godinu
 
 <a id="cl5-st1091"></a>–
 
-#### 437.097.596.000
+#### UKUPNO – 445.144.608.000 – 437.097.596.000
 
 ###### Član 6 – 287.853.768.000
 

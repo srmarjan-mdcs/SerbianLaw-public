@@ -102,6 +102,20 @@ o potvrđivanju Odluke broj 1/2025 Saveta za partnerstvo, trgovinu i saradnju iz
 
 <a id="cl2-st28"></a>Potpisano u dva primerka, na srpskom i engleskom jeziku.
 
+<a id="cl2-st29"></a>Beograd, 23. decembar 2025. godine
+
+<a id="cl2-st30"></a>Za Vladu Republike Srbije
+
+<a id="cl2-st31"></a>__________________________
+
+<a id="cl2-st32"></a>Jagoda Lazarević
+
+<a id="cl2-st33"></a>ministar unutrašnje i spoljne trgovine
+
+<a id="cl2-st34"></a>Za Vladu Ujedinjenog Kraljevstva Velike Britanije i Severne Irske
+
+<a id="cl2-st35"></a>__________________________
+
 #### Nj.E. Edward Ferguson
 
 ###### Član 3 – ambasador Ujedinjenog Kraljevstva u Republici Srbiji

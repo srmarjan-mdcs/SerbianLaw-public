@@ -83,3 +83,9 @@ o sadržaju i načinu izdavanja obrasca izveštaja o povredi na radu, profesiona
 <a id="cl9-st5"></a>Slobodan Lalović, s.r.
 
 <a id="cl9-st6"></a>Prilozi
+
+## Potpis i prilozi (posle člana 9)
+
+Obrazac 1 - Izveštaj o povredi na radu
+
+Obrazac 2 - Izveštaj o profesionalnom oboljenju

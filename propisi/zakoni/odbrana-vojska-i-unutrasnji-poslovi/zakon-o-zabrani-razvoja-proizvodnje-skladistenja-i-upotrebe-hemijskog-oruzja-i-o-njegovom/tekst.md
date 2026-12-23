@@ -749,3 +749,59 @@ o zabrani razvoja, proizvodnje, skladištenja i upotrebe hemijskog oružja i o n
 <a id="cl51-st117"></a>(76-06-2)
 
 <a id="cl51-st118"></a>B. Prekursori:
+
+## Potpis i prilozi (posle člana 51)
+
+(5) Fosfor oksihlorid
+
+(10025-87-3)
+
+(6) Fosfor trihlorid
+
+(7719-12-2)
+
+(7) Fosfor pentahlorid
+
+(10026-13-8)
+
+(8) Trimetil fosfit
+
+(121-45-9)
+
+(9) Trietil fosfit
+
+(122-52-1)
+
+(10) Dimetil fosfit
+
+(868-85-9)
+
+(11) Dietil fosfit
+
+(762-04-9)
+
+(12) Sumpor monohlorid
+
+(10025-67-9)
+
+(13) Sumpor dihlorid
+
+(10545-99-0)
+
+(14) Tionil hlorid
+
+(7719-09-7)
+
+(15) Etildietanolamin
+
+(139-87-7)
+
+(16) Metildietanolamin
+
+(105-59-9)
+
+(17) Trietanolamin
+
+(102-71-6)
+
+1Službeni glasnik RS, broj 104/2013

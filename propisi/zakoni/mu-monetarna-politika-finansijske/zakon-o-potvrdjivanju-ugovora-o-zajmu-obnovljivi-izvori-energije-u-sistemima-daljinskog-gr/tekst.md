@@ -672,6 +672,24 @@ o potvrđivanju Ugovora o zajmu Obnovljivi izvori energije u sistemima daljinsko
 - 3. Bez obzira na odredbe stava 1. ovog člana, povlačenje sredstava neće biti izvršeno u vezi sa rashodima koji su nastali pre datuma ovog ugovora.
 - 4. Banka će imati pravo da povuče sredstva u ime Zajmoprimca i plati sebi, kada dospe, Upisnu proviziju.
 
+<a id="cl2-st314"></a>Kategorija
+
+<a id="cl2-st315"></a>Iznos Zajma
+
+<a id="cl2-st316"></a>(evro)
+
+<a id="cl2-st317"></a>% troškova koji će se finansirati
+
+<a id="cl2-st318"></a>Capex (Kapitalni izdatak (investicija)) u svakom od Potprojekata)
+
+<a id="cl2-st319"></a>29.700.000
+
+<a id="cl2-st320"></a>100%
+
+<a id="cl2-st321"></a>(isključujući sve poreze i carine)
+
+<a id="cl2-st322"></a>Upisna provizija
+
 #### 300.000
 
 ###### Član 3 – 100%

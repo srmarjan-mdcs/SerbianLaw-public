@@ -22,8 +22,6 @@ Sadržina zakona*
 
 <a id="cl1-st1"></a>Ovim zakonom uređuju se obligacioni odnosi koji nastaju iz ugovora, prouzrokovanja štete, sticanja bez osnova, poslovodstva bez naloga, jednostrane izjave volje i drugih zakonom utvrđenih činjenica.*
 
-#### *Službeni list SRJ, broj 31/1993
-
 ###### Član 2 – Strane u obligacionim odnosima*
 
 <a id="cl2-st1"></a>Strane u obligacionim odnosima mogu biti fizička i pravna lica.*
@@ -120,7 +118,7 @@ Sadržina zakona*
 
 <a id="cl25-st9"></a>Odsek 1.
 
-### I SAGLASNOST VOLJA
+### ZAKLJUČENJE UGOVORA – I SAGLASNOST VOLJA
 
 ###### Član 26 – Kad je ugovor zaključen
 
@@ -280,8 +278,6 @@ Sadržina zakona*
 
 <a id="cl49-st1"></a>Predmet obaveze je nedopušten ako je protivan prinudnim propisima, javnom poretku ili dobrim običajima*.
 
-#### *Službeni list SRJ, broj 31/1993
-
 ###### Član 50 – Kad je predmet odrediv
 
 <a id="cl50-st1"></a>(1) Predmet obaveze je odrediv ako ugovor sadrži podatke pomoću kojih se može odrediti ili su strane ostavile trećem licu da ga odredi.
@@ -297,8 +293,6 @@ Sadržina zakona*
 <a id="cl51-st2"></a>(2) Osnov je nedopušten ako je protivan prinudnim propisima, javnom poretku ili dobrim običajima*.
 
 <a id="cl51-st3"></a>(3) Pretpostavlja se da obaveza ima osnov iako nije izražen.
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 52 – Ništavost ugovora zbog osnova
 
@@ -335,8 +329,6 @@ Sadržina zakona*
 <a id="cl55-st5"></a>(5) Kad se prema odredbama ovog člana smatra da ugovor nije zaključen, savesna strana može zahtevati od pravnog lica* pravičnu naknadu.
 
 <a id="cl55-st6"></a>(6) Odredbe prethodnih stavova primenjuju se i u slučaju kad je * opštim aktom pravnog lica* određeno da zastupnik može zaključiti neki ugovor samo zajedno s određenim organom tog pravnog lica*.
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 56 – Ugovor poslovno nesposobnog lica
 
@@ -482,8 +474,6 @@ Sadržina zakona*
 
 <a id="cl75-st2"></a>(2) Ugovor zaključen pod nemogućim odložnim uslovom je ništav, a nemoguć raskidni uslov smatra se nepostojećim.
 
-#### *Službeni list SRJ, broj 31/1993
-
 ###### Član 76 – Obezbeđenje uslovnog prava
 
 <a id="cl76-st1"></a>Ako je ugovor zaključen pod odložnim uslovom, poverilac čije je pravo uslovljeno može zahtevati odgovarajuće obezbeđenje tog prava ako je njegovo ostvarenje ugroženo.
@@ -526,8 +516,6 @@ Sadržina zakona*
 
 <a id="cl80-st4"></a>(4) Sud može na zahtev zainteresovane strane smanjiti preterano veliku kaparu.
 
-##### *Službeni list SRJ, broj 31/1993
-
 ###### Član 81 – U slučaju delimičnog ispunjenja obaveze
 
 <a id="cl81-st1"></a>(1) U slučaju delimičnog ispunjenja obaveze, poverilac ne može zadržati kaparu, nego može tražiti ispunjenje ostatka obaveze i naknadu štete zbog zadocnjenja, ili tražiti naknadu štete zbog nepotpunog ispunjenja, ali se u oba slučaja kapara uračunava u naknadu.
@@ -556,15 +544,13 @@ Sadržina zakona*
 
 <a id="cl83-st3"></a>Odsek 2.
 
-### I. O ZASTUPANJU UOPŠTE
+### ZASTUPANJE – I. O ZASTUPANJU UOPŠTE
 
 ###### Član 84 – Mogućnost zastupanja
 
 <a id="cl84-st1"></a>(1) Ugovor kao i drugi pravni posao može se preduzeti i preko zastupnika.
 
 <a id="cl84-st2"></a>(2) Ovlašćenje za zastupanje zasniva se na zakonu, * opštem aktu pravnog lica*, aktu nadležnog organa ili na izjavi volje zastupanog (punomoćje).
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 85 – Dejstva zastupanja
 
@@ -662,8 +648,6 @@ Sadržina zakona*
 
 <a id="cl95-st3"></a>(3) Poslovno punomoćje može biti ograničeno na određenu vrstu poslova, ili na određene poslove, ali ova ograničenja imaju dejstvo prema trećem samo ako je za njih znao ili morao znati.
 
-#### *Službeni list SRJ, broj 31/1993
-
 ###### Član 96 – Poslovno punomoćje imaoca radnje
 
 <a id="cl96-st1"></a>(1) Odredbe o poslovnom punomoćju shodno se primenjuju na poslovno punomoćje imaoca radnje.
@@ -718,15 +702,13 @@ Sadržina zakona*
 
 <a id="cl102-st3"></a>Odsek 4.
 
-### I. NIŠTAVI UGOVORI
+### NEVAŽNOST UGOVORA – I. NIŠTAVI UGOVORI
 
 ###### Član 103 – Ništavost
 
 <a id="cl103-st1"></a>(1) Ugovor koji je protivan prinudnim propisima, javnom poretku ili dobrim običajima* je ništav ako cilj povređenog pravila ne upućuje na neku drugu sankciju ili ako zakon u određenom slučaju ne propisuje što drugo.
 
 <a id="cl103-st2"></a>(2) Ako je zaključenje određenog ugovora zabranjeno samo jednoj strani, ugovor će ostati na snazi ako u zakonu nije što drugo predviđeno za određeni slučaj, a strana koja je povredila zakonsku zabranu snosiće odgovarajuće posledice.
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 104 – Posledice ništavosti
 
@@ -761,8 +743,6 @@ Sadržina zakona*
 <a id="cl109-st1"></a>(1) Na ništavost sud pazi po službenoj dužnosti i na nju se može pozivati svako zainteresovano lice.
 
 <a id="cl109-st2"></a>(2) Pravo da zahteva utvrđenje ništavosti ima i javni tužilac.*
-
-#### *Službeni list SFRJ, broj 39/1985
 
 ###### Član 110 – Neograničeno isticanje ništavosti
 
@@ -808,7 +788,7 @@ Sadržina zakona*
 
 <a id="cl117-st3"></a>Odsek 5.
 
-### I. ODGOVORNOST ZA MATERIJALNE I PRAVNE NEDOSTATKE ISPUNJENJA
+### DVOSTRANI UGOVORI – I. ODGOVORNOST ZA MATERIJALNE I PRAVNE NEDOSTATKE ISPUNJENJA
 
 ###### Član 121
 
@@ -964,8 +944,6 @@ Sadržina zakona*
 
 ### VIII. OPŠTI USLOVI FORMULARNIH* UGOVORA
 
-#### *Službeni list SRJ, broj 31/1993
-
 ###### Član 142 – Obaveznost
 
 <a id="cl142-st1"></a>(1) Opšti uslovi određeni od strane jednog ugovarača, bilo da su sadržani u formularnom* ugovoru, bilo da se na njih ugovor poziva, dopunjuju posebne pogodbe utvrđene među ugovaračima u istom ugovoru, i po pravilu obavezuju kao i ove.
@@ -1010,7 +988,7 @@ Sadržina zakona*
 
 <a id="cl147-st2"></a>Odsek 6.
 
-### I. STVARANJE OBAVEZA ZA UGOVARAČE
+### OPŠTA DEJSTVA UGOVORA – I. STVARANJE OBAVEZA ZA UGOVARAČE
 
 ###### Član 148 – Dejstva ugovora među ugovaračima i njihovim pravnim sledbenicima
 
@@ -1067,8 +1045,6 @@ Sadržina zakona*
 ###### Član 155 – Šteta
 
 <a id="cl155-st1"></a>Šteta je umanjenje * nečije imovine (obična šteta) i sprečavanje njenog* povećanja (izmakla korist), kao i nanošenje drugome fizičkog ili psihičkog bola ili straha (nematerijalna šteta).
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 156 – Zahtev da se ukloni opasnost štete
 
@@ -1174,7 +1150,7 @@ Sadržina zakona*
 
 <a id="cl169-st3"></a>Odsek 4.
 
-#### *Službeni list SRJ, broj 31/1993
+#### ODGOVORNOST PREDUZEĆA* I DRUGIH PRAVNIH LICA PREMA TREĆEM
 
 ###### Član 170 – Odgovornost preduzeća*
 
@@ -1202,7 +1178,7 @@ Sadržina zakona*
 
 <a id="cl172-st4"></a>Odsek 5.
 
-### I. OPŠTE ODREDBE
+### ODGOVORNOST ZA ŠTETU OD OPASNE STVARI ILI OPASNE DELATNOSTI – I. OPŠTE ODREDBE
 
 ###### Član 173 – Pretpostavka uzročnosti
 
@@ -1274,8 +1250,6 @@ Sadržina zakona*
 
 <a id="cl180-st4"></a>(4) To pravo zastareva u rokovima propisanim za zastarelost potraživanja naknade štete.*
 
-#### **Službeni list SRJ, broj 31/1993
-
 ###### Član 181 – Odgovornost organizatora priredbi
 
 <a id="cl181-st1"></a>Organizator okupljanja većeg broja ljudi u zatvorenom ili na otvorenom prostoru odgovara za štetu nastalu smrću ili telesnom povredom koju neko pretrpi usled izvanrednih okolnosti koje u takvim prilikama mogu nastati, kao što je gibanje masa, opšti nered i slično.
@@ -1298,7 +1272,7 @@ Sadržina zakona*
 
 <a id="cl184-st3"></a>Odsek 7.
 
-### I. NAKNADA MATERIJALNE ŠTETE
+### NAKNADA – I. NAKNADA MATERIJALNE ŠTETE
 
 ###### Član 185 – Uspostavljanje ranijeg stanja i naknada u novcu
 
@@ -1648,7 +1622,7 @@ Sadržina zakona*
 
 <a id="cl233-st2"></a>Odsek 2.
 
-### I. OPŠTE ODREDBE
+### HARTIJE OD VREDNOSTI – I. OPŠTE ODREDBE
 
 ###### Član 234 – Pojam
 
@@ -1854,7 +1828,7 @@ Sadržina zakona*
 
 <a id="cl261-st6"></a>Odsek 1.
 
-### I. OPŠTA PRAVILA
+### PRAVO NA NAKNADU ŠTETE – I. OPŠTA PRAVILA
 
 ###### Član 262 – Ispunjenje obaveze i posledice neispunjenja
 
@@ -1967,8 +1941,6 @@ Sadržina zakona*
 <a id="cl277-st1"></a>(1) Dužnik koji zadocni sa ispunjenjem novčane obaveze duguje, pored glavnice, i zateznu kamatu po stopi utvrđenoj saveznim zakonom.**
 
 <a id="cl277-st2"></a>(2)** Ako je stopa ugovorene kamate * viša od stope zatezne kamate, ona teče i posle dužnikove docnje.
-
-#### **Službeni list SFRJ, broj 57/1989
 
 ###### Član 278 – Pravo na potpunu naknadu
 
@@ -2106,7 +2078,7 @@ Sadržina zakona*
 
 <a id="cl295-st5"></a>Odsek 1.
 
-### I. KO MOŽE ISPUNITI I TROŠKOVI ISPUNJENJA
+### OPŠTA PRAVILA O ISPUNJENJU – I. KO MOŽE ISPUNITI I TROŠKOVI ISPUNJENJA
 
 ###### Član 296 – Ispunjenje od strane dužnika ili trećeg lica
 
@@ -2266,8 +2238,6 @@ Sadržina zakona*
 
 <a id="cl319-st3"></a>(3) Ali, ako je dužnik pravnog lica koje* ima više jedinica u raznim mestima, kao mesto ispunjenja smatra se sedište jedinice koja treba da izvrši radnje neophodne za ispunjenje obaveze, ako je poveriocu ta okolnost pri zaključenju ugovora bila poznata ili morala biti poznata.
 
-#### *Službeni list SRJ, broj 31/1993
-
 ###### Član 320 – Mesto ispunjenja novčanih obaveza
 
 <a id="cl320-st1"></a>(1) Novčane obaveze ispunjavaju se u mestu u kome poverilac ima sedište odnosno prebivalište, a u nedostatku prebivališta, boravište.
@@ -2306,7 +2276,7 @@ Sadržina zakona*
 
 <a id="cl323-st5"></a>Odsek 2.
 
-### I. DOCNJA DUŽNIKA
+### DOCNJA – I. DOCNJA DUŽNIKA
 
 ###### Član 324 – Kad dužnik dolazi u docnju
 
@@ -2654,8 +2624,6 @@ Sadržina zakona*
 
 <a id="cl371-st1"></a>Potraživanja zastarevaju za deset* godina, ako zakonom nije određen neki drugi rok zastarelosti.
 
-#### *Službeni list SRJ, broj 31/1993
-
 ###### Član 372 – Povremena potraživanja
 
 <a id="cl372-st1"></a>(1) Potraživanja povremenih davanja koja dospevaju godišnje ili u kraćim određenim razmacima vremena (povremena potraživanja), pa bilo da se radi o sporednim povremenim potraživanjima, kao što je potraživanje kamata, bilo da se radi o takvim povremenim potraživanjima u kojima se iscrpljuje samo pravo, kao što je potraživanje izdržavanja, zastarevaju za tri godine od dospelosti svakog pojedinog davanja.
@@ -2864,8 +2832,6 @@ Sadržina zakona*
 
 <a id="cl399-st4"></a>(4) Ako je ugovorena veća kamata od dozvoljene, primeniće se najveća dozvoljena stopa kamate.
 
-#### **Službeni list SRJ, broj 31/1993
-
 ###### Član 400 – Kamata na kamatu
 
 <a id="cl400-st1"></a>(1) Ništava je odredba ugovora kojom se predviđa da će na kamatu, kada dospe za isplatu, početi teći kamata, ako ne bude isplaćena.
@@ -2920,7 +2886,7 @@ Sadržina zakona*
 
 <a id="cl408-st3"></a>Odsek 2.
 
-### I. FAKULTATIVNE OBAVEZE
+### FAKULTATIVNE OBAVEZE I FAKULTATIVNA POTRAŽIVANJA – I. FAKULTATIVNE OBAVEZE
 
 ###### Član 409 – Ovlašćenje dužnika u fakultativnoj obavezi
 
@@ -2962,7 +2928,7 @@ Sadržina zakona*
 
 <a id="cl413-st2"></a>Odsek 2.
 
-### I. SOLIDARNOST DUŽNIKA
+### SOLIDARNE OBAVEZE – I. SOLIDARNOST DUŽNIKA
 
 ###### Član 414 – Sadržina solidarnosti dužnika
 
@@ -3180,7 +3146,7 @@ Sadržina zakona*
 
 <a id="cl445-st4"></a>Odsek 1.
 
-### I. OPŠTE ODREDBE
+### PREUZIMANJE DUGA – I. OPŠTE ODREDBE
 
 ###### Član 446 – Ugovor o preuzimanju duga
 
@@ -3267,8 +3233,6 @@ Sadržina zakona*
 <a id="cl454-st1"></a>(1) Ugovorom o prodaji obavezuje se prodavac da prenese na kupca pravo svojine na prodatu stvar i da mu je u tu svrhu preda, a kupac se obavezuje da plati cenu u novcu i preuzme stvar.*
 
 <a id="cl454-st2"></a>(2) Prodavac nekog drugog prava obavezuje se da kupcu pribavi prodato pravo, a kad vršenje tog prava zahteva držanje stvari, da mu i preda stvar.*
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 455 – Forma prodaje nepokretnosti
 
@@ -3358,7 +3322,7 @@ Sadržina zakona*
 
 <a id="cl466-st4"></a>Odsek 1.
 
-### I. O PREDAJI UOPŠTE
+### PREDAJA STVARI – I. O PREDAJI UOPŠTE
 
 ###### Član 467 – Vreme i mesto predaje
 
@@ -3420,7 +3384,7 @@ Sadržina zakona*
 
 <a id="cl477-st3"></a>Odsek 2.
 
-### I. O MATERIJALNIM NEDOSTACIMA UOPŠTE
+### ODGOVORNOST ZA MATERIJALNE NEDOSTATKE – I. O MATERIJALNIM NEDOSTACIMA UOPŠTE
 
 ###### Član 478 – Materijalni nedostaci za koje prodavac odgovara
 
@@ -3837,7 +3801,7 @@ Sadržina zakona*
 
 <a id="cl539-st4"></a>Odsek 5.
 
-#### *Službeni list SRJ, broj 31/1993
+#### PRODAJA SA ZADRŽAVANJEM*, * PRAVA SVOJINE
 
 ###### Član 540 – Uslovi
 
@@ -3862,8 +3826,6 @@ Sadržina zakona*
 <a id="cl542-st1"></a>(1) Ugovorom o prodaji pokretne stvari sa obročnim otplatama cene obavezuje se prodavac da preda kupcu određenu pokretnu stvar pre nego što mu cena bude potpuno isplaćena, a kupac se obavezuje da isplati njenu cenu u obrocima, u određenim vremenskim razmacima.
 
 <a id="cl542-st2"></a>(2) Odredbe ovog odseka o prodaji sa obročnim otplatama cene primenjuju se samo ako je kupac fizičko lice*.
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 543 – Forma ugovora
 
@@ -3917,7 +3879,7 @@ Sadržina zakona*
 
 <a id="cl551-st1"></a>Ništave su odredbe ugovora o prodaji sa obročnim otplatama cene, koje bi bile nepovoljnije za kupca od odredbi ove glave, osim odredbi o zadržavanju * prava svojine.
 
-#### RAZMENA
+### Glava VIII: RAZMENA
 
 ###### Član 552 – Pojam
 
@@ -3925,13 +3887,11 @@ Sadržina zakona*
 
 <a id="cl552-st2"></a>(2) Predmet razmene mogu biti i druga* prenosiva prava.
 
-#### *Službeni list SRJ, broj 31/1993
-
 ###### Član 553 – Dejstva ugovora o razmeni
 
 <a id="cl553-st1"></a>Iz ugovora o razmeni nastaju za svakog ugovarača obaveze i prava koje iz ugovora o prodaji nastaju za prodavca.
 
-#### PRODAJNI NALOG
+### Glava IX: PRODAJNI NALOG
 
 ###### Član 554 – Pojam
 
@@ -3960,8 +3920,6 @@ Sadržina zakona*
 ###### Član 557 – Pojam
 
 <a id="cl557-st1"></a>Ugovorom o zajmu obavezuje se zajmodavac da preda u svojinu zajmoprimcu određenu količinu novca ili kojih drugih zamenljivih stvari, a zajmoprimac se obavezuje da mu vrati posle izvesnog vremena istu količinu novca, odnosno istu količinu stvari iste vrste i istog kvaliteta.*
-
-#### *Službeni list SRJ, broj 31/1993
 
 ###### Član 558 – Kamata
 
@@ -5169,8 +5127,6 @@ Sadržina zakona*
 
 <a id="cl724-st3"></a>(3) Ugostitelj duguje potpunu naknadu ako mu je gost predao stvar na čuvanje, kao i ako je šteta nastala njegovom krivicom ili krivicom lica za koje on odgovara.
 
-#### *Službeni list SRJ, broj 31/1993
-
 ###### Član 725 – Obaveze ugostitelja da primi stvari na čuvanje
 
 <a id="cl725-st1"></a>(1) Ugostitelj je dužan primiti na čuvanje stvari koje gosti donesu i hoće da mu predaju na čuvanje, izuzev ako ne raspolaže podesnim prostorijama za njihov smeštaj, ili ako njihovo čuvanje prelazi njegove mogućnosti iz nekog drugog uzroka.
@@ -6011,7 +5967,7 @@ Sadržina zakona*
 
 <a id="cl846-st4"></a>(4) To isto biva ako drugi otpremnik isplati prevoziočeva potraživanja.
 
-#### UGOVOR O KONTROLI ROBE I USLUGE
+### Glava XXIII: UGOVOR O KONTROLI ROBE I USLUGE
 
 ###### Član 847 – Pojam
 
@@ -6227,7 +6183,7 @@ Sadržina zakona*
 
 <a id="cl879-st5"></a>(5) Ako su bitne izmene u programu učinjene za vreme izvršavanja ugovora, putnik u slučaju odustanka snosi samo stvarne troškove ostvarenih usluga.
 
-#### POSREDNIČKI UGOVOR O PUTOVANJU
+### Glava XXV: POSREDNIČKI UGOVOR O PUTOVANJU
 
 ###### Član 880 – Pojam
 
@@ -6377,8 +6333,6 @@ Sadržina zakona*
 
 <a id="cl897-st1"></a>Ugovorom o osiguranju obavezuje se ugovarač osiguranja da plati određeni iznos organizaciji za osiguranje (osiguravač), a organizacija* se obavezuje da, ako se desi događaj koji predstavlja osigurani slučaj, isplati osiguraniku ili nekom trećem licu naknadu, odnosno ugovorenu svotu ili učini nešto drugo.
 
-#### *Službeni list SRJ, broj 31/1993
-
 ###### Član 898 – Osigurani slučaj
 
 <a id="cl898-st1"></a>(1) Događaj s obzirom na koji se zaključuje osiguranje (osigurani slučaj) mora biti budući, neizvestan i nezavisan od isključive volje ugovarača.
@@ -6459,7 +6413,7 @@ Sadržina zakona*
 
 <a id="cl906-st3"></a>Odsek 3.
 
-### I. PRIJAVA OKOLNOSTI ZNAČAJNIH ZA OCENU RIZIKA
+#### OBAVEZA OSIGURANIKA, ODNOSNO UGOVARAČA OSIGURANJA – I. PRIJAVA OKOLNOSTI ZNAČAJNIH ZA OCENU RIZIKA
 
 ###### Član 907 – Dužnost prijavljivanja
 
@@ -6493,7 +6447,7 @@ Sadržina zakona*
 
 <a id="cl911-st2"></a>(2) Isto važi u slučaju kad je osiguravač saznao za te okolnosti za vreme trajanja osiguranja, a nije se koristio zakonskim ovlašćenjima.
 
-### II. PLAĆANJE PREMIJE
+#### II. PLAĆANJE PREMIJE
 
 ###### Član 912 – Dužnost plaćanja i primanja premije
 
@@ -6515,7 +6469,7 @@ Sadržina zakona*
 
 <a id="cl913-st5"></a>(5) Odredbe ovog člana ne primenjuju se na osiguranje života.
 
-### III. OBAVEŠTAVANJE OSIGURAVAČA O PROMENAMA RIZIKA
+#### III. OBAVEŠTAVANJE OSIGURAVAČA O PROMENAMA RIZIKA
 
 ###### Član 914 – Povećanje rizika
 
@@ -6553,7 +6507,7 @@ Sadržina zakona*
 
 <a id="cl918-st2"></a>Odsek 4.
 
-#### OBAVEZE OSIGURAVAČA
+##### OBAVEZE OSIGURAVAČA
 
 ###### Član 919 – Isplata naknade ili ugovorene svote
 
@@ -6575,7 +6529,7 @@ Sadržina zakona*
 
 <a id="cl921-st3"></a>Odsek 5.
 
-#### TRAJANJE OSIGURANJA
+##### TRAJANJE OSIGURANJA
 
 ###### Član 922 – Početak dejstva osiguranja
 
@@ -6601,7 +6555,7 @@ Sadržina zakona*
 
 <a id="cl923-st5"></a>Odsek 1.
 
-#### OPŠTE ODREDBE
+##### OPŠTE ODREDBE
 
 ###### Član 924 – Interes osiguranja
 
@@ -6647,7 +6601,7 @@ Sadržina zakona*
 
 <a id="cl928-st3"></a>Odsek 2.
 
-#### OGRANIČENJE OSIGURANIH RIZIKA
+##### OGRANIČENJE OSIGURANIH RIZIKA
 
 ###### Član 929 – Štete pokrivene osiguranjem
 
@@ -6669,7 +6623,7 @@ Sadržina zakona*
 
 <a id="cl931-st3"></a>Odsek 3.
 
-#### NADOSIGURANJE I UGOVOR SA VIŠE OSIGURAVAČA
+##### NADOSIGURANJE I UGOVOR SA VIŠE OSIGURAVAČA
 
 ###### Član 932 – Nadosiguranje
 
@@ -6709,7 +6663,7 @@ Sadržina zakona*
 
 <a id="cl935-st2"></a>Odsek 4.
 
-#### PODOSIGURANJE
+##### PODOSIGURANJE
 
 ###### Član 936
 
@@ -6719,7 +6673,7 @@ Sadržina zakona*
 
 <a id="cl936-st3"></a>Odsek 5.
 
-#### PRELAZ UGOVORA I ISPLATA NAKNADE IZ OSIGURANJA DRUGOME
+##### PRELAZ UGOVORA I ISPLATA NAKNADE IZ OSIGURANJA DRUGOME
 
 ###### Član 937 – Prelaz ugovora na pribavioca osigurane stvari
 
@@ -6745,7 +6699,7 @@ Sadržina zakona*
 
 <a id="cl938-st4"></a>Odsek 6.
 
-#### PRELAZ OSIGURANIKOVIH PRAVA PREMA ODGOVORNOM LICU NA OSIGURAVAČA (SUBROGACIJA)
+##### PRELAZ OSIGURANIKOVIH PRAVA PREMA ODGOVORNOM LICU NA OSIGURAVAČA (SUBROGACIJA)
 
 ###### Član 939
 
@@ -6761,7 +6715,7 @@ Sadržina zakona*
 
 <a id="cl939-st6"></a>Odsek 7.
 
-#### OSIGURANJE OD ODGOVORNOSTI
+##### OSIGURANJE OD ODGOVORNOSTI
 
 ###### Član 940 – Odgovornost osiguravača
 
@@ -6781,7 +6735,7 @@ Sadržina zakona*
 
 <a id="cl941-st5"></a>Odsek 1.
 
-#### OPŠTE ODREDBE
+##### OPŠTE ODREDBE
 
 ###### Član 942 – Utvrđivanje osigurane svote
 
@@ -6835,7 +6789,7 @@ Sadržina zakona*
 
 <a id="cl948-st4"></a>Odsek 2.
 
-#### ISKLJUČENI RIZICI
+##### ISKLJUČENI RIZICI
 
 ###### Član 949 – Samoubistvo osiguranika
 
@@ -6863,7 +6817,7 @@ Sadržina zakona*
 
 <a id="cl953-st2"></a>Odsek 3.
 
-#### PRAVA UGOVARAČA OSIGURANJA PRE NASTUPANJA OSIGURANOG SLUČAJA
+##### PRAVA UGOVARAČA OSIGURANJA PRE NASTUPANJA OSIGURANOG SLUČAJA
 
 ###### Član 954 – Otkup
 
@@ -6895,7 +6849,7 @@ Sadržina zakona*
 
 <a id="cl956-st4"></a>Odsek 4.
 
-#### OSIGURANJE ŽIVOTA U KORIST TREĆEG LICA
+##### OSIGURANJE ŽIVOTA U KORIST TREĆEG LICA
 
 ###### Član 957 – Određivanje korisnika
 
@@ -6959,7 +6913,7 @@ Sadržina zakona*
 
 <a id="cl965-st5"></a>ODELJAK 1.
 
-#### Opšte odredbe
+##### Opšte odredbe
 
 ###### Član 966 – Pojam
 
@@ -7001,7 +6955,7 @@ Sadržina zakona*
 
 <a id="cl973-st5"></a>Odsek 1.
 
-#### OBAVEZE ZALOGODAVCA
+##### OBAVEZE ZALOGODAVCA
 
 ###### Član 974
 
@@ -7011,7 +6965,7 @@ Sadržina zakona*
 
 <a id="cl974-st3"></a>Odsek 2.
 
-#### OBAVEZE ZALOGOPRIMCA
+##### OBAVEZE ZALOGOPRIMCA
 
 ###### Član 975 – Čuvanje založene stvari
 
@@ -7039,7 +6993,7 @@ Sadržina zakona*
 
 <a id="cl978-st2"></a>Odsek 3.
 
-#### PRAVA ZALOGOPRIMCA
+##### PRAVA ZALOGOPRIMCA
 
 ###### Član 979 – Kad založena stvar ima neki nedostatak
 
@@ -7083,7 +7037,7 @@ Sadržina zakona*
 
 <a id="cl985-st2"></a>Odsek 4.
 
-#### PRESTANAK ZALOŽNOG PRAVA
+##### PRESTANAK ZALOŽNOG PRAVA
 
 ###### Član 986 – Prestanak založnog prava gubitkom državine
 
@@ -7105,7 +7059,7 @@ Sadržina zakona*
 
 <a id="cl988-st4"></a>Odsek 1.
 
-#### ZALAGANJE POTRAŽIVANJA
+##### ZALAGANJE POTRAŽIVANJA
 
 ###### Član 989 – Obaveštavanje dužnika i predaja isprave
 
@@ -7143,7 +7097,7 @@ Sadržina zakona*
 
 <a id="cl994-st2"></a>Odsek 2.
 
-#### DAVANJE U ZALOGU DRUGIH PRAVA
+##### DAVANJE U ZALOGU DRUGIH PRAVA
 
 ###### Član 995 – Način zalaganja
 
@@ -7153,7 +7107,7 @@ Sadržina zakona*
 
 <a id="cl995-st3"></a>Odsek 3.
 
-#### PRIMENA ODREDBI O DAVANJU U ZALOGU STVARI
+##### PRIMENA ODREDBI O DAVANJU U ZALOGU STVARI
 
 ###### Član 996
 
@@ -7165,7 +7119,7 @@ Sadržina zakona*
 
 <a id="cl996-st4"></a>ODELJAK 1.
 
-#### Opšte odredbe
+##### Opšte odredbe
 
 ###### Član 997 – Pojam
 
@@ -7211,7 +7165,7 @@ Sadržina zakona*
 
 <a id="cl1003-st2"></a>ODELJAK 2.
 
-#### Odnos poverioca i jemca
+##### Odnos poverioca i jemca
 
 ###### Član 1004 – Oblici jemstva
 
@@ -7267,7 +7221,7 @@ Sadržina zakona*
 
 <a id="cl1012-st3"></a>ODELJAK 3.
 
-#### Odnos jemca i dužnika
+##### Odnos jemca i dužnika
 
 ###### Član 1013 – Pravo zahtevati naknadu od dužnika
 
@@ -7323,7 +7277,7 @@ Sadržina zakona*
 
 <a id="cl1020-st2"></a>ODELJAK 2.
 
-#### Odnosi primaoca uputa i upućenika
+##### Odnosi primaoca uputa i upućenika
 
 ###### Član 1021 – Prihvatanje od strane upućenika
 
@@ -7353,7 +7307,7 @@ Sadržina zakona*
 
 <a id="cl1024-st3"></a>ODELJAK 3.
 
-#### Odnos primaoca uputa i uputioca
+##### Odnos primaoca uputa i uputioca
 
 ###### Član 1025 – Ako je primalac uputa poverilac uputioca
 
@@ -7381,7 +7335,7 @@ Sadržina zakona*
 
 <a id="cl1029-st2"></a>ODELJAK 4.
 
-#### Odnos uputioca i upućenika
+##### Odnos uputioca i upućenika
 
 ###### Član 1030 – Ako je upućenik dužnik uputioca
 
@@ -7427,7 +7381,7 @@ Sadržina zakona*
 
 <a id="cl1034-st4"></a>ODELJAK 1.
 
-#### Novčani depozit
+##### Novčani depozit
 
 ###### Član 1035 – Pojam
 
@@ -7475,7 +7429,7 @@ Sadržina zakona*
 
 <a id="cl1042-st3"></a>ODELJAK 2.
 
-#### Ulog na štednju
+##### Ulog na štednju
 
 ###### Član 1043 – Štedna knjižica
 
@@ -7499,7 +7453,7 @@ Sadržina zakona*
 
 <a id="cl1046-st1"></a>Ulozi na štednju mogu biti po viđenju ili oročeni s otkaznim rokom i bez otkaznog roka.
 
-#### DEPONOVANJE HARTIJA OD VREDNOSTI
+### Glava XXXII: DEPONOVANJE HARTIJA OD VREDNOSTI
 
 ###### Član 1047 – Pojam
 
@@ -7531,7 +7485,7 @@ Sadržina zakona*
 
 <a id="cl1051-st1"></a>O svakom zahtevu koji treće lice istakne u pogledu deponovanih hartija, banka je dužna da izvesti deponenta.
 
-#### BANKARSKI TEKUĆI RAČUN
+### Glava XXXIII: BANKARSKI TEKUĆI RAČUN
 
 ###### Član 1052 – Pojam
 
@@ -7581,7 +7535,7 @@ Sadržina zakona*
 
 <a id="cl1060-st3"></a>(3) I nakon njegovog odobrenja, izvod računa se može osporavati zbog grešaka u pisanju ili u obračunu, zbog ispuštanja ili dupliranja, ali se ovo osporavanje mora preduzeti najdalje u roku od godinu dana od prijema računa o likvidaciji salda po zaključenju tekućeg računa, inače se pravo gasi.
 
-#### UGOVOR O SEFU
+### Glava XXXIV: UGOVOR O SEFU
 
 ###### Član 1061 – Pojam
 
@@ -7609,7 +7563,7 @@ Sadržina zakona*
 
 <a id="cl1064-st3"></a>(3) Banka ima pravo prvenstva naplate dužne naknade nastale iz ugovora o sefu iz novčanog iznosa koji je pronađen u sefu, kao i iz cene dobijene prodajom drugih vrednosti nađenih u sefu.
 
-#### UGOVOR O KREDITU
+### Glava XXXV: UGOVOR O KREDITU
 
 ###### Član 1065 – Pojam
 
@@ -7637,7 +7591,7 @@ Sadržina zakona*
 
 <a id="cl1068-st4"></a>(4) U slučaju vraćanja kredita pre određenog roka, banka ne može da zaračuna kamatu za vreme od dana vraćanja kredita do dana kada je po ugovoru trebalo da bude vraćen.
 
-#### UGOVOR O KREDITU NA OSNOVU ZALOGE HARTIJA OD VREDNOSTI
+### Glava XXXVI: UGOVOR O KREDITU NA OSNOVU ZALOGE HARTIJA OD VREDNOSTI
 
 ###### Član 1069 – Pojam
 
@@ -7651,7 +7605,7 @@ Sadržina zakona*
 
 <a id="cl1071-st1"></a>Ako korisnik ne vrati po dospelosti dobijeni kredit, banka može prodati založene hartije od vrednosti.
 
-#### AKREDITIVI
+### Glava XXXVII: AKREDITIVI
 
 ###### Član 1072 – Obaveza akreditivne banke i forma akreditiva
 
@@ -7715,7 +7669,7 @@ Sadržina zakona*
 
 <a id="cl1082-st2"></a>(2) Akreditiv može preneti, na bazi izričitih uputstava, samo banka koja ga otvara i to samo jedanput, ukoliko nije suprotno ugovoreno.
 
-#### BANKARSKA GARANCIJA
+### Glava XXXVIII: BANKARSKA GARANCIJA
 
 ###### Član 1083 – Pojam
 
@@ -7743,13 +7697,13 @@ Sadržina zakona*
 
 <a id="cl1087-st3"></a>(3) Korisnik garancije duguje nalogodavcu iznos primljen po osnovu garancije na koji inače ne bi imao pravo zbog opravdanih prigovora nalogodavca.
 
-#### PRIMENA ODREDABA O BANKARSKOM POSLOVANJU
+### Glava XXXIX: PRIMENA ODREDABA O BANKARSKOM POSLOVANJU
 
 ###### Član 1088
 
 <a id="cl1088-st1"></a>Odredbe čl. 1035. do 1087. ovog zakona shodno se primenjuju i na druga pravna lica koja su, u skladu sa zakonom, ovlašćena* za obavljanje određenih bankarskih poslova.
 
-#### PORAVNANJE
+### Glava XL: PORAVNANJE
 
 ###### Član 1089 – Pojam
 
@@ -7813,7 +7767,7 @@ Sadržina zakona*
 
 <a id="cl1098-st1"></a>Odredbe poravnanja čine celinu, te ako je jedna odredba ništava, celo poravnanje je ništavo, izuzev kad se iz samog poravnanja vidi da se ono sastoji iz nezavisnih delova.
 
-#### *Službeni list SRJ, broj 31/1993
+## Deo treći: MERODAVNO PRAVO U SLUČAJU SUKOBA REPUBLIČKIH * ZAKONA
 
 ###### Član 1099 – Primena ovog dela zakona
 
@@ -7851,7 +7805,7 @@ Sadržina zakona*
 
 <a id="cl1105-st1"></a>Na prava i obaveze koje nisu nastale na teritoriji Savezne Republike Jugoslavije*, ukoliko učesnici obligacionih odnosa nisu izabrali merodavno pravo, primenjuje se pravo republike, * na čijoj se teritoriji ta prava i obaveze ostvaruju, a ako se prava i obaveze ostvaruju na teritoriji više republika, * ili se ostvaruju van Savezne Republike Jugoslavije*, merodavno je pravo republike, * koje je u najbližoj vezi sa ugovorom, odnosno drugim obligacionim odnosom.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo četvrti: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 1106 – Primena ovog zakona
 

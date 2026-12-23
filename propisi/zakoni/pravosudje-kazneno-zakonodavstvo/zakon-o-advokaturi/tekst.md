@@ -650,8 +650,6 @@ o advokaturi
 - 8) daju mišljenja na predloge zakona i drugih propisa koji su od interesa za položaj advokature;
 - 9) obavljaju i druge poslove, u skladu sa zakonom i drugim propisima.
 
-#### (Vidi Pravilnik o Advokatskoj Akademiji Advokatske komore Srbije)
-
 ###### Član 67 – Organi Advokatske komore Srbije
 
 <a id="cl67-st1"></a>Organi Advokatske komore Srbije su: skupština, upravni odbor, nadzorni odbor, predsednik, jedan ili više potpredsednika, disciplinski sud, disciplinski tužilac, savet i drugi organi utvrđeni Statutom Advokatske komore Srbije.

@@ -145,6 +145,8 @@ Zakon o privrednim društvima („Službeni glasnik RS“, broj 125/2004) presta
 
 <a id="cl400v-st4"></a>(4) Zavisno preduzeće koje istupi iz holdinga, odnosno matičnog preduzeća odgovara neograničeno solidarno sa holdingom, odnosno matičnim preduzećem za obaveze zavisnog preduzeća nastale do dana istupanja.*
 
+## Deo Četvrti: STATUSNE PROMENE I PROMENE OBLIKA PREDUZEĆA
+
 #### 1. Opšta pravila
 
 ###### Član 421a

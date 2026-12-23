@@ -992,6 +992,170 @@ o završnom računu budžeta Republike Srbije za 2013. godinu
 
 <a id="cl2-st484"></a>Primanja i izdaci utvrđuju se u Računu finansiranja u sledećim iznosima:
 
+<a id="cl2-st485"></a>u dinarima
+
+<a id="cl2-st486"></a>B. RAČUN FINANSIRANJA
+
+<a id="cl2-st487"></a>Ekonomska klasifikacija
+
+<a id="cl2-st488"></a>Plan
+
+<a id="cl2-st489"></a>Izvršenje
+
+<a id="cl2-st490"></a>Neto finansiranje
+
+<a id="cl2-st491"></a>178.343.146.181
+
+<a id="cl2-st492"></a>173.787.288.469
+
+<a id="cl2-st493"></a>Primanja od zaduživanja i prodaje finansijske imovine
+
+<a id="cl2-st494"></a>9
+
+<a id="cl2-st495"></a>630.943.371.000
+
+<a id="cl2-st496"></a>644.761.641.740
+
+<a id="cl2-st497"></a>Primanja od zaduživanja
+
+<a id="cl2-st498"></a>91
+
+<a id="cl2-st499"></a>628.595.031.000
+
+<a id="cl2-st500"></a>640.478.040.025
+
+<a id="cl2-st501"></a>Primanja od emitovanja domaćih hartija od vrednosti
+
+<a id="cl2-st502"></a>9111
+
+<a id="cl2-st503"></a>330.000.000.000
+
+<a id="cl2-st504"></a>401.593.645.034
+
+<a id="cl2-st505"></a>(zapisi i obveznice emitovane na domaćem tržištu u domaćoj i stranoj valuti - diskontovana vrednost)
+
+<a id="cl2-st506"></a>B. RAČUN FINANSIRANJA
+
+<a id="cl2-st507"></a>Ekonomska klasifikacija
+
+<a id="cl2-st508"></a>Plan
+
+<a id="cl2-st509"></a>Izvršenje
+
+<a id="cl2-st510"></a>Primanja od emitovanja inostranih hartija od vrednosti
+
+<a id="cl2-st511"></a>9121
+
+<a id="cl2-st512"></a>221.250.000.000
+
+<a id="cl2-st513"></a>205.040.504.780
+
+<a id="cl2-st514"></a>(Evroobveznice - državne hartije od vrednosti emitovane na inostranom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
+
+<a id="cl2-st515"></a>Primanja od domaćeg i inostranog zaduživanja
+
+<a id="cl2-st516"></a>9112-9119
+
+<a id="cl2-st517"></a>9122-9129
+
+<a id="cl2-st518"></a>77.345.031.000
+
+<a id="cl2-st519"></a>33.843.890.211
+
+<a id="cl2-st520"></a>(primljeni krediti od domaćih i stranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl2-st521"></a>Primanja od prodaje finansijske imovine
+
+<a id="cl2-st522"></a>92
+
+<a id="cl2-st523"></a>2.348.340.000
+
+<a id="cl2-st524"></a>4.283.601.715
+
+<a id="cl2-st525"></a>Izdaci za nabavku finansijske imovine i otplatu glavnice duga
+
+<a id="cl2-st526"></a>6
+
+<a id="cl2-st527"></a>435.939.253.000
+
+<a id="cl2-st528"></a>423.566.949.911
+
+<a id="cl2-st529"></a>Izdaci za otplatu kredita
+
+<a id="cl2-st530"></a>61
+
+<a id="cl2-st531"></a>433.443.000.000
+
+<a id="cl2-st532"></a>410.470.176.856
+
+<a id="cl2-st533"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st534"></a>611
+
+<a id="cl2-st535"></a>340.176.000.000
+
+<a id="cl2-st536"></a>322.361.468.112
+
+<a id="cl2-st537"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st538"></a>612
+
+<a id="cl2-st539"></a>68.517.000.000
+
+<a id="cl2-st540"></a>65.291.995.114
+
+<a id="cl2-st541"></a>Otplata glavnice po garancijama
+
+<a id="cl2-st542"></a>613
+
+<a id="cl2-st543"></a>24.750.000.000
+
+<a id="cl2-st544"></a>22.816.713.630
+
+<a id="cl2-st545"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl2-st546"></a>62
+
+<a id="cl2-st547"></a>2.496.253.000
+
+<a id="cl2-st548"></a>13.096.773.055
+
+<a id="cl2-st549"></a>od toga: preuzimanje Razvojne banke Vojvodine radi očuvanja stabilnosti finansijskog sistema Republike Srbije
+
+<a id="cl2-st550"></a>621
+
+<a id="cl2-st551"></a>1.392.910.000
+
+<a id="cl2-st552"></a>1.392.910.000
+
+<a id="cl2-st553"></a>izmirenje obaveza lokalnih vlasti po osnovu kapitalnih investicionih izdataka prema privatnom sektoru
+
+<a id="cl2-st554"></a>621
+
+<a id="cl2-st555"></a>525.400.000
+
+<a id="cl2-st556"></a>525.400.000
+
+<a id="cl2-st557"></a>nabavka strane finansijske imovine
+
+<a id="cl2-st558"></a>622
+
+<a id="cl2-st559"></a>89.603.000
+
+<a id="cl2-st560"></a>ostala nabavka finansijske imovine
+
+<a id="cl2-st561"></a>621
+
+<a id="cl2-st562"></a>488.340.000
+
+<a id="cl2-st563"></a>11.178.463.055
+
+<a id="cl2-st564"></a>Promena stanja na računu
+
+<a id="cl2-st565"></a>16.660.971.819
+
+<a id="cl2-st566"></a>47.407.403.360
+
 #### (pozitivna - povećanje gotovinskih sredstava
 
 ###### Član 3 – negativna - smanjenje gotovinskih sredstava)

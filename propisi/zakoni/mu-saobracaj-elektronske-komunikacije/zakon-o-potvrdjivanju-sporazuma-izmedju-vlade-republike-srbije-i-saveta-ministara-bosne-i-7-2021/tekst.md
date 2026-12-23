@@ -166,7 +166,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Saveta ministara Bosn
 
 <a id="cl2-st68"></a>Sastavljeno u Bratuncu, dana 18. septembra 2020. godine, u dva originala na srpskom jeziku i na službenim jezicima u Bosni i Hercegovini (bosanskom, hrvatskom i srpskom jeziku), pri čemu su svi tekstovi jednako verodostojni.
 
-#### BOSNE I HERCEGOVINE
+#### ZA VLADU – REPUBLIKE SRBIJE – ZA SAVET MINISTARA – BOSNE I HERCEGOVINE
 
 ###### Član 3
 

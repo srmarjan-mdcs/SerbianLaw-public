@@ -163,9 +163,143 @@ polaganja ispita za sticanje profesionalnog zvanja ovlašćeni interni revizor
 
 <a id="cl3-st67"></a>– Konsultantski angažmani:
 
-#### 4. Poslovno upravljačke veštine
+<a id="cl3-st68"></a>(a) Obuka iz oblasti interne revizije
 
-##### – Konfliktna rešenja
+<a id="cl3-st69"></a>(b) Uvid u poslovanje
+
+<a id="cl3-st70"></a>(c) Informaciona tehnologija i razvoj informacionih sistema
+
+<a id="cl3-st71"></a>(d) Izrada sistema za merenje pokazatelja izvršenja poslovnih aktivnosti
+
+<a id="cl3-st72"></a>V. Nadzor nad rezultatima izvršenja zadatka
+
+<a id="cl3-st73"></a>– Definisanje adekvatnih „follow – up” aktivnosti
+
+<a id="cl3-st74"></a>– Utvrđivanje adekvatnog metoda nadzora nad rezultatima angažmana
+
+<a id="cl3-st75"></a>– Sprovođenje „follow – up” aktivnosti
+
+<a id="cl3-st76"></a>– Razmatranje plana nadzora i rezultata izvršenog angažmana
+
+<a id="cl3-st77"></a>G. Prepoznavanje elemenata pronevere
+
+<a id="cl3-st78"></a>– Definisanje uzorka
+
+<a id="cl3-st79"></a>– Revizija pronevera
+
+<a id="cl3-st80"></a>– Korišćenje računara u analizi podataka
+
+<a id="cl3-st81"></a>– Tipovi pronevera
+
+<a id="cl3-st82"></a>D. Pomoćna sredstva u izvođenju interne revizije
+
+<a id="cl3-st83"></a>– Odabir uzorka
+
+<a id="cl3-st84"></a>– Statističke analize
+
+<a id="cl3-st85"></a>– Metode pribavljanja podataka
+
+<a id="cl3-st86"></a>– Analitički pregled
+
+<a id="cl3-st87"></a>– Posmatranje
+
+<a id="cl3-st88"></a>– Izrada mape (uključujući „flowchart”)
+
+- 3. Analiza poslovanja i informacione tehnologije
+
+<a id="cl3-st89"></a>A. Poslovni procesi
+
+<a id="cl3-st90"></a>– ISO standardi
+
+<a id="cl3-st91"></a>– Planiranje
+
+<a id="cl3-st92"></a>– Analiza poslovnih procesa
+
+<a id="cl3-st93"></a>– Upravljanje zalihama
+
+<a id="cl3-st94"></a>– Marketing
+
+<a id="cl3-st95"></a>– Upravljanje kadrovima
+
+<a id="cl3-st96"></a>B. Finansijsko računovodstvo i finansije
+
+<a id="cl3-st97"></a>– Osnove finansijskog računovodstva
+
+<a id="cl3-st98"></a>– Analiza finansijskih izveštaja
+
+<a id="cl3-st99"></a>– Analiza pojedinih bilansnih pozicija
+
+<a id="cl3-st100"></a>– Finansijski instrumenti
+
+<a id="cl3-st101"></a>– Metode procene vrednosti
+
+<a id="cl3-st102"></a>V. Upravljačko računovodstvo
+
+<a id="cl3-st103"></a>– Koncept troškova
+
+<a id="cl3-st104"></a>– Planiranje kapitala
+
+<a id="cl3-st105"></a>– Plan poslovanja
+
+<a id="cl3-st106"></a>– Transferne cene
+
+<a id="cl3-st107"></a>– Analize troškova i profita
+
+<a id="cl3-st108"></a>– Odgovorno računovodstvo
+
+<a id="cl3-st109"></a>G. Regulativa, zakonodavstvo i ekonomija
+
+<a id="cl3-st110"></a>– Uticaj zakonskih propisa i regulative
+
+<a id="cl3-st111"></a>– Sistem oporezivanja
+
+<a id="cl3-st112"></a>– Ugovori
+
+<a id="cl3-st113"></a>– Priroda i pravila zakonodavne regulative
+
+<a id="cl3-st114"></a>D. Informaciona tehnologija
+
+<a id="cl3-st115"></a>– Osnove informacione tehnologije
+
+- 4. Poslovno upravljačke veštine
+
+<a id="cl3-st116"></a>A. Strateški menadžment
+
+<a id="cl3-st117"></a>– Globalne analitičke tehnike
+
+<a id="cl3-st118"></a>– Industrijsko okruženje
+
+<a id="cl3-st119"></a>– Konkurencija na globalnom nivou
+
+<a id="cl3-st120"></a>– Strateške odluke
+
+<a id="cl3-st121"></a>B. Globalno poslovno okruženje
+
+<a id="cl3-st122"></a>– Kulturno/pravno/političko okruženje
+
+<a id="cl3-st123"></a>– Ekonomsko/finansijsko okruženje
+
+<a id="cl3-st124"></a>V. Organizaciono ponašanje
+
+<a id="cl3-st125"></a>– Motivisanost
+
+<a id="cl3-st126"></a>– Komunikacija
+
+<a id="cl3-st127"></a>– Izvršenje zadataka
+
+<a id="cl3-st128"></a>– Organizaciona struktura
+
+<a id="cl3-st129"></a>G. Upravljačke veštine
+
+<a id="cl3-st130"></a>– Formiranje i razvoj grupa/timova
+
+<a id="cl3-st131"></a>– Rukovođenje timom
+
+<a id="cl3-st132"></a>– Veštine rukovođenja timom
+
+<a id="cl3-st133"></a>D. Pregovaranja/ugovaranje
+
+#### – Konfliktna rešenja
 
 ###### Član 4 – – Prednosti pregovaranja
 

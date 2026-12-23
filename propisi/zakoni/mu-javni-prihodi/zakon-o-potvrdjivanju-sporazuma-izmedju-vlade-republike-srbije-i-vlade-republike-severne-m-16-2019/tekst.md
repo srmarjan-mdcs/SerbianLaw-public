@@ -165,6 +165,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Sever
 
 <a id="cl2-st66"></a>Sačinjeno u Skoplju, 26. avgusta 2019. godine, u po dva primerka na srpskom, makedonskom i engleskom jeziku, s tim što svi tekstovi imaju podjednaku važnost. U slučaju neslaganja u tumačenju, merodavan je tekst na engleskom jeziku.
 
+<a id="cl2-st67"></a>ZA VLADU
+
+<a id="cl2-st68"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st69"></a>____________________
+
+<a id="cl2-st70"></a>ZA VLADU
+
 #### REPUBLIKE SEVERNE MAKEDONIJE
 
 ###### Član 3 – ____________________

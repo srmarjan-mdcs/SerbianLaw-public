@@ -28,7 +28,7 @@ o budžetu Republike Srbije za 2023. godinu
 
 <a id="cl7-st10"></a>Budžet Autonomne pokrajine Vojvodine isplaćuje plate iz stava 2. alineja 2. ovog člana narednog dana od dana prijema sredstava za ove namene na račun.
 
-### III. IZVRŠAVANJE BUDŽETA
+### II. POSEBAN DEO – III. IZVRŠAVANJE BUDŽETA
 
 ###### Član 9
 

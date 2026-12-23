@@ -196,6 +196,22 @@ o potvrđivanju Ugovora o izmenama i dopunama Finansijskog ugovora između Repub
 
 <a id="cl2-st75"></a>Ovaj ugovor o izmenama i dopunama sačinjen je u 4 (četiri) originalna primerka na engleskom jeziku, svaka strana ovog ugovora o izmenama i dopunama parafirana je od strane g-dina Branka Drčelića, direktora Uprave za javni dug – Ministarstvo finansija, u ime Republike Srbije, koju zastupa Ministarstvo finansija, i g-dina Alessandro CAGNATO, pravnog zastupnika u ime Banke.
 
+<a id="cl2-st76"></a>Potpisano za i u ime
+
+<a id="cl2-st77"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st78"></a>Ministar finansija
+
+<a id="cl2-st79"></a>Dušan Vujović
+
+<a id="cl2-st80"></a>U Beogradu, 1. aprila 2015. godine
+
+<a id="cl2-st81"></a>Potpisano za i u ime
+
+<a id="cl2-st82"></a>EVROPSKE INVESTICIONE BANKE
+
+<a id="cl2-st83"></a>Šef odeljenja Šef odeljenja
+
 #### Dominique Courbin Massimo NOVO
 
 ###### Član 3 – U Luksemburgu, 25. marta 2015. godine

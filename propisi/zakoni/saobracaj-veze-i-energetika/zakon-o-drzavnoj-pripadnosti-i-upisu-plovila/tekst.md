@@ -4,7 +4,7 @@ o državnoj pripadnosti i upisu plovila
 
 "Službeni glasnik RS", br. 10 od 30. januara 2013, 18 od 13. februara 2015, 83 od 29. oktobra 2018.
 
-#### UVODNE ODREDBE
+## Deo prvi: UVODNE ODREDBE
 
 ###### Član 1 – Predmet uređenja
 
@@ -58,6 +58,8 @@ o državnoj pripadnosti i upisu plovila
 - 36) tehnički plovni objekat unutrašnje plovidbe je objekat opremljen mehaničkim uređajem za obavljanje tehničkih radova na unutrašnjim vodama sa sopstvenim pogonskim mašinskim uređajem ili bez njega (ploveća naprava, bager, mehanički pobijač pilona, elevator, dizalica, ploveća kosačica, platforma i slično);
 - 37) čamac je čamac unutrašnje plovidbe i pomorski čamac;
 - 38) čamac unutrašnje plovidbe je plovilo, osim tegljača i potiskivača, bez obzira na njegovu dužinu i zapreminu, registrovano za plovidbu na unutrašnjim vodama, čija dužina trupa iznosi manje od 20 m i čiji je proizvod dužine, širine i maksimalnog gaza manji od zapremine od 100 m³, a koje prevozi najviše 12 lica.
+
+## Deo drugi
 
 ### I. DRŽAVNA PRIPADNOST
 
@@ -201,6 +203,8 @@ o državnoj pripadnosti i upisu plovila
 - 4) sedište kompanije, odnosno prebivalište vlasnika pomorskog broda, kao i druge podatke za kontakt.
 
 <a id="cl16-st3"></a>Ministar bliže propisuje uslove i način podnošenja zahteva za dobijanje IMO jedinstvenog identifikacionog broja, način elektronskog prenosa podataka LRF-u ili drugoj međunarodnoj organizaciji određenoj od strane Međunarodne pomorske organizacije, kao i obrasce za dodeljivanje i elektronsku razmenu podataka u vezi IMO jedinstvenog identifikacionog broja.
+
+## Deo treći
 
 ### I. UPISNICI PLOVILA
 
@@ -592,6 +596,8 @@ o državnoj pripadnosti i upisu plovila
 <a id="cl56-st1"></a>U upisnike plovila u gradnji može se, na predlog vlasnika broda, odnosno jahte, upisati brod, odnosno jahta koja se gradi u domaćem brodogradilištu.
 
 <a id="cl56-st2"></a>Odredbe stava 1. ovog člana se primenjuju i na upisnike čamaca i plutajućih objekata u gradnji.
+
+## Deo četvrti
 
 ### I. POSTUPAK UPISA U UPISNIK BRODOVA
 
@@ -1570,7 +1576,7 @@ o državnoj pripadnosti i upisu plovila
 
 <a id="cl174-st1"></a>Protiv rešenja drugostepenog organa u postupku upisa može da se pokrene upravni spor.
 
-#### NADZOR
+## Deo peti: NADZOR
 
 ###### Član 175
 
@@ -1639,7 +1645,7 @@ o državnoj pripadnosti i upisu plovila
 
 <a id="cl184-st2"></a>Ako se utvrđeni nedostaci ne otklone u određenom roku inspektor će zabraniti pomorskom brodu dalju plovidbu dok se navedeni nedostaci ne otklone i oduzeće mu upisni list.
 
-#### PRIVREDNI PRESTUPI
+## Deo šesti: PRIVREDNI PRESTUPI
 
 ###### Član 184a
 

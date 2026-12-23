@@ -57,8 +57,6 @@ o merilima za raspored rukovodećih radnih mesta policijskih službenika
 - 5) stepen odgovornosti i ovlašćenja za donošenje odluka – ovlašćen je za donošenje i odgovoran za sprovođenje najsloženijih odluka o strateškim, organizacionim i stručnim pitanjima, koje su usmerene politikama, strategijama i dokumentima u Ministarstvu, odgovoran je za rukovođenje, koordinaciju, praćenje, korišćenje resursa i rezultate rada organizacione jedinice kojom rukovodi;
 - 6) samostalnost u radu – ima punu samostalnost prilikom donošenja odluka i organizovanja rada, usmeren je politikama, strategijama i dokumentima u Ministarstvu.
 
-#### **Službeni glasnik RS, broj 113/2020
-
 ###### Član 6 – Rukovodeća radna mesta visokog nivoa
 
 <a id="cl6-st1"></a>Merila za raspored rukovodećih radnih mesta visokog nivoa jesu:

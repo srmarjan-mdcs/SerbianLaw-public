@@ -168,3 +168,7 @@ o potvrđivanju Sporazuma između Republike Srbije i Slovačke Republike o među
 ###### Član 4
 
 <a id="cl4-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije – Međunarodni ugovori”.
+
+## Potpis i prilozi (posle člana 4)
+
+MINISTARSTVO SPOLJNIH POSLOVA

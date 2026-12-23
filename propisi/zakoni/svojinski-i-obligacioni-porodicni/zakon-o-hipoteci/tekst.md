@@ -4,7 +4,7 @@ o hipoteci
 
 „Službeni glasnik RS”, br. 115 od 27. decembra 2005, 60 od 8. jula 2015, 63 od 17. jula 2015 - US, 83 od 3. oktobra 2015.
 
-#### OSNOVNE ODREDBE
+## Deo prvi: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
 
@@ -59,7 +59,7 @@ o hipoteci
 
 <a id="cl7-st5"></a>Deo potraživanja koji nije obezbeđen hipotekom može da se naplati samo iz ostale dužnikove imovine.
 
-#### NASTANAK HIPOTEKE
+## Deo drugi: NASTANAK HIPOTEKE
 
 ###### Član 8 – Način nastanka i vrste hipoteka
 
@@ -72,7 +72,7 @@ o hipoteci
 
 <a id="cl8-st2"></a>Pravila o ugovornoj hipoteci shodno se primenjuju na jednostranu, zakonsku i sudsku hipoteku, osim ako je zakonom drukčije propisano.
 
-#### UGOVOR O HIPOTECI
+### Glava prva: UGOVOR O HIPOTECI
 
 ###### Član 9 – Pojam
 
@@ -130,7 +130,7 @@ o hipoteci
 
 <a id="cl13-st3"></a>Ništava je odredba ugovora o hipoteci na osnovu koje vlasnik ne može da otuđi predmet hipoteke ili da ga optereti hipotekom u korist docnijeg poverioca.
 
-#### JEDNOSTRANA HIPOTEKA
+### Glava druga: JEDNOSTRANA HIPOTEKA
 
 ###### Član 14 – Pojam i nastanak
 
@@ -142,7 +142,7 @@ o hipoteci
 
 <a id="cl14-st4"></a>Upis jednostrane hipoteke na osnovu založne izjave vrši se na zahtev poverioca.*
 
-#### IZVRŠNA ISPRAVA
+### Glava treća: IZVRŠNA ISPRAVA
 
 ###### Član 15 – Svojstvo i upis
 
@@ -159,7 +159,9 @@ o hipoteci
 
 <a id="cl15-st4"></a>Ugovor o hipoteci, odnosno založna izjava o jednostranoj hipoteci koja nije u formi iz stava 1. ovog člana i koji ne sadrže elemente iz stava 3. ovog člana, nemaju snagu izvršne isprave.*
 
-#### PRAVA I OBAVEZE VLASNIKA NEPOKRETNOSTI
+## Deo treći: PRAVA I OBAVEZE
+
+### Glava prva: PRAVA I OBAVEZE VLASNIKA NEPOKRETNOSTI
 
 ###### Član 16 – Prava vlasnika nepokretnosti
 
@@ -182,7 +184,7 @@ o hipoteci
 
 <a id="cl17-st5"></a>Vlasnik, zakupac i svaki drugi neposredni držalac nepokretnosti dužan je da sarađuje sa poveriocem u postupku prodaje, a naročito da omogući pristup predmetu hipoteke (ulazak u stan i sl.), ako je hipoteka zasnovana u skladu sa odredbama člana 15. ovog zakona ili ako je takvo pravo izričito utvrđeno u ugovoru o hipoteci, odnosno založnoj izjavi.
 
-#### PRAVA I OBAVEZE POVERIOCA
+### Glava druga: PRAVA I OBAVEZE POVERIOCA
 
 ###### Član 18 – Dodatno obezbeđenje
 
@@ -207,7 +209,7 @@ o hipoteci
 
 <a id="cl19-st3"></a>Potraživanje naknade za učinjene troškove na osnovu ovog člana obezbeđuje se bez upisa i uživa prvenstvo u naplati u odnosu na sve upisane terete.
 
-#### PRENOS POJEDINIH PRAVA I OBAVEZA
+### Glava treća: PRENOS POJEDINIH PRAVA I OBAVEZA
 
 ###### Član 20 – Ustupanje potraživanja
 
@@ -257,7 +259,9 @@ o hipoteci
 
 <a id="cl23-st1"></a>Ako vlasnik, uz saglasnost poverioca, izvrši deobu ili spajanje predmeta hipoteke sa drugom nepokretnošću, hipoteka se po službenoj dužnosti upisuje na tim nepokretnostima, i svaka hipoteka obezbeđuje celokupno potraživanje, osim ako je drugačije ugovoreno sa poveriocem.
 
-#### OPŠTA PRAVILA
+## Deo četvrti: NAMIRENJE
+
+### Glava prva: OPŠTA PRAVILA
 
 ###### Član 24 – Pravo na namirenje
 
@@ -296,7 +300,7 @@ o hipoteci
 
 <a id="cl28-st1"></a>Ukoliko hipotekarni dug isplati lice koje nije dužnik, ono stupa na mesto hipotekarnog poverioca prema dužniku i trećim licima.
 
-#### VANSUDSKI POSTUPAK NAMIRENJA
+### Glava druga: VANSUDSKI POSTUPAK NAMIRENJA
 
 ###### Član 29 – Prva opomena
 
@@ -394,8 +398,6 @@ o hipoteci
 
 <a id="cl34-st7"></a>Istovremeno sa donošenjem rešenja iz stava 6. ovog člana, registar nepokretnosti će upisati zabeležbu zabrane vansudske prodaje hipotekovane nepokretnosti od strane hipotekarnog poverioca u čiju korist je bila upisana zabeležba hipotekarne prodaje, koji se od tog momenta može namiriti isključivo u postupku sudske prodaje.*
 
-#### **Službeni glasnik RS, broj 83/2015
-
 ###### Član 35 – Aukcijska prodaja
 
 <a id="cl35-st1"></a>Poverilac može sam organizovati aukcijsku prodaju nepokretnosti ili je može poveriti licu koje se time profesionalno bavi.
@@ -461,7 +463,7 @@ o hipoteci
 
 <a id="cl38-st4"></a>Ako cena hipotekovane nepokretnosti, dobijena na aukcijskoj prodaji ili neposrednom nagodbom, prevazilazi visinu potraživanja, hipotekarni poverilac dužan je da hipotekarnom dužniku isplati tu razliku.
 
-#### NAMIRENJE KAD JE PREDMET HIPOTEKE OBJEKAT U IZGRADNJI
+### Glava treća: NAMIRENJE KAD JE PREDMET HIPOTEKE OBJEKAT U IZGRADNJI
 
 ###### Član 39 – Ustupanje odobrenja za gradnju
 
@@ -471,7 +473,7 @@ o hipoteci
 
 <a id="cl39-st3"></a>U slučaju iz stava 2. ovog člana, kupac po samom zakonu stupa u sva zakonom definisana* prava i obaveze prodavca po osnovu odobrenja i pre izdavanja odobrenja kupcu.
 
-#### REDOSLED NAMIRENJA
+### Glava četvrta: REDOSLED NAMIRENJA
 
 ###### Član 40 – Redosled namirenja hipotekarnih poverilaca
 
@@ -497,7 +499,9 @@ o hipoteci
 
 <a id="cl42-st1"></a>Ako je predmet hipoteke u stečajnom postupku, poverilac ima razlučno pravo zasebnog namirenja iz vrednosti nepokretnosti.
 
-#### ISPIS
+## Deo peti: PRESTANAK HIPOTEKE
+
+### Glava prva: ISPIS
 
 ###### Član 43
 
@@ -586,7 +590,7 @@ o hipoteci
 
 <a id="cl52-st2"></a>U slučaju iz stava 1. ovog člana, ispis se vrši na zahtev vlasnika, suvlasnika ili zajedničara.
 
-#### ZASNIVANJE NOVE HIPOTEKE
+### Glava druga: ZASNIVANJE NOVE HIPOTEKE
 
 ###### Član 53 – Raspolaganje neispisanom hipotekom
 
@@ -638,7 +642,7 @@ o hipoteci
 
 <a id="cl56-st6"></a>Odredbe ovog člana shodno se primenjuju kad nova hipoteka treba da stupi na mesto dveju ili više hipoteka koje u prvenstvenom redu dolaze jedna iza druge.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo sedmi: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 63 – Prestanak važenja drugih propisa
 

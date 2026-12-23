@@ -1,6 +1,6 @@
 {
  "generisano_alatom": "alati/oceni_kandidate.py",
- "azurirano": "2026-12-21",
+ "azurirano": "2026-12-23",
  "ocene": [
   {
    "id": "H-002e0d2f",
@@ -5616,6 +5616,22 @@
    "tekst_hash": {
     "zakon-o-komunalnoj-miliciji/cl-16/st-2": "692c378d39d19f4b",
     "zakon-o-zaposlenima-u-autonomnim-pokrajinama-i-jedinicama-lokalne-samouprave/cl-60/st-2": "93da4666d6c2718a"
+   }
+  },
+  {
+   "id": "H-a1c6200e",
+   "ocena": "nije-ista-materija",
+   "pravilo": "nijedno",
+   "obrazlozenje": "Čl. 73 st. 5 Zakona o radnim odnosima u državnim organima isključuje upravni spor samo protiv rešenja upravne inspekcije o odlaganju izvršenja (st. 3 istog člana), a čl. 8 st. 8 Zakona o roditeljima negovateljima i negovateljima dopušta upravni spor protiv rešenja o statusu negovatelja; reč je o različitim postupcima i pravima.",
+   "formalizabilno": false,
+   "model": "claude-opus-5-6",
+   "odredbe": [
+    "zakon-o-radnim-odnosima-u-drzavnim-organima/cl-73/st-5",
+    "zakon-o-roditeljima-negovateljima-i-negovateljima/cl-8/st-8"
+   ],
+   "tekst_hash": {
+    "zakon-o-radnim-odnosima-u-drzavnim-organima/cl-73/st-5": "3482aa1e7477538b",
+    "zakon-o-roditeljima-negovateljima-i-negovateljima/cl-8/st-8": "0443b54d3a8f4604"
    }
   },
   {

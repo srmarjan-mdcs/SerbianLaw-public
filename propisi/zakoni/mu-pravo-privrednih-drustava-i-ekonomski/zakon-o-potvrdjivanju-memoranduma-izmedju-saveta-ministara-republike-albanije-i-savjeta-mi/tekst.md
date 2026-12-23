@@ -398,6 +398,38 @@ o potvrđivanju Memoranduma između Saveta ministara Republike Albanije i Savjet
 
 <a id="cl2-st175"></a>Potpisano u Tirani, 14. decembra 2010. godine u sedam podjednako autentičnih primeraka na engleskom jeziku. Svaka strana će dobiti jedan primerak.
 
+<a id="cl2-st176"></a>Za Za
+
+<a id="cl2-st177"></a>Savet ministara Savjet ministara
+
+<a id="cl2-st178"></a>Republike Albanije Bosne i Hercegovine
+
+<a id="cl2-st179"></a>Za
+
+<a id="cl2-st180"></a>Vladu
+
+<a id="cl2-st181"></a>Republike Makedonije
+
+<a id="cl2-st182"></a>Za
+
+<a id="cl2-st183"></a>Vladu
+
+<a id="cl2-st184"></a>Republike Srbije
+
+<a id="cl2-st185"></a>Za
+
+<a id="cl2-st186"></a>Vladu
+
+<a id="cl2-st187"></a>Republike Slovenije
+
+<a id="cl2-st188"></a>Za
+
+<a id="cl2-st189"></a>Vladu
+
+<a id="cl2-st190"></a>Republike Hrvatske
+
+<a id="cl2-st191"></a>Za
+
 #### Vladu
 
 ###### Član 3 – Crne Gore

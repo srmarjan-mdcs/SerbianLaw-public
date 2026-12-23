@@ -4,7 +4,7 @@ o vraćanju oduzete imovine i obeštećenju
 
 "Službeni glasnik RS", br. 72 od 28. septembra 2011, 108 od 6. decembra 2013, 142 od 25. decembra 2014, 88 od 23. oktobra 2015 - US, 95 od 8. decembra 2018, 153 od 21. decembra 2020, 80 od 31. avgusta 2026.
 
-#### OSNOVNE ODREDBE
+### Glava prva: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet uređivanja
 
@@ -153,7 +153,7 @@ o vraćanju oduzete imovine i obeštećenju
 
 <a id="cl14-st2"></a>Ne može se zahtevati vraćanje plodova, niti naknada štete po osnovu izgubljene dobiti zbog nemogućnosti korišćenja, odnosno upravljanja podržavljenom imovinom, kao i po osnovu njenog održavanja u periodu od dana podržavljenja do vraćanja imovine.
 
-#### VRAĆANJE IMOVINE
+### Glava druga: VRAĆANJE IMOVINE
 
 ###### Član 15 – Predmet vraćanja
 
@@ -307,7 +307,7 @@ o vraćanju oduzete imovine i obeštećenju
 
 <a id="cl29-st3"></a>Ne vraćaju se pokretne stvari iz stava 1. ovog člana koje su prodate u postupku privatizacije, u skladu sa zakonom kojim se uređuje privatizacija.
 
-##### OBEŠTEĆENJE
+### Glava treća: OBEŠTEĆENJE
 
 ###### Član 30 – Oblik i ukupan obim obeštećenja
 
@@ -407,8 +407,6 @@ o vraćanju oduzete imovine i obeštećenju
 
 <a id="cl37-st5"></a>Akontacija obeštećenja na osnovu pravnosnažnih rešenja o obeštećenju po odredbama ovog zakona isplaćuje se korisnicima obeštećenja 31. marta naredne godine u odnosu na godinu u kojoj je akt Vlade iz člana 35. stav 4. ovog zakona stupio na snagu, u dinarskoj protivvrednosti po zvaničnom srednjem kursu Narodne banke Srbije.
 
-##### **Službeni glasnik RS, broj 153/2020
-
 ###### Član 38 – Porezi, takse i troškovi postupka
 
 <a id="cl38-st1"></a>Sticanje imovine i ostvarivanje obeštećenja po ovom zakonu ne podleže plaćanju ni jedne vrste poreza, administrativnih i sudskih taksi.
@@ -417,7 +415,7 @@ o vraćanju oduzete imovine i obeštećenju
 
 <a id="cl38-st3"></a>Izuzetno od stava 2. ovog člana, podnosilac zahteva nije u obavezi da plati troškove za rad i pružanje usluga Republičkog geodetskog zavoda, koji padaju na teret tog organa. Podnosilac zahteva je dužan da plati naknadu za rad geodetske organizacije u slučaju kad je njeno angažovanje neophodno za pravilno rešenje zahteva.
 
-##### POSTUPAK ZA VRAĆANJE IMOVINE I OBEŠTEĆENJE
+### Glava četvrta: POSTUPAK ZA VRAĆANJE IMOVINE I OBEŠTEĆENJE
 
 ###### Član 39 – Stranke u postupku
 
@@ -570,7 +568,7 @@ o vraćanju oduzete imovine i obeštećenju
 
 <a id="cl50a-st6"></a>Agencija i Republički geodetski zavod dužni su da obezbede tehničku usklađenost podataka iz evidencije iz stava 1. ovog člana sa podacima koji se vode u katastru nepokretnosti.
 
-##### AGENCIJA ZA RESTITUCIJU
+### Glava peta: AGENCIJA ZA RESTITUCIJU
 
 ###### Član 51 – Osnivanje
 
@@ -658,13 +656,13 @@ o vraćanju oduzete imovine i obeštećenju
 - 6) postupku saradnje sa organima teritorijalne autonomije i lokalne samouprave;
 - 7) drugim pitanjima od značaja za rad Agencije.
 
-##### KAZNENA ODREDBA
+### Glava šesta: KAZNENA ODREDBA
 
 ###### Član 60 – Prekršaji
 
 <a id="cl60-st1"></a>Novčanom kaznom od 10.000 do 50.000 dinara kazniće se za prekršaj odgovorno lice u organu Republike Srbije, organu autonomne jedinice, organu jedinice lokalne samouprave i drugom organu i organizaciji koje ne izda potrebnu dokumentaciju kojom raspolaže iz okvira svoje nadležnosti u skladu sa članom 13. ovog zakona.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava sedma: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 61 – Donošenje podzakonskih akata
 

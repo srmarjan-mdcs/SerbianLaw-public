@@ -8,7 +8,7 @@ o uslovima i načinu za primenu mera za zaštitu prava intelektualne svojine na 
 
 "Službeni glasnik RS", br. 38 od 31. maja 2019, 144 od 30. decembra 2022.
 
-#### GLAVA I PREDMET, PODRUČJE PRIMENE I DEFINICIJE
+### GLAVA I PREDMET, PODRUČJE PRIMENE I DEFINICIJE
 
 ###### Član 1 – Predmet i područje primene
 
@@ -63,6 +63,8 @@ o uslovima i načinu za primenu mera za zaštitu prava intelektualne svojine na 
 <a id="cl2-st2"></a>U smislu ove tačke, u podtački (1) pojam „jedinice” podrazumeva jedinicu mere uz tarifnu oznaku u koju se, u skladu sa Carinskom tarifom, svrstava predmetna roba, ako nije pakovana ili paket takve robe namenjen za maloprodaju krajnjem potrošaču. U smislu ove definicije, odvojena roba koja je obuhvaćena istom tarifnom oznakom smatra se različitim jedinicama, a roba predstavljena kao kompleti razvrstana u jednu tarifnu oznaku smatra se jednom jedinicom;
 
 - 14) kvarljiva roba jeste roba za koju se smatra da se kvari ako se čuva do 20 dana od dana obustave puštanja, odnosno zadržavanja.
+
+### GLAVA II ZAHTEVI
 
 #### ODELJAK 1 PODNOŠENJE ZAHTEVA
 
@@ -199,6 +201,8 @@ o uslovima i načinu za primenu mera za zaštitu prava intelektualne svojine na 
 - 3) ne ispuni obaveze u vezi sa troškovima iz člana 27. ove uredbe;
 - 4) bez opravdanog razloga ne pokreće postupke kako je propisano članom 21. stav 4. i članom 24. stav 9. ove uredbe;
 - 5) ne obavesti carinski organ o odluci donetoj u postupku koji je pokrenut u skladu sa članom 21. stav 4. ove uredbe ili članom 24. stav 9. ove uredbe, bez odlaganja, a najkasnije u roku od osam dana od dana prijema odluke.
+
+### GLAVA III PREDUZIMANJE MERA OD STRANE CARINSKIH ORGANA
 
 #### ODELJAK 1 OBUSTAVLJANJE PUŠTANJA ILI ZADRŽAVANJE ROBE ZA KOJU SE SUMNJA DA POVREĐUJE PRAVO INTELEKTUALNE SVOJINE
 
@@ -364,7 +368,7 @@ o uslovima i načinu za primenu mera za zaštitu prava intelektualne svojine na 
 
 <a id="cl24-st9"></a>Carinski organ odobrava puštanje robe ili prekida njeno zadržavanje odmah nakon okončanja svih carinskih formalnosti, ako u roku od deset radnih dana od dana prijema obaveštenja iz stava 8. ovog člana, carinski organi od nosioca odobrenja nisu primili informacije o pokretanju postupaka za utvrđivanje da je pravo intelektualne svojine bilo povređeno.
 
-#### GLAVA IV ODGOVORNOST I TROŠKOVI
+### GLAVA IV ODGOVORNOST I TROŠKOVI
 
 ###### Član 25 – Isključenje odgovornosti carinskih organa
 
@@ -382,7 +386,7 @@ o uslovima i načinu za primenu mera za zaštitu prava intelektualne svojine na 
 
 <a id="cl27-st3"></a>Primena stava 1. ovog člana ne isključuje pravo nosioca odobrenja da traži naknadu od lica koje je učinilo povredu prava ili drugih lica u skladu sa propisima.
 
-#### GLAVA V PRELAZNE I ZAVRŠNE ODREDBE
+### GLAVA V PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 28 – Započeti postupci
 

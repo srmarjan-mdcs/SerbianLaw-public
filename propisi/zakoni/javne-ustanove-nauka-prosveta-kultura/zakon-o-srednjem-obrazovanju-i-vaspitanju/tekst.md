@@ -150,8 +150,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl6-st6"></a>Plan i program nastave i učenja obuhvata izborne programe po nivoima i vrstama obrazovanja.
 
-##### **Službeni glasnik RS, broj 129/2021
-
 ###### Član 7 – Program nastave i učenja verske nastave
 
 ###### Član 8 – Komisija za versku nastavu
@@ -205,8 +203,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl10-st9"></a>Školski program predstavlja osnovu na kojoj svaki nastavnik i stručni saradnik planira, programira i realizuje svoj rad.
 
-##### **Službeni glasnik RS, broj 129/2021
-
 ###### Član 11 – Sadržina školskog programa
 
 <a id="cl11-st1"></a>Školski program sadrži:
@@ -247,8 +243,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="cl12-st5"></a>Radi ostvarivanja dodatne podrške u obrazovanju i vaspitanju, škola ostvaruje saradnju sa organima jedinice lokalne samouprave, organizacijama, ustanovama i udruženjima.
 
 <a id="cl12-st6"></a>Dodatnu podršku iz stava 4. ovog člana mogu da pružaju i ustanove koje su, u skladu sa zakonom, stekle status model ustanove u sprovođenju inkluzivnog obrazovanja i vaspitanja.
-
-##### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 13 – Program kulturnih aktivnosti škole
 
@@ -318,8 +312,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl21-st4"></a>Bliže uslove i druga pitanja od značaja za organizaciju i ostvarivanje ekskurzije u školi uređuje ministar.
 
-##### **Službeni glasnik RS, broj 129/2021
-
 ###### Član 21a – Program studijske posete
 
 <a id="cl21a-st1"></a>Nastavnik može u toku školske godine da deo nastave provede u odgovarajućoj srednjoj školi u inostranstvu, a na osnovu međunarodnog ugovora o razmeni i mobilnosti.
@@ -372,8 +364,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl26-st5"></a>Fakultativni oblici obrazovno-vaspitnog rada obavezni su za učenike koji se za njih opredele.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 26a – Dualno obrazovanje
 
 <a id="cl26a-st1"></a>Dualno obrazovanje je model realizacije u sistemu srednjeg stručnog obrazovanja i vaspitanja u kome se kroz teorijsku nastavu i vežbe u školi i učenje kroz rad kod poslodavca, stiču, usavršavaju i izgrađuju znanja, veštine, sposobnosti i stavovi u skladu sa standardom kvalifikacije i planom i programom nastave i učenja.
@@ -418,8 +408,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl27-st18"></a>Srednja škola osnovana za potrebe unutrašnjih poslova ne organizuje nastavu za učenike na kućnom i bolničkom lečenju, nastavu kod kuće i nastavu na daljinu.
 
-#### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 28 – Vreme koje učenik provodi u školi
 
 <a id="cl28-st1"></a>Vreme koje učenik provodi u školi izraženo je u satima i obuhvata časove obaveznih predmeta i izbornih predmeta i aktivnosti.
@@ -438,8 +426,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl28-st8"></a>U nedeljni broj sati iz stava 2. ovog člana ne uračunava se trajanje dopunske i dodatne nastave i časa odeljenskog starešine.
 
-#### ***Službeni glasnik RS, broj 19/2025
-
 ###### Član 29 – Broj učenika u odeljenju
 
 <a id="cl29-st1"></a>Nastava se izvodi u odeljenju do 28 učenika, u grupi, odnosno pojedinačno, u skladu sa školskim programom.
@@ -449,8 +435,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="cl29-st3"></a>Broj učenika utvrđen u stavu 1. ovog člana umanjuje se za dva po učeniku koji srednje obrazovanje i vaspitanje stiče ostvarivanjem individualnog obrazovnog plana, odnosno za tri po učeniku koji srednje obrazovanje i vaspitanje stiče ostvarivanjem individualnog obrazovnog plana sa prilagođenim i izmenjenim sadržajima i ishodima učenja.
 
 <a id="cl29-st4"></a>U odeljenju, odnosno vaspitnoj grupi učenika u školama za učenike sa smetnjama u razvoju i invaliditetom može biti od šest do 12 učenika, a za praktičnu nastavu do šest učenika.
-
-#### ***Službeni glasnik RS, broj 92/2023
 
 ###### Član 30 – Praktična nastava i profesionalna praksa
 
@@ -467,8 +451,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="cl30-st6"></a>Ugovor iz stava 2. ovog člana poslodavac dostavlja Privrednoj komori Srbije, u roku od osam dana od dana zaključenja ugovora.
 
 <a id="cl30-st7"></a>Način sprovođenja praktične nastave i profesionalne prakse iz stava 1. ovog člana, sadržaj i elemente ugovora iz stava 2. ovog člana i druga pitanja vezana za ostvarivanje praktične nastave i profesionalne prakse uređuje ministar.
-
-#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 31 – Drugi oblici neposrednog obrazovno-vaspitnog rada
 
@@ -518,8 +500,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl33-st6"></a>Planom i programom nastave i učenja utvrđuju se uslovi za sticanje specijalističkog i majstorskog obrazovanja.
 
-##### **Službeni glasnik RS, broj 129/2021
-
 ###### Član 34 – Upis u školu za učenike sa smetnjama u razvoju i invaliditetom
 
 <a id="cl34-st1"></a>U školu za učenike sa smetnjama u razvoju i invaliditetom može da se upiše lice na osnovu mišljenja interresorne komisije i uz saglasnost roditelja, odnosno drugog zakonskog zastupnika.
@@ -557,8 +537,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="cl36-st8"></a>Konkurs za smeštaj učenika u školu sa domom, odnosno u dom učenika, raspisuje se u skladu sa zakonom kojim se uređuje učenički standard.
 
 <a id="cl36-st9"></a>Podaci iz st. 4. i 5. prikupljaju se iz evidencija koje osnovna škola vodi u skladu sa Zakonom i ovim zakonom. Srednja škola prikuplja rezultate prijemnog ispita u skladu sa podzakonskim aktom kojim se uređuje postupak upisa u srednju školu.
-
-##### ***Službeni glasnik RS, broj 129/2021
 
 ###### Član 36a – Upis kandidata po posebnim uslovima
 
@@ -630,8 +608,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl40-st5"></a>Izuzetno od st. 1–3. ovog člana, učenik srednje škole osnovane za potrebe unutrašnjih poslova može sticati obrazovanje samo u svojstvu redovnog učenika.
 
-##### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 41 – Sticanje svojstva učenika
 
 <a id="cl41-st1"></a>Svojstvo redovnog, odnosno vanrednog učenika stiče se upisom u školu svake školske godine, pod uslovima utvrđenim Zakonom i ovim zakonom.
@@ -643,8 +619,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="cl41-st4"></a>Vanredni učenik iz stava 1. ovog člana ima pravo da se upiše u odgovarajući razred u toku školske godine.
 
 <a id="cl41-st5"></a>Izuzetno, redovan učenik srednjeg obrazovanja i vaspitanja koji nije položio popravni ispit, može da završi započeti razred u istoj školi naredne školske godine, u svojstvu vanrednog učenika, ponovnim polaganjem nepoloženog ispita, uz obavezu plaćanja naknade stvarnih troškova koje utvrdi škola. Kada završi razred, vanredan učenik ima pravo da se u istoj školskoj godini upiše u naredni razred, u istom svojstvu.
-
-##### **Službeni glasnik RS, broj 129/2021
 
 ###### Član 42 – Uporedno školovanje i svojstvo učenika
 
@@ -716,8 +690,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl48-st4"></a>Sumativno ocenjivanje je vrednovanje postignuća učenika na kraju programske celine ili za klasifikacioni period iz predmeta i vladanja. Ocene dobijene sumativnim ocenjivanjem su, po pravilu, brojčane i unose se u propisanu evidenciju o obrazovno-vaspitnom radu.
 
-##### **Službeni glasnik RS, broj 129/2021
-
 ###### Član 49 – Uspeh učenika i ocena
 
 <a id="cl49-st1"></a>Uspeh učenika ocenjuje se iz predmeta i vladanja.
@@ -750,8 +722,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl49-st15"></a>Način, postupak i kriterijume ocenjivanja uspeha iz pojedinačnih predmeta i vladanja i druga pitanja od značaja za ocenjivanje, propisuje ministar.
 
-##### *****Službeni glasnik RS, broj 19/2025
-
 ###### Član 50 – Oslobađanje od nastave fizičkog vaspitanja
 
 <a id="cl50-st1"></a>Učenik može biti privremeno ili za određenu školsku godinu oslobođen od praktičnog dela nastave fizičkog, odnosno fizičkog i zdravstvenog vaspitanja u celini ili delimično, osim učenika srednje škole osnovane za potrebe unutrašnjih poslova.
@@ -779,8 +749,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="cl52-st5"></a>– dovoljan uspeh – ako ima srednju ocenu do 2,49.
 
 <a id="cl52-st6"></a>Ocene iz fakultativnih predmeta ne utiču na opšti uspeh učenika.
-
-##### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 53 – Napredovanje učenika
 
@@ -825,8 +793,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="cl56-st4"></a>Izuzetno, redovan učenik koji nije položio popravni ispit može da završi započeti razred u istoj školi naredne školske godine, u svojstvu vanrednog učenika ponovnim polaganjem nepoloženog ispita, uz obavezu plaćanja naknade stvarnih troškova koje utvrdi škola. Kada završi razred vanredan učenik ima pravo da se u istoj školskoj godini upiše u naredni razred, u istom svojstvu.
 
 <a id="cl56-st5"></a>Učenik završnog razreda koji ne položi popravni, završni, odnosno maturski ispit završava započeto obrazovanje u istoj školi u svojstvu vanrednog učenika polaganjem ispita, uz obavezu plaćanja naknade stvarnih troškova koje utvrdi škola.
-
-##### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 57 – Dopunski ispiti
 
@@ -876,8 +842,6 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl60-st5"></a>Pravo na polaganje opšte mature ima i lice koje je završilo program iz člana 63a stav 1. ovog zakona.
 
-##### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 61 – Javna isprava i nastavak školovanja
 
 <a id="cl61-st1"></a>Nakon položene opšte mature učeniku se izdaje javna isprava, u skladu sa ovim zakonom.
@@ -893,8 +857,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="cl62-st2"></a>Umetničkom maturom proverava se usvojenost kompetencija i opštih standarda postignuća nakon završenog srednjeg umetničkog obrazovanja i vaspitanja, u skladu sa standardom kvalifikacije.
 
 <a id="cl62-st3"></a>Programe stručne i umetničke mature donosi ministar, u skladu sa Zakonom.
-
-##### ***Službeni glasnik RS, broj 92/2023
 
 ###### Član 63 – Pravo na polaganje stručne i umetničke mature
 
@@ -1046,13 +1008,9 @@ o srednjem obrazovanju i vaspitanju
 
 <a id="cl70a-st5"></a>Podaci koji su predmet obrade čuvaju se pet godina.
 
-#### **Službeni glasnik RS, broj 129/2021
-
 ###### Član 71 – Evidencija o uspehu učenika
 
 <a id="cl71-st1"></a>Evidenciju o uspehu učenika čine podaci kojima se utvrđuje postignut uspeh učenika u učenju i vladanju i to: ocene u toku klasifikacionog perioda, zaključne ocene iz obaveznih predmeta, izbornih predmeta i vladanja na kraju prvog i drugog polugodišta, zaključne ocene na kraju školske godine, ocene na maturi i završnom ispitu i podaci o izdatim đačkim knjižicama, svedočanstvima i diplomama, uverenjima o uspehu učenika i diplomama za izuzetan uspeh, kao i o ocenama postignutim na ispitima.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 72 – Evidencija o ispitima
 
@@ -1139,8 +1097,6 @@ o srednjem obrazovanju i vaspitanju
 <a id="cl79-st10"></a>Javna isprava iz st. 3–8. izdaje se na srpskom jeziku ćiriličkim pismom, latiničkim pismom u skladu sa zakonom, a kada se nastava izvodi i na jeziku nacionalne manjine, javna isprava izdaje se i na tom jeziku.
 
 <a id="cl79-st11"></a>Ministar propisuje obrazac javne isprave i odobrava njegovo izdavanje, osim za elektronsku karticu.
-
-#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 80 – Upotreba pečata
 

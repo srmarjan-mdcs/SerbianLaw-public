@@ -74,7 +74,7 @@ o donacijama i humanitarnoj pomoći
 
 <a id="cl9-st1"></a>Na uvoz robe koja je predmet donacije i humanitarne pomoći ne plaća se akciza i porez na promet u skladu sa odredbama saveznog zakona kojim se uređuju osnovi poreskog sistema.
 
-#### 1. Privredni prestupi
+#### KAZNENE ODREDBE – 1. Privredni prestupi
 
 ###### Član 10
 

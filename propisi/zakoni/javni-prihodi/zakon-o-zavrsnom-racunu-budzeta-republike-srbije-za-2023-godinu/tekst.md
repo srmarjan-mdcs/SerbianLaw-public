@@ -878,6 +878,82 @@ o završnom računu budžeta Republike Srbije za 2023. godinu
 
 <a id="cl2-st427"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
 
+<a id="cl2-st428"></a>9121
+
+<a id="cl2-st429"></a>300.000.000.000
+
+<a id="cl2-st430"></a>185.315.853.672
+
+<a id="cl2-st431"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl2-st432"></a>9112-9119 9122-9129
+
+<a id="cl2-st433"></a>600.000.000.000
+
+<a id="cl2-st434"></a>418.048.403.078
+
+<a id="cl2-st435"></a>Primanja od prodaje finansijske imovine
+
+<a id="cl2-st436"></a>92
+
+<a id="cl2-st437"></a>6.700.000.000
+
+<a id="cl2-st438"></a>29.064.128.706
+
+<a id="cl2-st439"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl2-st440"></a>6
+
+<a id="cl2-st441"></a>661.500.000.000
+
+<a id="cl2-st442"></a>528.855.149.125
+
+<a id="cl2-st443"></a>Izdaci za otplatu kredita
+
+<a id="cl2-st444"></a>61
+
+<a id="cl2-st445"></a>644.500.000.000
+
+<a id="cl2-st446"></a>499.886.377.065
+
+<a id="cl2-st447"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st448"></a>611
+
+<a id="cl2-st449"></a>420.000.000.000
+
+<a id="cl2-st450"></a>380.050.513.020
+
+<a id="cl2-st451"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st452"></a>612
+
+<a id="cl2-st453"></a>220.000.000.000
+
+<a id="cl2-st454"></a>116.438.986.974
+
+<a id="cl2-st455"></a>Otplata glavnice po garancijama
+
+<a id="cl2-st456"></a>613
+
+<a id="cl2-st457"></a>4.500.000.000
+
+<a id="cl2-st458"></a>3.396.877.071
+
+<a id="cl2-st459"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl2-st460"></a>62
+
+<a id="cl2-st461"></a>17.000.000.000
+
+<a id="cl2-st462"></a>28.968.772.060
+
+<a id="cl2-st463"></a>Promena stanja na računu
+
+<a id="cl2-st464"></a>(pozitivna – povećanje gotovinskih sredstava
+
+<a id="cl2-st465"></a>negativna – smanjenje gotovinskih sredstava)
+
 #### 347.700.000.000
 
 ###### Član 3 – 136.548.399.996

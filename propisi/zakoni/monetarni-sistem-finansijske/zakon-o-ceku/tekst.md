@@ -75,8 +75,6 @@ o čeku
 
 <a id="cl8-st6"></a>Indosament na trasata vredi kao priznanica o isplati *.
 
-#### *Službeni list SFRJ, broj 52/1973
-
 ###### Član 9 – Odgovornost i plaćanje
 
 <a id="cl9-st1"></a>Izjava o akceptu, koja bi se na ček stavila, nema čekovno-pravnog dejstva.

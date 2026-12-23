@@ -4,7 +4,7 @@ o zdravstvenom osiguranju
 
 „Službeni glasnik RS”, br. 25 od 3. aprila 2019, 92 od 27. oktobra 2023,109 od 4. decembra 2025 – dr. zakon
 
-#### DEO PRVI OSNOVNE ODREDBE
+## DEO PRVI OSNOVNE ODREDBE
 
 ###### Član 1
 
@@ -108,6 +108,10 @@ o zdravstvenom osiguranju
 - 21) Nadzornik osiguranja je službeno lice Republičkog fonda koje vrši kontrolu sprovođenja zaključenih ugovora povodom ostvarivanja prava na zdravstvenu zaštitu između Republičkog fonda i davalaca zdravstvenih usluga;
 
 <a id="cl10-st2"></a>Pojmovi koji se koriste u ovom zakonu u gramatičkom muškom rodu, podrazumevaju prirodni muški i ženski rod lica na koje se odnose.
+
+## DEO DRUGI OBAVEZNO ZDRAVSTVENO OSIGURANJE
+
+### GLAVA I OSIGURANA LICA I DRUGA LICA KOJIMA SE OBEZBEĐUJU PRAVA IZ OBAVEZNOG ZDRAVSTVENOG OSIGURANJA U ODREĐENIM SLUČAJEVIMA
 
 #### 1. Osiguranici
 
@@ -281,7 +285,7 @@ o zdravstvenom osiguranju
 
 <a id="cl23-st3"></a>Troškovi zdravstvene zaštite iz stava 2. ovog člana nadoknađuju se u skladu sa međunarodnim ugovorom o socijalnom osiguranju.
 
-##### GLAVA II STICANJE I UTVRĐIVANJE SVOJSTVA OSIGURANOG LICA
+### GLAVA II STICANJE I UTVRĐIVANJE SVOJSTVA OSIGURANOG LICA
 
 ###### Član 24
 
@@ -361,7 +365,7 @@ o zdravstvenom osiguranju
 
 <a id="cl30-st5"></a>U slučaju postojanja sumnje da ugovor o radu na osnovu koga je izvršena prijava na obavezno zdravstveno osiguranje nije zaključen u svrhu obavljanja poslova u skladu sa tim ugovorom, nego isključivo u svrhu ostvarivanja prava iz obaveznog zdravstvenog osiguranja, matična filijala ima pravo i obavezu na osnovu provere činjenica iz stava 4. ovog člana i prikupljenih dokaza da pokrene postupak pred nadležnim sudom za osporavanje tako zaključenog ugovora o radu.
 
-##### GLAVA III MATIČNA EVIDENCIJA
+### GLAVA III MATIČNA EVIDENCIJA
 
 ###### Član 31
 
@@ -609,7 +613,7 @@ o zdravstvenom osiguranju
 
 <a id="cl48-st2"></a>Obrada podataka iz matične evidencije obezbeđuje se u skladu sa zakonom kojim se uređuje zaštita podataka o ličnosti.
 
-##### GLAVA IV PRAVA IZ OBAVEZNOG ZDRAVSTVENOG OSIGURANJA
+### GLAVA IV PRAVA IZ OBAVEZNOG ZDRAVSTVENOG OSIGURANJA
 
 ###### Član 49
 
@@ -1216,7 +1220,7 @@ o zdravstvenom osiguranju
 
 <a id="cl109-st2"></a>Zahtev za ostvarivanje novčanih naknada i drugih prava iz zdravstvenog osiguranja može se podneti u roku od tri godine od dana dospelosti prava.
 
-##### GLAVA V ZDRAVSTVENA ZAŠTITA KOJA SE NE OBEZBEĐUJE U OBAVEZNOM ZDRAVSTVENOM OSIGURANJU
+### GLAVA V ZDRAVSTVENA ZAŠTITA KOJA SE NE OBEZBEĐUJE U OBAVEZNOM ZDRAVSTVENOM OSIGURANJU
 
 ###### Član 110
 
@@ -1248,6 +1252,8 @@ o zdravstvenom osiguranju
 - 24) druge vrste zdravstvenih usluga koje nisu utvrđene kao pravo na zdravstvenu zaštitu, u skladu sa propisom kojim se uređuje obim i sadržaj prava na zdravstvenu zaštitu iz obaveznog zdravstvenog osiguranja.
 
 <a id="cl110-st2"></a>Usluge iz stava 1. ovog člana plaća osigurano lice iz svojih sredstava, po cenama koje utvrđuje davalac zdravstvene usluge.
+
+### GLAVA VI KORIŠĆENJE ZDRAVSTVENE ZAŠTITE U INOSTRANSTVU I UPUĆIVANJE NA LEČENJE U INOSTRANSTVO
 
 #### 1. Korišćenje zdravstvene zaštite u inostranstvu
 
@@ -1330,7 +1336,7 @@ o zdravstvenom osiguranju
 
 <a id="cl120-st2"></a>Ministar, na predlog Republičkog fonda, uređuje bliže uslove i način, kao i vrste oboljenja, stanja ili povreda za koje se može odobriti lečenje, sprovođenje dijagnostičkih postupaka, odnosno uspostavljanje dijagnoze u inostranstvu.
 
-##### GLAVA VII OBEZBEĐIVANJE PRAVA IZ OBAVEZNOG ZDRAVSTVENOG OSIGURANJA
+### GLAVA VII OBEZBEĐIVANJE PRAVA IZ OBAVEZNOG ZDRAVSTVENOG OSIGURANJA
 
 ###### Član 121
 
@@ -1369,7 +1375,7 @@ o zdravstvenom osiguranju
 
 <a id="cl124-st3"></a>Ministar, na predlog Republičkog fonda, uređuje bliže uslove i način za ostvarivanje prava iz obaveznog zdravstvenog osiguranja.
 
-##### GLAVA VIII OSTVARIVANJE PRAVA IZ OBAVEZNOG ZDRAVSTVENOG OSIGURANJA
+### GLAVA VIII OSTVARIVANJE PRAVA IZ OBAVEZNOG ZDRAVSTVENOG OSIGURANJA
 
 ###### Član 125
 
@@ -1774,7 +1780,7 @@ o zdravstvenom osiguranju
 
 <a id="cl163-st1"></a>Naknada troškova prevoza isplaćuje se na osnovu dokaza, u skladu sa propisom iz člana 124. ovog zakona.
 
-##### GLAVA IX ZAŠTITA PRAVA
+### GLAVA IX ZAŠTITA PRAVA
 
 ###### Član 164
 
@@ -1798,7 +1804,7 @@ o zdravstvenom osiguranju
 
 <a id="cl167-st1"></a>Protiv konačnog akta Republičkog fonda, kojim je odlučeno o pravu iz obaveznog zdravstvenog osiguranja, može se pokrenuti upravni spor.
 
-##### GLAVA X FINANSIRANJE OBAVEZNOG ZDRAVSTVENOG OSIGURANJA
+### GLAVA X FINANSIRANJE OBAVEZNOG ZDRAVSTVENOG OSIGURANJA
 
 ###### Član 168
 
@@ -1830,7 +1836,9 @@ o zdravstvenom osiguranju
 
 <a id="cl169-st6"></a>Akt iz stava 1. ovog člana objavljuje se u „Službenom glasniku Republike Srbije”.
 
-##### GLAVA I UVODNE ODREDBE
+## DEO TREĆI DOBROVOLJNO ZDRAVSTVENO OSIGURANJE
+
+### GLAVA I UVODNE ODREDBE
 
 ###### Član 170
 
@@ -1869,7 +1877,7 @@ o zdravstvenom osiguranju
 
 <a id="cl173-st1"></a>Zabranjeno je da osiguravač prilikom zaključenja ugovora o dobrovoljnom zdravstvenom osiguranju traži genetske podatke, odnosno rezultate genetskih testova za nasledne bolesti za lice koje iskaže jasnu nameru da sa tim osiguravačem zaključi ugovor o dobrovoljnom zdravstvenom osiguranju, kao i njegove srodnike bez obzira na liniju i stepen srodstva.
 
-##### GLAVA II VRSTE DOBROVOLJNOG ZDRAVSTVENOG OSIGURANJA
+### GLAVA II VRSTE DOBROVOLJNOG ZDRAVSTVENOG OSIGURANJA
 
 ###### Član 174
 
@@ -1894,6 +1902,8 @@ o zdravstvenom osiguranju
 ###### Član 176
 
 <a id="cl176-st1"></a>Uzimajući u obzir rizik kome je izložen osiguranik dobrovoljnog zdravstvenog osiguranja, odnosno uzimajući u obzir njegove godine života u momentu davanja ponude, pol, bonus, malus, zdravstveno stanje osiguranika dobrovoljnog zdravstvenog osiguranja, odnosno tablice bolesti i tablice smrtnosti, premija dopunskog, dodatnog, odnosno privatnog dobrovoljnog zdravstvenog osiguranja jednog osiguravača mora da bude jednaka za sve osiguranike dobrovoljnog zdravstvenog osiguranja tog dopunskog, dodatnog, odnosno privatnog zdravstvenog osiguranja koji imaju isti stepen rizika.
+
+### GLAVA III ORGANIZOVANJE I SPROVOĐENJE DOBROVOLJNOG ZDRAVSTVENOG OSIGURANJA
 
 #### 1. Uslovi za organizovanje i sprovođenje dobrovoljnog zdravstvenog osiguranja
 
@@ -2128,7 +2138,9 @@ o zdravstvenom osiguranju
 
 <a id="cl193-st2"></a>Republički fond vodi sredstva dobrovoljnog zdravstvenog osiguranja odvojeno od sredstava i računa obaveznog zdravstvenog osiguranja i to po vrstama dobrovoljnog zdravstvenog osiguranja koje sprovodi na posebnim računima.
 
-##### GLAVA I UVODNE ODREDBE
+## DEO ČETVRTI UGOVARANJE ZDRAVSTVENE ZAŠTITE, KONTROLA SPROVOĐENJA ZAKLJUČENIH UGOVORA I NAKNADA ŠTETE U OBAVEZNOM ZDRAVSTVENOM OSIGURANJU
+
+### GLAVA I UVODNE ODREDBE
 
 ###### Član 194
 
@@ -2167,7 +2179,7 @@ o zdravstvenom osiguranju
 
 <a id="cl196-st5"></a>Republički fond opštom aktom iz stava 1. ovog člana utvrđuje troškove obrade krvi i komponenata krvi na osnovu metodologije za obračun troškova obrade krvi i komponenata krvi, utvrđene u skladu sa propisima kojima se uređuje transfuzijska medicina.
 
-##### GLAVA II UGOVARANJE ZDRAVSTVENIH USLUGA
+### GLAVA II UGOVARANJE ZDRAVSTVENIH USLUGA
 
 ###### Član 197
 
@@ -2241,7 +2253,7 @@ o zdravstvenom osiguranju
 
 <a id="cl205-st2"></a>Ako je osigurano lice snosilo troškove za pruženu hitnu medicinsku pomoć u zdravstvenoj ustanovi, privatnoj praksi i drugom pravnom licu iz stava 1. ovog člana, ima pravo na naknadu plaćenih troškova iz sredstava obaveznog zdravstvenog osiguranja do iznosa cene pružene zdravstvene usluge, utvrđene aktom iz člana 196. stav 1. ovog zakona.
 
-##### GLAVA III KONTROLA SPROVOĐENJA ZAKLJUČENIH UGOVORA
+### GLAVA III KONTROLA SPROVOĐENJA ZAKLJUČENIH UGOVORA
 
 ###### Član 206
 
@@ -2312,7 +2324,7 @@ o zdravstvenom osiguranju
 
 <a id="cl212-st1"></a>U postupku kontrole izvršavanja zaključenih ugovora primenjuju se odredbe zakona kojim se uređuje opšti upravni postupak, ako ovim zakonom nije drukčije određeno.
 
-##### GLAVA IV ARBITRAŽA
+### GLAVA IV ARBITRAŽA
 
 ###### Član 213
 
@@ -2350,7 +2362,7 @@ o zdravstvenom osiguranju
 
 <a id="cl217-st1"></a>Na arbitražu se primenjuju odredbe zakona kojim se uređuje izabrani sud, odnosno arbitraža, ako ovim zakonom nije drukčije određeno.
 
-##### GLAVA V NAKNADA ŠTETE U SPROVOĐENJU OBAVEZNOG ZDRAVSTVENOG OSIGURANJA
+### GLAVA V NAKNADA ŠTETE U SPROVOĐENJU OBAVEZNOG ZDRAVSTVENOG OSIGURANJA
 
 ###### Član 218
 
@@ -2426,7 +2438,9 @@ o zdravstvenom osiguranju
 
 <a id="cl227-st2"></a>Obavezu iz stava 1. ovog člana imaju i društva koja u skladu sa posebnim zakonom obavljaju delatnost osiguranja, za slučaj povrede ili smrti u saobraćajnoj nesreći osiguranog lica, koje je sa osiguravajućim društvom zaključilo ugovor o obaveznom osiguranju u saobraćaju.
 
-##### GLAVA I ZAJEDNIČKE ODREDBE
+## DEO PETI ORGANIZACIJA ZDRAVSTVENOG OSIGURANJA
+
+### GLAVA I ZAJEDNIČKE ODREDBE
 
 ###### Član 228
 
@@ -2467,7 +2481,7 @@ o zdravstvenom osiguranju
 - 1) obavezno zdravstveno osiguranje;
 - 2) dobrovoljno zdravstveno osiguranje.
 
-##### GLAVA II POSLOVI REPUBLIČKOG FONDA
+### GLAVA II POSLOVI REPUBLIČKOG FONDA
 
 ###### Član 232
 
@@ -2529,6 +2543,8 @@ o zdravstvenom osiguranju
 <a id="cl233-st8"></a>Zavod za javno zdravlje osnovan za teritoriju Republike Srbije dužan je da, za obavljanje poslova iz stava 1. tačka 1) ovog člana, pribavi mišljenje republičkih stručnih komisija osnovanih u skladu sa zakonom kojim se uređuje zdravstvena zaštita na Plan centralizovanih javnih nabavki, kao i da sprovodi postupak usklađivanja Plana centralizovanih javnih nabavki sa mišljenjem republičkih stručnih komisija.
 
 <a id="cl233-st9"></a>Republički fond obezbeđuje sredstva zavodu za javno zdravlje osnovanim za teritoriju Republike Srbije za obavljanje poslova iz stava 1. tačka 1) ovog člana, u skladu sa zakonom.
+
+### GLAVA III FILIJALA I POKRAJINSKI FOND
 
 #### 1. Filijala
 
@@ -2621,6 +2637,8 @@ o zdravstvenom osiguranju
 - 6) obezbeđuje uslove za rad stručno-medicinskih organa obrazovanih na teritoriji autonomne pokrajine, u skladu sa zakonom;
 - 7) podnosi šestomesečni izveštaj o radu Upravnom odboru Republičkog fonda;
 - 8) druge poslove utvrđene statutom Republičkog fonda.
+
+### GLAVA IV UPRAVLJANJE REPUBLIČKIM FONDOM I ORGANI REPUBLIČKOG FONDA
 
 #### 1. Upravljanje Republičkim fondom
 
@@ -2795,7 +2813,7 @@ o zdravstvenom osiguranju
 
 <a id="cl252-st1"></a>Zaposlenom može da se uveća osnovna plata, u skladu sa zakonom.
 
-##### GLAVA V SREDSTVA REPUBLIČKOG FONDA
+### GLAVA V SREDSTVA REPUBLIČKOG FONDA
 
 ###### Član 253
 
@@ -2821,7 +2839,7 @@ o zdravstvenom osiguranju
 
 <a id="cl255-st1"></a>U Republičkom fondu, na osnovu odluke Upravnog odbora iz člana 169. ovog zakona, obrazuju se, u okviru raspoloživih finansijskih sredstava, sredstva solidarnosti za ravnomerno sprovođenje obaveznog zdravstvenog osiguranja na teritoriji Republike Srbije i ujednačavanje uslova za obezbeđivanje prava iz obaveznog zdravstvenog osiguranja na području filijala.
 
-##### GLAVA VI NADZOR NAD RADOM REPUBLIČKOG FONDA
+### GLAVA VI NADZOR NAD RADOM REPUBLIČKOG FONDA
 
 ###### Član 256
 
@@ -2850,7 +2868,7 @@ o zdravstvenom osiguranju
 - 1) da donese rešenje kojim se poništava ili ukida propis Republičkog fonda, ako propis nije u saglasnosti s drugim propisom ili opštim aktom Narodne skupštine ili Vlade;
 - 2) da obustavi od izvršenja propis Republičkog fonda i pojedinačne akte zasnovane na tom propisu i da pred Ustavnim sudom pokrene postupak za ocenu ustavnosti ili zakonitosti tog propisa, ako propis nije u saglasnosti sa ustavom ili zakonom.
 
-##### DEO ŠESTI KAZNENE ODREDBE
+## DEO ŠESTI KAZNENE ODREDBE
 
 ###### Član 258
 
@@ -2962,7 +2980,7 @@ o zdravstvenom osiguranju
 
 <a id="cl265-st3"></a>Novčanom kaznom od 40.000 do 50.000 dinara za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u pravnom licu.
 
-##### DEO SEDMI PRELAZNE I ZAVRŠNE ODREDBE
+## DEO SEDMI PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 266
 

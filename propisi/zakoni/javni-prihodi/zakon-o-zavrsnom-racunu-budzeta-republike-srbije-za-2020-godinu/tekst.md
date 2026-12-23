@@ -858,6 +858,82 @@ o Završnom računu budžeta Republike Srbije za 2020. godinu
 
 <a id="cl2-st417"></a>Primanja od emitovanja hartija od vrednosti na međunarodnom finansijskom tržištu (Evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – priliv po prodajnoj ceni)
 
+<a id="cl2-st418"></a>9121
+
+<a id="cl2-st419"></a>377.000.000.000
+
+<a id="cl2-st420"></a>353.161.240.000
+
+<a id="cl2-st421"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni krediti od domaćih i inostranih finansijskih komercijalnih i multilateralnih institucija i inostranih vlada)
+
+<a id="cl2-st422"></a>9112-9119 9122-9129
+
+<a id="cl2-st423"></a>71.000.000.000
+
+<a id="cl2-st424"></a>61.000.941.645
+
+<a id="cl2-st425"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl2-st426"></a>92
+
+<a id="cl2-st427"></a>8.500.000.000
+
+<a id="cl2-st428"></a>66.447.813.795
+
+<a id="cl2-st429"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl2-st430"></a>6
+
+<a id="cl2-st431"></a>418.581.887.000
+
+<a id="cl2-st432"></a>384.272.043.472
+
+<a id="cl2-st433"></a>Izdaci za otplatu kredita
+
+<a id="cl2-st434"></a>61
+
+<a id="cl2-st435"></a>400.200.000.000
+
+<a id="cl2-st436"></a>376.253.425.485
+
+<a id="cl2-st437"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st438"></a>611
+
+<a id="cl2-st439"></a>190.000.000.000
+
+<a id="cl2-st440"></a>172.171.173.593
+
+<a id="cl2-st441"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st442"></a>612
+
+<a id="cl2-st443"></a>205.200.000.000
+
+<a id="cl2-st444"></a>200.169.837.496
+
+<a id="cl2-st445"></a>Otplata glavnice po garancijama
+
+<a id="cl2-st446"></a>613
+
+<a id="cl2-st447"></a>5.000.000.000
+
+<a id="cl2-st448"></a>3.912.414.396
+
+<a id="cl2-st449"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl2-st450"></a>62
+
+<a id="cl2-st451"></a>18.381.887.000
+
+<a id="cl2-st452"></a>8.018.617.987
+
+<a id="cl2-st453"></a>Promena stanja na računu
+
+<a id="cl2-st454"></a>(pozitivna – povećanje gotovinskih sredstava
+
+<a id="cl2-st455"></a>negativna – smanjenje gotovinskih sredstava)
+
 #### 9.861.433.574
 
 ###### Član 3 – -25.183.882.306
@@ -88699,6 +88775,25236 @@ o Završnom računu budžeta Republike Srbije za 2020. godinu
 <a id="cl4-st43915"></a>0009
 
 <a id="cl4-st43916"></a>Podrška radu „Park Palić” d.o.o.
+
+<a id="cl4-st43917"></a>10.000.000
+
+<a id="cl4-st43918"></a>10.000.000
+
+<a id="cl4-st43919"></a>10.000.000
+
+<a id="cl4-st43920"></a>10.000.000
+
+<a id="cl4-st43921"></a>100,00
+
+<a id="cl4-st43922"></a>100,00
+
+<a id="cl4-st43923"></a>451
+
+<a id="cl4-st43924"></a>Subvencije javnim nefinansijskim preduzećima i organizacijama
+
+<a id="cl4-st43925"></a>10.000.000
+
+<a id="cl4-st43926"></a>10.000.000
+
+<a id="cl4-st43927"></a>10.000.000
+
+<a id="cl4-st43928"></a>10.000.000
+
+<a id="cl4-st43929"></a>100,00
+
+<a id="cl4-st43930"></a>100,00
+
+<a id="cl4-st43931"></a>0010
+
+<a id="cl4-st43932"></a>Podsticaji za projekte promocije, edukacije i treninga u turizmu
+
+<a id="cl4-st43933"></a>61.450.000
+
+<a id="cl4-st43934"></a>61.450.000
+
+<a id="cl4-st43935"></a>51.849.665
+
+<a id="cl4-st43936"></a>51.849.665
+
+<a id="cl4-st43937"></a>84,38
+
+<a id="cl4-st43938"></a>84,38
+
+<a id="cl4-st43939"></a>463
+
+<a id="cl4-st43940"></a>Transferi ostalim nivoima vlasti
+
+<a id="cl4-st43941"></a>22.600.000
+
+<a id="cl4-st43942"></a>22.600.000
+
+<a id="cl4-st43943"></a>14.699.665
+
+<a id="cl4-st43944"></a>14.699.665
+
+<a id="cl4-st43945"></a>65,04
+
+<a id="cl4-st43946"></a>65,04
+
+<a id="cl4-st43947"></a>481
+
+<a id="cl4-st43948"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st43949"></a>38.850.000
+
+<a id="cl4-st43950"></a>38.850.000
+
+<a id="cl4-st43951"></a>37.150.000
+
+<a id="cl4-st43952"></a>37.150.000
+
+<a id="cl4-st43953"></a>95,62
+
+<a id="cl4-st43954"></a>95,62
+
+<a id="cl4-st43955"></a>0011
+
+<a id="cl4-st43956"></a>Podrška radu Turističke organizacije Srbije
+
+<a id="cl4-st43957"></a>300.000.000
+
+<a id="cl4-st43958"></a>300.000.000
+
+<a id="cl4-st43959"></a>300.000.000
+
+<a id="cl4-st43960"></a>300.000.000
+
+<a id="cl4-st43961"></a>100,00
+
+<a id="cl4-st43962"></a>100,00
+
+<a id="cl4-st43963"></a>451
+
+<a id="cl4-st43964"></a>Subvencije javnim nefinansijskim preduzećima i organizacijama
+
+<a id="cl4-st43965"></a>300.000.000
+
+<a id="cl4-st43966"></a>300.000.000
+
+<a id="cl4-st43967"></a>300.000.000
+
+<a id="cl4-st43968"></a>300.000.000
+
+<a id="cl4-st43969"></a>100,00
+
+<a id="cl4-st43970"></a>100,00
+
+<a id="cl4-st43971"></a>0012
+
+<a id="cl4-st43972"></a>Istraživanje tržišta, upravljanje kvalitetom, unapređenje turističkih proizvoda i konkurentnosti u turizmu
+
+<a id="cl4-st43973"></a>109.688.000
+
+<a id="cl4-st43974"></a>109.688.000
+
+<a id="cl4-st43975"></a>105.900.200
+
+<a id="cl4-st43976"></a>105.900.200
+
+<a id="cl4-st43977"></a>96,55
+
+<a id="cl4-st43978"></a>96,55
+
+<a id="cl4-st43979"></a>411
+
+<a id="cl4-st43980"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st43981"></a>32.758.000
+
+<a id="cl4-st43982"></a>32.758.000
+
+<a id="cl4-st43983"></a>31.824.296
+
+<a id="cl4-st43984"></a>31.824.296
+
+<a id="cl4-st43985"></a>97,15
+
+<a id="cl4-st43986"></a>97,15
+
+<a id="cl4-st43987"></a>412
+
+<a id="cl4-st43988"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st43989"></a>5.446.000
+
+<a id="cl4-st43990"></a>5.446.000
+
+<a id="cl4-st43991"></a>5.298.745
+
+<a id="cl4-st43992"></a>5.298.745
+
+<a id="cl4-st43993"></a>97,30
+
+<a id="cl4-st43994"></a>97,30
+
+<a id="cl4-st43995"></a>414
+
+<a id="cl4-st43996"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st43997"></a>900.000
+
+<a id="cl4-st43998"></a>900.000
+
+<a id="cl4-st43999"></a>237.462
+
+<a id="cl4-st44000"></a>237.462
+
+<a id="cl4-st44001"></a>26,38
+
+<a id="cl4-st44002"></a>26,38
+
+<a id="cl4-st44003"></a>415
+
+<a id="cl4-st44004"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st44005"></a>1.260.000
+
+<a id="cl4-st44006"></a>1.260.000
+
+<a id="cl4-st44007"></a>868.837
+
+<a id="cl4-st44008"></a>868.837
+
+<a id="cl4-st44009"></a>68,96
+
+<a id="cl4-st44010"></a>68,96
+
+<a id="cl4-st44011"></a>421
+
+<a id="cl4-st44012"></a>Stalni troškovi
+
+<a id="cl4-st44013"></a>910.000
+
+<a id="cl4-st44014"></a>910.000
+
+<a id="cl4-st44015"></a>743.905
+
+<a id="cl4-st44016"></a>743.905
+
+<a id="cl4-st44017"></a>81,75
+
+<a id="cl4-st44018"></a>81,75
+
+<a id="cl4-st44019"></a>422
+
+<a id="cl4-st44020"></a>Troškovi putovanja
+
+<a id="cl4-st44021"></a>70.000
+
+<a id="cl4-st44022"></a>70.000
+
+<a id="cl4-st44023"></a>65.532
+
+<a id="cl4-st44024"></a>65.532
+
+<a id="cl4-st44025"></a>93,62
+
+<a id="cl4-st44026"></a>93,62
+
+<a id="cl4-st44027"></a>423
+
+<a id="cl4-st44028"></a>Usluge po ugovoru
+
+<a id="cl4-st44029"></a>40.813.000
+
+<a id="cl4-st44030"></a>40.813.000
+
+<a id="cl4-st44031"></a>39.935.003
+
+<a id="cl4-st44032"></a>39.935.003
+
+<a id="cl4-st44033"></a>97,85
+
+<a id="cl4-st44034"></a>97,85
+
+<a id="cl4-st44035"></a>424
+
+<a id="cl4-st44036"></a>Specijalizovane usluge
+
+<a id="cl4-st44037"></a>16.958.000
+
+<a id="cl4-st44038"></a>16.958.000
+
+<a id="cl4-st44039"></a>16.954.422
+
+<a id="cl4-st44040"></a>16.954.422
+
+<a id="cl4-st44041"></a>99,98
+
+<a id="cl4-st44042"></a>99,98
+
+<a id="cl4-st44043"></a>425
+
+<a id="cl4-st44044"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st44045"></a>311.000
+
+<a id="cl4-st44046"></a>311.000
+
+<a id="cl4-st44047"></a>160.867
+
+<a id="cl4-st44048"></a>160.867
+
+<a id="cl4-st44049"></a>51,73
+
+<a id="cl4-st44050"></a>51,73
+
+<a id="cl4-st44051"></a>426
+
+<a id="cl4-st44052"></a>Materijal
+
+<a id="cl4-st44053"></a>894.000
+
+<a id="cl4-st44054"></a>894.000
+
+<a id="cl4-st44055"></a>546.560
+
+<a id="cl4-st44056"></a>546.560
+
+<a id="cl4-st44057"></a>61,14
+
+<a id="cl4-st44058"></a>61,14
+
+<a id="cl4-st44059"></a>462
+
+<a id="cl4-st44060"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st44061"></a>6.568.000
+
+<a id="cl4-st44062"></a>6.568.000
+
+<a id="cl4-st44063"></a>6.567.453
+
+<a id="cl4-st44064"></a>6.567.453
+
+<a id="cl4-st44065"></a>99,99
+
+<a id="cl4-st44066"></a>99,99
+
+<a id="cl4-st44067"></a>482
+
+<a id="cl4-st44068"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st44069"></a>150.000
+
+<a id="cl4-st44070"></a>150.000
+
+<a id="cl4-st44071"></a>58.289
+
+<a id="cl4-st44072"></a>58.289
+
+<a id="cl4-st44073"></a>38,86
+
+<a id="cl4-st44074"></a>38,86
+
+<a id="cl4-st44075"></a>511
+
+<a id="cl4-st44076"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st44077"></a>1.410.000
+
+<a id="cl4-st44078"></a>1.410.000
+
+<a id="cl4-st44079"></a>1.410.000
+
+<a id="cl4-st44080"></a>1.410.000
+
+<a id="cl4-st44081"></a>100,00
+
+<a id="cl4-st44082"></a>100,00
+
+<a id="cl4-st44083"></a>512
+
+<a id="cl4-st44084"></a>Mašine i oprema
+
+<a id="cl4-st44085"></a>1.240.000
+
+<a id="cl4-st44086"></a>1.240.000
+
+<a id="cl4-st44087"></a>1.228.829
+
+<a id="cl4-st44088"></a>1.228.829
+
+<a id="cl4-st44089"></a>99,10
+
+<a id="cl4-st44090"></a>99,10
+
+<a id="cl4-st44091"></a>4003
+
+<a id="cl4-st44092"></a>Vaučeri za intenziviranje korišćenja turističke ponude Republike Srbije
+
+<a id="cl4-st44093"></a>1.100.000.000
+
+<a id="cl4-st44094"></a>1.178.000.000
+
+<a id="cl4-st44095"></a>1.144.793.981
+
+<a id="cl4-st44096"></a>1.144.793.981
+
+<a id="cl4-st44097"></a>97,18
+
+<a id="cl4-st44098"></a>97,18
+
+<a id="cl4-st44099"></a>451
+
+<a id="cl4-st44100"></a>Subvencije javnim nefinansijskim preduzećima i organizacijama
+
+<a id="cl4-st44101"></a>275.000.000
+
+<a id="cl4-st44102"></a>202.000.000
+
+<a id="cl4-st44103"></a>200.773.862
+
+<a id="cl4-st44104"></a>200.773.862
+
+<a id="cl4-st44105"></a>99,39
+
+<a id="cl4-st44106"></a>99,39
+
+<a id="cl4-st44107"></a>454
+
+<a id="cl4-st44108"></a>Subvencije privatnim preduzećima
+
+<a id="cl4-st44109"></a>825.000.000
+
+<a id="cl4-st44110"></a>976.000.000
+
+<a id="cl4-st44111"></a>944.020.119
+
+<a id="cl4-st44112"></a>944.020.119
+
+<a id="cl4-st44113"></a>96,72
+
+<a id="cl4-st44114"></a>96,72
+
+<a id="cl4-st44115"></a>4004
+
+<a id="cl4-st44116"></a>Podsticaji unapređenju receptivne turističko-ugostiteljske ponude
+
+<a id="cl4-st44117"></a>1.000.000
+
+<a id="cl4-st44118"></a>1.000.000
+
+<a id="cl4-st44119"></a>68.200
+
+<a id="cl4-st44120"></a>68.200
+
+<a id="cl4-st44121"></a>6,82
+
+<a id="cl4-st44122"></a>6,82
+
+<a id="cl4-st44123"></a>454
+
+<a id="cl4-st44124"></a>Subvencije privatnim preduzećima
+
+<a id="cl4-st44125"></a>1.000.000
+
+<a id="cl4-st44126"></a>1.000.000
+
+<a id="cl4-st44127"></a>68.200
+
+<a id="cl4-st44128"></a>68.200
+
+<a id="cl4-st44129"></a>6,82
+
+<a id="cl4-st44130"></a>6,82
+
+<a id="cl4-st44131"></a>7051
+
+<a id="cl4-st44132"></a>Podrška održavanju EGZIT festivala
+
+<a id="cl4-st44133"></a>35.000.000
+
+<a id="cl4-st44134"></a>35.000.000
+
+<a id="cl4-st44135"></a>35.000.000
+
+<a id="cl4-st44136"></a>35.000.000
+
+<a id="cl4-st44137"></a>100,00
+
+<a id="cl4-st44138"></a>100,00
+
+<a id="cl4-st44139"></a>481
+
+<a id="cl4-st44140"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st44141"></a>35.000.000
+
+<a id="cl4-st44142"></a>35.000.000
+
+<a id="cl4-st44143"></a>35.000.000
+
+<a id="cl4-st44144"></a>35.000.000
+
+<a id="cl4-st44145"></a>100,00
+
+<a id="cl4-st44146"></a>100,00
+
+<a id="cl4-st44147"></a>7078
+
+<a id="cl4-st44148"></a>Prevencija i ublažavanje posledica nastalih usled bolesti COVID -19 izazvane virusom SARS-CoV-2
+
+<a id="cl4-st44149"></a>1.380.000.000
+
+<a id="cl4-st44150"></a>3.295.000.000
+
+<a id="cl4-st44151"></a>3.237.411.582
+
+<a id="cl4-st44152"></a>3.237.411.582
+
+<a id="cl4-st44153"></a>98,25
+
+<a id="cl4-st44154"></a>98,25
+
+<a id="cl4-st44155"></a>451
+
+<a id="cl4-st44156"></a>Subvencije javnim nefinansijskim preduzećima i organizacijama
+
+<a id="cl4-st44157"></a>2.100.000
+
+<a id="cl4-st44158"></a>2.100.000
+
+<a id="cl4-st44159"></a>454
+
+<a id="cl4-st44160"></a>Subvencije privatnim preduzećima
+
+<a id="cl4-st44161"></a>1.377.900.000
+
+<a id="cl4-st44162"></a>3.292.900.000
+
+<a id="cl4-st44163"></a>3.237.411.582
+
+<a id="cl4-st44164"></a>3.237.411.582
+
+<a id="cl4-st44165"></a>98,31
+
+<a id="cl4-st44166"></a>98,31
+
+<a id="cl4-st44167"></a>32.1
+
+<a id="cl4-st44168"></a>BUDŽETSKI FOND ZA UNAPREĐENJE I RAZVOJ OBLASTI ELEKTRONSKIH KOMUNIKACIJA I INFORMACIONOG DRUŠTVA
+
+<a id="cl4-st44169"></a>2.094.000.000
+
+<a id="cl4-st44170"></a>2.244.000.000
+
+<a id="cl4-st44171"></a>2.242.724.000
+
+<a id="cl4-st44172"></a>2.242.724.000
+
+<a id="cl4-st44173"></a>99,94
+
+<a id="cl4-st44174"></a>99,94
+
+<a id="cl4-st44175"></a>Izvori finansiranja za glavu 32.1
+
+<a id="cl4-st44176"></a>01
+
+<a id="cl4-st44177"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st44178"></a>2.094.000.000
+
+<a id="cl4-st44179"></a>2.244.000.000
+
+<a id="cl4-st44180"></a>2.242.724.000
+
+<a id="cl4-st44181"></a>2.242.724.000
+
+<a id="cl4-st44182"></a>99,94
+
+<a id="cl4-st44183"></a>99,94
+
+<a id="cl4-st44184"></a>0703
+
+<a id="cl4-st44185"></a>Telekomunikacije i informaciono društvo
+
+<a id="cl4-st44186"></a>2.094.000.000
+
+<a id="cl4-st44187"></a>2.244.000.000
+
+<a id="cl4-st44188"></a>2.242.724.000
+
+<a id="cl4-st44189"></a>2.242.724.000
+
+<a id="cl4-st44190"></a>99,94
+
+<a id="cl4-st44191"></a>99,94
+
+<a id="cl4-st44192"></a>460
+
+<a id="cl4-st44193"></a>Komunikacije
+
+<a id="cl4-st44194"></a>2.094.000.000
+
+<a id="cl4-st44195"></a>2.244.000.000
+
+<a id="cl4-st44196"></a>2.242.724.000
+
+<a id="cl4-st44197"></a>2.242.724.000
+
+<a id="cl4-st44198"></a>99,94
+
+<a id="cl4-st44199"></a>99,94
+
+<a id="cl4-st44200"></a>0010
+
+<a id="cl4-st44201"></a>Razvoj IKT infrastrukture u ustanovama obrazovanja, nauke i kulture
+
+<a id="cl4-st44202"></a>154.000.000
+
+<a id="cl4-st44203"></a>154.000.000
+
+<a id="cl4-st44204"></a>154.000.000
+
+<a id="cl4-st44205"></a>154.000.000
+
+<a id="cl4-st44206"></a>100,00
+
+<a id="cl4-st44207"></a>100,00
+
+<a id="cl4-st44208"></a>424
+
+<a id="cl4-st44209"></a>Specijalizovane usluge
+
+<a id="cl4-st44210"></a>154.000.000
+
+<a id="cl4-st44211"></a>154.000.000
+
+<a id="cl4-st44212"></a>154.000.000
+
+<a id="cl4-st44213"></a>154.000.000
+
+<a id="cl4-st44214"></a>100,00
+
+<a id="cl4-st44215"></a>100,00
+
+<a id="cl4-st44216"></a>5003
+
+<a id="cl4-st44217"></a>Razvoj informaciono – komunikacione infrastrukture u osnovnim i srednjim školama u RS – „Povezane škole” – Faza II
+
+<a id="cl4-st44218"></a>1.940.000.000
+
+<a id="cl4-st44219"></a>2.090.000.000
+
+<a id="cl4-st44220"></a>2.088.724.000
+
+<a id="cl4-st44221"></a>2.088.724.000
+
+<a id="cl4-st44222"></a>99,94
+
+<a id="cl4-st44223"></a>99,94
+
+<a id="cl4-st44224"></a>511
+
+<a id="cl4-st44225"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st44226"></a>41.800.000
+
+<a id="cl4-st44227"></a>41.800.000
+
+<a id="cl4-st44228"></a>40.524.000
+
+<a id="cl4-st44229"></a>40.524.000
+
+<a id="cl4-st44230"></a>96,95
+
+<a id="cl4-st44231"></a>96,95
+
+<a id="cl4-st44232"></a>512
+
+<a id="cl4-st44233"></a>Mašine i oprema
+
+<a id="cl4-st44234"></a>1.898.200.000
+
+<a id="cl4-st44235"></a>2.048.200.000
+
+<a id="cl4-st44236"></a>2.048.200.000
+
+<a id="cl4-st44237"></a>2.048.200.000
+
+<a id="cl4-st44238"></a>100,00
+
+<a id="cl4-st44239"></a>100,00
+
+<a id="cl4-st44240"></a>33
+
+<a id="cl4-st44241"></a>BEZBEDNOSNO – INFORMATIVNA AGENCIJA
+
+<a id="cl4-st44242"></a>6.558.071.000
+
+<a id="cl4-st44243"></a>6.558.071.000
+
+<a id="cl4-st44244"></a>6.545.441.434
+
+<a id="cl4-st44245"></a>1.870.000
+
+<a id="cl4-st44246"></a>6.547.311.434
+
+<a id="cl4-st44247"></a>99,81
+
+<a id="cl4-st44248"></a>99,84
+
+<a id="cl4-st44249"></a>34
+
+<a id="cl4-st44250"></a>REPUBLIČKI SEKRETARIJAT ZA ZAKONODAVSTVO
+
+<a id="cl4-st44251"></a>90.985.000
+
+<a id="cl4-st44252"></a>90.985.000
+
+<a id="cl4-st44253"></a>89.803.786
+
+<a id="cl4-st44254"></a>89.803.786
+
+<a id="cl4-st44255"></a>98,70
+
+<a id="cl4-st44256"></a>98,70
+
+<a id="cl4-st44257"></a>Izvori finansiranja za razdeo 34
+
+<a id="cl4-st44258"></a>01
+
+<a id="cl4-st44259"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st44260"></a>90.985.000
+
+<a id="cl4-st44261"></a>90.985.000
+
+<a id="cl4-st44262"></a>89.803.786
+
+<a id="cl4-st44263"></a>89.803.786
+
+<a id="cl4-st44264"></a>98,70
+
+<a id="cl4-st44265"></a>98,70
+
+<a id="cl4-st44266"></a>1606
+
+<a id="cl4-st44267"></a>Izgradnja, praćenje i unapređenje pravnog sistema
+
+<a id="cl4-st44268"></a>90.985.000
+
+<a id="cl4-st44269"></a>90.985.000
+
+<a id="cl4-st44270"></a>89.803.786
+
+<a id="cl4-st44271"></a>89.803.786
+
+<a id="cl4-st44272"></a>98,70
+
+<a id="cl4-st44273"></a>98,70
+
+<a id="cl4-st44274"></a>110
+
+<a id="cl4-st44275"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st44276"></a>90.985.000
+
+<a id="cl4-st44277"></a>90.985.000
+
+<a id="cl4-st44278"></a>89.803.786
+
+<a id="cl4-st44279"></a>89.803.786
+
+<a id="cl4-st44280"></a>98,70
+
+<a id="cl4-st44281"></a>98,70
+
+<a id="cl4-st44282"></a>0001
+
+<a id="cl4-st44283"></a>Nadzor nad procesom donošenja propisa i opštih akata u pravnom sistemu
+
+<a id="cl4-st44284"></a>90.985.000
+
+<a id="cl4-st44285"></a>90.985.000
+
+<a id="cl4-st44286"></a>89.803.786
+
+<a id="cl4-st44287"></a>89.803.786
+
+<a id="cl4-st44288"></a>98,70
+
+<a id="cl4-st44289"></a>98,70
+
+<a id="cl4-st44290"></a>411
+
+<a id="cl4-st44291"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st44292"></a>69.508.000
+
+<a id="cl4-st44293"></a>69.508.000
+
+<a id="cl4-st44294"></a>69.492.586
+
+<a id="cl4-st44295"></a>69.492.586
+
+<a id="cl4-st44296"></a>99,98
+
+<a id="cl4-st44297"></a>99,98
+
+<a id="cl4-st44298"></a>412
+
+<a id="cl4-st44299"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st44300"></a>11.576.000
+
+<a id="cl4-st44301"></a>11.576.000
+
+<a id="cl4-st44302"></a>11.570.516
+
+<a id="cl4-st44303"></a>11.570.516
+
+<a id="cl4-st44304"></a>99,95
+
+<a id="cl4-st44305"></a>99,95
+
+<a id="cl4-st44306"></a>413
+
+<a id="cl4-st44307"></a>Naknade u naturi
+
+<a id="cl4-st44308"></a>200.000
+
+<a id="cl4-st44309"></a>200.000
+
+<a id="cl4-st44310"></a>78.000
+
+<a id="cl4-st44311"></a>78.000
+
+<a id="cl4-st44312"></a>39,00
+
+<a id="cl4-st44313"></a>39,00
+
+<a id="cl4-st44314"></a>414
+
+<a id="cl4-st44315"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st44316"></a>775.000
+
+<a id="cl4-st44317"></a>775.000
+
+<a id="cl4-st44318"></a>550.482
+
+<a id="cl4-st44319"></a>550.482
+
+<a id="cl4-st44320"></a>71,03
+
+<a id="cl4-st44321"></a>71,03
+
+<a id="cl4-st44322"></a>415
+
+<a id="cl4-st44323"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st44324"></a>1.100.000
+
+<a id="cl4-st44325"></a>1.100.000
+
+<a id="cl4-st44326"></a>887.363
+
+<a id="cl4-st44327"></a>887.363
+
+<a id="cl4-st44328"></a>80,67
+
+<a id="cl4-st44329"></a>80,67
+
+<a id="cl4-st44330"></a>416
+
+<a id="cl4-st44331"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st44332"></a>360.000
+
+<a id="cl4-st44333"></a>510.000
+
+<a id="cl4-st44334"></a>491.636
+
+<a id="cl4-st44335"></a>491.636
+
+<a id="cl4-st44336"></a>96,40
+
+<a id="cl4-st44337"></a>96,40
+
+<a id="cl4-st44338"></a>421
+
+<a id="cl4-st44339"></a>Stalni troškovi
+
+<a id="cl4-st44340"></a>1.150.000
+
+<a id="cl4-st44341"></a>1.095.000
+
+<a id="cl4-st44342"></a>1.094.999
+
+<a id="cl4-st44343"></a>1.094.999
+
+<a id="cl4-st44344"></a>100,00
+
+<a id="cl4-st44345"></a>100,00
+
+<a id="cl4-st44346"></a>422
+
+<a id="cl4-st44347"></a>Troškovi putovanja
+
+<a id="cl4-st44348"></a>1.000
+
+<a id="cl4-st44349"></a>1.000
+
+<a id="cl4-st44350"></a>423
+
+<a id="cl4-st44351"></a>Usluge po ugovoru
+
+<a id="cl4-st44352"></a>3.978.000
+
+<a id="cl4-st44353"></a>3.978.000
+
+<a id="cl4-st44354"></a>3.915.432
+
+<a id="cl4-st44355"></a>3.915.432
+
+<a id="cl4-st44356"></a>98,43
+
+<a id="cl4-st44357"></a>98,43
+
+<a id="cl4-st44358"></a>426
+
+<a id="cl4-st44359"></a>Materijal
+
+<a id="cl4-st44360"></a>765.000
+
+<a id="cl4-st44361"></a>765.000
+
+<a id="cl4-st44362"></a>708.884
+
+<a id="cl4-st44363"></a>708.884
+
+<a id="cl4-st44364"></a>92,66
+
+<a id="cl4-st44365"></a>92,66
+
+<a id="cl4-st44366"></a>483
+
+<a id="cl4-st44367"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st44368"></a>1.000
+
+<a id="cl4-st44369"></a>1.000
+
+<a id="cl4-st44370"></a>485
+
+<a id="cl4-st44371"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st44372"></a>1.000
+
+<a id="cl4-st44373"></a>61.000
+
+<a id="cl4-st44374"></a>43.937
+
+<a id="cl4-st44375"></a>43.937
+
+<a id="cl4-st44376"></a>72,03
+
+<a id="cl4-st44377"></a>72,03
+
+<a id="cl4-st44378"></a>512
+
+<a id="cl4-st44379"></a>Mašine i oprema
+
+<a id="cl4-st44380"></a>1.570.000
+
+<a id="cl4-st44381"></a>1.415.000
+
+<a id="cl4-st44382"></a>969.951
+
+<a id="cl4-st44383"></a>969.951
+
+<a id="cl4-st44384"></a>68,55
+
+<a id="cl4-st44385"></a>68,55
+
+<a id="cl4-st44386"></a>35
+
+<a id="cl4-st44387"></a>REPUBLIČKI SEKRETARIJAT ZA JAVNE POLITIKE
+
+<a id="cl4-st44388"></a>239.204.000
+
+<a id="cl4-st44389"></a>243.504.000
+
+<a id="cl4-st44390"></a>234.878.569
+
+<a id="cl4-st44391"></a>234.878.569
+
+<a id="cl4-st44392"></a>96,46
+
+<a id="cl4-st44393"></a>96,46
+
+<a id="cl4-st44394"></a>Izvori finansiranja za razdeo 35
+
+<a id="cl4-st44395"></a>01
+
+<a id="cl4-st44396"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st44397"></a>100.083.000
+
+<a id="cl4-st44398"></a>100.083.000
+
+<a id="cl4-st44399"></a>93.909.263
+
+<a id="cl4-st44400"></a>93.909.263
+
+<a id="cl4-st44401"></a>93,83
+
+<a id="cl4-st44402"></a>93,83
+
+<a id="cl4-st44403"></a>06
+
+<a id="cl4-st44404"></a>Donacije od međunarodnih organizacija
+
+<a id="cl4-st44405"></a>2.191.000
+
+<a id="cl4-st44406"></a>2.191.000
+
+<a id="cl4-st44407"></a>11
+
+<a id="cl4-st44408"></a>Primanja od inostranih zaduživanja
+
+<a id="cl4-st44409"></a>136.414.000
+
+<a id="cl4-st44410"></a>140.714.000
+
+<a id="cl4-st44411"></a>140.584.656
+
+<a id="cl4-st44412"></a>140.584.656
+
+<a id="cl4-st44413"></a>99,91
+
+<a id="cl4-st44414"></a>99,91
+
+<a id="cl4-st44415"></a>15
+
+<a id="cl4-st44416"></a>Neutrošena sredstva donacija, pomoći i transfera iz ranijih godina
+
+<a id="cl4-st44417"></a>516.000
+
+<a id="cl4-st44418"></a>516.000
+
+<a id="cl4-st44419"></a>384.650
+
+<a id="cl4-st44420"></a>384.650
+
+<a id="cl4-st44421"></a>74,54
+
+<a id="cl4-st44422"></a>74,54
+
+<a id="cl4-st44423"></a>0610
+
+<a id="cl4-st44424"></a>Razvoj sistema javnih politika
+
+<a id="cl4-st44425"></a>239.204.000
+
+<a id="cl4-st44426"></a>243.504.000
+
+<a id="cl4-st44427"></a>234.878.569
+
+<a id="cl4-st44428"></a>234.878.569
+
+<a id="cl4-st44429"></a>96,46
+
+<a id="cl4-st44430"></a>96,46
+
+<a id="cl4-st44431"></a>110
+
+<a id="cl4-st44432"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st44433"></a>239.204.000
+
+<a id="cl4-st44434"></a>243.504.000
+
+<a id="cl4-st44435"></a>234.878.569
+
+<a id="cl4-st44436"></a>234.878.569
+
+<a id="cl4-st44437"></a>96,46
+
+<a id="cl4-st44438"></a>96,46
+
+<a id="cl4-st44439"></a>0005
+
+<a id="cl4-st44440"></a>Analiza efekata propisa
+
+<a id="cl4-st44441"></a>72.971.000
+
+<a id="cl4-st44442"></a>72.851.000
+
+<a id="cl4-st44443"></a>67.358.948
+
+<a id="cl4-st44444"></a>67.358.948
+
+<a id="cl4-st44445"></a>92,46
+
+<a id="cl4-st44446"></a>92,46
+
+<a id="cl4-st44447"></a>411
+
+<a id="cl4-st44448"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st44449"></a>35.676.000
+
+<a id="cl4-st44450"></a>35.676.000
+
+<a id="cl4-st44451"></a>35.259.328
+
+<a id="cl4-st44452"></a>35.259.328
+
+<a id="cl4-st44453"></a>98,83
+
+<a id="cl4-st44454"></a>98,83
+
+<a id="cl4-st44455"></a>412
+
+<a id="cl4-st44456"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st44457"></a>5.942.000
+
+<a id="cl4-st44458"></a>5.942.000
+
+<a id="cl4-st44459"></a>5.870.678
+
+<a id="cl4-st44460"></a>5.870.678
+
+<a id="cl4-st44461"></a>98,80
+
+<a id="cl4-st44462"></a>98,80
+
+<a id="cl4-st44463"></a>413
+
+<a id="cl4-st44464"></a>Naknade u naturi
+
+<a id="cl4-st44465"></a>200.000
+
+<a id="cl4-st44466"></a>200.000
+
+<a id="cl4-st44467"></a>199.740
+
+<a id="cl4-st44468"></a>199.740
+
+<a id="cl4-st44469"></a>99,87
+
+<a id="cl4-st44470"></a>99,87
+
+<a id="cl4-st44471"></a>414
+
+<a id="cl4-st44472"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st44473"></a>382.000
+
+<a id="cl4-st44474"></a>382.000
+
+<a id="cl4-st44475"></a>353.748
+
+<a id="cl4-st44476"></a>353.748
+
+<a id="cl4-st44477"></a>92,60
+
+<a id="cl4-st44478"></a>92,60
+
+<a id="cl4-st44479"></a>415
+
+<a id="cl4-st44480"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st44481"></a>796.000
+
+<a id="cl4-st44482"></a>796.000
+
+<a id="cl4-st44483"></a>556.785
+
+<a id="cl4-st44484"></a>556.785
+
+<a id="cl4-st44485"></a>69,95
+
+<a id="cl4-st44486"></a>69,95
+
+<a id="cl4-st44487"></a>416
+
+<a id="cl4-st44488"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st44489"></a>140.000
+
+<a id="cl4-st44490"></a>140.000
+
+<a id="cl4-st44491"></a>128.396
+
+<a id="cl4-st44492"></a>128.396
+
+<a id="cl4-st44493"></a>91,71
+
+<a id="cl4-st44494"></a>91,71
+
+<a id="cl4-st44495"></a>421
+
+<a id="cl4-st44496"></a>Stalni troškovi
+
+<a id="cl4-st44497"></a>1.200.000
+
+<a id="cl4-st44498"></a>1.200.000
+
+<a id="cl4-st44499"></a>638.718
+
+<a id="cl4-st44500"></a>638.718
+
+<a id="cl4-st44501"></a>53,23
+
+<a id="cl4-st44502"></a>53,23
+
+<a id="cl4-st44503"></a>422
+
+<a id="cl4-st44504"></a>Troškovi putovanja
+
+<a id="cl4-st44505"></a>540.000
+
+<a id="cl4-st44506"></a>540.000
+
+<a id="cl4-st44507"></a>2.100
+
+<a id="cl4-st44508"></a>2.100
+
+<a id="cl4-st44509"></a>0,39
+
+<a id="cl4-st44510"></a>0,39
+
+<a id="cl4-st44511"></a>423
+
+<a id="cl4-st44512"></a>Usluge po ugovoru
+
+<a id="cl4-st44513"></a>19.760.000
+
+<a id="cl4-st44514"></a>19.760.000
+
+<a id="cl4-st44515"></a>17.408.853
+
+<a id="cl4-st44516"></a>17.408.853
+
+<a id="cl4-st44517"></a>88,10
+
+<a id="cl4-st44518"></a>88,10
+
+<a id="cl4-st44519"></a>425
+
+<a id="cl4-st44520"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st44521"></a>583.000
+
+<a id="cl4-st44522"></a>583.000
+
+<a id="cl4-st44523"></a>254.200
+
+<a id="cl4-st44524"></a>254.200
+
+<a id="cl4-st44525"></a>43,60
+
+<a id="cl4-st44526"></a>43,60
+
+<a id="cl4-st44527"></a>426
+
+<a id="cl4-st44528"></a>Materijal
+
+<a id="cl4-st44529"></a>1.750.000
+
+<a id="cl4-st44530"></a>1.750.000
+
+<a id="cl4-st44531"></a>1.328.214
+
+<a id="cl4-st44532"></a>1.328.214
+
+<a id="cl4-st44533"></a>75,90
+
+<a id="cl4-st44534"></a>75,90
+
+<a id="cl4-st44535"></a>482
+
+<a id="cl4-st44536"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st44537"></a>1.000
+
+<a id="cl4-st44538"></a>1.000
+
+<a id="cl4-st44539"></a>512
+
+<a id="cl4-st44540"></a>Mašine i oprema
+
+<a id="cl4-st44541"></a>4.500.000
+
+<a id="cl4-st44542"></a>4.500.000
+
+<a id="cl4-st44543"></a>4.490.043
+
+<a id="cl4-st44544"></a>4.490.043
+
+<a id="cl4-st44545"></a>99,78
+
+<a id="cl4-st44546"></a>99,78
+
+<a id="cl4-st44547"></a>515
+
+<a id="cl4-st44548"></a>Nematerijalna imovina
+
+<a id="cl4-st44549"></a>1.501.000
+
+<a id="cl4-st44550"></a>1.381.000
+
+<a id="cl4-st44551"></a>868.144
+
+<a id="cl4-st44552"></a>868.144
+
+<a id="cl4-st44553"></a>62,86
+
+<a id="cl4-st44554"></a>62,86
+
+<a id="cl4-st44555"></a>0006
+
+<a id="cl4-st44556"></a>Upravljanje kvalitetom javnih politika
+
+<a id="cl4-st44557"></a>27.112.000
+
+<a id="cl4-st44558"></a>27.232.000
+
+<a id="cl4-st44559"></a>26.550.315
+
+<a id="cl4-st44560"></a>26.550.315
+
+<a id="cl4-st44561"></a>97,50
+
+<a id="cl4-st44562"></a>97,50
+
+<a id="cl4-st44563"></a>411
+
+<a id="cl4-st44564"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st44565"></a>22.169.000
+
+<a id="cl4-st44566"></a>22.289.000
+
+<a id="cl4-st44567"></a>22.257.661
+
+<a id="cl4-st44568"></a>22.257.661
+
+<a id="cl4-st44569"></a>99,86
+
+<a id="cl4-st44570"></a>99,86
+
+<a id="cl4-st44571"></a>412
+
+<a id="cl4-st44572"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st44573"></a>3.802.000
+
+<a id="cl4-st44574"></a>3.802.000
+
+<a id="cl4-st44575"></a>3.705.901
+
+<a id="cl4-st44576"></a>3.705.901
+
+<a id="cl4-st44577"></a>97,47
+
+<a id="cl4-st44578"></a>97,47
+
+<a id="cl4-st44579"></a>414
+
+<a id="cl4-st44580"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st44581"></a>40.000
+
+<a id="cl4-st44582"></a>40.000
+
+<a id="cl4-st44583"></a>415
+
+<a id="cl4-st44584"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st44585"></a>600.000
+
+<a id="cl4-st44586"></a>600.000
+
+<a id="cl4-st44587"></a>365.014
+
+<a id="cl4-st44588"></a>365.014
+
+<a id="cl4-st44589"></a>60,84
+
+<a id="cl4-st44590"></a>60,84
+
+<a id="cl4-st44591"></a>416
+
+<a id="cl4-st44592"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st44593"></a>231.000
+
+<a id="cl4-st44594"></a>231.000
+
+<a id="cl4-st44595"></a>212.518
+
+<a id="cl4-st44596"></a>212.518
+
+<a id="cl4-st44597"></a>92,00
+
+<a id="cl4-st44598"></a>92,00
+
+<a id="cl4-st44599"></a>422
+
+<a id="cl4-st44600"></a>Troškovi putovanja
+
+<a id="cl4-st44601"></a>270.000
+
+<a id="cl4-st44602"></a>270.000
+
+<a id="cl4-st44603"></a>9.221
+
+<a id="cl4-st44604"></a>9.221
+
+<a id="cl4-st44605"></a>3,42
+
+<a id="cl4-st44606"></a>3,42
+
+<a id="cl4-st44607"></a>4001
+
+<a id="cl4-st44608"></a>Podrška implementaciji Akcionog plana za Strategiju reforme javne uprave – reforma lokalne samouprave 2016 – 2019
+
+<a id="cl4-st44609"></a>5.000
+
+<a id="cl4-st44610"></a>5.000
+
+<a id="cl4-st44611"></a>4.926
+
+<a id="cl4-st44612"></a>4.926
+
+<a id="cl4-st44613"></a>98,52
+
+<a id="cl4-st44614"></a>98,52
+
+<a id="cl4-st44615"></a>465
+
+<a id="cl4-st44616"></a>Ostale dotacije i transferi
+
+<a id="cl4-st44617"></a>5.000
+
+<a id="cl4-st44618"></a>5.000
+
+<a id="cl4-st44619"></a>4.926
+
+<a id="cl4-st44620"></a>4.926
+
+<a id="cl4-st44621"></a>98,52
+
+<a id="cl4-st44622"></a>98,52
+
+<a id="cl4-st44623"></a>4002
+
+<a id="cl4-st44624"></a>Interdisciplinarni program kratkih ciklusa u oblasti kreiranja i analize javnih politika – PPMA
+
+<a id="cl4-st44625"></a>2.702.000
+
+<a id="cl4-st44626"></a>2.702.000
+
+<a id="cl4-st44627"></a>379.724
+
+<a id="cl4-st44628"></a>379.724
+
+<a id="cl4-st44629"></a>14,05
+
+<a id="cl4-st44630"></a>14,05
+
+<a id="cl4-st44631"></a>422
+
+<a id="cl4-st44632"></a>Troškovi putovanja
+
+<a id="cl4-st44633"></a>1.511.000
+
+<a id="cl4-st44634"></a>1.511.000
+
+<a id="cl4-st44635"></a>379.724
+
+<a id="cl4-st44636"></a>379.724
+
+<a id="cl4-st44637"></a>25,13
+
+<a id="cl4-st44638"></a>25,13
+
+<a id="cl4-st44639"></a>423
+
+<a id="cl4-st44640"></a>Usluge po ugovoru
+
+<a id="cl4-st44641"></a>1.191.000
+
+<a id="cl4-st44642"></a>1.191.000
+
+<a id="cl4-st44643"></a>7047
+
+<a id="cl4-st44644"></a>Unapređenje konkurentnosti i zapošljavanja
+
+<a id="cl4-st44645"></a>136.414.000
+
+<a id="cl4-st44646"></a>140.714.000
+
+<a id="cl4-st44647"></a>140.584.656
+
+<a id="cl4-st44648"></a>140.584.656
+
+<a id="cl4-st44649"></a>99,91
+
+<a id="cl4-st44650"></a>99,91
+
+<a id="cl4-st44651"></a>423
+
+<a id="cl4-st44652"></a>Usluge po ugovoru
+
+<a id="cl4-st44653"></a>132.841.000
+
+<a id="cl4-st44654"></a>137.141.000
+
+<a id="cl4-st44655"></a>137.139.420
+
+<a id="cl4-st44656"></a>137.139.420
+
+<a id="cl4-st44657"></a>100,00
+
+<a id="cl4-st44658"></a>100,00
+
+<a id="cl4-st44659"></a>426
+
+<a id="cl4-st44660"></a>Materijal
+
+<a id="cl4-st44661"></a>490.000
+
+<a id="cl4-st44662"></a>490.000
+
+<a id="cl4-st44663"></a>473.010
+
+<a id="cl4-st44664"></a>473.010
+
+<a id="cl4-st44665"></a>96,53
+
+<a id="cl4-st44666"></a>96,53
+
+<a id="cl4-st44667"></a>444
+
+<a id="cl4-st44668"></a>Prateći troškovi zaduživanja
+
+<a id="cl4-st44669"></a>450.000
+
+<a id="cl4-st44670"></a>450.000
+
+<a id="cl4-st44671"></a>339.642
+
+<a id="cl4-st44672"></a>339.642
+
+<a id="cl4-st44673"></a>75,48
+
+<a id="cl4-st44674"></a>75,48
+
+<a id="cl4-st44675"></a>512
+
+<a id="cl4-st44676"></a>Mašine i oprema
+
+<a id="cl4-st44677"></a>2.633.000
+
+<a id="cl4-st44678"></a>2.633.000
+
+<a id="cl4-st44679"></a>2.632.584
+
+<a id="cl4-st44680"></a>2.632.584
+
+<a id="cl4-st44681"></a>99,98
+
+<a id="cl4-st44682"></a>99,98
+
+<a id="cl4-st44683"></a>36
+
+<a id="cl4-st44684"></a>REPUBLIČKI ZAVOD ZA STATISTIKU
+
+<a id="cl4-st44685"></a>2.215.066.000
+
+<a id="cl4-st44686"></a>2.215.066.000
+
+<a id="cl4-st44687"></a>1.997.000.078
+
+<a id="cl4-st44688"></a>1.997.000.078
+
+<a id="cl4-st44689"></a>90,16
+
+<a id="cl4-st44690"></a>90,16
+
+<a id="cl4-st44691"></a>Izvori finansiranja za razdeo 36
+
+<a id="cl4-st44692"></a>01
+
+<a id="cl4-st44693"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st44694"></a>1.904.922.000
+
+<a id="cl4-st44695"></a>1.904.922.000
+
+<a id="cl4-st44696"></a>1.885.088.591
+
+<a id="cl4-st44697"></a>1.885.088.591
+
+<a id="cl4-st44698"></a>98,96
+
+<a id="cl4-st44699"></a>98,96
+
+<a id="cl4-st44700"></a>06
+
+<a id="cl4-st44701"></a>Donacije od međunarodnih organizacija
+
+<a id="cl4-st44702"></a>291.095.000
+
+<a id="cl4-st44703"></a>291.095.000
+
+<a id="cl4-st44704"></a>99.499.673
+
+<a id="cl4-st44705"></a>99.499.673
+
+<a id="cl4-st44706"></a>34,18
+
+<a id="cl4-st44707"></a>34,18
+
+<a id="cl4-st44708"></a>15
+
+<a id="cl4-st44709"></a>Neutrošena sredstva donacija, pomoći i transfera iz ranijih godina
+
+<a id="cl4-st44710"></a>17.293.000
+
+<a id="cl4-st44711"></a>17.293.000
+
+<a id="cl4-st44712"></a>10.656.038
+
+<a id="cl4-st44713"></a>10.656.038
+
+<a id="cl4-st44714"></a>61,62
+
+<a id="cl4-st44715"></a>61,62
+
+<a id="cl4-st44716"></a>56
+
+<a id="cl4-st44717"></a>Finansijska pomoć EU
+
+<a id="cl4-st44718"></a>1.756.000
+
+<a id="cl4-st44719"></a>1.756.000
+
+<a id="cl4-st44720"></a>1.755.776
+
+<a id="cl4-st44721"></a>1.755.776
+
+<a id="cl4-st44722"></a>99,99
+
+<a id="cl4-st44723"></a>99,99
+
+<a id="cl4-st44724"></a>0611
+
+<a id="cl4-st44725"></a>Izrada rezultata zvanične statistike
+
+<a id="cl4-st44726"></a>2.215.066.000
+
+<a id="cl4-st44727"></a>2.215.066.000
+
+<a id="cl4-st44728"></a>1.997.000.078
+
+<a id="cl4-st44729"></a>1.997.000.078
+
+<a id="cl4-st44730"></a>90,16
+
+<a id="cl4-st44731"></a>90,16
+
+<a id="cl4-st44732"></a>130
+
+<a id="cl4-st44733"></a>Opšte usluge
+
+<a id="cl4-st44734"></a>2.215.066.000
+
+<a id="cl4-st44735"></a>2.215.066.000
+
+<a id="cl4-st44736"></a>1.997.000.078
+
+<a id="cl4-st44737"></a>1.997.000.078
+
+<a id="cl4-st44738"></a>90,16
+
+<a id="cl4-st44739"></a>90,16
+
+<a id="cl4-st44740"></a>0001
+
+<a id="cl4-st44741"></a>Demografija i društvene statistike
+
+<a id="cl4-st44742"></a>1.028.851.000
+
+<a id="cl4-st44743"></a>1.026.500.000
+
+<a id="cl4-st44744"></a>1.019.981.645
+
+<a id="cl4-st44745"></a>1.019.981.645
+
+<a id="cl4-st44746"></a>99,36
+
+<a id="cl4-st44747"></a>99,36
+
+<a id="cl4-st44748"></a>416
+
+<a id="cl4-st44749"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st44750"></a>1.032.000
+
+<a id="cl4-st44751"></a>1.032.000
+
+<a id="cl4-st44752"></a>1.031.391
+
+<a id="cl4-st44753"></a>1.031.391
+
+<a id="cl4-st44754"></a>99,94
+
+<a id="cl4-st44755"></a>99,94
+
+<a id="cl4-st44756"></a>422
+
+<a id="cl4-st44757"></a>Troškovi putovanja
+
+<a id="cl4-st44758"></a>100.000
+
+<a id="cl4-st44759"></a>100.000
+
+<a id="cl4-st44760"></a>54.970
+
+<a id="cl4-st44761"></a>54.970
+
+<a id="cl4-st44762"></a>54,97
+
+<a id="cl4-st44763"></a>54,97
+
+<a id="cl4-st44764"></a>423
+
+<a id="cl4-st44765"></a>Usluge po ugovoru
+
+<a id="cl4-st44766"></a>3.075.000
+
+<a id="cl4-st44767"></a>3.075.000
+
+<a id="cl4-st44768"></a>3.072.347
+
+<a id="cl4-st44769"></a>3.072.347
+
+<a id="cl4-st44770"></a>99,91
+
+<a id="cl4-st44771"></a>99,91
+
+<a id="cl4-st44772"></a>424
+
+<a id="cl4-st44773"></a>Specijalizovane usluge
+
+<a id="cl4-st44774"></a>39.264.000
+
+<a id="cl4-st44775"></a>36.913.000
+
+<a id="cl4-st44776"></a>31.147.983
+
+<a id="cl4-st44777"></a>31.147.983
+
+<a id="cl4-st44778"></a>84,38
+
+<a id="cl4-st44779"></a>84,38
+
+<a id="cl4-st44780"></a>426
+
+<a id="cl4-st44781"></a>Materijal
+
+<a id="cl4-st44782"></a>380.000
+
+<a id="cl4-st44783"></a>380.000
+
+<a id="cl4-st44784"></a>303.263
+
+<a id="cl4-st44785"></a>303.263
+
+<a id="cl4-st44786"></a>79,81
+
+<a id="cl4-st44787"></a>79,81
+
+<a id="cl4-st44788"></a>512
+
+<a id="cl4-st44789"></a>Mašine i oprema
+
+<a id="cl4-st44790"></a>985.000.000
+
+<a id="cl4-st44791"></a>985.000.000
+
+<a id="cl4-st44792"></a>984.371.690
+
+<a id="cl4-st44793"></a>984.371.690
+
+<a id="cl4-st44794"></a>99,94
+
+<a id="cl4-st44795"></a>99,94
+
+<a id="cl4-st44796"></a>0002
+
+<a id="cl4-st44797"></a>Makroekonomske statistike i statistika poljoprivrede
+
+<a id="cl4-st44798"></a>23.635.000
+
+<a id="cl4-st44799"></a>22.121.000
+
+<a id="cl4-st44800"></a>19.407.599
+
+<a id="cl4-st44801"></a>19.407.599
+
+<a id="cl4-st44802"></a>87,73
+
+<a id="cl4-st44803"></a>87,73
+
+<a id="cl4-st44804"></a>416
+
+<a id="cl4-st44805"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st44806"></a>1.435.000
+
+<a id="cl4-st44807"></a>1.435.000
+
+<a id="cl4-st44808"></a>1.411.452
+
+<a id="cl4-st44809"></a>1.411.452
+
+<a id="cl4-st44810"></a>98,36
+
+<a id="cl4-st44811"></a>98,36
+
+<a id="cl4-st44812"></a>422
+
+<a id="cl4-st44813"></a>Troškovi putovanja
+
+<a id="cl4-st44814"></a>200.000
+
+<a id="cl4-st44815"></a>200.000
+
+<a id="cl4-st44816"></a>1.104
+
+<a id="cl4-st44817"></a>1.104
+
+<a id="cl4-st44818"></a>0,55
+
+<a id="cl4-st44819"></a>0,55
+
+<a id="cl4-st44820"></a>424
+
+<a id="cl4-st44821"></a>Specijalizovane usluge
+
+<a id="cl4-st44822"></a>21.650.000
+
+<a id="cl4-st44823"></a>20.136.000
+
+<a id="cl4-st44824"></a>17.646.187
+
+<a id="cl4-st44825"></a>17.646.187
+
+<a id="cl4-st44826"></a>87,64
+
+<a id="cl4-st44827"></a>87,64
+
+<a id="cl4-st44828"></a>426
+
+<a id="cl4-st44829"></a>Materijal
+
+<a id="cl4-st44830"></a>350.000
+
+<a id="cl4-st44831"></a>350.000
+
+<a id="cl4-st44832"></a>348.856
+
+<a id="cl4-st44833"></a>348.856
+
+<a id="cl4-st44834"></a>99,67
+
+<a id="cl4-st44835"></a>99,67
+
+<a id="cl4-st44836"></a>0003
+
+<a id="cl4-st44837"></a>Poslovne statistike
+
+<a id="cl4-st44838"></a>29.562.000
+
+<a id="cl4-st44839"></a>29.562.000
+
+<a id="cl4-st44840"></a>28.663.595
+
+<a id="cl4-st44841"></a>28.663.595
+
+<a id="cl4-st44842"></a>96,96
+
+<a id="cl4-st44843"></a>96,96
+
+<a id="cl4-st44844"></a>416
+
+<a id="cl4-st44845"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st44846"></a>2.145.000
+
+<a id="cl4-st44847"></a>2.145.000
+
+<a id="cl4-st44848"></a>2.144.851
+
+<a id="cl4-st44849"></a>2.144.851
+
+<a id="cl4-st44850"></a>99,99
+
+<a id="cl4-st44851"></a>99,99
+
+<a id="cl4-st44852"></a>422
+
+<a id="cl4-st44853"></a>Troškovi putovanja
+
+<a id="cl4-st44854"></a>250.000
+
+<a id="cl4-st44855"></a>250.000
+
+<a id="cl4-st44856"></a>56.789
+
+<a id="cl4-st44857"></a>56.789
+
+<a id="cl4-st44858"></a>22,72
+
+<a id="cl4-st44859"></a>22,72
+
+<a id="cl4-st44860"></a>423
+
+<a id="cl4-st44861"></a>Usluge po ugovoru
+
+<a id="cl4-st44862"></a>1.514.000
+
+<a id="cl4-st44863"></a>1.514.000
+
+<a id="cl4-st44864"></a>1.512.450
+
+<a id="cl4-st44865"></a>1.512.450
+
+<a id="cl4-st44866"></a>99,90
+
+<a id="cl4-st44867"></a>99,90
+
+<a id="cl4-st44868"></a>424
+
+<a id="cl4-st44869"></a>Specijalizovane usluge
+
+<a id="cl4-st44870"></a>25.453.000
+
+<a id="cl4-st44871"></a>25.453.000
+
+<a id="cl4-st44872"></a>24.754.962
+
+<a id="cl4-st44873"></a>24.754.962
+
+<a id="cl4-st44874"></a>97,26
+
+<a id="cl4-st44875"></a>97,26
+
+<a id="cl4-st44876"></a>426
+
+<a id="cl4-st44877"></a>Materijal
+
+<a id="cl4-st44878"></a>200.000
+
+<a id="cl4-st44879"></a>200.000
+
+<a id="cl4-st44880"></a>194.544
+
+<a id="cl4-st44881"></a>194.544
+
+<a id="cl4-st44882"></a>97,27
+
+<a id="cl4-st44883"></a>97,27
+
+<a id="cl4-st44884"></a>0004
+
+<a id="cl4-st44885"></a>Administracija i upravljanje
+
+<a id="cl4-st44886"></a>701.604.000
+
+<a id="cl4-st44887"></a>704.469.000
+
+<a id="cl4-st44888"></a>698.658.116
+
+<a id="cl4-st44889"></a>698.658.116
+
+<a id="cl4-st44890"></a>99,18
+
+<a id="cl4-st44891"></a>99,18
+
+<a id="cl4-st44892"></a>411
+
+<a id="cl4-st44893"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st44894"></a>504.085.000
+
+<a id="cl4-st44895"></a>505.085.000
+
+<a id="cl4-st44896"></a>505.082.654
+
+<a id="cl4-st44897"></a>505.082.654
+
+<a id="cl4-st44898"></a>100,00
+
+<a id="cl4-st44899"></a>100,00
+
+<a id="cl4-st44900"></a>412
+
+<a id="cl4-st44901"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st44902"></a>84.641.000
+
+<a id="cl4-st44903"></a>84.641.000
+
+<a id="cl4-st44904"></a>84.453.607
+
+<a id="cl4-st44905"></a>84.453.607
+
+<a id="cl4-st44906"></a>99,78
+
+<a id="cl4-st44907"></a>99,78
+
+<a id="cl4-st44908"></a>413
+
+<a id="cl4-st44909"></a>Naknade u naturi
+
+<a id="cl4-st44910"></a>1.300.000
+
+<a id="cl4-st44911"></a>1.300.000
+
+<a id="cl4-st44912"></a>1.266.595
+
+<a id="cl4-st44913"></a>1.266.595
+
+<a id="cl4-st44914"></a>97,43
+
+<a id="cl4-st44915"></a>97,43
+
+<a id="cl4-st44916"></a>414
+
+<a id="cl4-st44917"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st44918"></a>3.106.000
+
+<a id="cl4-st44919"></a>3.756.000
+
+<a id="cl4-st44920"></a>3.083.525
+
+<a id="cl4-st44921"></a>3.083.525
+
+<a id="cl4-st44922"></a>82,10
+
+<a id="cl4-st44923"></a>82,10
+
+<a id="cl4-st44924"></a>415
+
+<a id="cl4-st44925"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st44926"></a>12.085.000
+
+<a id="cl4-st44927"></a>12.085.000
+
+<a id="cl4-st44928"></a>9.587.489
+
+<a id="cl4-st44929"></a>9.587.489
+
+<a id="cl4-st44930"></a>79,33
+
+<a id="cl4-st44931"></a>79,33
+
+<a id="cl4-st44932"></a>416
+
+<a id="cl4-st44933"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st44934"></a>3.005.000
+
+<a id="cl4-st44935"></a>3.005.000
+
+<a id="cl4-st44936"></a>2.173.305
+
+<a id="cl4-st44937"></a>2.173.305
+
+<a id="cl4-st44938"></a>72,32
+
+<a id="cl4-st44939"></a>72,32
+
+<a id="cl4-st44940"></a>421
+
+<a id="cl4-st44941"></a>Stalni troškovi
+
+<a id="cl4-st44942"></a>43.396.000
+
+<a id="cl4-st44943"></a>40.661.000
+
+<a id="cl4-st44944"></a>40.274.421
+
+<a id="cl4-st44945"></a>40.274.421
+
+<a id="cl4-st44946"></a>99,05
+
+<a id="cl4-st44947"></a>99,05
+
+<a id="cl4-st44948"></a>422
+
+<a id="cl4-st44949"></a>Troškovi putovanja
+
+<a id="cl4-st44950"></a>2.430.000
+
+<a id="cl4-st44951"></a>2.430.000
+
+<a id="cl4-st44952"></a>1.670.660
+
+<a id="cl4-st44953"></a>1.670.660
+
+<a id="cl4-st44954"></a>68,75
+
+<a id="cl4-st44955"></a>68,75
+
+<a id="cl4-st44956"></a>423
+
+<a id="cl4-st44957"></a>Usluge po ugovoru
+
+<a id="cl4-st44958"></a>28.531.000
+
+<a id="cl4-st44959"></a>28.531.000
+
+<a id="cl4-st44960"></a>28.520.833
+
+<a id="cl4-st44961"></a>28.520.833
+
+<a id="cl4-st44962"></a>99,96
+
+<a id="cl4-st44963"></a>99,96
+
+<a id="cl4-st44964"></a>425
+
+<a id="cl4-st44965"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st44966"></a>4.001.000
+
+<a id="cl4-st44967"></a>7.951.000
+
+<a id="cl4-st44968"></a>7.948.938
+
+<a id="cl4-st44969"></a>7.948.938
+
+<a id="cl4-st44970"></a>99,97
+
+<a id="cl4-st44971"></a>99,97
+
+<a id="cl4-st44972"></a>426
+
+<a id="cl4-st44973"></a>Materijal
+
+<a id="cl4-st44974"></a>8.856.000
+
+<a id="cl4-st44975"></a>8.856.000
+
+<a id="cl4-st44976"></a>8.847.939
+
+<a id="cl4-st44977"></a>8.847.939
+
+<a id="cl4-st44978"></a>99,91
+
+<a id="cl4-st44979"></a>99,91
+
+<a id="cl4-st44980"></a>441
+
+<a id="cl4-st44981"></a>Otplata domaćih kamata
+
+<a id="cl4-st44982"></a>150.000
+
+<a id="cl4-st44983"></a>150.000
+
+<a id="cl4-st44984"></a>30.143
+
+<a id="cl4-st44985"></a>30.143
+
+<a id="cl4-st44986"></a>20,10
+
+<a id="cl4-st44987"></a>20,10
+
+<a id="cl4-st44988"></a>482
+
+<a id="cl4-st44989"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st44990"></a>399.000
+
+<a id="cl4-st44991"></a>399.000
+
+<a id="cl4-st44992"></a>302.075
+
+<a id="cl4-st44993"></a>302.075
+
+<a id="cl4-st44994"></a>75,71
+
+<a id="cl4-st44995"></a>75,71
+
+<a id="cl4-st44996"></a>483
+
+<a id="cl4-st44997"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st44998"></a>618.000
+
+<a id="cl4-st44999"></a>618.000
+
+<a id="cl4-st45000"></a>611.296
+
+<a id="cl4-st45001"></a>611.296
+
+<a id="cl4-st45002"></a>98,92
+
+<a id="cl4-st45003"></a>98,92
+
+<a id="cl4-st45004"></a>512
+
+<a id="cl4-st45005"></a>Mašine i oprema
+
+<a id="cl4-st45006"></a>3.870.000
+
+<a id="cl4-st45007"></a>3.870.000
+
+<a id="cl4-st45008"></a>3.831.674
+
+<a id="cl4-st45009"></a>3.831.674
+
+<a id="cl4-st45010"></a>99,01
+
+<a id="cl4-st45011"></a>99,01
+
+<a id="cl4-st45012"></a>515
+
+<a id="cl4-st45013"></a>Nematerijalna imovina
+
+<a id="cl4-st45014"></a>1.131.000
+
+<a id="cl4-st45015"></a>1.131.000
+
+<a id="cl4-st45016"></a>972.962
+
+<a id="cl4-st45017"></a>972.962
+
+<a id="cl4-st45018"></a>86,03
+
+<a id="cl4-st45019"></a>86,03
+
+<a id="cl4-st45020"></a>0005
+
+<a id="cl4-st45021"></a>Koordinacija statističkog sistema i statistika tržišta rada
+
+<a id="cl4-st45022"></a>31.810.000
+
+<a id="cl4-st45023"></a>33.110.000
+
+<a id="cl4-st45024"></a>32.095.441
+
+<a id="cl4-st45025"></a>32.095.441
+
+<a id="cl4-st45026"></a>96,94
+
+<a id="cl4-st45027"></a>96,94
+
+<a id="cl4-st45028"></a>422
+
+<a id="cl4-st45029"></a>Troškovi putovanja
+
+<a id="cl4-st45030"></a>160.000
+
+<a id="cl4-st45031"></a>160.000
+
+<a id="cl4-st45032"></a>423
+
+<a id="cl4-st45033"></a>Usluge po ugovoru
+
+<a id="cl4-st45034"></a>1.500.000
+
+<a id="cl4-st45035"></a>1.500.000
+
+<a id="cl4-st45036"></a>1.321.879
+
+<a id="cl4-st45037"></a>1.321.879
+
+<a id="cl4-st45038"></a>88,13
+
+<a id="cl4-st45039"></a>88,13
+
+<a id="cl4-st45040"></a>424
+
+<a id="cl4-st45041"></a>Specijalizovane usluge
+
+<a id="cl4-st45042"></a>30.000.000
+
+<a id="cl4-st45043"></a>31.300.000
+
+<a id="cl4-st45044"></a>30.662.862
+
+<a id="cl4-st45045"></a>30.662.862
+
+<a id="cl4-st45046"></a>97,96
+
+<a id="cl4-st45047"></a>97,96
+
+<a id="cl4-st45048"></a>426
+
+<a id="cl4-st45049"></a>Materijal
+
+<a id="cl4-st45050"></a>150.000
+
+<a id="cl4-st45051"></a>150.000
+
+<a id="cl4-st45052"></a>110.700
+
+<a id="cl4-st45053"></a>110.700
+
+<a id="cl4-st45054"></a>73,80
+
+<a id="cl4-st45055"></a>73,80
+
+<a id="cl4-st45056"></a>4001
+
+<a id="cl4-st45057"></a>Usaglašavanje zvanične statistike sa evropskim statističkim sistemom
+
+<a id="cl4-st45058"></a>150.693.000
+
+<a id="cl4-st45059"></a>150.393.000
+
+<a id="cl4-st45060"></a>92.062.870
+
+<a id="cl4-st45061"></a>92.062.870
+
+<a id="cl4-st45062"></a>61,21
+
+<a id="cl4-st45063"></a>61,21
+
+<a id="cl4-st45064"></a>411
+
+<a id="cl4-st45065"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st45066"></a>46.369.000
+
+<a id="cl4-st45067"></a>46.369.000
+
+<a id="cl4-st45068"></a>33.777.930
+
+<a id="cl4-st45069"></a>33.777.930
+
+<a id="cl4-st45070"></a>72,85
+
+<a id="cl4-st45071"></a>72,85
+
+<a id="cl4-st45072"></a>412
+
+<a id="cl4-st45073"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st45074"></a>7.948.000
+
+<a id="cl4-st45075"></a>7.948.000
+
+<a id="cl4-st45076"></a>5.683.693
+
+<a id="cl4-st45077"></a>5.683.693
+
+<a id="cl4-st45078"></a>71,51
+
+<a id="cl4-st45079"></a>71,51
+
+<a id="cl4-st45080"></a>421
+
+<a id="cl4-st45081"></a>Stalni troškovi
+
+<a id="cl4-st45082"></a>100.000
+
+<a id="cl4-st45083"></a>100.000
+
+<a id="cl4-st45084"></a>422
+
+<a id="cl4-st45085"></a>Troškovi putovanja
+
+<a id="cl4-st45086"></a>32.938.000
+
+<a id="cl4-st45087"></a>32.938.000
+
+<a id="cl4-st45088"></a>9.988.780
+
+<a id="cl4-st45089"></a>9.988.780
+
+<a id="cl4-st45090"></a>30,33
+
+<a id="cl4-st45091"></a>30,33
+
+<a id="cl4-st45092"></a>423
+
+<a id="cl4-st45093"></a>Usluge po ugovoru
+
+<a id="cl4-st45094"></a>16.720.000
+
+<a id="cl4-st45095"></a>16.720.000
+
+<a id="cl4-st45096"></a>4.962.996
+
+<a id="cl4-st45097"></a>4.962.996
+
+<a id="cl4-st45098"></a>29,68
+
+<a id="cl4-st45099"></a>29,68
+
+<a id="cl4-st45100"></a>424
+
+<a id="cl4-st45101"></a>Specijalizovane usluge
+
+<a id="cl4-st45102"></a>22.870.000
+
+<a id="cl4-st45103"></a>22.870.000
+
+<a id="cl4-st45104"></a>15.884.018
+
+<a id="cl4-st45105"></a>15.884.018
+
+<a id="cl4-st45106"></a>69,45
+
+<a id="cl4-st45107"></a>69,45
+
+<a id="cl4-st45108"></a>426
+
+<a id="cl4-st45109"></a>Materijal
+
+<a id="cl4-st45110"></a>1.900.000
+
+<a id="cl4-st45111"></a>1.900.000
+
+<a id="cl4-st45112"></a>1.649.852
+
+<a id="cl4-st45113"></a>1.649.852
+
+<a id="cl4-st45114"></a>86,83
+
+<a id="cl4-st45115"></a>86,83
+
+<a id="cl4-st45116"></a>462
+
+<a id="cl4-st45117"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st45118"></a>15.300.000
+
+<a id="cl4-st45119"></a>15.000.000
+
+<a id="cl4-st45120"></a>13.569.569
+
+<a id="cl4-st45121"></a>13.569.569
+
+<a id="cl4-st45122"></a>90,46
+
+<a id="cl4-st45123"></a>90,46
+
+<a id="cl4-st45124"></a>465
+
+<a id="cl4-st45125"></a>Ostale dotacije i transferi
+
+<a id="cl4-st45126"></a>6.548.000
+
+<a id="cl4-st45127"></a>6.548.000
+
+<a id="cl4-st45128"></a>6.546.033
+
+<a id="cl4-st45129"></a>6.546.033
+
+<a id="cl4-st45130"></a>99,97
+
+<a id="cl4-st45131"></a>99,97
+
+<a id="cl4-st45132"></a>7066
+
+<a id="cl4-st45133"></a>Parlamentarni i lokalni izbori
+
+<a id="cl4-st45134"></a>7.660.000
+
+<a id="cl4-st45135"></a>7.660.000
+
+<a id="cl4-st45136"></a>7.075.792
+
+<a id="cl4-st45137"></a>7.075.792
+
+<a id="cl4-st45138"></a>92,37
+
+<a id="cl4-st45139"></a>92,37
+
+<a id="cl4-st45140"></a>411
+
+<a id="cl4-st45141"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st45142"></a>4.000.000
+
+<a id="cl4-st45143"></a>4.000.000
+
+<a id="cl4-st45144"></a>3.953.902
+
+<a id="cl4-st45145"></a>3.953.902
+
+<a id="cl4-st45146"></a>98,85
+
+<a id="cl4-st45147"></a>98,85
+
+<a id="cl4-st45148"></a>412
+
+<a id="cl4-st45149"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st45150"></a>690.000
+
+<a id="cl4-st45151"></a>690.000
+
+<a id="cl4-st45152"></a>658.325
+
+<a id="cl4-st45153"></a>658.325
+
+<a id="cl4-st45154"></a>95,41
+
+<a id="cl4-st45155"></a>95,41
+
+<a id="cl4-st45156"></a>422
+
+<a id="cl4-st45157"></a>Troškovi putovanja
+
+<a id="cl4-st45158"></a>720.000
+
+<a id="cl4-st45159"></a>720.000
+
+<a id="cl4-st45160"></a>395.783
+
+<a id="cl4-st45161"></a>395.783
+
+<a id="cl4-st45162"></a>54,97
+
+<a id="cl4-st45163"></a>54,97
+
+<a id="cl4-st45164"></a>423
+
+<a id="cl4-st45165"></a>Usluge po ugovoru
+
+<a id="cl4-st45166"></a>1.755.000
+
+<a id="cl4-st45167"></a>1.755.000
+
+<a id="cl4-st45168"></a>1.749.114
+
+<a id="cl4-st45169"></a>1.749.114
+
+<a id="cl4-st45170"></a>99,66
+
+<a id="cl4-st45171"></a>99,66
+
+<a id="cl4-st45172"></a>426
+
+<a id="cl4-st45173"></a>Materijal
+
+<a id="cl4-st45174"></a>495.000
+
+<a id="cl4-st45175"></a>495.000
+
+<a id="cl4-st45176"></a>318.669
+
+<a id="cl4-st45177"></a>318.669
+
+<a id="cl4-st45178"></a>64,38
+
+<a id="cl4-st45179"></a>64,38
+
+<a id="cl4-st45180"></a>7071
+
+<a id="cl4-st45181"></a>IPA 2018 – Nacionalni program
+
+<a id="cl4-st45182"></a>241.251.000
+
+<a id="cl4-st45183"></a>241.251.000
+
+<a id="cl4-st45184"></a>99.055.021
+
+<a id="cl4-st45185"></a>99.055.021
+
+<a id="cl4-st45186"></a>41,06
+
+<a id="cl4-st45187"></a>41,06
+
+<a id="cl4-st45188"></a>411
+
+<a id="cl4-st45189"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st45190"></a>16.949.000
+
+<a id="cl4-st45191"></a>16.949.000
+
+<a id="cl4-st45192"></a>16.460.328
+
+<a id="cl4-st45193"></a>16.460.328
+
+<a id="cl4-st45194"></a>97,12
+
+<a id="cl4-st45195"></a>97,12
+
+<a id="cl4-st45196"></a>412
+
+<a id="cl4-st45197"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st45198"></a>2.903.000
+
+<a id="cl4-st45199"></a>2.903.000
+
+<a id="cl4-st45200"></a>2.740.644
+
+<a id="cl4-st45201"></a>2.740.644
+
+<a id="cl4-st45202"></a>94,41
+
+<a id="cl4-st45203"></a>94,41
+
+<a id="cl4-st45204"></a>421
+
+<a id="cl4-st45205"></a>Stalni troškovi
+
+<a id="cl4-st45206"></a>6.150.000
+
+<a id="cl4-st45207"></a>6.150.000
+
+<a id="cl4-st45208"></a>987.826
+
+<a id="cl4-st45209"></a>987.826
+
+<a id="cl4-st45210"></a>16,06
+
+<a id="cl4-st45211"></a>16,06
+
+<a id="cl4-st45212"></a>422
+
+<a id="cl4-st45213"></a>Troškovi putovanja
+
+<a id="cl4-st45214"></a>1.000.000
+
+<a id="cl4-st45215"></a>1.000.000
+
+<a id="cl4-st45216"></a>23.462
+
+<a id="cl4-st45217"></a>23.462
+
+<a id="cl4-st45218"></a>2,35
+
+<a id="cl4-st45219"></a>2,35
+
+<a id="cl4-st45220"></a>423
+
+<a id="cl4-st45221"></a>Usluge po ugovoru
+
+<a id="cl4-st45222"></a>68.939.000
+
+<a id="cl4-st45223"></a>68.939.000
+
+<a id="cl4-st45224"></a>12.452.416
+
+<a id="cl4-st45225"></a>12.452.416
+
+<a id="cl4-st45226"></a>18,06
+
+<a id="cl4-st45227"></a>18,06
+
+<a id="cl4-st45228"></a>424
+
+<a id="cl4-st45229"></a>Specijalizovane usluge
+
+<a id="cl4-st45230"></a>66.810.000
+
+<a id="cl4-st45231"></a>66.810.000
+
+<a id="cl4-st45232"></a>279.448
+
+<a id="cl4-st45233"></a>279.448
+
+<a id="cl4-st45234"></a>0,42
+
+<a id="cl4-st45235"></a>0,42
+
+<a id="cl4-st45236"></a>426
+
+<a id="cl4-st45237"></a>Materijal
+
+<a id="cl4-st45238"></a>12.000.000
+
+<a id="cl4-st45239"></a>12.000.000
+
+<a id="cl4-st45240"></a>474.061
+
+<a id="cl4-st45241"></a>474.061
+
+<a id="cl4-st45242"></a>3,95
+
+<a id="cl4-st45243"></a>3,95
+
+<a id="cl4-st45244"></a>462
+
+<a id="cl4-st45245"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st45246"></a>66.500.000
+
+<a id="cl4-st45247"></a>66.500.000
+
+<a id="cl4-st45248"></a>65.636.835
+
+<a id="cl4-st45249"></a>65.636.835
+
+<a id="cl4-st45250"></a>98,70
+
+<a id="cl4-st45251"></a>98,70
+
+<a id="cl4-st45252"></a>37
+
+<a id="cl4-st45253"></a>REPUBLIČKI HIDROMETEOROLOŠKI ZAVOD
+
+<a id="cl4-st45254"></a>1.474.110.000
+
+<a id="cl4-st45255"></a>1.475.381.837
+
+<a id="cl4-st45256"></a>1.418.584.565
+
+<a id="cl4-st45257"></a>1.418.584.565
+
+<a id="cl4-st45258"></a>96,15
+
+<a id="cl4-st45259"></a>96,15
+
+<a id="cl4-st45260"></a>Izvori finansiranja za razdeo 37
+
+<a id="cl4-st45261"></a>01
+
+<a id="cl4-st45262"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st45263"></a>1.465.647.000
+
+<a id="cl4-st45264"></a>1.465.647.000
+
+<a id="cl4-st45265"></a>1.412.130.699
+
+<a id="cl4-st45266"></a>1.412.130.699
+
+<a id="cl4-st45267"></a>96,35
+
+<a id="cl4-st45268"></a>96,35
+
+<a id="cl4-st45269"></a>06
+
+<a id="cl4-st45270"></a>Donacije od međunarodnih organizacija
+
+<a id="cl4-st45271"></a>5.833.000
+
+<a id="cl4-st45272"></a>7.104.837
+
+<a id="cl4-st45273"></a>4.171.905
+
+<a id="cl4-st45274"></a>4.171.905
+
+<a id="cl4-st45275"></a>58,72
+
+<a id="cl4-st45276"></a>58,72
+
+<a id="cl4-st45277"></a>15
+
+<a id="cl4-st45278"></a>Neutrošena sredstva donacija, pomoći i transfera iz ranijih godina
+
+<a id="cl4-st45279"></a>2.630.000
+
+<a id="cl4-st45280"></a>2.630.000
+
+<a id="cl4-st45281"></a>2.281.961
+
+<a id="cl4-st45282"></a>2.281.961
+
+<a id="cl4-st45283"></a>86,77
+
+<a id="cl4-st45284"></a>86,77
+
+<a id="cl4-st45285"></a>0108
+
+<a id="cl4-st45286"></a>Protivgradna zaštita
+
+<a id="cl4-st45287"></a>681.452.000
+
+<a id="cl4-st45288"></a>681.452.000
+
+<a id="cl4-st45289"></a>653.564.647
+
+<a id="cl4-st45290"></a>653.564.647
+
+<a id="cl4-st45291"></a>95,91
+
+<a id="cl4-st45292"></a>95,91
+
+<a id="cl4-st45293"></a>420
+
+<a id="cl4-st45294"></a>Poljoprivreda, šumarstvo, lov i ribolov
+
+<a id="cl4-st45295"></a>681.452.000
+
+<a id="cl4-st45296"></a>681.452.000
+
+<a id="cl4-st45297"></a>653.564.647
+
+<a id="cl4-st45298"></a>653.564.647
+
+<a id="cl4-st45299"></a>95,91
+
+<a id="cl4-st45300"></a>95,91
+
+<a id="cl4-st45301"></a>0001
+
+<a id="cl4-st45302"></a>Sistem odbrane od grada
+
+<a id="cl4-st45303"></a>607.210.000
+
+<a id="cl4-st45304"></a>607.210.000
+
+<a id="cl4-st45305"></a>594.133.941
+
+<a id="cl4-st45306"></a>594.133.941
+
+<a id="cl4-st45307"></a>97,85
+
+<a id="cl4-st45308"></a>97,85
+
+<a id="cl4-st45309"></a>411
+
+<a id="cl4-st45310"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st45311"></a>155.890.000
+
+<a id="cl4-st45312"></a>155.890.000
+
+<a id="cl4-st45313"></a>151.933.995
+
+<a id="cl4-st45314"></a>151.933.995
+
+<a id="cl4-st45315"></a>97,46
+
+<a id="cl4-st45316"></a>97,46
+
+<a id="cl4-st45317"></a>412
+
+<a id="cl4-st45318"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st45319"></a>18.495.000
+
+<a id="cl4-st45320"></a>18.495.000
+
+<a id="cl4-st45321"></a>16.965.990
+
+<a id="cl4-st45322"></a>16.965.990
+
+<a id="cl4-st45323"></a>91,73
+
+<a id="cl4-st45324"></a>91,73
+
+<a id="cl4-st45325"></a>413
+
+<a id="cl4-st45326"></a>Naknade u naturi
+
+<a id="cl4-st45327"></a>1.000
+
+<a id="cl4-st45328"></a>1.000
+
+<a id="cl4-st45329"></a>415
+
+<a id="cl4-st45330"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st45331"></a>3.200.000
+
+<a id="cl4-st45332"></a>3.200.000
+
+<a id="cl4-st45333"></a>2.524.439
+
+<a id="cl4-st45334"></a>2.524.439
+
+<a id="cl4-st45335"></a>78,89
+
+<a id="cl4-st45336"></a>78,89
+
+<a id="cl4-st45337"></a>416
+
+<a id="cl4-st45338"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st45339"></a>1.366.000
+
+<a id="cl4-st45340"></a>1.366.000
+
+<a id="cl4-st45341"></a>1.354.083
+
+<a id="cl4-st45342"></a>1.354.083
+
+<a id="cl4-st45343"></a>99,13
+
+<a id="cl4-st45344"></a>99,13
+
+<a id="cl4-st45345"></a>421
+
+<a id="cl4-st45346"></a>Stalni troškovi
+
+<a id="cl4-st45347"></a>19.636.000
+
+<a id="cl4-st45348"></a>19.636.000
+
+<a id="cl4-st45349"></a>19.635.944
+
+<a id="cl4-st45350"></a>19.635.944
+
+<a id="cl4-st45351"></a>100,00
+
+<a id="cl4-st45352"></a>100,00
+
+<a id="cl4-st45353"></a>422
+
+<a id="cl4-st45354"></a>Troškovi putovanja
+
+<a id="cl4-st45355"></a>220.000
+
+<a id="cl4-st45356"></a>220.000
+
+<a id="cl4-st45357"></a>142.089
+
+<a id="cl4-st45358"></a>142.089
+
+<a id="cl4-st45359"></a>64,59
+
+<a id="cl4-st45360"></a>64,59
+
+<a id="cl4-st45361"></a>423
+
+<a id="cl4-st45362"></a>Usluge po ugovoru
+
+<a id="cl4-st45363"></a>117.050.000
+
+<a id="cl4-st45364"></a>117.050.000
+
+<a id="cl4-st45365"></a>117.030.990
+
+<a id="cl4-st45366"></a>117.030.990
+
+<a id="cl4-st45367"></a>99,98
+
+<a id="cl4-st45368"></a>99,98
+
+<a id="cl4-st45369"></a>424
+
+<a id="cl4-st45370"></a>Specijalizovane usluge
+
+<a id="cl4-st45371"></a>1.500.000
+
+<a id="cl4-st45372"></a>1.500.000
+
+<a id="cl4-st45373"></a>1.104.583
+
+<a id="cl4-st45374"></a>1.104.583
+
+<a id="cl4-st45375"></a>73,64
+
+<a id="cl4-st45376"></a>73,64
+
+<a id="cl4-st45377"></a>425
+
+<a id="cl4-st45378"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st45379"></a>8.650.000
+
+<a id="cl4-st45380"></a>7.418.755
+
+<a id="cl4-st45381"></a>3.910.572
+
+<a id="cl4-st45382"></a>3.910.572
+
+<a id="cl4-st45383"></a>52,71
+
+<a id="cl4-st45384"></a>52,71
+
+<a id="cl4-st45385"></a>426
+
+<a id="cl4-st45386"></a>Materijal
+
+<a id="cl4-st45387"></a>262.618.000
+
+<a id="cl4-st45388"></a>262.618.000
+
+<a id="cl4-st45389"></a>260.822.300
+
+<a id="cl4-st45390"></a>260.822.300
+
+<a id="cl4-st45391"></a>99,32
+
+<a id="cl4-st45392"></a>99,32
+
+<a id="cl4-st45393"></a>482
+
+<a id="cl4-st45394"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st45395"></a>1.200.000
+
+<a id="cl4-st45396"></a>1.200.000
+
+<a id="cl4-st45397"></a>1.069.228
+
+<a id="cl4-st45398"></a>1.069.228
+
+<a id="cl4-st45399"></a>89,10
+
+<a id="cl4-st45400"></a>89,10
+
+<a id="cl4-st45401"></a>483
+
+<a id="cl4-st45402"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st45403"></a>2.144.000
+
+<a id="cl4-st45404"></a>3.375.245
+
+<a id="cl4-st45405"></a>3.372.308
+
+<a id="cl4-st45406"></a>3.372.308
+
+<a id="cl4-st45407"></a>99,91
+
+<a id="cl4-st45408"></a>99,91
+
+<a id="cl4-st45409"></a>511
+
+<a id="cl4-st45410"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st45411"></a>1.500.000
+
+<a id="cl4-st45412"></a>1.500.000
+
+<a id="cl4-st45413"></a>954.144
+
+<a id="cl4-st45414"></a>954.144
+
+<a id="cl4-st45415"></a>63,61
+
+<a id="cl4-st45416"></a>63,61
+
+<a id="cl4-st45417"></a>512
+
+<a id="cl4-st45418"></a>Mašine i oprema
+
+<a id="cl4-st45419"></a>13.740.000
+
+<a id="cl4-st45420"></a>13.740.000
+
+<a id="cl4-st45421"></a>13.313.277
+
+<a id="cl4-st45422"></a>13.313.277
+
+<a id="cl4-st45423"></a>96,89
+
+<a id="cl4-st45424"></a>96,89
+
+<a id="cl4-st45425"></a>5001
+
+<a id="cl4-st45426"></a>Modernizacija mreže meteoroloških radara Republike Srbije
+
+<a id="cl4-st45427"></a>5.000.000
+
+<a id="cl4-st45428"></a>5.000.000
+
+<a id="cl4-st45429"></a>511
+
+<a id="cl4-st45430"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st45431"></a>5.000.000
+
+<a id="cl4-st45432"></a>5.000.000
+
+<a id="cl4-st45433"></a>5002
+
+<a id="cl4-st45434"></a>Izgradnja, opremanje objekata radarskih centara Valjevo, Užice, Petrovac, Bešnjaja, Kruševac
+
+<a id="cl4-st45435"></a>44.852.000
+
+<a id="cl4-st45436"></a>44.852.000
+
+<a id="cl4-st45437"></a>37.478.042
+
+<a id="cl4-st45438"></a>37.478.042
+
+<a id="cl4-st45439"></a>83,56
+
+<a id="cl4-st45440"></a>83,56
+
+<a id="cl4-st45441"></a>511
+
+<a id="cl4-st45442"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st45443"></a>40.852.000
+
+<a id="cl4-st45444"></a>40.852.000
+
+<a id="cl4-st45445"></a>36.518.689
+
+<a id="cl4-st45446"></a>36.518.689
+
+<a id="cl4-st45447"></a>89,39
+
+<a id="cl4-st45448"></a>89,39
+
+<a id="cl4-st45449"></a>512
+
+<a id="cl4-st45450"></a>Mašine i oprema
+
+<a id="cl4-st45451"></a>4.000.000
+
+<a id="cl4-st45452"></a>4.000.000
+
+<a id="cl4-st45453"></a>959.353
+
+<a id="cl4-st45454"></a>959.353
+
+<a id="cl4-st45455"></a>23,98
+
+<a id="cl4-st45456"></a>23,98
+
+<a id="cl4-st45457"></a>5003
+
+<a id="cl4-st45458"></a>Osavremenjavanje automatskog sistema sprovođenja metodologije odbrane od grada
+
+<a id="cl4-st45459"></a>22.700.000
+
+<a id="cl4-st45460"></a>22.700.000
+
+<a id="cl4-st45461"></a>21.085.500
+
+<a id="cl4-st45462"></a>21.085.500
+
+<a id="cl4-st45463"></a>92,89
+
+<a id="cl4-st45464"></a>92,89
+
+<a id="cl4-st45465"></a>512
+
+<a id="cl4-st45466"></a>Mašine i oprema
+
+<a id="cl4-st45467"></a>2.700.000
+
+<a id="cl4-st45468"></a>2.700.000
+
+<a id="cl4-st45469"></a>1.110.000
+
+<a id="cl4-st45470"></a>1.110.000
+
+<a id="cl4-st45471"></a>41,11
+
+<a id="cl4-st45472"></a>41,11
+
+<a id="cl4-st45473"></a>515
+
+<a id="cl4-st45474"></a>Nematerijalna imovina
+
+<a id="cl4-st45475"></a>20.000.000
+
+<a id="cl4-st45476"></a>20.000.000
+
+<a id="cl4-st45477"></a>19.975.500
+
+<a id="cl4-st45478"></a>19.975.500
+
+<a id="cl4-st45479"></a>99,88
+
+<a id="cl4-st45480"></a>99,88
+
+<a id="cl4-st45481"></a>7052
+
+<a id="cl4-st45482"></a>Transnacionalni program Dunav 2014-2020
+
+<a id="cl4-st45483"></a>1.690.000
+
+<a id="cl4-st45484"></a>1.690.000
+
+<a id="cl4-st45485"></a>867.164
+
+<a id="cl4-st45486"></a>867.164
+
+<a id="cl4-st45487"></a>51,31
+
+<a id="cl4-st45488"></a>51,31
+
+<a id="cl4-st45489"></a>422
+
+<a id="cl4-st45490"></a>Troškovi putovanja
+
+<a id="cl4-st45491"></a>345.000
+
+<a id="cl4-st45492"></a>345.000
+
+<a id="cl4-st45493"></a>423
+
+<a id="cl4-st45494"></a>Usluge po ugovoru
+
+<a id="cl4-st45495"></a>945.000
+
+<a id="cl4-st45496"></a>945.000
+
+<a id="cl4-st45497"></a>867.164
+
+<a id="cl4-st45498"></a>867.164
+
+<a id="cl4-st45499"></a>91,76
+
+<a id="cl4-st45500"></a>91,76
+
+<a id="cl4-st45501"></a>426
+
+<a id="cl4-st45502"></a>Materijal
+
+<a id="cl4-st45503"></a>200.000
+
+<a id="cl4-st45504"></a>200.000
+
+<a id="cl4-st45505"></a>512
+
+<a id="cl4-st45506"></a>Mašine i oprema
+
+<a id="cl4-st45507"></a>200.000
+
+<a id="cl4-st45508"></a>200.000
+
+<a id="cl4-st45509"></a>0403
+
+<a id="cl4-st45510"></a>Meteorološki i hidrološki poslovi od interesa za Republiku Srbiju
+
+<a id="cl4-st45511"></a>792.658.000
+
+<a id="cl4-st45512"></a>793.929.837
+
+<a id="cl4-st45513"></a>765.019.917
+
+<a id="cl4-st45514"></a>765.019.917
+
+<a id="cl4-st45515"></a>96,36
+
+<a id="cl4-st45516"></a>96,36
+
+<a id="cl4-st45517"></a>410
+
+<a id="cl4-st45518"></a>Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada
+
+<a id="cl4-st45519"></a>792.658.000
+
+<a id="cl4-st45520"></a>793.929.837
+
+<a id="cl4-st45521"></a>765.019.917
+
+<a id="cl4-st45522"></a>765.019.917
+
+<a id="cl4-st45523"></a>96,36
+
+<a id="cl4-st45524"></a>96,36
+
+<a id="cl4-st45525"></a>0001
+
+<a id="cl4-st45526"></a>Meteorološki osmatrački sistem
+
+<a id="cl4-st45527"></a>333.084.000
+
+<a id="cl4-st45528"></a>333.084.000
+
+<a id="cl4-st45529"></a>326.889.449
+
+<a id="cl4-st45530"></a>326.889.449
+
+<a id="cl4-st45531"></a>98,14
+
+<a id="cl4-st45532"></a>98,14
+
+<a id="cl4-st45533"></a>411
+
+<a id="cl4-st45534"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st45535"></a>128.712.000
+
+<a id="cl4-st45536"></a>128.712.000
+
+<a id="cl4-st45537"></a>127.703.547
+
+<a id="cl4-st45538"></a>127.703.547
+
+<a id="cl4-st45539"></a>99,22
+
+<a id="cl4-st45540"></a>99,22
+
+<a id="cl4-st45541"></a>412
+
+<a id="cl4-st45542"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st45543"></a>20.926.000
+
+<a id="cl4-st45544"></a>20.926.000
+
+<a id="cl4-st45545"></a>20.403.333
+
+<a id="cl4-st45546"></a>20.403.333
+
+<a id="cl4-st45547"></a>97,50
+
+<a id="cl4-st45548"></a>97,50
+
+<a id="cl4-st45549"></a>415
+
+<a id="cl4-st45550"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st45551"></a>7.200.000
+
+<a id="cl4-st45552"></a>7.200.000
+
+<a id="cl4-st45553"></a>6.596.032
+
+<a id="cl4-st45554"></a>6.596.032
+
+<a id="cl4-st45555"></a>91,61
+
+<a id="cl4-st45556"></a>91,61
+
+<a id="cl4-st45557"></a>421
+
+<a id="cl4-st45558"></a>Stalni troškovi
+
+<a id="cl4-st45559"></a>11.413.000
+
+<a id="cl4-st45560"></a>11.413.000
+
+<a id="cl4-st45561"></a>11.407.873
+
+<a id="cl4-st45562"></a>11.407.873
+
+<a id="cl4-st45563"></a>99,96
+
+<a id="cl4-st45564"></a>99,96
+
+<a id="cl4-st45565"></a>422
+
+<a id="cl4-st45566"></a>Troškovi putovanja
+
+<a id="cl4-st45567"></a>600.000
+
+<a id="cl4-st45568"></a>600.000
+
+<a id="cl4-st45569"></a>143.353
+
+<a id="cl4-st45570"></a>143.353
+
+<a id="cl4-st45571"></a>23,89
+
+<a id="cl4-st45572"></a>23,89
+
+<a id="cl4-st45573"></a>423
+
+<a id="cl4-st45574"></a>Usluge po ugovoru
+
+<a id="cl4-st45575"></a>24.240.000
+
+<a id="cl4-st45576"></a>24.240.000
+
+<a id="cl4-st45577"></a>24.236.451
+
+<a id="cl4-st45578"></a>24.236.451
+
+<a id="cl4-st45579"></a>99,99
+
+<a id="cl4-st45580"></a>99,99
+
+<a id="cl4-st45581"></a>424
+
+<a id="cl4-st45582"></a>Specijalizovane usluge
+
+<a id="cl4-st45583"></a>1.400.000
+
+<a id="cl4-st45584"></a>1.400.000
+
+<a id="cl4-st45585"></a>952.756
+
+<a id="cl4-st45586"></a>952.756
+
+<a id="cl4-st45587"></a>68,05
+
+<a id="cl4-st45588"></a>68,05
+
+<a id="cl4-st45589"></a>425
+
+<a id="cl4-st45590"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st45591"></a>8.895.000
+
+<a id="cl4-st45592"></a>8.895.000
+
+<a id="cl4-st45593"></a>8.593.980
+
+<a id="cl4-st45594"></a>8.593.980
+
+<a id="cl4-st45595"></a>96,62
+
+<a id="cl4-st45596"></a>96,62
+
+<a id="cl4-st45597"></a>426
+
+<a id="cl4-st45598"></a>Materijal
+
+<a id="cl4-st45599"></a>9.243.000
+
+<a id="cl4-st45600"></a>9.243.000
+
+<a id="cl4-st45601"></a>7.470.664
+
+<a id="cl4-st45602"></a>7.470.664
+
+<a id="cl4-st45603"></a>80,83
+
+<a id="cl4-st45604"></a>80,83
+
+<a id="cl4-st45605"></a>482
+
+<a id="cl4-st45606"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st45607"></a>400.000
+
+<a id="cl4-st45608"></a>400.000
+
+<a id="cl4-st45609"></a>483
+
+<a id="cl4-st45610"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st45611"></a>54.000
+
+<a id="cl4-st45612"></a>54.000
+
+<a id="cl4-st45613"></a>52.868
+
+<a id="cl4-st45614"></a>52.868
+
+<a id="cl4-st45615"></a>97,90
+
+<a id="cl4-st45616"></a>97,90
+
+<a id="cl4-st45617"></a>512
+
+<a id="cl4-st45618"></a>Mašine i oprema
+
+<a id="cl4-st45619"></a>119.761.000
+
+<a id="cl4-st45620"></a>119.761.000
+
+<a id="cl4-st45621"></a>119.088.847
+
+<a id="cl4-st45622"></a>119.088.847
+
+<a id="cl4-st45623"></a>99,44
+
+<a id="cl4-st45624"></a>99,44
+
+<a id="cl4-st45625"></a>515
+
+<a id="cl4-st45626"></a>Nematerijalna imovina
+
+<a id="cl4-st45627"></a>240.000
+
+<a id="cl4-st45628"></a>240.000
+
+<a id="cl4-st45629"></a>239.746
+
+<a id="cl4-st45630"></a>239.746
+
+<a id="cl4-st45631"></a>99,89
+
+<a id="cl4-st45632"></a>99,89
+
+<a id="cl4-st45633"></a>0002
+
+<a id="cl4-st45634"></a>Meteorološki i hidrološko analitičko-prognostički sistem, hidrometeorološki sistem za ranu najavu i upozorenja i hidrometeorološki računarski i telekomunikacioni sistem
+
+<a id="cl4-st45635"></a>114.451.000
+
+<a id="cl4-st45636"></a>113.776.000
+
+<a id="cl4-st45637"></a>106.803.637
+
+<a id="cl4-st45638"></a>106.803.637
+
+<a id="cl4-st45639"></a>93,87
+
+<a id="cl4-st45640"></a>93,87
+
+<a id="cl4-st45641"></a>411
+
+<a id="cl4-st45642"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st45643"></a>78.337.000
+
+<a id="cl4-st45644"></a>77.662.000
+
+<a id="cl4-st45645"></a>76.402.385
+
+<a id="cl4-st45646"></a>76.402.385
+
+<a id="cl4-st45647"></a>98,38
+
+<a id="cl4-st45648"></a>98,38
+
+<a id="cl4-st45649"></a>412
+
+<a id="cl4-st45650"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st45651"></a>13.435.000
+
+<a id="cl4-st45652"></a>13.435.000
+
+<a id="cl4-st45653"></a>12.708.717
+
+<a id="cl4-st45654"></a>12.708.717
+
+<a id="cl4-st45655"></a>94,59
+
+<a id="cl4-st45656"></a>94,59
+
+<a id="cl4-st45657"></a>415
+
+<a id="cl4-st45658"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st45659"></a>3.150.000
+
+<a id="cl4-st45660"></a>3.150.000
+
+<a id="cl4-st45661"></a>2.616.311
+
+<a id="cl4-st45662"></a>2.616.311
+
+<a id="cl4-st45663"></a>83,06
+
+<a id="cl4-st45664"></a>83,06
+
+<a id="cl4-st45665"></a>421
+
+<a id="cl4-st45666"></a>Stalni troškovi
+
+<a id="cl4-st45667"></a>5.480.000
+
+<a id="cl4-st45668"></a>5.480.000
+
+<a id="cl4-st45669"></a>5.479.999
+
+<a id="cl4-st45670"></a>5.479.999
+
+<a id="cl4-st45671"></a>100,00
+
+<a id="cl4-st45672"></a>100,00
+
+<a id="cl4-st45673"></a>422
+
+<a id="cl4-st45674"></a>Troškovi putovanja
+
+<a id="cl4-st45675"></a>424.000
+
+<a id="cl4-st45676"></a>424.000
+
+<a id="cl4-st45677"></a>17.410
+
+<a id="cl4-st45678"></a>17.410
+
+<a id="cl4-st45679"></a>4,11
+
+<a id="cl4-st45680"></a>4,11
+
+<a id="cl4-st45681"></a>423
+
+<a id="cl4-st45682"></a>Usluge po ugovoru
+
+<a id="cl4-st45683"></a>1.600.000
+
+<a id="cl4-st45684"></a>1.600.000
+
+<a id="cl4-st45685"></a>1.111.000
+
+<a id="cl4-st45686"></a>1.111.000
+
+<a id="cl4-st45687"></a>69,44
+
+<a id="cl4-st45688"></a>69,44
+
+<a id="cl4-st45689"></a>425
+
+<a id="cl4-st45690"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st45691"></a>4.550.000
+
+<a id="cl4-st45692"></a>4.550.000
+
+<a id="cl4-st45693"></a>3.420.652
+
+<a id="cl4-st45694"></a>3.420.652
+
+<a id="cl4-st45695"></a>75,18
+
+<a id="cl4-st45696"></a>75,18
+
+<a id="cl4-st45697"></a>426
+
+<a id="cl4-st45698"></a>Materijal
+
+<a id="cl4-st45699"></a>4.225.000
+
+<a id="cl4-st45700"></a>4.225.000
+
+<a id="cl4-st45701"></a>2.187.384
+
+<a id="cl4-st45702"></a>2.187.384
+
+<a id="cl4-st45703"></a>51,77
+
+<a id="cl4-st45704"></a>51,77
+
+<a id="cl4-st45705"></a>512
+
+<a id="cl4-st45706"></a>Mašine i oprema
+
+<a id="cl4-st45707"></a>3.250.000
+
+<a id="cl4-st45708"></a>3.250.000
+
+<a id="cl4-st45709"></a>2.859.779
+
+<a id="cl4-st45710"></a>2.859.779
+
+<a id="cl4-st45711"></a>87,99
+
+<a id="cl4-st45712"></a>87,99
+
+<a id="cl4-st45713"></a>0003
+
+<a id="cl4-st45714"></a>Hidrološki osmatrački sistem i hidrološke analize
+
+<a id="cl4-st45715"></a>68.103.000
+
+<a id="cl4-st45716"></a>68.103.000
+
+<a id="cl4-st45717"></a>63.865.963
+
+<a id="cl4-st45718"></a>63.865.963
+
+<a id="cl4-st45719"></a>93,78
+
+<a id="cl4-st45720"></a>93,78
+
+<a id="cl4-st45721"></a>411
+
+<a id="cl4-st45722"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st45723"></a>37.257.000
+
+<a id="cl4-st45724"></a>37.257.000
+
+<a id="cl4-st45725"></a>37.113.957
+
+<a id="cl4-st45726"></a>37.113.957
+
+<a id="cl4-st45727"></a>99,62
+
+<a id="cl4-st45728"></a>99,62
+
+<a id="cl4-st45729"></a>412
+
+<a id="cl4-st45730"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st45731"></a>6.431.000
+
+<a id="cl4-st45732"></a>6.431.000
+
+<a id="cl4-st45733"></a>6.222.877
+
+<a id="cl4-st45734"></a>6.222.877
+
+<a id="cl4-st45735"></a>96,76
+
+<a id="cl4-st45736"></a>96,76
+
+<a id="cl4-st45737"></a>415
+
+<a id="cl4-st45738"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st45739"></a>1.400.000
+
+<a id="cl4-st45740"></a>1.400.000
+
+<a id="cl4-st45741"></a>1.143.958
+
+<a id="cl4-st45742"></a>1.143.958
+
+<a id="cl4-st45743"></a>81,71
+
+<a id="cl4-st45744"></a>81,71
+
+<a id="cl4-st45745"></a>421
+
+<a id="cl4-st45746"></a>Stalni troškovi
+
+<a id="cl4-st45747"></a>5.570.000
+
+<a id="cl4-st45748"></a>5.570.000
+
+<a id="cl4-st45749"></a>5.569.844
+
+<a id="cl4-st45750"></a>5.569.844
+
+<a id="cl4-st45751"></a>100,00
+
+<a id="cl4-st45752"></a>100,00
+
+<a id="cl4-st45753"></a>422
+
+<a id="cl4-st45754"></a>Troškovi putovanja
+
+<a id="cl4-st45755"></a>960.000
+
+<a id="cl4-st45756"></a>960.000
+
+<a id="cl4-st45757"></a>440.933
+
+<a id="cl4-st45758"></a>440.933
+
+<a id="cl4-st45759"></a>45,93
+
+<a id="cl4-st45760"></a>45,93
+
+<a id="cl4-st45761"></a>423
+
+<a id="cl4-st45762"></a>Usluge po ugovoru
+
+<a id="cl4-st45763"></a>9.255.000
+
+<a id="cl4-st45764"></a>9.255.000
+
+<a id="cl4-st45765"></a>8.756.497
+
+<a id="cl4-st45766"></a>8.756.497
+
+<a id="cl4-st45767"></a>94,61
+
+<a id="cl4-st45768"></a>94,61
+
+<a id="cl4-st45769"></a>425
+
+<a id="cl4-st45770"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st45771"></a>2.218.000
+
+<a id="cl4-st45772"></a>2.218.000
+
+<a id="cl4-st45773"></a>981.646
+
+<a id="cl4-st45774"></a>981.646
+
+<a id="cl4-st45775"></a>44,26
+
+<a id="cl4-st45776"></a>44,26
+
+<a id="cl4-st45777"></a>426
+
+<a id="cl4-st45778"></a>Materijal
+
+<a id="cl4-st45779"></a>3.661.000
+
+<a id="cl4-st45780"></a>3.661.000
+
+<a id="cl4-st45781"></a>3.116.650
+
+<a id="cl4-st45782"></a>3.116.650
+
+<a id="cl4-st45783"></a>85,13
+
+<a id="cl4-st45784"></a>85,13
+
+<a id="cl4-st45785"></a>482
+
+<a id="cl4-st45786"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st45787"></a>20.000
+
+<a id="cl4-st45788"></a>20.000
+
+<a id="cl4-st45789"></a>9.601
+
+<a id="cl4-st45790"></a>9.601
+
+<a id="cl4-st45791"></a>48,01
+
+<a id="cl4-st45792"></a>48,01
+
+<a id="cl4-st45793"></a>483
+
+<a id="cl4-st45794"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st45795"></a>1.000
+
+<a id="cl4-st45796"></a>1.000
+
+<a id="cl4-st45797"></a>512
+
+<a id="cl4-st45798"></a>Mašine i oprema
+
+<a id="cl4-st45799"></a>1.330.000
+
+<a id="cl4-st45800"></a>1.330.000
+
+<a id="cl4-st45801"></a>510.000
+
+<a id="cl4-st45802"></a>510.000
+
+<a id="cl4-st45803"></a>38,35
+
+<a id="cl4-st45804"></a>38,35
+
+<a id="cl4-st45805"></a>0004
+
+<a id="cl4-st45806"></a>Praćenje i analiza klime i prognoza klimatske varijabilnosti i klimatskih promena
+
+<a id="cl4-st45807"></a>56.547.000
+
+<a id="cl4-st45808"></a>56.547.000
+
+<a id="cl4-st45809"></a>54.108.071
+
+<a id="cl4-st45810"></a>54.108.071
+
+<a id="cl4-st45811"></a>95,69
+
+<a id="cl4-st45812"></a>95,69
+
+<a id="cl4-st45813"></a>411
+
+<a id="cl4-st45814"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st45815"></a>41.986.000
+
+<a id="cl4-st45816"></a>41.986.000
+
+<a id="cl4-st45817"></a>41.137.315
+
+<a id="cl4-st45818"></a>41.137.315
+
+<a id="cl4-st45819"></a>97,98
+
+<a id="cl4-st45820"></a>97,98
+
+<a id="cl4-st45821"></a>412
+
+<a id="cl4-st45822"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st45823"></a>7.080.000
+
+<a id="cl4-st45824"></a>7.080.000
+
+<a id="cl4-st45825"></a>6.849.363
+
+<a id="cl4-st45826"></a>6.849.363
+
+<a id="cl4-st45827"></a>96,74
+
+<a id="cl4-st45828"></a>96,74
+
+<a id="cl4-st45829"></a>415
+
+<a id="cl4-st45830"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st45831"></a>1.200.000
+
+<a id="cl4-st45832"></a>1.200.000
+
+<a id="cl4-st45833"></a>1.020.177
+
+<a id="cl4-st45834"></a>1.020.177
+
+<a id="cl4-st45835"></a>85,01
+
+<a id="cl4-st45836"></a>85,01
+
+<a id="cl4-st45837"></a>421
+
+<a id="cl4-st45838"></a>Stalni troškovi
+
+<a id="cl4-st45839"></a>3.390.000
+
+<a id="cl4-st45840"></a>3.390.000
+
+<a id="cl4-st45841"></a>3.390.000
+
+<a id="cl4-st45842"></a>3.390.000
+
+<a id="cl4-st45843"></a>100,00
+
+<a id="cl4-st45844"></a>100,00
+
+<a id="cl4-st45845"></a>422
+
+<a id="cl4-st45846"></a>Troškovi putovanja
+
+<a id="cl4-st45847"></a>480.000
+
+<a id="cl4-st45848"></a>480.000
+
+<a id="cl4-st45849"></a>75
+
+<a id="cl4-st45850"></a>75
+
+<a id="cl4-st45851"></a>0,02
+
+<a id="cl4-st45852"></a>0,02
+
+<a id="cl4-st45853"></a>423
+
+<a id="cl4-st45854"></a>Usluge po ugovoru
+
+<a id="cl4-st45855"></a>745.000
+
+<a id="cl4-st45856"></a>745.000
+
+<a id="cl4-st45857"></a>710.142
+
+<a id="cl4-st45858"></a>710.142
+
+<a id="cl4-st45859"></a>95,32
+
+<a id="cl4-st45860"></a>95,32
+
+<a id="cl4-st45861"></a>426
+
+<a id="cl4-st45862"></a>Materijal
+
+<a id="cl4-st45863"></a>430.000
+
+<a id="cl4-st45864"></a>430.000
+
+<a id="cl4-st45865"></a>293.000
+
+<a id="cl4-st45866"></a>293.000
+
+<a id="cl4-st45867"></a>68,14
+
+<a id="cl4-st45868"></a>68,14
+
+<a id="cl4-st45869"></a>512
+
+<a id="cl4-st45870"></a>Mašine i oprema
+
+<a id="cl4-st45871"></a>1.236.000
+
+<a id="cl4-st45872"></a>1.236.000
+
+<a id="cl4-st45873"></a>708.000
+
+<a id="cl4-st45874"></a>708.000
+
+<a id="cl4-st45875"></a>57,28
+
+<a id="cl4-st45876"></a>57,28
+
+<a id="cl4-st45877"></a>0005
+
+<a id="cl4-st45878"></a>Ostali stručni i operativni poslovi
+
+<a id="cl4-st45879"></a>213.700.000
+
+<a id="cl4-st45880"></a>214.375.000
+
+<a id="cl4-st45881"></a>207.766.095
+
+<a id="cl4-st45882"></a>207.766.095
+
+<a id="cl4-st45883"></a>96,92
+
+<a id="cl4-st45884"></a>96,92
+
+<a id="cl4-st45885"></a>411
+
+<a id="cl4-st45886"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st45887"></a>65.200.000
+
+<a id="cl4-st45888"></a>65.200.000
+
+<a id="cl4-st45889"></a>64.846.344
+
+<a id="cl4-st45890"></a>64.846.344
+
+<a id="cl4-st45891"></a>99,46
+
+<a id="cl4-st45892"></a>99,46
+
+<a id="cl4-st45893"></a>412
+
+<a id="cl4-st45894"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st45895"></a>10.854.000
+
+<a id="cl4-st45896"></a>10.854.000
+
+<a id="cl4-st45897"></a>10.787.200
+
+<a id="cl4-st45898"></a>10.787.200
+
+<a id="cl4-st45899"></a>99,38
+
+<a id="cl4-st45900"></a>99,38
+
+<a id="cl4-st45901"></a>413
+
+<a id="cl4-st45902"></a>Naknade u naturi
+
+<a id="cl4-st45903"></a>1.000
+
+<a id="cl4-st45904"></a>676.000
+
+<a id="cl4-st45905"></a>660.000
+
+<a id="cl4-st45906"></a>660.000
+
+<a id="cl4-st45907"></a>97,63
+
+<a id="cl4-st45908"></a>97,63
+
+<a id="cl4-st45909"></a>414
+
+<a id="cl4-st45910"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st45911"></a>4.668.000
+
+<a id="cl4-st45912"></a>4.668.000
+
+<a id="cl4-st45913"></a>4.600.971
+
+<a id="cl4-st45914"></a>4.600.971
+
+<a id="cl4-st45915"></a>98,56
+
+<a id="cl4-st45916"></a>98,56
+
+<a id="cl4-st45917"></a>415
+
+<a id="cl4-st45918"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st45919"></a>2.100.000
+
+<a id="cl4-st45920"></a>2.100.000
+
+<a id="cl4-st45921"></a>1.790.663
+
+<a id="cl4-st45922"></a>1.790.663
+
+<a id="cl4-st45923"></a>85,27
+
+<a id="cl4-st45924"></a>85,27
+
+<a id="cl4-st45925"></a>416
+
+<a id="cl4-st45926"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st45927"></a>6.506.000
+
+<a id="cl4-st45928"></a>6.506.000
+
+<a id="cl4-st45929"></a>6.362.492
+
+<a id="cl4-st45930"></a>6.362.492
+
+<a id="cl4-st45931"></a>97,79
+
+<a id="cl4-st45932"></a>97,79
+
+<a id="cl4-st45933"></a>421
+
+<a id="cl4-st45934"></a>Stalni troškovi
+
+<a id="cl4-st45935"></a>27.865.000
+
+<a id="cl4-st45936"></a>27.865.000
+
+<a id="cl4-st45937"></a>27.865.000
+
+<a id="cl4-st45938"></a>27.865.000
+
+<a id="cl4-st45939"></a>100,00
+
+<a id="cl4-st45940"></a>100,00
+
+<a id="cl4-st45941"></a>422
+
+<a id="cl4-st45942"></a>Troškovi putovanja
+
+<a id="cl4-st45943"></a>1.720.000
+
+<a id="cl4-st45944"></a>1.720.000
+
+<a id="cl4-st45945"></a>663.230
+
+<a id="cl4-st45946"></a>663.230
+
+<a id="cl4-st45947"></a>38,56
+
+<a id="cl4-st45948"></a>38,56
+
+<a id="cl4-st45949"></a>423
+
+<a id="cl4-st45950"></a>Usluge po ugovoru
+
+<a id="cl4-st45951"></a>38.821.000
+
+<a id="cl4-st45952"></a>38.821.000
+
+<a id="cl4-st45953"></a>38.765.762
+
+<a id="cl4-st45954"></a>38.765.762
+
+<a id="cl4-st45955"></a>99,86
+
+<a id="cl4-st45956"></a>99,86
+
+<a id="cl4-st45957"></a>424
+
+<a id="cl4-st45958"></a>Specijalizovane usluge
+
+<a id="cl4-st45959"></a>2.318.000
+
+<a id="cl4-st45960"></a>2.318.000
+
+<a id="cl4-st45961"></a>1.276.156
+
+<a id="cl4-st45962"></a>1.276.156
+
+<a id="cl4-st45963"></a>55,05
+
+<a id="cl4-st45964"></a>55,05
+
+<a id="cl4-st45965"></a>425
+
+<a id="cl4-st45966"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st45967"></a>11.493.000
+
+<a id="cl4-st45968"></a>11.493.000
+
+<a id="cl4-st45969"></a>11.198.490
+
+<a id="cl4-st45970"></a>11.198.490
+
+<a id="cl4-st45971"></a>97,44
+
+<a id="cl4-st45972"></a>97,44
+
+<a id="cl4-st45973"></a>426
+
+<a id="cl4-st45974"></a>Materijal
+
+<a id="cl4-st45975"></a>12.530.000
+
+<a id="cl4-st45976"></a>12.530.000
+
+<a id="cl4-st45977"></a>11.403.910
+
+<a id="cl4-st45978"></a>11.403.910
+
+<a id="cl4-st45979"></a>91,01
+
+<a id="cl4-st45980"></a>91,01
+
+<a id="cl4-st45981"></a>462
+
+<a id="cl4-st45982"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st45983"></a>11.553.000
+
+<a id="cl4-st45984"></a>11.553.000
+
+<a id="cl4-st45985"></a>11.241.733
+
+<a id="cl4-st45986"></a>11.241.733
+
+<a id="cl4-st45987"></a>97,31
+
+<a id="cl4-st45988"></a>97,31
+
+<a id="cl4-st45989"></a>482
+
+<a id="cl4-st45990"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st45991"></a>2.520.000
+
+<a id="cl4-st45992"></a>2.520.000
+
+<a id="cl4-st45993"></a>1.410.694
+
+<a id="cl4-st45994"></a>1.410.694
+
+<a id="cl4-st45995"></a>55,98
+
+<a id="cl4-st45996"></a>55,98
+
+<a id="cl4-st45997"></a>483
+
+<a id="cl4-st45998"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st45999"></a>2.569.000
+
+<a id="cl4-st46000"></a>2.569.000
+
+<a id="cl4-st46001"></a>2.556.915
+
+<a id="cl4-st46002"></a>2.556.915
+
+<a id="cl4-st46003"></a>99,53
+
+<a id="cl4-st46004"></a>99,53
+
+<a id="cl4-st46005"></a>511
+
+<a id="cl4-st46006"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st46007"></a>6.480.000
+
+<a id="cl4-st46008"></a>6.480.000
+
+<a id="cl4-st46009"></a>5.886.326
+
+<a id="cl4-st46010"></a>5.886.326
+
+<a id="cl4-st46011"></a>90,84
+
+<a id="cl4-st46012"></a>90,84
+
+<a id="cl4-st46013"></a>512
+
+<a id="cl4-st46014"></a>Mašine i oprema
+
+<a id="cl4-st46015"></a>6.262.000
+
+<a id="cl4-st46016"></a>6.262.000
+
+<a id="cl4-st46017"></a>6.211.410
+
+<a id="cl4-st46018"></a>6.211.410
+
+<a id="cl4-st46019"></a>99,19
+
+<a id="cl4-st46020"></a>99,19
+
+<a id="cl4-st46021"></a>515
+
+<a id="cl4-st46022"></a>Nematerijalna imovina
+
+<a id="cl4-st46023"></a>240.000
+
+<a id="cl4-st46024"></a>240.000
+
+<a id="cl4-st46025"></a>238.800
+
+<a id="cl4-st46026"></a>238.800
+
+<a id="cl4-st46027"></a>99,50
+
+<a id="cl4-st46028"></a>99,50
+
+<a id="cl4-st46029"></a>4003
+
+<a id="cl4-st46030"></a>Jugoistočna Evropa JIE 2013 – „ORIENTGATE – Strukturisana mreža za integraciju klimatskog znanja u politiku i teritorijalno planirnje”
+
+<a id="cl4-st46031"></a>2.111.000
+
+<a id="cl4-st46032"></a>3.382.837
+
+<a id="cl4-st46033"></a>3.381.501
+
+<a id="cl4-st46034"></a>3.381.501
+
+<a id="cl4-st46035"></a>99,96
+
+<a id="cl4-st46036"></a>99,96
+
+<a id="cl4-st46037"></a>423
+
+<a id="cl4-st46038"></a>Usluge po ugovoru
+
+<a id="cl4-st46039"></a>2.111.000
+
+<a id="cl4-st46040"></a>3.382.837
+
+<a id="cl4-st46041"></a>3.381.501
+
+<a id="cl4-st46042"></a>3.381.501
+
+<a id="cl4-st46043"></a>99,96
+
+<a id="cl4-st46044"></a>99,96
+
+<a id="cl4-st46045"></a>4004
+
+<a id="cl4-st46046"></a>Jugoistočna Evropa JIE 2013-”SEERISK-Zajedničko upravljanje vanrednim situacijama-procena rizika i spremnosti u Dunavskom makroregionu”
+
+<a id="cl4-st46047"></a>557.000
+
+<a id="cl4-st46048"></a>557.000
+
+<a id="cl4-st46049"></a>554.333
+
+<a id="cl4-st46050"></a>554.333
+
+<a id="cl4-st46051"></a>99,52
+
+<a id="cl4-st46052"></a>99,52
+
+<a id="cl4-st46053"></a>423
+
+<a id="cl4-st46054"></a>Usluge po ugovoru
+
+<a id="cl4-st46055"></a>557.000
+
+<a id="cl4-st46056"></a>557.000
+
+<a id="cl4-st46057"></a>554.333
+
+<a id="cl4-st46058"></a>554.333
+
+<a id="cl4-st46059"></a>99,52
+
+<a id="cl4-st46060"></a>99,52
+
+<a id="cl4-st46061"></a>4008
+
+<a id="cl4-st46062"></a>Klimatska osmatranja, modeliranje i usluge u Evropi
+
+<a id="cl4-st46063"></a>1.490.000
+
+<a id="cl4-st46064"></a>1.490.000
+
+<a id="cl4-st46065"></a>301.477
+
+<a id="cl4-st46066"></a>301.477
+
+<a id="cl4-st46067"></a>20,23
+
+<a id="cl4-st46068"></a>20,23
+
+<a id="cl4-st46069"></a>422
+
+<a id="cl4-st46070"></a>Troškovi putovanja
+
+<a id="cl4-st46071"></a>740.000
+
+<a id="cl4-st46072"></a>740.000
+
+<a id="cl4-st46073"></a>423
+
+<a id="cl4-st46074"></a>Usluge po ugovoru
+
+<a id="cl4-st46075"></a>750.000
+
+<a id="cl4-st46076"></a>750.000
+
+<a id="cl4-st46077"></a>301.477
+
+<a id="cl4-st46078"></a>301.477
+
+<a id="cl4-st46079"></a>40,20
+
+<a id="cl4-st46080"></a>40,20
+
+<a id="cl4-st46081"></a>4010
+
+<a id="cl4-st46082"></a>Podrška i saradnja sa WMO
+
+<a id="cl4-st46083"></a>1.215.000
+
+<a id="cl4-st46084"></a>1.215.000
+
+<a id="cl4-st46085"></a>422
+
+<a id="cl4-st46086"></a>Troškovi putovanja
+
+<a id="cl4-st46087"></a>20.000
+
+<a id="cl4-st46088"></a>20.000
+
+<a id="cl4-st46089"></a>423
+
+<a id="cl4-st46090"></a>Usluge po ugovoru
+
+<a id="cl4-st46091"></a>1.195.000
+
+<a id="cl4-st46092"></a>1.195.000
+
+<a id="cl4-st46093"></a>4011
+
+<a id="cl4-st46094"></a>Gridovani meteorološki podaci 1961-2010. za Srbiju – faza 2 (GMP, faza 2)
+
+<a id="cl4-st46095"></a>1.400.000
+
+<a id="cl4-st46096"></a>1.400.000
+
+<a id="cl4-st46097"></a>1.349.392
+
+<a id="cl4-st46098"></a>1.349.392
+
+<a id="cl4-st46099"></a>96,39
+
+<a id="cl4-st46100"></a>96,39
+
+<a id="cl4-st46101"></a>512
+
+<a id="cl4-st46102"></a>Mašine i oprema
+
+<a id="cl4-st46103"></a>1.400.000
+
+<a id="cl4-st46104"></a>1.400.000
+
+<a id="cl4-st46105"></a>1.349.392
+
+<a id="cl4-st46106"></a>1.349.392
+
+<a id="cl4-st46107"></a>96,39
+
+<a id="cl4-st46108"></a>96,39
+
+<a id="cl4-st46109"></a>38
+
+<a id="cl4-st46110"></a>REPUBLIČKI GEODETSKI ZAVOD
+
+<a id="cl4-st46111"></a>4.923.264.000
+
+<a id="cl4-st46112"></a>5.349.490.203
+
+<a id="cl4-st46113"></a>5.245.667.326
+
+<a id="cl4-st46114"></a>5.245.667.326
+
+<a id="cl4-st46115"></a>98,06
+
+<a id="cl4-st46116"></a>98,06
+
+<a id="cl4-st46117"></a>Izvori finansiranja za razdeo 38
+
+<a id="cl4-st46118"></a>01
+
+<a id="cl4-st46119"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st46120"></a>4.423.233.000
+
+<a id="cl4-st46121"></a>4.607.233.000
+
+<a id="cl4-st46122"></a>4.565.705.878
+
+<a id="cl4-st46123"></a>4.565.705.878
+
+<a id="cl4-st46124"></a>99,10
+
+<a id="cl4-st46125"></a>99,10
+
+<a id="cl4-st46126"></a>11
+
+<a id="cl4-st46127"></a>Primanja od inostranih zaduživanja
+
+<a id="cl4-st46128"></a>500.031.000
+
+<a id="cl4-st46129"></a>742.257.203
+
+<a id="cl4-st46130"></a>679.961.448
+
+<a id="cl4-st46131"></a>679.961.448
+
+<a id="cl4-st46132"></a>91,61
+
+<a id="cl4-st46133"></a>91,61
+
+<a id="cl4-st46134"></a>1102
+
+<a id="cl4-st46135"></a>Državni premer, katastar i upravljanje geoprostornim podacima na nacionalnom nivou
+
+<a id="cl4-st46136"></a>4.923.264.000
+
+<a id="cl4-st46137"></a>5.349.490.203
+
+<a id="cl4-st46138"></a>5.245.667.326
+
+<a id="cl4-st46139"></a>5.245.667.326
+
+<a id="cl4-st46140"></a>98,06
+
+<a id="cl4-st46141"></a>98,06
+
+<a id="cl4-st46142"></a>410
+
+<a id="cl4-st46143"></a>Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada
+
+<a id="cl4-st46144"></a>4.923.264.000
+
+<a id="cl4-st46145"></a>5.349.490.203
+
+<a id="cl4-st46146"></a>5.245.667.326
+
+<a id="cl4-st46147"></a>5.245.667.326
+
+<a id="cl4-st46148"></a>98,06
+
+<a id="cl4-st46149"></a>98,06
+
+<a id="cl4-st46150"></a>0001
+
+<a id="cl4-st46151"></a>Upravljanje nepokretnostima i vodovima
+
+<a id="cl4-st46152"></a>3.289.990.000
+
+<a id="cl4-st46153"></a>3.438.340.277
+
+<a id="cl4-st46154"></a>3.418.054.025
+
+<a id="cl4-st46155"></a>3.418.054.025
+
+<a id="cl4-st46156"></a>99,41
+
+<a id="cl4-st46157"></a>99,41
+
+<a id="cl4-st46158"></a>411
+
+<a id="cl4-st46159"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st46160"></a>2.067.300.000
+
+<a id="cl4-st46161"></a>2.062.472.000
+
+<a id="cl4-st46162"></a>2.057.648.701
+
+<a id="cl4-st46163"></a>2.057.648.701
+
+<a id="cl4-st46164"></a>99,77
+
+<a id="cl4-st46165"></a>99,77
+
+<a id="cl4-st46166"></a>412
+
+<a id="cl4-st46167"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st46168"></a>342.614.000
+
+<a id="cl4-st46169"></a>342.614.000
+
+<a id="cl4-st46170"></a>341.112.520
+
+<a id="cl4-st46171"></a>341.112.520
+
+<a id="cl4-st46172"></a>99,56
+
+<a id="cl4-st46173"></a>99,56
+
+<a id="cl4-st46174"></a>414
+
+<a id="cl4-st46175"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st46176"></a>9.700.000
+
+<a id="cl4-st46177"></a>9.700.000
+
+<a id="cl4-st46178"></a>8.113.758
+
+<a id="cl4-st46179"></a>8.113.758
+
+<a id="cl4-st46180"></a>83,65
+
+<a id="cl4-st46181"></a>83,65
+
+<a id="cl4-st46182"></a>415
+
+<a id="cl4-st46183"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st46184"></a>75.000.000
+
+<a id="cl4-st46185"></a>75.000.000
+
+<a id="cl4-st46186"></a>69.763.706
+
+<a id="cl4-st46187"></a>69.763.706
+
+<a id="cl4-st46188"></a>93,02
+
+<a id="cl4-st46189"></a>93,02
+
+<a id="cl4-st46190"></a>421
+
+<a id="cl4-st46191"></a>Stalni troškovi
+
+<a id="cl4-st46192"></a>305.000.000
+
+<a id="cl4-st46193"></a>424.510.453
+
+<a id="cl4-st46194"></a>419.670.583
+
+<a id="cl4-st46195"></a>419.670.583
+
+<a id="cl4-st46196"></a>98,86
+
+<a id="cl4-st46197"></a>98,86
+
+<a id="cl4-st46198"></a>422
+
+<a id="cl4-st46199"></a>Troškovi putovanja
+
+<a id="cl4-st46200"></a>3.638.000
+
+<a id="cl4-st46201"></a>2.159.175
+
+<a id="cl4-st46202"></a>2.159.175
+
+<a id="cl4-st46203"></a>2.159.175
+
+<a id="cl4-st46204"></a>100,00
+
+<a id="cl4-st46205"></a>100,00
+
+<a id="cl4-st46206"></a>423
+
+<a id="cl4-st46207"></a>Usluge po ugovoru
+
+<a id="cl4-st46208"></a>277.833.000
+
+<a id="cl4-st46209"></a>302.833.000
+
+<a id="cl4-st46210"></a>301.352.439
+
+<a id="cl4-st46211"></a>301.352.439
+
+<a id="cl4-st46212"></a>99,51
+
+<a id="cl4-st46213"></a>99,51
+
+<a id="cl4-st46214"></a>425
+
+<a id="cl4-st46215"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st46216"></a>19.437.000
+
+<a id="cl4-st46217"></a>29.393.648
+
+<a id="cl4-st46218"></a>29.378.014
+
+<a id="cl4-st46219"></a>29.378.014
+
+<a id="cl4-st46220"></a>99,95
+
+<a id="cl4-st46221"></a>99,95
+
+<a id="cl4-st46222"></a>426
+
+<a id="cl4-st46223"></a>Materijal
+
+<a id="cl4-st46224"></a>135.780.000
+
+<a id="cl4-st46225"></a>135.970.000
+
+<a id="cl4-st46226"></a>135.167.720
+
+<a id="cl4-st46227"></a>135.167.720
+
+<a id="cl4-st46228"></a>99,41
+
+<a id="cl4-st46229"></a>99,41
+
+<a id="cl4-st46230"></a>512
+
+<a id="cl4-st46231"></a>Mašine i oprema
+
+<a id="cl4-st46232"></a>49.273.000
+
+<a id="cl4-st46233"></a>49.273.000
+
+<a id="cl4-st46234"></a>49.272.410
+
+<a id="cl4-st46235"></a>49.272.410
+
+<a id="cl4-st46236"></a>100,00
+
+<a id="cl4-st46237"></a>100,00
+
+<a id="cl4-st46238"></a>515
+
+<a id="cl4-st46239"></a>Nematerijalna imovina
+
+<a id="cl4-st46240"></a>4.415.000
+
+<a id="cl4-st46241"></a>4.415.000
+
+<a id="cl4-st46242"></a>4.414.999
+
+<a id="cl4-st46243"></a>4.414.999
+
+<a id="cl4-st46244"></a>100,00
+
+<a id="cl4-st46245"></a>100,00
+
+<a id="cl4-st46246"></a>0002
+
+<a id="cl4-st46247"></a>Obnova i održavanje referentnih osnova, referentnih sistema i državne granice Republike Srbije
+
+<a id="cl4-st46248"></a>216.890.000
+
+<a id="cl4-st46249"></a>216.041.668
+
+<a id="cl4-st46250"></a>211.938.663
+
+<a id="cl4-st46251"></a>211.938.663
+
+<a id="cl4-st46252"></a>98,10
+
+<a id="cl4-st46253"></a>98,10
+
+<a id="cl4-st46254"></a>411
+
+<a id="cl4-st46255"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st46256"></a>148.000.000
+
+<a id="cl4-st46257"></a>148.000.000
+
+<a id="cl4-st46258"></a>146.976.348
+
+<a id="cl4-st46259"></a>146.976.348
+
+<a id="cl4-st46260"></a>99,31
+
+<a id="cl4-st46261"></a>99,31
+
+<a id="cl4-st46262"></a>412
+
+<a id="cl4-st46263"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st46264"></a>25.000.000
+
+<a id="cl4-st46265"></a>25.000.000
+
+<a id="cl4-st46266"></a>24.539.641
+
+<a id="cl4-st46267"></a>24.539.641
+
+<a id="cl4-st46268"></a>98,16
+
+<a id="cl4-st46269"></a>98,16
+
+<a id="cl4-st46270"></a>414
+
+<a id="cl4-st46271"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st46272"></a>1.050.000
+
+<a id="cl4-st46273"></a>1.050.000
+
+<a id="cl4-st46274"></a>280.185
+
+<a id="cl4-st46275"></a>280.185
+
+<a id="cl4-st46276"></a>26,68
+
+<a id="cl4-st46277"></a>26,68
+
+<a id="cl4-st46278"></a>415
+
+<a id="cl4-st46279"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st46280"></a>5.500.000
+
+<a id="cl4-st46281"></a>5.500.000
+
+<a id="cl4-st46282"></a>3.654.249
+
+<a id="cl4-st46283"></a>3.654.249
+
+<a id="cl4-st46284"></a>66,44
+
+<a id="cl4-st46285"></a>66,44
+
+<a id="cl4-st46286"></a>422
+
+<a id="cl4-st46287"></a>Troškovi putovanja
+
+<a id="cl4-st46288"></a>1.132.000
+
+<a id="cl4-st46289"></a>283.668
+
+<a id="cl4-st46290"></a>283.668
+
+<a id="cl4-st46291"></a>283.668
+
+<a id="cl4-st46292"></a>100,00
+
+<a id="cl4-st46293"></a>100,00
+
+<a id="cl4-st46294"></a>423
+
+<a id="cl4-st46295"></a>Usluge po ugovoru
+
+<a id="cl4-st46296"></a>17.995.000
+
+<a id="cl4-st46297"></a>17.995.000
+
+<a id="cl4-st46298"></a>17.994.886
+
+<a id="cl4-st46299"></a>17.994.886
+
+<a id="cl4-st46300"></a>100,00
+
+<a id="cl4-st46301"></a>100,00
+
+<a id="cl4-st46302"></a>426
+
+<a id="cl4-st46303"></a>Materijal
+
+<a id="cl4-st46304"></a>3.357.000
+
+<a id="cl4-st46305"></a>3.357.000
+
+<a id="cl4-st46306"></a>3.353.742
+
+<a id="cl4-st46307"></a>3.353.742
+
+<a id="cl4-st46308"></a>99,90
+
+<a id="cl4-st46309"></a>99,90
+
+<a id="cl4-st46310"></a>512
+
+<a id="cl4-st46311"></a>Mašine i oprema
+
+<a id="cl4-st46312"></a>5.413.000
+
+<a id="cl4-st46313"></a>5.413.000
+
+<a id="cl4-st46314"></a>5.412.945
+
+<a id="cl4-st46315"></a>5.412.945
+
+<a id="cl4-st46316"></a>100,00
+
+<a id="cl4-st46317"></a>100,00
+
+<a id="cl4-st46318"></a>515
+
+<a id="cl4-st46319"></a>Nematerijalna imovina
+
+<a id="cl4-st46320"></a>9.443.000
+
+<a id="cl4-st46321"></a>9.443.000
+
+<a id="cl4-st46322"></a>9.443.000
+
+<a id="cl4-st46323"></a>9.443.000
+
+<a id="cl4-st46324"></a>100,00
+
+<a id="cl4-st46325"></a>100,00
+
+<a id="cl4-st46326"></a>0003
+
+<a id="cl4-st46327"></a>Stručni, upravni i inspekcijski nadzor i procena vrednosti nepokretnosti
+
+<a id="cl4-st46328"></a>89.241.000
+
+<a id="cl4-st46329"></a>88.906.758
+
+<a id="cl4-st46330"></a>86.549.761
+
+<a id="cl4-st46331"></a>86.549.761
+
+<a id="cl4-st46332"></a>97,35
+
+<a id="cl4-st46333"></a>97,35
+
+<a id="cl4-st46334"></a>411
+
+<a id="cl4-st46335"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st46336"></a>60.000.000
+
+<a id="cl4-st46337"></a>60.000.000
+
+<a id="cl4-st46338"></a>58.125.239
+
+<a id="cl4-st46339"></a>58.125.239
+
+<a id="cl4-st46340"></a>96,88
+
+<a id="cl4-st46341"></a>96,88
+
+<a id="cl4-st46342"></a>412
+
+<a id="cl4-st46343"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st46344"></a>10.000.000
+
+<a id="cl4-st46345"></a>10.000.000
+
+<a id="cl4-st46346"></a>9.801.022
+
+<a id="cl4-st46347"></a>9.801.022
+
+<a id="cl4-st46348"></a>98,01
+
+<a id="cl4-st46349"></a>98,01
+
+<a id="cl4-st46350"></a>414
+
+<a id="cl4-st46351"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st46352"></a>200.000
+
+<a id="cl4-st46353"></a>200.000
+
+<a id="cl4-st46354"></a>87.307
+
+<a id="cl4-st46355"></a>87.307
+
+<a id="cl4-st46356"></a>43,65
+
+<a id="cl4-st46357"></a>43,65
+
+<a id="cl4-st46358"></a>415
+
+<a id="cl4-st46359"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st46360"></a>1.000.000
+
+<a id="cl4-st46361"></a>1.000.000
+
+<a id="cl4-st46362"></a>829.719
+
+<a id="cl4-st46363"></a>829.719
+
+<a id="cl4-st46364"></a>82,97
+
+<a id="cl4-st46365"></a>82,97
+
+<a id="cl4-st46366"></a>422
+
+<a id="cl4-st46367"></a>Troškovi putovanja
+
+<a id="cl4-st46368"></a>615.000
+
+<a id="cl4-st46369"></a>280.758
+
+<a id="cl4-st46370"></a>280.758
+
+<a id="cl4-st46371"></a>280.758
+
+<a id="cl4-st46372"></a>100,00
+
+<a id="cl4-st46373"></a>100,00
+
+<a id="cl4-st46374"></a>423
+
+<a id="cl4-st46375"></a>Usluge po ugovoru
+
+<a id="cl4-st46376"></a>9.898.000
+
+<a id="cl4-st46377"></a>9.898.000
+
+<a id="cl4-st46378"></a>9.897.815
+
+<a id="cl4-st46379"></a>9.897.815
+
+<a id="cl4-st46380"></a>100,00
+
+<a id="cl4-st46381"></a>100,00
+
+<a id="cl4-st46382"></a>426
+
+<a id="cl4-st46383"></a>Materijal
+
+<a id="cl4-st46384"></a>1.865.000
+
+<a id="cl4-st46385"></a>1.865.000
+
+<a id="cl4-st46386"></a>1.865.000
+
+<a id="cl4-st46387"></a>1.865.000
+
+<a id="cl4-st46388"></a>100,00
+
+<a id="cl4-st46389"></a>100,00
+
+<a id="cl4-st46390"></a>512
+
+<a id="cl4-st46391"></a>Mašine i oprema
+
+<a id="cl4-st46392"></a>3.007.000
+
+<a id="cl4-st46393"></a>3.007.000
+
+<a id="cl4-st46394"></a>3.006.900
+
+<a id="cl4-st46395"></a>3.006.900
+
+<a id="cl4-st46396"></a>100,00
+
+<a id="cl4-st46397"></a>100,00
+
+<a id="cl4-st46398"></a>515
+
+<a id="cl4-st46399"></a>Nematerijalna imovina
+
+<a id="cl4-st46400"></a>2.656.000
+
+<a id="cl4-st46401"></a>2.656.000
+
+<a id="cl4-st46402"></a>2.656.000
+
+<a id="cl4-st46403"></a>2.656.000
+
+<a id="cl4-st46404"></a>100,00
+
+<a id="cl4-st46405"></a>100,00
+
+<a id="cl4-st46406"></a>0004
+
+<a id="cl4-st46407"></a>Uspostavljanje i unapređenje nacionalne infrastrukture geoprostornih podataka
+
+<a id="cl4-st46408"></a>39.279.000
+
+<a id="cl4-st46409"></a>39.812.715
+
+<a id="cl4-st46410"></a>37.710.058
+
+<a id="cl4-st46411"></a>37.710.058
+
+<a id="cl4-st46412"></a>94,72
+
+<a id="cl4-st46413"></a>94,72
+
+<a id="cl4-st46414"></a>411
+
+<a id="cl4-st46415"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st46416"></a>15.854.000
+
+<a id="cl4-st46417"></a>15.854.000
+
+<a id="cl4-st46418"></a>15.357.918
+
+<a id="cl4-st46419"></a>15.357.918
+
+<a id="cl4-st46420"></a>96,87
+
+<a id="cl4-st46421"></a>96,87
+
+<a id="cl4-st46422"></a>412
+
+<a id="cl4-st46423"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st46424"></a>2.745.000
+
+<a id="cl4-st46425"></a>2.745.000
+
+<a id="cl4-st46426"></a>2.595.768
+
+<a id="cl4-st46427"></a>2.595.768
+
+<a id="cl4-st46428"></a>94,56
+
+<a id="cl4-st46429"></a>94,56
+
+<a id="cl4-st46430"></a>414
+
+<a id="cl4-st46431"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st46432"></a>200.000
+
+<a id="cl4-st46433"></a>200.000
+
+<a id="cl4-st46434"></a>14.710
+
+<a id="cl4-st46435"></a>14.710
+
+<a id="cl4-st46436"></a>7,36
+
+<a id="cl4-st46437"></a>7,36
+
+<a id="cl4-st46438"></a>415
+
+<a id="cl4-st46439"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st46440"></a>600.000
+
+<a id="cl4-st46441"></a>600.000
+
+<a id="cl4-st46442"></a>249.633
+
+<a id="cl4-st46443"></a>249.633
+
+<a id="cl4-st46444"></a>41,61
+
+<a id="cl4-st46445"></a>41,61
+
+<a id="cl4-st46446"></a>422
+
+<a id="cl4-st46447"></a>Troškovi putovanja
+
+<a id="cl4-st46448"></a>272.000
+
+<a id="cl4-st46449"></a>41.430
+
+<a id="cl4-st46450"></a>41.430
+
+<a id="cl4-st46451"></a>41.430
+
+<a id="cl4-st46452"></a>100,00
+
+<a id="cl4-st46453"></a>100,00
+
+<a id="cl4-st46454"></a>423
+
+<a id="cl4-st46455"></a>Usluge po ugovoru
+
+<a id="cl4-st46456"></a>6.455.000
+
+<a id="cl4-st46457"></a>6.455.000
+
+<a id="cl4-st46458"></a>6.454.967
+
+<a id="cl4-st46459"></a>6.454.967
+
+<a id="cl4-st46460"></a>100,00
+
+<a id="cl4-st46461"></a>100,00
+
+<a id="cl4-st46462"></a>424
+
+<a id="cl4-st46463"></a>Specijalizovane usluge
+
+<a id="cl4-st46464"></a>1.145.000
+
+<a id="cl4-st46465"></a>2.145.000
+
+<a id="cl4-st46466"></a>1.232.863
+
+<a id="cl4-st46467"></a>1.232.863
+
+<a id="cl4-st46468"></a>57,48
+
+<a id="cl4-st46469"></a>57,48
+
+<a id="cl4-st46470"></a>425
+
+<a id="cl4-st46471"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st46472"></a>963.000
+
+<a id="cl4-st46473"></a>963.000
+
+<a id="cl4-st46474"></a>962.803
+
+<a id="cl4-st46475"></a>962.803
+
+<a id="cl4-st46476"></a>99,98
+
+<a id="cl4-st46477"></a>99,98
+
+<a id="cl4-st46478"></a>426
+
+<a id="cl4-st46479"></a>Materijal
+
+<a id="cl4-st46480"></a>5.953.000
+
+<a id="cl4-st46481"></a>5.953.000
+
+<a id="cl4-st46482"></a>5.948.678
+
+<a id="cl4-st46483"></a>5.948.678
+
+<a id="cl4-st46484"></a>99,93
+
+<a id="cl4-st46485"></a>99,93
+
+<a id="cl4-st46486"></a>482
+
+<a id="cl4-st46487"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st46488"></a>1.640.000
+
+<a id="cl4-st46489"></a>1.640.000
+
+<a id="cl4-st46490"></a>1.639.346
+
+<a id="cl4-st46491"></a>1.639.346
+
+<a id="cl4-st46492"></a>99,96
+
+<a id="cl4-st46493"></a>99,96
+
+<a id="cl4-st46494"></a>511
+
+<a id="cl4-st46495"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st46496"></a>240.000
+
+<a id="cl4-st46497"></a>4.285
+
+<a id="cl4-st46498"></a>512
+
+<a id="cl4-st46499"></a>Mašine i oprema
+
+<a id="cl4-st46500"></a>1.660.000
+
+<a id="cl4-st46501"></a>1.660.000
+
+<a id="cl4-st46502"></a>1.659.943
+
+<a id="cl4-st46503"></a>1.659.943
+
+<a id="cl4-st46504"></a>100,00
+
+<a id="cl4-st46505"></a>100,00
+
+<a id="cl4-st46506"></a>515
+
+<a id="cl4-st46507"></a>Nematerijalna imovina
+
+<a id="cl4-st46508"></a>1.552.000
+
+<a id="cl4-st46509"></a>1.552.000
+
+<a id="cl4-st46510"></a>1.552.000
+
+<a id="cl4-st46511"></a>1.552.000
+
+<a id="cl4-st46512"></a>100,00
+
+<a id="cl4-st46513"></a>100,00
+
+<a id="cl4-st46514"></a>0005
+
+<a id="cl4-st46515"></a>Unapređenje registra prostornih jedinica i adresnog registra i uspostava interoperabilnosti sa drugim registrima
+
+<a id="cl4-st46516"></a>185.979.000
+
+<a id="cl4-st46517"></a>185.355.000
+
+<a id="cl4-st46518"></a>180.019.281
+
+<a id="cl4-st46519"></a>180.019.281
+
+<a id="cl4-st46520"></a>97,12
+
+<a id="cl4-st46521"></a>97,12
+
+<a id="cl4-st46522"></a>411
+
+<a id="cl4-st46523"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st46524"></a>86.508.000
+
+<a id="cl4-st46525"></a>86.508.000
+
+<a id="cl4-st46526"></a>82.560.999
+
+<a id="cl4-st46527"></a>82.560.999
+
+<a id="cl4-st46528"></a>95,44
+
+<a id="cl4-st46529"></a>95,44
+
+<a id="cl4-st46530"></a>412
+
+<a id="cl4-st46531"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st46532"></a>14.403.000
+
+<a id="cl4-st46533"></a>14.403.000
+
+<a id="cl4-st46534"></a>13.762.672
+
+<a id="cl4-st46535"></a>13.762.672
+
+<a id="cl4-st46536"></a>95,55
+
+<a id="cl4-st46537"></a>95,55
+
+<a id="cl4-st46538"></a>414
+
+<a id="cl4-st46539"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st46540"></a>200.000
+
+<a id="cl4-st46541"></a>200.000
+
+<a id="cl4-st46542"></a>62.413
+
+<a id="cl4-st46543"></a>62.413
+
+<a id="cl4-st46544"></a>31,21
+
+<a id="cl4-st46545"></a>31,21
+
+<a id="cl4-st46546"></a>415
+
+<a id="cl4-st46547"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st46548"></a>2.400.000
+
+<a id="cl4-st46549"></a>2.400.000
+
+<a id="cl4-st46550"></a>1.856.930
+
+<a id="cl4-st46551"></a>1.856.930
+
+<a id="cl4-st46552"></a>77,37
+
+<a id="cl4-st46553"></a>77,37
+
+<a id="cl4-st46554"></a>422
+
+<a id="cl4-st46555"></a>Troškovi putovanja
+
+<a id="cl4-st46556"></a>624.000
+
+<a id="cl4-st46557"></a>423
+
+<a id="cl4-st46558"></a>Usluge po ugovoru
+
+<a id="cl4-st46559"></a>9.922.000
+
+<a id="cl4-st46560"></a>9.922.000
+
+<a id="cl4-st46561"></a>9.864.268
+
+<a id="cl4-st46562"></a>9.864.268
+
+<a id="cl4-st46563"></a>99,42
+
+<a id="cl4-st46564"></a>99,42
+
+<a id="cl4-st46565"></a>425
+
+<a id="cl4-st46566"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st46567"></a>52.804.000
+
+<a id="cl4-st46568"></a>52.804.000
+
+<a id="cl4-st46569"></a>52.803.893
+
+<a id="cl4-st46570"></a>52.803.893
+
+<a id="cl4-st46571"></a>100,00
+
+<a id="cl4-st46572"></a>100,00
+
+<a id="cl4-st46573"></a>426
+
+<a id="cl4-st46574"></a>Materijal
+
+<a id="cl4-st46575"></a>1.865.000
+
+<a id="cl4-st46576"></a>1.865.000
+
+<a id="cl4-st46577"></a>1.859.115
+
+<a id="cl4-st46578"></a>1.859.115
+
+<a id="cl4-st46579"></a>99,68
+
+<a id="cl4-st46580"></a>99,68
+
+<a id="cl4-st46581"></a>512
+
+<a id="cl4-st46582"></a>Mašine i oprema
+
+<a id="cl4-st46583"></a>3.007.000
+
+<a id="cl4-st46584"></a>3.007.000
+
+<a id="cl4-st46585"></a>3.002.990
+
+<a id="cl4-st46586"></a>3.002.990
+
+<a id="cl4-st46587"></a>99,87
+
+<a id="cl4-st46588"></a>99,87
+
+<a id="cl4-st46589"></a>515
+
+<a id="cl4-st46590"></a>Nematerijalna imovina
+
+<a id="cl4-st46591"></a>14.246.000
+
+<a id="cl4-st46592"></a>14.246.000
+
+<a id="cl4-st46593"></a>14.246.000
+
+<a id="cl4-st46594"></a>14.246.000
+
+<a id="cl4-st46595"></a>100,00
+
+<a id="cl4-st46596"></a>100,00
+
+<a id="cl4-st46597"></a>0006
+
+<a id="cl4-st46598"></a>Administracija i upravljanje
+
+<a id="cl4-st46599"></a>601.854.000
+
+<a id="cl4-st46600"></a>638.776.581
+
+<a id="cl4-st46601"></a>631.434.090
+
+<a id="cl4-st46602"></a>631.434.090
+
+<a id="cl4-st46603"></a>98,85
+
+<a id="cl4-st46604"></a>98,85
+
+<a id="cl4-st46605"></a>411
+
+<a id="cl4-st46606"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st46607"></a>227.000.000
+
+<a id="cl4-st46608"></a>227.000.000
+
+<a id="cl4-st46609"></a>225.057.945
+
+<a id="cl4-st46610"></a>225.057.945
+
+<a id="cl4-st46611"></a>99,14
+
+<a id="cl4-st46612"></a>99,14
+
+<a id="cl4-st46613"></a>412
+
+<a id="cl4-st46614"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st46615"></a>38.000.000
+
+<a id="cl4-st46616"></a>38.000.000
+
+<a id="cl4-st46617"></a>37.625.341
+
+<a id="cl4-st46618"></a>37.625.341
+
+<a id="cl4-st46619"></a>99,01
+
+<a id="cl4-st46620"></a>99,01
+
+<a id="cl4-st46621"></a>413
+
+<a id="cl4-st46622"></a>Naknade u naturi
+
+<a id="cl4-st46623"></a>1.000
+
+<a id="cl4-st46624"></a>4.829.000
+
+<a id="cl4-st46625"></a>3.816.000
+
+<a id="cl4-st46626"></a>3.816.000
+
+<a id="cl4-st46627"></a>79,02
+
+<a id="cl4-st46628"></a>79,02
+
+<a id="cl4-st46629"></a>414
+
+<a id="cl4-st46630"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st46631"></a>8.050.000
+
+<a id="cl4-st46632"></a>8.050.000
+
+<a id="cl4-st46633"></a>7.602.976
+
+<a id="cl4-st46634"></a>7.602.976
+
+<a id="cl4-st46635"></a>94,45
+
+<a id="cl4-st46636"></a>94,45
+
+<a id="cl4-st46637"></a>415
+
+<a id="cl4-st46638"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st46639"></a>6.750.000
+
+<a id="cl4-st46640"></a>6.750.000
+
+<a id="cl4-st46641"></a>6.717.188
+
+<a id="cl4-st46642"></a>6.717.188
+
+<a id="cl4-st46643"></a>99,51
+
+<a id="cl4-st46644"></a>99,51
+
+<a id="cl4-st46645"></a>416
+
+<a id="cl4-st46646"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st46647"></a>30.810.000
+
+<a id="cl4-st46648"></a>30.810.000
+
+<a id="cl4-st46649"></a>30.165.309
+
+<a id="cl4-st46650"></a>30.165.309
+
+<a id="cl4-st46651"></a>97,91
+
+<a id="cl4-st46652"></a>97,91
+
+<a id="cl4-st46653"></a>421
+
+<a id="cl4-st46654"></a>Stalni troškovi
+
+<a id="cl4-st46655"></a>85.346.000
+
+<a id="cl4-st46656"></a>105.286.000
+
+<a id="cl4-st46657"></a>104.277.426
+
+<a id="cl4-st46658"></a>104.277.426
+
+<a id="cl4-st46659"></a>99,04
+
+<a id="cl4-st46660"></a>99,04
+
+<a id="cl4-st46661"></a>422
+
+<a id="cl4-st46662"></a>Troškovi putovanja
+
+<a id="cl4-st46663"></a>86.000
+
+<a id="cl4-st46664"></a>69.365
+
+<a id="cl4-st46665"></a>69.365
+
+<a id="cl4-st46666"></a>69.365
+
+<a id="cl4-st46667"></a>100,00
+
+<a id="cl4-st46668"></a>100,00
+
+<a id="cl4-st46669"></a>423
+
+<a id="cl4-st46670"></a>Usluge po ugovoru
+
+<a id="cl4-st46671"></a>30.818.000
+
+<a id="cl4-st46672"></a>30.818.000
+
+<a id="cl4-st46673"></a>30.817.999
+
+<a id="cl4-st46674"></a>30.817.999
+
+<a id="cl4-st46675"></a>100,00
+
+<a id="cl4-st46676"></a>100,00
+
+<a id="cl4-st46677"></a>424
+
+<a id="cl4-st46678"></a>Specijalizovane usluge
+
+<a id="cl4-st46679"></a>311.000
+
+<a id="cl4-st46680"></a>311.000
+
+<a id="cl4-st46681"></a>311.000
+
+<a id="cl4-st46682"></a>311.000
+
+<a id="cl4-st46683"></a>100,00
+
+<a id="cl4-st46684"></a>100,00
+
+<a id="cl4-st46685"></a>425
+
+<a id="cl4-st46686"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st46687"></a>46.068.000
+
+<a id="cl4-st46688"></a>46.068.000
+
+<a id="cl4-st46689"></a>46.067.538
+
+<a id="cl4-st46690"></a>46.067.538
+
+<a id="cl4-st46691"></a>100,00
+
+<a id="cl4-st46692"></a>100,00
+
+<a id="cl4-st46693"></a>426
+
+<a id="cl4-st46694"></a>Materijal
+
+<a id="cl4-st46695"></a>18.312.000
+
+<a id="cl4-st46696"></a>18.133.356
+
+<a id="cl4-st46697"></a>18.075.756
+
+<a id="cl4-st46698"></a>18.075.756
+
+<a id="cl4-st46699"></a>99,68
+
+<a id="cl4-st46700"></a>99,68
+
+<a id="cl4-st46701"></a>482
+
+<a id="cl4-st46702"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st46703"></a>4.014.000
+
+<a id="cl4-st46704"></a>7.014.000
+
+<a id="cl4-st46705"></a>5.192.475
+
+<a id="cl4-st46706"></a>5.192.475
+
+<a id="cl4-st46707"></a>74,03
+
+<a id="cl4-st46708"></a>74,03
+
+<a id="cl4-st46709"></a>483
+
+<a id="cl4-st46710"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st46711"></a>72.919.000
+
+<a id="cl4-st46712"></a>82.920.542
+
+<a id="cl4-st46713"></a>82.920.455
+
+<a id="cl4-st46714"></a>82.920.455
+
+<a id="cl4-st46715"></a>100,00
+
+<a id="cl4-st46716"></a>100,00
+
+<a id="cl4-st46717"></a>511
+
+<a id="cl4-st46718"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st46719"></a>962.000
+
+<a id="cl4-st46720"></a>310.318
+
+<a id="cl4-st46721"></a>310.318
+
+<a id="cl4-st46722"></a>310.318
+
+<a id="cl4-st46723"></a>100,00
+
+<a id="cl4-st46724"></a>100,00
+
+<a id="cl4-st46725"></a>512
+
+<a id="cl4-st46726"></a>Mašine i oprema
+
+<a id="cl4-st46727"></a>7.640.000
+
+<a id="cl4-st46728"></a>7.640.000
+
+<a id="cl4-st46729"></a>7.640.000
+
+<a id="cl4-st46730"></a>7.640.000
+
+<a id="cl4-st46731"></a>100,00
+
+<a id="cl4-st46732"></a>100,00
+
+<a id="cl4-st46733"></a>515
+
+<a id="cl4-st46734"></a>Nematerijalna imovina
+
+<a id="cl4-st46735"></a>24.767.000
+
+<a id="cl4-st46736"></a>24.767.000
+
+<a id="cl4-st46737"></a>24.767.000
+
+<a id="cl4-st46738"></a>24.767.000
+
+<a id="cl4-st46739"></a>100,00
+
+<a id="cl4-st46740"></a>100,00
+
+<a id="cl4-st46741"></a>4002
+
+<a id="cl4-st46742"></a>Unapređenje zemljišne administracije u Republici Srbiji
+
+<a id="cl4-st46743"></a>500.031.000
+
+<a id="cl4-st46744"></a>742.257.203
+
+<a id="cl4-st46745"></a>679.961.448
+
+<a id="cl4-st46746"></a>679.961.448
+
+<a id="cl4-st46747"></a>91,61
+
+<a id="cl4-st46748"></a>91,61
+
+<a id="cl4-st46749"></a>422
+
+<a id="cl4-st46750"></a>Troškovi putovanja
+
+<a id="cl4-st46751"></a>1.400.000
+
+<a id="cl4-st46752"></a>1.400.000
+
+<a id="cl4-st46753"></a>586.021
+
+<a id="cl4-st46754"></a>586.021
+
+<a id="cl4-st46755"></a>41,86
+
+<a id="cl4-st46756"></a>41,86
+
+<a id="cl4-st46757"></a>423
+
+<a id="cl4-st46758"></a>Usluge po ugovoru
+
+<a id="cl4-st46759"></a>300.678.000
+
+<a id="cl4-st46760"></a>325.518.348
+
+<a id="cl4-st46761"></a>287.407.547
+
+<a id="cl4-st46762"></a>287.407.547
+
+<a id="cl4-st46763"></a>88,29
+
+<a id="cl4-st46764"></a>88,29
+
+<a id="cl4-st46765"></a>426
+
+<a id="cl4-st46766"></a>Materijal
+
+<a id="cl4-st46767"></a>800.000
+
+<a id="cl4-st46768"></a>800.000
+
+<a id="cl4-st46769"></a>523.489
+
+<a id="cl4-st46770"></a>523.489
+
+<a id="cl4-st46771"></a>65,44
+
+<a id="cl4-st46772"></a>65,44
+
+<a id="cl4-st46773"></a>444
+
+<a id="cl4-st46774"></a>Prateći troškovi zaduživanja
+
+<a id="cl4-st46775"></a>100.000
+
+<a id="cl4-st46776"></a>1.059.841
+
+<a id="cl4-st46777"></a>959.841
+
+<a id="cl4-st46778"></a>959.841
+
+<a id="cl4-st46779"></a>90,56
+
+<a id="cl4-st46780"></a>90,56
+
+<a id="cl4-st46781"></a>511
+
+<a id="cl4-st46782"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st46783"></a>1.000.000
+
+<a id="cl4-st46784"></a>38.442.258
+
+<a id="cl4-st46785"></a>37.442.258
+
+<a id="cl4-st46786"></a>37.442.258
+
+<a id="cl4-st46787"></a>97,40
+
+<a id="cl4-st46788"></a>97,40
+
+<a id="cl4-st46789"></a>512
+
+<a id="cl4-st46790"></a>Mašine i oprema
+
+<a id="cl4-st46791"></a>21.000.000
+
+<a id="cl4-st46792"></a>199.983.757
+
+<a id="cl4-st46793"></a>178.983.757
+
+<a id="cl4-st46794"></a>178.983.757
+
+<a id="cl4-st46795"></a>89,50
+
+<a id="cl4-st46796"></a>89,50
+
+<a id="cl4-st46797"></a>515
+
+<a id="cl4-st46798"></a>Nematerijalna imovina
+
+<a id="cl4-st46799"></a>175.053.000
+
+<a id="cl4-st46800"></a>175.053.000
+
+<a id="cl4-st46801"></a>174.058.537
+
+<a id="cl4-st46802"></a>174.058.537
+
+<a id="cl4-st46803"></a>99,43
+
+<a id="cl4-st46804"></a>99,43
+
+<a id="cl4-st46805"></a>39
+
+<a id="cl4-st46806"></a>REPUBLIČKI SEIZMOLOŠKI ZAVOD
+
+<a id="cl4-st46807"></a>30.414.000
+
+<a id="cl4-st46808"></a>30.414.000
+
+<a id="cl4-st46809"></a>29.394.827
+
+<a id="cl4-st46810"></a>29.394.827
+
+<a id="cl4-st46811"></a>96,65
+
+<a id="cl4-st46812"></a>96,65
+
+<a id="cl4-st46813"></a>Izvori finansiranja za razdeo 39
+
+<a id="cl4-st46814"></a>01
+
+<a id="cl4-st46815"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st46816"></a>30.414.000
+
+<a id="cl4-st46817"></a>30.414.000
+
+<a id="cl4-st46818"></a>29.394.827
+
+<a id="cl4-st46819"></a>29.394.827
+
+<a id="cl4-st46820"></a>96,65
+
+<a id="cl4-st46821"></a>96,65
+
+<a id="cl4-st46822"></a>0402
+
+<a id="cl4-st46823"></a>Zaštita životne sredine
+
+<a id="cl4-st46824"></a>30.414.000
+
+<a id="cl4-st46825"></a>30.414.000
+
+<a id="cl4-st46826"></a>29.394.827
+
+<a id="cl4-st46827"></a>29.394.827
+
+<a id="cl4-st46828"></a>96,65
+
+<a id="cl4-st46829"></a>96,65
+
+<a id="cl4-st46830"></a>410
+
+<a id="cl4-st46831"></a>Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada
+
+<a id="cl4-st46832"></a>30.414.000
+
+<a id="cl4-st46833"></a>30.414.000
+
+<a id="cl4-st46834"></a>29.394.827
+
+<a id="cl4-st46835"></a>29.394.827
+
+<a id="cl4-st46836"></a>96,65
+
+<a id="cl4-st46837"></a>96,65
+
+<a id="cl4-st46838"></a>0012
+
+<a id="cl4-st46839"></a>Praćenje i proučavanje seizmičkih i seizmotektonskih pojava
+
+<a id="cl4-st46840"></a>30.414.000
+
+<a id="cl4-st46841"></a>30.414.000
+
+<a id="cl4-st46842"></a>29.394.827
+
+<a id="cl4-st46843"></a>29.394.827
+
+<a id="cl4-st46844"></a>96,65
+
+<a id="cl4-st46845"></a>96,65
+
+<a id="cl4-st46846"></a>411
+
+<a id="cl4-st46847"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st46848"></a>14.565.000
+
+<a id="cl4-st46849"></a>14.565.000
+
+<a id="cl4-st46850"></a>13.952.415
+
+<a id="cl4-st46851"></a>13.952.415
+
+<a id="cl4-st46852"></a>95,79
+
+<a id="cl4-st46853"></a>95,79
+
+<a id="cl4-st46854"></a>412
+
+<a id="cl4-st46855"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st46856"></a>2.623.000
+
+<a id="cl4-st46857"></a>2.478.000
+
+<a id="cl4-st46858"></a>2.326.138
+
+<a id="cl4-st46859"></a>2.326.138
+
+<a id="cl4-st46860"></a>93,87
+
+<a id="cl4-st46861"></a>93,87
+
+<a id="cl4-st46862"></a>413
+
+<a id="cl4-st46863"></a>Naknade u naturi
+
+<a id="cl4-st46864"></a>8.000
+
+<a id="cl4-st46865"></a>8.000
+
+<a id="cl4-st46866"></a>8.000
+
+<a id="cl4-st46867"></a>8.000
+
+<a id="cl4-st46868"></a>100,00
+
+<a id="cl4-st46869"></a>100,00
+
+<a id="cl4-st46870"></a>414
+
+<a id="cl4-st46871"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st46872"></a>377.000
+
+<a id="cl4-st46873"></a>377.000
+
+<a id="cl4-st46874"></a>349.272
+
+<a id="cl4-st46875"></a>349.272
+
+<a id="cl4-st46876"></a>92,65
+
+<a id="cl4-st46877"></a>92,65
+
+<a id="cl4-st46878"></a>415
+
+<a id="cl4-st46879"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st46880"></a>360.000
+
+<a id="cl4-st46881"></a>360.000
+
+<a id="cl4-st46882"></a>268.000
+
+<a id="cl4-st46883"></a>268.000
+
+<a id="cl4-st46884"></a>74,44
+
+<a id="cl4-st46885"></a>74,44
+
+<a id="cl4-st46886"></a>416
+
+<a id="cl4-st46887"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st46888"></a>145.000
+
+<a id="cl4-st46889"></a>145.000
+
+<a id="cl4-st46890"></a>143.695
+
+<a id="cl4-st46891"></a>143.695
+
+<a id="cl4-st46892"></a>99,10
+
+<a id="cl4-st46893"></a>99,10
+
+<a id="cl4-st46894"></a>421
+
+<a id="cl4-st46895"></a>Stalni troškovi
+
+<a id="cl4-st46896"></a>5.286.000
+
+<a id="cl4-st46897"></a>5.286.000
+
+<a id="cl4-st46898"></a>5.281.348
+
+<a id="cl4-st46899"></a>5.281.348
+
+<a id="cl4-st46900"></a>99,91
+
+<a id="cl4-st46901"></a>99,91
+
+<a id="cl4-st46902"></a>422
+
+<a id="cl4-st46903"></a>Troškovi putovanja
+
+<a id="cl4-st46904"></a>100.000
+
+<a id="cl4-st46905"></a>100.000
+
+<a id="cl4-st46906"></a>16.838
+
+<a id="cl4-st46907"></a>16.838
+
+<a id="cl4-st46908"></a>16,84
+
+<a id="cl4-st46909"></a>16,84
+
+<a id="cl4-st46910"></a>423
+
+<a id="cl4-st46911"></a>Usluge po ugovoru
+
+<a id="cl4-st46912"></a>735.000
+
+<a id="cl4-st46913"></a>667.000
+
+<a id="cl4-st46914"></a>662.248
+
+<a id="cl4-st46915"></a>662.248
+
+<a id="cl4-st46916"></a>99,29
+
+<a id="cl4-st46917"></a>99,29
+
+<a id="cl4-st46918"></a>424
+
+<a id="cl4-st46919"></a>Specijalizovane usluge
+
+<a id="cl4-st46920"></a>150.000
+
+<a id="cl4-st46921"></a>150.000
+
+<a id="cl4-st46922"></a>147.014
+
+<a id="cl4-st46923"></a>147.014
+
+<a id="cl4-st46924"></a>98,01
+
+<a id="cl4-st46925"></a>98,01
+
+<a id="cl4-st46926"></a>425
+
+<a id="cl4-st46927"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st46928"></a>400.000
+
+<a id="cl4-st46929"></a>468.000
+
+<a id="cl4-st46930"></a>464.906
+
+<a id="cl4-st46931"></a>464.906
+
+<a id="cl4-st46932"></a>99,34
+
+<a id="cl4-st46933"></a>99,34
+
+<a id="cl4-st46934"></a>426
+
+<a id="cl4-st46935"></a>Materijal
+
+<a id="cl4-st46936"></a>381.000
+
+<a id="cl4-st46937"></a>381.000
+
+<a id="cl4-st46938"></a>380.993
+
+<a id="cl4-st46939"></a>380.993
+
+<a id="cl4-st46940"></a>100,00
+
+<a id="cl4-st46941"></a>100,00
+
+<a id="cl4-st46942"></a>462
+
+<a id="cl4-st46943"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st46944"></a>1.000
+
+<a id="cl4-st46945"></a>1.000
+
+<a id="cl4-st46946"></a>482
+
+<a id="cl4-st46947"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st46948"></a>50.000
+
+<a id="cl4-st46949"></a>50.000
+
+<a id="cl4-st46950"></a>19.126
+
+<a id="cl4-st46951"></a>19.126
+
+<a id="cl4-st46952"></a>38,25
+
+<a id="cl4-st46953"></a>38,25
+
+<a id="cl4-st46954"></a>483
+
+<a id="cl4-st46955"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st46956"></a>1.000
+
+<a id="cl4-st46957"></a>1.000
+
+<a id="cl4-st46958"></a>485
+
+<a id="cl4-st46959"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st46960"></a>1.000
+
+<a id="cl4-st46961"></a>1.000
+
+<a id="cl4-st46962"></a>512
+
+<a id="cl4-st46963"></a>Mašine i oprema
+
+<a id="cl4-st46964"></a>5.230.000
+
+<a id="cl4-st46965"></a>5.375.000
+
+<a id="cl4-st46966"></a>5.374.834
+
+<a id="cl4-st46967"></a>5.374.834
+
+<a id="cl4-st46968"></a>100,00
+
+<a id="cl4-st46969"></a>100,00
+
+<a id="cl4-st46970"></a>515
+
+<a id="cl4-st46971"></a>Nematerijalna imovina
+
+<a id="cl4-st46972"></a>1.000
+
+<a id="cl4-st46973"></a>1.000
+
+<a id="cl4-st46974"></a>40
+
+<a id="cl4-st46975"></a>REPUBLIČKA DIREKCIJA ZA IMOVINU REPUBLIKE SRBIJE
+
+<a id="cl4-st46976"></a>2.390.318.000
+
+<a id="cl4-st46977"></a>2.690.318.000
+
+<a id="cl4-st46978"></a>2.369.466.260
+
+<a id="cl4-st46979"></a>2.369.466.260
+
+<a id="cl4-st46980"></a>88,07
+
+<a id="cl4-st46981"></a>88,07
+
+<a id="cl4-st46982"></a>Izvori finansiranja za razdeo 40
+
+<a id="cl4-st46983"></a>01
+
+<a id="cl4-st46984"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st46985"></a>2.390.318.000
+
+<a id="cl4-st46986"></a>2.690.318.000
+
+<a id="cl4-st46987"></a>2.369.466.260
+
+<a id="cl4-st46988"></a>2.369.466.260
+
+<a id="cl4-st46989"></a>88,07
+
+<a id="cl4-st46990"></a>88,07
+
+<a id="cl4-st46991"></a>0605
+
+<a id="cl4-st46992"></a>Evidencija, upravljanje i raspolaganje javnom svojinom
+
+<a id="cl4-st46993"></a>2.390.318.000
+
+<a id="cl4-st46994"></a>2.690.318.000
+
+<a id="cl4-st46995"></a>2.369.466.260
+
+<a id="cl4-st46996"></a>2.369.466.260
+
+<a id="cl4-st46997"></a>88,07
+
+<a id="cl4-st46998"></a>88,07
+
+<a id="cl4-st46999"></a>130
+
+<a id="cl4-st47000"></a>Opšte usluge
+
+<a id="cl4-st47001"></a>2.390.318.000
+
+<a id="cl4-st47002"></a>2.690.318.000
+
+<a id="cl4-st47003"></a>2.369.466.260
+
+<a id="cl4-st47004"></a>2.369.466.260
+
+<a id="cl4-st47005"></a>88,07
+
+<a id="cl4-st47006"></a>88,07
+
+<a id="cl4-st47007"></a>0001
+
+<a id="cl4-st47008"></a>Evidentiranje, upis prava svojine i drugih stvarnih prava na nepokretnostima i uspostavljanje javne svojine
+
+<a id="cl4-st47009"></a>24.715.000
+
+<a id="cl4-st47010"></a>24.715.000
+
+<a id="cl4-st47011"></a>22.394.401
+
+<a id="cl4-st47012"></a>22.394.401
+
+<a id="cl4-st47013"></a>90,61
+
+<a id="cl4-st47014"></a>90,61
+
+<a id="cl4-st47015"></a>411
+
+<a id="cl4-st47016"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st47017"></a>16.911.000
+
+<a id="cl4-st47018"></a>16.911.000
+
+<a id="cl4-st47019"></a>15.719.794
+
+<a id="cl4-st47020"></a>15.719.794
+
+<a id="cl4-st47021"></a>92,96
+
+<a id="cl4-st47022"></a>92,96
+
+<a id="cl4-st47023"></a>412
+
+<a id="cl4-st47024"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st47025"></a>2.901.000
+
+<a id="cl4-st47026"></a>2.901.000
+
+<a id="cl4-st47027"></a>2.617.345
+
+<a id="cl4-st47028"></a>2.617.345
+
+<a id="cl4-st47029"></a>90,22
+
+<a id="cl4-st47030"></a>90,22
+
+<a id="cl4-st47031"></a>415
+
+<a id="cl4-st47032"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st47033"></a>663.000
+
+<a id="cl4-st47034"></a>663.000
+
+<a id="cl4-st47035"></a>435.852
+
+<a id="cl4-st47036"></a>435.852
+
+<a id="cl4-st47037"></a>65,74
+
+<a id="cl4-st47038"></a>65,74
+
+<a id="cl4-st47039"></a>422
+
+<a id="cl4-st47040"></a>Troškovi putovanja
+
+<a id="cl4-st47041"></a>200.000
+
+<a id="cl4-st47042"></a>200.000
+
+<a id="cl4-st47043"></a>75
+
+<a id="cl4-st47044"></a>75
+
+<a id="cl4-st47045"></a>0,04
+
+<a id="cl4-st47046"></a>0,04
+
+<a id="cl4-st47047"></a>423
+
+<a id="cl4-st47048"></a>Usluge po ugovoru
+
+<a id="cl4-st47049"></a>3.990.000
+
+<a id="cl4-st47050"></a>3.990.000
+
+<a id="cl4-st47051"></a>3.621.335
+
+<a id="cl4-st47052"></a>3.621.335
+
+<a id="cl4-st47053"></a>90,76
+
+<a id="cl4-st47054"></a>90,76
+
+<a id="cl4-st47055"></a>482
+
+<a id="cl4-st47056"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st47057"></a>50.000
+
+<a id="cl4-st47058"></a>50.000
+
+<a id="cl4-st47059"></a>0002
+
+<a id="cl4-st47060"></a>Upravljanje, raspolaganje i zaštita državne imovine
+
+<a id="cl4-st47061"></a>741.366.000
+
+<a id="cl4-st47062"></a>741.366.000
+
+<a id="cl4-st47063"></a>561.950.459
+
+<a id="cl4-st47064"></a>561.950.459
+
+<a id="cl4-st47065"></a>75,80
+
+<a id="cl4-st47066"></a>75,80
+
+<a id="cl4-st47067"></a>411
+
+<a id="cl4-st47068"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st47069"></a>68.530.000
+
+<a id="cl4-st47070"></a>68.530.000
+
+<a id="cl4-st47071"></a>67.822.623
+
+<a id="cl4-st47072"></a>67.822.623
+
+<a id="cl4-st47073"></a>98,97
+
+<a id="cl4-st47074"></a>98,97
+
+<a id="cl4-st47075"></a>412
+
+<a id="cl4-st47076"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st47077"></a>11.381.000
+
+<a id="cl4-st47078"></a>11.381.000
+
+<a id="cl4-st47079"></a>11.292.467
+
+<a id="cl4-st47080"></a>11.292.467
+
+<a id="cl4-st47081"></a>99,22
+
+<a id="cl4-st47082"></a>99,22
+
+<a id="cl4-st47083"></a>415
+
+<a id="cl4-st47084"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st47085"></a>2.037.000
+
+<a id="cl4-st47086"></a>2.037.000
+
+<a id="cl4-st47087"></a>1.671.799
+
+<a id="cl4-st47088"></a>1.671.799
+
+<a id="cl4-st47089"></a>82,07
+
+<a id="cl4-st47090"></a>82,07
+
+<a id="cl4-st47091"></a>421
+
+<a id="cl4-st47092"></a>Stalni troškovi
+
+<a id="cl4-st47093"></a>11.960.000
+
+<a id="cl4-st47094"></a>11.960.000
+
+<a id="cl4-st47095"></a>10.743.410
+
+<a id="cl4-st47096"></a>10.743.410
+
+<a id="cl4-st47097"></a>89,83
+
+<a id="cl4-st47098"></a>89,83
+
+<a id="cl4-st47099"></a>422
+
+<a id="cl4-st47100"></a>Troškovi putovanja
+
+<a id="cl4-st47101"></a>1.160.000
+
+<a id="cl4-st47102"></a>1.160.000
+
+<a id="cl4-st47103"></a>141.285
+
+<a id="cl4-st47104"></a>141.285
+
+<a id="cl4-st47105"></a>12,18
+
+<a id="cl4-st47106"></a>12,18
+
+<a id="cl4-st47107"></a>423
+
+<a id="cl4-st47108"></a>Usluge po ugovoru
+
+<a id="cl4-st47109"></a>34.950.000
+
+<a id="cl4-st47110"></a>34.950.000
+
+<a id="cl4-st47111"></a>16.252.525
+
+<a id="cl4-st47112"></a>16.252.525
+
+<a id="cl4-st47113"></a>46,50
+
+<a id="cl4-st47114"></a>46,50
+
+<a id="cl4-st47115"></a>424
+
+<a id="cl4-st47116"></a>Specijalizovane usluge
+
+<a id="cl4-st47117"></a>4.990.000
+
+<a id="cl4-st47118"></a>4.990.000
+
+<a id="cl4-st47119"></a>3.717.816
+
+<a id="cl4-st47120"></a>3.717.816
+
+<a id="cl4-st47121"></a>74,51
+
+<a id="cl4-st47122"></a>74,51
+
+<a id="cl4-st47123"></a>425
+
+<a id="cl4-st47124"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st47125"></a>4.610.000
+
+<a id="cl4-st47126"></a>4.610.000
+
+<a id="cl4-st47127"></a>819.693
+
+<a id="cl4-st47128"></a>819.693
+
+<a id="cl4-st47129"></a>17,78
+
+<a id="cl4-st47130"></a>17,78
+
+<a id="cl4-st47131"></a>426
+
+<a id="cl4-st47132"></a>Materijal
+
+<a id="cl4-st47133"></a>50.000
+
+<a id="cl4-st47134"></a>50.000
+
+<a id="cl4-st47135"></a>1.820
+
+<a id="cl4-st47136"></a>1.820
+
+<a id="cl4-st47137"></a>3,64
+
+<a id="cl4-st47138"></a>3,64
+
+<a id="cl4-st47139"></a>482
+
+<a id="cl4-st47140"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st47141"></a>150.000
+
+<a id="cl4-st47142"></a>150.000
+
+<a id="cl4-st47143"></a>483
+
+<a id="cl4-st47144"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st47145"></a>27.487.000
+
+<a id="cl4-st47146"></a>27.487.000
+
+<a id="cl4-st47147"></a>26.950.474
+
+<a id="cl4-st47148"></a>26.950.474
+
+<a id="cl4-st47149"></a>98,05
+
+<a id="cl4-st47150"></a>98,05
+
+<a id="cl4-st47151"></a>511
+
+<a id="cl4-st47152"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st47153"></a>572.061.000
+
+<a id="cl4-st47154"></a>572.061.000
+
+<a id="cl4-st47155"></a>421.490.265
+
+<a id="cl4-st47156"></a>421.490.265
+
+<a id="cl4-st47157"></a>73,68
+
+<a id="cl4-st47158"></a>73,68
+
+<a id="cl4-st47159"></a>512
+
+<a id="cl4-st47160"></a>Mašine i oprema
+
+<a id="cl4-st47161"></a>2.000.000
+
+<a id="cl4-st47162"></a>2.000.000
+
+<a id="cl4-st47163"></a>1.046.282
+
+<a id="cl4-st47164"></a>1.046.282
+
+<a id="cl4-st47165"></a>52,31
+
+<a id="cl4-st47166"></a>52,31
+
+<a id="cl4-st47167"></a>0003
+
+<a id="cl4-st47168"></a>Administrativna podrška radu Direkcije
+
+<a id="cl4-st47169"></a>53.869.000
+
+<a id="cl4-st47170"></a>53.869.000
+
+<a id="cl4-st47171"></a>47.401.142
+
+<a id="cl4-st47172"></a>47.401.142
+
+<a id="cl4-st47173"></a>87,99
+
+<a id="cl4-st47174"></a>87,99
+
+<a id="cl4-st47175"></a>411
+
+<a id="cl4-st47176"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st47177"></a>24.782.000
+
+<a id="cl4-st47178"></a>24.782.000
+
+<a id="cl4-st47179"></a>24.724.186
+
+<a id="cl4-st47180"></a>24.724.186
+
+<a id="cl4-st47181"></a>99,77
+
+<a id="cl4-st47182"></a>99,77
+
+<a id="cl4-st47183"></a>412
+
+<a id="cl4-st47184"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st47185"></a>4.154.000
+
+<a id="cl4-st47186"></a>4.154.000
+
+<a id="cl4-st47187"></a>4.116.577
+
+<a id="cl4-st47188"></a>4.116.577
+
+<a id="cl4-st47189"></a>99,10
+
+<a id="cl4-st47190"></a>99,10
+
+<a id="cl4-st47191"></a>413
+
+<a id="cl4-st47192"></a>Naknade u naturi
+
+<a id="cl4-st47193"></a>691.000
+
+<a id="cl4-st47194"></a>691.000
+
+<a id="cl4-st47195"></a>639.774
+
+<a id="cl4-st47196"></a>639.774
+
+<a id="cl4-st47197"></a>92,59
+
+<a id="cl4-st47198"></a>92,59
+
+<a id="cl4-st47199"></a>414
+
+<a id="cl4-st47200"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st47201"></a>1.700.000
+
+<a id="cl4-st47202"></a>1.700.000
+
+<a id="cl4-st47203"></a>1.311.110
+
+<a id="cl4-st47204"></a>1.311.110
+
+<a id="cl4-st47205"></a>77,12
+
+<a id="cl4-st47206"></a>77,12
+
+<a id="cl4-st47207"></a>415
+
+<a id="cl4-st47208"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st47209"></a>1.001.000
+
+<a id="cl4-st47210"></a>1.001.000
+
+<a id="cl4-st47211"></a>760.157
+
+<a id="cl4-st47212"></a>760.157
+
+<a id="cl4-st47213"></a>75,94
+
+<a id="cl4-st47214"></a>75,94
+
+<a id="cl4-st47215"></a>416
+
+<a id="cl4-st47216"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st47217"></a>560.000
+
+<a id="cl4-st47218"></a>560.000
+
+<a id="cl4-st47219"></a>496.244
+
+<a id="cl4-st47220"></a>496.244
+
+<a id="cl4-st47221"></a>88,61
+
+<a id="cl4-st47222"></a>88,61
+
+<a id="cl4-st47223"></a>421
+
+<a id="cl4-st47224"></a>Stalni troškovi
+
+<a id="cl4-st47225"></a>3.000.000
+
+<a id="cl4-st47226"></a>3.000.000
+
+<a id="cl4-st47227"></a>2.060.994
+
+<a id="cl4-st47228"></a>2.060.994
+
+<a id="cl4-st47229"></a>68,70
+
+<a id="cl4-st47230"></a>68,70
+
+<a id="cl4-st47231"></a>422
+
+<a id="cl4-st47232"></a>Troškovi putovanja
+
+<a id="cl4-st47233"></a>250.000
+
+<a id="cl4-st47234"></a>250.000
+
+<a id="cl4-st47235"></a>43.834
+
+<a id="cl4-st47236"></a>43.834
+
+<a id="cl4-st47237"></a>17,53
+
+<a id="cl4-st47238"></a>17,53
+
+<a id="cl4-st47239"></a>423
+
+<a id="cl4-st47240"></a>Usluge po ugovoru
+
+<a id="cl4-st47241"></a>2.830.000
+
+<a id="cl4-st47242"></a>2.830.000
+
+<a id="cl4-st47243"></a>840.063
+
+<a id="cl4-st47244"></a>840.063
+
+<a id="cl4-st47245"></a>29,68
+
+<a id="cl4-st47246"></a>29,68
+
+<a id="cl4-st47247"></a>424
+
+<a id="cl4-st47248"></a>Specijalizovane usluge
+
+<a id="cl4-st47249"></a>1.000.000
+
+<a id="cl4-st47250"></a>1.000.000
+
+<a id="cl4-st47251"></a>495.000
+
+<a id="cl4-st47252"></a>495.000
+
+<a id="cl4-st47253"></a>49,50
+
+<a id="cl4-st47254"></a>49,50
+
+<a id="cl4-st47255"></a>425
+
+<a id="cl4-st47256"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st47257"></a>1.000.000
+
+<a id="cl4-st47258"></a>1.000.000
+
+<a id="cl4-st47259"></a>770.767
+
+<a id="cl4-st47260"></a>770.767
+
+<a id="cl4-st47261"></a>77,08
+
+<a id="cl4-st47262"></a>77,08
+
+<a id="cl4-st47263"></a>426
+
+<a id="cl4-st47264"></a>Materijal
+
+<a id="cl4-st47265"></a>3.900.000
+
+<a id="cl4-st47266"></a>3.900.000
+
+<a id="cl4-st47267"></a>3.259.818
+
+<a id="cl4-st47268"></a>3.259.818
+
+<a id="cl4-st47269"></a>83,59
+
+<a id="cl4-st47270"></a>83,59
+
+<a id="cl4-st47271"></a>482
+
+<a id="cl4-st47272"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st47273"></a>200.000
+
+<a id="cl4-st47274"></a>200.000
+
+<a id="cl4-st47275"></a>115.763
+
+<a id="cl4-st47276"></a>115.763
+
+<a id="cl4-st47277"></a>57,88
+
+<a id="cl4-st47278"></a>57,88
+
+<a id="cl4-st47279"></a>485
+
+<a id="cl4-st47280"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st47281"></a>1.000
+
+<a id="cl4-st47282"></a>1.000
+
+<a id="cl4-st47283"></a>1.000
+
+<a id="cl4-st47284"></a>1.000
+
+<a id="cl4-st47285"></a>100,00
+
+<a id="cl4-st47286"></a>100,00
+
+<a id="cl4-st47287"></a>512
+
+<a id="cl4-st47288"></a>Mašine i oprema
+
+<a id="cl4-st47289"></a>8.500.000
+
+<a id="cl4-st47290"></a>8.500.000
+
+<a id="cl4-st47291"></a>7.765.855
+
+<a id="cl4-st47292"></a>7.765.855
+
+<a id="cl4-st47293"></a>91,36
+
+<a id="cl4-st47294"></a>91,36
+
+<a id="cl4-st47295"></a>515
+
+<a id="cl4-st47296"></a>Nematerijalna imovina
+
+<a id="cl4-st47297"></a>300.000
+
+<a id="cl4-st47298"></a>300.000
+
+<a id="cl4-st47299"></a>0004
+
+<a id="cl4-st47300"></a>Upravljanje drumskim, graničnim i pograničnim prelazima
+
+<a id="cl4-st47301"></a>1.055.845.000
+
+<a id="cl4-st47302"></a>1.355.845.000
+
+<a id="cl4-st47303"></a>1.242.190.444
+
+<a id="cl4-st47304"></a>1.242.190.444
+
+<a id="cl4-st47305"></a>91,62
+
+<a id="cl4-st47306"></a>91,62
+
+<a id="cl4-st47307"></a>411
+
+<a id="cl4-st47308"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st47309"></a>8.183.000
+
+<a id="cl4-st47310"></a>8.183.000
+
+<a id="cl4-st47311"></a>7.708.429
+
+<a id="cl4-st47312"></a>7.708.429
+
+<a id="cl4-st47313"></a>94,20
+
+<a id="cl4-st47314"></a>94,20
+
+<a id="cl4-st47315"></a>412
+
+<a id="cl4-st47316"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st47317"></a>1.504.000
+
+<a id="cl4-st47318"></a>1.504.000
+
+<a id="cl4-st47319"></a>1.283.454
+
+<a id="cl4-st47320"></a>1.283.454
+
+<a id="cl4-st47321"></a>85,34
+
+<a id="cl4-st47322"></a>85,34
+
+<a id="cl4-st47323"></a>415
+
+<a id="cl4-st47324"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st47325"></a>720.000
+
+<a id="cl4-st47326"></a>720.000
+
+<a id="cl4-st47327"></a>212.646
+
+<a id="cl4-st47328"></a>212.646
+
+<a id="cl4-st47329"></a>29,53
+
+<a id="cl4-st47330"></a>29,53
+
+<a id="cl4-st47331"></a>421
+
+<a id="cl4-st47332"></a>Stalni troškovi
+
+<a id="cl4-st47333"></a>59.742.000
+
+<a id="cl4-st47334"></a>59.742.000
+
+<a id="cl4-st47335"></a>38.070.076
+
+<a id="cl4-st47336"></a>38.070.076
+
+<a id="cl4-st47337"></a>63,72
+
+<a id="cl4-st47338"></a>63,72
+
+<a id="cl4-st47339"></a>422
+
+<a id="cl4-st47340"></a>Troškovi putovanja
+
+<a id="cl4-st47341"></a>500.000
+
+<a id="cl4-st47342"></a>500.000
+
+<a id="cl4-st47343"></a>3.990
+
+<a id="cl4-st47344"></a>3.990
+
+<a id="cl4-st47345"></a>0,80
+
+<a id="cl4-st47346"></a>0,80
+
+<a id="cl4-st47347"></a>423
+
+<a id="cl4-st47348"></a>Usluge po ugovoru
+
+<a id="cl4-st47349"></a>6.657.000
+
+<a id="cl4-st47350"></a>6.657.000
+
+<a id="cl4-st47351"></a>5.050
+
+<a id="cl4-st47352"></a>5.050
+
+<a id="cl4-st47353"></a>0,08
+
+<a id="cl4-st47354"></a>0,08
+
+<a id="cl4-st47355"></a>424
+
+<a id="cl4-st47356"></a>Specijalizovane usluge
+
+<a id="cl4-st47357"></a>16.496.000
+
+<a id="cl4-st47358"></a>16.496.000
+
+<a id="cl4-st47359"></a>4.223.551
+
+<a id="cl4-st47360"></a>4.223.551
+
+<a id="cl4-st47361"></a>25,60
+
+<a id="cl4-st47362"></a>25,60
+
+<a id="cl4-st47363"></a>425
+
+<a id="cl4-st47364"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st47365"></a>99.000.000
+
+<a id="cl4-st47366"></a>99.000.000
+
+<a id="cl4-st47367"></a>84.460.993
+
+<a id="cl4-st47368"></a>84.460.993
+
+<a id="cl4-st47369"></a>85,31
+
+<a id="cl4-st47370"></a>85,31
+
+<a id="cl4-st47371"></a>426
+
+<a id="cl4-st47372"></a>Materijal
+
+<a id="cl4-st47373"></a>4.606.000
+
+<a id="cl4-st47374"></a>4.606.000
+
+<a id="cl4-st47375"></a>334.215
+
+<a id="cl4-st47376"></a>334.215
+
+<a id="cl4-st47377"></a>7,26
+
+<a id="cl4-st47378"></a>7,26
+
+<a id="cl4-st47379"></a>482
+
+<a id="cl4-st47380"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st47381"></a>80.000
+
+<a id="cl4-st47382"></a>80.000
+
+<a id="cl4-st47383"></a>51.483
+
+<a id="cl4-st47384"></a>51.483
+
+<a id="cl4-st47385"></a>64,35
+
+<a id="cl4-st47386"></a>64,35
+
+<a id="cl4-st47387"></a>511
+
+<a id="cl4-st47388"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st47389"></a>816.905.000
+
+<a id="cl4-st47390"></a>816.905.000
+
+<a id="cl4-st47391"></a>765.033.740
+
+<a id="cl4-st47392"></a>765.033.740
+
+<a id="cl4-st47393"></a>93,65
+
+<a id="cl4-st47394"></a>93,65
+
+<a id="cl4-st47395"></a>512
+
+<a id="cl4-st47396"></a>Mašine i oprema
+
+<a id="cl4-st47397"></a>41.452.000
+
+<a id="cl4-st47398"></a>341.452.000
+
+<a id="cl4-st47399"></a>340.802.817
+
+<a id="cl4-st47400"></a>340.802.817
+
+<a id="cl4-st47401"></a>99,81
+
+<a id="cl4-st47402"></a>99,81
+
+<a id="cl4-st47403"></a>5002
+
+<a id="cl4-st47404"></a>Izgradnja graničnog prelaza Bajina Bašta
+
+<a id="cl4-st47405"></a>240.200.000
+
+<a id="cl4-st47406"></a>240.200.000
+
+<a id="cl4-st47407"></a>228.050.977
+
+<a id="cl4-st47408"></a>228.050.977
+
+<a id="cl4-st47409"></a>94,94
+
+<a id="cl4-st47410"></a>94,94
+
+<a id="cl4-st47411"></a>511
+
+<a id="cl4-st47412"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st47413"></a>240.200.000
+
+<a id="cl4-st47414"></a>240.200.000
+
+<a id="cl4-st47415"></a>228.050.977
+
+<a id="cl4-st47416"></a>228.050.977
+
+<a id="cl4-st47417"></a>94,94
+
+<a id="cl4-st47418"></a>94,94
+
+<a id="cl4-st47419"></a>5003
+
+<a id="cl4-st47420"></a>Izgradnja GP Kotroman – druga faza
+
+<a id="cl4-st47421"></a>27.000.000
+
+<a id="cl4-st47422"></a>27.000.000
+
+<a id="cl4-st47423"></a>26.996.034
+
+<a id="cl4-st47424"></a>26.996.034
+
+<a id="cl4-st47425"></a>99,99
+
+<a id="cl4-st47426"></a>99,99
+
+<a id="cl4-st47427"></a>511
+
+<a id="cl4-st47428"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st47429"></a>27.000.000
+
+<a id="cl4-st47430"></a>27.000.000
+
+<a id="cl4-st47431"></a>26.996.034
+
+<a id="cl4-st47432"></a>26.996.034
+
+<a id="cl4-st47433"></a>99,99
+
+<a id="cl4-st47434"></a>99,99
+
+<a id="cl4-st47435"></a>5004
+
+<a id="cl4-st47436"></a>Izgradnja GP Kusjak
+
+<a id="cl4-st47437"></a>2.000.000
+
+<a id="cl4-st47438"></a>2.000.000
+
+<a id="cl4-st47439"></a>511
+
+<a id="cl4-st47440"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st47441"></a>2.000.000
+
+<a id="cl4-st47442"></a>2.000.000
+
+<a id="cl4-st47443"></a>5005
+
+<a id="cl4-st47444"></a>Izgradnja GP Neštin
+
+<a id="cl4-st47445"></a>2.000.000
+
+<a id="cl4-st47446"></a>2.000.000
+
+<a id="cl4-st47447"></a>511
+
+<a id="cl4-st47448"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st47449"></a>2.000.000
+
+<a id="cl4-st47450"></a>2.000.000
+
+<a id="cl4-st47451"></a>7067
+
+<a id="cl4-st47452"></a>Nagradna igra „Uzmi račun i pobedi”
+
+<a id="cl4-st47453"></a>243.323.000
+
+<a id="cl4-st47454"></a>243.323.000
+
+<a id="cl4-st47455"></a>240.482.804
+
+<a id="cl4-st47456"></a>240.482.804
+
+<a id="cl4-st47457"></a>98,83
+
+<a id="cl4-st47458"></a>98,83
+
+<a id="cl4-st47459"></a>423
+
+<a id="cl4-st47460"></a>Usluge po ugovoru
+
+<a id="cl4-st47461"></a>580.000
+
+<a id="cl4-st47462"></a>580.000
+
+<a id="cl4-st47463"></a>208.620
+
+<a id="cl4-st47464"></a>208.620
+
+<a id="cl4-st47465"></a>35,97
+
+<a id="cl4-st47466"></a>35,97
+
+<a id="cl4-st47467"></a>511
+
+<a id="cl4-st47468"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st47469"></a>157.021.000
+
+<a id="cl4-st47470"></a>157.041.000
+
+<a id="cl4-st47471"></a>157.027.403
+
+<a id="cl4-st47472"></a>157.027.403
+
+<a id="cl4-st47473"></a>99,99
+
+<a id="cl4-st47474"></a>99,99
+
+<a id="cl4-st47475"></a>512
+
+<a id="cl4-st47476"></a>Mašine i oprema
+
+<a id="cl4-st47477"></a>85.722.000
+
+<a id="cl4-st47478"></a>85.702.000
+
+<a id="cl4-st47479"></a>83.246.782
+
+<a id="cl4-st47480"></a>83.246.782
+
+<a id="cl4-st47481"></a>97,14
+
+<a id="cl4-st47482"></a>97,14
+
+<a id="cl4-st47483"></a>41
+
+<a id="cl4-st47484"></a>CENTAR ZA RAZMINIRANJE
+
+<a id="cl4-st47485"></a>62.511.000
+
+<a id="cl4-st47486"></a>62.511.000
+
+<a id="cl4-st47487"></a>61.431.076
+
+<a id="cl4-st47488"></a>61.431.076
+
+<a id="cl4-st47489"></a>98,27
+
+<a id="cl4-st47490"></a>98,27
+
+<a id="cl4-st47491"></a>Izvori finansiranja za razdeo 41
+
+<a id="cl4-st47492"></a>01
+
+<a id="cl4-st47493"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st47494"></a>62.511.000
+
+<a id="cl4-st47495"></a>62.511.000
+
+<a id="cl4-st47496"></a>61.431.076
+
+<a id="cl4-st47497"></a>61.431.076
+
+<a id="cl4-st47498"></a>98,27
+
+<a id="cl4-st47499"></a>98,27
+
+<a id="cl4-st47500"></a>1401
+
+<a id="cl4-st47501"></a>Bezbedno društvo
+
+<a id="cl4-st47502"></a>62.511.000
+
+<a id="cl4-st47503"></a>62.511.000
+
+<a id="cl4-st47504"></a>61.431.076
+
+<a id="cl4-st47505"></a>61.431.076
+
+<a id="cl4-st47506"></a>98,27
+
+<a id="cl4-st47507"></a>98,27
+
+<a id="cl4-st47508"></a>250
+
+<a id="cl4-st47509"></a>Odbrana neklasifikovana na drugom mestu
+
+<a id="cl4-st47510"></a>62.511.000
+
+<a id="cl4-st47511"></a>62.511.000
+
+<a id="cl4-st47512"></a>61.431.076
+
+<a id="cl4-st47513"></a>61.431.076
+
+<a id="cl4-st47514"></a>98,27
+
+<a id="cl4-st47515"></a>98,27
+
+<a id="cl4-st47516"></a>0004
+
+<a id="cl4-st47517"></a>Humanitarno razminiranje u Republici Srbiji
+
+<a id="cl4-st47518"></a>62.511.000
+
+<a id="cl4-st47519"></a>62.511.000
+
+<a id="cl4-st47520"></a>61.431.076
+
+<a id="cl4-st47521"></a>61.431.076
+
+<a id="cl4-st47522"></a>98,27
+
+<a id="cl4-st47523"></a>98,27
+
+<a id="cl4-st47524"></a>411
+
+<a id="cl4-st47525"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st47526"></a>11.200.000
+
+<a id="cl4-st47527"></a>11.200.000
+
+<a id="cl4-st47528"></a>11.184.966
+
+<a id="cl4-st47529"></a>11.184.966
+
+<a id="cl4-st47530"></a>99,87
+
+<a id="cl4-st47531"></a>99,87
+
+<a id="cl4-st47532"></a>412
+
+<a id="cl4-st47533"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st47534"></a>1.950.000
+
+<a id="cl4-st47535"></a>1.950.000
+
+<a id="cl4-st47536"></a>1.862.297
+
+<a id="cl4-st47537"></a>1.862.297
+
+<a id="cl4-st47538"></a>95,50
+
+<a id="cl4-st47539"></a>95,50
+
+<a id="cl4-st47540"></a>413
+
+<a id="cl4-st47541"></a>Naknade u naturi
+
+<a id="cl4-st47542"></a>8.000
+
+<a id="cl4-st47543"></a>16.000
+
+<a id="cl4-st47544"></a>12.000
+
+<a id="cl4-st47545"></a>12.000
+
+<a id="cl4-st47546"></a>75,00
+
+<a id="cl4-st47547"></a>75,00
+
+<a id="cl4-st47548"></a>414
+
+<a id="cl4-st47549"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st47550"></a>1.000
+
+<a id="cl4-st47551"></a>1.000
+
+<a id="cl4-st47552"></a>415
+
+<a id="cl4-st47553"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st47554"></a>824.000
+
+<a id="cl4-st47555"></a>824.000
+
+<a id="cl4-st47556"></a>691.261
+
+<a id="cl4-st47557"></a>691.261
+
+<a id="cl4-st47558"></a>83,89
+
+<a id="cl4-st47559"></a>83,89
+
+<a id="cl4-st47560"></a>421
+
+<a id="cl4-st47561"></a>Stalni troškovi
+
+<a id="cl4-st47562"></a>4.530.000
+
+<a id="cl4-st47563"></a>4.530.000
+
+<a id="cl4-st47564"></a>4.443.233
+
+<a id="cl4-st47565"></a>4.443.233
+
+<a id="cl4-st47566"></a>98,08
+
+<a id="cl4-st47567"></a>98,08
+
+<a id="cl4-st47568"></a>422
+
+<a id="cl4-st47569"></a>Troškovi putovanja
+
+<a id="cl4-st47570"></a>1.500.000
+
+<a id="cl4-st47571"></a>1.500.000
+
+<a id="cl4-st47572"></a>1.177.678
+
+<a id="cl4-st47573"></a>1.177.678
+
+<a id="cl4-st47574"></a>78,51
+
+<a id="cl4-st47575"></a>78,51
+
+<a id="cl4-st47576"></a>423
+
+<a id="cl4-st47577"></a>Usluge po ugovoru
+
+<a id="cl4-st47578"></a>2.554.000
+
+<a id="cl4-st47579"></a>2.299.000
+
+<a id="cl4-st47580"></a>1.997.587
+
+<a id="cl4-st47581"></a>1.997.587
+
+<a id="cl4-st47582"></a>86,89
+
+<a id="cl4-st47583"></a>86,89
+
+<a id="cl4-st47584"></a>424
+
+<a id="cl4-st47585"></a>Specijalizovane usluge
+
+<a id="cl4-st47586"></a>31.084.000
+
+<a id="cl4-st47587"></a>31.084.000
+
+<a id="cl4-st47588"></a>31.036.100
+
+<a id="cl4-st47589"></a>31.036.100
+
+<a id="cl4-st47590"></a>99,85
+
+<a id="cl4-st47591"></a>99,85
+
+<a id="cl4-st47592"></a>425
+
+<a id="cl4-st47593"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st47594"></a>4.198.000
+
+<a id="cl4-st47595"></a>4.198.000
+
+<a id="cl4-st47596"></a>4.167.610
+
+<a id="cl4-st47597"></a>4.167.610
+
+<a id="cl4-st47598"></a>99,28
+
+<a id="cl4-st47599"></a>99,28
+
+<a id="cl4-st47600"></a>426
+
+<a id="cl4-st47601"></a>Materijal
+
+<a id="cl4-st47602"></a>3.489.000
+
+<a id="cl4-st47603"></a>3.489.000
+
+<a id="cl4-st47604"></a>3.487.949
+
+<a id="cl4-st47605"></a>3.487.949
+
+<a id="cl4-st47606"></a>99,97
+
+<a id="cl4-st47607"></a>99,97
+
+<a id="cl4-st47608"></a>482
+
+<a id="cl4-st47609"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st47610"></a>72.000
+
+<a id="cl4-st47611"></a>72.000
+
+<a id="cl4-st47612"></a>71.982
+
+<a id="cl4-st47613"></a>71.982
+
+<a id="cl4-st47614"></a>99,98
+
+<a id="cl4-st47615"></a>99,98
+
+<a id="cl4-st47616"></a>483
+
+<a id="cl4-st47617"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st47618"></a>100.000
+
+<a id="cl4-st47619"></a>92.000
+
+<a id="cl4-st47620"></a>45.000
+
+<a id="cl4-st47621"></a>45.000
+
+<a id="cl4-st47622"></a>48,91
+
+<a id="cl4-st47623"></a>48,91
+
+<a id="cl4-st47624"></a>485
+
+<a id="cl4-st47625"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st47626"></a>1.000
+
+<a id="cl4-st47627"></a>1.000
+
+<a id="cl4-st47628"></a>512
+
+<a id="cl4-st47629"></a>Mašine i oprema
+
+<a id="cl4-st47630"></a>1.000.000
+
+<a id="cl4-st47631"></a>1.255.000
+
+<a id="cl4-st47632"></a>1.253.414
+
+<a id="cl4-st47633"></a>1.253.414
+
+<a id="cl4-st47634"></a>99,87
+
+<a id="cl4-st47635"></a>99,87
+
+<a id="cl4-st47636"></a>42
+
+<a id="cl4-st47637"></a>ZAVOD ZA INTELEKTUALNU SVOJINU
+
+<a id="cl4-st47638"></a>147.996.000
+
+<a id="cl4-st47639"></a>147.996.000
+
+<a id="cl4-st47640"></a>126.020.556
+
+<a id="cl4-st47641"></a>126.020.556
+
+<a id="cl4-st47642"></a>85,15
+
+<a id="cl4-st47643"></a>85,15
+
+<a id="cl4-st47644"></a>Izvori finansiranja za razdeo 42
+
+<a id="cl4-st47645"></a>01
+
+<a id="cl4-st47646"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st47647"></a>131.835.000
+
+<a id="cl4-st47648"></a>131.835.000
+
+<a id="cl4-st47649"></a>124.546.313
+
+<a id="cl4-st47650"></a>124.546.313
+
+<a id="cl4-st47651"></a>94,47
+
+<a id="cl4-st47652"></a>94,47
+
+<a id="cl4-st47653"></a>06
+
+<a id="cl4-st47654"></a>Donacije od međunarodnih organizacija
+
+<a id="cl4-st47655"></a>12.711.000
+
+<a id="cl4-st47656"></a>12.711.000
+
+<a id="cl4-st47657"></a>292.605
+
+<a id="cl4-st47658"></a>292.605
+
+<a id="cl4-st47659"></a>2,30
+
+<a id="cl4-st47660"></a>2,30
+
+<a id="cl4-st47661"></a>15
+
+<a id="cl4-st47662"></a>Neutrošena sredstva donacija, pomoći i transfera iz ranijih godina
+
+<a id="cl4-st47663"></a>3.450.000
+
+<a id="cl4-st47664"></a>3.450.000
+
+<a id="cl4-st47665"></a>1.181.638
+
+<a id="cl4-st47666"></a>1.181.638
+
+<a id="cl4-st47667"></a>34,25
+
+<a id="cl4-st47668"></a>34,25
+
+<a id="cl4-st47669"></a>0202
+
+<a id="cl4-st47670"></a>Zaštita intelektualne svojine
+
+<a id="cl4-st47671"></a>147.996.000
+
+<a id="cl4-st47672"></a>147.996.000
+
+<a id="cl4-st47673"></a>126.020.556
+
+<a id="cl4-st47674"></a>126.020.556
+
+<a id="cl4-st47675"></a>85,15
+
+<a id="cl4-st47676"></a>85,15
+
+<a id="cl4-st47677"></a>130
+
+<a id="cl4-st47678"></a>Opšte usluge
+
+<a id="cl4-st47679"></a>147.996.000
+
+<a id="cl4-st47680"></a>147.996.000
+
+<a id="cl4-st47681"></a>126.020.556
+
+<a id="cl4-st47682"></a>126.020.556
+
+<a id="cl4-st47683"></a>85,15
+
+<a id="cl4-st47684"></a>85,15
+
+<a id="cl4-st47685"></a>0001
+
+<a id="cl4-st47686"></a>Zaštita industrijske svojine, autorskog i srodnih prava i informaciono obrazovni poslovi u vezi sa značajem zaštite
+
+<a id="cl4-st47687"></a>95.339.000
+
+<a id="cl4-st47688"></a>95.339.000
+
+<a id="cl4-st47689"></a>78.389.068
+
+<a id="cl4-st47690"></a>78.389.068
+
+<a id="cl4-st47691"></a>82,22
+
+<a id="cl4-st47692"></a>82,22
+
+<a id="cl4-st47693"></a>411
+
+<a id="cl4-st47694"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st47695"></a>63.114.000
+
+<a id="cl4-st47696"></a>63.114.000
+
+<a id="cl4-st47697"></a>62.289.464
+
+<a id="cl4-st47698"></a>62.289.464
+
+<a id="cl4-st47699"></a>98,69
+
+<a id="cl4-st47700"></a>98,69
+
+<a id="cl4-st47701"></a>412
+
+<a id="cl4-st47702"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st47703"></a>10.824.000
+
+<a id="cl4-st47704"></a>10.824.000
+
+<a id="cl4-st47705"></a>10.371.196
+
+<a id="cl4-st47706"></a>10.371.196
+
+<a id="cl4-st47707"></a>95,82
+
+<a id="cl4-st47708"></a>95,82
+
+<a id="cl4-st47709"></a>415
+
+<a id="cl4-st47710"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st47711"></a>1.400.000
+
+<a id="cl4-st47712"></a>1.400.000
+
+<a id="cl4-st47713"></a>873.677
+
+<a id="cl4-st47714"></a>873.677
+
+<a id="cl4-st47715"></a>62,41
+
+<a id="cl4-st47716"></a>62,41
+
+<a id="cl4-st47717"></a>421
+
+<a id="cl4-st47718"></a>Stalni troškovi
+
+<a id="cl4-st47719"></a>778.000
+
+<a id="cl4-st47720"></a>778.000
+
+<a id="cl4-st47721"></a>422
+
+<a id="cl4-st47722"></a>Troškovi putovanja
+
+<a id="cl4-st47723"></a>12.891.000
+
+<a id="cl4-st47724"></a>12.891.000
+
+<a id="cl4-st47725"></a>819.090
+
+<a id="cl4-st47726"></a>819.090
+
+<a id="cl4-st47727"></a>6,35
+
+<a id="cl4-st47728"></a>6,35
+
+<a id="cl4-st47729"></a>423
+
+<a id="cl4-st47730"></a>Usluge po ugovoru
+
+<a id="cl4-st47731"></a>5.782.000
+
+<a id="cl4-st47732"></a>5.782.000
+
+<a id="cl4-st47733"></a>3.972.157
+
+<a id="cl4-st47734"></a>3.972.157
+
+<a id="cl4-st47735"></a>68,70
+
+<a id="cl4-st47736"></a>68,70
+
+<a id="cl4-st47737"></a>424
+
+<a id="cl4-st47738"></a>Specijalizovane usluge
+
+<a id="cl4-st47739"></a>150.000
+
+<a id="cl4-st47740"></a>150.000
+
+<a id="cl4-st47741"></a>63.485
+
+<a id="cl4-st47742"></a>63.485
+
+<a id="cl4-st47743"></a>42,32
+
+<a id="cl4-st47744"></a>42,32
+
+<a id="cl4-st47745"></a>512
+
+<a id="cl4-st47746"></a>Mašine i oprema
+
+<a id="cl4-st47747"></a>400.000
+
+<a id="cl4-st47748"></a>400.000
+
+<a id="cl4-st47749"></a>0003
+
+<a id="cl4-st47750"></a>Administracija i upravljanje
+
+<a id="cl4-st47751"></a>52.657.000
+
+<a id="cl4-st47752"></a>52.657.000
+
+<a id="cl4-st47753"></a>47.631.488
+
+<a id="cl4-st47754"></a>47.631.488
+
+<a id="cl4-st47755"></a>90,46
+
+<a id="cl4-st47756"></a>90,46
+
+<a id="cl4-st47757"></a>411
+
+<a id="cl4-st47758"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st47759"></a>26.798.000
+
+<a id="cl4-st47760"></a>26.798.000
+
+<a id="cl4-st47761"></a>26.495.627
+
+<a id="cl4-st47762"></a>26.495.627
+
+<a id="cl4-st47763"></a>98,87
+
+<a id="cl4-st47764"></a>98,87
+
+<a id="cl4-st47765"></a>412
+
+<a id="cl4-st47766"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st47767"></a>4.461.000
+
+<a id="cl4-st47768"></a>4.461.000
+
+<a id="cl4-st47769"></a>4.411.908
+
+<a id="cl4-st47770"></a>4.411.908
+
+<a id="cl4-st47771"></a>98,90
+
+<a id="cl4-st47772"></a>98,90
+
+<a id="cl4-st47773"></a>413
+
+<a id="cl4-st47774"></a>Naknade u naturi
+
+<a id="cl4-st47775"></a>490.000
+
+<a id="cl4-st47776"></a>490.000
+
+<a id="cl4-st47777"></a>488.800
+
+<a id="cl4-st47778"></a>488.800
+
+<a id="cl4-st47779"></a>99,76
+
+<a id="cl4-st47780"></a>99,76
+
+<a id="cl4-st47781"></a>414
+
+<a id="cl4-st47782"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st47783"></a>1.850.000
+
+<a id="cl4-st47784"></a>1.850.000
+
+<a id="cl4-st47785"></a>1.195.014
+
+<a id="cl4-st47786"></a>1.195.014
+
+<a id="cl4-st47787"></a>64,60
+
+<a id="cl4-st47788"></a>64,60
+
+<a id="cl4-st47789"></a>415
+
+<a id="cl4-st47790"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st47791"></a>1.000.000
+
+<a id="cl4-st47792"></a>1.000.000
+
+<a id="cl4-st47793"></a>616.553
+
+<a id="cl4-st47794"></a>616.553
+
+<a id="cl4-st47795"></a>61,66
+
+<a id="cl4-st47796"></a>61,66
+
+<a id="cl4-st47797"></a>416
+
+<a id="cl4-st47798"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st47799"></a>1.140.000
+
+<a id="cl4-st47800"></a>1.140.000
+
+<a id="cl4-st47801"></a>917.781
+
+<a id="cl4-st47802"></a>917.781
+
+<a id="cl4-st47803"></a>80,51
+
+<a id="cl4-st47804"></a>80,51
+
+<a id="cl4-st47805"></a>421
+
+<a id="cl4-st47806"></a>Stalni troškovi
+
+<a id="cl4-st47807"></a>1.930.000
+
+<a id="cl4-st47808"></a>1.930.000
+
+<a id="cl4-st47809"></a>1.481.028
+
+<a id="cl4-st47810"></a>1.481.028
+
+<a id="cl4-st47811"></a>76,74
+
+<a id="cl4-st47812"></a>76,74
+
+<a id="cl4-st47813"></a>422
+
+<a id="cl4-st47814"></a>Troškovi putovanja
+
+<a id="cl4-st47815"></a>140.000
+
+<a id="cl4-st47816"></a>140.000
+
+<a id="cl4-st47817"></a>75
+
+<a id="cl4-st47818"></a>75
+
+<a id="cl4-st47819"></a>0,05
+
+<a id="cl4-st47820"></a>0,05
+
+<a id="cl4-st47821"></a>423
+
+<a id="cl4-st47822"></a>Usluge po ugovoru
+
+<a id="cl4-st47823"></a>5.565.000
+
+<a id="cl4-st47824"></a>5.565.000
+
+<a id="cl4-st47825"></a>4.477.425
+
+<a id="cl4-st47826"></a>4.477.425
+
+<a id="cl4-st47827"></a>80,46
+
+<a id="cl4-st47828"></a>80,46
+
+<a id="cl4-st47829"></a>425
+
+<a id="cl4-st47830"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st47831"></a>1.120.000
+
+<a id="cl4-st47832"></a>1.120.000
+
+<a id="cl4-st47833"></a>736.302
+
+<a id="cl4-st47834"></a>736.302
+
+<a id="cl4-st47835"></a>65,74
+
+<a id="cl4-st47836"></a>65,74
+
+<a id="cl4-st47837"></a>426
+
+<a id="cl4-st47838"></a>Materijal
+
+<a id="cl4-st47839"></a>3.850.000
+
+<a id="cl4-st47840"></a>3.850.000
+
+<a id="cl4-st47841"></a>2.590.898
+
+<a id="cl4-st47842"></a>2.590.898
+
+<a id="cl4-st47843"></a>67,30
+
+<a id="cl4-st47844"></a>67,30
+
+<a id="cl4-st47845"></a>512
+
+<a id="cl4-st47846"></a>Mašine i oprema
+
+<a id="cl4-st47847"></a>3.313.000
+
+<a id="cl4-st47848"></a>3.313.000
+
+<a id="cl4-st47849"></a>3.265.428
+
+<a id="cl4-st47850"></a>3.265.428
+
+<a id="cl4-st47851"></a>98,56
+
+<a id="cl4-st47852"></a>98,56
+
+<a id="cl4-st47853"></a>515
+
+<a id="cl4-st47854"></a>Nematerijalna imovina
+
+<a id="cl4-st47855"></a>1.000.000
+
+<a id="cl4-st47856"></a>1.000.000
+
+<a id="cl4-st47857"></a>954.648
+
+<a id="cl4-st47858"></a>954.648
+
+<a id="cl4-st47859"></a>95,46
+
+<a id="cl4-st47860"></a>95,46
+
+<a id="cl4-st47861"></a>43
+
+<a id="cl4-st47862"></a>ZAVOD ZA SOCIJALNO OSIGURANJE
+
+<a id="cl4-st47863"></a>24.664.000
+
+<a id="cl4-st47864"></a>24.664.000
+
+<a id="cl4-st47865"></a>23.994.964
+
+<a id="cl4-st47866"></a>23.994.964
+
+<a id="cl4-st47867"></a>97,29
+
+<a id="cl4-st47868"></a>97,29
+
+<a id="cl4-st47869"></a>Izvori finansiranja za razdeo 43
+
+<a id="cl4-st47870"></a>01
+
+<a id="cl4-st47871"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st47872"></a>24.664.000
+
+<a id="cl4-st47873"></a>24.664.000
+
+<a id="cl4-st47874"></a>23.994.964
+
+<a id="cl4-st47875"></a>23.994.964
+
+<a id="cl4-st47876"></a>97,29
+
+<a id="cl4-st47877"></a>97,29
+
+<a id="cl4-st47878"></a>0902
+
+<a id="cl4-st47879"></a>Socijalna zaštita
+
+<a id="cl4-st47880"></a>24.664.000
+
+<a id="cl4-st47881"></a>24.664.000
+
+<a id="cl4-st47882"></a>23.994.964
+
+<a id="cl4-st47883"></a>23.994.964
+
+<a id="cl4-st47884"></a>97,29
+
+<a id="cl4-st47885"></a>97,29
+
+<a id="cl4-st47886"></a>410
+
+<a id="cl4-st47887"></a>Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada
+
+<a id="cl4-st47888"></a>24.664.000
+
+<a id="cl4-st47889"></a>24.664.000
+
+<a id="cl4-st47890"></a>23.994.964
+
+<a id="cl4-st47891"></a>23.994.964
+
+<a id="cl4-st47892"></a>97,29
+
+<a id="cl4-st47893"></a>97,29
+
+<a id="cl4-st47894"></a>0008
+
+<a id="cl4-st47895"></a>Primena međunarodnih ugovora o socijalnom osiguranju
+
+<a id="cl4-st47896"></a>12.933.000
+
+<a id="cl4-st47897"></a>12.933.000
+
+<a id="cl4-st47898"></a>12.621.618
+
+<a id="cl4-st47899"></a>12.621.618
+
+<a id="cl4-st47900"></a>97,59
+
+<a id="cl4-st47901"></a>97,59
+
+<a id="cl4-st47902"></a>411
+
+<a id="cl4-st47903"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st47904"></a>10.128.000
+
+<a id="cl4-st47905"></a>10.128.000
+
+<a id="cl4-st47906"></a>10.099.768
+
+<a id="cl4-st47907"></a>10.099.768
+
+<a id="cl4-st47908"></a>99,72
+
+<a id="cl4-st47909"></a>99,72
+
+<a id="cl4-st47910"></a>412
+
+<a id="cl4-st47911"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st47912"></a>1.737.000
+
+<a id="cl4-st47913"></a>1.737.000
+
+<a id="cl4-st47914"></a>1.681.612
+
+<a id="cl4-st47915"></a>1.681.612
+
+<a id="cl4-st47916"></a>96,81
+
+<a id="cl4-st47917"></a>96,81
+
+<a id="cl4-st47918"></a>414
+
+<a id="cl4-st47919"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st47920"></a>20.000
+
+<a id="cl4-st47921"></a>20.000
+
+<a id="cl4-st47922"></a>415
+
+<a id="cl4-st47923"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st47924"></a>220.000
+
+<a id="cl4-st47925"></a>220.000
+
+<a id="cl4-st47926"></a>171.303
+
+<a id="cl4-st47927"></a>171.303
+
+<a id="cl4-st47928"></a>77,86
+
+<a id="cl4-st47929"></a>77,86
+
+<a id="cl4-st47930"></a>416
+
+<a id="cl4-st47931"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st47932"></a>1.000
+
+<a id="cl4-st47933"></a>1.000
+
+<a id="cl4-st47934"></a>421
+
+<a id="cl4-st47935"></a>Stalni troškovi
+
+<a id="cl4-st47936"></a>1.000
+
+<a id="cl4-st47937"></a>1.000
+
+<a id="cl4-st47938"></a>422
+
+<a id="cl4-st47939"></a>Troškovi putovanja
+
+<a id="cl4-st47940"></a>253.000
+
+<a id="cl4-st47941"></a>253.000
+
+<a id="cl4-st47942"></a>102.100
+
+<a id="cl4-st47943"></a>102.100
+
+<a id="cl4-st47944"></a>40,36
+
+<a id="cl4-st47945"></a>40,36
+
+<a id="cl4-st47946"></a>423
+
+<a id="cl4-st47947"></a>Usluge po ugovoru
+
+<a id="cl4-st47948"></a>572.000
+
+<a id="cl4-st47949"></a>572.000
+
+<a id="cl4-st47950"></a>566.836
+
+<a id="cl4-st47951"></a>566.836
+
+<a id="cl4-st47952"></a>99,10
+
+<a id="cl4-st47953"></a>99,10
+
+<a id="cl4-st47954"></a>485
+
+<a id="cl4-st47955"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st47956"></a>1.000
+
+<a id="cl4-st47957"></a>1.000
+
+<a id="cl4-st47958"></a>0009
+
+<a id="cl4-st47959"></a>Saradnja sa međunarodnim institucijama u oblasti socijalnog osiguranja
+
+<a id="cl4-st47960"></a>1.307.000
+
+<a id="cl4-st47961"></a>1.307.000
+
+<a id="cl4-st47962"></a>1.306.362
+
+<a id="cl4-st47963"></a>1.306.362
+
+<a id="cl4-st47964"></a>99,95
+
+<a id="cl4-st47965"></a>99,95
+
+<a id="cl4-st47966"></a>462
+
+<a id="cl4-st47967"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st47968"></a>1.307.000
+
+<a id="cl4-st47969"></a>1.307.000
+
+<a id="cl4-st47970"></a>1.306.362
+
+<a id="cl4-st47971"></a>1.306.362
+
+<a id="cl4-st47972"></a>99,95
+
+<a id="cl4-st47973"></a>99,95
+
+<a id="cl4-st47974"></a>0010
+
+<a id="cl4-st47975"></a>Administracija i upravljanje
+
+<a id="cl4-st47976"></a>10.424.000
+
+<a id="cl4-st47977"></a>10.424.000
+
+<a id="cl4-st47978"></a>10.066.983
+
+<a id="cl4-st47979"></a>10.066.983
+
+<a id="cl4-st47980"></a>96,58
+
+<a id="cl4-st47981"></a>96,58
+
+<a id="cl4-st47982"></a>411
+
+<a id="cl4-st47983"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st47984"></a>4.429.000
+
+<a id="cl4-st47985"></a>4.429.000
+
+<a id="cl4-st47986"></a>4.398.577
+
+<a id="cl4-st47987"></a>4.398.577
+
+<a id="cl4-st47988"></a>99,31
+
+<a id="cl4-st47989"></a>99,31
+
+<a id="cl4-st47990"></a>412
+
+<a id="cl4-st47991"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st47992"></a>737.000
+
+<a id="cl4-st47993"></a>737.000
+
+<a id="cl4-st47994"></a>732.363
+
+<a id="cl4-st47995"></a>732.363
+
+<a id="cl4-st47996"></a>99,37
+
+<a id="cl4-st47997"></a>99,37
+
+<a id="cl4-st47998"></a>413
+
+<a id="cl4-st47999"></a>Naknade u naturi
+
+<a id="cl4-st48000"></a>80.000
+
+<a id="cl4-st48001"></a>80.000
+
+<a id="cl4-st48002"></a>69.790
+
+<a id="cl4-st48003"></a>69.790
+
+<a id="cl4-st48004"></a>87,24
+
+<a id="cl4-st48005"></a>87,24
+
+<a id="cl4-st48006"></a>414
+
+<a id="cl4-st48007"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st48008"></a>20.000
+
+<a id="cl4-st48009"></a>20.000
+
+<a id="cl4-st48010"></a>415
+
+<a id="cl4-st48011"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st48012"></a>180.000
+
+<a id="cl4-st48013"></a>180.000
+
+<a id="cl4-st48014"></a>150.360
+
+<a id="cl4-st48015"></a>150.360
+
+<a id="cl4-st48016"></a>83,53
+
+<a id="cl4-st48017"></a>83,53
+
+<a id="cl4-st48018"></a>416
+
+<a id="cl4-st48019"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st48020"></a>1.000
+
+<a id="cl4-st48021"></a>1.000
+
+<a id="cl4-st48022"></a>421
+
+<a id="cl4-st48023"></a>Stalni troškovi
+
+<a id="cl4-st48024"></a>1.370.000
+
+<a id="cl4-st48025"></a>1.370.000
+
+<a id="cl4-st48026"></a>1.269.057
+
+<a id="cl4-st48027"></a>1.269.057
+
+<a id="cl4-st48028"></a>92,63
+
+<a id="cl4-st48029"></a>92,63
+
+<a id="cl4-st48030"></a>422
+
+<a id="cl4-st48031"></a>Troškovi putovanja
+
+<a id="cl4-st48032"></a>35.000
+
+<a id="cl4-st48033"></a>35.000
+
+<a id="cl4-st48034"></a>423
+
+<a id="cl4-st48035"></a>Usluge po ugovoru
+
+<a id="cl4-st48036"></a>1.300.000
+
+<a id="cl4-st48037"></a>1.300.000
+
+<a id="cl4-st48038"></a>1.277.893
+
+<a id="cl4-st48039"></a>1.277.893
+
+<a id="cl4-st48040"></a>98,30
+
+<a id="cl4-st48041"></a>98,30
+
+<a id="cl4-st48042"></a>424
+
+<a id="cl4-st48043"></a>Specijalizovane usluge
+
+<a id="cl4-st48044"></a>200.000
+
+<a id="cl4-st48045"></a>200.000
+
+<a id="cl4-st48046"></a>149.900
+
+<a id="cl4-st48047"></a>149.900
+
+<a id="cl4-st48048"></a>74,95
+
+<a id="cl4-st48049"></a>74,95
+
+<a id="cl4-st48050"></a>425
+
+<a id="cl4-st48051"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st48052"></a>440.000
+
+<a id="cl4-st48053"></a>440.000
+
+<a id="cl4-st48054"></a>434.851
+
+<a id="cl4-st48055"></a>434.851
+
+<a id="cl4-st48056"></a>98,83
+
+<a id="cl4-st48057"></a>98,83
+
+<a id="cl4-st48058"></a>426
+
+<a id="cl4-st48059"></a>Materijal
+
+<a id="cl4-st48060"></a>490.000
+
+<a id="cl4-st48061"></a>490.000
+
+<a id="cl4-st48062"></a>477.622
+
+<a id="cl4-st48063"></a>477.622
+
+<a id="cl4-st48064"></a>97,47
+
+<a id="cl4-st48065"></a>97,47
+
+<a id="cl4-st48066"></a>482
+
+<a id="cl4-st48067"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st48068"></a>40.000
+
+<a id="cl4-st48069"></a>40.000
+
+<a id="cl4-st48070"></a>10.040
+
+<a id="cl4-st48071"></a>10.040
+
+<a id="cl4-st48072"></a>25,10
+
+<a id="cl4-st48073"></a>25,10
+
+<a id="cl4-st48074"></a>483
+
+<a id="cl4-st48075"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st48076"></a>1.000
+
+<a id="cl4-st48077"></a>1.000
+
+<a id="cl4-st48078"></a>485
+
+<a id="cl4-st48079"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st48080"></a>1.000
+
+<a id="cl4-st48081"></a>1.000
+
+<a id="cl4-st48082"></a>512
+
+<a id="cl4-st48083"></a>Mašine i oprema
+
+<a id="cl4-st48084"></a>1.100.000
+
+<a id="cl4-st48085"></a>1.100.000
+
+<a id="cl4-st48086"></a>1.096.530
+
+<a id="cl4-st48087"></a>1.096.530
+
+<a id="cl4-st48088"></a>99,68
+
+<a id="cl4-st48089"></a>99,68
+
+<a id="cl4-st48090"></a>44
+
+<a id="cl4-st48091"></a>SRPSKA AKADEMIJA NAUKA I UMETNOSTI
+
+<a id="cl4-st48092"></a>619.304.000
+
+<a id="cl4-st48093"></a>619.304.000
+
+<a id="cl4-st48094"></a>499.664.622
+
+<a id="cl4-st48095"></a>47.614.000
+
+<a id="cl4-st48096"></a>547.278.622
+
+<a id="cl4-st48097"></a>80,68
+
+<a id="cl4-st48098"></a>88,37
+
+<a id="cl4-st48099"></a>Izvori finansiranja za razdeo 44
+
+<a id="cl4-st48100"></a>01
+
+<a id="cl4-st48101"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st48102"></a>501.304.000
+
+<a id="cl4-st48103"></a>501.304.000
+
+<a id="cl4-st48104"></a>499.664.622
+
+<a id="cl4-st48105"></a>499.664.622
+
+<a id="cl4-st48106"></a>99,67
+
+<a id="cl4-st48107"></a>99,67
+
+<a id="cl4-st48108"></a>04
+
+<a id="cl4-st48109"></a>Sopstveni prihodi budžetskih korisnika
+
+<a id="cl4-st48110"></a>38.000.000
+
+<a id="cl4-st48111"></a>38.000.000
+
+<a id="cl4-st48112"></a>35.862.000
+
+<a id="cl4-st48113"></a>35.862.000
+
+<a id="cl4-st48114"></a>94,37
+
+<a id="cl4-st48115"></a>07
+
+<a id="cl4-st48116"></a>Transferi od drugih nivoa vlasti
+
+<a id="cl4-st48117"></a>73.000.000
+
+<a id="cl4-st48118"></a>73.000.000
+
+<a id="cl4-st48119"></a>6.948.000
+
+<a id="cl4-st48120"></a>6.948.000
+
+<a id="cl4-st48121"></a>9,52
+
+<a id="cl4-st48122"></a>08
+
+<a id="cl4-st48123"></a>Dobrovoljni transferi od fizičkih i pravnih lica
+
+<a id="cl4-st48124"></a>7.000.000
+
+<a id="cl4-st48125"></a>7.000.000
+
+<a id="cl4-st48126"></a>4.804.000
+
+<a id="cl4-st48127"></a>4.804.000
+
+<a id="cl4-st48128"></a>68,63
+
+<a id="cl4-st48129"></a>0201
+
+<a id="cl4-st48130"></a>Razvoj nauke i tehnologije
+
+<a id="cl4-st48131"></a>619.304.000
+
+<a id="cl4-st48132"></a>619.304.000
+
+<a id="cl4-st48133"></a>499.664.622
+
+<a id="cl4-st48134"></a>47.614.000
+
+<a id="cl4-st48135"></a>547.278.622
+
+<a id="cl4-st48136"></a>80,68
+
+<a id="cl4-st48137"></a>88,37
+
+<a id="cl4-st48138"></a>140
+
+<a id="cl4-st48139"></a>Osnovno istraživanje
+
+<a id="cl4-st48140"></a>619.304.000
+
+<a id="cl4-st48141"></a>619.304.000
+
+<a id="cl4-st48142"></a>499.664.622
+
+<a id="cl4-st48143"></a>47.614.000
+
+<a id="cl4-st48144"></a>547.278.622
+
+<a id="cl4-st48145"></a>80,68
+
+<a id="cl4-st48146"></a>88,37
+
+<a id="cl4-st48147"></a>0009
+
+<a id="cl4-st48148"></a>Akademijske nagrade
+
+<a id="cl4-st48149"></a>251.600.000
+
+<a id="cl4-st48150"></a>252.190.000
+
+<a id="cl4-st48151"></a>252.190.000
+
+<a id="cl4-st48152"></a>252.190.000
+
+<a id="cl4-st48153"></a>100,00
+
+<a id="cl4-st48154"></a>100,00
+
+<a id="cl4-st48155"></a>472
+
+<a id="cl4-st48156"></a>Naknade za socijalnu zaštitu iz budžeta
+
+<a id="cl4-st48157"></a>251.600.000
+
+<a id="cl4-st48158"></a>252.190.000
+
+<a id="cl4-st48159"></a>252.190.000
+
+<a id="cl4-st48160"></a>252.190.000
+
+<a id="cl4-st48161"></a>100,00
+
+<a id="cl4-st48162"></a>100,00
+
+<a id="cl4-st48163"></a>0010
+
+<a id="cl4-st48164"></a>Podrška radu SANU
+
+<a id="cl4-st48165"></a>357.454.000
+
+<a id="cl4-st48166"></a>356.864.000
+
+<a id="cl4-st48167"></a>237.224.622
+
+<a id="cl4-st48168"></a>47.614.000
+
+<a id="cl4-st48169"></a>284.838.622
+
+<a id="cl4-st48170"></a>66,47
+
+<a id="cl4-st48171"></a>79,82
+
+<a id="cl4-st48172"></a>411
+
+<a id="cl4-st48173"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st48174"></a>164.928.000
+
+<a id="cl4-st48175"></a>164.928.000
+
+<a id="cl4-st48176"></a>163.371.299
+
+<a id="cl4-st48177"></a>163.371.299
+
+<a id="cl4-st48178"></a>99,06
+
+<a id="cl4-st48179"></a>99,06
+
+<a id="cl4-st48180"></a>412
+
+<a id="cl4-st48181"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st48182"></a>28.284.000
+
+<a id="cl4-st48183"></a>27.284.000
+
+<a id="cl4-st48184"></a>27.201.323
+
+<a id="cl4-st48185"></a>27.201.323
+
+<a id="cl4-st48186"></a>99,70
+
+<a id="cl4-st48187"></a>99,70
+
+<a id="cl4-st48188"></a>414
+
+<a id="cl4-st48189"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st48190"></a>5.600.000
+
+<a id="cl4-st48191"></a>6.200.000
+
+<a id="cl4-st48192"></a>1.200.000
+
+<a id="cl4-st48193"></a>73.000
+
+<a id="cl4-st48194"></a>1.273.000
+
+<a id="cl4-st48195"></a>19,35
+
+<a id="cl4-st48196"></a>20,53
+
+<a id="cl4-st48197"></a>415
+
+<a id="cl4-st48198"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st48199"></a>5.200.000
+
+<a id="cl4-st48200"></a>5.600.000
+
+<a id="cl4-st48201"></a>4.400.000
+
+<a id="cl4-st48202"></a>558.000
+
+<a id="cl4-st48203"></a>4.958.000
+
+<a id="cl4-st48204"></a>78,57
+
+<a id="cl4-st48205"></a>88,54
+
+<a id="cl4-st48206"></a>421
+
+<a id="cl4-st48207"></a>Stalni troškovi
+
+<a id="cl4-st48208"></a>52.242.000
+
+<a id="cl4-st48209"></a>52.242.000
+
+<a id="cl4-st48210"></a>24.342.000
+
+<a id="cl4-st48211"></a>24.854.000
+
+<a id="cl4-st48212"></a>49.196.000
+
+<a id="cl4-st48213"></a>46,59
+
+<a id="cl4-st48214"></a>94,17
+
+<a id="cl4-st48215"></a>422
+
+<a id="cl4-st48216"></a>Troškovi putovanja
+
+<a id="cl4-st48217"></a>1.600.000
+
+<a id="cl4-st48218"></a>1.490.000
+
+<a id="cl4-st48219"></a>990.000
+
+<a id="cl4-st48220"></a>1.228.000
+
+<a id="cl4-st48221"></a>2.218.000
+
+<a id="cl4-st48222"></a>66,44
+
+<a id="cl4-st48223"></a>148,86
+
+<a id="cl4-st48224"></a>423
+
+<a id="cl4-st48225"></a>Usluge po ugovoru
+
+<a id="cl4-st48226"></a>14.900.000
+
+<a id="cl4-st48227"></a>14.900.000
+
+<a id="cl4-st48228"></a>6.900.000
+
+<a id="cl4-st48229"></a>12.091.000
+
+<a id="cl4-st48230"></a>18.991.000
+
+<a id="cl4-st48231"></a>46,31
+
+<a id="cl4-st48232"></a>127,46
+
+<a id="cl4-st48233"></a>424
+
+<a id="cl4-st48234"></a>Specijalizovane usluge
+
+<a id="cl4-st48235"></a>71.300.000
+
+<a id="cl4-st48236"></a>71.300.000
+
+<a id="cl4-st48237"></a>500.000
+
+<a id="cl4-st48238"></a>4.961.000
+
+<a id="cl4-st48239"></a>5.461.000
+
+<a id="cl4-st48240"></a>0,70
+
+<a id="cl4-st48241"></a>7,66
+
+<a id="cl4-st48242"></a>425
+
+<a id="cl4-st48243"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st48244"></a>5.000.000
+
+<a id="cl4-st48245"></a>5.000.000
+
+<a id="cl4-st48246"></a>4.000.000
+
+<a id="cl4-st48247"></a>2.672.000
+
+<a id="cl4-st48248"></a>6.672.000
+
+<a id="cl4-st48249"></a>80,00
+
+<a id="cl4-st48250"></a>133,44
+
+<a id="cl4-st48251"></a>426
+
+<a id="cl4-st48252"></a>Materijal
+
+<a id="cl4-st48253"></a>7.400.000
+
+<a id="cl4-st48254"></a>6.920.000
+
+<a id="cl4-st48255"></a>4.320.000
+
+<a id="cl4-st48256"></a>280.000
+
+<a id="cl4-st48257"></a>4.600.000
+
+<a id="cl4-st48258"></a>62,43
+
+<a id="cl4-st48259"></a>66,47
+
+<a id="cl4-st48260"></a>512
+
+<a id="cl4-st48261"></a>Mašine i oprema
+
+<a id="cl4-st48262"></a>1.000.000
+
+<a id="cl4-st48263"></a>1.000.000
+
+<a id="cl4-st48264"></a>897.000
+
+<a id="cl4-st48265"></a>897.000
+
+<a id="cl4-st48266"></a>89,70
+
+<a id="cl4-st48267"></a>5001
+
+<a id="cl4-st48268"></a>Digitalizacija kulturne, umetničke, istorijske i naučne baštine Republike Srbije
+
+<a id="cl4-st48269"></a>10.250.000
+
+<a id="cl4-st48270"></a>10.250.000
+
+<a id="cl4-st48271"></a>10.250.000
+
+<a id="cl4-st48272"></a>10.250.000
+
+<a id="cl4-st48273"></a>100,00
+
+<a id="cl4-st48274"></a>100,00
+
+<a id="cl4-st48275"></a>512
+
+<a id="cl4-st48276"></a>Mašine i oprema
+
+<a id="cl4-st48277"></a>10.250.000
+
+<a id="cl4-st48278"></a>10.250.000
+
+<a id="cl4-st48279"></a>10.250.000
+
+<a id="cl4-st48280"></a>10.250.000
+
+<a id="cl4-st48281"></a>100,00
+
+<a id="cl4-st48282"></a>100,00
+
+<a id="cl4-st48283"></a>45
+
+<a id="cl4-st48284"></a>KANCELARIJA ZA JAVNE NABAVKE
+
+<a id="cl4-st48285"></a>115.839.000
+
+<a id="cl4-st48286"></a>115.839.000
+
+<a id="cl4-st48287"></a>105.376.190
+
+<a id="cl4-st48288"></a>105.376.190
+
+<a id="cl4-st48289"></a>90,97
+
+<a id="cl4-st48290"></a>90,97
+
+<a id="cl4-st48291"></a>Izvori finansiranja za razdeo 45
+
+<a id="cl4-st48292"></a>01
+
+<a id="cl4-st48293"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st48294"></a>67.347.000
+
+<a id="cl4-st48295"></a>67.347.000
+
+<a id="cl4-st48296"></a>56.885.130
+
+<a id="cl4-st48297"></a>56.885.130
+
+<a id="cl4-st48298"></a>84,47
+
+<a id="cl4-st48299"></a>84,47
+
+<a id="cl4-st48300"></a>56
+
+<a id="cl4-st48301"></a>Finansijska pomoć EU
+
+<a id="cl4-st48302"></a>48.492.000
+
+<a id="cl4-st48303"></a>48.492.000
+
+<a id="cl4-st48304"></a>48.491.061
+
+<a id="cl4-st48305"></a>48.491.061
+
+<a id="cl4-st48306"></a>100,00
+
+<a id="cl4-st48307"></a>100,00
+
+<a id="cl4-st48308"></a>0612
+
+<a id="cl4-st48309"></a>Razvoj sistema i zaštita prava u postupcima javnih nabavki
+
+<a id="cl4-st48310"></a>115.839.000
+
+<a id="cl4-st48311"></a>115.839.000
+
+<a id="cl4-st48312"></a>105.376.190
+
+<a id="cl4-st48313"></a>105.376.190
+
+<a id="cl4-st48314"></a>90,97
+
+<a id="cl4-st48315"></a>90,97
+
+<a id="cl4-st48316"></a>410
+
+<a id="cl4-st48317"></a>Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada
+
+<a id="cl4-st48318"></a>115.839.000
+
+<a id="cl4-st48319"></a>115.839.000
+
+<a id="cl4-st48320"></a>105.376.190
+
+<a id="cl4-st48321"></a>105.376.190
+
+<a id="cl4-st48322"></a>90,97
+
+<a id="cl4-st48323"></a>90,97
+
+<a id="cl4-st48324"></a>0001
+
+<a id="cl4-st48325"></a>Razvoj i praćenje sistema javnih nabavki
+
+<a id="cl4-st48326"></a>57.177.000
+
+<a id="cl4-st48327"></a>57.177.000
+
+<a id="cl4-st48328"></a>51.480.926
+
+<a id="cl4-st48329"></a>51.480.926
+
+<a id="cl4-st48330"></a>90,04
+
+<a id="cl4-st48331"></a>90,04
+
+<a id="cl4-st48332"></a>411
+
+<a id="cl4-st48333"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st48334"></a>34.230.000
+
+<a id="cl4-st48335"></a>34.230.000
+
+<a id="cl4-st48336"></a>34.041.111
+
+<a id="cl4-st48337"></a>34.041.111
+
+<a id="cl4-st48338"></a>99,45
+
+<a id="cl4-st48339"></a>99,45
+
+<a id="cl4-st48340"></a>412
+
+<a id="cl4-st48341"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st48342"></a>5.709.000
+
+<a id="cl4-st48343"></a>5.709.000
+
+<a id="cl4-st48344"></a>5.667.845
+
+<a id="cl4-st48345"></a>5.667.845
+
+<a id="cl4-st48346"></a>99,28
+
+<a id="cl4-st48347"></a>99,28
+
+<a id="cl4-st48348"></a>413
+
+<a id="cl4-st48349"></a>Naknade u naturi
+
+<a id="cl4-st48350"></a>250.000
+
+<a id="cl4-st48351"></a>250.000
+
+<a id="cl4-st48352"></a>93.414
+
+<a id="cl4-st48353"></a>93.414
+
+<a id="cl4-st48354"></a>37,37
+
+<a id="cl4-st48355"></a>37,37
+
+<a id="cl4-st48356"></a>414
+
+<a id="cl4-st48357"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st48358"></a>918.000
+
+<a id="cl4-st48359"></a>918.000
+
+<a id="cl4-st48360"></a>166.604
+
+<a id="cl4-st48361"></a>166.604
+
+<a id="cl4-st48362"></a>18,15
+
+<a id="cl4-st48363"></a>18,15
+
+<a id="cl4-st48364"></a>415
+
+<a id="cl4-st48365"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st48366"></a>1.650.000
+
+<a id="cl4-st48367"></a>1.650.000
+
+<a id="cl4-st48368"></a>1.239.736
+
+<a id="cl4-st48369"></a>1.239.736
+
+<a id="cl4-st48370"></a>75,14
+
+<a id="cl4-st48371"></a>75,14
+
+<a id="cl4-st48372"></a>421
+
+<a id="cl4-st48373"></a>Stalni troškovi
+
+<a id="cl4-st48374"></a>1.170.000
+
+<a id="cl4-st48375"></a>1.170.000
+
+<a id="cl4-st48376"></a>585.402
+
+<a id="cl4-st48377"></a>585.402
+
+<a id="cl4-st48378"></a>50,03
+
+<a id="cl4-st48379"></a>50,03
+
+<a id="cl4-st48380"></a>422
+
+<a id="cl4-st48381"></a>Troškovi putovanja
+
+<a id="cl4-st48382"></a>1.276.000
+
+<a id="cl4-st48383"></a>1.276.000
+
+<a id="cl4-st48384"></a>22.842
+
+<a id="cl4-st48385"></a>22.842
+
+<a id="cl4-st48386"></a>1,79
+
+<a id="cl4-st48387"></a>1,79
+
+<a id="cl4-st48388"></a>423
+
+<a id="cl4-st48389"></a>Usluge po ugovoru
+
+<a id="cl4-st48390"></a>9.573.000
+
+<a id="cl4-st48391"></a>9.573.000
+
+<a id="cl4-st48392"></a>8.148.128
+
+<a id="cl4-st48393"></a>8.148.128
+
+<a id="cl4-st48394"></a>85,12
+
+<a id="cl4-st48395"></a>85,12
+
+<a id="cl4-st48396"></a>425
+
+<a id="cl4-st48397"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st48398"></a>1.300.000
+
+<a id="cl4-st48399"></a>1.300.000
+
+<a id="cl4-st48400"></a>1.124.500
+
+<a id="cl4-st48401"></a>1.124.500
+
+<a id="cl4-st48402"></a>86,50
+
+<a id="cl4-st48403"></a>86,50
+
+<a id="cl4-st48404"></a>426
+
+<a id="cl4-st48405"></a>Materijal
+
+<a id="cl4-st48406"></a>810.000
+
+<a id="cl4-st48407"></a>810.000
+
+<a id="cl4-st48408"></a>391.343
+
+<a id="cl4-st48409"></a>391.343
+
+<a id="cl4-st48410"></a>48,31
+
+<a id="cl4-st48411"></a>48,31
+
+<a id="cl4-st48412"></a>462
+
+<a id="cl4-st48413"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st48414"></a>1.000
+
+<a id="cl4-st48415"></a>1.000
+
+<a id="cl4-st48416"></a>482
+
+<a id="cl4-st48417"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st48418"></a>10.000
+
+<a id="cl4-st48419"></a>10.000
+
+<a id="cl4-st48420"></a>483
+
+<a id="cl4-st48421"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st48422"></a>10.000
+
+<a id="cl4-st48423"></a>10.000
+
+<a id="cl4-st48424"></a>485
+
+<a id="cl4-st48425"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st48426"></a>270.000
+
+<a id="cl4-st48427"></a>270.000
+
+<a id="cl4-st48428"></a>7003
+
+<a id="cl4-st48429"></a>IPA 2013 – Reforma javne uprave
+
+<a id="cl4-st48430"></a>58.662.000
+
+<a id="cl4-st48431"></a>58.662.000
+
+<a id="cl4-st48432"></a>53.895.265
+
+<a id="cl4-st48433"></a>53.895.265
+
+<a id="cl4-st48434"></a>91,87
+
+<a id="cl4-st48435"></a>91,87
+
+<a id="cl4-st48436"></a>423
+
+<a id="cl4-st48437"></a>Usluge po ugovoru
+
+<a id="cl4-st48438"></a>58.662.000
+
+<a id="cl4-st48439"></a>58.662.000
+
+<a id="cl4-st48440"></a>53.895.265
+
+<a id="cl4-st48441"></a>53.895.265
+
+<a id="cl4-st48442"></a>91,87
+
+<a id="cl4-st48443"></a>91,87
+
+<a id="cl4-st48444"></a>46
+
+<a id="cl4-st48445"></a>REPUBLIČKA KOMISIJA ZA ZAŠTITU PRAVA U POSTUPCIMA JAVNIH NABAVKI
+
+<a id="cl4-st48446"></a>129.424.000
+
+<a id="cl4-st48447"></a>129.424.000
+
+<a id="cl4-st48448"></a>115.302.792
+
+<a id="cl4-st48449"></a>115.302.792
+
+<a id="cl4-st48450"></a>89,09
+
+<a id="cl4-st48451"></a>89,09
+
+<a id="cl4-st48452"></a>Izvori finansiranja za razdeo 46
+
+<a id="cl4-st48453"></a>01
+
+<a id="cl4-st48454"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st48455"></a>129.424.000
+
+<a id="cl4-st48456"></a>129.424.000
+
+<a id="cl4-st48457"></a>115.302.792
+
+<a id="cl4-st48458"></a>115.302.792
+
+<a id="cl4-st48459"></a>89,09
+
+<a id="cl4-st48460"></a>89,09
+
+<a id="cl4-st48461"></a>0612
+
+<a id="cl4-st48462"></a>Razvoj sistema i zaštita prava u postupcima javnih nabavki
+
+<a id="cl4-st48463"></a>129.424.000
+
+<a id="cl4-st48464"></a>129.424.000
+
+<a id="cl4-st48465"></a>115.302.792
+
+<a id="cl4-st48466"></a>115.302.792
+
+<a id="cl4-st48467"></a>89,09
+
+<a id="cl4-st48468"></a>89,09
+
+<a id="cl4-st48469"></a>410
+
+<a id="cl4-st48470"></a>Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada
+
+<a id="cl4-st48471"></a>129.424.000
+
+<a id="cl4-st48472"></a>129.424.000
+
+<a id="cl4-st48473"></a>115.302.792
+
+<a id="cl4-st48474"></a>115.302.792
+
+<a id="cl4-st48475"></a>89,09
+
+<a id="cl4-st48476"></a>89,09
+
+<a id="cl4-st48477"></a>0002
+
+<a id="cl4-st48478"></a>Zaštita prava u postupcima javnih nabavki
+
+<a id="cl4-st48479"></a>117.175.000
+
+<a id="cl4-st48480"></a>117.175.000
+
+<a id="cl4-st48481"></a>103.866.046
+
+<a id="cl4-st48482"></a>103.866.046
+
+<a id="cl4-st48483"></a>88,64
+
+<a id="cl4-st48484"></a>88,64
+
+<a id="cl4-st48485"></a>411
+
+<a id="cl4-st48486"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st48487"></a>74.954.000
+
+<a id="cl4-st48488"></a>74.954.000
+
+<a id="cl4-st48489"></a>74.640.370
+
+<a id="cl4-st48490"></a>74.640.370
+
+<a id="cl4-st48491"></a>99,58
+
+<a id="cl4-st48492"></a>99,58
+
+<a id="cl4-st48493"></a>412
+
+<a id="cl4-st48494"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st48495"></a>12.475.000
+
+<a id="cl4-st48496"></a>12.475.000
+
+<a id="cl4-st48497"></a>12.427.622
+
+<a id="cl4-st48498"></a>12.427.622
+
+<a id="cl4-st48499"></a>99,62
+
+<a id="cl4-st48500"></a>99,62
+
+<a id="cl4-st48501"></a>413
+
+<a id="cl4-st48502"></a>Naknade u naturi
+
+<a id="cl4-st48503"></a>500.000
+
+<a id="cl4-st48504"></a>500.000
+
+<a id="cl4-st48505"></a>151.217
+
+<a id="cl4-st48506"></a>151.217
+
+<a id="cl4-st48507"></a>30,24
+
+<a id="cl4-st48508"></a>30,24
+
+<a id="cl4-st48509"></a>414
+
+<a id="cl4-st48510"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st48511"></a>500.000
+
+<a id="cl4-st48512"></a>500.000
+
+<a id="cl4-st48513"></a>80.000
+
+<a id="cl4-st48514"></a>80.000
+
+<a id="cl4-st48515"></a>16,00
+
+<a id="cl4-st48516"></a>16,00
+
+<a id="cl4-st48517"></a>415
+
+<a id="cl4-st48518"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st48519"></a>1.430.000
+
+<a id="cl4-st48520"></a>1.430.000
+
+<a id="cl4-st48521"></a>1.022.166
+
+<a id="cl4-st48522"></a>1.022.166
+
+<a id="cl4-st48523"></a>71,48
+
+<a id="cl4-st48524"></a>71,48
+
+<a id="cl4-st48525"></a>416
+
+<a id="cl4-st48526"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st48527"></a>520.000
+
+<a id="cl4-st48528"></a>520.000
+
+<a id="cl4-st48529"></a>400.486
+
+<a id="cl4-st48530"></a>400.486
+
+<a id="cl4-st48531"></a>77,02
+
+<a id="cl4-st48532"></a>77,02
+
+<a id="cl4-st48533"></a>421
+
+<a id="cl4-st48534"></a>Stalni troškovi
+
+<a id="cl4-st48535"></a>8.364.000
+
+<a id="cl4-st48536"></a>8.364.000
+
+<a id="cl4-st48537"></a>6.225.686
+
+<a id="cl4-st48538"></a>6.225.686
+
+<a id="cl4-st48539"></a>74,43
+
+<a id="cl4-st48540"></a>74,43
+
+<a id="cl4-st48541"></a>422
+
+<a id="cl4-st48542"></a>Troškovi putovanja
+
+<a id="cl4-st48543"></a>550.000
+
+<a id="cl4-st48544"></a>550.000
+
+<a id="cl4-st48545"></a>9.600
+
+<a id="cl4-st48546"></a>9.600
+
+<a id="cl4-st48547"></a>1,75
+
+<a id="cl4-st48548"></a>1,75
+
+<a id="cl4-st48549"></a>423
+
+<a id="cl4-st48550"></a>Usluge po ugovoru
+
+<a id="cl4-st48551"></a>3.642.000
+
+<a id="cl4-st48552"></a>3.642.000
+
+<a id="cl4-st48553"></a>1.694.702
+
+<a id="cl4-st48554"></a>1.694.702
+
+<a id="cl4-st48555"></a>46,53
+
+<a id="cl4-st48556"></a>46,53
+
+<a id="cl4-st48557"></a>425
+
+<a id="cl4-st48558"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st48559"></a>2.399.000
+
+<a id="cl4-st48560"></a>2.399.000
+
+<a id="cl4-st48561"></a>356.463
+
+<a id="cl4-st48562"></a>356.463
+
+<a id="cl4-st48563"></a>14,86
+
+<a id="cl4-st48564"></a>14,86
+
+<a id="cl4-st48565"></a>426
+
+<a id="cl4-st48566"></a>Materijal
+
+<a id="cl4-st48567"></a>4.027.000
+
+<a id="cl4-st48568"></a>4.027.000
+
+<a id="cl4-st48569"></a>2.706.796
+
+<a id="cl4-st48570"></a>2.706.796
+
+<a id="cl4-st48571"></a>67,22
+
+<a id="cl4-st48572"></a>67,22
+
+<a id="cl4-st48573"></a>482
+
+<a id="cl4-st48574"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st48575"></a>350.000
+
+<a id="cl4-st48576"></a>350.000
+
+<a id="cl4-st48577"></a>192.366
+
+<a id="cl4-st48578"></a>192.366
+
+<a id="cl4-st48579"></a>54,96
+
+<a id="cl4-st48580"></a>54,96
+
+<a id="cl4-st48581"></a>483
+
+<a id="cl4-st48582"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st48583"></a>1.600.000
+
+<a id="cl4-st48584"></a>1.600.000
+
+<a id="cl4-st48585"></a>197.350
+
+<a id="cl4-st48586"></a>197.350
+
+<a id="cl4-st48587"></a>12,33
+
+<a id="cl4-st48588"></a>12,33
+
+<a id="cl4-st48589"></a>485
+
+<a id="cl4-st48590"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st48591"></a>300.000
+
+<a id="cl4-st48592"></a>300.000
+
+<a id="cl4-st48593"></a>511
+
+<a id="cl4-st48594"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st48595"></a>1.000
+
+<a id="cl4-st48596"></a>1.000
+
+<a id="cl4-st48597"></a>512
+
+<a id="cl4-st48598"></a>Mašine i oprema
+
+<a id="cl4-st48599"></a>5.563.000
+
+<a id="cl4-st48600"></a>5.563.000
+
+<a id="cl4-st48601"></a>3.761.224
+
+<a id="cl4-st48602"></a>3.761.224
+
+<a id="cl4-st48603"></a>67,61
+
+<a id="cl4-st48604"></a>67,61
+
+<a id="cl4-st48605"></a>0005
+
+<a id="cl4-st48606"></a>Administrativna podrška radu Republičke komisije
+
+<a id="cl4-st48607"></a>12.249.000
+
+<a id="cl4-st48608"></a>12.249.000
+
+<a id="cl4-st48609"></a>11.436.746
+
+<a id="cl4-st48610"></a>11.436.746
+
+<a id="cl4-st48611"></a>93,37
+
+<a id="cl4-st48612"></a>93,37
+
+<a id="cl4-st48613"></a>411
+
+<a id="cl4-st48614"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st48615"></a>10.456.000
+
+<a id="cl4-st48616"></a>10.456.000
+
+<a id="cl4-st48617"></a>9.804.326
+
+<a id="cl4-st48618"></a>9.804.326
+
+<a id="cl4-st48619"></a>93,77
+
+<a id="cl4-st48620"></a>93,77
+
+<a id="cl4-st48621"></a>412
+
+<a id="cl4-st48622"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st48623"></a>1.793.000
+
+<a id="cl4-st48624"></a>1.793.000
+
+<a id="cl4-st48625"></a>1.632.420
+
+<a id="cl4-st48626"></a>1.632.420
+
+<a id="cl4-st48627"></a>91,04
+
+<a id="cl4-st48628"></a>91,04
+
+<a id="cl4-st48629"></a>47
+
+<a id="cl4-st48630"></a>GEOLOŠKI ZAVOD SRBIJE
+
+<a id="cl4-st48631"></a>290.021.000
+
+<a id="cl4-st48632"></a>290.021.000
+
+<a id="cl4-st48633"></a>239.114.344
+
+<a id="cl4-st48634"></a>239.114.344
+
+<a id="cl4-st48635"></a>82,45
+
+<a id="cl4-st48636"></a>82,45
+
+<a id="cl4-st48637"></a>Izvori finansiranja za razdeo 47
+
+<a id="cl4-st48638"></a>01
+
+<a id="cl4-st48639"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st48640"></a>248.629.000
+
+<a id="cl4-st48641"></a>248.629.000
+
+<a id="cl4-st48642"></a>238.959.706
+
+<a id="cl4-st48643"></a>238.959.706
+
+<a id="cl4-st48644"></a>96,11
+
+<a id="cl4-st48645"></a>96,11
+
+<a id="cl4-st48646"></a>06
+
+<a id="cl4-st48647"></a>Donacije od međunarodnih organizacija
+
+<a id="cl4-st48648"></a>1.358.000
+
+<a id="cl4-st48649"></a>1.358.000
+
+<a id="cl4-st48650"></a>07
+
+<a id="cl4-st48651"></a>Transferi od drugih nivoa vlasti
+
+<a id="cl4-st48652"></a>39.000.000
+
+<a id="cl4-st48653"></a>39.000.000
+
+<a id="cl4-st48654"></a>15
+
+<a id="cl4-st48655"></a>Neutrošena sredstva donacija, pomoći i transfera iz ranijih godina
+
+<a id="cl4-st48656"></a>1.034.000
+
+<a id="cl4-st48657"></a>1.034.000
+
+<a id="cl4-st48658"></a>154.638
+
+<a id="cl4-st48659"></a>154.638
+
+<a id="cl4-st48660"></a>14,96
+
+<a id="cl4-st48661"></a>14,96
+
+<a id="cl4-st48662"></a>0503
+
+<a id="cl4-st48663"></a>Upravljanje mineralnim resursima
+
+<a id="cl4-st48664"></a>290.021.000
+
+<a id="cl4-st48665"></a>290.021.000
+
+<a id="cl4-st48666"></a>239.114.344
+
+<a id="cl4-st48667"></a>239.114.344
+
+<a id="cl4-st48668"></a>82,45
+
+<a id="cl4-st48669"></a>82,45
+
+<a id="cl4-st48670"></a>440
+
+<a id="cl4-st48671"></a>Rudarstvo, proizvodnja i izgradnja
+
+<a id="cl4-st48672"></a>290.021.000
+
+<a id="cl4-st48673"></a>290.021.000
+
+<a id="cl4-st48674"></a>239.114.344
+
+<a id="cl4-st48675"></a>239.114.344
+
+<a id="cl4-st48676"></a>82,45
+
+<a id="cl4-st48677"></a>82,45
+
+<a id="cl4-st48678"></a>0002
+
+<a id="cl4-st48679"></a>Geološka istraživanja
+
+<a id="cl4-st48680"></a>290.021.000
+
+<a id="cl4-st48681"></a>290.021.000
+
+<a id="cl4-st48682"></a>239.114.344
+
+<a id="cl4-st48683"></a>239.114.344
+
+<a id="cl4-st48684"></a>82,45
+
+<a id="cl4-st48685"></a>82,45
+
+<a id="cl4-st48686"></a>411
+
+<a id="cl4-st48687"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st48688"></a>140.997.000
+
+<a id="cl4-st48689"></a>140.997.000
+
+<a id="cl4-st48690"></a>139.496.324
+
+<a id="cl4-st48691"></a>139.496.324
+
+<a id="cl4-st48692"></a>98,94
+
+<a id="cl4-st48693"></a>98,94
+
+<a id="cl4-st48694"></a>412
+
+<a id="cl4-st48695"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st48696"></a>24.105.000
+
+<a id="cl4-st48697"></a>24.105.000
+
+<a id="cl4-st48698"></a>23.226.137
+
+<a id="cl4-st48699"></a>23.226.137
+
+<a id="cl4-st48700"></a>96,35
+
+<a id="cl4-st48701"></a>96,35
+
+<a id="cl4-st48702"></a>413
+
+<a id="cl4-st48703"></a>Naknade u naturi
+
+<a id="cl4-st48704"></a>400.000
+
+<a id="cl4-st48705"></a>400.000
+
+<a id="cl4-st48706"></a>299.940
+
+<a id="cl4-st48707"></a>299.940
+
+<a id="cl4-st48708"></a>74,99
+
+<a id="cl4-st48709"></a>74,99
+
+<a id="cl4-st48710"></a>414
+
+<a id="cl4-st48711"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st48712"></a>860.000
+
+<a id="cl4-st48713"></a>860.000
+
+<a id="cl4-st48714"></a>852.063
+
+<a id="cl4-st48715"></a>852.063
+
+<a id="cl4-st48716"></a>99,08
+
+<a id="cl4-st48717"></a>99,08
+
+<a id="cl4-st48718"></a>415
+
+<a id="cl4-st48719"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st48720"></a>11.000.000
+
+<a id="cl4-st48721"></a>11.000.000
+
+<a id="cl4-st48722"></a>9.049.814
+
+<a id="cl4-st48723"></a>9.049.814
+
+<a id="cl4-st48724"></a>82,27
+
+<a id="cl4-st48725"></a>82,27
+
+<a id="cl4-st48726"></a>416
+
+<a id="cl4-st48727"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st48728"></a>1.393.000
+
+<a id="cl4-st48729"></a>1.393.000
+
+<a id="cl4-st48730"></a>1.392.100
+
+<a id="cl4-st48731"></a>1.392.100
+
+<a id="cl4-st48732"></a>99,94
+
+<a id="cl4-st48733"></a>99,94
+
+<a id="cl4-st48734"></a>421
+
+<a id="cl4-st48735"></a>Stalni troškovi
+
+<a id="cl4-st48736"></a>15.800.000
+
+<a id="cl4-st48737"></a>15.800.000
+
+<a id="cl4-st48738"></a>12.709.691
+
+<a id="cl4-st48739"></a>12.709.691
+
+<a id="cl4-st48740"></a>80,44
+
+<a id="cl4-st48741"></a>80,44
+
+<a id="cl4-st48742"></a>422
+
+<a id="cl4-st48743"></a>Troškovi putovanja
+
+<a id="cl4-st48744"></a>8.765.000
+
+<a id="cl4-st48745"></a>8.765.000
+
+<a id="cl4-st48746"></a>5.502.039
+
+<a id="cl4-st48747"></a>5.502.039
+
+<a id="cl4-st48748"></a>62,77
+
+<a id="cl4-st48749"></a>62,77
+
+<a id="cl4-st48750"></a>423
+
+<a id="cl4-st48751"></a>Usluge po ugovoru
+
+<a id="cl4-st48752"></a>26.794.000
+
+<a id="cl4-st48753"></a>26.794.000
+
+<a id="cl4-st48754"></a>21.331.585
+
+<a id="cl4-st48755"></a>21.331.585
+
+<a id="cl4-st48756"></a>79,61
+
+<a id="cl4-st48757"></a>79,61
+
+<a id="cl4-st48758"></a>425
+
+<a id="cl4-st48759"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st48760"></a>2.680.000
+
+<a id="cl4-st48761"></a>2.680.000
+
+<a id="cl4-st48762"></a>2.644.820
+
+<a id="cl4-st48763"></a>2.644.820
+
+<a id="cl4-st48764"></a>98,69
+
+<a id="cl4-st48765"></a>98,69
+
+<a id="cl4-st48766"></a>426
+
+<a id="cl4-st48767"></a>Materijal
+
+<a id="cl4-st48768"></a>4.808.000
+
+<a id="cl4-st48769"></a>4.808.000
+
+<a id="cl4-st48770"></a>4.006.663
+
+<a id="cl4-st48771"></a>4.006.663
+
+<a id="cl4-st48772"></a>83,33
+
+<a id="cl4-st48773"></a>83,33
+
+<a id="cl4-st48774"></a>462
+
+<a id="cl4-st48775"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st48776"></a>585.000
+
+<a id="cl4-st48777"></a>585.000
+
+<a id="cl4-st48778"></a>584.433
+
+<a id="cl4-st48779"></a>584.433
+
+<a id="cl4-st48780"></a>99,90
+
+<a id="cl4-st48781"></a>99,90
+
+<a id="cl4-st48782"></a>482
+
+<a id="cl4-st48783"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st48784"></a>500.000
+
+<a id="cl4-st48785"></a>500.000
+
+<a id="cl4-st48786"></a>397.128
+
+<a id="cl4-st48787"></a>397.128
+
+<a id="cl4-st48788"></a>79,43
+
+<a id="cl4-st48789"></a>79,43
+
+<a id="cl4-st48790"></a>483
+
+<a id="cl4-st48791"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st48792"></a>1.000
+
+<a id="cl4-st48793"></a>1.000
+
+<a id="cl4-st48794"></a>511
+
+<a id="cl4-st48795"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st48796"></a>1.000
+
+<a id="cl4-st48797"></a>1.000
+
+<a id="cl4-st48798"></a>512
+
+<a id="cl4-st48799"></a>Mašine i oprema
+
+<a id="cl4-st48800"></a>48.500.000
+
+<a id="cl4-st48801"></a>48.500.000
+
+<a id="cl4-st48802"></a>14.854.963
+
+<a id="cl4-st48803"></a>14.854.963
+
+<a id="cl4-st48804"></a>30,63
+
+<a id="cl4-st48805"></a>30,63
+
+<a id="cl4-st48806"></a>515
+
+<a id="cl4-st48807"></a>Nematerijalna imovina
+
+<a id="cl4-st48808"></a>2.832.000
+
+<a id="cl4-st48809"></a>2.832.000
+
+<a id="cl4-st48810"></a>2.766.643
+
+<a id="cl4-st48811"></a>2.766.643
+
+<a id="cl4-st48812"></a>97,69
+
+<a id="cl4-st48813"></a>97,69
+
+<a id="cl4-st48814"></a>48
+
+<a id="cl4-st48815"></a>KOMESARIJAT ZA IZBEGLICE I MIGRACIJE
+
+<a id="cl4-st48816"></a>6.160.838.000
+
+<a id="cl4-st48817"></a>6.266.923.878
+
+<a id="cl4-st48818"></a>5.115.832.163
+
+<a id="cl4-st48819"></a>5.115.832.163
+
+<a id="cl4-st48820"></a>81,63
+
+<a id="cl4-st48821"></a>81,63
+
+<a id="cl4-st48822"></a>Izvori finansiranja za razdeo 48
+
+<a id="cl4-st48823"></a>01
+
+<a id="cl4-st48824"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st48825"></a>1.188.264.000
+
+<a id="cl4-st48826"></a>1.188.264.000
+
+<a id="cl4-st48827"></a>1.148.915.242
+
+<a id="cl4-st48828"></a>1.148.915.242
+
+<a id="cl4-st48829"></a>96,69
+
+<a id="cl4-st48830"></a>96,69
+
+<a id="cl4-st48831"></a>05
+
+<a id="cl4-st48832"></a>Donacije od inostranih zemalja
+
+<a id="cl4-st48833"></a>3.041.119.000
+
+<a id="cl4-st48834"></a>3.041.119.000
+
+<a id="cl4-st48835"></a>2.069.757.689
+
+<a id="cl4-st48836"></a>2.069.757.689
+
+<a id="cl4-st48837"></a>68,06
+
+<a id="cl4-st48838"></a>68,06
+
+<a id="cl4-st48839"></a>06
+
+<a id="cl4-st48840"></a>Donacije od međunarodnih organizacija
+
+<a id="cl4-st48841"></a>22.423.000
+
+<a id="cl4-st48842"></a>24.013.302
+
+<a id="cl4-st48843"></a>20.185.713
+
+<a id="cl4-st48844"></a>20.185.713
+
+<a id="cl4-st48845"></a>84,06
+
+<a id="cl4-st48846"></a>84,06
+
+<a id="cl4-st48847"></a>13
+
+<a id="cl4-st48848"></a>Neraspoređeni višak prihoda i primanja iz ranijih godina
+
+<a id="cl4-st48849"></a>60.000.000
+
+<a id="cl4-st48850"></a>60.000.000
+
+<a id="cl4-st48851"></a>15
+
+<a id="cl4-st48852"></a>Neutrošena sredstva donacija, pomoći i transfera iz ranijih godina
+
+<a id="cl4-st48853"></a>476.740.000
+
+<a id="cl4-st48854"></a>476.740.000
+
+<a id="cl4-st48855"></a>423.530.978
+
+<a id="cl4-st48856"></a>423.530.978
+
+<a id="cl4-st48857"></a>88,84
+
+<a id="cl4-st48858"></a>88,84
+
+<a id="cl4-st48859"></a>56
+
+<a id="cl4-st48860"></a>Finansijska pomoć EU
+
+<a id="cl4-st48861"></a>1.372.292.000
+
+<a id="cl4-st48862"></a>1.476.787.575
+
+<a id="cl4-st48863"></a>1.453.442.541
+
+<a id="cl4-st48864"></a>1.453.442.541
+
+<a id="cl4-st48865"></a>98,42
+
+<a id="cl4-st48866"></a>98,42
+
+<a id="cl4-st48867"></a>1001
+
+<a id="cl4-st48868"></a>Unapređenje i zaštita ljudskih i manjinskih prava i sloboda
+
+<a id="cl4-st48869"></a>6.160.838.000
+
+<a id="cl4-st48870"></a>6.266.923.878
+
+<a id="cl4-st48871"></a>5.115.832.163
+
+<a id="cl4-st48872"></a>5.115.832.163
+
+<a id="cl4-st48873"></a>81,63
+
+<a id="cl4-st48874"></a>81,63
+
+<a id="cl4-st48875"></a>070
+
+<a id="cl4-st48876"></a>Socijalna pomoć ugroženom stanovništvu, neklasifikovana na drugom mestu
+
+<a id="cl4-st48877"></a>6.127.537.000
+
+<a id="cl4-st48878"></a>6.233.622.878
+
+<a id="cl4-st48879"></a>5.085.802.970
+
+<a id="cl4-st48880"></a>5.085.802.970
+
+<a id="cl4-st48881"></a>81,59
+
+<a id="cl4-st48882"></a>81,59
+
+<a id="cl4-st48883"></a>0013
+
+<a id="cl4-st48884"></a>Podrška prisilnim migrantima i unapređenje sistema upravljanja migracijama
+
+<a id="cl4-st48885"></a>2.448.430.000
+
+<a id="cl4-st48886"></a>2.537.378.648
+
+<a id="cl4-st48887"></a>2.364.172.111
+
+<a id="cl4-st48888"></a>2.364.172.111
+
+<a id="cl4-st48889"></a>93,17
+
+<a id="cl4-st48890"></a>93,17
+
+<a id="cl4-st48891"></a>411
+
+<a id="cl4-st48892"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st48893"></a>67.698.000
+
+<a id="cl4-st48894"></a>67.698.000
+
+<a id="cl4-st48895"></a>65.288.045
+
+<a id="cl4-st48896"></a>65.288.045
+
+<a id="cl4-st48897"></a>96,44
+
+<a id="cl4-st48898"></a>96,44
+
+<a id="cl4-st48899"></a>412
+
+<a id="cl4-st48900"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st48901"></a>11.238.000
+
+<a id="cl4-st48902"></a>11.238.000
+
+<a id="cl4-st48903"></a>10.870.460
+
+<a id="cl4-st48904"></a>10.870.460
+
+<a id="cl4-st48905"></a>96,73
+
+<a id="cl4-st48906"></a>96,73
+
+<a id="cl4-st48907"></a>413
+
+<a id="cl4-st48908"></a>Naknade u naturi
+
+<a id="cl4-st48909"></a>400.000
+
+<a id="cl4-st48910"></a>400.000
+
+<a id="cl4-st48911"></a>348.930
+
+<a id="cl4-st48912"></a>348.930
+
+<a id="cl4-st48913"></a>87,23
+
+<a id="cl4-st48914"></a>87,23
+
+<a id="cl4-st48915"></a>414
+
+<a id="cl4-st48916"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st48917"></a>2.210.000
+
+<a id="cl4-st48918"></a>2.210.000
+
+<a id="cl4-st48919"></a>1.907.134
+
+<a id="cl4-st48920"></a>1.907.134
+
+<a id="cl4-st48921"></a>86,30
+
+<a id="cl4-st48922"></a>86,30
+
+<a id="cl4-st48923"></a>415
+
+<a id="cl4-st48924"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st48925"></a>2.716.000
+
+<a id="cl4-st48926"></a>2.716.000
+
+<a id="cl4-st48927"></a>2.668.202
+
+<a id="cl4-st48928"></a>2.668.202
+
+<a id="cl4-st48929"></a>98,24
+
+<a id="cl4-st48930"></a>98,24
+
+<a id="cl4-st48931"></a>416
+
+<a id="cl4-st48932"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st48933"></a>550.000
+
+<a id="cl4-st48934"></a>550.000
+
+<a id="cl4-st48935"></a>510.796
+
+<a id="cl4-st48936"></a>510.796
+
+<a id="cl4-st48937"></a>92,87
+
+<a id="cl4-st48938"></a>92,87
+
+<a id="cl4-st48939"></a>421
+
+<a id="cl4-st48940"></a>Stalni troškovi
+
+<a id="cl4-st48941"></a>15.620.000
+
+<a id="cl4-st48942"></a>15.620.000
+
+<a id="cl4-st48943"></a>9.645.360
+
+<a id="cl4-st48944"></a>9.645.360
+
+<a id="cl4-st48945"></a>61,75
+
+<a id="cl4-st48946"></a>61,75
+
+<a id="cl4-st48947"></a>422
+
+<a id="cl4-st48948"></a>Troškovi putovanja
+
+<a id="cl4-st48949"></a>19.077.000
+
+<a id="cl4-st48950"></a>24.077.000
+
+<a id="cl4-st48951"></a>19.309.575
+
+<a id="cl4-st48952"></a>19.309.575
+
+<a id="cl4-st48953"></a>80,20
+
+<a id="cl4-st48954"></a>80,20
+
+<a id="cl4-st48955"></a>423
+
+<a id="cl4-st48956"></a>Usluge po ugovoru
+
+<a id="cl4-st48957"></a>460.737.000
+
+<a id="cl4-st48958"></a>468.594.640
+
+<a id="cl4-st48959"></a>460.237.903
+
+<a id="cl4-st48960"></a>460.237.903
+
+<a id="cl4-st48961"></a>98,22
+
+<a id="cl4-st48962"></a>98,22
+
+<a id="cl4-st48963"></a>424
+
+<a id="cl4-st48964"></a>Specijalizovane usluge
+
+<a id="cl4-st48965"></a>3.060.000
+
+<a id="cl4-st48966"></a>3.060.000
+
+<a id="cl4-st48967"></a>877.740
+
+<a id="cl4-st48968"></a>877.740
+
+<a id="cl4-st48969"></a>28,68
+
+<a id="cl4-st48970"></a>28,68
+
+<a id="cl4-st48971"></a>425
+
+<a id="cl4-st48972"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st48973"></a>19.118.000
+
+<a id="cl4-st48974"></a>20.318.000
+
+<a id="cl4-st48975"></a>16.280.121
+
+<a id="cl4-st48976"></a>16.280.121
+
+<a id="cl4-st48977"></a>80,13
+
+<a id="cl4-st48978"></a>80,13
+
+<a id="cl4-st48979"></a>426
+
+<a id="cl4-st48980"></a>Materijal
+
+<a id="cl4-st48981"></a>39.057.000
+
+<a id="cl4-st48982"></a>39.057.000
+
+<a id="cl4-st48983"></a>37.229.074
+
+<a id="cl4-st48984"></a>37.229.074
+
+<a id="cl4-st48985"></a>95,32
+
+<a id="cl4-st48986"></a>95,32
+
+<a id="cl4-st48987"></a>462
+
+<a id="cl4-st48988"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st48989"></a>11.110.000
+
+<a id="cl4-st48990"></a>11.110.000
+
+<a id="cl4-st48991"></a>10.308.380
+
+<a id="cl4-st48992"></a>10.308.380
+
+<a id="cl4-st48993"></a>92,78
+
+<a id="cl4-st48994"></a>92,78
+
+<a id="cl4-st48995"></a>463
+
+<a id="cl4-st48996"></a>Transferi ostalim nivoima vlasti
+
+<a id="cl4-st48997"></a>458.000.000
+
+<a id="cl4-st48998"></a>453.000.000
+
+<a id="cl4-st48999"></a>450.758.863
+
+<a id="cl4-st49000"></a>450.758.863
+
+<a id="cl4-st49001"></a>99,51
+
+<a id="cl4-st49002"></a>99,51
+
+<a id="cl4-st49003"></a>472
+
+<a id="cl4-st49004"></a>Naknade za socijalnu zaštitu iz budžeta
+
+<a id="cl4-st49005"></a>1.201.070.000
+
+<a id="cl4-st49006"></a>1.280.961.008
+
+<a id="cl4-st49007"></a>1.234.363.788
+
+<a id="cl4-st49008"></a>1.234.363.788
+
+<a id="cl4-st49009"></a>96,36
+
+<a id="cl4-st49010"></a>96,36
+
+<a id="cl4-st49011"></a>481
+
+<a id="cl4-st49012"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st49013"></a>1.000.000
+
+<a id="cl4-st49014"></a>1.000.000
+
+<a id="cl4-st49015"></a>1.000.000
+
+<a id="cl4-st49016"></a>1.000.000
+
+<a id="cl4-st49017"></a>100,00
+
+<a id="cl4-st49018"></a>100,00
+
+<a id="cl4-st49019"></a>482
+
+<a id="cl4-st49020"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st49021"></a>2.850.000
+
+<a id="cl4-st49022"></a>2.850.000
+
+<a id="cl4-st49023"></a>792.879
+
+<a id="cl4-st49024"></a>792.879
+
+<a id="cl4-st49025"></a>27,82
+
+<a id="cl4-st49026"></a>27,82
+
+<a id="cl4-st49027"></a>483
+
+<a id="cl4-st49028"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st49029"></a>1.000
+
+<a id="cl4-st49030"></a>1.000
+
+<a id="cl4-st49031"></a>485
+
+<a id="cl4-st49032"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st49033"></a>66.000
+
+<a id="cl4-st49034"></a>66.000
+
+<a id="cl4-st49035"></a>64.313
+
+<a id="cl4-st49036"></a>64.313
+
+<a id="cl4-st49037"></a>97,44
+
+<a id="cl4-st49038"></a>97,44
+
+<a id="cl4-st49039"></a>511
+
+<a id="cl4-st49040"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st49041"></a>120.208.000
+
+<a id="cl4-st49042"></a>120.208.000
+
+<a id="cl4-st49043"></a>36.327.229
+
+<a id="cl4-st49044"></a>36.327.229
+
+<a id="cl4-st49045"></a>30,22
+
+<a id="cl4-st49046"></a>30,22
+
+<a id="cl4-st49047"></a>512
+
+<a id="cl4-st49048"></a>Mašine i oprema
+
+<a id="cl4-st49049"></a>12.644.000
+
+<a id="cl4-st49050"></a>12.644.000
+
+<a id="cl4-st49051"></a>5.383.319
+
+<a id="cl4-st49052"></a>5.383.319
+
+<a id="cl4-st49053"></a>42,58
+
+<a id="cl4-st49054"></a>42,58
+
+<a id="cl4-st49055"></a>0018
+
+<a id="cl4-st49056"></a>Regionalni stambeni program
+
+<a id="cl4-st49057"></a>3.430.245.000
+
+<a id="cl4-st49058"></a>3.430.245.000
+
+<a id="cl4-st49059"></a>2.455.655.758
+
+<a id="cl4-st49060"></a>2.455.655.758
+
+<a id="cl4-st49061"></a>71,59
+
+<a id="cl4-st49062"></a>71,59
+
+<a id="cl4-st49063"></a>465
+
+<a id="cl4-st49064"></a>Ostale dotacije i transferi
+
+<a id="cl4-st49065"></a>3.430.245.000
+
+<a id="cl4-st49066"></a>3.430.245.000
+
+<a id="cl4-st49067"></a>2.455.655.758
+
+<a id="cl4-st49068"></a>2.455.655.758
+
+<a id="cl4-st49069"></a>71,59
+
+<a id="cl4-st49070"></a>71,59
+
+<a id="cl4-st49071"></a>7018
+
+<a id="cl4-st49072"></a>IPA 2014 – Sektor unutrašnjih poslova
+
+<a id="cl4-st49073"></a>157.035.000
+
+<a id="cl4-st49074"></a>174.172.230
+
+<a id="cl4-st49075"></a>174.148.458
+
+<a id="cl4-st49076"></a>174.148.458
+
+<a id="cl4-st49077"></a>99,99
+
+<a id="cl4-st49078"></a>99,99
+
+<a id="cl4-st49079"></a>423
+
+<a id="cl4-st49080"></a>Usluge po ugovoru
+
+<a id="cl4-st49081"></a>1.155.000
+
+<a id="cl4-st49082"></a>511
+
+<a id="cl4-st49083"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st49084"></a>114.493.000
+
+<a id="cl4-st49085"></a>146.250.072
+
+<a id="cl4-st49086"></a>146.226.300
+
+<a id="cl4-st49087"></a>146.226.300
+
+<a id="cl4-st49088"></a>99,98
+
+<a id="cl4-st49089"></a>99,98
+
+<a id="cl4-st49090"></a>512
+
+<a id="cl4-st49091"></a>Mašine i oprema
+
+<a id="cl4-st49092"></a>41.387.000
+
+<a id="cl4-st49093"></a>27.922.158
+
+<a id="cl4-st49094"></a>27.922.158
+
+<a id="cl4-st49095"></a>27.922.158
+
+<a id="cl4-st49096"></a>100,00
+
+<a id="cl4-st49097"></a>100,00
+
+<a id="cl4-st49098"></a>7070
+
+<a id="cl4-st49099"></a>IPA 2016 – Podrška u formi tvining projekta
+
+<a id="cl4-st49100"></a>91.827.000
+
+<a id="cl4-st49101"></a>91.827.000
+
+<a id="cl4-st49102"></a>91.826.643
+
+<a id="cl4-st49103"></a>91.826.643
+
+<a id="cl4-st49104"></a>100,00
+
+<a id="cl4-st49105"></a>100,00
+
+<a id="cl4-st49106"></a>423
+
+<a id="cl4-st49107"></a>Usluge po ugovoru
+
+<a id="cl4-st49108"></a>91.827.000
+
+<a id="cl4-st49109"></a>91.827.000
+
+<a id="cl4-st49110"></a>91.826.643
+
+<a id="cl4-st49111"></a>91.826.643
+
+<a id="cl4-st49112"></a>100,00
+
+<a id="cl4-st49113"></a>100,00
+
+<a id="cl4-st49114"></a>110
+
+<a id="cl4-st49115"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st49116"></a>33.301.000
+
+<a id="cl4-st49117"></a>33.301.000
+
+<a id="cl4-st49118"></a>30.029.193
+
+<a id="cl4-st49119"></a>30.029.193
+
+<a id="cl4-st49120"></a>90,18
+
+<a id="cl4-st49121"></a>90,18
+
+<a id="cl4-st49122"></a>0014
+
+<a id="cl4-st49123"></a>Rad Komisije za nestala lica
+
+<a id="cl4-st49124"></a>33.301.000
+
+<a id="cl4-st49125"></a>33.301.000
+
+<a id="cl4-st49126"></a>30.029.193
+
+<a id="cl4-st49127"></a>30.029.193
+
+<a id="cl4-st49128"></a>90,18
+
+<a id="cl4-st49129"></a>90,18
+
+<a id="cl4-st49130"></a>421
+
+<a id="cl4-st49131"></a>Stalni troškovi
+
+<a id="cl4-st49132"></a>1.200.000
+
+<a id="cl4-st49133"></a>1.200.000
+
+<a id="cl4-st49134"></a>174.308
+
+<a id="cl4-st49135"></a>174.308
+
+<a id="cl4-st49136"></a>14,53
+
+<a id="cl4-st49137"></a>14,53
+
+<a id="cl4-st49138"></a>422
+
+<a id="cl4-st49139"></a>Troškovi putovanja
+
+<a id="cl4-st49140"></a>2.200.000
+
+<a id="cl4-st49141"></a>2.200.000
+
+<a id="cl4-st49142"></a>1.221.965
+
+<a id="cl4-st49143"></a>1.221.965
+
+<a id="cl4-st49144"></a>55,54
+
+<a id="cl4-st49145"></a>55,54
+
+<a id="cl4-st49146"></a>423
+
+<a id="cl4-st49147"></a>Usluge po ugovoru
+
+<a id="cl4-st49148"></a>8.000.000
+
+<a id="cl4-st49149"></a>8.000.000
+
+<a id="cl4-st49150"></a>7.998.243
+
+<a id="cl4-st49151"></a>7.998.243
+
+<a id="cl4-st49152"></a>99,98
+
+<a id="cl4-st49153"></a>99,98
+
+<a id="cl4-st49154"></a>424
+
+<a id="cl4-st49155"></a>Specijalizovane usluge
+
+<a id="cl4-st49156"></a>10.700.000
+
+<a id="cl4-st49157"></a>10.700.000
+
+<a id="cl4-st49158"></a>10.372.183
+
+<a id="cl4-st49159"></a>10.372.183
+
+<a id="cl4-st49160"></a>96,94
+
+<a id="cl4-st49161"></a>96,94
+
+<a id="cl4-st49162"></a>425
+
+<a id="cl4-st49163"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st49164"></a>301.000
+
+<a id="cl4-st49165"></a>301.000
+
+<a id="cl4-st49166"></a>200.000
+
+<a id="cl4-st49167"></a>200.000
+
+<a id="cl4-st49168"></a>66,45
+
+<a id="cl4-st49169"></a>66,45
+
+<a id="cl4-st49170"></a>426
+
+<a id="cl4-st49171"></a>Materijal
+
+<a id="cl4-st49172"></a>800.000
+
+<a id="cl4-st49173"></a>800.000
+
+<a id="cl4-st49174"></a>798.619
+
+<a id="cl4-st49175"></a>798.619
+
+<a id="cl4-st49176"></a>99,83
+
+<a id="cl4-st49177"></a>99,83
+
+<a id="cl4-st49178"></a>472
+
+<a id="cl4-st49179"></a>Naknade za socijalnu zaštitu iz budžeta
+
+<a id="cl4-st49180"></a>2.600.000
+
+<a id="cl4-st49181"></a>2.600.000
+
+<a id="cl4-st49182"></a>2.599.020
+
+<a id="cl4-st49183"></a>2.599.020
+
+<a id="cl4-st49184"></a>99,96
+
+<a id="cl4-st49185"></a>99,96
+
+<a id="cl4-st49186"></a>481
+
+<a id="cl4-st49187"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st49188"></a>6.700.000
+
+<a id="cl4-st49189"></a>6.700.000
+
+<a id="cl4-st49190"></a>6.080.000
+
+<a id="cl4-st49191"></a>6.080.000
+
+<a id="cl4-st49192"></a>90,75
+
+<a id="cl4-st49193"></a>90,75
+
+<a id="cl4-st49194"></a>512
+
+<a id="cl4-st49195"></a>Mašine i oprema
+
+<a id="cl4-st49196"></a>800.000
+
+<a id="cl4-st49197"></a>800.000
+
+<a id="cl4-st49198"></a>584.856
+
+<a id="cl4-st49199"></a>584.856
+
+<a id="cl4-st49200"></a>73,11
+
+<a id="cl4-st49201"></a>73,11
+
+<a id="cl4-st49202"></a>49
+
+<a id="cl4-st49203"></a>AGENCIJA ZA SPREČAVANJE KORUPCIJE
+
+<a id="cl4-st49204"></a>292.578.000
+
+<a id="cl4-st49205"></a>292.579.000
+
+<a id="cl4-st49206"></a>276.436.247
+
+<a id="cl4-st49207"></a>276.436.247
+
+<a id="cl4-st49208"></a>94,48
+
+<a id="cl4-st49209"></a>94,48
+
+<a id="cl4-st49210"></a>Izvori finansiranja za razdeo 49
+
+<a id="cl4-st49211"></a>01
+
+<a id="cl4-st49212"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st49213"></a>292.578.000
+
+<a id="cl4-st49214"></a>292.579.000
+
+<a id="cl4-st49215"></a>276.436.247
+
+<a id="cl4-st49216"></a>276.436.247
+
+<a id="cl4-st49217"></a>94,48
+
+<a id="cl4-st49218"></a>94,48
+
+<a id="cl4-st49219"></a>1601
+
+<a id="cl4-st49220"></a>Borba protiv korupcije
+
+<a id="cl4-st49221"></a>292.578.000
+
+<a id="cl4-st49222"></a>292.579.000
+
+<a id="cl4-st49223"></a>276.436.247
+
+<a id="cl4-st49224"></a>276.436.247
+
+<a id="cl4-st49225"></a>94,48
+
+<a id="cl4-st49226"></a>94,48
+
+<a id="cl4-st49227"></a>360
+
+<a id="cl4-st49228"></a>Javni red i bezbednost neklasifikovan na drugom mestu
+
+<a id="cl4-st49229"></a>292.578.000
+
+<a id="cl4-st49230"></a>292.579.000
+
+<a id="cl4-st49231"></a>276.436.247
+
+<a id="cl4-st49232"></a>276.436.247
+
+<a id="cl4-st49233"></a>94,48
+
+<a id="cl4-st49234"></a>94,48
+
+<a id="cl4-st49235"></a>0007
+
+<a id="cl4-st49236"></a>Prevencija korupcije i kontrola u funkciji sprečavanja korupcije
+
+<a id="cl4-st49237"></a>266.263.000
+
+<a id="cl4-st49238"></a>266.264.000
+
+<a id="cl4-st49239"></a>250.396.066
+
+<a id="cl4-st49240"></a>250.396.066
+
+<a id="cl4-st49241"></a>94,04
+
+<a id="cl4-st49242"></a>94,04
+
+<a id="cl4-st49243"></a>411
+
+<a id="cl4-st49244"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st49245"></a>140.974.000
+
+<a id="cl4-st49246"></a>140.974.000
+
+<a id="cl4-st49247"></a>137.279.340
+
+<a id="cl4-st49248"></a>137.279.340
+
+<a id="cl4-st49249"></a>97,38
+
+<a id="cl4-st49250"></a>97,38
+
+<a id="cl4-st49251"></a>412
+
+<a id="cl4-st49252"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st49253"></a>23.474.000
+
+<a id="cl4-st49254"></a>23.474.000
+
+<a id="cl4-st49255"></a>22.794.647
+
+<a id="cl4-st49256"></a>22.794.647
+
+<a id="cl4-st49257"></a>97,11
+
+<a id="cl4-st49258"></a>97,11
+
+<a id="cl4-st49259"></a>413
+
+<a id="cl4-st49260"></a>Naknade u naturi
+
+<a id="cl4-st49261"></a>800.000
+
+<a id="cl4-st49262"></a>800.000
+
+<a id="cl4-st49263"></a>638.080
+
+<a id="cl4-st49264"></a>638.080
+
+<a id="cl4-st49265"></a>79,76
+
+<a id="cl4-st49266"></a>79,76
+
+<a id="cl4-st49267"></a>414
+
+<a id="cl4-st49268"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st49269"></a>3.220.000
+
+<a id="cl4-st49270"></a>3.220.000
+
+<a id="cl4-st49271"></a>1.074.578
+
+<a id="cl4-st49272"></a>1.074.578
+
+<a id="cl4-st49273"></a>33,37
+
+<a id="cl4-st49274"></a>33,37
+
+<a id="cl4-st49275"></a>415
+
+<a id="cl4-st49276"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st49277"></a>2.740.000
+
+<a id="cl4-st49278"></a>2.740.000
+
+<a id="cl4-st49279"></a>2.553.252
+
+<a id="cl4-st49280"></a>2.553.252
+
+<a id="cl4-st49281"></a>93,18
+
+<a id="cl4-st49282"></a>93,18
+
+<a id="cl4-st49283"></a>416
+
+<a id="cl4-st49284"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st49285"></a>1.740.000
+
+<a id="cl4-st49286"></a>1.740.000
+
+<a id="cl4-st49287"></a>1.407.775
+
+<a id="cl4-st49288"></a>1.407.775
+
+<a id="cl4-st49289"></a>80,91
+
+<a id="cl4-st49290"></a>80,91
+
+<a id="cl4-st49291"></a>421
+
+<a id="cl4-st49292"></a>Stalni troškovi
+
+<a id="cl4-st49293"></a>5.255.000
+
+<a id="cl4-st49294"></a>5.255.000
+
+<a id="cl4-st49295"></a>4.190.496
+
+<a id="cl4-st49296"></a>4.190.496
+
+<a id="cl4-st49297"></a>79,74
+
+<a id="cl4-st49298"></a>79,74
+
+<a id="cl4-st49299"></a>422
+
+<a id="cl4-st49300"></a>Troškovi putovanja
+
+<a id="cl4-st49301"></a>3.037.000
+
+<a id="cl4-st49302"></a>3.037.000
+
+<a id="cl4-st49303"></a>1.206.807
+
+<a id="cl4-st49304"></a>1.206.807
+
+<a id="cl4-st49305"></a>39,74
+
+<a id="cl4-st49306"></a>39,74
+
+<a id="cl4-st49307"></a>423
+
+<a id="cl4-st49308"></a>Usluge po ugovoru
+
+<a id="cl4-st49309"></a>43.249.000
+
+<a id="cl4-st49310"></a>39.609.000
+
+<a id="cl4-st49311"></a>38.756.339
+
+<a id="cl4-st49312"></a>38.756.339
+
+<a id="cl4-st49313"></a>97,85
+
+<a id="cl4-st49314"></a>97,85
+
+<a id="cl4-st49315"></a>424
+
+<a id="cl4-st49316"></a>Specijalizovane usluge
+
+<a id="cl4-st49317"></a>200.000
+
+<a id="cl4-st49318"></a>200.000
+
+<a id="cl4-st49319"></a>425
+
+<a id="cl4-st49320"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st49321"></a>5.470.000
+
+<a id="cl4-st49322"></a>5.470.000
+
+<a id="cl4-st49323"></a>3.714.611
+
+<a id="cl4-st49324"></a>3.714.611
+
+<a id="cl4-st49325"></a>67,91
+
+<a id="cl4-st49326"></a>67,91
+
+<a id="cl4-st49327"></a>426
+
+<a id="cl4-st49328"></a>Materijal
+
+<a id="cl4-st49329"></a>2.758.000
+
+<a id="cl4-st49330"></a>2.758.000
+
+<a id="cl4-st49331"></a>2.564.127
+
+<a id="cl4-st49332"></a>2.564.127
+
+<a id="cl4-st49333"></a>92,97
+
+<a id="cl4-st49334"></a>92,97
+
+<a id="cl4-st49335"></a>462
+
+<a id="cl4-st49336"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st49337"></a>851.000
+
+<a id="cl4-st49338"></a>825.574
+
+<a id="cl4-st49339"></a>825.574
+
+<a id="cl4-st49340"></a>97,01
+
+<a id="cl4-st49341"></a>97,01
+
+<a id="cl4-st49342"></a>482
+
+<a id="cl4-st49343"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st49344"></a>290.000
+
+<a id="cl4-st49345"></a>290.000
+
+<a id="cl4-st49346"></a>32.030
+
+<a id="cl4-st49347"></a>32.030
+
+<a id="cl4-st49348"></a>11,04
+
+<a id="cl4-st49349"></a>11,04
+
+<a id="cl4-st49350"></a>483
+
+<a id="cl4-st49351"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st49352"></a>300.000
+
+<a id="cl4-st49353"></a>300.000
+
+<a id="cl4-st49354"></a>196.110
+
+<a id="cl4-st49355"></a>196.110
+
+<a id="cl4-st49356"></a>65,37
+
+<a id="cl4-st49357"></a>65,37
+
+<a id="cl4-st49358"></a>485
+
+<a id="cl4-st49359"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st49360"></a>250.000
+
+<a id="cl4-st49361"></a>250.000
+
+<a id="cl4-st49362"></a>511
+
+<a id="cl4-st49363"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st49364"></a>1.501.000
+
+<a id="cl4-st49365"></a>4.291.000
+
+<a id="cl4-st49366"></a>4.123.212
+
+<a id="cl4-st49367"></a>4.123.212
+
+<a id="cl4-st49368"></a>96,09
+
+<a id="cl4-st49369"></a>96,09
+
+<a id="cl4-st49370"></a>512
+
+<a id="cl4-st49371"></a>Mašine i oprema
+
+<a id="cl4-st49372"></a>28.165.000
+
+<a id="cl4-st49373"></a>28.165.000
+
+<a id="cl4-st49374"></a>26.215.912
+
+<a id="cl4-st49375"></a>26.215.912
+
+<a id="cl4-st49376"></a>93,08
+
+<a id="cl4-st49377"></a>93,08
+
+<a id="cl4-st49378"></a>515
+
+<a id="cl4-st49379"></a>Nematerijalna imovina
+
+<a id="cl4-st49380"></a>2.840.000
+
+<a id="cl4-st49381"></a>2.840.000
+
+<a id="cl4-st49382"></a>2.823.177
+
+<a id="cl4-st49383"></a>2.823.177
+
+<a id="cl4-st49384"></a>99,41
+
+<a id="cl4-st49385"></a>99,41
+
+<a id="cl4-st49386"></a>4007
+
+<a id="cl4-st49387"></a>Dotacije organizacijama civilnog društva (OCD) za projekte u oblasti borbe protiv korupcije i koordinacioni sastanci
+
+<a id="cl4-st49388"></a>1.440.000
+
+<a id="cl4-st49389"></a>1.440.000
+
+<a id="cl4-st49390"></a>1.169.933
+
+<a id="cl4-st49391"></a>1.169.933
+
+<a id="cl4-st49392"></a>81,25
+
+<a id="cl4-st49393"></a>81,25
+
+<a id="cl4-st49394"></a>481
+
+<a id="cl4-st49395"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st49396"></a>1.440.000
+
+<a id="cl4-st49397"></a>1.440.000
+
+<a id="cl4-st49398"></a>1.169.933
+
+<a id="cl4-st49399"></a>1.169.933
+
+<a id="cl4-st49400"></a>81,25
+
+<a id="cl4-st49401"></a>81,25
+
+<a id="cl4-st49402"></a>7066
+
+<a id="cl4-st49403"></a>Parlamentarni i lokalni izbori
+
+<a id="cl4-st49404"></a>24.875.000
+
+<a id="cl4-st49405"></a>24.875.000
+
+<a id="cl4-st49406"></a>24.870.248
+
+<a id="cl4-st49407"></a>24.870.248
+
+<a id="cl4-st49408"></a>99,98
+
+<a id="cl4-st49409"></a>99,98
+
+<a id="cl4-st49410"></a>421
+
+<a id="cl4-st49411"></a>Stalni troškovi
+
+<a id="cl4-st49412"></a>40.000
+
+<a id="cl4-st49413"></a>40.000
+
+<a id="cl4-st49414"></a>40.000
+
+<a id="cl4-st49415"></a>40.000
+
+<a id="cl4-st49416"></a>100,00
+
+<a id="cl4-st49417"></a>100,00
+
+<a id="cl4-st49418"></a>423
+
+<a id="cl4-st49419"></a>Usluge po ugovoru
+
+<a id="cl4-st49420"></a>23.160.000
+
+<a id="cl4-st49421"></a>23.160.000
+
+<a id="cl4-st49422"></a>23.158.793
+
+<a id="cl4-st49423"></a>23.158.793
+
+<a id="cl4-st49424"></a>99,99
+
+<a id="cl4-st49425"></a>99,99
+
+<a id="cl4-st49426"></a>426
+
+<a id="cl4-st49427"></a>Materijal
+
+<a id="cl4-st49428"></a>80.000
+
+<a id="cl4-st49429"></a>80.000
+
+<a id="cl4-st49430"></a>79.175
+
+<a id="cl4-st49431"></a>79.175
+
+<a id="cl4-st49432"></a>98,97
+
+<a id="cl4-st49433"></a>98,97
+
+<a id="cl4-st49434"></a>512
+
+<a id="cl4-st49435"></a>Mašine i oprema
+
+<a id="cl4-st49436"></a>1.595.000
+
+<a id="cl4-st49437"></a>1.595.000
+
+<a id="cl4-st49438"></a>1.592.280
+
+<a id="cl4-st49439"></a>1.592.280
+
+<a id="cl4-st49440"></a>99,83
+
+<a id="cl4-st49441"></a>99,83
+
+<a id="cl4-st49442"></a>50
+
+<a id="cl4-st49443"></a>DIREKCIJA ZA ŽELEZNICE
+
+<a id="cl4-st49444"></a>61.164.000
+
+<a id="cl4-st49445"></a>61.164.000
+
+<a id="cl4-st49446"></a>60.850.209
+
+<a id="cl4-st49447"></a>60.850.209
+
+<a id="cl4-st49448"></a>99,49
+
+<a id="cl4-st49449"></a>99,49
+
+<a id="cl4-st49450"></a>Izvori finansiranja za razdeo 50
+
+<a id="cl4-st49451"></a>01
+
+<a id="cl4-st49452"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st49453"></a>61.164.000
+
+<a id="cl4-st49454"></a>61.164.000
+
+<a id="cl4-st49455"></a>60.850.209
+
+<a id="cl4-st49456"></a>60.850.209
+
+<a id="cl4-st49457"></a>99,49
+
+<a id="cl4-st49458"></a>99,49
+
+<a id="cl4-st49459"></a>0701
+
+<a id="cl4-st49460"></a>Uređenje i nadzor u oblasti saobraćaja
+
+<a id="cl4-st49461"></a>61.164.000
+
+<a id="cl4-st49462"></a>61.164.000
+
+<a id="cl4-st49463"></a>60.850.209
+
+<a id="cl4-st49464"></a>60.850.209
+
+<a id="cl4-st49465"></a>99,49
+
+<a id="cl4-st49466"></a>99,49
+
+<a id="cl4-st49467"></a>450
+
+<a id="cl4-st49468"></a>Saobraćaj
+
+<a id="cl4-st49469"></a>61.164.000
+
+<a id="cl4-st49470"></a>61.164.000
+
+<a id="cl4-st49471"></a>60.850.209
+
+<a id="cl4-st49472"></a>60.850.209
+
+<a id="cl4-st49473"></a>99,49
+
+<a id="cl4-st49474"></a>99,49
+
+<a id="cl4-st49475"></a>0012
+
+<a id="cl4-st49476"></a>Regulisanje železničkog tržišta i osiguranje bezbednosti i interoperabilnosti železničkog saobraćaja
+
+<a id="cl4-st49477"></a>61.164.000
+
+<a id="cl4-st49478"></a>61.164.000
+
+<a id="cl4-st49479"></a>60.850.209
+
+<a id="cl4-st49480"></a>60.850.209
+
+<a id="cl4-st49481"></a>99,49
+
+<a id="cl4-st49482"></a>99,49
+
+<a id="cl4-st49483"></a>411
+
+<a id="cl4-st49484"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st49485"></a>38.372.000
+
+<a id="cl4-st49486"></a>38.372.000
+
+<a id="cl4-st49487"></a>38.364.044
+
+<a id="cl4-st49488"></a>38.364.044
+
+<a id="cl4-st49489"></a>99,98
+
+<a id="cl4-st49490"></a>99,98
+
+<a id="cl4-st49491"></a>412
+
+<a id="cl4-st49492"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st49493"></a>6.581.000
+
+<a id="cl4-st49494"></a>6.581.000
+
+<a id="cl4-st49495"></a>6.387.613
+
+<a id="cl4-st49496"></a>6.387.613
+
+<a id="cl4-st49497"></a>97,06
+
+<a id="cl4-st49498"></a>97,06
+
+<a id="cl4-st49499"></a>413
+
+<a id="cl4-st49500"></a>Naknade u naturi
+
+<a id="cl4-st49501"></a>99.000
+
+<a id="cl4-st49502"></a>99.000
+
+<a id="cl4-st49503"></a>98.920
+
+<a id="cl4-st49504"></a>98.920
+
+<a id="cl4-st49505"></a>99,92
+
+<a id="cl4-st49506"></a>99,92
+
+<a id="cl4-st49507"></a>414
+
+<a id="cl4-st49508"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st49509"></a>250.000
+
+<a id="cl4-st49510"></a>250.000
+
+<a id="cl4-st49511"></a>248.802
+
+<a id="cl4-st49512"></a>248.802
+
+<a id="cl4-st49513"></a>99,52
+
+<a id="cl4-st49514"></a>99,52
+
+<a id="cl4-st49515"></a>415
+
+<a id="cl4-st49516"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st49517"></a>835.000
+
+<a id="cl4-st49518"></a>835.000
+
+<a id="cl4-st49519"></a>744.479
+
+<a id="cl4-st49520"></a>744.479
+
+<a id="cl4-st49521"></a>89,16
+
+<a id="cl4-st49522"></a>89,16
+
+<a id="cl4-st49523"></a>416
+
+<a id="cl4-st49524"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st49525"></a>1.000
+
+<a id="cl4-st49526"></a>1.000
+
+<a id="cl4-st49527"></a>421
+
+<a id="cl4-st49528"></a>Stalni troškovi
+
+<a id="cl4-st49529"></a>2.202.000
+
+<a id="cl4-st49530"></a>2.202.000
+
+<a id="cl4-st49531"></a>2.197.702
+
+<a id="cl4-st49532"></a>2.197.702
+
+<a id="cl4-st49533"></a>99,80
+
+<a id="cl4-st49534"></a>99,80
+
+<a id="cl4-st49535"></a>422
+
+<a id="cl4-st49536"></a>Troškovi putovanja
+
+<a id="cl4-st49537"></a>1.102.000
+
+<a id="cl4-st49538"></a>1.102.000
+
+<a id="cl4-st49539"></a>1.101.954
+
+<a id="cl4-st49540"></a>1.101.954
+
+<a id="cl4-st49541"></a>100,00
+
+<a id="cl4-st49542"></a>100,00
+
+<a id="cl4-st49543"></a>423
+
+<a id="cl4-st49544"></a>Usluge po ugovoru
+
+<a id="cl4-st49545"></a>5.700.000
+
+<a id="cl4-st49546"></a>5.700.000
+
+<a id="cl4-st49547"></a>5.699.797
+
+<a id="cl4-st49548"></a>5.699.797
+
+<a id="cl4-st49549"></a>100,00
+
+<a id="cl4-st49550"></a>100,00
+
+<a id="cl4-st49551"></a>425
+
+<a id="cl4-st49552"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st49553"></a>2.900.000
+
+<a id="cl4-st49554"></a>2.900.000
+
+<a id="cl4-st49555"></a>2.899.904
+
+<a id="cl4-st49556"></a>2.899.904
+
+<a id="cl4-st49557"></a>100,00
+
+<a id="cl4-st49558"></a>100,00
+
+<a id="cl4-st49559"></a>426
+
+<a id="cl4-st49560"></a>Materijal
+
+<a id="cl4-st49561"></a>1.870.000
+
+<a id="cl4-st49562"></a>1.870.000
+
+<a id="cl4-st49563"></a>1.869.875
+
+<a id="cl4-st49564"></a>1.869.875
+
+<a id="cl4-st49565"></a>99,99
+
+<a id="cl4-st49566"></a>99,99
+
+<a id="cl4-st49567"></a>482
+
+<a id="cl4-st49568"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st49569"></a>50.000
+
+<a id="cl4-st49570"></a>50.000
+
+<a id="cl4-st49571"></a>40.669
+
+<a id="cl4-st49572"></a>40.669
+
+<a id="cl4-st49573"></a>81,34
+
+<a id="cl4-st49574"></a>81,34
+
+<a id="cl4-st49575"></a>483
+
+<a id="cl4-st49576"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st49577"></a>1.000
+
+<a id="cl4-st49578"></a>1.000
+
+<a id="cl4-st49579"></a>485
+
+<a id="cl4-st49580"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st49581"></a>1.000
+
+<a id="cl4-st49582"></a>1.000
+
+<a id="cl4-st49583"></a>512
+
+<a id="cl4-st49584"></a>Mašine i oprema
+
+<a id="cl4-st49585"></a>1.200.000
+
+<a id="cl4-st49586"></a>1.200.000
+
+<a id="cl4-st49587"></a>1.196.451
+
+<a id="cl4-st49588"></a>1.196.451
+
+<a id="cl4-st49589"></a>99,70
+
+<a id="cl4-st49590"></a>99,70
+
+<a id="cl4-st49591"></a>51
+
+<a id="cl4-st49592"></a>REPUBLIČKA AGENCIJA ZA MIRNO REŠAVANJE RADNIH SPOROVA
+
+<a id="cl4-st49593"></a>23.056.000
+
+<a id="cl4-st49594"></a>23.056.000
+
+<a id="cl4-st49595"></a>21.365.557
+
+<a id="cl4-st49596"></a>21.365.557
+
+<a id="cl4-st49597"></a>92,67
+
+<a id="cl4-st49598"></a>92,67
+
+<a id="cl4-st49599"></a>Izvori finansiranja za razdeo 51
+
+<a id="cl4-st49600"></a>01
+
+<a id="cl4-st49601"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st49602"></a>23.056.000
+
+<a id="cl4-st49603"></a>23.056.000
+
+<a id="cl4-st49604"></a>21.365.557
+
+<a id="cl4-st49605"></a>21.365.557
+
+<a id="cl4-st49606"></a>92,67
+
+<a id="cl4-st49607"></a>92,67
+
+<a id="cl4-st49608"></a>0802
+
+<a id="cl4-st49609"></a>Uređenje sistema rada i radno-pravnih odnosa
+
+<a id="cl4-st49610"></a>23.056.000
+
+<a id="cl4-st49611"></a>23.056.000
+
+<a id="cl4-st49612"></a>21.365.557
+
+<a id="cl4-st49613"></a>21.365.557
+
+<a id="cl4-st49614"></a>92,67
+
+<a id="cl4-st49615"></a>92,67
+
+<a id="cl4-st49616"></a>410
+
+<a id="cl4-st49617"></a>Opšti ekonomski i komercijalni poslovi i poslovi po pitanju rada
+
+<a id="cl4-st49618"></a>23.056.000
+
+<a id="cl4-st49619"></a>23.056.000
+
+<a id="cl4-st49620"></a>21.365.557
+
+<a id="cl4-st49621"></a>21.365.557
+
+<a id="cl4-st49622"></a>92,67
+
+<a id="cl4-st49623"></a>92,67
+
+<a id="cl4-st49624"></a>0011
+
+<a id="cl4-st49625"></a>Mirno rešavanje radnih sporova
+
+<a id="cl4-st49626"></a>23.056.000
+
+<a id="cl4-st49627"></a>23.056.000
+
+<a id="cl4-st49628"></a>21.365.557
+
+<a id="cl4-st49629"></a>21.365.557
+
+<a id="cl4-st49630"></a>92,67
+
+<a id="cl4-st49631"></a>92,67
+
+<a id="cl4-st49632"></a>411
+
+<a id="cl4-st49633"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st49634"></a>11.025.000
+
+<a id="cl4-st49635"></a>10.986.000
+
+<a id="cl4-st49636"></a>10.477.381
+
+<a id="cl4-st49637"></a>10.477.381
+
+<a id="cl4-st49638"></a>95,37
+
+<a id="cl4-st49639"></a>95,37
+
+<a id="cl4-st49640"></a>412
+
+<a id="cl4-st49641"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st49642"></a>1.891.000
+
+<a id="cl4-st49643"></a>1.891.000
+
+<a id="cl4-st49644"></a>1.744.484
+
+<a id="cl4-st49645"></a>1.744.484
+
+<a id="cl4-st49646"></a>92,25
+
+<a id="cl4-st49647"></a>92,25
+
+<a id="cl4-st49648"></a>413
+
+<a id="cl4-st49649"></a>Naknade u naturi
+
+<a id="cl4-st49650"></a>1.000
+
+<a id="cl4-st49651"></a>40.000
+
+<a id="cl4-st49652"></a>39.000
+
+<a id="cl4-st49653"></a>39.000
+
+<a id="cl4-st49654"></a>97,50
+
+<a id="cl4-st49655"></a>97,50
+
+<a id="cl4-st49656"></a>414
+
+<a id="cl4-st49657"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st49658"></a>348.000
+
+<a id="cl4-st49659"></a>348.000
+
+<a id="cl4-st49660"></a>415
+
+<a id="cl4-st49661"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st49662"></a>300.000
+
+<a id="cl4-st49663"></a>300.000
+
+<a id="cl4-st49664"></a>214.993
+
+<a id="cl4-st49665"></a>214.993
+
+<a id="cl4-st49666"></a>71,66
+
+<a id="cl4-st49667"></a>71,66
+
+<a id="cl4-st49668"></a>416
+
+<a id="cl4-st49669"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st49670"></a>1.000
+
+<a id="cl4-st49671"></a>1.000
+
+<a id="cl4-st49672"></a>421
+
+<a id="cl4-st49673"></a>Stalni troškovi
+
+<a id="cl4-st49674"></a>1.173.000
+
+<a id="cl4-st49675"></a>1.173.000
+
+<a id="cl4-st49676"></a>927.601
+
+<a id="cl4-st49677"></a>927.601
+
+<a id="cl4-st49678"></a>79,08
+
+<a id="cl4-st49679"></a>79,08
+
+<a id="cl4-st49680"></a>422
+
+<a id="cl4-st49681"></a>Troškovi putovanja
+
+<a id="cl4-st49682"></a>140.000
+
+<a id="cl4-st49683"></a>140.000
+
+<a id="cl4-st49684"></a>53.703
+
+<a id="cl4-st49685"></a>53.703
+
+<a id="cl4-st49686"></a>38,36
+
+<a id="cl4-st49687"></a>38,36
+
+<a id="cl4-st49688"></a>423
+
+<a id="cl4-st49689"></a>Usluge po ugovoru
+
+<a id="cl4-st49690"></a>6.258.000
+
+<a id="cl4-st49691"></a>6.258.000
+
+<a id="cl4-st49692"></a>6.093.585
+
+<a id="cl4-st49693"></a>6.093.585
+
+<a id="cl4-st49694"></a>97,37
+
+<a id="cl4-st49695"></a>97,37
+
+<a id="cl4-st49696"></a>425
+
+<a id="cl4-st49697"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st49698"></a>300.000
+
+<a id="cl4-st49699"></a>300.000
+
+<a id="cl4-st49700"></a>261.551
+
+<a id="cl4-st49701"></a>261.551
+
+<a id="cl4-st49702"></a>87,18
+
+<a id="cl4-st49703"></a>87,18
+
+<a id="cl4-st49704"></a>426
+
+<a id="cl4-st49705"></a>Materijal
+
+<a id="cl4-st49706"></a>776.000
+
+<a id="cl4-st49707"></a>776.000
+
+<a id="cl4-st49708"></a>757.720
+
+<a id="cl4-st49709"></a>757.720
+
+<a id="cl4-st49710"></a>97,64
+
+<a id="cl4-st49711"></a>97,64
+
+<a id="cl4-st49712"></a>482
+
+<a id="cl4-st49713"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st49714"></a>42.000
+
+<a id="cl4-st49715"></a>42.000
+
+<a id="cl4-st49716"></a>485
+
+<a id="cl4-st49717"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st49718"></a>1.000
+
+<a id="cl4-st49719"></a>1.000
+
+<a id="cl4-st49720"></a>512
+
+<a id="cl4-st49721"></a>Mašine i oprema
+
+<a id="cl4-st49722"></a>800.000
+
+<a id="cl4-st49723"></a>800.000
+
+<a id="cl4-st49724"></a>795.540
+
+<a id="cl4-st49725"></a>795.540
+
+<a id="cl4-st49726"></a>99,44
+
+<a id="cl4-st49727"></a>99,44
+
+<a id="cl4-st49728"></a>52
+
+<a id="cl4-st49729"></a>UPRAVA ZA ZAJEDNIČKE POSLOVE REPUBLIČKIH ORGANA
+
+<a id="cl4-st49730"></a>3.931.700.000
+
+<a id="cl4-st49731"></a>3.848.400.000
+
+<a id="cl4-st49732"></a>3.734.246.576
+
+<a id="cl4-st49733"></a>3.734.246.576
+
+<a id="cl4-st49734"></a>97,03
+
+<a id="cl4-st49735"></a>97,03
+
+<a id="cl4-st49736"></a>Izvori finansiranja za razdeo 52
+
+<a id="cl4-st49737"></a>01
+
+<a id="cl4-st49738"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st49739"></a>3.931.700.000
+
+<a id="cl4-st49740"></a>3.848.400.000
+
+<a id="cl4-st49741"></a>3.734.246.576
+
+<a id="cl4-st49742"></a>3.734.246.576
+
+<a id="cl4-st49743"></a>97,03
+
+<a id="cl4-st49744"></a>97,03
+
+<a id="cl4-st49745"></a>0606
+
+<a id="cl4-st49746"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st49747"></a>3.931.700.000
+
+<a id="cl4-st49748"></a>3.848.400.000
+
+<a id="cl4-st49749"></a>3.734.246.576
+
+<a id="cl4-st49750"></a>3.734.246.576
+
+<a id="cl4-st49751"></a>97,03
+
+<a id="cl4-st49752"></a>97,03
+
+<a id="cl4-st49753"></a>130
+
+<a id="cl4-st49754"></a>Opšte usluge
+
+<a id="cl4-st49755"></a>3.931.700.000
+
+<a id="cl4-st49756"></a>3.848.400.000
+
+<a id="cl4-st49757"></a>3.734.246.576
+
+<a id="cl4-st49758"></a>3.734.246.576
+
+<a id="cl4-st49759"></a>97,03
+
+<a id="cl4-st49760"></a>97,03
+
+<a id="cl4-st49761"></a>0007
+
+<a id="cl4-st49762"></a>Održavanje objekata i opreme, nabavka opreme i materijala
+
+<a id="cl4-st49763"></a>1.568.967.000
+
+<a id="cl4-st49764"></a>1.568.967.000
+
+<a id="cl4-st49765"></a>1.512.398.825
+
+<a id="cl4-st49766"></a>1.512.398.825
+
+<a id="cl4-st49767"></a>96,39
+
+<a id="cl4-st49768"></a>96,39
+
+<a id="cl4-st49769"></a>425
+
+<a id="cl4-st49770"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st49771"></a>287.000.000
+
+<a id="cl4-st49772"></a>312.000.000
+
+<a id="cl4-st49773"></a>304.439.386
+
+<a id="cl4-st49774"></a>304.439.386
+
+<a id="cl4-st49775"></a>97,58
+
+<a id="cl4-st49776"></a>97,58
+
+<a id="cl4-st49777"></a>426
+
+<a id="cl4-st49778"></a>Materijal
+
+<a id="cl4-st49779"></a>670.700.000
+
+<a id="cl4-st49780"></a>646.520.000
+
+<a id="cl4-st49781"></a>615.527.735
+
+<a id="cl4-st49782"></a>615.527.735
+
+<a id="cl4-st49783"></a>95,21
+
+<a id="cl4-st49784"></a>95,21
+
+<a id="cl4-st49785"></a>511
+
+<a id="cl4-st49786"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st49787"></a>386.640.000
+
+<a id="cl4-st49788"></a>403.285.000
+
+<a id="cl4-st49789"></a>386.803.091
+
+<a id="cl4-st49790"></a>386.803.091
+
+<a id="cl4-st49791"></a>95,91
+
+<a id="cl4-st49792"></a>95,91
+
+<a id="cl4-st49793"></a>512
+
+<a id="cl4-st49794"></a>Mašine i oprema
+
+<a id="cl4-st49795"></a>224.327.000
+
+<a id="cl4-st49796"></a>206.862.000
+
+<a id="cl4-st49797"></a>205.628.613
+
+<a id="cl4-st49798"></a>205.628.613
+
+<a id="cl4-st49799"></a>99,40
+
+<a id="cl4-st49800"></a>99,40
+
+<a id="cl4-st49801"></a>514
+
+<a id="cl4-st49802"></a>Kultivisana imovina
+
+<a id="cl4-st49803"></a>300.000
+
+<a id="cl4-st49804"></a>300.000
+
+<a id="cl4-st49805"></a>0008
+
+<a id="cl4-st49806"></a>Informaciono-komunikacione, opšte i specijalizovane usluge
+
+<a id="cl4-st49807"></a>681.510.000
+
+<a id="cl4-st49808"></a>661.510.000
+
+<a id="cl4-st49809"></a>646.805.976
+
+<a id="cl4-st49810"></a>646.805.976
+
+<a id="cl4-st49811"></a>97,78
+
+<a id="cl4-st49812"></a>97,78
+
+<a id="cl4-st49813"></a>421
+
+<a id="cl4-st49814"></a>Stalni troškovi
+
+<a id="cl4-st49815"></a>297.000.000
+
+<a id="cl4-st49816"></a>297.000.000
+
+<a id="cl4-st49817"></a>288.954.309
+
+<a id="cl4-st49818"></a>288.954.309
+
+<a id="cl4-st49819"></a>97,29
+
+<a id="cl4-st49820"></a>97,29
+
+<a id="cl4-st49821"></a>423
+
+<a id="cl4-st49822"></a>Usluge po ugovoru
+
+<a id="cl4-st49823"></a>369.810.000
+
+<a id="cl4-st49824"></a>349.810.000
+
+<a id="cl4-st49825"></a>347.550.075
+
+<a id="cl4-st49826"></a>347.550.075
+
+<a id="cl4-st49827"></a>99,35
+
+<a id="cl4-st49828"></a>99,35
+
+<a id="cl4-st49829"></a>424
+
+<a id="cl4-st49830"></a>Specijalizovane usluge
+
+<a id="cl4-st49831"></a>12.700.000
+
+<a id="cl4-st49832"></a>12.700.000
+
+<a id="cl4-st49833"></a>9.435.213
+
+<a id="cl4-st49834"></a>9.435.213
+
+<a id="cl4-st49835"></a>74,29
+
+<a id="cl4-st49836"></a>74,29
+
+<a id="cl4-st49837"></a>515
+
+<a id="cl4-st49838"></a>Nematerijalna imovina
+
+<a id="cl4-st49839"></a>2.000.000
+
+<a id="cl4-st49840"></a>2.000.000
+
+<a id="cl4-st49841"></a>866.380
+
+<a id="cl4-st49842"></a>866.380
+
+<a id="cl4-st49843"></a>43,32
+
+<a id="cl4-st49844"></a>43,32
+
+<a id="cl4-st49845"></a>0009
+
+<a id="cl4-st49846"></a>Administracija i upravljanje
+
+<a id="cl4-st49847"></a>1.681.223.000
+
+<a id="cl4-st49848"></a>1.617.923.000
+
+<a id="cl4-st49849"></a>1.575.041.775
+
+<a id="cl4-st49850"></a>1.575.041.775
+
+<a id="cl4-st49851"></a>97,35
+
+<a id="cl4-st49852"></a>97,35
+
+<a id="cl4-st49853"></a>411
+
+<a id="cl4-st49854"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st49855"></a>678.057.000
+
+<a id="cl4-st49856"></a>678.057.000
+
+<a id="cl4-st49857"></a>676.997.533
+
+<a id="cl4-st49858"></a>676.997.533
+
+<a id="cl4-st49859"></a>99,84
+
+<a id="cl4-st49860"></a>99,84
+
+<a id="cl4-st49861"></a>412
+
+<a id="cl4-st49862"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st49863"></a>115.007.000
+
+<a id="cl4-st49864"></a>115.007.000
+
+<a id="cl4-st49865"></a>112.731.947
+
+<a id="cl4-st49866"></a>112.731.947
+
+<a id="cl4-st49867"></a>98,02
+
+<a id="cl4-st49868"></a>98,02
+
+<a id="cl4-st49869"></a>413
+
+<a id="cl4-st49870"></a>Naknade u naturi
+
+<a id="cl4-st49871"></a>2.300.000
+
+<a id="cl4-st49872"></a>2.300.000
+
+<a id="cl4-st49873"></a>1.539.321
+
+<a id="cl4-st49874"></a>1.539.321
+
+<a id="cl4-st49875"></a>66,93
+
+<a id="cl4-st49876"></a>66,93
+
+<a id="cl4-st49877"></a>414
+
+<a id="cl4-st49878"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st49879"></a>8.700.000
+
+<a id="cl4-st49880"></a>8.700.000
+
+<a id="cl4-st49881"></a>8.649.840
+
+<a id="cl4-st49882"></a>8.649.840
+
+<a id="cl4-st49883"></a>99,42
+
+<a id="cl4-st49884"></a>99,42
+
+<a id="cl4-st49885"></a>415
+
+<a id="cl4-st49886"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st49887"></a>36.809.000
+
+<a id="cl4-st49888"></a>36.809.000
+
+<a id="cl4-st49889"></a>36.146.987
+
+<a id="cl4-st49890"></a>36.146.987
+
+<a id="cl4-st49891"></a>98,20
+
+<a id="cl4-st49892"></a>98,20
+
+<a id="cl4-st49893"></a>416
+
+<a id="cl4-st49894"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st49895"></a>8.200.000
+
+<a id="cl4-st49896"></a>8.200.000
+
+<a id="cl4-st49897"></a>7.991.973
+
+<a id="cl4-st49898"></a>7.991.973
+
+<a id="cl4-st49899"></a>97,46
+
+<a id="cl4-st49900"></a>97,46
+
+<a id="cl4-st49901"></a>421
+
+<a id="cl4-st49902"></a>Stalni troškovi
+
+<a id="cl4-st49903"></a>785.000.000
+
+<a id="cl4-st49904"></a>721.700.000
+
+<a id="cl4-st49905"></a>689.155.578
+
+<a id="cl4-st49906"></a>689.155.578
+
+<a id="cl4-st49907"></a>95,49
+
+<a id="cl4-st49908"></a>95,49
+
+<a id="cl4-st49909"></a>422
+
+<a id="cl4-st49910"></a>Troškovi putovanja
+
+<a id="cl4-st49911"></a>3.700.000
+
+<a id="cl4-st49912"></a>3.700.000
+
+<a id="cl4-st49913"></a>2.317.149
+
+<a id="cl4-st49914"></a>2.317.149
+
+<a id="cl4-st49915"></a>62,63
+
+<a id="cl4-st49916"></a>62,63
+
+<a id="cl4-st49917"></a>423
+
+<a id="cl4-st49918"></a>Usluge po ugovoru
+
+<a id="cl4-st49919"></a>27.000.000
+
+<a id="cl4-st49920"></a>27.000.000
+
+<a id="cl4-st49921"></a>25.124.473
+
+<a id="cl4-st49922"></a>25.124.473
+
+<a id="cl4-st49923"></a>93,05
+
+<a id="cl4-st49924"></a>93,05
+
+<a id="cl4-st49925"></a>482
+
+<a id="cl4-st49926"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st49927"></a>14.400.000
+
+<a id="cl4-st49928"></a>14.400.000
+
+<a id="cl4-st49929"></a>13.855.869
+
+<a id="cl4-st49930"></a>13.855.869
+
+<a id="cl4-st49931"></a>96,22
+
+<a id="cl4-st49932"></a>96,22
+
+<a id="cl4-st49933"></a>483
+
+<a id="cl4-st49934"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st49935"></a>1.000.000
+
+<a id="cl4-st49936"></a>1.000.000
+
+<a id="cl4-st49937"></a>6.191
+
+<a id="cl4-st49938"></a>6.191
+
+<a id="cl4-st49939"></a>0,62
+
+<a id="cl4-st49940"></a>0,62
+
+<a id="cl4-st49941"></a>485
+
+<a id="cl4-st49942"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st49943"></a>500.000
+
+<a id="cl4-st49944"></a>500.000
+
+<a id="cl4-st49945"></a>186.390
+
+<a id="cl4-st49946"></a>186.390
+
+<a id="cl4-st49947"></a>37,28
+
+<a id="cl4-st49948"></a>37,28
+
+<a id="cl4-st49949"></a>515
+
+<a id="cl4-st49950"></a>Nematerijalna imovina
+
+<a id="cl4-st49951"></a>550.000
+
+<a id="cl4-st49952"></a>550.000
+
+<a id="cl4-st49953"></a>338.523
+
+<a id="cl4-st49954"></a>338.523
+
+<a id="cl4-st49955"></a>61,55
+
+<a id="cl4-st49956"></a>61,55
+
+<a id="cl4-st49957"></a>53
+
+<a id="cl4-st49958"></a>UPRAVNI OKRUZI
+
+<a id="cl4-st49959"></a>471.419.000
+
+<a id="cl4-st49960"></a>471.420.000
+
+<a id="cl4-st49961"></a>444.271.080
+
+<a id="cl4-st49962"></a>444.271.080
+
+<a id="cl4-st49963"></a>94,24
+
+<a id="cl4-st49964"></a>94,24
+
+<a id="cl4-st49965"></a>Izvori finansiranja za razdeo 53
+
+<a id="cl4-st49966"></a>01
+
+<a id="cl4-st49967"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st49968"></a>471.419.000
+
+<a id="cl4-st49969"></a>471.420.000
+
+<a id="cl4-st49970"></a>444.271.080
+
+<a id="cl4-st49971"></a>444.271.080
+
+<a id="cl4-st49972"></a>94,24
+
+<a id="cl4-st49973"></a>94,24
+
+<a id="cl4-st49974"></a>53.1
+
+<a id="cl4-st49975"></a>SEVERNOBAČKI UPRAVNI OKRUG
+
+<a id="cl4-st49976"></a>17.323.000
+
+<a id="cl4-st49977"></a>17.323.000
+
+<a id="cl4-st49978"></a>16.752.040
+
+<a id="cl4-st49979"></a>16.752.040
+
+<a id="cl4-st49980"></a>96,70
+
+<a id="cl4-st49981"></a>96,70
+
+<a id="cl4-st49982"></a>Izvori finansiranja za glavu 53.1
+
+<a id="cl4-st49983"></a>01
+
+<a id="cl4-st49984"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st49985"></a>17.323.000
+
+<a id="cl4-st49986"></a>17.323.000
+
+<a id="cl4-st49987"></a>16.752.040
+
+<a id="cl4-st49988"></a>16.752.040
+
+<a id="cl4-st49989"></a>96,70
+
+<a id="cl4-st49990"></a>96,70
+
+<a id="cl4-st49991"></a>0606
+
+<a id="cl4-st49992"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st49993"></a>17.323.000
+
+<a id="cl4-st49994"></a>17.323.000
+
+<a id="cl4-st49995"></a>16.752.040
+
+<a id="cl4-st49996"></a>16.752.040
+
+<a id="cl4-st49997"></a>96,70
+
+<a id="cl4-st49998"></a>96,70
+
+<a id="cl4-st49999"></a>130
+
+<a id="cl4-st50000"></a>Opšte usluge
+
+<a id="cl4-st50001"></a>17.323.000
+
+<a id="cl4-st50002"></a>17.323.000
+
+<a id="cl4-st50003"></a>16.752.040
+
+<a id="cl4-st50004"></a>16.752.040
+
+<a id="cl4-st50005"></a>96,70
+
+<a id="cl4-st50006"></a>96,70
+
+<a id="cl4-st50007"></a>0010
+
+<a id="cl4-st50008"></a>Stručni i operativni poslovi Severno-bačkog upravnog okruga
+
+<a id="cl4-st50009"></a>17.323.000
+
+<a id="cl4-st50010"></a>17.323.000
+
+<a id="cl4-st50011"></a>16.752.040
+
+<a id="cl4-st50012"></a>16.752.040
+
+<a id="cl4-st50013"></a>96,70
+
+<a id="cl4-st50014"></a>96,70
+
+<a id="cl4-st50015"></a>411
+
+<a id="cl4-st50016"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st50017"></a>6.158.000
+
+<a id="cl4-st50018"></a>6.158.000
+
+<a id="cl4-st50019"></a>6.134.869
+
+<a id="cl4-st50020"></a>6.134.869
+
+<a id="cl4-st50021"></a>99,62
+
+<a id="cl4-st50022"></a>99,62
+
+<a id="cl4-st50023"></a>412
+
+<a id="cl4-st50024"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st50025"></a>1.029.000
+
+<a id="cl4-st50026"></a>1.029.000
+
+<a id="cl4-st50027"></a>1.021.456
+
+<a id="cl4-st50028"></a>1.021.456
+
+<a id="cl4-st50029"></a>99,27
+
+<a id="cl4-st50030"></a>99,27
+
+<a id="cl4-st50031"></a>413
+
+<a id="cl4-st50032"></a>Naknade u naturi
+
+<a id="cl4-st50033"></a>10.000
+
+<a id="cl4-st50034"></a>10.000
+
+<a id="cl4-st50035"></a>9.970
+
+<a id="cl4-st50036"></a>9.970
+
+<a id="cl4-st50037"></a>99,70
+
+<a id="cl4-st50038"></a>99,70
+
+<a id="cl4-st50039"></a>414
+
+<a id="cl4-st50040"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st50041"></a>100.000
+
+<a id="cl4-st50042"></a>100.000
+
+<a id="cl4-st50043"></a>100.000
+
+<a id="cl4-st50044"></a>100.000
+
+<a id="cl4-st50045"></a>100,00
+
+<a id="cl4-st50046"></a>100,00
+
+<a id="cl4-st50047"></a>415
+
+<a id="cl4-st50048"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st50049"></a>310.000
+
+<a id="cl4-st50050"></a>310.000
+
+<a id="cl4-st50051"></a>281.535
+
+<a id="cl4-st50052"></a>281.535
+
+<a id="cl4-st50053"></a>90,82
+
+<a id="cl4-st50054"></a>90,82
+
+<a id="cl4-st50055"></a>421
+
+<a id="cl4-st50056"></a>Stalni troškovi
+
+<a id="cl4-st50057"></a>5.280.000
+
+<a id="cl4-st50058"></a>5.280.000
+
+<a id="cl4-st50059"></a>5.165.975
+
+<a id="cl4-st50060"></a>5.165.975
+
+<a id="cl4-st50061"></a>97,84
+
+<a id="cl4-st50062"></a>97,84
+
+<a id="cl4-st50063"></a>422
+
+<a id="cl4-st50064"></a>Troškovi putovanja
+
+<a id="cl4-st50065"></a>41.000
+
+<a id="cl4-st50066"></a>41.000
+
+<a id="cl4-st50067"></a>37.600
+
+<a id="cl4-st50068"></a>37.600
+
+<a id="cl4-st50069"></a>91,71
+
+<a id="cl4-st50070"></a>91,71
+
+<a id="cl4-st50071"></a>423
+
+<a id="cl4-st50072"></a>Usluge po ugovoru
+
+<a id="cl4-st50073"></a>1.050.000
+
+<a id="cl4-st50074"></a>1.050.000
+
+<a id="cl4-st50075"></a>1.037.493
+
+<a id="cl4-st50076"></a>1.037.493
+
+<a id="cl4-st50077"></a>98,81
+
+<a id="cl4-st50078"></a>98,81
+
+<a id="cl4-st50079"></a>425
+
+<a id="cl4-st50080"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st50081"></a>927.000
+
+<a id="cl4-st50082"></a>927.000
+
+<a id="cl4-st50083"></a>908.684
+
+<a id="cl4-st50084"></a>908.684
+
+<a id="cl4-st50085"></a>98,02
+
+<a id="cl4-st50086"></a>98,02
+
+<a id="cl4-st50087"></a>426
+
+<a id="cl4-st50088"></a>Materijal
+
+<a id="cl4-st50089"></a>1.050.000
+
+<a id="cl4-st50090"></a>1.050.000
+
+<a id="cl4-st50091"></a>1.037.263
+
+<a id="cl4-st50092"></a>1.037.263
+
+<a id="cl4-st50093"></a>98,79
+
+<a id="cl4-st50094"></a>98,79
+
+<a id="cl4-st50095"></a>482
+
+<a id="cl4-st50096"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st50097"></a>17.000
+
+<a id="cl4-st50098"></a>17.000
+
+<a id="cl4-st50099"></a>16.320
+
+<a id="cl4-st50100"></a>16.320
+
+<a id="cl4-st50101"></a>96,00
+
+<a id="cl4-st50102"></a>96,00
+
+<a id="cl4-st50103"></a>512
+
+<a id="cl4-st50104"></a>Mašine i oprema
+
+<a id="cl4-st50105"></a>1.350.000
+
+<a id="cl4-st50106"></a>1.350.000
+
+<a id="cl4-st50107"></a>1.000.876
+
+<a id="cl4-st50108"></a>1.000.876
+
+<a id="cl4-st50109"></a>74,14
+
+<a id="cl4-st50110"></a>74,14
+
+<a id="cl4-st50111"></a>515
+
+<a id="cl4-st50112"></a>Nematerijalna imovina
+
+<a id="cl4-st50113"></a>1.000
+
+<a id="cl4-st50114"></a>1.000
+
+<a id="cl4-st50115"></a>53.2
+
+<a id="cl4-st50116"></a>SREDNJOBANATSKI UPRAVNI OKRUG
+
+<a id="cl4-st50117"></a>15.390.000
+
+<a id="cl4-st50118"></a>15.390.000
+
+<a id="cl4-st50119"></a>13.173.182
+
+<a id="cl4-st50120"></a>13.173.182
+
+<a id="cl4-st50121"></a>85,60
+
+<a id="cl4-st50122"></a>85,60
+
+<a id="cl4-st50123"></a>Izvori finansiranja za glavu 53.2
+
+<a id="cl4-st50124"></a>01
+
+<a id="cl4-st50125"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st50126"></a>15.390.000
+
+<a id="cl4-st50127"></a>15.390.000
+
+<a id="cl4-st50128"></a>13.173.182
+
+<a id="cl4-st50129"></a>13.173.182
+
+<a id="cl4-st50130"></a>85,60
+
+<a id="cl4-st50131"></a>85,60
+
+<a id="cl4-st50132"></a>0606
+
+<a id="cl4-st50133"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st50134"></a>15.390.000
+
+<a id="cl4-st50135"></a>15.390.000
+
+<a id="cl4-st50136"></a>13.173.182
+
+<a id="cl4-st50137"></a>13.173.182
+
+<a id="cl4-st50138"></a>85,60
+
+<a id="cl4-st50139"></a>85,60
+
+<a id="cl4-st50140"></a>130
+
+<a id="cl4-st50141"></a>Opšte usluge
+
+<a id="cl4-st50142"></a>15.390.000
+
+<a id="cl4-st50143"></a>15.390.000
+
+<a id="cl4-st50144"></a>13.173.182
+
+<a id="cl4-st50145"></a>13.173.182
+
+<a id="cl4-st50146"></a>85,60
+
+<a id="cl4-st50147"></a>85,60
+
+<a id="cl4-st50148"></a>0011
+
+<a id="cl4-st50149"></a>Stručni i operativni poslovi Srednje-banatskog upravnog okruga
+
+<a id="cl4-st50150"></a>15.390.000
+
+<a id="cl4-st50151"></a>15.390.000
+
+<a id="cl4-st50152"></a>13.173.182
+
+<a id="cl4-st50153"></a>13.173.182
+
+<a id="cl4-st50154"></a>85,60
+
+<a id="cl4-st50155"></a>85,60
+
+<a id="cl4-st50156"></a>411
+
+<a id="cl4-st50157"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st50158"></a>7.300.000
+
+<a id="cl4-st50159"></a>7.300.000
+
+<a id="cl4-st50160"></a>7.240.358
+
+<a id="cl4-st50161"></a>7.240.358
+
+<a id="cl4-st50162"></a>99,18
+
+<a id="cl4-st50163"></a>99,18
+
+<a id="cl4-st50164"></a>412
+
+<a id="cl4-st50165"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st50166"></a>1.234.000
+
+<a id="cl4-st50167"></a>1.234.000
+
+<a id="cl4-st50168"></a>1.205.519
+
+<a id="cl4-st50169"></a>1.205.519
+
+<a id="cl4-st50170"></a>97,69
+
+<a id="cl4-st50171"></a>97,69
+
+<a id="cl4-st50172"></a>413
+
+<a id="cl4-st50173"></a>Naknade u naturi
+
+<a id="cl4-st50174"></a>20.000
+
+<a id="cl4-st50175"></a>20.000
+
+<a id="cl4-st50176"></a>19.940
+
+<a id="cl4-st50177"></a>19.940
+
+<a id="cl4-st50178"></a>99,70
+
+<a id="cl4-st50179"></a>99,70
+
+<a id="cl4-st50180"></a>414
+
+<a id="cl4-st50181"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st50182"></a>1.000
+
+<a id="cl4-st50183"></a>1.000
+
+<a id="cl4-st50184"></a>415
+
+<a id="cl4-st50185"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st50186"></a>200.000
+
+<a id="cl4-st50187"></a>200.000
+
+<a id="cl4-st50188"></a>153.701
+
+<a id="cl4-st50189"></a>153.701
+
+<a id="cl4-st50190"></a>76,85
+
+<a id="cl4-st50191"></a>76,85
+
+<a id="cl4-st50192"></a>416
+
+<a id="cl4-st50193"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st50194"></a>85.000
+
+<a id="cl4-st50195"></a>85.000
+
+<a id="cl4-st50196"></a>84.122
+
+<a id="cl4-st50197"></a>84.122
+
+<a id="cl4-st50198"></a>98,97
+
+<a id="cl4-st50199"></a>98,97
+
+<a id="cl4-st50200"></a>421
+
+<a id="cl4-st50201"></a>Stalni troškovi
+
+<a id="cl4-st50202"></a>3.262.000
+
+<a id="cl4-st50203"></a>3.262.000
+
+<a id="cl4-st50204"></a>2.249.321
+
+<a id="cl4-st50205"></a>2.249.321
+
+<a id="cl4-st50206"></a>68,96
+
+<a id="cl4-st50207"></a>68,96
+
+<a id="cl4-st50208"></a>422
+
+<a id="cl4-st50209"></a>Troškovi putovanja
+
+<a id="cl4-st50210"></a>160.000
+
+<a id="cl4-st50211"></a>160.000
+
+<a id="cl4-st50212"></a>200
+
+<a id="cl4-st50213"></a>200
+
+<a id="cl4-st50214"></a>0,13
+
+<a id="cl4-st50215"></a>0,13
+
+<a id="cl4-st50216"></a>423
+
+<a id="cl4-st50217"></a>Usluge po ugovoru
+
+<a id="cl4-st50218"></a>1.280.000
+
+<a id="cl4-st50219"></a>1.280.000
+
+<a id="cl4-st50220"></a>772.379
+
+<a id="cl4-st50221"></a>772.379
+
+<a id="cl4-st50222"></a>60,34
+
+<a id="cl4-st50223"></a>60,34
+
+<a id="cl4-st50224"></a>425
+
+<a id="cl4-st50225"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st50226"></a>560.000
+
+<a id="cl4-st50227"></a>560.000
+
+<a id="cl4-st50228"></a>423.801
+
+<a id="cl4-st50229"></a>423.801
+
+<a id="cl4-st50230"></a>75,68
+
+<a id="cl4-st50231"></a>75,68
+
+<a id="cl4-st50232"></a>426
+
+<a id="cl4-st50233"></a>Materijal
+
+<a id="cl4-st50234"></a>1.040.000
+
+<a id="cl4-st50235"></a>1.040.000
+
+<a id="cl4-st50236"></a>842.202
+
+<a id="cl4-st50237"></a>842.202
+
+<a id="cl4-st50238"></a>80,98
+
+<a id="cl4-st50239"></a>80,98
+
+<a id="cl4-st50240"></a>482
+
+<a id="cl4-st50241"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st50242"></a>48.000
+
+<a id="cl4-st50243"></a>48.000
+
+<a id="cl4-st50244"></a>11.200
+
+<a id="cl4-st50245"></a>11.200
+
+<a id="cl4-st50246"></a>23,33
+
+<a id="cl4-st50247"></a>23,33
+
+<a id="cl4-st50248"></a>512
+
+<a id="cl4-st50249"></a>Mašine i oprema
+
+<a id="cl4-st50250"></a>200.000
+
+<a id="cl4-st50251"></a>200.000
+
+<a id="cl4-st50252"></a>170.440
+
+<a id="cl4-st50253"></a>170.440
+
+<a id="cl4-st50254"></a>85,22
+
+<a id="cl4-st50255"></a>85,22
+
+<a id="cl4-st50256"></a>53.3
+
+<a id="cl4-st50257"></a>SEVERNOBANATSKI UPRAVNI OKRUG
+
+<a id="cl4-st50258"></a>14.666.000
+
+<a id="cl4-st50259"></a>14.666.000
+
+<a id="cl4-st50260"></a>14.114.036
+
+<a id="cl4-st50261"></a>14.114.036
+
+<a id="cl4-st50262"></a>96,24
+
+<a id="cl4-st50263"></a>96,24
+
+<a id="cl4-st50264"></a>Izvori finansiranja za glavu 53.3
+
+<a id="cl4-st50265"></a>01
+
+<a id="cl4-st50266"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st50267"></a>14.666.000
+
+<a id="cl4-st50268"></a>14.666.000
+
+<a id="cl4-st50269"></a>14.114.036
+
+<a id="cl4-st50270"></a>14.114.036
+
+<a id="cl4-st50271"></a>96,24
+
+<a id="cl4-st50272"></a>96,24
+
+<a id="cl4-st50273"></a>0606
+
+<a id="cl4-st50274"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st50275"></a>14.666.000
+
+<a id="cl4-st50276"></a>14.666.000
+
+<a id="cl4-st50277"></a>14.114.036
+
+<a id="cl4-st50278"></a>14.114.036
+
+<a id="cl4-st50279"></a>96,24
+
+<a id="cl4-st50280"></a>96,24
+
+<a id="cl4-st50281"></a>130
+
+<a id="cl4-st50282"></a>Opšte usluge
+
+<a id="cl4-st50283"></a>14.666.000
+
+<a id="cl4-st50284"></a>14.666.000
+
+<a id="cl4-st50285"></a>14.114.036
+
+<a id="cl4-st50286"></a>14.114.036
+
+<a id="cl4-st50287"></a>96,24
+
+<a id="cl4-st50288"></a>96,24
+
+<a id="cl4-st50289"></a>0012
+
+<a id="cl4-st50290"></a>Stručni i operativni poslovi Severno-banatskog upravnog okruga
+
+<a id="cl4-st50291"></a>14.666.000
+
+<a id="cl4-st50292"></a>14.666.000
+
+<a id="cl4-st50293"></a>14.114.036
+
+<a id="cl4-st50294"></a>14.114.036
+
+<a id="cl4-st50295"></a>96,24
+
+<a id="cl4-st50296"></a>96,24
+
+<a id="cl4-st50297"></a>411
+
+<a id="cl4-st50298"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st50299"></a>6.948.000
+
+<a id="cl4-st50300"></a>6.948.000
+
+<a id="cl4-st50301"></a>6.681.883
+
+<a id="cl4-st50302"></a>6.681.883
+
+<a id="cl4-st50303"></a>96,17
+
+<a id="cl4-st50304"></a>96,17
+
+<a id="cl4-st50305"></a>412
+
+<a id="cl4-st50306"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st50307"></a>1.192.000
+
+<a id="cl4-st50308"></a>1.192.000
+
+<a id="cl4-st50309"></a>1.112.533
+
+<a id="cl4-st50310"></a>1.112.533
+
+<a id="cl4-st50311"></a>93,33
+
+<a id="cl4-st50312"></a>93,33
+
+<a id="cl4-st50313"></a>413
+
+<a id="cl4-st50314"></a>Naknade u naturi
+
+<a id="cl4-st50315"></a>9.000
+
+<a id="cl4-st50316"></a>9.000
+
+<a id="cl4-st50317"></a>414
+
+<a id="cl4-st50318"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st50319"></a>1.000
+
+<a id="cl4-st50320"></a>1.000
+
+<a id="cl4-st50321"></a>415
+
+<a id="cl4-st50322"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st50323"></a>220.000
+
+<a id="cl4-st50324"></a>220.000
+
+<a id="cl4-st50325"></a>202.156
+
+<a id="cl4-st50326"></a>202.156
+
+<a id="cl4-st50327"></a>91,89
+
+<a id="cl4-st50328"></a>91,89
+
+<a id="cl4-st50329"></a>416
+
+<a id="cl4-st50330"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st50331"></a>138.000
+
+<a id="cl4-st50332"></a>138.000
+
+<a id="cl4-st50333"></a>135.336
+
+<a id="cl4-st50334"></a>135.336
+
+<a id="cl4-st50335"></a>98,07
+
+<a id="cl4-st50336"></a>98,07
+
+<a id="cl4-st50337"></a>421
+
+<a id="cl4-st50338"></a>Stalni troškovi
+
+<a id="cl4-st50339"></a>2.222.000
+
+<a id="cl4-st50340"></a>2.222.000
+
+<a id="cl4-st50341"></a>2.200.823
+
+<a id="cl4-st50342"></a>2.200.823
+
+<a id="cl4-st50343"></a>99,05
+
+<a id="cl4-st50344"></a>99,05
+
+<a id="cl4-st50345"></a>422
+
+<a id="cl4-st50346"></a>Troškovi putovanja
+
+<a id="cl4-st50347"></a>100.000
+
+<a id="cl4-st50348"></a>100.000
+
+<a id="cl4-st50349"></a>71.571
+
+<a id="cl4-st50350"></a>71.571
+
+<a id="cl4-st50351"></a>71,57
+
+<a id="cl4-st50352"></a>71,57
+
+<a id="cl4-st50353"></a>423
+
+<a id="cl4-st50354"></a>Usluge po ugovoru
+
+<a id="cl4-st50355"></a>730.000
+
+<a id="cl4-st50356"></a>730.000
+
+<a id="cl4-st50357"></a>714.064
+
+<a id="cl4-st50358"></a>714.064
+
+<a id="cl4-st50359"></a>97,82
+
+<a id="cl4-st50360"></a>97,82
+
+<a id="cl4-st50361"></a>424
+
+<a id="cl4-st50362"></a>Specijalizovane usluge
+
+<a id="cl4-st50363"></a>85.000
+
+<a id="cl4-st50364"></a>85.000
+
+<a id="cl4-st50365"></a>82.450
+
+<a id="cl4-st50366"></a>82.450
+
+<a id="cl4-st50367"></a>97,00
+
+<a id="cl4-st50368"></a>97,00
+
+<a id="cl4-st50369"></a>425
+
+<a id="cl4-st50370"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st50371"></a>754.000
+
+<a id="cl4-st50372"></a>754.000
+
+<a id="cl4-st50373"></a>743.174
+
+<a id="cl4-st50374"></a>743.174
+
+<a id="cl4-st50375"></a>98,56
+
+<a id="cl4-st50376"></a>98,56
+
+<a id="cl4-st50377"></a>426
+
+<a id="cl4-st50378"></a>Materijal
+
+<a id="cl4-st50379"></a>1.675.000
+
+<a id="cl4-st50380"></a>1.675.000
+
+<a id="cl4-st50381"></a>1.630.601
+
+<a id="cl4-st50382"></a>1.630.601
+
+<a id="cl4-st50383"></a>97,35
+
+<a id="cl4-st50384"></a>97,35
+
+<a id="cl4-st50385"></a>444
+
+<a id="cl4-st50386"></a>Prateći troškovi zaduživanja
+
+<a id="cl4-st50387"></a>5.000
+
+<a id="cl4-st50388"></a>5.000
+
+<a id="cl4-st50389"></a>112
+
+<a id="cl4-st50390"></a>112
+
+<a id="cl4-st50391"></a>2,24
+
+<a id="cl4-st50392"></a>2,24
+
+<a id="cl4-st50393"></a>482
+
+<a id="cl4-st50394"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st50395"></a>40.000
+
+<a id="cl4-st50396"></a>40.000
+
+<a id="cl4-st50397"></a>13.088
+
+<a id="cl4-st50398"></a>13.088
+
+<a id="cl4-st50399"></a>32,72
+
+<a id="cl4-st50400"></a>32,72
+
+<a id="cl4-st50401"></a>483
+
+<a id="cl4-st50402"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st50403"></a>1.000
+
+<a id="cl4-st50404"></a>1.000
+
+<a id="cl4-st50405"></a>512
+
+<a id="cl4-st50406"></a>Mašine i oprema
+
+<a id="cl4-st50407"></a>501.000
+
+<a id="cl4-st50408"></a>501.000
+
+<a id="cl4-st50409"></a>490.843
+
+<a id="cl4-st50410"></a>490.843
+
+<a id="cl4-st50411"></a>97,97
+
+<a id="cl4-st50412"></a>97,97
+
+<a id="cl4-st50413"></a>515
+
+<a id="cl4-st50414"></a>Nematerijalna imovina
+
+<a id="cl4-st50415"></a>45.000
+
+<a id="cl4-st50416"></a>45.000
+
+<a id="cl4-st50417"></a>35.400
+
+<a id="cl4-st50418"></a>35.400
+
+<a id="cl4-st50419"></a>78,67
+
+<a id="cl4-st50420"></a>78,67
+
+<a id="cl4-st50421"></a>53.4
+
+<a id="cl4-st50422"></a>JUŽNOBANATSKI UPRAVNI OKRUG
+
+<a id="cl4-st50423"></a>16.776.000
+
+<a id="cl4-st50424"></a>16.776.000
+
+<a id="cl4-st50425"></a>15.944.233
+
+<a id="cl4-st50426"></a>15.944.233
+
+<a id="cl4-st50427"></a>95,04
+
+<a id="cl4-st50428"></a>95,04
+
+<a id="cl4-st50429"></a>Izvori finansiranja za glavu 53.4
+
+<a id="cl4-st50430"></a>01
+
+<a id="cl4-st50431"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st50432"></a>16.776.000
+
+<a id="cl4-st50433"></a>16.776.000
+
+<a id="cl4-st50434"></a>15.944.233
+
+<a id="cl4-st50435"></a>15.944.233
+
+<a id="cl4-st50436"></a>95,04
+
+<a id="cl4-st50437"></a>95,04
+
+<a id="cl4-st50438"></a>0606
+
+<a id="cl4-st50439"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st50440"></a>16.776.000
+
+<a id="cl4-st50441"></a>16.776.000
+
+<a id="cl4-st50442"></a>15.944.233
+
+<a id="cl4-st50443"></a>15.944.233
+
+<a id="cl4-st50444"></a>95,04
+
+<a id="cl4-st50445"></a>95,04
+
+<a id="cl4-st50446"></a>130
+
+<a id="cl4-st50447"></a>Opšte usluge
+
+<a id="cl4-st50448"></a>16.776.000
+
+<a id="cl4-st50449"></a>16.776.000
+
+<a id="cl4-st50450"></a>15.944.233
+
+<a id="cl4-st50451"></a>15.944.233
+
+<a id="cl4-st50452"></a>95,04
+
+<a id="cl4-st50453"></a>95,04
+
+<a id="cl4-st50454"></a>0013
+
+<a id="cl4-st50455"></a>Stručni i operativni poslovi Južno-banatskog upravnog okruga
+
+<a id="cl4-st50456"></a>16.776.000
+
+<a id="cl4-st50457"></a>16.776.000
+
+<a id="cl4-st50458"></a>15.944.233
+
+<a id="cl4-st50459"></a>15.944.233
+
+<a id="cl4-st50460"></a>95,04
+
+<a id="cl4-st50461"></a>95,04
+
+<a id="cl4-st50462"></a>411
+
+<a id="cl4-st50463"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st50464"></a>8.000.000
+
+<a id="cl4-st50465"></a>8.000.000
+
+<a id="cl4-st50466"></a>7.816.083
+
+<a id="cl4-st50467"></a>7.816.083
+
+<a id="cl4-st50468"></a>97,70
+
+<a id="cl4-st50469"></a>97,70
+
+<a id="cl4-st50470"></a>412
+
+<a id="cl4-st50471"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st50472"></a>1.370.000
+
+<a id="cl4-st50473"></a>1.370.000
+
+<a id="cl4-st50474"></a>1.301.378
+
+<a id="cl4-st50475"></a>1.301.378
+
+<a id="cl4-st50476"></a>94,99
+
+<a id="cl4-st50477"></a>94,99
+
+<a id="cl4-st50478"></a>413
+
+<a id="cl4-st50479"></a>Naknade u naturi
+
+<a id="cl4-st50480"></a>1.000
+
+<a id="cl4-st50481"></a>51.000
+
+<a id="cl4-st50482"></a>45.000
+
+<a id="cl4-st50483"></a>45.000
+
+<a id="cl4-st50484"></a>88,24
+
+<a id="cl4-st50485"></a>88,24
+
+<a id="cl4-st50486"></a>414
+
+<a id="cl4-st50487"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st50488"></a>101.000
+
+<a id="cl4-st50489"></a>101.000
+
+<a id="cl4-st50490"></a>100.000
+
+<a id="cl4-st50491"></a>100.000
+
+<a id="cl4-st50492"></a>99,01
+
+<a id="cl4-st50493"></a>99,01
+
+<a id="cl4-st50494"></a>415
+
+<a id="cl4-st50495"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st50496"></a>1.190.000
+
+<a id="cl4-st50497"></a>1.140.000
+
+<a id="cl4-st50498"></a>981.966
+
+<a id="cl4-st50499"></a>981.966
+
+<a id="cl4-st50500"></a>86,14
+
+<a id="cl4-st50501"></a>86,14
+
+<a id="cl4-st50502"></a>416
+
+<a id="cl4-st50503"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st50504"></a>1.000
+
+<a id="cl4-st50505"></a>1.000
+
+<a id="cl4-st50506"></a>421
+
+<a id="cl4-st50507"></a>Stalni troškovi
+
+<a id="cl4-st50508"></a>1.590.000
+
+<a id="cl4-st50509"></a>1.590.000
+
+<a id="cl4-st50510"></a>1.517.085
+
+<a id="cl4-st50511"></a>1.517.085
+
+<a id="cl4-st50512"></a>95,41
+
+<a id="cl4-st50513"></a>95,41
+
+<a id="cl4-st50514"></a>422
+
+<a id="cl4-st50515"></a>Troškovi putovanja
+
+<a id="cl4-st50516"></a>150.000
+
+<a id="cl4-st50517"></a>150.000
+
+<a id="cl4-st50518"></a>81.392
+
+<a id="cl4-st50519"></a>81.392
+
+<a id="cl4-st50520"></a>54,26
+
+<a id="cl4-st50521"></a>54,26
+
+<a id="cl4-st50522"></a>423
+
+<a id="cl4-st50523"></a>Usluge po ugovoru
+
+<a id="cl4-st50524"></a>690.000
+
+<a id="cl4-st50525"></a>690.000
+
+<a id="cl4-st50526"></a>684.446
+
+<a id="cl4-st50527"></a>684.446
+
+<a id="cl4-st50528"></a>99,20
+
+<a id="cl4-st50529"></a>99,20
+
+<a id="cl4-st50530"></a>424
+
+<a id="cl4-st50531"></a>Specijalizovane usluge
+
+<a id="cl4-st50532"></a>1.000
+
+<a id="cl4-st50533"></a>1.000
+
+<a id="cl4-st50534"></a>425
+
+<a id="cl4-st50535"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st50536"></a>250.000
+
+<a id="cl4-st50537"></a>250.000
+
+<a id="cl4-st50538"></a>246.050
+
+<a id="cl4-st50539"></a>246.050
+
+<a id="cl4-st50540"></a>98,42
+
+<a id="cl4-st50541"></a>98,42
+
+<a id="cl4-st50542"></a>426
+
+<a id="cl4-st50543"></a>Materijal
+
+<a id="cl4-st50544"></a>1.940.000
+
+<a id="cl4-st50545"></a>1.940.000
+
+<a id="cl4-st50546"></a>1.915.748
+
+<a id="cl4-st50547"></a>1.915.748
+
+<a id="cl4-st50548"></a>98,75
+
+<a id="cl4-st50549"></a>98,75
+
+<a id="cl4-st50550"></a>482
+
+<a id="cl4-st50551"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st50552"></a>40.000
+
+<a id="cl4-st50553"></a>40.000
+
+<a id="cl4-st50554"></a>18.785
+
+<a id="cl4-st50555"></a>18.785
+
+<a id="cl4-st50556"></a>46,96
+
+<a id="cl4-st50557"></a>46,96
+
+<a id="cl4-st50558"></a>512
+
+<a id="cl4-st50559"></a>Mašine i oprema
+
+<a id="cl4-st50560"></a>1.451.000
+
+<a id="cl4-st50561"></a>1.451.000
+
+<a id="cl4-st50562"></a>1.236.299
+
+<a id="cl4-st50563"></a>1.236.299
+
+<a id="cl4-st50564"></a>85,20
+
+<a id="cl4-st50565"></a>85,20
+
+<a id="cl4-st50566"></a>515
+
+<a id="cl4-st50567"></a>Nematerijalna imovina
+
+<a id="cl4-st50568"></a>1.000
+
+<a id="cl4-st50569"></a>1.000
+
+<a id="cl4-st50570"></a>53.5
+
+<a id="cl4-st50571"></a>ZAPADNOBAČKI UPRAVNI OKRUG
+
+<a id="cl4-st50572"></a>15.060.000
+
+<a id="cl4-st50573"></a>15.060.000
+
+<a id="cl4-st50574"></a>14.792.966
+
+<a id="cl4-st50575"></a>14.792.966
+
+<a id="cl4-st50576"></a>98,23
+
+<a id="cl4-st50577"></a>98,23
+
+<a id="cl4-st50578"></a>Izvori finansiranja za glavu 53.5
+
+<a id="cl4-st50579"></a>01
+
+<a id="cl4-st50580"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st50581"></a>15.060.000
+
+<a id="cl4-st50582"></a>15.060.000
+
+<a id="cl4-st50583"></a>14.792.966
+
+<a id="cl4-st50584"></a>14.792.966
+
+<a id="cl4-st50585"></a>98,23
+
+<a id="cl4-st50586"></a>98,23
+
+<a id="cl4-st50587"></a>0606
+
+<a id="cl4-st50588"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st50589"></a>15.060.000
+
+<a id="cl4-st50590"></a>15.060.000
+
+<a id="cl4-st50591"></a>14.792.966
+
+<a id="cl4-st50592"></a>14.792.966
+
+<a id="cl4-st50593"></a>98,23
+
+<a id="cl4-st50594"></a>98,23
+
+<a id="cl4-st50595"></a>130
+
+<a id="cl4-st50596"></a>Opšte usluge
+
+<a id="cl4-st50597"></a>15.060.000
+
+<a id="cl4-st50598"></a>15.060.000
+
+<a id="cl4-st50599"></a>14.792.966
+
+<a id="cl4-st50600"></a>14.792.966
+
+<a id="cl4-st50601"></a>98,23
+
+<a id="cl4-st50602"></a>98,23
+
+<a id="cl4-st50603"></a>0014
+
+<a id="cl4-st50604"></a>Stručni i operativni poslovi Zapadno-bačkog upravnog okruga
+
+<a id="cl4-st50605"></a>15.060.000
+
+<a id="cl4-st50606"></a>15.060.000
+
+<a id="cl4-st50607"></a>14.792.966
+
+<a id="cl4-st50608"></a>14.792.966
+
+<a id="cl4-st50609"></a>98,23
+
+<a id="cl4-st50610"></a>98,23
+
+<a id="cl4-st50611"></a>411
+
+<a id="cl4-st50612"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st50613"></a>6.580.000
+
+<a id="cl4-st50614"></a>6.580.000
+
+<a id="cl4-st50615"></a>6.522.318
+
+<a id="cl4-st50616"></a>6.522.318
+
+<a id="cl4-st50617"></a>99,12
+
+<a id="cl4-st50618"></a>99,12
+
+<a id="cl4-st50619"></a>412
+
+<a id="cl4-st50620"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st50621"></a>1.102.000
+
+<a id="cl4-st50622"></a>1.102.000
+
+<a id="cl4-st50623"></a>1.075.722
+
+<a id="cl4-st50624"></a>1.075.722
+
+<a id="cl4-st50625"></a>97,62
+
+<a id="cl4-st50626"></a>97,62
+
+<a id="cl4-st50627"></a>413
+
+<a id="cl4-st50628"></a>Naknade u naturi
+
+<a id="cl4-st50629"></a>40.000
+
+<a id="cl4-st50630"></a>40.000
+
+<a id="cl4-st50631"></a>39.880
+
+<a id="cl4-st50632"></a>39.880
+
+<a id="cl4-st50633"></a>99,70
+
+<a id="cl4-st50634"></a>99,70
+
+<a id="cl4-st50635"></a>414
+
+<a id="cl4-st50636"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st50637"></a>80.000
+
+<a id="cl4-st50638"></a>80.000
+
+<a id="cl4-st50639"></a>80.000
+
+<a id="cl4-st50640"></a>80.000
+
+<a id="cl4-st50641"></a>100,00
+
+<a id="cl4-st50642"></a>100,00
+
+<a id="cl4-st50643"></a>415
+
+<a id="cl4-st50644"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st50645"></a>370.000
+
+<a id="cl4-st50646"></a>370.000
+
+<a id="cl4-st50647"></a>355.462
+
+<a id="cl4-st50648"></a>355.462
+
+<a id="cl4-st50649"></a>96,07
+
+<a id="cl4-st50650"></a>96,07
+
+<a id="cl4-st50651"></a>416
+
+<a id="cl4-st50652"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st50653"></a>109.000
+
+<a id="cl4-st50654"></a>109.000
+
+<a id="cl4-st50655"></a>108.912
+
+<a id="cl4-st50656"></a>108.912
+
+<a id="cl4-st50657"></a>99,92
+
+<a id="cl4-st50658"></a>99,92
+
+<a id="cl4-st50659"></a>421
+
+<a id="cl4-st50660"></a>Stalni troškovi
+
+<a id="cl4-st50661"></a>2.336.000
+
+<a id="cl4-st50662"></a>2.336.000
+
+<a id="cl4-st50663"></a>2.334.449
+
+<a id="cl4-st50664"></a>2.334.449
+
+<a id="cl4-st50665"></a>99,93
+
+<a id="cl4-st50666"></a>99,93
+
+<a id="cl4-st50667"></a>422
+
+<a id="cl4-st50668"></a>Troškovi putovanja
+
+<a id="cl4-st50669"></a>50.000
+
+<a id="cl4-st50670"></a>50.000
+
+<a id="cl4-st50671"></a>16.098
+
+<a id="cl4-st50672"></a>16.098
+
+<a id="cl4-st50673"></a>32,20
+
+<a id="cl4-st50674"></a>32,20
+
+<a id="cl4-st50675"></a>423
+
+<a id="cl4-st50676"></a>Usluge po ugovoru
+
+<a id="cl4-st50677"></a>510.000
+
+<a id="cl4-st50678"></a>510.000
+
+<a id="cl4-st50679"></a>408.880
+
+<a id="cl4-st50680"></a>408.880
+
+<a id="cl4-st50681"></a>80,17
+
+<a id="cl4-st50682"></a>80,17
+
+<a id="cl4-st50683"></a>425
+
+<a id="cl4-st50684"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st50685"></a>200.000
+
+<a id="cl4-st50686"></a>200.000
+
+<a id="cl4-st50687"></a>199.052
+
+<a id="cl4-st50688"></a>199.052
+
+<a id="cl4-st50689"></a>99,53
+
+<a id="cl4-st50690"></a>99,53
+
+<a id="cl4-st50691"></a>426
+
+<a id="cl4-st50692"></a>Materijal
+
+<a id="cl4-st50693"></a>842.000
+
+<a id="cl4-st50694"></a>842.000
+
+<a id="cl4-st50695"></a>840.871
+
+<a id="cl4-st50696"></a>840.871
+
+<a id="cl4-st50697"></a>99,87
+
+<a id="cl4-st50698"></a>99,87
+
+<a id="cl4-st50699"></a>482
+
+<a id="cl4-st50700"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st50701"></a>40.000
+
+<a id="cl4-st50702"></a>40.000
+
+<a id="cl4-st50703"></a>12.922
+
+<a id="cl4-st50704"></a>12.922
+
+<a id="cl4-st50705"></a>32,31
+
+<a id="cl4-st50706"></a>32,31
+
+<a id="cl4-st50707"></a>483
+
+<a id="cl4-st50708"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st50709"></a>1.000
+
+<a id="cl4-st50710"></a>1.000
+
+<a id="cl4-st50711"></a>512
+
+<a id="cl4-st50712"></a>Mašine i oprema
+
+<a id="cl4-st50713"></a>2.800.000
+
+<a id="cl4-st50714"></a>2.800.000
+
+<a id="cl4-st50715"></a>2.798.400
+
+<a id="cl4-st50716"></a>2.798.400
+
+<a id="cl4-st50717"></a>99,94
+
+<a id="cl4-st50718"></a>99,94
+
+<a id="cl4-st50719"></a>53.6
+
+<a id="cl4-st50720"></a>SREMSKI UPRAVNI OKRUG
+
+<a id="cl4-st50721"></a>11.455.000
+
+<a id="cl4-st50722"></a>11.455.000
+
+<a id="cl4-st50723"></a>10.584.846
+
+<a id="cl4-st50724"></a>10.584.846
+
+<a id="cl4-st50725"></a>92,40
+
+<a id="cl4-st50726"></a>92,40
+
+<a id="cl4-st50727"></a>Izvori finansiranja za glavu 53.6
+
+<a id="cl4-st50728"></a>01
+
+<a id="cl4-st50729"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st50730"></a>11.455.000
+
+<a id="cl4-st50731"></a>11.455.000
+
+<a id="cl4-st50732"></a>10.584.846
+
+<a id="cl4-st50733"></a>10.584.846
+
+<a id="cl4-st50734"></a>92,40
+
+<a id="cl4-st50735"></a>92,40
+
+<a id="cl4-st50736"></a>0606
+
+<a id="cl4-st50737"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st50738"></a>11.455.000
+
+<a id="cl4-st50739"></a>11.455.000
+
+<a id="cl4-st50740"></a>10.584.846
+
+<a id="cl4-st50741"></a>10.584.846
+
+<a id="cl4-st50742"></a>92,40
+
+<a id="cl4-st50743"></a>92,40
+
+<a id="cl4-st50744"></a>130
+
+<a id="cl4-st50745"></a>Opšte usluge
+
+<a id="cl4-st50746"></a>11.455.000
+
+<a id="cl4-st50747"></a>11.455.000
+
+<a id="cl4-st50748"></a>10.584.846
+
+<a id="cl4-st50749"></a>10.584.846
+
+<a id="cl4-st50750"></a>92,40
+
+<a id="cl4-st50751"></a>92,40
+
+<a id="cl4-st50752"></a>0015
+
+<a id="cl4-st50753"></a>Stručni i operativni poslovi Sremskog upravnog okruga
+
+<a id="cl4-st50754"></a>11.455.000
+
+<a id="cl4-st50755"></a>11.455.000
+
+<a id="cl4-st50756"></a>10.584.846
+
+<a id="cl4-st50757"></a>10.584.846
+
+<a id="cl4-st50758"></a>92,40
+
+<a id="cl4-st50759"></a>92,40
+
+<a id="cl4-st50760"></a>411
+
+<a id="cl4-st50761"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st50762"></a>6.915.000
+
+<a id="cl4-st50763"></a>6.915.000
+
+<a id="cl4-st50764"></a>6.614.910
+
+<a id="cl4-st50765"></a>6.614.910
+
+<a id="cl4-st50766"></a>95,66
+
+<a id="cl4-st50767"></a>95,66
+
+<a id="cl4-st50768"></a>412
+
+<a id="cl4-st50769"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st50770"></a>1.186.000
+
+<a id="cl4-st50771"></a>1.186.000
+
+<a id="cl4-st50772"></a>1.101.382
+
+<a id="cl4-st50773"></a>1.101.382
+
+<a id="cl4-st50774"></a>92,87
+
+<a id="cl4-st50775"></a>92,87
+
+<a id="cl4-st50776"></a>413
+
+<a id="cl4-st50777"></a>Naknade u naturi
+
+<a id="cl4-st50778"></a>20.000
+
+<a id="cl4-st50779"></a>20.000
+
+<a id="cl4-st50780"></a>9.500
+
+<a id="cl4-st50781"></a>9.500
+
+<a id="cl4-st50782"></a>47,50
+
+<a id="cl4-st50783"></a>47,50
+
+<a id="cl4-st50784"></a>414
+
+<a id="cl4-st50785"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st50786"></a>84.000
+
+<a id="cl4-st50787"></a>84.000
+
+<a id="cl4-st50788"></a>415
+
+<a id="cl4-st50789"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st50790"></a>333.000
+
+<a id="cl4-st50791"></a>333.000
+
+<a id="cl4-st50792"></a>142.856
+
+<a id="cl4-st50793"></a>142.856
+
+<a id="cl4-st50794"></a>42,90
+
+<a id="cl4-st50795"></a>42,90
+
+<a id="cl4-st50796"></a>416
+
+<a id="cl4-st50797"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st50798"></a>1.000
+
+<a id="cl4-st50799"></a>1.000
+
+<a id="cl4-st50800"></a>421
+
+<a id="cl4-st50801"></a>Stalni troškovi
+
+<a id="cl4-st50802"></a>1.518.000
+
+<a id="cl4-st50803"></a>1.518.000
+
+<a id="cl4-st50804"></a>1.433.960
+
+<a id="cl4-st50805"></a>1.433.960
+
+<a id="cl4-st50806"></a>94,46
+
+<a id="cl4-st50807"></a>94,46
+
+<a id="cl4-st50808"></a>422
+
+<a id="cl4-st50809"></a>Troškovi putovanja
+
+<a id="cl4-st50810"></a>5.000
+
+<a id="cl4-st50811"></a>5.000
+
+<a id="cl4-st50812"></a>4.960
+
+<a id="cl4-st50813"></a>4.960
+
+<a id="cl4-st50814"></a>99,20
+
+<a id="cl4-st50815"></a>99,20
+
+<a id="cl4-st50816"></a>423
+
+<a id="cl4-st50817"></a>Usluge po ugovoru
+
+<a id="cl4-st50818"></a>345.000
+
+<a id="cl4-st50819"></a>345.000
+
+<a id="cl4-st50820"></a>343.552
+
+<a id="cl4-st50821"></a>343.552
+
+<a id="cl4-st50822"></a>99,58
+
+<a id="cl4-st50823"></a>99,58
+
+<a id="cl4-st50824"></a>425
+
+<a id="cl4-st50825"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st50826"></a>365.000
+
+<a id="cl4-st50827"></a>365.000
+
+<a id="cl4-st50828"></a>258.870
+
+<a id="cl4-st50829"></a>258.870
+
+<a id="cl4-st50830"></a>70,92
+
+<a id="cl4-st50831"></a>70,92
+
+<a id="cl4-st50832"></a>426
+
+<a id="cl4-st50833"></a>Materijal
+
+<a id="cl4-st50834"></a>525.000
+
+<a id="cl4-st50835"></a>525.000
+
+<a id="cl4-st50836"></a>519.754
+
+<a id="cl4-st50837"></a>519.754
+
+<a id="cl4-st50838"></a>99,00
+
+<a id="cl4-st50839"></a>99,00
+
+<a id="cl4-st50840"></a>482
+
+<a id="cl4-st50841"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st50842"></a>8.000
+
+<a id="cl4-st50843"></a>8.000
+
+<a id="cl4-st50844"></a>5.646
+
+<a id="cl4-st50845"></a>5.646
+
+<a id="cl4-st50846"></a>70,58
+
+<a id="cl4-st50847"></a>70,58
+
+<a id="cl4-st50848"></a>512
+
+<a id="cl4-st50849"></a>Mašine i oprema
+
+<a id="cl4-st50850"></a>150.000
+
+<a id="cl4-st50851"></a>150.000
+
+<a id="cl4-st50852"></a>149.456
+
+<a id="cl4-st50853"></a>149.456
+
+<a id="cl4-st50854"></a>99,64
+
+<a id="cl4-st50855"></a>99,64
+
+<a id="cl4-st50856"></a>53.7
+
+<a id="cl4-st50857"></a>JUŽNOBAČKI UPRAVNI OKRUG
+
+<a id="cl4-st50858"></a>22.837.000
+
+<a id="cl4-st50859"></a>22.837.000
+
+<a id="cl4-st50860"></a>22.526.645
+
+<a id="cl4-st50861"></a>22.526.645
+
+<a id="cl4-st50862"></a>98,64
+
+<a id="cl4-st50863"></a>98,64
+
+<a id="cl4-st50864"></a>Izvori finansiranja za glavu 53.7
+
+<a id="cl4-st50865"></a>01
+
+<a id="cl4-st50866"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st50867"></a>22.837.000
+
+<a id="cl4-st50868"></a>22.837.000
+
+<a id="cl4-st50869"></a>22.526.645
+
+<a id="cl4-st50870"></a>22.526.645
+
+<a id="cl4-st50871"></a>98,64
+
+<a id="cl4-st50872"></a>98,64
+
+<a id="cl4-st50873"></a>0606
+
+<a id="cl4-st50874"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st50875"></a>22.837.000
+
+<a id="cl4-st50876"></a>22.837.000
+
+<a id="cl4-st50877"></a>22.526.645
+
+<a id="cl4-st50878"></a>22.526.645
+
+<a id="cl4-st50879"></a>98,64
+
+<a id="cl4-st50880"></a>98,64
+
+<a id="cl4-st50881"></a>130
+
+<a id="cl4-st50882"></a>Opšte usluge
+
+<a id="cl4-st50883"></a>22.837.000
+
+<a id="cl4-st50884"></a>22.837.000
+
+<a id="cl4-st50885"></a>22.526.645
+
+<a id="cl4-st50886"></a>22.526.645
+
+<a id="cl4-st50887"></a>98,64
+
+<a id="cl4-st50888"></a>98,64
+
+<a id="cl4-st50889"></a>0016
+
+<a id="cl4-st50890"></a>Stručni i operativni poslovi Južno-bačkog upravnog okruga
+
+<a id="cl4-st50891"></a>22.837.000
+
+<a id="cl4-st50892"></a>22.837.000
+
+<a id="cl4-st50893"></a>22.526.645
+
+<a id="cl4-st50894"></a>22.526.645
+
+<a id="cl4-st50895"></a>98,64
+
+<a id="cl4-st50896"></a>98,64
+
+<a id="cl4-st50897"></a>411
+
+<a id="cl4-st50898"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st50899"></a>13.485.000
+
+<a id="cl4-st50900"></a>13.485.000
+
+<a id="cl4-st50901"></a>13.482.262
+
+<a id="cl4-st50902"></a>13.482.262
+
+<a id="cl4-st50903"></a>99,98
+
+<a id="cl4-st50904"></a>99,98
+
+<a id="cl4-st50905"></a>412
+
+<a id="cl4-st50906"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st50907"></a>2.280.000
+
+<a id="cl4-st50908"></a>2.280.000
+
+<a id="cl4-st50909"></a>2.244.797
+
+<a id="cl4-st50910"></a>2.244.797
+
+<a id="cl4-st50911"></a>98,46
+
+<a id="cl4-st50912"></a>98,46
+
+<a id="cl4-st50913"></a>414
+
+<a id="cl4-st50914"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st50915"></a>1.000
+
+<a id="cl4-st50916"></a>1.000
+
+<a id="cl4-st50917"></a>415
+
+<a id="cl4-st50918"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st50919"></a>655.000
+
+<a id="cl4-st50920"></a>635.000
+
+<a id="cl4-st50921"></a>611.247
+
+<a id="cl4-st50922"></a>611.247
+
+<a id="cl4-st50923"></a>96,26
+
+<a id="cl4-st50924"></a>96,26
+
+<a id="cl4-st50925"></a>416
+
+<a id="cl4-st50926"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st50927"></a>144.000
+
+<a id="cl4-st50928"></a>144.000
+
+<a id="cl4-st50929"></a>143.695
+
+<a id="cl4-st50930"></a>143.695
+
+<a id="cl4-st50931"></a>99,79
+
+<a id="cl4-st50932"></a>99,79
+
+<a id="cl4-st50933"></a>421
+
+<a id="cl4-st50934"></a>Stalni troškovi
+
+<a id="cl4-st50935"></a>3.259.000
+
+<a id="cl4-st50936"></a>3.259.000
+
+<a id="cl4-st50937"></a>3.039.785
+
+<a id="cl4-st50938"></a>3.039.785
+
+<a id="cl4-st50939"></a>93,27
+
+<a id="cl4-st50940"></a>93,27
+
+<a id="cl4-st50941"></a>422
+
+<a id="cl4-st50942"></a>Troškovi putovanja
+
+<a id="cl4-st50943"></a>20.000
+
+<a id="cl4-st50944"></a>20.000
+
+<a id="cl4-st50945"></a>19.200
+
+<a id="cl4-st50946"></a>19.200
+
+<a id="cl4-st50947"></a>96,00
+
+<a id="cl4-st50948"></a>96,00
+
+<a id="cl4-st50949"></a>423
+
+<a id="cl4-st50950"></a>Usluge po ugovoru
+
+<a id="cl4-st50951"></a>925.000
+
+<a id="cl4-st50952"></a>925.000
+
+<a id="cl4-st50953"></a>924.154
+
+<a id="cl4-st50954"></a>924.154
+
+<a id="cl4-st50955"></a>99,91
+
+<a id="cl4-st50956"></a>99,91
+
+<a id="cl4-st50957"></a>424
+
+<a id="cl4-st50958"></a>Specijalizovane usluge
+
+<a id="cl4-st50959"></a>200.000
+
+<a id="cl4-st50960"></a>200.000
+
+<a id="cl4-st50961"></a>196.000
+
+<a id="cl4-st50962"></a>196.000
+
+<a id="cl4-st50963"></a>98,00
+
+<a id="cl4-st50964"></a>98,00
+
+<a id="cl4-st50965"></a>425
+
+<a id="cl4-st50966"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st50967"></a>528.000
+
+<a id="cl4-st50968"></a>528.000
+
+<a id="cl4-st50969"></a>527.392
+
+<a id="cl4-st50970"></a>527.392
+
+<a id="cl4-st50971"></a>99,88
+
+<a id="cl4-st50972"></a>99,88
+
+<a id="cl4-st50973"></a>426
+
+<a id="cl4-st50974"></a>Materijal
+
+<a id="cl4-st50975"></a>1.163.000
+
+<a id="cl4-st50976"></a>1.163.000
+
+<a id="cl4-st50977"></a>1.162.750
+
+<a id="cl4-st50978"></a>1.162.750
+
+<a id="cl4-st50979"></a>99,98
+
+<a id="cl4-st50980"></a>99,98
+
+<a id="cl4-st50981"></a>482
+
+<a id="cl4-st50982"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st50983"></a>17.000
+
+<a id="cl4-st50984"></a>17.000
+
+<a id="cl4-st50985"></a>16.274
+
+<a id="cl4-st50986"></a>16.274
+
+<a id="cl4-st50987"></a>95,73
+
+<a id="cl4-st50988"></a>95,73
+
+<a id="cl4-st50989"></a>512
+
+<a id="cl4-st50990"></a>Mašine i oprema
+
+<a id="cl4-st50991"></a>160.000
+
+<a id="cl4-st50992"></a>180.000
+
+<a id="cl4-st50993"></a>159.089
+
+<a id="cl4-st50994"></a>159.089
+
+<a id="cl4-st50995"></a>88,38
+
+<a id="cl4-st50996"></a>88,38
+
+<a id="cl4-st50997"></a>53.8
+
+<a id="cl4-st50998"></a>MAČVANSKI UPRAVNI OKRUG
+
+<a id="cl4-st50999"></a>12.382.000
+
+<a id="cl4-st51000"></a>12.382.000
+
+<a id="cl4-st51001"></a>11.376.563
+
+<a id="cl4-st51002"></a>11.376.563
+
+<a id="cl4-st51003"></a>91,88
+
+<a id="cl4-st51004"></a>91,88
+
+<a id="cl4-st51005"></a>Izvori finansiranja za glavu 53.8
+
+<a id="cl4-st51006"></a>01
+
+<a id="cl4-st51007"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st51008"></a>12.382.000
+
+<a id="cl4-st51009"></a>12.382.000
+
+<a id="cl4-st51010"></a>11.376.563
+
+<a id="cl4-st51011"></a>11.376.563
+
+<a id="cl4-st51012"></a>91,88
+
+<a id="cl4-st51013"></a>91,88
+
+<a id="cl4-st51014"></a>0606
+
+<a id="cl4-st51015"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st51016"></a>12.382.000
+
+<a id="cl4-st51017"></a>12.382.000
+
+<a id="cl4-st51018"></a>11.376.563
+
+<a id="cl4-st51019"></a>11.376.563
+
+<a id="cl4-st51020"></a>91,88
+
+<a id="cl4-st51021"></a>91,88
+
+<a id="cl4-st51022"></a>130
+
+<a id="cl4-st51023"></a>Opšte usluge
+
+<a id="cl4-st51024"></a>12.382.000
+
+<a id="cl4-st51025"></a>12.382.000
+
+<a id="cl4-st51026"></a>11.376.563
+
+<a id="cl4-st51027"></a>11.376.563
+
+<a id="cl4-st51028"></a>91,88
+
+<a id="cl4-st51029"></a>91,88
+
+<a id="cl4-st51030"></a>0017
+
+<a id="cl4-st51031"></a>Stručni i operativni poslovi Mačvanskog upravnog okruga
+
+<a id="cl4-st51032"></a>12.382.000
+
+<a id="cl4-st51033"></a>12.382.000
+
+<a id="cl4-st51034"></a>11.376.563
+
+<a id="cl4-st51035"></a>11.376.563
+
+<a id="cl4-st51036"></a>91,88
+
+<a id="cl4-st51037"></a>91,88
+
+<a id="cl4-st51038"></a>411
+
+<a id="cl4-st51039"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st51040"></a>6.880.000
+
+<a id="cl4-st51041"></a>6.880.000
+
+<a id="cl4-st51042"></a>6.342.251
+
+<a id="cl4-st51043"></a>6.342.251
+
+<a id="cl4-st51044"></a>92,18
+
+<a id="cl4-st51045"></a>92,18
+
+<a id="cl4-st51046"></a>412
+
+<a id="cl4-st51047"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st51048"></a>1.183.000
+
+<a id="cl4-st51049"></a>1.183.000
+
+<a id="cl4-st51050"></a>1.055.985
+
+<a id="cl4-st51051"></a>1.055.985
+
+<a id="cl4-st51052"></a>89,26
+
+<a id="cl4-st51053"></a>89,26
+
+<a id="cl4-st51054"></a>413
+
+<a id="cl4-st51055"></a>Naknade u naturi
+
+<a id="cl4-st51056"></a>1.000
+
+<a id="cl4-st51057"></a>1.000
+
+<a id="cl4-st51058"></a>414
+
+<a id="cl4-st51059"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st51060"></a>120.000
+
+<a id="cl4-st51061"></a>120.000
+
+<a id="cl4-st51062"></a>60.000
+
+<a id="cl4-st51063"></a>60.000
+
+<a id="cl4-st51064"></a>50,00
+
+<a id="cl4-st51065"></a>50,00
+
+<a id="cl4-st51066"></a>415
+
+<a id="cl4-st51067"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st51068"></a>165.000
+
+<a id="cl4-st51069"></a>165.000
+
+<a id="cl4-st51070"></a>77.963
+
+<a id="cl4-st51071"></a>77.963
+
+<a id="cl4-st51072"></a>47,25
+
+<a id="cl4-st51073"></a>47,25
+
+<a id="cl4-st51074"></a>421
+
+<a id="cl4-st51075"></a>Stalni troškovi
+
+<a id="cl4-st51076"></a>2.320.000
+
+<a id="cl4-st51077"></a>2.320.000
+
+<a id="cl4-st51078"></a>2.309.018
+
+<a id="cl4-st51079"></a>2.309.018
+
+<a id="cl4-st51080"></a>99,53
+
+<a id="cl4-st51081"></a>99,53
+
+<a id="cl4-st51082"></a>422
+
+<a id="cl4-st51083"></a>Troškovi putovanja
+
+<a id="cl4-st51084"></a>110.000
+
+<a id="cl4-st51085"></a>110.000
+
+<a id="cl4-st51086"></a>33.295
+
+<a id="cl4-st51087"></a>33.295
+
+<a id="cl4-st51088"></a>30,27
+
+<a id="cl4-st51089"></a>30,27
+
+<a id="cl4-st51090"></a>423
+
+<a id="cl4-st51091"></a>Usluge po ugovoru
+
+<a id="cl4-st51092"></a>360.000
+
+<a id="cl4-st51093"></a>360.000
+
+<a id="cl4-st51094"></a>329.956
+
+<a id="cl4-st51095"></a>329.956
+
+<a id="cl4-st51096"></a>91,65
+
+<a id="cl4-st51097"></a>91,65
+
+<a id="cl4-st51098"></a>425
+
+<a id="cl4-st51099"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st51100"></a>200.000
+
+<a id="cl4-st51101"></a>200.000
+
+<a id="cl4-st51102"></a>142.500
+
+<a id="cl4-st51103"></a>142.500
+
+<a id="cl4-st51104"></a>71,25
+
+<a id="cl4-st51105"></a>71,25
+
+<a id="cl4-st51106"></a>426
+
+<a id="cl4-st51107"></a>Materijal
+
+<a id="cl4-st51108"></a>912.000
+
+<a id="cl4-st51109"></a>912.000
+
+<a id="cl4-st51110"></a>899.904
+
+<a id="cl4-st51111"></a>899.904
+
+<a id="cl4-st51112"></a>98,67
+
+<a id="cl4-st51113"></a>98,67
+
+<a id="cl4-st51114"></a>512
+
+<a id="cl4-st51115"></a>Mašine i oprema
+
+<a id="cl4-st51116"></a>131.000
+
+<a id="cl4-st51117"></a>131.000
+
+<a id="cl4-st51118"></a>125.690
+
+<a id="cl4-st51119"></a>125.690
+
+<a id="cl4-st51120"></a>95,95
+
+<a id="cl4-st51121"></a>95,95
+
+<a id="cl4-st51122"></a>53.9
+
+<a id="cl4-st51123"></a>KOLUBARSKI UPRAVNI OKRUG
+
+<a id="cl4-st51124"></a>20.413.000
+
+<a id="cl4-st51125"></a>20.413.000
+
+<a id="cl4-st51126"></a>20.089.121
+
+<a id="cl4-st51127"></a>20.089.121
+
+<a id="cl4-st51128"></a>98,41
+
+<a id="cl4-st51129"></a>98,41
+
+<a id="cl4-st51130"></a>Izvori finansiranja za glavu 53.9
+
+<a id="cl4-st51131"></a>01
+
+<a id="cl4-st51132"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st51133"></a>20.413.000
+
+<a id="cl4-st51134"></a>20.413.000
+
+<a id="cl4-st51135"></a>20.089.121
+
+<a id="cl4-st51136"></a>20.089.121
+
+<a id="cl4-st51137"></a>98,41
+
+<a id="cl4-st51138"></a>98,41
+
+<a id="cl4-st51139"></a>0606
+
+<a id="cl4-st51140"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st51141"></a>20.413.000
+
+<a id="cl4-st51142"></a>20.413.000
+
+<a id="cl4-st51143"></a>20.089.121
+
+<a id="cl4-st51144"></a>20.089.121
+
+<a id="cl4-st51145"></a>98,41
+
+<a id="cl4-st51146"></a>98,41
+
+<a id="cl4-st51147"></a>130
+
+<a id="cl4-st51148"></a>Opšte usluge
+
+<a id="cl4-st51149"></a>20.413.000
+
+<a id="cl4-st51150"></a>20.413.000
+
+<a id="cl4-st51151"></a>20.089.121
+
+<a id="cl4-st51152"></a>20.089.121
+
+<a id="cl4-st51153"></a>98,41
+
+<a id="cl4-st51154"></a>98,41
+
+<a id="cl4-st51155"></a>0018
+
+<a id="cl4-st51156"></a>Stručni i operativni poslovi Kolubarskog upravnog okruga
+
+<a id="cl4-st51157"></a>20.413.000
+
+<a id="cl4-st51158"></a>20.413.000
+
+<a id="cl4-st51159"></a>20.089.121
+
+<a id="cl4-st51160"></a>20.089.121
+
+<a id="cl4-st51161"></a>98,41
+
+<a id="cl4-st51162"></a>98,41
+
+<a id="cl4-st51163"></a>411
+
+<a id="cl4-st51164"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st51165"></a>8.069.000
+
+<a id="cl4-st51166"></a>8.069.000
+
+<a id="cl4-st51167"></a>8.054.311
+
+<a id="cl4-st51168"></a>8.054.311
+
+<a id="cl4-st51169"></a>99,82
+
+<a id="cl4-st51170"></a>99,82
+
+<a id="cl4-st51171"></a>412
+
+<a id="cl4-st51172"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st51173"></a>1.384.000
+
+<a id="cl4-st51174"></a>1.384.000
+
+<a id="cl4-st51175"></a>1.341.043
+
+<a id="cl4-st51176"></a>1.341.043
+
+<a id="cl4-st51177"></a>96,90
+
+<a id="cl4-st51178"></a>96,90
+
+<a id="cl4-st51179"></a>413
+
+<a id="cl4-st51180"></a>Naknade u naturi
+
+<a id="cl4-st51181"></a>1.000
+
+<a id="cl4-st51182"></a>16.000
+
+<a id="cl4-st51183"></a>15.000
+
+<a id="cl4-st51184"></a>15.000
+
+<a id="cl4-st51185"></a>93,75
+
+<a id="cl4-st51186"></a>93,75
+
+<a id="cl4-st51187"></a>414
+
+<a id="cl4-st51188"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st51189"></a>90.000
+
+<a id="cl4-st51190"></a>90.000
+
+<a id="cl4-st51191"></a>90.000
+
+<a id="cl4-st51192"></a>90.000
+
+<a id="cl4-st51193"></a>100,00
+
+<a id="cl4-st51194"></a>100,00
+
+<a id="cl4-st51195"></a>415
+
+<a id="cl4-st51196"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st51197"></a>328.000
+
+<a id="cl4-st51198"></a>328.000
+
+<a id="cl4-st51199"></a>260.249
+
+<a id="cl4-st51200"></a>260.249
+
+<a id="cl4-st51201"></a>79,34
+
+<a id="cl4-st51202"></a>79,34
+
+<a id="cl4-st51203"></a>416
+
+<a id="cl4-st51204"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st51205"></a>1.000
+
+<a id="cl4-st51206"></a>1.000
+
+<a id="cl4-st51207"></a>421
+
+<a id="cl4-st51208"></a>Stalni troškovi
+
+<a id="cl4-st51209"></a>2.870.000
+
+<a id="cl4-st51210"></a>2.870.000
+
+<a id="cl4-st51211"></a>2.794.024
+
+<a id="cl4-st51212"></a>2.794.024
+
+<a id="cl4-st51213"></a>97,35
+
+<a id="cl4-st51214"></a>97,35
+
+<a id="cl4-st51215"></a>422
+
+<a id="cl4-st51216"></a>Troškovi putovanja
+
+<a id="cl4-st51217"></a>34.000
+
+<a id="cl4-st51218"></a>34.000
+
+<a id="cl4-st51219"></a>11.851
+
+<a id="cl4-st51220"></a>11.851
+
+<a id="cl4-st51221"></a>34,85
+
+<a id="cl4-st51222"></a>34,85
+
+<a id="cl4-st51223"></a>423
+
+<a id="cl4-st51224"></a>Usluge po ugovoru
+
+<a id="cl4-st51225"></a>3.990.000
+
+<a id="cl4-st51226"></a>3.975.000
+
+<a id="cl4-st51227"></a>3.945.695
+
+<a id="cl4-st51228"></a>3.945.695
+
+<a id="cl4-st51229"></a>99,26
+
+<a id="cl4-st51230"></a>99,26
+
+<a id="cl4-st51231"></a>424
+
+<a id="cl4-st51232"></a>Specijalizovane usluge
+
+<a id="cl4-st51233"></a>1.000
+
+<a id="cl4-st51234"></a>1.000
+
+<a id="cl4-st51235"></a>425
+
+<a id="cl4-st51236"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st51237"></a>221.000
+
+<a id="cl4-st51238"></a>221.000
+
+<a id="cl4-st51239"></a>192.944
+
+<a id="cl4-st51240"></a>192.944
+
+<a id="cl4-st51241"></a>87,31
+
+<a id="cl4-st51242"></a>87,31
+
+<a id="cl4-st51243"></a>426
+
+<a id="cl4-st51244"></a>Materijal
+
+<a id="cl4-st51245"></a>970.000
+
+<a id="cl4-st51246"></a>970.000
+
+<a id="cl4-st51247"></a>969.563
+
+<a id="cl4-st51248"></a>969.563
+
+<a id="cl4-st51249"></a>99,95
+
+<a id="cl4-st51250"></a>99,95
+
+<a id="cl4-st51251"></a>482
+
+<a id="cl4-st51252"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st51253"></a>72.000
+
+<a id="cl4-st51254"></a>72.000
+
+<a id="cl4-st51255"></a>34.849
+
+<a id="cl4-st51256"></a>34.849
+
+<a id="cl4-st51257"></a>48,40
+
+<a id="cl4-st51258"></a>48,40
+
+<a id="cl4-st51259"></a>483
+
+<a id="cl4-st51260"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st51261"></a>1.000
+
+<a id="cl4-st51262"></a>1.000
+
+<a id="cl4-st51263"></a>485
+
+<a id="cl4-st51264"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st51265"></a>1.000
+
+<a id="cl4-st51266"></a>1.000
+
+<a id="cl4-st51267"></a>512
+
+<a id="cl4-st51268"></a>Mašine i oprema
+
+<a id="cl4-st51269"></a>2.380.000
+
+<a id="cl4-st51270"></a>2.380.000
+
+<a id="cl4-st51271"></a>2.379.592
+
+<a id="cl4-st51272"></a>2.379.592
+
+<a id="cl4-st51273"></a>99,98
+
+<a id="cl4-st51274"></a>99,98
+
+<a id="cl4-st51275"></a>53.10
+
+<a id="cl4-st51276"></a>PODUNAVSKI UPRAVNI OKRUG
+
+<a id="cl4-st51277"></a>17.104.000
+
+<a id="cl4-st51278"></a>17.104.000
+
+<a id="cl4-st51279"></a>16.843.924
+
+<a id="cl4-st51280"></a>16.843.924
+
+<a id="cl4-st51281"></a>98,48
+
+<a id="cl4-st51282"></a>98,48
+
+<a id="cl4-st51283"></a>Izvori finansiranja za glavu 53.10
+
+<a id="cl4-st51284"></a>01
+
+<a id="cl4-st51285"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st51286"></a>17.104.000
+
+<a id="cl4-st51287"></a>17.104.000
+
+<a id="cl4-st51288"></a>16.843.924
+
+<a id="cl4-st51289"></a>16.843.924
+
+<a id="cl4-st51290"></a>98,48
+
+<a id="cl4-st51291"></a>98,48
+
+<a id="cl4-st51292"></a>0606
+
+<a id="cl4-st51293"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st51294"></a>17.104.000
+
+<a id="cl4-st51295"></a>17.104.000
+
+<a id="cl4-st51296"></a>16.843.924
+
+<a id="cl4-st51297"></a>16.843.924
+
+<a id="cl4-st51298"></a>98,48
+
+<a id="cl4-st51299"></a>98,48
+
+<a id="cl4-st51300"></a>130
+
+<a id="cl4-st51301"></a>Opšte usluge
+
+<a id="cl4-st51302"></a>17.104.000
+
+<a id="cl4-st51303"></a>17.104.000
+
+<a id="cl4-st51304"></a>16.843.924
+
+<a id="cl4-st51305"></a>16.843.924
+
+<a id="cl4-st51306"></a>98,48
+
+<a id="cl4-st51307"></a>98,48
+
+<a id="cl4-st51308"></a>0019
+
+<a id="cl4-st51309"></a>Stručni i operativni poslovi Podunavskog upravnog okruga
+
+<a id="cl4-st51310"></a>17.104.000
+
+<a id="cl4-st51311"></a>17.104.000
+
+<a id="cl4-st51312"></a>16.843.924
+
+<a id="cl4-st51313"></a>16.843.924
+
+<a id="cl4-st51314"></a>98,48
+
+<a id="cl4-st51315"></a>98,48
+
+<a id="cl4-st51316"></a>411
+
+<a id="cl4-st51317"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st51318"></a>5.999.000
+
+<a id="cl4-st51319"></a>5.999.000
+
+<a id="cl4-st51320"></a>5.995.584
+
+<a id="cl4-st51321"></a>5.995.584
+
+<a id="cl4-st51322"></a>99,94
+
+<a id="cl4-st51323"></a>99,94
+
+<a id="cl4-st51324"></a>412
+
+<a id="cl4-st51325"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st51326"></a>1.029.000
+
+<a id="cl4-st51327"></a>1.029.000
+
+<a id="cl4-st51328"></a>998.265
+
+<a id="cl4-st51329"></a>998.265
+
+<a id="cl4-st51330"></a>97,01
+
+<a id="cl4-st51331"></a>97,01
+
+<a id="cl4-st51332"></a>413
+
+<a id="cl4-st51333"></a>Naknade u naturi
+
+<a id="cl4-st51334"></a>6.000
+
+<a id="cl4-st51335"></a>16.000
+
+<a id="cl4-st51336"></a>12.000
+
+<a id="cl4-st51337"></a>12.000
+
+<a id="cl4-st51338"></a>75,00
+
+<a id="cl4-st51339"></a>75,00
+
+<a id="cl4-st51340"></a>414
+
+<a id="cl4-st51341"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st51342"></a>160.000
+
+<a id="cl4-st51343"></a>160.000
+
+<a id="cl4-st51344"></a>155.758
+
+<a id="cl4-st51345"></a>155.758
+
+<a id="cl4-st51346"></a>97,35
+
+<a id="cl4-st51347"></a>97,35
+
+<a id="cl4-st51348"></a>415
+
+<a id="cl4-st51349"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st51350"></a>512.000
+
+<a id="cl4-st51351"></a>502.000
+
+<a id="cl4-st51352"></a>434.348
+
+<a id="cl4-st51353"></a>434.348
+
+<a id="cl4-st51354"></a>86,52
+
+<a id="cl4-st51355"></a>86,52
+
+<a id="cl4-st51356"></a>416
+
+<a id="cl4-st51357"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st51358"></a>1.000
+
+<a id="cl4-st51359"></a>1.000
+
+<a id="cl4-st51360"></a>421
+
+<a id="cl4-st51361"></a>Stalni troškovi
+
+<a id="cl4-st51362"></a>3.080.000
+
+<a id="cl4-st51363"></a>3.080.000
+
+<a id="cl4-st51364"></a>3.079.907
+
+<a id="cl4-st51365"></a>3.079.907
+
+<a id="cl4-st51366"></a>100,00
+
+<a id="cl4-st51367"></a>100,00
+
+<a id="cl4-st51368"></a>422
+
+<a id="cl4-st51369"></a>Troškovi putovanja
+
+<a id="cl4-st51370"></a>40.000
+
+<a id="cl4-st51371"></a>40.000
+
+<a id="cl4-st51372"></a>34.490
+
+<a id="cl4-st51373"></a>34.490
+
+<a id="cl4-st51374"></a>86,23
+
+<a id="cl4-st51375"></a>86,23
+
+<a id="cl4-st51376"></a>423
+
+<a id="cl4-st51377"></a>Usluge po ugovoru
+
+<a id="cl4-st51378"></a>660.000
+
+<a id="cl4-st51379"></a>660.000
+
+<a id="cl4-st51380"></a>656.280
+
+<a id="cl4-st51381"></a>656.280
+
+<a id="cl4-st51382"></a>99,44
+
+<a id="cl4-st51383"></a>99,44
+
+<a id="cl4-st51384"></a>425
+
+<a id="cl4-st51385"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st51386"></a>200.000
+
+<a id="cl4-st51387"></a>200.000
+
+<a id="cl4-st51388"></a>200.000
+
+<a id="cl4-st51389"></a>200.000
+
+<a id="cl4-st51390"></a>100,00
+
+<a id="cl4-st51391"></a>100,00
+
+<a id="cl4-st51392"></a>426
+
+<a id="cl4-st51393"></a>Materijal
+
+<a id="cl4-st51394"></a>750.000
+
+<a id="cl4-st51395"></a>750.000
+
+<a id="cl4-st51396"></a>749.999
+
+<a id="cl4-st51397"></a>749.999
+
+<a id="cl4-st51398"></a>100,00
+
+<a id="cl4-st51399"></a>100,00
+
+<a id="cl4-st51400"></a>482
+
+<a id="cl4-st51401"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st51402"></a>90.000
+
+<a id="cl4-st51403"></a>90.000
+
+<a id="cl4-st51404"></a>483
+
+<a id="cl4-st51405"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st51406"></a>3.497.000
+
+<a id="cl4-st51407"></a>3.497.000
+
+<a id="cl4-st51408"></a>3.447.293
+
+<a id="cl4-st51409"></a>3.447.293
+
+<a id="cl4-st51410"></a>98,58
+
+<a id="cl4-st51411"></a>98,58
+
+<a id="cl4-st51412"></a>512
+
+<a id="cl4-st51413"></a>Mašine i oprema
+
+<a id="cl4-st51414"></a>1.080.000
+
+<a id="cl4-st51415"></a>1.080.000
+
+<a id="cl4-st51416"></a>1.080.000
+
+<a id="cl4-st51417"></a>1.080.000
+
+<a id="cl4-st51418"></a>100,00
+
+<a id="cl4-st51419"></a>100,00
+
+<a id="cl4-st51420"></a>53.11
+
+<a id="cl4-st51421"></a>BRANIČEVSKI UPRAVNI OKRUG
+
+<a id="cl4-st51422"></a>12.729.000
+
+<a id="cl4-st51423"></a>12.729.000
+
+<a id="cl4-st51424"></a>11.783.113
+
+<a id="cl4-st51425"></a>11.783.113
+
+<a id="cl4-st51426"></a>92,57
+
+<a id="cl4-st51427"></a>92,57
+
+<a id="cl4-st51428"></a>Izvori finansiranja za glavu 53.11
+
+<a id="cl4-st51429"></a>01
+
+<a id="cl4-st51430"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st51431"></a>12.729.000
+
+<a id="cl4-st51432"></a>12.729.000
+
+<a id="cl4-st51433"></a>11.783.113
+
+<a id="cl4-st51434"></a>11.783.113
+
+<a id="cl4-st51435"></a>92,57
+
+<a id="cl4-st51436"></a>92,57
+
+<a id="cl4-st51437"></a>0606
+
+<a id="cl4-st51438"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st51439"></a>12.729.000
+
+<a id="cl4-st51440"></a>12.729.000
+
+<a id="cl4-st51441"></a>11.783.113
+
+<a id="cl4-st51442"></a>11.783.113
+
+<a id="cl4-st51443"></a>92,57
+
+<a id="cl4-st51444"></a>92,57
+
+<a id="cl4-st51445"></a>130
+
+<a id="cl4-st51446"></a>Opšte usluge
+
+<a id="cl4-st51447"></a>12.729.000
+
+<a id="cl4-st51448"></a>12.729.000
+
+<a id="cl4-st51449"></a>11.783.113
+
+<a id="cl4-st51450"></a>11.783.113
+
+<a id="cl4-st51451"></a>92,57
+
+<a id="cl4-st51452"></a>92,57
+
+<a id="cl4-st51453"></a>0020
+
+<a id="cl4-st51454"></a>Stručni i operativni poslovi Braničevskog upravnog okruga
+
+<a id="cl4-st51455"></a>12.729.000
+
+<a id="cl4-st51456"></a>12.729.000
+
+<a id="cl4-st51457"></a>11.783.113
+
+<a id="cl4-st51458"></a>11.783.113
+
+<a id="cl4-st51459"></a>92,57
+
+<a id="cl4-st51460"></a>92,57
+
+<a id="cl4-st51461"></a>411
+
+<a id="cl4-st51462"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st51463"></a>6.442.000
+
+<a id="cl4-st51464"></a>6.442.000
+
+<a id="cl4-st51465"></a>6.347.766
+
+<a id="cl4-st51466"></a>6.347.766
+
+<a id="cl4-st51467"></a>98,54
+
+<a id="cl4-st51468"></a>98,54
+
+<a id="cl4-st51469"></a>412
+
+<a id="cl4-st51470"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st51471"></a>1.105.000
+
+<a id="cl4-st51472"></a>1.105.000
+
+<a id="cl4-st51473"></a>1.056.903
+
+<a id="cl4-st51474"></a>1.056.903
+
+<a id="cl4-st51475"></a>95,65
+
+<a id="cl4-st51476"></a>95,65
+
+<a id="cl4-st51477"></a>413
+
+<a id="cl4-st51478"></a>Naknade u naturi
+
+<a id="cl4-st51479"></a>140.000
+
+<a id="cl4-st51480"></a>140.000
+
+<a id="cl4-st51481"></a>93.243
+
+<a id="cl4-st51482"></a>93.243
+
+<a id="cl4-st51483"></a>66,60
+
+<a id="cl4-st51484"></a>66,60
+
+<a id="cl4-st51485"></a>414
+
+<a id="cl4-st51486"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st51487"></a>23.000
+
+<a id="cl4-st51488"></a>23.000
+
+<a id="cl4-st51489"></a>20.000
+
+<a id="cl4-st51490"></a>20.000
+
+<a id="cl4-st51491"></a>86,96
+
+<a id="cl4-st51492"></a>86,96
+
+<a id="cl4-st51493"></a>415
+
+<a id="cl4-st51494"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st51495"></a>260.000
+
+<a id="cl4-st51496"></a>260.000
+
+<a id="cl4-st51497"></a>260.000
+
+<a id="cl4-st51498"></a>260.000
+
+<a id="cl4-st51499"></a>100,00
+
+<a id="cl4-st51500"></a>100,00
+
+<a id="cl4-st51501"></a>416
+
+<a id="cl4-st51502"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st51503"></a>70.000
+
+<a id="cl4-st51504"></a>70.000
+
+<a id="cl4-st51505"></a>70.000
+
+<a id="cl4-st51506"></a>70.000
+
+<a id="cl4-st51507"></a>100,00
+
+<a id="cl4-st51508"></a>100,00
+
+<a id="cl4-st51509"></a>421
+
+<a id="cl4-st51510"></a>Stalni troškovi
+
+<a id="cl4-st51511"></a>1.750.000
+
+<a id="cl4-st51512"></a>1.750.000
+
+<a id="cl4-st51513"></a>1.629.329
+
+<a id="cl4-st51514"></a>1.629.329
+
+<a id="cl4-st51515"></a>93,10
+
+<a id="cl4-st51516"></a>93,10
+
+<a id="cl4-st51517"></a>422
+
+<a id="cl4-st51518"></a>Troškovi putovanja
+
+<a id="cl4-st51519"></a>40.000
+
+<a id="cl4-st51520"></a>40.000
+
+<a id="cl4-st51521"></a>16.680
+
+<a id="cl4-st51522"></a>16.680
+
+<a id="cl4-st51523"></a>41,70
+
+<a id="cl4-st51524"></a>41,70
+
+<a id="cl4-st51525"></a>423
+
+<a id="cl4-st51526"></a>Usluge po ugovoru
+
+<a id="cl4-st51527"></a>440.000
+
+<a id="cl4-st51528"></a>440.000
+
+<a id="cl4-st51529"></a>249.346
+
+<a id="cl4-st51530"></a>249.346
+
+<a id="cl4-st51531"></a>56,67
+
+<a id="cl4-st51532"></a>56,67
+
+<a id="cl4-st51533"></a>425
+
+<a id="cl4-st51534"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st51535"></a>759.000
+
+<a id="cl4-st51536"></a>759.000
+
+<a id="cl4-st51537"></a>528.800
+
+<a id="cl4-st51538"></a>528.800
+
+<a id="cl4-st51539"></a>69,67
+
+<a id="cl4-st51540"></a>69,67
+
+<a id="cl4-st51541"></a>426
+
+<a id="cl4-st51542"></a>Materijal
+
+<a id="cl4-st51543"></a>1.230.000
+
+<a id="cl4-st51544"></a>1.230.000
+
+<a id="cl4-st51545"></a>1.044.820
+
+<a id="cl4-st51546"></a>1.044.820
+
+<a id="cl4-st51547"></a>84,94
+
+<a id="cl4-st51548"></a>84,94
+
+<a id="cl4-st51549"></a>482
+
+<a id="cl4-st51550"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st51551"></a>30.000
+
+<a id="cl4-st51552"></a>30.000
+
+<a id="cl4-st51553"></a>29.926
+
+<a id="cl4-st51554"></a>29.926
+
+<a id="cl4-st51555"></a>99,75
+
+<a id="cl4-st51556"></a>99,75
+
+<a id="cl4-st51557"></a>512
+
+<a id="cl4-st51558"></a>Mašine i oprema
+
+<a id="cl4-st51559"></a>440.000
+
+<a id="cl4-st51560"></a>440.000
+
+<a id="cl4-st51561"></a>436.300
+
+<a id="cl4-st51562"></a>436.300
+
+<a id="cl4-st51563"></a>99,16
+
+<a id="cl4-st51564"></a>99,16
+
+<a id="cl4-st51565"></a>53.12
+
+<a id="cl4-st51566"></a>ŠUMADIJSKI UPRAVNI OKRUG
+
+<a id="cl4-st51567"></a>17.662.000
+
+<a id="cl4-st51568"></a>17.662.000
+
+<a id="cl4-st51569"></a>17.181.884
+
+<a id="cl4-st51570"></a>17.181.884
+
+<a id="cl4-st51571"></a>97,28
+
+<a id="cl4-st51572"></a>97,28
+
+<a id="cl4-st51573"></a>Izvori finansiranja za glavu 53.12
+
+<a id="cl4-st51574"></a>01
+
+<a id="cl4-st51575"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st51576"></a>17.662.000
+
+<a id="cl4-st51577"></a>17.662.000
+
+<a id="cl4-st51578"></a>17.181.884
+
+<a id="cl4-st51579"></a>17.181.884
+
+<a id="cl4-st51580"></a>97,28
+
+<a id="cl4-st51581"></a>97,28
+
+<a id="cl4-st51582"></a>0606
+
+<a id="cl4-st51583"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st51584"></a>17.662.000
+
+<a id="cl4-st51585"></a>17.662.000
+
+<a id="cl4-st51586"></a>17.181.884
+
+<a id="cl4-st51587"></a>17.181.884
+
+<a id="cl4-st51588"></a>97,28
+
+<a id="cl4-st51589"></a>97,28
+
+<a id="cl4-st51590"></a>130
+
+<a id="cl4-st51591"></a>Opšte usluge
+
+<a id="cl4-st51592"></a>17.662.000
+
+<a id="cl4-st51593"></a>17.662.000
+
+<a id="cl4-st51594"></a>17.181.884
+
+<a id="cl4-st51595"></a>17.181.884
+
+<a id="cl4-st51596"></a>97,28
+
+<a id="cl4-st51597"></a>97,28
+
+<a id="cl4-st51598"></a>0021
+
+<a id="cl4-st51599"></a>Stručni i operativni poslovi Šumadijskog upravnog okruga
+
+<a id="cl4-st51600"></a>17.662.000
+
+<a id="cl4-st51601"></a>17.662.000
+
+<a id="cl4-st51602"></a>17.181.884
+
+<a id="cl4-st51603"></a>17.181.884
+
+<a id="cl4-st51604"></a>97,28
+
+<a id="cl4-st51605"></a>97,28
+
+<a id="cl4-st51606"></a>411
+
+<a id="cl4-st51607"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st51608"></a>9.900.000
+
+<a id="cl4-st51609"></a>9.900.000
+
+<a id="cl4-st51610"></a>9.877.648
+
+<a id="cl4-st51611"></a>9.877.648
+
+<a id="cl4-st51612"></a>99,77
+
+<a id="cl4-st51613"></a>99,77
+
+<a id="cl4-st51614"></a>412
+
+<a id="cl4-st51615"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st51616"></a>1.688.000
+
+<a id="cl4-st51617"></a>1.688.000
+
+<a id="cl4-st51618"></a>1.644.628
+
+<a id="cl4-st51619"></a>1.644.628
+
+<a id="cl4-st51620"></a>97,43
+
+<a id="cl4-st51621"></a>97,43
+
+<a id="cl4-st51622"></a>413
+
+<a id="cl4-st51623"></a>Naknade u naturi
+
+<a id="cl4-st51624"></a>20.000
+
+<a id="cl4-st51625"></a>20.000
+
+<a id="cl4-st51626"></a>9.000
+
+<a id="cl4-st51627"></a>9.000
+
+<a id="cl4-st51628"></a>45,00
+
+<a id="cl4-st51629"></a>45,00
+
+<a id="cl4-st51630"></a>414
+
+<a id="cl4-st51631"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st51632"></a>10.000
+
+<a id="cl4-st51633"></a>10.000
+
+<a id="cl4-st51634"></a>415
+
+<a id="cl4-st51635"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st51636"></a>460.000
+
+<a id="cl4-st51637"></a>460.000
+
+<a id="cl4-st51638"></a>302.288
+
+<a id="cl4-st51639"></a>302.288
+
+<a id="cl4-st51640"></a>65,71
+
+<a id="cl4-st51641"></a>65,71
+
+<a id="cl4-st51642"></a>416
+
+<a id="cl4-st51643"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st51644"></a>140.000
+
+<a id="cl4-st51645"></a>140.000
+
+<a id="cl4-st51646"></a>110.065
+
+<a id="cl4-st51647"></a>110.065
+
+<a id="cl4-st51648"></a>78,62
+
+<a id="cl4-st51649"></a>78,62
+
+<a id="cl4-st51650"></a>421
+
+<a id="cl4-st51651"></a>Stalni troškovi
+
+<a id="cl4-st51652"></a>3.130.000
+
+<a id="cl4-st51653"></a>3.130.000
+
+<a id="cl4-st51654"></a>3.089.825
+
+<a id="cl4-st51655"></a>3.089.825
+
+<a id="cl4-st51656"></a>98,72
+
+<a id="cl4-st51657"></a>98,72
+
+<a id="cl4-st51658"></a>422
+
+<a id="cl4-st51659"></a>Troškovi putovanja
+
+<a id="cl4-st51660"></a>50.000
+
+<a id="cl4-st51661"></a>50.000
+
+<a id="cl4-st51662"></a>8.030
+
+<a id="cl4-st51663"></a>8.030
+
+<a id="cl4-st51664"></a>16,06
+
+<a id="cl4-st51665"></a>16,06
+
+<a id="cl4-st51666"></a>423
+
+<a id="cl4-st51667"></a>Usluge po ugovoru
+
+<a id="cl4-st51668"></a>1.038.000
+
+<a id="cl4-st51669"></a>1.038.000
+
+<a id="cl4-st51670"></a>1.030.173
+
+<a id="cl4-st51671"></a>1.030.173
+
+<a id="cl4-st51672"></a>99,25
+
+<a id="cl4-st51673"></a>99,25
+
+<a id="cl4-st51674"></a>425
+
+<a id="cl4-st51675"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st51676"></a>475.000
+
+<a id="cl4-st51677"></a>475.000
+
+<a id="cl4-st51678"></a>474.843
+
+<a id="cl4-st51679"></a>474.843
+
+<a id="cl4-st51680"></a>99,97
+
+<a id="cl4-st51681"></a>99,97
+
+<a id="cl4-st51682"></a>426
+
+<a id="cl4-st51683"></a>Materijal
+
+<a id="cl4-st51684"></a>540.000
+
+<a id="cl4-st51685"></a>540.000
+
+<a id="cl4-st51686"></a>539.789
+
+<a id="cl4-st51687"></a>539.789
+
+<a id="cl4-st51688"></a>99,96
+
+<a id="cl4-st51689"></a>99,96
+
+<a id="cl4-st51690"></a>482
+
+<a id="cl4-st51691"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st51692"></a>30.000
+
+<a id="cl4-st51693"></a>30.000
+
+<a id="cl4-st51694"></a>17.208
+
+<a id="cl4-st51695"></a>17.208
+
+<a id="cl4-st51696"></a>57,36
+
+<a id="cl4-st51697"></a>57,36
+
+<a id="cl4-st51698"></a>483
+
+<a id="cl4-st51699"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st51700"></a>1.000
+
+<a id="cl4-st51701"></a>1.000
+
+<a id="cl4-st51702"></a>485
+
+<a id="cl4-st51703"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st51704"></a>100.000
+
+<a id="cl4-st51705"></a>100.000
+
+<a id="cl4-st51706"></a>512
+
+<a id="cl4-st51707"></a>Mašine i oprema
+
+<a id="cl4-st51708"></a>80.000
+
+<a id="cl4-st51709"></a>80.000
+
+<a id="cl4-st51710"></a>78.385
+
+<a id="cl4-st51711"></a>78.385
+
+<a id="cl4-st51712"></a>97,98
+
+<a id="cl4-st51713"></a>97,98
+
+<a id="cl4-st51714"></a>53.13
+
+<a id="cl4-st51715"></a>POMORAVSKI UPRAVNI OKRUG
+
+<a id="cl4-st51716"></a>20.658.000
+
+<a id="cl4-st51717"></a>20.658.000
+
+<a id="cl4-st51718"></a>20.508.549
+
+<a id="cl4-st51719"></a>20.508.549
+
+<a id="cl4-st51720"></a>99,28
+
+<a id="cl4-st51721"></a>99,28
+
+<a id="cl4-st51722"></a>Izvori finansiranja za glavu 53.13
+
+<a id="cl4-st51723"></a>01
+
+<a id="cl4-st51724"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st51725"></a>20.658.000
+
+<a id="cl4-st51726"></a>20.658.000
+
+<a id="cl4-st51727"></a>20.508.549
+
+<a id="cl4-st51728"></a>20.508.549
+
+<a id="cl4-st51729"></a>99,28
+
+<a id="cl4-st51730"></a>99,28
+
+<a id="cl4-st51731"></a>0606
+
+<a id="cl4-st51732"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st51733"></a>20.658.000
+
+<a id="cl4-st51734"></a>20.658.000
+
+<a id="cl4-st51735"></a>20.508.549
+
+<a id="cl4-st51736"></a>20.508.549
+
+<a id="cl4-st51737"></a>99,28
+
+<a id="cl4-st51738"></a>99,28
+
+<a id="cl4-st51739"></a>130
+
+<a id="cl4-st51740"></a>Opšte usluge
+
+<a id="cl4-st51741"></a>20.658.000
+
+<a id="cl4-st51742"></a>20.658.000
+
+<a id="cl4-st51743"></a>20.508.549
+
+<a id="cl4-st51744"></a>20.508.549
+
+<a id="cl4-st51745"></a>99,28
+
+<a id="cl4-st51746"></a>99,28
+
+<a id="cl4-st51747"></a>0022
+
+<a id="cl4-st51748"></a>Stručni i operativni poslovi Pomoravskog upravnog okruga
+
+<a id="cl4-st51749"></a>20.658.000
+
+<a id="cl4-st51750"></a>20.658.000
+
+<a id="cl4-st51751"></a>20.508.549
+
+<a id="cl4-st51752"></a>20.508.549
+
+<a id="cl4-st51753"></a>99,28
+
+<a id="cl4-st51754"></a>99,28
+
+<a id="cl4-st51755"></a>411
+
+<a id="cl4-st51756"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st51757"></a>7.550.000
+
+<a id="cl4-st51758"></a>7.550.000
+
+<a id="cl4-st51759"></a>7.526.605
+
+<a id="cl4-st51760"></a>7.526.605
+
+<a id="cl4-st51761"></a>99,69
+
+<a id="cl4-st51762"></a>99,69
+
+<a id="cl4-st51763"></a>412
+
+<a id="cl4-st51764"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st51765"></a>1.274.000
+
+<a id="cl4-st51766"></a>1.259.000
+
+<a id="cl4-st51767"></a>1.253.180
+
+<a id="cl4-st51768"></a>1.253.180
+
+<a id="cl4-st51769"></a>99,54
+
+<a id="cl4-st51770"></a>99,54
+
+<a id="cl4-st51771"></a>413
+
+<a id="cl4-st51772"></a>Naknade u naturi
+
+<a id="cl4-st51773"></a>1.000
+
+<a id="cl4-st51774"></a>16.000
+
+<a id="cl4-st51775"></a>12.000
+
+<a id="cl4-st51776"></a>12.000
+
+<a id="cl4-st51777"></a>75,00
+
+<a id="cl4-st51778"></a>75,00
+
+<a id="cl4-st51779"></a>414
+
+<a id="cl4-st51780"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st51781"></a>48.000
+
+<a id="cl4-st51782"></a>50.000
+
+<a id="cl4-st51783"></a>50.000
+
+<a id="cl4-st51784"></a>50.000
+
+<a id="cl4-st51785"></a>100,00
+
+<a id="cl4-st51786"></a>100,00
+
+<a id="cl4-st51787"></a>415
+
+<a id="cl4-st51788"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st51789"></a>233.000
+
+<a id="cl4-st51790"></a>231.000
+
+<a id="cl4-st51791"></a>190.139
+
+<a id="cl4-st51792"></a>190.139
+
+<a id="cl4-st51793"></a>82,31
+
+<a id="cl4-st51794"></a>82,31
+
+<a id="cl4-st51795"></a>416
+
+<a id="cl4-st51796"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st51797"></a>65.000
+
+<a id="cl4-st51798"></a>65.000
+
+<a id="cl4-st51799"></a>64.419
+
+<a id="cl4-st51800"></a>64.419
+
+<a id="cl4-st51801"></a>99,11
+
+<a id="cl4-st51802"></a>99,11
+
+<a id="cl4-st51803"></a>421
+
+<a id="cl4-st51804"></a>Stalni troškovi
+
+<a id="cl4-st51805"></a>5.560.000
+
+<a id="cl4-st51806"></a>5.560.000
+
+<a id="cl4-st51807"></a>5.559.999
+
+<a id="cl4-st51808"></a>5.559.999
+
+<a id="cl4-st51809"></a>100,00
+
+<a id="cl4-st51810"></a>100,00
+
+<a id="cl4-st51811"></a>422
+
+<a id="cl4-st51812"></a>Troškovi putovanja
+
+<a id="cl4-st51813"></a>96.000
+
+<a id="cl4-st51814"></a>96.000
+
+<a id="cl4-st51815"></a>25.168
+
+<a id="cl4-st51816"></a>25.168
+
+<a id="cl4-st51817"></a>26,22
+
+<a id="cl4-st51818"></a>26,22
+
+<a id="cl4-st51819"></a>423
+
+<a id="cl4-st51820"></a>Usluge po ugovoru
+
+<a id="cl4-st51821"></a>2.940.000
+
+<a id="cl4-st51822"></a>2.940.000
+
+<a id="cl4-st51823"></a>2.939.431
+
+<a id="cl4-st51824"></a>2.939.431
+
+<a id="cl4-st51825"></a>99,98
+
+<a id="cl4-st51826"></a>99,98
+
+<a id="cl4-st51827"></a>425
+
+<a id="cl4-st51828"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st51829"></a>832.000
+
+<a id="cl4-st51830"></a>832.000
+
+<a id="cl4-st51831"></a>831.641
+
+<a id="cl4-st51832"></a>831.641
+
+<a id="cl4-st51833"></a>99,96
+
+<a id="cl4-st51834"></a>99,96
+
+<a id="cl4-st51835"></a>426
+
+<a id="cl4-st51836"></a>Materijal
+
+<a id="cl4-st51837"></a>1.802.000
+
+<a id="cl4-st51838"></a>1.802.000
+
+<a id="cl4-st51839"></a>1.801.959
+
+<a id="cl4-st51840"></a>1.801.959
+
+<a id="cl4-st51841"></a>100,00
+
+<a id="cl4-st51842"></a>100,00
+
+<a id="cl4-st51843"></a>482
+
+<a id="cl4-st51844"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st51845"></a>56.000
+
+<a id="cl4-st51846"></a>56.000
+
+<a id="cl4-st51847"></a>55.939
+
+<a id="cl4-st51848"></a>55.939
+
+<a id="cl4-st51849"></a>99,89
+
+<a id="cl4-st51850"></a>99,89
+
+<a id="cl4-st51851"></a>483
+
+<a id="cl4-st51852"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st51853"></a>1.000
+
+<a id="cl4-st51854"></a>1.000
+
+<a id="cl4-st51855"></a>512
+
+<a id="cl4-st51856"></a>Mašine i oprema
+
+<a id="cl4-st51857"></a>200.000
+
+<a id="cl4-st51858"></a>200.000
+
+<a id="cl4-st51859"></a>198.070
+
+<a id="cl4-st51860"></a>198.070
+
+<a id="cl4-st51861"></a>99,04
+
+<a id="cl4-st51862"></a>99,04
+
+<a id="cl4-st51863"></a>53.14
+
+<a id="cl4-st51864"></a>BORSKI UPRAVNI OKRUG
+
+<a id="cl4-st51865"></a>14.711.000
+
+<a id="cl4-st51866"></a>14.711.000
+
+<a id="cl4-st51867"></a>13.034.217
+
+<a id="cl4-st51868"></a>13.034.217
+
+<a id="cl4-st51869"></a>88,60
+
+<a id="cl4-st51870"></a>88,60
+
+<a id="cl4-st51871"></a>Izvori finansiranja za glavu 53.14
+
+<a id="cl4-st51872"></a>01
+
+<a id="cl4-st51873"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st51874"></a>14.711.000
+
+<a id="cl4-st51875"></a>14.711.000
+
+<a id="cl4-st51876"></a>13.034.217
+
+<a id="cl4-st51877"></a>13.034.217
+
+<a id="cl4-st51878"></a>88,60
+
+<a id="cl4-st51879"></a>88,60
+
+<a id="cl4-st51880"></a>0606
+
+<a id="cl4-st51881"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st51882"></a>14.711.000
+
+<a id="cl4-st51883"></a>14.711.000
+
+<a id="cl4-st51884"></a>13.034.217
+
+<a id="cl4-st51885"></a>13.034.217
+
+<a id="cl4-st51886"></a>88,60
+
+<a id="cl4-st51887"></a>88,60
+
+<a id="cl4-st51888"></a>130
+
+<a id="cl4-st51889"></a>Opšte usluge
+
+<a id="cl4-st51890"></a>14.711.000
+
+<a id="cl4-st51891"></a>14.711.000
+
+<a id="cl4-st51892"></a>13.034.217
+
+<a id="cl4-st51893"></a>13.034.217
+
+<a id="cl4-st51894"></a>88,60
+
+<a id="cl4-st51895"></a>88,60
+
+<a id="cl4-st51896"></a>0023
+
+<a id="cl4-st51897"></a>Stručni i operativni poslovi Borskog upravnog okruga
+
+<a id="cl4-st51898"></a>14.711.000
+
+<a id="cl4-st51899"></a>14.711.000
+
+<a id="cl4-st51900"></a>13.034.217
+
+<a id="cl4-st51901"></a>13.034.217
+
+<a id="cl4-st51902"></a>88,60
+
+<a id="cl4-st51903"></a>88,60
+
+<a id="cl4-st51904"></a>411
+
+<a id="cl4-st51905"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st51906"></a>5.148.000
+
+<a id="cl4-st51907"></a>5.148.000
+
+<a id="cl4-st51908"></a>5.121.715
+
+<a id="cl4-st51909"></a>5.121.715
+
+<a id="cl4-st51910"></a>99,49
+
+<a id="cl4-st51911"></a>99,49
+
+<a id="cl4-st51912"></a>412
+
+<a id="cl4-st51913"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st51914"></a>889.000
+
+<a id="cl4-st51915"></a>889.000
+
+<a id="cl4-st51916"></a>852.766
+
+<a id="cl4-st51917"></a>852.766
+
+<a id="cl4-st51918"></a>95,92
+
+<a id="cl4-st51919"></a>95,92
+
+<a id="cl4-st51920"></a>413
+
+<a id="cl4-st51921"></a>Naknade u naturi
+
+<a id="cl4-st51922"></a>1.000
+
+<a id="cl4-st51923"></a>5.000
+
+<a id="cl4-st51924"></a>3.000
+
+<a id="cl4-st51925"></a>3.000
+
+<a id="cl4-st51926"></a>60,00
+
+<a id="cl4-st51927"></a>60,00
+
+<a id="cl4-st51928"></a>414
+
+<a id="cl4-st51929"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st51930"></a>210.000
+
+<a id="cl4-st51931"></a>206.000
+
+<a id="cl4-st51932"></a>69.789
+
+<a id="cl4-st51933"></a>69.789
+
+<a id="cl4-st51934"></a>33,88
+
+<a id="cl4-st51935"></a>33,88
+
+<a id="cl4-st51936"></a>415
+
+<a id="cl4-st51937"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st51938"></a>300.000
+
+<a id="cl4-st51939"></a>300.000
+
+<a id="cl4-st51940"></a>133.210
+
+<a id="cl4-st51941"></a>133.210
+
+<a id="cl4-st51942"></a>44,40
+
+<a id="cl4-st51943"></a>44,40
+
+<a id="cl4-st51944"></a>416
+
+<a id="cl4-st51945"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st51946"></a>100.000
+
+<a id="cl4-st51947"></a>100.000
+
+<a id="cl4-st51948"></a>84.122
+
+<a id="cl4-st51949"></a>84.122
+
+<a id="cl4-st51950"></a>84,12
+
+<a id="cl4-st51951"></a>84,12
+
+<a id="cl4-st51952"></a>421
+
+<a id="cl4-st51953"></a>Stalni troškovi
+
+<a id="cl4-st51954"></a>2.800.000
+
+<a id="cl4-st51955"></a>2.800.000
+
+<a id="cl4-st51956"></a>2.481.326
+
+<a id="cl4-st51957"></a>2.481.326
+
+<a id="cl4-st51958"></a>88,62
+
+<a id="cl4-st51959"></a>88,62
+
+<a id="cl4-st51960"></a>422
+
+<a id="cl4-st51961"></a>Troškovi putovanja
+
+<a id="cl4-st51962"></a>36.000
+
+<a id="cl4-st51963"></a>36.000
+
+<a id="cl4-st51964"></a>4.150
+
+<a id="cl4-st51965"></a>4.150
+
+<a id="cl4-st51966"></a>11,53
+
+<a id="cl4-st51967"></a>11,53
+
+<a id="cl4-st51968"></a>423
+
+<a id="cl4-st51969"></a>Usluge po ugovoru
+
+<a id="cl4-st51970"></a>569.000
+
+<a id="cl4-st51971"></a>569.000
+
+<a id="cl4-st51972"></a>495.927
+
+<a id="cl4-st51973"></a>495.927
+
+<a id="cl4-st51974"></a>87,16
+
+<a id="cl4-st51975"></a>87,16
+
+<a id="cl4-st51976"></a>425
+
+<a id="cl4-st51977"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st51978"></a>483.000
+
+<a id="cl4-st51979"></a>483.000
+
+<a id="cl4-st51980"></a>305.190
+
+<a id="cl4-st51981"></a>305.190
+
+<a id="cl4-st51982"></a>63,19
+
+<a id="cl4-st51983"></a>63,19
+
+<a id="cl4-st51984"></a>426
+
+<a id="cl4-st51985"></a>Materijal
+
+<a id="cl4-st51986"></a>444.000
+
+<a id="cl4-st51987"></a>444.000
+
+<a id="cl4-st51988"></a>414.312
+
+<a id="cl4-st51989"></a>414.312
+
+<a id="cl4-st51990"></a>93,31
+
+<a id="cl4-st51991"></a>93,31
+
+<a id="cl4-st51992"></a>482
+
+<a id="cl4-st51993"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st51994"></a>30.000
+
+<a id="cl4-st51995"></a>30.000
+
+<a id="cl4-st51996"></a>13.010
+
+<a id="cl4-st51997"></a>13.010
+
+<a id="cl4-st51998"></a>43,37
+
+<a id="cl4-st51999"></a>43,37
+
+<a id="cl4-st52000"></a>483
+
+<a id="cl4-st52001"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st52002"></a>1.000
+
+<a id="cl4-st52003"></a>1.000
+
+<a id="cl4-st52004"></a>512
+
+<a id="cl4-st52005"></a>Mašine i oprema
+
+<a id="cl4-st52006"></a>3.700.000
+
+<a id="cl4-st52007"></a>3.700.000
+
+<a id="cl4-st52008"></a>3.055.700
+
+<a id="cl4-st52009"></a>3.055.700
+
+<a id="cl4-st52010"></a>82,59
+
+<a id="cl4-st52011"></a>82,59
+
+<a id="cl4-st52012"></a>53.15
+
+<a id="cl4-st52013"></a>ZAJEČARSKI UPRAVNI OKRUG
+
+<a id="cl4-st52014"></a>14.923.000
+
+<a id="cl4-st52015"></a>14.923.000
+
+<a id="cl4-st52016"></a>13.835.547
+
+<a id="cl4-st52017"></a>13.835.547
+
+<a id="cl4-st52018"></a>92,71
+
+<a id="cl4-st52019"></a>92,71
+
+<a id="cl4-st52020"></a>Izvori finansiranja za glavu 53.15
+
+<a id="cl4-st52021"></a>01
+
+<a id="cl4-st52022"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st52023"></a>14.923.000
+
+<a id="cl4-st52024"></a>14.923.000
+
+<a id="cl4-st52025"></a>13.835.547
+
+<a id="cl4-st52026"></a>13.835.547
+
+<a id="cl4-st52027"></a>92,71
+
+<a id="cl4-st52028"></a>92,71
+
+<a id="cl4-st52029"></a>0606
+
+<a id="cl4-st52030"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st52031"></a>14.923.000
+
+<a id="cl4-st52032"></a>14.923.000
+
+<a id="cl4-st52033"></a>13.835.547
+
+<a id="cl4-st52034"></a>13.835.547
+
+<a id="cl4-st52035"></a>92,71
+
+<a id="cl4-st52036"></a>92,71
+
+<a id="cl4-st52037"></a>130
+
+<a id="cl4-st52038"></a>Opšte usluge
+
+<a id="cl4-st52039"></a>14.923.000
+
+<a id="cl4-st52040"></a>14.923.000
+
+<a id="cl4-st52041"></a>13.835.547
+
+<a id="cl4-st52042"></a>13.835.547
+
+<a id="cl4-st52043"></a>92,71
+
+<a id="cl4-st52044"></a>92,71
+
+<a id="cl4-st52045"></a>0024
+
+<a id="cl4-st52046"></a>Stručni i operativni poslovi Zaječarskog upravnog okruga
+
+<a id="cl4-st52047"></a>14.923.000
+
+<a id="cl4-st52048"></a>14.923.000
+
+<a id="cl4-st52049"></a>13.835.547
+
+<a id="cl4-st52050"></a>13.835.547
+
+<a id="cl4-st52051"></a>92,71
+
+<a id="cl4-st52052"></a>92,71
+
+<a id="cl4-st52053"></a>411
+
+<a id="cl4-st52054"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st52055"></a>5.942.000
+
+<a id="cl4-st52056"></a>5.942.000
+
+<a id="cl4-st52057"></a>5.924.999
+
+<a id="cl4-st52058"></a>5.924.999
+
+<a id="cl4-st52059"></a>99,71
+
+<a id="cl4-st52060"></a>99,71
+
+<a id="cl4-st52061"></a>412
+
+<a id="cl4-st52062"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st52063"></a>1.007.000
+
+<a id="cl4-st52064"></a>1.007.000
+
+<a id="cl4-st52065"></a>986.512
+
+<a id="cl4-st52066"></a>986.512
+
+<a id="cl4-st52067"></a>97,97
+
+<a id="cl4-st52068"></a>97,97
+
+<a id="cl4-st52069"></a>413
+
+<a id="cl4-st52070"></a>Naknade u naturi
+
+<a id="cl4-st52071"></a>1.000
+
+<a id="cl4-st52072"></a>1.000
+
+<a id="cl4-st52073"></a>414
+
+<a id="cl4-st52074"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st52075"></a>2.000
+
+<a id="cl4-st52076"></a>2.000
+
+<a id="cl4-st52077"></a>415
+
+<a id="cl4-st52078"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st52079"></a>195.000
+
+<a id="cl4-st52080"></a>195.000
+
+<a id="cl4-st52081"></a>130.900
+
+<a id="cl4-st52082"></a>130.900
+
+<a id="cl4-st52083"></a>67,13
+
+<a id="cl4-st52084"></a>67,13
+
+<a id="cl4-st52085"></a>416
+
+<a id="cl4-st52086"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st52087"></a>85.000
+
+<a id="cl4-st52088"></a>85.000
+
+<a id="cl4-st52089"></a>84.122
+
+<a id="cl4-st52090"></a>84.122
+
+<a id="cl4-st52091"></a>98,97
+
+<a id="cl4-st52092"></a>98,97
+
+<a id="cl4-st52093"></a>421
+
+<a id="cl4-st52094"></a>Stalni troškovi
+
+<a id="cl4-st52095"></a>4.190.000
+
+<a id="cl4-st52096"></a>4.190.000
+
+<a id="cl4-st52097"></a>3.818.610
+
+<a id="cl4-st52098"></a>3.818.610
+
+<a id="cl4-st52099"></a>91,14
+
+<a id="cl4-st52100"></a>91,14
+
+<a id="cl4-st52101"></a>422
+
+<a id="cl4-st52102"></a>Troškovi putovanja
+
+<a id="cl4-st52103"></a>33.000
+
+<a id="cl4-st52104"></a>33.000
+
+<a id="cl4-st52105"></a>3.050
+
+<a id="cl4-st52106"></a>3.050
+
+<a id="cl4-st52107"></a>9,24
+
+<a id="cl4-st52108"></a>9,24
+
+<a id="cl4-st52109"></a>423
+
+<a id="cl4-st52110"></a>Usluge po ugovoru
+
+<a id="cl4-st52111"></a>1.545.000
+
+<a id="cl4-st52112"></a>1.545.000
+
+<a id="cl4-st52113"></a>1.126.533
+
+<a id="cl4-st52114"></a>1.126.533
+
+<a id="cl4-st52115"></a>72,91
+
+<a id="cl4-st52116"></a>72,91
+
+<a id="cl4-st52117"></a>425
+
+<a id="cl4-st52118"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st52119"></a>320.000
+
+<a id="cl4-st52120"></a>320.000
+
+<a id="cl4-st52121"></a>276.314
+
+<a id="cl4-st52122"></a>276.314
+
+<a id="cl4-st52123"></a>86,35
+
+<a id="cl4-st52124"></a>86,35
+
+<a id="cl4-st52125"></a>426
+
+<a id="cl4-st52126"></a>Materijal
+
+<a id="cl4-st52127"></a>1.200.000
+
+<a id="cl4-st52128"></a>1.200.000
+
+<a id="cl4-st52129"></a>1.085.414
+
+<a id="cl4-st52130"></a>1.085.414
+
+<a id="cl4-st52131"></a>90,45
+
+<a id="cl4-st52132"></a>90,45
+
+<a id="cl4-st52133"></a>482
+
+<a id="cl4-st52134"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st52135"></a>1.000
+
+<a id="cl4-st52136"></a>1.000
+
+<a id="cl4-st52137"></a>483
+
+<a id="cl4-st52138"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st52139"></a>1.000
+
+<a id="cl4-st52140"></a>1.000
+
+<a id="cl4-st52141"></a>512
+
+<a id="cl4-st52142"></a>Mašine i oprema
+
+<a id="cl4-st52143"></a>401.000
+
+<a id="cl4-st52144"></a>401.000
+
+<a id="cl4-st52145"></a>399.093
+
+<a id="cl4-st52146"></a>399.093
+
+<a id="cl4-st52147"></a>99,52
+
+<a id="cl4-st52148"></a>99,52
+
+<a id="cl4-st52149"></a>53.16
+
+<a id="cl4-st52150"></a>ZLATIBORSKI UPRAVNI OKRUG
+
+<a id="cl4-st52151"></a>30.514.000
+
+<a id="cl4-st52152"></a>30.514.000
+
+<a id="cl4-st52153"></a>29.595.747
+
+<a id="cl4-st52154"></a>29.595.747
+
+<a id="cl4-st52155"></a>96,99
+
+<a id="cl4-st52156"></a>96,99
+
+<a id="cl4-st52157"></a>Izvori finansiranja za glavu 53.16
+
+<a id="cl4-st52158"></a>01
+
+<a id="cl4-st52159"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st52160"></a>30.514.000
+
+<a id="cl4-st52161"></a>30.514.000
+
+<a id="cl4-st52162"></a>29.595.747
+
+<a id="cl4-st52163"></a>29.595.747
+
+<a id="cl4-st52164"></a>96,99
+
+<a id="cl4-st52165"></a>96,99
+
+<a id="cl4-st52166"></a>0606
+
+<a id="cl4-st52167"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st52168"></a>30.514.000
+
+<a id="cl4-st52169"></a>30.514.000
+
+<a id="cl4-st52170"></a>29.595.747
+
+<a id="cl4-st52171"></a>29.595.747
+
+<a id="cl4-st52172"></a>96,99
+
+<a id="cl4-st52173"></a>96,99
+
+<a id="cl4-st52174"></a>130
+
+<a id="cl4-st52175"></a>Opšte usluge
+
+<a id="cl4-st52176"></a>30.514.000
+
+<a id="cl4-st52177"></a>30.514.000
+
+<a id="cl4-st52178"></a>29.595.747
+
+<a id="cl4-st52179"></a>29.595.747
+
+<a id="cl4-st52180"></a>96,99
+
+<a id="cl4-st52181"></a>96,99
+
+<a id="cl4-st52182"></a>0025
+
+<a id="cl4-st52183"></a>Stručni i operativni poslovi Zlatiborskog upravnog okruga
+
+<a id="cl4-st52184"></a>30.514.000
+
+<a id="cl4-st52185"></a>30.514.000
+
+<a id="cl4-st52186"></a>29.595.747
+
+<a id="cl4-st52187"></a>29.595.747
+
+<a id="cl4-st52188"></a>96,99
+
+<a id="cl4-st52189"></a>96,99
+
+<a id="cl4-st52190"></a>411
+
+<a id="cl4-st52191"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st52192"></a>11.945.000
+
+<a id="cl4-st52193"></a>11.945.000
+
+<a id="cl4-st52194"></a>11.663.361
+
+<a id="cl4-st52195"></a>11.663.361
+
+<a id="cl4-st52196"></a>97,64
+
+<a id="cl4-st52197"></a>97,64
+
+<a id="cl4-st52198"></a>412
+
+<a id="cl4-st52199"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st52200"></a>2.069.000
+
+<a id="cl4-st52201"></a>2.057.000
+
+<a id="cl4-st52202"></a>1.941.950
+
+<a id="cl4-st52203"></a>1.941.950
+
+<a id="cl4-st52204"></a>94,41
+
+<a id="cl4-st52205"></a>94,41
+
+<a id="cl4-st52206"></a>413
+
+<a id="cl4-st52207"></a>Naknade u naturi
+
+<a id="cl4-st52208"></a>6.000
+
+<a id="cl4-st52209"></a>18.000
+
+<a id="cl4-st52210"></a>18.000
+
+<a id="cl4-st52211"></a>18.000
+
+<a id="cl4-st52212"></a>100,00
+
+<a id="cl4-st52213"></a>100,00
+
+<a id="cl4-st52214"></a>414
+
+<a id="cl4-st52215"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st52216"></a>171.000
+
+<a id="cl4-st52217"></a>171.000
+
+<a id="cl4-st52218"></a>126.842
+
+<a id="cl4-st52219"></a>126.842
+
+<a id="cl4-st52220"></a>74,18
+
+<a id="cl4-st52221"></a>74,18
+
+<a id="cl4-st52222"></a>415
+
+<a id="cl4-st52223"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st52224"></a>371.000
+
+<a id="cl4-st52225"></a>371.000
+
+<a id="cl4-st52226"></a>332.578
+
+<a id="cl4-st52227"></a>332.578
+
+<a id="cl4-st52228"></a>89,64
+
+<a id="cl4-st52229"></a>89,64
+
+<a id="cl4-st52230"></a>416
+
+<a id="cl4-st52231"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st52232"></a>144.000
+
+<a id="cl4-st52233"></a>144.000
+
+<a id="cl4-st52234"></a>143.695
+
+<a id="cl4-st52235"></a>143.695
+
+<a id="cl4-st52236"></a>99,79
+
+<a id="cl4-st52237"></a>99,79
+
+<a id="cl4-st52238"></a>421
+
+<a id="cl4-st52239"></a>Stalni troškovi
+
+<a id="cl4-st52240"></a>10.293.000
+
+<a id="cl4-st52241"></a>10.080.000
+
+<a id="cl4-st52242"></a>9.947.566
+
+<a id="cl4-st52243"></a>9.947.566
+
+<a id="cl4-st52244"></a>98,69
+
+<a id="cl4-st52245"></a>98,69
+
+<a id="cl4-st52246"></a>422
+
+<a id="cl4-st52247"></a>Troškovi putovanja
+
+<a id="cl4-st52248"></a>315.000
+
+<a id="cl4-st52249"></a>315.000
+
+<a id="cl4-st52250"></a>18.486
+
+<a id="cl4-st52251"></a>18.486
+
+<a id="cl4-st52252"></a>5,87
+
+<a id="cl4-st52253"></a>5,87
+
+<a id="cl4-st52254"></a>423
+
+<a id="cl4-st52255"></a>Usluge po ugovoru
+
+<a id="cl4-st52256"></a>1.288.000
+
+<a id="cl4-st52257"></a>1.288.000
+
+<a id="cl4-st52258"></a>1.278.962
+
+<a id="cl4-st52259"></a>1.278.962
+
+<a id="cl4-st52260"></a>99,30
+
+<a id="cl4-st52261"></a>99,30
+
+<a id="cl4-st52262"></a>425
+
+<a id="cl4-st52263"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st52264"></a>500.000
+
+<a id="cl4-st52265"></a>656.000
+
+<a id="cl4-st52266"></a>655.961
+
+<a id="cl4-st52267"></a>655.961
+
+<a id="cl4-st52268"></a>99,99
+
+<a id="cl4-st52269"></a>99,99
+
+<a id="cl4-st52270"></a>426
+
+<a id="cl4-st52271"></a>Materijal
+
+<a id="cl4-st52272"></a>2.400.000
+
+<a id="cl4-st52273"></a>2.400.000
+
+<a id="cl4-st52274"></a>2.399.907
+
+<a id="cl4-st52275"></a>2.399.907
+
+<a id="cl4-st52276"></a>100,00
+
+<a id="cl4-st52277"></a>100,00
+
+<a id="cl4-st52278"></a>482
+
+<a id="cl4-st52279"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st52280"></a>12.000
+
+<a id="cl4-st52281"></a>12.000
+
+<a id="cl4-st52282"></a>11.629
+
+<a id="cl4-st52283"></a>11.629
+
+<a id="cl4-st52284"></a>96,91
+
+<a id="cl4-st52285"></a>96,91
+
+<a id="cl4-st52286"></a>512
+
+<a id="cl4-st52287"></a>Mašine i oprema
+
+<a id="cl4-st52288"></a>1.000.000
+
+<a id="cl4-st52289"></a>1.057.000
+
+<a id="cl4-st52290"></a>1.056.811
+
+<a id="cl4-st52291"></a>1.056.811
+
+<a id="cl4-st52292"></a>99,98
+
+<a id="cl4-st52293"></a>99,98
+
+<a id="cl4-st52294"></a>53.17
+
+<a id="cl4-st52295"></a>MORAVIČKI UPRAVNI OKRUG
+
+<a id="cl4-st52296"></a>21.108.000
+
+<a id="cl4-st52297"></a>21.108.000
+
+<a id="cl4-st52298"></a>20.835.414
+
+<a id="cl4-st52299"></a>20.835.414
+
+<a id="cl4-st52300"></a>98,71
+
+<a id="cl4-st52301"></a>98,71
+
+<a id="cl4-st52302"></a>Izvori finansiranja za glavu 53.17
+
+<a id="cl4-st52303"></a>01
+
+<a id="cl4-st52304"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st52305"></a>21.108.000
+
+<a id="cl4-st52306"></a>21.108.000
+
+<a id="cl4-st52307"></a>20.835.414
+
+<a id="cl4-st52308"></a>20.835.414
+
+<a id="cl4-st52309"></a>98,71
+
+<a id="cl4-st52310"></a>98,71
+
+<a id="cl4-st52311"></a>0606
+
+<a id="cl4-st52312"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st52313"></a>21.108.000
+
+<a id="cl4-st52314"></a>21.108.000
+
+<a id="cl4-st52315"></a>20.835.414
+
+<a id="cl4-st52316"></a>20.835.414
+
+<a id="cl4-st52317"></a>98,71
+
+<a id="cl4-st52318"></a>98,71
+
+<a id="cl4-st52319"></a>130
+
+<a id="cl4-st52320"></a>Opšte usluge
+
+<a id="cl4-st52321"></a>21.108.000
+
+<a id="cl4-st52322"></a>21.108.000
+
+<a id="cl4-st52323"></a>20.835.414
+
+<a id="cl4-st52324"></a>20.835.414
+
+<a id="cl4-st52325"></a>98,71
+
+<a id="cl4-st52326"></a>98,71
+
+<a id="cl4-st52327"></a>0026
+
+<a id="cl4-st52328"></a>Stručni i operativni poslovi Moravičkog upravnog okruga
+
+<a id="cl4-st52329"></a>21.108.000
+
+<a id="cl4-st52330"></a>21.108.000
+
+<a id="cl4-st52331"></a>20.835.414
+
+<a id="cl4-st52332"></a>20.835.414
+
+<a id="cl4-st52333"></a>98,71
+
+<a id="cl4-st52334"></a>98,71
+
+<a id="cl4-st52335"></a>411
+
+<a id="cl4-st52336"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st52337"></a>6.606.000
+
+<a id="cl4-st52338"></a>6.606.000
+
+<a id="cl4-st52339"></a>6.569.311
+
+<a id="cl4-st52340"></a>6.569.311
+
+<a id="cl4-st52341"></a>99,44
+
+<a id="cl4-st52342"></a>99,44
+
+<a id="cl4-st52343"></a>412
+
+<a id="cl4-st52344"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st52345"></a>1.131.000
+
+<a id="cl4-st52346"></a>1.131.000
+
+<a id="cl4-st52347"></a>1.093.790
+
+<a id="cl4-st52348"></a>1.093.790
+
+<a id="cl4-st52349"></a>96,71
+
+<a id="cl4-st52350"></a>96,71
+
+<a id="cl4-st52351"></a>414
+
+<a id="cl4-st52352"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st52353"></a>80.000
+
+<a id="cl4-st52354"></a>80.000
+
+<a id="cl4-st52355"></a>80.000
+
+<a id="cl4-st52356"></a>80.000
+
+<a id="cl4-st52357"></a>100,00
+
+<a id="cl4-st52358"></a>100,00
+
+<a id="cl4-st52359"></a>415
+
+<a id="cl4-st52360"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st52361"></a>511.000
+
+<a id="cl4-st52362"></a>511.000
+
+<a id="cl4-st52363"></a>442.408
+
+<a id="cl4-st52364"></a>442.408
+
+<a id="cl4-st52365"></a>86,58
+
+<a id="cl4-st52366"></a>86,58
+
+<a id="cl4-st52367"></a>416
+
+<a id="cl4-st52368"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st52369"></a>100.000
+
+<a id="cl4-st52370"></a>100.000
+
+<a id="cl4-st52371"></a>84.122
+
+<a id="cl4-st52372"></a>84.122
+
+<a id="cl4-st52373"></a>84,12
+
+<a id="cl4-st52374"></a>84,12
+
+<a id="cl4-st52375"></a>421
+
+<a id="cl4-st52376"></a>Stalni troškovi
+
+<a id="cl4-st52377"></a>8.590.000
+
+<a id="cl4-st52378"></a>8.590.000
+
+<a id="cl4-st52379"></a>8.588.935
+
+<a id="cl4-st52380"></a>8.588.935
+
+<a id="cl4-st52381"></a>99,99
+
+<a id="cl4-st52382"></a>99,99
+
+<a id="cl4-st52383"></a>422
+
+<a id="cl4-st52384"></a>Troškovi putovanja
+
+<a id="cl4-st52385"></a>21.000
+
+<a id="cl4-st52386"></a>21.000
+
+<a id="cl4-st52387"></a>19.750
+
+<a id="cl4-st52388"></a>19.750
+
+<a id="cl4-st52389"></a>94,05
+
+<a id="cl4-st52390"></a>94,05
+
+<a id="cl4-st52391"></a>423
+
+<a id="cl4-st52392"></a>Usluge po ugovoru
+
+<a id="cl4-st52393"></a>650.000
+
+<a id="cl4-st52394"></a>650.000
+
+<a id="cl4-st52395"></a>647.879
+
+<a id="cl4-st52396"></a>647.879
+
+<a id="cl4-st52397"></a>99,67
+
+<a id="cl4-st52398"></a>99,67
+
+<a id="cl4-st52399"></a>425
+
+<a id="cl4-st52400"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st52401"></a>800.000
+
+<a id="cl4-st52402"></a>800.000
+
+<a id="cl4-st52403"></a>798.954
+
+<a id="cl4-st52404"></a>798.954
+
+<a id="cl4-st52405"></a>99,87
+
+<a id="cl4-st52406"></a>99,87
+
+<a id="cl4-st52407"></a>426
+
+<a id="cl4-st52408"></a>Materijal
+
+<a id="cl4-st52409"></a>1.550.000
+
+<a id="cl4-st52410"></a>1.550.000
+
+<a id="cl4-st52411"></a>1.549.865
+
+<a id="cl4-st52412"></a>1.549.865
+
+<a id="cl4-st52413"></a>99,99
+
+<a id="cl4-st52414"></a>99,99
+
+<a id="cl4-st52415"></a>482
+
+<a id="cl4-st52416"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st52417"></a>150.000
+
+<a id="cl4-st52418"></a>150.000
+
+<a id="cl4-st52419"></a>42.402
+
+<a id="cl4-st52420"></a>42.402
+
+<a id="cl4-st52421"></a>28,27
+
+<a id="cl4-st52422"></a>28,27
+
+<a id="cl4-st52423"></a>483
+
+<a id="cl4-st52424"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st52425"></a>1.000
+
+<a id="cl4-st52426"></a>1.000
+
+<a id="cl4-st52427"></a>512
+
+<a id="cl4-st52428"></a>Mašine i oprema
+
+<a id="cl4-st52429"></a>918.000
+
+<a id="cl4-st52430"></a>918.000
+
+<a id="cl4-st52431"></a>917.999
+
+<a id="cl4-st52432"></a>917.999
+
+<a id="cl4-st52433"></a>100,00
+
+<a id="cl4-st52434"></a>100,00
+
+<a id="cl4-st52435"></a>53.18
+
+<a id="cl4-st52436"></a>RAŠKI UPRAVNI OKRUG
+
+<a id="cl4-st52437"></a>22.602.000
+
+<a id="cl4-st52438"></a>22.602.000
+
+<a id="cl4-st52439"></a>21.816.097
+
+<a id="cl4-st52440"></a>21.816.097
+
+<a id="cl4-st52441"></a>96,52
+
+<a id="cl4-st52442"></a>96,52
+
+<a id="cl4-st52443"></a>Izvori finansiranja za glavu 53.18
+
+<a id="cl4-st52444"></a>01
+
+<a id="cl4-st52445"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st52446"></a>22.602.000
+
+<a id="cl4-st52447"></a>22.602.000
+
+<a id="cl4-st52448"></a>21.816.097
+
+<a id="cl4-st52449"></a>21.816.097
+
+<a id="cl4-st52450"></a>96,52
+
+<a id="cl4-st52451"></a>96,52
+
+<a id="cl4-st52452"></a>0606
+
+<a id="cl4-st52453"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st52454"></a>22.602.000
+
+<a id="cl4-st52455"></a>22.602.000
+
+<a id="cl4-st52456"></a>21.816.097
+
+<a id="cl4-st52457"></a>21.816.097
+
+<a id="cl4-st52458"></a>96,52
+
+<a id="cl4-st52459"></a>96,52
+
+<a id="cl4-st52460"></a>130
+
+<a id="cl4-st52461"></a>Opšte usluge
+
+<a id="cl4-st52462"></a>22.602.000
+
+<a id="cl4-st52463"></a>22.602.000
+
+<a id="cl4-st52464"></a>21.816.097
+
+<a id="cl4-st52465"></a>21.816.097
+
+<a id="cl4-st52466"></a>96,52
+
+<a id="cl4-st52467"></a>96,52
+
+<a id="cl4-st52468"></a>0027
+
+<a id="cl4-st52469"></a>Stručni i operativni poslovi Raškog upravnog okruga
+
+<a id="cl4-st52470"></a>22.602.000
+
+<a id="cl4-st52471"></a>22.602.000
+
+<a id="cl4-st52472"></a>21.816.097
+
+<a id="cl4-st52473"></a>21.816.097
+
+<a id="cl4-st52474"></a>96,52
+
+<a id="cl4-st52475"></a>96,52
+
+<a id="cl4-st52476"></a>411
+
+<a id="cl4-st52477"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st52478"></a>9.411.000
+
+<a id="cl4-st52479"></a>9.411.000
+
+<a id="cl4-st52480"></a>9.387.261
+
+<a id="cl4-st52481"></a>9.387.261
+
+<a id="cl4-st52482"></a>99,75
+
+<a id="cl4-st52483"></a>99,75
+
+<a id="cl4-st52484"></a>412
+
+<a id="cl4-st52485"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st52486"></a>1.613.000
+
+<a id="cl4-st52487"></a>1.613.000
+
+<a id="cl4-st52488"></a>1.562.979
+
+<a id="cl4-st52489"></a>1.562.979
+
+<a id="cl4-st52490"></a>96,90
+
+<a id="cl4-st52491"></a>96,90
+
+<a id="cl4-st52492"></a>413
+
+<a id="cl4-st52493"></a>Naknade u naturi
+
+<a id="cl4-st52494"></a>1.000
+
+<a id="cl4-st52495"></a>10.000
+
+<a id="cl4-st52496"></a>9.000
+
+<a id="cl4-st52497"></a>9.000
+
+<a id="cl4-st52498"></a>90,00
+
+<a id="cl4-st52499"></a>90,00
+
+<a id="cl4-st52500"></a>414
+
+<a id="cl4-st52501"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st52502"></a>128.000
+
+<a id="cl4-st52503"></a>128.000
+
+<a id="cl4-st52504"></a>415
+
+<a id="cl4-st52505"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st52506"></a>350.000
+
+<a id="cl4-st52507"></a>350.000
+
+<a id="cl4-st52508"></a>336.490
+
+<a id="cl4-st52509"></a>336.490
+
+<a id="cl4-st52510"></a>96,14
+
+<a id="cl4-st52511"></a>96,14
+
+<a id="cl4-st52512"></a>416
+
+<a id="cl4-st52513"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st52514"></a>215.000
+
+<a id="cl4-st52515"></a>215.000
+
+<a id="cl4-st52516"></a>212.518
+
+<a id="cl4-st52517"></a>212.518
+
+<a id="cl4-st52518"></a>98,85
+
+<a id="cl4-st52519"></a>98,85
+
+<a id="cl4-st52520"></a>421
+
+<a id="cl4-st52521"></a>Stalni troškovi
+
+<a id="cl4-st52522"></a>7.397.000
+
+<a id="cl4-st52523"></a>7.397.000
+
+<a id="cl4-st52524"></a>7.263.604
+
+<a id="cl4-st52525"></a>7.263.604
+
+<a id="cl4-st52526"></a>98,20
+
+<a id="cl4-st52527"></a>98,20
+
+<a id="cl4-st52528"></a>422
+
+<a id="cl4-st52529"></a>Troškovi putovanja
+
+<a id="cl4-st52530"></a>100.000
+
+<a id="cl4-st52531"></a>100.000
+
+<a id="cl4-st52532"></a>43.350
+
+<a id="cl4-st52533"></a>43.350
+
+<a id="cl4-st52534"></a>43,35
+
+<a id="cl4-st52535"></a>43,35
+
+<a id="cl4-st52536"></a>423
+
+<a id="cl4-st52537"></a>Usluge po ugovoru
+
+<a id="cl4-st52538"></a>740.000
+
+<a id="cl4-st52539"></a>731.000
+
+<a id="cl4-st52540"></a>590.320
+
+<a id="cl4-st52541"></a>590.320
+
+<a id="cl4-st52542"></a>80,76
+
+<a id="cl4-st52543"></a>80,76
+
+<a id="cl4-st52544"></a>425
+
+<a id="cl4-st52545"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st52546"></a>450.000
+
+<a id="cl4-st52547"></a>450.000
+
+<a id="cl4-st52548"></a>438.523
+
+<a id="cl4-st52549"></a>438.523
+
+<a id="cl4-st52550"></a>97,45
+
+<a id="cl4-st52551"></a>97,45
+
+<a id="cl4-st52552"></a>426
+
+<a id="cl4-st52553"></a>Materijal
+
+<a id="cl4-st52554"></a>1.830.000
+
+<a id="cl4-st52555"></a>1.830.000
+
+<a id="cl4-st52556"></a>1.608.062
+
+<a id="cl4-st52557"></a>1.608.062
+
+<a id="cl4-st52558"></a>87,87
+
+<a id="cl4-st52559"></a>87,87
+
+<a id="cl4-st52560"></a>483
+
+<a id="cl4-st52561"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st52562"></a>1.000
+
+<a id="cl4-st52563"></a>1.000
+
+<a id="cl4-st52564"></a>512
+
+<a id="cl4-st52565"></a>Mašine i oprema
+
+<a id="cl4-st52566"></a>366.000
+
+<a id="cl4-st52567"></a>366.000
+
+<a id="cl4-st52568"></a>363.990
+
+<a id="cl4-st52569"></a>363.990
+
+<a id="cl4-st52570"></a>99,45
+
+<a id="cl4-st52571"></a>99,45
+
+<a id="cl4-st52572"></a>53.19
+
+<a id="cl4-st52573"></a>RASINSKI UPRAVNI OKRUG
+
+<a id="cl4-st52574"></a>14.019.000
+
+<a id="cl4-st52575"></a>14.019.000
+
+<a id="cl4-st52576"></a>13.889.078
+
+<a id="cl4-st52577"></a>13.889.078
+
+<a id="cl4-st52578"></a>99,07
+
+<a id="cl4-st52579"></a>99,07
+
+<a id="cl4-st52580"></a>Izvori finansiranja za glavu 53.19
+
+<a id="cl4-st52581"></a>01
+
+<a id="cl4-st52582"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st52583"></a>14.019.000
+
+<a id="cl4-st52584"></a>14.019.000
+
+<a id="cl4-st52585"></a>13.889.078
+
+<a id="cl4-st52586"></a>13.889.078
+
+<a id="cl4-st52587"></a>99,07
+
+<a id="cl4-st52588"></a>99,07
+
+<a id="cl4-st52589"></a>0606
+
+<a id="cl4-st52590"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st52591"></a>14.019.000
+
+<a id="cl4-st52592"></a>14.019.000
+
+<a id="cl4-st52593"></a>13.889.078
+
+<a id="cl4-st52594"></a>13.889.078
+
+<a id="cl4-st52595"></a>99,07
+
+<a id="cl4-st52596"></a>99,07
+
+<a id="cl4-st52597"></a>130
+
+<a id="cl4-st52598"></a>Opšte usluge
+
+<a id="cl4-st52599"></a>14.019.000
+
+<a id="cl4-st52600"></a>14.019.000
+
+<a id="cl4-st52601"></a>13.889.078
+
+<a id="cl4-st52602"></a>13.889.078
+
+<a id="cl4-st52603"></a>99,07
+
+<a id="cl4-st52604"></a>99,07
+
+<a id="cl4-st52605"></a>0028
+
+<a id="cl4-st52606"></a>Stručni i operativni poslovi Rasinskog upravnog okruga
+
+<a id="cl4-st52607"></a>14.019.000
+
+<a id="cl4-st52608"></a>14.019.000
+
+<a id="cl4-st52609"></a>13.889.078
+
+<a id="cl4-st52610"></a>13.889.078
+
+<a id="cl4-st52611"></a>99,07
+
+<a id="cl4-st52612"></a>99,07
+
+<a id="cl4-st52613"></a>411
+
+<a id="cl4-st52614"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st52615"></a>7.100.000
+
+<a id="cl4-st52616"></a>7.100.000
+
+<a id="cl4-st52617"></a>7.096.101
+
+<a id="cl4-st52618"></a>7.096.101
+
+<a id="cl4-st52619"></a>99,95
+
+<a id="cl4-st52620"></a>99,95
+
+<a id="cl4-st52621"></a>412
+
+<a id="cl4-st52622"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st52623"></a>1.204.000
+
+<a id="cl4-st52624"></a>1.204.000
+
+<a id="cl4-st52625"></a>1.181.501
+
+<a id="cl4-st52626"></a>1.181.501
+
+<a id="cl4-st52627"></a>98,13
+
+<a id="cl4-st52628"></a>98,13
+
+<a id="cl4-st52629"></a>413
+
+<a id="cl4-st52630"></a>Naknade u naturi
+
+<a id="cl4-st52631"></a>8.000
+
+<a id="cl4-st52632"></a>8.000
+
+<a id="cl4-st52633"></a>8.000
+
+<a id="cl4-st52634"></a>8.000
+
+<a id="cl4-st52635"></a>100,00
+
+<a id="cl4-st52636"></a>100,00
+
+<a id="cl4-st52637"></a>414
+
+<a id="cl4-st52638"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st52639"></a>3.000
+
+<a id="cl4-st52640"></a>3.000
+
+<a id="cl4-st52641"></a>415
+
+<a id="cl4-st52642"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st52643"></a>335.000
+
+<a id="cl4-st52644"></a>302.000
+
+<a id="cl4-st52645"></a>255.737
+
+<a id="cl4-st52646"></a>255.737
+
+<a id="cl4-st52647"></a>84,68
+
+<a id="cl4-st52648"></a>84,68
+
+<a id="cl4-st52649"></a>416
+
+<a id="cl4-st52650"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st52651"></a>1.000
+
+<a id="cl4-st52652"></a>1.000
+
+<a id="cl4-st52653"></a>421
+
+<a id="cl4-st52654"></a>Stalni troškovi
+
+<a id="cl4-st52655"></a>2.152.000
+
+<a id="cl4-st52656"></a>2.152.000
+
+<a id="cl4-st52657"></a>2.148.755
+
+<a id="cl4-st52658"></a>2.148.755
+
+<a id="cl4-st52659"></a>99,85
+
+<a id="cl4-st52660"></a>99,85
+
+<a id="cl4-st52661"></a>422
+
+<a id="cl4-st52662"></a>Troškovi putovanja
+
+<a id="cl4-st52663"></a>16.000
+
+<a id="cl4-st52664"></a>16.000
+
+<a id="cl4-st52665"></a>2.030
+
+<a id="cl4-st52666"></a>2.030
+
+<a id="cl4-st52667"></a>12,69
+
+<a id="cl4-st52668"></a>12,69
+
+<a id="cl4-st52669"></a>423
+
+<a id="cl4-st52670"></a>Usluge po ugovoru
+
+<a id="cl4-st52671"></a>250.000
+
+<a id="cl4-st52672"></a>250.000
+
+<a id="cl4-st52673"></a>249.633
+
+<a id="cl4-st52674"></a>249.633
+
+<a id="cl4-st52675"></a>99,85
+
+<a id="cl4-st52676"></a>99,85
+
+<a id="cl4-st52677"></a>425
+
+<a id="cl4-st52678"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st52679"></a>184.000
+
+<a id="cl4-st52680"></a>184.000
+
+<a id="cl4-st52681"></a>183.651
+
+<a id="cl4-st52682"></a>183.651
+
+<a id="cl4-st52683"></a>99,81
+
+<a id="cl4-st52684"></a>99,81
+
+<a id="cl4-st52685"></a>426
+
+<a id="cl4-st52686"></a>Materijal
+
+<a id="cl4-st52687"></a>592.000
+
+<a id="cl4-st52688"></a>625.000
+
+<a id="cl4-st52689"></a>591.896
+
+<a id="cl4-st52690"></a>591.896
+
+<a id="cl4-st52691"></a>94,70
+
+<a id="cl4-st52692"></a>94,70
+
+<a id="cl4-st52693"></a>482
+
+<a id="cl4-st52694"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st52695"></a>34.000
+
+<a id="cl4-st52696"></a>34.000
+
+<a id="cl4-st52697"></a>32.139
+
+<a id="cl4-st52698"></a>32.139
+
+<a id="cl4-st52699"></a>94,53
+
+<a id="cl4-st52700"></a>94,53
+
+<a id="cl4-st52701"></a>512
+
+<a id="cl4-st52702"></a>Mašine i oprema
+
+<a id="cl4-st52703"></a>2.140.000
+
+<a id="cl4-st52704"></a>2.140.000
+
+<a id="cl4-st52705"></a>2.139.636
+
+<a id="cl4-st52706"></a>2.139.636
+
+<a id="cl4-st52707"></a>99,98
+
+<a id="cl4-st52708"></a>99,98
+
+<a id="cl4-st52709"></a>53.20
+
+<a id="cl4-st52710"></a>NIŠAVSKI UPRAVNI OKRUG
+
+<a id="cl4-st52711"></a>29.223.000
+
+<a id="cl4-st52712"></a>29.223.000
+
+<a id="cl4-st52713"></a>28.862.089
+
+<a id="cl4-st52714"></a>28.862.089
+
+<a id="cl4-st52715"></a>98,76
+
+<a id="cl4-st52716"></a>98,76
+
+<a id="cl4-st52717"></a>Izvori finansiranja za glavu 53.20
+
+<a id="cl4-st52718"></a>01
+
+<a id="cl4-st52719"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st52720"></a>29.223.000
+
+<a id="cl4-st52721"></a>29.223.000
+
+<a id="cl4-st52722"></a>28.862.089
+
+<a id="cl4-st52723"></a>28.862.089
+
+<a id="cl4-st52724"></a>98,76
+
+<a id="cl4-st52725"></a>98,76
+
+<a id="cl4-st52726"></a>0606
+
+<a id="cl4-st52727"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st52728"></a>29.223.000
+
+<a id="cl4-st52729"></a>29.223.000
+
+<a id="cl4-st52730"></a>28.862.089
+
+<a id="cl4-st52731"></a>28.862.089
+
+<a id="cl4-st52732"></a>98,76
+
+<a id="cl4-st52733"></a>98,76
+
+<a id="cl4-st52734"></a>130
+
+<a id="cl4-st52735"></a>Opšte usluge
+
+<a id="cl4-st52736"></a>29.223.000
+
+<a id="cl4-st52737"></a>29.223.000
+
+<a id="cl4-st52738"></a>28.862.089
+
+<a id="cl4-st52739"></a>28.862.089
+
+<a id="cl4-st52740"></a>98,76
+
+<a id="cl4-st52741"></a>98,76
+
+<a id="cl4-st52742"></a>0029
+
+<a id="cl4-st52743"></a>Stručni i operativni poslovi Nišavskog upravnog okruga
+
+<a id="cl4-st52744"></a>29.223.000
+
+<a id="cl4-st52745"></a>29.223.000
+
+<a id="cl4-st52746"></a>28.862.089
+
+<a id="cl4-st52747"></a>28.862.089
+
+<a id="cl4-st52748"></a>98,76
+
+<a id="cl4-st52749"></a>98,76
+
+<a id="cl4-st52750"></a>411
+
+<a id="cl4-st52751"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st52752"></a>12.043.000
+
+<a id="cl4-st52753"></a>11.548.000
+
+<a id="cl4-st52754"></a>11.388.296
+
+<a id="cl4-st52755"></a>11.388.296
+
+<a id="cl4-st52756"></a>98,62
+
+<a id="cl4-st52757"></a>98,62
+
+<a id="cl4-st52758"></a>412
+
+<a id="cl4-st52759"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st52760"></a>2.068.000
+
+<a id="cl4-st52761"></a>1.930.000
+
+<a id="cl4-st52762"></a>1.896.741
+
+<a id="cl4-st52763"></a>1.896.741
+
+<a id="cl4-st52764"></a>98,28
+
+<a id="cl4-st52765"></a>98,28
+
+<a id="cl4-st52766"></a>413
+
+<a id="cl4-st52767"></a>Naknade u naturi
+
+<a id="cl4-st52768"></a>40.000
+
+<a id="cl4-st52769"></a>40.000
+
+<a id="cl4-st52770"></a>40.000
+
+<a id="cl4-st52771"></a>40.000
+
+<a id="cl4-st52772"></a>100,00
+
+<a id="cl4-st52773"></a>100,00
+
+<a id="cl4-st52774"></a>414
+
+<a id="cl4-st52775"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st52776"></a>867.000
+
+<a id="cl4-st52777"></a>867.000
+
+<a id="cl4-st52778"></a>866.400
+
+<a id="cl4-st52779"></a>866.400
+
+<a id="cl4-st52780"></a>99,93
+
+<a id="cl4-st52781"></a>99,93
+
+<a id="cl4-st52782"></a>415
+
+<a id="cl4-st52783"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st52784"></a>504.000
+
+<a id="cl4-st52785"></a>504.000
+
+<a id="cl4-st52786"></a>457.259
+
+<a id="cl4-st52787"></a>457.259
+
+<a id="cl4-st52788"></a>90,73
+
+<a id="cl4-st52789"></a>90,73
+
+<a id="cl4-st52790"></a>416
+
+<a id="cl4-st52791"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st52792"></a>1.000
+
+<a id="cl4-st52793"></a>1.000
+
+<a id="cl4-st52794"></a>421
+
+<a id="cl4-st52795"></a>Stalni troškovi
+
+<a id="cl4-st52796"></a>5.408.000
+
+<a id="cl4-st52797"></a>5.508.000
+
+<a id="cl4-st52798"></a>5.433.270
+
+<a id="cl4-st52799"></a>5.433.270
+
+<a id="cl4-st52800"></a>98,64
+
+<a id="cl4-st52801"></a>98,64
+
+<a id="cl4-st52802"></a>422
+
+<a id="cl4-st52803"></a>Troškovi putovanja
+
+<a id="cl4-st52804"></a>120.000
+
+<a id="cl4-st52805"></a>120.000
+
+<a id="cl4-st52806"></a>108.644
+
+<a id="cl4-st52807"></a>108.644
+
+<a id="cl4-st52808"></a>90,54
+
+<a id="cl4-st52809"></a>90,54
+
+<a id="cl4-st52810"></a>423
+
+<a id="cl4-st52811"></a>Usluge po ugovoru
+
+<a id="cl4-st52812"></a>2.315.000
+
+<a id="cl4-st52813"></a>2.613.000
+
+<a id="cl4-st52814"></a>2.611.027
+
+<a id="cl4-st52815"></a>2.611.027
+
+<a id="cl4-st52816"></a>99,92
+
+<a id="cl4-st52817"></a>99,92
+
+<a id="cl4-st52818"></a>425
+
+<a id="cl4-st52819"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st52820"></a>1.340.000
+
+<a id="cl4-st52821"></a>1.540.000
+
+<a id="cl4-st52822"></a>1.537.253
+
+<a id="cl4-st52823"></a>1.537.253
+
+<a id="cl4-st52824"></a>99,82
+
+<a id="cl4-st52825"></a>99,82
+
+<a id="cl4-st52826"></a>426
+
+<a id="cl4-st52827"></a>Materijal
+
+<a id="cl4-st52828"></a>1.752.000
+
+<a id="cl4-st52829"></a>1.752.000
+
+<a id="cl4-st52830"></a>1.748.605
+
+<a id="cl4-st52831"></a>1.748.605
+
+<a id="cl4-st52832"></a>99,81
+
+<a id="cl4-st52833"></a>99,81
+
+<a id="cl4-st52834"></a>482
+
+<a id="cl4-st52835"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st52836"></a>35.000
+
+<a id="cl4-st52837"></a>35.000
+
+<a id="cl4-st52838"></a>13.928
+
+<a id="cl4-st52839"></a>13.928
+
+<a id="cl4-st52840"></a>39,79
+
+<a id="cl4-st52841"></a>39,79
+
+<a id="cl4-st52842"></a>483
+
+<a id="cl4-st52843"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st52844"></a>43.000
+
+<a id="cl4-st52845"></a>43.000
+
+<a id="cl4-st52846"></a>42.686
+
+<a id="cl4-st52847"></a>42.686
+
+<a id="cl4-st52848"></a>99,27
+
+<a id="cl4-st52849"></a>99,27
+
+<a id="cl4-st52850"></a>485
+
+<a id="cl4-st52851"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st52852"></a>1.000
+
+<a id="cl4-st52853"></a>36.000
+
+<a id="cl4-st52854"></a>33.000
+
+<a id="cl4-st52855"></a>33.000
+
+<a id="cl4-st52856"></a>91,67
+
+<a id="cl4-st52857"></a>91,67
+
+<a id="cl4-st52858"></a>512
+
+<a id="cl4-st52859"></a>Mašine i oprema
+
+<a id="cl4-st52860"></a>2.686.000
+
+<a id="cl4-st52861"></a>2.686.000
+
+<a id="cl4-st52862"></a>2.684.981
+
+<a id="cl4-st52863"></a>2.684.981
+
+<a id="cl4-st52864"></a>99,96
+
+<a id="cl4-st52865"></a>99,96
+
+<a id="cl4-st52866"></a>53.21
+
+<a id="cl4-st52867"></a>TOPLIČKI UPRAVNI OKRUG
+
+<a id="cl4-st52868"></a>19.928.000
+
+<a id="cl4-st52869"></a>19.928.000
+
+<a id="cl4-st52870"></a>10.904.812
+
+<a id="cl4-st52871"></a>10.904.812
+
+<a id="cl4-st52872"></a>54,72
+
+<a id="cl4-st52873"></a>54,72
+
+<a id="cl4-st52874"></a>Izvori finansiranja za glavu 53.21
+
+<a id="cl4-st52875"></a>01
+
+<a id="cl4-st52876"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st52877"></a>19.928.000
+
+<a id="cl4-st52878"></a>19.928.000
+
+<a id="cl4-st52879"></a>10.904.812
+
+<a id="cl4-st52880"></a>10.904.812
+
+<a id="cl4-st52881"></a>54,72
+
+<a id="cl4-st52882"></a>54,72
+
+<a id="cl4-st52883"></a>0606
+
+<a id="cl4-st52884"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st52885"></a>19.928.000
+
+<a id="cl4-st52886"></a>19.928.000
+
+<a id="cl4-st52887"></a>10.904.812
+
+<a id="cl4-st52888"></a>10.904.812
+
+<a id="cl4-st52889"></a>54,72
+
+<a id="cl4-st52890"></a>54,72
+
+<a id="cl4-st52891"></a>130
+
+<a id="cl4-st52892"></a>Opšte usluge
+
+<a id="cl4-st52893"></a>19.928.000
+
+<a id="cl4-st52894"></a>19.928.000
+
+<a id="cl4-st52895"></a>10.904.812
+
+<a id="cl4-st52896"></a>10.904.812
+
+<a id="cl4-st52897"></a>54,72
+
+<a id="cl4-st52898"></a>54,72
+
+<a id="cl4-st52899"></a>0030
+
+<a id="cl4-st52900"></a>Stručni i operativni poslovi Topličkog upravnog okruga
+
+<a id="cl4-st52901"></a>19.928.000
+
+<a id="cl4-st52902"></a>19.928.000
+
+<a id="cl4-st52903"></a>10.904.812
+
+<a id="cl4-st52904"></a>10.904.812
+
+<a id="cl4-st52905"></a>54,72
+
+<a id="cl4-st52906"></a>54,72
+
+<a id="cl4-st52907"></a>411
+
+<a id="cl4-st52908"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st52909"></a>5.640.000
+
+<a id="cl4-st52910"></a>5.640.000
+
+<a id="cl4-st52911"></a>5.049.430
+
+<a id="cl4-st52912"></a>5.049.430
+
+<a id="cl4-st52913"></a>89,53
+
+<a id="cl4-st52914"></a>89,53
+
+<a id="cl4-st52915"></a>412
+
+<a id="cl4-st52916"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st52917"></a>972.000
+
+<a id="cl4-st52918"></a>972.000
+
+<a id="cl4-st52919"></a>840.730
+
+<a id="cl4-st52920"></a>840.730
+
+<a id="cl4-st52921"></a>86,49
+
+<a id="cl4-st52922"></a>86,49
+
+<a id="cl4-st52923"></a>413
+
+<a id="cl4-st52924"></a>Naknade u naturi
+
+<a id="cl4-st52925"></a>40.000
+
+<a id="cl4-st52926"></a>40.000
+
+<a id="cl4-st52927"></a>29.910
+
+<a id="cl4-st52928"></a>29.910
+
+<a id="cl4-st52929"></a>74,78
+
+<a id="cl4-st52930"></a>74,78
+
+<a id="cl4-st52931"></a>414
+
+<a id="cl4-st52932"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st52933"></a>150.000
+
+<a id="cl4-st52934"></a>150.000
+
+<a id="cl4-st52935"></a>73.347
+
+<a id="cl4-st52936"></a>73.347
+
+<a id="cl4-st52937"></a>48,90
+
+<a id="cl4-st52938"></a>48,90
+
+<a id="cl4-st52939"></a>415
+
+<a id="cl4-st52940"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st52941"></a>360.000
+
+<a id="cl4-st52942"></a>360.000
+
+<a id="cl4-st52943"></a>332.068
+
+<a id="cl4-st52944"></a>332.068
+
+<a id="cl4-st52945"></a>92,24
+
+<a id="cl4-st52946"></a>92,24
+
+<a id="cl4-st52947"></a>416
+
+<a id="cl4-st52948"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st52949"></a>1.000
+
+<a id="cl4-st52950"></a>1.000
+
+<a id="cl4-st52951"></a>421
+
+<a id="cl4-st52952"></a>Stalni troškovi
+
+<a id="cl4-st52953"></a>2.250.000
+
+<a id="cl4-st52954"></a>2.250.000
+
+<a id="cl4-st52955"></a>1.345.638
+
+<a id="cl4-st52956"></a>1.345.638
+
+<a id="cl4-st52957"></a>59,81
+
+<a id="cl4-st52958"></a>59,81
+
+<a id="cl4-st52959"></a>422
+
+<a id="cl4-st52960"></a>Troškovi putovanja
+
+<a id="cl4-st52961"></a>450.000
+
+<a id="cl4-st52962"></a>450.000
+
+<a id="cl4-st52963"></a>90.090
+
+<a id="cl4-st52964"></a>90.090
+
+<a id="cl4-st52965"></a>20,02
+
+<a id="cl4-st52966"></a>20,02
+
+<a id="cl4-st52967"></a>423
+
+<a id="cl4-st52968"></a>Usluge po ugovoru
+
+<a id="cl4-st52969"></a>1.930.000
+
+<a id="cl4-st52970"></a>1.930.000
+
+<a id="cl4-st52971"></a>597.374
+
+<a id="cl4-st52972"></a>597.374
+
+<a id="cl4-st52973"></a>30,95
+
+<a id="cl4-st52974"></a>30,95
+
+<a id="cl4-st52975"></a>425
+
+<a id="cl4-st52976"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st52977"></a>1.000.000
+
+<a id="cl4-st52978"></a>1.000.000
+
+<a id="cl4-st52979"></a>3.600
+
+<a id="cl4-st52980"></a>3.600
+
+<a id="cl4-st52981"></a>0,36
+
+<a id="cl4-st52982"></a>0,36
+
+<a id="cl4-st52983"></a>426
+
+<a id="cl4-st52984"></a>Materijal
+
+<a id="cl4-st52985"></a>2.350.000
+
+<a id="cl4-st52986"></a>2.350.000
+
+<a id="cl4-st52987"></a>816.136
+
+<a id="cl4-st52988"></a>816.136
+
+<a id="cl4-st52989"></a>34,73
+
+<a id="cl4-st52990"></a>34,73
+
+<a id="cl4-st52991"></a>482
+
+<a id="cl4-st52992"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st52993"></a>1.000
+
+<a id="cl4-st52994"></a>1.000
+
+<a id="cl4-st52995"></a>483
+
+<a id="cl4-st52996"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st52997"></a>4.284.000
+
+<a id="cl4-st52998"></a>4.284.000
+
+<a id="cl4-st52999"></a>1.227.429
+
+<a id="cl4-st53000"></a>1.227.429
+
+<a id="cl4-st53001"></a>28,65
+
+<a id="cl4-st53002"></a>28,65
+
+<a id="cl4-st53003"></a>512
+
+<a id="cl4-st53004"></a>Mašine i oprema
+
+<a id="cl4-st53005"></a>500.000
+
+<a id="cl4-st53006"></a>500.000
+
+<a id="cl4-st53007"></a>499.059
+
+<a id="cl4-st53008"></a>499.059
+
+<a id="cl4-st53009"></a>99,81
+
+<a id="cl4-st53010"></a>99,81
+
+<a id="cl4-st53011"></a>53.22
+
+<a id="cl4-st53012"></a>PIROTSKI UPRAVNI OKRUG
+
+<a id="cl4-st53013"></a>12.461.000
+
+<a id="cl4-st53014"></a>12.461.000
+
+<a id="cl4-st53015"></a>12.196.187
+
+<a id="cl4-st53016"></a>12.196.187
+
+<a id="cl4-st53017"></a>97,87
+
+<a id="cl4-st53018"></a>97,87
+
+<a id="cl4-st53019"></a>Izvori finansiranja za glavu 53.22
+
+<a id="cl4-st53020"></a>01
+
+<a id="cl4-st53021"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st53022"></a>12.461.000
+
+<a id="cl4-st53023"></a>12.461.000
+
+<a id="cl4-st53024"></a>12.196.187
+
+<a id="cl4-st53025"></a>12.196.187
+
+<a id="cl4-st53026"></a>97,87
+
+<a id="cl4-st53027"></a>97,87
+
+<a id="cl4-st53028"></a>0606
+
+<a id="cl4-st53029"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st53030"></a>12.461.000
+
+<a id="cl4-st53031"></a>12.461.000
+
+<a id="cl4-st53032"></a>12.196.187
+
+<a id="cl4-st53033"></a>12.196.187
+
+<a id="cl4-st53034"></a>97,87
+
+<a id="cl4-st53035"></a>97,87
+
+<a id="cl4-st53036"></a>130
+
+<a id="cl4-st53037"></a>Opšte usluge
+
+<a id="cl4-st53038"></a>12.461.000
+
+<a id="cl4-st53039"></a>12.461.000
+
+<a id="cl4-st53040"></a>12.196.187
+
+<a id="cl4-st53041"></a>12.196.187
+
+<a id="cl4-st53042"></a>97,87
+
+<a id="cl4-st53043"></a>97,87
+
+<a id="cl4-st53044"></a>0031
+
+<a id="cl4-st53045"></a>Stručni i operativni poslovi Pirotskog upravnog okruga
+
+<a id="cl4-st53046"></a>12.461.000
+
+<a id="cl4-st53047"></a>12.461.000
+
+<a id="cl4-st53048"></a>12.196.187
+
+<a id="cl4-st53049"></a>12.196.187
+
+<a id="cl4-st53050"></a>97,87
+
+<a id="cl4-st53051"></a>97,87
+
+<a id="cl4-st53052"></a>411
+
+<a id="cl4-st53053"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st53054"></a>5.850.000
+
+<a id="cl4-st53055"></a>5.850.000
+
+<a id="cl4-st53056"></a>5.845.966
+
+<a id="cl4-st53057"></a>5.845.966
+
+<a id="cl4-st53058"></a>99,93
+
+<a id="cl4-st53059"></a>99,93
+
+<a id="cl4-st53060"></a>412
+
+<a id="cl4-st53061"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st53062"></a>997.000
+
+<a id="cl4-st53063"></a>997.000
+
+<a id="cl4-st53064"></a>973.353
+
+<a id="cl4-st53065"></a>973.353
+
+<a id="cl4-st53066"></a>97,63
+
+<a id="cl4-st53067"></a>97,63
+
+<a id="cl4-st53068"></a>413
+
+<a id="cl4-st53069"></a>Naknade u naturi
+
+<a id="cl4-st53070"></a>16.000
+
+<a id="cl4-st53071"></a>16.000
+
+<a id="cl4-st53072"></a>6.000
+
+<a id="cl4-st53073"></a>6.000
+
+<a id="cl4-st53074"></a>37,50
+
+<a id="cl4-st53075"></a>37,50
+
+<a id="cl4-st53076"></a>414
+
+<a id="cl4-st53077"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st53078"></a>82.000
+
+<a id="cl4-st53079"></a>82.000
+
+<a id="cl4-st53080"></a>415
+
+<a id="cl4-st53081"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st53082"></a>150.000
+
+<a id="cl4-st53083"></a>150.000
+
+<a id="cl4-st53084"></a>129.720
+
+<a id="cl4-st53085"></a>129.720
+
+<a id="cl4-st53086"></a>86,48
+
+<a id="cl4-st53087"></a>86,48
+
+<a id="cl4-st53088"></a>416
+
+<a id="cl4-st53089"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st53090"></a>1.000
+
+<a id="cl4-st53091"></a>1.000
+
+<a id="cl4-st53092"></a>421
+
+<a id="cl4-st53093"></a>Stalni troškovi
+
+<a id="cl4-st53094"></a>2.834.000
+
+<a id="cl4-st53095"></a>2.834.000
+
+<a id="cl4-st53096"></a>2.833.999
+
+<a id="cl4-st53097"></a>2.833.999
+
+<a id="cl4-st53098"></a>100,00
+
+<a id="cl4-st53099"></a>100,00
+
+<a id="cl4-st53100"></a>422
+
+<a id="cl4-st53101"></a>Troškovi putovanja
+
+<a id="cl4-st53102"></a>42.000
+
+<a id="cl4-st53103"></a>42.000
+
+<a id="cl4-st53104"></a>41.960
+
+<a id="cl4-st53105"></a>41.960
+
+<a id="cl4-st53106"></a>99,90
+
+<a id="cl4-st53107"></a>99,90
+
+<a id="cl4-st53108"></a>423
+
+<a id="cl4-st53109"></a>Usluge po ugovoru
+
+<a id="cl4-st53110"></a>456.000
+
+<a id="cl4-st53111"></a>456.000
+
+<a id="cl4-st53112"></a>412.070
+
+<a id="cl4-st53113"></a>412.070
+
+<a id="cl4-st53114"></a>90,37
+
+<a id="cl4-st53115"></a>90,37
+
+<a id="cl4-st53116"></a>425
+
+<a id="cl4-st53117"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st53118"></a>1.020.000
+
+<a id="cl4-st53119"></a>1.020.000
+
+<a id="cl4-st53120"></a>948.088
+
+<a id="cl4-st53121"></a>948.088
+
+<a id="cl4-st53122"></a>92,95
+
+<a id="cl4-st53123"></a>92,95
+
+<a id="cl4-st53124"></a>426
+
+<a id="cl4-st53125"></a>Materijal
+
+<a id="cl4-st53126"></a>880.000
+
+<a id="cl4-st53127"></a>880.000
+
+<a id="cl4-st53128"></a>876.372
+
+<a id="cl4-st53129"></a>876.372
+
+<a id="cl4-st53130"></a>99,59
+
+<a id="cl4-st53131"></a>99,59
+
+<a id="cl4-st53132"></a>482
+
+<a id="cl4-st53133"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st53134"></a>32.000
+
+<a id="cl4-st53135"></a>32.000
+
+<a id="cl4-st53136"></a>28.759
+
+<a id="cl4-st53137"></a>28.759
+
+<a id="cl4-st53138"></a>89,87
+
+<a id="cl4-st53139"></a>89,87
+
+<a id="cl4-st53140"></a>483
+
+<a id="cl4-st53141"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st53142"></a>1.000
+
+<a id="cl4-st53143"></a>1.000
+
+<a id="cl4-st53144"></a>512
+
+<a id="cl4-st53145"></a>Mašine i oprema
+
+<a id="cl4-st53146"></a>100.000
+
+<a id="cl4-st53147"></a>100.000
+
+<a id="cl4-st53148"></a>99.900
+
+<a id="cl4-st53149"></a>99.900
+
+<a id="cl4-st53150"></a>99,90
+
+<a id="cl4-st53151"></a>99,90
+
+<a id="cl4-st53152"></a>53.23
+
+<a id="cl4-st53153"></a>JABLANIČKI UPRAVNI OKRUG
+
+<a id="cl4-st53154"></a>13.381.000
+
+<a id="cl4-st53155"></a>13.381.000
+
+<a id="cl4-st53156"></a>13.027.803
+
+<a id="cl4-st53157"></a>13.027.803
+
+<a id="cl4-st53158"></a>97,36
+
+<a id="cl4-st53159"></a>97,36
+
+<a id="cl4-st53160"></a>Izvori finansiranja za glavu 53.23
+
+<a id="cl4-st53161"></a>01
+
+<a id="cl4-st53162"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st53163"></a>13.381.000
+
+<a id="cl4-st53164"></a>13.381.000
+
+<a id="cl4-st53165"></a>13.027.803
+
+<a id="cl4-st53166"></a>13.027.803
+
+<a id="cl4-st53167"></a>97,36
+
+<a id="cl4-st53168"></a>97,36
+
+<a id="cl4-st53169"></a>0606
+
+<a id="cl4-st53170"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st53171"></a>13.381.000
+
+<a id="cl4-st53172"></a>13.381.000
+
+<a id="cl4-st53173"></a>13.027.803
+
+<a id="cl4-st53174"></a>13.027.803
+
+<a id="cl4-st53175"></a>97,36
+
+<a id="cl4-st53176"></a>97,36
+
+<a id="cl4-st53177"></a>130
+
+<a id="cl4-st53178"></a>Opšte usluge
+
+<a id="cl4-st53179"></a>13.381.000
+
+<a id="cl4-st53180"></a>13.381.000
+
+<a id="cl4-st53181"></a>13.027.803
+
+<a id="cl4-st53182"></a>13.027.803
+
+<a id="cl4-st53183"></a>97,36
+
+<a id="cl4-st53184"></a>97,36
+
+<a id="cl4-st53185"></a>0032
+
+<a id="cl4-st53186"></a>Stručni i operativni poslovi Jablaničkog upravnog okruga
+
+<a id="cl4-st53187"></a>13.381.000
+
+<a id="cl4-st53188"></a>13.381.000
+
+<a id="cl4-st53189"></a>13.027.803
+
+<a id="cl4-st53190"></a>13.027.803
+
+<a id="cl4-st53191"></a>97,36
+
+<a id="cl4-st53192"></a>97,36
+
+<a id="cl4-st53193"></a>411
+
+<a id="cl4-st53194"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st53195"></a>6.389.000
+
+<a id="cl4-st53196"></a>6.389.000
+
+<a id="cl4-st53197"></a>6.382.268
+
+<a id="cl4-st53198"></a>6.382.268
+
+<a id="cl4-st53199"></a>99,89
+
+<a id="cl4-st53200"></a>99,89
+
+<a id="cl4-st53201"></a>412
+
+<a id="cl4-st53202"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st53203"></a>1.096.000
+
+<a id="cl4-st53204"></a>1.096.000
+
+<a id="cl4-st53205"></a>1.063.635
+
+<a id="cl4-st53206"></a>1.063.635
+
+<a id="cl4-st53207"></a>97,05
+
+<a id="cl4-st53208"></a>97,05
+
+<a id="cl4-st53209"></a>413
+
+<a id="cl4-st53210"></a>Naknade u naturi
+
+<a id="cl4-st53211"></a>10.000
+
+<a id="cl4-st53212"></a>10.000
+
+<a id="cl4-st53213"></a>9.970
+
+<a id="cl4-st53214"></a>9.970
+
+<a id="cl4-st53215"></a>99,70
+
+<a id="cl4-st53216"></a>99,70
+
+<a id="cl4-st53217"></a>414
+
+<a id="cl4-st53218"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st53219"></a>90.000
+
+<a id="cl4-st53220"></a>90.000
+
+<a id="cl4-st53221"></a>79.941
+
+<a id="cl4-st53222"></a>79.941
+
+<a id="cl4-st53223"></a>88,82
+
+<a id="cl4-st53224"></a>88,82
+
+<a id="cl4-st53225"></a>415
+
+<a id="cl4-st53226"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st53227"></a>283.000
+
+<a id="cl4-st53228"></a>283.000
+
+<a id="cl4-st53229"></a>204.870
+
+<a id="cl4-st53230"></a>204.870
+
+<a id="cl4-st53231"></a>72,39
+
+<a id="cl4-st53232"></a>72,39
+
+<a id="cl4-st53233"></a>416
+
+<a id="cl4-st53234"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st53235"></a>1.000
+
+<a id="cl4-st53236"></a>1.000
+
+<a id="cl4-st53237"></a>421
+
+<a id="cl4-st53238"></a>Stalni troškovi
+
+<a id="cl4-st53239"></a>3.565.000
+
+<a id="cl4-st53240"></a>3.565.000
+
+<a id="cl4-st53241"></a>3.468.176
+
+<a id="cl4-st53242"></a>3.468.176
+
+<a id="cl4-st53243"></a>97,28
+
+<a id="cl4-st53244"></a>97,28
+
+<a id="cl4-st53245"></a>422
+
+<a id="cl4-st53246"></a>Troškovi putovanja
+
+<a id="cl4-st53247"></a>195.000
+
+<a id="cl4-st53248"></a>195.000
+
+<a id="cl4-st53249"></a>99.442
+
+<a id="cl4-st53250"></a>99.442
+
+<a id="cl4-st53251"></a>51,00
+
+<a id="cl4-st53252"></a>51,00
+
+<a id="cl4-st53253"></a>423
+
+<a id="cl4-st53254"></a>Usluge po ugovoru
+
+<a id="cl4-st53255"></a>418.000
+
+<a id="cl4-st53256"></a>418.000
+
+<a id="cl4-st53257"></a>400.195
+
+<a id="cl4-st53258"></a>400.195
+
+<a id="cl4-st53259"></a>95,74
+
+<a id="cl4-st53260"></a>95,74
+
+<a id="cl4-st53261"></a>425
+
+<a id="cl4-st53262"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st53263"></a>523.000
+
+<a id="cl4-st53264"></a>523.000
+
+<a id="cl4-st53265"></a>522.993
+
+<a id="cl4-st53266"></a>522.993
+
+<a id="cl4-st53267"></a>100,00
+
+<a id="cl4-st53268"></a>100,00
+
+<a id="cl4-st53269"></a>426
+
+<a id="cl4-st53270"></a>Materijal
+
+<a id="cl4-st53271"></a>650.000
+
+<a id="cl4-st53272"></a>650.000
+
+<a id="cl4-st53273"></a>650.000
+
+<a id="cl4-st53274"></a>650.000
+
+<a id="cl4-st53275"></a>100,00
+
+<a id="cl4-st53276"></a>100,00
+
+<a id="cl4-st53277"></a>482
+
+<a id="cl4-st53278"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st53279"></a>40.000
+
+<a id="cl4-st53280"></a>40.000
+
+<a id="cl4-st53281"></a>27.514
+
+<a id="cl4-st53282"></a>27.514
+
+<a id="cl4-st53283"></a>68,79
+
+<a id="cl4-st53284"></a>68,79
+
+<a id="cl4-st53285"></a>483
+
+<a id="cl4-st53286"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st53287"></a>1.000
+
+<a id="cl4-st53288"></a>1.000
+
+<a id="cl4-st53289"></a>512
+
+<a id="cl4-st53290"></a>Mašine i oprema
+
+<a id="cl4-st53291"></a>120.000
+
+<a id="cl4-st53292"></a>120.000
+
+<a id="cl4-st53293"></a>118.800
+
+<a id="cl4-st53294"></a>118.800
+
+<a id="cl4-st53295"></a>99,00
+
+<a id="cl4-st53296"></a>99,00
+
+<a id="cl4-st53297"></a>53.24
+
+<a id="cl4-st53298"></a>PČINJSKI UPRAVNI OKRUG
+
+<a id="cl4-st53299"></a>12.486.000
+
+<a id="cl4-st53300"></a>12.486.000
+
+<a id="cl4-st53301"></a>11.250.070
+
+<a id="cl4-st53302"></a>11.250.070
+
+<a id="cl4-st53303"></a>90,10
+
+<a id="cl4-st53304"></a>90,10
+
+<a id="cl4-st53305"></a>Izvori finansiranja za glavu 53.24
+
+<a id="cl4-st53306"></a>01
+
+<a id="cl4-st53307"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st53308"></a>12.486.000
+
+<a id="cl4-st53309"></a>12.486.000
+
+<a id="cl4-st53310"></a>11.250.070
+
+<a id="cl4-st53311"></a>11.250.070
+
+<a id="cl4-st53312"></a>90,10
+
+<a id="cl4-st53313"></a>90,10
+
+<a id="cl4-st53314"></a>0606
+
+<a id="cl4-st53315"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st53316"></a>12.486.000
+
+<a id="cl4-st53317"></a>12.486.000
+
+<a id="cl4-st53318"></a>11.250.070
+
+<a id="cl4-st53319"></a>11.250.070
+
+<a id="cl4-st53320"></a>90,10
+
+<a id="cl4-st53321"></a>90,10
+
+<a id="cl4-st53322"></a>130
+
+<a id="cl4-st53323"></a>Opšte usluge
+
+<a id="cl4-st53324"></a>12.486.000
+
+<a id="cl4-st53325"></a>12.486.000
+
+<a id="cl4-st53326"></a>11.250.070
+
+<a id="cl4-st53327"></a>11.250.070
+
+<a id="cl4-st53328"></a>90,10
+
+<a id="cl4-st53329"></a>90,10
+
+<a id="cl4-st53330"></a>0033
+
+<a id="cl4-st53331"></a>Stručni i operativni poslovi Pčinjskog upravnog okruga
+
+<a id="cl4-st53332"></a>12.486.000
+
+<a id="cl4-st53333"></a>12.486.000
+
+<a id="cl4-st53334"></a>11.250.070
+
+<a id="cl4-st53335"></a>11.250.070
+
+<a id="cl4-st53336"></a>90,10
+
+<a id="cl4-st53337"></a>90,10
+
+<a id="cl4-st53338"></a>411
+
+<a id="cl4-st53339"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st53340"></a>5.400.000
+
+<a id="cl4-st53341"></a>5.400.000
+
+<a id="cl4-st53342"></a>5.372.008
+
+<a id="cl4-st53343"></a>5.372.008
+
+<a id="cl4-st53344"></a>99,48
+
+<a id="cl4-st53345"></a>99,48
+
+<a id="cl4-st53346"></a>412
+
+<a id="cl4-st53347"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st53348"></a>920.000
+
+<a id="cl4-st53349"></a>920.000
+
+<a id="cl4-st53350"></a>894.439
+
+<a id="cl4-st53351"></a>894.439
+
+<a id="cl4-st53352"></a>97,22
+
+<a id="cl4-st53353"></a>97,22
+
+<a id="cl4-st53354"></a>413
+
+<a id="cl4-st53355"></a>Naknade u naturi
+
+<a id="cl4-st53356"></a>40.000
+
+<a id="cl4-st53357"></a>40.000
+
+<a id="cl4-st53358"></a>39.880
+
+<a id="cl4-st53359"></a>39.880
+
+<a id="cl4-st53360"></a>99,70
+
+<a id="cl4-st53361"></a>99,70
+
+<a id="cl4-st53362"></a>414
+
+<a id="cl4-st53363"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st53364"></a>200.000
+
+<a id="cl4-st53365"></a>200.000
+
+<a id="cl4-st53366"></a>415
+
+<a id="cl4-st53367"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st53368"></a>220.000
+
+<a id="cl4-st53369"></a>220.000
+
+<a id="cl4-st53370"></a>184.290
+
+<a id="cl4-st53371"></a>184.290
+
+<a id="cl4-st53372"></a>83,77
+
+<a id="cl4-st53373"></a>83,77
+
+<a id="cl4-st53374"></a>416
+
+<a id="cl4-st53375"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st53376"></a>1.000
+
+<a id="cl4-st53377"></a>1.000
+
+<a id="cl4-st53378"></a>421
+
+<a id="cl4-st53379"></a>Stalni troškovi
+
+<a id="cl4-st53380"></a>2.810.000
+
+<a id="cl4-st53381"></a>2.810.000
+
+<a id="cl4-st53382"></a>2.532.456
+
+<a id="cl4-st53383"></a>2.532.456
+
+<a id="cl4-st53384"></a>90,12
+
+<a id="cl4-st53385"></a>90,12
+
+<a id="cl4-st53386"></a>422
+
+<a id="cl4-st53387"></a>Troškovi putovanja
+
+<a id="cl4-st53388"></a>150.000
+
+<a id="cl4-st53389"></a>150.000
+
+<a id="cl4-st53390"></a>120.600
+
+<a id="cl4-st53391"></a>120.600
+
+<a id="cl4-st53392"></a>80,40
+
+<a id="cl4-st53393"></a>80,40
+
+<a id="cl4-st53394"></a>423
+
+<a id="cl4-st53395"></a>Usluge po ugovoru
+
+<a id="cl4-st53396"></a>800.000
+
+<a id="cl4-st53397"></a>800.000
+
+<a id="cl4-st53398"></a>506.884
+
+<a id="cl4-st53399"></a>506.884
+
+<a id="cl4-st53400"></a>63,36
+
+<a id="cl4-st53401"></a>63,36
+
+<a id="cl4-st53402"></a>425
+
+<a id="cl4-st53403"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st53404"></a>645.000
+
+<a id="cl4-st53405"></a>645.000
+
+<a id="cl4-st53406"></a>525.942
+
+<a id="cl4-st53407"></a>525.942
+
+<a id="cl4-st53408"></a>81,54
+
+<a id="cl4-st53409"></a>81,54
+
+<a id="cl4-st53410"></a>426
+
+<a id="cl4-st53411"></a>Materijal
+
+<a id="cl4-st53412"></a>1.298.000
+
+<a id="cl4-st53413"></a>1.298.000
+
+<a id="cl4-st53414"></a>1.073.570
+
+<a id="cl4-st53415"></a>1.073.570
+
+<a id="cl4-st53416"></a>82,71
+
+<a id="cl4-st53417"></a>82,71
+
+<a id="cl4-st53418"></a>482
+
+<a id="cl4-st53419"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st53420"></a>1.000
+
+<a id="cl4-st53421"></a>1.000
+
+<a id="cl4-st53422"></a>512
+
+<a id="cl4-st53423"></a>Mašine i oprema
+
+<a id="cl4-st53424"></a>1.000
+
+<a id="cl4-st53425"></a>1.000
+
+<a id="cl4-st53426"></a>53.25
+
+<a id="cl4-st53427"></a>KOSOVSKI UPRAVNI OKRUG
+
+<a id="cl4-st53428"></a>15.055.000
+
+<a id="cl4-st53429"></a>15.055.000
+
+<a id="cl4-st53430"></a>14.898.709
+
+<a id="cl4-st53431"></a>14.898.709
+
+<a id="cl4-st53432"></a>98,96
+
+<a id="cl4-st53433"></a>98,96
+
+<a id="cl4-st53434"></a>Izvori finansiranja za glavu 53.25
+
+<a id="cl4-st53435"></a>01
+
+<a id="cl4-st53436"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st53437"></a>15.055.000
+
+<a id="cl4-st53438"></a>15.055.000
+
+<a id="cl4-st53439"></a>14.898.709
+
+<a id="cl4-st53440"></a>14.898.709
+
+<a id="cl4-st53441"></a>98,96
+
+<a id="cl4-st53442"></a>98,96
+
+<a id="cl4-st53443"></a>0606
+
+<a id="cl4-st53444"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st53445"></a>15.055.000
+
+<a id="cl4-st53446"></a>15.055.000
+
+<a id="cl4-st53447"></a>14.898.709
+
+<a id="cl4-st53448"></a>14.898.709
+
+<a id="cl4-st53449"></a>98,96
+
+<a id="cl4-st53450"></a>98,96
+
+<a id="cl4-st53451"></a>130
+
+<a id="cl4-st53452"></a>Opšte usluge
+
+<a id="cl4-st53453"></a>15.055.000
+
+<a id="cl4-st53454"></a>15.055.000
+
+<a id="cl4-st53455"></a>14.898.709
+
+<a id="cl4-st53456"></a>14.898.709
+
+<a id="cl4-st53457"></a>98,96
+
+<a id="cl4-st53458"></a>98,96
+
+<a id="cl4-st53459"></a>0034
+
+<a id="cl4-st53460"></a>Stručni i operativni poslovi Kosovskog upravnog okruga
+
+<a id="cl4-st53461"></a>15.055.000
+
+<a id="cl4-st53462"></a>15.055.000
+
+<a id="cl4-st53463"></a>14.898.709
+
+<a id="cl4-st53464"></a>14.898.709
+
+<a id="cl4-st53465"></a>98,96
+
+<a id="cl4-st53466"></a>98,96
+
+<a id="cl4-st53467"></a>411
+
+<a id="cl4-st53468"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st53469"></a>8.985.000
+
+<a id="cl4-st53470"></a>8.985.000
+
+<a id="cl4-st53471"></a>8.958.989
+
+<a id="cl4-st53472"></a>8.958.989
+
+<a id="cl4-st53473"></a>99,71
+
+<a id="cl4-st53474"></a>99,71
+
+<a id="cl4-st53475"></a>412
+
+<a id="cl4-st53476"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st53477"></a>1.520.000
+
+<a id="cl4-st53478"></a>1.520.000
+
+<a id="cl4-st53479"></a>1.491.672
+
+<a id="cl4-st53480"></a>1.491.672
+
+<a id="cl4-st53481"></a>98,14
+
+<a id="cl4-st53482"></a>98,14
+
+<a id="cl4-st53483"></a>413
+
+<a id="cl4-st53484"></a>Naknade u naturi
+
+<a id="cl4-st53485"></a>8.000
+
+<a id="cl4-st53486"></a>8.000
+
+<a id="cl4-st53487"></a>6.000
+
+<a id="cl4-st53488"></a>6.000
+
+<a id="cl4-st53489"></a>75,00
+
+<a id="cl4-st53490"></a>75,00
+
+<a id="cl4-st53491"></a>414
+
+<a id="cl4-st53492"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st53493"></a>17.000
+
+<a id="cl4-st53494"></a>17.000
+
+<a id="cl4-st53495"></a>17.000
+
+<a id="cl4-st53496"></a>17.000
+
+<a id="cl4-st53497"></a>100,00
+
+<a id="cl4-st53498"></a>100,00
+
+<a id="cl4-st53499"></a>416
+
+<a id="cl4-st53500"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st53501"></a>111.000
+
+<a id="cl4-st53502"></a>111.000
+
+<a id="cl4-st53503"></a>110.023
+
+<a id="cl4-st53504"></a>110.023
+
+<a id="cl4-st53505"></a>99,12
+
+<a id="cl4-st53506"></a>99,12
+
+<a id="cl4-st53507"></a>421
+
+<a id="cl4-st53508"></a>Stalni troškovi
+
+<a id="cl4-st53509"></a>1.328.000
+
+<a id="cl4-st53510"></a>1.328.000
+
+<a id="cl4-st53511"></a>1.289.469
+
+<a id="cl4-st53512"></a>1.289.469
+
+<a id="cl4-st53513"></a>97,10
+
+<a id="cl4-st53514"></a>97,10
+
+<a id="cl4-st53515"></a>422
+
+<a id="cl4-st53516"></a>Troškovi putovanja
+
+<a id="cl4-st53517"></a>144.000
+
+<a id="cl4-st53518"></a>144.000
+
+<a id="cl4-st53519"></a>110.386
+
+<a id="cl4-st53520"></a>110.386
+
+<a id="cl4-st53521"></a>76,66
+
+<a id="cl4-st53522"></a>76,66
+
+<a id="cl4-st53523"></a>423
+
+<a id="cl4-st53524"></a>Usluge po ugovoru
+
+<a id="cl4-st53525"></a>760.000
+
+<a id="cl4-st53526"></a>760.000
+
+<a id="cl4-st53527"></a>746.038
+
+<a id="cl4-st53528"></a>746.038
+
+<a id="cl4-st53529"></a>98,16
+
+<a id="cl4-st53530"></a>98,16
+
+<a id="cl4-st53531"></a>424
+
+<a id="cl4-st53532"></a>Specijalizovane usluge
+
+<a id="cl4-st53533"></a>240.000
+
+<a id="cl4-st53534"></a>240.000
+
+<a id="cl4-st53535"></a>240.000
+
+<a id="cl4-st53536"></a>240.000
+
+<a id="cl4-st53537"></a>100,00
+
+<a id="cl4-st53538"></a>100,00
+
+<a id="cl4-st53539"></a>425
+
+<a id="cl4-st53540"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st53541"></a>439.000
+
+<a id="cl4-st53542"></a>439.000
+
+<a id="cl4-st53543"></a>435.746
+
+<a id="cl4-st53544"></a>435.746
+
+<a id="cl4-st53545"></a>99,26
+
+<a id="cl4-st53546"></a>99,26
+
+<a id="cl4-st53547"></a>426
+
+<a id="cl4-st53548"></a>Materijal
+
+<a id="cl4-st53549"></a>930.000
+
+<a id="cl4-st53550"></a>930.000
+
+<a id="cl4-st53551"></a>925.853
+
+<a id="cl4-st53552"></a>925.853
+
+<a id="cl4-st53553"></a>99,55
+
+<a id="cl4-st53554"></a>99,55
+
+<a id="cl4-st53555"></a>482
+
+<a id="cl4-st53556"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st53557"></a>72.000
+
+<a id="cl4-st53558"></a>72.000
+
+<a id="cl4-st53559"></a>68.044
+
+<a id="cl4-st53560"></a>68.044
+
+<a id="cl4-st53561"></a>94,51
+
+<a id="cl4-st53562"></a>94,51
+
+<a id="cl4-st53563"></a>483
+
+<a id="cl4-st53564"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st53565"></a>1.000
+
+<a id="cl4-st53566"></a>1.000
+
+<a id="cl4-st53567"></a>512
+
+<a id="cl4-st53568"></a>Mašine i oprema
+
+<a id="cl4-st53569"></a>500.000
+
+<a id="cl4-st53570"></a>500.000
+
+<a id="cl4-st53571"></a>499.490
+
+<a id="cl4-st53572"></a>499.490
+
+<a id="cl4-st53573"></a>99,90
+
+<a id="cl4-st53574"></a>99,90
+
+<a id="cl4-st53575"></a>53.26
+
+<a id="cl4-st53576"></a>PEĆKI UPRAVNI OKRUG
+
+<a id="cl4-st53577"></a>6.406.000
+
+<a id="cl4-st53578"></a>6.406.000
+
+<a id="cl4-st53579"></a>5.609.476
+
+<a id="cl4-st53580"></a>5.609.476
+
+<a id="cl4-st53581"></a>87,57
+
+<a id="cl4-st53582"></a>87,57
+
+<a id="cl4-st53583"></a>Izvori finansiranja za glavu 53.26
+
+<a id="cl4-st53584"></a>01
+
+<a id="cl4-st53585"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st53586"></a>6.406.000
+
+<a id="cl4-st53587"></a>6.406.000
+
+<a id="cl4-st53588"></a>5.609.476
+
+<a id="cl4-st53589"></a>5.609.476
+
+<a id="cl4-st53590"></a>87,57
+
+<a id="cl4-st53591"></a>87,57
+
+<a id="cl4-st53592"></a>0606
+
+<a id="cl4-st53593"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st53594"></a>6.406.000
+
+<a id="cl4-st53595"></a>6.406.000
+
+<a id="cl4-st53596"></a>5.609.476
+
+<a id="cl4-st53597"></a>5.609.476
+
+<a id="cl4-st53598"></a>87,57
+
+<a id="cl4-st53599"></a>87,57
+
+<a id="cl4-st53600"></a>130
+
+<a id="cl4-st53601"></a>Opšte usluge
+
+<a id="cl4-st53602"></a>6.406.000
+
+<a id="cl4-st53603"></a>6.406.000
+
+<a id="cl4-st53604"></a>5.609.476
+
+<a id="cl4-st53605"></a>5.609.476
+
+<a id="cl4-st53606"></a>87,57
+
+<a id="cl4-st53607"></a>87,57
+
+<a id="cl4-st53608"></a>0035
+
+<a id="cl4-st53609"></a>Stručni i operativni poslovi Pećkog upravnog okruga
+
+<a id="cl4-st53610"></a>6.406.000
+
+<a id="cl4-st53611"></a>6.406.000
+
+<a id="cl4-st53612"></a>5.609.476
+
+<a id="cl4-st53613"></a>5.609.476
+
+<a id="cl4-st53614"></a>87,57
+
+<a id="cl4-st53615"></a>87,57
+
+<a id="cl4-st53616"></a>411
+
+<a id="cl4-st53617"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st53618"></a>2.891.000
+
+<a id="cl4-st53619"></a>2.891.000
+
+<a id="cl4-st53620"></a>2.610.236
+
+<a id="cl4-st53621"></a>2.610.236
+
+<a id="cl4-st53622"></a>90,29
+
+<a id="cl4-st53623"></a>90,29
+
+<a id="cl4-st53624"></a>412
+
+<a id="cl4-st53625"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st53626"></a>493.000
+
+<a id="cl4-st53627"></a>493.000
+
+<a id="cl4-st53628"></a>434.604
+
+<a id="cl4-st53629"></a>434.604
+
+<a id="cl4-st53630"></a>88,16
+
+<a id="cl4-st53631"></a>88,16
+
+<a id="cl4-st53632"></a>413
+
+<a id="cl4-st53633"></a>Naknade u naturi
+
+<a id="cl4-st53634"></a>50.000
+
+<a id="cl4-st53635"></a>50.000
+
+<a id="cl4-st53636"></a>50.000
+
+<a id="cl4-st53637"></a>50.000
+
+<a id="cl4-st53638"></a>100,00
+
+<a id="cl4-st53639"></a>100,00
+
+<a id="cl4-st53640"></a>414
+
+<a id="cl4-st53641"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st53642"></a>1.000
+
+<a id="cl4-st53643"></a>1.000
+
+<a id="cl4-st53644"></a>415
+
+<a id="cl4-st53645"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st53646"></a>249.000
+
+<a id="cl4-st53647"></a>249.000
+
+<a id="cl4-st53648"></a>239.100
+
+<a id="cl4-st53649"></a>239.100
+
+<a id="cl4-st53650"></a>96,02
+
+<a id="cl4-st53651"></a>96,02
+
+<a id="cl4-st53652"></a>421
+
+<a id="cl4-st53653"></a>Stalni troškovi
+
+<a id="cl4-st53654"></a>600.000
+
+<a id="cl4-st53655"></a>600.000
+
+<a id="cl4-st53656"></a>466.895
+
+<a id="cl4-st53657"></a>466.895
+
+<a id="cl4-st53658"></a>77,82
+
+<a id="cl4-st53659"></a>77,82
+
+<a id="cl4-st53660"></a>422
+
+<a id="cl4-st53661"></a>Troškovi putovanja
+
+<a id="cl4-st53662"></a>5.000
+
+<a id="cl4-st53663"></a>5.000
+
+<a id="cl4-st53664"></a>423
+
+<a id="cl4-st53665"></a>Usluge po ugovoru
+
+<a id="cl4-st53666"></a>703.000
+
+<a id="cl4-st53667"></a>703.000
+
+<a id="cl4-st53668"></a>599.899
+
+<a id="cl4-st53669"></a>599.899
+
+<a id="cl4-st53670"></a>85,33
+
+<a id="cl4-st53671"></a>85,33
+
+<a id="cl4-st53672"></a>425
+
+<a id="cl4-st53673"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st53674"></a>150.000
+
+<a id="cl4-st53675"></a>150.000
+
+<a id="cl4-st53676"></a>150.000
+
+<a id="cl4-st53677"></a>150.000
+
+<a id="cl4-st53678"></a>100,00
+
+<a id="cl4-st53679"></a>100,00
+
+<a id="cl4-st53680"></a>426
+
+<a id="cl4-st53681"></a>Materijal
+
+<a id="cl4-st53682"></a>1.163.000
+
+<a id="cl4-st53683"></a>1.163.000
+
+<a id="cl4-st53684"></a>966.462
+
+<a id="cl4-st53685"></a>966.462
+
+<a id="cl4-st53686"></a>83,10
+
+<a id="cl4-st53687"></a>83,10
+
+<a id="cl4-st53688"></a>482
+
+<a id="cl4-st53689"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st53690"></a>1.000
+
+<a id="cl4-st53691"></a>1.000
+
+<a id="cl4-st53692"></a>512
+
+<a id="cl4-st53693"></a>Mašine i oprema
+
+<a id="cl4-st53694"></a>100.000
+
+<a id="cl4-st53695"></a>100.000
+
+<a id="cl4-st53696"></a>92.280
+
+<a id="cl4-st53697"></a>92.280
+
+<a id="cl4-st53698"></a>92,28
+
+<a id="cl4-st53699"></a>92,28
+
+<a id="cl4-st53700"></a>53.27
+
+<a id="cl4-st53701"></a>PRIZRENSKI UPRAVNI OKRUG
+
+<a id="cl4-st53702"></a>6.660.000
+
+<a id="cl4-st53703"></a>6.660.000
+
+<a id="cl4-st53704"></a>6.608.008
+
+<a id="cl4-st53705"></a>6.608.008
+
+<a id="cl4-st53706"></a>99,22
+
+<a id="cl4-st53707"></a>99,22
+
+<a id="cl4-st53708"></a>Izvori finansiranja za glavu 53.27
+
+<a id="cl4-st53709"></a>01
+
+<a id="cl4-st53710"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st53711"></a>6.660.000
+
+<a id="cl4-st53712"></a>6.660.000
+
+<a id="cl4-st53713"></a>6.608.008
+
+<a id="cl4-st53714"></a>6.608.008
+
+<a id="cl4-st53715"></a>99,22
+
+<a id="cl4-st53716"></a>99,22
+
+<a id="cl4-st53717"></a>0606
+
+<a id="cl4-st53718"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st53719"></a>6.660.000
+
+<a id="cl4-st53720"></a>6.660.000
+
+<a id="cl4-st53721"></a>6.608.008
+
+<a id="cl4-st53722"></a>6.608.008
+
+<a id="cl4-st53723"></a>99,22
+
+<a id="cl4-st53724"></a>99,22
+
+<a id="cl4-st53725"></a>130
+
+<a id="cl4-st53726"></a>Opšte usluge
+
+<a id="cl4-st53727"></a>6.660.000
+
+<a id="cl4-st53728"></a>6.660.000
+
+<a id="cl4-st53729"></a>6.608.008
+
+<a id="cl4-st53730"></a>6.608.008
+
+<a id="cl4-st53731"></a>99,22
+
+<a id="cl4-st53732"></a>99,22
+
+<a id="cl4-st53733"></a>0036
+
+<a id="cl4-st53734"></a>Stručni i operativni poslovi Prizrenskog upravnog okruga
+
+<a id="cl4-st53735"></a>6.660.000
+
+<a id="cl4-st53736"></a>6.660.000
+
+<a id="cl4-st53737"></a>6.608.008
+
+<a id="cl4-st53738"></a>6.608.008
+
+<a id="cl4-st53739"></a>99,22
+
+<a id="cl4-st53740"></a>99,22
+
+<a id="cl4-st53741"></a>411
+
+<a id="cl4-st53742"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st53743"></a>3.400.000
+
+<a id="cl4-st53744"></a>3.400.000
+
+<a id="cl4-st53745"></a>3.367.562
+
+<a id="cl4-st53746"></a>3.367.562
+
+<a id="cl4-st53747"></a>99,05
+
+<a id="cl4-st53748"></a>99,05
+
+<a id="cl4-st53749"></a>412
+
+<a id="cl4-st53750"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st53751"></a>600.000
+
+<a id="cl4-st53752"></a>600.000
+
+<a id="cl4-st53753"></a>584.956
+
+<a id="cl4-st53754"></a>584.956
+
+<a id="cl4-st53755"></a>97,49
+
+<a id="cl4-st53756"></a>97,49
+
+<a id="cl4-st53757"></a>421
+
+<a id="cl4-st53758"></a>Stalni troškovi
+
+<a id="cl4-st53759"></a>770.000
+
+<a id="cl4-st53760"></a>770.000
+
+<a id="cl4-st53761"></a>765.500
+
+<a id="cl4-st53762"></a>765.500
+
+<a id="cl4-st53763"></a>99,42
+
+<a id="cl4-st53764"></a>99,42
+
+<a id="cl4-st53765"></a>423
+
+<a id="cl4-st53766"></a>Usluge po ugovoru
+
+<a id="cl4-st53767"></a>660.000
+
+<a id="cl4-st53768"></a>660.000
+
+<a id="cl4-st53769"></a>660.000
+
+<a id="cl4-st53770"></a>660.000
+
+<a id="cl4-st53771"></a>100,00
+
+<a id="cl4-st53772"></a>100,00
+
+<a id="cl4-st53773"></a>425
+
+<a id="cl4-st53774"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st53775"></a>300.000
+
+<a id="cl4-st53776"></a>300.000
+
+<a id="cl4-st53777"></a>300.000
+
+<a id="cl4-st53778"></a>300.000
+
+<a id="cl4-st53779"></a>100,00
+
+<a id="cl4-st53780"></a>100,00
+
+<a id="cl4-st53781"></a>426
+
+<a id="cl4-st53782"></a>Materijal
+
+<a id="cl4-st53783"></a>870.000
+
+<a id="cl4-st53784"></a>870.000
+
+<a id="cl4-st53785"></a>869.990
+
+<a id="cl4-st53786"></a>869.990
+
+<a id="cl4-st53787"></a>100,00
+
+<a id="cl4-st53788"></a>100,00
+
+<a id="cl4-st53789"></a>512
+
+<a id="cl4-st53790"></a>Mašine i oprema
+
+<a id="cl4-st53791"></a>60.000
+
+<a id="cl4-st53792"></a>60.000
+
+<a id="cl4-st53793"></a>60.000
+
+<a id="cl4-st53794"></a>60.000
+
+<a id="cl4-st53795"></a>100,00
+
+<a id="cl4-st53796"></a>100,00
+
+<a id="cl4-st53797"></a>53.28
+
+<a id="cl4-st53798"></a>KOSOVSKO-MITROVAČKI UPRAVNI OKRUG
+
+<a id="cl4-st53799"></a>10.647.000
+
+<a id="cl4-st53800"></a>10.647.000
+
+<a id="cl4-st53801"></a>10.203.431
+
+<a id="cl4-st53802"></a>10.203.431
+
+<a id="cl4-st53803"></a>95,83
+
+<a id="cl4-st53804"></a>95,83
+
+<a id="cl4-st53805"></a>Izvori finansiranja za glavu 53.28
+
+<a id="cl4-st53806"></a>01
+
+<a id="cl4-st53807"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st53808"></a>10.647.000
+
+<a id="cl4-st53809"></a>10.647.000
+
+<a id="cl4-st53810"></a>10.203.431
+
+<a id="cl4-st53811"></a>10.203.431
+
+<a id="cl4-st53812"></a>95,83
+
+<a id="cl4-st53813"></a>95,83
+
+<a id="cl4-st53814"></a>0606
+
+<a id="cl4-st53815"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st53816"></a>10.647.000
+
+<a id="cl4-st53817"></a>10.647.000
+
+<a id="cl4-st53818"></a>10.203.431
+
+<a id="cl4-st53819"></a>10.203.431
+
+<a id="cl4-st53820"></a>95,83
+
+<a id="cl4-st53821"></a>95,83
+
+<a id="cl4-st53822"></a>130
+
+<a id="cl4-st53823"></a>Opšte usluge
+
+<a id="cl4-st53824"></a>10.647.000
+
+<a id="cl4-st53825"></a>10.647.000
+
+<a id="cl4-st53826"></a>10.203.431
+
+<a id="cl4-st53827"></a>10.203.431
+
+<a id="cl4-st53828"></a>95,83
+
+<a id="cl4-st53829"></a>95,83
+
+<a id="cl4-st53830"></a>0037
+
+<a id="cl4-st53831"></a>Stručni i operativni poslovi Kosovsko-mitrovačkog upravnog okruga
+
+<a id="cl4-st53832"></a>10.647.000
+
+<a id="cl4-st53833"></a>10.647.000
+
+<a id="cl4-st53834"></a>10.203.431
+
+<a id="cl4-st53835"></a>10.203.431
+
+<a id="cl4-st53836"></a>95,83
+
+<a id="cl4-st53837"></a>95,83
+
+<a id="cl4-st53838"></a>411
+
+<a id="cl4-st53839"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st53840"></a>7.170.000
+
+<a id="cl4-st53841"></a>7.170.000
+
+<a id="cl4-st53842"></a>7.071.088
+
+<a id="cl4-st53843"></a>7.071.088
+
+<a id="cl4-st53844"></a>98,62
+
+<a id="cl4-st53845"></a>98,62
+
+<a id="cl4-st53846"></a>412
+
+<a id="cl4-st53847"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st53848"></a>1.200.000
+
+<a id="cl4-st53849"></a>1.200.000
+
+<a id="cl4-st53850"></a>1.177.336
+
+<a id="cl4-st53851"></a>1.177.336
+
+<a id="cl4-st53852"></a>98,11
+
+<a id="cl4-st53853"></a>98,11
+
+<a id="cl4-st53854"></a>413
+
+<a id="cl4-st53855"></a>Naknade u naturi
+
+<a id="cl4-st53856"></a>1.000
+
+<a id="cl4-st53857"></a>1.000
+
+<a id="cl4-st53858"></a>414
+
+<a id="cl4-st53859"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st53860"></a>309.000
+
+<a id="cl4-st53861"></a>309.000
+
+<a id="cl4-st53862"></a>155.758
+
+<a id="cl4-st53863"></a>155.758
+
+<a id="cl4-st53864"></a>50,41
+
+<a id="cl4-st53865"></a>50,41
+
+<a id="cl4-st53866"></a>415
+
+<a id="cl4-st53867"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st53868"></a>50.000
+
+<a id="cl4-st53869"></a>50.000
+
+<a id="cl4-st53870"></a>26.400
+
+<a id="cl4-st53871"></a>26.400
+
+<a id="cl4-st53872"></a>52,80
+
+<a id="cl4-st53873"></a>52,80
+
+<a id="cl4-st53874"></a>416
+
+<a id="cl4-st53875"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st53876"></a>1.000
+
+<a id="cl4-st53877"></a>1.000
+
+<a id="cl4-st53878"></a>421
+
+<a id="cl4-st53879"></a>Stalni troškovi
+
+<a id="cl4-st53880"></a>452.000
+
+<a id="cl4-st53881"></a>452.000
+
+<a id="cl4-st53882"></a>310.122
+
+<a id="cl4-st53883"></a>310.122
+
+<a id="cl4-st53884"></a>68,61
+
+<a id="cl4-st53885"></a>68,61
+
+<a id="cl4-st53886"></a>422
+
+<a id="cl4-st53887"></a>Troškovi putovanja
+
+<a id="cl4-st53888"></a>50.000
+
+<a id="cl4-st53889"></a>50.000
+
+<a id="cl4-st53890"></a>49.160
+
+<a id="cl4-st53891"></a>49.160
+
+<a id="cl4-st53892"></a>98,32
+
+<a id="cl4-st53893"></a>98,32
+
+<a id="cl4-st53894"></a>423
+
+<a id="cl4-st53895"></a>Usluge po ugovoru
+
+<a id="cl4-st53896"></a>600.000
+
+<a id="cl4-st53897"></a>600.000
+
+<a id="cl4-st53898"></a>599.639
+
+<a id="cl4-st53899"></a>599.639
+
+<a id="cl4-st53900"></a>99,94
+
+<a id="cl4-st53901"></a>99,94
+
+<a id="cl4-st53902"></a>425
+
+<a id="cl4-st53903"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st53904"></a>40.000
+
+<a id="cl4-st53905"></a>40.000
+
+<a id="cl4-st53906"></a>40.000
+
+<a id="cl4-st53907"></a>40.000
+
+<a id="cl4-st53908"></a>100,00
+
+<a id="cl4-st53909"></a>100,00
+
+<a id="cl4-st53910"></a>426
+
+<a id="cl4-st53911"></a>Materijal
+
+<a id="cl4-st53912"></a>590.000
+
+<a id="cl4-st53913"></a>590.000
+
+<a id="cl4-st53914"></a>589.928
+
+<a id="cl4-st53915"></a>589.928
+
+<a id="cl4-st53916"></a>99,99
+
+<a id="cl4-st53917"></a>99,99
+
+<a id="cl4-st53918"></a>512
+
+<a id="cl4-st53919"></a>Mašine i oprema
+
+<a id="cl4-st53920"></a>184.000
+
+<a id="cl4-st53921"></a>184.000
+
+<a id="cl4-st53922"></a>184.000
+
+<a id="cl4-st53923"></a>184.000
+
+<a id="cl4-st53924"></a>100,00
+
+<a id="cl4-st53925"></a>100,00
+
+<a id="cl4-st53926"></a>53.29
+
+<a id="cl4-st53927"></a>KOSOVSKO-POMORAVSKI UPRAVNI OKRUG
+
+<a id="cl4-st53928"></a>12.840.000
+
+<a id="cl4-st53929"></a>12.841.000
+
+<a id="cl4-st53930"></a>12.033.295
+
+<a id="cl4-st53931"></a>12.033.295
+
+<a id="cl4-st53932"></a>93,71
+
+<a id="cl4-st53933"></a>93,71
+
+<a id="cl4-st53934"></a>Izvori finansiranja za glavu 53.29
+
+<a id="cl4-st53935"></a>01
+
+<a id="cl4-st53936"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st53937"></a>12.840.000
+
+<a id="cl4-st53938"></a>12.841.000
+
+<a id="cl4-st53939"></a>12.033.295
+
+<a id="cl4-st53940"></a>12.033.295
+
+<a id="cl4-st53941"></a>93,71
+
+<a id="cl4-st53942"></a>93,71
+
+<a id="cl4-st53943"></a>0606
+
+<a id="cl4-st53944"></a>Podrška radu organa javne uprave
+
+<a id="cl4-st53945"></a>12.840.000
+
+<a id="cl4-st53946"></a>12.841.000
+
+<a id="cl4-st53947"></a>12.033.295
+
+<a id="cl4-st53948"></a>12.033.295
+
+<a id="cl4-st53949"></a>93,71
+
+<a id="cl4-st53950"></a>93,71
+
+<a id="cl4-st53951"></a>130
+
+<a id="cl4-st53952"></a>Opšte usluge
+
+<a id="cl4-st53953"></a>12.840.000
+
+<a id="cl4-st53954"></a>12.841.000
+
+<a id="cl4-st53955"></a>12.033.295
+
+<a id="cl4-st53956"></a>12.033.295
+
+<a id="cl4-st53957"></a>93,71
+
+<a id="cl4-st53958"></a>93,71
+
+<a id="cl4-st53959"></a>0038
+
+<a id="cl4-st53960"></a>Stručni i operativni poslovi Kosovsko-pomoravskog upravnog okruga
+
+<a id="cl4-st53961"></a>12.840.000
+
+<a id="cl4-st53962"></a>12.841.000
+
+<a id="cl4-st53963"></a>12.033.295
+
+<a id="cl4-st53964"></a>12.033.295
+
+<a id="cl4-st53965"></a>93,71
+
+<a id="cl4-st53966"></a>93,71
+
+<a id="cl4-st53967"></a>411
+
+<a id="cl4-st53968"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st53969"></a>5.998.000
+
+<a id="cl4-st53970"></a>5.998.000
+
+<a id="cl4-st53971"></a>5.609.970
+
+<a id="cl4-st53972"></a>5.609.970
+
+<a id="cl4-st53973"></a>93,53
+
+<a id="cl4-st53974"></a>93,53
+
+<a id="cl4-st53975"></a>412
+
+<a id="cl4-st53976"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st53977"></a>1.029.000
+
+<a id="cl4-st53978"></a>1.029.000
+
+<a id="cl4-st53979"></a>934.060
+
+<a id="cl4-st53980"></a>934.060
+
+<a id="cl4-st53981"></a>90,77
+
+<a id="cl4-st53982"></a>90,77
+
+<a id="cl4-st53983"></a>413
+
+<a id="cl4-st53984"></a>Naknade u naturi
+
+<a id="cl4-st53985"></a>7.000
+
+<a id="cl4-st53986"></a>6.000
+
+<a id="cl4-st53987"></a>6.000
+
+<a id="cl4-st53988"></a>85,71
+
+<a id="cl4-st53989"></a>85,71
+
+<a id="cl4-st53990"></a>415
+
+<a id="cl4-st53991"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st53992"></a>383.000
+
+<a id="cl4-st53993"></a>383.000
+
+<a id="cl4-st53994"></a>260.326
+
+<a id="cl4-st53995"></a>260.326
+
+<a id="cl4-st53996"></a>67,97
+
+<a id="cl4-st53997"></a>67,97
+
+<a id="cl4-st53998"></a>421
+
+<a id="cl4-st53999"></a>Stalni troškovi
+
+<a id="cl4-st54000"></a>461.000
+
+<a id="cl4-st54001"></a>455.000
+
+<a id="cl4-st54002"></a>399.850
+
+<a id="cl4-st54003"></a>399.850
+
+<a id="cl4-st54004"></a>87,88
+
+<a id="cl4-st54005"></a>87,88
+
+<a id="cl4-st54006"></a>422
+
+<a id="cl4-st54007"></a>Troškovi putovanja
+
+<a id="cl4-st54008"></a>144.000
+
+<a id="cl4-st54009"></a>144.000
+
+<a id="cl4-st54010"></a>85.268
+
+<a id="cl4-st54011"></a>85.268
+
+<a id="cl4-st54012"></a>59,21
+
+<a id="cl4-st54013"></a>59,21
+
+<a id="cl4-st54014"></a>423
+
+<a id="cl4-st54015"></a>Usluge po ugovoru
+
+<a id="cl4-st54016"></a>266.000
+
+<a id="cl4-st54017"></a>266.000
+
+<a id="cl4-st54018"></a>260.540
+
+<a id="cl4-st54019"></a>260.540
+
+<a id="cl4-st54020"></a>97,95
+
+<a id="cl4-st54021"></a>97,95
+
+<a id="cl4-st54022"></a>425
+
+<a id="cl4-st54023"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st54024"></a>112.000
+
+<a id="cl4-st54025"></a>112.000
+
+<a id="cl4-st54026"></a>99.200
+
+<a id="cl4-st54027"></a>99.200
+
+<a id="cl4-st54028"></a>88,57
+
+<a id="cl4-st54029"></a>88,57
+
+<a id="cl4-st54030"></a>426
+
+<a id="cl4-st54031"></a>Materijal
+
+<a id="cl4-st54032"></a>495.000
+
+<a id="cl4-st54033"></a>495.000
+
+<a id="cl4-st54034"></a>432.419
+
+<a id="cl4-st54035"></a>432.419
+
+<a id="cl4-st54036"></a>87,36
+
+<a id="cl4-st54037"></a>87,36
+
+<a id="cl4-st54038"></a>482
+
+<a id="cl4-st54039"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st54040"></a>13.000
+
+<a id="cl4-st54041"></a>13.000
+
+<a id="cl4-st54042"></a>10.710
+
+<a id="cl4-st54043"></a>10.710
+
+<a id="cl4-st54044"></a>82,38
+
+<a id="cl4-st54045"></a>82,38
+
+<a id="cl4-st54046"></a>483
+
+<a id="cl4-st54047"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st54048"></a>3.888.000
+
+<a id="cl4-st54049"></a>3.888.000
+
+<a id="cl4-st54050"></a>3.884.752
+
+<a id="cl4-st54051"></a>3.884.752
+
+<a id="cl4-st54052"></a>99,92
+
+<a id="cl4-st54053"></a>99,92
+
+<a id="cl4-st54054"></a>512
+
+<a id="cl4-st54055"></a>Mašine i oprema
+
+<a id="cl4-st54056"></a>51.000
+
+<a id="cl4-st54057"></a>51.000
+
+<a id="cl4-st54058"></a>50.200
+
+<a id="cl4-st54059"></a>50.200
+
+<a id="cl4-st54060"></a>98,43
+
+<a id="cl4-st54061"></a>98,43
+
+<a id="cl4-st54062"></a>54
+
+<a id="cl4-st54063"></a>REPUBLIČKA DIREKCIJA ZA ROBNE REZERVE
+
+<a id="cl4-st54064"></a>4.546.081.000
+
+<a id="cl4-st54065"></a>4.546.081.000
+
+<a id="cl4-st54066"></a>4.326.645.837
+
+<a id="cl4-st54067"></a>4.326.645.837
+
+<a id="cl4-st54068"></a>95,17
+
+<a id="cl4-st54069"></a>95,17
+
+<a id="cl4-st54070"></a>Izvori finansiranja za razdeo 54
+
+<a id="cl4-st54071"></a>01
+
+<a id="cl4-st54072"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st54073"></a>2.546.081.000
+
+<a id="cl4-st54074"></a>2.546.081.000
+
+<a id="cl4-st54075"></a>2.346.150.376
+
+<a id="cl4-st54076"></a>2.346.150.376
+
+<a id="cl4-st54077"></a>92,15
+
+<a id="cl4-st54078"></a>92,15
+
+<a id="cl4-st54079"></a>09
+
+<a id="cl4-st54080"></a>Primanja od prodaje nefinansijske imovine
+
+<a id="cl4-st54081"></a>2.000.000.000
+
+<a id="cl4-st54082"></a>2.000.000.000
+
+<a id="cl4-st54083"></a>1.980.495.461
+
+<a id="cl4-st54084"></a>1.980.495.461
+
+<a id="cl4-st54085"></a>99,02
+
+<a id="cl4-st54086"></a>99,02
+
+<a id="cl4-st54087"></a>2401
+
+<a id="cl4-st54088"></a>Upravljanje robnim rezervama
+
+<a id="cl4-st54089"></a>4.546.081.000
+
+<a id="cl4-st54090"></a>4.546.081.000
+
+<a id="cl4-st54091"></a>4.326.645.837
+
+<a id="cl4-st54092"></a>4.326.645.837
+
+<a id="cl4-st54093"></a>95,17
+
+<a id="cl4-st54094"></a>95,17
+
+<a id="cl4-st54095"></a>490
+
+<a id="cl4-st54096"></a>Ekonomski poslovi neklasifikovani na drugom mestu
+
+<a id="cl4-st54097"></a>4.546.081.000
+
+<a id="cl4-st54098"></a>4.546.081.000
+
+<a id="cl4-st54099"></a>4.326.645.837
+
+<a id="cl4-st54100"></a>4.326.645.837
+
+<a id="cl4-st54101"></a>95,17
+
+<a id="cl4-st54102"></a>95,17
+
+<a id="cl4-st54103"></a>0002
+
+<a id="cl4-st54104"></a>Obrazovanje, obnavljanje, smeštaj i čuvanje robnih rezervi
+
+<a id="cl4-st54105"></a>4.300.781.000
+
+<a id="cl4-st54106"></a>4.300.781.000
+
+<a id="cl4-st54107"></a>4.137.765.777
+
+<a id="cl4-st54108"></a>4.137.765.777
+
+<a id="cl4-st54109"></a>96,21
+
+<a id="cl4-st54110"></a>96,21
+
+<a id="cl4-st54111"></a>411
+
+<a id="cl4-st54112"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st54113"></a>93.830.000
+
+<a id="cl4-st54114"></a>95.330.000
+
+<a id="cl4-st54115"></a>95.135.227
+
+<a id="cl4-st54116"></a>95.135.227
+
+<a id="cl4-st54117"></a>99,80
+
+<a id="cl4-st54118"></a>99,80
+
+<a id="cl4-st54119"></a>412
+
+<a id="cl4-st54120"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st54121"></a>16.127.000
+
+<a id="cl4-st54122"></a>16.127.000
+
+<a id="cl4-st54123"></a>15.878.308
+
+<a id="cl4-st54124"></a>15.878.308
+
+<a id="cl4-st54125"></a>98,46
+
+<a id="cl4-st54126"></a>98,46
+
+<a id="cl4-st54127"></a>413
+
+<a id="cl4-st54128"></a>Naknade u naturi
+
+<a id="cl4-st54129"></a>600.000
+
+<a id="cl4-st54130"></a>600.000
+
+<a id="cl4-st54131"></a>388.820
+
+<a id="cl4-st54132"></a>388.820
+
+<a id="cl4-st54133"></a>64,80
+
+<a id="cl4-st54134"></a>64,80
+
+<a id="cl4-st54135"></a>414
+
+<a id="cl4-st54136"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st54137"></a>2.200.000
+
+<a id="cl4-st54138"></a>2.200.000
+
+<a id="cl4-st54139"></a>1.242.294
+
+<a id="cl4-st54140"></a>1.242.294
+
+<a id="cl4-st54141"></a>56,47
+
+<a id="cl4-st54142"></a>56,47
+
+<a id="cl4-st54143"></a>415
+
+<a id="cl4-st54144"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st54145"></a>3.700.000
+
+<a id="cl4-st54146"></a>3.700.000
+
+<a id="cl4-st54147"></a>2.747.002
+
+<a id="cl4-st54148"></a>2.747.002
+
+<a id="cl4-st54149"></a>74,24
+
+<a id="cl4-st54150"></a>74,24
+
+<a id="cl4-st54151"></a>416
+
+<a id="cl4-st54152"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st54153"></a>687.000
+
+<a id="cl4-st54154"></a>687.000
+
+<a id="cl4-st54155"></a>649.778
+
+<a id="cl4-st54156"></a>649.778
+
+<a id="cl4-st54157"></a>94,58
+
+<a id="cl4-st54158"></a>94,58
+
+<a id="cl4-st54159"></a>421
+
+<a id="cl4-st54160"></a>Stalni troškovi
+
+<a id="cl4-st54161"></a>392.550.000
+
+<a id="cl4-st54162"></a>391.050.000
+
+<a id="cl4-st54163"></a>351.576.119
+
+<a id="cl4-st54164"></a>351.576.119
+
+<a id="cl4-st54165"></a>89,91
+
+<a id="cl4-st54166"></a>89,91
+
+<a id="cl4-st54167"></a>422
+
+<a id="cl4-st54168"></a>Troškovi putovanja
+
+<a id="cl4-st54169"></a>10.100.000
+
+<a id="cl4-st54170"></a>10.100.000
+
+<a id="cl4-st54171"></a>2.970.609
+
+<a id="cl4-st54172"></a>2.970.609
+
+<a id="cl4-st54173"></a>29,41
+
+<a id="cl4-st54174"></a>29,41
+
+<a id="cl4-st54175"></a>423
+
+<a id="cl4-st54176"></a>Usluge po ugovoru
+
+<a id="cl4-st54177"></a>105.537.000
+
+<a id="cl4-st54178"></a>105.537.000
+
+<a id="cl4-st54179"></a>105.520.782
+
+<a id="cl4-st54180"></a>105.520.782
+
+<a id="cl4-st54181"></a>99,98
+
+<a id="cl4-st54182"></a>99,98
+
+<a id="cl4-st54183"></a>424
+
+<a id="cl4-st54184"></a>Specijalizovane usluge
+
+<a id="cl4-st54185"></a>22.300.000
+
+<a id="cl4-st54186"></a>22.300.000
+
+<a id="cl4-st54187"></a>9.134.258
+
+<a id="cl4-st54188"></a>9.134.258
+
+<a id="cl4-st54189"></a>40,96
+
+<a id="cl4-st54190"></a>40,96
+
+<a id="cl4-st54191"></a>425
+
+<a id="cl4-st54192"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st54193"></a>67.100.000
+
+<a id="cl4-st54194"></a>67.100.000
+
+<a id="cl4-st54195"></a>36.065.324
+
+<a id="cl4-st54196"></a>36.065.324
+
+<a id="cl4-st54197"></a>53,75
+
+<a id="cl4-st54198"></a>53,75
+
+<a id="cl4-st54199"></a>426
+
+<a id="cl4-st54200"></a>Materijal
+
+<a id="cl4-st54201"></a>8.750.000
+
+<a id="cl4-st54202"></a>8.750.000
+
+<a id="cl4-st54203"></a>8.700.141
+
+<a id="cl4-st54204"></a>8.700.141
+
+<a id="cl4-st54205"></a>99,43
+
+<a id="cl4-st54206"></a>99,43
+
+<a id="cl4-st54207"></a>444
+
+<a id="cl4-st54208"></a>Prateći troškovi zaduživanja
+
+<a id="cl4-st54209"></a>100.000
+
+<a id="cl4-st54210"></a>100.000
+
+<a id="cl4-st54211"></a>3.490
+
+<a id="cl4-st54212"></a>3.490
+
+<a id="cl4-st54213"></a>3,49
+
+<a id="cl4-st54214"></a>3,49
+
+<a id="cl4-st54215"></a>482
+
+<a id="cl4-st54216"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st54217"></a>100.000
+
+<a id="cl4-st54218"></a>100.000
+
+<a id="cl4-st54219"></a>58.522
+
+<a id="cl4-st54220"></a>58.522
+
+<a id="cl4-st54221"></a>58,52
+
+<a id="cl4-st54222"></a>58,52
+
+<a id="cl4-st54223"></a>483
+
+<a id="cl4-st54224"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st54225"></a>2.000.000
+
+<a id="cl4-st54226"></a>2.000.000
+
+<a id="cl4-st54227"></a>1.954.450
+
+<a id="cl4-st54228"></a>1.954.450
+
+<a id="cl4-st54229"></a>97,72
+
+<a id="cl4-st54230"></a>97,72
+
+<a id="cl4-st54231"></a>511
+
+<a id="cl4-st54232"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st54233"></a>65.000.000
+
+<a id="cl4-st54234"></a>65.000.000
+
+<a id="cl4-st54235"></a>34.996.813
+
+<a id="cl4-st54236"></a>34.996.813
+
+<a id="cl4-st54237"></a>53,84
+
+<a id="cl4-st54238"></a>53,84
+
+<a id="cl4-st54239"></a>512
+
+<a id="cl4-st54240"></a>Mašine i oprema
+
+<a id="cl4-st54241"></a>11.100.000
+
+<a id="cl4-st54242"></a>11.100.000
+
+<a id="cl4-st54243"></a>5.485.554
+
+<a id="cl4-st54244"></a>5.485.554
+
+<a id="cl4-st54245"></a>49,42
+
+<a id="cl4-st54246"></a>49,42
+
+<a id="cl4-st54247"></a>515
+
+<a id="cl4-st54248"></a>Nematerijalna imovina
+
+<a id="cl4-st54249"></a>17.000.000
+
+<a id="cl4-st54250"></a>17.000.000
+
+<a id="cl4-st54251"></a>15.742.233
+
+<a id="cl4-st54252"></a>15.742.233
+
+<a id="cl4-st54253"></a>92,60
+
+<a id="cl4-st54254"></a>92,60
+
+<a id="cl4-st54255"></a>521
+
+<a id="cl4-st54256"></a>Robne rezerve
+
+<a id="cl4-st54257"></a>3.482.000.000
+
+<a id="cl4-st54258"></a>3.482.000.000
+
+<a id="cl4-st54259"></a>3.449.516.051
+
+<a id="cl4-st54260"></a>3.449.516.051
+
+<a id="cl4-st54261"></a>99,07
+
+<a id="cl4-st54262"></a>99,07
+
+<a id="cl4-st54263"></a>0003
+
+<a id="cl4-st54264"></a>Skladištenje obaveznih rezervi nafte i derivata nafte
+
+<a id="cl4-st54265"></a>244.300.000
+
+<a id="cl4-st54266"></a>244.300.000
+
+<a id="cl4-st54267"></a>188.880.060
+
+<a id="cl4-st54268"></a>188.880.060
+
+<a id="cl4-st54269"></a>77,31
+
+<a id="cl4-st54270"></a>77,31
+
+<a id="cl4-st54271"></a>422
+
+<a id="cl4-st54272"></a>Troškovi putovanja
+
+<a id="cl4-st54273"></a>200.000
+
+<a id="cl4-st54274"></a>200.000
+
+<a id="cl4-st54275"></a>423
+
+<a id="cl4-st54276"></a>Usluge po ugovoru
+
+<a id="cl4-st54277"></a>175.000.000
+
+<a id="cl4-st54278"></a>175.000.000
+
+<a id="cl4-st54279"></a>174.846.220
+
+<a id="cl4-st54280"></a>174.846.220
+
+<a id="cl4-st54281"></a>99,91
+
+<a id="cl4-st54282"></a>99,91
+
+<a id="cl4-st54283"></a>424
+
+<a id="cl4-st54284"></a>Specijalizovane usluge
+
+<a id="cl4-st54285"></a>6.000.000
+
+<a id="cl4-st54286"></a>6.000.000
+
+<a id="cl4-st54287"></a>5.422.759
+
+<a id="cl4-st54288"></a>5.422.759
+
+<a id="cl4-st54289"></a>90,38
+
+<a id="cl4-st54290"></a>90,38
+
+<a id="cl4-st54291"></a>426
+
+<a id="cl4-st54292"></a>Materijal
+
+<a id="cl4-st54293"></a>300.000
+
+<a id="cl4-st54294"></a>300.000
+
+<a id="cl4-st54295"></a>300.000
+
+<a id="cl4-st54296"></a>300.000
+
+<a id="cl4-st54297"></a>100,00
+
+<a id="cl4-st54298"></a>100,00
+
+<a id="cl4-st54299"></a>482
+
+<a id="cl4-st54300"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st54301"></a>1.500.000
+
+<a id="cl4-st54302"></a>1.500.000
+
+<a id="cl4-st54303"></a>190.550
+
+<a id="cl4-st54304"></a>190.550
+
+<a id="cl4-st54305"></a>12,70
+
+<a id="cl4-st54306"></a>12,70
+
+<a id="cl4-st54307"></a>511
+
+<a id="cl4-st54308"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st54309"></a>61.300.000
+
+<a id="cl4-st54310"></a>61.300.000
+
+<a id="cl4-st54311"></a>8.120.531
+
+<a id="cl4-st54312"></a>8.120.531
+
+<a id="cl4-st54313"></a>13,25
+
+<a id="cl4-st54314"></a>13,25
+
+<a id="cl4-st54315"></a>4001
+
+<a id="cl4-st54316"></a>Izgradnja i održavanje rezervoara na Instalaciji „Smederevo” u Smederevu
+
+<a id="cl4-st54317"></a>1.000.000
+
+<a id="cl4-st54318"></a>1.000.000
+
+<a id="cl4-st54319"></a>511
+
+<a id="cl4-st54320"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st54321"></a>1.000.000
+
+<a id="cl4-st54322"></a>1.000.000
+
+<a id="cl4-st54323"></a>55
+
+<a id="cl4-st54324"></a>CENTAR ZA ISTRAŽIVANJE NESREĆA U SAOBRAĆAJU
+
+<a id="cl4-st54325"></a>49.788.000
+
+<a id="cl4-st54326"></a>49.788.000
+
+<a id="cl4-st54327"></a>43.635.418
+
+<a id="cl4-st54328"></a>43.635.418
+
+<a id="cl4-st54329"></a>87,64
+
+<a id="cl4-st54330"></a>87,64
+
+<a id="cl4-st54331"></a>Izvori finansiranja za razdeo 55
+
+<a id="cl4-st54332"></a>01
+
+<a id="cl4-st54333"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st54334"></a>49.788.000
+
+<a id="cl4-st54335"></a>49.788.000
+
+<a id="cl4-st54336"></a>43.635.418
+
+<a id="cl4-st54337"></a>43.635.418
+
+<a id="cl4-st54338"></a>87,64
+
+<a id="cl4-st54339"></a>87,64
+
+<a id="cl4-st54340"></a>0701
+
+<a id="cl4-st54341"></a>Uređenje i nadzor u oblasti saobraćaja
+
+<a id="cl4-st54342"></a>49.788.000
+
+<a id="cl4-st54343"></a>49.788.000
+
+<a id="cl4-st54344"></a>43.635.418
+
+<a id="cl4-st54345"></a>43.635.418
+
+<a id="cl4-st54346"></a>87,64
+
+<a id="cl4-st54347"></a>87,64
+
+<a id="cl4-st54348"></a>160
+
+<a id="cl4-st54349"></a>Opšte javne usluge neklasifikovane na drugom mestu
+
+<a id="cl4-st54350"></a>49.788.000
+
+<a id="cl4-st54351"></a>49.788.000
+
+<a id="cl4-st54352"></a>43.635.418
+
+<a id="cl4-st54353"></a>43.635.418
+
+<a id="cl4-st54354"></a>87,64
+
+<a id="cl4-st54355"></a>87,64
+
+<a id="cl4-st54356"></a>0011
+
+<a id="cl4-st54357"></a>Stručni poslovi organizovanja i sprovođenja istraživanja nesreća u vazdušnom, železničkom i vodnom saobraćaju
+
+<a id="cl4-st54358"></a>49.788.000
+
+<a id="cl4-st54359"></a>49.788.000
+
+<a id="cl4-st54360"></a>43.635.418
+
+<a id="cl4-st54361"></a>43.635.418
+
+<a id="cl4-st54362"></a>87,64
+
+<a id="cl4-st54363"></a>87,64
+
+<a id="cl4-st54364"></a>411
+
+<a id="cl4-st54365"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st54366"></a>20.580.000
+
+<a id="cl4-st54367"></a>20.597.000
+
+<a id="cl4-st54368"></a>20.593.353
+
+<a id="cl4-st54369"></a>20.593.353
+
+<a id="cl4-st54370"></a>99,98
+
+<a id="cl4-st54371"></a>99,98
+
+<a id="cl4-st54372"></a>412
+
+<a id="cl4-st54373"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st54374"></a>3.427.000
+
+<a id="cl4-st54375"></a>3.432.000
+
+<a id="cl4-st54376"></a>3.428.794
+
+<a id="cl4-st54377"></a>3.428.794
+
+<a id="cl4-st54378"></a>99,91
+
+<a id="cl4-st54379"></a>99,91
+
+<a id="cl4-st54380"></a>413
+
+<a id="cl4-st54381"></a>Naknade u naturi
+
+<a id="cl4-st54382"></a>1.000
+
+<a id="cl4-st54383"></a>33.000
+
+<a id="cl4-st54384"></a>33.000
+
+<a id="cl4-st54385"></a>33.000
+
+<a id="cl4-st54386"></a>100,00
+
+<a id="cl4-st54387"></a>100,00
+
+<a id="cl4-st54388"></a>414
+
+<a id="cl4-st54389"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st54390"></a>124.000
+
+<a id="cl4-st54391"></a>124.000
+
+<a id="cl4-st54392"></a>73.347
+
+<a id="cl4-st54393"></a>73.347
+
+<a id="cl4-st54394"></a>59,15
+
+<a id="cl4-st54395"></a>59,15
+
+<a id="cl4-st54396"></a>415
+
+<a id="cl4-st54397"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st54398"></a>850.000
+
+<a id="cl4-st54399"></a>850.000
+
+<a id="cl4-st54400"></a>701.346
+
+<a id="cl4-st54401"></a>701.346
+
+<a id="cl4-st54402"></a>82,51
+
+<a id="cl4-st54403"></a>82,51
+
+<a id="cl4-st54404"></a>421
+
+<a id="cl4-st54405"></a>Stalni troškovi
+
+<a id="cl4-st54406"></a>8.100.000
+
+<a id="cl4-st54407"></a>8.100.000
+
+<a id="cl4-st54408"></a>6.882.634
+
+<a id="cl4-st54409"></a>6.882.634
+
+<a id="cl4-st54410"></a>84,97
+
+<a id="cl4-st54411"></a>84,97
+
+<a id="cl4-st54412"></a>422
+
+<a id="cl4-st54413"></a>Troškovi putovanja
+
+<a id="cl4-st54414"></a>1.450.000
+
+<a id="cl4-st54415"></a>1.450.000
+
+<a id="cl4-st54416"></a>487.511
+
+<a id="cl4-st54417"></a>487.511
+
+<a id="cl4-st54418"></a>33,62
+
+<a id="cl4-st54419"></a>33,62
+
+<a id="cl4-st54420"></a>423
+
+<a id="cl4-st54421"></a>Usluge po ugovoru
+
+<a id="cl4-st54422"></a>6.053.000
+
+<a id="cl4-st54423"></a>5.999.000
+
+<a id="cl4-st54424"></a>3.842.841
+
+<a id="cl4-st54425"></a>3.842.841
+
+<a id="cl4-st54426"></a>64,06
+
+<a id="cl4-st54427"></a>64,06
+
+<a id="cl4-st54428"></a>424
+
+<a id="cl4-st54429"></a>Specijalizovane usluge
+
+<a id="cl4-st54430"></a>420.000
+
+<a id="cl4-st54431"></a>420.000
+
+<a id="cl4-st54432"></a>292.000
+
+<a id="cl4-st54433"></a>292.000
+
+<a id="cl4-st54434"></a>69,52
+
+<a id="cl4-st54435"></a>69,52
+
+<a id="cl4-st54436"></a>425
+
+<a id="cl4-st54437"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st54438"></a>990.000
+
+<a id="cl4-st54439"></a>990.000
+
+<a id="cl4-st54440"></a>96.301
+
+<a id="cl4-st54441"></a>96.301
+
+<a id="cl4-st54442"></a>9,73
+
+<a id="cl4-st54443"></a>9,73
+
+<a id="cl4-st54444"></a>426
+
+<a id="cl4-st54445"></a>Materijal
+
+<a id="cl4-st54446"></a>1.613.000
+
+<a id="cl4-st54447"></a>1.613.000
+
+<a id="cl4-st54448"></a>1.200.342
+
+<a id="cl4-st54449"></a>1.200.342
+
+<a id="cl4-st54450"></a>74,42
+
+<a id="cl4-st54451"></a>74,42
+
+<a id="cl4-st54452"></a>482
+
+<a id="cl4-st54453"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st54454"></a>130.000
+
+<a id="cl4-st54455"></a>130.000
+
+<a id="cl4-st54456"></a>35.810
+
+<a id="cl4-st54457"></a>35.810
+
+<a id="cl4-st54458"></a>27,55
+
+<a id="cl4-st54459"></a>27,55
+
+<a id="cl4-st54460"></a>512
+
+<a id="cl4-st54461"></a>Mašine i oprema
+
+<a id="cl4-st54462"></a>5.600.000
+
+<a id="cl4-st54463"></a>5.600.000
+
+<a id="cl4-st54464"></a>5.518.948
+
+<a id="cl4-st54465"></a>5.518.948
+
+<a id="cl4-st54466"></a>98,55
+
+<a id="cl4-st54467"></a>98,55
+
+<a id="cl4-st54468"></a>515
+
+<a id="cl4-st54469"></a>Nematerijalna imovina
+
+<a id="cl4-st54470"></a>450.000
+
+<a id="cl4-st54471"></a>450.000
+
+<a id="cl4-st54472"></a>449.191
+
+<a id="cl4-st54473"></a>449.191
+
+<a id="cl4-st54474"></a>99,82
+
+<a id="cl4-st54475"></a>99,82
+
+<a id="cl4-st54476"></a>56
+
+<a id="cl4-st54477"></a>NACIONALNA AKADEMIJA ZA JAVNU UPRAVU
+
+<a id="cl4-st54478"></a>161.292.000
+
+<a id="cl4-st54479"></a>161.292.000
+
+<a id="cl4-st54480"></a>133.407.417
+
+<a id="cl4-st54481"></a>133.407.417
+
+<a id="cl4-st54482"></a>82,71
+
+<a id="cl4-st54483"></a>82,71
+
+<a id="cl4-st54484"></a>Izvori finansiranja za razdeo 56
+
+<a id="cl4-st54485"></a>01
+
+<a id="cl4-st54486"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st54487"></a>161.292.000
+
+<a id="cl4-st54488"></a>161.292.000
+
+<a id="cl4-st54489"></a>133.407.417
+
+<a id="cl4-st54490"></a>133.407.417
+
+<a id="cl4-st54491"></a>82,71
+
+<a id="cl4-st54492"></a>82,71
+
+<a id="cl4-st54493"></a>0615
+
+<a id="cl4-st54494"></a>Stručno usavršavanje u javnoj upravi
+
+<a id="cl4-st54495"></a>161.292.000
+
+<a id="cl4-st54496"></a>161.292.000
+
+<a id="cl4-st54497"></a>133.407.417
+
+<a id="cl4-st54498"></a>133.407.417
+
+<a id="cl4-st54499"></a>82,71
+
+<a id="cl4-st54500"></a>82,71
+
+<a id="cl4-st54501"></a>110
+
+<a id="cl4-st54502"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st54503"></a>161.292.000
+
+<a id="cl4-st54504"></a>161.292.000
+
+<a id="cl4-st54505"></a>133.407.417
+
+<a id="cl4-st54506"></a>133.407.417
+
+<a id="cl4-st54507"></a>82,71
+
+<a id="cl4-st54508"></a>82,71
+
+<a id="cl4-st54509"></a>0001
+
+<a id="cl4-st54510"></a>Administracija i upravljanje
+
+<a id="cl4-st54511"></a>161.292.000
+
+<a id="cl4-st54512"></a>161.292.000
+
+<a id="cl4-st54513"></a>133.407.417
+
+<a id="cl4-st54514"></a>133.407.417
+
+<a id="cl4-st54515"></a>82,71
+
+<a id="cl4-st54516"></a>82,71
+
+<a id="cl4-st54517"></a>411
+
+<a id="cl4-st54518"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st54519"></a>39.448.000
+
+<a id="cl4-st54520"></a>39.448.000
+
+<a id="cl4-st54521"></a>39.359.546
+
+<a id="cl4-st54522"></a>39.359.546
+
+<a id="cl4-st54523"></a>99,78
+
+<a id="cl4-st54524"></a>99,78
+
+<a id="cl4-st54525"></a>412
+
+<a id="cl4-st54526"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st54527"></a>6.568.000
+
+<a id="cl4-st54528"></a>6.568.000
+
+<a id="cl4-st54529"></a>6.553.365
+
+<a id="cl4-st54530"></a>6.553.365
+
+<a id="cl4-st54531"></a>99,78
+
+<a id="cl4-st54532"></a>99,78
+
+<a id="cl4-st54533"></a>413
+
+<a id="cl4-st54534"></a>Naknade u naturi
+
+<a id="cl4-st54535"></a>350.000
+
+<a id="cl4-st54536"></a>350.000
+
+<a id="cl4-st54537"></a>64.714
+
+<a id="cl4-st54538"></a>64.714
+
+<a id="cl4-st54539"></a>18,49
+
+<a id="cl4-st54540"></a>18,49
+
+<a id="cl4-st54541"></a>414
+
+<a id="cl4-st54542"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st54543"></a>900.000
+
+<a id="cl4-st54544"></a>900.000
+
+<a id="cl4-st54545"></a>359.455
+
+<a id="cl4-st54546"></a>359.455
+
+<a id="cl4-st54547"></a>39,94
+
+<a id="cl4-st54548"></a>39,94
+
+<a id="cl4-st54549"></a>415
+
+<a id="cl4-st54550"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st54551"></a>1.300.000
+
+<a id="cl4-st54552"></a>1.300.000
+
+<a id="cl4-st54553"></a>733.067
+
+<a id="cl4-st54554"></a>733.067
+
+<a id="cl4-st54555"></a>56,39
+
+<a id="cl4-st54556"></a>56,39
+
+<a id="cl4-st54557"></a>416
+
+<a id="cl4-st54558"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st54559"></a>1.815.000
+
+<a id="cl4-st54560"></a>1.815.000
+
+<a id="cl4-st54561"></a>84.122
+
+<a id="cl4-st54562"></a>84.122
+
+<a id="cl4-st54563"></a>4,63
+
+<a id="cl4-st54564"></a>4,63
+
+<a id="cl4-st54565"></a>421
+
+<a id="cl4-st54566"></a>Stalni troškovi
+
+<a id="cl4-st54567"></a>19.750.000
+
+<a id="cl4-st54568"></a>19.750.000
+
+<a id="cl4-st54569"></a>13.976.532
+
+<a id="cl4-st54570"></a>13.976.532
+
+<a id="cl4-st54571"></a>70,77
+
+<a id="cl4-st54572"></a>70,77
+
+<a id="cl4-st54573"></a>422
+
+<a id="cl4-st54574"></a>Troškovi putovanja
+
+<a id="cl4-st54575"></a>1.300.000
+
+<a id="cl4-st54576"></a>1.300.000
+
+<a id="cl4-st54577"></a>48.944
+
+<a id="cl4-st54578"></a>48.944
+
+<a id="cl4-st54579"></a>3,76
+
+<a id="cl4-st54580"></a>3,76
+
+<a id="cl4-st54581"></a>423
+
+<a id="cl4-st54582"></a>Usluge po ugovoru
+
+<a id="cl4-st54583"></a>33.240.000
+
+<a id="cl4-st54584"></a>33.240.000
+
+<a id="cl4-st54585"></a>22.281.450
+
+<a id="cl4-st54586"></a>22.281.450
+
+<a id="cl4-st54587"></a>67,03
+
+<a id="cl4-st54588"></a>67,03
+
+<a id="cl4-st54589"></a>424
+
+<a id="cl4-st54590"></a>Specijalizovane usluge
+
+<a id="cl4-st54591"></a>1.750.000
+
+<a id="cl4-st54592"></a>1.750.000
+
+<a id="cl4-st54593"></a>609.600
+
+<a id="cl4-st54594"></a>609.600
+
+<a id="cl4-st54595"></a>34,83
+
+<a id="cl4-st54596"></a>34,83
+
+<a id="cl4-st54597"></a>425
+
+<a id="cl4-st54598"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st54599"></a>500.000
+
+<a id="cl4-st54600"></a>500.000
+
+<a id="cl4-st54601"></a>26.165
+
+<a id="cl4-st54602"></a>26.165
+
+<a id="cl4-st54603"></a>5,23
+
+<a id="cl4-st54604"></a>5,23
+
+<a id="cl4-st54605"></a>426
+
+<a id="cl4-st54606"></a>Materijal
+
+<a id="cl4-st54607"></a>3.400.000
+
+<a id="cl4-st54608"></a>3.400.000
+
+<a id="cl4-st54609"></a>1.959.408
+
+<a id="cl4-st54610"></a>1.959.408
+
+<a id="cl4-st54611"></a>57,63
+
+<a id="cl4-st54612"></a>57,63
+
+<a id="cl4-st54613"></a>462
+
+<a id="cl4-st54614"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st54615"></a>43.086.000
+
+<a id="cl4-st54616"></a>43.086.000
+
+<a id="cl4-st54617"></a>42.977.716
+
+<a id="cl4-st54618"></a>42.977.716
+
+<a id="cl4-st54619"></a>99,75
+
+<a id="cl4-st54620"></a>99,75
+
+<a id="cl4-st54621"></a>482
+
+<a id="cl4-st54622"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st54623"></a>100.000
+
+<a id="cl4-st54624"></a>100.000
+
+<a id="cl4-st54625"></a>483
+
+<a id="cl4-st54626"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st54627"></a>100.000
+
+<a id="cl4-st54628"></a>100.000
+
+<a id="cl4-st54629"></a>485
+
+<a id="cl4-st54630"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st54631"></a>485.000
+
+<a id="cl4-st54632"></a>485.000
+
+<a id="cl4-st54633"></a>434.443
+
+<a id="cl4-st54634"></a>434.443
+
+<a id="cl4-st54635"></a>89,58
+
+<a id="cl4-st54636"></a>89,58
+
+<a id="cl4-st54637"></a>511
+
+<a id="cl4-st54638"></a>Zgrade i građevinski objekti
+
+<a id="cl4-st54639"></a>200.000
+
+<a id="cl4-st54640"></a>200.000
+
+<a id="cl4-st54641"></a>512
+
+<a id="cl4-st54642"></a>Mašine i oprema
+
+<a id="cl4-st54643"></a>5.100.000
+
+<a id="cl4-st54644"></a>5.100.000
+
+<a id="cl4-st54645"></a>3.843.491
+
+<a id="cl4-st54646"></a>3.843.491
+
+<a id="cl4-st54647"></a>75,36
+
+<a id="cl4-st54648"></a>75,36
+
+<a id="cl4-st54649"></a>515
+
+<a id="cl4-st54650"></a>Nematerijalna imovina
+
+<a id="cl4-st54651"></a>1.900.000
+
+<a id="cl4-st54652"></a>1.900.000
+
+<a id="cl4-st54653"></a>95.400
+
+<a id="cl4-st54654"></a>95.400
+
+<a id="cl4-st54655"></a>5,02
+
+<a id="cl4-st54656"></a>5,02
+
+<a id="cl4-st54657"></a>57
+
+<a id="cl4-st54658"></a>KOMISIJA ZA KONTROLU DRŽAVNE POMOĆI
+
+<a id="cl4-st54659"></a>111.178.000
+
+<a id="cl4-st54660"></a>111.178.000
+
+<a id="cl4-st54661"></a>45.779.732
+
+<a id="cl4-st54662"></a>45.779.732
+
+<a id="cl4-st54663"></a>41,18
+
+<a id="cl4-st54664"></a>41,18
+
+<a id="cl4-st54665"></a>Izvori finansiranja za razdeo 57
+
+<a id="cl4-st54666"></a>01
+
+<a id="cl4-st54667"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st54668"></a>73.664.000
+
+<a id="cl4-st54669"></a>73.664.000
+
+<a id="cl4-st54670"></a>45.779.732
+
+<a id="cl4-st54671"></a>45.779.732
+
+<a id="cl4-st54672"></a>62,15
+
+<a id="cl4-st54673"></a>62,15
+
+<a id="cl4-st54674"></a>56
+
+<a id="cl4-st54675"></a>Finansijska pomoć EU
+
+<a id="cl4-st54676"></a>37.514.000
+
+<a id="cl4-st54677"></a>37.514.000
+
+<a id="cl4-st54678"></a>2301
+
+<a id="cl4-st54679"></a>Uređenje, upravljanje i nadzor finansijskog i fiskalnog sistema
+
+<a id="cl4-st54680"></a>111.178.000
+
+<a id="cl4-st54681"></a>111.178.000
+
+<a id="cl4-st54682"></a>45.779.732
+
+<a id="cl4-st54683"></a>45.779.732
+
+<a id="cl4-st54684"></a>41,18
+
+<a id="cl4-st54685"></a>41,18
+
+<a id="cl4-st54686"></a>110
+
+<a id="cl4-st54687"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st54688"></a>111.178.000
+
+<a id="cl4-st54689"></a>111.178.000
+
+<a id="cl4-st54690"></a>45.779.732
+
+<a id="cl4-st54691"></a>45.779.732
+
+<a id="cl4-st54692"></a>41,18
+
+<a id="cl4-st54693"></a>41,18
+
+<a id="cl4-st54694"></a>0017
+
+<a id="cl4-st54695"></a>Kontrola državne pomoći
+
+<a id="cl4-st54696"></a>73.664.000
+
+<a id="cl4-st54697"></a>73.664.000
+
+<a id="cl4-st54698"></a>45.779.732
+
+<a id="cl4-st54699"></a>45.779.732
+
+<a id="cl4-st54700"></a>62,15
+
+<a id="cl4-st54701"></a>62,15
+
+<a id="cl4-st54702"></a>411
+
+<a id="cl4-st54703"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st54704"></a>35.000.000
+
+<a id="cl4-st54705"></a>35.000.000
+
+<a id="cl4-st54706"></a>28.107.954
+
+<a id="cl4-st54707"></a>28.107.954
+
+<a id="cl4-st54708"></a>80,31
+
+<a id="cl4-st54709"></a>80,31
+
+<a id="cl4-st54710"></a>412
+
+<a id="cl4-st54711"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st54712"></a>6.500.000
+
+<a id="cl4-st54713"></a>6.500.000
+
+<a id="cl4-st54714"></a>4.643.918
+
+<a id="cl4-st54715"></a>4.643.918
+
+<a id="cl4-st54716"></a>71,44
+
+<a id="cl4-st54717"></a>71,44
+
+<a id="cl4-st54718"></a>413
+
+<a id="cl4-st54719"></a>Naknade u naturi
+
+<a id="cl4-st54720"></a>100.000
+
+<a id="cl4-st54721"></a>121.000
+
+<a id="cl4-st54722"></a>414
+
+<a id="cl4-st54723"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st54724"></a>340.000
+
+<a id="cl4-st54725"></a>340.000
+
+<a id="cl4-st54726"></a>120.821
+
+<a id="cl4-st54727"></a>120.821
+
+<a id="cl4-st54728"></a>35,54
+
+<a id="cl4-st54729"></a>35,54
+
+<a id="cl4-st54730"></a>415
+
+<a id="cl4-st54731"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st54732"></a>1.177.000
+
+<a id="cl4-st54733"></a>1.177.000
+
+<a id="cl4-st54734"></a>117.955
+
+<a id="cl4-st54735"></a>117.955
+
+<a id="cl4-st54736"></a>10,02
+
+<a id="cl4-st54737"></a>10,02
+
+<a id="cl4-st54738"></a>416
+
+<a id="cl4-st54739"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st54740"></a>200.000
+
+<a id="cl4-st54741"></a>200.000
+
+<a id="cl4-st54742"></a>64.198
+
+<a id="cl4-st54743"></a>64.198
+
+<a id="cl4-st54744"></a>32,10
+
+<a id="cl4-st54745"></a>32,10
+
+<a id="cl4-st54746"></a>421
+
+<a id="cl4-st54747"></a>Stalni troškovi
+
+<a id="cl4-st54748"></a>3.780.000
+
+<a id="cl4-st54749"></a>3.780.000
+
+<a id="cl4-st54750"></a>3.152.464
+
+<a id="cl4-st54751"></a>3.152.464
+
+<a id="cl4-st54752"></a>83,40
+
+<a id="cl4-st54753"></a>83,40
+
+<a id="cl4-st54754"></a>422
+
+<a id="cl4-st54755"></a>Troškovi putovanja
+
+<a id="cl4-st54756"></a>980.000
+
+<a id="cl4-st54757"></a>959.000
+
+<a id="cl4-st54758"></a>423
+
+<a id="cl4-st54759"></a>Usluge po ugovoru
+
+<a id="cl4-st54760"></a>18.435.000
+
+<a id="cl4-st54761"></a>18.435.000
+
+<a id="cl4-st54762"></a>4.748.128
+
+<a id="cl4-st54763"></a>4.748.128
+
+<a id="cl4-st54764"></a>25,76
+
+<a id="cl4-st54765"></a>25,76
+
+<a id="cl4-st54766"></a>424
+
+<a id="cl4-st54767"></a>Specijalizovane usluge
+
+<a id="cl4-st54768"></a>40.000
+
+<a id="cl4-st54769"></a>40.000
+
+<a id="cl4-st54770"></a>7.800
+
+<a id="cl4-st54771"></a>7.800
+
+<a id="cl4-st54772"></a>19,50
+
+<a id="cl4-st54773"></a>19,50
+
+<a id="cl4-st54774"></a>425
+
+<a id="cl4-st54775"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st54776"></a>600.000
+
+<a id="cl4-st54777"></a>600.000
+
+<a id="cl4-st54778"></a>426
+
+<a id="cl4-st54779"></a>Materijal
+
+<a id="cl4-st54780"></a>500.000
+
+<a id="cl4-st54781"></a>500.000
+
+<a id="cl4-st54782"></a>276.014
+
+<a id="cl4-st54783"></a>276.014
+
+<a id="cl4-st54784"></a>55,20
+
+<a id="cl4-st54785"></a>55,20
+
+<a id="cl4-st54786"></a>482
+
+<a id="cl4-st54787"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st54788"></a>1.000
+
+<a id="cl4-st54789"></a>1.000
+
+<a id="cl4-st54790"></a>320
+
+<a id="cl4-st54791"></a>320
+
+<a id="cl4-st54792"></a>32,00
+
+<a id="cl4-st54793"></a>32,00
+
+<a id="cl4-st54794"></a>512
+
+<a id="cl4-st54795"></a>Mašine i oprema
+
+<a id="cl4-st54796"></a>6.011.000
+
+<a id="cl4-st54797"></a>6.011.000
+
+<a id="cl4-st54798"></a>4.540.161
+
+<a id="cl4-st54799"></a>4.540.161
+
+<a id="cl4-st54800"></a>75,53
+
+<a id="cl4-st54801"></a>75,53
+
+<a id="cl4-st54802"></a>7061
+
+<a id="cl4-st54803"></a>IPA 2014 – Pomoć pristupanju EU
+
+<a id="cl4-st54804"></a>37.514.000
+
+<a id="cl4-st54805"></a>37.514.000
+
+<a id="cl4-st54806"></a>421
+
+<a id="cl4-st54807"></a>Stalni troškovi
+
+<a id="cl4-st54808"></a>936.000
+
+<a id="cl4-st54809"></a>936.000
+
+<a id="cl4-st54810"></a>422
+
+<a id="cl4-st54811"></a>Troškovi putovanja
+
+<a id="cl4-st54812"></a>5.039.000
+
+<a id="cl4-st54813"></a>5.039.000
+
+<a id="cl4-st54814"></a>423
+
+<a id="cl4-st54815"></a>Usluge po ugovoru
+
+<a id="cl4-st54816"></a>31.503.000
+
+<a id="cl4-st54817"></a>31.503.000
+
+<a id="cl4-st54818"></a>426
+
+<a id="cl4-st54819"></a>Materijal
+
+<a id="cl4-st54820"></a>36.000
+
+<a id="cl4-st54821"></a>36.000
+
+<a id="cl4-st54822"></a>58
+
+<a id="cl4-st54823"></a>MINISTARSTVO ZA LJUDSKA I MANJINSKA PRAVA I DRUŠTVENI DIJALOG
+
+<a id="cl4-st54824"></a>70.510.203
+
+<a id="cl4-st54825"></a>69.854.203
+
+<a id="cl4-st54826"></a>53.704.698
+
+<a id="cl4-st54827"></a>53.704.698
+
+<a id="cl4-st54828"></a>76,88
+
+<a id="cl4-st54829"></a>76,88
+
+<a id="cl4-st54830"></a>Izvori finansiranja za razdeo 58
+
+<a id="cl4-st54831"></a>01
+
+<a id="cl4-st54832"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st54833"></a>68.803.000
+
+<a id="cl4-st54834"></a>68.147.000
+
+<a id="cl4-st54835"></a>53.378.542
+
+<a id="cl4-st54836"></a>53.378.542
+
+<a id="cl4-st54837"></a>78,33
+
+<a id="cl4-st54838"></a>78,33
+
+<a id="cl4-st54839"></a>06
+
+<a id="cl4-st54840"></a>Donacije od međunarodnih organizacija
+
+<a id="cl4-st54841"></a>1.707.203
+
+<a id="cl4-st54842"></a>1.707.203
+
+<a id="cl4-st54843"></a>326.156
+
+<a id="cl4-st54844"></a>326.156
+
+<a id="cl4-st54845"></a>19,10
+
+<a id="cl4-st54846"></a>19,10
+
+<a id="cl4-st54847"></a>1001
+
+<a id="cl4-st54848"></a>Unapređenje i zaštita ljudskih i manjinskih prava i sloboda
+
+<a id="cl4-st54849"></a>65.154.000
+
+<a id="cl4-st54850"></a>64.057.000
+
+<a id="cl4-st54851"></a>51.237.941
+
+<a id="cl4-st54852"></a>51.237.941
+
+<a id="cl4-st54853"></a>79,99
+
+<a id="cl4-st54854"></a>79,99
+
+<a id="cl4-st54855"></a>110
+
+<a id="cl4-st54856"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st54857"></a>65.154.000
+
+<a id="cl4-st54858"></a>64.057.000
+
+<a id="cl4-st54859"></a>51.237.941
+
+<a id="cl4-st54860"></a>51.237.941
+
+<a id="cl4-st54861"></a>79,99
+
+<a id="cl4-st54862"></a>79,99
+
+<a id="cl4-st54863"></a>0005
+
+<a id="cl4-st54864"></a>Stvaranje uslova za politiku jednakih mogućnosti
+
+<a id="cl4-st54865"></a>28.512.000
+
+<a id="cl4-st54866"></a>6.098.000
+
+<a id="cl4-st54867"></a>2.795.227
+
+<a id="cl4-st54868"></a>2.795.227
+
+<a id="cl4-st54869"></a>45,84
+
+<a id="cl4-st54870"></a>45,84
+
+<a id="cl4-st54871"></a>411
+
+<a id="cl4-st54872"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st54873"></a>3.276.000
+
+<a id="cl4-st54874"></a>3.276.000
+
+<a id="cl4-st54875"></a>2.167.944
+
+<a id="cl4-st54876"></a>2.167.944
+
+<a id="cl4-st54877"></a>66,18
+
+<a id="cl4-st54878"></a>66,18
+
+<a id="cl4-st54879"></a>412
+
+<a id="cl4-st54880"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st54881"></a>550.000
+
+<a id="cl4-st54882"></a>550.000
+
+<a id="cl4-st54883"></a>360.963
+
+<a id="cl4-st54884"></a>360.963
+
+<a id="cl4-st54885"></a>65,63
+
+<a id="cl4-st54886"></a>65,63
+
+<a id="cl4-st54887"></a>415
+
+<a id="cl4-st54888"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st54889"></a>536.000
+
+<a id="cl4-st54890"></a>536.000
+
+<a id="cl4-st54891"></a>69.388
+
+<a id="cl4-st54892"></a>69.388
+
+<a id="cl4-st54893"></a>12,95
+
+<a id="cl4-st54894"></a>12,95
+
+<a id="cl4-st54895"></a>422
+
+<a id="cl4-st54896"></a>Troškovi putovanja
+
+<a id="cl4-st54897"></a>441.000
+
+<a id="cl4-st54898"></a>141.000
+
+<a id="cl4-st54899"></a>423
+
+<a id="cl4-st54900"></a>Usluge po ugovoru
+
+<a id="cl4-st54901"></a>17.782.000
+
+<a id="cl4-st54902"></a>1.504.000
+
+<a id="cl4-st54903"></a>196.932
+
+<a id="cl4-st54904"></a>196.932
+
+<a id="cl4-st54905"></a>13,09
+
+<a id="cl4-st54906"></a>13,09
+
+<a id="cl4-st54907"></a>462
+
+<a id="cl4-st54908"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st54909"></a>5.839.000
+
+<a id="cl4-st54910"></a>3.000
+
+<a id="cl4-st54911"></a>481
+
+<a id="cl4-st54912"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st54913"></a>88.000
+
+<a id="cl4-st54914"></a>88.000
+
+<a id="cl4-st54915"></a>0007
+
+<a id="cl4-st54916"></a>Unapređenje položaja nacionalnih manjina
+
+<a id="cl4-st54917"></a>24.194.000
+
+<a id="cl4-st54918"></a>46.552.000
+
+<a id="cl4-st54919"></a>43.616.599
+
+<a id="cl4-st54920"></a>43.616.599
+
+<a id="cl4-st54921"></a>93,69
+
+<a id="cl4-st54922"></a>93,69
+
+<a id="cl4-st54923"></a>411
+
+<a id="cl4-st54924"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st54925"></a>2.517.000
+
+<a id="cl4-st54926"></a>2.517.000
+
+<a id="cl4-st54927"></a>1.746.486
+
+<a id="cl4-st54928"></a>1.746.486
+
+<a id="cl4-st54929"></a>69,39
+
+<a id="cl4-st54930"></a>69,39
+
+<a id="cl4-st54931"></a>412
+
+<a id="cl4-st54932"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st54933"></a>530.000
+
+<a id="cl4-st54934"></a>530.000
+
+<a id="cl4-st54935"></a>290.790
+
+<a id="cl4-st54936"></a>290.790
+
+<a id="cl4-st54937"></a>54,87
+
+<a id="cl4-st54938"></a>54,87
+
+<a id="cl4-st54939"></a>415
+
+<a id="cl4-st54940"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st54941"></a>424.000
+
+<a id="cl4-st54942"></a>424.000
+
+<a id="cl4-st54943"></a>46.089
+
+<a id="cl4-st54944"></a>46.089
+
+<a id="cl4-st54945"></a>10,87
+
+<a id="cl4-st54946"></a>10,87
+
+<a id="cl4-st54947"></a>422
+
+<a id="cl4-st54948"></a>Troškovi putovanja
+
+<a id="cl4-st54949"></a>313.000
+
+<a id="cl4-st54950"></a>113.000
+
+<a id="cl4-st54951"></a>423
+
+<a id="cl4-st54952"></a>Usluge po ugovoru
+
+<a id="cl4-st54953"></a>1.714.000
+
+<a id="cl4-st54954"></a>888.000
+
+<a id="cl4-st54955"></a>207.240
+
+<a id="cl4-st54956"></a>207.240
+
+<a id="cl4-st54957"></a>23,34
+
+<a id="cl4-st54958"></a>23,34
+
+<a id="cl4-st54959"></a>481
+
+<a id="cl4-st54960"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st54961"></a>18.035.000
+
+<a id="cl4-st54962"></a>41.419.000
+
+<a id="cl4-st54963"></a>41.325.994
+
+<a id="cl4-st54964"></a>41.325.994
+
+<a id="cl4-st54965"></a>99,78
+
+<a id="cl4-st54966"></a>99,78
+
+<a id="cl4-st54967"></a>515
+
+<a id="cl4-st54968"></a>Nematerijalna imovina
+
+<a id="cl4-st54969"></a>661.000
+
+<a id="cl4-st54970"></a>661.000
+
+<a id="cl4-st54971"></a>0008
+
+<a id="cl4-st54972"></a>Administracija i upravljanje
+
+<a id="cl4-st54973"></a>11.781.000
+
+<a id="cl4-st54974"></a>10.740.000
+
+<a id="cl4-st54975"></a>4.826.115
+
+<a id="cl4-st54976"></a>4.826.115
+
+<a id="cl4-st54977"></a>44,94
+
+<a id="cl4-st54978"></a>44,94
+
+<a id="cl4-st54979"></a>411
+
+<a id="cl4-st54980"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st54981"></a>3.910.000
+
+<a id="cl4-st54982"></a>3.519.000
+
+<a id="cl4-st54983"></a>2.375.238
+
+<a id="cl4-st54984"></a>2.375.238
+
+<a id="cl4-st54985"></a>67,50
+
+<a id="cl4-st54986"></a>67,50
+
+<a id="cl4-st54987"></a>412
+
+<a id="cl4-st54988"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st54989"></a>664.000
+
+<a id="cl4-st54990"></a>614.000
+
+<a id="cl4-st54991"></a>395.477
+
+<a id="cl4-st54992"></a>395.477
+
+<a id="cl4-st54993"></a>64,41
+
+<a id="cl4-st54994"></a>64,41
+
+<a id="cl4-st54995"></a>413
+
+<a id="cl4-st54996"></a>Naknade u naturi
+
+<a id="cl4-st54997"></a>350.000
+
+<a id="cl4-st54998"></a>350.000
+
+<a id="cl4-st54999"></a>319.936
+
+<a id="cl4-st55000"></a>319.936
+
+<a id="cl4-st55001"></a>91,41
+
+<a id="cl4-st55002"></a>91,41
+
+<a id="cl4-st55003"></a>414
+
+<a id="cl4-st55004"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st55005"></a>655.000
+
+<a id="cl4-st55006"></a>655.000
+
+<a id="cl4-st55007"></a>415
+
+<a id="cl4-st55008"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st55009"></a>459.000
+
+<a id="cl4-st55010"></a>459.000
+
+<a id="cl4-st55011"></a>58.716
+
+<a id="cl4-st55012"></a>58.716
+
+<a id="cl4-st55013"></a>12,79
+
+<a id="cl4-st55014"></a>12,79
+
+<a id="cl4-st55015"></a>416
+
+<a id="cl4-st55016"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st55017"></a>36.000
+
+<a id="cl4-st55018"></a>36.000
+
+<a id="cl4-st55019"></a>421
+
+<a id="cl4-st55020"></a>Stalni troškovi
+
+<a id="cl4-st55021"></a>397.000
+
+<a id="cl4-st55022"></a>397.000
+
+<a id="cl4-st55023"></a>189.627
+
+<a id="cl4-st55024"></a>189.627
+
+<a id="cl4-st55025"></a>47,76
+
+<a id="cl4-st55026"></a>47,76
+
+<a id="cl4-st55027"></a>422
+
+<a id="cl4-st55028"></a>Troškovi putovanja
+
+<a id="cl4-st55029"></a>472.000
+
+<a id="cl4-st55030"></a>272.000
+
+<a id="cl4-st55031"></a>1.590
+
+<a id="cl4-st55032"></a>1.590
+
+<a id="cl4-st55033"></a>0,58
+
+<a id="cl4-st55034"></a>0,58
+
+<a id="cl4-st55035"></a>423
+
+<a id="cl4-st55036"></a>Usluge po ugovoru
+
+<a id="cl4-st55037"></a>1.112.000
+
+<a id="cl4-st55038"></a>1.112.000
+
+<a id="cl4-st55039"></a>169.353
+
+<a id="cl4-st55040"></a>169.353
+
+<a id="cl4-st55041"></a>15,23
+
+<a id="cl4-st55042"></a>15,23
+
+<a id="cl4-st55043"></a>424
+
+<a id="cl4-st55044"></a>Specijalizovane usluge
+
+<a id="cl4-st55045"></a>1.000
+
+<a id="cl4-st55046"></a>1.000
+
+<a id="cl4-st55047"></a>425
+
+<a id="cl4-st55048"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st55049"></a>409.000
+
+<a id="cl4-st55050"></a>409.000
+
+<a id="cl4-st55051"></a>426
+
+<a id="cl4-st55052"></a>Materijal
+
+<a id="cl4-st55053"></a>2.317.000
+
+<a id="cl4-st55054"></a>2.217.000
+
+<a id="cl4-st55055"></a>660.589
+
+<a id="cl4-st55056"></a>660.589
+
+<a id="cl4-st55057"></a>29,80
+
+<a id="cl4-st55058"></a>29,80
+
+<a id="cl4-st55059"></a>482
+
+<a id="cl4-st55060"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st55061"></a>35.000
+
+<a id="cl4-st55062"></a>35.000
+
+<a id="cl4-st55063"></a>23.126
+
+<a id="cl4-st55064"></a>23.126
+
+<a id="cl4-st55065"></a>66,07
+
+<a id="cl4-st55066"></a>66,07
+
+<a id="cl4-st55067"></a>512
+
+<a id="cl4-st55068"></a>Mašine i oprema
+
+<a id="cl4-st55069"></a>953.000
+
+<a id="cl4-st55070"></a>653.000
+
+<a id="cl4-st55071"></a>632.463
+
+<a id="cl4-st55072"></a>632.463
+
+<a id="cl4-st55073"></a>96,85
+
+<a id="cl4-st55074"></a>96,85
+
+<a id="cl4-st55075"></a>515
+
+<a id="cl4-st55076"></a>Nematerijalna imovina
+
+<a id="cl4-st55077"></a>11.000
+
+<a id="cl4-st55078"></a>11.000
+
+<a id="cl4-st55079"></a>0015
+
+<a id="cl4-st55080"></a>Sloboda političkog i drugog udruživanja
+
+<a id="cl4-st55081"></a>667.000
+
+<a id="cl4-st55082"></a>667.000
+
+<a id="cl4-st55083"></a>422
+
+<a id="cl4-st55084"></a>Troškovi putovanja
+
+<a id="cl4-st55085"></a>179.000
+
+<a id="cl4-st55086"></a>179.000
+
+<a id="cl4-st55087"></a>423
+
+<a id="cl4-st55088"></a>Usluge po ugovoru
+
+<a id="cl4-st55089"></a>488.000
+
+<a id="cl4-st55090"></a>488.000
+
+<a id="cl4-st55091"></a>1002
+
+<a id="cl4-st55092"></a>Stvaranje podsticajnog okruženja za razvoj civilnog društva
+
+<a id="cl4-st55093"></a>5.356.203
+
+<a id="cl4-st55094"></a>5.797.203
+
+<a id="cl4-st55095"></a>2.466.757
+
+<a id="cl4-st55096"></a>2.466.757
+
+<a id="cl4-st55097"></a>42,55
+
+<a id="cl4-st55098"></a>42,55
+
+<a id="cl4-st55099"></a>110
+
+<a id="cl4-st55100"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st55101"></a>5.356.203
+
+<a id="cl4-st55102"></a>5.797.203
+
+<a id="cl4-st55103"></a>2.466.757
+
+<a id="cl4-st55104"></a>2.466.757
+
+<a id="cl4-st55105"></a>42,55
+
+<a id="cl4-st55106"></a>42,55
+
+<a id="cl4-st55107"></a>0001
+
+<a id="cl4-st55108"></a>Podsticajno okruženje za razvoj civilnog društva
+
+<a id="cl4-st55109"></a>5.042.203
+
+<a id="cl4-st55110"></a>5.483.203
+
+<a id="cl4-st55111"></a>2.466.757
+
+<a id="cl4-st55112"></a>2.466.757
+
+<a id="cl4-st55113"></a>44,99
+
+<a id="cl4-st55114"></a>44,99
+
+<a id="cl4-st55115"></a>411
+
+<a id="cl4-st55116"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st55117"></a>1.270.000
+
+<a id="cl4-st55118"></a>1.661.000
+
+<a id="cl4-st55119"></a>1.625.479
+
+<a id="cl4-st55120"></a>1.625.479
+
+<a id="cl4-st55121"></a>97,86
+
+<a id="cl4-st55122"></a>97,86
+
+<a id="cl4-st55123"></a>412
+
+<a id="cl4-st55124"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st55125"></a>264.000
+
+<a id="cl4-st55126"></a>314.000
+
+<a id="cl4-st55127"></a>270.642
+
+<a id="cl4-st55128"></a>270.642
+
+<a id="cl4-st55129"></a>86,19
+
+<a id="cl4-st55130"></a>86,19
+
+<a id="cl4-st55131"></a>414
+
+<a id="cl4-st55132"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st55133"></a>36.000
+
+<a id="cl4-st55134"></a>36.000
+
+<a id="cl4-st55135"></a>415
+
+<a id="cl4-st55136"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st55137"></a>236.000
+
+<a id="cl4-st55138"></a>236.000
+
+<a id="cl4-st55139"></a>16.406
+
+<a id="cl4-st55140"></a>16.406
+
+<a id="cl4-st55141"></a>6,95
+
+<a id="cl4-st55142"></a>6,95
+
+<a id="cl4-st55143"></a>421
+
+<a id="cl4-st55144"></a>Stalni troškovi
+
+<a id="cl4-st55145"></a>119.000
+
+<a id="cl4-st55146"></a>119.000
+
+<a id="cl4-st55147"></a>24.077
+
+<a id="cl4-st55148"></a>24.077
+
+<a id="cl4-st55149"></a>20,23
+
+<a id="cl4-st55150"></a>20,23
+
+<a id="cl4-st55151"></a>422
+
+<a id="cl4-st55152"></a>Troškovi putovanja
+
+<a id="cl4-st55153"></a>818.000
+
+<a id="cl4-st55154"></a>818.000
+
+<a id="cl4-st55155"></a>423
+
+<a id="cl4-st55156"></a>Usluge po ugovoru
+
+<a id="cl4-st55157"></a>1.950.000
+
+<a id="cl4-st55158"></a>1.950.000
+
+<a id="cl4-st55159"></a>458.288
+
+<a id="cl4-st55160"></a>458.288
+
+<a id="cl4-st55161"></a>23,50
+
+<a id="cl4-st55162"></a>23,50
+
+<a id="cl4-st55163"></a>425
+
+<a id="cl4-st55164"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st55165"></a>3.000
+
+<a id="cl4-st55166"></a>3.000
+
+<a id="cl4-st55167"></a>426
+
+<a id="cl4-st55168"></a>Materijal
+
+<a id="cl4-st55169"></a>149.000
+
+<a id="cl4-st55170"></a>149.000
+
+<a id="cl4-st55171"></a>15.074
+
+<a id="cl4-st55172"></a>15.074
+
+<a id="cl4-st55173"></a>10,12
+
+<a id="cl4-st55174"></a>10,12
+
+<a id="cl4-st55175"></a>481
+
+<a id="cl4-st55176"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st55177"></a>8.000
+
+<a id="cl4-st55178"></a>8.000
+
+<a id="cl4-st55179"></a>482
+
+<a id="cl4-st55180"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st55181"></a>10.000
+
+<a id="cl4-st55182"></a>10.000
+
+<a id="cl4-st55183"></a>483
+
+<a id="cl4-st55184"></a>Novčane kazne i penali po rešenju sudova
+
+<a id="cl4-st55185"></a>1.000
+
+<a id="cl4-st55186"></a>1.000
+
+<a id="cl4-st55187"></a>485
+
+<a id="cl4-st55188"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st55189"></a>1.000
+
+<a id="cl4-st55190"></a>1.000
+
+<a id="cl4-st55191"></a>512
+
+<a id="cl4-st55192"></a>Mašine i oprema
+
+<a id="cl4-st55193"></a>177.203
+
+<a id="cl4-st55194"></a>177.203
+
+<a id="cl4-st55195"></a>56.790
+
+<a id="cl4-st55196"></a>56.790
+
+<a id="cl4-st55197"></a>32,05
+
+<a id="cl4-st55198"></a>32,05
+
+<a id="cl4-st55199"></a>7010
+
+<a id="cl4-st55200"></a>IPA Podrška za učešće u programima EU
+
+<a id="cl4-st55201"></a>314.000
+
+<a id="cl4-st55202"></a>314.000
+
+<a id="cl4-st55203"></a>462
+
+<a id="cl4-st55204"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st55205"></a>314.000
+
+<a id="cl4-st55206"></a>314.000
+
+<a id="cl4-st55207"></a>59
+
+<a id="cl4-st55208"></a>MINISTARSTVO ZA BRIGU O PORODICI I DEMOGRAFIJU
+
+<a id="cl4-st55209"></a>20.229.000
+
+<a id="cl4-st55210"></a>20.229.000
+
+<a id="cl4-st55211"></a>Izvori finansiranja za razdeo 59
+
+<a id="cl4-st55212"></a>01
+
+<a id="cl4-st55213"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st55214"></a>20.229.000
+
+<a id="cl4-st55215"></a>20.229.000
+
+<a id="cl4-st55216"></a>0903
+
+<a id="cl4-st55217"></a>Porodično-pravna zaštita građana
+
+<a id="cl4-st55218"></a>20.229.000
+
+<a id="cl4-st55219"></a>20.229.000
+
+<a id="cl4-st55220"></a>040
+
+<a id="cl4-st55221"></a>Porodica i deca
+
+<a id="cl4-st55222"></a>20.229.000
+
+<a id="cl4-st55223"></a>20.229.000
+
+<a id="cl4-st55224"></a>0004
+
+<a id="cl4-st55225"></a>Administracija i upravljanje
+
+<a id="cl4-st55226"></a>20.229.000
+
+<a id="cl4-st55227"></a>20.229.000
+
+<a id="cl4-st55228"></a>411
+
+<a id="cl4-st55229"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st55230"></a>1.453.000
+
+<a id="cl4-st55231"></a>1.453.000
+
+<a id="cl4-st55232"></a>412
+
+<a id="cl4-st55233"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st55234"></a>299.000
+
+<a id="cl4-st55235"></a>299.000
+
+<a id="cl4-st55236"></a>413
+
+<a id="cl4-st55237"></a>Naknade u naturi
+
+<a id="cl4-st55238"></a>20.000
+
+<a id="cl4-st55239"></a>20.000
+
+<a id="cl4-st55240"></a>414
+
+<a id="cl4-st55241"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st55242"></a>224.000
+
+<a id="cl4-st55243"></a>224.000
+
+<a id="cl4-st55244"></a>415
+
+<a id="cl4-st55245"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st55246"></a>206.000
+
+<a id="cl4-st55247"></a>206.000
+
+<a id="cl4-st55248"></a>421
+
+<a id="cl4-st55249"></a>Stalni troškovi
+
+<a id="cl4-st55250"></a>237.000
+
+<a id="cl4-st55251"></a>237.000
+
+<a id="cl4-st55252"></a>422
+
+<a id="cl4-st55253"></a>Troškovi putovanja
+
+<a id="cl4-st55254"></a>999.000
+
+<a id="cl4-st55255"></a>999.000
+
+<a id="cl4-st55256"></a>423
+
+<a id="cl4-st55257"></a>Usluge po ugovoru
+
+<a id="cl4-st55258"></a>14.856.000
+
+<a id="cl4-st55259"></a>14.856.000
+
+<a id="cl4-st55260"></a>426
+
+<a id="cl4-st55261"></a>Materijal
+
+<a id="cl4-st55262"></a>635.000
+
+<a id="cl4-st55263"></a>635.000
+
+<a id="cl4-st55264"></a>482
+
+<a id="cl4-st55265"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st55266"></a>200.000
+
+<a id="cl4-st55267"></a>200.000
+
+<a id="cl4-st55268"></a>485
+
+<a id="cl4-st55269"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st55270"></a>100.000
+
+<a id="cl4-st55271"></a>100.000
+
+<a id="cl4-st55272"></a>512
+
+<a id="cl4-st55273"></a>Mašine i oprema
+
+<a id="cl4-st55274"></a>1.000.000
+
+<a id="cl4-st55275"></a>1.000.000
+
+<a id="cl4-st55276"></a>60
+
+<a id="cl4-st55277"></a>MINISTARSTVO ZA BRIGU O SELU
+
+<a id="cl4-st55278"></a>20.229.000
+
+<a id="cl4-st55279"></a>20.229.000
+
+<a id="cl4-st55280"></a>9.881.099
+
+<a id="cl4-st55281"></a>9.881.099
+
+<a id="cl4-st55282"></a>48,85
+
+<a id="cl4-st55283"></a>48,85
+
+<a id="cl4-st55284"></a>Izvori finansiranja za razdeo 60
+
+<a id="cl4-st55285"></a>01
+
+<a id="cl4-st55286"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st55287"></a>20.229.000
+
+<a id="cl4-st55288"></a>20.229.000
+
+<a id="cl4-st55289"></a>9.881.099
+
+<a id="cl4-st55290"></a>9.881.099
+
+<a id="cl4-st55291"></a>48,85
+
+<a id="cl4-st55292"></a>48,85
+
+<a id="cl4-st55293"></a>0110
+
+<a id="cl4-st55294"></a>Unapređenje uslova života i rada na selu
+
+<a id="cl4-st55295"></a>20.229.000
+
+<a id="cl4-st55296"></a>20.229.000
+
+<a id="cl4-st55297"></a>9.881.099
+
+<a id="cl4-st55298"></a>9.881.099
+
+<a id="cl4-st55299"></a>48,85
+
+<a id="cl4-st55300"></a>48,85
+
+<a id="cl4-st55301"></a>110
+
+<a id="cl4-st55302"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st55303"></a>20.229.000
+
+<a id="cl4-st55304"></a>20.229.000
+
+<a id="cl4-st55305"></a>9.881.099
+
+<a id="cl4-st55306"></a>9.881.099
+
+<a id="cl4-st55307"></a>48,85
+
+<a id="cl4-st55308"></a>48,85
+
+<a id="cl4-st55309"></a>0001
+
+<a id="cl4-st55310"></a>Administracija i upravljanje
+
+<a id="cl4-st55311"></a>20.229.000
+
+<a id="cl4-st55312"></a>20.229.000
+
+<a id="cl4-st55313"></a>9.881.099
+
+<a id="cl4-st55314"></a>9.881.099
+
+<a id="cl4-st55315"></a>48,85
+
+<a id="cl4-st55316"></a>48,85
+
+<a id="cl4-st55317"></a>411
+
+<a id="cl4-st55318"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st55319"></a>1.453.000
+
+<a id="cl4-st55320"></a>1.453.000
+
+<a id="cl4-st55321"></a>293.391
+
+<a id="cl4-st55322"></a>293.391
+
+<a id="cl4-st55323"></a>20,19
+
+<a id="cl4-st55324"></a>20,19
+
+<a id="cl4-st55325"></a>412
+
+<a id="cl4-st55326"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st55327"></a>299.000
+
+<a id="cl4-st55328"></a>299.000
+
+<a id="cl4-st55329"></a>48.850
+
+<a id="cl4-st55330"></a>48.850
+
+<a id="cl4-st55331"></a>16,34
+
+<a id="cl4-st55332"></a>16,34
+
+<a id="cl4-st55333"></a>413
+
+<a id="cl4-st55334"></a>Naknade u naturi
+
+<a id="cl4-st55335"></a>20.000
+
+<a id="cl4-st55336"></a>20.000
+
+<a id="cl4-st55337"></a>9.000
+
+<a id="cl4-st55338"></a>9.000
+
+<a id="cl4-st55339"></a>45,00
+
+<a id="cl4-st55340"></a>45,00
+
+<a id="cl4-st55341"></a>414
+
+<a id="cl4-st55342"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st55343"></a>224.000
+
+<a id="cl4-st55344"></a>224.000
+
+<a id="cl4-st55345"></a>415
+
+<a id="cl4-st55346"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st55347"></a>206.000
+
+<a id="cl4-st55348"></a>206.000
+
+<a id="cl4-st55349"></a>204.244
+
+<a id="cl4-st55350"></a>204.244
+
+<a id="cl4-st55351"></a>99,15
+
+<a id="cl4-st55352"></a>99,15
+
+<a id="cl4-st55353"></a>421
+
+<a id="cl4-st55354"></a>Stalni troškovi
+
+<a id="cl4-st55355"></a>237.000
+
+<a id="cl4-st55356"></a>237.000
+
+<a id="cl4-st55357"></a>422
+
+<a id="cl4-st55358"></a>Troškovi putovanja
+
+<a id="cl4-st55359"></a>999.000
+
+<a id="cl4-st55360"></a>999.000
+
+<a id="cl4-st55361"></a>19.500
+
+<a id="cl4-st55362"></a>19.500
+
+<a id="cl4-st55363"></a>1,95
+
+<a id="cl4-st55364"></a>1,95
+
+<a id="cl4-st55365"></a>423
+
+<a id="cl4-st55366"></a>Usluge po ugovoru
+
+<a id="cl4-st55367"></a>14.856.000
+
+<a id="cl4-st55368"></a>14.856.000
+
+<a id="cl4-st55369"></a>7.812.076
+
+<a id="cl4-st55370"></a>7.812.076
+
+<a id="cl4-st55371"></a>52,59
+
+<a id="cl4-st55372"></a>52,59
+
+<a id="cl4-st55373"></a>426
+
+<a id="cl4-st55374"></a>Materijal
+
+<a id="cl4-st55375"></a>635.000
+
+<a id="cl4-st55376"></a>635.000
+
+<a id="cl4-st55377"></a>509.943
+
+<a id="cl4-st55378"></a>509.943
+
+<a id="cl4-st55379"></a>80,31
+
+<a id="cl4-st55380"></a>80,31
+
+<a id="cl4-st55381"></a>482
+
+<a id="cl4-st55382"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st55383"></a>200.000
+
+<a id="cl4-st55384"></a>200.000
+
+<a id="cl4-st55385"></a>485
+
+<a id="cl4-st55386"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st55387"></a>100.000
+
+<a id="cl4-st55388"></a>100.000
+
+<a id="cl4-st55389"></a>512
+
+<a id="cl4-st55390"></a>Mašine i oprema
+
+<a id="cl4-st55391"></a>1.000.000
+
+<a id="cl4-st55392"></a>1.000.000
+
+<a id="cl4-st55393"></a>984.096
+
+<a id="cl4-st55394"></a>984.096
+
+<a id="cl4-st55395"></a>98,41
+
+<a id="cl4-st55396"></a>98,41
+
+<a id="cl4-st55397"></a>61
+
+<a id="cl4-st55398"></a>BUDŽETSKI KORISNICI KOJI SU PRESTALI SA RADOM
+
+<a id="cl4-st55399"></a>1.128.243.291
+
+<a id="cl4-st55400"></a>1.128.243.291
+
+<a id="cl4-st55401"></a>1.128.243.263
+
+<a id="cl4-st55402"></a>1.128.243.263
+
+<a id="cl4-st55403"></a>100,00
+
+<a id="cl4-st55404"></a>100,00
+
+<a id="cl4-st55405"></a>Izvori finansiranja za razdeo 61
+
+<a id="cl4-st55406"></a>01
+
+<a id="cl4-st55407"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st55408"></a>1.118.435.174
+
+<a id="cl4-st55409"></a>1.118.435.174
+
+<a id="cl4-st55410"></a>1.118.435.147
+
+<a id="cl4-st55411"></a>1.118.435.147
+
+<a id="cl4-st55412"></a>100,00
+
+<a id="cl4-st55413"></a>100,00
+
+<a id="cl4-st55414"></a>06
+
+<a id="cl4-st55415"></a>Donacije od međunarodnih organizacija
+
+<a id="cl4-st55416"></a>9.018.702
+
+<a id="cl4-st55417"></a>9.018.702
+
+<a id="cl4-st55418"></a>9.018.701
+
+<a id="cl4-st55419"></a>9.018.701
+
+<a id="cl4-st55420"></a>100,00
+
+<a id="cl4-st55421"></a>100,00
+
+<a id="cl4-st55422"></a>15
+
+<a id="cl4-st55423"></a>Neutrošena sredstva donacija, pomoći i transfera iz ranijih godina
+
+<a id="cl4-st55424"></a>789.415
+
+<a id="cl4-st55425"></a>789.415
+
+<a id="cl4-st55426"></a>789.414
+
+<a id="cl4-st55427"></a>789.414
+
+<a id="cl4-st55428"></a>100,00
+
+<a id="cl4-st55429"></a>100,00
+
+<a id="cl4-st55430"></a>61.a
+
+<a id="cl4-st55431"></a>KABINET PRVOG POTPREDSEDNIKA VLADE I MINISTRA SPOLJNIH POSLOVA
+
+<a id="cl4-st55432"></a>25.242.752
+
+<a id="cl4-st55433"></a>25.242.752
+
+<a id="cl4-st55434"></a>25.242.748
+
+<a id="cl4-st55435"></a>25.242.748
+
+<a id="cl4-st55436"></a>100,00
+
+<a id="cl4-st55437"></a>100,00
+
+<a id="cl4-st55438"></a>Izvori finansiranja za glavu 61.a
+
+<a id="cl4-st55439"></a>01
+
+<a id="cl4-st55440"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st55441"></a>25.242.752
+
+<a id="cl4-st55442"></a>25.242.752
+
+<a id="cl4-st55443"></a>25.242.748
+
+<a id="cl4-st55444"></a>25.242.748
+
+<a id="cl4-st55445"></a>100,00
+
+<a id="cl4-st55446"></a>100,00
+
+<a id="cl4-st55447"></a>2102
+
+<a id="cl4-st55448"></a>Podrška radu Vlade
+
+<a id="cl4-st55449"></a>25.242.752
+
+<a id="cl4-st55450"></a>25.242.752
+
+<a id="cl4-st55451"></a>25.242.748
+
+<a id="cl4-st55452"></a>25.242.748
+
+<a id="cl4-st55453"></a>100,00
+
+<a id="cl4-st55454"></a>100,00
+
+<a id="cl4-st55455"></a>110
+
+<a id="cl4-st55456"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st55457"></a>25.242.752
+
+<a id="cl4-st55458"></a>25.242.752
+
+<a id="cl4-st55459"></a>25.242.748
+
+<a id="cl4-st55460"></a>25.242.748
+
+<a id="cl4-st55461"></a>100,00
+
+<a id="cl4-st55462"></a>100,00
+
+<a id="cl4-st55463"></a>0002
+
+<a id="cl4-st55464"></a>Stručni i operativni poslovi Kabineta prvog potpredsednika Vlade i ministra spoljnih poslova
+
+<a id="cl4-st55465"></a>25.242.752
+
+<a id="cl4-st55466"></a>25.242.752
+
+<a id="cl4-st55467"></a>25.242.748
+
+<a id="cl4-st55468"></a>25.242.748
+
+<a id="cl4-st55469"></a>100,00
+
+<a id="cl4-st55470"></a>100,00
+
+<a id="cl4-st55471"></a>411
+
+<a id="cl4-st55472"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st55473"></a>11.251.630
+
+<a id="cl4-st55474"></a>11.251.630
+
+<a id="cl4-st55475"></a>11.251.630
+
+<a id="cl4-st55476"></a>11.251.630
+
+<a id="cl4-st55477"></a>100,00
+
+<a id="cl4-st55478"></a>100,00
+
+<a id="cl4-st55479"></a>412
+
+<a id="cl4-st55480"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st55481"></a>1.873.397
+
+<a id="cl4-st55482"></a>1.873.397
+
+<a id="cl4-st55483"></a>1.873.396
+
+<a id="cl4-st55484"></a>1.873.396
+
+<a id="cl4-st55485"></a>100,00
+
+<a id="cl4-st55486"></a>100,00
+
+<a id="cl4-st55487"></a>415
+
+<a id="cl4-st55488"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st55489"></a>250.183
+
+<a id="cl4-st55490"></a>250.183
+
+<a id="cl4-st55491"></a>250.183
+
+<a id="cl4-st55492"></a>250.183
+
+<a id="cl4-st55493"></a>100,00
+
+<a id="cl4-st55494"></a>100,00
+
+<a id="cl4-st55495"></a>421
+
+<a id="cl4-st55496"></a>Stalni troškovi
+
+<a id="cl4-st55497"></a>110.138
+
+<a id="cl4-st55498"></a>110.138
+
+<a id="cl4-st55499"></a>110.138
+
+<a id="cl4-st55500"></a>110.138
+
+<a id="cl4-st55501"></a>100,00
+
+<a id="cl4-st55502"></a>100,00
+
+<a id="cl4-st55503"></a>422
+
+<a id="cl4-st55504"></a>Troškovi putovanja
+
+<a id="cl4-st55505"></a>882.344
+
+<a id="cl4-st55506"></a>882.344
+
+<a id="cl4-st55507"></a>882.343
+
+<a id="cl4-st55508"></a>882.343
+
+<a id="cl4-st55509"></a>100,00
+
+<a id="cl4-st55510"></a>100,00
+
+<a id="cl4-st55511"></a>423
+
+<a id="cl4-st55512"></a>Usluge po ugovoru
+
+<a id="cl4-st55513"></a>10.068.164
+
+<a id="cl4-st55514"></a>10.068.164
+
+<a id="cl4-st55515"></a>10.068.163
+
+<a id="cl4-st55516"></a>10.068.163
+
+<a id="cl4-st55517"></a>100,00
+
+<a id="cl4-st55518"></a>100,00
+
+<a id="cl4-st55519"></a>426
+
+<a id="cl4-st55520"></a>Materijal
+
+<a id="cl4-st55521"></a>643.091
+
+<a id="cl4-st55522"></a>643.091
+
+<a id="cl4-st55523"></a>643.091
+
+<a id="cl4-st55524"></a>643.091
+
+<a id="cl4-st55525"></a>100,00
+
+<a id="cl4-st55526"></a>100,00
+
+<a id="cl4-st55527"></a>485
+
+<a id="cl4-st55528"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st55529"></a>98.245
+
+<a id="cl4-st55530"></a>98.245
+
+<a id="cl4-st55531"></a>98.245
+
+<a id="cl4-st55532"></a>98.245
+
+<a id="cl4-st55533"></a>100,00
+
+<a id="cl4-st55534"></a>100,00
+
+<a id="cl4-st55535"></a>512
+
+<a id="cl4-st55536"></a>Mašine i oprema
+
+<a id="cl4-st55537"></a>65.560
+
+<a id="cl4-st55538"></a>65.560
+
+<a id="cl4-st55539"></a>65.560
+
+<a id="cl4-st55540"></a>65.560
+
+<a id="cl4-st55541"></a>100,00
+
+<a id="cl4-st55542"></a>100,00
+
+<a id="cl4-st55543"></a>61.b
+
+<a id="cl4-st55544"></a>KABINET POTPREDSEDNIKA VLADE I MINISTRA TRGOVINE, TURIZMA I TELEKOMUNIKACIJA
+
+<a id="cl4-st55545"></a>14.029.132
+
+<a id="cl4-st55546"></a>14.029.132
+
+<a id="cl4-st55547"></a>14.029.130
+
+<a id="cl4-st55548"></a>14.029.130
+
+<a id="cl4-st55549"></a>100,00
+
+<a id="cl4-st55550"></a>100,00
+
+<a id="cl4-st55551"></a>Izvori finansiranja za glavu 61.b
+
+<a id="cl4-st55552"></a>01
+
+<a id="cl4-st55553"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st55554"></a>14.029.132
+
+<a id="cl4-st55555"></a>14.029.132
+
+<a id="cl4-st55556"></a>14.029.130
+
+<a id="cl4-st55557"></a>14.029.130
+
+<a id="cl4-st55558"></a>100,00
+
+<a id="cl4-st55559"></a>100,00
+
+<a id="cl4-st55560"></a>2102
+
+<a id="cl4-st55561"></a>Podrška radu Vlade
+
+<a id="cl4-st55562"></a>14.029.132
+
+<a id="cl4-st55563"></a>14.029.132
+
+<a id="cl4-st55564"></a>14.029.130
+
+<a id="cl4-st55565"></a>14.029.130
+
+<a id="cl4-st55566"></a>100,00
+
+<a id="cl4-st55567"></a>100,00
+
+<a id="cl4-st55568"></a>110
+
+<a id="cl4-st55569"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st55570"></a>14.029.132
+
+<a id="cl4-st55571"></a>14.029.132
+
+<a id="cl4-st55572"></a>14.029.130
+
+<a id="cl4-st55573"></a>14.029.130
+
+<a id="cl4-st55574"></a>100,00
+
+<a id="cl4-st55575"></a>100,00
+
+<a id="cl4-st55576"></a>0005
+
+<a id="cl4-st55577"></a>Stručni i operativni poslovi Kabineta potpredsednika Vlade i ministra trgovine, turizma i telekomunikacija
+
+<a id="cl4-st55578"></a>14.029.132
+
+<a id="cl4-st55579"></a>14.029.132
+
+<a id="cl4-st55580"></a>14.029.130
+
+<a id="cl4-st55581"></a>14.029.130
+
+<a id="cl4-st55582"></a>100,00
+
+<a id="cl4-st55583"></a>100,00
+
+<a id="cl4-st55584"></a>411
+
+<a id="cl4-st55585"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st55586"></a>7.110.429
+
+<a id="cl4-st55587"></a>7.110.429
+
+<a id="cl4-st55588"></a>7.110.428
+
+<a id="cl4-st55589"></a>7.110.428
+
+<a id="cl4-st55590"></a>100,00
+
+<a id="cl4-st55591"></a>100,00
+
+<a id="cl4-st55592"></a>412
+
+<a id="cl4-st55593"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st55594"></a>1.183.887
+
+<a id="cl4-st55595"></a>1.183.887
+
+<a id="cl4-st55596"></a>1.183.886
+
+<a id="cl4-st55597"></a>1.183.886
+
+<a id="cl4-st55598"></a>100,00
+
+<a id="cl4-st55599"></a>100,00
+
+<a id="cl4-st55600"></a>415
+
+<a id="cl4-st55601"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st55602"></a>164.025
+
+<a id="cl4-st55603"></a>164.025
+
+<a id="cl4-st55604"></a>164.025
+
+<a id="cl4-st55605"></a>164.025
+
+<a id="cl4-st55606"></a>100,00
+
+<a id="cl4-st55607"></a>100,00
+
+<a id="cl4-st55608"></a>421
+
+<a id="cl4-st55609"></a>Stalni troškovi
+
+<a id="cl4-st55610"></a>49.941
+
+<a id="cl4-st55611"></a>49.941
+
+<a id="cl4-st55612"></a>49.941
+
+<a id="cl4-st55613"></a>49.941
+
+<a id="cl4-st55614"></a>100,00
+
+<a id="cl4-st55615"></a>100,00
+
+<a id="cl4-st55616"></a>422
+
+<a id="cl4-st55617"></a>Troškovi putovanja
+
+<a id="cl4-st55618"></a>3.955
+
+<a id="cl4-st55619"></a>3.955
+
+<a id="cl4-st55620"></a>3.955
+
+<a id="cl4-st55621"></a>3.955
+
+<a id="cl4-st55622"></a>100,00
+
+<a id="cl4-st55623"></a>100,00
+
+<a id="cl4-st55624"></a>423
+
+<a id="cl4-st55625"></a>Usluge po ugovoru
+
+<a id="cl4-st55626"></a>5.489.147
+
+<a id="cl4-st55627"></a>5.489.147
+
+<a id="cl4-st55628"></a>5.489.147
+
+<a id="cl4-st55629"></a>5.489.147
+
+<a id="cl4-st55630"></a>100,00
+
+<a id="cl4-st55631"></a>100,00
+
+<a id="cl4-st55632"></a>426
+
+<a id="cl4-st55633"></a>Materijal
+
+<a id="cl4-st55634"></a>27.748
+
+<a id="cl4-st55635"></a>27.748
+
+<a id="cl4-st55636"></a>27.747
+
+<a id="cl4-st55637"></a>27.747
+
+<a id="cl4-st55638"></a>100,00
+
+<a id="cl4-st55639"></a>100,00
+
+<a id="cl4-st55640"></a>61.v
+
+<a id="cl4-st55641"></a>KABINET POTPREDSEDNIKA VLADE I MINISTRA GRAĐEVINARSTVA, SAOBRAĆAJA I INFRASTRUKTURE
+
+<a id="cl4-st55642"></a>30.199.532
+
+<a id="cl4-st55643"></a>30.199.532
+
+<a id="cl4-st55644"></a>30.199.529
+
+<a id="cl4-st55645"></a>30.199.529
+
+<a id="cl4-st55646"></a>100,00
+
+<a id="cl4-st55647"></a>100,00
+
+<a id="cl4-st55648"></a>Izvori finansiranja za glavu 61.v
+
+<a id="cl4-st55649"></a>01
+
+<a id="cl4-st55650"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st55651"></a>30.199.532
+
+<a id="cl4-st55652"></a>30.199.532
+
+<a id="cl4-st55653"></a>30.199.529
+
+<a id="cl4-st55654"></a>30.199.529
+
+<a id="cl4-st55655"></a>100,00
+
+<a id="cl4-st55656"></a>100,00
+
+<a id="cl4-st55657"></a>2102
+
+<a id="cl4-st55658"></a>Podrška radu Vlade
+
+<a id="cl4-st55659"></a>30.199.532
+
+<a id="cl4-st55660"></a>30.199.532
+
+<a id="cl4-st55661"></a>30.199.529
+
+<a id="cl4-st55662"></a>30.199.529
+
+<a id="cl4-st55663"></a>100,00
+
+<a id="cl4-st55664"></a>100,00
+
+<a id="cl4-st55665"></a>110
+
+<a id="cl4-st55666"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st55667"></a>30.199.532
+
+<a id="cl4-st55668"></a>30.199.532
+
+<a id="cl4-st55669"></a>30.199.529
+
+<a id="cl4-st55670"></a>30.199.529
+
+<a id="cl4-st55671"></a>100,00
+
+<a id="cl4-st55672"></a>100,00
+
+<a id="cl4-st55673"></a>0004
+
+<a id="cl4-st55674"></a>Stručni i operativni poslovi Kabineta potpredsednika Vlade i ministra građevinarstva, saobraćaja i infrastrukture
+
+<a id="cl4-st55675"></a>30.199.532
+
+<a id="cl4-st55676"></a>30.199.532
+
+<a id="cl4-st55677"></a>30.199.529
+
+<a id="cl4-st55678"></a>30.199.529
+
+<a id="cl4-st55679"></a>100,00
+
+<a id="cl4-st55680"></a>100,00
+
+<a id="cl4-st55681"></a>411
+
+<a id="cl4-st55682"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st55683"></a>14.326.552
+
+<a id="cl4-st55684"></a>14.326.552
+
+<a id="cl4-st55685"></a>14.326.551
+
+<a id="cl4-st55686"></a>14.326.551
+
+<a id="cl4-st55687"></a>100,00
+
+<a id="cl4-st55688"></a>100,00
+
+<a id="cl4-st55689"></a>412
+
+<a id="cl4-st55690"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st55691"></a>2.385.371
+
+<a id="cl4-st55692"></a>2.385.371
+
+<a id="cl4-st55693"></a>2.385.371
+
+<a id="cl4-st55694"></a>2.385.371
+
+<a id="cl4-st55695"></a>100,00
+
+<a id="cl4-st55696"></a>100,00
+
+<a id="cl4-st55697"></a>415
+
+<a id="cl4-st55698"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st55699"></a>181.965
+
+<a id="cl4-st55700"></a>181.965
+
+<a id="cl4-st55701"></a>181.965
+
+<a id="cl4-st55702"></a>181.965
+
+<a id="cl4-st55703"></a>100,00
+
+<a id="cl4-st55704"></a>100,00
+
+<a id="cl4-st55705"></a>421
+
+<a id="cl4-st55706"></a>Stalni troškovi
+
+<a id="cl4-st55707"></a>353.300
+
+<a id="cl4-st55708"></a>353.300
+
+<a id="cl4-st55709"></a>353.300
+
+<a id="cl4-st55710"></a>353.300
+
+<a id="cl4-st55711"></a>100,00
+
+<a id="cl4-st55712"></a>100,00
+
+<a id="cl4-st55713"></a>422
+
+<a id="cl4-st55714"></a>Troškovi putovanja
+
+<a id="cl4-st55715"></a>102.653
+
+<a id="cl4-st55716"></a>102.653
+
+<a id="cl4-st55717"></a>102.653
+
+<a id="cl4-st55718"></a>102.653
+
+<a id="cl4-st55719"></a>100,00
+
+<a id="cl4-st55720"></a>100,00
+
+<a id="cl4-st55721"></a>423
+
+<a id="cl4-st55722"></a>Usluge po ugovoru
+
+<a id="cl4-st55723"></a>11.836.874
+
+<a id="cl4-st55724"></a>11.836.874
+
+<a id="cl4-st55725"></a>11.836.874
+
+<a id="cl4-st55726"></a>11.836.874
+
+<a id="cl4-st55727"></a>100,00
+
+<a id="cl4-st55728"></a>100,00
+
+<a id="cl4-st55729"></a>426
+
+<a id="cl4-st55730"></a>Materijal
+
+<a id="cl4-st55731"></a>604.855
+
+<a id="cl4-st55732"></a>604.855
+
+<a id="cl4-st55733"></a>604.854
+
+<a id="cl4-st55734"></a>604.854
+
+<a id="cl4-st55735"></a>100,00
+
+<a id="cl4-st55736"></a>100,00
+
+<a id="cl4-st55737"></a>485
+
+<a id="cl4-st55738"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st55739"></a>177.980
+
+<a id="cl4-st55740"></a>177.980
+
+<a id="cl4-st55741"></a>177.979
+
+<a id="cl4-st55742"></a>177.979
+
+<a id="cl4-st55743"></a>100,00
+
+<a id="cl4-st55744"></a>100,00
+
+<a id="cl4-st55745"></a>512
+
+<a id="cl4-st55746"></a>Mašine i oprema
+
+<a id="cl4-st55747"></a>229.982
+
+<a id="cl4-st55748"></a>229.982
+
+<a id="cl4-st55749"></a>229.982
+
+<a id="cl4-st55750"></a>229.982
+
+<a id="cl4-st55751"></a>100,00
+
+<a id="cl4-st55752"></a>100,00
+
+<a id="cl4-st55753"></a>61.g
+
+<a id="cl4-st55754"></a>KABINET POTPREDSEDNIKA VLADE I MINISTRA UNUTRAŠNJIH POSLOVA
+
+<a id="cl4-st55755"></a>10.700.184
+
+<a id="cl4-st55756"></a>10.700.184
+
+<a id="cl4-st55757"></a>10.700.183
+
+<a id="cl4-st55758"></a>10.700.183
+
+<a id="cl4-st55759"></a>100,00
+
+<a id="cl4-st55760"></a>100,00
+
+<a id="cl4-st55761"></a>Izvori finansiranja za glavu 61.g
+
+<a id="cl4-st55762"></a>01
+
+<a id="cl4-st55763"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st55764"></a>10.700.184
+
+<a id="cl4-st55765"></a>10.700.184
+
+<a id="cl4-st55766"></a>10.700.183
+
+<a id="cl4-st55767"></a>10.700.183
+
+<a id="cl4-st55768"></a>100,00
+
+<a id="cl4-st55769"></a>100,00
+
+<a id="cl4-st55770"></a>2102
+
+<a id="cl4-st55771"></a>Podrška radu Vlade
+
+<a id="cl4-st55772"></a>10.700.184
+
+<a id="cl4-st55773"></a>10.700.184
+
+<a id="cl4-st55774"></a>10.700.183
+
+<a id="cl4-st55775"></a>10.700.183
+
+<a id="cl4-st55776"></a>100,00
+
+<a id="cl4-st55777"></a>100,00
+
+<a id="cl4-st55778"></a>110
+
+<a id="cl4-st55779"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st55780"></a>10.700.184
+
+<a id="cl4-st55781"></a>10.700.184
+
+<a id="cl4-st55782"></a>10.700.183
+
+<a id="cl4-st55783"></a>10.700.183
+
+<a id="cl4-st55784"></a>100,00
+
+<a id="cl4-st55785"></a>100,00
+
+<a id="cl4-st55786"></a>0018
+
+<a id="cl4-st55787"></a>Stručni i operativni poslovi Kabineta potpredsednika Vlade i ministra unutrašnjih poslova
+
+<a id="cl4-st55788"></a>10.700.184
+
+<a id="cl4-st55789"></a>10.700.184
+
+<a id="cl4-st55790"></a>10.700.183
+
+<a id="cl4-st55791"></a>10.700.183
+
+<a id="cl4-st55792"></a>100,00
+
+<a id="cl4-st55793"></a>100,00
+
+<a id="cl4-st55794"></a>423
+
+<a id="cl4-st55795"></a>Usluge po ugovoru
+
+<a id="cl4-st55796"></a>10.458.311
+
+<a id="cl4-st55797"></a>10.458.311
+
+<a id="cl4-st55798"></a>10.458.310
+
+<a id="cl4-st55799"></a>10.458.310
+
+<a id="cl4-st55800"></a>100,00
+
+<a id="cl4-st55801"></a>100,00
+
+<a id="cl4-st55802"></a>512
+
+<a id="cl4-st55803"></a>Mašine i oprema
+
+<a id="cl4-st55804"></a>241.873
+
+<a id="cl4-st55805"></a>241.873
+
+<a id="cl4-st55806"></a>241.873
+
+<a id="cl4-st55807"></a>241.873
+
+<a id="cl4-st55808"></a>100,00
+
+<a id="cl4-st55809"></a>100,00
+
+<a id="cl4-st55810"></a>61.d
+
+<a id="cl4-st55811"></a>KABINET MINISTRA BEZ PORTFELJA ZADUŽENOG ZA DEMOGRAFIJU I POPULACIONU POLITIKU
+
+<a id="cl4-st55812"></a>746.784.075
+
+<a id="cl4-st55813"></a>746.784.075
+
+<a id="cl4-st55814"></a>746.784.071
+
+<a id="cl4-st55815"></a>746.784.071
+
+<a id="cl4-st55816"></a>100,00
+
+<a id="cl4-st55817"></a>100,00
+
+<a id="cl4-st55818"></a>Izvori finansiranja za glavu 61.d
+
+<a id="cl4-st55819"></a>01
+
+<a id="cl4-st55820"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st55821"></a>737.857.173
+
+<a id="cl4-st55822"></a>737.857.173
+
+<a id="cl4-st55823"></a>737.857.170
+
+<a id="cl4-st55824"></a>737.857.170
+
+<a id="cl4-st55825"></a>100,00
+
+<a id="cl4-st55826"></a>100,00
+
+<a id="cl4-st55827"></a>06
+
+<a id="cl4-st55828"></a>Donacije od međunarodnih organizacija
+
+<a id="cl4-st55829"></a>8.926.902
+
+<a id="cl4-st55830"></a>8.926.902
+
+<a id="cl4-st55831"></a>8.926.901
+
+<a id="cl4-st55832"></a>8.926.901
+
+<a id="cl4-st55833"></a>100,00
+
+<a id="cl4-st55834"></a>100,00
+
+<a id="cl4-st55835"></a>2102
+
+<a id="cl4-st55836"></a>Podrška radu Vlade
+
+<a id="cl4-st55837"></a>746.784.075
+
+<a id="cl4-st55838"></a>746.784.075
+
+<a id="cl4-st55839"></a>746.784.071
+
+<a id="cl4-st55840"></a>746.784.071
+
+<a id="cl4-st55841"></a>100,00
+
+<a id="cl4-st55842"></a>100,00
+
+<a id="cl4-st55843"></a>110
+
+<a id="cl4-st55844"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st55845"></a>746.784.075
+
+<a id="cl4-st55846"></a>746.784.075
+
+<a id="cl4-st55847"></a>746.784.071
+
+<a id="cl4-st55848"></a>746.784.071
+
+<a id="cl4-st55849"></a>100,00
+
+<a id="cl4-st55850"></a>100,00
+
+<a id="cl4-st55851"></a>0017
+
+<a id="cl4-st55852"></a>Stručni i operativni poslovi Kabineta ministra bez portfelja zaduženog za demografiju i populacionu politiku
+
+<a id="cl4-st55853"></a>32.118.683
+
+<a id="cl4-st55854"></a>32.118.683
+
+<a id="cl4-st55855"></a>32.118.680
+
+<a id="cl4-st55856"></a>32.118.680
+
+<a id="cl4-st55857"></a>100,00
+
+<a id="cl4-st55858"></a>100,00
+
+<a id="cl4-st55859"></a>411
+
+<a id="cl4-st55860"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st55861"></a>10.529.803
+
+<a id="cl4-st55862"></a>10.529.803
+
+<a id="cl4-st55863"></a>10.529.803
+
+<a id="cl4-st55864"></a>10.529.803
+
+<a id="cl4-st55865"></a>100,00
+
+<a id="cl4-st55866"></a>100,00
+
+<a id="cl4-st55867"></a>412
+
+<a id="cl4-st55868"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st55869"></a>1.753.213
+
+<a id="cl4-st55870"></a>1.753.213
+
+<a id="cl4-st55871"></a>1.753.212
+
+<a id="cl4-st55872"></a>1.753.212
+
+<a id="cl4-st55873"></a>100,00
+
+<a id="cl4-st55874"></a>100,00
+
+<a id="cl4-st55875"></a>415
+
+<a id="cl4-st55876"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st55877"></a>307.381
+
+<a id="cl4-st55878"></a>307.381
+
+<a id="cl4-st55879"></a>307.381
+
+<a id="cl4-st55880"></a>307.381
+
+<a id="cl4-st55881"></a>100,00
+
+<a id="cl4-st55882"></a>100,00
+
+<a id="cl4-st55883"></a>421
+
+<a id="cl4-st55884"></a>Stalni troškovi
+
+<a id="cl4-st55885"></a>314.299
+
+<a id="cl4-st55886"></a>314.299
+
+<a id="cl4-st55887"></a>314.299
+
+<a id="cl4-st55888"></a>314.299
+
+<a id="cl4-st55889"></a>100,00
+
+<a id="cl4-st55890"></a>100,00
+
+<a id="cl4-st55891"></a>422
+
+<a id="cl4-st55892"></a>Troškovi putovanja
+
+<a id="cl4-st55893"></a>214.616
+
+<a id="cl4-st55894"></a>214.616
+
+<a id="cl4-st55895"></a>214.616
+
+<a id="cl4-st55896"></a>214.616
+
+<a id="cl4-st55897"></a>100,00
+
+<a id="cl4-st55898"></a>100,00
+
+<a id="cl4-st55899"></a>423
+
+<a id="cl4-st55900"></a>Usluge po ugovoru
+
+<a id="cl4-st55901"></a>18.752.659
+
+<a id="cl4-st55902"></a>18.752.659
+
+<a id="cl4-st55903"></a>18.752.658
+
+<a id="cl4-st55904"></a>18.752.658
+
+<a id="cl4-st55905"></a>100,00
+
+<a id="cl4-st55906"></a>100,00
+
+<a id="cl4-st55907"></a>426
+
+<a id="cl4-st55908"></a>Materijal
+
+<a id="cl4-st55909"></a>106.501
+
+<a id="cl4-st55910"></a>106.501
+
+<a id="cl4-st55911"></a>106.501
+
+<a id="cl4-st55912"></a>106.501
+
+<a id="cl4-st55913"></a>100,00
+
+<a id="cl4-st55914"></a>100,00
+
+<a id="cl4-st55915"></a>485
+
+<a id="cl4-st55916"></a>Naknada štete za povrede ili štetu nanetu od strane državnih organa
+
+<a id="cl4-st55917"></a>140.211
+
+<a id="cl4-st55918"></a>140.211
+
+<a id="cl4-st55919"></a>140.211
+
+<a id="cl4-st55920"></a>140.211
+
+<a id="cl4-st55921"></a>100,00
+
+<a id="cl4-st55922"></a>100,00
+
+<a id="cl4-st55923"></a>4003
+
+<a id="cl4-st55924"></a>Podrška sprovođenju mera populacione politike na teritoriji Republike Srbije
+
+<a id="cl4-st55925"></a>654.534.272
+
+<a id="cl4-st55926"></a>654.534.272
+
+<a id="cl4-st55927"></a>654.534.271
+
+<a id="cl4-st55928"></a>654.534.271
+
+<a id="cl4-st55929"></a>100,00
+
+<a id="cl4-st55930"></a>100,00
+
+<a id="cl4-st55931"></a>423
+
+<a id="cl4-st55932"></a>Usluge po ugovoru
+
+<a id="cl4-st55933"></a>4.534.352
+
+<a id="cl4-st55934"></a>4.534.352
+
+<a id="cl4-st55935"></a>4.534.351
+
+<a id="cl4-st55936"></a>4.534.351
+
+<a id="cl4-st55937"></a>100,00
+
+<a id="cl4-st55938"></a>100,00
+
+<a id="cl4-st55939"></a>463
+
+<a id="cl4-st55940"></a>Transferi ostalim nivoima vlasti
+
+<a id="cl4-st55941"></a>649.999.920
+
+<a id="cl4-st55942"></a>649.999.920
+
+<a id="cl4-st55943"></a>649.999.920
+
+<a id="cl4-st55944"></a>649.999.920
+
+<a id="cl4-st55945"></a>100,00
+
+<a id="cl4-st55946"></a>100,00
+
+<a id="cl4-st55947"></a>4012
+
+<a id="cl4-st55948"></a>Stručna podrška radu Saveta za pitanje starosti i starenja, Saveta za prava deteta i Saveta za unapređenje međugeneracijske solidarnosti
+
+<a id="cl4-st55949"></a>42.742.400
+
+<a id="cl4-st55950"></a>42.742.400
+
+<a id="cl4-st55951"></a>42.742.400
+
+<a id="cl4-st55952"></a>42.742.400
+
+<a id="cl4-st55953"></a>100,00
+
+<a id="cl4-st55954"></a>100,00
+
+<a id="cl4-st55955"></a>423
+
+<a id="cl4-st55956"></a>Usluge po ugovoru
+
+<a id="cl4-st55957"></a>42.742.400
+
+<a id="cl4-st55958"></a>42.742.400
+
+<a id="cl4-st55959"></a>42.742.400
+
+<a id="cl4-st55960"></a>42.742.400
+
+<a id="cl4-st55961"></a>100,00
+
+<a id="cl4-st55962"></a>100,00
+
+<a id="cl4-st55963"></a>4013
+
+<a id="cl4-st55964"></a>Stručna podrška radu Međuresorne radne grupe za sprovođenje Agende Ujedinjenih nacija o održivom razvoju do 2030
+
+<a id="cl4-st55965"></a>17.388.720
+
+<a id="cl4-st55966"></a>17.388.720
+
+<a id="cl4-st55967"></a>17.388.720
+
+<a id="cl4-st55968"></a>17.388.720
+
+<a id="cl4-st55969"></a>100,00
+
+<a id="cl4-st55970"></a>100,00
+
+<a id="cl4-st55971"></a>423
+
+<a id="cl4-st55972"></a>Usluge po ugovoru
+
+<a id="cl4-st55973"></a>17.388.720
+
+<a id="cl4-st55974"></a>17.388.720
+
+<a id="cl4-st55975"></a>17.388.720
+
+<a id="cl4-st55976"></a>17.388.720
+
+<a id="cl4-st55977"></a>100,00
+
+<a id="cl4-st55978"></a>100,00
+
+<a id="cl4-st55979"></a>61.đ
+
+<a id="cl4-st55980"></a>KABINET MINISTRA BEZ PORTFELJA ZADUŽENOG ZA REGIONALNI RAZVOJ I JAVNA PREDUZEĆA
+
+<a id="cl4-st55981"></a>30.983.454
+
+<a id="cl4-st55982"></a>30.983.454
+
+<a id="cl4-st55983"></a>30.983.450
+
+<a id="cl4-st55984"></a>30.983.450
+
+<a id="cl4-st55985"></a>100,00
+
+<a id="cl4-st55986"></a>100,00
+
+<a id="cl4-st55987"></a>Izvori finansiranja za glavu 61.đ
+
+<a id="cl4-st55988"></a>01
+
+<a id="cl4-st55989"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st55990"></a>30.983.454
+
+<a id="cl4-st55991"></a>30.983.454
+
+<a id="cl4-st55992"></a>30.983.450
+
+<a id="cl4-st55993"></a>30.983.450
+
+<a id="cl4-st55994"></a>100,00
+
+<a id="cl4-st55995"></a>100,00
+
+<a id="cl4-st55996"></a>2102
+
+<a id="cl4-st55997"></a>Podrška radu Vlade
+
+<a id="cl4-st55998"></a>30.983.454
+
+<a id="cl4-st55999"></a>30.983.454
+
+<a id="cl4-st56000"></a>30.983.450
+
+<a id="cl4-st56001"></a>30.983.450
+
+<a id="cl4-st56002"></a>100,00
+
+<a id="cl4-st56003"></a>100,00
+
+<a id="cl4-st56004"></a>110
+
+<a id="cl4-st56005"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st56006"></a>30.983.454
+
+<a id="cl4-st56007"></a>30.983.454
+
+<a id="cl4-st56008"></a>30.983.450
+
+<a id="cl4-st56009"></a>30.983.450
+
+<a id="cl4-st56010"></a>100,00
+
+<a id="cl4-st56011"></a>100,00
+
+<a id="cl4-st56012"></a>0019
+
+<a id="cl4-st56013"></a>Stručni i operativni poslovi Kabineta ministra bez portfelja zaduženog za regionalni razvoj i javna preduzeća
+
+<a id="cl4-st56014"></a>27.743.454
+
+<a id="cl4-st56015"></a>27.743.454
+
+<a id="cl4-st56016"></a>27.743.450
+
+<a id="cl4-st56017"></a>27.743.450
+
+<a id="cl4-st56018"></a>100,00
+
+<a id="cl4-st56019"></a>100,00
+
+<a id="cl4-st56020"></a>411
+
+<a id="cl4-st56021"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st56022"></a>9.911.263
+
+<a id="cl4-st56023"></a>9.911.263
+
+<a id="cl4-st56024"></a>9.911.262
+
+<a id="cl4-st56025"></a>9.911.262
+
+<a id="cl4-st56026"></a>100,00
+
+<a id="cl4-st56027"></a>100,00
+
+<a id="cl4-st56028"></a>412
+
+<a id="cl4-st56029"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st56030"></a>1.650.226
+
+<a id="cl4-st56031"></a>1.650.226
+
+<a id="cl4-st56032"></a>1.650.225
+
+<a id="cl4-st56033"></a>1.650.225
+
+<a id="cl4-st56034"></a>100,00
+
+<a id="cl4-st56035"></a>100,00
+
+<a id="cl4-st56036"></a>415
+
+<a id="cl4-st56037"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st56038"></a>194.138
+
+<a id="cl4-st56039"></a>194.138
+
+<a id="cl4-st56040"></a>194.138
+
+<a id="cl4-st56041"></a>194.138
+
+<a id="cl4-st56042"></a>100,00
+
+<a id="cl4-st56043"></a>100,00
+
+<a id="cl4-st56044"></a>421
+
+<a id="cl4-st56045"></a>Stalni troškovi
+
+<a id="cl4-st56046"></a>123.159
+
+<a id="cl4-st56047"></a>123.159
+
+<a id="cl4-st56048"></a>123.158
+
+<a id="cl4-st56049"></a>123.158
+
+<a id="cl4-st56050"></a>100,00
+
+<a id="cl4-st56051"></a>100,00
+
+<a id="cl4-st56052"></a>422
+
+<a id="cl4-st56053"></a>Troškovi putovanja
+
+<a id="cl4-st56054"></a>825
+
+<a id="cl4-st56055"></a>825
+
+<a id="cl4-st56056"></a>825
+
+<a id="cl4-st56057"></a>825
+
+<a id="cl4-st56058"></a>100,00
+
+<a id="cl4-st56059"></a>100,00
+
+<a id="cl4-st56060"></a>423
+
+<a id="cl4-st56061"></a>Usluge po ugovoru
+
+<a id="cl4-st56062"></a>15.573.656
+
+<a id="cl4-st56063"></a>15.573.656
+
+<a id="cl4-st56064"></a>15.573.655
+
+<a id="cl4-st56065"></a>15.573.655
+
+<a id="cl4-st56066"></a>100,00
+
+<a id="cl4-st56067"></a>100,00
+
+<a id="cl4-st56068"></a>426
+
+<a id="cl4-st56069"></a>Materijal
+
+<a id="cl4-st56070"></a>290.187
+
+<a id="cl4-st56071"></a>290.187
+
+<a id="cl4-st56072"></a>290.186
+
+<a id="cl4-st56073"></a>290.186
+
+<a id="cl4-st56074"></a>100,00
+
+<a id="cl4-st56075"></a>100,00
+
+<a id="cl4-st56076"></a>4004
+
+<a id="cl4-st56077"></a>Podrška sprovođenju mera ravnomernog regionalnog razvoja Republike Srbije
+
+<a id="cl4-st56078"></a>3.240.000
+
+<a id="cl4-st56079"></a>3.240.000
+
+<a id="cl4-st56080"></a>3.240.000
+
+<a id="cl4-st56081"></a>3.240.000
+
+<a id="cl4-st56082"></a>100,00
+
+<a id="cl4-st56083"></a>100,00
+
+<a id="cl4-st56084"></a>423
+
+<a id="cl4-st56085"></a>Usluge po ugovoru
+
+<a id="cl4-st56086"></a>3.240.000
+
+<a id="cl4-st56087"></a>3.240.000
+
+<a id="cl4-st56088"></a>3.240.000
+
+<a id="cl4-st56089"></a>3.240.000
+
+<a id="cl4-st56090"></a>100,00
+
+<a id="cl4-st56091"></a>100,00
+
+<a id="cl4-st56092"></a>61.e
+
+<a id="cl4-st56093"></a>KANCELARIJA ZA SARADNJU SA CIVILNIM DRUŠTVOM
+
+<a id="cl4-st56094"></a>24.090.920
+
+<a id="cl4-st56095"></a>24.090.920
+
+<a id="cl4-st56096"></a>24.090.917
+
+<a id="cl4-st56097"></a>24.090.917
+
+<a id="cl4-st56098"></a>100,00
+
+<a id="cl4-st56099"></a>100,00
+
+<a id="cl4-st56100"></a>Izvori finansiranja za glavu 61.e
+
+<a id="cl4-st56101"></a>01
+
+<a id="cl4-st56102"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st56103"></a>23.209.705
+
+<a id="cl4-st56104"></a>23.209.705
+
+<a id="cl4-st56105"></a>23.209.702
+
+<a id="cl4-st56106"></a>23.209.702
+
+<a id="cl4-st56107"></a>100,00
+
+<a id="cl4-st56108"></a>100,00
+
+<a id="cl4-st56109"></a>06
+
+<a id="cl4-st56110"></a>Donacije od međunarodnih organizacija
+
+<a id="cl4-st56111"></a>91.800
+
+<a id="cl4-st56112"></a>91.800
+
+<a id="cl4-st56113"></a>91.800
+
+<a id="cl4-st56114"></a>91.800
+
+<a id="cl4-st56115"></a>100,00
+
+<a id="cl4-st56116"></a>100,00
+
+<a id="cl4-st56117"></a>15
+
+<a id="cl4-st56118"></a>Neutrošena sredstva donacija, pomoći i transfera iz ranijih godina
+
+<a id="cl4-st56119"></a>789.415
+
+<a id="cl4-st56120"></a>789.415
+
+<a id="cl4-st56121"></a>789.414
+
+<a id="cl4-st56122"></a>789.414
+
+<a id="cl4-st56123"></a>100,00
+
+<a id="cl4-st56124"></a>100,00
+
+<a id="cl4-st56125"></a>1002
+
+<a id="cl4-st56126"></a>Stvaranje podsticajnog okruženja za razvoj civilnog društva
+
+<a id="cl4-st56127"></a>24.090.920
+
+<a id="cl4-st56128"></a>24.090.920
+
+<a id="cl4-st56129"></a>24.090.917
+
+<a id="cl4-st56130"></a>24.090.917
+
+<a id="cl4-st56131"></a>100,00
+
+<a id="cl4-st56132"></a>100,00
+
+<a id="cl4-st56133"></a>110
+
+<a id="cl4-st56134"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st56135"></a>24.090.920
+
+<a id="cl4-st56136"></a>24.090.920
+
+<a id="cl4-st56137"></a>24.090.917
+
+<a id="cl4-st56138"></a>24.090.917
+
+<a id="cl4-st56139"></a>100,00
+
+<a id="cl4-st56140"></a>100,00
+
+<a id="cl4-st56141"></a>0001
+
+<a id="cl4-st56142"></a>Podsticajno okruženje za razvoj civilnog društva
+
+<a id="cl4-st56143"></a>12.665.832
+
+<a id="cl4-st56144"></a>12.665.832
+
+<a id="cl4-st56145"></a>12.665.830
+
+<a id="cl4-st56146"></a>12.665.830
+
+<a id="cl4-st56147"></a>100,00
+
+<a id="cl4-st56148"></a>100,00
+
+<a id="cl4-st56149"></a>411
+
+<a id="cl4-st56150"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st56151"></a>9.020.775
+
+<a id="cl4-st56152"></a>9.020.775
+
+<a id="cl4-st56153"></a>9.020.774
+
+<a id="cl4-st56154"></a>9.020.774
+
+<a id="cl4-st56155"></a>100,00
+
+<a id="cl4-st56156"></a>100,00
+
+<a id="cl4-st56157"></a>412
+
+<a id="cl4-st56158"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st56159"></a>1.501.959
+
+<a id="cl4-st56160"></a>1.501.959
+
+<a id="cl4-st56161"></a>1.501.959
+
+<a id="cl4-st56162"></a>1.501.959
+
+<a id="cl4-st56163"></a>100,00
+
+<a id="cl4-st56164"></a>100,00
+
+<a id="cl4-st56165"></a>414
+
+<a id="cl4-st56166"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st56167"></a>64.969
+
+<a id="cl4-st56168"></a>64.969
+
+<a id="cl4-st56169"></a>64.969
+
+<a id="cl4-st56170"></a>64.969
+
+<a id="cl4-st56171"></a>100,00
+
+<a id="cl4-st56172"></a>100,00
+
+<a id="cl4-st56173"></a>415
+
+<a id="cl4-st56174"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st56175"></a>260.472
+
+<a id="cl4-st56176"></a>260.472
+
+<a id="cl4-st56177"></a>260.472
+
+<a id="cl4-st56178"></a>260.472
+
+<a id="cl4-st56179"></a>100,00
+
+<a id="cl4-st56180"></a>100,00
+
+<a id="cl4-st56181"></a>421
+
+<a id="cl4-st56182"></a>Stalni troškovi
+
+<a id="cl4-st56183"></a>166.509
+
+<a id="cl4-st56184"></a>166.509
+
+<a id="cl4-st56185"></a>166.509
+
+<a id="cl4-st56186"></a>166.509
+
+<a id="cl4-st56187"></a>100,00
+
+<a id="cl4-st56188"></a>100,00
+
+<a id="cl4-st56189"></a>422
+
+<a id="cl4-st56190"></a>Troškovi putovanja
+
+<a id="cl4-st56191"></a>755
+
+<a id="cl4-st56192"></a>755
+
+<a id="cl4-st56193"></a>755
+
+<a id="cl4-st56194"></a>755
+
+<a id="cl4-st56195"></a>100,00
+
+<a id="cl4-st56196"></a>100,00
+
+<a id="cl4-st56197"></a>423
+
+<a id="cl4-st56198"></a>Usluge po ugovoru
+
+<a id="cl4-st56199"></a>1.462.429
+
+<a id="cl4-st56200"></a>1.462.429
+
+<a id="cl4-st56201"></a>1.462.429
+
+<a id="cl4-st56202"></a>1.462.429
+
+<a id="cl4-st56203"></a>100,00
+
+<a id="cl4-st56204"></a>100,00
+
+<a id="cl4-st56205"></a>425
+
+<a id="cl4-st56206"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st56207"></a>47.585
+
+<a id="cl4-st56208"></a>47.585
+
+<a id="cl4-st56209"></a>47.585
+
+<a id="cl4-st56210"></a>47.585
+
+<a id="cl4-st56211"></a>100,00
+
+<a id="cl4-st56212"></a>100,00
+
+<a id="cl4-st56213"></a>426
+
+<a id="cl4-st56214"></a>Materijal
+
+<a id="cl4-st56215"></a>60.129
+
+<a id="cl4-st56216"></a>60.129
+
+<a id="cl4-st56217"></a>60.129
+
+<a id="cl4-st56218"></a>60.129
+
+<a id="cl4-st56219"></a>100,00
+
+<a id="cl4-st56220"></a>100,00
+
+<a id="cl4-st56221"></a>512
+
+<a id="cl4-st56222"></a>Mašine i oprema
+
+<a id="cl4-st56223"></a>80.250
+
+<a id="cl4-st56224"></a>80.250
+
+<a id="cl4-st56225"></a>80.250
+
+<a id="cl4-st56226"></a>80.250
+
+<a id="cl4-st56227"></a>100,00
+
+<a id="cl4-st56228"></a>100,00
+
+<a id="cl4-st56229"></a>0002
+
+<a id="cl4-st56230"></a>EU integracije i međunarodna saradnja u oblasti civilnog društva
+
+<a id="cl4-st56231"></a>4.938.531
+
+<a id="cl4-st56232"></a>4.938.531
+
+<a id="cl4-st56233"></a>4.938.530
+
+<a id="cl4-st56234"></a>4.938.530
+
+<a id="cl4-st56235"></a>100,00
+
+<a id="cl4-st56236"></a>100,00
+
+<a id="cl4-st56237"></a>422
+
+<a id="cl4-st56238"></a>Troškovi putovanja
+
+<a id="cl4-st56239"></a>331.607
+
+<a id="cl4-st56240"></a>331.607
+
+<a id="cl4-st56241"></a>331.607
+
+<a id="cl4-st56242"></a>331.607
+
+<a id="cl4-st56243"></a>100,00
+
+<a id="cl4-st56244"></a>100,00
+
+<a id="cl4-st56245"></a>423
+
+<a id="cl4-st56246"></a>Usluge po ugovoru
+
+<a id="cl4-st56247"></a>522.566
+
+<a id="cl4-st56248"></a>522.566
+
+<a id="cl4-st56249"></a>522.565
+
+<a id="cl4-st56250"></a>522.565
+
+<a id="cl4-st56251"></a>100,00
+
+<a id="cl4-st56252"></a>100,00
+
+<a id="cl4-st56253"></a>481
+
+<a id="cl4-st56254"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st56255"></a>3.992.558
+
+<a id="cl4-st56256"></a>3.992.558
+
+<a id="cl4-st56257"></a>3.992.557
+
+<a id="cl4-st56258"></a>3.992.557
+
+<a id="cl4-st56259"></a>100,00
+
+<a id="cl4-st56260"></a>100,00
+
+<a id="cl4-st56261"></a>512
+
+<a id="cl4-st56262"></a>Mašine i oprema
+
+<a id="cl4-st56263"></a>91.800
+
+<a id="cl4-st56264"></a>91.800
+
+<a id="cl4-st56265"></a>91.800
+
+<a id="cl4-st56266"></a>91.800
+
+<a id="cl4-st56267"></a>100,00
+
+<a id="cl4-st56268"></a>100,00
+
+<a id="cl4-st56269"></a>7010
+
+<a id="cl4-st56270"></a>IPA Podrška za učešće u programima EU
+
+<a id="cl4-st56271"></a>6.486.557
+
+<a id="cl4-st56272"></a>6.486.557
+
+<a id="cl4-st56273"></a>6.486.557
+
+<a id="cl4-st56274"></a>6.486.557
+
+<a id="cl4-st56275"></a>100,00
+
+<a id="cl4-st56276"></a>100,00
+
+<a id="cl4-st56277"></a>462
+
+<a id="cl4-st56278"></a>Dotacije međunarodnim organizacijama
+
+<a id="cl4-st56279"></a>6.486.557
+
+<a id="cl4-st56280"></a>6.486.557
+
+<a id="cl4-st56281"></a>6.486.557
+
+<a id="cl4-st56282"></a>6.486.557
+
+<a id="cl4-st56283"></a>100,00
+
+<a id="cl4-st56284"></a>100,00
+
+<a id="cl4-st56285"></a>61.ž
+
+<a id="cl4-st56286"></a>KANCELARIJA ZA LJUDSKA I MANJINSKA PRAVA
+
+<a id="cl4-st56287"></a>246.213.242
+
+<a id="cl4-st56288"></a>246.213.242
+
+<a id="cl4-st56289"></a>246.213.234
+
+<a id="cl4-st56290"></a>246.213.234
+
+<a id="cl4-st56291"></a>100,00
+
+<a id="cl4-st56292"></a>100,00
+
+<a id="cl4-st56293"></a>Izvori finansiranja za glavu 61.ž
+
+<a id="cl4-st56294"></a>01
+
+<a id="cl4-st56295"></a>Opšti prihodi i primanja budžeta
+
+<a id="cl4-st56296"></a>246.213.242
+
+<a id="cl4-st56297"></a>246.213.242
+
+<a id="cl4-st56298"></a>246.213.234
+
+<a id="cl4-st56299"></a>246.213.234
+
+<a id="cl4-st56300"></a>100,00
+
+<a id="cl4-st56301"></a>100,00
+
+<a id="cl4-st56302"></a>1001
+
+<a id="cl4-st56303"></a>Unapređenje i zaštita ljudskih i manjinskih prava i sloboda
+
+<a id="cl4-st56304"></a>246.213.242
+
+<a id="cl4-st56305"></a>246.213.242
+
+<a id="cl4-st56306"></a>246.213.234
+
+<a id="cl4-st56307"></a>246.213.234
+
+<a id="cl4-st56308"></a>100,00
+
+<a id="cl4-st56309"></a>100,00
+
+<a id="cl4-st56310"></a>110
+
+<a id="cl4-st56311"></a>Izvršni i zakonodavni organi, finansijski i fiskalni poslovi i spoljni poslovi
+
+<a id="cl4-st56312"></a>45.479.183
+
+<a id="cl4-st56313"></a>45.479.183
+
+<a id="cl4-st56314"></a>45.479.176
+
+<a id="cl4-st56315"></a>45.479.176
+
+<a id="cl4-st56316"></a>100,00
+
+<a id="cl4-st56317"></a>100,00
+
+<a id="cl4-st56318"></a>0006
+
+<a id="cl4-st56319"></a>Praćenje primene međunarodnih obaveza i sprovođenje antidiskriminacionih politika
+
+<a id="cl4-st56320"></a>24.450.981
+
+<a id="cl4-st56321"></a>24.450.981
+
+<a id="cl4-st56322"></a>24.450.980
+
+<a id="cl4-st56323"></a>24.450.980
+
+<a id="cl4-st56324"></a>100,00
+
+<a id="cl4-st56325"></a>100,00
+
+<a id="cl4-st56326"></a>411
+
+<a id="cl4-st56327"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st56328"></a>7.230.605
+
+<a id="cl4-st56329"></a>7.230.605
+
+<a id="cl4-st56330"></a>7.230.605
+
+<a id="cl4-st56331"></a>7.230.605
+
+<a id="cl4-st56332"></a>100,00
+
+<a id="cl4-st56333"></a>100,00
+
+<a id="cl4-st56334"></a>412
+
+<a id="cl4-st56335"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st56336"></a>1.203.896
+
+<a id="cl4-st56337"></a>1.203.896
+
+<a id="cl4-st56338"></a>1.203.896
+
+<a id="cl4-st56339"></a>1.203.896
+
+<a id="cl4-st56340"></a>100,00
+
+<a id="cl4-st56341"></a>100,00
+
+<a id="cl4-st56342"></a>415
+
+<a id="cl4-st56343"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st56344"></a>164.133
+
+<a id="cl4-st56345"></a>164.133
+
+<a id="cl4-st56346"></a>164.133
+
+<a id="cl4-st56347"></a>164.133
+
+<a id="cl4-st56348"></a>100,00
+
+<a id="cl4-st56349"></a>100,00
+
+<a id="cl4-st56350"></a>422
+
+<a id="cl4-st56351"></a>Troškovi putovanja
+
+<a id="cl4-st56352"></a>89.855
+
+<a id="cl4-st56353"></a>89.855
+
+<a id="cl4-st56354"></a>89.855
+
+<a id="cl4-st56355"></a>89.855
+
+<a id="cl4-st56356"></a>100,00
+
+<a id="cl4-st56357"></a>100,00
+
+<a id="cl4-st56358"></a>423
+
+<a id="cl4-st56359"></a>Usluge po ugovoru
+
+<a id="cl4-st56360"></a>2.230.354
+
+<a id="cl4-st56361"></a>2.230.354
+
+<a id="cl4-st56362"></a>2.230.354
+
+<a id="cl4-st56363"></a>2.230.354
+
+<a id="cl4-st56364"></a>100,00
+
+<a id="cl4-st56365"></a>100,00
+
+<a id="cl4-st56366"></a>481
+
+<a id="cl4-st56367"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st56368"></a>13.532.138
+
+<a id="cl4-st56369"></a>13.532.138
+
+<a id="cl4-st56370"></a>13.532.138
+
+<a id="cl4-st56371"></a>13.532.138
+
+<a id="cl4-st56372"></a>100,00
+
+<a id="cl4-st56373"></a>100,00
+
+<a id="cl4-st56374"></a>0008
+
+<a id="cl4-st56375"></a>Administracija i upravljanje
+
+<a id="cl4-st56376"></a>21.028.202
+
+<a id="cl4-st56377"></a>21.028.202
+
+<a id="cl4-st56378"></a>21.028.197
+
+<a id="cl4-st56379"></a>21.028.197
+
+<a id="cl4-st56380"></a>100,00
+
+<a id="cl4-st56381"></a>100,00
+
+<a id="cl4-st56382"></a>411
+
+<a id="cl4-st56383"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st56384"></a>13.159.858
+
+<a id="cl4-st56385"></a>13.159.858
+
+<a id="cl4-st56386"></a>13.159.858
+
+<a id="cl4-st56387"></a>13.159.858
+
+<a id="cl4-st56388"></a>100,00
+
+<a id="cl4-st56389"></a>100,00
+
+<a id="cl4-st56390"></a>412
+
+<a id="cl4-st56391"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st56392"></a>2.191.117
+
+<a id="cl4-st56393"></a>2.191.117
+
+<a id="cl4-st56394"></a>2.191.116
+
+<a id="cl4-st56395"></a>2.191.116
+
+<a id="cl4-st56396"></a>100,00
+
+<a id="cl4-st56397"></a>100,00
+
+<a id="cl4-st56398"></a>414
+
+<a id="cl4-st56399"></a>Socijalna davanja zaposlenima
+
+<a id="cl4-st56400"></a>50.000
+
+<a id="cl4-st56401"></a>50.000
+
+<a id="cl4-st56402"></a>50.000
+
+<a id="cl4-st56403"></a>50.000
+
+<a id="cl4-st56404"></a>100,00
+
+<a id="cl4-st56405"></a>100,00
+
+<a id="cl4-st56406"></a>415
+
+<a id="cl4-st56407"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st56408"></a>165.994
+
+<a id="cl4-st56409"></a>165.994
+
+<a id="cl4-st56410"></a>165.994
+
+<a id="cl4-st56411"></a>165.994
+
+<a id="cl4-st56412"></a>100,00
+
+<a id="cl4-st56413"></a>100,00
+
+<a id="cl4-st56414"></a>416
+
+<a id="cl4-st56415"></a>Nagrade zaposlenima i ostali posebni rashodi
+
+<a id="cl4-st56416"></a>64.247
+
+<a id="cl4-st56417"></a>64.247
+
+<a id="cl4-st56418"></a>64.246
+
+<a id="cl4-st56419"></a>64.246
+
+<a id="cl4-st56420"></a>100,00
+
+<a id="cl4-st56421"></a>100,00
+
+<a id="cl4-st56422"></a>421
+
+<a id="cl4-st56423"></a>Stalni troškovi
+
+<a id="cl4-st56424"></a>1.046.926
+
+<a id="cl4-st56425"></a>1.046.926
+
+<a id="cl4-st56426"></a>1.046.926
+
+<a id="cl4-st56427"></a>1.046.926
+
+<a id="cl4-st56428"></a>100,00
+
+<a id="cl4-st56429"></a>100,00
+
+<a id="cl4-st56430"></a>422
+
+<a id="cl4-st56431"></a>Troškovi putovanja
+
+<a id="cl4-st56432"></a>119.328
+
+<a id="cl4-st56433"></a>119.328
+
+<a id="cl4-st56434"></a>119.327
+
+<a id="cl4-st56435"></a>119.327
+
+<a id="cl4-st56436"></a>100,00
+
+<a id="cl4-st56437"></a>100,00
+
+<a id="cl4-st56438"></a>423
+
+<a id="cl4-st56439"></a>Usluge po ugovoru
+
+<a id="cl4-st56440"></a>1.811.202
+
+<a id="cl4-st56441"></a>1.811.202
+
+<a id="cl4-st56442"></a>1.811.202
+
+<a id="cl4-st56443"></a>1.811.202
+
+<a id="cl4-st56444"></a>100,00
+
+<a id="cl4-st56445"></a>100,00
+
+<a id="cl4-st56446"></a>425
+
+<a id="cl4-st56447"></a>Tekuće popravke i održavanje
+
+<a id="cl4-st56448"></a>216.572
+
+<a id="cl4-st56449"></a>216.572
+
+<a id="cl4-st56450"></a>216.571
+
+<a id="cl4-st56451"></a>216.571
+
+<a id="cl4-st56452"></a>100,00
+
+<a id="cl4-st56453"></a>100,00
+
+<a id="cl4-st56454"></a>426
+
+<a id="cl4-st56455"></a>Materijal
+
+<a id="cl4-st56456"></a>849.693
+
+<a id="cl4-st56457"></a>849.693
+
+<a id="cl4-st56458"></a>849.693
+
+<a id="cl4-st56459"></a>849.693
+
+<a id="cl4-st56460"></a>100,00
+
+<a id="cl4-st56461"></a>100,00
+
+<a id="cl4-st56462"></a>482
+
+<a id="cl4-st56463"></a>Porezi, obavezne takse, kazne, penali i kamate
+
+<a id="cl4-st56464"></a>15.648
+
+<a id="cl4-st56465"></a>15.648
+
+<a id="cl4-st56466"></a>15.648
+
+<a id="cl4-st56467"></a>15.648
+
+<a id="cl4-st56468"></a>100,00
+
+<a id="cl4-st56469"></a>100,00
+
+<a id="cl4-st56470"></a>512
+
+<a id="cl4-st56471"></a>Mašine i oprema
+
+<a id="cl4-st56472"></a>1.337.617
+
+<a id="cl4-st56473"></a>1.337.617
+
+<a id="cl4-st56474"></a>1.337.616
+
+<a id="cl4-st56475"></a>1.337.616
+
+<a id="cl4-st56476"></a>100,00
+
+<a id="cl4-st56477"></a>100,00
+
+<a id="cl4-st56478"></a>160
+
+<a id="cl4-st56479"></a>Opšte javne usluge neklasifikovane na drugom mestu
+
+<a id="cl4-st56480"></a>200.734.059
+
+<a id="cl4-st56481"></a>200.734.059
+
+<a id="cl4-st56482"></a>200.734.058
+
+<a id="cl4-st56483"></a>200.734.058
+
+<a id="cl4-st56484"></a>100,00
+
+<a id="cl4-st56485"></a>100,00
+
+<a id="cl4-st56486"></a>0007
+
+<a id="cl4-st56487"></a>Unapređenje položaja nacionalnih manjina
+
+<a id="cl4-st56488"></a>200.734.059
+
+<a id="cl4-st56489"></a>200.734.059
+
+<a id="cl4-st56490"></a>200.734.058
+
+<a id="cl4-st56491"></a>200.734.058
+
+<a id="cl4-st56492"></a>100,00
+
+<a id="cl4-st56493"></a>100,00
+
+<a id="cl4-st56494"></a>411
+
+<a id="cl4-st56495"></a>Plate, dodaci i naknade zaposlenih (zarade)
+
+<a id="cl4-st56496"></a>4.020.875
+
+<a id="cl4-st56497"></a>4.020.875
+
+<a id="cl4-st56498"></a>4.020.875
+
+<a id="cl4-st56499"></a>4.020.875
+
+<a id="cl4-st56500"></a>100,00
+
+<a id="cl4-st56501"></a>100,00
+
+<a id="cl4-st56502"></a>412
+
+<a id="cl4-st56503"></a>Socijalni doprinosi na teret poslodavca
+
+<a id="cl4-st56504"></a>669.476
+
+<a id="cl4-st56505"></a>669.476
+
+<a id="cl4-st56506"></a>669.476
+
+<a id="cl4-st56507"></a>669.476
+
+<a id="cl4-st56508"></a>100,00
+
+<a id="cl4-st56509"></a>100,00
+
+<a id="cl4-st56510"></a>415
+
+<a id="cl4-st56511"></a>Naknade troškova za zaposlene
+
+<a id="cl4-st56512"></a>76.694
+
+<a id="cl4-st56513"></a>76.694
+
+<a id="cl4-st56514"></a>76.694
+
+<a id="cl4-st56515"></a>76.694
+
+<a id="cl4-st56516"></a>100,00
+
+<a id="cl4-st56517"></a>100,00
+
+<a id="cl4-st56518"></a>423
+
+<a id="cl4-st56519"></a>Usluge po ugovoru
+
+<a id="cl4-st56520"></a>3.001.094
+
+<a id="cl4-st56521"></a>3.001.094
+
+<a id="cl4-st56522"></a>3.001.093
+
+<a id="cl4-st56523"></a>3.001.093
+
+<a id="cl4-st56524"></a>100,00
+
+<a id="cl4-st56525"></a>100,00
+
+<a id="cl4-st56526"></a>481
+
+<a id="cl4-st56527"></a>Dotacije nevladinim organizacijama
+
+<a id="cl4-st56528"></a>192.965.920
+
+<a id="cl4-st56529"></a>192.965.920
+
+<a id="cl4-st56530"></a>192.965.920
+
+<a id="cl4-st56531"></a>192.965.920
 
 #### 100,00
 

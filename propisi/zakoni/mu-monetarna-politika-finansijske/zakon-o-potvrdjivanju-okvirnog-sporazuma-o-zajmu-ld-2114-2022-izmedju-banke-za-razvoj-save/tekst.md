@@ -2250,6 +2250,24 @@ o potvrđivanju Okvirnog sporazuma o zajmu LD 2114 (2022) između Banke za razvo
 
 <a id="cl2-st1092"></a>U POTVRDU TOGA, Strane su učinile da Sporazum bude potpisan od ovlašćenih potpisnika u četiri (4) primerka, od kojih je svaki jednako važeći. Jedan (1) primerak zadržava BRSE, a tri (3) Zajmoprimac.
 
+<a id="cl2-st1093"></a>Za zajmoprimca
+
+<a id="cl2-st1094"></a>Beograd, Maj 19, 2023
+
+<a id="cl2-st1095"></a>Ime: Siniša Mali
+
+<a id="cl2-st1096"></a>Funkcija: Potpredsednik Vlade i ministar finansija
+
+<a id="cl2-st1097"></a>Za BRSE
+
+<a id="cl2-st1098"></a>Pariz, Maj 15, 2023
+
+<a id="cl2-st1099"></a>Ime: Cristian TABACARU
+
+<a id="cl2-st1100"></a>Funkcija: Direktor Odeljenja za zaduživanja i razvoj
+
+<a id="cl2-st1101"></a>Pariz, Maj 15, 2023
+
 #### Ime: Jan DE BEL
 
 ###### Član 3 – Funkcija: Generalni savetnik

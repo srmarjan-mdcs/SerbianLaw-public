@@ -4,6 +4,8 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 
 "Službeni glasnik RS", br. 87 od 21. novembra 2011, 66 od 27. jula 2015, 96 od 7. novembra 2025.
 
+## Deo prvi
+
 ### I. UVODNE ODREDBE
 
 ###### Član 1 – Predmet zakona
@@ -69,6 +71,10 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 - 39) Varšavska konvencija je Konvencija za izjednačenje izvesnih pravila o međunarodnom prevozu vazduhom, koja je potpisana u Varšavi 12. oktobra 1929. godine ili Varšavsku konvenciju koja je izmenjena u Hagu 28. septembra 1955. godine ili Varšavsku konvenciju koja je dopunjena u Guadalahari 18. septembra 1961. godine – koja god da se primenjuje na ugovor o prevozu putnika, zajedno sa svim međunarodnim instrumentima koji je dopunjavaju, koji su povezani sa njom i koji su na snazi.
 
 <a id="cl3-st2"></a>Pored izraza iz stava 1. ovog člana, u ovom zakonu se koriste i odgovarajući izrazi iz Montrealske konvencije.
+
+## Deo drugi: OBLIGACIONI ODNOSI U VAZDUŠNOM SAOBRAĆAJU
+
+### Glava I: UGOVOR O PREVOZU PUTNIKA, PRTLJAGA I STVARI
 
 #### 1. Prevoz putnika i prtljaga
 
@@ -1081,6 +1087,8 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 
 <a id="cl97-st6"></a>Nezavisno od prava iz st. 1. i 2. ovog člana, putnik, lice sa invaliditetom ili lice sa smanjenom pokretljivošću ima pravo da zaštiti svoja prava podnošenjem tužbe pred nadležnim sudom.
 
+### Glava II: OBAVLJANJE DRUGIH KOMERCIJALNIH DELATNOSTI U VAZDUŠNOM SAOBRAĆAJU
+
 #### 1. Ugovori o obavljanju drugih komercijalnih delatnosti u vazdušnom saobraćaju
 
 ###### Član 98 – Pojam ugovora
@@ -1112,6 +1120,8 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 ###### Član 103 – Shodna primena odredaba drugih propisa
 
 <a id="cl103-st1"></a>Ako ovim zakonom nije drugačije uređeno, na štetu koju vazduhoplov u letu pričini prilikom izvršenja ugovora o obavljanju drugih komercijalnih delatnosti u vazdušnom saobraćaju, kao i na štetu koju pričini trećim licima na zemlji prilikom izvršenja tog ugovora, shodno se primenjuju odredbe zakona kojim se uređuje obavezno osiguranje u saobraćaju.
+
+### Glava III: ZAKUP VAZDUHOPLOVA
 
 #### 1. Ugovor o zakupu vazduhoplova
 
@@ -1188,6 +1198,8 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 ###### Član 114
 
 <a id="cl114-st1"></a>Zakupac može dati vazduhoplov u zakup drugome (podzakup) samo na osnovu pristanka zakupodavca datog u pisanom obliku.
+
+### Glava IV: UGOVOR O OSIGURANJU U VAZDUŠNOM SAOBRAĆAJU
 
 #### 1. Obavezno osiguranje
 
@@ -1287,7 +1299,7 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 
 <a id="cl127-st2"></a>Na strane državne vazduhoplove, odredbe ovog zakona primenjuju se pod uslovima reciprociteta.
 
-##### ZASTARELOST POTRAŽIVANJA
+### Glava V: ZASTARELOST POTRAŽIVANJA
 
 ###### Član 128 – Zastarelost i početak vremena zastarelosti
 
@@ -1310,6 +1322,10 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 - 7) kod odgovornosti iz člana 119. ovog zakona – od dana kada je oštećeni saznao za štetu i za lice koje je nanelo štetu, a najkasnije u roku od tri godine od dana kada je šteta nastala.
 
 <a id="cl128-st4"></a>Na potraživanja iz ugovora o osiguranju, kao i na računanje roka zastarelosti za potraživanja naknade štete, odnosno za sva ostala potraživanja po ovom osnovu, shodno se primenjuju odredbe zakona kojim se uređuju obligacioni odnosi.
+
+## Deo treći: SVOJINSKO-PRAVNI ODNOSI NA VAZDUHOPLOVU
+
+### Glava I: ZAJEDNIČKE ODREDBE
 
 #### 1. Svojstvo vazduhoplova
 
@@ -1517,7 +1533,7 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 
 <a id="cl157-st2"></a>U slučaju iz stava 1. ovog člana poverilac ima pravo da traži namirenje celog potraživanja iz svakog pojedinačnog vazduhoplova opterećenog sudskim založnim pravom.
 
-##### POSTUPAK IZVRŠENJA I OBEZBEĐENJA NA VAZDUHOPLOVU
+## Deo četvrti: POSTUPAK IZVRŠENJA I OBEZBEĐENJA NA VAZDUHOPLOVU
 
 ###### Član 158 – Kad se može dopustiti izvršenje i obezbeđenje na vazduhoplovu
 
@@ -1589,7 +1605,7 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 
 <a id="cl166-st1"></a>Ako ovim zakonom nije drugačije određeno, na postupak izvršenja i obezbeđenja na vazduhoplovu u vazdušnom saobraćaju, kao i na obezbeđenje na stvarima shodno se primenjuju odredbe zakona kojim se uređuju postupak izvršenja i obezbeđenja u vodnom saobraćaju.
 
-##### MERODAVNO PRAVO
+## Deo peti: MERODAVNO PRAVO
 
 ###### Član 167 – Primena odredaba ovog zakona na odnose koji nastaju u međunarodnom vazdušnom saobraćaju
 
@@ -1622,7 +1638,9 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 
 <a id="cl172-st1"></a>Odredbe stranog prava ne primenjuju se ako bi se dejstvo primene očigledno protivilo javnom poretku Republike Srbije.
 
-##### NADZOR KOJI PROISTIČE IZ POTVRĐENIH MEĐUNARODNIH UGOVORA
+## Deo šesti: NADZOR
+
+### Glava I: NADZOR KOJI PROISTIČE IZ POTVRĐENIH MEĐUNARODNIH UGOVORA
 
 ###### Član 173 – Nadzorna ovlašćenja Direktorata
 
@@ -1632,7 +1650,7 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 
 <a id="cl173-st3"></a>U skladu sa preuzetim međunarodnim obavezama, Evropska komisija se obaveštava o ovlašćenjima Direktorata iz st. 1. i 2. ovog člana.
 
-##### INSPEKCIJSKI NADZOR
+### Glava II: INSPEKCIJSKI NADZOR
 
 ###### Član 174 – Pojam inspekcijskog nadzora i ovlašćenja vazduhoplovnih inspektora
 
@@ -1640,7 +1658,7 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 
 <a id="cl174-st2"></a>Vazduhoplovni inspektor, u sprovođenju postupka inspekcijskog nadzora iz stava 1. ovog člana, ima ovlašćenja propisana zakonom kojim se uređuje vazdušni saobraćaj, kao i ovlašćenje za izdavanje prekršajnog naloga za prekršaje iz člana 175. st. 4–6. ovog zakona i člana 176. st. 4–6. ovog zakona.
 
-##### KAZNENE ODREDBE
+## Deo sedmi: KAZNENE ODREDBE
 
 ###### Član 175 – Prekršaji
 
@@ -1714,7 +1732,7 @@ o obligacionim i osnovama svojinsko-pravnih odnosa u vazdušnom saobraćaju
 
 <a id="cl177-st1"></a>O kaznenim odredbama propisanim za kršenje odredaba ovog zakona koje se odnose na prava lica sa invaliditetom i lica sa smanjenom pokretljivošću i o naknadnim izmenama i dopunama tih odredaba obaveštava se Evropska komisija.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo osmi: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 178 – Primena ovog zakona
 

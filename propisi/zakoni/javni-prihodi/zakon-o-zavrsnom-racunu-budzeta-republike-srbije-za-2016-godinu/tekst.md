@@ -1026,6 +1026,96 @@ o završnom računu budžeta Republike Srbije za 2016. godinu
 
 <a id="cl2-st500"></a>Primanja od emitovanja državnih hartija od vrednosti na međunarodnom finansijskom tržištu (evroobveznice - državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – prodajna vrednost)
 
+<a id="cl2-st501"></a>9121
+
+<a id="cl2-st502"></a>122.500.000.000
+
+<a id="cl2-st503"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni zajmovi od domaćih i međunarodnih (komercijalnih i multilateralnih) finansijskih institucija i inostranih vlada)
+
+<a id="cl2-st504"></a>9112-9119 9122-9129
+
+<a id="cl2-st505"></a>90.129.822.000
+
+<a id="cl2-st506"></a>29.303.837.017
+
+<a id="cl2-st507"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl2-st508"></a>92
+
+<a id="cl2-st509"></a>800.000.000
+
+<a id="cl2-st510"></a>5.806.871.184
+
+<a id="cl2-st511"></a>Primanja od otplate kredita
+
+<a id="cl2-st512"></a>9212-9218 i 9222
+
+<a id="cl2-st513"></a>800.000.000
+
+<a id="cl2-st514"></a>1.516.731.953
+
+<a id="cl2-st515"></a>Primanja od prodaje domaćih akcija i ostalog kapitala
+
+<a id="cl2-st516"></a>9219
+
+<a id="cl2-st517"></a>0
+
+<a id="cl2-st518"></a>4.290.139.231
+
+<a id="cl2-st519"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl2-st520"></a>6
+
+<a id="cl2-st521"></a>540.483.501.000
+
+<a id="cl2-st522"></a>498.380.265.781
+
+<a id="cl2-st523"></a>Izdaci za otplatu kredita
+
+<a id="cl2-st524"></a>61
+
+<a id="cl2-st525"></a>535.538.001.000
+
+<a id="cl2-st526"></a>498.138.622.743
+
+<a id="cl2-st527"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl2-st528"></a>611
+
+<a id="cl2-st529"></a>460.000.000.000
+
+<a id="cl2-st530"></a>429.467.267.373
+
+<a id="cl2-st531"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl2-st532"></a>612
+
+<a id="cl2-st533"></a>55.800.001.000
+
+<a id="cl2-st534"></a>58.558.582.034
+
+<a id="cl2-st535"></a>Otplata glavnice po garancijama (deo)
+
+<a id="cl2-st536"></a>613
+
+<a id="cl2-st537"></a>19.738.000.000
+
+<a id="cl2-st538"></a>10.112.773.336
+
+<a id="cl2-st539"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl2-st540"></a>62
+
+<a id="cl2-st541"></a>4.945.500.000
+
+<a id="cl2-st542"></a>241.643.038
+
+<a id="cl2-st543"></a>Promena stanja na računu
+
+<a id="cl2-st544"></a>(pozitivna - povećanje gotovinskih sredstava
+
+<a id="cl2-st545"></a>negativna - smanjenje gotovinskih sredstava)
+
 #### 1.179.775.000
 
 ###### Član 3 – -41.485.643.852

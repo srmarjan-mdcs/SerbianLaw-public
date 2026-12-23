@@ -4,7 +4,7 @@ o oružju i municiji
 
 "Službeni glasnik RS", broj 63 od 10. jula 2026.
 
-#### Glava I OSNOVNE ODREDBE
+### Glava I OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
 
@@ -85,7 +85,7 @@ o oružju i municiji
 
 <a id="cl5-st2"></a>Svi izrazi u ovom zakonu imaju jednako rodno značenje, bez obzira da li se koriste u muškom ili ženskom rodu i odnose se podjednako na muški i na ženski rod.
 
-#### Glava II KATEGORIZACIJA ORUŽJA, MUNICIJE, OPREME ZA VATRENO ORUŽJE I MINSKO-EKSPLOZIVNIH SREDSTAVA
+### Glava II KATEGORIZACIJA ORUŽJA, MUNICIJE, OPREME ZA VATRENO ORUŽJE I MINSKO-EKSPLOZIVNIH SREDSTAVA
 
 ###### Član 6 – Kategorija A
 
@@ -157,7 +157,7 @@ o oružju i municiji
 - 4) vazdušno oružje čija je kinetička energija manja od 10,5 J ili čija je brzina projektila manja od 200 m/s ili kalibar 4,5 mm i manji;
 - 5) oružje sa tetivom čija je sila zatezanja tetive 450 N i manja.
 
-#### Glava III NABAVLJANJE I DRŽANJE ORUŽJA I KOLEKCIONARSTVO
+### Glava III NABAVLJANJE I DRŽANJE ORUŽJA I KOLEKCIONARSTVO
 
 ###### Član 10 – Osnovne odredbe
 
@@ -530,6 +530,8 @@ o oružju i municiji
 
 <a id="cl34-st5"></a>Izgled i sadržinu obrasca potvrde iz stava 1. ovog člana propisuje ministar.
 
+### Glava IV NABAVLJANJE I DRŽANJE MUNICIJE, OSNOVNIH DELOVA VATRENOG ORUŽJA I OPREME ZA VATRENO ORUŽJE I PUNJENJE MUNICIJE
+
 #### 1. Nabavljanje municije
 
 ###### Član 35 – Zabrana nabavljanja i držanja municije
@@ -639,7 +641,7 @@ o oružju i municiji
 
 <a id="cl42-st5"></a>Osnovni delovi vatrenog oružja i oprema za vatreno oružje drže se i čuvaju na način propisan za držanje i čuvanje oružja.
 
-##### Glava V ČUVANJE, RUKOVANJE I DAVANJE ORUŽJA NA POSLUGU
+### Glava V ČUVANJE, RUKOVANJE I DAVANJE ORUŽJA NA POSLUGU
 
 ###### Član 43 – Čuvanje i rukovanje oružjem
 
@@ -683,7 +685,7 @@ o oružju i municiji
 
 <a id="cl45-st8"></a>Posluga oružja u skladu sa stavom 7. ovog člana može trajati najduže šest meseci u kalendarskoj godini.
 
-##### Glava VI NOŠENJE ORUŽJA I PRENOŠENJE ORUŽJA, OPREME ZA VATRENO ORUŽJE I MUNICIJE
+### Glava VI NOŠENJE ORUŽJA I PRENOŠENJE ORUŽJA, OPREME ZA VATRENO ORUŽJE I MUNICIJE
 
 ###### Član 46 – Dozvola za nošenje oružja
 
@@ -759,7 +761,7 @@ o oružju i municiji
 
 <a id="cl48-st8"></a>Lovačke i sportske organizacije mogu prenositi municiju za sopstvene potrebe.
 
-##### Glava VII PROVERAVANJE I PRESTANAK ISPUNJENOSTI USLOVA ZA DRŽANJE ORUŽJA I ODUZIMANJE ORUŽJA
+### Glava VII PROVERAVANJE I PRESTANAK ISPUNJENOSTI USLOVA ZA DRŽANJE ORUŽJA I ODUZIMANJE ORUŽJA
 
 ###### Član 49 – Proveravanje ispunjenosti uslova
 
@@ -822,7 +824,7 @@ o oružju i municiji
 
 <a id="cl52-st4"></a>Sa oduzetim oružjem, opremom za vatreno oružje i municijom postupiće se u skladu sa članom 34. stav 4. ovog zakona.
 
-##### Glava VIII POSTUPANJE SA ORUŽJEM U SLUČAJU SMRTI VLASNIKA, NAĐENIM I NESTALIM ORUŽJEM
+### Glava VIII POSTUPANJE SA ORUŽJEM U SLUČAJU SMRTI VLASNIKA, NAĐENIM I NESTALIM ORUŽJEM
 
 ###### Član 53 – Postupak u slučaju smrti vlasnika oružja i nasleđivanje oružja
 
@@ -851,6 +853,8 @@ o oružju i municiji
 <a id="cl55-st1"></a>U slučaju da primeti nestanak oružja, oružnog lista ili opreme za vatreno oružje, vlasnik je dužan da odmah, a najkasnije u roku od 24 sata, nestanak prijavi nadležnom organu.
 
 <a id="cl55-st2"></a>Nađeno oružje čiji je nestanak prijavljen vratiće se vlasniku ukoliko ispunjava uslove propisane ovim zakonom, osim ako je oružje predmet drugog postupka pred sudom ili drugim nadležnim organom, kada se sa njim postupa u skladu sa drugim zakonom.
+
+### Glava IX OBUKA U RUKOVANJU VATRENIM ORUŽJEM, POPRAVLJANJE I PREPRAVLJANJE ORUŽJA, PROMET ORUŽJA I MUNICIJE I CIVILNA STRELIŠTA
 
 #### 1. Obuka u rukovanju vatrenim oružjem
 
@@ -1153,7 +1157,7 @@ o oružju i municiji
 
 <a id="cl76-st1"></a>Program, uslove i način sprovođenja obuke u rukovanju vatrenim oružjem, bliže uslove u pogledu potrebne stručnosti lica za bavljenje poslovima iz čl. 56. i 66. ovog zakona, prostorno tehničke uslove za bezbedan smeštaj i čuvanje oružja i municije i način čuvanja, kao i bezbednosne uslove koje moraju ispunjavati civilna strelišta, uključujući način i bliže uslove korišćenja civilnog strelišta propisuje ministar.
 
-##### Glava X ONESPOSOBLJAVANJE ORUŽJA
+### Glava X ONESPOSOBLJAVANJE ORUŽJA
 
 ###### Član 77 – Postupak onesposobljavanja
 
@@ -1180,6 +1184,8 @@ o oružju i municiji
 <a id="cl78-st4"></a>Vlasnik onesposobljenog oružja trajno čuva potvrdu o onesposobljavanju oružja.
 
 <a id="cl78-st5"></a>Ako se onesposobljeno oružje otuđi, uz njega se prilaže potvrda o onesposobljavanju.
+
+### Glava XI PRENOŠENJE, TRANSPORT I TRANZIT ORUŽJA I MUNICIJE
 
 #### 1. Prenošenje oružja i municije preko državne granice
 
@@ -1336,7 +1342,7 @@ o oružju i municiji
 
 <a id="cl89-st10"></a>Izgled i sadržinu zahteva iz stava 2. ovog člana propisuje ministar.
 
-##### Glava XII PRAĆENJE KRETANJA VATRENOG ORUŽJA
+### Glava XII PRAĆENJE KRETANJA VATRENOG ORUŽJA
 
 ###### Član 90 – Jedinstveni registar podataka
 
@@ -1426,7 +1432,7 @@ o oružju i municiji
 
 <a id="cl98-st3"></a>Evidencije iz stava 1. ovog člana čuvaju se trajno i u elektronskom obliku.
 
-##### GLAVA XIII NADZOR
+### GLAVA XIII NADZOR
 
 ###### Član 99 – Nadležnost za vršenje nadzora
 
@@ -1466,7 +1472,7 @@ o oružju i municiji
 
 <a id="cl102-st6"></a>Protiv rešenja Ministarstva iz stava 3. ovog člana nije dozvoljena žalba već se može pokrenuti upravni spor.
 
-##### GLAVA XIV DVOSTEPENOST U ODLUČIVANJU I PRIMENA DRUGIH ZAKONA
+### GLAVA XIV DVOSTEPENOST U ODLUČIVANJU I PRIMENA DRUGIH ZAKONA
 
 ###### Član 103 – Pravo na žalbu
 
@@ -1484,7 +1490,7 @@ o oružju i municiji
 
 <a id="cl105-st1"></a>Za izdavanje isprava u skladu sa ovim zakonom, kao i za zahteve, druge spise i radnje u postupcima po ovom zakonu, naplaćuje se republička administrativna taksa u skladu sa zakonom kojim se uređuju republičke aministrativne takse.
 
-##### GLAVA XV LEGALIZACIJA I PREDAJA ORUŽJA I MUNICIJE U JAVNOM INTERESU
+### GLAVA XV LEGALIZACIJA I PREDAJA ORUŽJA I MUNICIJE U JAVNOM INTERESU
 
 ###### Član 106 – Legalizacija i predaja oružja i municije
 
@@ -1498,7 +1504,7 @@ o oružju i municiji
 
 <a id="cl107-st1"></a>Kada razlozi zaštite javne bezbednosti to zahtevaju Vlada može na predlog ministra, periodično raspisati legalizaciju oružja, osnovnih delova vatrenog oružja i opreme za vatreno oružje i/ili predaju oružja, delova vatrenog oružja, opreme za vatreno oružje i municije.
 
-##### GLAVA XVI KAZNENE ODREDBE
+### GLAVA XVI KAZNENE ODREDBE
 
 ###### Član 108 – Prekršaji za koje se fizičko lice kažnjava novčanom kaznom
 
@@ -1755,7 +1761,7 @@ o oružju i municiji
 
 <a id="cl111-st5"></a>Uz kaznu može se izreći i zaštitna mera zabrana vršenja određenih delatnosti, zabrana pravnom licu da vrši određene delatnosti i zabrana odgovornom licu da vrši određene poslove.
 
-##### GLAVA XVII PRELAZNE I ZAVRŠNE ODREDBE
+### GLAVA XVII PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 112 – Zamena isprava
 

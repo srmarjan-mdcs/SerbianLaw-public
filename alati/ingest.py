@@ -35,7 +35,12 @@ CLAN_ZVEZDICA_RE = re.compile(r"^(Član \d+(?:lj|nj|dž|[a-zčćđšž])?\.?)\*+
 # broj tačno sledeći, da se upućivanje („Član 5. Zakona o …“) ne bi uzelo za zaglavlje
 CLAN_SPOJEN_RE = re.compile(
     r"^Član (\d+)\. +((?!(?:Zakon|Ustav|Uredb|Pravilnik|Odluk|Konvencij|Sporazum|Ugovor|Protokol|Statut)\w*)[A-ZČĆŠŽĐ].*)$")
-DEO_RE = re.compile(r"^(Prvi|Drugi|Treći|Četvrti|Peti|Šesti|Sedmi|Osmi|Deveti|Deseti) deo$", re.I)
+DEO_RE = re.compile(r"^(Prvi|Drugi|Treći|Četvrti|Peti|Šesti|Sedmi|Osmi|Deveti|Deseti|(?:Jeda|Dva|Tri|Četr|Pet|Šes|Sedam|Osam|Deve)naesti) deo$", re.I)
+# ispisana oznaka nivoa, sa nazivom u istom ili sledećem redu: „Glava četvrta“ / „ŽALBA“,
+# „DEO SEDMI POSEBNI POSTUPCI“, „Odeljak 3a“, „Pododeljak 1 Opšte odredbe i postupak“
+_REDNI = (r"(?:prv|drug|treć|četvrt|pet|šest|sedm|osm|devet|deset|jedanaest|dvanaest|trinaest|četrnaest|petnaest|"
+          r"šesnaest|sedamnaest|osamnaest|devetnaest|dvadeset|dvadeset [a-zčćžšđ]+)[iao]")
+OZNAKA_NIVOA_RE = re.compile(rf"^(deo|glava|odeljak|pododeljak) (?:{_REDNI}|[ivxlc]+[a-z]?|\d+[a-z]?)\b\.?(?P<naziv>.*)$", re.I)
 GLAVA_RE = re.compile(r"^([IVXLC]+[a-z]?)\.? +([A-ZČĆŠŽĐ].*)$")
 ODELJAK_RE = re.compile(r"^(\d+)\. +(\S.*)$")
 PODODELJAK_RE = re.compile(r"^([a-zа-я])\) +(\S.*)$")
@@ -45,7 +50,7 @@ PODTACKA_RE = re.compile(r"^(?:\(\d+\)|[a-zа-я]\)) +\S")
 NEUNETE_RE = re.compile(r"^ODREDBE KOJE NISU UNETE U .*PREČIŠĆEN TEKST", re.I)
 # „Zakon o izmenama …: „Službeni glasnik RS“, broj 47/2026-3“: početak samostalnih članova jednog zakona
 # (i „Zakona o …“, navodnik “, „Službeni list SFRJ“/„Službeni glasnik SRS“ i bez „broj“, npr. „…: „Službeni glasnik RS”, 62/2023-29“)
-SAMOSTALNI_RE = re.compile(r'^(?P<naziv>(?:Zakon|Zakona|Zakonik|Ustavni zakon|Akt|Uredba|Pravilnik|Odluka|Poslovnik|Uputstvo|Naredba|Statut)\b[^:]*):'
+SAMOSTALNI_RE = re.compile(r'^(?P<naziv>(?:Zakono?|Zakona|Zakonik|Ustavni zakon|Akt|Uredba|Pravilnik|Odluka|Poslovnik|Uputstvo|Naredba|Statut)\b[^:]*):'
                            r'\s*[„"“]?Službeni (?:glasnik (?:RS|SRS)|list (?:SRJ|SCG|SFRJ|FNRJ))[“”"]?,?\s*(?:(?:broj|br\.)\s*)?(?P<broj>\d+/\d{4})')
 # ostatak linije posle naslova „ODREDBE KOJE NISU UNETE …“ (naslov i prvi zakon ponekad su u istom pasusu)
 NEUNETE_OSTATAK_RE = re.compile(r'^[\s"“”„]*(?:[A-ZČĆŠŽĐ]+[\s"“”„]+)*')
@@ -174,6 +179,112 @@ def pocetak_potpisa(linije: list[str], prilog: bool = False) -> int | None:
     return None
 
 
+def primeni_naslove(hs: list[str], struktura: dict, spoji: bool = False) -> tuple[dict, str | None, list[int]]:
+    """Naslovi ispred člana → (nova struktura, naslov člana, indeksi redova koje je potisnuo kasniji
+    naslov istog nivoa). `spoji`: naslovi istog nivoa ispred istog člana se nadovezuju. Potisnuti red bi nestao iz akta, pa ga `parse` ostavlja prethodnom članu."""
+    struktura = dict(struktura)
+    odakle: dict[str, list[int]] = {}
+    izgubljeni: list[int] = []
+
+    def upisi(redovi: list[int], **nivoi) -> None:
+        if spoji:  # nenumerisan naslov iznad oznake višeg nivoa („ZAKLJUČENJE UGOVORA“ / „I SAGLASNOST VOLJA“)
+            glavni = next(n for n, v in nivoi.items() if v is not None)
+            for nivo in [n for n, v in nivoi.items() if v is None and n in odakle]:
+                nivoi[glavni] = f"{struktura[nivo]} – {nivoi[glavni]}"
+                redovi = odakle.pop(nivo) + redovi
+        for nivo, v in nivoi.items():
+            if spoji and v is not None and nivo in odakle:  # dva naslova istog nivoa ispred istog člana
+                struktura[nivo] += f" – {v}"
+                odakle[nivo] += redovi
+                continue
+            izgubljeni.extend(odakle.pop(nivo, []))
+            struktura[nivo] = v
+            if v is not None:
+                odakle[nivo] = redovi
+
+    def rimski_odeljak() -> bool:
+        return bool(OZNAKA_NIVOA_RE.match(struktura.get("glava") or "") and GLAVA_RE.match(struktura.get("odeljak") or ""))
+
+    # poslednji naslov koji nije strukturni je naslov člana
+    naslov = None
+    kraj = len(hs)
+    if not (DEO_RE.match(hs[-1]) or GLAVA_RE.match(hs[-1]) or ODELJAK_RE.match(hs[-1])
+            or PODODELJAK_RE.match(hs[-1]) or hs[-1].isupper()):
+        naslov = hs[-1]
+        kraj -= 1
+    h = 0
+    while h < kraj:
+        x = hs[h]
+        if DEO_RE.match(x):
+            naziv = hs[h + 1] if h + 1 < kraj and hs[h + 1].isupper() else None
+            x = x.capitalize()  # „PRVI DEO“ → „Prvi deo“
+            upisi([h, h + 1] if naziv else [h], deo=f"{x}: {naziv}" if naziv else x, glava=None, odeljak=None, pododeljak=None)
+            h += 2 if naziv else 1
+            continue
+        m = OZNAKA_NIVOA_RE.match(x)
+        if m and (nivo := m.group(1).lower()):
+            naziv = m.group("naziv").strip(" .:–-")
+            sledeci = hs[h + 1] if not naziv and h + 1 < kraj and not (
+                OZNAKA_NIVOA_RE.match(hs[h + 1]) or GLAVA_RE.match(hs[h + 1]) or ODELJAK_RE.match(hs[h + 1])) else None
+            nivoi = ("deo", "glava", "odeljak", "pododeljak")
+            upisi([h, h + 1] if sledeci else [h], **{nivo: f"{x}: {sledeci}" if sledeci else x},
+                  **{n: None for n in nivoi[nivoi.index(nivo) + 1:]})
+            h += 2 if sledeci else 1
+            continue
+        if GLAVA_RE.match(x) and x.split(maxsplit=1)[1].isupper():
+            if OZNAKA_NIVOA_RE.match(struktura.get("glava") or ""):  # „Glava druga“ › „I. ZAKONSKI NASLEDNICI“
+                upisi([h], odeljak=x, pododeljak=None)
+            else:
+                upisi([h], glava=x, odeljak=None, pododeljak=None)
+        elif ODELJAK_RE.match(x):
+            if rimski_odeljak():
+                upisi([h], pododeljak=x)
+            else:
+                upisi([h], odeljak=x, pododeljak=None)
+        elif PODODELJAK_RE.match(x):
+            upisi([h], pododeljak=x)
+        elif struktura.get("odeljak") and (ODELJAK_RE.match(struktura["odeljak"]) or rimski_odeljak()):
+            # nenumerisana podgrupa unutar numerisanog odeljka (npr. "Visoki savet sudstva")
+            upisi([h], pododeljak=x)
+        else:
+            upisi([h], odeljak=x, pododeljak=None)
+        h += 1
+    return struktura, naslov, sorted(izgubljeni)
+
+
+# „2. Vanredni pravni lekovi“, „7.1.1. Sastav“, „a. Osnovne odredbe“, „g1) Utvrđivanje identiteta“ (ne „24) …“)
+OZNAKA_NASLOVA_RE = re.compile(r"^(?:(?:\d+\.)+|[a-zčćžšđ]\d?[.)]) *\S")
+# redakcijski red između članova: „***Službeni glasnik RS, broj 62/2023“, „*vidi Autentično tumačenje …“, „(Vidi Pravilnik …)“
+REDAKCIJSKI_RED_RE = re.compile(r"^\*+\d*\s*(?:Služb|[Vv]idi\b)|^\((?:[Vv]idi\b[^()]*|[Aa]utentično tumačenje|Odluka US)\)$")
+MAX_NIZ_NASLOVA = 6  # deo, glava, odeljak, pododeljak (oznaka i naziv u dva reda) i naslov člana
+
+
+def je_niz_naslova(redovi: list[str]) -> bool:
+    """Naslovi, a ne tabela ili tačke člana („4) brisana je (vidi …)“, „24) Pomoć u slučaju smrti“, „132,00 dinara“)."""
+    return len(redovi) <= MAX_NIZ_NASLOVA and all(
+        x[0].isalpha() and not x[0].islower() or OZNAKA_NASLOVA_RE.match(x) for x in redovi)
+
+
+def odvoji_naslove(body: list[str], j: int, struktura: dict, napomene: list[dict], broj: str) -> tuple[list[str], list[str]]:
+    """Telo člana i naslovi sledećeg člana (`body[j:]`). Duga tabela ili spisak na kraju člana takođe
+    izgleda kao niz naslova: redovi koji ne bi našli mesto u strukturi ostaju u telu člana."""
+    content, trailing = body[:j], []
+    for b in body[j:]:
+        if REDAKCIJSKI_RED_RE.match(b):
+            napomene.append({"posle_clana": broj, "tekst": b})
+        else:
+            trailing.append(b)
+    naslovi = [x for x in trailing if x != NAPOMENA_MESTO]
+    while naslovi:
+        # struktura se menja za vreme obrade, pa se redovi proveravaju na kopiji
+        izgubljeni = primeni_naslove(naslovi, struktura, spoji=je_niz_naslova(naslovi))[2]
+        if not izgubljeni:
+            break
+        content += naslovi[:izgubljeni[-1] + 1]
+        naslovi = trailing = naslovi[izgubljeni[-1] + 1:]
+    return content, trailing
+
+
 def parse(text: str, podzakonski: bool = False) -> dict:
     """`podzakonski`: potpisni blok bilo gde u osnovnom tekstu završava akt; sve posle njega (i
     „članovi“ iz tabela priloga, npr. „Član 154.“ u šifarniku) ide u `prilozi`. Kod zakona se
@@ -269,6 +380,8 @@ def parse(text: str, podzakonski: bool = False) -> dict:
             end = idx[n + 1] if n + 1 < len(idx) else len(seg)
             bodies.append((k, seg[k + 1 : end]))
         pending_headings = [x for x in pre if x != NAPOMENA_MESTO]
+        if not idx:
+            napomene.extend({"posle_clana": None, "tekst": x} for x in pending_headings)
         kraj_akta = False
         for k, body in bodies:
             if kraj_akta:
@@ -282,7 +395,10 @@ def parse(text: str, podzakonski: bool = False) -> dict:
                 # telo člana ne sme biti prazno (osim kad je u njemu bila samo napomena)
                 if j == 0 and body and NAPOMENA_MESTO not in body:
                     j = 1
-            content, trailing = body[:j], body[j:]
+            if k == idx[-1]:  # iza poslednjeg člana nema naslova sledećeg: sve ide u prilog (ispod)
+                content, trailing = body[:j], body[j:]
+            else:
+                content, trailing = odvoji_naslove(body, j, struktura, napomene, CLAN_RE.match(seg[k]).group(1))
             # samo poslednji član segmenta: potpis ugovora unutar zakona o potvrđivanju ostaje u tekstu
             p = (pocetak_potpisa(content, prilog=podzakonski and k == idx[-1]) if k == idx[-1] or (podzakonski and seg_meta is None)
                  else None)
@@ -294,32 +410,11 @@ def parse(text: str, podzakonski: bool = False) -> dict:
             naslov = None
             hs = pending_headings
             if hs and seg_meta is None:
-                # poslednji naslov koji nije strukturni je naslov člana
-                if not (DEO_RE.match(hs[-1]) or GLAVA_RE.match(hs[-1]) or ODELJAK_RE.match(hs[-1])
-                        or PODODELJAK_RE.match(hs[-1]) or hs[-1].isupper()):
-                    naslov = hs[-1]
-                    hs = hs[:-1]
-                h = 0
-                while h < len(hs):
-                    x = hs[h]
-                    if DEO_RE.match(x):
-                        naziv = hs[h + 1] if h + 1 < len(hs) and hs[h + 1].isupper() else None
-                        x = x.capitalize()  # „PRVI DEO“ → „Prvi deo“
-                        struktura = {"deo": f"{x}: {naziv}" if naziv else x, "glava": None, "odeljak": None, "pododeljak": None}
-                        h += 2 if naziv else 1
-                        continue
-                    if GLAVA_RE.match(x) and x.split(maxsplit=1)[1].isupper():
-                        struktura.update(glava=x, odeljak=None, pododeljak=None)
-                    elif ODELJAK_RE.match(x):
-                        struktura.update(odeljak=x, pododeljak=None)
-                    elif PODODELJAK_RE.match(x):
-                        struktura.update(pododeljak=x)
-                    elif struktura.get("odeljak") and ODELJAK_RE.match(struktura["odeljak"]):
-                        # nenumerisana podgrupa unutar numerisanog odeljka (npr. "Visoki savet sudstva")
-                        struktura.update(pododeljak=x)
-                    else:
-                        struktura.update(odeljak=x, pododeljak=None)
-                    h += 1
+                struktura, naslov, izgubljeni = primeni_naslove(hs, struktura, spoji=je_niz_naslova(hs))
+                # samo ispred prvog člana (ostale je `odvoji_naslove` već ostavio prethodnom članu)
+                napomene.extend({"posle_clana": None, "tekst": hs[x]} for x in izgubljeni)
+            elif hs:
+                napomene.extend({"posle_clana": None, "tekst": x} for x in hs)
             stavovi: list[dict] = []
             for line in content:
                 if line == NAPOMENA_MESTO:
@@ -344,6 +439,10 @@ def parse(text: str, podzakonski: bool = False) -> dict:
             if seg_meta is not None:
                 clan = {"broj": broj, "samostalni_clan": seg_meta, "stavovi": stavovi}
             clanovi.append(clan)
+            if k == idx[-1] and seg_meta is None and (ostatak := [x for x in trailing if x != NAPOMENA_MESTO]):
+                # iza poslednjeg člana nema čiji bi to bio naslov: tabela ili spisak u prilogu bez oznake
+                prilozi.append({"posle_clana": broj, "tekst": ostatak})
+                trailing = []
             pending_headings = [x for x in trailing if x != NAPOMENA_MESTO]
     clanovi = ukloni_prazne_duplikate(clanovi, napomene)
     clanovi = izdvoj_fusnote_glasnika(clanovi, napomene)

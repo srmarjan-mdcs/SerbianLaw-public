@@ -31,7 +31,7 @@ import sys
 import time
 from pathlib import Path
 
-P_RE = re.compile(r"<p\b([^>]*)>(.*?)</p>", re.S | re.I)
+P_RE = re.compile(r"<p\b([^>]*)>|</p\s*>", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 SAKRIVENO_RE = re.compile(r'<span[^>]*class="[^"]*hide-change[^"]*"[^>]*>.*?</span>', re.S | re.I)
 # napomena o izmeni ispod izmenjene odredbe; nije deo teksta propisa
@@ -46,16 +46,27 @@ NEVIDLJIVO_RE = re.compile(r"<(style|script|head|title)\b.*?</\1\s*>|<!--.*?-->|
 BLOK_RE = re.compile(r"</?(?:div|li|ul|ol|table|tr|td|th|h[1-6]|br|hr|body)\b[^>]*>", re.I)
 
 
+# blok-element zatvara započet pasus (kao u pregledaču); <br> je prelom reda unutar pasusa
+BLOK_U_PASUSU_RE = re.compile(r"</?(?:div|li|ul|ol|table|tr|td|th|h[1-6]|hr|body)\b[^>]*>", re.I)
+
+
 def _pasusi(telo: str):
     """(atributi, sadržaj) redom kojim stoje u dokumentu: <p> pasusi, a između njih tekst van <p>
-    podeljen po blok-elementima (atributi su tada prazni)."""
+    podeljen po blok-elementima (atributi su tada prazni). Nov <p> zatvara prethodni i kad mu fali
+    </p>: stariji akti imaju „<p class="clan" /> Члан 3.<p /> …“, pa bi se inače spojili u jedan red."""
     telo = NEVIDLJIVO_RE.sub("", telo)
-    kraj = 0
-    for m in P_RE.finditer(telo):
-        yield from _van_pasusa(telo[kraj:m.start()])
-        yield m.group(1), m.group(2)
-        kraj = m.end()
-    yield from _van_pasusa(telo[kraj:])
+    kraj, atributi = 0, None
+    for m in [*P_RE.finditer(telo), None]:
+        deo = telo[kraj:m.start() if m else len(telo)]
+        if atributi is None:
+            yield from _van_pasusa(deo)
+        else:
+            u_pasusu = BLOK_U_PASUSU_RE.split(deo, maxsplit=1)
+            yield atributi, u_pasusu[0]
+            if len(u_pasusu) > 1:
+                yield from _van_pasusa(u_pasusu[1])
+        if m:
+            kraj, atributi = m.end(), m.group(1)
 
 
 def _van_pasusa(izmedju: str):

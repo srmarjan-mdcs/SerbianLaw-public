@@ -282,6 +282,118 @@ o visini i načinu plaćanja taksi za pružanje usluga iz nadležnosti Regulator
 
 <a id="cl12-st1"></a>Visina takse za tehnički pregled radio-stanica je data u sledećoj tabeli:
 
+<a id="cl12-st2"></a>Vrsta radio-stanice
+
+<a id="cl12-st3"></a>Visina takse u dinarima
+
+<a id="cl12-st4"></a>1)
+
+<a id="cl12-st5"></a>Radijska radiodifuzna stanica
+
+<a id="cl12-st6"></a>a) MF do 1 kW
+
+<a id="cl12-st7"></a>21.059,00
+
+<a id="cl12-st8"></a>b) MF preko 1 kW
+
+<a id="cl12-st9"></a>22.863,00
+
+<a id="cl12-st10"></a>v) HF preko 1 kW
+
+<a id="cl12-st11"></a>22.863,00
+
+<a id="cl12-st12"></a>g) VHF do 1 kW
+
+<a id="cl12-st13"></a>21.059,00
+
+<a id="cl12-st14"></a>d) VHF preko 1 kW
+
+<a id="cl12-st15"></a>22.863,00
+
+<a id="cl12-st16"></a>2)
+
+<a id="cl12-st17"></a>Televizijska radiodifuzna stanica
+
+<a id="cl12-st18"></a>a) VHF do 1 kW
+
+<a id="cl12-st19"></a>21.059,00
+
+<a id="cl12-st20"></a>b) VHF preko 1 kW
+
+<a id="cl12-st21"></a>22.863,00
+
+<a id="cl12-st22"></a>v) UHF do 1 kW
+
+<a id="cl12-st23"></a>21.059,00
+
+<a id="cl12-st24"></a>g) UHF preko 1 kW
+
+<a id="cl12-st25"></a>22.863,00
+
+<a id="cl12-st26"></a>3)
+
+<a id="cl12-st27"></a>Vazduhoplovna radio-stanica
+
+<a id="cl12-st28"></a>a) HF
+
+<a id="cl12-st29"></a>8.423,00
+
+<a id="cl12-st30"></a>b) VHF
+
+<a id="cl12-st31"></a>5.947,00
+
+<a id="cl12-st32"></a>v) UHF
+
+<a id="cl12-st33"></a>5.947,00
+
+<a id="cl12-st34"></a>4)
+
+<a id="cl12-st35"></a>Radionavigacijska stanica
+
+<a id="cl12-st36"></a>14.440,00
+
+<a id="cl12-st37"></a>5)
+
+<a id="cl12-st38"></a>Radio-stanica u komunikacionoj mreži, osim javne komunikacione mreže
+
+<a id="cl12-st39"></a>a) bazna
+
+<a id="cl12-st40"></a>3.369,00
+
+<a id="cl12-st41"></a>b) fiksna
+
+<a id="cl12-st42"></a>3.369,00
+
+<a id="cl12-st43"></a>v) mobilna i ručna
+
+<a id="cl12-st44"></a>1.840,00
+
+<a id="cl12-st45"></a>6)
+
+<a id="cl12-st46"></a>Radio-stanice na brodu i drugom plovilu i obalna radio-stanica
+
+<a id="cl12-st47"></a>4.205,00
+
+<a id="cl12-st48"></a>7)
+
+<a id="cl12-st49"></a>Bazna radio-stanica u javnoj komunikacionoj mreži
+
+<a id="cl12-st50"></a>23.826,00
+
+<a id="cl12-st51"></a>8)
+
+<a id="cl12-st52"></a>Radio-stanica u radiorelejnom sistemu
+
+<a id="cl12-st53"></a>23.826,00
+
+<a id="cl12-st54"></a>9)
+
+<a id="cl12-st55"></a>Radio-stanica u satelitskoj službi
+
+<a id="cl12-st56"></a>23.826,00
+
+<a id="cl12-st57"></a>10)
+
 ##### Radiodeterminacijska radio-stanica ‒ radar
 
 ###### Član 13 – 41.516,00

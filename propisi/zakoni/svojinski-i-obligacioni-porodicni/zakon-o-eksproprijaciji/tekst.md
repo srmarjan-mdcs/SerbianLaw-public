@@ -10,7 +10,7 @@ o eksproprijaciji
 
 <a id="cl1-st1"></a>Nepokretnosti se mogu eksproprisati ili se svojina na njima može ograničiti samo u javnom interesu utvrđenom na osnovu zakona, uz naknadu koja ne može biti niža od tržišne.
 
-###### Član 2 – (Autentično tumačenje)
+###### Član 2
 
 <a id="cl2-st1"></a>Javni interes za eksproprijaciju nepokretnosti utvrđuje se zakonom ili odlukom Vlade u skladu sa ovim zakonom.
 
@@ -30,7 +30,7 @@ o eksproprijaciji
 
 <a id="cl5-st3"></a>Po proteku roka na koji je izvršena nepotpuna eksproprijacija, korisnik eksproprijacije je dužan da zemljište vrati u prvobitno stanje.
 
-###### Član 6 – (Autentično tumačenje)
+###### Član 6
 
 <a id="cl6-st1"></a>Zemljište koje treba da služi određenoj potrebi u vezi sa izgradnjom objekata i ustanovljenjem službenosti, za koje je u skladu sa ovim zakonom utvrđen javni interes (radi smeštaja radnika, materijala, mašina i sl.) može se privremeno zauzeti, a najduže do tri godine (privremeno zauzimanje).
 
@@ -420,7 +420,7 @@ o eksproprijaciji
 
 <a id="cl53-st2"></a>Naknada iz stava 1. ovog člana određuje se po postupku za određivanje naknade propisanom ovim zakonom.
 
-###### Član 54 – (Autentično tumačenje)
+###### Član 54
 
 <a id="cl54-st1"></a>U slučaju ustanovljenja zakupa naknada se određuje u visini zakupnine na tržištu, koja se ostvaruje za najbliže slično zemljište.
 

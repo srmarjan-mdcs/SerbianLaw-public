@@ -4,7 +4,7 @@ o izvršenju i obezbeđenju
 
 "Službeni glasnik RS", br. 106 od 21. decembra 2015, 106 od 28. decembra 2016 - Autentično tumačenje, 113 od 17. decembra 2017 - Autentično tumačenje, 54 od 26. jula 2019, 9 od 4. februara 2020 - Autentično tumačenje, 10 od 9. februara 2023 - dr. zakon, 91 od 23. oktobra 2025.
 
-#### OSNOVNE ODREDBE
+## DEO PRVI: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
 
@@ -374,6 +374,10 @@ o izvršenju i obezbeđenju
 
 <a id="cl39-st1"></a>U izvršnom postupku i postupku obezbeđenja shodno se primenjuje zakon kojim se uređuje parnični postupak, ako ovim ili drugim zakonom nije drugačije određeno.
 
+## DEO DRUGI: OPŠTA PRAVILA IZVRŠNOG POSTUPKA
+
+### Glava prva: IZVRŠNA I VERODOSTOJNA ISPRAVA
+
 #### 1. Osnovi za donošenje rešenja o izvršenju
 
 ###### Član 40
@@ -470,8 +474,6 @@ o izvršenju i obezbeđenju
 
 <a id="cl48-st6"></a>Kada izvršnog poverioca u izvršnom postupku zastupa advokat, naplata dosuđenih sudskih troškova i troškova izvršenja izvršiće se na račun advokata i bez ugovora o prenosu potraživanja, na osnovu po zakonu overenog punomoćja kojim ga je izvršni poverilac ovlastio da naplatu troškova postupka zahteva i primi na svoj račun. ***
 
-##### ***vidi Autentično tumačenje 9/2020-164
-
 ###### Član 49 – Uslovna i uzajamna obaveza
 
 <a id="cl49-st1"></a>Kada obaveza izvršnog dužnika zavisi od prethodnog ili istovremenog ispunjenja obaveze izvršnog poverioca ili od nastupanja uslova, rešenje o izvršenju donosi se ako izvršni poverilac pismeno izjavi da je ispunio ili obezbedio ispunjenje svoje obaveze ili da je uslov nastupio.
@@ -519,7 +521,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl53-st2"></a>Ako dospelost obaveze ne može da se utvrdi iz verodostojne isprave, izvršni poverilac dužan je da uz verodostojnu ispravu priloži pismeni dokaz da je izvršnom dužniku ostavio naknadni rok da ispuni obavezu.
 
-##### SREDSTVA I PREDMET IZVRŠENJA
+### Glava druga: SREDSTVA I PREDMET IZVRŠENJA
 
 ###### Član 54 – Sredstva izvršenja
 
@@ -542,8 +544,6 @@ o izvršenju i obezbeđenju
 <a id="cl55-st5"></a>Predmet izvršenja ne mogu biti novčana sredstva i finansijski instrumenti koji su utvrđeni kao sredstvo obezbeđenja u skladu sa zakonom kojim se uređuje finansijsko obezbeđenje, uključujući novčana sredstva i finansijske instrumente na kojima je ustanovljeno založno pravo u skladu sa tim zakonom.
 
 <a id="cl55-st6"></a>Predmet izvršenja ne mogu biti ni druga prava i stvari koji su ovim ili drugim zakonom izuzeti od izvršenja.
-
-##### **Službeni glasnik RS, broj 91/2025
 
 ###### Član 56 – Načelo srazmere
 
@@ -568,6 +568,8 @@ o izvršenju i obezbeđenju
 <a id="cl58-st1"></a>Ako namirenje nije moguće iz sredstava i predmeta izvršenja koji su već određeni, javni izvršitelj će po službenoj dužnosti ili na predlog stranke, zaključkom promeniti sredstvo i predmet izvršenja ili odrediti da se izvršenje nastavi i drugim sredstvima i predmetima pored već određenih.
 
 <a id="cl58-st2"></a>Javni izvršitelj će po službenoj dužnosti ili na predlog stranke zaključkom da promeni već određeno sredstvo i predmet izvršenja, ako postoji očigledna nesrazmera između određenog sredstva i predmeta izvršenja i visine potraživanja izvršnog poverioca.
+
+### Glava treća: PREDLOG ZA IZVRŠENJE I REŠENJE O IZVRŠENJU
 
 #### 1. Predlog za izvršenje
 
@@ -702,6 +704,8 @@ o izvršenju i obezbeđenju
 <a id="cl72-st4"></a>Protiv rešenja koje ima dejstvo rešenja o izvršenju dozvoljen je prigovor.
 
 <a id="cl72-st5"></a>Na prigovor se shodno primenjuju odredbe o žalbi protiv rešenja o izvršenju, izuzev odredaba o obaveznom dostavljanju žalbe na odgovor.
+
+### Glava četvrta: ŽALBA
 
 #### 1. Žalba protiv rešenja donetog o predlogu za izvršenje na osnovu izvršne isprave
 
@@ -936,7 +940,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl112-st3"></a>Ako je njegov udeo na stvari osporen, može da podnese tužbu protiv izvršnog poverioca radi utvrđenja postojanja njegovog udela.
 
-##### PROTIVIZVRŠENJE
+### Glava peta: PROTIVIZVRŠENJE
 
 ###### Član 113 – Predlog za protivizvršenje
 
@@ -990,7 +994,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl119-st2"></a>U svemu ostalom shodno se primenjuju odredbe o protivizvršenju na predlog izvršnog dužnika.
 
-##### ODLAGANJE IZVRŠENJA
+### Glava šesta: ODLAGANJE IZVRŠENJA
 
 ###### Član 120 – Odlaganje na predlog izvršnog poverioca
 
@@ -1068,7 +1072,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl127-st5"></a>Protiv rešenja o nastavljanju izvršenja pre isteka vremena na koje je odloženo dozvoljen je prigovor.
 
-##### OKONČANJE IZVRŠNOG POSTUPKA
+### Glava sedma: OKONČANJE IZVRŠNOG POSTUPKA
 
 ###### Član 128 – Načini okončanja izvršnog postupka
 
@@ -1098,7 +1102,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl130-st3"></a>Protiv rešenja o predlogu za nastavak izvršenja dozvoljen je prigovor.
 
-##### NOVČANA KAZNA
+### Glava osma: NOVČANA KAZNA
 
 ###### Član 131 – Izricanje novčane kazne
 
@@ -1130,7 +1134,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl132-st6"></a>Protiv rešenja kojim se novčana kazna zamenjuje merom zatvora dozvoljen je prigovor, koji odlaže izvršenje rešenja.
 
-##### SPROVOĐENJE IZVRŠENJA
+### Glava deveta: SPROVOĐENJE IZVRŠENJA
 
 ###### Član 133 – Početak sprovođenja izvršenja
 
@@ -1283,6 +1287,10 @@ o izvršenju i obezbeđenju
 <a id="cl149-st1"></a>Kad je zahtev za otklanjanje nepravilnosti osnovan, sud, odnosno javni izvršitelj će rešenjem utvrditi, a ako je to moguće otkloniti, odnosno naložiti otklanjanje nepravilnosti učinjenih u toku i povodom sprovođenja izvršenja.
 
 <a id="cl149-st2"></a>Sud, odnosno javni izvršitelj, obaveštava ministarstvo nadležno za pravosuđe (u daljem tekstu: ministarstvo) i Komoru javnih izvršitelja (u daljem tekstu: Komora) o tome da je utvrđeno da je javni izvršitelj učinio nepravilnost u sprovođenju izvršenja.
+
+## DEO TREĆI: IZVRŠENJE RADI NAMIRENJA NOVČANOG POTRAŽIVANJA
+
+### Glava prva: IZVRŠENJE NA NEPOKRETNOSTIMA
 
 #### 1. Osnovna pravila
 
@@ -1959,6 +1967,8 @@ o izvršenju i obezbeđenju
 
 <a id="cl216-st1"></a>Na sva ostala pitanja shodno se primenjuju odredbe o izvršenju radi namirenja novčanog potraživanja prodajom nepokretnosti ili pokretnih stvari.
 
+### Glava druga: IZVRŠENJE NA POKRETNIM STVARIMA
+
 #### 1. Osnovna pravila
 
 ###### Član 217 – Mesna nadležnost
@@ -2297,6 +2307,8 @@ o izvršenju i obezbeđenju
 
 <a id="cl255a-st1"></a>Izvršenje radi namirenja novčanog potraživanja na osnovu izvoda iz registra zaloge kao izvršne isprave, sprovodiće se po odredbama ovog zakona o izvršenju radi namirenja novčanog potraživanja na pokretnim stvarima.
 
+### Glava treća: IZVRŠENJE NA NOVČANOM POTRAŽIVANJU IZVRŠNOG DUŽNIKA
+
 #### 1. Osnovna pravila
 
 ###### Član 256 – Mesna nadležnost
@@ -2565,7 +2577,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl287-st1"></a>Ako je potraživanje koje je preneseno nedeljivo, a više lica polaže pravo da se iz njega namiri, izvršni poverilac na koga je potraživanje preneseno radi ispunjenja smatra se kao izvršni poverilac na koga je potraživanje preneseno radi naplaćivanja.
 
-##### IZVRŠENJE NA ZARADI I DRUGIM STALNIM NOVČANIM PRIMANJIMA
+### Glava četvrta: IZVRŠENJE NA ZARADI I DRUGIM STALNIM NOVČANIM PRIMANJIMA
 
 ###### Član 288 – Primena odredaba. Pojam zarade
 
@@ -2633,7 +2645,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl298-st1"></a>Odredbe koje se odnose na izvršenje na zaradi shodno se primenjuju i na primanja na osnovu socijalnog osiguranja i druga stalna novčana primanja izvršnog dužnika.
 
-##### IZVRŠENJE NA NOVČANIM SREDSTVIMA NA RAČUNU IZVRŠNOG DUŽNIKA
+### Glava peta: IZVRŠENJE NA NOVČANIM SREDSTVIMA NA RAČUNU IZVRŠNOG DUŽNIKA
 
 ###### Član 299 – Obim izvršenja na računu izvršnog dužnika
 
@@ -2699,7 +2711,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl306-st1"></a>Ako rešenje o izvršenju sadrži nepotpune ili netačne podatke, te po njemu ne može da se postupa, organizacija za prinudnu naplatu odmah vraća rešenje javnom izvršitelju i obaveštava ga o razlozima vraćanja.
 
-##### IZVRŠENJE NA SREDSTVIMA IZ ŠTEDNOG ULOGA
+### Glava šesta: IZVRŠENJE NA SREDSTVIMA IZ ŠTEDNOG ULOGA
 
 ###### Član 307 – Izvršne radnje
 
@@ -2717,7 +2729,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl309-st3"></a>Izvršni poverilac namiruje se prema odredbama o izvršenju na novčanom potraživanju izvršnog dužnika (čl. 256–287).
 
-##### IZVRŠENJE NA SREDSTVIMA SA TEKUĆEG RAČUNA IZVRŠNOG DUŽNIKA
+### Glava sedma: IZVRŠENJE NA SREDSTVIMA SA TEKUĆEG RAČUNA IZVRŠNOG DUŽNIKA
 
 ###### Član 310
 
@@ -2730,6 +2742,8 @@ o izvršenju i obezbeđenju
 <a id="cl310-st4"></a>Izvršni dužnik može u roku od osam dana od dana izvršenog prenosa obavestiti javnog izvršitelja da je prilikom prenosa sredstava došlo do povrede ograničenja iz čl. 257. ili 258. ovog zakona i o tome dostaviti odgovarajuće dokaze.
 
 <a id="cl310-st5"></a>U slučaju da javni izvršitelj utvrdi da je prenos sredstava izvršen suprotno ograničenjima iz čl. 257. ili 258. ovog zakona bez odlaganja će izvršiti povraćaj više prenetih sredstava na tekući račun izvršnog dužnika, odnosno na račun koji izvršni dužnik opredeli uz napomenu da se radi o sredstvima koja ne mogu biti predmet izvršenja.
+
+### Glava osma: IZVRŠENJE NOVČANIH POTRAŽIVANJA NA FINANSIJSKIM INSTRUMENTIMA, UDELIMA U PRIVREDNOM DRUŠTVU I HARTIJAMA OD VREDNOSTI
 
 #### 1. Izvršenje novčanog potraživanja na finansijskim instrumentima
 
@@ -2847,7 +2861,9 @@ o izvršenju i obezbeđenju
 
 <a id="cl326-st1"></a>Odredbe o izvršenju na hartijama od vrednosti u kojima je sadržano novčano potraživanje primenjuju se i na izvršenje na hartijama od vrednosti u kojima je sadržano nenovčano potraživanje.
 
-##### SKRAĆENI IZVRŠNI POSTUPAK
+### Glava osma a
+
+#### SKRAĆENI IZVRŠNI POSTUPAK
 
 ###### Član 326a – Svojstvo stranaka
 
@@ -2911,6 +2927,8 @@ o izvršenju i obezbeđenju
 ###### Član 326e – Shodna primena ostalih odredaba ovog zakona
 
 <a id="cl326e-st1"></a>Na sva druga pitanja koja nisu uređena odredbama ove glave, shodno se primenjuju ostale odredbe ovog zakona.
+
+### Glava deveta: IZVRŠENJE NA POTRAŽIVANJU IZVRŠNOG DUŽNIKA DA MU SE PREDA NEPOKRETNOST ILI PREDAJU ILI ISPORUČE POKRETNE STVARI
 
 #### 1. Opšte odredbe
 
@@ -2990,13 +3008,17 @@ o izvršenju i obezbeđenju
 
 <a id="cl338-st2"></a>Nepokretnosti se prodaju i izvršni poverilac namiruje iz prodajne cene shodnom primenom odredaba o izvršenju radi namirenja novčanog potraživanja na nepokretnosti (čl. 151–210).
 
-##### UNOVČENJE DRUGIH IMOVINSKIH PRAVA IZVRŠNOG DUŽNIKA
+### Glava deveta a
+
+#### UNOVČENJE DRUGIH IMOVINSKIH PRAVA IZVRŠNOG DUŽNIKA
 
 ###### Član 338a
 
 <a id="cl338a-st1"></a>Izvršenje na drugim imovinskim pravima izvršnog dužnika (patent, žig i drugo) sprovodi se njihovom plenidbom, upisom u odgovarajući registar i unovčenjem uz shodnu primenu odredaba ovog zakona kojima se uređuje izvršenje na pokretnim stvarima radi namirenja novčanog potraživanja, osim odredaba o elektronskom javnom nadmetanju.
 
-##### SUDSKI PENALI
+## DEO ČETVRTI: IZVRŠENJE RADI OSTVARENJA NENOVČANOG POTRAŽIVANJA
+
+### Glava prva: SUDSKI PENALI
 
 ###### Član 339 – Mesna nadležnost
 
@@ -3029,6 +3051,8 @@ o izvršenju i obezbeđenju
 <a id="cl342-st1"></a>Sud koji je izrekao sudske penale donosi, na predlog izvršnog poverioca i u istom izvršnom postupku, rešenje o izvršenju rešenja o izrečenim sudskim penalima, pre njegove pravnosnažnosti.
 
 <a id="cl342-st2"></a>Protiv rešenja o izvršenju dozvoljen je prigovor.
+
+### Glava druga: PREDAJA POKRETNIH STVARI
 
 #### 1. Mesna nadležnost
 
@@ -3096,7 +3120,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl352-st3"></a>Izvršni postupak obustavlja se ako izvršni poverilac ne podnese nijedan predlog u roku.
 
-##### ISPRAŽNJENJE I PREDAJA NEPOKRETNOSTI
+### Glava treća: ISPRAŽNJENJE I PREDAJA NEPOKRETNOSTI
 
 ###### Član 353 – Mesna nadležnost
 
@@ -3146,7 +3170,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl358-st2"></a>Izvršenje se u tom slučaju sprovodi prema odredbama o izvršenju radi namirenja novčanog potraživanja na pokretnoj stvari (čl. 218–255).
 
-##### IZVRŠENJE ČINJENJA, NEČINJENJA ILI TRPLJENJA
+### Glava četvrta: IZVRŠENJE ČINJENJA, NEČINJENJA ILI TRPLJENJA
 
 ###### Član 359 – Mesna nadležnost
 
@@ -3219,6 +3243,8 @@ o izvršenju i obezbeđenju
 ###### Član 367 – Pravo na naknadu štete
 
 <a id="cl367-st1"></a>Odredbe ove glave zakona ne isključuju pravo izvršnog poverioca da u parničnom postupku zahteva naknadu štete zbog toga što je izvršni dužnik povredio obavezu da preduzme, uzdrži se ili trpi određenu radnju.
+
+### Glava peta: IZVRŠENJE ODLUKA U VEZI S PORODIČNIM ODNOSIMA
 
 #### 1. Predaja deteta
 
@@ -3316,7 +3342,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl380-st1"></a>U izvršnom postupku radi zaštite od nasilja u porodici, zaštite prava deteta ili izvršenja drugih odluka u vezi s porodičnim odnosima, shodno se, u zavisnosti od obaveze izvršnog dužnika, primenjuju odredbe ove glave zakona.
 
-##### IZVRŠENJE RADI VRAĆANJA ZAPOSLENOG NA RAD
+### Glava šesta: IZVRŠENJE RADI VRAĆANJA ZAPOSLENOG NA RAD
 
 ###### Član 381 – Mesna nadležnost
 
@@ -3346,7 +3372,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl385-st1"></a>Ako sud ne usvoji ili samo delimično usvoji predlog za naknadu izgubljene zarade, izvršni poverilac može da zaradu ili njen ostatak potražuje u parničnom postupku.
 
-##### IZVRŠENJE ODLUKE O DEOBI SUVLASNIČKE STVARI
+### Glava sedma: IZVRŠENJE ODLUKE O DEOBI SUVLASNIČKE STVARI
 
 ###### Član 386 – Mesna nadležnost
 
@@ -3372,7 +3398,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl389-st2"></a>Suvlasnik koji je izazvao posebne troškove drugom suvlasniku dužan je da ih naknadi.
 
-##### IZDEJSTVOVANJE IZJAVE VOLJE
+### Glava osma: IZDEJSTVOVANJE IZJAVE VOLJE
 
 ###### Član 390 – Bezuslovno potraživanje
 
@@ -3387,6 +3413,8 @@ o izvršenju i obezbeđenju
 <a id="cl391-st2"></a>Nastupanje uslova dokazuje se javnom ili po zakonu overenom ispravom.
 
 <a id="cl391-st3"></a>Javni izvršitelj, na zahtev izvršnog poverioca, utvrđuje kada je izjava volje data.
+
+## DEO PETI: NAMIRENJE NOVČANIH POTRAŽIVANJA NASTALIH IZ KOMUNALNIH I SRODNIH DELATNOSTI
 
 #### 1. Osnovne odredbe
 
@@ -3478,7 +3506,9 @@ o izvršenju i obezbeđenju
 
 <a id="cl400-st3"></a>U svemu ostalom shodno se primenjuju odredbe ovog zakona.
 
-##### OPŠTA PRAVILA
+## DEO ŠESTI: OBEZBEĐENJE
+
+### Glava prva: OPŠTA PRAVILA
 
 ###### Član 414 – Sredstva obezbeđenja
 
@@ -3566,7 +3596,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl426-st1"></a>Na postupak obezbeđenja shodno se primenjuju odredbe zakona kojim se uređuje parnični postupak i odredbe ovog zakona, ako odredbama ovog dela zakona nije drukčije određeno.
 
-##### ZALOŽNO PRAVO NA NEPOKRETNOSTIMA I POKRETNIM STVARIMA PO SPORAZUMU STRANAKA
+### Glava druga: ZALOŽNO PRAVO NA NEPOKRETNOSTIMA I POKRETNIM STVARIMA PO SPORAZUMU STRANAKA
 
 ###### Član 427 – Mesna nadležnost
 
@@ -3589,6 +3619,8 @@ o izvršenju i obezbeđenju
 ###### Član 430 – Shodna primena
 
 <a id="cl430-st1"></a>Na sticanje založnog prava na nepokretnosti koja nije upisana u katastar nepokretnosti shodno se primenjuju odredbe o izvršenju radi namirenja novčanog potraživanja na nepokretnosti koja nije upisana u katastar nepokretnosti (čl. 209. i 210).
+
+### Glava treća: ZALOŽNO PRAVO NA NEPOKRETNOSTIMA I POKRETNIM STVARIMA NA OSNOVU NOVČANOG POTRAŽIVANJA IZ IZVRŠNE ISPRAVE
 
 #### 1. Sticanje založnog prava na nepokretnosti
 
@@ -3628,7 +3660,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl437-st2"></a>Na čuvanje pokretne stvari primenjuju se odredbe o čuvanju pokretne stvari kod izvršenja radi namirenja novčanog potraživanja na pokretnoj stvari (čl. 229. i 230).
 
-##### PRETHODNE MERE
+### Glava četvrta: PRETHODNE MERE
 
 ###### Član 438 – Mesna nadležnost
 
@@ -3708,6 +3740,8 @@ o izvršenju i obezbeđenju
 <a id="cl446-st3"></a>Ako se prethodna mera sastoji od plenidbe novčanog potraživanja izvršnog dužnika i sticanje založnog prava na njemu javni izvršitelj može, na predlog stranke, naložiti da se potraživanje prenese na izvršnog poverioca radi naplaćivanja, ako postoji opasnost da ono, zbog docnje u njegovom ispunjenju, neće moći da se naplati ili da će prestati pravo na regres prema drugom licu.
 
 <a id="cl446-st4"></a>Iznos koji se dobije prodajom pokretne stvari i naplatom potraživanja čuva se kod javnog izvršitelja dok se ne obustavi postupak obezbeđenja ili ne podnese predlog za izvršenje, a najduže 30 dana od ispunjenja uslova za podnošenje predloga za izvršenje.
+
+### Glava peta: PRIVREMENE MERE
 
 #### 1. Opšte odredbe
 
@@ -3832,6 +3866,8 @@ o izvršenju i obezbeđenju
 - 6) nalog izvršnom dužniku da preduzme radnje potrebne da se sačuva nepokretnost ili pokretna stvar i spreči njihova fizička promena, oštećenje ili uništenje;
 - 7) privremeno uređenje spornog odnosa, ako je potrebno da bi se otklonila opasnost od nasilja ili veće nenadoknadive štete.
 
+### Glava šesta: REGISTAR SUDSKIH ZABRANA
+
 #### 1. Osnovne odredbe
 
 ###### Član 461 – Pojam
@@ -3892,6 +3928,10 @@ o izvršenju i obezbeđenju
 <a id="cl467-st2"></a>Isto važi i u pogledu nepokretnosti koja nije upisana u katastar nepokretnosti.
 
 <a id="cl467-st3"></a>Pretpostavlja se da je kupac pokretne stvari koja je predmet zabrane otuđenja, odnosno opterećenja koja nije upisana u Registar savestan, kao i da je savestan kupac nepokretnosti koja nije upisana u katastar nepokretnosti ako zabrana njenog otuđenja, odnosno opterećenja nije upisana u Registar.
+
+## DEO SEDMI: JAVNI IZVRŠITELJI
+
+### Glava prva: OSNOVNE ODREDBE
 
 #### 1. Osnove položaja javnih izvršitelja
 
@@ -4144,7 +4184,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl492-st5"></a>Rešenje je konačno u upravnom postupku.
 
-##### OVLAŠĆENJA I DUŽNOSTI JAVNIH IZVRŠITELJA
+### Glava druga: OVLAŠĆENJA I DUŽNOSTI JAVNIH IZVRŠITELJA
 
 ###### Član 493 – Najvažnija ovlašćenja izvršitelja
 
@@ -4271,7 +4311,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl504-st3"></a>Način određivanja članarine, način na koji se ona plaća i njenu visinu podrobnije propisuje Komora.
 
-##### ZAMENICI I POMOĆNICI JAVNIH IZVRŠITELJA
+### Glava treća: ZAMENICI I POMOĆNICI JAVNIH IZVRŠITELJA
 
 ###### Član 505 – Zamenik javnog izvršitelja
 
@@ -4331,7 +4371,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl509-st6"></a>Pomoćnik javnog izvršitelja dužan je da čuva poslovnu tajnu kao javni izvršitelj.
 
-##### IMENIK JAVNIH IZVRŠITELJA I ZAMENIKA JAVNIH IZVRŠITELJA I IMENIK ORTAČKIH DRUŠTAVA JAVNIH IZVRŠITELJA
+### Glava četvrta: IMENIK JAVNIH IZVRŠITELJA I ZAMENIKA JAVNIH IZVRŠITELJA I IMENIK ORTAČKIH DRUŠTAVA JAVNIH IZVRŠITELJA
 
 ###### Član 510 – Imenik javnih izvršitelja i zamenika javnih izvršitelja
 
@@ -4359,7 +4399,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl512-st2"></a>Način vođenja Imenika javnih izvršitelja i zamenika javnih izvršitelja i Imenika ortačkih društava javnih izvršitelja podrobnije propisuje ministar.
 
-##### KOMORA JAVNIH IZVRŠITELJA
+### Glava peta: KOMORA JAVNIH IZVRŠITELJA
 
 ###### Član 513 – Pojam
 
@@ -4457,7 +4497,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl522-st2"></a>Komora je dužna da podnese ministarstvu godišnji izveštaj o radu Komore, koji može da sadrži i predloge za poboljšanje delatnosti javnih izvršitelja.
 
-##### NADZOR NAD RADOM JAVNIH IZVRŠITELJA
+### Glava šesta: NADZOR NAD RADOM JAVNIH IZVRŠITELJA
 
 ###### Član 523 – Nadzor ministarstva nad radom javnih izvršitelja
 
@@ -4500,6 +4540,8 @@ o izvršenju i obezbeđenju
 <a id="cl524-st5"></a>Zapisnik o nadzoru i dokazi prosleđuju se disciplinskom tužiocu Komore i disciplinskom tužiocu ministarstva.
 
 <a id="cl524-st6"></a>Vršenje nadzora Komore nad radom javnih izvršitelja podrobnije propisuje Komora.
+
+### Glava sedma: DISCIPLINSKA ODGOVORNOST JAVNIH IZVRŠITELJA
 
 #### 1. Disciplinska odgovornost i disciplinske povrede
 
@@ -4706,7 +4748,7 @@ o izvršenju i obezbeđenju
 
 <a id="cl544-st4"></a>Po izricanju privremene zabrane delatnosti javnog izvršitelja, javni izvršitelj briše se iz Imenika javnih izvršitelja i zamenika javnih izvršitelja na vreme na koje je zabrana izrečena. On se ponovo upisuje narednog dana od isteka zabrane, a ako ne bude ponovo upisan, smatra se da je ponovo upisan narednog dana od isteka zabrane.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+## DEO OSMI: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 545 – Otpočeti postupci
 

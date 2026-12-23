@@ -174,6 +174,428 @@ o platama policijskih službenika
 
 <a id="cl8-st1"></a>Platni razredi su opisima poslova opredeljene celine koje iskazuju položaj radnog mesta unutar platne grupe.
 
+<a id="cl8-st2"></a>PLATNE GRUPE
+
+<a id="cl8-st3"></a>PLATNI RAZREDI
+
+<a id="cl8-st4"></a>I
+
+<a id="cl8-st5"></a>II
+
+<a id="cl8-st6"></a>III
+
+<a id="cl8-st7"></a>IV
+
+<a id="cl8-st8"></a>V
+
+<a id="cl8-st9"></a>VI
+
+<a id="cl8-st10"></a>VII
+
+<a id="cl8-st11"></a>VIII
+
+<a id="cl8-st12"></a>IX
+
+<a id="cl8-st13"></a>X
+
+<a id="cl8-st14"></a>XI
+
+<a id="cl8-st15"></a>XII
+
+<a id="cl8-st16"></a>XIII
+
+<a id="cl8-st17"></a>4.467
+
+<a id="cl8-st18"></a>4.824
+
+<a id="cl8-st19"></a>5.003
+
+<a id="cl8-st20"></a>5.092
+
+<a id="cl8-st21"></a>5.628
+
+<a id="cl8-st22"></a>XII
+
+<a id="cl8-st23"></a>3.305
+
+<a id="cl8-st24"></a>3.395
+
+<a id="cl8-st25"></a>3.573
+
+<a id="cl8-st26"></a>4.645
+
+<a id="cl8-st27"></a>XI
+
+<a id="cl8-st28"></a>2.769
+
+<a id="cl8-st29"></a>2.859
+
+<a id="cl8-st30"></a>2.948
+
+<a id="cl8-st31"></a>3.037
+
+<a id="cl8-st32"></a>3.127
+
+<a id="cl8-st33"></a>3.216
+
+<a id="cl8-st34"></a>3.305
+
+<a id="cl8-st35"></a>X
+
+<a id="cl8-st36"></a>2.233
+
+<a id="cl8-st37"></a>2.412
+
+<a id="cl8-st38"></a>2.501
+
+<a id="cl8-st39"></a>2.591
+
+<a id="cl8-st40"></a>2.680
+
+<a id="cl8-st41"></a>2.769
+
+<a id="cl8-st42"></a>2.859
+
+<a id="cl8-st43"></a>2.323
+
+<a id="cl8-st44"></a>IX
+
+<a id="cl8-st45"></a>1.497
+
+<a id="cl8-st46"></a>1.568
+
+<a id="cl8-st47"></a>1.782
+
+<a id="cl8-st48"></a>1.876
+
+<a id="cl8-st49"></a>1.924
+
+<a id="cl8-st50"></a>2.055
+
+<a id="cl8-st51"></a>2.144
+
+<a id="cl8-st52"></a>2.233
+
+<a id="cl8-st53"></a>2.323
+
+<a id="cl8-st54"></a>2.412
+
+<a id="cl8-st55"></a>1.639
+
+<a id="cl8-st56"></a>1.965
+
+<a id="cl8-st57"></a>VIII
+
+<a id="cl8-st58"></a>2.024
+
+<a id="cl8-st59"></a>2.078
+
+<a id="cl8-st60"></a>2.099
+
+<a id="cl8-st61"></a>2.115
+
+<a id="cl8-st62"></a>2.129
+
+<a id="cl8-st63"></a>2.135
+
+<a id="cl8-st64"></a>2.025
+
+<a id="cl8-st65"></a>2.079
+
+<a id="cl8-st66"></a>2.100
+
+<a id="cl8-st67"></a>2.132
+
+<a id="cl8-st68"></a>2.101
+
+<a id="cl8-st69"></a>VII
+
+<a id="cl8-st70"></a>1.865
+
+<a id="cl8-st71"></a>1.868
+
+<a id="cl8-st72"></a>1.872
+
+<a id="cl8-st73"></a>1.886
+
+<a id="cl8-st74"></a>1.922
+
+<a id="cl8-st75"></a>1.937
+
+<a id="cl8-st76"></a>1.939
+
+<a id="cl8-st77"></a>1.940
+
+<a id="cl8-st78"></a>1.973
+
+<a id="cl8-st79"></a>1.980
+
+<a id="cl8-st80"></a>1.867
+
+<a id="cl8-st81"></a>1.870
+
+<a id="cl8-st82"></a>1.885
+
+<a id="cl8-st83"></a>1.918
+
+<a id="cl8-st84"></a>1.923
+
+<a id="cl8-st85"></a>1.971
+
+<a id="cl8-st86"></a>1.977
+
+<a id="cl8-st87"></a>1.983
+
+<a id="cl8-st88"></a>1.921
+
+<a id="cl8-st89"></a>VI
+
+<a id="cl8-st90"></a>1.606
+
+<a id="cl8-st91"></a>1.656
+
+<a id="cl8-st92"></a>1.708
+
+<a id="cl8-st93"></a>1.710
+
+<a id="cl8-st94"></a>1.712
+
+<a id="cl8-st95"></a>1.715
+
+<a id="cl8-st96"></a>1.746
+
+<a id="cl8-st97"></a>1.761
+
+<a id="cl8-st98"></a>1.762
+
+<a id="cl8-st99"></a>1.765
+
+<a id="cl8-st100"></a>1.817
+
+<a id="cl8-st101"></a>1.657
+
+<a id="cl8-st102"></a>1.711
+
+<a id="cl8-st103"></a>1.714
+
+<a id="cl8-st104"></a>1.729
+
+<a id="cl8-st105"></a>1.763
+
+<a id="cl8-st106"></a>1.766
+
+<a id="cl8-st107"></a>1.830
+
+<a id="cl8-st108"></a>1.659
+
+<a id="cl8-st109"></a>1.780
+
+<a id="cl8-st110"></a>V
+
+<a id="cl8-st111"></a>1.471
+
+<a id="cl8-st112"></a>1.516
+
+<a id="cl8-st113"></a>1.526
+
+<a id="cl8-st114"></a>1.527
+
+<a id="cl8-st115"></a>1.529
+
+<a id="cl8-st116"></a>1.543
+
+<a id="cl8-st117"></a>1.568
+
+<a id="cl8-st118"></a>1.578
+
+<a id="cl8-st119"></a>1.581
+
+<a id="cl8-st120"></a>1.598
+
+<a id="cl8-st121"></a>1.649
+
+<a id="cl8-st122"></a>1.473
+
+<a id="cl8-st123"></a>1.519
+
+<a id="cl8-st124"></a>1.530
+
+<a id="cl8-st125"></a>1.544
+
+<a id="cl8-st126"></a>1.576
+
+<a id="cl8-st127"></a>1.580
+
+<a id="cl8-st128"></a>1.595
+
+<a id="cl8-st129"></a>1.599
+
+<a id="cl8-st130"></a>1.547
+
+<a id="cl8-st131"></a>1.596
+
+<a id="cl8-st132"></a>1.605
+
+<a id="cl8-st133"></a>IV
+
+<a id="cl8-st134"></a>1.261
+
+<a id="cl8-st135"></a>1.313
+
+<a id="cl8-st136"></a>1.318
+
+<a id="cl8-st137"></a>1.359
+
+<a id="cl8-st138"></a>1.366
+
+<a id="cl8-st139"></a>1.369
+
+<a id="cl8-st140"></a>1.371
+
+<a id="cl8-st141"></a>1.373
+
+<a id="cl8-st142"></a>1.404
+
+<a id="cl8-st143"></a>1.424
+
+<a id="cl8-st144"></a>1.464
+
+<a id="cl8-st145"></a>1.494
+
+<a id="cl8-st146"></a>1.360
+
+<a id="cl8-st147"></a>1.367
+
+<a id="cl8-st148"></a>1.370
+
+<a id="cl8-st149"></a>1.374
+
+<a id="cl8-st150"></a>1.315
+
+<a id="cl8-st151"></a>1.342
+
+<a id="cl8-st152"></a>1.362
+
+<a id="cl8-st153"></a>1.392
+
+<a id="cl8-st154"></a>1.411
+
+<a id="cl8-st155"></a>1.442
+
+<a id="cl8-st156"></a>1.466
+
+<a id="cl8-st157"></a>1.497
+
+<a id="cl8-st158"></a>1.316
+
+<a id="cl8-st159"></a>1.357
+
+<a id="cl8-st160"></a>1.364
+
+<a id="cl8-st161"></a>1.394
+
+<a id="cl8-st162"></a>1.421
+
+<a id="cl8-st163"></a>1.448
+
+<a id="cl8-st164"></a>III
+
+<a id="cl8-st165"></a>1.187
+
+<a id="cl8-st166"></a>1.190
+
+<a id="cl8-st167"></a>1.210
+
+<a id="cl8-st168"></a>1.244
+
+<a id="cl8-st169"></a>1.251
+
+<a id="cl8-st170"></a>1.263
+
+<a id="cl8-st171"></a>1.278
+
+<a id="cl8-st172"></a>1.283
+
+<a id="cl8-st173"></a>1.301
+
+<a id="cl8-st174"></a>1.320
+
+<a id="cl8-st175"></a>1.340
+
+<a id="cl8-st176"></a>1.188
+
+<a id="cl8-st177"></a>1.222
+
+<a id="cl8-st178"></a>1.246
+
+<a id="cl8-st179"></a>1.252
+
+<a id="cl8-st180"></a>1.264
+
+<a id="cl8-st181"></a>1.284
+
+<a id="cl8-st182"></a>1.302
+
+<a id="cl8-st183"></a>1.322
+
+<a id="cl8-st184"></a>1.247
+
+<a id="cl8-st185"></a>1.266
+
+<a id="cl8-st186"></a>1.304
+
+<a id="cl8-st187"></a>1.325
+
+<a id="cl8-st188"></a>1.249
+
+<a id="cl8-st189"></a>1.267
+
+<a id="cl8-st190"></a>1.305
+
+<a id="cl8-st191"></a>1.307
+
+<a id="cl8-st192"></a>II
+
+<a id="cl8-st193"></a>1.077
+
+<a id="cl8-st194"></a>1.142
+
+<a id="cl8-st195"></a>1.211
+
+<a id="cl8-st196"></a>1.144
+
+<a id="cl8-st197"></a>1.213
+
+<a id="cl8-st198"></a>1.147
+
+<a id="cl8-st199"></a>1.214
+
+<a id="cl8-st200"></a>I
+
+<a id="cl8-st201"></a>0.845
+
+<a id="cl8-st202"></a>0.912
+
+<a id="cl8-st203"></a>0.979
+
+<a id="cl8-st204"></a>0.981
+
+<a id="cl8-st205"></a>1.050
+
+<a id="cl8-st206"></a>1.121
+
+<a id="cl8-st207"></a>0.846
+
+<a id="cl8-st208"></a>0.914
+
+<a id="cl8-st209"></a>0.983
+
+<a id="cl8-st210"></a>0.848
+
+<a id="cl8-st211"></a>0.916
+
+<a id="cl8-st212"></a>0.917
+
 #### 5. Koeficijent kategorizacije
 
 ###### Član 9

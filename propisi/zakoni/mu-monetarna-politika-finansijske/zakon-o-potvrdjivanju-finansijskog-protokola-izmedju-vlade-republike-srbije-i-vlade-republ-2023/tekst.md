@@ -204,6 +204,22 @@ o potvrđivanju Finansijskog protokola između Vlade Republike Srbije i Vlade Re
 
 <a id="cl2-st89"></a>U dva originalna primerka, na francuskom i srpskom jeziku pri čemu su oba teksta podjednako verodostojna.
 
+<a id="cl2-st90"></a>Za Vladu Republike Srbije
+
+<a id="cl2-st91"></a>G-din Siniša Mali
+
+<a id="cl2-st92"></a>Potpredsednik Vlade i
+
+<a id="cl2-st93"></a>ministar finansija
+
+<a id="cl2-st94"></a>__________________________
+
+<a id="cl2-st95"></a>Za Vladu Republike Francuske
+
+<a id="cl2-st96"></a>G-din Olivije Bešt
+
+<a id="cl2-st97"></a>Ministar za spoljnu trgovinu i
+
 #### ekonomsku promociju Francuske
 
 ###### Član 3 – __________________________

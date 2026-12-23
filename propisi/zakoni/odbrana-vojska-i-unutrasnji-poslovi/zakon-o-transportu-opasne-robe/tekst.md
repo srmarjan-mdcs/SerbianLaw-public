@@ -4,6 +4,8 @@ o transportu opasne robe
 
 "Službeni glasnik RS", br. 104 od 23. decembra 2016, 83 od 29. oktobra 2018, 95 od 8. decembra 2018 - dr. zakon, 10 od 15. februara 2019 - dr. zakon, 35 od 23. aprila 2026.
 
+## Deo prvi
+
 ### I. UVODNE ODREDBE
 
 ###### Član 1 – Predmet uređenja
@@ -77,6 +79,8 @@ o transportu opasne robe
 <a id="cl3-st2"></a>Ostali izrazi korišćeni u ovom zakonu imaju značenje određeno u propisima ADR/RID/ADN, zakonu kojim se uređuju tehnički zahtevi za proizvode i ocenjivanje usaglašenosti, zakonu kojim se uređuje akreditacija i zakonu kojim se uređuje standardizacija.
 
 <a id="cl3-st3"></a>Termini kojima su u ovom zakonu označeni položaji, profesije, odnosno zanimanja, izraženi u gramatičkom muškom rodu, podrazumevaju prirodni muški i ženski rod lica na koje se odnosi.
+
+## Deo drugi
 
 ### I. OSNOVNA PRAVILA ZA TRANSPORT OPASNE ROBE
 
@@ -238,8 +242,6 @@ o transportu opasne robe
 
 <a id="cl11-st8"></a>Pokretna oprema pod pritiskom iz st. 2. i 6. ovog člana obuhvata gasna punjenja (UN broj 2037) i isključuje aerosole (UN broj 1950), otvorene kriogene posude, gasne posude za aparate za disanje, aparate za gašenje požara (UN broj 1044), pokretnu opremu pod pritiskom koja je izuzeta u skladu sa pododeljkom 1.1.3.2 ADR/RID, kao i pokretnu opremu pod pritiskom koja je izuzeta od pravila za izradu i ispitivanje ambalaže u skladu sa odeljkom 3.3 ADR/RID.
 
-#### **Službeni glasnik RS, broj 35/2026
-
 ###### Član 12 – Ocenjivanje usaglašenosti, kontrolisanje i ispitivanje ambalaže, pokretne opreme pod pritiskom, odnosno cisterne
 
 <a id="cl12-st1"></a>Privredno društvo ili drugo pravno lice koje proizvodi ambalažu, odnosno pokretnu opremu pod pritiskom, odnosno cisternu (u daljem tekstu: proizvođač), kao i ono koje vrši prepravku ambalaže, odnosno pokretne opreme pod pritiskom, odnosno cisterne, dužno je da sprovede postupak ocenjivanja usaglašenosti u skladu sa ADR/RID/ADN.
@@ -324,6 +326,8 @@ o transportu opasne robe
 
 <a id="cl15-st6"></a>Imenovana i ovlašćena tela za ocenjivanje usaglašenosti cisterni, ministarstvu dostavljaju u elektronskoj formi obaveštenje o sprovedenom postupku ispitivanja i kontrolisanja cisterni, baterijskih vozila ili MEGC koje sadrži izveštaj o rezultatima ispitivanja i kontrolisanja, slike opreme i propratnu dokumentaciju, do kraja meseca za prethodni mesec.
 
+## Deo treći
+
 ### I. OVLAŠĆENJA I OBAVEZE ORGANA I ORGANIZACIJA, KAO I UČESNIKA U TRANSPORTU OPASNE ROBE
 
 #### 1. Ovlašćenja i obaveze državnih organa i organizacija
@@ -386,8 +390,6 @@ o transportu opasne robe
   - (1) označena velikim listicama opasnosti u skladu sa pododeljkom 5.3.1.2.4 ADN,
   - (2) imaju narandžaste table u skladu sa pododeljkom 5.3.2.1.7 ADN;
 - 2) ispuni i druge obaveze u skladu sa ADN.
-
-##### **Službeni glasnik RS, broj 35/2026
 
 ###### Član 19 – Obaveze organizatora transporta
 
@@ -935,6 +937,8 @@ o transportu opasne robe
 
 <a id="cl41-st3"></a>Radnu grupu za transport opasne robe obrazuje ministar, a sastoji se od predstavnika ministarstva, ministarstva nadležnog za unutrašnje poslove, agencije nadležne za poslove zaštite životne sredine, centara za obuku, imenovanih i ovlašćenih tela, priznatih klasifikacionih društava, predstavnika udruženja drumskih prevoznika opasne robe, predstavnika vozara u unutrašnjem vodnom saobraćaju koji se bave transportom opasne robe, upravljača železničke infrastrukture, kao i predstavnika prevoznika u železničkom saobraćaju.
 
+## Deo četvrti
+
 ### I. POSEBNE ODREDBE O TRANSPORTU OPASNE ROBE U DRUMSKOM SAOBRAĆAJU
 
 ###### Član 42 – ADR sertifikat o odobrenju za vozilo za transport određene opasne robe
@@ -966,8 +970,6 @@ o transportu opasne robe
 <a id="cl42-st13"></a>Za izdavanje rešenja iz stava 12. ovog člana, podnosilac zahteva snosi troškove plaćanja republičke administrativne takse.
 
 <a id="cl42-st14"></a>Ministar bliže propisuje uslove koje mora da ispunjava imenovano telo za ocenjivanje usaglašenosti vozila u odnosu na stručnu osposobljenost zaposlenih i drugih angažovanih lica, opremu, nezavisnost i nepristrasnost u odnosu na lica povezana sa proizvodom koji je predmet ocenjivanja usaglašenosti, postupanje sa prigovorima na rad i odluke imenovanog tela, čuvanje poslovne tajne i osiguranje od odgovornosti za štetu, kao i uslove, postupak i način vođenja registra izdatih, oduzetih, odnosno vraćenih ADR sertifikata o odobrenju za vozilo.
-
-#### **Službeni glasnik RS, broj 35/2026
 
 ###### Član 43 – Sertifikat o stručnoj osposobljenosti za vozača vozila za transport opasne robe
 
@@ -1204,8 +1206,6 @@ o transportu opasne robe
 
 <a id="cl56-st6"></a>U slučaju iz stava 5. ovog člana, inspektor će preduzeti sve potrebne mere da se izbegne nepotrebno zaustavljanje ili zadržavanje broda.
 
-#### **Službeni glasnik RS, broj 35/2026
-
 ###### Član 57 – Sertifikat o specijalističkom znanju iz oblasti ADN
 
 <a id="cl57-st1"></a>Učesnik u transportu u unutrašnjem vodnom saobraćaju dužan je da za obavljanje poslova u transportu opasne robe odredi zaposlene koji su za te poslove stručno osposobljeni.
@@ -1274,6 +1274,8 @@ o transportu opasne robe
 ###### Član 60
 
 <a id="cl60-st1"></a>Na zahteve koji nisu uređeni ovim zakonom u odnosu na klasifikaciju, listu opasne robe i izuzetke koji se odnose na opasnu robu pakovanu u ograničenim količinama, procedure otpremanja, kao i zahteve u odnosu na gradnju brodova, otpremu, uslove transporta, utovar, istovar i rukovanje teretom, posadu broda, opremu, upotrebu brodova i dokumentaciju, primenjuju se odredbe ADN.
+
+## Deo peti
 
 ### I. NADZOR
 
@@ -1369,6 +1371,8 @@ o transportu opasne robe
 <a id="cl67-st2"></a>Ministarstvo na osnovu podataka iz izveštaja iz stava 1. ovog člana sastavlja godišnji izveštaj i dostavlja ga nadležnim međunarodnim telima.
 
 <a id="cl67-st3"></a>Ministarstvo prikuplja podatke o povredama ADR/RID/ADN, ovog zakona i propisa donetih na osnovu ovog zakona, na osnovu čega se predlažu izmene i dopune propisa i razmenjuju podaci o povredama propisa sa nadležnim organima drugih država, odnosno sa nadležnim telima Evropske unije.
+
+## Deo šesti
 
 ### I. KAZNENE ODREDBE
 
@@ -1518,6 +1522,8 @@ o transportu opasne robe
 ###### Član 73a
 
 <a id="cl73a-st1"></a>Ministarstvo za svaku kalendarsku godinu, najkasnije do 31. decembra tekuće godine za prethodnu godinu, dostavlja Evropskoj komisiji i Narodnoj skupštini izveštaj o prekršajima i kaznama, koji obuhvata podatak o utvrđenoj ili procenjenoj količini opasne robe koja se prevozi u drumskom transportu (u prevezenim tonama ili u tonama po kilometru).
+
+## Deo sedmi
 
 ### I. PRELAZNE I ZAVRŠNE ODREDBE
 

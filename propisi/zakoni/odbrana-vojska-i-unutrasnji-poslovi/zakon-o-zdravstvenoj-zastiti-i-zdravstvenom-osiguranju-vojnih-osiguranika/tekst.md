@@ -4,7 +4,7 @@ o zdravstvenoj zaštiti i zdravstvenom osiguranju vojnih osiguranika
 
 "Službeni glasnik RS", broj 109 od 4. decembra 2025.
 
-#### DEO PRVI UVODNE ODREDBE
+## DEO PRVI UVODNE ODREDBE
 
 ###### Član 1 – Predmet
 
@@ -78,6 +78,8 @@ o zdravstvenoj zaštiti i zdravstvenom osiguranju vojnih osiguranika
 <a id="cl7-st9"></a>Radi unapređenja sistema zdravstvene zaštite, u smislu ovog zakona, razmenjuju se podaci iz stava 2. ovog člana preko Republičkog integrisanog zdravstvenog informacionog sistema.
 
 <a id="cl7-st10"></a>Organizaciju zdravstvenog informacionog sistema, način rada, razvoj, zaštitu podataka, kao i druga pitanja od značaja za funkcionisanje ovog sistema, uređuje ministar odbrane.
+
+## DEO DRUGI ZDRAVSTVENA ZAŠTITA U MINISTARSTVU ODBRANE I VOJSCI SRBIJE
 
 ### I. OPŠTE ODREDBE
 
@@ -564,6 +566,8 @@ o zdravstvenoj zaštiti i zdravstvenom osiguranju vojnih osiguranika
 ###### Član 65 – Akreditacija i standardizacija
 
 <a id="cl65-st1"></a>Akreditacija i standardizacija vojnozdravstvenih ustanova i jedinica, sekundarnog i tercijarnog nivoa zdravstvene zaštite, sprovodi se u skladu sa zakonom.
+
+## DEO TREĆI ZDRAVSTVENO OSIGURANJE KORISNIKA PRAVA
 
 ### I. OBEZBEĐIVANJE I SPROVOĐENJE ZDRAVSTVENOG OSIGURANJA
 
@@ -1712,6 +1716,8 @@ o zdravstvenoj zaštiti i zdravstvenom osiguranju vojnih osiguranika
 - 7) predloži Vladi da preduzme mere na koje je ovlašćena.
 
 <a id="cl176-st3"></a>Izveštaj o radu sadrži prikaz izvršavanja zakona, drugih opštih akata i zaključaka Vlade, preduzete mere i njihovo dejstvo, kao i druge podatke o radu.
+
+## DEO ČETVRTI NADZOR NAD SPROVOĐENJEM ZAKONA, KAZNENE ODREDBE I PRELAZNE I ZAVRŠNE ODREDBE
 
 ### I. NADZOR
 

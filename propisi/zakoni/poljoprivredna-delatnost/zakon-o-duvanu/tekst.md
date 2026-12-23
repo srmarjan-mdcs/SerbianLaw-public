@@ -14,8 +14,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl1-st1"></a>Ovim zakonom uređuju se uslovi i način proizvodnje, obrade, prerade i stavljanja u promet duvana, obrađenog duvana i prerađenog duvana, kao i proizvodnje, razvrstavanja i prometa duvanskih proizvoda u Republici Srbiji (u daljem tekstu: Republika), vođenja registara, evidencionih lista i evidencija; određuju se vrste podataka o sastavu i obeležavanju duvanskih i srodnih proizvoda u Republici; obrazuje se Uprava za duvan i uređuje nadzor nad sprovođenjem ovog zakona.
 
-#### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 2 – Značenje pojedinih izraza
 
 <a id="cl2-st1"></a>Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeće značenje:
@@ -149,8 +147,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl5-st5"></a>Ministar nadležan za poslove finansija bliže propisuje sadržinu i način vođenja registara iz stava 1. ovog člana.
 
-#### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 6 – Evidencione liste
 
 <a id="cl6-st1"></a>Evidencione liste koje se vode u skladu sa ovim zakonom jesu:
@@ -249,8 +245,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl9-st8"></a>Ministar nadležan za poslove poljoprivrede bliže propisuje uslove iz stava 1. tač. 2), 3), 6) i 7) ovog člana.
 
-##### *****Službeni glasnik RS, broj 92/2023
-
 ###### Član 9a – Kooperativni ugovor
 
 <a id="cl9a-st1"></a>Ugovor iz člana 9. stav 7. ovog zakona zaključuje se za period od godinu dana, najkasnije do 31. maja. Ugovor mora biti u pisanoj formi i zaključuje se za jednu proizvodnu godinu.
@@ -284,8 +278,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl9a-st7"></a>Registrovani proizvođač duvana odgovoran je za istovetnost evidentiranih elemenata ugovora unetih preko portala e-Uprava sa elementima kooperativnog ugovora.
 
 <a id="cl9a-st8"></a>Bliže uslove načina unošenja, kao i pristup i korišćenje podataka unetih preko portala e-Uprava uređuje Vlada.
-
-##### ***Službeni glasnik RS, broj 92/2023
 
 ###### Član 10 – Rok važenja dozvole
 
@@ -438,8 +430,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl17-st12"></a>Ministar nadležan za poslove zdravlja bliže propisuje uslove iz stava 2. ovog člana.
 
-##### *****Službeni glasnik RS, broj 92/2023
-
 ###### Član 18 – Rok važenja dozvole
 
 <a id="cl18-st1"></a>Rešenje kojim se izdaje dozvola za obavljanje delatnosti obrade duvana (u daljem tekstu: dozvola za obradu duvana) sadrži i rok na koji se dozvola izdaje.
@@ -498,8 +488,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl22-st2"></a>Uprava donosi rešenje o brisanju iz Registra obrađivača duvana koje je konačno u upravnom postupku.
 
-##### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 23 – Rukovođenje tehnološkim procesom
 
 <a id="cl23-st1"></a>Obrađivač duvana dužan je da obezbedi stručno rukovođenje procesom proizvodnje i obrade duvana.
@@ -538,8 +526,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 - 2) količini i kvalitetu otkupljenog duvana od proizvođača duvana, odnosno uvoznika upisanog u odgovarajući registar u skladu sa ovim zakonom;
 - 3) količini i kvalitetu proizvedenog, obrađenog i prodatog duvana po tipovima i klasama;
 - 4) količini i kvalitetu uslužno obrađenog duvana po tipovima i klasama.
-
-##### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 25a – Obaveze obrađivača duvana
 
@@ -590,8 +576,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl25v-st11"></a>Ministar nadležan za poslove zdravlja bliže propisuje uslove iz stava 8. ovog člana.
 
-#### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 25g – Rok važenja dozvole
 
 <a id="cl25g-st1"></a>Rešenje kojim se izdaje dozvola za obavljanje delatnosti prerade duvana (u daljem tekstu: dozvola za preradu duvana) sadrži i rok na koji se dozvola izdaje.
@@ -621,8 +605,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl25d-st10"></a>Rešenje iz stava 9. ovog člana je konačno u upravnom postupku.
 
 <a id="cl25d-st11"></a>Upisom u Registar prerađivača duvana, prerađivač duvana može da otpočne da obavlja delatnost prerade duvana.
-
-#### **Službeni glasnik RS, broj 14/2026
 
 ###### Član 25đ – Obnavljanje dozvole za preradu duvana
 
@@ -657,8 +639,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl25e-st7"></a>Prerađivač duvana oslobađa se obaveze plaćanja preostalih rata naknade iz člana 25d stav 6. ovog zakona.
 
 <a id="cl25e-st8"></a>Godina u kojoj prerađivač duvana svojom odlukom prestane da obavlja delatnost prerade duvana smatra se proteklom godinom, bez obzira kada je u toku godine nastupio prekid delatnosti.
-
-#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 25ž – Brisanje iz Registra prerađivača duvana
 
@@ -770,8 +750,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl32-st9"></a>Upisom u Registar proizvođača duvanskih proizvoda, proizvođač duvanskih proizvoda može da otpočne da obavlja delatnost proizvodnje duvanskih proizvoda.
 
-##### ***Službeni glasnik RS, broj 14/2026
-
 ###### Član 33 – Obnavljanje dozvole za proizvodnju duvanskih proizvoda
 
 <a id="cl33-st1"></a>Proizvođač duvanskih proizvoda može da obnovi dozvolu za proizvodnju duvanskih proizvoda podnošenjem zahteva Upravi najkasnije 60 dana pre isteka roka važenja postojeće dozvole.
@@ -843,8 +821,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl36-st6"></a>Obrađeni duvan, odnosno prerađeni duvan čiji se promet vrši suprotno odredbi stava 5. ovog člana smatraće se duvanom za pušenje i ostalim duvanskim prerađevinama (rezani duvan) u smislu zakona kojim se uređuje oblast akciza.
 
-##### ***Službeni glasnik RS, broj 95/2018
-
 ###### Član 37 – Registar o markama duvanskih proizvoda
 
 <a id="cl37-st1"></a>Duvanski proizvodi mogu da se stave u promet na tržište Republike ako su razvrstani i upisani u Registar o markama duvanskih proizvoda.
@@ -906,8 +882,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl38-st10"></a>Ministar nadležan za poslove zdravlja bliže propisuje uslove iz stava 1. tačka 3) ovog člana.
 
-##### ****Službeni glasnik RS, broj 92/2023
-
 ###### Član 39 – Rok važenja dozvole
 
 <a id="cl39-st1"></a>Rešenje kojim se izdaje dozvola za obavljanje delatnosti trgovine na veliko duvanskim proizvodima (u daljem tekstu: dozvola za trgovinu na veliko duvanskim proizvodima) sadrži i rok na koji se dozvola izdaje.
@@ -946,8 +920,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl40-st13"></a>Upisom u Registar trgovaca na veliko duvanskim proizvodima, trgovac na veliko može da otpočne da obavlja delatnost trgovine na veliko duvanskim proizvodima.
 
 <a id="cl40-st14"></a>Ministar nadležan za poslove finansija bliže propisuje postupak aktiviranja garancije, kao i način korišćenja sredstava garancije iz stava 8. tačka 2) ovog člana.
-
-##### ***Službeni glasnik RS, broj 14/2026
 
 ###### Član 41 – Obnavljanje dozvole za trgovinu na veliko duvanskim proizvodima
 
@@ -1048,15 +1020,11 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl45-st13"></a>Ministar nadležan za poslove zdravlja bliže propisuje izgled, sadržinu i način isticanja oznake iz stava 5. ovog člana.
 
-##### **Službeni glasnik RS, broj 14/2026
-
 ###### Član 46 – Rok važenja dozvole
 
 <a id="cl46-st1"></a>Rešenje kojim se izdaje dozvola za obavljanje delatnosti trgovine na malo (u daljem tekstu: dozvola za trgovinu na malo) sadrži i rok na koji se dozvola izdaje.
 
 <a id="cl46-st2"></a>Dozvola iz stava 1. ovog člana izdaje se na period od dve godine.
-
-##### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 47 – Obnavljanje dozvole za trgovinu na malo
 
@@ -1129,15 +1097,11 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl52-st5"></a>Po zahtevu iz stava 3. ovog člana Uprava donosi rešenje u roku od 15 dana od dana prijema zahteva koje je konačno u upravnom postupku.
 
-##### *****Službeni glasnik RS, broj 92/2023
-
 ###### Član 53 – Rok važenja dozvole
 
 <a id="cl53-st1"></a>Rešenje kojim se izdaje dozvola za obavljanje delatnosti uvoza duvana, obrađenog duvana, prerađenog duvana, odnosno duvanskih proizvoda (u daljem tekstu: dozvola za uvoz ) sadrži i rok na koji se dozvola izdaje.
 
 <a id="cl53-st2"></a>Dozvola iz stava 1. ovog člana izdaje se na period od pet godina.
-
-##### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 54 – Upis u Registar uvoznika
 
@@ -1163,8 +1127,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl54-st11"></a>Upisom u Registar uvoznika, uvoznik može da otpočne da obavlja delatnost uvoza.
 
-##### ***Službeni glasnik RS, broj 14/2026
-
 ###### Član 55 – Obnavljanje dozvole za uvoz
 
 <a id="cl55-st1"></a>Uvoznik može da obnovi dozvolu za uvoz, podnošenjem zahteva najkasnije 60 dana pre isteka roka važenja postojeće dozvole.
@@ -1174,8 +1136,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl55-st3"></a>Uprava je dužna da u roku od 30 dana od dana ponošenja zahteva za obnavljanje dozvole, a najkasnije do dana isteka roka važenja postojeće dozvole, odluči po zahtevu.
 
 <a id="cl55-st4"></a>Ako Uprava ne odluči po zahtevu u roku iz stava 3. ovog člana, uvoznik ima pravo da nastavi da obavlja delatnost uvoza u skladu sa postojećom dozvolom.
-
-##### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 56 – Oduzimanje dozvole za uvoz
 
@@ -1201,8 +1161,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl56-st8"></a>Godina u kojoj uvoznik svojom odlukom prestane da obavlja delatnost uvoza, smatra se proteklom godinom, bez obzira kada je u toku godine nastupio prekid delatnosti.
 
-##### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 57 – Brisanje iz Registra uvoznika
 
 <a id="cl57-st1"></a>Uvoznik se briše iz Registra uvoznika, i to:
@@ -1214,8 +1172,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl57-st2"></a>Uprava donosi rešenje o brisanju iz Registra uvoznika .
 
 <a id="cl57-st3"></a>Rešenje iz stava 2. ovog člana konačno je u upravnom postupku.
-
-##### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 58 – Obaveze uvoznika
 
@@ -1250,8 +1206,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl59-st3"></a>Uz zahtev iz stava 2. ovog člana prilažu se, kao dokazi izjava odgovornog lica o neosuđivanosti i svi zaključeni ugovori o kupovini duvana, odnosno obrađenog duvana sa registrovanim proizvođačem duvana, odnosno registrovanim obrađivačem duvana, osim ako je podnosilac zahteva istovremeno upisan u Registar proizvođača duvana, odnosno Registar obrađivača duvana.
 
 <a id="cl59-st4"></a>Po zahtevu iz stava 2. ovog člana Uprava donosi rešenje u roku od 15 dana od dana prijema zahteva, koje je konačno u upravnom postupku.
-
-##### *****Službeni glasnik RS, broj 92/2023
 
 ###### Član 60 – Rok važenja dozvole
 
@@ -1301,8 +1255,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl63-st5"></a>Izvoznik kojem je oduzeta dozvola za izvoz, ne može podneti zahtev za dobijanje te dozvole u periodu od tri godine od dana oduzimanja dozvole, ako mu je dozvola oduzeta u skladu sa stavom 1. tač. 3) i 4) ovog člana.
 
-##### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 64 – Brisanje iz Registra izvoznika
 
 <a id="cl64-st1"></a>Izvoznik se briše iz Registra izvoznika, i to:
@@ -1313,8 +1265,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl64-st2"></a>Uprava donosi rešenje o brisanju iz Registra izvoznika koje je konačno u upravnom postupku .
 
-##### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 64a – Obaveze izvoznika
 
 <a id="cl64a-st1"></a>Izvoznik koji je radi izvoza nabavio duvan, odnosno obrađeni duvan od lica upisanog u odgovarajući registar u skladu sa ovim zakonom, dužan je da izvrši izvoz ovih proizvoda. Izvoznik koji izvozi prerađeni duvan je dužan da izvoz vrši u skladu sa članom 25z stav 1. ovog zakona.
@@ -1322,8 +1272,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl64a-st2"></a>Izvozom duvanskih proizvoda može da se bavi samo registrovani proizvođač duvanskih proizvoda.
 
 <a id="cl64a-st3"></a>Duvan, obrađeni duvan, odnosno prerađeni duvan, čiji se promet vrši suprotno stavu 1. ovog člana smatraće se duvanom za pušenje i ostalim duvanskim prerađevinama (rezani duvan) u smislu zakona kojim se uređuje oblast akciza.
-
-##### **Službeni glasnik RS, broj 91/2019
 
 ###### Član 64b – Registar privrednih subjekata koji obavljaju promet duvanskih proizvoda po posebnom postupku
 
@@ -1355,8 +1303,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl64b-st11"></a>Upisom u registar iz člana 5. stav 1. tačka 6a) ovog zakona, privredni subjekt može da otpočne otpremanje, odnosno smeštanje duvanskih proizvoda u carinsko skladište, radi prodaje u avionima i brodovima, odnosno radi snabdevanja aviona i brodova, koji saobraćaju na međunarodnim linijama, ili radi otpremanja duvanskih proizvoda u slobodne carinske prodavnice, kao i prodaje diplomatskim i konzularnim predstavništvima i diplomatskom i konzularnom osoblju.
 
 <a id="cl64b-st12"></a>Privredni subjekt koji je upisan u registar iz člana 5. stav 1. tačka 6a) ovog zakona dužan je da vrši promet robnih maraka duvanskih proizvoda razvrstanih i upisanih u Registar o markama duvanskih proizvoda, odnosno u Evidencionu listu o markama duvanskih proizvoda čiji se promet obavlja po posebnom postupku, posle izdavanja potvrde iz člana 37a ovog zakona.
-
-##### **Službeni glasnik RS, broj 14/2026
 
 ###### Član 64v – Obnavljanje upisa u Registar privrednih subjekata koji obavljaju promet duvanskih proizvoda po posebnom postupku
 
@@ -1418,8 +1364,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl64đ-st8"></a>Po zahtevu iz stava 2. ovog člana Uprava donosi rešenje, u roku od 15 dana od dana prijema zahteva, koje je konačno u upravnom postupku.
 
 <a id="cl64đ-st9"></a>Rešenje o upisu u registar izdaje se na period od pet godina.
-
-##### **Službeni glasnik RS, broj 14/2026
 
 ###### Član 64e – Obnova upisa u Registar proizvođača srodnih proizvoda
 
@@ -1512,13 +1456,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl65-st3"></a>Izuzetno od stava 2. ovog člana, privredni subjekt prilikom upisa u Registar proizvođača srodnih proizvoda, odnosno Registar uvoznika srodnih proizvoda, plaća naknadu za upis u registar, bez obzira na visinu plaćene naknade i upis u druge registre.
 
-#### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 66 – Brisanje iz svih registara, odnosno Evidencione liste
 
 <a id="cl66-st1"></a>Privredni subjekt koji je istovremeno upisan u više registara, odnosno Evidencionu listu, briše se iz tih registara, odnosno Evidencione liste u slučaju kada je brisanje iz prvog registra izvršeno na osnovu rešenja kojim je dozvola za obavljanje odgovarajuće delatnosti propisane ovim zakonom oduzeta zbog pravnosnažno utvrđene krivične odgovornosti vlasnika čiji udeo u privrednom subjektu prelazi 10% kapitala imaoca dozvole, lica ovlašćenog za zastupanje imaoca dozvole, odgovornog lica imaoca dozvole, odgovornog lica u povezanom licu sa imaocem dozvole, odgovornog lica u pravnom licu čiji je pravni sledbenik imalac dozvole za krivično delo zbog nedozvoljenog obavljanja delatnosti proizvodnje, obrade i prometa duvana, obrađenog duvana, prerađenog duvana, odnosno duvanskih proizvoda.
-
-#### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 66a – Zabrana proizvodnje, obrade, prerade i prometa duvana, obrađenog duvana, prerađenog duvana, odnosno duvanskih proizvoda
 
@@ -1535,8 +1475,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl66a-st6"></a>Ako ovo lice ne može da se utvrdi, zasad duvana će se uništiti o trošku vlasnika parcele na kojoj se duvan uzgaja.
 
 <a id="cl66a-st7"></a>Postupak uništenja duvana iz člana 24. st. 7. i 8. ovog zakona i iz st. 4. i 5. ovog člana vrši se u skladu sa propisima kojima se uređuje zaštita životne sredine i upravljanja otpadom.
-
-#### ***Službeni glasnik RS, broj 92/2023
 
 ###### Član 66b – Zabrana kupovine, odnosno nabavke semena duvana, odnosno rasada duvana
 
@@ -1568,13 +1506,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl68-st3"></a>Akt o određivanju maloprodajnih cena duvanskih proizvoda iz stava 1. ovog člana na objavljivanje dostavlja proizvođač, odnosno uvoznik duvanskih proizvoda, sa dokazom da je Upravi izvršena prijava te cene, koji snosi i troškove objavljivanja.
 
-#### **Službeni glasnik RS, broj 95/2010
-
 ###### Član 68a – Delatnost proizvodnje, obrade, prerade i prometa duvana, obrađenog duvana, odnosno prerađenog duvana kao i proizvodnje i prometa duvanskih i srodnih proizvoda u slobodnim zonama
 
 <a id="cl68a-st1"></a>Delatnost proizvodnje, obrade, prerade i prometa duvana, obrađenog duvana, odnosno prerađenog duvana, kao i proizvodnje i prometa duvanskih i srodnih proizvoda u slobodnim zonama, vrši se u skladu sa odredbama ovog zakona.
-
-#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 68b – Smeštanje duvanskih proizvoda u carinsko skladište
 
@@ -1715,8 +1649,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl77-st8"></a>Proizvođač, odnosno uvoznik je dužan da za sve duvanske proizvode iz sopstvenog programa kvartalno menja posebno upozorenje iz stava 3. ovog člana, počev od 1. januara 2007. godine, s tim da svako upozorenje upotrebi najmanje jedan put u periodu od tri godine.
 
 <a id="cl77-st9"></a>Na pakovanju i u nazivu marke duvanskih proizvoda, počev od 1. januara 2007. godine, zabranjena je upotreba teksta, naziva, žigova i simboličkih i drugih znakova na srpskom ili drugom jeziku, koji sugerišu da je taj duvanski proizvod manje štetan od ostalih duvanskih proizvoda, naročito isticanjem reči „nizak procenat katrana”, „lak”, „ultra-lak”, „blag” i sl.
-
-#### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 77a – Obeležavanje i pakovanje duvanskih proizvoda
 
@@ -1876,8 +1808,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 - 10) vođenje i dostavljanje evidencija i izveštaja koji se odnose na proizvodnju duvana, u svim fazama proizvodnje duvana, propisanih ovim zakonom i propisima donetim na osnovu ovog zakona;
 - 11) uništenje duvana na katastarskoj parceli.
 
-#### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 80 – Ovlašćenja fitosanitarnog inspektora
 
 <a id="cl80-st1"></a>Fitosanitarni inspektor je ovlašćen da:
@@ -1903,8 +1833,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl80-st6"></a>Rešenje ministra po žalbi je konačno i protiv njega se može pokrenuti upravni spor.
 
-#### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 80a – Prava i dužnosti poljoprivrednog inspektora
 
 <a id="cl80a-st1"></a>Poljoprivredni inspektor ima pravo i dužnost, naročito da proverava:
@@ -1922,8 +1850,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 - 7) kvalitet i kvantitet uslužno obrađenog duvana kod registrovanog proizvođača duvana;
 - 8) uslove za smeštaj uslužno obrađenog duvana kod registrovanog proizvođača duvana.
 
-#### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 80b – Ovlašćenja poljoprivrednog inspektora
 
 <a id="cl80b-st1"></a>Poljoprivredni inspektor je ovlašćen da:
@@ -1936,8 +1862,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl80b-st2"></a>U vršenju poljoprivrednog nadzora iz člana 80a ovog zakona poljoprivredni inspektor ovlašćen je da preduzme sve mere utvrđene ovim zakonom i podzakonskim aktima donetim na osnovu ovog zakona.
 
-#### ****Službeni glasnik RS, broj 80/2026
-
 ###### Član 81 – Prava i dužnosti republičkog sanitarnog inspektora
 
 <a id="cl81-st1"></a>Republički sanitarni inspektor ima pravo i dužnost da vrši sanitarni nadzor koji, naročito obuhvata pregled:
@@ -1948,15 +1872,11 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 - 4) zdravstvenu ispravnost i sastav duvana i duvanskih odnosno srodnih proizvoda prilikom proizvodnje, uvoza i prometa na teritoriji Republike Srbije;
 - 5) prevoznih sredstava i ambalaže koji služe za stavljanje duvana i duvanskih odnosno srodnih proizvoda u promet.
 
-#### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 82 – Ovlašćenja republičkog sanitarnog inspektora
 
 <a id="cl82-st1"></a>U vršenju sanitarnog nadzora iz člana 81. ovog zakona republički sanitarni inspektor ovlašćen je da preduzme sve mere utvrđene ovim zakonom, zakonom kojim se uređuje zdravstvena ispravnost predmeta opšte upotrebe i zakonom kojim se uređuje sanitarni nadzor, kao i podzakonskim aktima donetim na osnovu ovog zakona.
 
 <a id="cl82-st2"></a>Republički sanitarni inspektor je dužan da pokrene postupak za oduzimanje dozvole za obradu duvana, preradu duvana, odnosno proizvodnju duvanskih proizvoda, kao i za trgovinu na veliko duvanskim proizvodima i trgovinu na malo, ako imalac dozvole prestane da ispunjava uslove propisane za njeno izdavanje.
-
-#### ***Službeni glasnik RS, broj 80/2026
 
 ###### Član 83 – Prava i dužnosti republičkog tržišnog inspektora
 
@@ -2025,8 +1945,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 - 7) proizvodi duvan suprotno odredbama člana 66a stav 1. ovog zakona;
 - 8) uzgaja duvan za sopstvene potrebe ili potrebe članova porodičnog domaćinstva suprotno članu 66a stav 3. ovog zakona.
 
-#### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 87 – Prekršaji obrađivača duvana
 
 <a id="cl87-st1"></a>Novčanom kaznom od 100.000 dinara do 2.000.000 dinara kazniće se za prekršaj pravno lice, ako:
@@ -2083,8 +2001,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl88-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se preduzetnik novčanom kaznom od 10.000 dinara do 500.000 dinara.
 
-#### ****Službeni glasnik RS, broj 92/2023
-
 ###### Član 89 – Prekršaji trgovaca na veliko duvanskim proizvodima
 
 <a id="cl89-st1"></a>Novčanom kaznom od 100.000 dinara do 2.000.000 dinara kazniće se za prekršaj pravno lice, ako:
@@ -2124,8 +2040,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl90-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se preduzetnik novčanom kaznom od 10.000 dinara do 500.000 dinara.
 
-#### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 91 – Prekršaji uvoznika
 
 <a id="cl91-st1"></a>Novčanom kaznom od 100.000 dinara do 2.000.000 dinara kazniće se za prekršaj pravno lice, ako:
@@ -2149,8 +2063,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl91-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se preduzetnik novčanom kaznom od 10.000 dinara do 500.000 dinara.
 
-#### ****Službeni glasnik RS, broj 94/2023
-
 ###### Član 92 – Prekršaji izvoznika
 
 <a id="cl92-st1"></a>Novčanom kaznom od 100.000 dinara do 2.000.000 dinara kazniće se za prekršaj pravno lice, ako:
@@ -2165,8 +2077,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 
 <a id="cl92-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se preduzetnik novčanom kaznom od 10.000 dinara do 500.000 dinara.
 
-#### ***Službeni glasnik RS, broj 91/2019
-
 ###### Član 92a – Prekršaji privrednih subjekata koji obavljaju promet duvanskih proizvoda po posebnom postupku
 
 <a id="cl92a-st1"></a>Novčanom kaznom od 100.000 dinara do 2.000.000 dinara kazniće se za prekršaj pravno lice, ako:
@@ -2178,8 +2088,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene iznose naknada ut
 <a id="cl92a-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se odgovorno lice u pravnom licu novčanom kaznom od 5.000 dinara do 150.000 dinara.
 
 <a id="cl92a-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se preduzetnik novčanom kaznom od 10.000 dinara do 500.000 dinara.
-
-#### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 92b – Prekršaji proizvođača srodnih proizvoda
 

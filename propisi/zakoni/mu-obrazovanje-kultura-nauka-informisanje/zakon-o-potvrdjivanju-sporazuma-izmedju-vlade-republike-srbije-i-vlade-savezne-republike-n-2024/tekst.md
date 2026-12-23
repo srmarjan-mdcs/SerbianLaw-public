@@ -141,7 +141,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Savezne Republi
 
 <a id="cl2-st50"></a>Sačinjeno u Beogradu 25. januara 2022. godine u dva originalna primerka, svaki na srpskom i nemačkom jeziku, pri čemu su oba teksta jednako verodostojna.
 
-#### Za Vladu
+#### Za Vladu – Republike Srbije – Za Vladu
 
 ###### Član 3 – Savezne Republike Nemačke
 

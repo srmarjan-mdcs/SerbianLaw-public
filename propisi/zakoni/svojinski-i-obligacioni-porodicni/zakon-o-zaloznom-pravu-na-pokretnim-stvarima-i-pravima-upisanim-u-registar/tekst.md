@@ -496,8 +496,6 @@ o založnom pravu na pokretnim stvarima i pravima upisanim u registar
 
 <a id="cl62-st4"></a>U Registar zaloge se upisuju i sve promene podataka iz stava 1. ovog člana.
 
-#### **Službeni glasnik RS, broj 31/2019
-
 ###### Član 63 – Izmene i dopune upisanog založnog prava
 
 <a id="cl63-st1"></a>Izmene i dopune koje se odnose na bitne elemente upisanog založnog prava imaju karakter novog upisa.

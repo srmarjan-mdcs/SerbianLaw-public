@@ -4435,6 +4435,26 @@ o potvrđivanju Okvirnog sporazuma broj CRS1025 o kreditnim linijama za finansir
 
 <a id="cl2-st2171"></a>PRILOG 6 – NETAKSATIVNI SPISAK DOKUMENTACIJE O ZAŠTITI ŽIVOTNE SREDINE I DRUŠTVA ČIJE OBJAVLJIVANJE ZAJMOPRIMAC DOPUŠTA U SKLADU SA PRAVILNIKOM O ŽALBENOM MEHANIZMU U POGLEDU PITANJA ZAŠTITE ŽIVOTNE SREDINE I DRUŠTVA
 
+<a id="cl2-st2172"></a>– Izveštaj o inicijalnom ispitivanju uticaja na životnu sredinu i društva
+
+<a id="cl2-st2173"></a>– Procena uticaja na životnu sredinu i društvo (ESIA)
+
+<a id="cl2-st2174"></a>– Plan upravljanja zaštitom životne sredine i društva (ESMP)
+
+<a id="cl2-st2175"></a>– Okvir upravljanja zaštitom životne sredine i društva (ESMF)
+
+<a id="cl2-st2176"></a>– Akcioni plan raseljavanja (RAP)
+
+<a id="cl2-st2177"></a>– Okvir politike raseljavanja (RPF)
+
+<a id="cl2-st2178"></a>– Plan angažmana sa akterima u pogledu zaštite životne sredine i društva (ESEP)
+
+<a id="cl2-st2179"></a>– Delimična procena zaštite životne sredine i društva
+
+<a id="cl2-st2180"></a>– Delimični akcioni plan zaštite životne sredine i društva
+
+<a id="cl2-st2181"></a>– Poglavlje iz studije izvodljivosti zaštite životne sredine i društva
+
 #### – Poglavlja iz izveštaja o praćenju zaštite životne sredine i društva
 
 ###### Član 3 – – Izveštaji o praćenju realizacije ESEP-a

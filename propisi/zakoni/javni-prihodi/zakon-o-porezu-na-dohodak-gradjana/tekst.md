@@ -8,7 +8,7 @@ Zakon o izmenama i dopunama Zakona o porezu na dohodak građana („Službeni gl
 
 Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose utvrđene zakonom. Usklađeni, odnosno dinarski iznosi objavljeni su u "Službenom glasniku RS", br. 3 od 22. januara 2010, 4 od 28. januara 2011, 7 od 31. januara 2012, 8 od 25. januara 2013, 6 od 24. januara 2014, 5 od 20. januara 2015, 5 od 25. januara 2016, 7 od 31. januara 2017, 7 od 26. januara 2018, 4 od 25. januara 2019, 5 od 22. januara 2020, 156 od 25. decembra 2020, 6 od 29. januara 2021, 132 od 30. decembra 2021, 10 od 28. januara 2022, 144 od 30. decembra 2022, 6 od 27. januara 2023, 116 od 26. decembra 2023, 6 od 26. januara 2024, 101 od 20. decembra 2024, 8 od 24. januara 2025, 115 od 19. decembra 2025. i 6 od 23. januara 2026. Dinarski iznosi ("Službeni glasnik RS", broj 115/2025) primenjuju se od prvog dana narednog meseca po objavljivanju tih iznosa u „Službenom glasniku Republike Srbije”, odnosno od 1. januara 2026. godine (vidi tačku 3. Dinarskih iznosa - 115/2025-99). Usklađeni dinarski neoporezivi iznosi ("Službeni glasnik RS", broj 6/2026) primenjuju se od 1. februara 2026. godine (vidi tačku 2. Usklađenih dinarskih neoporezivih iznosa - 6/2026-14).
 
-#### OSNOVNE ODREDBE
+## Deo prvi: OSNOVNE ODREDBE
 
 ###### Član 1
 
@@ -158,8 +158,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl12-st2"></a>Poreski kredit iz stava 1. ovog člana ne može biti veći od iznosa koji bi se dobio primenom odredaba ovog zakona na dohodak ostvaren u drugoj državi.
 
-#### **Službeni glasnik RS, broj 62/2006
-
 ###### Član 12a – Usklađivanje dinarskih iznosa
 
 <a id="cl12a-st1"></a>Dinarski iznosi iz člana 9. stav 1. tač. 9), 12), 13), 29), 30) i 31), člana 12b st. 1. i 2, člana 15a st. 2, 4. i 5, člana 18. stav 1. tač. 1), 2), 5), 7), 8), 9) i 9a), člana 21a stav 2, člana 83. stav 4. tačka 1) i člana 85. stav 1. tačka 11) ovog zakona usklađuju se godišnjim indeksom potrošačkih cena u kalendarskoj godini koja prethodi godini u kojoj se usklađivanje vrši, prema podacima republičkog organa nadležnog za poslove statistike.
@@ -172,8 +170,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl12a-st5"></a>Iznosi iz st. 1. i 2. ovog člana objavljuju se svake godine, a primenjuju se od prvog dana narednog meseca po objavljivanju tih iznosa.
 
-#### **Službeni glasnik RS, broj 138/2022
-
 ###### Član 12b – Normirani troškovi u dinarskom iznosu
 
 <a id="cl12b-st1"></a>Normirani troškovi u dinarskom iznosu iz člana 56. stav 2. tačka 1) i člana 85. stav 5. tačka 2) podtačka (1) ovog zakona po osnovu prihoda koji fizičko lice ostvari u kvartalu, priznaju se u visini od 110.647 dinara.
@@ -182,7 +178,9 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl12b-st3"></a>Obvezniku koji u istom kvartalu ostvari i prihode od autorskih i srodnih prava i prihode po osnovu ugovorene naknade za izvršeni rad, na koje se porez plaća samooporezivanjem, po osnovu ukupnog iznosa tih prihoda priznaju se normirani troškovi u visini iz st. 1. i 2. ovog člana.
 
-#### POREZ NA ZARADE
+## Deo drugi: OPOREZIVANJE POJEDINIH VRSTA PRIHODA
+
+### Glava prva: POREZ NA ZARADE
 
 ###### Član 13 – Predmet oporezivanja
 
@@ -247,8 +245,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 1) premija osiguranja koju poslodavac plaća za sve zaposlene kod neživotnog kolektivnog osiguranja od posledica nezgode, uključujući osiguranje od povreda na radu i profesionalnih oboljenja i kolektivnog osiguranja za slučaj težih bolesti i hirurških intervencija, kao i premija kolektivnog osiguranja života za slučaj smrti zaposlenog usled bolesti koju poslodavac plaća za sve zaposlene;
 - 2) premija dobrovoljnog zdravstvenog osiguranja, odnosno penzijski doprinos u dobrovoljni penzijski fond, koje poslodavac plaća za zaposlene – osiguranike, odnosno članove dobrovoljnog penzijskog fonda, u skladu sa posebnim propisima koji uređuju navedene oblasti, do iznosa koji je oslobođen od plaćanja doprinosa saglasno zakonu koji uređuje doprinose za obavezno socijalno osiguranje.
 
-#### **Službeni glasnik RS, broj 113/2017
-
 ###### Član 15 – Poreski obveznik
 
 <a id="cl15-st1"></a>Obveznik poreza na zarade je fizičko lice koje ostvaruje zaradu.
@@ -301,8 +297,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl15v-st10"></a>Iznos umanjenja u visini od 70% za potrebe utvrđivanja osnovice na koju se plaća porez na zaradu iz stava 1. ovog člana, predstavlja deo zarade koju novonastanjeni obveznik ostvari od kvalifikovanog poslodavca a na koji se ne plaća porez na zarade na način utvrđen ovim članom.
 
 <a id="cl15v-st11"></a>Ministar nadležan za poslove finansija bliže uređuje način ostvarivanja prava iz ovog člana.
-
-#### ****Službeni glasnik RS, broj 115/2025
 
 ###### Član 16 – Poreska stopa
 
@@ -382,8 +376,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 2) penzijski doprinos u dobrovoljni penzijski fond koji poslodavac obustavlja i plaća iz zarade zaposlenog – člana dobrovoljnog penzijskog fonda, po zakonu koji uređuje dobrovoljne penzijske fondove i penzijske planove.
 
 <a id="cl21a-st2"></a>Ukupan iznos koji može biti predmet oslobođenja iz stava 1. ovog člana zbirno ne može biti veći od 8.677 dinara mesečno.
-
-#### **Službeni glasnik RS, broj 6/2026
 
 ###### Član 21b – Poreska olakšica za zapošljavanje novih lica i lica sa invaliditetom
 
@@ -586,15 +578,13 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl21i-st9"></a>Ministar bliže uređuje uslove i način ostvarivanja prava iz ovog člana.
 
-#### POREZ NA PRIHODE OD SAMOSTALNE DELATNOSTI
+### Glava treća: POREZ NA PRIHODE OD SAMOSTALNE DELATNOSTI
 
 ###### Član 31 – Predmet oporezivanja
 
 <a id="cl31-st1"></a>Prihodom od samostalne delatnosti smatra se prihod ostvaren od privrednih delatnosti, uključujući i delatnosti poljoprivrede i šumarstva, pružanjem profesionalnih i drugih intelektualnih usluga, kao i prihod od drugih delatnosti, ukoliko se na taj prihod po ovom zakonu porez ne plaća po drugom osnovu.
 
 <a id="cl31-st2"></a>Prihodom od samostalne delatnosti smatra se i prihod ostvaren trajnim ili sezonskim iskorišćavanjem zemljišta u nepoljoprivredne svrhe (vađenje peska, šljunka i kamenja, proizvodnja kreča, cigle, crepa, ćumura i sl.), inkubatorskom proizvodnjom živine, kao i drugim sličnim delatnostima, nezavisno od toga da li su kao samostalne delatnosti registrovane kod nadležnog organa.
-
-#### ***Službeni glasnik RS, broj 112/2015
 
 ###### Član 32 – Poreski obveznik
 
@@ -633,8 +623,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl33a-st8"></a>Ako se obveznik iz stava 1. ovog člana opredeli da prestane sa isplatom lične zarade, dužan je da o tome u elektronskom obliku, preko portala Poreske uprave dostavi obaveštenje do 15. decembra tekuće godine.
 
 <a id="cl33a-st9"></a>U slučaju iz stava 8. ovog člana, obveznik iz stava 1. ovog člana od 1. januara godine koja sledi godini u kojoj je dostavio obaveštenje nadležnom poreskom organu nije dužan da vrši isplatu lične zarade.
-
-#### ****Službeni glasnik RS, broj 80/2026
 
 ###### Član 34 – Usklađivanje prihoda i rashoda
 
@@ -743,8 +731,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl42-st6"></a>Preduzetnik paušalac kome prestaje pravo na paušalno oporezivanje po osnovu iz člana 40. stav 2. tačka 5) ovog zakona, dužan je da vodi poslovne knjige najkasnije od dana kada postane obveznik poreza na dodatu vrednost u skladu sa zakonom kojim se uređuje porez na dodatu vrednost, bez utvrđivanja obaveze vođenja poslovnih knjiga rešenjem nadležnog poreskog organa.
 
-#### ***Službeni glasnik RS, broj 138/2022
-
 ###### Član 43 – Poslovne knjige i knjigovodstvene isprave
 
 <a id="cl43-st1"></a>Obveznici iz člana 32. ovog zakona dužni su da vode poslovne knjige i da u njima iskazuju poslovne promene u skladu sa zakonom kojim se uređuje računovodstvo, odnosno na način određen ovim zakonom.
@@ -795,13 +781,11 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl50-st2"></a>Bliže propise o sadržini poreskog bilansa i načinu njegovog sastavljanja donosi ministar.
 
-#### **Službeni glasnik RS, broj 113/2017
-
 ###### Član 51 – Evidentiranje prihoda i rashoda kod banke
 
 <a id="cl51-st1"></a>Obveznik iz člana 32. ovog zakona je dužan, nezavisno od načina na koji se oporezuje, da sva plaćanja vrši preko tekućeg računa kod banke i da vodi sredstva na tom računu, uključujući i uplatu primljenog gotovog novca, u skladu sa zakonom kojim se uređuje obavljanje plaćanja pravnih lica, preduzetnika i fizičkih lica koja ne obavljaju delatnost.
 
-#### POREZ NA PRIHODE OD AUTORSKIH PRAVA, PRAVA SRODNIH AUTORSKOM PRAVU I PRAVA INDUSTRIJSKE SVOJINE
+### Glava četvrta: POREZ NA PRIHODE OD AUTORSKIH PRAVA, PRAVA SRODNIH AUTORSKOM PRAVU I PRAVA INDUSTRIJSKE SVOJINE
 
 ###### Član 52 – Predmet oporezivanja
 
@@ -868,8 +852,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl54-st2"></a>Obveznik poreza na prihode od autorskih i srodnih prava i prava industrijske svojine je i naslednik imovinskog autorskog i srodnog prava i prava industrijske svojine i svako drugo fizičko lice koje ostvaruje naknadu po tim osnovama.
 
-#### **Službeni glasnik RS, broj 112/2015
-
 ###### Član 55 – Poreska osnovica
 
 <a id="cl55-st1"></a>Oporezivi prihod od autorskih i srodnih prava i prava industrijske svojine čini razlika između bruto prihoda i troškova koje je obveznik imao pri ostvarivanju i očuvanju prihoda, osim ako ovim zakonom nije drukčije propisano.
@@ -878,8 +860,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 - 1) u visini iz člana 12b stav 1. ovog zakona, ili
 - 2) u visini iz člana 12b stav 2. ovog zakona uvećane za 34% bruto prihoda ostvarenog u kvartalu.
-
-#### **Službeni glasnik RS, broj 138/2022
 
 ###### Član 56 – Normirani troškovi
 
@@ -926,7 +906,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl60-st1"></a>Ako Poreska uprava utvrdi da je interpretator, menadžer ili drugo angažovano lice po osnovu estradnog programa zabavne i narodne muzike ili drugog zabavnog programa ostvarilo prihod, a nije zaključilo ugovor sa organizatorom takvog programa, ili oceni da je ostvareni prihod veći od ugovorenog prihoda, bruto prihod se utvrđuje procenom u skladu sa zakonom koji uređuje poreski postupak i poresku administraciju, a oporezuje bez priznavanja normiranih, odnosno stvarnih troškova.
 
-#### POREZ NA PRIHODE OD KAPITALA
+### Glava peta: POREZ NA PRIHODE OD KAPITALA
 
 ###### Član 61 – Predmet oporezivanja
 
@@ -967,6 +947,8 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 1) na dinarska sredstva po osnovu štednih i drugih depozita (oročenih ili po viđenju);
 - 2) po osnovu dužničkih hartija od vrednosti čiji je izdavalac Republika, autonomna pokrajina, jedinica lokalne samouprave ili Narodna banka Srbije.
 
+### Glava peta a
+
 #### POREZ NA PRIHODE OD NEPOKRETNOSTI
 
 ###### Član 65a – Predmet oporezivanja
@@ -982,8 +964,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 1) zemljište;
 - 2) stambene, poslovne i druge zgrade, stanovi, poslovne prostorije, garaže i drugi (nadzemni i podzemni) građevinski objekti, odnosno njihovi delovi.
 
-#### **Službeni glasnik RS, broj 113/2017
-
 ###### Član 65b – Poreski obveznik
 
 <a id="cl65b-st1"></a>Obveznik poreza na prihode od nepokretnosti je fizičko lice koje izdavanjem u zakup ili podzakup nepokretnosti ostvari prihode po tom osnovu.
@@ -991,8 +971,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl65b-st2"></a>Obveznikom u smislu stava 1. ovog člana ne smatra se obveznik iz člana 32. ovog zakona, osim preduzetnika paušalca, koji nepokretnosti izdaje u zakup ili podzakup u okviru obavljanja registrovane samostalne delatnosti.
 
 <a id="cl65b-st3"></a>Obveznikom u smislu stava 1. ovog člana smatra se i fizičko lice koje ostvaruje prihod od iznajmljivanja stanova i soba za period duži od 30 dana, a koje saglasno zakonima kojima se uređuju ugostiteljstvo i turizam ne pruža ugostiteljske usluge.
-
-#### ***Službeni glasnik RS, broj 95/2018
 
 ###### Član 65v – Poreska osnovica
 
@@ -1004,13 +982,11 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl65v-st4"></a>Oporezivi prihod od nepokretnosti koji ostvari obveznik zakupac koji nepokretnost izdaje u podzakup, čini razlika između zakupnine koju ostvaruje i zakupnine koju plaća zakupodavcu.
 
-#### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 65g – Poreska stopa
 
 <a id="cl65g-st1"></a>Stopa poreza na prihode od nepokretnosti iznosi 20%.
 
-#### POREZ NA KAPITALNE DOBITKE
+### Glava sedma: POREZ NA KAPITALNE DOBITKE
 
 ###### Član 72 – Pojam kapitalnog dobitka i kapitalnog gubitka
 
@@ -1108,8 +1084,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl75-st5"></a>Nabavna cena hartija od vrednosti koje zaposleni dobije bez naknade od poslodavca ili od s poslodavcem povezanog lica u smislu člana 18. stav 1. tačka 11) i stav 2. ovog zakona, je nula dinara, osim u slučaju iz člana 74. stav 8. ovog zakona.
 
-#### ****Službeni glasnik RS, broj 118/2021
-
 ###### Član 76 – Poreska osnovica
 
 <a id="cl76-st1"></a>Oporezivi prihod na koji se plaća porez na kapitalni dobitak čini kapitalni dobitak utvrđen na način iz čl. 72. do 75. ovog zakona.
@@ -1125,8 +1099,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl78-st2"></a>Prebijanje kapitalnog gubitka sa kapitalnim dobitkom iz stava 1. ovog člana može se izvršiti u slučaju kada obveznik prvo ostvari kapitalni gubitak, a kasnije ostvari kapitalni dobitak.
 
 <a id="cl78-st3"></a>Ako se i posle prebijanja iz stava 1. ovog člana iskaže kapitalni gubitak, dopušteno je njegovo prebijanje u narednih pet godina u koje se uračunava i godina u kojoj je ostvaren prvobitni kapitalni gubitak u vezi sa kojim se vrši prebijanje sa kapitalnim dobitkom, na račun budućih kapitalnih dobitaka.
-
-#### **Službeni glasnik RS, broj 113/2017
 
 ###### Član 79 – Poresko oslobođenje
 
@@ -1158,13 +1130,11 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl80-st1"></a>Ako obveznik u rešavanje stambenog pitanja u smislu člana 79. ovog zakona uloži samo deo sredstava ostvarenih prodajom nepokretnosti, odnosno ako u osnovni kapital privrednog društva, odnosno u kapital investicionog fonda u smislu člana 79a ovog zakona uloži samo deo sredstava ostvarenih prodajom digitalne imovine, poreska obaveza mu se srazmerno umanjuje.
 
-#### POREZ NA OSTALE PRIHODE
+### Glava osma: POREZ NA OSTALE PRIHODE
 
 ###### Član 81 – Predmet oporezivanja
 
 <a id="cl81-st1"></a>Ostalim prihodima smatraju se: prihodi koje obveznik ostvari davanjem u zakup opreme, transportnih sredstava i drugih pokretnih stvari, dobici od igara na sreću, prihodi od osiguranja lica, prihodi sportista i sportskih stručnjaka, prihodi po osnovu pružanja ugostiteljskih usluga u skladu sa zakonima kojima se uređuju turizam i ugostiteljstvo, prihodi pomoraca i drugi prihodi, osim onih koji su posebno izuzeti ovim zakonom.
-
-#### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 82 – Prihodi od davanja u zakup pokretnih stvari
 
@@ -1189,8 +1159,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 1) pojedinačno ostvaren dobitak iz st. 2. i 3. ovog člana, do iznosa od 147.757 dinara;
 - 2) ostvaren dobitak od posebnih igara na sreću uključujući i posebne igre na sreću kada se priređuju preko sredstava elektronske komunikacije, u smislu zakona kojim se uređuju igre na sreću.
 
-#### *6Službeni glasnik RS, broj 6/2026
-
 ###### Član 84 – Prihodi od osiguranja lica
 
 <a id="cl84-st1"></a>Obveznik poreza na prihode od osiguranja lica je fizičko lice koje ostvari naknadu iz osiguranja lica.
@@ -1198,8 +1166,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl84-st2"></a>Oporezivi prihod od osiguranja lica predstavlja vrednost isplaćene naknade iz osiguranja lica umanjenu za iznos novčanih sredstava uplaćenih po osnovu premija osiguranja, ako nije izuzeta od oporezivanja u skladu sa članom 9. stav 1. tačka 7) ovog zakona.
 
 <a id="cl84-st3"></a>Izuzetno od stava 2. ovog člana, oporezivi prihod od osiguranja lica, u slučaju kad se povučena akumulirana sredstva po osnovu udela člana u neto imovini dobrovoljnog penzijskog fonda, po nalogu i za račun člana fonda, ulože u kupovinu anuiteta u društvu za osiguranje saglasno zakonu koji uređuje dobrovoljne penzijske fondove i penzijske planove, predstavlja vrednost isplaćene naknade iz osiguranja lica umanjenu za iznos povučenih akumuliranih sredstava uloženih u kupovinu anuiteta.
-
-#### **Službeni glasnik RS, broj 47/2013
 
 ###### Član 84a – Prihodi sportista i sportskih stručnjaka
 
@@ -1328,8 +1294,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl85-st18"></a>Izuzetno od odredaba stava 1. tačka 17) ovog člana, naknada koju ostvari preduzetnik ili preduzetnik paušalac koji prema zakonu koji uređuje relevantnu delatnost koju on obavlja ne može da bude u radnom odnosu kod nalogodavca, ne smatra se drugim prihodom u smislu ovog člana.
 
-#### *6Službeni glasnik RS, broj 6/2026
-
 ###### Član 86 – Poreska stopa
 
 <a id="cl86-st1"></a>Stopa poreza na ostale prihode iznosi 20%.
@@ -1339,7 +1303,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 1) od osiguranja lica iz člana 84. ovog zakona iznosi 15%;
 - 2) pomoraca iz člana 84v ovog zakona i od ugovorene naknade za izvršeni rad na koje se porez plaća samooporezivanjem a za koje se normirani troškovi priznaju u skladu sa članom 85. stav 5. tačka 2) podtačka (2) ovog zakona, iznosi 10%.
 
-#### GODIŠNJI POREZ NA DOHODAK GRAĐANA
+## Deo treći: GODIŠNJI POREZ NA DOHODAK GRAĐANA
 
 ###### Član 87 – Dohodak za oporezivanje
 
@@ -1373,8 +1337,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl87-st8"></a>Dohodak za oporezivanje čini razlika između dohotka utvrđenog u skladu sa st. 2. do 7. ovog člana i neoporezivog iznosa iz stava 1. ovog člana.
 
-#### *****Službeni glasnik RS, broj 94/2024
-
 ###### Član 88 – Poreska osnovica
 
 <a id="cl88-st1"></a>Osnovica godišnjeg poreza na dohodak građana je oporezivi dohodak, koji čini razlika između dohotka za oporezivanje iz člana 87. stav 8. ovog zakona i ličnih odbitaka koji iznose:
@@ -1385,8 +1347,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl88-st2"></a>Ukupan iznos ličnih odbitaka iz stava 1. ovog člana ne može biti veći od 50% dohotka za oporezivanje.
 
 <a id="cl88-st3"></a>Ako su dva ili više članova porodice obveznici godišnjeg poreza na dohodak građana, odbitak za izdržavane članove porodice može ostvariti samo jedan obveznik.
-
-#### **Službeni glasnik RS, broj 118/2021
 
 ###### Član 89 – Poreske stope
 
@@ -1408,11 +1368,13 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl89a-st5"></a>Obveznik iz stava 4. ovog člana dužan je da o gubitku prava na poreski kredit obavesti nadležni poreski organ u roku od 30 dana od dana gubitka prava i plati obavezu na ime prethodno priznatog prava na poreski kredit, sa pripadajućom kamatom od dana dospelosti za plaćanje godišnjeg poreza na dohodak građana za godinu za koju je izgubio pravo na poreski kredit.
 
-#### OPŠTE ODREDBE
+## Deo četvrti: PODNOŠENJE PORESKE PRIJAVE, UTVRĐIVANJE I NAPLATA POREZA
+
+### Glava prva: OPŠTE ODREDBE
 
 ###### Član 90
 
-#### PODNOŠENJE PORESKE PRIJAVE
+### Glava druga: PODNOŠENJE PORESKE PRIJAVE
 
 ###### Član 91 – Opšti javni poziv
 
@@ -1429,8 +1391,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl92-st3"></a>Poreski obveznik je u obavezi da izvrši izmenu, odnosno dopunu poreske prijave iz stava 2. ovog člana, u delu u kome nisu iskazani tačni i odgovarajući podaci i nakon toga podnese poresku prijavu u elektronskom obliku preko portala Poreske uprave.
 
 <a id="cl92-st4"></a>Ukoliko poreski obveznik u roku iz stava 1. ovog člana ne podnese poresku prijavu, Poreska uprava podnosi poresku prijavu za to lice.
-
-#### ***Službeni glasnik RS, broj 138/2022
 
 ###### Član 93 – Prijava za porez na prihode od samostalne delatnosti i poreski bilans
 
@@ -1449,8 +1409,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl94-st4"></a>Obveznik u smislu člana 43. st. 2. i 3. ovog zakona dužan je da u poreskoj prijavi iz stava 3. ovog člana iskaže i iznos obračunatog i plaćenog poreza u poreskom periodu do dana prekida, odnosno prestanka obavljanja samostalne delatnosti, kao i da uz poresku prijavu podnese i poreski bilans.
 
 <a id="cl94-st5"></a>Preduzetnik drugo lice kome prestane status obveznika poreza na dodatu vrednost u skladu sa zakonom kojim se uređuje porez na dodatu vrednost, uz zahtev za paušalno oporezivanje iz člana 42. st. 1. do 3. ovog zakona, dužan je da podnese i poresku prijavu u roku od 15 dana od dana prijema akta nadležnog poreskog organa kojim se potvrđuje brisanje iz evidencije za porez na dodatu vrednost.
-
-#### ****Službeni glasnik RS, broj 138/2022
 
 ###### Član 95 – Prijava za porez na kapitalne dobitke i ostale prihode na koje se porez ne plaća po odbitku
 
@@ -1504,7 +1462,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 3) za prihode po osnovu pružanja ugostiteljskih usluga – organizacionoj jedinici Poreske uprave nadležnoj za teritoriju na kojoj se nalazi ugostiteljski objekat;
 - 4) za kapitalne dobitke i za ostale prihode na koje se porez ne plaća po odbitku – u elektronskom obliku preko portala Poreske uprave ili u pismenom obliku – neposredno ili putem pošte organizacionoj jedinici Poreske uprave nadležnoj za teritoriju na kojoj ima prebivalište, odnosno boravište.
 
-#### UTVRĐIVANJE I NAPLATA POREZA
+### Glava treća: UTVRĐIVANJE I NAPLATA POREZA
 
 ###### Član 99 – Način utvrđivanja i plaćanja poreza
 
@@ -1561,8 +1519,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl100a-st9"></a>Porez na prihode iz člana 84v ovog zakona utvrđuje se i plaća na oporezivi prihod iz člana 84v stav 5. ovog zakona, za kalendarsku godinu.
 
 <a id="cl100a-st10"></a>Izuzetno od stava 9. ovog člana, obveznik iz člana 84v stav 6. ovog zakona nema obavezu plaćanja poreza na prihode iz člana 84v ovog zakona.
-
-#### ****Službeni glasnik RS, broj 94/2024
 
 ###### Član 101 – Način utvrđivanja i dospelost poreza po odbitku
 
@@ -1674,8 +1630,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 2) 15 dana od dana dostavljanja rešenja o utvrđivanju poreza – na kapitalne dobitke;
 - 3) 15 dana od dana isteka kvartala – na prihod po osnovu pružanja ugostiteljskih usluga.
 
-#### ****Službeni glasnik RS, broj 138/2022
-
 ###### Član 111 – Način utvrđivanja i dospelost poreza kod samooporezivanja
 
 <a id="cl111-st1"></a>Obveznik koji vodi poslovne knjige iz člana 43. st. 2. i 3. ovog zakona dužan je da u skladu sa ovim zakonom u poreskoj prijavi obračuna:
@@ -1719,8 +1673,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl114-st2"></a>Izuzetno od stava 1. ovog člana, obveznik koji vodi poslovne knjige iz člana 43. st. 2. i 3. ovog zakona mesečnu akontaciju poreza plaća u roku od 15 dana po isteku svakog meseca.
 
-#### **Službeni glasnik RS, broj 113/2017
-
 ###### Član 115 – Porez na kapitalne dobitke
 
 ###### Član 116 – Porez na ostale prihode
@@ -1731,7 +1683,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 119 – Rešenje o utvrđivanju poreza
 
-#### JEMSTVO, POVRAĆAJ POREZA I ZASTARELOST
+### Glava peta: JEMSTVO, POVRAĆAJ POREZA I ZASTARELOST
 
 ###### Član 157 – Jemstvo
 
@@ -1751,7 +1703,7 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 ###### Član 162
 
-#### KAZNENE ODREDBE
+## Deo peti: KAZNENE ODREDBE
 
 ###### Član 166
 

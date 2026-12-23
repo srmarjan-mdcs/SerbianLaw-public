@@ -2,7 +2,7 @@ Redakcijski prečišćen tekst
 
 ZAKON o postupku za upis u sudski registar "Službeni list SRJ", broj 80 od 4. novembra 1994, "Službeni glasnik RS", broj 55 od 21. maja 2004 - dr. zakon
 
-#### OSNOVNE ODREDBE
+## Deo prvi: OSNOVNE ODREDBE
 
 ###### Član 1
 
@@ -71,6 +71,8 @@ ZAKON o postupku za upis u sudski registar "Službeni list SRJ", broj 80 od 4. n
 ###### Član 17
 
 <a id="cl17-st1"></a>U postupku upisa u sudski registar, na pitanja koja nisu uređena ovim zakonom, shodno se primenjuju odredbe zakona kojim se uređuje parnični postupak.
+
+## Deo drugi: POSTUPAK ZA UPIS U SUDSKI REGISTAR
 
 #### 1. Nadležnost suda
 
@@ -277,7 +279,7 @@ ZAKON o postupku za upis u sudski registar "Službeni list SRJ", broj 80 od 4. n
 
 <a id="cl65-st1"></a>Podaci upisani u sudski registar objavljuju se u "Službenom listu SRJ", odnosno u drugom službenom glasilu određenom zakonom.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo treći: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 66
 

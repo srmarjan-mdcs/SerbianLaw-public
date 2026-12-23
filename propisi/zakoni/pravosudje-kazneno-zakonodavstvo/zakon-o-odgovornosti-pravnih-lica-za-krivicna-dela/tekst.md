@@ -4,6 +4,8 @@ o odgovornosti pravnih lica za krivična dela
 
 „Službeni glasnik RS“, broj 97 od 27. oktobra 2008.
 
+## Deo prvi
+
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
@@ -302,6 +304,8 @@ o odgovornosti pravnih lica za krivična dela
 ###### Član 34 – Shodna primena odredaba Krivičnog zakonika
 
 <a id="cl34-st1"></a>Na pravna lica shodno se primenjuju odredbe opšteg dela Krivičnog zakonika o: vremenskom važenju krivičnog zakonodavstva (član 5), krivičnom delu (član 14), izvršenju krivičnog dela nečinjenjem (član 15), vremenu izvršenja krivičnog dela (član 16), mestu izvršenja krivičnog dela (član 17), delu malog značaja (član 18), krajnjoj nuždi (član 20), podstrekavanju (član 34), pomaganju (član 35), granicama odgovornosti i kažnjivosti saučesnika (član 36), kažnjavanju podstrekača i pomagača za pokušaj i lakše krivično delo (član 37), svrsi kažnjavanja (član 42), povratu (član 55), ublažavanju kazne (član 56), svrsi uslovne osude (član 64), opozivanju uslovne osude zbog ranije učinjenog krivičnog dela (član 68), opozivanju uslovne osude zbog neispunjenja određenih obaveza (član 69), trajanju zaštitnog nadzora (član 75), posledicama neispunjenja obaveze zaštitnog nadzora (član 76), osnovu oduzimanja imovinske koristi (član 91), uslovima i načinu oduzimanja imovinske koristi (član 92), zaštiti oštećenog (član 93), prestanku pravnih posledica osude (član 101), zastarelosti krivičnog gonjenja (član 103), toku i prekidu zastarelosti krivičnog gonjenja (član 104), toku i prekidu zastarelosti izvršenja kazne i mera bezbednosti (član 107) i značenju izraza (član 112), ako ovim zakonom nije drukčije određeno.
+
+## Deo drugi
 
 ### I. KRIVIČNI POSTUPAK
 

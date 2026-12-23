@@ -4,7 +4,7 @@ o porezima na imovinu
 
 "Službeni glasnik RS", br. 26 od 20. aprila 2001, 45 od 2. jula 2002 - SUS, 80 od 26. novembra 2002, 80 od 26. novembra 2002 - dr. zakon, 135 od 21. decembra 2004, 61 od 30. juna 2007, 5 od 22. januara 2009, 101 od 29. decembra 2010, 24 od 4. aprila 2011, 78 od 19. oktobra 2011, 57 od 8. juna 2012 - US, 47 od 29. maja 2013, 68 od 3. jula 2014 - dr. zakon, 95 od 8. decembra 2018, 99 od 18. decembra 2018 - US, 86 od 6. decembra 2019, 144 od 27. novembra 2020, 118 od 9. decembra 2021, 138 od 12. decembra 2022, 92 od 27. oktobra 2023, 94 od 28. novembra 2024.
 
-#### OSNOVNE ODREDBE
+## Deo prvi: OSNOVNE ODREDBE
 
 ###### Član 1
 
@@ -14,7 +14,7 @@ o porezima na imovinu
 - 2) porez na nasleđe i poklon;
 - 3) porez na prenos apsolutnih prava.
 
-#### POREZ NA IMOVINU
+## Deo drugi: POREZ NA IMOVINU
 
 ###### Član 2 – Predmet oporezivanja
 
@@ -101,8 +101,6 @@ o porezima na imovinu
 <a id="cl4-st8"></a>Status obveznika poreza na imovinu ne može biti osnov za sticanje bilo kog prava na nepokretnosti.
 
 <a id="cl4-st9"></a>Prekid obavljanja delatnosti za određeni period ne dovodi do gubitka svojstva obveznika iz stava 7. tačka 3) ovog člana.
-
-#### ***Službeni glasnik RS, broj 144/2020
 
 ###### Član 5 – Poreska osnovica
 
@@ -313,8 +311,6 @@ o porezima na imovinu
 
 <a id="cl9-st2"></a>Poreski organ JLS ne plaća takse, naknade i druge troškove, za podatke koje pribavlja od organa iz stava 1. ovog člana za potrebe utvrđivanja poreza .
 
-#### ***Službeni glasnik RS, broj 94/2024
-
 ###### Član 10 – Nastanak poreske obaveze
 
 <a id="cl10-st1"></a>Obaveza po osnovu poreza na imovinu nastaje najranijim od sledećih dana: danom sticanja prava na koje se porez na imovinu plaća u skladu sa članom 2. stav 1. i članom 2a ovog zakona, danom uspostavljanja državine kad se porez plaća na državinu, danom početka korišćenja, danom osposobljavanja, danom izdavanja upotrebne dozvole, odnosno danom omogućavanja korišćenja imovine na drugi način.
@@ -368,8 +364,6 @@ o porezima na imovinu
 
 <a id="cl10-st15"></a>Na nastanak poreske obaveze za objekat nije od uticaja vrsta dozvole za izgradnju objekta (trajni objekti, privremeni objekti i sl.), odnosno da li je izvršen upis objekta i prava na njemu u odgovarajućem katastru, odnosno vrsta tog upisa, osim u slučaju upisa stečenog prava na nepokretnosti pre primopredaje iz stava 7. tačka 1) podtačka (1) ovog člana.
 
-#### ***Službeni glasnik RS, broj 138/2022
-
 ###### Član 10a – Prestanak poreske obaveze
 
 <a id="cl10a-st1"></a>Obaveza po osnovu poreza na imovinu prestaje najranijim od sledećih dana:
@@ -382,8 +376,6 @@ o porezima na imovinu
 <a id="cl10a-st2"></a>Danom prestanka poreske obaveze na delu zemljišta iz člana 2. stav 1. tač. 1) i 3) ovog zakona, prestaje poreska obaveza na preostalom delu zemljišta koje je površine do deset ari.
 
 <a id="cl10a-st3"></a>Danom kojim poreskom obvezniku prestaje pravo iz stava 1. tačka 1) ovog člana smatra se dan sticanja tog prava od strane drugog lica, u skladu sa članom 10. stav 7. ovog zakona.
-
-#### **Službeni glasnik RS, broj 138/2022
 
 ###### Član 11 – Poreske stope
 
@@ -418,8 +410,6 @@ o porezima na imovinu
 <a id="cl11-st13"></a>Stope poreza na imovinu iz stava 1. tač. 1) i 2) ovog člana su proporcionalne i utvrđuju se u istoj visini za sve vrste nepokretnosti obveznika koji vodi poslovne knjige, odnosno u istoj visini za sve vrste zemljišta obveznika koji ne vodi poslovne knjige, u svim zonama iste jedinice lokalne samouprave.
 
 <a id="cl11-st14"></a>U slučaju da skupština jedinice lokalne samouprave ne utvrdi visinu poreske stope, ili je utvrdi preko maksimalnog iznosa iz stava 1. ovog člana, porez na imovinu utvrdiće primenom najviše odgovarajuće poreske stope iz stava 1. ovog člana na prava na nepokretnosti obveznika koji vodi poslovne knjige, odnosno obveznika koji ne vodi poslovne knjige.
-
-#### ****Službeni glasnik RS, broj 144/2020
 
 ###### Član 12 – Poreska oslobođenja
 
@@ -493,7 +483,7 @@ o porezima na imovinu
 
 <a id="cl13-st6"></a>Umanjenje utvrđenog poreza iz st. 1. i 2. ovog člana ne vrši se za nepokretnosti za koje se porez utvrđuje samooporezivanjem.
 
-#### POREZ NA NASLEĐE I POKLON
+## Deo treći: POREZ NA NASLEĐE I POKLON
 
 ###### Član 14 – Predmet oporezivanja
 
@@ -536,8 +526,6 @@ o porezima na imovinu
 - 2) plovilo, koje je na teritoriji Republike Srbije najmanje jedanput, počev od njegove proizvodnje ili poslednjeg uvoza, bilo upisano u propisani upisnik u skladu sa propisima;
 - 3) vazduhoplov, koji je na teritoriji Republike Srbije najmanje jedanput, počev od njegove proizvodnje ili poslednjeg uvoza, bio upisan u propisani registar ili evidenciju.
 
-#### ****Službeni glasnik RS, broj 138/2022
-
 ###### Član 15 – Poreski obveznik
 
 <a id="cl15-st1"></a>Obveznik poreza na nasleđe i poklon je rezident i nerezident Republike Srbije, odnosno otvoreni investicioni fond, odnosno alternativni investicioni fond, koji nema svojstvo pravnog lica a koji je upisan u odgovarajući registar u skladu sa zakonom, koji nasledi ili na poklon primi pravo iz člana 14. stav 1. ovog zakona na nepokretnosti koja se nalazi na teritoriji Republike Srbije.
@@ -547,8 +535,6 @@ o porezima na imovinu
 <a id="cl15-st3"></a>Obveznik poreza na nasleđe i poklon koji nasledi ili na poklon primi predmet oporezivanja iz člana 14. st. 2. i 3. ovog zakona je nerezident Republike Srbije za predmet koji se nalazi na teritoriji Republike Srbije.
 
 <a id="cl15-st4"></a>Za svrhu oporezivanja porezom na nasleđe i poklon i porezom na prenos apsolutnih prava, u pogledu rezidentstva pravnog lica primenjuju se odredbe zakona kojim se uređuje porez na dobit pravnih lica, a u pogledu rezidentstva fizičkog lica – odredbe zakona kojim se uređuje porez na dohodak građana.
-
-#### ****Službeni glasnik RS, broj 144/2020
 
 ###### Član 16 – Poreska osnovica
 
@@ -579,8 +565,6 @@ o porezima na imovinu
 
 <a id="cl16-st6"></a>Vrednost = (320 x radna zapremina motora + 6400 x snaga motora) x koeficijent starosti vozila.
 
-#### ***Službeni glasnik RS, broj 94/2024
-
 ###### Član 17 – Nastanak poreske obaveze
 
 <a id="cl17-st1"></a>Poreska obaveza u odnosu na nasleđe nastaje danom pravosnažnosti rešenja o nasleđivanju, osim u slučaju iz st. 3. i 5. ovog člana.
@@ -596,8 +580,6 @@ o porezima na imovinu
 
 <a id="cl17-st5"></a>Ako nasleđe, odnosno poklon koje je predmet oporezivanja u skladu sa članom 14. ovog zakona, nije prijavljen u smislu člana 35. ovog zakona, ili je prijavljen neblagovremeno, ili obveznik nema obavezu podnošenja poreske prijave u skladu sa članom 34. ovog zakona, smatraće se da je poreska obaveza nastala danom saznanja nadležnog poreskog organa za nasleđe, odnosno poklon.
 
-#### **Službeni glasnik RS, broj 86/2019
-
 ###### Član 18 – Poreske stope
 
 <a id="cl18-st1"></a>Stope poreza na nasleđe i poklon su proporcionalne.
@@ -607,8 +589,6 @@ o porezima na imovinu
 <a id="cl19-st1"></a>Obveznici koji se, u odnosu na ostavioca, odnosno poklonodavca, nalaze u drugom naslednom redu po zakonskom redu nasleđivanja (u daljem tekstu: nasledni red), porez na nasleđe i poklon plaćaju po stopi od 1,5%.
 
 <a id="cl19-st2"></a>Obveznici koji se, u odnosu na ostavioca odnosno poklonodavca, nalaze u trećem i daljem naslednom redu, odnosno obveznici koji sa ostaviocem, odnosno poklonodavcem nisu u srodstvu, porez na nasleđe i poklon plaćaju po stopi od 2,5%.
-
-#### **Službeni glasnik RS, broj 101/2010
 
 ###### Član 20 – Poreska oslobođenja
 
@@ -649,7 +629,7 @@ o porezima na imovinu
 
 <a id="cl22-st1"></a>Rezident Republike Srbije koji nasledi, odnosno na poklon primi, predmet oporezivanja iz člana 14. st. 2. i 3. ovog zakona koji se nalazi u inostranstvu, na koje nasleđe, odnosno poklon, je u državi na čijoj teritoriji se taj predmet nalazi porez plaćen, ima pravo na umanjenje poreza na nasleđe i poklon u Republici Srbiji utvrđenog prema odredbama ovog zakona, u visini poreza na nasleđe, odnosno na poklon, plaćenog u toj državi, a najviše do iznosa koji bi se platio primenom odredaba ovog zakona, na nasleđe, odnosno na poklon, ostvaren u toj državi.
 
-#### POREZ NA PRENOS APSOLUTNIH PRAVA
+## Deo četvrti: POREZ NA PRENOS APSOLUTNIH PRAVA
 
 ###### Član 23 – Predmet oporezivanja
 
@@ -707,8 +687,6 @@ o porezima na imovinu
 
 <a id="cl26-st3"></a>Porez na prenos apsolutnih prava u ostalim slučajevima iz čl. 23. i 24. ovog zakona plaća se na prenos tih prava, odnosno na davanje građevinskog, odnosno vodnog zemljišta u zakup iz člana 23. stav 2. ovog zakona, ostvaren na teritoriji Republike Srbije.
 
-#### ****Službeni glasnik RS, broj 144/2020
-
 ###### Član 27 – Poreska osnovica
 
 <a id="cl27-st1"></a>Osnovica poreza na prenos apsolutnih prava je ugovorena cena u trenutku nastanka poreske obaveze, ukoliko nije niža od tržišne vrednosti, osim na prenos prava svojine na upotrebljavanom motornom vozilu.
@@ -763,8 +741,6 @@ o porezima na imovinu
 
 <a id="cl28-st1"></a>Kod razmene prava iz čl. 23, 24. i 24a ovog zakona, poreska osnovica se utvrđuje za svako pravo koje je predmet razmene, u skladu sa odredbom čl. 27. i 27a ovog zakona.
 
-#### **Službeni glasnik RS, broj 118/2021
-
 ###### Član 29 – Nastanak poreske obaveze
 
 <a id="cl29-st1"></a>Poreska obaveza nastaje danom zaključenja ugovora o prenosu apsolutnih prava, odnosno o prenosu prava trajnog korišćenja parking mesta iz člana 23. stav 1. tačka 6) ovog zakona, odnosno o davanju građevinskog, odnosno vodnog zemljišta u zakup iz člana 23. stav 2. ovog zakona, osim u slučajevima iz st. 2. do 9. ovog člana.
@@ -784,8 +760,6 @@ o porezima na imovinu
 <a id="cl29-st8"></a>Kod sticanja prava raspodelom likvidacionog ostatka poreska obaveza nastaje danom donošenja odluke o raspodeli likvidacionog ostatka, a ako je protiv te odluke vođen spor – danom pravosnažnosti odluke kojom je okončan spor u vezi raspodele likvidacionog ostatka.
 
 <a id="cl29-st9"></a>Ako ugovor , odluka suda, odnosno akt državnog, odnosno drugog nadležnog organa ili lica sa javnim ovlašćenjem ili drugi pravni osnov prenosa prava iz čl. 23. i 24. ovog zakona, nisu prijavljeni ili su prijavljeni neblagovremeno, ili obveznik nema obavezu podnošenja poreske prijave u skladu sa članom 34. ovog zakona, smatraće se da je poreska obaveza nastala danom saznanja nadležnog poreskog organa za prenos.
-
-#### *6Službeni glasnik RS, broj 138/2022
 
 ###### Član 30 – Poreske stope
 
@@ -847,7 +821,7 @@ o porezima na imovinu
 
 <a id="cl31b-st3"></a>Nadležni poreski organ je dužan da tromesečno, u roku od dvadeset dana po isteku tromesečja, Ministarstvu finansija – organizacionoj jedinici nadležnoj za poslove budžeta, dostavlja izveštaj o iznosima poreza iz stava 2. ovog člana, u prethodnom tromesečju.
 
-#### UTVRĐIVANJE I NAPLATA POREZA NA IMOVINU
+## Deo peti: UTVRĐIVANJE I NAPLATA POREZA NA IMOVINU
 
 ###### Član 32
 
@@ -1105,8 +1079,6 @@ o porezima na imovinu
 
 <a id="cl42-st2"></a>Kad je obveznik poreza na prenos apsolutnih prava prenosilac prava, lice na koje je preneto apsolutno pravo, odnosno poklonodavac, koji se ugovorom obavezao da plati porez na prenos apsolutnih prava, odnosno porez na poklon, jemči solidarno za plaćanje tog poreza.
 
-#### **Službeni glasnik RS, broj 138/2022
-
 ###### Član 42a – Obaveza dostavljanja ugovora i drugih isprava poreskom organu i jedinici lokalne samouprave
 
 <a id="cl42a-st1"></a>Osnovni sud na području na kome nisu imenovani javni beležnici, dužan je da ispravu koju je sastavio, odnosno overio, odnosno potvrdio, ili pravosnažnu odluku koju je doneo dostavi u roku od deset dana od dana izvršenja te radnje, odnosno pravosnažnosti, i to:
@@ -1132,13 +1104,13 @@ o porezima na imovinu
 
 <a id="cl42a-st7"></a>Javni beležnik je dužan da pravosnažno rešenje o nasleđivanju koje je doneo u vršenju zakonom poverenih javnih ovlašćenja, po osnovu koga lice iz člana 4. stav 6. ovog zakona nasleđuje nepokretnost za koju ne postoje podaci u katastru nepokretnosti i katastru vodova, dostavi organu jedinice lokalne samouprave nadležnom prema mestu nepokretnosti, u roku od 30 dana od dana pravosnažnosti.
 
-#### KAZNENE ODREDBE
+## Deo šesti: KAZNENE ODREDBE
 
 ###### Član 43
 
 ###### Član 44
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo sedmi: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 45
 

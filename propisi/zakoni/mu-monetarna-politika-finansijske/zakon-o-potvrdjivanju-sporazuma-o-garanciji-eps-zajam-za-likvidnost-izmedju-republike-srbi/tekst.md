@@ -816,7 +816,7 @@ o potvrđivanju Sporazuma o garanciji (EPS Zajam za likvidnost) između Republik
 
 <a id="cl2-st394"></a>CASSA DEPOSITI E PRESTITI S.P.A.
 
-#### Ime: PAOLO LOMBARDO
+#### Od strane: _______________________________ – Ime: PAOLO LOMBARDO
 
 ###### Član 3 – Funkcija: DIREKTOR MEĐUNARODNE RAZVOJNE SARADNJE
 

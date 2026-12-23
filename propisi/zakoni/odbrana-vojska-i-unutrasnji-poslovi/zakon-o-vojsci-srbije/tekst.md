@@ -4,6 +4,10 @@ o Vojsci Srbije
 
 „Službeni glasnik RS“, br. 116 od 11. decembra 2007, 88 od 28. oktobra 2009, 101 od 29. decembra 2010 - dr. zakon, 10 od 29. januara 2015, 88 od 23. oktobra 2015 - US, 36 od 10. maja 2018, 94 od 27. decembra 2019, 74 od 23. jula 2021, 109 od 4. decembra 2025, 109 od 4. decembra 2025 - dr. zakon
 
+## DEO PRVI
+
+### Glava I: Osnovne odredbe
+
 #### 1. Sadržina zakona
 
 ###### Član 1
@@ -379,6 +383,10 @@ o Vojsci Srbije
 
 <a id="cl31a-st5"></a>Evidencije koje sadrže podatke o učenicima i kadetima vojnoškolskih ustanova uređuju se posebnim zakonom.
 
+## DEO DRUGI: SLUŽBA U VOJSCI SRBIJE
+
+### Glava II: Popuna Vojske Srbije
+
 #### 1. Osnovne odredbe
 
 ###### Član 32
@@ -512,6 +520,8 @@ o Vojsci Srbije
 <a id="cl46-st1"></a>Oficir, podoficir, odnosno profesionalni vojnik po ugovoru na neodređeno vreme, po zahtevu ili uz pristanak može biti preveden iz jednog roda ili službe u drugi rod ili službu ako ima stručnu spremu za rod, odnosno službu u koju se prevodi i ako potrebe popune to zahtevaju.
 
 <a id="cl46-st2"></a>Uslove i način prevođenja iz stava 1. ovog člana propisuje ministar odbrane.
+
+### Glava III: Posebna ovlašćenja i dužnosti vojnih lica
 
 #### 1. Opšte odredbe
 
@@ -666,6 +676,8 @@ o Vojsci Srbije
 
 <a id="cl53v-st1"></a>Način, postupak i ovlašćenja za vršenje unutrašnje kontrole rada Vojne policije i postupanje po pritužbama na rad Vojne policije bliže uređuje ministar odbrane, u skladu sa propisima o unutrašnjoj kontroli propisanoj za vojnopolicijska ovlašćenja.
 
+### Glava IV: Unapređivanje vojnih lica
+
 #### 1. Unapređivanje vojnika, učenika i kadeta vojnoškolskih ustanova i lica na drugom stručnom osposobljavanju za oficire i podoficire
 
 ###### Član 54
@@ -748,7 +760,7 @@ o Vojsci Srbije
 
 <a id="cl64-st1"></a>Uslove i način unapređenja vojnih lica uređuje Vlada, na predlog ministra odbrane.
 
-##### Glava V
+### Glava V
 
 ###### Član 65 – Ocenjivanje i priznanja
 
@@ -763,6 +775,8 @@ o Vojsci Srbije
 <a id="cl66-st2"></a>Posebna priznanja (vojne spomen-medalje i vojne spomenice) izrađuje Narodna banka Srbije – Zavod za izradu novčanica i kovanog novca.
 
 <a id="cl66-st3"></a>Ministar odbrane, u okviru svojih nadležnosti, uređuje vrste priznanja i nenovčanih nagrada pripadnicima Vojske Srbije, organizacionim delovima Vojske Srbije i drugim subjektima za ostvarene rezultate i doprinose u ostvarivanju nadležnosti Vojske Srbije, kriterijume za njihovu dodelu i način njihovog pribavljanja i dodele.
+
+### Glava VI: Stanja u službi profesionalnih vojnih lica
 
 #### 1. Vrste stanja u službi
 
@@ -920,8 +934,6 @@ o Vojsci Srbije
 
 <a id="cl76-st4"></a>Oficiru podoficiru, odnosno profesionalnom vojniku po ugovoru na neodređeno vreme vreme provedeno na raspolaganju ne računa se u vreme potrebno za unapređenje.
 
-##### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 76a – 6a Stanje mirovanja
 
 <a id="cl76a-st1"></a>Profesionalnom vojnom licu miruju prava i obaveze na službi i po osnovu službe u Vojsci Srbije, osim onih za koje je ovim zakonom ili opštim aktom drugačije određeno, ako privremeno ne vrši službu zbog:
@@ -963,7 +975,7 @@ o Vojsci Srbije
 
 <a id="cl79-st1"></a>Vlada, na predlog ministra odbrane, uređuje način i uslove postavljanja profesionalnih vojnih lica na dužnosti, premeštaj i regulisanje drugih stanja u službi utvrđenih ovim zakonom za vreme mira, kao i raspoređivanje profesionalnih vojnih lica na odgovarajuće dužnosti i način rešavanja drugih pitanja koja proizlaze iz odnosa u službi tih lica za vreme ratnog stanja.
 
-##### Glava VII
+### Glava VII
 
 ###### Član 80 – Obaveza služenja u Vojsci Srbije po završenom školovanju, usavršavanju, odnosno učešću u multinacionalnim operacijama
 
@@ -984,6 +996,8 @@ o Vojsci Srbije
 <a id="cl80-st8"></a>Ukoliko lice iz stava 4. ovog člana ne provede u službi u Vojsci Srbije najmanje trostruko vreme provedeno u multinacionalnoj operaciji u koju je bilo upućeno, dužno je da plati ugovornu kaznu predviđenu ugovorom o angažovanju u multinacionalnim operacijama, u skladu sa kriterijumima koje utvrđuje ministar odbrane.
 
 <a id="cl80-st9"></a>Ministar odbrane propisuje bliže uslove i način stipendiranja za potrebe Vojske Srbije, dužinu trajanja službe u Vojsci Srbije po završetku određene vrste školovanja, usavršavanja ili specijalizacije i postupak utvrđivanja i povraćaja troškova školovanja, stipendiranja, specijalizacije, odnosno usavršavanja, u skladu sa troškovima školovanja, stipendiranja, specijalizacije ili usavršavanja i vremenom provedenim po završetku školovanja, specijalizacije ili usavršavanja na službi u Vojsci Srbije.
+
+### Glava VIII: Plate i druga novčana primanja vojnih lica
 
 #### 1. Plate i druga novčana primanja profesionalnih vojnih lica
 
@@ -1166,6 +1180,8 @@ o Vojsci Srbije
 
 <a id="cl95-st3"></a>Ministar odbrane, uz saglasnost Vlade, propisuje: koeficijente za obračun plate; uslove i merila za uvećanje i umanjenje plate, naknade plate, rokove za isplatu, visinu stipendije za školovanje u inostranstvu; otpremninu za lica kojima je prestala služba na određeno vreme; novčane nagrade i pomoć i uslove, način ostvarivanja i visinu naknada putnih i drugih troškova i drugih primanja u Vojsci Srbije.
 
+### Glava IX: Radno vreme, odmori i odsustva vojnih lica
+
 #### 1. Radno vreme
 
 ###### Član 96
@@ -1291,6 +1307,8 @@ o Vojsci Srbije
 <a id="cl109-st1"></a>Odredbe čl. 96. do 108. ovog zakona ne primenjuju se za vreme ratnog stanja.
 
 <a id="cl109-st2"></a>Vlada bliže uređuje radno vreme, odmore i odsustva vojnih lica, na predlog ministra odbrane.
+
+### Glava X: Prestanak profesionalne vojne službe
 
 #### 1. Razlozi za prestanak profesionalne vojne službe
 
@@ -1432,6 +1450,8 @@ o Vojsci Srbije
 <a id="cl119-st2"></a>Izuzetno, profesionalnom vojnom licu iz stava 1. tačka 6) ovog člana, na predlog načelnika Generalštaba, a po odluci ministra odbrane, starosna granica za prestanak profesionalne vojne službe na pojedinim formacijskim mestima određenih specijalnosti, može se produžiti do navršenih 58 godina života.
 
 <a id="cl119-st3"></a>Profesionalnom vojnom licu u službi na određeno vreme ugovor o radu produžava se do ukidanja ratnog ili vanrednog stanja.
+
+### Glava XI: Služba civilnih lica na službi u Vojsci Srbije
 
 #### 1. Prijem u službu
 
@@ -1593,7 +1613,7 @@ o Vojsci Srbije
 - 11) o prestanku službe u Vojsci Srbije po zahtevu (član 110. stav 1. tačka 6);
 - 12) o zaštitnim merama (čl. 179. do 184).
 
-##### Glava XII
+### Glava XII
 
 ###### Član 135 – Nadležnost za rešavanje o odnosima u službi i za donošenje drugih akata
 
@@ -1647,6 +1667,8 @@ o Vojsci Srbije
 <a id="cl142-st1"></a>Za donošenje rešenja u upravnom postupku mesno je nadležan starešina komande, jedinice ili ustanove u kojoj se lice o čijem se pravu, odnosno obavezi rešava nalazi u službi, a za lica kojima je prestala služba, starešina komande, jedinice ili ustanove Vojske Srbije u kojoj se lice nalazilo na dan prestanka službe, odnosno sledbenik komande, jedinice ili ustanove Vojske Srbije koja je prestala da postoji.
 
 <a id="cl142-st2"></a>Ako se rešava o pravu, odnosno obavezi starešine komande, jedinice ili ustanove iz stava 1. ovog člana ili ako taj starešina po zakonu treba da bude izuzet od rešavanja iz drugih razloga, za donošenje rešenja mesno je nadležan starešina komande, jedinice ili ustanove Vojske Srbije koji mu je neposredno pretpostavljen.
+
+### Glava XIII: Odgovornost pripadnika Vojske Srbije
 
 #### 1. Opšte odredbe o odgovornosti pripadnika Vojske Srbije
 
@@ -2046,7 +2068,7 @@ o Vojsci Srbije
 
 <a id="cl184-st2"></a>Ako nađe da su prestali razlozi zbog kojih je izrečena mera udaljenja od funkcionalne dužnosti zabrana samostalnog vršenja određene dužnosti u trajanju do šest meseci, nadležni starešina obustaviće dalje izvršenje mere udaljenja od funkcionalne dužnosti.
 
-##### Glava XIV
+### Glava XIV
 
 ###### Član 185 – Gubitak čina
 
@@ -2074,7 +2096,9 @@ o Vojsci Srbije
 
 <a id="cl188-st1"></a>Lice kome je vraćen čin po odredbama člana 186. i člana 187. stav 2. ovog zakona može biti primljeno u profesionalnu vojnu službu po odredbama ovog zakona.
 
-##### Glava XV
+## DEO TREĆI
+
+### Glava XV
 
 ###### Član 189 – Prelazne i završne odredbe
 

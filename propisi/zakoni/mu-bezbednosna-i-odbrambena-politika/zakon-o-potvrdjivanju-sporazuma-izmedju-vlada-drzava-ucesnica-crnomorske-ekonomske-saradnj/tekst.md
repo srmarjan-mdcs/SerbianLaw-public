@@ -675,6 +675,26 @@ o potvrđivanju Sporazuma između vlada država učesnica Crnomorske ekonomske s
 - 6. Bilo koja Strana može predložiti izmene i dopune ovog dopunskog protokola. Izmene i dopune se prihvataju uz saglasnost svih Strana i stupaju na snagu u skladu sa st. 3. i 4. ovog člana.
 - 7. Dve godine nakon stupanja na snagu ovog dopunskog protokola, Strane će izvršiti privremeni pregled rezultata ostvarenih kroz sprovođenje odredbi ovog dopunskog protokola. Konačna ocena će se dati četiri godine nakon njegovog stupanja na snagu, u cilju postizanja dogovora o neophodnim merama za dalje unapređenje saradnje.
 
+<a id="cl4-st66"></a>Za Vladu Republike Albanije
+
+<a id="cl4-st67"></a>Za Vladu Republike Jermenije
+
+<a id="cl4-st68"></a>Za Vladu Republike Azerbejdžan
+
+<a id="cl4-st69"></a>Za Vladu Republike Bugarske
+
+<a id="cl4-st70"></a>Za Vladu Gruzije
+
+<a id="cl4-st71"></a>Za Vladu Republike Grčke
+
+<a id="cl4-st72"></a>Za Vladu Republike Moldavije
+
+<a id="cl4-st73"></a>Za Vladu Rumunije
+
+<a id="cl4-st74"></a>Za Vladu Ruske Federacije
+
+<a id="cl4-st75"></a>Za Vladu Srbije i Crne Gore
+
 #### Za Vladu Republike Turske
 
 ###### Član 5 – Za Vladu Ukrajine

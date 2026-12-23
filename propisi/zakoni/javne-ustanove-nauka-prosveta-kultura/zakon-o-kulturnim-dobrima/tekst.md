@@ -185,7 +185,7 @@ Prestaju da važi odredbe Zakona, i to čl. 66–74. u delu koji se odnosi na ra
 
 ###### Član 98
 
-#### 1. Mere tehničke zaštite na nepokretnim kulturnim dobrima
+#### VII glava – MERE ZAŠTITE I DRUGI RADOVI NA KULTURNIM DOBRIMA – 1. Mere tehničke zaštite na nepokretnim kulturnim dobrima
 
 ###### Član 99
 

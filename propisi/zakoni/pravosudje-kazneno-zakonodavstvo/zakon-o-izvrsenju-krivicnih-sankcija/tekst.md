@@ -4,7 +4,9 @@ o izvršenju krivičnih sankcija
 
 "Službeni glasnik RS", broj 55 od 23. maja 2014, 35 od 21. maja 2019.
 
-#### OSNOVNE ODREDBE
+## Deo prvi: OPŠTI DEO
+
+### Glava prva: OSNOVNE ODREDBE
 
 ###### Član 1 – Sadržina zakona
 
@@ -90,7 +92,9 @@ o izvršenju krivičnih sankcija
 
 <a id="cl11-st2"></a>Lice prema kome se izvršava krivična sankcija ne plaća troškove izvršenja, osim ako zakonom nije drugačije određeno.
 
-### I. UPRAVA ZA IZVRŠENJE KRIVIČNIH SANKCIJA
+### Glava druga: DRŽAVNI ORGANI NADLEŽNI ZA IZVRŠENJE KRIVIČNIH SANKCIJA
+
+#### I. UPRAVA ZA IZVRŠENJE KRIVIČNIH SANKCIJA
 
 ###### Član 12 – Delatnost Uprave
 
@@ -108,9 +112,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl12-st7"></a>Uprava ostvaruje saradnju sa odgovarajućim ustanovama, udruženjima i organizacijama koje se bave problemima izvršenja krivičnih sankcija.
 
-#### 1. UREĐENJE UPRAVE
-
-##### 1.1 Zavodi
+##### 1. UREĐENJE UPRAVE – 1.1 Zavodi
 
 ###### Član 13 – Vrste zavoda
 
@@ -298,7 +300,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl30-st3"></a>Imalac službene legitimacije i značke dužan je da za vreme obavljanja poslova nosi službenu legitimaciju i značku.
 
-### II. JAVNOST RADA UPRAVE
+#### II. JAVNOST RADA UPRAVE
 
 ###### Član 31
 
@@ -318,7 +320,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl32-st5"></a>Direktor Uprave može licima koja posećuju zavod odobriti razgovor sa osuđenim licima, uz prisustvo ili bez prisustva zaposlenog u zavodu.
 
-### III. SUDIJA ZA IZVRŠENJE
+#### III. SUDIJA ZA IZVRŠENJE
 
 ###### Član 33 – Pojam sudije za izvršenje krivičnih sankcija
 
@@ -441,7 +443,11 @@ o izvršenju krivičnih sankcija
 
 <a id="cl42-st1"></a>Sudija za izvršenje najmanje jednom u svaka četiri meseca u toku godine obilazi zavode na teritoriji svoje mesne nadležnosti, razgovara sa osuđenima i informiše ih o načinima ostvarivanja njihovih prava.
 
-### I. OPŠTE ODREDBE
+## Deo drugi: IZVRŠENJE KRIVIČNIH SANKCIJA
+
+### Glava treća: IZVRŠENJE KAZNE ZATVORA
+
+#### I. OPŠTE ODREDBE
 
 ###### Član 43 – Svrha izvršenja kazne zatvora
 
@@ -475,7 +481,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl48-st1"></a>Licu otpuštenom sa izdržavanja kazne pruža se neophodna pomoć i podrška kako bi se umanjio rizik vršenja novih krivičnih dela i kako bi mu se olakšao uspešan povratak u zajednicu.
 
-### II. UPUĆIVANJE I RASPOREĐIVANJE OSUĐENIH U ZAVODE
+#### II. UPUĆIVANJE I RASPOREĐIVANJE OSUĐENIH U ZAVODE
 
 ###### Član 49 – Upućivanje osuđenih u zavode
 
@@ -511,7 +517,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl52-st2"></a>Protiv odluke direktora Uprave kojom se određuje naknadno raspoređivanje, osuđeni ima pravo žalbe sudiji za izvršenje.
 
-### III. POSTUPAK UPUĆIVANJA NA IZVRŠENJE KAZNE ZATVORA
+#### III. POSTUPAK UPUĆIVANJA NA IZVRŠENJE KAZNE ZATVORA
 
 ###### Član 53 – Radnje koje prethode upućivanju osuđenog u zavod
 
@@ -563,9 +569,9 @@ o izvršenju krivičnih sankcija
 
 <a id="cl58-st2"></a>U slučaju iz stava 1. ovog člana početak izvršenja kazne zatvora računa se od dana kada je osuđeni lišen slobode.
 
-### IV. ODLAGANJE IZVRŠENJA KAZNE ZATVORA
+#### IV. ODLAGANJE IZVRŠENJA KAZNE ZATVORA
 
-#### 1. Odlaganje izvršenja kazne zatvora na molbu osuđenog
+##### 1. Odlaganje izvršenja kazne zatvora na molbu osuđenog
 
 ###### Član 59 – Razlozi i trajanje odlaganja izvršenja kazne zatvora
 
@@ -641,13 +647,13 @@ o izvršenju krivičnih sankcija
 
 <a id="cl68-st2"></a>Žalba odlaže izvršenje rešenja.
 
-#### 2. Odlaganje izvršenja kazne zatvora povodom vanrednih pravnih sredstava
+##### 2. Odlaganje izvršenja kazne zatvora povodom vanrednih pravnih sredstava
 
 ###### Član 69
 
 <a id="cl69-st1"></a>Sud koji odlučuje o zahtevu za ponavljanje krivičnog postupka podnetog u korist osuđenog može odložiti izvršenje kazne zatvora i pre pravnosnažnosti rešenja o dozvoli ponavljanja postupka.
 
-#### 3. Odlaganje izvršenja kazne na zahtev javnog tužioca
+##### 3. Odlaganje izvršenja kazne na zahtev javnog tužioca
 
 ###### Član 70
 
@@ -655,7 +661,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl70-st2"></a>Odluka o odlaganju izvršenja kazne prestaje da važi ako javni tužilac pravno sredstvo ne upotrebi u roku od 30 dana od dana prijema odluke o odlaganju.
 
-### V. PRIJEM I RAZVRSTAVANJE OSUĐENOG U ZAVODU
+#### V. PRIJEM I RAZVRSTAVANJE OSUĐENOG U ZAVODU
 
 ###### Član 71 – Prijem osuđenog
 
@@ -711,9 +717,9 @@ o izvršenju krivičnih sankcija
 
 <a id="cl75-st6"></a>Ministar nadležan za poslove pravosuđa donosi propis koji uređuje tretman, program postupanja, razvrstavanje i naknadno razvrstavanje osuđenih.
 
-### VI. POLOŽAJ OSUĐENOG
+#### VI. POLOŽAJ OSUĐENOG
 
-#### 1. Prava osuđenog
+##### 1. Prava osuđenog
 
 ###### Član 76 – Pravo na čovečno postupanje
 
@@ -1149,7 +1155,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl128-st1"></a>Osuđeni ima pravo da se bez prisustva zaposlenih lica u zavodu prituži ovlašćenom licu koje nadzire rad zavoda.
 
-#### 2. Proširena prava i pogodnosti osuđenog
+##### 2. Proširena prava i pogodnosti osuđenog
 
 ###### Član 129
 
@@ -1182,7 +1188,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl129-st8"></a>Protiv odluke direktora Uprave po žalbi na odluku o oduzimanju proširenih prava i pogodnosti, osuđeni može podneti zahtev za zaštitu sudiji za izvršenje.
 
-#### 3. Premeštaj osuđenog
+##### 3. Premeštaj osuđenog
 
 ###### Član 130
 
@@ -1196,7 +1202,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl131-st1"></a>Zavod u koji je osuđeni premešten dužan je da odmah posle premeštaja osuđenom omogući da se javi porodici ili licu koje on odredi, o trošku zavoda.
 
-#### 4. Prekid izvršenja kazne zatvora
+##### 4. Prekid izvršenja kazne zatvora
 
 ###### Član 132 – Prekid izvršenja kazne odlukom direktora Uprave
 
@@ -1240,7 +1246,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl138-st1"></a>Na prekid izvršenja kazne zatvora shodno se primenjuju odredbe ovog zakona kojim se uređuje odlaganje izvršenja kazne zatvora.
 
-#### 5. Smrt osuđenog
+##### 5. Smrt osuđenog
 
 ###### Član 139
 
@@ -1254,9 +1260,9 @@ o izvršenju krivičnih sankcija
 
 <a id="cl140-st2"></a>Ako osuđeni nema porodicu, ili porodica, odnosno lice koje je on odredio, ne prihvati posmrtne ostatke, posmrtni ostaci osuđenog sahranjuju se o trošku zavoda.
 
-### VII. MERE ZA ODRŽAVANJE REDA I BEZBEDNOSTI
+#### VII. MERE ZA ODRŽAVANJE REDA I BEZBEDNOSTI
 
-#### 1. Opšte odredbe
+##### 1. Opšte odredbe
 
 ###### Član 141
 
@@ -1268,7 +1274,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl141-st4"></a>Mere za održavanje reda i bezbednosti su mere prinude i posebne mere.
 
-#### 2. Mere prinude
+##### 2. Mere prinude
 
 ###### Član 142 – Uslovi za primenu mere prinude
 
@@ -1341,7 +1347,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl148-st1"></a>U slučaju neposrednog bekstva osuđenog iz zavoda ili prilikom sprovođenja osuđenog, pripadnik službe za obezbeđenje je dužan da bez odlaganja obavesti policiju i obezbedi mesto za koje pretpostavlja da se osuđeni krije.
 
-#### 3. Posebne mere
+##### 3. Posebne mere
 
 ###### Član 149 – Uslovi za primenu i vrste posebnih mera
 
@@ -1413,9 +1419,9 @@ o izvršenju krivičnih sankcija
 
 <a id="cl155-st2"></a>Izuzetno, policija može biti uključena u održavanje reda i bezbednosti u zavodima, kao i prilikom sprovođenja lica lišenih slobode, u skladu sa posebnim sporazumom između ministra nadležnog za poslove pravosuđa i ministra nadležnog za unutrašnje poslove.
 
-### VIII. DISCIPLINSKI PRESTUPI, MERE I POSTUPAK I MATERIJALNA ODGOVORNOST OSUĐENOG
+#### VIII. DISCIPLINSKI PRESTUPI, MERE I POSTUPAK I MATERIJALNA ODGOVORNOST OSUĐENOG
 
-#### 1. Disciplinski prestupi
+##### 1. Disciplinski prestupi
 
 ###### Član 156 – Pretpostavke za primenu disciplinskih mera
 
@@ -1479,7 +1485,7 @@ o izvršenju krivičnih sankcija
 - 20) uvredljivo ponašanje prema drugom licu po bilo kom ličnom svojstvu;
 - 21) davanje netačnih podataka o činjenicama bitnim za ostvarivanje prava.
 
-#### 2. Disciplinske mere
+##### 2. Disciplinske mere
 
 ###### Član 159 – Vrste disciplinskih mera
 
@@ -1551,7 +1557,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl167-st2"></a>Upravnik zavoda obavezno prekida izvršenje disciplinske mere upućivanja u samicu ako po pismenom mišljenju lekara dalji boravak u samici ugrožava zdravlje osuđenog.
 
-#### 3. Disciplinski postupak
+##### 3. Disciplinski postupak
 
 ###### Član 168 – Nadležnost i pokretanje postupka
 
@@ -1617,7 +1623,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl176-st3"></a>O izrečenim disciplinskim merama zavod vodi evidenciju koja sadrži: ime i prezime osuđenog lica, podatke o izvršenom disciplinskom prestupu, podatke o izrečenoj disciplinskoj meri i napomenu.
 
-#### 4. Materijalna odgovornost
+##### 4. Materijalna odgovornost
 
 ###### Član 177
 
@@ -1627,7 +1633,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl177-st3"></a>Naknadu štete o kojoj je odlučio prvostepeni disciplinski organ zavod neposredno naplaćuje iz sredstava kojim osuđeni slobodno raspolaže, a ako je to nedovoljno i iz štednog uloga osuđenog.
 
-### IX. OTPUŠTANJE OSUĐENOG SA IZVRŠENJA KAZNE ZATVORA
+#### IX. OTPUŠTANJE OSUĐENOG SA IZVRŠENJA KAZNE ZATVORA
 
 ###### Član 178 – Otpuštanje zbog isteka kazne
 
@@ -1715,7 +1721,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl186-st3"></a>Postupak pružanja pomoći i prihvata osuđenog nakon izvršene kazne zatvora uređuje se posebnim zakonom.
 
-#### IZVRŠENJE NOVČANE KAZNE
+### Glava četvrta: IZVRŠENJE NOVČANE KAZNE
 
 ###### Član 187 – Nadležnost i postupak za izvršenje novčane kazne
 
@@ -1759,7 +1765,9 @@ o izvršenju krivičnih sankcija
 
 <a id="cl194-st1"></a>Radi izvršenja kazne oduzimanja vozačke dozvole, sud koji je odlučivao u prvom stepenu dostavlja izvršnu odluku o izrečenoj kazni oduzimanja vozačke dozvole policiji u mestu prebivališta, odnosno boravišta osuđenog u vreme kada je odluka kojom je izrečena kazna postala pravnosnažna. Izvršna odluka upisuje se u kaznenu evidenciju.
 
-### I. OBAVEZNO PSIHIJATRIJSKO LEČENJE I ČUVANJE U ZDRAVSTVENOJ USTANOVI
+### Glava šesta: IZVRŠENJE MERA BEZBEDNOSTI
+
+#### I. OBAVEZNO PSIHIJATRIJSKO LEČENJE I ČUVANJE U ZDRAVSTVENOJ USTANOVI
 
 ###### Član 195 – Nadležnost i postupak za izvršenje mere obaveznog psihijatrijskog lečenja i čuvanja u zdravstvenoj ustanovi
 
@@ -1803,7 +1811,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl201-st1"></a>Posle otpuštanja iz zdravstvene ustanove brigu o licu prema kome je izvršena mera bezbednosti, a koje je bez porodičnog staranja, preuzima organ starateljstva nadležan prema prebivalištu, odnosno boravištu lica u vreme kada je odluka kojom je mera bezbednosti izrečena postala pravnosnažna.
 
-### II. OBAVEZNO PSIHIJATRIJSKO LEČENJE NA SLOBODI
+#### II. OBAVEZNO PSIHIJATRIJSKO LEČENJE NA SLOBODI
 
 ###### Član 202 – Nadležnost i postupak za izvršenje mere obaveznog psihijatrijskog lečenja na slobodi
 
@@ -1825,7 +1833,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl204-st2"></a>Zdravstvena ustanova je obavezna da sud obavesti i o završetku lečenja.
 
-### III. OBAVEZNO LEČENJE NARKOMANA I OBAVEZNO LEČENJE ALKOHOLIČARA
+#### III. OBAVEZNO LEČENJE NARKOMANA I OBAVEZNO LEČENJE ALKOHOLIČARA
 
 ###### Član 205 – Nadležnost i postupak za izvršenje mere obaveznog lečenja narkomana, odnosno mere obaveznog lečenja alkoholičara
 
@@ -1847,7 +1855,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl207-st1"></a>Posle izvršene mere obaveznog lečenja narkomana, odnosno mere obaveznog lečenja alkoholičara, lice prema kome je odnosna mera izvršena, upućuje se na izvršenje ostatka kazne zatvora.
 
-### I DUŽNOSTI
+#### IV. ZABRANA VRŠENJA POZIVA, DELATNOSTI – I DUŽNOSTI
 
 ###### Član 208 – Nadležnost za izvršenje mere bezbednosti zabrane vršenja poziva, delatnosti i dužnosti
 
@@ -1863,7 +1871,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl209-st3"></a>O izvršenju mere nadležna inspekcija obaveštava sud koji je meru izrekao u prvom stepenu.
 
-### V. ZABRANA UPRAVLJANJA MOTORNIM VOZILOM
+#### V. ZABRANA UPRAVLJANJA MOTORNIM VOZILOM
 
 ###### Član 210 – Nadležnost i postupak za izvršenje mere zabrane upravljanja motornim vozilom
 
@@ -1875,7 +1883,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl211-st1"></a>Organizaciona jedinica policije koja izvršava meru zabrane upravljanja motornim vozilom, a dozvolu za upravljanje motornim vozilom nije izdala, obaveštava o izvršenju mere organizacionu jedinicu policije koja je vozačku dozvolu izdala.
 
-### VI. ODUZIMANJE PREDMETA
+#### VI. ODUZIMANJE PREDMETA
 
 ###### Član 212
 
@@ -1887,7 +1895,7 @@ o izvršenju krivičnih sankcija
 
 <a id="cl212-st4"></a>Sredstva ostvarena prodajom predmeta prihod su budžeta Republike Srbije.
 
-### VII. PROTERIVANJE STRANCA IZ ZEMLJE
+#### VII. PROTERIVANJE STRANCA IZ ZEMLJE
 
 ###### Član 213
 
@@ -1895,13 +1903,17 @@ o izvršenju krivičnih sankcija
 
 <a id="cl213-st2"></a>Mera iz stava 1. ovog člana izvršava se prema propisima koji uređuju kretanje i boravak stranaca u zemlji.
 
-### VIII. JAVNO OBJAVLJIVANJE PRESUDE
+#### VIII. JAVNO OBJAVLJIVANJE PRESUDE
 
 ###### Član 214
 
 <a id="cl214-st1"></a>Sud koji je odlučivao u prvom stepenu, dostavlja izvršnu odluku o javnom objavljivanju presude putem sredstava javnog informisanja uredniku sredstva javnog informisanja, radi njenog objavljivanja.
 
 <a id="cl214-st2"></a>Troškove javnog objavljivanja presude snosi osuđeni.
+
+## Deo treći: IZVRŠENJE SANKCIJA IZREČENIH ZA PREKRŠAJ
+
+### Glava sedma: IZVRŠENJE KAZNE ZATVORA
 
 #### 1. Opšte odredbe
 
@@ -2029,19 +2041,23 @@ o izvršenju krivičnih sankcija
 
 <a id="cl232-st1"></a>Kažnjeni se otpušta iz zavoda onog dana kada mu je istekla kazna.
 
-##### IZVRŠENJE ZAŠTITNIH MERA IZREČENIH ZA PREKRŠAJ
+### Glava osma: IZVRŠENJE ZAŠTITNIH MERA IZREČENIH ZA PREKRŠAJ
 
 ###### Član 233 – Shodna primena odredaba o izvršenju mera bezbednosti
 
 <a id="cl233-st1"></a>Odredbe ovog zakona kojim se uređuje izvršenje mera bezbednosti izrečenih za krivično delo shodno se primenjuju i na izvršenje zaštitnih mera izrečenih za prekršaj, ako posebnim zakonom nije drugačije određeno.
 
-##### IZVRŠENJE ZAŠTITNIH MERA IZREČENIH ZA PRIVREDNI PRESTUP
+## Deo četvrti
+
+### Glava deveta: IZVRŠENJE ZAŠTITNIH MERA IZREČENIH ZA PRIVREDNI PRESTUP
 
 ###### Član 234 – Shodna primena odredaba o izvršenju mera bezbednosti
 
 <a id="cl234-st1"></a>Odredbe ovog zakona kojim se uređuje izvršenje mera bezbednosti shodno se primenjuju i na izvršenje zaštitnih mera izrečenih za privredni prestup, ako posebnim zakonom nije drugačije određeno.
 
-##### PRIMENA MERE PRITVORA
+## Deo peti: IZVRŠENJE OSTALIH MERA
+
+### Glava deseta: PRIMENA MERE PRITVORA
 
 ###### Član 235 – Prijem u pritvor
 
@@ -2137,13 +2153,17 @@ o izvršenju krivičnih sankcija
 
 <a id="cl249-st1"></a>Pritvorenik koji se na osnovu zakona kojim se uređuje krivični postupak, na sopstveni zahtev, pre pravnosnažnosti presude upućuje na izvršenje kazne zatvora, izjednačava se u pravima i dužnostima sa osuđenim licem.
 
-##### ODUZIMANJE IMOVINSKE KORISTI
+### Glava jedanaesta: ODUZIMANJE IMOVINSKE KORISTI
 
 ###### Član 250
 
 <a id="cl250-st1"></a>U postupku izvršenja oduzimanja imovinske koristi pribavljene krivičnim delom i privrednim prestupom shodno se primenjuju odredbe zakona koji uređuje izvršenje i obezbeđenje.
 
 <a id="cl250-st2"></a>Sredstva ostvarena oduzimanjem imovinske koristi prihod su budžeta Republike Srbije.
+
+## Deo šesti: RADNI ODNOSI, NADZOR I KONTROLA RADA
+
+### Glava dvanaesta: RADNI ODNOSI
 
 #### 1. Opšta odredba
 
@@ -2378,7 +2398,7 @@ o izvršenju krivičnih sankcija
 - 3) stručno usavršavanje, obuka i ispiti u Upravi, program i način polaganja stručnog ispita i stručnog usavršavanja, sadržaj i vođenje evidencija o stručnim ispitima i stručnom usavršavanju, položenim stručnim ispitima i obavljenom stručnom usavršavanju i izdatim uverenjima o položenim stručnim ispitima;
 - 4) način obavljanja poslova u službi za obezbeđenje.
 
-##### NADZOR I KONTROLA RADA
+### Glava trinaesta: NADZOR I KONTROLA RADA
 
 ###### Član 270 – Nadzor nad radom zavoda uopšte
 
@@ -2482,7 +2502,9 @@ o izvršenju krivičnih sankcija
 
 <a id="cl279-st2"></a>Nacionalni mehanizam za prevenciju torture i Zaštitnik građana mogu da razgovaraju sa licima lišenim slobode bez prisustva zaposlenih u zavodu, sa zaposlenima u zavodu, da obiđu sve prostorije u zavodu i da ostvare uvid u dokumentaciju neophodnu za obavljanje kontrole i nadzora.
 
-##### KAZNENE ODREDBE
+## Deo sedmi
+
+### Glava četrnaesta: KAZNENE ODREDBE
 
 ###### Član 280 – Prekršaj fizičkog lica i preduzetnika koji prekrše zabranu vršenja poziva, delatnosti ili dužnosti
 
@@ -2498,7 +2520,9 @@ o izvršenju krivičnih sankcija
 
 <a id="cl281-st3"></a>Za prekršaj iz stava 1. ovog člana kazniće se i preduzetnik novčanom kaznom od 10.000 do 100.000.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo osmi
+
+### Glava petnaesta: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 282 – Prestanak važenja ranijeg zakona
 

@@ -215,8 +215,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl10-st5"></a>Ministar bliže uređuje šta se smatra sekundarnim sirovinama, uslugama koje su neposredno povezane sa sekundarnim sirovinama i dobrima i uslugama iz oblasti građevinarstva iz stava 2. tač. 1) i 3) ovog člana.
 
-#### *7Službeni glasnik RS, broj 109/2025
-
 ###### Član 10a – Poreski punomoćnik
 
 <a id="cl10a-st1"></a>Strano lice koje i usluga u Republici vrši promet dobara i usluga za koji postoji obaveza obračunavanja PDV, odnosno promet dobara i usluga za koji je propisano poresko oslobođenje sa pravom na odbitak prethodnog poreza u skladu sa ovim zakonom dužno je da odredi poreskog punomoćnika i da se evidentira za obavezu plaćanja PDV, nezavisno od iznosa tog prometa u prethodnih 12 meseci, ako ovim zakonom nije drukčije uređeno.
@@ -264,8 +262,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl11-st4"></a>Ako se prevoz putnika vrši u oba smera, povratna vožnja smatra se posebnim prevozom.
 
 <a id="cl11-st5"></a>Mestom polaska iz stava 3. ovog člana smatra se prvo voznim redom planirano mesto ukrcavanja putnika.
-
-#### **Službeni glasnik RS, broj 72/2019
 
 ###### Član 12 – Mesto prometa usluga
 
@@ -354,8 +350,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl14-st6"></a>Izuzetno od stava 1. tačka 5) ovog člana, ako se za promet dobara izdaju periodični računi, promet dobara smatra se izvršenim poslednjeg dana perioda za koji se izdaje račun.
 
-#### ***Službeni glasnik RS, broj 109/2025
-
 ###### Član 15 – Vreme prometa usluga
 
 <a id="cl15-st1"></a>Usluga se smatra pruženom danom kada je:
@@ -370,8 +364,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl15-st4"></a>Delimična usluga smatra se izvršenom u vreme kada je okončano pružanje tog dela usluge.
 
 <a id="cl15-st5"></a>Delimična usluga iz stava 4. ovog člana postoji ako je za određene delove ekonomski deljive usluge posebno ugovorena naknada.
-
-#### **Službeni glasnik RS, broj 138/2022
 
 ###### Član 15a – Vreme uvoza dobara
 
@@ -507,8 +499,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl21-st15"></a>Ministar bliže uređuje način izmene osnovice, kao i oblik, sadržinu i način izdavanja dokumenta o smanjenju, odnosno povećanju.
 
-#### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 22 – Obračun vrednosti iskazanih u stranim valutama
 
 <a id="cl22-st1"></a>Ako je naknada za promet dobara i usluga izražena u stranoj valuti, za obračun te vrednosti u domaćoj valuti primenjuje se srednji kurs centralne banke, odnosno ugovoreni kurs koji važi na dan nastanka poreske obaveze.
@@ -616,8 +606,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl24-st13"></a>Ministar bliže uređuje način i postupak ostvarivanja poreskih oslobođenja iz st. 1. i 2. ovog člana, šta se smatra ličnim prtljagom i dokazima da je putnik otpremio dobra u inostranstvo iz stava 1. tačka 4) ovog člana, kao i način i postupak vraćanja PDV iz stava 10. ovog člana.
 
-#### *9Službeni glasnik RS, broj 153/2020
-
 ###### Član 25 – Poreska oslobođenja za promet dobara i usluga bez prava na odbitak prethodnog poreza
 
 <a id="cl25-st1"></a>PDV se ne plaća u prometu novca i kapitala, i to kod:
@@ -662,8 +650,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl25-st4"></a>Licem čija delatnost nije usmerena ka ostvarivanju dobiti, u smislu stava 2. ovog člana, smatra se lice koje je osnovano od strane Republike, autonomne pokrajine ili jedinice lokalne samouprave i čiji je vlasnik Republika, autonomna pokrajina ili jedinica lokalne samouprave u potpunosti ili u većinskom delu.
 
 <a id="cl25-st5"></a>Ministar bliže uređuje šta se smatra dobrima, odnosno uslugama iz stava 2. tač. 3), 7), 11), 12), 13), 14), 15) i 18) ovog člana.
-
-#### *6Službeni glasnik RS, broj 80/2026
 
 ###### Član 26 – Poreska oslobođenja kod uvoza dobara
 
@@ -729,8 +715,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl28-st13"></a>Obveznik PDV može da ostvari pravo na odbitak prethodnog poreza u roku od pet godina od isteka godine u kojoj je nastala obaveza obračunavanja PDV, u skladu sa ovim zakonom.
 
-#### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 29 – Izuzimanje od odbitka prethodnog poreza
 
 <a id="cl29-st1"></a>Obveznik nema pravo na odbitak prethodnog poreza po osnovu:
@@ -746,8 +730,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 - 2) prevoza lica i dobara ili obuku vozača za upravljanje navedenim prevoznim sredstvima.
 
 <a id="cl29-st3"></a>Izdacima za reprezentaciju iz stava 1. tačka 2) ovog člana smatraju se izdaci za ugostiteljske usluge, pokloni, osim poklona manje vrednosti, izdaci za odmor, sport, razonodu i drugi izdaci učinjeni u korist poslovnih partnera, potencijalnih poslovnih partnera, predstavnika poslovnih partnera i drugih fizičkih lica, a da za to ne postoji pravna obaveza.
-
-#### ****Službeni glasnik RS, broj 113/2017
 
 ###### Član 30 – Podela prethodnog poreza i srazmerni poreski odbitak
 
@@ -775,8 +757,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl30-st9"></a>Izuzetno, ako utvrđeni procenat srazmernog poreskog odbitka iz stava 4. ovog člana iznosi najmanje 98%, obveznik nije dužan da vrši podelu prethodnog poreza u skladu sa ovim zakonom.
 
 <a id="cl30-st10"></a>Ministar bliže uređuje način utvrđivanja i ispravku srazmernog poreskog odbitka.
-
-#### ***Službeni glasnik RS, broj 153/2020
 
 ###### Član 31 – Ispravka odbitka prethodnog poreza kod izmene osnovice
 
@@ -820,8 +800,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl31a-st9"></a>Ispravka odbitka prethodnog poreza vrši se u poreskom periodu u kojem je nastupila izmena.
 
-#### ***Službeni glasnik RS, broj 113/2017
-
 ###### Član 32 – Ispravka odbitka prethodnog poreza za opremu i objekte za vršenje delatnosti
 
 <a id="cl32-st1"></a>Obveznik koji je ostvario pravo na odbitak prethodnog poreza po osnovu nabavke opreme i objekata za vršenje delatnosti, kao i ulaganja u sopstvene ili tuđe objekte, osim ulaganja koja se odnose na redovno održavanje objekata (u daljem tekstu: ulaganja u objekte), dužan je da izvrši ispravku odbitka prethodnog poreza ako prestane da ispunjava uslove za ostvarivanje ovog prava, i to u roku kraćem od pet godina od momenta prve upotrebe za opremu, deset godina od momenta prve upotrebe za objekte, odnosno deset godina od momenta završetka ulaganja u objekte.
@@ -839,8 +817,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl32-st5"></a>Sticalac imovine iz stava 3. tačka 3) ovog člana vrši ispravku odbitka prethodnog poreza koji je za objekte i opremu za vršenje delatnosti, odnosno ulaganja u objekte za vršenje delatnosti ostvario prenosilac imovine ako prestane da ispunjava uslove za ostvarivanje prava na odbitak prethodnog poreza.
 
 <a id="cl32-st6"></a>Ministar bliže uređuje šta se smatra opremom i objektima za vršenje delatnosti i ulaganjima u objekte u smislu ovog zakona, kao i način sprovođenja ispravke odbitka prethodnog poreza.
-
-#### ***Službeni glasnik RS, broj 83/2015
 
 ###### Član 32a – Naknadno sticanje prava na odbitak prethodnog poreza za opremu i objekte za vršenje delatnosti
 
@@ -888,8 +864,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl33-st6"></a>Ukupnim prometom iz stava 1. ovog člana smatra se promet dobara i usluga iz člana 28. stav 1. tač. 1) i 2) ovog zakona, osim prometa opreme i objekata za vršenje delatnosti i ulaganja u objekte za vršenje delatnosti za koja naplaćuje naknadu (u daljem tekstu: ukupan promet).
 
-#### ***Službeni glasnik RS, broj 80/2026
-
 ###### Član 34 – Poljoprivrednici
 
 <a id="cl34-st1"></a>Fizička lica koja su vlasnici, zakupci i drugi korisnici poljoprivrednog i šumskog zemljišta i fizička lica koja su kao nosioci, odnosno članovi poljoprivrednog gazdinstva upisana u registru poljoprivrednih gazdinstava u skladu sa propisom kojim se uređuje registracija poljoprivrednih gazdinstava (u daljem tekstu: poljoprivrednici), imaju pravo na nadoknadu po osnovu PDV (u daljem tekstu: PDV nadoknada), pod uslovima i na način određen ovim zakonom.
@@ -909,8 +883,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl34-st8"></a>U slučaju iz stava 7. ovog člana, obaveza plaćanja PDV traje najmanje u tekućoj i narednoj kalendarskoj godini.
 
 <a id="cl34-st9"></a>Po isteku roka iz stava 8. ovog člana, obveznik može da podnese zahtev za prestanak obaveze plaćanja PDV poreskom organu.
-
-#### *****Službeni glasnik RS, broj 80/2026
 
 ###### Član 35 – Turistička agencija
 
@@ -987,8 +959,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 <a id="cl36a-st10"></a>Kod prestanka sistema naplate, obveznik PDV je dužan da za poslednji poreski period, odnosno period u kojem je prestao sa PDV aktivnošću, a u kojem je primenjivao sistem naplate, plati i poresku obavezu za promet dobara i usluga za koji nije naplatio potraživanje i ima pravo da PDV obračunat od strane prethodnog učesnika u prometu kojem nije platio obavezu za promet dobara i usluga odbije kao prethodni porez u skladu sa ovim zakonom.
 
 <a id="cl36a-st11"></a>Ministar bliže uređuje šta se smatra naplatom potraživanja iz stava 1. ovog člana.
-
-#### ***Službeni glasnik RS, broj 153/2020
 
 ###### Član 36b – Investiciono zlato
 
@@ -1100,8 +1070,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 ###### Član 41
 
 <a id="cl41-st1"></a>Ministar propisuje obrazac evidencione prijave i postupak evidentiranja i brisanja iz evidencije obveznika za PDV, uključujući i obrasce potvrda o izvršenom evidentiranju i brisanju iz evidencije za PDV, kao i sadržinu popisne liste iz člana 40. stav 3. ovog zakona.
-
-#### **Službeni glasnik RS, broj 80/2026
 
 ###### Član 42 – Izdavanje računa i sačinjavanje internog računa
 
@@ -1301,8 +1269,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 <a id="cl52-st6"></a>Ministar bliže uređuje postupak ostvarivanja prava na povraćaj PDV, kao i postupak i uslove za povraćaj PDV umesto poreskog kredita.
 
-#### ***Službeni glasnik RS, broj 80/2026
-
 ###### Član 53 – Refakcija PDV stranom obvezniku
 
 <a id="cl53-st1"></a>Refakcija PDV izvršiće se stranom obvezniku, na njegov zahtev, za promet pokretnih dobara i pružene usluge u Republici, pod uslovima da:
@@ -1316,8 +1282,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
   - (3) dobara i usluga za koji obavezu obračunavanja PDV ima obveznik PDV – primalac dobara ili usluga.
 
 <a id="cl53-st2"></a>Refakcija PDV u slučajevima iz stava 1. ovog člana vrši se pod uslovom uzajamnosti.
-
-#### **Službeni glasnik RS, broj 30/2018
 
 ###### Član 54 – Humanitarne organizacije
 
@@ -1333,8 +1297,6 @@ Vlada Republike Srbije je ovlašćena da objavljuje usklađene dinarske iznose u
 
 - 1) promet dobara i usluga, odnosno uvoz dobara oporeziv;
 - 2) PDV za isporučena dobra, odnosno pružene usluge iskazan u računu, u skladu sa članom 42. ovog zakona, kao i da je račun plaćen od strane lica koje ima pravo na refakciju PDV u skladu sa ovim članom, odnosno da je PDV koji se duguje po osnovu uvoza dobara prethodno plaćen.
-
-#### **Službeni glasnik RS, broj 93/2012
 
 ###### Član 55a – Refakcija PDV diplomatskim i konzularnim predstavništvima i međunarodnim organizacijama
 

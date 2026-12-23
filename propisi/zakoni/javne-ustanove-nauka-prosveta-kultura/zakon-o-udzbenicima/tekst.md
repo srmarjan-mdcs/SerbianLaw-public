@@ -63,8 +63,6 @@ o udžbenicima
 - 10) materijal za konstruktorsko oblikovanje;
 - 11) gramatika i rečnik za strani jezik.
 
-#### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 4 – Udžbenički komplet
 
 <a id="cl4-st1"></a>Udžbenički komplet čini udžbenik i drugo nastavno sredstvo za određeni predmet, program ili aktivnost, odnosno nastavnu oblast ili modul (u daljem tekstu: predmet) u određenom razredu.
@@ -285,8 +283,6 @@ o udžbenicima
 
 <a id="cl16-st12"></a>Plan udžbenika objavljuje se u „Službenom glasniku Republike Srbije − Prosvetnom glasniku” i na zvaničnoj internet stranici Ministarstva.
 
-#### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 17 – Sadržina plana udžbenika
 
 <a id="cl17-st1"></a>Plan udžbenika sadrži:
@@ -442,8 +438,6 @@ o udžbenicima
 <a id="cl22-st17"></a>Visina takse za stručnu ocenu utvrđuje se u skladu sa zakonom kojim se uređuju republičke administrativne takse.
 
 <a id="cl22-st18"></a>Sredstva od taksi iz stava 17. ovog člana, prihod su budžeta Republike Srbije i uplaćuju se na račun propisan za uplatu javnih prihoda.
-
-#### **Službeni glasnik RS, broj 109/2025
 
 ###### Član 23 – Stručna ocena kvaliteta rukopisa udžbenika
 

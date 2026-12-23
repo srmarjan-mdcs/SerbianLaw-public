@@ -6,7 +6,7 @@ o menici
 
 ## Prvi deo
 
-#### Glava I
+### Trasirana menica – Glava I
 
 ###### Član 1 – Izdanje i oblik trasirane menice
 
@@ -71,7 +71,7 @@ o menici
 
 <a id="cl9-st2"></a>On se može osloboditi odgovornosti za akcept, a svaka odredba kojom bi sebe oslobađao za isplatu smatra se kao da nije ni napisana.
 
-#### Glava II
+### Glava II
 
 ###### Član 10 – Indosament
 
@@ -143,7 +143,7 @@ o menici
 
 <a id="cl19-st2"></a>Dok se ne dokaže protivno, nedatirani indosament smatra se da je učinjen pre proteka roka određenog za podizanje protesta.
 
-#### Glava III
+### Glava III
 
 ###### Član 20 – Akceptiranje
 
@@ -201,7 +201,7 @@ o menici
 
 <a id="cl28-st1"></a>Smatra se da je trasat odbio akceptiranje menice ako je napisani akcept prebrisao pre nego što je menicu vratio. Dok se ne dokaže protivno, smatra se da je akcept prebrisan pre nego što je menica vraćena.Ali ako je trasat pismeno izvestio imaoca menice ili koga potpisnika da je mnicu akceptirao, on je prema njima obavezan po sadržini datog akcepta.
 
-#### Glava IV
+### Glava IV
 
 ###### Član 29 – Aval
 
@@ -227,7 +227,7 @@ o menici
 
 <a id="cl31-st3"></a>Kad isplati menicu, avalista stiče prava iz menice protiv onoga za koga je jemčio, kao i protiv onih koji su ovome po menici odgovorni (pravo na regres).
 
-#### Glava V
+### Glava V
 
 ###### Član 32 – Dospelost
 
@@ -277,7 +277,7 @@ o menici
 
 <a id="cl36-st4"></a>Ovi se propisi ne primenjuju ako neka posebna odredba u menici ili bitni sastojci menice pokazuju da se nameravalo što drugo.
 
-#### Glava VI
+### Glava VI
 
 ###### Član 37 – Plaćanje
 
@@ -317,7 +317,7 @@ o menici
 
 <a id="cl41-st1"></a>Ako se menica ne podnese na isplatu u roku koji je označen u članu 37. ovog zakona, svaki dužnik je ovlašćen da meničnu svotu položi u mestu plaćanja kod* prvostepenog redovnog** suda, a ako ovoga nema kod nadležnog organa uprave opštinske skupštine*, na trošak, opasnost i štetu imaoca menice.
 
-#### Glava VII
+### Glava VII
 
 ###### Član 42 – Regres zbog neakceptiranja i zbog neislate
 
@@ -445,6 +445,8 @@ o menici
 
 <a id="cl53-st6"></a>Ne smatraju se kao slučajevi više sile one prepreke koje su čisto lične za imaoca menice ili za onoga kome je on poverio da menicu podnese ili da protest podigne.
 
+### Glava VIII: Intervencija
+
 #### 1. Zajednički propisi
 
 ###### Član 54
@@ -511,6 +513,8 @@ o menici
 
 <a id="cl62-st3"></a>Kad više intervenienta ponude isplatu, prvenstvo ima onaj koji oslobođava najviše obveznika. Ako, znajući za to, intervenient postupi protivno ovom pravilu, gubi regres protiv onih koji bi bili oslobođeni.
 
+### Glava IX: Umnožavanje i prepisi
+
 #### 1. Umnožavanje
 
 ###### Član 63
@@ -554,13 +558,13 @@ o menici
 
 <a id="cl67-st3"></a>Ako izvorna isprava, nakon poslednjeg indosamenta, stavljenog pre nego što je načinjen prepis, sadrži odredbu „počev odavde indosament vredi samo na prepisu”, ili ma kakvu drugu oznaku koja to isto znači, ništav je svaki indosament koji bi posle toga bio stavljen na izvornu menicu.
 
-##### Glava X
+### Glava X
 
 ###### Član 68 – Preinačenje menice
 
 <a id="cl68-st1"></a>Ako je slog neke menice preinačen, oni koji su menicu potpisali posle tog preinačenja odgovaraju prema preinačenom slogu, a raniji potpisnici odgovaraju prema prvobitnom slogu.
 
-##### Glava XI
+### Glava XI
 
 ###### Član 69 – Protest
 
@@ -628,7 +632,7 @@ o menici
 
 <a id="cl77-st2"></a>Za menice do 5.000 novih dinara* zaključno, može se* uredbom propisati da protestni organ, mesto protesta po prethodnim propisima (član 69. do 77. stav 1. ovog zakona), preporučenim pismom dostavi prepis menice svima meničnim dužnicima, s napomenom da je menica protestovana. O tome se na zahtev izdaje uverenje koje se upisuje u protestnom roku u registar protesta. U takvom slučaju otpada izveštaj po članu 44. ovog zakona.
 
-##### Glava XII
+### Glava XII
 
 ###### Član 78 – Zastarelost
 
@@ -668,7 +672,7 @@ o menici
 
 <a id="cl84-st1"></a>Uzroci prekida i obustave zastarelosti inostranog prava dejstvuju u smislu ovog zakona samo ukoliko odgovaraju uzrocima navedenim u prednjim članovima.
 
-##### Glava XIII
+### Glava XIII
 
 ###### Član 85 – Neopravdano obogaćenje
 
@@ -678,7 +682,7 @@ o menici
 
 <a id="cl85-st3"></a>Odgovornost zbog neopravdanog obogaćenja zastareva za tri godine; u svemu ostalom na ovu zastarelost primenjuju se odredbe* Zakona o obligacionim odnosima**.
 
-##### Glava XIV
+### Glava XIV
 
 ###### Član 86 – Pravo zaloge i pridržaja
 
@@ -714,7 +718,7 @@ o menici
 - 1) pridržani gotov novac upotrebiti na izmirenje svoga potraživanja;
 - 2) sa pridržanim drugim predmetima postupiti u smislu člana 86. ovog zakona.
 
-##### Glava XV
+### Glava XV
 
 ###### Član 90 – Amortizacija menice
 
@@ -748,7 +752,7 @@ o menici
 
 <a id="cl93-st1"></a>Ako se u roku koji je oglasom određen pojavi onaj kod koga se nalazi menica za koju je amortizacija tražena, sud će, pošto je menica pokazana predlagaču i pošto sasluša zainteresovana lica, obustaviti dalji postupak.
 
-##### Glava XVI
+### Glava XVI
 
 ###### Član 94 – Sukobi zakona
 
@@ -791,7 +795,7 @@ o menici
 
 <a id="cl100-st1"></a>Zakon zemlje gde je menica plativa određuje mere koje se imaju preduzimati u slučaju gubitka ili krađe menice.
 
-##### Glava XVII
+### Glava XVII
 
 ###### Član 101 – Opšta naređenja
 

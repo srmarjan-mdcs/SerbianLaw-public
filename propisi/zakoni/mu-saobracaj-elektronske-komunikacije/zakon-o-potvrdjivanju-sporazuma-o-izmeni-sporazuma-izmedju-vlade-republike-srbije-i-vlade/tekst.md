@@ -248,6 +248,164 @@ o potvrđivanju Sporazuma o izmeni Sporazuma između Vlade Republike Srbije i Vl
 
 <a id="cl2-st111"></a>Ministarstvo inostranih poslova i saradnje koristi i ovu priliku da Ambasadi Republike Srbije ponovi izraze svog najdubljeg poštovanja.
 
+<a id="cl2-st112"></a>Dana 24. maja 2017, Madrid
+
+<a id="cl2-st113"></a>Ambasadi Republike Srbije u Madridu
+
+<a id="cl2-st114"></a>ANEKS I Sporazuma između Vlade Republike Srbije i Vlade Kraljevine Španije o međusobnom priznavanju i zameni nacionalnih vozačkih dozvola
+
+<a id="cl2-st115"></a>Tabela ekvivalenata između srpskih (koje prestaju da važe 10. juna 2017. godine) i španskih vozačkih dozvola
+
+<a id="cl2-st116"></a>španske vozačke dozvole
+
+<a id="cl2-st117"></a>srpske vozačke dozvole
+
+<a id="cl2-st118"></a>A
+
+<a id="cl2-st119"></a>B
+
+<a id="cl2-st120"></a>BE
+
+<a id="cl2-st121"></a>C
+
+<a id="cl2-st122"></a>CE
+
+<a id="cl2-st123"></a>D
+
+<a id="cl2-st124"></a>DE
+
+<a id="cl2-st125"></a>A1
+
+<a id="cl2-st126"></a>A
+
+<a id="cl2-st127"></a>X
+
+<a id="cl2-st128"></a>B
+
+<a id="cl2-st129"></a>X
+
+<a id="cl2-st130"></a>B+E
+
+<a id="cl2-st131"></a>X
+
+<a id="cl2-st132"></a>C1
+
+<a id="cl2-st133"></a>C1+E
+
+<a id="cl2-st134"></a>C
+
+<a id="cl2-st135"></a>X
+
+<a id="cl2-st136"></a>C+E
+
+<a id="cl2-st137"></a>X
+
+<a id="cl2-st138"></a>D1
+
+<a id="cl2-st139"></a>D1+E
+
+<a id="cl2-st140"></a>D
+
+<a id="cl2-st141"></a>X
+
+<a id="cl2-st142"></a>D+E
+
+<a id="cl2-st143"></a>X
+
+<a id="cl2-st144"></a>Tabela ekvivalenata između srpskih (koje su stupile na snagu 1. januara 2011. godine) i španskih vozačkih dozvola
+
+<a id="cl2-st145"></a>španske vozačke dozvole
+
+<a id="cl2-st146"></a>srpske vozačke dozvole
+
+<a id="cl2-st147"></a>AM
+
+<a id="cl2-st148"></a>A1
+
+<a id="cl2-st149"></a>A2
+
+<a id="cl2-st150"></a>A
+
+<a id="cl2-st151"></a>B1
+
+<a id="cl2-st152"></a>B
+
+<a id="cl2-st153"></a>BE
+
+<a id="cl2-st154"></a>C1
+
+<a id="cl2-st155"></a>C1E
+
+<a id="cl2-st156"></a>C
+
+<a id="cl2-st157"></a>CE
+
+<a id="cl2-st158"></a>D1
+
+<a id="cl2-st159"></a>D1E
+
+<a id="cl2-st160"></a>D
+
+<a id="cl2-st161"></a>DE
+
+<a id="cl2-st162"></a>F
+
+<a id="cl2-st163"></a>M
+
+<a id="cl2-st164"></a>AM
+
+<a id="cl2-st165"></a>X
+
+<a id="cl2-st166"></a>A1
+
+<a id="cl2-st167"></a>X
+
+<a id="cl2-st168"></a>A2
+
+<a id="cl2-st169"></a>X
+
+<a id="cl2-st170"></a>A
+
+<a id="cl2-st171"></a>X
+
+<a id="cl2-st172"></a>B
+
+<a id="cl2-st173"></a>X
+
+<a id="cl2-st174"></a>B+E
+
+<a id="cl2-st175"></a>X
+
+<a id="cl2-st176"></a>C1
+
+<a id="cl2-st177"></a>X
+
+<a id="cl2-st178"></a>C1+E
+
+<a id="cl2-st179"></a>X
+
+<a id="cl2-st180"></a>C
+
+<a id="cl2-st181"></a>X
+
+<a id="cl2-st182"></a>C+E
+
+<a id="cl2-st183"></a>X
+
+<a id="cl2-st184"></a>D1
+
+<a id="cl2-st185"></a>X
+
+<a id="cl2-st186"></a>D1+E
+
+<a id="cl2-st187"></a>X
+
+<a id="cl2-st188"></a>D
+
+<a id="cl2-st189"></a>X
+
+<a id="cl2-st190"></a>D+E
+
 #### X
 
 ###### Član 3

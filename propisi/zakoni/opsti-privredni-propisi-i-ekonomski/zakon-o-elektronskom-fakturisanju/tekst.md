@@ -212,8 +212,6 @@ o elektronskom fakturisanju
 
 <a id="cl7-st3"></a>Aktom ministra nadležnog za poslove finansija bliže se uređuju minimalni sadržaj elektronske fakture neophodan za njeno procesuiranje kroz sistem, slučajevi u kojima pojedini elementi elektronske fakture mogu biti izostavljeni, slučajevi u kojima je predviđena obaveza iskazivanja dodatnih elemenata, na osnovu drugih propisa kojima se uređuje izdavanje određenih vrsta faktura, kao i forma i način dostave prateće i druge dokumentacije kroz sistem elektronskih faktura.
 
-#### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 8 – Elektronska faktura kao verodostojna isprava
 
 <a id="cl8-st1"></a>Elektronska faktura, u skladu sa zakonom kojim se uređuje postupak izvršenja, predstavlja verodostojnu ispravu, ako je od strane izdavaoca elektronske fakture ili informacionog posrednika u njegovo ime poslata primaocu elektronske fakture preko sistema elektronskih faktura.
@@ -233,8 +231,6 @@ o elektronskom fakturisanju
 <a id="cl9-st5"></a>Primalac elektronske fakture koji je subjekt privatnog sektora, može da neposredno primi i elektronsku fakturu izdatu u skladu sa evropskim standardom elektronskog fakturisanja po osnovu transakcije u kojoj se kao izdavalac javlja strano lice, po uspostavljanju tehničko-tehnoloških uslova u sistemu elektronskih faktura.
 
 <a id="cl9-st6"></a>Poslovi iz st. 1, 3, 4. i 5. ovog člana koji se odnose na subjekte javnog sektora i subjekte privatnog sektora mogu se ugovorom poveriti informacionom posredniku.
-
-#### ***Službeni glasnik RS, broj 109/2025
 
 ###### Član 10 – Prihvatanje i odbijanje elektronske fakture
 

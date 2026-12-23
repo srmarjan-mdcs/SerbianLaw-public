@@ -317,6 +317,18 @@ o potvrđivanju Ugovora između Republike Srbije i Međunarodnog biroa za izlož
 - 4. Ovaj Ugovor se može izmeniti i dopuniti sporazumom Ugovornih strana, diplomatskim putem.
 - 5. SASTAVLJENO u Beogradu, dana 11. avgusta 2025. godine u dva originalna primerka, na francuskom, engleskom i srpskom jeziku, pri čemu su svi tekstovi jednako verodostojni. U slučaju nesaglasnosti, tekst engleske verzije će imati prednost.
 
+<a id="cl2-st80"></a>Za Međunarodni biro za izložbe
+
+<a id="cl2-st81"></a>____________________________________________
+
+<a id="cl2-st82"></a>Dimitri S. Kerkentzes (Dimitri S. Kerkentzes)
+
+<a id="cl2-st83"></a>Generalni sekretar Međunarodnog biroa za izložbe
+
+<a id="cl2-st84"></a>Za Republiku Srbiju
+
+<a id="cl2-st85"></a>________________________________________
+
 #### Siniša Mali
 
 ###### Član 3 – Prvi potpredsednik Vlade i ministar finansija

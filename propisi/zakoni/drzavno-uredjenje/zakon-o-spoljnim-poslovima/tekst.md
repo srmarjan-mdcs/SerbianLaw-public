@@ -6,7 +6,7 @@ o spoljnim poslovima
 
 „Službeni glasnik RS“, br. 116 od 11. decembra 2007, 126 od 28. decembra 2007 - ispravka, 41 od 2. juna 2009.
 
-#### UVODNE ODREDBE
+### Glava prva: UVODNE ODREDBE
 
 ###### Član 1
 
@@ -14,7 +14,7 @@ o spoljnim poslovima
 
 <a id="cl1-st2"></a>Na pitanja koja nisu uređena ovim zakonom primenjuju se drugi zakoni, opšteprihvaćena pravila međunarodnog prava i potvrđeni međunarodni ugovori i podzakonski opšti akti, kojima se uređuje oblast spoljnih poslova.
 
-#### NADLEŽNOST U OBLASTI SPOLJNIH POSLOVA
+### Glava druga: NADLEŽNOST U OBLASTI SPOLJNIH POSLOVA
 
 ###### Član 2 – Utvrđivanje i sprovođenje spoljne politike
 
@@ -190,7 +190,7 @@ o spoljnim poslovima
 
 <a id="cl22-st2"></a>Direktor kulturno-informativnog centra obavlja dužnosti koje proizilaze iz poslova centra (član 10. ovog zakona) i za svoj rad odgovara ministru i ambasadoru akreditovanom u državi prijema.
 
-#### OTVARANJE I ZATVARANJE PREDSTAVNIŠTAVA
+### Glava treća: OTVARANJE I ZATVARANJE PREDSTAVNIŠTAVA
 
 ###### Član 23 – Odlučivanje o otvaranju i zatvaranju diplomatsko-konzularnog predstavništva
 
@@ -212,7 +212,7 @@ o spoljnim poslovima
 
 <a id="cl25-st2"></a>Odluka Vlade objavljuje se u „Službenom glasniku Republike Srbije”.
 
-#### IMOVINA KOJU KORISTE DIPLOMATSKO-KONZULARNA PREDSTAVNIŠTVA
+### Glava četvrta: IMOVINA KOJU KORISTE DIPLOMATSKO-KONZULARNA PREDSTAVNIŠTVA
 
 ###### Član 26 – Raspolaganje nepokretnostima u inostranstvu
 
@@ -226,7 +226,7 @@ o spoljnim poslovima
 
 <a id="cl27-st2"></a>Poslovi u vezi sa zakupom, korišćenjem, održavanjem i upravljanjem pokretnim stvarima koje se koriste za potrebe diplomatsko-konzularnih predstavništava vrše se na način koji propisuje ministar.
 
-#### SARADNJA MINISTARSTVA SA NARODNOM SKUPŠTINOM
+### Glava peta: SARADNJA MINISTARSTVA SA NARODNOM SKUPŠTINOM
 
 ###### Član 28 – Razgovor ambasadora u nadležnom odboru Narodne skupštine pre odlaska na diplomatsku dužnost
 
@@ -247,6 +247,8 @@ o spoljnim poslovima
 <a id="cl30-st2"></a>Nadležna diplomatska predstavništva pri međunarodnim organizacijama obezbeđuju svu neophodnu logističku podršku i pomoć delegacijama i članovima delegacija Narodne skupštine u pripremi i realizaciji obaveza koje proističu iz članstva u ovim organizacijama.
 
 <a id="cl30-st3"></a>Sva diplomatsko-konzularna predstavništva dužna su da pruže svaku vrstu tehničke pomoći narodnim poslanicima koji borave u službenoj poseti državi za koju je doplomatsko-konzularno predstavništvo nadležno, na njihov zahtev, u granicama mogućnosti, a u skladu sa zakonom.
+
+### Glava šesta: POSEBNE ODREDBE O RADNIM ODNOSIMA U MINISTARSTVU
 
 #### 1. Primena propisa
 
@@ -512,7 +514,7 @@ o spoljnim poslovima
 
 <a id="cl64-st1"></a>Promene psihofizičkog stanja ili stabilnosti zaposlenog u Ministarstvu, koje ga po oceni komisije zdravstvene ustanove sa kojom Ministarstvo ima zaključen ugovor o obavljanju zdravstvenih pregleda zaposlenih (član 41. stav 5. ovog zakona) čine nesposobnim za obavljanje poslova radnog mesta na koje je raspoređen, smatraju se gubitkom radne sposobnosti u smislu propisa o penzijskom i invalidskom osiguranju.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava sedma: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 65 – Rok za donošenje podzakonskih opštih akata
 

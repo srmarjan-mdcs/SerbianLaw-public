@@ -173,6 +173,18 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Kipar
 
 <a id="cl2-st58"></a>Sporazum je potpisan u Nikoziji, dana 10. decembra 2025. godine, u dva primerka, svaki na srpskom, grčkom i engleskom jeziku, pri čemu su svi tekstovi jednako verodostojni. U slučaju razlika u tumačenju, merodavan je tekst na engleskom jeziku.
 
+<a id="cl2-st59"></a>Za Vladu
+
+<a id="cl2-st60"></a>Republike Srbije
+
+<a id="cl2-st61"></a>ministar odbrane
+
+<a id="cl2-st62"></a>Bratislav Gašić
+
+<a id="cl2-st63"></a>Za Vladu
+
+<a id="cl2-st64"></a>Republike Kipar
+
 #### ministar odbrane
 
 ###### Član 3 – Vasilis Palmas

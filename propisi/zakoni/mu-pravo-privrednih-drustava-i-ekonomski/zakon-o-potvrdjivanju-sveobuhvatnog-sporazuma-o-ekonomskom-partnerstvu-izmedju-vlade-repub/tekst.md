@@ -6310,6 +6310,10 @@ o potvrđivanju Sveobuhvatnog sporazuma o ekonomskom partnerstvu između Vlade R
 
 <a id="cl3-st92"></a>ako Strana preuzme obaveze pristupa tržištu ili nacionalnog tretmana u zemaljskom opsluživanju ili uslugama rada i upravljanja aerodromom u budućem sporazumu, o kojem je obavešteno u skladu sa članom V ili Vbis GATS, ta strana će drugoj strani dati adekvatnu priliku da pregovara o jednakom tretmanu, najkasnije devedeset (90) dana od stupanja na snagu takve obaveze sa tom trećom stranom.
 
+<a id="cl3-st93"></a>_____________________
+
+<a id="cl3-st94"></a>_____________________
+
 #### Za Ujedinjene Arapske Emirate
 
 ###### Član 4 – Za Republiku Srbiju

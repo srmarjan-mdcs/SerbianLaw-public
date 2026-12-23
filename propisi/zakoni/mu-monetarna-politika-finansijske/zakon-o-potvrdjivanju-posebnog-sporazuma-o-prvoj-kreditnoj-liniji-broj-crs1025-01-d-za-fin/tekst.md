@@ -324,6 +324,14 @@ o potvrđivanju Posebnog sporazuma o Prvoj kreditnoj liniji broj CRS1025 01 D za
 
 <a id="cl2-st131"></a>Koju zastupa: Ime i prezime: Siniša Mali, s.r.
 
+<a id="cl2-st132"></a>U svojstvu: Potpredsednik Vlade i ministar finansija
+
+<a id="cl2-st133"></a>ZAJMODAVAC
+
+<a id="cl2-st134"></a>FRANCUSKA AGENCIJA ZA RAZVOJ
+
+<a id="cl2-st135"></a>____________________________________
+
 #### Koju zastupa: Ime i prezime: Dominique Hautbergue, s.r. U svojstvu: Direktor regionalne kancelarije za Zapadni Balkan
 
 ###### Član 3 – Supotpisnik, njegova ekselencija Pjer Košar, ambasador Francuske

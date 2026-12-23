@@ -814,8 +814,6 @@ o osnovnom obrazovanju i vaspitanju
 
 <a id="cl61-st19"></a>Kada obavezni predmet sadrži module, zaključna ocena se izvodi na osnovu pozitivnih ocena svih modula u okviru predmeta.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 62 – Opšti uspeh učenika
 
 <a id="cl62-st1"></a>Opšti uspeh učenika od drugog do osmog razreda utvrđuje se na kraju prvog i drugog polugodišta na osnovu aritmetičke sredine zaključnih prelaznih brojčanih ocena iz obaveznih predmeta i iz izbornog predmeta drugi strani jezik, kao i ocene iz vladanja počev od drugog razreda.
@@ -833,8 +831,6 @@ o osnovnom obrazovanju i vaspitanju
 
 <a id="cl62-st5"></a>Učenik nije sa uspehom završio razred, odnosno ima nedovoljan uspeh ukoliko ima više od dve nedovoljne ocene, osim ocene iz vladanja ili nije položio popravni ispit, osim učenika drugog i trećeg razreda osnovne škole koji se prevodi u naredni razred, u skladu sa Zakonom.
 
-#### ****Službeni glasnik RS, broj 19/2025
-
 ###### Član 63 – Ocenjivanje vladanja učenika
 
 <a id="cl63-st1"></a>Vladanje učenika u prvom razredu osnovnog obrazovanja i vaspitanja ocenjuje se opisno u toku i na kraju polugodišta.
@@ -850,8 +846,6 @@ o osnovnom obrazovanju i vaspitanju
 <a id="cl63-st6"></a>Na ocenu iz vladanja ne utiču ocene iz obaveznog i izbornog predmeta i aktivnosti.
 
 <a id="cl63-st7"></a>Zaključnu ocenu iz vladanja na predlog odeljenjskog starešine utvrđuje odeljenjsko veće.
-
-#### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 64 – Dodatna podrška u obrazovanju i vaspitanju
 
@@ -970,8 +964,6 @@ o osnovnom obrazovanju i vaspitanju
 <a id="cl72-st7"></a>Učenik osmog, odnosno završnog razreda koji ima više od dve nedovoljne zaključne brojčane ocene ili ne položi popravni ispit ne ponavlja razred, već završava započeto obrazovanje i vaspitanje u istoj školi polaganjem ispita iz obaveznog predmeta, odnosno izbornog predmeta drugi strani jezik iz kojeg ima nedovoljnu ocenu, u skladu sa zakonom.
 
 <a id="cl72-st8"></a>Učenik osmog razreda osnovnog obrazovanja i vaspitanja koji položi popravni ispit, stiče pravo da polaže završni ispit u osnovnom obrazovanju i vaspitanju u propisanim rokovima.
-
-#### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 73 – Ispit iz stranog jezika
 

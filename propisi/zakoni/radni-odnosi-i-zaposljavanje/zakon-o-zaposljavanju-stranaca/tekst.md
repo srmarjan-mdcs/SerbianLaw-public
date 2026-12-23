@@ -32,8 +32,6 @@ o zapošljavanju stranaca
 - 14) procena predstavlja ocenu ispunjenosti uslova za zapošljavanje stranca, posebne slučajeve zapošljavanja stranca i samozapošljavanje stranca, koju vrši organizacija nadležna za poslove zapošljavanja, u skladu sa zakonom;
 - 15) saglasnost je akt koji omogućava strancu promenu osnova rada, promenu poslodavca, zapošljavanje kod dva ili više poslodavaca tokom perioda važenja jedinstvene dozvole, a koji izdaje organizacija nadležna za poslove zapošljavanja, u skladu sa zakonom.
 
-#### **Službeni glasnik RS, broj 62/2023
-
 ###### Član 3 – Primena zakona
 
 <a id="cl3-st1"></a>Pravo na rad u Republici, bez izdate jedinstvene dozvole, ostvaruje stranac kome je, u skladu sa zakonom, odobren privremeni boravak po osnovu:

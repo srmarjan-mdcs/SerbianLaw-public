@@ -333,6 +333,20 @@ o potvrđivanju Ugovora između Vlade Republike Srbije i Vlade Narodne Demokrats
 
 <a id="cl2-st59"></a>Sačinjeno u Alžiru, dana 31. marta 2026. godine, u dva originalna primerka, na srpskom, arapskom i engleskom jeziku, s tim što su oba primerka podjednako verodostojna. U slučaju razlike u tumačenju, merodavan je engleski tekst.
 
+<a id="cl2-st60"></a>ZA VLADU
+
+<a id="cl2-st61"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st62"></a>predsednik Vlade
+
+<a id="cl2-st63"></a>prof. dr Đuro Macut
+
+<a id="cl2-st64"></a>ZA VLADU
+
+<a id="cl2-st65"></a>NARODNE DEMOKRATSKE
+
+<a id="cl2-st66"></a>REPUBLIKE ALŽIR
+
 #### predsednik Vlade
 
 ###### Član 3 – Sifi Grieb

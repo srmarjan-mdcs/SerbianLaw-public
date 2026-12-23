@@ -197,7 +197,7 @@ o potvrđivanju Ugovora o transferu osuđenih lica između Republike Srbije i Uj
 
 <a id="cl2-st50"></a>Ovaj ugovor je sačinjen u Abu Dabiju 11. septembra 2022. godine, u dva originalna primerka, svaki od njih na srpskom, arapskom i engleskom jeziku, s tim da su svi tekstovi podjednako verodostojni. U slučaju neslaganja u tumačenju ovog ugovora, merodavan je tekst na engleskom jeziku.
 
-#### UJEDINJENE ARAPSKE EMIRATE
+#### ZA – REPUBLIKU SRBIJU – ZA – UJEDINJENE ARAPSKE EMIRATE
 
 ###### Član 3
 

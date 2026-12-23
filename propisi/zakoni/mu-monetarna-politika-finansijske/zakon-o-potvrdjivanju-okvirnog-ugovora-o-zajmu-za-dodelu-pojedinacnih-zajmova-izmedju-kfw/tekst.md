@@ -5148,6 +5148,40 @@ Boris Tadić, s.r.
 
 <a id="cl2-st2433"></a>Projekti za automatsko odobrenje:
 
+<a id="cl2-st2434"></a>Vodosnabdevanje
+
+<a id="cl2-st2435"></a>Postavljanje novih i rekonstrukcija starih vodovodnih cevi
+
+<a id="cl2-st2436"></a>Otpadna voda
+
+<a id="cl2-st2437"></a>Izgradnja novih i rekonstrukcija postojećih kanalizacionih sistema
+
+<a id="cl2-st2438"></a>Čvrst otpad
+
+<a id="cl2-st2439"></a>Kupovina specijalnih vozila i mašina za obezbeđenje komunalnih usluga
+
+<a id="cl2-st2440"></a>Saobraćaj
+
+<a id="cl2-st2441"></a>Rekonstrukcija postojećih ulica na teritoriji opštine
+
+<a id="cl2-st2442"></a>Kupovina vozila za javni saobraćaj, čišćenje ulica, održavanje ulica
+
+<a id="cl2-st2443"></a>Energija
+
+<a id="cl2-st2444"></a>Izgradnja i sanacija elektro mreža
+
+<a id="cl2-st2445"></a>Investiranje u javno osvetljenje kao energetski efikasna mera
+
+<a id="cl2-st2446"></a>Renoviranje zgrada radi čuvanja energije
+
+<a id="cl2-st2447"></a>Izgradnja novih i rekonstrukcija postojećih mreža prirodnog gasa
+
+<a id="cl2-st2448"></a>Izgradnja i sanacija gradskih sistema za grejanje
+
+<a id="cl2-st2449"></a>Društvena infrastruktura
+
+<a id="cl2-st2450"></a>Izgradnja i/ili renoviranje zgrada (škole, obdaništa, sportski objekti, zdravstvene ustanove, itd.)
+
 #### (C) Drugi kriteriji za razvojne ciljeve
 
 ###### Član 3 – Treba da se definišu

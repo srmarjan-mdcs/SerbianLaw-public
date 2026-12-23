@@ -1921,7 +1921,7 @@ o penzijskom i invalidskom osiguranju
 
 <a id="cl257-st5"></a>Korisniku prava iz stava 1. utvrđuje se povoljniji iznos penzije.
 
-###### Član 258 – (vidi Odluku US - 63/2006-27)
+###### Član 258
 
 ###### Član 259
 

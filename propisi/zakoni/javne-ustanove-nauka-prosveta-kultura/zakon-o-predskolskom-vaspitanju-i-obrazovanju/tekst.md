@@ -112,8 +112,6 @@ o predškolskom vaspitanju i obrazovanju
 
 <a id="cl7-st10"></a>Podaci o preporučenoj i pruženoj dodatnoj obrazovnoj, zdravstvenoj i socijalnoj podršci su podaci koje dostavlja interresorna komisija koja vrši procenu potreba i podaci o njihovoj ostvarenosti.
 
-#### **Službeni glasnik RS, broj 129/2021
-
 ###### Član 7a – Evidencija o zaposlenima
 
 <a id="cl7a-st1"></a>Evidenciju o zaposlenima čine sledeći podaci: ime i prezime, jedinstveni matični broj građana, pol, datum rođenja, mesto, opština i država rođenja, adresa, mesto, opština i država stanovanja, kontakt telefon, adresa elektronske pošte, nivo i vrsta obrazovanja, podaci o stručnom usavršavanju i stečenim zvanjima, podaci o državljanstvu, sposobnosti za rad sa decom i proveri psihofizičkih sposobnosti, podaci o nacionalnoj pripadnosti, podaci o jeziku na kojem je stečeno osnovno, srednje i visoko obrazovanje, podatak o poznavanju jezika nacionalne manjine, podatak o vrsti i trajanju radnog odnosa i angažovanja, istovremenim angažovanjima u drugim ustanovama, izrečenim disciplinskim merama, podaci o stručnom ispitu i licenci, podaci o zaduženjima vaspitača, stručnih saradnika i saradnika, plati i učešću u radu organa predškolske ustanove, a u svrhu ostvarivanja vaspitno-obrazovnog rada, u skladu sa zakonom.
@@ -288,19 +286,63 @@ o predškolskom vaspitanju i obrazovanju
 
 <a id="cl30-st3"></a>Broj dece koja se upisuju u vaspitnu grupu, istog uzrasta, jeste:
 
-<a id="cl30-st4"></a>Izuzetno od stava 3. ovog člana, broj dece koja se upisuju u vaspitnu grupu, jeste:
+<a id="cl30-st4"></a>– od 6 meseci do 1 godine
 
-<a id="cl30-st5"></a>Ako ne postoji mogućnost za formiranje vaspitnih grupa u skladu sa stavom 3. ovog člana, osnivač može utvrditi manji, odnosno najviše 20% veći broj dece od broja koji se upisuje u vaspitnu grupu, u skladu sa kriterijumima, koje propisuje ministar.
+<a id="cl30-st5"></a>7
 
-<a id="cl30-st6"></a>Kada je Republika Srbija osnivač predškolske ustanove, odnosno škole koja ostvaruje pripremni predškolski program, broj dece, u smislu stava 6. ovog člana, utvrđuje predškolska ustanova, odnosno škola, uz saglasnost Ministarstva.
+<a id="cl30-st6"></a>– od 1 do 2 godine
 
-<a id="cl30-st7"></a>Kada je autonomna pokrajina osnivač predškolske ustanove, odnosno škole koja ostvaruje pripremni predškolski program, broj dece, u smislu stava 6. ovog člana, utvrđuje predškolska ustanova, odnosno škola, uz saglasnost organa autonomne pokrajine nadležnog za poslove obrazovanja.
+<a id="cl30-st7"></a>12
+
+<a id="cl30-st8"></a>– od 2 do 3 godine
+
+<a id="cl30-st9"></a>16
+
+<a id="cl30-st10"></a>– od 3 do 4 godine
+
+<a id="cl30-st11"></a>20
+
+<a id="cl30-st12"></a>– od 4 godine do 5,5 godina
+
+<a id="cl30-st13"></a>24
+
+<a id="cl30-st14"></a>– od 5,5 do polaska u školu
+
+<a id="cl30-st15"></a>26
+
+<a id="cl30-st16"></a>Izuzetno od stava 3. ovog člana, broj dece koja se upisuju u vaspitnu grupu, jeste:
+
+<a id="cl30-st17"></a>– na bolničkom lečenjudo
+
+<a id="cl30-st18"></a>15
+
+<a id="cl30-st19"></a>– sa smetnjama u razvoju i invaliditetom – razvojna grupa
+
+<a id="cl30-st20"></a>4 do 6
+
+<a id="cl30-st21"></a>Ako ne postoji mogućnost za formiranje vaspitnih grupa u skladu sa stavom 3. ovog člana, osnivač može utvrditi manji, odnosno najviše 20% veći broj dece od broja koji se upisuje u vaspitnu grupu, u skladu sa kriterijumima, koje propisuje ministar.
+
+<a id="cl30-st22"></a>Kada je Republika Srbija osnivač predškolske ustanove, odnosno škole koja ostvaruje pripremni predškolski program, broj dece, u smislu stava 6. ovog člana, utvrđuje predškolska ustanova, odnosno škola, uz saglasnost Ministarstva.
+
+<a id="cl30-st23"></a>Kada je autonomna pokrajina osnivač predškolske ustanove, odnosno škole koja ostvaruje pripremni predškolski program, broj dece, u smislu stava 6. ovog člana, utvrđuje predškolska ustanova, odnosno škola, uz saglasnost organa autonomne pokrajine nadležnog za poslove obrazovanja.
 
 ###### Član 31 – Mešovite vaspitne grupe
 
 <a id="cl31-st1"></a>Broj dece koja se upisuju u grupe mešovitog sastava jeste:
 
-<a id="cl31-st2"></a>Predškolska ustanova može da formira grupe mešovitog sastava i sa drugačijim uzrastima.
+<a id="cl31-st2"></a>– od 1 do 3 godine
+
+<a id="cl31-st3"></a>12
+
+<a id="cl31-st4"></a>– od 3 godine do polaska u školu
+
+<a id="cl31-st5"></a>20
+
+<a id="cl31-st6"></a>– od 2 godine do polaska u školu
+
+<a id="cl31-st7"></a>15
+
+<a id="cl31-st8"></a>Predškolska ustanova može da formira grupe mešovitog sastava i sa drugačijim uzrastima.
 
 ###### Član 32 – Dvojezične vaspitne grupe
 

@@ -4,7 +4,7 @@ o arbitraži
 
 „Službeni glasnik RS“, broj 46 od 2. juna 2006.
 
-#### OSNOVNE ODREDBE
+### GLAVA I: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet
 
@@ -62,7 +62,7 @@ o arbitraži
 
 <a id="cl8-st1"></a>Primena ovog zakona ne utiče na primenu ratifikovanog međunarodnog ugovora.
 
-#### SPORAZUM O ARBITRAŽI
+### GLAVA II: SPORAZUM O ARBITRAŽI
 
 ###### Član 9 – Pojam
 
@@ -115,7 +115,7 @@ o arbitraži
 
 <a id="cl15-st2"></a>Odredba stava 1. ovog člana primenjuje se i kada se sporazum o arbitraži odnosi na arbitražu čije je mesto u drugoj državi.
 
-#### ARBITRAŽNI SUD
+### GLAVA III: ARBITRAŽNI SUD
 
 ###### Član 16 – Sastav
 
@@ -147,7 +147,7 @@ o arbitraži
 
 <a id="cl18-st4"></a>Stalna arbitražna institucija sama uređuje troškove arbitraže i tarifu tih troškova.
 
-#### ARBITRI
+### GLAVA IV: ARBITRI
 
 ###### Član 19 – Ko može biti arbitar
 
@@ -205,7 +205,7 @@ o arbitraži
 
 <a id="cl26-st1"></a>Ako arbitru prestane dužnost, imenuje se novi arbitar u skladu sa odredbama ovog zakona o imenovanju arbitra.
 
-#### NADLEŽNOST ARBITRAŽNOG SUDA
+### GLAVA V: NADLEŽNOST ARBITRAŽNOG SUDA
 
 ###### Član 27 – Osnov nadležnosti
 
@@ -243,7 +243,7 @@ o arbitraži
 
 <a id="cl31-st1"></a>Ako se stranke nisu drukčije sporazumele, arbitražni sud može, na predlog jedne stranke, odrediti privremenu meru koju smatra potrebnom s obzirom na predmet spora, a može istovremeno da odredi da protivna stranka položi odgovarajuće obezbeđenje.
 
-#### POSTUPAK PRED ARBITRAŽNIM SUDOM
+### GLAVA VI: POSTUPAK PRED ARBITRAŽNIM SUDOM
 
 ###### Član 32 – Određivanje pravila postupka
 
@@ -384,7 +384,7 @@ o arbitraži
 - 3) arbitražni sud oceni da je arbitražni postupak postao nemoguć;
 - 4) je arbitražni postupak obustavljen u skladu sa ovim zakonom.
 
-#### ARBITRAŽNA ODLUKA
+### GLAVA VII: ARBITRAŽNA ODLUKA
 
 ###### Član 48 – Odluke
 
@@ -454,7 +454,7 @@ o arbitraži
 
 <a id="cl56-st5"></a>Dostavljanje odluke iz stava 4. ovog člana vrši se u skladu sa članom 55. ovog zakona.
 
-#### PONIŠTAJ ARBITRAŽNE ODLUKE
+### GLAVA VIII: PONIŠTAJ ARBITRAŽNE ODLUKE
 
 ###### Član 57 – Tužba za poništaj
 
@@ -505,7 +505,7 @@ o arbitraži
 
 <a id="cl63-st3"></a>Ako između stranaka postoji sumnja o razlogu poništaja arbitražne odluke, sud o tome može da odluči na zahtev stranke.
 
-#### PRIZNANJE I IZVRŠENJE ARBITRAŽNIH ODLUKA
+### GLAVA IX: PRIZNANJE I IZVRŠENJE ARBITRAŽNIH ODLUKA
 
 ###### Član 64 – Dejstva odluke
 
@@ -558,7 +558,7 @@ o arbitraži
 
 <a id="cl68-st3"></a>Odredbe zakona koji uređuje izvršni postupak primenjuju se i na priznanje strane arbitražne odluke, kada je o priznanju odlučeno kao o prethodnom pitanju u izvršnom postupku.
 
-#### ZAVRŠNE ODREDBE
+### GLAVA X: ZAVRŠNE ODREDBE
 
 ###### Član 69 – Prestanak važenja ranijeg zakona
 

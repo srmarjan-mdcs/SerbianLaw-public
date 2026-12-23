@@ -14,8 +14,6 @@ o poreskom identifikacionom broju
 
 <a id="cl1-st2"></a>Ovim pravilnikom uređuju se i postupak, sadržaj i način dostavljanja obaveštenja Poreskoj upravi iz člana 29. Zakona o poreskom postupku i poreskoj administraciji – „Službeni glasnik RS”, br. 80/02, 84/02 – ispravka, 23/03 – ispravka, 70/03, 55/04, 61/05, 85/05 – dr. zakon, 62/06 – dr. zakon, 61/07, 20/09 i 72/09 – dr. zakon (u daljem tekstu: Zakon).
 
-#### **Službeni glasnik RS, broj 48/2010
-
 ###### Član 2 – Postupak, način i rokovi određivanja i dodeljivanja PIB-a
 
 <a id="cl2-st1"></a>PIB se određuje i dodeljuje u Centrali Poreske uprave za sve poreske obveznike u Republici.

@@ -34,7 +34,7 @@ o preventivnim merama za bezbedan i zdrav rad pri korišćenju sredstava i oprem
 
 <a id="cl3-st1"></a>Sredstva i opremu za ličnu zaštitu na radu koristi zaposleni na radnom mestu i u radnoj okolini, odnosno prilikom obavljanja poslova i radnih aktivnosti, na kojima se opasnosti i/ili štetnosti, odnosno rizici od nastanka povreda i oštećenja zdravlja, ne mogu otkloniti ili u dovoljnoj meri smanjiti primenom tehničkih, tehnoloških, organizacionih i drugih mera u oblasti bezbednosti i zdravlja na radu.
 
-#### 1. Obezbeđivanje sredstava i opreme za ličnu zaštitu na radu
+#### II. Obaveze poslodavca – 1. Obezbeđivanje sredstava i opreme za ličnu zaštitu na radu
 
 ###### Član 4
 

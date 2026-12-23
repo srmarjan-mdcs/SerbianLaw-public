@@ -81,8 +81,6 @@ o korektivnom koeficijentu, najvišem procentualnom uvećanju osnovne plate, kri
 
 <a id="cl8-st3"></a>Ocene za kriterijum registracija, efikasnost i DTP određuju se na kvartalnom nivou, dok se ocena za kriterijum kvalitet određuje na godišnjem nivou na dan 31. decembar i primenjuje se za obračun ukupne kapitacione ocene za četiri kvartala naredne godine.
 
-#### **Službeni glasnik RS, broj 13/2020
-
 ###### Član 9 – Ocena za registraciju
 
 <a id="cl9-st1"></a>Izabrani lekar za postignut rezultat manji od polovine prosečne vrednosti za registraciju dobija ocenu 0 za registraciju.
@@ -150,8 +148,6 @@ o korektivnom koeficijentu, najvišem procentualnom uvećanju osnovne plate, kri
 <a id="cl16-st3"></a>Za druge zaposlene u zdravstvenoj ustanovi koja obavlja delatnost na primarnom nivou zdravstvene zaštite u kojoj poslove obavljaju izabrani lekari, deo plate po osnovu radnog učinka obračunava se u visini koja predstavlja uvećana osnovna plata za ostvareni rezultat rada lekara za koji se dobija ocena 5, u skladu sa ovom uredbom.
 
 <a id="cl16-st4"></a>Za druge zaposlene u zdravstvenoj ustanovi, sa područja Autonomne pokrajine Kosovo i Metohija, koja obavlja zdravstvenu delatnost na primarnom nivou zdravstvene zaštite, kao i za druge zaposlene u Zavodu za zdravstvenu zaštitu studenata Beograd, Zavodu za zdravstvenu zaštitu studenata Novi Sad i Zavodu za zdravstvenu zaštitu studenata Niš, uvećanje osnovne plate po osnovu radnog učinka obračunava se u visini koju predstavlja uvećana osnovna plata za ostvareni rezultat rada lekara za koji se dobija ocena 5, u skladu sa ovom uredbom.
-
-#### ***Službeni glasnik RS, broj 13/2020
 
 ###### Član 17 – Zdravstvene ustanove na primarnom nivou zdravstvene zaštite u kojima se ne obavljaju poslovi izabranog lekara
 

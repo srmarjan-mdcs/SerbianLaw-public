@@ -140,8 +140,6 @@ o javnoj svojini
 
 <a id="cl16-st6"></a>Dobra iz stava 1. ovog člana ne mogu se otuđiti iz javne svojine.
 
-##### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 17 – Nemogućnost održaja i zasnivanja hipoteke
 
 <a id="cl17-st1"></a>Na stvarima iz člana 16. ovog zakona ne može se steći pravo svojine održajem, niti se može zasnovati hipoteka ili drugo sredstvo stvarnog obezbeđenja.
@@ -202,8 +200,6 @@ o javnoj svojini
 
 <a id="cl21-st5"></a>Osnivač privrednog društva iz stava 2. ovog člana učestvuje u dobiti društva koja se ostvari poslovanjem sredstvima koja mu je osnivač uneo u kapital i poslovanjem nepokretnostima koje mu je osnivač dao na korišćenje, u skladu sa zakonom i ugovorom kojim su te nepokretnosti društvu date na korišćenje.
 
-##### **Službeni glasnik RS, broj 94/2024
-
 ###### Član 22 – Pravo korišćenja
 
 <a id="cl22-st1"></a>Nosioci prava korišćenja iz člana 18. ovog zakona imaju pravo da stvar drže i da je koriste u skladu sa prirodom i namenom tih stvari, da je daju na korišćenje drugom nosiocu prava korišćenja ili u zakup i da njome upravljaju u skladu sa ovim i drugim zakonom.
@@ -239,8 +235,6 @@ o javnoj svojini
 <a id="cl23-st2"></a>O davanju na korišćenje nepokretnosti oduzete u skladu sa članom 22. stav 11. ovog zakona, kao i nepokretnosti koju autonomna pokrajina, odnosno jedinica lokalne samouprave stekne nasleđem, poklonom ili jednostranom izjavom volje, ili na drugi zakonom određen način, odlučuje nadležni organ autonomne pokrajine, odnosno jedinice lokalne samouprave.
 
 <a id="cl23-st3"></a>Postupak, uslovi i način raspolaganja, upravljanja, način čuvanja i preuzimanja nepokretnih i pokretnih stvari, kao i drugih imovinskih prava, koja su u javnoj svojini po osnovama iz stava 1. ovog člana, bliže se uređuje uredbom Vlade.
-
-##### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 24 – Upravljanje stvarima
 
@@ -317,8 +311,6 @@ o javnoj svojini
 <a id="cl29-st3"></a>Nepokretne stvari se mogu pribavljati u javnu svojinu besteretnim pravnim poslom (nasleđe, poklon ili jednostrana izjava volje), eksproprijacijom, u poreskom, stečajnom i drugim postupcima regulisanim posebnim zakonom.
 
 <a id="cl29-st4"></a>Izuzetno od stava 1. ovog člana, nepokretne stvari se mogu pribaviti ili otuđiti neposrednom pogodbom, ali ne ispod od strane nadležnog organa procenjene tržišne vrednosti nepokretnosti (kod otuđenja), odnosno ne iznad te vrednosti (kod pribavljanja), ako u konkretnom slučaju to predstavlja jedino moguće rešenje. Predlog akta, odnosno akt o ovakvom raspolaganju mora da sadrži obrazloženje iz koga se može utvrditi postojanje ovih okolnosti.
-
-##### **Službeni glasnik RS, broj 153/2020
 
 ###### Član 30 – Pribavljanje nepokretnosti neposrednom pogodbom putem razmene
 
@@ -845,8 +837,6 @@ o javnoj svojini
 
 <a id="cl78-st6"></a>Izuzetno, organ nadležan za upis dozvoliće upis javne svojine autonomne pokrajine i jedinice lokalne samouprave i kad nije dostavljena jedna od isprava iz stava 5. ovog člana, ako je uz zahtev dostavljena potvrda Agencije za restituciju da vraćanje predmetne nepokretnosti u naturalnom obliku ranijem vlasniku, odnosno njegovom zakonskom nasledniku nije moguće po zakonu kojim se uređuje vraćanje oduzete imovine i obeštećenje.
 
-#### **Službeni glasnik RS, broj 153/2020
-
 ###### Član 79 – Posledice odbijanja zahteva
 
 <a id="cl79-st1"></a>Ukoliko zahtev za upis prava javne svojine autonomne pokrajine, odnosno jedinice lokalne samouprave bude pravnosnažno odbijen, smatraće se da je nepokretnost u javnoj svojini Republike Srbije i nadležni organ izvršiće, po službenoj dužnosti, upis tog prava.
@@ -880,8 +870,6 @@ o javnoj svojini
 - 2) u propisanom roku ne dostavi Direkciji podatke iz evidencije koju vodi, a koji su od značaja za upravljanje nepokretnostima u javnoj svojini (član 64g stav 2.).
 
 <a id="cl81-st4"></a>Za prekršaj iz stava 3. ovog člana kazniće se i odgovorno lice u pravnom licu, novčanom kaznom od 50.000 do 100.000 dinara.
-
-#### **Službeni glasnik RS, broj 94/2024
 
 ###### Član 82 – Upis prava svojine javnog preduzeća i društva kapitala
 
@@ -917,8 +905,6 @@ o javnoj svojini
 <a id="cl82a-st1"></a>Izuzetno od člana 77. stav 2. i člana 82. stav 8. ovog zakona, upis prava javne svojine autonomne pokrajine i jedinice lokalne samouprave, odnosno prava svojine javnog preduzeća i društva kapitala, izvršiće se i u slučaju kad se zahtev za upis ne podnese u roku iz člana 77. stav 1. i člana 82. stav 3. ovog zakona, na osnovu naknadnog zahteva za upis prava svojine, ako su za to ispunjeni uslovi propisani ovim zakonom.
 
 <a id="cl82a-st2"></a>Naknadni zahtev za upis prava svojine iz stava 1. ovog člana može se podneti najkasnije do 31. decembra 2021. godine.
-
-#### **Službeni glasnik RS, broj 153/2020
 
 ###### Član 83 – Poreski tretman
 

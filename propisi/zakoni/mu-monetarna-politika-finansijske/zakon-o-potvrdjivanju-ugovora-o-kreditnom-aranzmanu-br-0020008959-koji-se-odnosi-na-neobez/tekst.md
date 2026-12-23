@@ -7720,6 +7720,16 @@ o potvrđivanju Ugovora o kreditnom aranžmanu br. 0020008959 koji se odnosi na 
 
 <a id="cl2-st3650"></a>Ime Serge Reyser, s.r.
 
+<a id="cl2-st3651"></a>Funkcija Executive Director
+
+<a id="cl2-st3652"></a>KONTAKT PODACI
+
+<a id="cl2-st3653"></a>Adresa: J.P. Morgan AG Taunustor 1 (TaunusTurm) 60310 Frankfurt am Main Germany
+
+<a id="cl2-st3654"></a>Kopija: Global Trade – Trade Solutions Delivery (Export Finance) JPMorgan Chase Bank, N.A., London Branch 25 Bank Street Canary Wharf London E14 5JP United Kingdom
+
+<a id="cl2-st3655"></a>Telefon: +44 20 7742 5859 +44 20 71344029
+
 #### Email: Lindsay.j.cane@jpmchase.com Raj.subba@jpmorgan.com tsd.export.finance.emea@jpmchase.com
 
 ###### Član 3 – Za: Lindsay Cane Raj Subba

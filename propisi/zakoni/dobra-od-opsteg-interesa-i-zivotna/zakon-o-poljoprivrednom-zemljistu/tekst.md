@@ -16,8 +16,6 @@ o poljoprivrednom zemljištu
 
 <a id="cl1-st4"></a>Vlasnik poljoprivrednog zemljišta ne može biti strano fizičko, odnosno pravno lice, osim ako ovim zakonom nije drugačije određeno u skladu sa Sporazumom o stabilizaciji i pridruživanju između Evropskih zajednica i njihovih država članica, sa jedne strane, i Republike Srbije, sa druge strane („Službeni glasnik RS – Međunarodni ugovori”, br. 83/08 i 12/14 – u daljem tekstu: Sporazum).
 
-#### ***Službeni glasnik RS, broj 80/2017
-
 ###### Član 2 – Pojmovi
 
 <a id="cl2-st1"></a>Pojedini izrazi upotrebljeni u ovom zakonu imaju sledeće značenje:
@@ -35,8 +33,6 @@ o poljoprivrednom zemljištu
 - 11) opasne i štetne materije u zemljištu jesu grupe neorganskih i organskih jedinjenja koja obuhvataju toksične, korozivne, zapaljive, samozapaljive i radioaktivne proizvode i otpad u čvrstom, tečnom ili gasovitom agregatnom stanju i koja imaju opasne i štetne uticaje na zemljište;
 - 12) knjiga polja jeste dokument o planiranju i praćenju svakodnevnih aktivnosti u biljnoj proizvodnji i ostvarenim prinosima tokom godine, a naročito u ratarskoj, povrtarskoj i voćarskoj proizvodnji;
 - 13) plodored jeste pravilno, prostorno i vremensko smenjivanje useva u biljnoj proizvodnji.
-
-#### **Službeni glasnik RS, broj 112/2015
 
 ###### Član 3 – Poljoprivredno zemljište koje je određeno za građevinsko zemljište
 
@@ -563,8 +559,6 @@ o poljoprivrednom zemljištu
 
 <a id="cl61-st11"></a>Protiv odluka iz st. 4, 7. i 9. ovog člana može se izjaviti žalba Ministarstvu, a protiv istih odluka donetih od strane organa jedinice lokalne samouprave sa teritorije autonomne pokrajine nadležnom organu autonomne pokrajine za poslove poljoprivrede, u roku od 15 dana od dana donošenja odluke.
 
-##### **Službeni glasnik RS, broj 112/2015
-
 ###### Član 61a – Korišćenje poljoprivrednog zemljišta u državnoj svojini uz naknadu
 
 <a id="cl61a-st1"></a>Izuzetno, poljoprivredno zemljište u državnoj svojini može se dati na korišćenje uz naknadu pravnim i fizičkim licima za nepoljoprivrednu proizvodnju (naftne bušotine, vetrenjače i sl.).
@@ -605,8 +599,6 @@ o poljoprivrednom zemljištu
 <a id="cl62-st10"></a>Ako se nakon davanja zemljišta u zakup promeni sopstvenik prava svojine na poljoprivrednom zemljištu, novi sopstvenik stupa na mesto zakupodavca, a prava i obaveze iz zakupa nastaju između njega i savesnog zakupca.
 
 <a id="cl62-st11"></a>Ministar nadležan za poslove rada uz saglasnost ministra nadležnog za poslove poljoprivrede propisuje bliže uslove za obezbeđivanje zapošljavanja nezaposlenih lica iz stava 9. ovog člana.
-
-##### **Službeni glasnik RS, broj 112/2015
 
 ###### Član 63 – Naknada za umanjenu vrednost višegodišnjih zasada
 

@@ -4,7 +4,7 @@ o državnom premeru i katastru
 
 “Službeni glasnik RS”, br. 72 od 3. septembra 2009, 18 od 26. marta 2010, 65 od 25. jula 2013, 15 od 6. februara 2015 - US, 96 od 26. novembra 2015, 47 od 15. maja 2017 - Autentično tumačenje, 113 od 17. decembra 2017 - dr. zakon, 27 od 6. aprila 2018 - dr. zakon, 41 od 31. maja 2018 - dr. zakon, 9 od 4. februara 2020 - dr. zakon, 92 od 27. oktobra 2023, 91 od 23. oktobra 2025.
 
-#### OSNOVNE ODREDBE
+### GLAVA I: OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet uređivanja
 
@@ -59,8 +59,6 @@ o državnom premeru i katastru
 - 3) posebni delovi objekata koji čine građevinsku celinu (stan, poslovni prostor, garaža, garažno mesto i drugi prostor).
   - (3) Objekti, u smislu ovog zakona, jesu: zgrade svih vrsta, privredni objekti, objekti kulture, sporta i rekreacije i drugi građevinski objekti.
 
-#### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 5 – Program i plan radova
 
 <a id="cl5-st1"></a>(1) Poslovi državnog premera, osnivanja i obnove katastra nepokretnosti, praćenja i obezbeđivanja ažurnosti katastra nepokretnosti, osnovnih geodetskih radova, adresnog registra, procene vrednosti nepokretnosti, osnivanja katastra infrastrukture, topografsko-kartografske delatnosti, geodetsko-katastarskog informacionog sistema i Nacionalne infrastrukture geoprostornih podataka, obavljaju se na osnovu srednjoročnog programa i godišnjeg plana radova.
@@ -85,7 +83,7 @@ o državnom premeru i katastru
 
 <a id="cl7-st1"></a>Na pojedina pitanja upisa stvarnih prava koja nisu uređena ovim zakonom shodno se primenjuju odredbe zakona kojim se uređuje svojina i druga stvarna prava, a na pojedina pitanja postupka koja nisu uređena ovim zakonom shodno se primenjuju odredbe zakona kojim se uređuje opšti upravni postupak.
 
-#### STRUČNI POSLOVI I POSLOVI DRŽAVNE UPRAVE
+### GLAVA II: STRUČNI POSLOVI I POSLOVI DRŽAVNE UPRAVE
 
 ###### Član 8 – Zajednička odredba
 
@@ -165,8 +163,6 @@ o državnom premeru i katastru
 - 6) realizacija projekata geodetskog obeležavanja u oblasti urbanističkog planiranja;
 - 7) katastarsko klasiranje, bonitiranje i komasaciona procena zemljišta.
 
-##### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 13 – Licenca za rad i uslovi za izdavanje
 
 <a id="cl13-st1"></a>(1) Geodetska organizacija može da izvodi geodetske radove iz člana 12. ovog zakona, na celokupnoj teritoriji Republike Srbije, ako joj je izdata licenca za rad.
@@ -183,8 +179,6 @@ o državnom premeru i katastru
   - (6) Geodetska organizacija registrovana u inostranstvu može u Republici Srbiji izvoditi samo geodetske radove iz člana 12. tačka 2) ovog zakona, ako je na međunarodnom tenderu izabrana za izvođača radova, a po ispunjenosti uslova propisanih odredbama ovog zakona.
   - (7) Licencu za rad iz st. 1–5. ovog člana Zavod neće izdati geodetskoj organizaciji u slučaju kada je odgovornom licu u geodetskoj organizaciji u smislu člana 19. ovog zakona, prethodno oduzeta geodetska licenca rešenjem Zavoda, a od dana pravnosnažnosti tog rešenja nije protekao rok od pet godina.
   - (8) Licencu za rad iz st. 1–5. ovog člana Zavod neće izdati geodetskoj organizaciji u kojoj je ovlašćeno lice, lice koje je u proteklom periodu bilo ovlašćeno lice u geodetskoj organizaciji kojoj je oduzeta licenca za rad rešenjem Zavoda u smislu člana 20. ovog zakona, a od dana pravnosnažnosti tog rešenja nije protekao rok od pet godina.
-
-##### **Službeni glasnik RS, broj 91/2025
 
 ###### Član 14 – Geodetska licenca
 
@@ -211,8 +205,6 @@ o državnom premeru i katastru
 <a id="cl15-st3"></a>(3) Geodetsku licencu drugog reda stiče i lice geodetske struke sa master akademskim studijama, specijalističkim akademskim studijama, odnosno sa osnovnim studijama u trajanju od najmanje četiri godine u skladu sa propisima koji su važili do dana stupanja na snagu Zakona o visokom obrazovanju, specijalističkim strukovnim studijama u ukupnom trajanju od najmanje četiri godine (minimalno 240 ESPB bodova), položenim državnim stručnim ispitom propisanim za to obrazovanje i radnim iskustvom od najmanje jedne godine sa tim obrazovanjem.
 
 - 4) Pored uslova iz st. 1–3. ovog člana, lice koje podnosi zahtev za izdavanje geodetske licence mora da poseduje sertifikat koji izdaje Zavod kojim se potvrđuje da je stručno osposobljeno za korišćenje geodetsko-katastarskog informacionog sistema.
-
-##### **Službeni glasnik RS, broj 91/2025
 
 ###### Član 16 – Legitimacija za identifikaciju
 
@@ -243,8 +235,6 @@ o državnom premeru i katastru
 <a id="cl17-st8"></a>(8) Za snimanje iz vazdušnog prostora teritorije Republike Srbije za potrebe državnog premera, geodetska organizacija mora ispunjavati uslove iz stava 2. ovog člana i posedovati ovlašćenje Zavoda za snimanje iz vazdušnog prostora, koje se izdaje rešenjem u roku od 15 dana od dana podnošenja zahteva.
 
 <a id="cl17-st9"></a>(9) Geodetske radove u inženjersko-tehničkim oblastima (građevinarstvo, arhitektura, rudarstvo, energetika, poljoprivreda, šumarstvo, mašinstvo i brodogradnja i dr.), geodetska organizacija izvodi u skladu sa uslovima propisanim zakonom kojim se uređuje planiranje i izgradnja objekata, odnosno propisima kojima se uređuje izvođenje radova u određenoj inženjersko-tehničkoj oblasti.
-
-##### ***Službeni glasnik RS, broj 92/2023
 
 ###### Član 18 – Dužnosti geodetske organizacije
 
@@ -297,8 +287,6 @@ o državnom premeru i katastru
   - (10) Zavod, u roku od osam dana od dana proteka roka određenog rešenjem iz st. 3. i 5. ovog člana, vraća pristup servisima Zavoda, pečat i legitimaciju.
   - (11) Lice iz stava 4. tač. 1a), 1b) i 2) ovog člana obavezno je da, u periodu za koji mu je oduzeta geodetska licenca pohađa i uspešno završi obuku koju organizuje Zavod za korišćenje geodetsko-katastarskog informacionog sistema. Nakon isteka tog perioda i po pribavljanju sertifikata za korišćenje geodetsko-katastarskog informacionog sistema lice stiče uslov da mu se ponovo aktivira geodetska licenca.
 
-##### ****Službeni glasnik RS, broj 91/2025
-
 ###### Član 20 – Prestanak važenja licence za rad
 
 <a id="cl20-st1"></a>(1) Licenca za rad prestaje da važi na zahtev geodetske organizacije i oduzimanjem.
@@ -314,15 +302,11 @@ o državnom premeru i katastru
 - 4) posle izrečene zabrane izvođenja radova, u periodu od tri godine od dana izricanja te zabrane, ponovo dobije zabranu izvođenja radova rešenjem inspektora koje je postalo izvršno.
   - (4) Svim zaposlenima u geodetskoj organizaciji kojoj je licenca prestala da važi ili je oduzeta, prestaju da važe legitimacije danom prestanka važenja licence, odnosno danom izvršnosti rešenja o oduzimanju licence.
 
-##### ***Službeni glasnik RS, broj 91/2025
-
 ###### Član 21 – Osporavanje rešenja o licencama
 
 <a id="cl21-st1"></a>Protiv rešenja o licencama donetih u skladu sa odredbama ovog zakona, može se izjaviti žalba ministarstvu nadležnom za poslove građevinarstva u roku od osam dana od dana dostavljanja rešenja.
 
 <a id="cl21-st2"></a>(2) Žalba iz stava 1. ovog člana ne odlaže izvršenje rešenja.
-
-##### **Službeni glasnik RS, broj 91/2025
 
 ###### Član 22 – Registar licenci
 
@@ -330,7 +314,7 @@ o državnom premeru i katastru
 
 <a id="cl22-st2"></a>(2) Podaci o ličnosti koje sadrži registar iz stava 1. ovog člana su ime, ime jednog roditelja, prezime, prebivalište i adresa i jedinstveni matični broj građana.
 
-##### TEHNIČKA DOKUMENTACIJA (PROJEKTOVANJE), IZVOĐENJE I STRUČNI NADZOR NAD IZVOĐENJEM GEODETSKIH RADOVA
+### GLAVA III: TEHNIČKA DOKUMENTACIJA (PROJEKTOVANJE), IZVOĐENJE I STRUČNI NADZOR NAD IZVOĐENJEM GEODETSKIH RADOVA
 
 ###### Član 23 – Vrste tehničke dokumentacije
 
@@ -404,7 +388,7 @@ o državnom premeru i katastru
   - (3) Stručni nadzor nad radovima iz člana 25. stav 1. tačka 6) ovog zakona vrši geodetska organizacija koju bira investitor.
   - (4) Geodetska organizacija ne može da vrši stručni nadzor nad radovima koje ona izvodi.
 
-##### OSNOVNI GEODETSKI RADOVI
+### GLAVA IV: OSNOVNI GEODETSKI RADOVI
 
 ###### Član 30
 
@@ -463,6 +447,8 @@ o državnom premeru i katastru
 ###### Član 39 – Baza podataka osnovnih geodetskih radova
 
 <a id="cl39-st1"></a>Podaci dobijeni u osnovnim geodetskim radovima vode se u bazi podataka osnovnih geodetskih radova, koja naročito sadrži referentne sisteme iz člana 31. stav 2. ovog zakona i referentne površi iz člana 35. st. 3. i 4. ovog zakona.
+
+### GLAVA V: DRŽAVNI PREMER
 
 #### 1. KATASTARSKI PREMER
 
@@ -1067,8 +1053,6 @@ o državnom premeru i katastru
 
 <a id="cl115-st3"></a>(3) Imalac prava na nepokretnosti dužan je da licima zaposlenim u geodetskoj organizaciji ili Zavodu, koja rade na poslovima iz stava 1. ovog člana, dozvoli pristup nepokretnosti i obavljanje tih poslova.
 
-##### **Službeni glasnik RS, broj 91/2025
-
 ###### Član 116 – Unapređenje kvaliteta podataka premera
 
 <a id="cl116-st1"></a>(1) U postupku održavanja katastra nepokretnosti unapređuje se, na propisan način, kvalitet podataka postojećeg premera za određenu nepokretnost.
@@ -1179,6 +1163,8 @@ o državnom premeru i katastru
 
 <a id="cl137g-st9"></a>7.2. Postupak upisa promena na nepokretnostima i stvarnim pravima na njima
 
+### GLAVA VII: KATASTAR INFRASTRUKTURE
+
 #### 1. OSNOVNE ODREDBE
 
 ###### Član 138 – Katastar infrastrukture
@@ -1188,8 +1174,6 @@ o državnom premeru i katastru
 <a id="cl138-st2"></a>(2) Katastar infrastrukture se osniva na osnovu podataka dobijenih geodetskim merenjem infrastrukturnih i podzemnih objekata i tehničke dokumentacije o infrastrukturnim i podzemnim objektima.
 
 <a id="cl138-st3"></a>(3) U cilju osnivanja katastra infrastruktre državni organi, privredna društva, preduzeća i druga pravna lica dužni su da omoguće korišćenje dokumentacije o infrastrukturnim i podzemnim objektima kojom raspolažu.
-
-##### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 139 – Sastav katastra infrastrukture
 
@@ -1255,8 +1239,6 @@ o državnom premeru i katastru
 
 <a id="cl147-st5"></a>(5) Zahtev i izjava iz stava 3. ovog člana podnose se na propisanom obrascu.
 
-##### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 148 – Dostavljanje, pregled i prijem elaborata
 
 <a id="cl148-st1"></a>(1) Geodetska organizacija je dužna da u roku od 30 dana od dana preuzimanja podataka premera, dostavi Službi elaborat geodetskih radova.
@@ -1273,7 +1255,7 @@ o državnom premeru i katastru
 
 <a id="cl148-st7"></a>(7) Protiv rešenja iz stava 6. ovog člana može se izjaviti žalba u roku od osam dana od dana dostavljanja rešenja imaocu prava na infrastrukturnom i podzemnom objektu.
 
-##### PROCENA VREDNOSTI NEPOKRETNOSTI
+### GLAVA VIII: PROCENA VREDNOSTI NEPOKRETNOSTI
 
 ###### Član 149 – Procena vrednosti nepokretnosti
 
@@ -1309,7 +1291,7 @@ o državnom premeru i katastru
 
 <a id="cl152-st5"></a>(5) Unos podataka i dostava ugovora iz stava 4. ovog člana vrši se putem internet aplikacije koju obezbeđuje Zavod.
 
-##### TOPOGRAFSKO-KARTOGRAFSKA DELATNOST
+### GLAVA IX: TOPOGRAFSKO-KARTOGRAFSKA DELATNOST
 
 ###### Član 153 – Topografsko-kartografska baza podataka
 
@@ -1324,8 +1306,6 @@ o državnom premeru i katastru
 - 3) osnovni topografski model.
   - (4) Za potrebe ažuriranja topografsko-kartografske baze podataka iz stava 1. ovog člana, vrši se periodično snimanje iz vazduha teritorije Republike Srbije i prikupljanje podataka drugim metodama i postupcima.
   - (5) Periodično snimanje iz vazduha teritorije Republike Srbije, Zavod sprovodi najmanje jednom u tri godine.
-
-##### **Službeni glasnik RS, broj 92/2023
 
 ###### Član 153a – Osnovni topografski model
 
@@ -1389,7 +1369,7 @@ o državnom premeru i katastru
 
 <a id="cl156b-st5"></a>(5) Zavod obezbeđuje radni prostor i opremu za rad komisije iz stava 1. ovog člana i pruža joj stručnu i administrativno-tehničku podršku.
 
-##### GEODETSKO-KATASTARSKI INFORMACIONI SISTEM
+### GLAVA X: GEODETSKO-KATASTARSKI INFORMACIONI SISTEM
 
 ###### Član 157 – Sadržina geodetsko-katastarskog informacionog sistema
 
@@ -1407,7 +1387,7 @@ o državnom premeru i katastru
 - 6) obezbeđenja usluga elektronskog poslovnog prometa za korišćenje podataka i servisa koji zahtevaju plaćanje takse;
 - 7) obezbeđivanja mera zaštite informacionog sistema u svim fazama funkcionisanja.
 
-##### GEODETSKI RADOVI U INŽENJERSKO-TEHNIČKIM OBLASTIMA
+### GLAVA XII: GEODETSKI RADOVI U INŽENJERSKO-TEHNIČKIM OBLASTIMA
 
 ###### Član 168 – Inženjersko-tehničke oblasti
 
@@ -1436,15 +1416,13 @@ o državnom premeru i katastru
 - 4) digitalne podloge zahtevanog sadržaja.
   - (2) Pored geodetskih podloga iz stava 1. ovog člana, za potrebe raznih vrsta projekata u inženjersko-tehničkim oblastima, koriste se i izvodi iz baze podataka geodetsko-katastarskog informacionog sistema (katastarski plan, katastarski plan infrastrukturnih i podzemnih objekata, osnovna državna karta i ostale karte i dr.).
 
-##### **Službeni glasnik RS, broj 92/2023
-
 ###### Član 171 – Uslovi i nadležnosti
 
 <a id="cl171-st1"></a>(1) Izradu tehničke dokumentacije i izvođenje radova iz člana 169. stav 3. tačka 1) ovog zakona obavlja geodetska organizacija.
 
 <a id="cl171-st2"></a>(2) Izradu tehničke dokumentacije, izvođenje radova na osnovu tehničke dokumentacije i stručni nadzor nad izvođenjem geodetskih radova iz člana 169. stav 3. tač. 2) do 4) ovog zakona obavlja privredno društvo, drugo pravno lice i radnja koje je registrovano kod nadležnog organa za tu vrstu radova i ima najmanje jednog zaposlenog geodetske struke sa odgovarajućom licencom Inženjerske komore Srbije.
 
-##### ČUVANJE, UVID I IZDAVANJE PODATAKA I TAKSA ZA PRUŽANJE USLUGA ZAVODA
+### GLAVA XIII: ČUVANJE, UVID I IZDAVANJE PODATAKA I TAKSA ZA PRUŽANJE USLUGA ZAVODA
 
 ###### Član 172 – Čuvanje podataka
 
@@ -1458,11 +1436,11 @@ o državnom premeru i katastru
 
 <a id="cl174-st2"></a>(2) Pod uslugom Zavoda smatra se obavljanje terenskih i kancelarijskih poslova iz delokruga Zavoda, uključujući izdavanje i omogućavanje uvida u geodetsko-katastarske podatke.
 
-##### (3) Prestao je da važi (vidi član 79. Zakona - 113/2017-192)
+#### (3) Prestao je da važi (vidi član 79. Zakona - 113/2017-192)
 
 ###### Član 175 – Obveznik takse za pružanje usluga i oslobođenja od plaćanja takse
 
-##### INSPEKCIJSKI NADZOR
+### GLAVA XIV: INSPEKCIJSKI NADZOR
 
 ###### Član 176 – Nadležnost i ovlašćenje
 
@@ -1485,8 +1463,6 @@ o državnom premeru i katastru
 - 4) kartografske izvore i način njihovog sticanja.
   - (6) Nadzor se obavlja u prostorijama pravnog subjekta koji se bavi izdavanjem kartografskih publikacija.
 
-##### ***Službeni glasnik RS, broj 92/2023
-
 ###### Član 177 – Ovlašćenja inspektora
 
 <a id="cl177-st1"></a>(1) U vršenju inspekcijskog nadzora nad radom geodetske organizacije inspektor je ovlašćen da:
@@ -1505,8 +1481,6 @@ o državnom premeru i katastru
   - (6) Žalba izjavljena protiv rešenja inspektora iz st. 2. i 4. ovog člana ne odlaže izvršenje rešenja.
   - (7) Protiv rešenja Zavoda donetog po žalbi iz stava 5. ovog člana, može se pokrenuti upravni spor u roku od 30 dana od dana dostavljanja rešenja.
 
-##### ****Službeni glasnik RS, broj 91/2025
-
 ###### Član 178 – Dužnosti inspektora
 
 <a id="cl178-st1"></a>(1) Kad u postupku vršenja nadzora inspektor utvrdi da su se stekli uslovi za oduzimanje licence geodetskoj organizaciji, dužan je da Zavodu predloži oduzimanje licence za rad geodetske organizacije i geodetsku licencu odgovornom licu, odnosno licu koje izvodi geodetske radove u skladu sa čl. 19. i 20. ovog zakona.
@@ -1519,7 +1493,7 @@ o državnom premeru i katastru
 
 <a id="cl179-st2"></a>(2) Poslove inspektora u inspekcijskom nadzoru nad izdavanjem kartografskih publikacija, može da obavlja lice geodetske ili geografske struke sa master akademskim studijama, specijalističkim akademskim studijama, odnosno sa osnovnim studijama u trajanju od najmanje četiri godine u skladu sa propisima koji su važili do dana stupanja na snagu Zakona o visokom obrazovanju, osnovnim akademskim studijama u trajanju od najmanje četiri godine (minimalno 240 ESPB bodova), specijalističkim strukovnim studijama u ukupnom trajanju od najmanje četiri godine (minimalno 240 ESPB bodova), položenim državnim stručnim ispitom i radnim iskustvom od najmanje sedam godina u struci.
 
-##### SUDSKA ZAŠTITA
+### GLAVA XV: SUDSKA ZAŠTITA
 
 ###### Član 180 – Upravni spor
 
@@ -1527,7 +1501,7 @@ o državnom premeru i katastru
 
 <a id="cl180-st2"></a>(2) Kada se upravni spor vodi protiv drugostepenog rešenja donetog u postupku osnivanja ili obnove katastra nepokretnosti, osnivanja katastra infrastrukture, kao i njihovog održavanja, Zavod po službenoj dužnosti na nepokretnosti, odnosno infrastrukturnom i podzemnom objektu upisuje zabeležbu radi činjenja vidljivim da je upravni spor pokrenut.
 
-##### OVLAŠĆENJE ZA DONOŠENJE PODZAKONSKIH AKATA
+### GLAVA XVI: OVLAŠĆENJE ZA DONOŠENJE PODZAKONSKIH AKATA
 
 ###### Član 181
 
@@ -1554,7 +1528,7 @@ o državnom premeru i katastru
 - 16a) postupak, metode i način rada u oblasti geomagnetizma i aeronomije;
 - 17) druge tehničke normative, metode i način rada u oblasti državnog premera i katastra nepokretnosti i katastra infrastrukture.
 
-##### KAZNENE ODREDBE
+### GLAVA XVII: KAZNENE ODREDBE
 
 ###### Član 182 – Prekršaji
 
@@ -1617,7 +1591,7 @@ o državnom premeru i katastru
 
 <a id="cl186-st1"></a>Fizičko lice kazniće se za prekršaj novčanom kaznom od 10.000 do 50.000 dinara, ako za potrebe geodetske organizacije obavlja geodetske radove, a nije zaposleno u geodetskoj organizaciji.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+### GLAVA XVIII: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 187 – Završetak započetih postupaka
 

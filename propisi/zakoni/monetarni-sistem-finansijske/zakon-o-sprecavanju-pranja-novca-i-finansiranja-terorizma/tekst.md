@@ -491,7 +491,7 @@ o sprečavanju pranja novca i finansiranja terorizma
 
 <a id="cl16a-st6"></a>Odredbe ovog člana ne primenjuju se na stranku koja je pravno lice ili preduzetnik.
 
-##### g1) Utvrđivanje i provera identiteta stranke
+##### g) Vršenje radnji i mera poznavanja i praćenja stranke – g1) Utvrđivanje i provera identiteta stranke
 
 ###### Član 17 – Utvrđivanje i provera identiteta fizičkog lica, zakonskog zastupnika i punomoćnika
 
@@ -1069,8 +1069,6 @@ o sprečavanju pranja novca i finansiranja terorizma
 
 <a id="cl54-st2"></a>Obveznik iz člana 4. ovog zakona je dužan da organizuje nezavisnu internu reviziju u čijem delokrugu je redovna procena adekvatnosti, pouzdanosti i efikasnosti sistema upravljanja rizikom od pranja novca, finansiranja terorizma i finansiranja širenja oružja za masovno uništenje kada zakon koji uređuje delatnost obveznika propisuje obavezu postojanja nezavisne interne revizije, ili kada obveznik proceni da je, imajući u vidu veličinu i prirodu posla, potrebno da postoji nezavisna interna revizija u smislu ovog zakona.
 
-##### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 55 – Integritet zaposlenih
 
 <a id="cl55-st1"></a>Obveznik je dužan da utvrdi postupak kojim se pri zasnivanju radnog odnosa na radnom mestu na kome se primenjuju odredbe ovog zakona i propisa donetih na osnovu ovog zakona, kandidat za to radno mesto proverava da li je osuđivan za krivična dela kojima se pribavlja protivpravna imovinska korist ili krivična dela povezana sa terorizmom.
@@ -1309,8 +1307,6 @@ o sprečavanju pranja novca i finansiranja terorizma
 
 <a id="cl75-st8"></a>Obveznik može da privremeno obustavi izvršenje transakcije uključujući i pristup sefu, najduže do 72 sata, ako osnovano posumnja da se, u vezi sa transakcijom ili licem koje vrši ili za koje se vrši transakcija, radi o pranju novca i ako je to neophodno za blagovremeno izvršavanje obaveza iz ovog zakona.
 
-##### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 76 – Praćenje finansijskog poslovanja stranke
 
 <a id="cl76-st1"></a>Ako Uprava oceni da u vezi sa određenim transakcijama ili licima postoje osnovi sumnje da se radi o pranju novca ili finansiranju terorizma može obvezniku izdati pismeni nalog da prati sve transakcije ili poslove tih lica koji se vrše kod obveznika.
@@ -1479,8 +1475,6 @@ o sprečavanju pranja novca i finansiranja terorizma
 - 5) kod razmene informacija između dva ili više obveznika iz člana 4. stav 1. tač. 1)–7), tač. 9)–11), tač. 13)–16) i 17)–18) i st. 2. i 3. ovog zakona u slučajevima koji se odnose na istu stranku i istu transakciju, pod uslovom da su to obveznici iz Republike Srbije ili treće države koja propisuje obaveze u vezi sa sprečavanjem pranja novca i finansiranja terorizma koje su ekvivalentne obavezama propisanim ovim zakonom, da se bave istom delatnošću, kao i da podležu obavezama čuvanja profesionalne tajne i podataka o ličnosti.
 - 6) kod razmene informacija između obveznika iz člana 4. stav 1. tač. 9), 14) i 15) i st. 2 i 3. ovog zakona i obveznika iz trećih zemalja koje propisuju obaveze ekvivalentne obavezama utvrđenim ovim zakonom, koji obavljaju profesionalne aktivnosti, bilo kao zaposleni ili ne, u okviru istog pravnog lica ili veće strukture kojoj to lice pripada i koja ima zajedničko vlasništvo, upravu ili kontrolu usklađenosti.
 
-##### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 91 – Tajnost podataka
 
 <a id="cl91-st1"></a>Podaci, informacije i dokumentacija koje Uprava prikupi u skladu sa ovim zakonom predstavljaju tajne podatke u smislu zakona koji uređuje određivanje i zaštitu tajnih podataka.
@@ -1492,8 +1486,6 @@ o sprečavanju pranja novca i finansiranja terorizma
 <a id="cl91-st4"></a>Prilikom razmene podatka iz stava 3. ovog člana obveznik je dužan da posebno vodi računa o sprovođenju zabrane dojavljivanja iz člana 90. ovog zakona.
 
 <a id="cl91-st5"></a>Obveznik je dužan da primenjuje odredbe ovog zakona bez obzira na obavezu čuvanja profesionalne tajne.
-
-##### **Službeni glasnik RS, broj 153/2020
 
 ###### Član 92 – Isključenje od odgovornosti
 
@@ -1794,8 +1786,6 @@ o sprečavanju pranja novca i finansiranja terorizma
 - 1) podatke iz prudencijalnog nadzora, u skladu s međunarodnim standardima koji se odnose na te finansijske institucije, kao što su podaci o poslovanju finansijske institucije, njenom stvarnom vlasništvu i upravljanju, kao i o uslovima podobnosti za lica u tim institucijama (eng. fit and properness);
 - 2) podatke koji se odnose na sprečavanje pranja novca i finansiranja terorizma, kao što su interne procedure i politike finansijske institucije u oblasti sprečavanja pranja novca i finansiranja terorizma, podaci o merama poznavanja i praćenja stranke, dosijei stranaka, podaci o računima i transakcijama i uzorci iz nadzora nad tim institucijama koji se odnosi na sprečavanje pranja novca i finansiranja terorizma.
 
-##### ***Službeni glasnik RS, broj 19/2025
-
 ###### Član 104a – Odmeravanje mera i kazni i njihovo objavljivanje
 
 <a id="cl104a-st1"></a>Pri određivanju vrste i visine mera i kazni za povrede ovog zakona i podzakonskih akata donetih na osnovu ovog zakona, organi iz člana 104. ovog zakona uzimaju u obzir sve relevantne okolnosti, uključujući, ako je primenljivo:
@@ -1889,8 +1879,6 @@ o sprečavanju pranja novca i finansiranja terorizma
 
 <a id="cl109-st7"></a>Nadzor nad primenom ovog zakona od strane obveznika iz člana 4. stav 1. tačka 17) ovog zakona koji pruža usluge povezane s virtuelnim valutama vrši Narodna banka Srbije u skladu sa zakonom kojim se uređuje digitalna imovina.
 
-##### **Službeni glasnik RS, broj 153/2020
-
 ###### Član 109a – Posebna ovlašćenja nadzornih organa
 
 <a id="cl109a-st1"></a>Organ nadležan za vršenje nadzora iz člana 104. ovog zakona, ukoliko na osnovu zakona daje dozvole za rad obveznika, odnosno ovlašćenja obveznicima radi provere ispunjenosti propisanih uslova za davanje dozvole za rad, odnosno ovlašćenja obveznicima ili sticanje učešća kod obveznika, kao i uslova za obavljanje funkcije člana organa kod obveznika u skladu sa propisima – mogu da u svakom trenutku pribave podatke o osuđivanosti, odnosno neosuđivanosti lica u vezi s kojima se proverava ispunjenost tih uslova i njihovih saradnika iz kaznene evidencije koja se vodi u skladu sa zakonom.
@@ -1902,8 +1890,6 @@ o sprečavanju pranja novca i finansiranja terorizma
 <a id="cl109a-st4"></a>Organi nadležni za vršenje nadzora nad obveznicima iz člana 4. st. 2. i 3. ovog zakona dužni su da preduzmu neophodne mere radi sprečavanja da lica koja su osuđena za krivična dela u relevantnim oblastima i njihovi saradnici budu članovi organa upravljanja ili stvarni vlasnici obveznika, ako je posebnim zakonom uređena mogućnost poslovanja tih obveznika u formi pravnog lica.
 
 <a id="cl109a-st5"></a>Pojam saradnika iz stava 4. ovog člana ima značenje utvrđeno zakonom kojim se uređuje računovodstvo.
-
-##### **Službeni glasnik RS, broj 19/2025
 
 ###### Član 110 – Ostali organi nadležni za vršenje nadzora
 
@@ -2144,8 +2130,6 @@ o sprečavanju pranja novca i finansiranja terorizma
 - 20) ne preduzme neophodne mere kako bi zaštitio ovlašćeno lice i zaposlene koji sprovode odredbe ovog zakona od nasilnih radnji usmerenih na njihov fizički i psihički integritet (član 93.).
 
 <a id="cl119-st2"></a>Novčanom kaznom u iznosu od 10.000 do 100.000 dinara kazniće se i odgovorno lice u pravnom licu ako izvrši neku od radnji iz stava 1. ovog člana.
-
-#### ***Službeni glasnik RS, broj 19/2025
 
 ###### Član 119a – Povećanje visine novčanih kazni za privredne prestupe
 

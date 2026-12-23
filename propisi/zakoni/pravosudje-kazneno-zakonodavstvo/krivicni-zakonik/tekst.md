@@ -2,7 +2,7 @@ KRIVIČNI ZAKONIK
 
 “Službeni glasnik RS“, br. 85 od 6. oktobra 2005, 88 od 14. oktobra 2005 - ispravka, 107 od 2. decembra 2005 - ispravka, 72 od 3. septembra 2009, 111 od 29. decembra 2009, 121 od 24. decembra 2012, 104 od 27. novembra 2013, 108 od 10. oktobra 2014, 94 od 24. novembra 2016, 35 od 21. maja 2019, 94 od 28. novembra 2024, 63 od 10. jula 2026.
 
-#### OSNOVNE ODREDBE
+### OPŠTI DEO – GLAVA PRVA: OSNOVNE ODREDBE
 
 ###### Član 1 – Nema krivičnog dela niti kazne bez zakona
 
@@ -24,7 +24,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl4-st3"></a>(3) Krivične sankcije se ne mogu izreći licu koje u vreme kada je delo učinjeno nije navršilo četrnaest godina. Vaspitne mere i druge krivične sankcije mogu se izreći maloletniku pod uslovima propisanim posebnim zakonom.
 
-#### VAŽENJE KRIVIČNOG ZAKONODAVSTVA REPUBLIKE SRBIJE
+### GLAVA DRUGA: VAŽENJE KRIVIČNOG ZAKONODAVSTVA REPUBLIKE SRBIJE
 
 ###### Član 5 – Vremensko važenje krivičnog zakonodavstva
 
@@ -84,6 +84,8 @@ KRIVIČNI ZAKONIK
 ###### Član 13 – Važenje opšteg dela ovog zakonika
 
 <a id="cl13-st1"></a>Odredbe opšteg dela ovog zakonika važe za sva krivična dela određena ovim zakonikom ili drugim zakonom.
+
+### GLAVA TREĆA: KRIVIČNO DELO
 
 #### 1. Opšte odredbe o krivičnom delu
 
@@ -284,6 +286,8 @@ KRIVIČNI ZAKONIK
 
 <a id="cl41-st1"></a>Lica iz čl. 38. i 39. ovog zakonika neće se smatrati izvršiocem krivičnog dela zbog toga što sudu ili drugom nadležnom organu nisu otkrila identitet autora informacije ili izvor informacije, osim u slučaju da je učinjeno krivično delo za koje je kao najmanja mera kazne propisan zatvor u trajanju od pet ili više godina, ili je to neophodno da bi se izvršenje takvog krivičnog dela sprečilo.
 
+### GLAVA ČETVRTA: KAZNE
+
 #### 1. Svrha kažnjavanja, vrste kazni i uslovi za njihovo izricanje
 
 ###### Član 42 – Svrha kažnjavanja
@@ -313,8 +317,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl44-st3"></a>(3) Ako je za jedno krivično delo propisano više kazni, samo se jedna može izreći kao glavna kazna.
 
-##### **Službeni glasnik RS, broj 35/2019
-
 ###### Član 44a – Doživotni zatvor
 
 <a id="cl44a-st1"></a>(1) Za najteža krivična dela i najteže oblike teških krivičnih dela može se uz kaznu zatvora izuzetno propisati i kazna doživotnog zatvora.
@@ -334,8 +336,6 @@ KRIVIČNI ZAKONIK
 <a id="cl45-st4"></a>(4) Osuđeni kojem je određeno izvršenje kazne zatvora na način predviđen u stavu 3. ovog člana ne sme napuštati prostorije u kojima stanuje, osim u slučajevima propisanim zakonom koji uređuje izvršenje krivičnih sankcija. Ukoliko osuđeni jednom u trajanju preko šest časova ili dva puta u trajanju do šest časova samovoljno napusti prostorije u kojima stanuje, sud će odrediti da ostatak kazne zatvora izdrži u zavodu za izvršenje kazne zatvora.
 
 <a id="cl45-st5"></a>(5) Osuđenom za krivično delo protiv braka i porodice koji živi sa oštećenim u istom porodičnom domaćinstvu ne može se odrediti izvršenje kazne zatvora na način propisan u stavu 3. ovog člana.
-
-##### ***Službeni glasnik RS, broj 35/2019
 
 ###### Član 46 – Uslovni otpust
 
@@ -357,8 +357,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl46-st9"></a>(5) Sud ne može uslovno otpustiti osuđenog za krivična dela: teško ubistvo (član 114. stav 1. tačka 9), silovanje (član 178. stav 4), obljuba nad nemoćnim licem (179. stav 3), obljuba sa detetom (član 180. stav 3) i obljuba zloupotrebom položaja (član 181. stav 5).
 
-##### ****Službeni glasnik RS, broj 35/2019
-
 ###### Član 47 – Opozivanje uslovnog otpusta
 
 <a id="cl47-st1"></a>(1) Sud će opozvati uslovni otpust ako osuđeni, dok je na uslovnom otpustu, učini jedno ili više krivičnih dela za koja je izrečena kazna zatvora preko jedne godine.
@@ -374,8 +372,6 @@ KRIVIČNI ZAKONIK
 <a id="cl47-st6"></a>(6) U slučaju iz st. 1. do 3. ovog člana uslovni otpust se može opozvati najkasnije u roku od dve godine od dana kad je uslovni otpust istekao.
 
 <a id="cl47-st7"></a>(7) Osuđenom na kaznu doživotnog zatvora uslovni otpust traje petnaest godina od dana kada je uslovno otpušten.
-
-##### ***Službeni glasnik RS, broj 35/2019
 
 ###### Član 48 – Opšte odredbe o novčanoj kazni
 
@@ -483,8 +479,6 @@ KRIVIČNI ZAKONIK
 - 2) ako od dana otpuštanja učinioca sa izdržavanja izrečene kazne do izvršenja novog krivičnog dela nije proteklo pet godina.
   - (2) Pod ranijom osudom podrazumeva se osuda za krivično delo koja je utvrđena pravnosnažnom presudom domaćeg suda, odnosno suda strane države.
 
-##### **Službeni glasnik RS, broj 63/2026
-
 ###### Član 56 – Ublažavanje kazne
 
 <a id="cl56-st1"></a>Sud može učiniocu krivičnog dela izreći kaznu ispod granice propisane zakonom ili blažu vrstu kazne, kad:
@@ -508,8 +502,6 @@ KRIVIČNI ZAKONIK
   - (2) Izuzetno od stava 1. ovog člana, ne može se ublažiti kazna za krivična dela iz čl. 114, 134. st 2. i 3, 178, 179, 180, 214. st. 2. i 3, 246. st. 1, 3. i 4, 350. st. 3. i 4. i 388. ovog zakonika.
   - (3) Izuzetno od stava 1. ovog člana ne može se ublažiti kazna učiniocu krivičnog dela koji je ranije osuđivan za isto ili istovrsno krivično delo.
   - (4) Kad je sud ovlašćen da učinioca krivičnog dela oslobodi od kazne može mu kaznu ublažiti, bez ograničenja propisanih u st. 1. do 3. ovog člana.
-
-##### ****Službeni glasnik RS, broj 35/2019
 
 ###### Član 58 – Oslobođenje od kazne
 
@@ -540,8 +532,6 @@ KRIVIČNI ZAKONIK
   - (3) Novčanu kaznu kao sporednu kaznu sud će izreći ako je utvrđena makar i za jedno krivično delo u sticaju, a ako je utvrdio više novčanih kazni, izreći će jednu novčanu kaznu u skladu sa odredbom stava 2. tačka 4. ovog člana. Ako sud utvrdi novčanu kaznu kao glavnu kaznu, a utvrdi i novčanu kaznu kao sporednu kaznu, izreći će jednu novčanu kaznu primenjujući pravila iz stava 2. tačka 4. ovog člana.
   - (4) Ako je sud za krivična dela u sticaju utvrdio kazne zatvora i maloletničkog zatvora, izreći će kaznu zatvora kao jedinstvenu kaznu primenom pravila predviđenih u stavu 2. tačka 2. ovog člana.
 
-##### **Službeni glasnik RS, broj 35/2019
-
 ###### Član 61 – Produženo krivično delo
 
 <a id="cl61-st1"></a>(1) Produženo krivično delo čini više istih ili istovrsnih krivičnih dela učinjenih u vremenskoj povezanosti od strane istog učinioca koja predstavljaju celinu zbog postojanja najmanje dve od sledećih okolnosti: istovetnosti oštećenog, istovrsnosti predmeta dela, korišćenja iste situacije ili istog trajnog odnosa, jedinstva mesta ili prostora izvršenja dela ili jedinstvenog umišljaja učinioca.
@@ -555,6 +545,8 @@ KRIVIČNI ZAKONIK
 <a id="cl61-st5"></a>(5) Ako produženo krivično delo obuhvata krivična dela čije je bitno obeležje određeni novčani iznos, smatraće se da je produženim krivičnim delom ostvaren zbir iznosa ostvarenih pojedinačnim delima ukoliko je to obuhvaćeno jedinstvenim umišljajem učinioca.
 
 <a id="cl61-st6"></a>(6) Krivično delo koje nije obuhvaćeno produženim krivičnim delom u pravnosnažnoj sudskoj presudi, predstavlja posebno krivično delo, odnosno ulazi u sastav posebnog produženog krivičnog dela.
+
+<a id="cl61-st7"></a>(7) Brisan je (vidi član 8. Zakona - 121/2012-3)
 
 ##### (8) Brisan je (vidi član 8. Zakona - 121/2012-3)
 
@@ -575,6 +567,8 @@ KRIVIČNI ZAKONIK
 <a id="cl63-st3"></a>(3) Zatvor ili novčana kazna koju je osuđeni izdržao, odnosno platio za prekršaj ili privredni prestup, kao i kazna ili disciplinska mera lišenja slobode koju je izdržao zbog povrede vojne discipline uračunava se u kaznu izrečenu za krivično delo čija obeležja obuhvataju i obeležja prekršaja, privrednog prestupa, odnosno povrede vojne discipline.
 
 <a id="cl63-st4"></a>(4) Pri svakom uračunavanju izjednačava se dan pritvora, dan lišenja slobode, dan zatvora, dan izdržavanja mere zabrane napuštanja stana, osam časova rada u javnom interesu i hiljadu dinara novčane kazne.
+
+### GLAVA PETA: MERE UPOZORENJA
 
 #### 1. Uslovna osuda i sudska opomena
 
@@ -603,8 +597,6 @@ KRIVIČNI ZAKONIK
 <a id="cl66-st4"></a>(4) Pri odlučivanju da li će izreći uslovnu osudu sud će, vodeći računa o svrsi uslovne osude, posebno uzeti u obzir ličnost učinioca, njegov raniji život, njegovo ponašanje posle izvršenog krivičnog dela, stepen krivice i druge okolnosti pod kojima je delo učinjeno.
 
 <a id="cl66-st5"></a>(5) Ako je učiniocu utvrđena i kazna zatvora i novčana kazna, uslovna osuda može se izreći samo za kaznu zatvora.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 67 – Opozivanje uslovne osude zbog novog krivičnog dela
 
@@ -697,7 +689,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl77-st5"></a>(5) Sudska opomena ne može se izreći vojnim licima za krivična dela protiv Vojske Srbije .
 
-##### MERE BEZBEDNOSTI
+### GLAVA ŠESTA: MERE BEZBEDNOSTI
 
 ###### Član 78 – Svrha mera bezbednosti
 
@@ -719,8 +711,6 @@ KRIVIČNI ZAKONIK
 - 10) zabrana približavanja i komunikacije sa oštećenim;
 - 11) zabrana prisustvovanja određenim sportskim priredbama.
   - (2) Pod uslovima predviđenim ovim zakonikom određene mere bezbednosti mogu se izreći i neuračunljivom licu koje je učinilo protivpravno delo u zakonu predviđeno kao krivično delo (član 80. stav 2).
-
-##### **Službeni glasnik RS, broj 111/2009
 
 ###### Član 80 – Izricanje mera bezbednosti
 
@@ -848,8 +838,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl89a-st3"></a>(3) Mera iz stava 1. ovog člana može se ukinuti pre isteka vremena za koje je određena, ako prestanu razlozi zbog kojih je određena.
 
-##### **Službeni glasnik RS, broj 121/2012
-
 ###### Član 89b – Zabrana prisustvovanja određenim sportskim priredbama
 
 <a id="cl89b-st1"></a>(1) Sud može učiniocu krivičnog dela izreći meru zabrane prisustvovanja određenim sportskim priredbama, kada je to radi zaštite opšte bezbednosti neophodno.
@@ -864,15 +852,13 @@ KRIVIČNI ZAKONIK
 
 <a id="cl89b-st6"></a>(5) Zakonom se može odrediti obavezna zabrana prisustvovanja određenim sportskim priredbama.
 
-##### **Službeni glasnik RS, broj 94/2016
-
 ###### Član 90 – Prestanak mere bezbednosti na osnovu sudske odluke
 
 <a id="cl90-st1"></a>(1) Sud može odlučiti da prestanu mere bezbednosti zabrane vršenja poziva, delatnosti ili dužnosti i zabrane upravljanja motornim vozilom, ako su protekle tri godine od dana njihovog primenjivanja.
 
 <a id="cl90-st2"></a>(2) Pri oceni da li će odrediti prestanak mere bezbednosti iz stava 1. ovog člana sud će uzeti u obzir ponašanje osuđenog posle osude, da li je naknadio štetu prouzrokovanu krivičnim delom, da li je vratio imovinsku korist stečenu izvršenjem krivičnog dela i druge okolnosti koje ukazuju na opravdanost prestanka tih mera.
 
-##### ODUZIMANJE IMOVINSKE KORISTI
+### GLAVA SEDMA: ODUZIMANJE IMOVINSKE KORISTI
 
 ###### Član 91 – Osnov oduzimanja imovinske koristi
 
@@ -898,7 +884,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl93-st4"></a>(4) U slučajevima iz st. 2. i 3. ovog člana oštećeni mora u roku od tri meseca od dana pravnosnažnosti odluke kojom je usvojen njegov imovinskopravni zahtev zatražiti namirenje iz oduzete imovinske koristi.
 
-##### PRAVNE POSLEDICE OSUDE
+### GLAVA OSMA: PRAVNE POSLEDICE OSUDE
 
 ###### Član 94 – Nastupanje pravnih posledica osude
 
@@ -933,7 +919,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl96-st5"></a>(5) Rehabilitacijom prestaju pravne posledice osude predviđene u članu 95. stav 2. ovog zakonika.
 
-##### REHABILITACIJA, PRESTANAK PRAVNIH POSLEDICA OSUDE I DAVANJE PODATAKA IZ KAZNENE EVIDENCIJE
+### GLAVA DEVETA: REHABILITACIJA, PRESTANAK PRAVNIH POSLEDICA OSUDE I DAVANJE PODATAKA IZ KAZNENE EVIDENCIJE
 
 ###### Član 97 – Opšti pojam rehabilitacije
 
@@ -988,7 +974,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl102-st6"></a>(6) Podaci o brisanoj osudi ne mogu se nikom dati.
 
-##### ZASTARELOST
+### GLAVA DESETA: ZASTARELOST
 
 ###### Član 103 – Zastarelost krivičnog gonjenja
 
@@ -1056,7 +1042,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl108-st1"></a>Krivično gonjenje i izvršenje kazne ne zastarevaju za krivična dela predviđena u čl. 370. do 375. ovog zakonika, za krivična dela za koje je propisana kazna doživotnog zatvora, kao ni za krivična dela za koja po ratifikovanim međunarodnim ugovorima zastarelost ne može da nastupi.
 
-##### AMNESTIJA I POMILOVANJE
+### GLAVA JEDANAESTA: AMNESTIJA I POMILOVANJE
 
 ###### Član 109 – Amnestija
 
@@ -1074,7 +1060,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl111-st1"></a>Davanjem amnestije ili pomilovanja ne dira se u prava trećih lica koja se zasnivaju na osudi.
 
-##### ZNAČENJE IZRAZA
+### GLAVA DVANAESTA: ZNAČENJE IZRAZA
 
 ###### Član 112 – Značenje izraza u ovom zakoniku
 
@@ -1140,7 +1126,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl112-st19"></a>(36) Imovinska korist je dobro svake vrste, materijalno ili nematerijalno, pokretno ili nepokretno, procenjivo ili neprocenjivo i isprava u bilo kom obliku kojim se dokazuje pravo ili interes u odnosu na takvo dobro. Imovinom se smatra i prihod ili druga korist ostvarena, neposredno ili posredno, iz krivičnog dela, kao i dobro u koje je ona pretvorena ili sa kojim je pomešana.
 
-##### KRIVIČNA DELA PROTIV ŽIVOTA I TELA
+### POSEBNI DEO – GLAVA TRINAESTA: KRIVIČNA DELA PROTIV ŽIVOTA I TELA
 
 ###### Član 113 – Ubistvo
 
@@ -1164,8 +1150,6 @@ KRIVIČNI ZAKONIK
   - (2) Ko nabavlja ili osposobljava sredstva za izvršenje krivičnog dela iz stava 1. ovog člana ili otklanja prepreke za njegovo izvršenje ili sa drugim dogovara, planira ili organizuje njegovo izvršenje ili preduzme drugu radnju kojom se stvaraju uslovi za njegovo neposredno izvršenje,
 
 <a id="cl114-st2"></a>kazniće se zatvorom od jedne do pet godina.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 115 – Ubistvo na mah
 
@@ -1351,7 +1335,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl127-st6"></a>učinilac će se kazniti zatvorom od tri meseca do pet godina.
 
-##### KRIVIČNA DELA PROTIV SLOBODA I PRAVA ČOVEKA I GRAĐANINA
+### GLAVA ČETRNAESTA: KRIVIČNA DELA PROTIV SLOBODA I PRAVA ČOVEKA I GRAĐANINA
 
 ###### Član 128 – Povreda ravnopravnosti
 
@@ -1529,8 +1513,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl138a-st6"></a>učinilac će se kazniti zatvorom od jedne do deset godina.
 
-##### **Službeni glasnik RS, broj 35/2019
-
 ###### Član 139 – Narušavanje nepovredivosti stana
 
 <a id="cl139-st1"></a>(1) Ko neovlašćeno prodre u tuđ stan ili tuđe zatvorene prostore ili se na zahtev ovlašćenog lica iz tog stana ili prostora ne udalji,
@@ -1677,7 +1659,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl153-st2"></a>(2) Gonjenje za delo iz čl. 141, 149. st. 1. i 2, 150, 151. stav 1. i 152. stav 1. ovog zakonika preduzima se po predlogu.
 
-##### KRIVIČNA DELA PROTIV IZBORNIH PRAVA
+### GLAVA PETNAESTA: KRIVIČNA DELA PROTIV IZBORNIH PRAVA
 
 ###### Član 154 – Povreda prava kandidovanja
 
@@ -1761,7 +1743,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl162-st4"></a>kazniće se zatvorom od tri meseca do tri godine.
 
-##### KRIVIČNA DELA PROTIV PRAVA PO OSNOVU RADA
+### GLAVA ŠESNAESTA: KRIVIČNA DELA PROTIV PRAVA PO OSNOVU RADA
 
 ###### Član 163 – Povreda prava po osnovu rada i prava iz socijalnog osiguranja
 
@@ -1815,7 +1797,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl169-st3"></a>(2) Ako izrekne uslovnu osudu, sud može odrediti obavezu učiniocu da u određenom roku postupi po propisima o merama zaštite na radu.
 
-##### KRIVIČNA DELA PROTIV ČASTI I UGLEDA
+### GLAVA SEDAMNAESTA: KRIVIČNA DELA PROTIV ČASTI I UGLEDA
 
 ###### Član 170 – Uvreda
 
@@ -1883,7 +1865,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl177-st3"></a>(3) Gonjenje za krivično delo iz člana 175. ovog zakonika preduzima se po odobrenju republičkog javnog tužioca.
 
-##### KRIVIČNA DELA PROTIV POLNE SLOBODE
+### GLAVA OSAMNAESTA: KRIVIČNA DELA PROTIV POLNE SLOBODE
 
 ###### Član 178 – Silovanje
 
@@ -1902,8 +1884,6 @@ KRIVIČNI ZAKONIK
 <a id="cl178-st7"></a>(4) Ako je usled dela iz st. 1. i 2. ovog člana nastupila smrt lica prema kojem je delo izvršeno ili je delo učinjeno prema detetu,
 
 <a id="cl178-st8"></a>učinilac će se kazniti zatvorom najmanje deset godina ili doživotnim zatvorom.
-
-##### ***Službeni glasnik RS, broj 35/2019
 
 ###### Član 179 – Obljuba nad nemoćnim licem
 
@@ -1975,8 +1955,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl182-st8"></a>učinilac će se kazniti zatvorom najmanje pet godina.
 
-##### **Službeni glasnik RS, broj 121/2012
-
 ###### Član 182a – Polno uznemiravanje
 
 <a id="cl182a-st1"></a>(1) Ko polno uznemirava drugo lice,
@@ -2037,8 +2015,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl185-st12"></a>(7) Predmeti iz st. 1. do 4. ovog člana oduzeće se.
 
-##### **Službeni glasnik RS, broj 94/2016
-
 ###### Član 185a – Navođenje deteta na prisustvovanje polnim radnjama
 
 <a id="cl185a-st1"></a>(1) Ko navede dete da prisustvuje silovanju, obljubi ili sa njom izjednačenim činom ili drugoj polnoj radnji,
@@ -2061,7 +2037,7 @@ KRIVIČNI ZAKONIK
 
 ###### Član 186 – Gonjenje za krivična dela protiv polne slobode
 
-##### KRIVIČNA DELA PROTIV BRAKA I PORODICE
+### GLAVA DEVETNAESTA: KRIVIČNA DELA PROTIV BRAKA I PORODICE
 
 ###### Član 187 – Dvobračnost
 
@@ -2139,8 +2115,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl192-st8"></a>(3) Brisan je (vidi član 59. Zakona – 72/2009-53).
 
-##### **Službeni glasnik RS, broj 94/2016
-
 ###### Član 193 – Zapuštanje i zlostavljanje maloletnog lica
 
 <a id="cl193-st1"></a>(1) Roditelj, usvojilac, staralac ili drugo lice koje grubim zanemarivanjem svoje dužnosti zbrinjavanja i vaspitavanja zapusti maloletno lice o kojem je dužno da se stara,
@@ -2170,8 +2144,6 @@ KRIVIČNI ZAKONIK
 <a id="cl194-st8"></a>(5) Ko prekrši mere zaštite od nasilja u porodici koje mu je sud odredio na osnovu zakona kojim se uređuju porodični odnosi,
 
 <a id="cl194-st9"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
-
-##### ***Službeni glasnik RS, broj 35/2019
 
 ###### Član 195 – Nedavanje izdržavanja
 
@@ -2209,7 +2181,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl197-st2"></a>kazniće se zatvorom od šest meseci do pet godina.
 
-##### KRIVIČNA DELA PROTIV INTELEKTUALNE SVOJINE
+### GLAVA DVADESETA: KRIVIČNA DELA PROTIV INTELEKTUALNE SVOJINE
 
 ###### Član 198 – Povreda moralnih prava autora i interpretatora
 
@@ -2287,7 +2259,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl202-st5"></a>(3) Proizvodi iz stava 1. ovog člana oduzeće se.
 
-##### KRIVIČNA DELA PROTIV IMOVINE
+### GLAVA DVADESET PRVA: KRIVIČNA DELA PROTIV IMOVINE
 
 ###### Član 203 – Krađa
 
@@ -2312,8 +2284,6 @@ KRIVIČNI ZAKONIK
   - (4) Ako je delo iz stava 1. ovog člana izvršeno od strane organizovane kriminalne grupe ili ako vrednost ukradenih stvari prelazi iznos od milion i petsto hiljada dinara,
 
 <a id="cl204-st2"></a>učinilac će se kazniti zatvorom od dve do deset godina.
-
-##### **Službeni glasnik RS, broj 104/2013
 
 ###### Član 205 – Razbojnička krađa
 
@@ -2352,8 +2322,6 @@ KRIVIČNI ZAKONIK
 <a id="cl206-st8"></a>učinilac će se kazniti zatvorom do tri godine.
 
 <a id="cl206-st9"></a>(5) Za pokušaj dela iz stava 4. ovog člana kazniće se.
-
-##### **Službeni glasnik RS, broj 121/2012
 
 ###### Član 207 – Utaja
 
@@ -2555,8 +2523,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl217-st7"></a>(4) Za delo iz stava 1. ovog člana gonjenje se preduzima po predlogu.
 
-##### **Službeni glasnik RS, broj 72/2009
-
 ###### Član 218 – Protivpravno zauzimanje zemljišta
 
 <a id="cl218-st1"></a>(1) Ko protivpravno zauzme tuđe zemljište,
@@ -2631,8 +2597,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl221-st8"></a>kazniće se zatvorom od šest meseci do pet godina.
 
-##### **Službeni glasnik RS, broj 104/2013
-
 ###### Član 221a – Neovlašćeno iznošenje i unošenje kulturnog dobra
 
 <a id="cl221a-st1"></a>(1) Ko iznese ili izveze u inostranstvo ili unese u Srbiju kulturno dobro ili dobro koje uživa prethodnu zaštitu, bez prethodnog odobrenja nadležnog organa,
@@ -2643,13 +2607,11 @@ KRIVIČNI ZAKONIK
 
 <a id="cl221a-st4"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
 
-##### **Službeni glasnik RS, broj 94/2016
-
 ###### Član 222 – Gonjenje u slučaju kada je učinilac u bliskom odnosu sa oštećenim
 
 <a id="cl222-st1"></a>Za krivična dela iz čl. 203, 204, 208, 213, 216. st. 1. do 3. i 221. ovog zakonika, ako su učinjena prema bračnom drugu, licu sa kojim učinilac živi u trajnoj vanbračnoj zajednici, srodniku po krvi u pravoj liniji, bratu ili sestri, usvojiocu ili usvojeniku ili drugim licima sa kojima učinilac živi u zajedničkom domaćinstvu, gonjenje se preduzima po privatnoj tužbi.
 
-##### KRIVIČNA DELA PROTIV PRIVREDE
+### GLAVA DVADESET DRUGA: KRIVIČNA DELA PROTIV PRIVREDE
 
 ###### Član 223 – Prevara u obavljanju privredne delatnosti
 
@@ -2722,8 +2684,6 @@ KRIVIČNI ZAKONIK
 <a id="cl225-st5"></a>(3) Ako iznos obaveze iz stava 1. ovog člana čije se plaćanje izbegava prelazi petnaest miliona dinara,
 
 <a id="cl225-st6"></a>učinilac će se kazniti zatvorom od tri do deset godina i novčanom kaznom.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 226 – Neuplaćivanje poreza po odbitku
 
@@ -3061,7 +3021,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl245-st12"></a>(7) Novac i imovina iz st. 1. do 6. ovog člana oduzeće se.
 
-##### KRIVIČNA DELA PROTIV ZDRAVLJA LJUDI
+### GLAVA DVADESET TREĆA: KRIVIČNA DELA PROTIV ZDRAVLJA LJUDI
 
 ###### Član 246 – Neovlašćena proizvodnja i stavljanje u promet opojnih droga
 
@@ -3090,8 +3050,6 @@ KRIVIČNI ZAKONIK
 <a id="cl246-st12"></a>kazniće se zatvorom od dve do osam godina.
 
 <a id="cl246-st13"></a>(8) Opojne droge i sredstva za njihovu proizvodnju i preradu oduzeće se.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 246a – Neovlašćeno držanje opojnih droga
 
@@ -3124,8 +3082,6 @@ KRIVIČNI ZAKONIK
 <a id="cl247-st6"></a>učinilac će se kazniti zatvorom od tri do petnaest godina.
 
 <a id="cl247-st7"></a>(4) Opojne droge oduzeće se.
-
-##### ***Službeni glasnik RS, broj 35/2019
 
 ###### Član 248 – Nepostupanje po zdravstvenim propisima za vreme epidemije
 
@@ -3271,7 +3227,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl259-st8"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
 
-##### KRIVIČNA DELA PROTIV ŽIVOTNE SREDINE
+### GLAVA DVADESET ČETVRTA: KRIVIČNA DELA PROTIV ŽIVOTNE SREDINE
 
 ###### Član 260 – Zagađenje životne sredine
 
@@ -3423,8 +3379,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl269-st6"></a>kazniće se zatvorom od šest meseci do tri godine i novčanom kaznom.
 
-##### **Službeni glasnik RS, broj 35/2019
-
 ###### Član 270 – Prenošenje zaraznih bolesti kod životinja i biljaka
 
 <a id="cl270-st1"></a>(1) Ko za vreme epidemije neke bolesti životinja koja može ugroziti stočarstvo ne postupa po propisima, odlukama ili naredbama kojima se određuju mere za suzbijanje ili sprečavanje bolesti,
@@ -3537,7 +3491,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl277-st6"></a>(4) Ulov i sredstva za ribolov oduzeće se.
 
-##### KRIVIČNA DELA PROTIV OPŠTE SIGURNOSTI LJUDI I IMOVINE
+### GLAVA DVADESET PETA: KRIVIČNA DELA PROTIV OPŠTE SIGURNOSTI LJUDI I IMOVINE
 
 ###### Član 278 – Izazivanje opšte opasnosti
 
@@ -3687,7 +3641,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl288-st8"></a>učinilac će se kazniti zatvorom od jedne do osam godina.
 
-##### KRIVIČNA DELA PROTIV BEZBEDNOSTI JAVNOG SAOBRAĆAJA
+### GLAVA DVADESET ŠESTA: KRIVIČNA DELA PROTIV BEZBEDNOSTI JAVNOG SAOBRAĆAJA
 
 ###### Član 289 – Ugrožavanje javnog saobraćaja
 
@@ -3728,8 +3682,6 @@ KRIVIČNI ZAKONIK
 <a id="cl291-st6"></a>kazniće se zatvorom od šest meseci do pet godina.
 
 <a id="cl291-st7"></a>(4) Kaznom iz stava 3. ovog člana kazniće se i ko uništi ili ošteti uređaje na aerodromu za međunarodni civilni vazdušni saobraćaj ili vazduhoplovu koji nije u saobraćaju a nalazi se na tom aerodromu ili prekine rad službi na tom aerodromu, ako takav akt ugrožava ili bi mogao da ugrozi bezbednost na tom aerodromu.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 292 – Ugrožavanje bezbednosti vazdušnog ili pomorskog saobraćaja ili nepokretne platforme
 
@@ -3819,7 +3771,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl297-st9"></a>(5) U slučajevima iz st. 1. do 4. ovog člana izricanje mere bezbednosti zabrane upravljanja motornim vozilom obavezno je.
 
-##### KRIVIČNA DELA PROTIV BEZBEDNOSTI RAČUNARSKIH PODATAKA
+### GLAVA DVADESET SEDMA: KRIVIČNA DELA PROTIV BEZBEDNOSTI RAČUNARSKIH PODATAKA
 
 ###### Član 298 – Oštećenje računarskih podataka i programa
 
@@ -3920,7 +3872,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl304a-st5"></a>(3) Predmeti iz st. 1. i 2. ovog člana oduzeće se.
 
-##### KRIVIČNA DELA PROTIV USTAVNOG UREĐENJA I BEZBEDNOSTI REPUBLIKE SRBIJE
+### GLAVA DVADESET OSMA: KRIVIČNA DELA PROTIV USTAVNOG UREĐENJA I BEZBEDNOSTI REPUBLIKE SRBIJE
 
 ###### Član 305 – Ugrožavanje nezavisnosti
 
@@ -3940,7 +3892,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl307-st2"></a>kazniće se zatvorom od tri do petnaest godina.
 
-##### (2) Brisan je (vidi član 123. Zakona – 72/2009-53)
+#### (2) Brisan je (vidi član 123. Zakona – 72/2009-53)
 
 ###### Član 308 – Napad na ustavno uređenje
 
@@ -3967,8 +3919,6 @@ KRIVIČNI ZAKONIK
 <a id="cl310-st1"></a>Ko u nameri ugrožavanja ustavnog uređenja ili bezbednosti Srbije liši života predsednika Republike, narodnog poslanika, predsednika Vlade, člana Vlade, predsednika Ustavnog suda, predsednika najvišeg suda u Republici Srbiji ili Republičkog javnog tužioca,
 
 <a id="cl310-st2"></a>kazniće se zatvorom najmanje deset godina ili doživotnim zatvorom.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 311 – Oružana pobuna
 
@@ -4078,8 +4028,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl319-st8"></a>kazniće se zatvorom do jedne godine, a može se i osloboditi od kazne.
 
-##### **Službeni glasnik RS, broj 121/2012
-
 ###### Član 320 – Pripremanje dela protiv ustavnog uređenja i bezbednosti Srbije
 
 <a id="cl320-st1"></a>(1) Ko priprema izvršenje krivičnog dela iz čl. 305. do 314. i člana 315. st. 1. i 2. ovog zakonika,
@@ -4104,7 +4052,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl321-st5"></a>(3) Kaznom iz stava 2. ovog člana kazniće se i ko učini krivično delo iz člana 307, čl. 309. do 311, čl. 314. do 319. i člana 320. stav 2. ovog zakonika za vreme ratnog stanja, oružanog sukoba ili vanrednog stanja.
 
-##### KRIVIČNA DELA PROTIV DRŽAVNIH ORGANA
+### GLAVA DVADESET DEVETA: KRIVIČNA DELA PROTIV DRŽAVNIH ORGANA
 
 ###### Član 322 – Sprečavanje službenog lica u vršenju službene radnje
 
@@ -4127,8 +4075,6 @@ KRIVIČNI ZAKONIK
 <a id="cl322-st9"></a>(5) Za pokušaj dela iz stav 1. ovog člana kazniće se.
 
 <a id="cl322-st10"></a>(6) Ako je učinilac dela iz st. 1. do 3. ovog člana bio izazvan nezakonitim ili grubim postupanjem službenog lica, može se osloboditi od kazne.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 323 – Napad na službeno lice u vršenju službene dužnosti
 
@@ -4208,7 +4154,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl330-st5"></a>(3) Ako je delo iz st. 1. i 2. učinjeno na štetu građana, gonjenje se preduzima po privatnoj tužbi.
 
-##### KRIVIČNA DELA PROTIV PRAVOSUĐA
+#### GLAVA TRIDESETA – KRIVIČNA DELA PROTIV PRAVOSUĐA
 
 ###### Član 331 – Neprijavljivanje pripremanja krivičnog dela
 
@@ -4237,8 +4183,6 @@ KRIVIČNI ZAKONIK
 <a id="cl332-st6"></a>kazniće se zatvorom od jedne do osam godina.
 
 <a id="cl332-st7"></a>(4) Za neprijavljivanje krivičnog dela ili učinioca iz st. 1. i 2. ovog člana neće se kazniti lice kojem je učinilac supružnik ili sa kojim živi u trajnoj vanbračnoj zajednici, srodnik po krvi u pravoj liniji, brat ili sestra, usvojilac ili usvojenik, kao i supružnik nekog od navedenih lica, odnosno lice koje sa nekim od njih živi u trajnoj vanbračnoj zajednici, kao i branilac, lekar ili verski ispovednik učinioca.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 333 – Pomoć učiniocu posle izvršenog krivičnog dela
 
@@ -4307,8 +4251,6 @@ KRIVIČNI ZAKONIK
 <a id="cl336-st6"></a>(4) Ako je delo iz stava 2. ovog člana učinjeno u krivičnom postupku,
 
 <a id="cl336-st7"></a>učinilac će se kazniti zatvorom od šest meseci do pet godina i novčanom kaznom.
-
-##### **Službeni glasnik RS, broj 121/2012
 
 ###### Član 336a – Nedozvoljeno javno komentarisanje sudskih postupaka
 
@@ -4402,8 +4344,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl340-st3"></a>(2) Ako lice iz stava 1. ovog člana izvrši pravnosnažnu sudsku odluku, može se osloboditi od kazne.
 
-##### **Službeni glasnik RS, broj 72/2009
-
 ###### Član 340a – Kršenje zabrane utvrđene merom bezbednosti
 
 <a id="cl340a-st1"></a>Ko prekrši zabranu utvrđenu izrečenom merom bezbednosti,
@@ -4422,7 +4362,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl342-st2"></a>kazniće se novčanom kaznom ili zatvorom do dve godine.
 
-##### KRIVIČNA DELA PROTIV JAVNOG REDA I MIRA
+#### GLAVA TRIDESET PRVA – KRIVIČNA DELA PROTIV JAVNOG REDA I MIRA
 
 ###### Član 343 – Izazivanje panike i nereda
 
@@ -4467,8 +4407,6 @@ KRIVIČNI ZAKONIK
 <a id="cl344a-st10"></a>kazniće se zatvorom od tri meseca do tri godine i novčanom kaznom.
 
 <a id="cl344a-st11"></a>(6) Učiniocu dela iz st. 1. do 4. ovog člana koje je izvršeno na sportskoj priredbi obavezno se izriče mera bezbednosti zabrane prisustvovanja određenim sportskim priredbama.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 344b – Napad na lice zaposleno u ustanovi u oblasti obrazovanja i vaspitanja
 
@@ -4582,8 +4520,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl346-st14"></a>kazniće se novčanom kaznom ili zatvorom do jedne godine, a može se i osloboditi od kazne.
 
-##### ***Službeni glasnik RS, broj 35/2019
-
 ###### Član 347 – Izrađivanje i nabavljanje oružja i sredstava namenjenih za izvršenje krivičnog dela
 
 <a id="cl347-st1"></a>Ko radi izvršenja krivičnog dela izrađuje, nabavlja ili drugom omogućava da dođe do oružja, municije, eksplozivnih materija ili minsko-eksplozivnih sredstava, kao i sredstava potrebnih za njihovo pravljenje ili otrova,
@@ -4696,8 +4632,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl350-st9"></a>(5) Sredstva namenjena ili upotrebljena za izvršenje dela iz st. 1. do 3. ovog člana oduzeće se.
 
-##### **Službeni glasnik RS, broj 94/2016
-
 ###### Član 350a – Omogućavanje zloupotrebe ostvarivanja prava azila u stranoj državi
 
 <a id="cl350a-st1"></a>(1) Ko u nameri da sebi ili drugom pribavi kakvu korist, vrši ili organizuje transport, prebacivanje, prihvat, smeštaj, skrivanje ili na drugi način omogućava da državljanin Srbije lažnim prikazivanjem ugroženosti njegovih ljudskih prava i sloboda, u stranoj državi zatraži azil,
@@ -4758,7 +4692,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl354-st4"></a>(3) Ako su delom iz st. 1. i 2. ovog člana ostvarena obeležja nekog težeg krivičnog dela, učinilac će se kazniti za to delo.
 
-##### KRIVIČNA DELA PROTIV PRAVNOG SAOBRAĆAJA
+#### GLAVA TRIDESET DRUGA – KRIVIČNA DELA PROTIV PRAVNOG SAOBRAĆAJA
 
 ###### Član 355 – Falsifikovanje isprave
 
@@ -4800,7 +4734,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl358-st3"></a>(2) Kaznom iz stava 1. ovog člana kazniće se i ko ovakvu ispravu, zapisnik ili knjigu upotrebi iako zna da su neistiniti.
 
-##### KRIVIČNA DELA PROTIV SLUŽBENE DUŽNOSTI
+#### GLAVA TRIDESET TREĆA – KRIVIČNA DELA PROTIV SLUŽBENE DUŽNOSTI
 
 ###### Član 359 – Zloupotreba službenog položaja
 
@@ -4816,7 +4750,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl359-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina.
 
-##### **Službeni glasnik RS, broj 121/2012
+#### (4) Brisan je (vidi član 160. Zakona – 72/2009-53)
 
 ###### Član 360 – Kršenje zakona od strane sudije, javnog tužioca i njegovog zamenika
 
@@ -4872,7 +4806,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl363-st6"></a>učinilac će se kazniti zatvorom od dve do dvanaest godina i novčanom kaznom.
 
-##### (4) Brisan je (vidi član 163. Zakona – 72/2009-53)
+#### (4) Brisan je (vidi član 163. Zakona – 72/2009-53)
 
 ###### Član 364 – Pronevera
 
@@ -4922,8 +4856,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl366-st13"></a>(7) Poklon i imovinska korist oduzeće se.
 
-##### **Službeni glasnik RS, broj 94/2016
-
 ###### Član 367 – Primanje mita
 
 <a id="cl367-st1"></a>(1) Službeno lice koje neposredno ili posredno zahteva ili primi poklon ili drugu korist ili koje primi obećanje poklona ili druge koristi za sebe ili drugog da u okviru svog službenog ovlašćenja ili u vezi sa svojim službenim ovlašćenjem izvrši službenu radnju koju ne bi smelo izvršiti ili da ne izvrši službenu radnju koju bi moralo izvršiti,
@@ -4950,8 +4882,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl367-st12"></a>(7) Primljeni poklon i imovinska korist oduzeće se.
 
-##### ***Službeni glasnik RS, broj 94/2016
-
 ###### Član 368 – Davanje mita
 
 <a id="cl368-st1"></a>(1) Ko službenom ili drugom licu učini, ponudi ili obeća poklon ili drugu korist da službeno lice u okviru svog službenog ovlašćenja ili u vezi sa svojim službenim ovlašćenjem izvrši službenu radnju koju ne bi smelo izvršiti ili da ne izvrši službenu radnju koju bi moralo izvršiti ili ko posreduje pri ovakvom podmićivanju službenog lica,
@@ -4967,6 +4897,8 @@ KRIVIČNI ZAKONIK
 <a id="cl368-st6"></a>(4) Učinilac dela iz st. 1. do 3. ovog člana koji je prijavio delo pre nego što je saznao da je ono otkriveno može se osloboditi od kazne.
 
 <a id="cl368-st7"></a>(5) Odredbe st. 1, 2. i 4. ovog člana primenjuju se i kad je mito dato, ponuđeno ili obećano odgovornom licu u ustanovi ili drugom subjektu koji ne obavlja privrednu delatnost.
+
+#### (6) Brisan je (vidi član 37. Zakona - 121/2012-3)
 
 ###### Član 369 – Odavanje službene tajne
 
@@ -4988,7 +4920,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl369-st9"></a>(6) Odredbe st. 1. do 4. ovog člana primeniće se i prema licu koje je odalo službenu tajnu pošto mu je prestalo svojstvo službenog lica.
 
-##### KRIVIČNA DELA PROTIV ČOVEČNOSTI I DRUGIH DOBARA ZAŠTIĆENIH MEĐUNARODNIM PRAVOM
+#### GLAVA TRIDESET ČETVRTA – KRIVIČNA DELA PROTIV ČOVEČNOSTI I DRUGIH DOBARA ZAŠTIĆENIH MEĐUNARODNIM PRAVOM
 
 ###### Član 370 – Genocid
 
@@ -5001,8 +4933,6 @@ KRIVIČNI ZAKONIK
 <a id="cl371-st1"></a>Ko kršeći pravila međunarodnog prava, u okviru šireg ili sistematskog napada uperenog protiv civilnog stanovništva, naredi: vršenje ubistava; stavljanje stanovništva ili jednog njegovog dela u takve životne uslove koji vode njihovom potpunom ili delimičnom istrebljenju; porobljavanje; prinudno preseljavanje; mučenje; silovanje; prinuđavanje na prostituciju; prisiljavanje na trudnoću ili sterilisanje radi promene etničkog sastava stanovništva; proganjanje ili proterivanje na političkoj, verskoj, rasnoj, nacionalnoj, etničkoj, kulturnoj, polnoj ili kakvoj drugoj osnovi; prisilni nestanak; zatvaranje ili otmicu lica bez davanja informacija o tome kako bi im se uskratila pravna zaštita; ugnjetavanje rasne grupe ili uspostavljanje dominacije jedne takve grupe nad drugom; ili druge slične nehumane postupke kojima se namerno prouzrokuju teške patnje ili ozbiljno ugrožava zdravlje ili ko izvrši neko od navedenih dela,
 
 <a id="cl371-st2"></a>kazniće se zatvorom najmanje pet godina ili doživotnim zatvorom.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 372 – Ratni zločin protiv civilnog stanovništva
 
@@ -5240,8 +5170,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl387-st11"></a>kazniće se zatvorom od tri meseca do tri godine.
 
-##### **Službeni glasnik RS, broj 94/2016
-
 ###### Član 388 – Trgovina ljudima
 
 <a id="cl388-st1"></a>(1) Ko silom ili pretnjom, dovođenjem u zabludu ili održavanjem u zabludi, zloupotrebom ovlašćenja, poverenja, odnosa zavisnosti, teških prilika drugog, zadržavanjem ličnih isprava ili davanjem ili primanjem novca ili druge koristi, vrbuje, prevozi, prebacuje, predaje, prodaje, kupuje, posreduje u prodaji, sakriva ili drži drugo lice, a u cilju eksploatacije njegovog rada, prinudnog rada, vršenja krivičnih dela, prostitucije ili druge vrste seksualne eksploatacije, prosjačenja, upotrebe u pornografske svrhe, uspostavljanja ropskog ili njemu sličnog odnosa, radi oduzimanja organa ili dela tela ili radi korišćenja u oružanim sukobima,
@@ -5279,8 +5207,6 @@ KRIVIČNI ZAKONIK
 <a id="cl388-st17"></a>učinilac će se kazniti kaznom zatvora od jedne do osam godina.
 
 <a id="cl388-st18"></a>(10) Pristanak lica na eksploataciju ili na uspostavljanje ropskog ili njemu sličnog odnosa iz stava 1. ovog člana ne utiče na postojanje krivičnog dela iz st. 1, 2. i 6. ovog člana.
-
-##### **Službeni glasnik RS, broj 121/2012
 
 ###### Član 389 – Trgovina maloletnim licima radi usvojenja
 
@@ -5346,8 +5272,6 @@ KRIVIČNI ZAKONIK
 
 <a id="cl391-st12"></a>kazniće se zatvorom od dve do deset godina.
 
-##### ***Službeni glasnik RS, broj 35/2019
-
 ###### Član 391a – Javno podsticanje na izvršenje terorističkih dela
 
 <a id="cl391a-st1"></a>Ko javno iznosi ili pronosi ideje kojima se neposredno ili posredno podstiče na vršenje krivičnog dela iz člana 391. ovog zakonika,
@@ -5365,8 +5289,6 @@ KRIVIČNI ZAKONIK
 <a id="cl391b-st4"></a>(3) Ko u nameri izvršenja krivičnog dela iz člana 391. ovog zakonika otputuje u inostranstvo radi pripreme, obučavanja, planiranja ili učestvovanja u izvršenju tog dela,
 
 <a id="cl391b-st5"></a>kazniće se zatvorom od šest meseci do pet godina.
-
-##### **Službeni glasnik RS, broj 35/2019
 
 ###### Član 391v – Upotreba smrtonosne naprave
 
@@ -5434,7 +5356,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl393a-st4"></a>kazniće se zatvorom do tri godine, a može se i osloboditi od kazne.
 
-##### KRIVIČNA DELA PROTIV VOJSKE SRBIJE
+#### GLAVA TRIDESET PETA – KRIVIČNA DELA PROTIV VOJSKE SRBIJE
 
 ###### Član 394 – Izbegavanje vojne obaveze
 
@@ -5944,7 +5866,7 @@ KRIVIČNI ZAKONIK
 
 <a id="cl430-st1"></a>Neće se kazniti potčinjeni ako učini krivično delo po naređenju pretpostavljenog koje se tiče službene dužnosti, osim ako se naređenje odnosilo na izvršenje krivičnog dela za koje se može izreći pet godina zatvora ili teža kazna, a potčinjeni je znao da izvršenje naređenja predstavlja krivično delo.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+#### GLAVA TRIDESET ŠESTA – PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 431
 

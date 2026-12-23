@@ -8,13 +8,13 @@ o carinskim povlasticama
 
 "Službeni glasnik RS", br. 38 od 31. maja 2019, 86 od 6. decembra 2019, 103 od 21. novembra 2025.
 
-#### GLAVA I OSNOVNE ODREDBE
+### GLAVA I OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet uredbe
 
 <a id="cl1-st1"></a>Ovom uredbom utvrđuje se vrsta, količina i vrednost robe na koju se, u skladu sa odredbama Carinskog zakona, ne plaćaju uvozne dažbine, kao i rokovi, uslovi i postupak za ostvarivanje prava na oslobođenje od plaćanja uvoznih dažbina.
 
-#### GLAVA II VRSTA ROBE KOJA JE OSLOBOĐENA OD PLAĆANJA UVOZNIH DAŽBINA ZA STRANA LICA
+### GLAVA II VRSTA ROBE KOJA JE OSLOBOĐENA OD PLAĆANJA UVOZNIH DAŽBINA ZA STRANA LICA
 
 ###### Član 2 – Predmeti namenjeni službenim potrebama, ličnoj upotrebi i za pružanje humanitarne pomoći
 
@@ -33,7 +33,7 @@ o carinskim povlasticama
 
 <a id="cl2-st4"></a>O oslobođenju od plaćanja uvoznih dažbina carinski organ stavlja zabelešku na potvrdu iz stava 2. ovog člana.
 
-#### GLAVA III VRSTA ROBE KOJA JE OSLOBOĐENA OD PLAĆANJA UVOZNIH DAŽBINA ZA FIZIČKA LICA
+### GLAVA III VRSTA ROBE KOJA JE OSLOBOĐENA OD PLAĆANJA UVOZNIH DAŽBINA ZA FIZIČKA LICA
 
 ###### Član 3 – Lični prtljag putnika
 
@@ -216,7 +216,7 @@ o carinskim povlasticama
 - 1) potvrdu zdravstvene ustanove kojom se dokazuje da se specifična oprema, uređaji i instrumenti, rezervni delovi i potrošni materijal za korišćenje te opreme uvoze za ličnu upotrebu;
 - 2) potvrdu Privredne komore Srbije da se roba koja se uvozi ne proizvodi u zemlji.
 
-#### GLAVA IV VRSTA ROBE KOJA JE OSLOBOĐENA OD PLAĆANJA UVOZNIH DAŽBINA ZA PRAVNA I DRUGA LICA
+### GLAVA IV VRSTA ROBE KOJA JE OSLOBOĐENA OD PLAĆANJA UVOZNIH DAŽBINA ZA PRAVNA I DRUGA LICA
 
 ###### Član 14 – Roba za izvršavanje humanitarnih zadataka organizacija Crvenog krsta
 
@@ -304,7 +304,7 @@ o carinskim povlasticama
 
 <a id="cl22-st3"></a>O oslobađanju od plaćanja uvoznih dažbina carinski organ stavlja zabelešku na izjavi.
 
-#### GLAVA V VRSTA ROBE NA KOJU SE NE PLAĆAJU UVOZNE DAŽBINE
+### GLAVA V VRSTA ROBE NA KOJU SE NE PLAĆAJU UVOZNE DAŽBINE
 
 ###### Član 23 – Reklamni materijal i uzorci
 
@@ -376,7 +376,7 @@ o carinskim povlasticama
 
 <a id="cl26-st3"></a>O oslobođenju od plaćanja uvoznih dažbina za robu iz stava 1. ovog člana carinski organ stavlja zabelešku na poštansko-carinskoj prijavi, odnosno na deklaraciji.
 
-#### GLAVA VI ZAVRŠNE ODREDBE
+### GLAVA VI ZAVRŠNE ODREDBE
 
 ###### Član 27 – Propisi koji prestaju da važe
 

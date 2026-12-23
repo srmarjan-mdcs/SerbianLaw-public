@@ -396,8 +396,6 @@ o planiranju i izgradnji
 
 <a id="cl10-st3"></a>Poseban prilog koji se odnosi na posebne mere uređenja i pripreme teritorije za potrebe odbrane zemlje je sastavni deo plana, ukoliko ministarstvo nadležno za poslove odbrane ne odluči drugačije.
 
-##### **Službeni glasnik RS, broj 83/2018
-
 ###### Član 11 – 1.1. Planski dokumenti
 
 <a id="cl11-st1"></a>Planski dokumenti su prostorni i urbanistički planovi.
@@ -647,8 +645,6 @@ o planiranju i izgradnji
 - 10) pravila uređenja i pravila građenja za celokupni obuhvat planskog dokumenta;
 - 11) druge elemente značajne za sprovođenje plana.
 
-##### **Službeni glasnik RS, broj 83/2018
-
 ###### Član 27 – 3.3. Plan detaljne regulacije
 
 <a id="cl27-st1"></a>Plan detaljne regulacije se donosi za delove naseljenog mesta, uređenje neformalnih naselja, zone urbane obnove, infrastrukturne koridore i objekte i područja za koja je obaveza njegove izrade određena prethodno donetim planskim dokumentom.
@@ -707,8 +703,6 @@ o planiranju i izgradnji
 
 <a id="cl30-st2"></a>Pravila uređenja za delove u obuhvatu planskih dokumenata za koje je određena dalja planska razrada su pravila usmeravajućeg karaktera za dalju plansku razradu.
 
-##### **Službeni glasnik RS, broj 132/2014
-
 ###### Član 31 – 4.2. Pravila građenja
 
 <a id="cl31-st1"></a>Pravila građenja u prostornom planu područja posebne namene, prostornog plana jedinice lokalne samouprave i planovima generalne i detaljne regulacije sadrže naročito:
@@ -732,8 +726,6 @@ o planiranju i izgradnji
 <a id="cl31-st5"></a>Uslovi sadržani u planskom dokumentu, odnosno pribavljeni iz separata ili pribavljeni od imaoca javnog ovlašćenja, imaju istu pravnu snagu i obavezujući su za sve učesnike u postupku.
 
 <a id="cl31-st6"></a>Pravila građenja u zavisnosti od vrste planskog dokumenta mogu da sadrže i druge uslove arhitektonskog oblikovanja, materijalizacije, završne obrade, kolorita i drugo.
-
-##### ***Službeni glasnik RS, broj 62/2023
 
 ###### Član 32 – 4.3. Grafički deo plana
 
@@ -971,8 +963,6 @@ o planiranju i izgradnji
 
 <a id="cl46-st10"></a>Izuzetno od stava 7. ovog člana, za objekte za koje je Vlada utvrdila da su projekti za izgradnju objekata od posebnog značaja za Republiku Srbiju, pribavljaju se samo uslovi organa nadležnog za poslove zaštite nepokretnih kulturnih dobara.
 
-##### *****Službeni glasnik RS, broj 91/2025
-
 ###### Član 47 – 16.2. Izrada i ustupanje izrade planskih dokumenata
 
 <a id="cl47-st1"></a>Nosilac izrade planskih dokumenata je nadležni organ za poslove prostornog i urbanističkog planiranja u Republici Srbiji, autonomnoj pokrajini, opštini, gradu i gradu Beogradu.
@@ -1008,8 +998,6 @@ o planiranju i izgradnji
 <a id="cl47b-st6"></a>Organ, posebna organizacija, odnosno imalac javnih ovlašćenja koji je dostavio uslove i podatke za izradu planskog dokumenta, učestvuje u toku javnog uvida i daje mišljenja na planski dokument, u kome se ne mogu postavljati novi ili drugačiji uslovi od onih koji su dati za potrebe izrade planskog dokumenta.
 
 <a id="cl47b-st7"></a>U slučaju da organ, posebna organizacija, odnosno imalac javnih ovlašćenja ne da mišljenje u roku iz stava 2. ovog člana u toku ranog javnog uvida, smatraće se da nema primedbi.
-
-##### **Službeni glasnik RS, broj 62/2023
 
 ###### Član 47v – 16.2.3. Razmena podnesaka i dokumenata u postupcima pripreme i praćenja izrade planskih dokumenata
 
@@ -1047,8 +1035,6 @@ o planiranju i izgradnji
 
 <a id="cl49-st8"></a>Sredstva za stručnu kontrolu obezbeđuju se u budžetu Republike Srbije, budžetu autonomne pokrajine, odnosno budžetu jedinice lokalne samouprave.
 
-##### **Službeni glasnik RS, broj 83/2018
-
 ###### Član 50 – 16.5. Javni uvid
 
 <a id="cl50-st1"></a>Izlaganje planskog dokumenta na javni uvid vrši se posle izvršene stručne kontrole. Izlaganje planskog dokumenta na javni uvid oglašava se u dnevnom i lokalnom listu i traje 30 dana od dana oglašavanja. O izlaganju planskog dokumenta na javni uvid stara se ministarstvo nadležno za poslove prostornog planiranja, odnosno organ jedinice lokalne samouprave nadležan za poslove prostornog i urbanističkog planiranja.
@@ -1083,8 +1069,6 @@ o planiranju i izgradnji
 
 <a id="cl51a-st7"></a>Skupština opštine, odnosno grada, odnosno Skupština grada Beograda, bliže uređuje položaj, ovlašćenja, kao i prava i dužnosti glavnog urbaniste. Aktom o unutrašnjoj organizaciji jedinice lokalne samouprave može se predvideti osnivanje organizacione jedinice glavnog urbaniste, odrediti delokrug ove organizacione jedinice, kao i urediti druga pitanja značajna za rad.
 
-##### ****Službeni glasnik RS, broj 62/2023
-
 ###### Član 51b – 16.5b Izmene i dopune planskih dokumenata
 
 <a id="cl51b-st1"></a>Izmene i dopune planskog dokumenta obavljaju se po postupku za izradu planskog dokumenta propisanim ovim zakonom i propisima donetima na osnovu ovog zakona.
@@ -1098,8 +1082,6 @@ o planiranju i izgradnji
 <a id="cl51b-st5"></a>Predmet izmena i dopuna planskog dokumenta u skraćenom postupku je samo deo planskog dokumenta koji se menja, a ne planski dokument u celini.
 
 <a id="cl51b-st6"></a>Skraćeni postupak se primenjuje i u slučajevima kada se radi izmena i dopuna plana radi usklađivanja sa planom višeg reda, odnosno kada se radi samo tekstualna izmena plana, za potrebe izgradnje infrastrukturnih objekata ili objekata javne namene u smislu ovog zakona, i to u slučaju kada izgradnja nije moguća bez promene planskog dokumenta kojim su planirani ti objekti , uz obaveznu izradu urbanističkog projekta.
-
-##### **Službeni glasnik RS, broj 62/2023
 
 ###### Član 52 – 16.6. Komisija za planove
 
@@ -1132,8 +1114,6 @@ o planiranju i izgradnji
 <a id="cl53-st3"></a>Izuzetno, po zahtevu podnosioca, informaciju o lokaciji može izdati i javni beležnik, odnosno pravno lice ili preduzetnik, registrovan za izradu dokumenata prostornog i urbanističkog planiranja.
 
 <a id="cl53-st4"></a>Ministar nadležan za poslove prostornog i urbanističkog planiranja bliže propisuje uslove koje moraju da ispune lica iz stava 3. ovog člana za izdavanje informacije o lokaciji.
-
-##### **Službeni glasnik RS, broj 62/2023
 
 ###### Član 53a – 17.a Lokacijski uslovi
 
@@ -1358,8 +1338,6 @@ o planiranju i izgradnji
 
 <a id="cl67-st9"></a>Deoba katastarskih parcela iz stava 7. ovog člana može se sprovesti i nakon donošenja rešenja o eksproprijaciji nepokretnosti.
 
-##### ***Službeni glasnik RS, broj 62/2023
-
 ###### Član 68 – 20.3. Geodetski elaborat ispravke granica susednih parcela i spajanje susednih parcela istog vlasnika
 
 <a id="cl68-st1"></a>Ispravka granica susednih katastarskih parcela, spajanje susednih katastarskih parcela istog vlasnika, spajanje susednih parcela na kojima je isto lice vlasnik ili dugoročni zakupac na osnovu ranijih propisa, kao i obrazovanje većeg broja građevinskih parcela prema planiranoj ili postojećoj izgrađenosti odnosno planiranoj ili postojećoj nameni građevinske parcele, vrši se na osnovu elaborata geodetskih radova.
@@ -1433,8 +1411,6 @@ o planiranju i izgradnji
 <a id="cl69-st20"></a>Svi vlasnici i držaoci susednog i okolnog zemljišta dužni su da omoguće nesmetani pristup gradilištu i trpe izvođenje radova za potrebe izgradnje objekta ili uređaja iz stava 1. ovog člana.
 
 <a id="cl69-st21"></a>Investitor je dužan da vlasnicima ili držaocima zemljišta iz stava 19. ovog člana, kao i susednog ili okolnog zemljišta iz stava 20. ovog člana, nadoknadi štetu koju učini izvođenjem radova, prolazom i prevozom, odnosno da vrati zemljište u prvobitno stanje. Ako se ne postigne sporazum o visini naknade štete, odluku o naknadi štete donosi nadležni sud.
-
-##### ***Službeni glasnik RS, broj 80/2026
 
 ###### Član 70 – 20.5. Određivanje zemljišta za redovnu upotrebu objekta u posebnim slučajevima
 
@@ -1608,8 +1584,6 @@ o planiranju i izgradnji
 <a id="cl91-st8"></a>Izuzetno od stava 6. ovog člana, odluku o visini i načinu plaćanja stvarnih troškova priključenja na distributivnu gasovodnu mrežu određuje operator distributivnog sistema na čiji sistem se odobrava priključenje, a visina troškova se određuje na osnovu metodologije Agencije za energetiku Republike Srbije, u skladu sa zakonom kojim se uređuje energetika.
 
 <a id="cl91-st9"></a>Imaoci javnih ovlašćenja u postupku koji prethodi izdavanju lokacijskih uslova, za izgradnju novih objekata ili izvođenje radova iz člana 145. ovog zakona, dužni su da izdaju uslove za priključenje iz stava 3. ovog člana.
-
-##### **Službeni glasnik RS, broj 62/2023
 
 ###### Član 92 – 4.5. Pripremanje i opremanje građevinskog zemljišta sredstvima fizičkih ili pravnih lica
 
@@ -2065,8 +2039,6 @@ o planiranju i izgradnji
 
 <a id="cl117a-st2"></a>Idejnim rešenjem obavezno se prikazuju samo podaci neophodni za izdavanje lokacijskih uslova, odnosno podaci neophodni sa utvrđivanje usklađenosti sa planskim dokumentom, bez razrade tehničkih rešenja.
 
-##### **Službeni glasnik RS, broj 83/2018
-
 ###### Član 118 – 1.5. Idejni projekat
 
 <a id="cl118-st1"></a>Idejni projekat se izrađuje za potrebe izgradnje objekata i izvođenja radova iz člana 145. ovog zakona.
@@ -2076,8 +2048,6 @@ o planiranju i izgradnji
 <a id="cl118-st3"></a>Idejni projekat iz stava 1. ovog člana, koji se izrađuje za potrebe izvođenja radova iz člana 2. tačka 62) ovog zakona podleže tehničkoj kontroli, u skladu sa odredbama ovog zakona, osim u slučaju rekonstrukcije elektrodistributivne i elektronske komunikacione mreže.
 
 <a id="cl118-st4"></a>Idejni projekat se izrađuje u skladu sa propisom kojim se bliže uređuje sadržina tehničke dokumentacije.
-
-##### **Službeni glasnik RS, broj 62/2023
 
 ###### Član 118a – 1.6 Projekat za građevinsku dozvolu
 
@@ -2104,8 +2074,6 @@ o planiranju i izgradnji
 <a id="cl123-st5"></a>Za objekte za koje se u skladu sa zakonom kojim se uređuje zaštita od požara pribavlja saglasnost na tehnički dokument, pre izdavanja upotrebne dozvole pribavlja se saglasnost na projekat za izvođenje.
 
 <a id="cl123-st6"></a>Saglasnost iz stava 5. ovog člana pribavlja se u postupku objedinjene procedure, u roku od 15 dana od dana podnošenja zahteva, odnosno u roku od 30 dana u slučaju da se pribavlja za objekte iz člana 133. ovog zakona.
-
-##### **Službeni glasnik RS, broj 83/2018
 
 ###### Član 124 – 1.8. Projekat izvedenog objekta
 
@@ -2791,8 +2759,6 @@ o planiranju i izgradnji
 
 <a id="cl154-st6"></a>Izuzetno od stava 2. ovog člana kada se vrši tehnički pregled linijskog infrastrukturnog objekta svaka pojedinačna deonica, koja se ne smatra tehničko-tehnološkom celinom, kao takva se može samostalno koristiti.
 
-##### **Službeni glasnik RS, broj 83/2018
-
 ###### Član 155 – 1.1. Komisija za tehnički pregled objekta
 
 <a id="cl155-st1"></a>Tehnički pregled objekata vrši komisija, koju formira investitor, ili komisija koju formira privredno društvo, drugo pravno lice, odnosno preduzetnik kome investitor poveri vršenje tih poslova i koje je upisano u odgovarajući registar privrednih subjekata, u skladu sa ovim zakonom i propisom kojim se uređuje sadržina zapisnika o tehničkom pregledu, sastav komisije za tehnički pregled, kao i način vršenja tehničkog pregleda.
@@ -2816,8 +2782,6 @@ o planiranju i izgradnji
 <a id="cl156-st3"></a>U vršenju tehničkog pregleda ne mogu da učestvuju lica koja su zaposlena u preduzeću, odnosno drugom pravnom licu koje je izradilo tehničku dokumentaciju ili je bilo izvođač radova kod investitora, lica koja su učestvovala u izradi tehničke dokumentacije i studije uticaja na životnu sredinu, ili u izvođenju radova kod investitora, lica koja su vršila stručni nadzor, lica koja vrše inspekcijski nadzor kao i lica koja rade na poslovima izdavanja građevinske dozvole u organu nadležnom za izdavanje građevinske dozvole.
 
 <a id="cl156-st4"></a>Ne može se vršiti tehnički pregled objekta ili njegovog dela, ni odobriti upotreba ako je objekat, odnosno njegov deo, izgrađen bez građevinske dozvole .
-
-##### **Službeni glasnik RS, broj 132/2014
 
 ###### Član 157 – 1.2. Probni rad
 

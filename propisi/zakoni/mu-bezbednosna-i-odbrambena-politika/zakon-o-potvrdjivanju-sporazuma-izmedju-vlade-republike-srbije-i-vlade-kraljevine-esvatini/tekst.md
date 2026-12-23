@@ -145,6 +145,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Kraljevine Esva
 
 <a id="cl2-st50"></a>Sačinjeno u Beogradu, 28. septembra 2023. godine, u po dva originalna primerka, svaki na srpskom i engleskom jeziku, pri čemu je svaki tekst podjednako verodostojan. U slučaju potrebe za tumačenjem, engleski tekst će biti merodavan.
 
+<a id="cl2-st51"></a>ZA VLADU
+
+<a id="cl2-st52"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st53"></a>____________________
+
+<a id="cl2-st54"></a>ZA VLADU
+
 #### KRALJEVINE ESVATINI
 
 ###### Član 3 – ________________________

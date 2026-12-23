@@ -178,7 +178,7 @@ o potvrđivanju Sporazuma o bezbednosnoj saradnji između Vlade Republike Srbije
 
 <a id="cl2-st41"></a>Ovaj sporazum je potpisan i pečatiran od strane dole potpisanih lica koja su ovlašćena od strane svojih Vlada, 7. oktobra 2019. godine, u Beogradu, u dva istovetna primerka, svaki na srpskom, turskom i engleskom jeziku, pri čemu su svi tekstovi podjednako verodostojni. U slučaju neslaganja u tumačenju, merodavan je engleski tekst.
 
-#### REPUBLIKE TURSKE
+#### ZA VLADU – REPUBLIKE SRBIJE – ZA VLADU – REPUBLIKE TURSKE
 
 ###### Član 3
 

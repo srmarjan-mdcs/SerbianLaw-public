@@ -226,6 +226,14 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Velikog Vojvods
 
 <a id="cl2-st62"></a>Sačinjeno u Luksemburgu dana 04.02.2020. g. u dva originalna primerka na srpskom, francuskom i engleskom jeziku, pri čemu su svi tekstovi podjednako verodostojni. U slučaju bilo kakvog neslaganja u tumačenju, biće merodavan tekst sporazuma na engleskom jeziku.
 
+<a id="cl2-st63"></a>Za Vladu
+
+<a id="cl2-st64"></a>Republike Srbije
+
+<a id="cl2-st65"></a>____________________
+
+<a id="cl2-st66"></a>Za Vladu
+
 #### Velikog Vojvodstva Luksemburg
 
 ###### Član 3 – ____________________

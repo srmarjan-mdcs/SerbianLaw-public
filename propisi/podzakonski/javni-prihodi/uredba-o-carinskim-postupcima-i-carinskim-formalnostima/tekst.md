@@ -8,7 +8,9 @@ o carinskim postupcima i carinskim formalnostima
 
 "Službeni glasnik RS", br. 39 od 6. juna 2019, 8 od 31. januara 2020, 132 od 30. decembra 2021, 144 od 30. decembra 2022, 117 od 27. decembra 2023, 97 od 6. decembra 2024, 12 od 6. februara 2026.
 
-#### OBLAST PRIMENE CARINSKIH PROPISA I DEFINICIJE
+## DEO PRVI: UVODNE ODREDBE
+
+### GLAVA I: OBLAST PRIMENE CARINSKIH PROPISA I DEFINICIJE
 
 ###### Član 1 – Predmet i primena uredbe
 
@@ -168,7 +170,11 @@ o carinskim postupcima i carinskim formalnostima
   - (2) za robu nekomercijalne prirode – cena koja bi bila plaćena za robu kad bi se roba prodavala radi izvoza u carinsko područje Republike Srbije;
 - 50) „poštanski operator iz treće zemlje” – operator poslovno nastanjen u trećoj zemlji i određen od treće zemlje za pružanje međunarodnih usluga uređenih Svetskom poštanskom konvencijom.
 
-#### Pododeljak 1 Opšta pravila o odlukama koje se donose na osnovu zahteva
+### GLAVA II PRAVA I OBAVEZE LICA U VEZI SA CARINSKIM PROPISIMA
+
+#### ODELJAK 1 ODLUKE KOJE SE ODNOSE NA PRIMENU CARINSKIH PROPISA
+
+##### Pododeljak 1 Opšta pravila o odlukama koje se donose na osnovu zahteva
 
 ###### Član 3 – Carinski organ nadležan za donošenje odluke i elektronski sistemi u vezi sa odlukama
 
@@ -312,7 +318,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl18-st1"></a>Odluku suspendovanu u skladu sa članom 14. stav 1. ove uredbe carinski organ nadležan za donošenje odluke ukida u slučajevima iz člana 14. stav 1. tač. 2) i 3) ove uredbe ako lice na koje se odluka odnosi u propisanom roku ne preduzme mere potrebne za ispunjenje uslova utvrđenih za donošenje odluke, ili ne ispuni obaveze koje proizilaze iz odluke.
 
-#### Pododeljak 2 Odluke koje se odnose na obavezujuća obaveštenja
+##### Pododeljak 2 Odluke koje se odnose na obavezujuća obaveštenja
 
 ###### Član 19 – Zahtev za donošenje odluke u vezi sa obavezujućim obaveštenjima
 
@@ -362,7 +368,9 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl24-st4"></a>Na osnovu nadzora iz člana 58. ove uredbe, Uprava carina obaveštava carinarnice čim se dostignu količine iz stava 2. ovog člana.
 
-#### Pododeljak 1 Zahtev i odobrenje za status AEO
+#### ODELJAK 2 OVLAŠĆENI PRIVREDNI SUBJEKAT – AEO
+
+##### Pododeljak 1 Zahtev i odobrenje za status AEO
 
 ###### Član 25 – Zahtev
 
@@ -534,7 +542,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl40-st7"></a>Nadležni organ za bezbednost civilnog vazduhoplovstva informacije iz stava 5. ovog člana upotrebljava samo u svrhe statusa regulisanog agenta ili poznatog pošiljaoca, uz preduzimanje odgovarajućih tehničkih i organizacionih mera u cilju očuvanja bezbednosti tih informacija.
 
-#### Pododeljak 2 Povlastice za ovlašćenog privrednog subjekta
+##### Pododeljak 2 Povlastice za ovlašćenog privrednog subjekta
 
 ###### Član 41 – Olakšice u pogledu deklaracija pre otpreme
 
@@ -568,7 +576,9 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl43-st2"></a>Carinski organ sprovodi neophodnu obradu, formalnosti i kontrolu pošiljaka koje prijavljuje AEOS po prioritetnom postupku.
 
-#### Pododeljak 1 Ručni i predati prtljag u vazdušnom saobraćaju
+#### ODELJAK 3 CARINSKA KONTROLA
+
+##### Pododeljak 1 Ručni i predati prtljag u vazdušnom saobraćaju
 
 ###### Član 44 – Tranzitni letovi
 
@@ -636,13 +646,17 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl51-st2"></a>Sve kontrole i formalnosti koje se odnose na prtljag lica na plovilu za razonodu obavljaju se u bilo kojoj luci u Republici Srbiji, bez obzira na poreklo broda ili odredište.
 
-#### GLAVA III PRERAČUNAVANJE STRANE VALUTE
+### GLAVA III PRERAČUNAVANJE STRANE VALUTE
 
 ###### Član 52 – Odredbe o deviznom kursu
 
 <a id="cl52-st1"></a>Ako je preračunavanje strane valute neophodno iz razloga iz člana 39. stav 2. Carinskog zakona, devizni kurs koji se primenjuje je kurs koji važi prvog radnog dana u oktobru, a primenjuje se od 1. januara naredne godine.
 
 <a id="cl52-st2"></a>Iznos dobijen preračunavanjem strane valute može se zaokružiti na najbliže više ili niže decimalno mesto.
+
+## DEO DRUGI ELEMENTI NA OSNOVU KOJIH SE PRIMENJUJU UVOZNE ILI IZVOZNE DAŽBINE I DRUGE MERE U VEZI SA TRGOVINOM ROBOM
+
+### GLAVA I CARINSKA TARIFA I TARIFNO SVRSTAVANJE ROBE
 
 #### ODELJAK 1 UPRAVLJANJE TARIFNIM KVOTAMA
 
@@ -699,6 +713,8 @@ o carinskim postupcima i carinskim formalnostima
 <a id="cl58-st1"></a>Ako su propisane mere nadzora za robu za koju je odobreno preferencijalno postupanje u okviru tarifne kvote, izveštavanje se vrši najmanje jednom mesečno. Izveštaj sadrži podatke o količinama koje su stavljene u slobodan promet ili izvezene od prvog dana navedenog perioda.
 
 <a id="cl58-st2"></a>Carinski organ, ministarstvu nadležnom za poslove trgovine, dostavlja mesečne izveštaje o nadzoru najkasnije do 15. u mesecu za prethodni mesec.
+
+### GLAVA II POREKLO ROBE
 
 #### ODELJAK 1 NEPREFERENCIJALNO POREKLO
 
@@ -820,7 +836,9 @@ o carinskim postupcima i carinskim formalnostima
 - 3) za uverenje o poreklu robe iz treće zemlje – izvorno uverenje o poreklu robe, koje je izdao nadležni organ u zemlji porekla robe ili zemlji uvoza;
 - 4) za uverenje o robi koja se izvozi nakon postupka aktivnog oplemenjivanja – izvorno uverenje o poreklu robe, koje je izdao nadležni organ u zemlji porekla robe ili zemlji uvoza i odobrenje carinskog organa za postupak aktivnog oplemenjivanja.
 
-#### Pododeljak 1 Opšte odredbe
+#### ODELJAK 2 PREFERENCIJALNO POREKLO
+
+##### Pododeljak 1 Opšte odredbe
 
 ###### Član 70 – Definicije
 
@@ -848,7 +866,7 @@ o carinskim postupcima i carinskim formalnostima
   - (2) proizvodi obuhvaćeni jedinstvenim transportnim dokumentom za njihovu dopremu od izvoznika do primaoca ili, ako takav dokument ne postoji, jednom fakturom;
 - 14) „izvoznik” – lice koje izvozi robu u Republiku Srbiju ili u zemlju korisnicu koje može da dokaže poreklo robe, nezavisno od toga da li je on proizvođač i da li sam obavlja izvozne formalnosti.
 
-#### Pododeljak 1.1 Postupci za olakšavanje izdavanja ili sastavljanja dokaza o poreklu
+##### Pododeljak 1.1 Postupci za olakšavanje izdavanja ili sastavljanja dokaza o poreklu
 
 ###### Član 71 – Izjave dobavljača i njihova upotreba
 
@@ -1088,7 +1106,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl88-st3"></a>Stav 1. ovog člana primenjuje se na izložbe, sajmove i slične javne priredbe trgovinskog, industrijskog, poljoprivrednog ili zanatskog karaktera, osim onih koje se organizuju u privatne svrhe u trgovačkim radnjama ili poslovnim prostorijama radi prodaje stranih proizvoda i za vreme čijeg održavanja proizvodi ostaju pod carinskim nadzorom.
 
-#### Pododeljak 2.2 Dokazi o poreklu koji se primenjuju u okviru pravila o poreklu u svrhe preferencijalnih tarifnih mera koje je Republika Srbija jednostrano usvojila za određene zemlje ili teritorije
+##### Pododeljak 2.2 Dokazi o poreklu koji se primenjuju u okviru pravila o poreklu u svrhe preferencijalnih tarifnih mera koje je Republika Srbija jednostrano usvojila za određene zemlje ili teritorije
 
 ###### Član 89 – Opšti zahtevi
 
@@ -1226,7 +1244,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl99-st2"></a>Očigledne formalne greške kao što su greške u kucanju u dokazu o poreklu neće biti razlog odbijanja tog dokumenta ako te greške nisu takve da dovedu u sumnju tačnost izjava datih u tom dokumentu.
 
-#### Pododeljak 2.3 Metode administrativne saradnje u svrhu provere porekla u okviru preferencijalnih tarifnih mera koje je Republika Srbija jednostrano usvojila za određene zemlje ili teritorije
+##### Pododeljak 2.3 Metode administrativne saradnje u svrhu provere porekla u okviru preferencijalnih tarifnih mera koje je Republika Srbija jednostrano usvojila za određene zemlje ili teritorije
 
 ###### Član 100 – Administrativna saradnja
 
@@ -1256,7 +1274,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl102-st2"></a>Izuzetno, od odredbe stava 1. ovog člana, u slučaju da su proizvodi poreklom iz strane korisnice, uvezeni u slobodnu zonu na području Republike Srbije, uz koje je priložen dokaz o poreklu, podvrgnuti obradi ili preradi, carinski organ Republike Srbije dužan je da na zahtev izvoznika izda novo uverenje o poreklu robe EUR.1, ako je izvršena obrada ili prerada u skladu sa odredbama ovog poglavlja.
 
-#### GLAVA III CARINSKA VREDNOST ROBE
+### GLAVA III CARINSKA VREDNOST ROBE
 
 ###### Član 103 – Opšte odredbe
 
@@ -1530,7 +1548,13 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl125-st6"></a>U slučaju kontinuirane isporuke robe istog prodavca istom kupcu pod istim komercijalnim uslovima, carinski organ može odustati od zahteva da svi podaci iz stava 1. ovog člana budu navedeni u svakoj deklaraciji.
 
-#### Pododeljak 1 Pravila za obračunavanje iznosa uvoznih i izvoznih dažbina
+## DEO TREĆI CARINSKI DUG I OBEZBEĐENJE ZA PLAĆANJE CARINSKOG DUGA
+
+### GLAVA I NASTANAK CARINSKOG DUGA
+
+#### ODELJAK 1 ZAJEDNIČKE ODREDBE ZA CARINSKI DUG KOJI NASTAJE PRI UVOZU I IZVOZU
+
+##### Pododeljak 1 Pravila za obračunavanje iznosa uvoznih i izvoznih dažbina
 
 ###### Član 126 – Obračunavanje iznosa uvoznih dažbina za dobijene proizvode koji su rezultat postupka aktivnog oplemenjivanja
 
@@ -1590,7 +1614,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl130-st3"></a>Stavovi 1. i 2. ovog člana ne primenjuju se ako roba stavljena u postupak aktivnog oplemenjivanja više ne podleže privremenoj ili konačnoj antidampinškoj dažbini, kompenzatornoj dažbini, zaštitnoj meri ili dodatnoj dažbini zbog suspenzije koncesija u trenutku nastanka carinskog duga za dobijene proizvode.
 
-#### Pododeljak 2 Rok za utvrđivanje mesta nastanka carinskog duga
+##### Pododeljak 2 Rok za utvrđivanje mesta nastanka carinskog duga
 
 ###### Član 131 – Rok za utvrđivanje mesta nastanka carinskog duga u slučaju nacionalnog postupka tranzita
 
@@ -1615,6 +1639,8 @@ o carinskim postupcima i carinskim formalnostima
 - 2) roka propisanog za završetak carinskog nadzora nad robom za upotrebu u posebne svrhe;
 - 3) roka propisanog za završetak privremenog smeštaja;
 - 4) roka propisanog za završetak kretanja robe stavljene u postupak skladištenja između različitih mesta na carinskom području Republike Srbije ako postupak nije okončan.
+
+### GLAVA II OBEZBEĐENJE ZA PLAĆANJE CARINSKOG DUGA KOJI JE NASTAO ILI BI MOGAO NASTATI
 
 #### ODELJAK 1 OPŠTE ODREDBE
 
@@ -1729,7 +1755,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl149-st3"></a>Carinski organ proverava postojanje i validnost obezbeđenja svaki put kada mu lice dostavi referentni broj obezbeđenja.
 
-#### ZAJEDNIČKO OBEZBEĐENJE I OSLOBOĐENJE OD POLAGANJA OBEZBEĐENJA
+#### ODELJAK 2: ZAJEDNIČKO OBEZBEĐENJE I OSLOBOĐENJE OD POLAGANJA OBEZBEĐENJA
 
 ###### Član 150 – Referentni iznos
 
@@ -1879,7 +1905,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl159-st7"></a>U skladu sa članom 5. stav 3. tačka 1) Carinskog zakona, obaveštenja iz st. 1. i 2. ovog člana mogu se slati drugim načinima osim tehnikama elektronske obrade podataka.
 
-#### POSTUPCI NA OSNOVU KONVENCIJE O ZAJEDNIČKOM TRANZITNOM POSTUPKU, KONVENCIJE TIR I KONVENCIJE ATA
+#### ODELJAK 4: POSTUPCI NA OSNOVU KONVENCIJE O ZAJEDNIČKOM TRANZITNOM POSTUPKU, KONVENCIJE TIR I KONVENCIJE ATA
 
 ###### Član 160 – Obračun za potrebe zajedničkog tranzita
 
@@ -1896,6 +1922,8 @@ o carinskim postupcima i carinskim formalnostima
 <a id="cl161-st4"></a>Obaveštenje o nerazduživanju CPD karneta iz stava 2. ovog člana sadrži podatke iz Priloga 25 ove uredbe.
 
 <a id="cl161-st5"></a>U skladu sa članom 5. stav 3. tačka 1) Carinskog zakona, zahtev za plaćanje od udruženja garanta i obaveštenje o nerazduživanju CPD karneta mogu se slati odgovarajućem udruženju garanta drugim načinima, osim tehnikama elektronske obrade podataka.
+
+### GLAVA III NAPLATA, PLAĆANJE, POVRAĆAJ I OTPUST IZNOSA UVOZNIH ILI IZVOZNIH DAŽBINA
 
 #### ODELJAK 1 ODREĐIVANJE IZNOSA UVOZNIH ILI IZVOZNIH DAŽBINA, OBAVEŠTAVANJE O CARINSKOM DUGU I KNJIŽENJE
 
@@ -1950,7 +1978,9 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl167-st3"></a>Trajanje prekida ograničava se na godinu dana. Carinski organ može ovaj period produžiti iz opravdanih razloga.
 
-#### Pododeljak 1 Opšte odredbe i postupak
+#### ODELJAK 3 POVRAĆAJ I OTPUST CARINSKOG DUGA
+
+##### Pododeljak 1 Opšte odredbe i postupak
 
 ###### Član 168 – Zahtev za povraćaj ili otpust
 
@@ -2032,7 +2062,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl178-st1"></a>Obaveštenje o odluci o povraćaju ili otpustu uvoznih ili izvoznih dažbina može se dostaviti licu na koje se odnosi drugim načinima, osim tehnikama elektronske obrade podataka.
 
-#### GLAVA IV GAŠENJE CARINSKOG DUGA
+### GLAVA IV GAŠENJE CARINSKOG DUGA
 
 ###### Član 179 – Propusti koji nemaju značajan uticaj na pravilno sprovođenje carinskog postupka
 
@@ -2044,7 +2074,9 @@ o carinskim postupcima i carinskim formalnostima
 - 4) u slučaju robe stavljene u poseban postupak, osim tranzita i slobodnih zona ili u slučaju robe koja se nalazi u privremenom smeštaju, ako je u deklaraciju kojom se okončava postupak ili završava privremeni smeštaj uneta pogrešna informacija, pod uslovom da greška nema nikakvog uticaja na okončanje postupka ili završetak privremenog smeštaja;
 - 5) ako je carinski dug nastao u skladu sa članom 67. stav 1. tač. 1) ili 2) Carinskog zakona, pod uslovom da lice u pitanju obavesti nadležne carinske organe o neispunjenju obaveza pre obaveštenja o carinskom dugu ili pre nego što carinski organ obavesti to lice da namerava da izvrši kontrolu.
 
-#### GLAVA I ULAZNA SAŽETA DEKLARACIJA
+## DEO ČETVRTI UNOŠENJE ROBE U CARINSKO PODRUČJE
+
+### GLAVA I ULAZNA SAŽETA DEKLARACIJA
 
 ###### Član 180 – Upotreba elektronskog sistema u vezi sa ulaznom sažetom deklaracijom
 
@@ -2208,6 +2240,8 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl196-st1"></a>Odredbe ove uredbe koje se odnose na podnošenje ulazne sažete deklaracije neće se primenjivati do uspostavljanja elektronskih sistema iz člana 241. Carinskog zakona.
 
+### GLAVA II DOLAZAK ROBE
+
 #### ODELJAK 1 UNOŠENJE ROBE U CARINSKO PODRUČJE REPUBLIKE SRBIJE
 
 ###### Član 197 – Obaveštenje o dolasku broda ili vazduhoplova
@@ -2244,8 +2278,6 @@ o carinskim postupcima i carinskim formalnostima
 <a id="cl201-st2"></a>Ako je mesto već odobreno za svrhe upravljanja prostorom za privremeni smeštaj, odobrenje iz stava 1. ovog člana nije potrebno.
 
 <a id="cl201-st3"></a>Drugo mesto koje nije prostor za privremeni smeštaj može se odobriti za privremeni smeštaj robe pod uslovima iz stava 1. ovog člana.
-
-#### **Službeni glasnik RS, broj 117/2023
 
 ###### Član 202 – Uslovi za odobrenje za upravljanje prostorima za privremeni smeštaj
 
@@ -2303,6 +2335,10 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl208-st1"></a>Carinski organ može, do uspostavljanja elektronskih sistema iz člana 241. Carinskog zakona, dozvoliti upotrebu drugih sredstava, osim tehnika elektronske obrade podataka, za podnošenje deklaracije za privremeni smeštaj u skladu sa članom 128. Carinskog zakona.
 
+## DEO PETI OPŠTA PRAVILA O CARINSKOM STATUSU, STAVLJANJU ROBE U CARINSKI POSTUPAK, PROVERI, PUŠTANJU ROBE I RASPOLAGANJU ROBOM
+
+### GLAVA I CARINSKI STATUS ROBE
+
 #### ODELJAK 1 OPŠTE ODREDBE
 
 ###### Član 209 – Roba za koju se ne smatra da ima carinski status domaće robe
@@ -2321,6 +2357,8 @@ o carinskim postupcima i carinskim formalnostima
 - 4) motorna drumska vozila registrovana u Republici Srbiji koja su privremeno napustila carinsko područje Republike Srbije i ponovo u njega ušla;
 - 5) ambalaža, palete i ostala slična oprema, isključujući kontejnere, koja pripada licu poslovno nastanjenom u carinskom području Republike Srbije koja se koristi za transport robe koja je privremeno napustila carinsko područje Republike Srbije i ponovo ušla u to područje;
 - 6) roba u prtljagu putnika koja nije namenjena komercijalnoj upotrebi i koja je privremeno napustila carinsko područje Republike Srbije i ponovo ušla u to područje.
+
+### GLAVA II STAVLJANJE ROBE U CARINSKI POSTUPAK
 
 ###### Član 210 – Usmena deklaracija za stavljanje robe u slobodan promet
 
@@ -2387,8 +2425,6 @@ o carinskim postupcima i carinskim formalnostima
 - 2) prenosni muzički instrumenti putnika;
 - 3) organi i drugo ljudsko ili životinjsko tkivo ili ljudska krv pogodni za trajno presađivanje, implantaciju ili transfuziju, u hitnim slučajevima;
 - 4) roba u poštanskoj ili ekspresnoj pošiljci čija vrednost ne prelazi 1000 evra u dinarskoj protivvrednosti i koja ne podleže plaćanju izvoznih dažbina.
-
-#### **Službeni glasnik RS, broj 97/2024
 
 ###### Član 216 – Radnje koje se smatraju deklaracijom
 
@@ -2502,7 +2538,7 @@ o carinskim postupcima i carinskim formalnostima
 - 1) se roba svrstava u jednu tarifnu oznaku;
 - 2) je za robu podnet zahtev za pojednostavljenje u skladu sa članom 154. Carinskog zakona.
 
-#### Pojednostavljena deklaracija
+#### ODELJAK 3 POJEDNOSTAVLJENJA – Pojednostavljena deklaracija
 
 ###### Član 227 – Odobravanje redovne upotrebe pojednostavljenih deklaracija
 
@@ -2621,7 +2657,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl236-st5"></a>Dažbina koju treba naplatiti na celu pošiljku zasniva se na tarifnoj oznaci na koju se primenjuje najviša stopa ad valorem dažbine, uključujući i ad valorem dažbinu kao rezultat konverzije u skladu sa stavom 4. ovog člana.
 
-#### Pododeljak 2 Centralizovano carinjenje
+##### Pododeljak 2 Centralizovano carinjenje
 
 ###### Član 237 – Uslovi za davanje odobrenja za centralizovano carinjenje
 
@@ -2683,7 +2719,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl241-st1"></a>Carinski organ može, do uspostavljanja elektronskih sistema iz člana 241. Carinskog zakona, dozvoliti upotrebu drugih sredstava, osim tehnika elektronske obrade podataka za razmenu informacija između carinskih organa i nosioca odobrenja za centralizovano carinjenje.
 
-#### Pododeljak 3 Evidentiranje u poslovnim knjigama deklaranta
+##### Pododeljak 3 Evidentiranje u poslovnim knjigama deklaranta
 
 ###### Član 242 – Uslovi za davanje odobrenja za evidentiranje u poslovnim knjigama deklaranta
 
@@ -2752,7 +2788,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl246-st3"></a>U slučaju iz stava 2. ovog člana prateće isprave se, osim ako su neophodne za carinsku kontrolu, dostavljaju carinskom organu zajedno sa deklaracijom u pisanom obliku, u roku za podnošenje dopunske deklaracije.
 
-#### Pododeljak 4 Samoprocena
+##### Pododeljak 4 Samoprocena
 
 ###### Član 247 – Uslovi za davanje odobrenja
 
@@ -2769,6 +2805,8 @@ o carinskim postupcima i carinskim formalnostima
 <a id="cl249-st2"></a>U roku od 10 dana od dana isteka roka koji odredi carinski organ u odobrenju, nosilac tog odobrenja dostavlja nadzornoj carinarnici podatke o iznosu utvrđenom u skladu sa stavom 1. ovog člana. Smatra se da je o carinskom dugu dato obaveštenje u trenutku dostavljanja tih podataka.
 
 <a id="cl249-st3"></a>Nosilac odobrenja plaća iznos iz stava 2. ovog člana u roku propisanom u odobrenju, a najkasnije u roku utvrđenom u članu 94. stav 1. Carinskog zakona.
+
+### GLAVA III PROVERA I PUŠTANJE ROBE
 
 #### ODELJAK 1 PROVERA
 
@@ -2871,7 +2909,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl261-st2"></a>Carinski organ može, na rizik i o trošku deklaranta, premestiti robu iz stava 1. ovog člana u posebne prostorije pod nadzorom carinskog organa.
 
-#### GLAVA IV RASPOLAGANJE ROBOM
+### GLAVA IV RASPOLAGANJE ROBOM
 
 ###### Član 262 – Otpaci i ostaci nastali uništenjem robe
 
@@ -2901,6 +2939,10 @@ o carinskim postupcima i carinskim formalnostima
 <a id="cl264-st1"></a>Carinski organ može prodati robu ustupljenu u korist države ili oduzetu samo ako kupac odmah sprovede formalnosti za stavljanje robe u carinski postupak ili ponovni izvoz.
 
 <a id="cl264-st2"></a>Ako se roba prodaje po ceni u koju je uračunat i iznos uvoznih i drugih dažbina, smatra se da je roba stavljena u slobodan promet. Carinski organ obračunava i knjiži iznos dažbina.
+
+## DEO ŠESTI STAVLJANJE ROBE U SLOBODAN PROMET I OSLOBOĐENJE OD PLAĆANJA UVOZNIH DAŽBINA
+
+### GLAVA I OSLOBOĐENJE OD PLAĆANJA UVOZNIH DAŽBINA
 
 #### ODELJAK 1 VRAĆENA ROBA
 
@@ -2953,6 +2995,10 @@ o carinskim postupcima i carinskim formalnostima
 ###### Član 269 – Komunikacija između organa
 
 <a id="cl269-st1"></a>Na zahtev carinskog organa kod kojeg se vraćena roba deklariše za stavljanje u slobodan promet, izvozni carinski organ dostavlja sve informacije koje ima na raspolaganju i kojima se utvrđuje da su ispunjeni uslovi za oslobođenje od plaćanja uvoznih dažbina za tu robu.
+
+## DEO SEDMI POSEBNI POSTUPCI
+
+### GLAVA I OPŠTE ODREDBE
 
 #### Opšte odredbe za posebne postupke, osim postupka tranzita
 
@@ -3333,7 +3379,11 @@ o carinskim postupcima i carinskim formalnostima
 - 2) deklaracija za prvi poseban postupak je podneta u redovnom obliku ili je deklarant podneo dopunsku deklaraciju u skladu sa članom 146. stav 1. Carinskog zakona u pogledu prvog posebnog postupka;
 - 3) prvi poseban postupak je okončan stavljanjem robe u sledeći poseban postupak, osim upotrebe u posebne svrhe ili aktivnog oplemenjivanja, nakon podnošenja deklaracije u obliku evidentiranja u poslovnim knjigama deklaranta.
 
-#### Pododeljak 1 Opšte odredbe
+### GLAVA II TRANZIT
+
+#### ODELJAK 1 SPOLJNI I UNUTRAŠNJI TRANZIT
+
+##### Pododeljak 1 Opšte odredbe
 
 ###### Član 301 – Kontrole i formalnosti za robu koja napušta i ponovo ulazi u carinsko područje Republike Srbije
 
@@ -3345,7 +3395,9 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl302-st2"></a>U slučaju neslaganja između podataka iz karneta TIR i podataka iz elektronskog tranzitnog sistema, prvenstvo ima karnet TIR.
 
-#### Pododeljak 2. Kretanje robe u TIR postupku
+#### Izuzetno od stava 1. ovog člana, do dana nadogradnje sistema iz tog stava, koristi se Novi kompjuterizovani tranzitni sistem (u daljem tekstu: NCTS)
+
+##### Pododeljak 2. Kretanje robe u TIR postupku
 
 ###### Član 303 – TIR postupak u posebnim okolnostima
 
@@ -3517,7 +3569,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl312-st2"></a>MRN tranzitne deklaracije, do dana uvođenja nadogradnje NCTS, dostavlja se carinskom organu na način iz stava 1. tač. 2) i 3) ovog člana.
 
-#### Pododeljak 3. Kretanje robe u skladu sa Konvencijom ATA i Istanbulskom konvencijom
+##### Pododeljak 3. Kretanje robe u skladu sa Konvencijom ATA i Istanbulskom konvencijom
 
 ###### Član 313 – Alternativni dokaz o završetku tranzitnog postupka ATA
 
@@ -3537,7 +3589,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl314-st3"></a>Ako se utvrdi da je u toku ili u vezi sa postupkom prevoza obavljenim na osnovu obrasca 302 iz stava 1. ovog člana učinjen prekršaj ili nepravilnost, naplata dažbina i drugih naknada koje treba da se plate, vrši se u skladu sa odgovarajućim propisima, ne dovodeći u pitanje vođenje krivičnih postupaka.
 
-#### Pododeljak 5. Tranzit robe u poštanskom sistemu
+##### Pododeljak 5. Tranzit robe u poštanskom sistemu
 
 ###### Član 315 – Kretanje robe koja nije roba iz Republike Srbije u poštanskim pošiljkama u spoljnom postupku tranzita
 
@@ -3547,7 +3599,9 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl316-st1"></a>Ako poštanska pošiljka sadrži i robu iz Republike Srbije i robu koja nije iz Republike Srbije, ta pošiljka i svi propratni dokumenti sadrže nalepnicu koja je data u Prilogu 30 ove uredbe.
 
-#### Pododeljak 1. Opšte odredbe
+#### ODELJAK 2 SPOLJNI I UNUTRAŠNJI NACIONALNI POSTUPAK TRANZITA
+
+##### Pododeljak 1. Opšte odredbe
 
 ###### Član 317 – Tranzitna operacija u posebnim okolnostima
 
@@ -3569,7 +3623,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl318-st3"></a>Ako nadležni carinski organ polaska podnese zahtev nadležnom carinskom organu za naknadnu kontrolu u pogledu informacija u vezi sa nacionalnim postupkom tranzita, smatra se da nisu ispunjeni uslovi utvrđeni u članu 187. stav 2. Carinskog zakona za okončanje postupka tranzita dok se ne potvrde verodostojnost i tačnost podataka.
 
-#### Pododeljak 2 Formalnosti u polaznoj carinarnici
+##### Pododeljak 2 Formalnosti u polaznoj carinarnici
 
 ###### Član 319 – Tranzitna deklaracija i prevozna sredstva
 
@@ -3671,7 +3725,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl326-st6"></a>Tranzitni prateći dokument izdaje se na propisanom obrascu i uz njega se prilaže, ako je potrebno, Spisak naimenovanja na propisanom obrascu. Tranzitni/sigurnosni prateći dokument izdaje se na propisanom obrascu i uz njega se prilaže Tranzitni/sigurnosni spisak naimenovanja na propisanom obrascu.
 
-#### Pododeljak 3 Formalnosti u toku nacionalnog postupka tranzita
+##### Pododeljak 3 Formalnosti u toku nacionalnog postupka tranzita
 
 ###### Član 327 – Nezgode za vreme kretanja robe u nacionalnom postupku tranzita
 
@@ -3709,7 +3763,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl327-st10"></a>Odredba stava 3. ovog člana, do dana uvođenja nadogradnje NCTS, ne primenjuje se.
 
-#### Pododeljak 4 Formalnosti u odredišnoj carinarnici
+##### Pododeljak 4 Formalnosti u odredišnoj carinarnici
 
 ###### Član 328 – Dopremanje robe u nacionalnom postupku tranzita u odredišnu carinarnicu
 
@@ -3755,7 +3809,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl332-st4"></a>Odredba stava 3. ovog člana, do dana uvođenja nadogradnje NCTS, ne primenjuje se.
 
-#### Pododeljak 5 Postupak provere završetka nacionalnog postupka tranzita i naplata carinskog duga
+##### Pododeljak 5 Postupak provere završetka nacionalnog postupka tranzita i naplata carinskog duga
 
 ###### Član 333 – Postupak provere za robu u nacionalnom postupku tranzita
 
@@ -3813,7 +3867,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl335-st3"></a>Obaveštenje o dopremi robe iz člana 330. ove uredbe ne predstavlja dokaz da je nacionalni postupak tranzita propisno završen.
 
-#### Pododeljak 6 Pojednostavljenja koja se upotrebljavaju u nacionalnom postupku tranzita
+##### Pododeljak 6 Pojednostavljenja koja se upotrebljavaju u nacionalnom postupku tranzita
 
 ###### Član 336 – Odobrenje statusa ovlašćenog pošiljaoca za stavljanje robe u nacionalni postupak tranzita
 
@@ -3911,7 +3965,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl348-st2"></a>Odobrenje se izdaje samo ako carinski organ smatra da će moći da nadzire nacionalni postupak tranzita i sprovodi kontrolu bez administrativnog napora nesrazmernog u odnosu na zahtev datog lica.
 
-#### Pododeljak 7 Roba koja se transportuje fiksnom transportnom instalacijom
+##### Pododeljak 7 Roba koja se transportuje fiksnom transportnom instalacijom
 
 ###### Član 349 – Transport fiksnom transportnom instalacijom i sprovođenje nacionalnog postupka tranzita
 
@@ -3934,6 +3988,8 @@ o carinskim postupcima i carinskim formalnostima
   - (3) napustila carinsko područje Republike Srbije.
 
 <a id="cl349-st7"></a>Strana roba smatra se da je u privremenom smeštaju od trenutka kada je postupak nacionalnog tranzita završen u skladu sa stavom 6. tačka 1) ili stavom 6. tačka 2) podtač. (1) i (2) ovog člana.
+
+### GLAVA III SMEŠTAJ ROBE
 
 #### ODELJAK 1 CARINSKO SKLADIŠTENJE
 
@@ -3960,6 +4016,8 @@ o carinskim postupcima i carinskim formalnostima
 - 2) javno carinsko skladište tipa II;
 - 3) privatno carinsko skladište.
 
+### GLAVA IV POSEBNA UPOTREBA
+
 #### ODELJAK 1 PRIVREMENI UVOZ
 
 ###### Član 353 – Pododeljak 1 Opšte odredbe
@@ -3980,7 +4038,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl355-st2"></a>Odobrenje za privremeni uvoz sa delimičnim oslobođenjem od plaćanja uvoznih dažbina ne izdaje se za potrošnu robu i putnička vozila, bez obzira na njihovu namenu.
 
-#### Pododeljak 2 Prevozna sredstva, palete i kontejneri, uključujući njihov pribor i opremu
+##### Pododeljak 2 Prevozna sredstva, palete i kontejneri, uključujući njihov pribor i opremu
 
 ###### Član 356 – Opšte odredbe
 
@@ -4113,7 +4171,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl368-st6"></a>U slučaju iz člana 364. stav 4. prevozno sredstvo se ponovno izvozi u roku od osam dana od stavljanja u postupak privremenog uvoza.
 
-#### Pododeljak 3. Ostala roba, osim prevoznih sredstava, paleta i kontejnera
+##### Pododeljak 3. Ostala roba, osim prevoznih sredstava, paleta i kontejnera
 
 ###### Član 369 – Lični predmeti i predmeti u sportske svrhe koje uvoze putnici
 
@@ -4295,7 +4353,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl387-st3"></a>Za robu iz člana 385a stav 1. ove uredbe rok za okončanje postupka je 24 meseca od dana stavljanja robe u postupak privremenog uvoza, osim ako se međunarodnim sporazumima ne utvrdi duži rok.
 
-#### Pododeljak 4. Sprovođenje postupka
+##### Pododeljak 4. Sprovođenje postupka
 
 ###### Član 388 – Podnošenje deklaracije u pisanom obliku
 
@@ -4322,7 +4380,7 @@ o carinskim postupcima i carinskim formalnostima
 - 1) da upotrebljava robu u svrhe navedene u zahtevu za oslobođenje od plaćanja uvoznih dažbina ili za primenu niže stope carine;
 - 2) da prenese obavezu iz tačke 1) ovog stava na drugo lice pod uslovima koje utvrde carinski organi.
 
-#### GLAVA V OPLEMENJIVANJE
+### GLAVA V OPLEMENJIVANJE
 
 ###### Član 392 – Odobrenje
 
@@ -4392,7 +4450,9 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl397-st1"></a>Ako se postupak pasivnog oplemenjivanja zahteva zbog popravke, roba za privremeni izvoz mora biti podobna za popravku i postupak se ne može koristiti za poboljšanje tehničkih karakteristika robe.
 
-#### GLAVA 1 FORMALNOSTI PRE IZNOŠENJA ROBE
+## DEO OSMI IZNOŠENJE ROBE IZ CARINSKOG PODRUČJA REPUBLIKE SRBIJE
+
+### GLAVA 1 FORMALNOSTI PRE IZNOŠENJA ROBE
 
 ###### Član 398 – Rok za podnošenje deklaracije pre otpreme
 
@@ -4447,7 +4507,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl401-st2"></a>Ako se primenjuje oslobođenje od obaveze podnošenja deklaracije pre otpreme u skladu sa članom 399. ove uredbe, analiza rizika se sprovodi po dopremanju robe na osnovu deklaracije ili deklaracije za ponovni izvoz kojima je obuhvaćena ta roba ili, ako nisu dostupne, na osnovu drugih dostupnih informacija o robi.
 
-#### GLAVA II FORMALNOSTI PRI IZLASKU ROBE
+### GLAVA II FORMALNOSTI PRI IZLASKU ROBE
 
 ###### Član 402 – Određivanje izlazne carinarnice
 
@@ -4561,7 +4621,7 @@ o carinskim postupcima i carinskim formalnostima
 - 6) dokument koji je izdao carinski organ treće zemlje u skladu sa pravilima i postupcima koji se primenjuju u toj zemlji;
 - 7) evidencija privrednih subjekata o robi isporučenoj za snabdevanje vazduhoplova i plovila u vodnom saobraćaju.
 
-#### GLAVA III IZVOZ I PONOVNI IZVOZ
+### GLAVA III IZVOZ I PONOVNI IZVOZ
 
 ###### Član 409 – Izvozna deklaracija i deklaracija za ponovni izvoz robe u više pošiljaka
 
@@ -4619,7 +4679,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl414-st3"></a>Ako je izvozna carinarnica obaveštena u skladu sa članom 413. ove uredbe da roba nije izneta iz carinskog područja Republike Srbije, izvozna carinarnica odmah poništava deklaraciju, i prema potrebi, odmah poništava relevantne potvrde o izlasku robe koje su izdate u skladu sa članom 407. stav 1. ove uredbe.
 
-#### GLAVA IV IZLAZNA SAŽETA DEKLARACIJA
+### GLAVA IV IZLAZNA SAŽETA DEKLARACIJA
 
 ###### Član 415 – Mere koje treba preduzeti po prijemu izlazne sažete deklaracije
 
@@ -4633,7 +4693,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl416-st1"></a>Ako za robu za koju je podneta izlazna sažeta deklaracija više ne postoji namera iznošenja iz carinskog područja Republike Srbije, lice koje uklanja robu iz izlazne carinarnice radi prevoza do mesta unutar područja Republike Srbije obaveštava izlaznu carinarnicu da roba neće biti izneta iz carinskog područja Republike Srbije i navodi MRN izlazne sažete deklaracije.
 
-#### GLAVA V OBAVEŠTENJE O PONOVNOM IZVOZU
+### GLAVA V OBAVEŠTENJE O PONOVNOM IZVOZU
 
 ###### Član 417 – Mere koje treba preduzeti po prijemu obaveštenja o ponovnom izvozu
 
@@ -4651,7 +4711,9 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl419-st1"></a>Odredbe ove uredbe koje se odnose na podnošenje deklaracije pre otpreme, izlazne sažete deklaracije i obaveštenja o ponovnom izvozu neće se primenjivati do uvođenja elektronskih sistema iz člana 241. Carinskog zakona.
 
-#### GLAVA I EKSPRESNE I POŠTANSKE POŠILJKE
+## DEO DEVETI
+
+### GLAVA I EKSPRESNE I POŠTANSKE POŠILJKE
 
 ###### Član 420 – Odobrenje posebnog postupka deklarisanja i najavni manifest
 
@@ -4706,7 +4768,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl424a-st1"></a>Postupkom izvoza iz člana 215. tačka 4) ove uredbe ne mogu biti obuhvaćene poštanske i ekspresne pošiljke za čiji su izvoz potrebne prethodne saglasnosti, osim ako poštanske i ekspresne pošiljke već ne prate potrebne prethodne saglasnosti, roba čiji je izvoz zabranjen u smislu odredaba Carinskog zakona i u smislu pravila poštanskog saobraćaja kojima se zabranjuje prevoz određenih roba, kao i pošiljke koje u izvozu prati dokaz o poreklu.
 
-#### GLAVA II SLOBODNE CARINSKE PRODAVNICE
+### GLAVA II SLOBODNE CARINSKE PRODAVNICE
 
 ###### Član 425 – Otvaranje slobodne carinske prodavnice
 
@@ -4768,6 +4830,8 @@ o carinskim postupcima i carinskim formalnostima
 ###### Član 432 – Neprodata roba
 
 <a id="cl432-st1"></a>Neprodata roba može se vratiti iz prodavnice u carinsko skladište na osnovu odobrenja nadležnog carinskog organa.
+
+### GLAVA III SNABDEVANJE PLOVILA I VAZDUHOPLOVA
 
 #### ODELJAK 1 SNABDEVANJE BRODOVA I PLOVILA ZA RAZONODU
 
@@ -4975,7 +5039,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl452-st3"></a>Ako lica iz člana 450. stav 1. ove uredbe ne podnesu deklaraciju za stavljanje u slobodan promet u roku iz stava 2. ovog člana, carinski organ pokreće postupak za naplatu uvoznih dažbina po službenoj dužnosti.
 
-#### GLAVA IV PRODAJA ROBE
+### GLAVA IV PRODAJA ROBE
 
 ###### Član 453 – Obrazovanje komisije carinarnice i način prodaje robe
 
@@ -5069,7 +5133,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl462a-st1"></a>Lako kvarljiva roba, žive životinje, nafta i derivati nafte mogu se prodati u skladu sa propisima kojima se uređuje promet takve robe, prikupljanjem ponuda ili neposrednom pogodbom.
 
-#### GLAVA V JEDINSTVENA STOPA CARINE
+### GLAVA V JEDINSTVENA STOPA CARINE
 
 ###### Član 463 – Visina jedinstvene stope carine
 
@@ -5108,7 +5172,7 @@ o carinskim postupcima i carinskim formalnostima
 
 <a id="cl468-st1"></a>Na postupak u carinskim prekršajima primenjuju se odredbe zakona kojim se uređuju prekršaji.
 
-#### DEO DESETI PRELAZNE I ZAVRŠNE ODREDBE
+## DEO DESETI PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 469 – Odobrenja i druge isprave izdata od strane carinskog organa
 

@@ -38,7 +38,7 @@ Glava I.
 
 <a id="cl5-st1"></a>Nikome ne može biti izrečena kazna ili druga sankcija za delo koje, pre nego što je učinjeno, nije bilo određeno kao privredni prestup zakonom ili uredbom donesenom na osnovu zakona i za koje tim propisom nije bilo određeno kako će se kazniti učinilac tog privrednog prestupa.
 
-#### ODGOVORNOST ZA PRIVREDNE PRESTUPE
+### Glava II: ODGOVORNOST ZA PRIVREDNE PRESTUPE
 
 ###### Član 6
 
@@ -102,7 +102,7 @@ Glava I.
 
 <a id="cl16-st3"></a>Glava III.
 
-#### 1. Kazne
+#### KAZNE, USLOVNA OSUDA, ZAŠTITNE MERE I PRAVNE POSLEDICE OSUDE* – 1. Kazne
 
 ###### Član 17
 
@@ -269,7 +269,9 @@ Glava I.
 
 <a id="cl36a-st1"></a>Po isteku jedne godine od dana izvršene ili zastarele kazne, sud može, na molbu osuđenog odgovornog lica, odrediti da prestane pravna posledica osude ako nađe da je osuđeno odgovorno lice to svojim vladanjem zaslužilo.*
 
-##### ODUZIMANJE IMOVINSKE KORISTI PRIBAVLJENE IZVRŠENJEM PRIVREDNOG PRESTUPA*
+### Glava IIIa*
+
+#### ODUZIMANJE IMOVINSKE KORISTI PRIBAVLJENE IZVRŠENJEM PRIVREDNOG PRESTUPA*
 
 ###### Član 36b
 
@@ -289,7 +291,7 @@ Glava I.
 
 <a id="cl36v-st2"></a>(2) Imovinska korist pribavljena izvršenjem privrednog prestupa u oblasti spoljnotrgovinskog, deviznog i carinskog poslovanja unosi se u budžet federacije.*
 
-##### ZASTARELOST
+### Glava IV: ZASTARELOST
 
 ###### Član 37
 
@@ -311,7 +313,7 @@ Glava I.
 
 <a id="cl40-st1"></a>Za tok i prekid zastarevanja gonjenja, zastarevanja izvršenja kazne ili zaštitnih mera za privredne prestupe, kao i za apsolutnu zastarelost, shodno se primenjuju odredbe čl. 96. i 99. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije o zastarevanju krivičnog gonjenja i zastarevanju izvršenja kazni i mera bezbednosti.
 
-##### BRISANJE OSUDE I USLOVI ZA DAVANJE PODATAKA IZ EVIDENCIJE O OSUDAMA*
+### Glava V: BRISANJE OSUDE I USLOVI ZA DAVANJE PODATAKA IZ EVIDENCIJE O OSUDAMA*
 
 ###### Član 41
 
@@ -353,7 +355,7 @@ Glava I.
 
 <a id="cl44-st6"></a>(6) Građanima se, na njihov zahtev, mogu davati podaci o njihovoj osuđivanosti ili neosuđivanosti za privredne prestupe samo ako su im ti podaci potrebni radi ostvarivanja njihovih prava u inostranstvu.
 
-##### VAŽENJE PROPISA* O PRIVREDNIM PRESTUPIMA
+### Glava VI: VAŽENJE PROPISA* O PRIVREDNIM PRESTUPIMA
 
 ###### Član 45
 
@@ -379,7 +381,9 @@ Glava I.
 
 <a id="cl48-st4"></a>(4) Pojam teritorije republike, odnosno autonomne pokrajine određuje se u smislu člana 113. stav 2. Krivičnog zakona Socijalističke Federativne Republike Jugoslavije.*
 
-##### OPŠTE ODREDBE
+## Deo drugi: POSTUPAK
+
+### Glava VII: OPŠTE ODREDBE
 
 ###### Član 49
 
@@ -438,6 +442,8 @@ Glava I.
 <a id="cl57-st5"></a>– izraz okrivljeni upotrebljava se kao opšti naziv za okrivljeno pravno lice i okrivljeno odgovorno lice;
 
 <a id="cl57-st6"></a>– odredbe ovog zakona koje se odnose na organe inspekcije važe i za službu društvenog knjigovodstva.
+
+### Glava VIII: NADLEŽNOST SUDOVA
 
 #### 1. Stvarna nadležnost i sastav suda
 
@@ -538,7 +544,7 @@ Glava I.
 
 <a id="cl74-st5"></a>(5) Dok se ne reši sukob nadležnosti između sudova, svaki od njih je dužan da preduzima radnje u postupku za koje postoji opasnost zbog odlaganja.
 
-##### JAVNI TUŽILAC
+### Glava IX: JAVNI TUŽILAC
 
 ###### Član 75
 
@@ -556,7 +562,7 @@ Glava I.
 
 <a id="cl76-st4"></a>(4) Odredbe st. 1. do 3. ovog člana shodno važe i kad se postupak vodi protiv stranog pravnog lica, odnosno odgovornog lica u tom pravnom licu (čl. 69. i 70).
 
-##### PREDSTAVNIK PRAVNOG LICA
+### Glava X: PREDSTAVNIK PRAVNOG LICA
 
 ###### Član 77
 
@@ -607,6 +613,8 @@ Glava I.
 <a id="cl84-st1"></a>(1) Troškovi predstavnika okrivljenog pravnog lica spadaju u troškove postupka. Ovi troškovi ne mogu unapred da se isplaćuju iz sredstava suda.
 
 <a id="cl84-st2"></a>(2) Predstavnik okrivljenog pravnog lica sam snosi troškove postupka koje je prouzrokovao svojom krivicom.
+
+### Glava XI: PRETHODNI POSTUPAK
 
 #### 1. Prijava
 
@@ -791,7 +799,7 @@ Glava I.
   - (2) Pre nego što se postupak prekine, prikupiće se svi dokazi o privrednom prestupu do kojih se može doći.
   - (3) Kad prestanu smetnje koje su prouzrokovale prekid, nastaviće se postupak protiv okrivljenog odgovornog lica.
 
-##### GLAVNI PRETRES I PRESUDA
+### Glava XII: GLAVNI PRETRES I PRESUDA
 
 ###### Član 108
 
@@ -879,6 +887,8 @@ Glava I.
 <a id="cl117-st1"></a>(1) Okrivljeno odgovorno lice može se osuditi da naknadi samo one troškove postupka koje je prouzrokovalo svojom krivicom.
 
 <a id="cl117-st2"></a>(2) Ako je neki dokaz izveden isključivo u korist okrivljenog odgovornog lica, troškovi izvođenja dokaza padaju na teret budžetskih sredstava suda.
+
+### Glava XIII: POSTUPAK PO PRAVNIM LEKOVIMA
 
 #### 1. Žalba protiv presude i rešenja
 
@@ -974,7 +984,7 @@ Glava I.
 
 <a id="cl134-st1"></a>Savezni sud može zahtevati od suda nadležnog za izvršenje da odloži izvršenje odluke, odnosno da prekine već započeto izvršenje do donošenja odluke o podignutom zahtevu.
 
-##### SKRAĆENI POSTUPAK
+### Glava XIV: SKRAĆENI POSTUPAK
 
 ###### Član 135
 
@@ -1003,6 +1013,8 @@ Glava I.
 ###### Član 139
 
 <a id="cl139-st1"></a>Na rešenje o privrednom prestupu koje je doneseno u skraćenom postupku shodno se primenjuju odredbe ovog zakona i Zakona o krivičnom postupku koje se odnose na presudu.
+
+### Glava XV: POSEBNI POSTUPCI
 
 #### 1. Postupak za oduzimanje imovinske koristi
 
@@ -1056,7 +1068,7 @@ Glava I.
 
 <a id="cl147-st2"></a>(2) Ako radnički savet, odnosno drugi organ upravljanja u roku iz stava 1. ovog člana ne bude obavešten, kazniće se za prekršaj odgovorno lice u pravnom licu novčanom kaznom do 50.000 dinara*.
 
-##### USLOVI ZA IZVRŠENJE ODLUKA
+### Glava XVI: USLOVI ZA IZVRŠENJE ODLUKA
 
 ###### Član 148
 
@@ -1076,7 +1088,7 @@ Glava I.
 
 <a id="cl151-st1"></a>Ako sud koji je doneo odluku u prvom stepenu nije nadležan za njeno izvršenje, dostaviće overen prepis odluke sa potvrdom o izvršnosti organu nadležnom za izvršenje, koji će bez odlaganja pristupiti izvršenju.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+## DEO TREĆI: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 152
 

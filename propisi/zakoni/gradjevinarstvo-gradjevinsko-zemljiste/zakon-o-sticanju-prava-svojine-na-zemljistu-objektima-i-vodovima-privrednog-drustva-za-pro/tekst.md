@@ -70,7 +70,7 @@ o sticanju prava svojine na zemljištu, objektima i vodovima Privrednog društva
 
 <a id="cl6-st3"></a>U slučaju da vlasnik nepokretnosti i Železara ne postignu sporazum u smislu stava 2. ovog člana, odluku o tome donosi nadležni sud.
 
-###### Član 7 – (vidi Autentično tumačenje)
+###### Član 7
 
 <a id="cl7-st1"></a>Pravo svojine, u skladu sa ovim zakonom, stiče se na objektima koji su izgrađeni bez građevinske dozvole, objektima koji su izgrađeni na osnovu izdate građevinske dozvole od koje je odstupljeno tokom izgradnje, objekte za koje je izdata građevinska dozvola, ali nije izdata upotrebna dozvola, na vodovima, izgrađenim bez građevinske dozvole, kao i na vodovima izgrađenim na osnovu građevinske dozvole od koje je odstupljeno u toku izgradnje.
 

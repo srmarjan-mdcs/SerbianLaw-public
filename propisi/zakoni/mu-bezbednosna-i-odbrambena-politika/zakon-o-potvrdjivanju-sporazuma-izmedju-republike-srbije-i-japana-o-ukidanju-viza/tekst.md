@@ -104,7 +104,7 @@ Boris Tadić, s.r.
 
 <a id="cl2-st26"></a>Beograd, 24. februar 2011.
 
-#### BEOGRAD
+#### Ministarstvo spoljnih poslova – Republike Srbije – BEOGRAD
 
 ###### Član 3
 

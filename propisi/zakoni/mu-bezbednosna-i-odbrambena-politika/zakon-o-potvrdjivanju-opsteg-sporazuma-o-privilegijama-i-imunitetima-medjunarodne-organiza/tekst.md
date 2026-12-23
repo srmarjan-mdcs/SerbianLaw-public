@@ -528,7 +528,7 @@ o potvrđivanju Opšteg sporazuma o privilegijama i imunitetima Međunarodne org
 
 <a id="cl2-st155"></a>Sačinjeno u Marakešu, Maroko, dana 24. novembra 2025. godine, na arapskom, engleskom, francuskom i španskom jeziku, pri čemu su svi tekstovi podjednako merodavni i deponovani u arhivi Interpola, čiju overenu kopiju originala generalni sekretar dostavlja svim državama potpisnicama i državama koje su pristupile.
 
-#### Za Međunarodnu organizaciju kriminalističke policije
+#### Za Republiku Srbiju – Aleksandar Gajić – Za Međunarodnu organizaciju kriminalističke policije
 
 ###### Član 3 – Hala Rumo-Majo
 

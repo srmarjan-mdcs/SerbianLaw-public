@@ -42,6 +42,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "alati"))
 sys.path.insert(0, str(ROOT / "alati" / "izvori"))
 import ingest  # noqa: E402
+import potpunost  # noqa: E402
 from pis import latinica, slug  # noqa: E402
 from pis_tekst import html_u_tekst  # noqa: E402
 
@@ -55,7 +56,7 @@ MESECI = {m: i for i, m in enumerate(
 # „14 od 7. februara 2022“ u zaglavlju prečišćenog teksta
 DATUM_GLASNIKA_RE = re.compile(r"(\d+)\s+od\s+(\d{1,2})\.?\s*([a-zčćšžđ]+)\s+(\d{4})")
 VEZNICI = {"i", "od", "sa", "u", "na", "za", "njihova"}
-IZOSTAVLJA_SE = {"nema_kesa", "nema_clanova", "ponovljeni_brojevi_clanova"}
+IZOSTAVLJA_SE = {"nepotpun_tekst", "nema_kesa", "nema_clanova", "ponovljeni_brojevi_clanova"}
 
 
 def oblast_slug(r: dict) -> str:
@@ -243,6 +244,8 @@ def uvezi(r: dict, kes: Path, koren: Path = ZAKONI, dopuna=None) -> tuple[str, l
                     "opis": "PIS HTML nema podelu na pasuse; zaglavlja članova izdvojena automatski"}]
     reg_gl = [g["broj"] for g in r["glasnik"]]
     probl = spojeni + problemi(doc, tekst, reg_gl)
+    if manjak := potpunost.uporedi(html.read_text(encoding="utf-8"), tekst):
+        return izostavi(dst, [{"kod": "nepotpun_tekst", "opis": "; ".join(manjak[:3])}])
     if any(p["kod"] in IZOSTAVLJA_SE for p in probl):
         return izostavi(dst, probl)
     dst.mkdir(parents=True, exist_ok=True)

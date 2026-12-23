@@ -4,7 +4,7 @@ o državnim službenicima
 
 „Službeni glasnik RS“, br. 79 od 16. septembra 2005, 81 od 23. septembra 2005 - ispravka, 83 od 30. septembra 2005 - ispravka, 64 od 13. jula 2007, 67 od 20. jula 2007 - ispravka, 116 od 22. decembra 2008, 104 od 16. decembra 2009, 99 od 11. septembra 2014, 94 od 19. oktobra 2017, 95 od 8. decembra 2018, 157 od 28. decembra 2020, 142 od 27. decembra 2022, 13 od 14. februara 2025 - US, 19 od 6. marta 2025, 109 od 4. decembra 2025, 9 od 30. januara 2026, 80 od 31. aavgusta 2026.
 
-#### UVODNE ODREDBE
+### Glava prva: UVODNE ODREDBE
 
 ###### Član 1 – Sadržina zakona
 
@@ -34,7 +34,7 @@ o državnim službenicima
 
 <a id="cl4-st3"></a>Na prava i dužnosti nameštenika primenjuju se opšti propisi o radu i poseban kolektivni ugovor, ako ovim ili posebnim zakonom nije drukčije određeno.
 
-#### NAČELA DELOVANJA DRŽAVNIH SLUŽBENIKA
+### Glava druga: NAČELA DELOVANJA DRŽAVNIH SLUŽBENIKA
 
 ###### Član 5 – Zakonitost, nepristrasnost i politička neutralnost
 
@@ -72,21 +72,19 @@ o državnim službenicima
 
 <a id="cl9-st3"></a>Pri zapošljavanju u državne organe vodi se računa o tome da nacionalni sastav, zastupljenost polova i broj osoba sa invaliditetom odslika u najvećoj mogućoj meri strukturu stanovništva.
 
-#### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 10 – Napredovanje i stručno usavršavanje
 
 <a id="cl10-st1"></a>Napredovanje državnog službenika zavisi od radne uspešnosti, stručnog usavršavanja i potreba državnog organa.
 
 <a id="cl10-st2"></a>Državni službenik ima pravo i dužnost da se stručno usavršava prema potrebama državnog organa.
 
-#### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 11 – Jednake mogućnosti
 
 <a id="cl11-st1"></a>Svi državni službenici su jednaki kad se odlučuje o napredovanju i nagrađivanju i ostvarivanju njihove pravne zaštite.
 
-### I. PRAVA DRŽAVNIH SLUŽBENIKA
+### Glava treća: PRAVA I DUŽNOSTI DRŽAVNIH SLUŽBENIKA
+
+#### I. PRAVA DRŽAVNIH SLUŽBENIKA
 
 ###### Član 12 – Uslovi rada
 
@@ -124,13 +122,11 @@ o državnim službenicima
 
 <a id="cl16-st6"></a>Žalba ne odlaže izvršenje rešenja samo kad je to ovim zakonom izričito određeno.
 
-#### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 17 – Dodatna prava državnih službenika
 
 <a id="cl17-st1"></a>Posebnim kolektivnim ugovorom državnim službenicima mogu da se utvrde prava koja ovim zakonom nisu utvrđena, u skladu sa ovim zakonom i opštim propisima o radu.
 
-### II. DUŽNOSTI DRŽAVNIH SLUŽBENIKA
+#### II. DUŽNOSTI DRŽAVNIH SLUŽBENIKA
 
 ###### Član 18 – Izvršenje naloga
 
@@ -180,7 +176,7 @@ o državnim službenicima
 
 <a id="cl24-st2"></a>Ako je sprečen da radi, državni službenik dužan je da o razlozima obavesti neposredno pretpostavljenog u roku od 24 sata od nastanka razloga.
 
-### III. SPREČAVANJE SUKOBA INTERESA
+#### III. SPREČAVANJE SUKOBA INTERESA
 
 ###### Član 25 – Pojam sukoba interesa
 
@@ -236,8 +232,6 @@ o državnim službenicima
 
 <a id="cl29-st4"></a>Državni organ vodi evidenciju o članstvu državnih službenika u organima iz st. 1. i 2. ovog člana.
 
-#### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 30 – Prijavljivanje interesa u vezi s odlukom državnog organa. Upravljanje sukobom interesa
 
 <a id="cl30-st1"></a>Državni službenik dužan je da odmah po saznanju, a najkasnije prvog narednog radnog dana pismeno prijavi neposrednom rukovodiocu postojanje privatnog interesa u vezi sa obavljanjem određenih poslova, odnosno odnos zavisnosti u vezi sa obavljanjem određenih poslova sa udruženjem u čijem organu je član i da se uzdrži od daljih aktivnosti koje mogu ugroziti javni interes, dok rukovodilac ne odredi drugog državnog službenika koji će obavljati te poslove.
@@ -270,7 +264,9 @@ o državnim službenicima
 
 <a id="cl31-st1"></a>Na državne službenike na položaju primenjuju se zakoni i drugi propisi kojima se uređuje sprečavanje sukoba interesa pri vršenju javnih funkcija, ali i odredbe ovog zakona o dodatnom radu i zabrani osnivanja privrednog društva, javne službe i bavljenja preduzetništvom.
 
-### I. POLOŽAJI I IZVRŠILAČKA RADNA MESTA
+### Glava četvrta: VRSTE RADNIH MESTA DRŽAVNIH SLUŽBENIKA
+
+#### I. POLOŽAJI I IZVRŠILAČKA RADNA MESTA
 
 ###### Član 32
 
@@ -278,7 +274,7 @@ o državnim službenicima
 
 <a id="cl32-st2"></a>Podela radnih mesta na kojima se obavljaju bezbednosno obaveštajni poslovi, diplomatsko-konzularni poslovi, poslovi izvršenja krivičnih sankcija, poslovi koji podrazumevaju primenu posebnih propisa iz nadležnosti postupanja policije i primenu carinskih i poreskih pravila, postupka i administracije, određuje se posebnim zakonom.
 
-### II. POLOŽAJI
+#### II. POLOŽAJI
 
 ###### Član 33 – Pojam
 
@@ -292,7 +288,7 @@ o državnim službenicima
 
 <a id="cl34-st2"></a>Položaji u sudovima i javnim tužilaštvima određuju se aktom Vrhovnog kasacionog suda, odnosno Republičkog javnog tužioca, a u ostalim državnim organima položaji se određuju aktima tih organa.
 
-### III. IZVRŠILAČKA RADNA MESTA
+#### III. IZVRŠILAČKA RADNA MESTA
 
 ###### Član 35 – Pojam i razvrstavanje po zvanjima
 
@@ -307,8 +303,6 @@ o državnim službenicima
 <a id="cl36-st1"></a>U zvanju višeg savetnika rade se najsloženiji poslovi koji znatno utiču na određivanje politike ili postizanje rezultata u nekoj oblasti iz delokruga državnog organa, koji zahtevaju stvaralačke sposobnosti, preduzimljivost i visok stepen stručnosti, samostalnosti i iskustva, uz obraćanje pretpostavljenom samo o pitanjima vođenja politike.
 
 <a id="cl36-st2"></a>Za rad na poslovima u zvanju višeg savetnika državni službenik mora da ima stečeno visoko obrazovanje na osnovnim akademskim studijama u obimu od najmanje 240 ESPB bodova, master akademskim studijama, specijalističkim akademskim studijama, specijalističkim strukovnim studijama, master strukovnim studijama, odnosno na osnovnim studijama u trajanju od najmanje četiri godine ili specijalističkim studijama na fakultetu i najmanje pet godina radnog iskustva u struci.
-
-#### **Službeni glasnik RS, broj 109/2025
 
 ###### Član 37 – Samostalni savetnik
 
@@ -329,8 +323,6 @@ o državnim službenicima
 <a id="cl40-st1"></a>U zvanju saradnika rade se manje složeni poslovi koji obuhvataju ograničen krug međusobno povezanih različitih zadataka i zahtevaju sposobnost samostalne primene utvrđenih metoda rada, postupaka ili stručnih tehnika, uz opšta usmerenja i uputstva i povremeni nadzor pretpostavljenog.
 
 <a id="cl40-st2"></a>Za rad na poslovima u zvanju saradnika državni službenik mora da ima stečeno visoko obrazovanje na osnovnim akademskim studijama u obimu od 180 ESPB bodova, osnovnim strukovnim studijama, odnosno na studijama u trajanju do tri godine i najmanje tri godine radnog iskustva u struci.
-
-#### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 41 – Mlađi saradnik
 
@@ -354,7 +346,7 @@ o državnim službenicima
 
 <a id="cl43a-st1"></a>Pod radnim iskustvom u struci, u smislu odredaba ovog zakona, podrazumeva se radno iskustvo na poslovima u okviru zahtevane vrste i stepena stručne spreme, odnosno obrazovanja koje se zahteva za radno mesto čije poslove državni službenik obavlja.
 
-### IV RAZVRSTAVANJE RADNIH MESTA I POSLOVA PODZAKONSKIM AKTIMA
+#### IV RAZVRSTAVANJE RADNIH MESTA I POSLOVA PODZAKONSKIM AKTIMA
 
 ###### Član 44
 
@@ -407,9 +399,11 @@ o državnim službenicima
 
 <a id="cl44g-st3"></a>Posebne funkcionalne kompetencije na određenom radnom mestu mogu se utvrditi pri sastavljanju opisa poslova radnog mesta u skladu sa uredbom Vlade, odnosno aktom drugog državnog organa iz člana 44. ovog zakona.
 
-### I. ZAJEDNIČKE ODREDBE
+### Glava peta: POPUNJAVANJE SLOBODNIH RADNIH MESTA
 
-#### 1. Uslovi za zaposlenje
+#### I. ZAJEDNIČKE ODREDBE
+
+##### 1. Uslovi za zaposlenje
 
 ###### Član 45
 
@@ -421,13 +415,13 @@ o državnim službenicima
 
 <a id="cl45-st4"></a>Državni službenik koji je prvi put postavljen na položaj dužan je da u roku od jedne godine od dana postavljenja na položaj pohađa program obuke iz člana 97v u oblastima stručnog usavršavanja utvrđenim za državne službenike koji se prvi put postavljaju na položaj.
 
-#### 2. Pravilnik o unutrašnjem uređenju i sistematizaciji radnih mesta u državnom organu
+##### 2. Pravilnik o unutrašnjem uređenju i sistematizaciji radnih mesta u državnom organu
 
 ###### Član 46
 
 <a id="cl46-st1"></a>Radna mesta, potreban broj državnih službenika na svakom radnom mestu, uslovi za rad na svakom radnom mestu koji se odnose na vrstu i stepen stručne spreme, odnosno obrazovanja, državni stručni ispit ili poseban stručni ispit i potrebno radno iskustvo u struci, kao i potrebne kompetencije za obavljanje poslova radnog mesta u državnom organu određuju se pravilnikom o unutrašnjem uređenju i sistematizaciji radnih mesta u državnom organu (u daljem tekstu: Pravilnik).
 
-#### 3. Dopuštenost popunjavanja radnog mesta
+##### 3. Dopuštenost popunjavanja radnog mesta
 
 ###### Član 47
 
@@ -437,7 +431,7 @@ o državnim službenicima
 
 <a id="cl47-st3"></a>Akt iz stava 2. ovog člana uvek se dostavlja Službi za upravljanje kadrovima, a kada se odlučuje o popunjavanju položaja i Visokom službeničkom savetu.
 
-#### 4. Način popunjavanja radnog mesta
+##### 4. Način popunjavanja radnog mesta
 
 ###### Član 48
 
@@ -445,9 +439,9 @@ o državnim službenicima
 
 <a id="cl48-st2"></a>Položaj se uvek popunjava postavljenjem.
 
-### II. POPUNJAVANJE IZVRŠILAČKIH RADNIH MESTA
+#### II. POPUNJAVANJE IZVRŠILAČKIH RADNIH MESTA
 
-#### 1. Redosled radnji pri popunjavanju izvršilačkih radnih mesta u svim državnim organima
+##### 1. Redosled radnji pri popunjavanju izvršilačkih radnih mesta u svim državnim organima
 
 ###### Član 49
 
@@ -460,8 +454,6 @@ o državnim službenicima
 <a id="cl49-st4"></a>Ako rukovodilac odluči da radno mesto ne popuni ni premeštajem po osnovu sporazuma o preuzimanju, može da se sprovede interni konkurs, a ako interni konkurs nije sproveden ili nije uspeo, obavezno se sprovodi javni konkurs.
 
 <a id="cl49-st5"></a>Ako ni javni konkurs nije uspeo, radno mesto se ne popunjava, ali rukovodilac može odlučiti da ponovo sprovede postupak popunjavanja radnog mesta prema redosledu radnji propisanim odredbama ovog člana.
-
-##### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 49a – 1a Preuzimanje neraspoređenog državnog službenika
 
@@ -503,9 +495,7 @@ o državnim službenicima
 
 <a id="cl49g-st5"></a>Rukovodilac državnog organa u koji se državni službenik, odnosno službenik premešta, odnosno preuzima ima pravo uvida u izveštaj o vrednovanju njegove radne uspešnosti.
 
-#### 2. Interni i javni konkurs u organima državne uprave i službama Vlade
-
-##### a) Interni konkurs
+##### 2. Interni i javni konkurs u organima državne uprave i službama Vlade – a) Interni konkurs
 
 ###### Član 50 – Pravo učešća na internom konkursu
 
@@ -514,8 +504,6 @@ o državnim službenicima
 <a id="cl50-st2"></a>Na internom konkursu mogu da učestvuju samo državni službenici iz organa državne uprave i službi Vlade koji su u radnom odnosu na neodređeno vreme i državni službenici koji su u radni odnos na određeno vreme primljeni nakon sprovedenog javnog konkursa zbog privremeno povećanog obima posla.
 
 <a id="cl50-st3"></a>Interni konkurs oglašava Služba za upravljanje kadrovima u roku od osam dana od dana prijema rešenja rukovodioca o popunjavanju izvršilačkog radnog mesta i drugih podataka potrebnih za oglašavanje.
-
-##### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 51 – Konkursna komisija
 
@@ -567,8 +555,6 @@ o državnim službenicima
 
 <a id="cl55-st8"></a>Ako se ispunjenost kompetencija u izbornom postupku može dokazivati i sertifikatima, potvrdama ili drugim pisanim dokazima koji su navedeni u oglasu o javnom konkursu, lice podnosi navedeni dokaz istovremeno sa predajom prijave.
 
-##### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 56 – Izborni postupak
 
 <a id="cl56-st1"></a>Konkursna komisija sastavlja spisak kandidata koji na osnovu podataka iz prijave na konkurs ispunjavaju uslove za zaposlenje na radnom mestu i među njima sprovodi izborni postupak.
@@ -613,8 +599,6 @@ o državnim službenicima
 
 <a id="cl58-st3"></a>Izabrani kandidat stiče prava i dužnosti iz radnog odnosa u državnom organu u koji je primljen ili premešten od dana stupanja na rad.
 
-##### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 59 – Pravo na žalbu kandidata koji su učestvovali u izbornom postupku
 
 <a id="cl59-st1"></a>Rešenje o prijemu u radni odnos javno se objavljuje na veb prezentaciji organa i oglasnoj tabli organa u svrhu obaveštavanja javnosti i kandidata koji su učestvovali u izbornom postupku o ishodu konkursnog postupka i ostvarivanja prava na žalbu.
@@ -635,7 +619,7 @@ o državnim službenicima
 
 <a id="cl60-st3"></a>Na rešenje iz stava 2. ovog člana može se izjaviti žalba žalbenoj komisiji u roku od osam dana od dana dostavljanja rešenja, osim u slučaju kada nije bilo prijava na javnom konkursu.
 
-#### 3. Interni i javni konkurs u ostalim državnim organima
+##### 3. Interni i javni konkurs u ostalim državnim organima
 
 ###### Član 61
 
@@ -649,7 +633,7 @@ o državnim službenicima
 
 <a id="cl61-st5"></a>Uredbom iz stava 4. ovog člana urediće se način davanja prvenstva pripadnicima nacionalnih manjina, u cilju postizanja odgovarajuće zastupljenosti pripadnika nacionalnih manjina i pune ravnopravnosti između pripadnika nacionalne manjine i građana koji pripadaju većini u slučajevima kada se radi o kandidatima koji su sa jednakim najboljim rezultatom ispunili merila za izbor.
 
-#### 4. Trajanje radnog odnosa
+##### 4. Trajanje radnog odnosa
 
 ###### Član 62 – Radni odnos na neodređeno vreme
 
@@ -684,7 +668,7 @@ o državnim službenicima
 
 ###### Član 63a – Nastavljanje rada na neodređeno vreme
 
-#### 5. Probni rad
+##### 5. Probni rad
 
 ###### Član 64 – Obaveza i trajanje probnog rada
 
@@ -702,9 +686,9 @@ o državnim službenicima
 
 <a id="cl65-st2"></a>Državnom službeniku koji ne zadovolji na probnom radu otkazuje se radni odnos bez prava na novčanu naknadu zbog otkaza.
 
-### III. POPUNJAVANJE POLOŽAJA
+#### III. POPUNJAVANJE POLOŽAJA
 
-#### 1. Redosled radnji pri popunjavanju položaja u svim državnim organima
+##### 1. Redosled radnji pri popunjavanju položaja u svim državnim organima
 
 ###### Član 66
 
@@ -712,7 +696,7 @@ o državnim službenicima
 
 <a id="cl66-st2"></a>Ako je položaj popunjen, konkurs za popunjavanje položaja oglašava se najkasnije u roku od 90 dana pre isteka vremena na koje je državni službenik na položaju postavljen.
 
-#### 2. Postavljenje bez konkursa
+##### 2. Postavljenje bez konkursa
 
 ###### Član 67
 
@@ -734,13 +718,11 @@ o državnim službenicima
 
 <a id="cl67a-st6"></a>Vršiocu dužnosti prestaje dužnost istekom perioda na koji vršilac dužnosti može biti postavljen u skladu sa st. 1, 4. i 5. ovog člana i položaj ostaje nepopunjen do postavljenja državnog službenika na položaj u konkursnom postupku.
 
-##### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 67b – Mirovanje prava i obaveza
 
 <a id="cl67b-st1"></a>Vršiocu dužnosti koji je postavljen iz reda državnih službenika miruju prava i obaveze iz radnog odnosa u organu iz kojeg je postavljen i ima pravo da se vrati na radno mesto na koje je bio raspoređen pre postavljenja i nastavlja da ostvaruje pravo na platu koju je imao na tom radnom mestu pre postavljenja.
 
-#### 3. Postupak kad položaj popunjava Vlada
+##### 3. Postupak kad položaj popunjava Vlada
 
 ###### Član 68 – Oglašavanje konkursa. Konkursna komisija
 
@@ -774,8 +756,6 @@ o državnim službenicima
 
 <a id="cl72-st3"></a>Ako ni posle javnog konkursa Vladi ne bude predložen kandidat za postavljenje na položaj ili ona ne postavi predloženog kandidata, Služba za upravljanje kadrovima oglašava novi javni konkurs u prvom narednom broju periodičnog izdanja oglasa Nacionalne službe za zapošljavanje od dana prijema obaveštenja da javni konkurs nije uspeo na način propisan članom 47. Zakona.
 
-##### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 73 – Pobijanje rešenja o postavljenju. Stupanje na položaj
 
 <a id="cl73-st1"></a>Protiv rešenja Vlade o postavljenju na položaj žalba nije dopuštena, ali može da se pokrene upravni spor.
@@ -790,7 +770,7 @@ o državnim službenicima
 
 <a id="cl74-st3"></a>Interni, odnosno javni konkurs oglašava se u roku od osam dana od dana prijema rešenja o otpočinjanju postupka popunjavanja položaja koje se istovremeno sa rešenjem o imenovanju članova konkursne komisije dostavlja Službi za upravljanje kadrovima.
 
-#### 4. Popunjavanje položaja u ostalim državnim organima
+##### 4. Popunjavanje položaja u ostalim državnim organima
 
 ###### Član 75
 
@@ -802,9 +782,7 @@ o državnim službenicima
 
 <a id="cl75-st4"></a>Vlada uredbom bliže uređuje sprovođenje internog i javnog konkursa za popunjavanje položaja u svim državnim organima.
 
-#### 5. Prestanak rada na položaju
-
-##### a) Razlozi za prestanak rada na položaju
+##### 5. Prestanak rada na položaju – a) Razlozi za prestanak rada na položaju
 
 ###### Član 76 – Svi razlozi
 
@@ -840,8 +818,6 @@ o državnim službenicima
 
 <a id="cl80-st2"></a>Državni službenik koji je razrešen iz razloga navedenih u članu 78. stav 2. ovog zakona postaje neraspoređen.
 
-##### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 81 – Posledice usled promena u uređenju sistema državnih organa
 
 <a id="cl81-st1"></a>Državni službenik kome je položaj ukinut usled ukidanja državnog organa ima pravo da, do proteka vremena na koje je bio postavljen, bude postavljen na položaj u državnom organu koji je preuzeo delokrug ukinutog državnog organa, ako novim Pravilnikom bude predviđen isti ili sličan položaj i on za njega ispunjava uslove, a ako takav položaj ne postoji ima ista prava i dužnosti kao da mu je položaj prestao protekom vremena na koje je postavljen.
@@ -850,7 +826,9 @@ o državnim službenicima
 
 <a id="cl81-st3"></a>Ako državni organ bude ukinut, a njegov delokrug ne preuzme nijedan državni organ, državni službenik kome je položaj ukinut postaje neraspoređen.
 
-### I. VREDNOVANJE RADNE USPEŠNOSTI
+### Glava šesta: VREDNOVANJE RADNE USPEŠNOSTI I NAPREDOVANJE DRŽAVNIH SLUŽBENIKA
+
+#### I. VREDNOVANJE RADNE USPEŠNOSTI
 
 ###### Član 82 – Cilj i predmet vrednovanja radne uspešnosti
 
@@ -949,7 +927,7 @@ o državnim službenicima
 
 <a id="cl86-st5"></a>Državnom službeniku kome u godišnjem vrednovanju radne uspešnosti bude utvrđeno da ne ispunjava očekivanja, a neposredni rukovodilac u praćenju njegovog rada nije ukazao na nedostatke u radu i odredio plan unapređenja rada u skladu sa članom 84a ovog zakona, odnosno rukovodilac nije postupio u skladu sa članom 84b ovog zakona, ne prestaje radni odnos, već se u rešenju o vrednovanju radne uspešnosti određuje da će se državni službenik vanredno vrednovati nakon isteka roka određenog u planu unapređenja rada, odnosno nakon isteka roka za poboljšanje.
 
-### II. NAPREDOVANJE
+#### II. NAPREDOVANJE
 
 ###### Član 87 – Vrste napredovanja
 
@@ -981,13 +959,13 @@ o državnim službenicima
 
 <a id="cl88-st9"></a>Prekid u vrednovanju radne uspešnosti usled odsutnosti sa rada državnog službenika ne smatra se prekidom uzastopnosti iz st. 1–3. ovog člana.
 
-#### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 89 – Napredovanje na položaj ili viši položaj
 
 <a id="cl89-st1"></a>Državni službenik može da napreduje na svaki, a ne samo neposredno viši položaj.
 
 <a id="cl89-st2"></a>Za napredovanje moraju da budu ispunjeni uslovi vezani za odnos vrednovanja radne uspešnosti iz člana 69. ovog zakona, postojanje slobodnog radnog mesta i radno iskustvo koji su potrebni za napredovanje na više izvršilačko radno mesto.
+
+### Glava sedma: PREMEŠTAJ DRŽAVNIH SLUŽBENIKA ZBOG POTREBE RADA
 
 #### 1. Pojam i vrste premeštaja
 
@@ -1041,9 +1019,11 @@ o državnim službenicima
 
 <a id="cl95-st3"></a>Žalba ne odlaže izvršenje rešenja.
 
-### I. STRUČNO USAVRŠAVANJE I DODATNO OBRAZOVANJE
+### Glava osma: STRUČNO USAVRŠAVANJE I OSPOSOBLJAVANJE
 
-#### 1. Stručno usavršavanje
+#### I. STRUČNO USAVRŠAVANJE I DODATNO OBRAZOVANJE
+
+##### 1. Stručno usavršavanje
 
 ###### Član 96 – Pojam
 
@@ -1052,8 +1032,6 @@ o državnim službenicima
 <a id="cl96-st2"></a>Rukovodilac je dužan da državnom službeniku omogući stručno usavršavanje za izvršavanje poslova radnog mesta u skladu sa programima obuka utvrđenim ovim zakonom, a državni službenik je dužan da pohađa najmanje dve obuke u godini za koju se donosi program obuke, a kojima se ostvaruju ciljevi vrednovanja radne uspešnosti.
 
 <a id="cl96-st3"></a>Potreba za stručnim usavršavanjem državnog službenika i oblasti stručnog usavršavanja u kojoj se unapređuju i razvijaju kompetencije državnog službenika, utvrđuju se u postupku vrednovanja njegove radne uspešnosti, a obuke koje će državni službenik da pohađa u kalendarskoj godini određuje neposredni rukovodilac u saradnji sa državnim službenikom, vodeći računa da obuke doprinose ostvarivanju ciljeva iz člana 82. st. 1. i 2. ovog zakona.
-
-##### **Službeni glasnik RS, broj 109/2025
 
 ###### Član 97 – Programi
 
@@ -1083,8 +1061,6 @@ o državnim službenicima
 <a id="cl97a-st3"></a>Utvrđivanje potrebe za stručnim usavršavanjem razmatra i usvaja Programski savet Nacionalne akademije, koja istu razvija u saradnji sa nadležnim organom za poslove upravljanja kadrovima u državnoj upravi, organom nadležnim u poslovima koordinacije u vezi sa procesom pridruživanja i pristupanja Evropskoj uniji, kao i odgovornim licima za poslove upravljanja kadrovima u državnim organima.
 
 <a id="cl97a-st4"></a>Utvrđivanje potreba za posebne programe obuke sprovode državni organi, uz stručnu podršku Nacionalne akademije i na osnovu kriterijuma i standardnih instrumenata iz st. 1. i 2. ovog člana.
-
-##### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 97b – Opšti program obuke
 
@@ -1263,7 +1239,7 @@ o državnim službenicima
 - 1) sprovodiocima programa stručnog usavršavanja: naziv i sedište; ime i prezime lica odgovornog za realizaciju programa; broj i datum rešenja o akreditaciji; oblast akreditacije;
 - 2) predavačima, mentorima, koučima i drugim realizatorima programa stručnog usavršavanja: ime i prezime; broj i datum rešenja o akreditaciji; oblast akreditacije.
 
-#### 2. Dodatno obrazovanje značajno za državni organ
+##### 2. Dodatno obrazovanje značajno za državni organ
 
 ###### Član 98 – Pojam. Interni konkurs
 
@@ -1287,7 +1263,7 @@ o državnim službenicima
 
 <a id="cl99-st6"></a>Posle dodatnog obrazovanja državni službenik obavezan je da ostane na radu u državnom organu najmanje dvostruko duže od trajanja dodatnog obrazovanja, inače je dužan da jednokratno vrati sve troškove dodatnog obrazovanja.
 
-### II. STRUČNI ISPIT
+#### II. STRUČNI ISPIT
 
 ###### Član 100 – Državni stručni ispit
 
@@ -1311,8 +1287,6 @@ o državnim službenicima
 
 <a id="cl101-st1"></a>Državni stručni ispit nisu dužni da polažu državni službenici u sudovima, javnim tužilaštvima i Državnom pravobranilaštvu koji su obavezni da polažu pravosudni ispit, državni službenici u ostalim državnim organima koji su položili pravosudni ispit, državni službenici u diplomatskom zvanju koji su u obavezi da polažu ili su položili diplomatsko-konzularni ispit u skladu sa zakonom kojim se uređuju spoljni poslovi, kao i državni službenici koji su zdravstveni radnici ili zdravstveni saradnici u Upravi za izvršenje krivičnih sankcija, koji su u obavezi da polažu ili su položili stručni ispit u oblasti zdravstvene zaštite.
 
-#### **Službeni glasnik RS, broj 95/2018
-
 ###### Član 102 – Rok za polaganje državnog stručnog ispita
 
 <a id="cl102-st1"></a>Državni službenik na probnom radu koji je radni odnos zasnovao na neodređeno vreme i državni službenik koji je zasnovao radni odnos na neodređeno vreme, a koji nema položen državni stručni ispit polaže državni stručni ispit u roku od šest meseci od dana zasnivanja radnog odnosa.
@@ -1323,7 +1297,7 @@ o državnim službenicima
 
 <a id="cl102a-st1"></a>Zakonom može da se predvidi i poseban stručni ispit koji se polaže radi zaposlenja na radnim mestima sa posebnim dužnostima i ovlašćenjima.
 
-### III. STRUČNO OSPOSOBLJAVANJE – PRIPRAVNIŠTVO
+#### III. STRUČNO OSPOSOBLJAVANJE – PRIPRAVNIŠTVO
 
 ###### Član 103 – Pojam pripravnika
 
@@ -1338,8 +1312,6 @@ o državnim službenicima
 <a id="cl103-st5"></a>Izuzetno od stava 4. ovog člana, ako je nakon sprovedenog javnog konkursa za obavljanje pripravničkog staža primljeno lice koje je državni službenik u radnom odnosu na neodređeno vreme, državni službenik raspoređuje se na radno mesto na kojem se obavlja pripravnički staž u statusu pripravnika, do okončanja pripravničkog staža.
 
 <a id="cl103-st6"></a>Državnom službeniku iz stava 5. ovog člana, miruju prava i obaveze iz radnog odnosa u organu u kojem je zasnovao radni odnos na neodređeno vreme i ima pravo da se vrati na radno mesto na koje je bio raspoređen pre obavljanja pripravničkog staža.
-
-#### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 104 – Trajanje pripravničkog staža
 
@@ -1359,15 +1331,11 @@ o državnim službenicima
 
 <a id="cl105-st4"></a>Nacionalna akademija priprema i sprovodi poseban program obuke mentora i donosi smernice za njihov rad.
 
-#### **Službeni glasnik RS, broj 94/2017
-
 ###### Član 106 – Nastavljanje rada na neodređeno vreme
 
 <a id="cl106-st1"></a>Posle okončanja pripravničkog staža i položenog državnog, kao i posebnog stručnog ispita u smislu člana 102a ovog zakona, pripravnik u radnom odnosu na određeno vreme može da nastavi rad na neodređeno vreme ako postoji odgovarajuće radno mesto na koje može da bude raspoređen i ako se raspoređivanje uklapa u doneseni kadrovski plan.
 
 <a id="cl106-st2"></a>Posle okončanja pripravničkog staža, državni službenik iz člana 103. st. 5. i 6. ovog zakona ima pravo da se vrati na radno mesto čije poslove je obavljao pre obavljanja pripravničkog staža.
-
-#### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 106a – Ugovor o stručnom osposobljavanju
 
@@ -1387,9 +1355,11 @@ o državnim službenicima
 
 <a id="cl106a-st8"></a>Međusobna prava i obaveze između korisnika stručnog osposobljavanja i državnog organa uređuju se ugovorom o stručnom osposobljavanju.
 
-### I. DISCIPLINSKA ODGOVORNOST
+### Glava deveta: ODGOVORNOST DRŽAVNIH SLUŽBENIKA
 
-#### 1. Pojam. Vrste povreda dužnosti iz radnog odnosa
+#### I. DISCIPLINSKA ODGOVORNOST
+
+##### 1. Pojam. Vrste povreda dužnosti iz radnog odnosa
 
 ###### Član 107
 
@@ -1399,7 +1369,7 @@ o državnim službenicima
 
 <a id="cl107-st3"></a>Povrede dužnosti iz radnog odnosa mogu biti lakše i teže.
 
-#### 2. Lakše povrede
+##### 2. Lakše povrede
 
 ###### Član 108
 
@@ -1413,7 +1383,7 @@ o državnim službenicima
 - 4b) ne obavesti ili neblagovremeno obavesti rukovodioca o dodatnom radu za koji nije potrebna saglasnost rukovodioca;
 - 5) povreda kodeksa ponašanja državnih službenika koja nije obuhvaćena nekom od povreda dužnosti iz radnog odnosa predviđenih ovim ili posebnim zakonom.
 
-#### 3. Teže povrede
+##### 3. Teže povrede
 
 ###### Član 109
 
@@ -1441,7 +1411,7 @@ o državnim službenicima
 - 17) ponavljanje lakših povreda dužnosti utvrđenih konačnim rešenjem kojim je izrečena disciplinska kazna;
 - 18) ako je zaposleni prilikom zasnivanja radnog odnosa dao netačne podatke o ispunjenju uslova za prijem u radni odnos.
 
-#### 4. Disciplinske kazne
+##### 4. Disciplinske kazne
 
 ###### Član 110 – Vrste
 
@@ -1461,7 +1431,7 @@ o državnim službenicima
 
 <a id="cl111-st1"></a>Državnom službeniku kome je izrečena disciplinska kazna prestanka radnog odnosa prestaje radni odnos danom konačnosti rešenja kojim je disciplinska kazna izrečena.
 
-#### 5. Disciplinski postupak
+##### 5. Disciplinski postupak
 
 ###### Član 112 – Pokretanje
 
@@ -1503,7 +1473,7 @@ o državnim službenicima
 
 <a id="cl115-st2"></a>O tome da li je državnom službeniku ranije već bila izrečena disciplinska kazna vodi se računa samo ako ona nije još izbrisana iz kadrovske evidencije.
 
-#### 6. Udaljenje s rada
+##### 6. Udaljenje s rada
 
 ###### Član 116 – Razlozi za udaljenje i postupak udaljenja
 
@@ -1521,7 +1491,7 @@ o državnim službenicima
 
 <a id="cl117-st3"></a>Žalbena komisija dužna je da o žalbi odluči u roku od pet dana od dana prijema žalbe, inače se smatra da je žalba odbijena.
 
-#### 7. Zastarelost
+##### 7. Zastarelost
 
 ###### Član 118
 
@@ -1531,7 +1501,7 @@ o državnim službenicima
 
 <a id="cl118-st3"></a>Zastarelost ne teče dok disciplinski postupak nije moguće pokrenuti ili voditi zbog odsustva sa rada državnog službenika, za vreme trajanja upravnog spora, odnosno sudskog postupka u vezi sa sprovedenim disciplinskim postupkom i izrečenom disciplinskom merom ili iz drugih opravdanih razloga.
 
-#### 8. Upis disciplinske kazne u kadrovsku evidenciju i njeno brisanje
+##### 8. Upis disciplinske kazne u kadrovsku evidenciju i njeno brisanje
 
 ###### Član 119
 
@@ -1539,7 +1509,7 @@ o državnim službenicima
 
 <a id="cl119-st2"></a>Disciplinska kazna briše se iz kadrovske evidencije ako državnom službeniku ne bude izrečena nova disciplinska kazna u naredne dve godine od izrečene disciplinske kazne za lakšu povredu dužnosti, ili u naredne četiri godine od izrečene disciplinske kazne za težu povredu dužnosti.
 
-#### 9. Disciplinski postupak protiv državnih službenika na položaju
+##### 9. Disciplinski postupak protiv državnih službenika na položaju
 
 ###### Član 120
 
@@ -1549,9 +1519,9 @@ o državnim službenicima
 
 <a id="cl120-st3"></a>Protiv rešenja kojim je državnom službeniku na položaju izrečena disciplinska kazna žalba nije dopuštena, ali može da se pokrene upravni spor.
 
-### II. ODGOVORNOST ZA ŠTETU
+#### II. ODGOVORNOST ZA ŠTETU
 
-#### 1. Odgovornost za štetu prouzrokovanu državnom organu
+##### 1. Odgovornost za štetu prouzrokovanu državnom organu
 
 ###### Član 121 – Uslovi odgovornosti
 
@@ -1571,7 +1541,7 @@ o državnim službenicima
 
 <a id="cl123-st1"></a>Državni službenik se oslobađa od odgovornosti za štetu koju je prouzrokovao izvršenjem naloga pretpostavljenog ako je pretpostavljenom saopštio da izvršenje naloga može da prouzrokuje štetu.
 
-#### 2. Odgovornost za štetu prouzrokovanu trećem licu
+##### 2. Odgovornost za štetu prouzrokovanu trećem licu
 
 ###### Član 124
 
@@ -1581,13 +1551,15 @@ o državnim službenicima
 
 <a id="cl124-st3"></a>Ako Republika Srbija oštećeniku nadoknadi štetu koju je državni službenik prouzrokovao namerno ili iz krajnje nepažnje, ima pravo da od državnog službenika zahteva naknadu plaćenog iznosa u roku od šest meseci od dana isplaćene naknade štete.
 
-#### 3. Odgovornost Republike Srbije za štetu prouzrokovanu državnom službeniku
+##### 3. Odgovornost Republike Srbije za štetu prouzrokovanu državnom službeniku
 
 ###### Član 125
 
 <a id="cl125-st1"></a>Republika Srbija odgovara za štetu prouzrokovanu državnom službeniku na radu ili u vezi s radom, prema opštim pravilima obligacionog prava.
 
 <a id="cl125-st2"></a>Rukovodilac i državni službenik mogu da zaključe pismeni sporazum kojim određuju visinu i način naknade štete, koji ima snagu izvršne isprave.
+
+### Glava deseta: PRESTANAK RADNOG ODNOSA
 
 #### 1. Načini prestanka radnog odnosa
 
@@ -1656,13 +1628,13 @@ o državnim službenicima
 
 <a id="cl131-st2"></a>Državnom službeniku radni odnos prestaje po sili zakona i iz drugih razloga predviđenih opštim propisima o radu kojima se uređuje prestanak radnog odnosa nezavisno od volje zaposlenog i volje poslodavca.
 
-##### **Službeni glasnik RS, broj 13/2025 (Odluka US)
-
 ###### Član 132 – Utvrđenje prestanka radnog odnosa po sili zakona
 
 <a id="cl132-st1"></a>O tome da je državnom službeniku prestao radni odnos po sili zakona rukovodilac donosi rešenje kojim utvrđuje razlog zbog koga je radni odnos prestao i dan kad je radni odnos prestao.
 
 <a id="cl132-st2"></a>Protiv rešenja žalba nije dopuštena, ali može da se pokrene upravni spor.
+
+### Glava jedanaesta: PRAVA DRŽAVNIH SLUŽBENIKA PRI PROMENI UREĐENJA DRŽAVNIH ORGANA
 
 #### 1. Promena unutrašnjeg uređenja državnog organa
 
@@ -1677,8 +1649,6 @@ o državnim službenicima
 <a id="cl133-st4"></a>Državnom službeniku prestaje radni odnos danom konačnosti rešenja o prestanku radnog odnosa.
 
 <a id="cl133-st5"></a>Žalba ne odlaže izvršenje rešenja o premeštaju i rešenja kojim se utvrđuje da je državni službenik neraspoređen.
-
-##### **Službeni glasnik RS, broj 95/2018
 
 ###### Član 134 – Donošenje novog Pravilnika
 
@@ -1732,7 +1702,9 @@ o državnim službenicima
 
 <a id="cl139-st2"></a>Služba za upravljanje kadrovima uključuje podatke o neraspoređenim državnim službenicima u evidenciju internog tržišta rada i ispituje mogućnost njihovog premeštaja.
 
-### I. OVLAŠĆENJE ZA ODLUČIVANJE
+### Glava dvanaesta: ODLUČIVANJE O PRAVIMA I DUŽNOSTIMA DRŽAVNIH SLUŽBENIKA
+
+#### I. OVLAŠĆENJE ZA ODLUČIVANJE
 
 ###### Član 140 – Izvorno ovlašćenje. Prenošenje ovlašćenja
 
@@ -1750,9 +1722,9 @@ o državnim službenicima
 
 <a id="cl141-st2"></a>Protiv rešenja kojim se odlučuje o pravima i dužnostima državnog službenika koji rukovodi državnim organom žalba nije dopuštena, ali može da se pokrene upravni spor.
 
-### II. ŽALBENE KOMISIJE
+#### II. ŽALBENE KOMISIJE
 
-#### 1. Zajedničke odredbe za sve žalbene komisije
+##### 1. Zajedničke odredbe za sve žalbene komisije
 
 ###### Član 142 – Nadležnost žalbenih komisija
 
@@ -1773,8 +1745,6 @@ o državnim službenicima
 <a id="cl144-st1"></a>O žalbama državnih službenika iz organa državne uprave, službi Vlade i Državnog pravobranilaštva odlučuje Žalbena komisija Vlade, a o žalbama državnih službenika iz sudova i javnih tužilaštava - Žalbena komisija sudova i Žalbena komisija javnog tužilaštva.
 
 <a id="cl144-st2"></a>O žalbama državnih službenika iz ostalih državnih organa odlučuju žalbene komisije koje se obrazuju njihovim aktima.
-
-##### ***Službeni glasnik RS, broj 95/2018
 
 ###### Član 145 – Rad žalbenih komisija
 
@@ -1814,7 +1784,7 @@ o državnim službenicima
 
 <a id="cl149-st2"></a>Na internet prezentaciji državnog organa koji obavlja stručno-tehničke i administrativne poslove za žalbenu komisiju, objavljuju se odluke žalbene komisije o pitanjima koja su najčešći predmet odlučivanja žalbene komisije u skladu sa propisom o zaštiti podataka o ličnosti.
 
-#### 2. Posebne odredbe o žalbenim komisijama Vlade i pravosuđa
+##### 2. Posebne odredbe o žalbenim komisijama Vlade i pravosuđa
 
 ###### Član 150 – Imenovanje i sastav Žalbene komisije Vlade
 
@@ -1838,7 +1808,9 @@ o državnim službenicima
 
 <a id="cl153-st2"></a>Stručno-tehničke i administrativne poslove za Žalbenu komisiju sudova vrši Administrativna kancelarija Visokog saveta sudstva, a za Žalbenu komisiju javnog tužilaštva Administrativna kancelarija Državnog veća tužilaca kod kojih se obezbeđuju i sredstva za rad komisija.
 
-### I. KADROVSKI PLAN
+### Glava trinaesta: UREĐENJE KADROVSKOG SISTEMA
+
+#### I. KADROVSKI PLAN
 
 ###### Član 154 – Sadržina kadrovskog plana
 
@@ -1870,9 +1842,9 @@ o državnim službenicima
 
 <a id="cl157-st2"></a>Za sprovođenje kadrovskog plana odgovoran je rukovodilac.
 
-### II. SLUŽBA ZA UPRAVLJANJE KADROVIMA. KADROVSKE EVIDENCIJE
+#### II. SLUŽBA ZA UPRAVLJANJE KADROVIMA. KADROVSKE EVIDENCIJE
 
-#### 1. Služba za upravljanje kadrovima
+##### 1. Služba za upravljanje kadrovima
 
 ###### Član 158
 
@@ -1893,9 +1865,7 @@ o državnim službenicima
 
 <a id="cl158-st5"></a>Mere iz stava 4. ovog člana za državne službenike u sudovima, javnom tužilaštvu i Državnom pravobranilaštvu utvrđuje Vlada, na predlog ministra nadležnog za pravosuđe.
 
-#### 2. Kadrovske evidencije
-
-##### a) Centralna kadrovska evidencija
+##### 2. Kadrovske evidencije – a) Centralna kadrovska evidencija
 
 ###### Član 159 – Pojam i nadležnost za vođenje Centralne kadrovske evidencije
 
@@ -1987,7 +1957,7 @@ o državnim službenicima
 
 <a id="cl163-st8"></a>Bližu sadržinu i način vođenja Evidencije internog tržišta rada i obezbeđivanja podataka potrebnih za upis u evidenciju propisuje Vlada.
 
-### III. VISOKI SLUŽBENIČKI SAVET
+#### III. VISOKI SLUŽBENIČKI SAVET
 
 ###### Član 164 – Nadležnost Visokog službeničkog saveta
 
@@ -2043,7 +2013,7 @@ o državnim službenicima
 
 <a id="cl169-st3"></a>Protiv rešenja o razrešenju žalba nije dopuštena, ali može da se pokrene upravni spor.
 
-#### POSEBNE ODREDBE O NAMEŠTENICIMA
+### Glava četrnaesta: POSEBNE ODREDBE O NAMEŠTENICIMA
 
 ###### Član 170 – Radna mesta nameštenika
 
@@ -2075,7 +2045,7 @@ o državnim službenicima
 
 <a id="cl172-st5"></a>Nameštenik ne može da bude raspoređen, odnosno premešten na radno mesto državnog službenika, osim ako nije izabrani kandidat na javnom konkursu u državnom organu.
 
-#### NADZOR NAD SPROVOĐENJEM ZAKONA
+### Glava petnaesta: NADZOR NAD SPROVOĐENJEM ZAKONA
 
 ###### Član 173 – Nadležnost za nadzor
 
@@ -2102,7 +2072,7 @@ o državnim službenicima
 
 <a id="cl175-st4"></a>Poništaj rešenja o postavljenju na položaj, prijemu u radni odnos ili premeštaju ne utiče na punovažnost akata ili radnji koje je državni službenik doneo ili preduzeo do poništaja rešenja.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+### Glava šesnaesta: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 176 – Rok za donošenje uredaba
 

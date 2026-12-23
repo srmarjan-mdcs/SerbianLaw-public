@@ -112,8 +112,6 @@ o Narodnoj banci Srbije
 
 <a id="cl12-st2"></a>Izvršni odbor i guverner odgovorni su za ostvarivanje ciljeva Narodne banke Srbije u okviru svojih nadležnosti utvrđenih ovim zakonom.
 
-#### **Službeni glasnik RS, broj 44/2018
-
 ###### Član 13 – Izvršni odbor
 
 <a id="cl13-st1"></a>Izvršni odbor čine guverner i viceguverneri Narodne banke Srbije (u daljem tekstu: viceguverneri).
@@ -396,8 +394,6 @@ o Narodnoj banci Srbije
 
 <a id="cl36-st2"></a>Narodna banka Srbije uređuje vrstu i kvalitet hartija od vrednosti i drugih finansijskih instrumenata iz stava 1. ovog člana, kao i uslove i način obavljanja operacija na otvorenom tržištu.
 
-#### **Službeni glasnik RS, broj 19/2025
-
 ###### Član 37 – Diskontni poslovi
 
 <a id="cl37-st1"></a>Narodna banka Srbije može kupovati od banaka hartije od vrednosti.
@@ -435,8 +431,6 @@ o Narodnoj banci Srbije
 <a id="cl41-st3"></a>Drugim potraživanjima iz stava 2. ovog člana smatraju se i sredstva izdvojena kod Narodne banke Srbije koja su manja od propisanih.
 
 <a id="cl41-st4"></a>Kamatne stope iz stava 2. ovog člana Narodna banka Srbije objavljuje na svojoj internet prezentaciji.
-
-#### **Službeni glasnik RS, broj 44/2018
 
 ###### Član 42 – Mere za održavanje likvidnosti banaka i drugih finansijskih organizacija
 

@@ -2100,6 +2100,24 @@ o potvrđivanju Okvirnog sporazuma o zajmu LD 2106 (2021) između Banke za razvo
 
 <a id="cl2-st1017"></a>U POTVRDU TOGA, Strane su učinile da Sporazum bude potpisan od ovlašćenih potpisnika u četiri (4) primerka, od kojih je svaki jednako važeći. Jedan (1) primerak zadržava BRSE, a tri (3) Zajmoprimac.
 
+<a id="cl2-st1018"></a>Za zajmoprimca
+
+<a id="cl2-st1019"></a>Beograd, 27. januar 2022. godine
+
+<a id="cl2-st1020"></a>Ime: Siniša Mali
+
+<a id="cl2-st1021"></a>Funkcija: Ministar finansija
+
+<a id="cl2-st1022"></a>Za BRSE
+
+<a id="cl2-st1023"></a>Pariz, 27. januar 2022. godine
+
+<a id="cl2-st1024"></a>Pariz, 27. januar 2022. godine
+
+<a id="cl2-st1025"></a>Ime: Cristian Tabacaru
+
+<a id="cl2-st1026"></a>Ime: Andrea Buccomino
+
 #### Funkcija: direktor ad interim
 
 ###### Član 3 – Funkcija: zamenik generalnog savetnika

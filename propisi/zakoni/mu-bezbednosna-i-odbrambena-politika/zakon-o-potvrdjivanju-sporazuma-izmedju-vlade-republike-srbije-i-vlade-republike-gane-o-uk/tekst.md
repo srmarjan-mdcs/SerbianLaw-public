@@ -154,7 +154,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Gane 
 
 <a id="cl2-st64"></a>Sačinjeno u Akri, 8. jula 2022. godine, u dva originalna primerka, svaki na engleskom jeziku.
 
-#### REPUBLIKE GANE
+#### ZA VLADU – REPUBLIKE SRBIJE – ZA VLADU – REPUBLIKE GANE
 
 ###### Član 3
 

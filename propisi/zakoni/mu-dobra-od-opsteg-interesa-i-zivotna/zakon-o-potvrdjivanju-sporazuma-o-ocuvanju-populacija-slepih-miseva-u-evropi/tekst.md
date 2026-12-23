@@ -483,6 +483,120 @@ o potvrđivanju Sporazuma o očuvanju populacija slepih miševa u Evropi
 
 - 7. Da se doda Aneks 1 Sporazuma onako kako sledi:
 
+<a id="cl2-st185"></a>Pteropodidae
+
+<a id="cl2-st186"></a>Rousettus aegyptiacus (Geoffroy, 1810)
+
+<a id="cl2-st187"></a>Emballonuridae
+
+<a id="cl2-st188"></a>Taphozous nudiventris (Cretzschmar, 1830)
+
+<a id="cl2-st189"></a>Rhinolophidae
+
+<a id="cl2-st190"></a>Rhinolophus blasii Peters, 1866
+
+<a id="cl2-st191"></a>Rhinolophus euryale Blasius, 1853
+
+<a id="cl2-st192"></a>Rhinolophus ferrumequinum (Schreber, 1774)
+
+<a id="cl2-st193"></a>Rhinolophus hipposideros (Bechstein, 1800)
+
+<a id="cl2-st194"></a>Rhinolophus mehelyi Matschie, 1901
+
+<a id="cl2-st195"></a>Vespertilionidae
+
+<a id="cl2-st196"></a>Barbastella barbastellus (Schreber, 1774)
+
+<a id="cl2-st197"></a>Barbastella darjelingensis (Hodgson, 1855)
+
+<a id="cl2-st198"></a>Eptesicus bottae (Peters, 1869)
+
+<a id="cl2-st199"></a>Eptesicus nilssonii (Keyserling & Blasius, 1839)
+
+<a id="cl2-st200"></a>Eptesicus anatolicus Felten, 1971
+
+<a id="cl2-st201"></a>Eptesicus isabellinus (Temminck, 1840)
+
+<a id="cl2-st202"></a>Eptesicus serotinus (Schreber, 1774)
+
+<a id="cl2-st203"></a>Hypsugo savii (Bonaparte, 1837)
+
+<a id="cl2-st204"></a>Myotis alcathoe von Helversen & Heller, 2001
+
+<a id="cl2-st205"></a>Myotis aurascens Kuzyakin, 1935
+
+<a id="cl2-st206"></a>Myotis bechsteinii (Kuhl, 1817)
+
+<a id="cl2-st207"></a>Myotis blythii (Tomes, 1857)
+
+<a id="cl2-st208"></a>Myotis brandtii (Eversmann, 1845)
+
+<a id="cl2-st209"></a>Myotis capaccinii (Bonaparte, 1837)
+
+<a id="cl2-st210"></a>Myotis dasycneme (Boie, 1825)
+
+<a id="cl2-st211"></a>Myotis daubentonii (Kuhl, 1817)
+
+<a id="cl2-st212"></a>Myotis emarginatus (Geoffroy, 1806)
+
+<a id="cl2-st213"></a>Myotis escalerai Cabrera, 1904
+
+<a id="cl2-st214"></a>Myotis hajastanicus Argyropulo, 1939
+
+<a id="cl2-st215"></a>Myotis myotis (Borkhausen, 1797)
+
+<a id="cl2-st216"></a>Myotis mystacinus (Kuhl, 1817)
+
+<a id="cl2-st217"></a>Myotis nattereri (Kuhl, 1817)
+
+<a id="cl2-st218"></a>Myotis nipalensis (Dobson, 1871)
+
+<a id="cl2-st219"></a>Myotis punicus Felten, 1977
+
+<a id="cl2-st220"></a>Myotis schaubi Kormos, 1934
+
+<a id="cl2-st221"></a>Nyctalus azoreum (Thomas, 1901)
+
+<a id="cl2-st222"></a>Nyctalus lasiopterus (Schreber, 1780)
+
+<a id="cl2-st223"></a>Nyctalus leisleri (Kuhl, 1817)
+
+<a id="cl2-st224"></a>Nyctalus noctula (Schreber, 1774)
+
+<a id="cl2-st225"></a>Otonycteris hemprichii Peters, 1859
+
+<a id="cl2-st226"></a>Pipistrellus hanaki Hulva & Benda, 2004
+
+<a id="cl2-st227"></a>Pipistrellus kuhlii (Kuhl, 1817)
+
+<a id="cl2-st228"></a>Pipistrellus maderensis (Dobson, 1878)
+
+<a id="cl2-st229"></a>Pipistrellus nathusii (Keyserling & Blasius, 1839)
+
+<a id="cl2-st230"></a>Pipistrellus pipistrellus (Schreber, 1774)
+
+<a id="cl2-st231"></a>Pipistrellus pygmaeus (Leach, 1825)
+
+<a id="cl2-st232"></a>Plecotus auritus (Linnaeus, 1758)
+
+<a id="cl2-st233"></a>Plecotus austriacus (Fischer, 1829)
+
+<a id="cl2-st234"></a>Plecotus kolombatovici Dulic, 1980
+
+<a id="cl2-st235"></a>Plecotus macrobullaris Kuzyakin, 1965
+
+<a id="cl2-st236"></a>Plecotus sardus Mucedda, Kiefer, Pidinchedda & Veith, 2002
+
+<a id="cl2-st237"></a>Plecotus teneriffae Barrett-Hamilton, 1907
+
+<a id="cl2-st238"></a>Vespertilio murinus Linnaeus, 1758
+
+<a id="cl2-st239"></a>Miniopteridae
+
+<a id="cl2-st240"></a>Miniopterus pallidus Thomas, 1907
+
+<a id="cl2-st241"></a>Miniopterus schreibersii (Kuhl, 1817)
+
 #### Molossidae
 
 ###### Član 3 – Tadarida teniotis (Rafinesque, 1814)

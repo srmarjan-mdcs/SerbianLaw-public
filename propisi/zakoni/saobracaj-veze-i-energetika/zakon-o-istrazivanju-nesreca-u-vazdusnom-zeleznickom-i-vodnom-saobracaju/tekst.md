@@ -327,8 +327,6 @@ o istraživanju nesreća u vazdušnom, železničkom i vodnom saobraćaju
 
 <a id="cl16-st10"></a>Ako vazduhoplov koji je registrovan u Republici Srbiji pretrpi udes ili ozbiljnu nezgodu na mestu za koje se ne može sa sigurnošću utvrditi da se nalazi na teritoriji bilo koje države, istraživanje udesa ili ozbiljne nezgode, vrši Centar.
 
-#### **Službeni glasnik RS, broj 35/2026
-
 ###### Član 17 – Saradnja sa nadležnim organima za istraživanje udesa i ozbiljnih nezgoda drugih država
 
 <a id="cl17-st1"></a>Centar može da učestvuje u radu međunarodnih organizacija za istraživanje udesa i ozbiljnih nezgoda, pruži ili zatraži pomoć, prenese deo ili ceo istražni postupak na nadležne organe za istraživanje udesa i ozbiljnih nezgoda drugih država, kao i da prihvati deo ili ceo istražni postupak koji je pokrenuo nadležni organ za istraživanje udesa i ozbiljnih nezgoda drugih država, u skladu sa međunarodnim ugovorima i obavezama Republike Srbije. Ovi oblici saradnje ne mogu da ugroze nezavisnost istrage.
@@ -569,8 +567,6 @@ o istraživanju nesreća u vazdušnom, železničkom i vodnom saobraćaju
 - 5) pristup rezultatima istrage voznog osoblja i drugih lica umešanih u nesreću ili nezgodu;
 - 6) saslušavanje umešanih železničkih radnika i drugih svedoka;
 - 7) pristup svim relevantnim dokumentima i podacima koje poseduju upravljač, umešani železnički prevoznici, lica zadužena za održavanje, Direkcija i drugi organi i organizacije.
-
-#### **Službeni glasnik RS, broj 35/2026
 
 ###### Član 31a – Obaveza poverljivosti i zaštita informacija
 

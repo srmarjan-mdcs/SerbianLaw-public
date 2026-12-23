@@ -48,8 +48,6 @@ o Vladi
 
 <a id="cl8-st3"></a>Vlada može poništiti ili ukinuti propis organa državne uprave koji je u suprotnosti sa zakonom ili propisom Vlade i odrediti rok za donošenje novog propisa.
 
-#### (Odluka US)
-
 ###### Član 9 – Javnost rada
 
 <a id="cl9-st1"></a>Rad Vlade je javan.
@@ -96,17 +94,13 @@ o Vladi
 
 <a id="cl13-st4"></a>U svemu ostalom na položaj potpredsednika Vlade shodno se primenjuju odredbe ovog zakona koje se odnose na ministre.
 
-##### Prvi potpredsednik Vlade
-
-###### Član 13a – (Odluka US)
+###### Član 13a – Prvi potpredsednik Vlade
 
 <a id="cl13a-st1"></a>Predsednik Vlade određuje jednog potpredsednika Vlade za prvog potpredsednika Vlade , koji ga zamenjuje za vreme odsutnosti ili sprečenosti sa svim ovlašćenjima predsednika Vlade, izuzev ovlašćenja na predlaganje izbora ili razrešenja člana Vlade.
 
 <a id="cl13a-st2"></a>Prvi potpredsednik Vlade pomaže predsedniku Vlade u vođenju i usmeravanju Vlade, staranju o jedinstvu političkog delovanja Vlade i usklađivanju rada članova Vlade.
 
 <a id="cl13a-st3"></a>U svemu ostalom na položaj prvog potpredsednika Vlade shodno se primenjuju odredbe ovog zakona koje se odnose na potpredsednika Vlade.
-
-##### (Odluka US)
 
 ###### Član 14 – Ministri
 
@@ -190,8 +184,6 @@ o Vladi
 
 <a id="cl22-st4"></a>Od podnošenja predloga predsednika Vlade za razrešenje ministra do odluke Narodne skupštine ministar ne može vršiti svoja ovlašćenja, već njih preuzima član Vlade koga predsednik Vlade ovlasti.
 
-##### **Službeni glasnik RS, broj 16/2011
-
 ###### Član 23 – Ostavka ministra
 
 <a id="cl23-st1"></a>Ministar može podneti ostavku, koju upućuje predsedniku Vlade, a koju predsednik Vlade prosleđuje predsedniku Narodne skupštine.
@@ -265,8 +257,6 @@ o Vladi
 <a id="cl30-st3"></a>Generalni sekretar Vlade vodi Generalni sekretarijat Vlade, stara se o izvršavanju akata Vlade i o pripremi sednica Vlade i pomaže predsedniku Vlade u drugim poslovima Vlade.
 
 <a id="cl30-st4"></a>Generalnom sekretaru Vlade mandat prestaje postavljenjem novog Generalnog sekretara Vlade, ostavkom ili razrešenjem.
-
-##### **Službeni glasnik RS, broj 16/2011
 
 ###### Član 31 – Službe Vlade
 

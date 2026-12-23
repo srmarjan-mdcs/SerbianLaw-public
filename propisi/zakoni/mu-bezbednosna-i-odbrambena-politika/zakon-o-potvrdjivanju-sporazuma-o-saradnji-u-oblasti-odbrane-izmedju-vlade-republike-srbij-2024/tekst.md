@@ -155,6 +155,22 @@ o potvrđivanju Sporazuma o saradnji u oblasti odbrane između Vlade Republike S
 
 <a id="cl2-st55"></a>Sačinjeno u Beogradu, 20. maja 2024. godine, u dva originalna primerka, svaki na srpskom i francuskom jeziku, pri čemu su oba teksta jednako verodostojna.
 
+<a id="cl2-st56"></a>ZA VLADU
+
+<a id="cl2-st57"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st58"></a>ZA VLADU
+
+<a id="cl2-st59"></a>REPUBLIKE GABON
+
+<a id="cl2-st60"></a>_____________________
+
+<a id="cl2-st61"></a>_____________________
+
+<a id="cl2-st62"></a>ministar odbrane
+
+<a id="cl2-st63"></a>ministar nacionalne odbrane
+
 #### Bratislav Gašić
 
 ###### Član 3 – general-major Brižit Onkanova

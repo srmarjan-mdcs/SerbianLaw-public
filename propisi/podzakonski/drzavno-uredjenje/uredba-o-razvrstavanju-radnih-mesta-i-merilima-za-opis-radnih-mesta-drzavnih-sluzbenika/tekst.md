@@ -96,8 +96,6 @@ o razvrstavanju radnih mesta i merilima za opis radnih mesta državnih službeni
 
 <a id="cl10-st6"></a>– kvalifikacije – stečeno visoko obrazovanje na osnovnim akademskim studijama u obimu od najmanje 240 ESPB bodova, master akademskim studijama, specijalističkim akademskim studijama, specijalističkim strukovnim studijama, master strukovnim studijama, odnosno na osnovnim studijama u trajanju od najmanje četiri godine ili specijalističkim studijama na fakultetu i najmanje pet godina radnog iskustva u struci.
 
-##### ***Službeni glasnik RS, broj 118/2025
-
 ###### Član 11 – Poslovi u zvanju samostalnog savetnika
 
 <a id="cl11-st1"></a>Da bi radno mesto bilo razvrstano u zvanje samostalnog savetnika, po pravilu, treba na sledeći način da ispunjava merila:
@@ -139,8 +137,6 @@ o razvrstavanju radnih mesta i merilima za opis radnih mesta državnih službeni
 <a id="cl14-st5"></a>– srednji niži nivo poslovne komunikacije – kontakti uglavnom unutar organa, a povremeno i izvan organa ako je potrebno da se prikupe ili razmene informacije;
 
 <a id="cl14-st6"></a>– kvalifikacije – stečeno visoko obrazovanje na osnovnim akademskim studijama u obimu od 180 ESPB bodova, osnovnim strukovnim studijama, odnosno na studijama u trajanju do tri godine i najmanje tri godine radnog iskustva u struci.
-
-##### **Službeni glasnik RS, broj 2/2019
 
 ###### Član 15 – Poslovi u zvanju mlađeg saradnika
 

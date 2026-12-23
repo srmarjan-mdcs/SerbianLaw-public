@@ -4,6 +4,8 @@ o javnom beležništvu
 
 Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27. februara 2013, 55 od 23. maja 2014 - dr. zakon, 93 od 1. septembra 2014 - dr. zakon, 121 od 5. novembra 2014, 6 od 22. januara 2015, 106 od 21. decembra 2015, 94 od 28. novembra 2024, 80 od 31. avgusta 2026.
 
+## Deo prvi: POLOŽAJ I DELATNOST
+
 ### I. OSNOVNE ODREDBE
 
 ###### Član 1 – Predmet zakona
@@ -121,8 +123,6 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 <a id="cl16-st5"></a>Javni beležnik mora imati prebivalištena dan polaganja zakletve na području opštine, odnosno grada koji je u odluci o imenovanju određen kao njegovo službeno sedište, a ako je u odluci o imenovanju javnog beležnika kao njegovo službeno sedište određena gradska opština, javni beležnik mora imati prebivalište na dan polaganja zakletvena području grada kojem pripada ta gradska opština.
 
 <a id="cl16-st6"></a>Javnom beležniku nije dopušteno da vrši delatnost i prima stranke izvan javnobeležničke kancelarije, osim ako zakonom nije propisano drukčije.
-
-##### **Službeni glasnik RS, broj 121/2014
 
 ###### Član 17 – Službeno područje
 
@@ -252,8 +252,6 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 <a id="cl28-st3"></a>Konkurs se objavljuje u „Službenom glasniku Republike Srbije” u roku od 15 dana od dana prijema odluke ministra iz stava 1. ovog člana.
 
 <a id="cl28-st4"></a>Rok za podnošenje prijava je 15 dana od dana objavljivanja konkursa u „Službenom glasniku Republike Srbije”.
-
-##### **Službeni glasnik RS, broj 106/2015
 
 ###### Član 29 – Postupak imenovanja – podnošenje prijave
 
@@ -895,8 +893,6 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 <a id="cl93-st4"></a>U registar o ugovorima o zajmu novca iz stava 2. tačka 4) ovog člana javni beležnik je dužan da upiše identifikacione podatke o zajmodavcu i zajmoprimcu (ime i prezime, jedinstveni matični broj građana, adresu prebivališta ili boravišta), kao i podatke o iznosu zajma, roku vraćanja i valuti novca.
 
-##### **Službeni glasnik RS, broj 94/2024
-
 ###### Član 93a – Klauzula o potvrđivanju
 
 <a id="cl93a-st1"></a>Potvrđivanje isprave vrši se stavljanjem klauzule o potvrđivanju (solemnizaciona klauzula) koja je uslov za punovažnost pravnog posla.
@@ -1222,6 +1218,8 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 <a id="cl117-st1"></a>Kada se izdaju izvornik ili overeni prepis isprave koja je odložena u arhivu Komore, shodno se primenjuju odredbe ovog zakona, s tim što tu javnobeležničku radnju obavlja predsednik Komore ili od njega opunomoćeni javni beležnik koji je član izvršnog odbora Komore.
 
+## Deo drugi: UDRUŽIVANJE JAVNIH BELEŽNIKA I ODNOS PREMA DRŽAVNIM ORGANIMA
+
 ### I. KOMORA I NJENI ORGANI
 
 ###### Član 118 – Komora
@@ -1490,8 +1488,6 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 <a id="cl146-st6"></a>Članovi ispitne komisije primaju naknadu za rad u komisiji, čiju visinu određuje ministar.
 
-#### **Službeni glasnik RS, broj 106/2015
-
 ###### Član 147 – Uverenje
 
 <a id="cl147-st1"></a>O položenom javnobeležničkom ispitu izdaje se uverenje u roku od 30 dana od dana položenog ispita.
@@ -1703,6 +1699,8 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 <a id="cl164-st2"></a>Aktom Komore bliže se uređuje disciplinski postupak.
 
+## Deo treći: JAVNOBELEŽNIČKI DEPOZIT
+
 ### I. PREDMETI I STAVLJANJE U DEPOZIT
 
 ###### Član 165 – Predmeti koji se mogu čuvati u depozitu
@@ -1810,7 +1808,7 @@ Službeni glasnik RS", br. 31 od 9. maja 2011, 85 od 31. avgusta 2012, 19 od 27.
 
 <a id="cl175-st1"></a>Na javnobeležnički depozit shodno se primenjuju zakon i drugi propisi koji uređuju sudski depozit.
 
-#### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo četvrti: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 176
 

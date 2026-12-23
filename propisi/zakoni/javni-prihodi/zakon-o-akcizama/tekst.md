@@ -276,8 +276,6 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl10-st17"></a>Iznos prosečne ponderisane maloprodajne cene i iznos minimalne akcize iz st. 5. i 9. ovog člana primenjivaće se od narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
-#### *6Službeni glasnik RS, broj 109/2025
-
 ###### Član 11 – Etil-alkohol (etanol)
 
 ###### Član 12 – Alkoholna pića
@@ -374,8 +372,6 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 - 4) 140% minimalne akcize na 1.000 komada cigareta utvrđene za kategoriju prosečne ponderisane maloprodajne cene cigareta, u periodu od 1. januara do 31. decembra 2029. godine;
 - 5) 150% minimalne akcize na 1.000 komada cigareta utvrđene za kategoriju prosečne ponderisane maloprodajne cene cigareta, od 1. januara 2030. godine.
 
-#### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 15 – So za ishranu
 
 ###### Član 16 – Luksuzni proizvodi
@@ -394,8 +390,6 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl17-st6"></a>Iznosi akciza iz st. 1, 2. i 3. ovog člana primenjivaće se od dana određenog u aktu Vlade, kojim se vrši usklađivanje, privremeno smanjenje, odnosno povećanje iznosa akciza.
 
-#### *****Službeni glasnik RS, broj 80/2026
-
 ###### Član 18 – Kontrolne akcizne markice, odnosno kontrolne akcizne markice sa QR kodom
 
 <a id="cl18-st1"></a>Obveznik akcize dužan je da pri proizvodnji, pre uvoza, odnosno pre stavljanja u promet cigareta, nesagorevajućeg duvana, alkoholnih pića i kafe namenjene za krajnju potrošnju, osim piva, niskoalkoholnih pića koja sadrže manje od 5% vol alkohola i cigareta koje se koriste za testiranje kvaliteta proizvoda, svaki od tih proizvoda posebno, obeleži kontrolnom akciznom markicom, odnosno kontrolnom akciznom markicom sa QR kodom iz ovog člana od dana kada je to propisano ovim zakonom.
@@ -408,7 +402,7 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl18-st5"></a>Vlada Republike Srbije propisaće izgled kontrolne akcizne markice, kontrolne akcizne markice sa QR kodom, produkcionog koda, vrstu podataka na markici, način i postupak odobravanja i izdavanja markica, vođenja evidencije o odobrenim i izdatim markicama i obeležavanja akciznih proizvoda iz stava 1. ovog člana, kao i vrstu pojedinačnog pakovanja kafe za krajnju potrošnju koje će se obeležavati kontrolnom akciznom markicom.
 
-#### *7Službeni glasnik RS, broj 94/2024
+#### Odredbe st. 2. do 5. ovog člana i člana 40đ ovog zakona primenjuju se i na kontrolne akcizne markice sa QR kodom
 
 ###### Član 18a – Skeniranje kontrolne akcizne markice sa QR kodom, produkcionog koda, odnosno zbirnog koda
 
@@ -521,8 +515,6 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 
 <a id="cl21-st3"></a>Stavljanjem u promet akciznih proizvoda smatra se i svako otpremanje akciznih proizvoda iz carinskog skladišta za koje je, u skladu sa članom 19. stav 1. tač. 1) i 4) ovog zakona propisano oslobođenje od plaćanja akcize, ako se ne otpreme van teritorije Republike Srbije, osim otpremanja akciznih proizvoda od strane proizvođača akciznih proizvoda u sopstveni proizvodni pogon radi oplemenjivanja, obrade, dorade ili prerade u skladu sa carinskim propisima.
 
-#### **Službeni glasnik RS, broj 55/2015
-
 ###### Član 21a – Obračun akcize pri uvozu akciznih proizvoda
 
 <a id="cl21a-st1"></a>Obaveza obračunavanja akcize pri uvozu akciznih proizvoda nastaje danom nastanka obaveze obračunavanja uvoznih dažbina.
@@ -544,8 +536,6 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 - 4) kada se u postupku kontrole utvrdi da je lice iz člana 6. stav 2. tačka 5b) ovog zakona stavilo u promet u Republici Srbiji akcizne proizvode suprotno odredbama ovog zakona;
 - 5) ukoliko broj (količina) oštećenih kontrolnih akciznih markica, odnosno kontrolnih akciznih markica sa QR kodom iz člana 18. ovog zakona, kod kojih nije vidljiva oznaka serije i serijski broj i potpuno uništenih markica po jednom odobrenom elektronskom zahtevu iz člana 1a) tačka 13) ovog zakona, bude veći od broja propisanog podzakonskim aktom iz člana 18. stav 5. ovog zakona.
 
-#### ****Službeni glasnik RS, broj 94/2024
-
 ###### Član 23 – Plaćanje akcize
 
 <a id="cl23-st1"></a>Obveznik akcize je dužan da obračunatu akcizu uplati:
@@ -558,8 +548,6 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 <a id="cl23-st3"></a>Obračunatu akcizu pri uvozu obveznik je dužan da plati u rokovima i na način predviđen za plaćanje uvoznih dažbina.
 
 <a id="cl23-st4"></a>Izuzetno od stava 1. ovog člana, obveznik akcize iz člana 6. stav 2. tačka 5b) ovog zakona, dužan je da obračunatu akcizu plati u propisanom roku koji je naložen rešenjem nadležnog organa u skladu sa zakonom.
-
-#### ****Službeni glasnik RS, broj 30/2018
 
 ###### Član 24 – Podnošenje poreske prijave
 
@@ -579,8 +567,6 @@ Odlukom o privremenom smanjenju iznosa akciza na derivate nafte iz člana 9. sta
 ###### Član 26
 
 <a id="cl26-st1"></a>Obveznik akcize – proizvođač akciznih proizvoda dužan je da sa stanjem na dan 31. decembra kalendarske godine izvrši popis zatečenih zaliha akciznih proizvoda u svim skladištima, uključujući i akcizna skladišta, posebno po svakoj vrsti akciznog proizvoda i da popisne liste dostavi nadležnoj organizacionoj jedinici Poreske uprave najkasnije 31. januara naredne godine.
-
-#### **Službeni glasnik RS, broj 153/2020
 
 ###### Član 27 – Kamata
 

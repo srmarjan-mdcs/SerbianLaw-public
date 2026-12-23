@@ -162,7 +162,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Savezne Republi
 
 <a id="cl2-st57"></a>Sačinjeno u Beogradu, 9. juna 2021. godine, u dva originalna primerka, na srpskom, nemačkom i engleskom jeziku, pri čemu su sve tri verzije podjednako verodostojne. U slučaju različitog tumačenja verzija na srpskom i nemačkom jeziku, merodavan je tekst na engleskom jeziku.
 
-#### Vladu
+#### Za – Vladu – Republike Srbije – Za – Vladu
 
 ###### Član 3 – Savezne Republike Nemačke
 

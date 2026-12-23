@@ -540,6 +540,58 @@ o budžetu Republike Srbije za 2016. godinu
 
 <a id="cl1-st259"></a>Primanja od emitovanja državnih hartija od vrednosti na međunarodnom finansijskom tržištu (evroobveznice – državne hartije od vrednosti emitovane na međunarodnom finansijskom tržištu u domaćoj i stranoj valuti – prodajna vrednost)
 
+<a id="cl1-st260"></a>9121
+
+<a id="cl1-st261"></a>122.500.000.000
+
+<a id="cl1-st262"></a>Primanja od domaćeg i inostranog zaduživanja (primljeni zajmovi od domaćih i međunarodnih (komercijalnih i multilateralnih) finansijskih institucija i inostranih vlada)
+
+<a id="cl1-st263"></a>9112-9119 9122-9129
+
+<a id="cl1-st264"></a>90.129.822.000
+
+<a id="cl1-st265"></a>Primanja od prodaje domaće finansijske imovine
+
+<a id="cl1-st266"></a>92
+
+<a id="cl1-st267"></a>800.000.000
+
+<a id="cl1-st268"></a>Izdaci za otplatu glavnice i nabavku finansijske imovine
+
+<a id="cl1-st269"></a>6
+
+<a id="cl1-st270"></a>540.483.501.000
+
+<a id="cl1-st271"></a>Izdaci za otplatu kredita
+
+<a id="cl1-st272"></a>61
+
+<a id="cl1-st273"></a>535.538.001.000
+
+<a id="cl1-st274"></a>Otplata glavnice domaćim kreditorima
+
+<a id="cl1-st275"></a>611
+
+<a id="cl1-st276"></a>460.000.000.000
+
+<a id="cl1-st277"></a>Otplata glavnice stranim kreditorima
+
+<a id="cl1-st278"></a>612
+
+<a id="cl1-st279"></a>55.800.001.000
+
+<a id="cl1-st280"></a>Otplata glavnice po garancijama (deo)
+
+<a id="cl1-st281"></a>613
+
+<a id="cl1-st282"></a>19.738.000.000
+
+<a id="cl1-st283"></a>Izdaci za nabavku finansijske imovine
+
+<a id="cl1-st284"></a>62
+
+<a id="cl1-st285"></a>4.945.500.000
+
 #### Promena stanja na računu (pozitivna – povećanje gotovinskih sredstava negativna – smanjenje gotovinskih sredstava)
 
 ###### Član 2 – 1.179.775.000
@@ -6778,6 +6830,46 @@ o budžetu Republike Srbije za 2016. godinu
 
 <a id="cl3-st3100"></a>Rata glavnice za 2016. god.
 
+<a id="cl3-st3101"></a>0
+
+<a id="cl3-st3102"></a>Kamatna stopa
+
+<a id="cl3-st3103"></a>3,00 % + 0,50% administrativni troškovi
+
+<a id="cl3-st3104"></a>6
+
+<a id="cl3-st3105"></a>Ukupno ostali kreditori
+
+<a id="cl3-st3106"></a>387.854.871
+
+<a id="cl3-st3107"></a>46.837.586.951
+
+<a id="cl3-st3108"></a>UKUPNO INDIREKTNE OBAVEZE – SPOLJNI DUG
+
+<a id="cl3-st3109"></a>1.793.422.635
+
+<a id="cl3-st3110"></a>216.574.793.435
+
+<a id="cl3-st3111"></a>UKUPNO INDIREKTNE OBAVEZE (spoljni + unutrašnji)
+
+<a id="cl3-st3112"></a>2.436.537.216
+
+<a id="cl3-st3113"></a>294.237.696.162
+
+<a id="cl3-st3114"></a>UKUPNO UNUTRAŠNJI DUG (direktne + indirektne obaveze)
+
+<a id="cl3-st3115"></a>9.455.269.057
+
+<a id="cl3-st3116"></a>1.141.823.964.504
+
+<a id="cl3-st3117"></a>UKUPNO SPOLJNI DUG (direktne + indirektne obaveze)
+
+<a id="cl3-st3118"></a>14.872.900.799
+
+<a id="cl3-st3119"></a>1.796.060.424.218
+
+<a id="cl3-st3120"></a>UKUPNO STANJE DUGA
+
 #### 24.328.169.856
 
 ###### Član 4 – 2.937.884.388.722
@@ -7849,6 +7941,496 @@ o budžetu Republike Srbije za 2016. godinu
 <a id="cl5-st200"></a>5012
 
 <a id="cl5-st201"></a>Izrada Studije opravdanosti sa Idejnim projektom i Glavnog projekta za denivelaciju ukrštaja železničke pruge br.5 Beograd–Šid–državna granica i državnog puta IIb reda broj 319 na km 20+993, u Batajnici
+
+<a id="cl5-st202"></a>12.637.000
+
+<a id="cl5-st203"></a>5013
+
+<a id="cl5-st204"></a>Izrada Idejnog rešenja i Glavnog projekta izmeštanja puta Beograd–Sremčica u Železniku
+
+<a id="cl5-st205"></a>9.402.000
+
+<a id="cl5-st206"></a>5015
+
+<a id="cl5-st207"></a>Projekat mađarsko-srpske železnice
+
+<a id="cl5-st208"></a>1.114.978.000
+
+<a id="cl5-st209"></a>4.817.728.000
+
+<a id="cl5-st210"></a>5016
+
+<a id="cl5-st211"></a>Izgradnja graničnog prelaza Batrovci – faza 2
+
+<a id="cl5-st212"></a>200.000.000
+
+<a id="cl5-st213"></a>465.000.000
+
+<a id="cl5-st214"></a>UKUPNO MINISTARSTVO GRAĐEVINARSTVA, SAOBRAĆAJA I INFRASTRUKTURE
+
+<a id="cl5-st215"></a>3.685.459.000
+
+<a id="cl5-st216"></a>6.917.072.000
+
+<a id="cl5-st217"></a>8.037.728.000
+
+<a id="cl5-st218"></a>22
+
+<a id="cl5-st219"></a>MINISTARSTVO PRAVDE
+
+<a id="cl5-st220"></a>1602
+
+<a id="cl5-st221"></a>5002
+
+<a id="cl5-st222"></a>Izgradnja objekta za smeštaj Prekršajnog suda u Raškoj
+
+<a id="cl5-st223"></a>25.000.000
+
+<a id="cl5-st224"></a>5003
+
+<a id="cl5-st225"></a>Rekonstrukcija i adaptacija Prekršajnog suda u Beogradu
+
+<a id="cl5-st226"></a>5.000.000
+
+<a id="cl5-st227"></a>5004
+
+<a id="cl5-st228"></a>Nadogradnja i rekonstrukcija objekta pravosudnih organa u Lazarevcu
+
+<a id="cl5-st229"></a>30.000.000
+
+<a id="cl5-st230"></a>12.000.000
+
+<a id="cl5-st231"></a>5005
+
+<a id="cl5-st232"></a>Obezbeđenje smeštajno-tehničkih uslova pravosudnih organa u Užicu
+
+<a id="cl5-st233"></a>185.000.000
+
+<a id="cl5-st234"></a>35.000.000
+
+<a id="cl5-st235"></a>5006
+
+<a id="cl5-st236"></a>Nabavka neophodne opreme za funkcionisanje pravosudnih organa
+
+<a id="cl5-st237"></a>340.000.000
+
+<a id="cl5-st238"></a>200.000.000
+
+<a id="cl5-st239"></a>400.000.000
+
+<a id="cl5-st240"></a>5007
+
+<a id="cl5-st241"></a>Rekonstrukcija i adaptacija objekta „PALATA PRAVDE” u Beogradu
+
+<a id="cl5-st242"></a>100.000.000
+
+<a id="cl5-st243"></a>649.950.000
+
+<a id="cl5-st244"></a>667.857.000
+
+<a id="cl5-st245"></a>5008
+
+<a id="cl5-st246"></a>Rekonstrukcija i adaptacija objekta u ul. Katanićeva br. 15 u Beogradu (bivši Vojnotehnički institut)
+
+<a id="cl5-st247"></a>154.910.000
+
+<a id="cl5-st248"></a>5009
+
+<a id="cl5-st249"></a>Rešavanje smeštajno-tehničkih uslova pravosudnih organa u Nišu
+
+<a id="cl5-st250"></a>7.000.000
+
+<a id="cl5-st251"></a>63.000.000
+
+<a id="cl5-st252"></a>5010
+
+<a id="cl5-st253"></a>Unapređenje smeštajno-tehničkih uslova rada pravosudnih organa
+
+<a id="cl5-st254"></a>260.000.000
+
+<a id="cl5-st255"></a>200.000.000
+
+<a id="cl5-st256"></a>300.000.000
+
+<a id="cl5-st257"></a>5011
+
+<a id="cl5-st258"></a>Rešavanje smeštajno-tehničkih uslova pravosudnih organa u Kragujevcu
+
+<a id="cl5-st259"></a>10.000.000
+
+<a id="cl5-st260"></a>120.000.000
+
+<a id="cl5-st261"></a>110.000.000
+
+<a id="cl5-st262"></a>5012
+
+<a id="cl5-st263"></a>Rešavanje smeštajno-tehničkih uslova pravosudnih organa u Pančevu
+
+<a id="cl5-st264"></a>80.000.000
+
+<a id="cl5-st265"></a>15.000.000
+
+<a id="cl5-st266"></a>5013
+
+<a id="cl5-st267"></a>Rešavanje smeštajnih problema Javnih tužilaštava u Somboru (rekonstrukcija i adaptacija objekta)
+
+<a id="cl5-st268"></a>100.000.000
+
+<a id="cl5-st269"></a>40.000.000
+
+<a id="cl5-st270"></a>5023
+
+<a id="cl5-st271"></a>Rešavanje smeštajno-tehničkih uslova pravosudnih organa u Požarevcu
+
+<a id="cl5-st272"></a>80.000.000
+
+<a id="cl5-st273"></a>15.000.000
+
+<a id="cl5-st274"></a>MINISTARSTVO PRAVDE
+
+<a id="cl5-st275"></a>1.376.910.000
+
+<a id="cl5-st276"></a>1.349.950.000
+
+<a id="cl5-st277"></a>1.477.857.000
+
+<a id="cl5-st278"></a>22.1
+
+<a id="cl5-st279"></a>UPRAVA ZA IZVRŠENJE KRIVIČNIH SANKCIJA
+
+<a id="cl5-st280"></a>1602
+
+<a id="cl5-st281"></a>5011
+
+<a id="cl5-st282"></a>Izrada projektno-tehničkih dokumentacija za nove objekte i objekte koje treba rekonstruisati
+
+<a id="cl5-st283"></a>23.760.000
+
+<a id="cl5-st284"></a>20.000.000
+
+<a id="cl5-st285"></a>20.000.000
+
+<a id="cl5-st286"></a>5013
+
+<a id="cl5-st287"></a>Izgradnja prijemne zgrade i rekonstrukcija „C” paviljona u Kazneno-popravnom zavodu Niš
+
+<a id="cl5-st288"></a>101.000.000
+
+<a id="cl5-st289"></a>101.500.000
+
+<a id="cl5-st290"></a>50.000.000
+
+<a id="cl5-st291"></a>5014
+
+<a id="cl5-st292"></a>Adaptacija pritvoreničkih blokova u Okružnom zatvoru Beograd
+
+<a id="cl5-st293"></a>36.000.000
+
+<a id="cl5-st294"></a>72.000.000
+
+<a id="cl5-st295"></a>54.000.000
+
+<a id="cl5-st296"></a>5015
+
+<a id="cl5-st297"></a>Izgradnja novog zatvora u Pančevu
+
+<a id="cl5-st298"></a>200.000.000
+
+<a id="cl5-st299"></a>250.000.000
+
+<a id="cl5-st300"></a>5016
+
+<a id="cl5-st301"></a>Adaptacija bolničkih blokova u Specijalnoj zatvorskoj bolnici
+
+<a id="cl5-st302"></a>34.000.000
+
+<a id="cl5-st303"></a>51.000.000
+
+<a id="cl5-st304"></a>5017
+
+<a id="cl5-st305"></a>Izgradnja novog zatvora u Kragujevcu
+
+<a id="cl5-st306"></a>50.000.000
+
+<a id="cl5-st307"></a>100.000.000
+
+<a id="cl5-st308"></a>5018
+
+<a id="cl5-st309"></a>Kazneno-popravni zavod Padinska skela
+
+<a id="cl5-st310"></a>22.500.000
+
+<a id="cl5-st311"></a>28.100.000
+
+<a id="cl5-st312"></a>5022
+
+<a id="cl5-st313"></a>Rekonstrukcija smeštajnih kapaciteta po zavodima u okviru Uprave za izvršenje krivičnih sankcija
+
+<a id="cl5-st314"></a>9.460.000
+
+<a id="cl5-st315"></a>20.000.000
+
+<a id="cl5-st316"></a>30.000.000
+
+<a id="cl5-st317"></a>5024
+
+<a id="cl5-st318"></a>KPZ za žene u Požarevcu, izgradnja i rekonstrukcija objekata
+
+<a id="cl5-st319"></a>5.720.000
+
+<a id="cl5-st320"></a>13.646.000
+
+<a id="cl5-st321"></a>13.277.000
+
+<a id="cl5-st322"></a>UPRAVA ZA IZVRŠENJE KRIVIČNIH SANKCIJA
+
+<a id="cl5-st323"></a>482.440.000
+
+<a id="cl5-st324"></a>656.246.000
+
+<a id="cl5-st325"></a>167.277.000
+
+<a id="cl5-st326"></a>UKUPNO MINISTARSTVO PRAVDE
+
+<a id="cl5-st327"></a>1.859.350.000
+
+<a id="cl5-st328"></a>2.006.196.000
+
+<a id="cl5-st329"></a>1.645.134.000
+
+<a id="cl5-st330"></a>23
+
+<a id="cl5-st331"></a>23.4
+
+<a id="cl5-st332"></a>REPUBLIČKA DIREKCIJA ZA VODE
+
+<a id="cl5-st333"></a>0401
+
+<a id="cl5-st334"></a>5001
+
+<a id="cl5-st335"></a>Izgradnja sistema za navodnjavanje – prva faza
+
+<a id="cl5-st336"></a>120.000.000
+
+<a id="cl5-st337"></a>120.000.000
+
+<a id="cl5-st338"></a>706.212.000
+
+<a id="cl5-st339"></a>23.5
+
+<a id="cl5-st340"></a>BUDŽETSKI FOND ZA VODE REPUBLIKE SRBIJE
+
+<a id="cl5-st341"></a>0401
+
+<a id="cl5-st342"></a>5002
+
+<a id="cl5-st343"></a>Brana sa akumulacijom „STUBO-ROVNI” Valjevo
+
+<a id="cl5-st344"></a>130.000.000
+
+<a id="cl5-st345"></a>130.000.000
+
+<a id="cl5-st346"></a>130.000.000
+
+<a id="cl5-st347"></a>5003
+
+<a id="cl5-st348"></a>Brana sa akumulacijom „ARILJE” profil „SVRAČKOVO” Arilje
+
+<a id="cl5-st349"></a>483.500.000
+
+<a id="cl5-st350"></a>200.000.000
+
+<a id="cl5-st351"></a>200.000.000
+
+<a id="cl5-st352"></a>5007
+
+<a id="cl5-st353"></a>Izgradnja linije mulja na postrojenju za prečišćavanje otpadnih voda grada Šapca
+
+<a id="cl5-st354"></a>27.000.000
+
+<a id="cl5-st355"></a>105.000.000
+
+<a id="cl5-st356"></a>BUDŽETSKI FOND ZA VODE REPUBLIKE SRBIJE
+
+<a id="cl5-st357"></a>640.500.000
+
+<a id="cl5-st358"></a>435.000.000
+
+<a id="cl5-st359"></a>330.000.000
+
+<a id="cl5-st360"></a>23.9
+
+<a id="cl5-st361"></a>DIREKCIJA ZA NACIONALNE REFERENTNE LABORATORIJE
+
+<a id="cl5-st362"></a>0109
+
+<a id="cl5-st363"></a>5001
+
+<a id="cl5-st364"></a>Uspostavljanje laboratorije za utvrđivanje kvaliteta sirovog mleka
+
+<a id="cl5-st365"></a>130.595.000
+
+<a id="cl5-st366"></a>129.512.000
+
+<a id="cl5-st367"></a>128.482.000
+
+<a id="cl5-st368"></a>5002
+
+<a id="cl5-st369"></a>Izgradnja karantinskog staklenika za potrebe fitosanitarne laboratorije
+
+<a id="cl5-st370"></a>41.105.000
+
+<a id="cl5-st371"></a>41.105.000
+
+<a id="cl5-st372"></a>41.105.000
+
+<a id="cl5-st373"></a>DIREKCIJA ZA NACIONALNE REFERENTNE LABORATORIJE
+
+<a id="cl5-st374"></a>171.700.000
+
+<a id="cl5-st375"></a>170.617.000
+
+<a id="cl5-st376"></a>169.587.000
+
+<a id="cl5-st377"></a>UKUPNO MINISTARSTVO POLJOPRIVREDE I ZAŠTITE ŽIVOTNE SREDINE
+
+<a id="cl5-st378"></a>932.200.000
+
+<a id="cl5-st379"></a>725.617.000
+
+<a id="cl5-st380"></a>1.205.799.000
+
+<a id="cl5-st381"></a>26
+
+<a id="cl5-st382"></a>MINISTARSTVO RUDARSTVA I ENERGETIKE
+
+<a id="cl5-st383"></a>0503
+
+<a id="cl5-st384"></a>5001
+
+<a id="cl5-st385"></a>Izgradnja novog tunela/kolektora Kriveljske reke
+
+<a id="cl5-st386"></a>133.500.000
+
+<a id="cl5-st387"></a>469.000.000
+
+<a id="cl5-st388"></a>500.000.000
+
+<a id="cl5-st389"></a>UKUPNO MINISTARSTVO RUDARSTVA I ENERGETIKE
+
+<a id="cl5-st390"></a>133.500.000
+
+<a id="cl5-st391"></a>469.000.000
+
+<a id="cl5-st392"></a>500.000.000
+
+<a id="cl5-st393"></a>27
+
+<a id="cl5-st394"></a>27.1
+
+<a id="cl5-st395"></a>USTANOVE KULTURE
+
+<a id="cl5-st396"></a>1202
+
+<a id="cl5-st397"></a>5001
+
+<a id="cl5-st398"></a>Adaptacija i rekonstrukcija Muzeja savremene umetnosti
+
+<a id="cl5-st399"></a>500.000.000
+
+<a id="cl5-st400"></a>472.212.000
+
+<a id="cl5-st401"></a>5002
+
+<a id="cl5-st402"></a>Sanacija, adaptacija i rekonstrukcija Narodnog muzeja
+
+<a id="cl5-st403"></a>300.000.000
+
+<a id="cl5-st404"></a>1.052.367.000
+
+<a id="cl5-st405"></a>UKUPNO USTANOVE KULTURE
+
+<a id="cl5-st406"></a>800.000.000
+
+<a id="cl5-st407"></a>1.524.579.000
+
+<a id="cl5-st408"></a>29
+
+<a id="cl5-st409"></a>29.1
+
+<a id="cl5-st410"></a>BUDŽETSKI FOND ZA FINANSIRANJE SPORTA
+
+<a id="cl5-st411"></a>1303
+
+<a id="cl5-st412"></a>5002
+
+<a id="cl5-st413"></a>Izgradnja atletske dvorane u Beogradu
+
+<a id="cl5-st414"></a>162.000.000
+
+<a id="cl5-st415"></a>UKUPNO BUDŽETSKI FOND ZA FINANSIRANJE SPORTA
+
+<a id="cl5-st416"></a>162.000.000
+
+<a id="cl5-st417"></a>31
+
+<a id="cl5-st418"></a>BEZBEDNOSNO-INFORMATIVNA AGENCIJA
+
+<a id="cl5-st419"></a>1405
+
+<a id="cl5-st420"></a>5001
+
+<a id="cl5-st421"></a>Kapitalni projekti Bezbednosno-informativne agencije
+
+<a id="cl5-st422"></a>64.800.000
+
+<a id="cl5-st423"></a>UKUPNO BEZBEDNOSNO-INFORMATIVNA AGENCIJA
+
+<a id="cl5-st424"></a>64.800.000
+
+<a id="cl5-st425"></a>50
+
+<a id="cl5-st426"></a>UPRAVA ZA ZAJEDNIČKE POSLOVE REPUBLIČKIH ORGANA
+
+<a id="cl5-st427"></a>0606
+
+<a id="cl5-st428"></a>5001
+
+<a id="cl5-st429"></a>Nabavka softverskih licenci
+
+<a id="cl5-st430"></a>176.000.000
+
+<a id="cl5-st431"></a>5005
+
+<a id="cl5-st432"></a>Uspostavljanje CERT-a
+
+<a id="cl5-st433"></a>27.000.000
+
+<a id="cl5-st434"></a>50.000.000
+
+<a id="cl5-st435"></a>25.000.000
+
+<a id="cl5-st436"></a>5006
+
+<a id="cl5-st437"></a>Održavanje softverskih licenci
+
+<a id="cl5-st438"></a>1.400.000.000
+
+<a id="cl5-st439"></a>1.500.000.000
+
+<a id="cl5-st440"></a>1.500.000.000
+
+<a id="cl5-st441"></a>UKUPNO UPRAVA ZA ZAJEDNIČKE POSLOVE REPUBLIČKIH ORGANA
+
+<a id="cl5-st442"></a>1.603.000.000
+
+<a id="cl5-st443"></a>1.550.000.000
+
+<a id="cl5-st444"></a>1.525.000.000
+
+<a id="cl5-st445"></a>UKUPNO
+
+<a id="cl5-st446"></a>16.599.929.000
 
 #### 20.812.975.000
 

@@ -888,6 +888,48 @@ o potvrđivanju Ugovora o izmenama i dopunama koji se odnosi na MIGA Ugovor o kr
 
 <a id="cl2-st409"></a>Potpisano od strane:
 
+<a id="cl2-st410"></a>Funkcija: Ovlašćeni potpisnik
+
+<a id="cl2-st411"></a>Za i u ime J.P. MORGAN SE kao Agenta
+
+<a id="cl2-st412"></a>KONTAKT PODACI
+
+<a id="cl2-st413"></a>)
+
+<a id="cl2-st414"></a>)
+
+<a id="cl2-st415"></a>)
+
+<a id="cl2-st416"></a>)
+
+<a id="cl2-st417"></a>Adresa: J. P. Morgan SE
+
+<a id="cl2-st418"></a>Taunustor 1 (TaunusTurm)
+
+<a id="cl2-st419"></a>60310 Frankfurt am Main
+
+<a id="cl2-st420"></a>Germany
+
+<a id="cl2-st421"></a>Kopija: Global Trade – Product Solutions
+
+<a id="cl2-st422"></a>Delivery (Export Finance)
+
+<a id="cl2-st423"></a>JPMorgan Chase Bank, N.A., London
+
+<a id="cl2-st424"></a>Branch
+
+<a id="cl2-st425"></a>25 Bank Street Canary Wharf
+
+<a id="cl2-st426"></a>London E14 5JP
+
+<a id="cl2-st427"></a>United Kingdom
+
+<a id="cl2-st428"></a>Telefon: +4402034934168/+44 20 71344029
+
+<a id="cl2-st429"></a>Email: romina.coates@jpmorgan.com
+
+<a id="cl2-st430"></a>Raj.subba@jpmorgan.com
+
 #### tsd.export.finance.emea@jpmchase.com
 
 ###### Član 3 – Za: Romina Coates/Raj Subba

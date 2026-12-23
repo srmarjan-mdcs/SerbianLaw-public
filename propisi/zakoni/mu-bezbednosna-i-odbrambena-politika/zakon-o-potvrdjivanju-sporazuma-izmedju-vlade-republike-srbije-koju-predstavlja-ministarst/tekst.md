@@ -159,7 +159,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije koju predstavlja Minist
 
 <a id="cl2-st59"></a>Potpisano u Beogradu, 11. maja 2015. godine, u po dva originalna primerka, svaki na srpskom, mjanmarskom i engleskom jeziku. U slučaju različitog tumačenja ovog sporazuma, merodavan je tekst na engleskom jeziku.
 
-#### Zoran Đorđević, s.r. državni sekretar u Ministarstvu odbrane
+#### ZA VLADU REPUBLIKE SRBIJE KOJU PREDSTAVLJA MINISTARSTVO ODBRANE – Zoran Đorđević, s.r. državni sekretar u Ministarstvu odbrane
 
 ###### Član 3 – ZA VLADU REPUBLIKE MJANMARSKE UNIJE KOJU PREDSTAVLJA MINISTARSTVO ODBRANE komodor Aung To, s.r. zamenik ministra odbrane
 

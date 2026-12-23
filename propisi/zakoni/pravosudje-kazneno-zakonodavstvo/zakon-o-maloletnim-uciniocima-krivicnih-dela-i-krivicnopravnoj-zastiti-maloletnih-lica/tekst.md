@@ -4,7 +4,7 @@ o maloletnim učiniocima krivičnih dela i krivičnopravnoj zaštiti maloletnih 
 
 "Službeni glasnik RS", broj 85 od 6. oktobra 2005.
 
-#### OSNOVNE ODREDBE
+## Deo prvi: OSNOVNE ODREDBE
 
 ###### Član 1 – Primena zakona
 
@@ -31,6 +31,8 @@ o maloletnim učiniocima krivičnih dela i krivičnopravnoj zaštiti maloletnih 
 ###### Član 4 – Primena opštih odredaba krivičnog prava
 
 <a id="cl4-st1"></a>Odredbe Krivičnog zakonika, Zakonika o krivičnom postupku, Zakona o izvršenju krivičnih sankcija i drugi opšti propisi primenjuju se ako nisu u suprotnosti sa ovim zakonom.
+
+## Deo drugi: KRIVIČNOPRAVNE ODREDBE O MALOLETNICIMA
 
 ### I. ODREDBE MATERIJALNOG KRIVIČNOG PRAVA
 
@@ -66,7 +68,7 @@ o maloletnim učiniocima krivičnih dela i krivičnopravnoj zaštiti maloletnih 
 
 <a id="cl8-st3"></a>Izbor i primenjivanje vaspitnog naloga vrši se u saradnji sa roditeljima, usvojiocem ili staraocem maloletnika i nadležnim organom starateljstva.
 
-#### 1. Vrste krivičnih sankcija
+#### 2. KRIVIČNE SANKCIJE – 1. Vrste krivičnih sankcija
 
 ###### Član 9
 
@@ -760,7 +762,7 @@ o maloletnim učiniocima krivičnih dela i krivičnopravnoj zaštiti maloletnih 
 
 <a id="cl97-st3"></a>Protiv rešenja upravnika o pritužbi maloletnik može, u roku od osam dana od prijema rešenja, podneti žalbu veću za maloletnike prvostepenog suda koji vrši nadzor nad izvršenjem vaspitne mere, odnosno veću za maloletnike prvostepenog suda koji je sudio u postupku u kome je izrečena kazna maloletničkog zatvora.
 
-#### 1. Opšte odredbe
+#### 3. IZVRŠENJE VASPITNIH MERA – 1. Opšte odredbe
 
 ###### Član 98
 
@@ -1167,7 +1169,7 @@ o maloletnim učiniocima krivičnih dela i krivičnopravnoj zaštiti maloletnih 
 
 <a id="cl149-st2"></a>Ova briga podrazumeva naročito smeštaj, ishranu, nabavku odeće, lečenje, pomoć u sređivanju porodičnih prilika, okončanje stručnog osposobljavanja i zapošljavanje maloletnika.
 
-##### POSEBNE ODREDBE O ZAŠTITI MALOLETNIH LICA KAO OŠTEĆENIH U KRIVIČNOM POSTUPKU
+## Deo treći: POSEBNE ODREDBE O ZAŠTITI MALOLETNIH LICA KAO OŠTEĆENIH U KRIVIČNOM POSTUPKU
 
 ###### Član 150
 
@@ -1271,7 +1273,7 @@ o maloletnim učiniocima krivičnih dela i krivičnopravnoj zaštiti maloletnih 
 
 <a id="cl157-st1"></a>Krivični postupak za krivična dela iz člana 150. ovog zakona je hitan.
 
-##### KAZNENE ODREDBE
+## Deo četvrti: KAZNENE ODREDBE
 
 ###### Član 158
 
@@ -1282,7 +1284,7 @@ o maloletnim učiniocima krivičnih dela i krivičnopravnoj zaštiti maloletnih 
 
 <a id="cl158-st2"></a>Novčanom kaznom do 50.000 dinara kazniće se za prekršaj upravnik zavoda ili ustanove koji neopravdano ne primi na izvršenje zavodske vaspitne mere maloletnika upućenog od strane nadležnog organa. Istom kaznom kazniće se i upravnik zavoda ili ustanove koji bez odluke nadležnog organa otpusti maloletnika koji se nalazi na izvršenju zavodske vaspitne mere.
 
-##### PRELAZNE I ZAVRŠNE ODREDBE
+## Deo peti: PRELAZNE I ZAVRŠNE ODREDBE
 
 ###### Član 159
 

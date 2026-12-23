@@ -538,8 +538,6 @@ o kulturi
 
 <a id="cl36-st2"></a>Kandidat za direktora dužan je da predloži program rada i razvoja ustanove, kao sastavni deo konkursne dokumentacije.
 
-##### **Službeni glasnik RS, broj 6/2020
-
 ###### Član 37 – Vršilac dužnosti direktora
 
 <a id="cl37-st1"></a>Osnivač može imenovati vršioca dužnosti direktora ustanove, bez prethodno sprovedenog javnog konkursa, u slučaju kada direktoru prestane dužnost pre isteka mandata, odnosno kada javni konkurs za direktora nije uspeo.
@@ -780,8 +778,6 @@ o kulturi
 - 11) prevođenje stručnih i naučnih tekstova;
 - 12) primena informacionih i komunikacionih tehnologija u kulturi.
 
-##### **Službeni glasnik RS, broj 6/2020
-
 ###### Član 56 – Reprezentativna udruženja u kulturi
 
 <a id="cl56-st1"></a>Ukoliko u jednom području kulture navedenom u članu 55a i 55b ovog zakona postoji više registrovanih udruženja, status reprezentativnog udruženja u kulturi za teritoriju Republike Srbije (u daljem tekstu: reprezentativno udruženje u kulturi), na predlog Komisije za utvrđivanje reprezentativnosti udruženja u kulturi, za najviše dva udruženja rešenjem utvrđuje ministar.
@@ -803,8 +799,6 @@ o kulturi
 <a id="cl57-st1"></a>Udruženje u kulturi koje je, u skladu sa ovim zakonom, steklo status reprezentativnog udruženja u kulturi, u naziv udruženja unosi i oznaku: „reprezentativno udruženje u kulturi”.
 
 <a id="cl57-st2"></a>Udruženje u kulturi koje je steklo status reprezentativnog udruženja u kulturi može taj status izgubiti na način na koji je stečen rešenjem ministra, ako prestane da ispunjava uslove potrebne za sticanje reprezentativnosti utvrđene propisom iz člana 56. stav 5. ovog zakona, kao i ako poslove poverene ovim zakonom ne obavlja ili ih obavlja suprotno zakonu.
-
-##### **Službeni glasnik RS, broj 30/2016
 
 ###### Član 58 – Pojam samostalnog umetnika
 
@@ -840,8 +834,6 @@ o kulturi
 <a id="cl61-st2"></a>Registar lica vodi odgovarajuće reprezentativno udruženje u kulturi kao jedinstvenu, centralizovanu i javno dostupnu evidenciju u elektronskom obliku. Proveru ispunjenosti uslova iz stava 1. ovog člana vrši odgovarajuće reprezentativno udruženje uvidom u službene evidencije u skladu sa zakonom kojim se uređuje upravni postupak i elektronska uprava.
 
 <a id="cl61-st3"></a>Registar lica se vodi u cilju upoznavanja javnosti o licima koja su dobila status samostalnog umetnika, vođenja evidencije o drugim angažovanjima samostalnih umetnika i vođenja evidencije o uplatama zakonom propisanih doprinosa za samostalne umetnike. Registar lica je javan u delu koji se odnosi na ime i prezime lica koje je dobilo status samostalnog umetnika.
-
-##### **Službeni glasnik RS, broj 6/2020
 
 ###### Član 61a – Postupak registracije
 

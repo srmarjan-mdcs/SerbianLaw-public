@@ -388,8 +388,6 @@ o autorskom i srodnim pravima
 
 <a id="cl39-st13"></a>U slučaju sumnje da li se za neki uređaj ili predmet sa liste Vlade koji ima više funkcija plaća posebna naknada, postojanje obaveze plaćanja posebne naknade utvrđuje se na osnovu prevashodne namene uređaja ili predmeta.
 
-##### ***Službeni glasnik RS, broj 66/2019
-
 ###### Član 40 – 4.5. Pravo autora na naknadu za davanje na poslugu
 
 <a id="cl40-st1"></a>U slučaju davanja na poslugu originala ili umnoženih primeraka autorskih dela, od strane javnih biblioteka, odnosno drugih institucija namenjenih javnosti kojima je to delatnost, autor ima pravo na pravičnu naknadu.
@@ -1595,8 +1593,6 @@ o autorskom i srodnim pravima
 
 <a id="cl177-st7"></a>Ukoliko u roku od 90 dana od dana objave poziva iz člana 173. ovog zakona, organizacija proizvođača fonograma i organizacija interpretatora ne podnesu nadležnom organu zahtev za dobijanje saglasnosti o predlogu jedinstvene tarife, tu tarifu određuje nadležni organ.
 
-##### ***Službeni glasnik RS, broj 66/2019
-
 ###### Član 178 – 2.5.2.6. Određivanje jedinstvene tarife za ostvarivanje prava na posebnu naknadu
 
 <a id="cl178-st1"></a>Jedinstvena tarifa za ostvarivanje prava na posebnu naknadu iz čl. 39. i 146. ovog zakona koja se plaća od prve prodaje ili uvoza u Republiku Srbiju uređaja za tonsko i vizuelno snimanje i praznih nosača zvuka, slike i teksta, određuje se sporazumom u pisanoj formi između organizacija koje ostvaruju prava onih nosilaca autorskog i srodnih prava kojima je ovim zakonom dato pravo na posebnu naknadu s jedne strane i reprezentativnog udruženja proizvođača, odnosno uvoznika uređaja za tonsko i vizuelno snimanje i proizvođača, odnosno uvoznika praznih nosača zvuka, slike i teksta.
@@ -1614,8 +1610,6 @@ o autorskom i srodnim pravima
 <a id="cl178-st7"></a>Naplatu posebne naknade iz stava 1. ovog člana vrši organizacija za kolektivno ostvarivanje autorskih muzičkih prava uz prethodno postignut pismeni sporazum sa organizacijama koje su učestvovale u pregovorima o jedinstvenoj tarifi o visini troškova naplate posebne naknade i režimu raspodele posebne naknade između organizacija iz ovog stava.
 
 <a id="cl178-st8"></a>Organizacija za kolektivno ostvarivanje autorskih muzičkih prava dužna je da ukupno ubranu posebnu naknadu, po odbitku sporazumno određenih troškova naplate posebne naknade, raspodeli autorima i preda organizacijama interpretatora i proizvođača fonograma, odnosno videograma na sledeći način: 40% autorima, 30% interpretatorima i 30% proizvođačima fonograma i proizvođačima videograma.
-
-##### **Službeni glasnik RS, broj 66/2019
 
 ###### Član 179 – 2.6. Shodna primena drugih zakona
 

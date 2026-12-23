@@ -68,8 +68,6 @@ o privatizaciji
 - 32. Stečaj radi okončanja privatizacije je stečaj koji pokreće ministarstvo nadležno za poslove privrede u odnosu na subjekt privatizacije kada se steknu razlozi za pokretanje stečaja u skladu sa odredbama ovog zakona i Zakona o stečaju, a u cilju okončanja privatizacije;
 - 33. Registar akcija i udela prenetih posle raskida ugovora zaključenog u postupku privatizacije je registar u koji se prenose i evidentiraju akcije i udeli posle raskida ugovora zaključenog u postupku privatizacije, a koji se vodi u ministarstvu nadležnom za poslove privrede (u daljem tekstu: Registar). Registar sadrži naziv subjekta privatizacije čiji se deo kapitala evidentira u Registru, podatke o visini kapitala, odnosno broju akcija koje se evidentiraju i druge podatke.
 
-#### **Službeni glasnik RS, broj 112/2015
-
 ###### Član 3 – Odnos prema drugim zakonima i primena odredaba ovog zakona
 
 <a id="cl3-st1"></a>Odredbe ovog zakona primenjuju se na subjekte privatizacije koji imaju sedište na teritoriji Republike Srbije.
@@ -298,8 +296,6 @@ o privatizaciji
 
 <a id="cl20-st5"></a>Ministarstvo nadležno za poslove privrede će popis i procenu iz stava 2. ovog člana dostaviti nadležnom organu radi izmene odluke o početnoj ceni, a nadležni organ dužan je da obavesti ministarstvo nadležno za poslove privrede u roku od 15 dana od dana dostavljanja popisa i procene od strane ministarstva nadležnog za poslove privrede.
 
-#### **Službeni glasnik RS, broj 112/2015
-
 ###### Član 21 – Odluka o modelu i metodu privatizacije, početnoj ceni i merama za pripremu i rasterećenje subjekta privatizacije
 
 <a id="cl21-st1"></a>Ministarstvo nadležno za poslove privrede donosi odluku kojom određuje model i metod privatizacije, početnu cenu i predlaže mere za pripremu i rasterećenje subjekta privatizacije, u roku od 30 dana od dana isteka roka za dostavljanje pisama zainteresovanosti, ceneći sledeće kriterijume:
@@ -345,8 +341,6 @@ o privatizaciji
 
 <a id="cl24-st4"></a>Za tačnost i sveobuhvatnost dostavljene privatizacione dokumentacije odgovorno je lice ovlašćeno za zastupanje subjekta privatizacije pod krivičnom, moralnom i materijalnom odgovornošću.
 
-#### **Službeni glasnik RS, broj 112/2015
-
 ###### Član 25 – Kriterijumi za učestvovanje u javnom prikupljanju ponuda sa javnim nadmetanjem
 
 <a id="cl25-st1"></a>Kriterijume za učestvovanje u javnom prikupljanju ponuda sa javnim nadmetanjem, uslove prodaje, kao i obaveze kupca, određuje ministarstvo nadležno za poslove privrede.
@@ -388,8 +382,6 @@ o privatizaciji
 <a id="cl29-st1"></a>Početna cena za prodaju kapitala, odnosno imovine, iznosi najmanje jednu polovinu od procenjene vrednosti kapitala, odnosno imovine, koji se nudi na prodaju.
 
 <a id="cl29-st2"></a>Ako kapital, odnosno imovina, ne budu prodati za cenu iz stava 1. ovog člana, ministarstvo nadležno za poslove privrede može objaviti uz saglasnost nadležnog organa, u smislu člana 21. ovog zakona, novi javni poziv u roku od 15 dana od dana proglašenja postupka prodaje neuspešnim, a nova početna cena iznosi najmanje jednu trećinu od procenjene vrednosti kapitala, odnosno imovine.
-
-#### (Autentično tumačenje)
 
 ###### Član 30 – Podnošenje prijave za učešće
 
@@ -464,8 +456,6 @@ o privatizaciji
 <a id="cl37-st9"></a>Ugovor o prodaji kapitala velikih subjekata privatizacije metodom javnog prikupljanja ponuda sadrži odredbe o: ugovornim stranama, predmetu prodaje, ugovorenoj ceni i roku plaćanja, uslovima za raskid ugovora i pravne posledice raskida ugovora, a može sadržati odredbe o uslovima za zatvaranje transakcije koja je predmet ugovora, izjavama i garancijama prodavca u pogledu velikih subjekata privatizacije, obavezi održavanja kontinuiteta poslovanja velikog subjekta privatizacije, ograničenja raspolaganja imovinom i kapitalom velikog subjekta privatizacije, socijalnom i investicionom programu, sredstvima obezbeđenja za uredno ispunjenje ugovornih obaveza i druge odredbe.
 
 <a id="cl37-st10"></a>Odredbe st. 1, 2, 3, 4, 5, 6, 7. i 8. ovog člana ne primenjuju se na ugovor o prodaji kapitala velikih subjekata privatizacije.
-
-#### **Službeni glasnik RS, broj 112/2015
 
 ###### Član 38 – Ustupanje ugovora o prodaji kapitala
 
@@ -659,8 +649,6 @@ o privatizaciji
 <a id="cl50-st10"></a>– druge podatke od značaja za prodaju imovine.
 
 <a id="cl50-st11"></a>Program sadrži potpisanu izjavu svih založnih poverilaca koji imaju založno pravo na imovini koja je predmet prodaje, da su saglasni sa Programom.
-
-#### (Autentično tumačenje)
 
 ###### Član 51 – Shodna primena
 

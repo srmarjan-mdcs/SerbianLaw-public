@@ -1370,6 +1370,18 @@ o potvrđivanju Garancije između Republike Srbije koju zastupa Vlada Republike 
 
 <a id="cl2-st634"></a>Funkcija:
 
+<a id="cl2-st635"></a>Pomoćnik potpredsednika
+
+<a id="cl2-st636"></a>KONTAKT PODACI
+
+<a id="cl2-st637"></a>Adresa: Deutsche Bank AG
+
+<a id="cl2-st638"></a>Taunusanlage 12, 60325 Frankfurt am Main
+
+<a id="cl2-st639"></a>N/R: Galina Zimmer / Christian Gales
+
+<a id="cl2-st640"></a>Email: stef.lux@db.com / galina.zimmer@db.com /
+
 #### christian.gales@db.com
 
 ###### Član 3 – Broj telefona: +352 421222970

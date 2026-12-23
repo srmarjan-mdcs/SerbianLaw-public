@@ -174,11 +174,343 @@ o normativima i standardima uslova rada univerziteta i fakulteta za delatnosti k
 
 <a id="cl8-st25"></a>– filozofski fakulteti,
 
+<a id="cl8-st26"></a>– filološki fakulteti, i
+
+<a id="cl8-st27"></a>– učiteljski fakulteti
+
 #### 9. Normativna grupa
 
 ###### Član 9 – – fakulteti umetnosti
 
 <a id="cl9-st1"></a>Normativno-nastavne grupe za predavanje i vežbe po normativnim grupama fakulteta, i po godinama osnovnih studija jesu:
+
+- 1. Normativna grupa
+
+<a id="cl9-st2"></a>nastavne grupe
+
+<a id="cl9-st3"></a>godine studija
+
+<a id="cl9-st4"></a>za
+
+- 1. godinu
+- 2. godinu
+- 3. godinu
+- 4. godinu
+- 5. godinu
+
+<a id="cl9-st5"></a>predavanja
+
+<a id="cl9-st6"></a>140
+
+<a id="cl9-st7"></a>105
+
+<a id="cl9-st8"></a>85
+
+<a id="cl9-st9"></a>65
+
+<a id="cl9-st10"></a>55
+
+<a id="cl9-st11"></a>vežbe
+
+<a id="cl9-st12"></a>50
+
+<a id="cl9-st13"></a>45
+
+<a id="cl9-st14"></a>40
+
+<a id="cl9-st15"></a>35
+
+<a id="cl9-st16"></a>30
+
+- 2. Normativna grupa
+
+<a id="cl9-st17"></a>nastavne grupe
+
+<a id="cl9-st18"></a>godine studija
+
+<a id="cl9-st19"></a>za
+
+- 1. godinu
+- 2. godinu
+- 3. godinu
+- 4. godinu
+- 5. godinu
+
+<a id="cl9-st20"></a>predavanja
+
+<a id="cl9-st21"></a>110
+
+<a id="cl9-st22"></a>85
+
+<a id="cl9-st23"></a>65
+
+<a id="cl9-st24"></a>50
+
+<a id="cl9-st25"></a>40
+
+<a id="cl9-st26"></a>vežbe
+
+<a id="cl9-st27"></a>40
+
+<a id="cl9-st28"></a>35
+
+<a id="cl9-st29"></a>30
+
+<a id="cl9-st30"></a>30
+
+<a id="cl9-st31"></a>25
+
+- 3. Normativna grupa
+
+<a id="cl9-st32"></a>nastavne grupe
+
+<a id="cl9-st33"></a>godine studija
+
+<a id="cl9-st34"></a>za
+
+- 1. godinu
+- 2. godinu
+- 3. godinu
+- 4. godinu
+- 5. godinu
+
+<a id="cl9-st35"></a>predavanja
+
+<a id="cl9-st36"></a>95
+
+<a id="cl9-st37"></a>75
+
+<a id="cl9-st38"></a>55
+
+<a id="cl9-st39"></a>45
+
+<a id="cl9-st40"></a>35
+
+<a id="cl9-st41"></a>vežbe
+
+<a id="cl9-st42"></a>35
+
+<a id="cl9-st43"></a>30
+
+<a id="cl9-st44"></a>25
+
+<a id="cl9-st45"></a>25
+
+<a id="cl9-st46"></a>20
+
+- 4. Normativna grupa
+
+<a id="cl9-st47"></a>nastavne grupe
+
+<a id="cl9-st48"></a>godine studija
+
+<a id="cl9-st49"></a>za
+
+- 1. godinu
+- 2. godinu
+- 3. godinu
+- 4. godinu
+- 5. godinu
+
+<a id="cl9-st50"></a>predavanja
+
+<a id="cl9-st51"></a>90
+
+<a id="cl9-st52"></a>70
+
+<a id="cl9-st53"></a>50
+
+<a id="cl9-st54"></a>40
+
+<a id="cl9-st55"></a>30
+
+<a id="cl9-st56"></a>vežbe
+
+<a id="cl9-st57"></a>30
+
+<a id="cl9-st58"></a>25
+
+<a id="cl9-st59"></a>20
+
+<a id="cl9-st60"></a>15
+
+<a id="cl9-st61"></a>15
+
+- 5. Normativna grupa
+
+<a id="cl9-st62"></a>nastavne
+
+<a id="cl9-st63"></a>godine studija
+
+<a id="cl9-st64"></a>grupe za
+
+- 1. godinu
+- 2. godinu
+- 3. godinu
+- 4. godinu
+- 5. godinu
+- 6. godinu
+
+<a id="cl9-st65"></a>predavanja
+
+<a id="cl9-st66"></a>85
+
+<a id="cl9-st67"></a>65
+
+<a id="cl9-st68"></a>45
+
+<a id="cl9-st69"></a>35
+
+<a id="cl9-st70"></a>25
+
+<a id="cl9-st71"></a>25
+
+<a id="cl9-st72"></a>vežbe
+
+<a id="cl9-st73"></a>25
+
+<a id="cl9-st74"></a>20
+
+<a id="cl9-st75"></a>15
+
+<a id="cl9-st76"></a>10
+
+<a id="cl9-st77"></a>10
+
+<a id="cl9-st78"></a>10
+
+- 6. Normativna grupa
+
+<a id="cl9-st79"></a>nastavne
+
+<a id="cl9-st80"></a>godine studija
+
+<a id="cl9-st81"></a>grupe za
+
+- 1. godinu
+- 2. godinu
+- 3. godinu
+- 4. godinu
+- 5. godinu
+- 6. godinu
+
+<a id="cl9-st82"></a>predavanja
+
+<a id="cl9-st83"></a>80
+
+<a id="cl9-st84"></a>60
+
+<a id="cl9-st85"></a>45
+
+<a id="cl9-st86"></a>30
+
+<a id="cl9-st87"></a>25
+
+<a id="cl9-st88"></a>25
+
+<a id="cl9-st89"></a>vežbe
+
+<a id="cl9-st90"></a>25
+
+<a id="cl9-st91"></a>20
+
+<a id="cl9-st92"></a>15
+
+<a id="cl9-st93"></a>10
+
+<a id="cl9-st94"></a>10
+
+<a id="cl9-st95"></a>10
+
+- 7. Normativna grupa
+
+<a id="cl9-st96"></a>nastavne grupe
+
+<a id="cl9-st97"></a>godine studija
+
+<a id="cl9-st98"></a>za
+
+- 1. godinu
+- 2. godinu
+- 3. godinu
+- 4. godinu
+- 5. godinu
+
+<a id="cl9-st99"></a>predavanja
+
+<a id="cl9-st100"></a>70
+
+<a id="cl9-st101"></a>50
+
+<a id="cl9-st102"></a>40
+
+<a id="cl9-st103"></a>30
+
+<a id="cl9-st104"></a>25
+
+<a id="cl9-st105"></a>vežbe
+
+<a id="cl9-st106"></a>25
+
+<a id="cl9-st107"></a>20
+
+<a id="cl9-st108"></a>15
+
+<a id="cl9-st109"></a>10
+
+<a id="cl9-st110"></a>10
+
+- 8. Normativna grupa
+
+<a id="cl9-st111"></a>nastavne grupe
+
+<a id="cl9-st112"></a>godine studija
+
+<a id="cl9-st113"></a>za
+
+- 1. godinu
+- 2. godinu
+- 3. godinu
+- 4. godinu
+- 5. godinu
+
+<a id="cl9-st114"></a>predavanja
+
+<a id="cl9-st115"></a>60
+
+<a id="cl9-st116"></a>40
+
+<a id="cl9-st117"></a>30
+
+<a id="cl9-st118"></a>20
+
+<a id="cl9-st119"></a>20
+
+<a id="cl9-st120"></a>vežbe
+
+<a id="cl9-st121"></a>20
+
+<a id="cl9-st122"></a>15
+
+<a id="cl9-st123"></a>10
+
+<a id="cl9-st124"></a>10
+
+<a id="cl9-st125"></a>10
+
+- 9. Normativna grupa
+
+<a id="cl9-st126"></a>nastavne grupe
+
+<a id="cl9-st127"></a>godine studija
+
+<a id="cl9-st128"></a>za
+
+<a id="cl9-st129"></a>sve godine studija
+
+<a id="cl9-st130"></a>predavanja
+
+<a id="cl9-st131"></a>12
 
 ##### vežbe
 

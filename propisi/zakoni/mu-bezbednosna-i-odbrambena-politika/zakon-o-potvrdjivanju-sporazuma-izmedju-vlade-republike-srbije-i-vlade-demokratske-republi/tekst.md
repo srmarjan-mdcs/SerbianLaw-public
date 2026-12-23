@@ -148,6 +148,16 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Demokratske Rep
 
 <a id="cl2-st53"></a>Sačinjeno u Beogradu, 26. septembra 2023. godine, u po dva originalna primerka, svaki na srpskom, portugalskom i engleskom jeziku, pri čemu je svaki tekst podjednako verodostojan. U slučaju potrebe za tumačenjem, engleski tekst će biti merodavan.
 
+<a id="cl2-st54"></a>ZA VLADU
+
+<a id="cl2-st55"></a>REPUBLIKE SRBIJE
+
+<a id="cl2-st56"></a>______________________
+
+<a id="cl2-st57"></a>ZA VLADU
+
+<a id="cl2-st58"></a>DEMOKRATSKE REPUBLIKE
+
 #### SAO TOME I PRINSIPE
 
 ###### Član 3 – __________________________

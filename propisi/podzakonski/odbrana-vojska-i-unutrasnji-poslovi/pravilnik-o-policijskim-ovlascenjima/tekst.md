@@ -259,7 +259,7 @@ o policijskim ovlašćenjima
 
 <a id="cl28-st1"></a>Na postupak dovođenja lica bez pisanog naloga primenjuju se odredbe ovog pravilnika koje se odnose na dovođenje na osnovu pisanog naloga.
 
-#### Zadržavanje lica
+#### Zadržavanje lica i privremeno ograničenje slobode kretanja – Zadržavanje lica
 
 ###### Član 29 – Prava zadržanog lica
 

@@ -16,8 +16,6 @@ o putnim ispravama
 
 <a id="cl2-st2"></a>Putna isprava služi njenom imaocu za dokazivanje identiteta i kao dokaz o državljanstvu Republike Srbije.
 
-#### **Službeni glasnik RS, broj 81/2019
-
 ###### Član 3 – Pravo na putnu ispravu
 
 <a id="cl3-st1"></a>Državljanin Republike Srbije ima pravo na putnu ispravu pod uslovima koji su propisani ovim zakonom.
@@ -116,8 +114,6 @@ o putnim ispravama
 
 <a id="cl19-st5"></a>Licu kome se iz objektivnih razloga trajnog karaktera ne mogu uzeti otisci prstiju novi pasoš izdaje se sa rokom važenja od deset godina.
 
-#### **Službeni glasnik RS, broj 81/2019
-
 ###### Član 20 – Rok važenja diplomatskog i službenog pasoša
 
 <a id="cl20-st1"></a>Diplomatski pasoš i službeni pasoš izdaju se sa rokom važenja od pet godina.
@@ -210,8 +206,6 @@ o putnim ispravama
 <a id="cl28-st2"></a>Zahtev za izdavanje pasoša za lica koja žive u inostranstvu sadrži i podatke o mestu i državi boravišta, odnosno prebivališta u inostranstvu.
 
 <a id="cl28-st3"></a>Sadržina zahteva za izdavanje putnog lista smatra se potpunom ukoliko je zahtev za izdavanje putnog lista podnet bez prisustva lica koje je u inostranstvu bez putne isprave, a nadležni organ iz člana 17. ovog zakona nesporno utvrdi identitet lica.
-
-#### **Službeni glasnik RS, broj 81/2019
 
 ###### Član 29 – Podnošenje zahteva za maloletna ili poslovno nesposobna lica
 

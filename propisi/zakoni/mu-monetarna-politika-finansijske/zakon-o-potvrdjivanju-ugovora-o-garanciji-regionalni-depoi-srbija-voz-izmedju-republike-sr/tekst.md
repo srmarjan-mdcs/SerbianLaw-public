@@ -428,6 +428,8 @@ o potvrđivanju Ugovora o garanciji (Regionalni depoi Srbija Voz) između Republ
 
 <a id="cl2-st201"></a>Potpisuje:
 
+<a id="cl2-st202"></a>______________________________
+
 #### Ime: Matteo Colangeli
 
 ###### Član 3 – Funkcija: Direktor, regionalni šef za Zapadni Balkan

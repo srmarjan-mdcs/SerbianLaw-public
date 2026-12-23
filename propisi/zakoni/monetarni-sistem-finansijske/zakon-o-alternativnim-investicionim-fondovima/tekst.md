@@ -128,8 +128,6 @@ o alternativnim investicionim fondovima
 
 <a id="cl2-st6"></a>Pojmovi: regulisano tržište, multilateralna trgovačka platforma (MTP), OTC tržište, kliring, saldiranje, insajderska informacija, bliska povezanost, kontrola, finansijski instrument, instrumenti tržišta novca, prenosive hartije od vrednosti, kreditna institucija, matično društvo, zavisno društvo, elektronski oblik, finansijski posrednik, investiciono društvo, vezani zastupnik, prodaja na kratko i pravne posledice osude imaju značenje određeno zakonom kojim se uređuje tržište kapitala.
 
-#### **Službeni glasnik RS, broj 109/2025
-
 ###### Član 3 – Izuzeci od primene
 
 <a id="cl3-st1"></a>Ovaj zakon ne primenjuje se na:
@@ -2066,7 +2064,7 @@ o alternativnim investicionim fondovima
 
 <a id="cl121-st2"></a>Lice koje vodi registar investicionih jedinica dužno je da čuva deset godina dokumentaciju o raspolaganju investicionim jedinicama AIF-a.
 
-#### 1. Utvrđivanje neto vrednosti imovine AIF-a
+#### IX. UTVRĐIVANJE VREDNOSTI IMOVINE I CENE UDELA AIF-a – 1. Utvrđivanje neto vrednosti imovine AIF-a
 
 ###### Član 122
 

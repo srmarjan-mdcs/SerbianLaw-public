@@ -808,6 +808,32 @@ Boris Tadić, s.r.
 
 <a id="cl2-st392"></a>..................................................
 
+<a id="cl2-st393"></a>Ime i prezime
+
+<a id="cl2-st394"></a>Ime i prezime
+
+<a id="cl2-st395"></a>Funkcija
+
+<a id="cl2-st396"></a>Funkcija
+
+<a id="cl2-st397"></a>Pariz, 4. novembar 2011. godine
+
+<a id="cl2-st398"></a>Za Banku za razvoj Saveta Evrope
+
+<a id="cl2-st399"></a>Imre Tarafas
+
+<a id="cl2-st400"></a>…………………………………
+
+<a id="cl2-st401"></a>guverner / viceguverner
+
+<a id="cl2-st402"></a>SPISAK PRILOGA
+
+<a id="cl2-st403"></a>PRILOG 1 OPIS PROJEKTA
+
+<a id="cl2-st404"></a>PRILOG 2 PROPRATNO PISMO (OBRASCI): – Prilog 2a: Propratno pismo za zajam u evrima sa fiksnom kamatnom stopom – Prilog 2b: Propratno pismo za zajam u evrima sa varijabilnom kamatnom stopom
+
+<a id="cl2-st405"></a>PRILOG 3 IZVEŠTAJI O PRAĆENJU (OBRASCI) – Tabela 1: Ukupni troškovi – Tabela 2a: Plan nabavki – Tabela 2b: Spisak dodeljenih ugovora – Tabela 3: Korišćenje zajma – Tabela 4: Izvori finansiranja
+
 #### PRILOG 4 TEHNIČKI INDIKATORI
 
 ###### Član 3

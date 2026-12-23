@@ -108,7 +108,7 @@ o potvrđivanju Sporazuma između Vlade Republike Srbije i Vlade Republike Finsk
 
 <a id="cl2-st33"></a>Ministarstvo spoljnih poslova Republike Srbije koristi i ovu priliku da Ambasadi Finske u Beogradu ponovi izraze dubokog poštovanja.
 
-#### BEOGRAD
+#### Beograd, 15. april 2015. godine – AMBASADA FINSKE – BEOGRAD
 
 ###### Član 3
 

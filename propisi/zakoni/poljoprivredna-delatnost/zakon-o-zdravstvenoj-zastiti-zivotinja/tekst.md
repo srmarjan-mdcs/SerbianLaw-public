@@ -70,3 +70,7 @@ o zdravstvenoj zaštiti životinja
 
 - 1. prestala je da važi (vidi član 169. Zakona - 91/2005-3)
 - 2. Stočarsko-veterinarski centar za reprodukciju i veštačko osemenjavanje „Niš” sa sedištem u Nišu.**
+
+## Potpis i prilozi (posle člana 49đ)
+
+**Službeni glasnik RS, broj 50/1992

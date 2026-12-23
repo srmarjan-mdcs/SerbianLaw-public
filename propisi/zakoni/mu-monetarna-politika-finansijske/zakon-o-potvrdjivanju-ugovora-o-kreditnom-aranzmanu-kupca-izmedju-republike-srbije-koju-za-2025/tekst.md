@@ -7598,6 +7598,50 @@ o potvrđivanju Ugovora o kreditnom aranžmanu kupca, između Republike Srbije k
 
 <a id="cl2-st3593"></a>...................................
 
+<a id="cl2-st3594"></a>Za i u ime
+
+<a id="cl2-st3595"></a>[Postojeći Zajmodavac]
+
+<a id="cl2-st3596"></a>PRILOG 11. KONTAKT PODACI
+
+<a id="cl2-st3597"></a>ZA ZAJMOPRIMCA
+
+<a id="cl2-st3598"></a>REPUBLIKA SRBIJA, KOJU ZASTUPA VLADA REPUBLIKE SRBIJE POSTUPAJUĆI PREKO MINISTARSTVA FINANSIJA
+
+<a id="cl2-st3599"></a>Adresa: Kneza Miloša 20 11000 Beograd Republika Srbija
+
+<a id="cl2-st3600"></a>Telefon: + 381 11 765 2012 / +381 11 765 2742
+
+<a id="cl2-st3601"></a>E-pošta: kabinet@mfin.gov.rs / uprava@javnidug.gov.rs
+
+<a id="cl2-st3602"></a>ZA ECA AGENTA I ZAJMODAVCE
+
+<a id="cl2-st3603"></a>ESA Agent (za sebe i za račun Zajmodavaca)
+
+<a id="cl2-st3604"></a>Za sva pitanja (osim pitanja administracije/operacije)
+
+<a id="cl2-st3605"></a>NATIXIS
+
+<a id="cl2-st3606"></a>Adresa: 7 promenade Germaine Sablon 75013 Paris France
+
+<a id="cl2-st3607"></a>Ime službenika: Thi Xuân Viên LE / Morgan ROY
+
+<a id="cl2-st3608"></a>Sektor: Export & Infrastructure Agency
+
+<a id="cl2-st3609"></a>Telefon: +33 1 58 19 47 00 / +33 1 58 32 72 88
+
+<a id="cl2-st3610"></a>E-pošta: thixuanvien.le@natixis.com / morgan.roy@natixis.com
+
+<a id="cl2-st3611"></a>Samo za pitanja administracije/operacije
+
+<a id="cl2-st3612"></a>NATIXIS
+
+<a id="cl2-st3613"></a>Adresa: 5 Avenue de le Liberté 94220 Charenton-Le-Pont France
+
+<a id="cl2-st3614"></a>Ime službenika: Patricia ADDELISSE
+
+<a id="cl2-st3615"></a>Sektor: Head of Loan Admin 1 Back Office
+
 #### Telefon: + 33 1 58 32 62 03 / + 33 1 58 32 63 10
 
 ###### Član 3 – E-pošta: bal-psf-bo-aei-ref@natixis.com / patricia.addelisse@natixis.com

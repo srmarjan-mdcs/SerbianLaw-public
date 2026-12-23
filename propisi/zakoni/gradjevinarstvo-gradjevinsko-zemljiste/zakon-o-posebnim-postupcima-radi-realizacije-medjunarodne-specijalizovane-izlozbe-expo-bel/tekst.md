@@ -179,3 +179,7 @@ o posebnim postupcima radi realizacije međunarodne specijalizovane izložbe EXP
 ###### Član 6
 
 <a id="izm-91-2025-cl6-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Potpis i prilozi (posle člana 18)
+
+ODREDBE KOJE NISU UNETE U "PREČIŠĆENI TEKST" ZAKONA

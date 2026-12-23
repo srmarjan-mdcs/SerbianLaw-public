@@ -870,3 +870,7 @@ Zakon prestaje da važi danom početka primene Zakona o prevozu putnika u drumsk
 ###### Član 29
 
 <a id="izm-18-2010-cl29-st1"></a>Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Potpis i prilozi (posle člana 79)
+
+* Službeni list SRJ, broj 44/1999

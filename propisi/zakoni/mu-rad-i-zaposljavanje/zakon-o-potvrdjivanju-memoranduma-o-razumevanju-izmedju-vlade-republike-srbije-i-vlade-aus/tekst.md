@@ -125,7 +125,7 @@ o potvrđivanju Memoranduma o razumevanju između Vlade Republike Srbije i Vlade
 
 <a id="cl2-st39"></a>Miroljub Petrović,
 
-#### Lyndall Sachs, PSM
+#### Ambasador Republike Srbije u Australiji – Za Vladu Australije – Lyndall Sachs, PSM
 
 ###### Član 3 – Šef Protokola Ministarstva za spoljne poslove i trgovinu Australije
 

@@ -110,6 +110,34 @@ o visini i načinu obračuna i naplate takse za izdavanje akta o uslovima zašti
 
 <a id="cl2-st47"></a>Po objektu i površini:
 
+<a id="cl2-st48"></a>– do 50 m²
+
+<a id="cl2-st49"></a>– 50 do 100 m²
+
+<a id="cl2-st50"></a>– preko 100 m²
+
+<a id="cl2-st51"></a>15.000,00
+
+<a id="cl2-st52"></a>20.000,00
+
+<a id="cl2-st53"></a>25.000,00
+
+<a id="cl2-st54"></a>Drugi objekti (pomoćni objekti, garaže, šupe i sl.)
+
+<a id="cl2-st55"></a>10.000,00
+
+<a id="cl2-st56"></a>Infrastrukturni objekti
+
+<a id="cl2-st57"></a>(linijski infrastrukturni objekti i komunalna infrastruktura)
+
+<a id="cl2-st58"></a>30.000,00
+
+<a id="cl2-st59"></a>Osnove
+
+<a id="cl2-st60"></a>Studija procene uticaja na životnu sredinu
+
+<a id="cl2-st61"></a>35.000,00
+
 #### Ocena prihvatljivosti
 
 ###### Član 3 – 35.000,00

@@ -3739,7 +3739,7 @@ Pravilnik o izmenama i dopunama Pravilnika o porezu na dodatu vrednost ("Službe
 
 <a id="cl250-st2"></a>U obrascima PPP PDV i Prilog 1 ne unose se podaci u osenčena polja.
 
-### XXIXa PROMENA PORESKOG PERIODA NA ZAHTEV OBVEZNIKA PDV
+### Čl. 251-258. Brisani su (vidi član 13. Pravilnika – 71/2026-273) – XXIXa PROMENA PORESKOG PERIODA NA ZAHTEV OBVEZNIKA PDV
 
 ###### Član 258a
 

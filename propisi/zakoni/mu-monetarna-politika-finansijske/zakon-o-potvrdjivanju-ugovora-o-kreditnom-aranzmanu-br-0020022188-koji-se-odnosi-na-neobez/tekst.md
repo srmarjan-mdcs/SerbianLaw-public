@@ -8779,7 +8779,7 @@ o potvrđivanju Ugovora o kreditnom aranžmanu br. 0020022188 koji se odnosi na 
 
 <a id="cl2-st4153"></a>Za:
 
-#### Raj Subba
+#### Lindsay Cane – Raj Subba
 
 ###### Član 3 – Stranica za potpisivanje – UKEF Ugovor o kreditnom aranžmanu br. 0020022188 – Moravski koridor
 
