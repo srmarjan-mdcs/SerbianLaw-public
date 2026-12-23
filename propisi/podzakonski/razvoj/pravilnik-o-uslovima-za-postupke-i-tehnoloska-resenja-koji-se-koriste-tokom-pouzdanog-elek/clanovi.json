@@ -1,0 +1,310 @@
+{
+ "akt": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek",
+ "verzija": "87/2020",
+ "uvod": [
+  "Na osnovu člana 62. stav 3. Zakona o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju („Službeni glasnik RSˮ, broj 94/17),",
+  "Ministar trgovine, turizma i telekomunikacija donosi",
+  "PRAVILNIK",
+  "o uslovima za postupke i tehnološka rešenja koji se koriste tokom pouzdanog elektronskog čuvanja dokumenta",
+  "\"Službeni glasnik RS\", br. 94 od 7. decembra 2018, 87 od 19. juna 2020."
+ ],
+ "sluzbeni_glasnik": [
+  "94/2018",
+  "87/2020"
+ ],
+ "clanovi": [
+  {
+   "broj": "1",
+   "naslov": "Uvodna odredba",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovim pravilnikom propisuju se uslovi za postupke i tehnološka rešenja koji se koriste tokom pouzdanog elektronskog čuvanja dokumenta koji u izvornom obliku sadrži kvalifikovani elektronski potpis odnosno pečat i dokumenta kojem je kvalifikovanim elektronskim potpisom odnosno pečatom potvrđena vernost izvornom dokumentu i tačnost dodatno uključenih podataka u skladu sa članom 61. stav 1. tačka 4) Zakona o elektronskom dokumentu, elektronskoj identifikaciji i uslugama od poverenja u elektronskom poslovanju (u daljem tekstu: Zakon).",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-1/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-1"
+  },
+  {
+   "broj": "2",
+   "naslov": "Interna pravila",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pouzdano elektronsko čuvanje dokumenta vrši se u skladu sa internim pravilima za pouzdano elektronsko čuvanje dokumenta (u daljem tekstu: interna pravila), na osnovu kojih se postupa tokom pouzdanog elektronskog čuvanja, a kojima se obezbeđuje da pouzdano elektronsko čuvanje ispunjava uslove iz Zakona.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-2/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-2"
+  },
+  {
+   "broj": "3",
+   "naslov": "Ciljevi pouzdanog čuvanja",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Kako bi se obezbedila mogućnost dokazivanja validnosti kvalifikovanog elektronskog potpisa odnosno pečata tokom celog perioda čuvanja, pouzdano elektronsko čuvanje dokumenta podrazumeva obezbeđenje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3/st-1/t-1",
+       "tekst": "1) dokaza da je dokument postojao u tačno određenom trenutku, zasnovano na kvalifikovanom vremenskom žigu;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3/st-1/t-2",
+       "tekst": "2) održavanje statusa validnosti kvalifikovanog elektronskog potpisa ili pečata u odnosu na vremenski trenutak iz tačke 1) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3/st-1/t-3",
+       "tekst": "3) dostupnosti izvorno čuvanog elektronskog dokumenta i svih dodatnih podataka kojima se potvrđuje ispunjenost uslova iz tač. 1) i 2) ovog člana;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3/st-1/t-4",
+       "tekst": "4) održavanja poverenja u integritet i autentičnost svih podataka iz tačke 3) ovog člana pod pretpostavkom da tokom perioda čuvanja može da se pojavi sumnja u prethodno korišćene kriptografske algoritme, heš funkcije i postupke ili da se dogodi opoziv sertifikata korisnika ili sertifikata pružaoca usluge od poverenja."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3"
+  },
+  {
+   "broj": "3a",
+   "naslov": "Primena standarda",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Usluga kvalifikovanog elektronskog čuvanja dokumenata obavlja se saglasno zahtevima sledećih standarda:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3a/st-1/t-1",
+       "tekst": "1) ETSI TS 119 511 „Electronic Signatures and Infrastructures (ESI); Policy and security requirements for trust service providers providing long-term preservation of digital signatures or general data using digital signature techniques”;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3a/st-1/t-2",
+       "tekst": "2) ETSI TS 119 512 „Electronic Signatures and Infrastructures (ESI); Protocols for trust service providers providing long-term data preservation services”."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3a/st-1"
+    },
+    {
+     "tekst": "Usluga kvalifikovanog elektronskog čuvanja dokumenta obavlja se i saglasno zahtevima iz drugih standarda na koje se iz standarda iz stava 1. ovog člana direktno i indirektno upućuje, odgovarajućim međunarodnim standardima i preporukama.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3a/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-3a"
+  },
+  {
+   "broj": "4",
+   "naslov": "Kvalifikovani elektronski potpis, odnosno pečat na dokumentu koji se pouzdano elektronski čuva",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dokument koji se pouzdano elektronski čuva obavezno mora da ima pridružen kvalifikovani elektronski potpis odnosno pečat, bez obzira da li je u pitanju dokument koji u izvornom obliku sadrži kvalifikovani elektronski potpis, odnosno pečat ili dokument kojem je kvalifikovanim elektronskim potpisom odnosno pečatom iz člana 61. stav 1. tačka 4) Zakona potvrđena vernost izvornom dokumentu i tačnost dodatno uključenih podataka.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-4/st-1"
+    },
+    {
+     "tekst": "Format kvalifikovanog elektronskog potpisa odnosno pečata iz stava 1. ovog člana mora da ispunjava jedan od uslova:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-4/st-2/t-1",
+       "tekst": "1) PDF u skladu sa ISO 32000 „Document management Portable document format” i PAdES formatom elektronskog potpisa odnosno pečata u skladu sa ETSI EN 319 142 „Electronic Signatures and Infrastructures (ESI); PAdES digital signatures”;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-4/st-2/t-2",
+       "tekst": "2) ASiC-S kontejner koji u sebi sadrži dokument i elektronski potpis odnosno pečat tog dokumenta u XAdES ili CAdES formatu u skladu sa ETSI EN 319 162 „Electronic Signatures and Infrastructures (ESI); Associated Signature Containers (ASiC)”;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-4/st-2/t-3",
+       "tekst": "3) XAdES format elektronskog potpisa odnosno pečata koji u sebi sadrži potpisan odnosno pečatiran dokument u skladu sa ETSI EN 319 132 „Electronic Signatures and Infrastructures (ESI); XAdES digital signatures”;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-4/st-2/t-4",
+       "tekst": "4) CAdES format elektronskog potpisa odnosno pečata koji u sebi sadrži potpisan odnosno pečatiran dokument u skladu sa ETSI EN 319 122 „Electronic Signatures and Infrastructures (ESI); CAdES digital signatures”."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-4/st-2"
+    },
+    {
+     "tekst": "Nivoi XAdES, CAdES i PAdES formata elektronskog potpisa odnosno pečata iz stava 1. ovog člana moraju redom biti XAdES-B-LTA ili XAdES-E-A, CAdES-B-LTA ili CAdES-E-A i PAdES-B-LTA ili PAdES-E-LTV.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-4/st-3"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-4"
+  },
+  {
+   "broj": "5",
+   "naslov": "Nadogradnja kvalifikovanog elektronskog potpisa, odnosno pečata",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Prilikom otpočinjanja pouzdanog elektronskog čuvanja, vrši se postupak nadogradnje kvalifikovanog elektronskog potpisa, odnosno pečata u XAdES, CAdES ili PAdES formatu na dokumentu koji se čuva, što uključuje:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-5/st-1/t-1",
+       "tekst": "1) ukoliko je kvalifikovani elektronski potpis odnosno pečat na osnovnom XAdES, CAdES odnosno PAdES nivou, kvalifikovanom elektronskom potpisu odnosno pečatu dodaje se kvalifikovani vremenski žig;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-5/st-1/t-2",
+       "tekst": "2) vrši se validacija kvalifikovanog elektronskog potpisa odnosno pečata i tom prilikom se pribavljaju podaci za proveru validnosti kao što su sertifikati i statusi opozvanosti;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-5/st-1/t-3",
+       "tekst": "3) u skladu sa formatom, kvalifikovanom elektronskom potpisu, odnosno pečatu se dodaju nedostajući podaci za proveru validnosti, računa se heš originalno potpisanog odnosno pečatiranog dokumenta zajedno sa samim potpisom odnosno pečatom, kreira se kvalifikovani vremenski žig na osnovu tog heša i u kvalifikovani elektronski potpis odnosno pečat se dodaje i taj vremenski žig."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-5/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-5"
+  },
+  {
+   "broj": "6",
+   "naslov": "Kvalifikovani elektronski potpis odnosno pečat na dokumentu koji se prima na pouzdano elektronsko čuvanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Dokument koji se prima na pouzdano elektronsko čuvanje mora da ispuni uslove iz člana 4. st. 1. i 2. ovog pravilnika, kao i uslov da je nakon nadogradnje kvalifikovanog elektronskog potpisa odnosno pečata u skladu sa članom 5. ovog pravilnika moguće obezbediti nivoe iz člana 4. stav 3. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-6/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-6"
+  },
+  {
+   "broj": "7",
+   "naslov": "Ponovna nadogradnja kvalifikovanog elektronskog potpisa odnosno pečata",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ponovna nadogradnja kvalifikovanog elektronskog potpisa odnosno pečata na elektronskom dokumentu koji se čuva vrši se obavezno pre nego što:",
+     "tacke": [
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-7/st-1/t-1",
+       "tekst": "1) istekne sertifikat poslednjeg vremenskog žiga u kvalifikovanom elektronskom potpisu odnosno pečatu;"
+      },
+      {
+       "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-7/st-1/t-2",
+       "tekst": "2) iz tehničkih ili formalnih razloga kriptografski algoritam ili heš algoritam koji je upotrebljen u poslednjem vremenskom žigu u kvalifikovanom elektronskom potpisu odnosno pečatu može postati osnov osporavanja validnosti kvalifikovanog elektronskog potpisa odnosno pečata."
+      }
+     ],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-7/st-1"
+    },
+    {
+     "tekst": "Ponovna nadogradnja kvalifikovanog elektronskog potpisa odnosno pečata obavlja se po postupku iz člana 5. ovog pravilnika.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-7/st-2"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-7"
+  },
+  {
+   "broj": "8",
+   "naslov": "Informacioni sistem za pouzdano elektronsko čuvanje",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Pouzdano elektronsko čuvanje dokumenta vrši se u okviru za to namenjenog informacionog sistema (u daljem tekstu: informacioni sistem) kojim upravlja i o kojem se stara rukovalac čuvanja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-8/st-1"
+    },
+    {
+     "tekst": "Informacioni sistemi, zajedno sa odgovarajućim merama određenim internim pravilima, mora da obezbedi da se ponovna nadogradnja kvalifikovanog elektronskog potpisa, odnosno pečata vrši blagovremeno, kako bi se obezbedila mogućnost dokazivanja validnosti kvalifikovanog elektronskog potpisa, odnosno pečata tokom celog perioda čuvanja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-8/st-2"
+    },
+    {
+     "tekst": "Informacioni sistem mora da obezbedi visok nivo zaštite od gubitaka podataka koji se čuvaju, narušavanja integriteta tih podataka i neovlašćenog pristupa tim podacima.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-8/st-3"
+    },
+    {
+     "tekst": "Rukovalac čuvanja upravlja informacionim sistemom saglasno standardu ISO/IEC 27001 „Information security management” na način da se smatraju visokorizičnim incidenti koji dovode do gubitaka podataka koji se čuvaju, narušavanja integriteta tih podataka, neovlašćenog pristupa tim podacima ili gubitka mogućnosti dokazivanja validnosti kvalifikovanog elektronskog potpisa odnosno pečata tokom celog perioda čuvanja.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-8/st-4"
+    },
+    {
+     "tekst": "Mere zaštite zahtevane standardom iz stava 4. ovog člana dokumentuju se u okviru internih pravila.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-8/st-5"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-8"
+  },
+  {
+   "broj": "9",
+   "naslov": null,
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "U cilju obezbeđivanja tokova pristupa, razmene i obrade podataka, u skladu sa potvrđenim međunarodnim sporazumima, Ministarstvo unutrašnjih poslova može da, pored primene ovog pravilnika, primenjuje i druge uslove koji se odnose na pouzdano elektronsko čuvanje dokumenta, a koji se primenjuju usled specifičnosti informacionih sistema i tehničko-tehnoloških postupaka u Ministarstvu unutrašnjih poslova.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-9/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-9"
+  },
+  {
+   "broj": "10",
+   "naslov": "Stupanje na snagu",
+   "deo": null,
+   "glava": null,
+   "odeljak": null,
+   "pododeljak": null,
+   "stavovi": [
+    {
+     "tekst": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.",
+     "tacke": [],
+     "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-10/st-1"
+    }
+   ],
+   "id": "pravilnik-o-uslovima-za-postupke-i-tehnoloska-resenja-koji-se-koriste-tokom-pouzdanog-elek/cl-10"
+  }
+ ],
+ "napomene_redakcije": [],
+ "prilozi": [
+  {
+   "posle_clana": "10",
+   "tekst": [
+    "Broj 110-00-53/2018-12",
+    "U Beogradu, 21. novembra 2018. godine",
+    "Ministar,",
+    "dr Rasim Ljajić, s.r."
+   ]
+  }
+ ]
+}

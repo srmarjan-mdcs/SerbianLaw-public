@@ -1,0 +1,67 @@
+{
+  "id": "pravilnik-o-blizim-uslovima-za-raspodelu-i-koriscenje-sredstava-za-primenu-mera-energetske",
+  "naziv": "Pravilnik o bližim uslovima za raspodelu i korišćenje sredstava za primenu mera energetske efikasnosti",
+  "vrsta": "pravilnik",
+  "donosilac": "Ministar rudarstva i energetike",
+  "polozaj": "pravilnik",
+  "osnov_donosenja": [
+    {
+      "akt": "zakon-o-energetskoj-efikasnosti-i-racionalnoj-upotrebi-energije",
+      "clanovi": [
+        "75"
+      ],
+      "izvor": [
+        "pis",
+        "uvod"
+      ]
+    }
+  ],
+  "oblast": [
+    "REPUBLIČKI PROPISI",
+    "XIV SAOBRAĆAJ, VEZE I ENERGETIKA",
+    "7. Energetika"
+  ],
+  "status": "važeći",
+  "sluzbeni_glasnik": [
+    {
+      "broj": "12/2022",
+      "opis": "osnovni tekst",
+      "uloga": "osnovni",
+      "datum_objave": "2022-02-01"
+    },
+    {
+      "broj": "48/2024",
+      "opis": null,
+      "uloga": "izmene",
+      "datum_objave": "2024-05-31"
+    }
+  ],
+  "verzija": {
+    "zakljucno_sa": "48/2024",
+    "vrsta_teksta": "redakcijski prečišćen tekst (PIS, nezvanični)"
+  },
+  "izvor": {
+    "naziv": "Pravno-informacioni sistem Republike Srbije (PIS)",
+    "url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e7cd19d4-64d9-44d6-abc0-7ddf12c9dfa9",
+    "url_teksta": "https://reg.pravno-informacioni-sistem.rs/api/viewAct/e7cd19d4-64d9-44d6-abc0-7ddf12c9dfa9?lawActId=437242",
+    "pis_guid": "e7cd19d4-64d9-44d6-abc0-7ddf12c9dfa9",
+    "pis_id": 437242,
+    "verzija_guid": "98141935-7786-42fc-9281-df5ed847d567",
+    "eli": "/eli/rep/sgrs/ministarstva/pravilnik/2022/12/2",
+    "glasnici_u_pis": [
+      "12/2022",
+      "48/2024"
+    ],
+    "preuzeto": "2026-12-11",
+    "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
+    "sha256_izvorni_txt": "f681b235f0c9bfcce35d806645ca767dbb66e7bc9050f19377eb6870745a4471",
+    "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
+  },
+  "uvoz": {
+    "alat": "alati/uvoz_podzakonskih.py",
+    "izvor_metapodataka": "registar/podzakonski.jsonl",
+    "datum_objave_iz": "zaglavlje izvornog teksta (PIS), kad se broj poklapa sa registrom",
+    "nedostaje": [],
+    "osnov_donosenja_iz": "PIS veze (osnov donošenja) i uvod akta („Na osnovu člana …“)"
+  }
+}

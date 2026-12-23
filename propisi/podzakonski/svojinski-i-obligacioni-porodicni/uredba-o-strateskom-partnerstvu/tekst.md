@@ -236,6 +236,8 @@ o strateškom partnerstvu
 
 <a id="cl21-st1"></a>Odluke Vlade iz člana 20. ove uredbe objavljuje se na internet stranici Vlade.
 
+<a id="cl21-st2"></a>U roku od dva dana od dana donošenja odluke Vlade iz člana 20. ove uredbe, ministarstvo nadležno za poslove privrede pismeno obaveštava sve rangirane učesnike odnosno jedinog učesnika, a Izabranom ponuđaču upućuje poziv za započinjanje pregovora radi zaključenja ugovora o strateškom partnerstvu.
+
 ### VI. PREGOVORI I ODLUKA O ZAKLJUČENJU UGOVORA O STRATEŠKOM PARTNERSTVU
 
 ###### Član 22
