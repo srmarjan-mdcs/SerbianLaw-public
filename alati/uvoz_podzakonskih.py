@@ -21,6 +21,7 @@ Upotreba:
     python alati/uvoz_podzakonskih.py registar --iz <pun registar: akti.jsonl iz `pis.py detalji --vrste sve`>
     python alati/uvoz_podzakonskih.py uvezi --osnov carinski-zakon --osnov zakon-o-javnim-nabavkama
     python alati/uvoz_podzakonskih.py uvezi --samo uredba-o-carinskim-povlasticama
+    python alati/uvoz_podzakonskih.py uvezi --oblast javni-prihodi --vrste uredba,pravilnik --novi
     python alati/uvoz_podzakonskih.py osnovi              # osnov iz uvoda svih akata u kešu
     python alati/uvoz_podzakonskih.py redosled            # predlog redosleda talasa 3 (po zakonu)
 
@@ -174,6 +175,14 @@ def clanovi_iz_odlomka(t: str) -> list[str]:
             vidjeni.add(c)
             jedinstveni.append(c)
     return jedinstveni
+
+
+def recenica_osnova(uvod: list[str]) -> str | None:
+    """Prvi red uvoda oblika „Na osnovu … Zakona o …“, bez završnih reči o donosiocu."""
+    for b in uvod:
+        if re.match(r"(?i)\s*na osnovu\b", b):
+            return re.sub(r"\s+", " ", b).strip(" ,")
+    return None
 
 
 def osnov_iz_uvoda(uvod: list[str], nazivi: dict[str, str]) -> list[dict]:
@@ -403,6 +412,9 @@ def dopuna_meta(k: dict[str, dict], nazivi: dict[str, str]):
             osnov.append({"akt": akt, "clanovi": iz_uvoda.get(akt, []), "izvor": izvor})
         van = [{"akt": None, "naziv": o["naziv"], "pis_id": o["pis_id"], "clanovi": [], "izvor": ["pis"]}
                for o in r.get("osnov_pis") or [] if o["pis_id"] not in _po_pis(k)]
+        if not osnov and not van and (recenica := recenica_osnova(uvod)):
+            # stariji akt čiji zakon više nije u registru („Zakon o unutrašnjim poslovima“, 44/91): osnov kao tekst
+            van = [{"akt": None, "naziv": recenica, "pis_id": None, "clanovi": [], "izvor": ["uvod"]}]
         nova = {}
         for kljuc, v in meta.items():
             if kljuc in ("polozaj", "osnov_donosenja"):  # ponovni prolaz (`dopuni`): računaju se iznova
@@ -424,6 +436,9 @@ def dopuna_meta(k: dict[str, dict], nazivi: dict[str, str]):
         if nova["polozaj"] is None:
             nova.setdefault("problem", []).append(
                 {"kod": "polozaj_nepoznat", "opis": "položaj u hijerarhiji nije pouzdano određen (neuporediv)"})
+        if not nova["osnov_donosenja"]:
+            nova.setdefault("problem", []).append(
+                {"kod": "osnov_nepoznat", "opis": "ni PIS ni uvod akta ne navode osnov donošenja"})
         return nova
     return dopuni
 
@@ -443,12 +458,16 @@ def uvezi(a) -> int:
             print(f"nema u korpusu: {', '.join(nepoznati)}", file=sys.stderr)
             return 2
         izbor = [r for r in izbor if set(osnov_u_korpusu(r, k, uvodi)) & set(a.osnov)]
+    if a.oblast:
+        izbor = [r for r in izbor if uvoz_zakona.oblast_slug(r) in a.oblast]
     if a.vrste:
         izbor = [r for r in izbor if r["vrsta"] in a.vrste]
-    if not (a.samo or a.osnov):
-        print("izaberi akte: --osnov <zakon> ili --samo <id>", file=sys.stderr)
+    if not (a.samo or a.osnov or a.oblast):
+        print("izaberi akte: --osnov <zakon>, --oblast <direktorijum> ili --samo <id>", file=sys.stderr)
         return 2
     ishodi = json.loads(UVOZ.read_text(encoding="utf-8")) if UVOZ.exists() else {}
+    if a.novi:  # već obrađeni akti (i oni iz praćenja glasnika, noviji od keša) se ne diraju
+        izbor = [r for r in izbor if r["id"] not in ishodi]
     dopuni = dopuna_meta(k, nazivi)
     zbir = Counter()
     for r in sorted(izbor, key=lambda r: r["id"]):
@@ -489,7 +508,7 @@ def dopuni_postojece() -> Counter:
         meta = json.loads(mp.read_text(encoding="utf-8"))
         doc = uvoz_zakona.ingest.parse((dst / "izvorni.txt").read_text(encoding="utf-8"), podzakonski=True)
         stara = json.loads(json.dumps(meta))
-        meta["problem"] = [p for p in meta.get("problem", []) if p["kod"] != "polozaj_nepoznat"]
+        meta["problem"] = [p for p in meta.get("problem", []) if p["kod"] not in ("polozaj_nepoznat", "osnov_nepoznat")]
         if not meta["problem"]:
             del meta["problem"]
         nova = dopuni(meta, reg[id_], doc)
@@ -510,6 +529,8 @@ def main(argv: list[str] | None = None) -> int:
     u = sub.add_parser("uvezi", help="uvoz izabranih akata u propisi/podzakonski/")
     u.add_argument("--osnov", action="append", help="id zakona iz korpusa (može više puta)")
     u.add_argument("--samo", action="append", help="id podzakonskog akta (može više puta)")
+    u.add_argument("--oblast", action="append", help="direktorijum oblasti, npr. pravosudje-kazneno-zakonodavstvo")
+    u.add_argument("--novi", action="store_true", help="samo akti koji još nisu u registar/podzakonski-uvoz.json")
     u.add_argument("--vrste", type=lambda s: s.split(","), help="npr. uredba,pravilnik")
     u.add_argument("--kes", type=Path, default=uvoz_zakona.PODRAZUMEVANI_KES)
     s = sub.add_parser("osnovi", help="osnov donošenja iz uvoda svih akata u kešu → registar/podzakonski-osnov.json")
