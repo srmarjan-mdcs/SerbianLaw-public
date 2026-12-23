@@ -91,6 +91,14 @@ def datum_sr(iso: str | None) -> str:
     return f"{d.day}. {d.month}. {d.year}."
 
 
+def azurnost_glasnika(m: dict) -> str:
+    """Najnoviji broj u korpusu i, ako je Glasnik pregledan i dalje, do kog broja (HTML)."""
+    u_bazi = f"najnoviji propis u bazi je iz „Sl. glasnika RS“ br. {e(m.get('najnoviji_glasnik') or '?')}"
+    if m.get("pracenje_glasnika"):
+        u_bazi += f", a Glasnik je pregledan zaključno sa br. {e(m['pracenje_glasnika'])}"
+    return f"{u_bazi}. Izmene objavljene posle toga nisu uključene."
+
+
 def sidro(odredba_id: str) -> str:
     """zinp/cl-60/st-2 → cl-60-st-2 (HTML id na stranici akta)."""
     return odredba_id.split("/", 1)[1].replace("/", "-") if "/" in odredba_id else odredba_id
@@ -339,7 +347,7 @@ def strana(k: Korpus, naslov: str, telo: str, aktivno: str = "", opis: str = "",
     )
     pun_naslov = f"{naslov} · {NAZIV}" if naslov != NAZIV else NAZIV
     m = k.meta
-    pracenje = (f'<span>Službeni glasnik pregledan zaključno sa br. {e(m["pracenje_glasnika"])}</span>'
+    pracenje = (f'<strong>Službeni glasnik pregledan zaključno sa br. {e(m["pracenje_glasnika"])}</strong>\n'
                 if m.get("pracenje_glasnika") else "")
     return f"""<!doctype html>
 <html lang="sr-Latn">
@@ -364,8 +372,7 @@ def strana(k: Korpus, naslov: str, telo: str, aktivno: str = "", opis: str = "",
 <div class="stanje" role="status">
 <div class="okvir red">
 <strong>Baza ažurirana: {e(datum_sr(m.get('azurirano')))}</strong>
-<strong>Poslednji obrađeni broj: „Sl. glasnik RS“ {e(m.get('najnoviji_glasnik') or '?')}</strong>
-{pracenje}
+{pracenje}<span>Najnoviji propis u bazi: „Sl. glasnik RS“ {e(m.get('najnoviji_glasnik') or '?')}</span>
 <a href="/stanje/">Stanje po aktu</a>
 </div>
 </div>
@@ -740,7 +747,7 @@ def strana_nalazi(k: Korpus) -> str:
     bez_ocene = int(k.meta.get("ocene_llm_bez_ocene") or 0)
     ocenjeno = int(k.meta.get("ocene_llm_ocenjeno") or 0)
     datum_ocene = k.meta.get("ocene_llm_azurirano")
-    poslednja = f"Poslednja LLM ocena: {e(datum_sr(datum_ocene))}." if datum_ocene else "LLM ocena još nije rađena."
+    poslednja = f"Poslednja LLM ocena: {e(datum_sr(datum_ocene))}" if datum_ocene else "LLM ocena još nije rađena."
     if bez_ocene:
         stanje_ocene = (f'<div class="obavestenje upozorenje"><p><span class="znacka zuto">LLM ocena zaostaje</span> '
                         f'{bez_ocene} od {bez_ocene + ocenjeno} kandidata još nije ocenjeno; '
@@ -840,8 +847,7 @@ def strana_stanje(k: Korpus) -> str:
         for a in akti)
     m = k.meta
     telo = f"""<h1>Stanje baze</h1>
-<p>Baza ažurirana {e(datum_sr(m.get('azurirano')))}; najnoviji obrađeni broj „Sl. glasnika RS“ je {e(m.get('najnoviji_glasnik') or '?')}.
-Izmene objavljene posle toga nisu uključene. Izgrađeno iz commit-a <code>{e((m.get('git_commit') or '?')[:10])}</code>.
+<p>Baza ažurirana {e(datum_sr(m.get('azurirano')))}; {azurnost_glasnika(m)} Izgrađeno iz commit-a <code>{e((m.get('git_commit') or '?')[:10])}</code>.
 Isto stanje je i mašinski čitljivo: <a href="/stanje.json">stanje.json</a>.</p>
 <p>Za svaki akt: do kog broja Službenog glasnika je tekst prečišćen, kada je preuzet i veza na izvor.</p>
 <label class="polje-filtera" for="filter-akata">Pronađi akt
@@ -903,7 +909,7 @@ su citati, obrazloženje i dokaz.</li>
 </ol>
 
 <h2 id="stanje">Stanje baze</h2>
-<p>Baza ažurirana {e(datum_sr(k.meta.get('azurirano')))}; najnoviji obrađeni broj „Sl. glasnika RS“ je {e(k.meta.get('najnoviji_glasnik') or '?')}.
+<p>Baza ažurirana {e(datum_sr(k.meta.get('azurirano')))}; {azurnost_glasnika(k.meta)}
 U bazi je {len(k.akti)} {rec_akt(len(k.akti))}. Stanje za svaki akt je na strani
 <a href="/stanje/">Stanje baze</a>.</p>
 <h2 id="citiranje">Citiranje i linkovi</h2>

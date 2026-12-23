@@ -750,12 +750,16 @@ def main() -> int:
         return int(god), int(n)
 
     najnoviji = max(glasnici, key=lambda g: kljuc_gl(g["broj"]))
+    # do kog broja je Glasnik pregledan (alati/prati_glasnik.py); može biti noviji od najnovijeg broja u
+    # korpusu, jer pregledani brojevi ne moraju da donesu akt koji ulazi u korpus
+    pregledani = [json.loads(p.read_text(encoding="utf-8"))["do_broja"]
+                  for p in sorted((ROOT / "registar" / "pracenje").glob("*.json"))]
     meta_rows_stanje = {
         "azurirano": max(a["preuzeto"] for a in akti),
         "najnoviji_glasnik": najnoviji["broj"],
         "najnoviji_glasnik_datum": najnoviji["datum_objave"],
         "najnoviji_glasnik_akt": najnoviji["akt_id"],
-        "pracenje_glasnika": None,
+        "pracenje_glasnika": max(pregledani, key=kljuc_gl, default=None),
     }
 
     # --- meta
