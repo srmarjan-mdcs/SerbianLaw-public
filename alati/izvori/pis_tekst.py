@@ -3,7 +3,7 @@
 
 PIS (`reg.pravno-informacioni-sistem.rs`, `viewAct/{guid}`) vraća HTML
 prečišćenog teksta na ćirilici. Ovaj alat ga pretvara u čist tekst: jedan
-pasus (`<p>`) po liniji, bez oznaka i bez napomena o izmenama
+pasus (`<p>`, a van njega `<div>`, `<li>`, `<td>`) po liniji, bez oznaka i bez napomena o izmenama
 (`hide-change`, npr. „*Službeni glasnik RS, broj 47/2026“). Naslovima
 članova (klase `bold`/`italik`) skida se završna tačka, jer `ingest.py`
 naslove prepoznaje po tome što se ne završavaju interpunkcijom. Pismo se ne
@@ -41,9 +41,34 @@ NASLOV_KLASA_RE = re.compile(r'class="\s*(bold|italik|v2-bold-1|v2-italik-1)\s*"
 OZNAKA_PRECISCENOG = re.compile(r'class="\s*redakcijskipreciscentekst', re.I)
 
 
+# van <p>: neki akti (ili samo njihov potpis ili prilog) imaju tekst neposredno u <div>, <li>, <td> …
+NEVIDLJIVO_RE = re.compile(r"<(style|script|head|title)\b.*?</\1\s*>|<!--.*?-->|<!DOCTYPE[^>]*>", re.S | re.I)
+BLOK_RE = re.compile(r"</?(?:div|li|ul|ol|table|tr|td|th|h[1-6]|br|hr|body)\b[^>]*>", re.I)
+
+
+def _pasusi(telo: str):
+    """(atributi, sadržaj) redom kojim stoje u dokumentu: <p> pasusi, a između njih tekst van <p>
+    podeljen po blok-elementima (atributi su tada prazni)."""
+    telo = NEVIDLJIVO_RE.sub("", telo)
+    kraj = 0
+    for m in P_RE.finditer(telo):
+        yield from _van_pasusa(telo[kraj:m.start()])
+        yield m.group(1), m.group(2)
+        kraj = m.end()
+    yield from _van_pasusa(telo[kraj:])
+
+
+def _van_pasusa(izmedju: str):
+    if not TAG_RE.sub("", izmedju).strip():
+        return
+    for blok in BLOK_RE.split(SAKRIVENO_RE.sub("", izmedju)):
+        if TAG_RE.sub("", blok).strip():
+            yield "", blok
+
+
 def html_u_tekst(telo: str) -> str:
     redovi = []
-    for atributi, sadrzaj in P_RE.findall(telo):
+    for atributi, sadrzaj in _pasusi(telo):
         if OZNAKA_PRECISCENOG.search(sadrzaj) or OZNAKA_PRECISCENOG.search(atributi):
             continue  # oznaka „Redakcijski prečišćen tekst“ ide u meta.json
         imao_napomenu = bool(SAKRIVENO_RE.search(sadrzaj))
@@ -51,6 +76,8 @@ def html_u_tekst(telo: str) -> str:
         sadrzaj = re.sub(r"<br\s*/?>", " ", sadrzaj, flags=re.I)
         t = html.unescape(TAG_RE.sub("", sadrzaj)).replace(" ", " ")
         t = re.sub(r"\s+", " ", t).strip()
+        if t == "Редакцијски пречишћен текст":
+            continue  # ista oznaka bez klase (tekst van <p>)
         if NASLOV_KLASA_RE.search(atributi) and t.endswith(".") and not t.endswith(".."):
             t = t[:-1]  # retki naslovi članova sa tačkom na kraju (npr. „Sastav Ustavnog suda.“)
         if imao_napomenu and SAMO_BROJ_GLASNIKA_RE.fullmatch(t):

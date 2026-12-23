@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 Na osnovu člana 123. tačka 3. Ustava Republike Srbije („Službeni glasnik RS”, broj 98/06), člana 42. stav. 1. Zakona o Vladi („Službeni glasnik RS”, br. 55/05, 71/05 – ispravka, 101/07 i 65/08), a u vezi sa čl. 5. i 11. Zakona o osnovama uređenja službi bezbednosti Republike Srbije („Službeni glasnik RS”, br. 116/07), članom 2. Zakona o Bezbednosno-informativnoj agenciji („Službeni glasnik RS”, br. 42/02 i 111/09), članom 6. Zakona o Vojnobezbednosnoj agenciji i Vojnoobaveštajnoj agenciji („Službeni glasnik RS”, br. 88/09), članom 10. stav 1. tačka 7. Zakona o policiji („Službeni glasnik RS”, br. 101/05 i 63/09) i članom 2. i članom 53. stav 1. Zakona o Vojsci Srbije („Službeni glasnik RS”, br. 116/07 i 88/09), Vlada donosi
 
 UREDBU
@@ -215,3 +213,17 @@ o određivanju poslova bezbednosne zaštite određenih lica i objekata
 ###### Član 20
 
 <a id="cl20-st1"></a>Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
+## Potpis i prilozi (posle člana 20)
+
+05 broj 110-7047/2010
+
+U Beogradu, 30. septembra 2010. godine
+
+Vlada
+
+Prvi potpredsednik Vlade –
+
+zamenik predsednika Vlade,
+
+Ivica Dačić, s.r.
