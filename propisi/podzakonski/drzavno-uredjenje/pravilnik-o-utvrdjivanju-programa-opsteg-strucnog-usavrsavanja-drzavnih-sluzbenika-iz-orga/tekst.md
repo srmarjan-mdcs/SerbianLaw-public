@@ -1417,7 +1417,9 @@ Ista situacija je i sa kandidatima koji imaju položen državni stručni ispit k
 
 U cilju kontinuiranog stručnog usavršavanja inspektora, inspektorima koji imaju položeni ispit za inspektore i/ili imaju više od sedam godina iskustva u inspekcijskom nadzoru namenjena je dvodnevna obuka kako bi unapredili svoja znanja i veštine.
 
-––––––––––––––3 Pravilnik o programu i načinu sprovođenja ispita za inspektora („Službeni glasnik RS”, broj 88/16).
+––––––––––––––
+
+3 Pravilnik o programu i načinu sprovođenja ispita za inspektora („Službeni glasnik RS”, broj 88/16).
 
 IV. INSPEKCIJSKI NADZOR
 

@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o prikupljanju i dostavljanju podataka o izvršenim zločinima protiv čovečnosti i međunarodnog prava

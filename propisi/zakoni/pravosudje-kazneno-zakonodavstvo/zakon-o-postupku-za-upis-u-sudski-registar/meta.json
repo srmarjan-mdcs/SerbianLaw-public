@@ -41,7 +41,7 @@
     ],
     "preuzeto": "2026-12-07",
     "pismo_izvornog": "ćirilica (latinica u tekst.md i clanovi.json je transliteracija)",
-    "sha256_izvorni_txt": "6eaec4d636d0a63aeabc338ec2670834748e6f263bbc01c74ee30f4c33af3494",
+    "sha256_izvorni_txt": "448e486dcda4abd67551921416d239dab59cd7d8ae252f2ee1a4a8546db7b03a",
     "napomena": "Redakcijski prečišćen tekst iz PIS-a. Merodavan je tekst objavljen u Službenom glasniku RS."
   },
   "uvoz": {
@@ -53,15 +53,5 @@
       "sluzbeni_glasnik[80/1994].datum_objave",
       "sluzbeni_glasnik[55/2004].datum_objave"
     ]
-  },
-  "problem": [
-    {
-      "kod": "rupe_u_numeraciji",
-      "opis": "nedostaje 3 brojeva članova: 49, 50, 63"
-    },
-    {
-      "kod": "glasnik_nije_u_zaglavlju",
-      "opis": "zaglavlje teksta nema brojeve glasnika; sluzbeni_glasnik je iz registra"
-    }
-  ]
+  }
 }

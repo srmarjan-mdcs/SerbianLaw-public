@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 Na osnovu člana 105. stav 7. Carinskog zakona („Službeni glasnik RS”, broj 73/03),
 
 Ministar finansija donosi

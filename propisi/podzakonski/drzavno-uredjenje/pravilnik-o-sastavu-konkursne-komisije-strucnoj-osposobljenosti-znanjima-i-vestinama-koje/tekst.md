@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 Na osnovu člana 61. stav 2. i člana 75. stav 2. Zakona o državnim službenicima („Službeni glasnik Republike Srbije”, br. 79/05, 81/05 – ispravka i 83/05 – ispravka) i čl. 29, 33. i 35. Uredbe o sprovođenju internog i javnog konkursa za popunjavanje radnih mesta u državnim organima („Službeni glasnik Republike Srbije”, broj 3/06),
 
 Opšta sednica Vrhovnog suda Srbije na sednici 6. septembra 2006. godine donosi

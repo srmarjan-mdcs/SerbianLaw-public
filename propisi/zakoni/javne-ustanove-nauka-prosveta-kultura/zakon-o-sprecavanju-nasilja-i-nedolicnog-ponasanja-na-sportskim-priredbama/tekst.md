@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama

@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o izmenama saveznih zakona kojima su određene novčane kazne za privredne prestupe i prekršaje

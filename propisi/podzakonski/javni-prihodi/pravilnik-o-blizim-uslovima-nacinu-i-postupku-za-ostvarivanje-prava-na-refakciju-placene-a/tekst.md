@@ -248,6 +248,18 @@ o bližim uslovima, načinu i postupku za ostvarivanje prava na refakciju plaće
 
 <a id="izm-130-2021-cl8-st23"></a>Pravilnikom o izmenama i dopunama Pravilnika o bližim uslovima, načinu i postupku za ostvarivanje prava na refakciju plaćene akcize na derivate nafte i biotečnosti iz člana 9. stav 1. tač. 3), 4), 5), 6) i 7) Zakona o akcizama, koji se koriste kao energetska goriva u proizvodnji električne i toplotne energije ili u industrijske svrhe ("Službeni glasnik RS", broj 18/2018) izmenjeni su obrasci REF-ETE (sa prilozima REF-ETEa i REF-ETEb) i REF-I (sa prilozima REF-Ia REF-Ib) (vidi čl. 10. i 11. Pravilnika - 18/2018-129).
 
+<a id="izm-130-2021-cl8-st24"></a>Obrazac REF-ETE - Zahtev za refakciju plaćene akcize na derivate nafte iz člana 9. stav 1. tač. 3) i 7) Zakona o akcizama
+
+<a id="izm-130-2021-cl8-st25"></a>Obrazac REF-ETEa - Refakcija plaćene akcize na derivate nafte i biotečnosti koje se koriste ili će se koristiti kao energetska goriva u proizvodnji električne i toplotne energije (podaci o plaćenim računima)
+
+<a id="izm-130-2021-cl8-st26"></a>Obrazac REF-ETEb - Refakcija plaćene akcize na derivate nafte i biotečnosti koji se koriste ili će se koristiti kao energetska goriva u proizvodnji električne i toplotne energije (podaci iz carinskih dokumenata)
+
+<a id="izm-130-2021-cl8-st27"></a>Obrazac REF-I - Zahtev za refakciju plaćene akcize na derivate nafte iz člana 9. stav 1. tač. 3), 4), 5) i 6) Zakona o akcizama koji se koriste u industrijske svrhe
+
+<a id="izm-130-2021-cl8-st28"></a>Obrazac REF-Ia - Refakcija plaćene akcize na derivate nafte iz člana 9. stav 1. tač. 3), 4), 5) i 6) Zakona o akcizama koji se koriste u industrijske svrhe (podaci o plaćenim računima)
+
+<a id="izm-130-2021-cl8-st29"></a>Obrazac REF-Ib - Refakcija plaćene akcize na derivate nafte iz člana 9. stav 1. tač. 3), 4), 5) i 6) Zakona o akcizama koji se koriste u industrijske svrhe (podaci iz carinskih dokumenata)
+
 ## Potpis i prilozi (posle člana 15)
 
 05 broj 110-00-121/2013-04

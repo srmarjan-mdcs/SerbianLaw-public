@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 ZAKON
 
 o nevažnosti pravnih propisa donetih pre 6. aprila 1941. godine i za vreme neprijateljske okupacije

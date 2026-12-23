@@ -1,5 +1,3 @@
-Redakcijski prečišćen tekst
-
 Na osnovu člana 9. stav 2. i člana 18. stav 2. Zakona o porezu na dohodak građana („Službeni glasnik RS”, broj 24/2001),
 
 Ministar finansija i ekonomije donosi

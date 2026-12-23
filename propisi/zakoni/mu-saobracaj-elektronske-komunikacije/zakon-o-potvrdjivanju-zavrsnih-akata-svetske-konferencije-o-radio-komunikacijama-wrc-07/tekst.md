@@ -16,7 +16,9 @@ Boris Tadić, s.r.
 
 ZAKON
 
-o potvrđivanju Završnih akata Svetske konferencije o radio-komunikacijama (WRC-07) "Službeni glasnik RS - Međunarodni ugovori", broj 2 od 5. aprila 2011.
+o potvrđivanju Završnih akata Svetske konferencije o radio-komunikacijama (WRC-07)
+
+"Službeni glasnik RS - Međunarodni ugovori", broj 2 od 5. aprila 2011.
 
 ###### Član 1
 
