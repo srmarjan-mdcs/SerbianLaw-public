@@ -47,6 +47,7 @@ claude mcp add --transport http serbianlaw https://serbianlaw-mcp.lawgika.worker
 ```
 skripte/izgradi_indeks.py   korpus + Lean nalazi → build/korpus.sql (+ korpus.sqlite, stavovi.jsonl, statistika.json)
 skripte/vektori.py          stavovi → Workers AI embedding → build/vektori.ndjson (za Vectorize)
+skripte/izmene.py           razlika nove izgradnje i D1: upis samo izmenjenih akata
 skripte/proceni_kvote.py    procena D1/Vectorize/Workers AI za ceo korpus prema cenovniku
 skripte/oceni_pretragu.mjs  recall@10 i MRR na zlatnom skupu upita (test/zlatni_upiti.json)
 skripte/novi_kljuc.mjs      novi API ključ (u bazu ide samo SHA-256)
@@ -145,7 +146,7 @@ python3 skripte/oceni_lokalno.py                  # kvalitet na srpskom: tekst /
 python3 skripte/pun_d1.py serbianlaw-korpus build/vektori.sql --remote --vrati-na-gresku   # punjenje produkcije
 ```
 
-`korpus.sql` ne briše tabele vektora, pa izgradnja korpusa ne briše vektore;
+`korpus.sql` (pun upis) ne briše tabele vektora, pa izgradnja korpusa ne briše vektore;
 novi ili izmenjeni stavovi postaju semantički pretraživi posle sledećeg
 pokretanja `vektori_lokalno.py`. Trošak: $0 mesečno (D1 i CPU u kvotama).
 Za ceo registar (~1,5 M stavova) projekcija zauzima ~48 MB.
@@ -215,12 +216,30 @@ python skripte/objavi.py --suvo --python-vektori <python sa torch>   # samo izgr
 python skripte/objavi.py --python-vektori <python sa torch>          # produkcija, uz potvrdu
 ```
 
-Redosled: izgradnja (indeks, vektori, sajt; otisci moraju biti isti) → D1
-bookmark → `korpus.sql` i `vektori.sql` → provera otisaka u produkcijskoj bazi
+Redosled: izgradnja (indeks, vektori, sajt; otisci moraju biti isti) → R2 indeks → D1
+bookmark → tekst i vektori u D1 → provera broja redova i otisaka u produkcijskoj bazi
 → Worker → Pages. Pages prebacuje na novu verziju tek kad je upload gotov. Ako
 padne bilo šta posle bookmark-a, D1 se vraća na bookmark, a Worker na prethodnu
 verziju, pa ostaje celo staro izdanje. Na kraju skripta čeka da sajt i API
 pokažu novi otisak (Worker kešira stanje do 5 min).
+
+**U D1 se upisuju samo izmenjeni akti** (`skripte/izmene.py`). D1 naplaćuje upisane
+redove iznad 50 M mesečno ($1 po milionu, i svaki red indeksa se broji), a pun upis
+korpusa je više miliona redova po objavi. Zato baza nosi otisak svakog akta po tabeli
+(`otisci_akata`, `otisci_vektora`); objava ih pročita, uporedi sa novom izgradnjom i
+napiše `build/korpus-izmene.sql` i `build/vektori-izmene.sql` samo za ono što se
+razlikuje. Jedinica je akt: izmena jednog člana ponovo upisuje redove tog akta, u
+tabelama u kojima se nešto promenilo. `odredbe.rb` i `vektori.ord` zavise samo od id-ja
+akta i mesta u aktu, pa nov akt ne pomera ostale.
+
+Cela baza se upisuje samo kad nema otiske (prva objava posle ove izmene), kad se
+promeni `SEMA` u `izgradi_indeks.py` ili `vektori_lokalno.py`, ili sa `--puna`. Nova
+tabela u šemi mora da se doda i u `izmene.KORPUS` (proverava `testovi/test_izmene.py`),
+a promena kvantizacije vektora traži nov `FORMAT` u `vektori_lokalno.py`.
+
+Kad se menja format vektora, a nov Worker čita i stari (kao 3 → 4), pre objave pokrenuti
+**MCP deploy** sa korakom `samo-worker`. `objavi.py` puni D1 pre Workera, pa bi stari Worker
+do kraja objave na hladnim izolatima padao na tekstualnu pretragu.
 
 Zato **MCP deploy** u Actions više ne puni D1 (samo Worker i šema pristupa), a
 **Sajt deploy** se ne pokreće sam na push: ručno pokretanje odbija sajt čiji
