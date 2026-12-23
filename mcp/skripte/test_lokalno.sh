@@ -12,6 +12,8 @@ rm -rf .wrangler/state
 for f in korpus vektori; do
   python3 skripte/pun_d1.py serbianlaw-korpus build/$f.sql --lokalno > /dev/null
 done
+# objava samo izmenjenih akata (skripte/izmene.py) nad pravom D1; testovi ispod rade nad njenim rezultatom
+python3 skripte/proba_izmena.py
 npx wrangler d1 execute serbianlaw-pristup --env lokalno --local --file sql/pristup.sql -y > /dev/null
 # vektorski indeks u lokalni R2 (kao objavi.py u produkciji); testovi proveravaju da se čita odatle
 R2_KLJUC=$(python3 -c "import json; print(json.load(open('build/vektori_statistika.json'))['r2_kljuc'])")

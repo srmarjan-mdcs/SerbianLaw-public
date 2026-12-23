@@ -152,7 +152,9 @@ class Korpus:
         self.glasnici: dict[str, list[dict]] = defaultdict(list)
         for g in q("SELECT * FROM glasnici ORDER BY akt_id, redosled"):
             self.glasnici[g["akt_id"]].append(g)
-        self.odredbe = {o["id"]: o for o in q("SELECT * FROM odredbe ORDER BY rb")}
+        self.odredbe = {o["id"]: o for o in q(
+            # rb daje redosled samo unutar akta; akti idu redom kojim su upisani
+            "SELECT o.* FROM akti a CROSS JOIN odredbe o ON o.akt_id = a.id ORDER BY a.rowid, o.rb")}
         self.verzije: dict[str, list[dict]] = defaultdict(list)
         # verzije.tekst je NULL kad je isti kao važeći tekst odredbe (ne čuva se dvaput)
         for v in q("SELECT v.odredba_id, v.verzija, v.vazi_od, v.vazi_od_tacno, v.vazi_do, v.tekst_hash, "

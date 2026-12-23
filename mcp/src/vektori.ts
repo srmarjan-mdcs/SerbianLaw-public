@@ -11,7 +11,10 @@ export const DIM = 1024;
 const RECI = DIM / 32;               // uint32 reči po punom binarnom vektoru
 export const KANDIDATA = 300;
 export const KANDIDATA1 = 2000;      // iz projekcije (skripte/oceni_projekciju.py)
-export const FORMAT = "3";           // verzija formata tabela (skripte/vektori_lokalno.py)
+/** Verzije formata tabela (skripte/vektori_lokalno.py) koje Worker čita. U formatu 3 je vektori.ord mesto
+ *  u indeksu, a od formata 4 je stabilan po aktu (akti_baze). Format 3 ostaje da nov Worker radi i pre
+ *  prve objave korpusa u formatu 4. */
+export const FORMATI: readonly string[] = ["3", "4"];
 const PROVERA_MS = 5 * 60_000;       // koliko često se proverava da li je indeks u bazi promenjen
 const PROVERA_PRAZNO_MS = 15_000;   // kad vektora nema u bazi
 // 32 bloka (~260 KB) po upitu: ceo indeks (660 hiljada vektora, ~21 MB) je ~80 kratkih upita
@@ -28,6 +31,8 @@ export interface VektorskiIndeks {
   proj: { mu: Float32Array; w: Float32Array } | null;
   akti: Uint16Array;     // indeks akta po vektoru
   aktiImena: string[];
+  /** Početak opsega vektori.ord po aktu (null: format 3, ord je mesto u indeksu). */
+  aktiBaze: number[] | null;
   /** Odakle je učitan: jedan objekat iz R2 ili blokovi iz D1 (rezerva). */
   izvor: "r2" | "d1";
 }
@@ -72,7 +77,7 @@ export function citajR2Indeks(buf: ArrayBuffer, meta: Record<string, string>): V
   return {
     izgradjeno: z.izgradjeno, model: meta.workers_ai_model ?? null, broj: z.broj, reci,
     bitovi: new Uint32Array(buf, ob, lb / 4), proj, akti: new Uint16Array(buf, oa, z.broj),
-    aktiImena: JSON.parse(spojiMeta(meta, "akti")), izvor: "r2",
+    aktiImena: JSON.parse(spojiMeta(meta, "akti")), aktiBaze: citajBaze(meta), izvor: "r2",
   };
 }
 
@@ -120,6 +125,28 @@ export function spojiMeta(meta: Record<string, string>, kljuc: string): string {
   return s;
 }
 
+function citajBaze(meta: Record<string, string>): number[] | null {
+  if (meta.format === "3") return null;
+  const baze = JSON.parse(spojiMeta(meta, "akti_baze")) as number[];
+  if (!baze.every(Number.isSafeInteger)) throw new Error("vektori_meta: neispravne akti_baze");
+  return baze;
+}
+
+/** vektori.ord za mesta u indeksu: početak opsega akta + redni broj stava u aktu. Stavovi jednog akta su u
+ *  indeksu jedan za drugim, pa je prvi stav akta tamo gde se akt prvi put javlja. */
+export function ordoviMesta(ix: Pick<VektorskiIndeks, "akti" | "aktiBaze">, mesta: number[]): number[] {
+  const baze = ix.aktiBaze;
+  if (!baze) return mesta;
+  let prvi = prviStavovi.get(ix.akti);
+  if (!prvi) {
+    prvi = new Uint32Array(baze.length);
+    for (let i = ix.akti.length - 1; i >= 0; i--) prvi[ix.akti[i]] = i;
+    prviStavovi.set(ix.akti, prvi);
+  }
+  return mesta.map((m) => baze[ix.akti[m]] + m - prvi[ix.akti[m]]);
+}
+const prviStavovi = new WeakMap<Uint16Array, Uint32Array>();
+
 async function procitajMeta(db: D1Database): Promise<Record<string, string> | null> {
   try {
     const r = await sPonavljanjem(() => db.prepare("SELECT kljuc, vrednost FROM vektori_meta").all<{ kljuc: string; vrednost: string }>());
@@ -143,8 +170,8 @@ export async function otisakVektora(db: D1Database): Promise<string | null> {
 }
 
 async function ucitaj(db: D1Database, meta: Record<string, string>): Promise<VektorskiIndeks> {
-  if (meta.format !== FORMAT)
-    throw new Error(`vektori u bazi su formata ${meta.format ?? "1"}, a Worker očekuje ${FORMAT}; ponovo pokrenuti skripte/vektori_lokalno.py`);
+  if (!FORMATI.includes(meta.format))
+    throw new Error(`vektori u bazi su formata ${meta.format ?? "1"}, a Worker čita ${FORMATI.join(", ")}; ponovo pokrenuti skripte/vektori_lokalno.py`);
   const broj = Number(meta.broj);
   if (Number(meta.dim) !== DIM) throw new Error(`vektori imaju ${meta.dim} dimenzija, očekivano ${DIM}`);
   const projBitova = Number(meta.proj_bitova ?? 0);
@@ -177,7 +204,7 @@ async function ucitaj(db: D1Database, meta: Record<string, string>): Promise<Vek
       aktiBajtovi.set(uBajtove(b.akti), b.od_ord * 2); // uint16, little-endian
     }
   }
-  return { izgradjeno: meta.izgradjeno, model: meta.workers_ai_model ?? null, broj, reci, bitovi, proj, akti, aktiImena: JSON.parse(spojiMeta(meta, "akti")), izvor: "d1" };
+  return { izgradjeno: meta.izgradjeno, model: meta.workers_ai_model ?? null, broj, reci, bitovi, proj, akti, aktiImena: JSON.parse(spojiMeta(meta, "akti")), aktiBaze: citajBaze(meta), izvor: "d1" };
 }
 
 /** Indeks za pretragu (null ako vektori nisu učitani u bazu). Izdanje određuje vektori_meta u D1;
@@ -198,8 +225,8 @@ export function vektorskiIndeks(db: D1Database, r2?: R2Bucket): Promise<Vektorsk
       const stari = await s.indeks.catch(() => null);
       if (stari) return stari;
     }
-    if (meta.format !== FORMAT)
-      throw new Error(`vektori u bazi su formata ${meta.format ?? "1"}, a Worker očekuje ${FORMAT}; ponovo pokrenuti skripte/vektori_lokalno.py`);
+    if (!FORMATI.includes(meta.format))
+      throw new Error(`vektori u bazi su formata ${meta.format ?? "1"}, a Worker čita ${FORMATI.join(", ")}; ponovo pokrenuti skripte/vektori_lokalno.py`);
     const t0 = Date.now();
     let ix: VektorskiIndeks | null = null;
     if (r2 && meta.r2_kljuc) {
@@ -316,6 +343,7 @@ export async function pretraziVektore(db: D1Database, ix: VektorskiIndeks, upit:
   }
   const n = Math.max(KANDIDATA, k * 10);
   let kand = hammingKandidati(ix, upit, ix.proj ? Math.max(KANDIDATA1, n) : n, akt);
+  kand = ordoviMesta(ix, kand); // od ovde su vektori.ord, ne mesta u indeksu
   if (ix.proj) kand = await suziPunimBinarnim(db, upit, kand, n);
   if (kand.length === 0) return [];
   const redovi = (await sPonavljanjem(() => db

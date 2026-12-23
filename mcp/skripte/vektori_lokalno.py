@@ -5,6 +5,7 @@ Ulaz:  mcp/build/stavovi.jsonl (iz izgradi_indeks.py)
 Izlaz: mcp/build/vektori.sql          tabele vektori, vektori_blokovi, vektori_meta (D1 serbianlaw-korpus)
        mcp/build/vektori_indeks.bin   indeks iz memorije Workera u jednom fajlu, za R2 (serbianlaw-vektori);
                                       ključ je u vektori_meta.r2_kljuc i vektori_statistika.json
+       mcp/build/vektori.sqlite       iste tabele lokalno (iz njih objavi.py pravi izmene, skripte/izmene.py)
        mcp/build/vektori_f32.npy      puni float32 vektori (za ocenu i Vectorize)
        mcp/build/vektori_kes.sqlite   keš po hešu teksta: ponovna izgradnja računa samo izmenjene stavove
        mcp/build/vektori.ndjson       (opciono, --vectorize) za `wrangler vectorize upsert`
@@ -31,54 +32,33 @@ import numpy as np
 
 MCP = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(MCP / "skripte"))
+from izmene import OPSEG, VEKTORI, Otisci, baze_akata, naredbe_ins, otisak_seme  # noqa: E402
 from otisak import otisak_stavova  # noqa: E402
 from vektori_zajednicko import BLOK, DIM, MODEL, PROJ_BITOVA, Model, binarno, binarno_proj, int8, pca_projekcija, r2_indeks, r2_kljuc  # noqa: E402
 
 BUILD = MCP / "build"
+# 4: vektori.ord je stabilan po aktu (akti_baze); mora odgovarati FORMAT u src/vektori.ts. Ulazi i u otisak
+# akata: povećati ga i kad se promeni kvantizacija, da se vektori ponovo upišu.
+FORMAT = "4"
 
 SEMA = """
 DROP TABLE IF EXISTS vektori;
 DROP TABLE IF EXISTS vektori_blokovi;
 DROP TABLE IF EXISTS vektori_meta;
 DROP TABLE IF EXISTS vektori_projekcija;
--- po stavu: pun binarni vektor (128 B, drugi korak) i int8 vektor (preračunavanje); ord = redni broj u indeksu
-CREATE TABLE vektori (ord INTEGER PRIMARY KEY, odredba_id TEXT NOT NULL, akt INTEGER NOT NULL, skala REAL NOT NULL, bitovi BLOB, int8 BLOB NOT NULL);
+DROP TABLE IF EXISTS otisci_vektora;
+-- po stavu: pun binarni vektor (128 B, drugi korak) i int8 vektor (preračunavanje);
+-- ord = početak opsega akta (vektori_meta.akti_baze) + redni broj stava u aktu, pa se ne menja kad se menjaju drugi akti
+CREATE TABLE vektori (ord INTEGER PRIMARY KEY, odredba_id TEXT NOT NULL, skala REAL NOT NULL, bitovi BLOB, int8 BLOB NOT NULL);
 -- indeks u memoriji Workera: projektovani binarni vektori (proj_bitova/8 B) u blokovima od {blok};
 -- akti: uint16 (LE) indeks akta po vektoru
 CREATE TABLE vektori_blokovi (blok INTEGER PRIMARY KEY, od_ord INTEGER NOT NULL, broj INTEGER NOT NULL, bitovi BLOB NOT NULL, akti BLOB NOT NULL);
 CREATE TABLE vektori_meta (kljuc TEXT PRIMARY KEY, vrednost TEXT);
 -- PCA projekcija: red -1 = srednja vrednost, red i = komponenta i (float32 LE, DIM vrednosti)
 CREATE TABLE vektori_projekcija (red INTEGER PRIMARY KEY, w BLOB NOT NULL);
+-- otisak vektora po aktu: sledeća objava upisuje samo izmenjene akte (skripte/izmene.py)
+CREATE TABLE otisci_vektora (akt_id TEXT PRIMARY KEY, baza INTEGER NOT NULL, otisci TEXT NOT NULL) WITHOUT ROWID;
 """.format(blok=BLOK)
-
-
-def sql_lit(v) -> str:
-    if v is None:
-        return "NULL"
-    if isinstance(v, (bytes, bytearray, memoryview)):
-        return "X'" + bytes(v).hex() + "'"
-    if isinstance(v, (int, float, np.integer, np.floating)):
-        return repr(float(v)) if isinstance(v, (float, np.floating)) else str(int(v))
-    return "'" + str(v).replace("'", "''") + "'"
-
-
-MAX_NAREDBE = 90_000  # bajtova; D1 limit je 100 KB po SQL naredbi
-
-
-def ins(tabela: str, kolone: list[str], redovi: list[tuple], po: int) -> list[str]:
-    glava = f"INSERT INTO {tabela} ({','.join(kolone)}) VALUES\n"
-    out, deo, vel = [], [], 0
-    for r in redovi:
-        t = "(" + ",".join(sql_lit(x) for x in r) + ")"
-        n = len(t.encode("utf-8")) + 2
-        if deo and (len(deo) >= po or vel + n > MAX_NAREDBE):
-            out.append(glava + ",\n".join(deo) + ";")
-            deo, vel = [], 0
-        deo.append(t)
-        vel += n
-    if deo:
-        out.append(glava + ",\n".join(deo) + ";")
-    return out
 
 
 def podeli_meta(meta: dict, kljuc: str, deo: int = 60_000) -> dict:
@@ -140,6 +120,18 @@ def main() -> int:
     if len(akti) > 65535:
         raise SystemExit("akt indeks je uint16 (najviše 65.535 akata)")
     po_aktu = {a: i for i, a in enumerate(akti)}
+    baze = baze_akata(akti)
+    # ord u tabeli vektori: početak opsega akta + redni broj stava u aktu. Worker ga računa iz mesta u indeksu,
+    # pa stavovi jednog akta moraju biti jedan za drugim.
+    ordovi, u_aktu = [], {}
+    for i, s in enumerate(stavovi):
+        a = s["akt"]
+        if a in u_aktu and stavovi[i - 1]["akt"] != a:
+            raise SystemExit(f"{a}: stavovi akta nisu uzastopni u stavovi.jsonl")
+        n = u_aktu[a] = u_aktu.get(a, -1) + 1
+        if n >= OPSEG:
+            raise SystemExit(f"{a}: više od {OPSEG} stavova, opseg rednih brojeva (izmene.OPSEG) je mali")
+        ordovi.append(baze[a] + n)
     akt_idx = np.array([po_aktu[s["akt"]] for s in stavovi], "<u2")  # uint16, little-endian (Uint16Array u Workeru)
     B = binarno(V)
     Q, S = int8(V)
@@ -151,22 +143,12 @@ def main() -> int:
     else:
         Bm = B
 
-    linije = [SEMA]
-    linije += ins("vektori", ["ord", "odredba_id", "akt", "skala", "bitovi", "int8"],
-                  [(i, s["odredba_id"], int(akt_idx[i]), float(S[i]), B[i].tobytes() if args.proj_bitova else None,
-                    Q[i].tobytes()) for i, s in enumerate(stavovi)], 20)
-    if args.proj_bitova:
-        linije += ins("vektori_projekcija", ["red", "w"],
-                      [(-1, mu.astype("<f4").tobytes())] + [(i, W[i].astype("<f4").tobytes()) for i in range(len(W))], 5)
-    blokovi = [(b, b * BLOK, min(BLOK, len(stavovi) - b * BLOK), Bm[b * BLOK:(b + 1) * BLOK].tobytes(),
-                akt_idx[b * BLOK:(b + 1) * BLOK].tobytes()) for b in range((len(stavovi) + BLOK - 1) // BLOK)]
-    linije += ins("vektori_blokovi", ["blok", "od_ord", "broj", "bitovi", "akti"], blokovi, 1)
     izgradjeno = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     otisak = otisak_stavova(stavovi)
     kljuc = r2_kljuc(otisak, izgradjeno)
     # isti indeks (projekcija, binarni vektori, akti) u jednom fajlu za R2: Worker ga čita jednim
     # GET-om umesto ~80 upita u D1; tabele vektori_blokovi i vektori_projekcija ostaju kao rezerva
-    zaglavlje = {"format": "3", "izgradjeno": izgradjeno, "otisak_korpusa": otisak, "broj": len(stavovi),
+    zaglavlje = {"format": FORMAT, "izgradjeno": izgradjeno, "otisak_korpusa": otisak, "broj": len(stavovi),
                  "dim": DIM, "proj_bitova": args.proj_bitova}
     delovi = [("bitovi", Bm.tobytes()), ("akti", akt_idx.tobytes())]
     if args.proj_bitova:
@@ -174,21 +156,51 @@ def main() -> int:
     (BUILD / "vektori_indeks.bin").write_bytes(r2_indeks(zaglavlje, delovi))
 
     meta = {
-        "format": "3",  # 3: PCA projekcija (proj_bitova); mora odgovarati FORMAT u src/vektori.ts
+        "format": FORMAT,
         "proj_bitova": str(args.proj_bitova),
         "model": model.ime, "workers_ai_model": "@cf/baai/bge-m3" if not args.lazni else None,
         "dim": str(DIM), "broj": str(len(stavovi)), "blok": str(BLOK), "akti": json.dumps(akti),
+        "akti_baze": json.dumps([baze[a] for a in akti]),
+        "otisak_seme": otisak_seme(SEMA),
         "izgradjeno": izgradjeno,
         # mora biti jednak meta.otisak_korpusa iz izgradi_indeks.py (isto izdanje korpusa)
         "otisak_korpusa": otisak,
         # objekat u R2 (objavi.py ga šalje pre punjenja D1); bez njega Worker čita blokove iz D1
         "r2_kljuc": kljuc,
     }
-    meta = podeli_meta(meta, "akti")
-    linije += ins("vektori_meta", ["kljuc", "vrednost"], list(meta.items()), 50)
+    meta = podeli_meta(podeli_meta(meta, "akti"), "akti_baze")
+
+    otisci = Otisci()
+    for s, o, h in zip(stavovi, ordovi, hesevi):
+        # otisak ulaza (model, tekst, format), ne samih brojeva: ponovo izračunat vektor istog teksta
+        # može da se razlikuje u poslednjoj decimali, a to nije razlog za nov upis
+        otisci.dodaj(s["akt"], "vektori", [o, s["odredba_id"], h, FORMAT, args.proj_bitova])
+    blokovi = ((b, b * BLOK, min(BLOK, len(stavovi) - b * BLOK), Bm[b * BLOK:(b + 1) * BLOK].tobytes(),
+                akt_idx[b * BLOK:(b + 1) * BLOK].tobytes()) for b in range((len(stavovi) + BLOK - 1) // BLOK))
+    projekcija = ([(-1, mu.astype("<f4").tobytes())] + [(i, W[i].astype("<f4").tobytes()) for i in range(len(W))]
+                  if args.proj_bitova else [])
+    tabele = [
+        ("vektori", ["ord", "odredba_id", "skala", "bitovi", "int8"], VEKTORI.po,
+         ((ordovi[i], s["odredba_id"], float(S[i]), B[i].tobytes() if args.proj_bitova else None, Q[i].tobytes())
+          for i, s in enumerate(stavovi))),
+        ("vektori_projekcija", ["red", "w"], 5, projekcija),
+        ("vektori_blokovi", ["blok", "od_ord", "broj", "bitovi", "akti"], 1, blokovi),
+        ("otisci_vektora", ["akt_id", "baza", "otisci"], 50, otisci.redovi(baze)),
+        ("vektori_meta", ["kljuc", "vrednost"], 50, meta.items()),
+    ]
+    db_putanja = BUILD / "vektori.sqlite"
+    db_putanja.unlink(missing_ok=True)
+    db = sqlite3.connect(db_putanja)
+    db.executescript(SEMA)
+    for tabela, kolone, _, redovi in tabele:
+        db.executemany(f"INSERT INTO {tabela} VALUES ({','.join('?' * len(kolone))})", redovi)
+    db.commit()
     with (BUILD / "vektori.sql").open("w", encoding="utf-8", newline="\n") as f:
-        for linija in linije:  # bez spajanja u jedan string od 1,6 GB
-            f.write(linija + "\n")
+        f.write(SEMA + "\n")
+        for tabela, kolone, po, _ in tabele:  # red po red, bez celog fajla (1,6 GB) u memoriji
+            for naredba in naredbe_ins(tabela, kolone, db.execute(f"SELECT * FROM {tabela}"), po):
+                f.write(naredba + "\n")
+    db.close()
 
     if args.vectorize:
         with (BUILD / "vektori.ndjson").open("w", encoding="utf-8", newline="\n") as f:
