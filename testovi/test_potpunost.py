@@ -37,6 +37,10 @@ class Stranica(unittest.TestCase):
         """Redakcijski dodaci, i sa greškom u kucanju, namerno izostaju iz izvorni.txt."""
         for napomena in ('<p class="redakcijskipreciscentekst">Редакцијски прећишћен текст</p>', "<p>Редакцисјки пречишћен текст</p>",
                          "<p>*Службени гласник РС, бро 135/2004</p>",
+                         '<p>**Службени <span class="hide-change">гласник РС, број 13/2025</span></p>',
+                         "<p>*Службени гласник РС - Међународни уговори, број 7/2024 (види Аутентично тумачење)</p>",
+                         "<p>*Службени гласник РС, број 101/2003 - Одлука УСРС</p>",
+                         '<p><span class="hide-change"><em>4.2. Промена намене шумског земљишта у грађевинско земљиште</em></span></p>',
                          '<p><span class="hide-change">Брисан је (види члан 13. Закона – 90/2007-3)</span></p>'):
             with self.subTest(napomena):
                 self.assertEqual(potpunost.uporedi(napomena + STRANICA, pis_tekst.html_u_tekst(STRANICA)), [])

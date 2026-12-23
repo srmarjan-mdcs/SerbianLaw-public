@@ -41,7 +41,9 @@ SAKRIVENO_NAJVISE = 40  # znakova
 
 
 def je_sakrivena_odredba(tekst: str) -> bool:
-    return len(re.sub(r"[\W_]+", "", tekst)) > SAKRIVENO_NAJVISE and not SAKRIVENA_NAPOMENA_RE.search(tekst)
+    """Rečenica ili tačka; sakriven naslov brisanog člana („4.2. Промена намене …“) nema interpunkciju na kraju."""
+    return (len(re.sub(r"[\W_]+", "", tekst)) > SAKRIVENO_NAJVISE and tekst.rstrip(" *\xa0\r\n\t").endswith((".", ";", ":", ","))
+            and not SAKRIVENA_NAPOMENA_RE.search(tekst))
 
 
 def _bez_sakrivenog(sadrzaj: str) -> str:

@@ -47,7 +47,7 @@ BEZ_KRAJA = {"br", "hr", "img", "input", "meta", "link", "col", "wbr", "area", "
 DOZVOLJENO_RE = re.compile(
     r"(?:Реда\w{5,9}преч?ћ?ишћентекст|"  # i sa greškom u kucanju („Редакцисјки“, „прећишћен“)
     r"Служб\w{4,40}?\d{5,7}(?!\d)|"  # „*Службени гласник РС, бро 135/2004“
-    r"(?:Службени(?:гласник|лист)(?:РС|СРС|СРЈ|СЦГ|СФРЈ|ФНРЈ)?|Међународниуговори|Просветнигласник|број|бр|од|и|исправка|др|закон|"
+    r"(?:Службени(?:гласник|лист)?(?:РС|СРС|СРЈ|СЦГ|СФРЈ|ФНРЈ)?|РС|види|Аутентичнотумачење|Међународниуговори|Просветнигласник|број|бр|од|и|исправка|др|закон|"
     r"УС|одлука|\d+)+)*", re.I)
 
 
@@ -64,15 +64,19 @@ class _Vidljivo(HTMLParser):
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.stek: list[tuple[str, bool, bool]] = []
-        self.tekst: list[tuple[str, bool]] = []
+        self.stek: list[tuple[str, bool, int]] = []
+        self.tekst: list[tuple[str, int]] = []  # (tekst, redni broj sakrivenog elementa ili 0)
+        self.sakrivenih = 0
 
     def handle_starttag(self, tag, attrs):
         if tag in BEZ_KRAJA:
             return
-        nev, sak = self.stek[-1][1:] if self.stek else (False, False)
+        nev, sak = self.stek[-1][1:] if self.stek else (False, 0)
         klasa = dict(attrs).get("class") or ""
-        self.stek.append((tag, nev or tag in NEVIDLJIVE, sak or "hide-change" in klasa or "redakcijskipreciscentekst" in klasa))
+        if not sak and ("hide-change" in klasa or "redakcijskipreciscentekst" in klasa):
+            self.sakrivenih += 1
+            sak = self.sakrivenih
+        self.stek.append((tag, nev or tag in NEVIDLJIVE, sak))
 
     def handle_endtag(self, tag):
         for i in range(len(self.stek) - 1, -1, -1):
@@ -81,7 +85,7 @@ class _Vidljivo(HTMLParser):
                 return
 
     def handle_data(self, data):
-        nev, sak = self.stek[-1][1:] if self.stek else (False, False)
+        nev, sak = self.stek[-1][1:] if self.stek else (False, 0)
         if not nev:
             self.tekst.append((data, sak))
 
@@ -93,17 +97,26 @@ def uporedi(html: str, izvorni: str) -> list[str]:
     p.close()
     delovi = [(znaci(t), sak) for t, sak in p.tekst]
     izvor = "".join(z for z, _ in delovi)
-    sakriven = bytearray().join(bytes([sak]) * len(z) for z, sak in delovi)
+    sakriven = bytearray().join(bytes([sak > 0]) * len(z) for z, sak in delovi)
     # isti niz bez sakrivenih delova: napomena ume da stoji usred reda („1.281,25<sup>1</sup> динара“)
     vidljivo = "".join(z for z, sak in delovi if not sak)
     mesto = [i for i, s in enumerate(sakriven) if not s] + [len(izvor)]  # vidljivi znak → mesto u celom nizu
+    # važeća odredba koju je PIS greškom sakrio: mora biti u izvorni.txt kao i vidljiv tekst
+    elementi: dict[int, list] = {}
+    m = 0
+    for (t, sak), (z_, _) in zip(p.tekst, delovi):
+        if sak:
+            el = elementi.setdefault(sak, ["", m, m])
+            el[0] += t
+            el[2] = m + len(z_)
+        m += len(z_)
+    odredbe = [(od, do) for t, od, do in elementi.values() if pis_tekst.je_sakrivena_odredba(re.sub(r"\s+", " ", t).strip())]
     nalazi, kraj = [], 0
 
     def manjak(od: int, do: int) -> None:
         deo = "".join(z for z, s in zip(izvor[od:do], sakriven[od:do]) if not s)
-        if len(deo) < do - od and pis_tekst.je_sakrivena_odredba(skriveno := izvor[od:do]) \
-                and not DOZVOLJENO_RE.fullmatch(skriveno):
-            nalazi.append(f"sakriven tekst koji nije napomena o izmeni: {skriveno[:80]}…")
+        nalazi.extend(f"sakrivena odredba, a ne napomena o izmeni: {izvor[a:b][:80]}…"
+                      for a, b in odredbe if a >= od and b <= do)
         if deo and not DOZVOLJENO_RE.fullmatch(deo):
             nalazi.append(f"nedostaje {len(deo)} znakova: {deo[:80]}{'…' if len(deo) > 80 else ''}")
 
