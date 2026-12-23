@@ -1034,7 +1034,7 @@ o potrebnoj količini semena, odnosno sadnog materijala koji se dostavlja radi i
 
 <a id="cl2-st510"></a>VCU test (Value for Cultivation and Use)
 
-#### **
+<a id="cl2-st511"></a>**
 
 ###### Član 3 – DUS test (Distinction, Uniformity and Stability)
 

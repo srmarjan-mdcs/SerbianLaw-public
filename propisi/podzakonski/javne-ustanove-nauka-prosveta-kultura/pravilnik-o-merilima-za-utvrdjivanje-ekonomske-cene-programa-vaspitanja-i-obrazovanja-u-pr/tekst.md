@@ -253,9 +253,11 @@ o merilima za utvrđivanje ekonomske cene programa vaspitanja i obrazovanja u pr
 
 <a id="cl7-st105"></a>3,282
 
-#### 3,282
+<a id="cl7-st106"></a>3,282
 
-###### Član 8 – 5,444
+<a id="cl7-st107"></a>5,444
+
+###### Član 8
 
 <a id="cl8-st1"></a>Potreban broj izvršilaca po vaspitnoj grupi, za realizaciju programa vaspitanja i obrazovanja deteta uzrasta od tri godine do polaska u školu, zavisno od dužine dnevnog rada, iznosi:
 
@@ -467,7 +469,11 @@ o merilima za utvrđivanje ekonomske cene programa vaspitanja i obrazovanja u pr
 
 <a id="cl8-st105"></a>3,282
 
-###### Član 9 – 5,444
+<a id="cl8-st106"></a>3,282
+
+<a id="cl8-st107"></a>5,444
+
+###### Član 9
 
 <a id="cl9-st1"></a>Potreban broj izvršilaca po vaspitnoj grupi, za realizaciju programa vaspitanja i obrazovanja u poludnevnom trajanju, zavisno od dužine dnevnog rada, iznosi:
 

@@ -735,9 +735,11 @@ O TEHNIČKO-EKSPLOATACIONIM USLOVIMA RADIO-DIFUZNIH STANICA ZA FREKVENCIJSKI MOD
 
 <a id="cl5-st345"></a>99,8
 
-#### 164
+<a id="cl5-st346"></a>164
 
-###### Član 6 – 103,9
+<a id="cl5-st347"></a>103,9
+
+###### Član 6
 
 <a id="cl6-st1"></a>Razlika između centralne frekvencije signala FM radio-difuzije pri 100% modulaciji i dodeljene frekvencije ne sme biti veća od ± 2 kHz.
 

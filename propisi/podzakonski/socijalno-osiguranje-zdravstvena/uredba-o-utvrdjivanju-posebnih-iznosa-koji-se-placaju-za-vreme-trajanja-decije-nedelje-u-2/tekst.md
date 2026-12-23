@@ -26,9 +26,11 @@ o utvrđivanju posebnih iznosa koji se plaćaju za vreme trajanja „Dečije ned
 
 <a id="cl1-st5"></a>33,00
 
-#### 4. Svaki prodat nosač zvuka sa snimljenim sadržajem
+- 4. Svaki prodat nosač zvuka sa snimljenim sadržajem
 
-###### Član 2 – 20,00
+<a id="cl1-st6"></a>20,00
+
+###### Član 2
 
 <a id="cl2-st1"></a>Distribuciju propagandnog materijala i organizaciju naplate posebnih iznosa iz člana 1. ove uredbe obavlja udruženje „Prijatelji dece Srbije” u saradnji sa opštinskom upravom – službom dečije zaštite.
 

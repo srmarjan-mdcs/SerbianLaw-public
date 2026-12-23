@@ -148,7 +148,9 @@ DONELA JE OVU UREDBU:
 
 <a id="cl1-st10"></a>I. Staklo sa fasetama, pločice, kuglice, kruškoliki privesci, komadi u obliku cveća, visuljci i slični proizvodi za ukrašavanje lustera.
 
-###### Član 2 – 4.7
+<a id="cl1-st11"></a>4.7
+
+###### Član 2
 
 <a id="cl2-st1"></a>Ova uredba stupa na snagu 21. dana od dana objavljivanja u „Službenom listu Evropskih zajednica”.
 

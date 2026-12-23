@@ -32,8 +32,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 - 8) rok upotrebe;
 - 9) način čuvanja.
 
-<a id="cl2-st5"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 3
 
 <a id="cl3-st1"></a>Proizvodi se stavljaju u promet u originalnom pakovanju, u ambalaži od materijala koji obezbjeđuje očuvanje kvaliteta proizvoda do momenta otvaranja u roku upotrebe, osim ako za pojedine proizvode ovim pravilnikom nije drugačije propisano.
@@ -59,8 +57,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl4-st4"></a>Deklaracija ne sme da sadrži oznake (nazive, slike, crteže i dr.) koje bi mogle dovesti u zabludu potrošača u pogledu porekla i kvaliteta proizvoda.
 
-<a id="cl4-st5"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 5
 
 <a id="cl5-st1"></a>Pored podataka iz člana 4. ovog pravilnika deklaracija mora da sadrži:
@@ -79,21 +75,15 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
   - d) reči „izrađeno po proizvođačkoj specifikaciji”, za predsmeše i smeše proizvedene po proizvođačkoj specifikaciji;
 - 5) za predsmeše–vrstu upotrebljenog nosača, kao i količina Ca, P, Na, Mg i S, ako su ovi dodati.*
 
-<a id="cl5-st2"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 6
 
 <a id="cl6-st1"></a>Ako proizvode ne pakuje proizvođač, deklaracija mora, osim podataka iz čl. 4. i 5.* ovog pravilnika, da sadrži i naziv i sedište preduzeća koje proizvod pakuje.
 
 <a id="cl6-st2"></a>Deklaracija za proizvod koji je uvezen, pored podataka iz čl. 4. i 5.* ovog pravilnika, mora da sadrži i naziv zemlje porekla.
 
-<a id="cl6-st3"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 7
 
 <a id="cl7-st1"></a>Ako neto količina proizvoda koji se stavlja u promet u originalnom pakovanju ne prelazi više od 100 g, odnosno 100 ml, deklaracija mora da sadrži samo: naziv proizvoda, naziv i sedište proizvođača ili preduzeća koje proizvod pakuje, neto količinu proizvoda, osnovne sirovine ili dozvoljene dodatke,* datum proizvodnje i rok upotrebe ili podatak „upotrebljivo do”.
-
-<a id="cl7-st2"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ###### Član 8
 
@@ -137,8 +127,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 - 9) hraniva životinjskog porekla;
 - 10) hraniva sa dodatkom neproteinskih azotnih jedinjenja;
 - 11) mineralna hraniva.
-
-<a id="cl10-st7"></a>* „Službeni list SRJ”, broj 38/2001.
 
 #### 1. Zrnasta hraniva
 
@@ -322,8 +310,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl18-st1"></a>Pod sojom (Glicine hispida), u smislu ovog pravilnika, podrazumeva se tretirano seme soje (tostirano, prženo,* hidrotermički obrađeno, mikronizirano, ekstrudirano).
 
-<a id="cl18-st2"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 19
 
 <a id="cl19-st1"></a>Soja mora ispunjavati sledeće zahteve:
@@ -344,8 +330,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 - 9) da sadrži najviše 8*% celuloze;
 - 10) da sadrži najviše 7*% pepela i
 - 11) aktivnost ureaze najviše 0,4 mgN/g/min.*
-
-<a id="cl19-st4"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ###### Član 20
 
@@ -600,8 +584,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl22-st118"></a>12
 
-<a id="cl22-st119"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 23
 
 <a id="cl23-st1"></a>Mlinski proizvodi od žita ne smeju da sadrže primese neorganskog i organskog porekla i moraju da imaju miris i ukus svoj-stvene sirovini od koje su proizvedeni.
@@ -760,11 +742,7 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl24-st75"></a>9
 
-<a id="cl24-st76"></a>Dekstroza - monohidrat i anhidrovana dekstroza
-
-<a id="cl24-st77"></a>Proizvodi dobijeni hidrolizom skroba. Prema propisu koji reguliše kvalitet skroba i proizvoda od skroba za prehrambene svrhe
-
-#### 4. Proizvodi industrije alkohola i vrenja
+#### Dekstroza - monohidrat i anhidrovana dekstroza – Proizvodi dobijeni hidrolizom skroba. Prema propisu koji reguliše kvalitet skroba i proizvoda od skroba za prehrambene svrhe – 4. Proizvodi industrije alkohola i vrenja
 
 ###### Član 25
 
@@ -944,8 +922,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl25-st88"></a>22
 
-<a id="cl25-st89"></a>* „Službeni list SRJ”, broj 38/2001.
-
 #### 5. Proizvodi industrije šećera i sporedni proizvodi industrije šećera i proizvodnje askorbinske kiseline
 
 ###### Član 26
@@ -1061,8 +1037,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 <a id="cl26-st55"></a>53
 
 <a id="cl26-st56"></a>ne utvrđuje se
-
-<a id="cl26-st57"></a>* „Službeni list SRJ”, broj 38/2001.
 
 #### 6. Proizvodi industrije ulja
 
@@ -1554,8 +1528,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl29-st234"></a>6
 
-<a id="cl29-st235"></a>* „Službeni list SRJ”, broj 38/2001.
-
 #### 7. Sušeni biljni proizvodi
 
 ###### Član 30
@@ -1764,8 +1736,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl30-st102"></a>30
 
-<a id="cl30-st103"></a>* „Službeni list SRJ”, broj 38/2001.
-
 #### 8. Ostali biljni proizvodi
 
 ###### Član 31
@@ -1893,8 +1863,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 <a id="cl32-st59"></a>ne utvrđuje se
 
 <a id="cl32-st60"></a>4.5
-
-<a id="cl32-st61"></a>* „Službeni list SRJ”, broj 38/2001.
 
 #### 9. Hraniva životinjskog porekla
 
@@ -2800,11 +2768,7 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl35-st159"></a>31
 
-<a id="cl35-st160"></a>Amonijum-hidrogenfosfat
-
-<a id="cl35-st161"></a>Tehnički čist amonijum-hidrogenfosfat ((NH4)2HPO4)
-
-##### Sadržaj fosfora najmanje 22% Sadržaj azota najmanje 18% Sadržaj fluora najviše 0.20 %
+##### Amonijum-hidrogenfosfat – Tehnički čist amonijum-hidrogenfosfat ((NH4)2HPO4) – Sadržaj fosfora najmanje 22% Sadržaj azota najmanje 18% Sadržaj fluora najviše 0.20 %
 
 ###### Član 37 – Predsmeše
 
@@ -3404,9 +3368,11 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl53-st248"></a>0.40
 
-##### 0.30
+<a id="cl53-st249"></a>0.30
 
-###### Član 54 – 0.40
+<a id="cl53-st250"></a>0.40
+
+###### Član 54
 
 <a id="cl54-st1"></a>Dopunske smeše za ishranu svinja moraju da ispunjavaju zahteve date u tabeli 17.
 
@@ -3612,8 +3578,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl54-st102"></a>1.0
 
-<a id="cl54-st103"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 55
 
 <a id="cl55-st1"></a>Smeše za ishranu goveda stavljaju se u promet kao potpune smeše za ishranu goveda i dopunske smeše za ishranu goveda.
@@ -3640,8 +3604,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 <a id="cl55-st4"></a>U potpunu smešu – zamenu mleka za telad, potpunu smešu za telad I – početnu i potpunu smešu za telad II – telesne mase od 50 kg do 100 kg ne sme se dodavati neproteinski azot (NPN).
 
 <a id="cl55-st5"></a>Za proizvodnju smeša za ishranu goveda ne smeju se koristiti hraniva životinjskog porekla utvrđena u članu 33. ovog pravilnika, osim obranog mleka, surutke, albumina i kazeina, kao ni koštano brašno i sirovo koštano brašno.*
-
-<a id="cl55-st6"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ###### Član 56
 
@@ -4316,8 +4278,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 - 1) NPN – neproteinski azot.
 - 2) U potpunu smešu za visokosteone krave i junice i potpunu smešu za priplodne bikove ne sme se davati neproteinski azot (NPN).
 
-<a id="cl56-st334"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 57
 
 <a id="cl57-st1"></a>Dopunske smeše za ishranu goveda moraju da ispunjavaju zahteve date u tabeli 20.
@@ -4524,8 +4484,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl57-st102"></a>0.3
 
-<a id="cl57-st103"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 58
 
 <a id="cl58-st1"></a>Smeše za ishranu ovaca stavljaju se u promet kao potpune i kao dopunske smeše.
@@ -4546,8 +4504,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 - 2) dopunska smeša za sjagnjene ovce i ovce muzare.
 
 <a id="cl58-st4"></a>Za proizvodnju smeša za ovce ne smeju da se koriste hraniva životinjskog porekla utvrđena u članu 33. ovog pravilnika, osim obranog mleka, surutke, albumina i kazeina, kao ni koštano brašno i sirovo koštano brašno.*
-
-<a id="cl58-st5"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ###### Član 59
 
@@ -5043,8 +4999,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 - 1) U potpunu smešu za priplodne ovnove ne sme se dodavati neproteinski azot (NPN).
 
-<a id="cl59-st245"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 60
 
 <a id="cl60-st1"></a>Dopunske smeše za ishranu ovaca moraju da ispunjavaju zahteve date u tabeli 23.
@@ -5214,8 +5168,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 <a id="cl60-st83"></a>—————————
 
 - 1) U dopunsku smešu za jagnjad u porastu i tovu ne sme se dodavati neproteinski azot (NPN).
-
-<a id="cl60-st84"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ###### Član 61
 
@@ -5829,8 +5781,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 <a id="cl62-st297"></a>11,5
 
 <a id="cl62-st298"></a>7,6
-
-<a id="cl62-st299"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ###### Član 63
 
@@ -6528,8 +6478,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl65-st333"></a>0,6
 
-<a id="cl65-st334"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 66
 
 <a id="cl66-st1"></a>Dopunske smeše za ishranu kokoši moraju da ispunjavaju zahteve date u tabeli 28.
@@ -6711,8 +6659,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 <a id="cl66-st89"></a>1,5
 
 <a id="cl66-st90"></a>1,1
-
-<a id="cl66-st91"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ###### Član 67
 
@@ -7245,8 +7191,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl68-st259"></a>0,6
 
-<a id="cl68-st260"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 69
 
 <a id="cl69-st1"></a>Smeše za ishranu pataka i gusaka proizvode se po proizvođačkoj specifikaciji.
@@ -7256,8 +7200,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 <a id="cl70-st1"></a>Smeše za ishranu koza proizvode se po proizvođačkoj specifikaciji.
 
 <a id="cl70-st2"></a>Za proizvodnju smeša za koze ne smeju da se koriste hraniva životinjskog porekla utvrđena u članu 33. ovog pravilnika, osim obranog mleka, surutke, albumina i kazeina, kao ni koštano brašno i sirovo koštano brašno.*
-
-<a id="cl70-st3"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ###### Član 71
 
@@ -7524,9 +7466,11 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl72-st126"></a>65
 
-##### 60
+<a id="cl72-st127"></a>60
 
-###### Član 73 – 65
+<a id="cl72-st128"></a>65
+
+###### Član 73
 
 <a id="cl73-st1"></a>Potpune smeše za ishranu riba stavljaju se u promet kao:
 
@@ -7867,8 +7811,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl74-st164"></a>1,6
 
-<a id="cl74-st165"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 75
 
 <a id="cl75-st1"></a>Smeše za ishranu pastrmki moraju biti peletirane.
@@ -7893,8 +7835,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 ###### Član 78
 
 <a id="cl78-st1"></a>Pod dodacima hrani za životinje, u smislu ovog pravilnika, podrazumevaju se materije koje se dodaju hrani za životinje radi pobo šanja njene biološke hranljive vrednosti i kvaliteta*, boljeg iskorišćenja i produženja trajnosti, jednostavnijeg tehnološkog postupka u pripremi smeša i bojenja životinjskog mesa i jaja živine.
-
-<a id="cl78-st2"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ###### Član 79
 
@@ -8018,8 +7958,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl90-st1"></a>U hrani i dodacima hrani* za životinje dozvoljena je upotreba i organski vezanih mikroelemenata.
 
-<a id="cl90-st2"></a>* „Službeni list SRJ”, broj 38/2001.
-
 ###### Član 91
 
 <a id="cl91-st1"></a>Neproteinska azotna jedinjenja, u smislu ovog pravilnika, su:
@@ -8043,8 +7981,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 ###### Član 94
 
 <a id="cl94-st1"></a>Pod ostalim dozvoljenim dodacima, u smislu ovog pravilnika, podrazumevaju se antioksidansi, konzervansi, arome, pojačivači aroma, emulgatori, stabilizatori, zgušnjivači, sredstva za vezivanje, sredstva za želiranje, bojila, sredstva za sprečavanje zgrudnjavanja i postizanja klizavosti, kiseline, baze, soli, enzimi i sredstva za zaslađivanje, antibiotici, kokcidiostatici, mikroorganizmi i druge organske materije.*
-
-<a id="cl94-st2"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ###### Član 95
 
@@ -9329,9 +9265,11 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 
 <a id="cl95-st638"></a>C4H6O6
 
-##### sve
+<a id="cl95-st639"></a>sve
 
-###### Član 96 – samo za silažu
+<a id="cl95-st640"></a>samo za silažu
+
+###### Član 96
 
 <a id="cl96-st1"></a>Radi razlikovanja hrane za životinje od životnih namirnica istog porekla, hrana za životinje se denaturiše.
 
@@ -9754,8 +9692,6 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA HRANU ZA ŽIVOTINJE
 <a id="cl96a-st205"></a>5% relativne vrednosti
 
 <a id="cl96a-st206"></a>Za pojedinačna pakovanja dozvoljena odstupanja mase ili zapremine iznose 1% apsolutne vrednosti.
-
-<a id="cl96a-st207"></a>* „Službeni list SRJ”, broj 38/2001.
 
 ### III. PAKOVANJE, TRANSPORTOVANJE I ČUVANJE HRANE ZA ŽIVOTINJE
 

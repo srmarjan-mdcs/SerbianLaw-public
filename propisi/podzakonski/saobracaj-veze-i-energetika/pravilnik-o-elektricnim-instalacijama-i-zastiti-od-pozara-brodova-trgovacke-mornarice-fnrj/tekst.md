@@ -421,7 +421,7 @@ o električnim instalacijama i zaštiti od požara brodova trgovačke mornarice 
 
 <a id="cl52-st1"></a>Brodovi sa kotlovima koji se lože tečnim gorivom, sa jednom kotlovnicom, a čija pogonska snaga ima jačinu od preko 500 OKS, moraju imati neprenosivi ekstinter odobrenog tipa najmanjeg kapaciteta od 1361,* a brodovi sa više kotlovnica - dva ovakva ekstintera. Ovi ekstinteri moraju imati požarna creva omotana na kolut. Požarna creva moraju imati toliku dužinu da mogu dopreti u svaki deo kotlovnice ili prostorije u kojoj je smešten bilo koji uređaj za tečno gorivo. Ovi ekstinteri moraju biti na podesnom mestu u prostoriji pogonskog postrojenja. Mesto za njihovo postavljanje određuje organ nadležan za izdavanje plovidbene dozvole.
 
-###### Član 53 – * „Službeni list FNRJ”, broj 28/60 (ispr.)
+###### Član 53
 
 <a id="cl53-st1"></a>Brodovi sa pogonskim postrojenjem na unutrašnje sagorevanje i sa pogonskom snagom od preko 500 OKS, moraju imati u svakoj prostoriji pogonskog postrojenja neprenosivi ekstinter sa penom, odobrenog tipa, i to najmanjeg kapaciteta od 45 l, a ako se u istoj prostoriji nalazi pomoćni kotao koji se loži tekućim gorivom - kapacitet ekstintera mora iznositi 136 l.
 
@@ -480,8 +480,6 @@ o električnim instalacijama i zaštiti od požara brodova trgovačke mornarice 
 <a id="cl61-st2"></a>Sanduk mora imati poklopac i biti vidno označen da sadrži pesak ili strugotinu za gašenje požara.
 
 <a id="cl61-st3"></a>Uz sanduk mora se nalaziti lopatica za rasipanje peska ili strugotine.
-
-<a id="cl61-st4"></a>* „Službeni list FNRJ”, broj 28/60 (ispr.)
 
 #### 10. Kablići
 
@@ -613,8 +611,6 @@ o električnim instalacijama i zaštiti od požara brodova trgovačke mornarice 
 - 10) broj i sastav garnitura vatrogasne opreme;
 - 11) vrste i raspored neprenosivih (fiksnih) uređaja za gašenje požara plinom, parom ili penom;
 - 12) potvrdu da je brod bio pregledan i da je na osnovu pregleda utvrđeno da električne instalacije i uređaji za zaštitu od požara odgovaraju odredbama ovog pravilnika.
-
-<a id="cl73-st2"></a>* „Službeni list FNRJ”, broj 28/60 (ispr.).
 
 ### VII. KAZNENE ODREDBE
 

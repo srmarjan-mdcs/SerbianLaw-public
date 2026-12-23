@@ -153,6 +153,12 @@ o uslovima i načinu obavljanja poslova u ime i za račun Akcionarskog fonda i n
 
 <a id="cl14-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 
+## Odredbe koje nisu unete u prečišćen tekst: Pravilniik o dopuni Pravilnika o uslovima i načinu obavljanja poslova u ime i za račun Akcionarskog fonda i načinu izjašnjenja po osnovu prenetih akcija čiji je zakoniti imalac Akcionarski fond ("Sl. glasnik RS", br. 101/2022)
+
+###### Član 2
+
+<a id="izm-101-2022-cl2-st1"></a>Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
+
 ## Potpis i prilozi (posle člana 14)
 
 Broj 110-00-74/2016-05
@@ -162,7 +168,3 @@ U Beogradu, 5. jula 2016. godine
 Ministar,
 
 Željko Sertić, s.r.
-
-Član 2.
-
-Ovaj pravilnik stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.

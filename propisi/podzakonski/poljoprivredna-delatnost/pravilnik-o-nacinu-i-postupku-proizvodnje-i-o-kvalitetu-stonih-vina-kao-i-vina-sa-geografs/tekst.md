@@ -239,9 +239,11 @@ o načinu i postupku proizvodnje i o kvalitetu stonih vina, kao i vina sa geogra
 
 <a id="cl11-st46"></a>15
 
-##### ne utvrđuje se
+<a id="cl11-st47"></a>ne utvrđuje se
 
-###### Član 12 – 15
+<a id="cl11-st48"></a>15
+
+###### Član 12
 
 <a id="cl12-st1"></a>Sadržaj ukupnog SO2 u mg/l u vinu za neposrednu ljudsku potrošnju ne može da bude veći od:
 
@@ -503,6 +505,8 @@ o načinu i postupku proizvodnje i o kvalitetu stonih vina, kao i vina sa geogra
 <a id="cl14-st91"></a>ne utvrđuje se
 
 <a id="cl14-st92"></a>ne utvrđuje se
+
+<a id="cl14-st93"></a>ne utvrđuje se
 
 ###### Član 15 – Posebni uslovi u pogledu mikrobioloških osobina vina
 

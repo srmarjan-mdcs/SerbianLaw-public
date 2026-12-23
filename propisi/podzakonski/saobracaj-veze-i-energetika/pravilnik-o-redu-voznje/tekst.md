@@ -505,7 +505,7 @@ o redu vožnje
 
 <a id="cl17-st15"></a>4
 
-##### 5
+<a id="cl17-st16"></a>5
 
 ###### Član 18 – Sadržina knjižice reda vožnje – stalni deo
 
@@ -604,7 +604,7 @@ o redu vožnje
 
 <a id="cl22-st9"></a>3
 
-##### 4
+<a id="cl22-st10"></a>4
 
 ###### Član 23 – Pregled serija i najvećeg broja vučnih vozila koje mogu saobraćati na pojedinim prugama
 
@@ -638,7 +638,7 @@ o redu vožnje
 
 <a id="cl23-st15"></a>5
 
-##### 6
+<a id="cl23-st16"></a>6
 
 ###### Član 24 – Pregled tunela u kojima putničke garniture vozova moraju biti osvetljene i u toku dana
 
@@ -665,7 +665,7 @@ o redu vožnje
 
 <a id="cl24-st9"></a>2
 
-##### 3
+<a id="cl24-st10"></a>3
 
 ###### Član 25 – Pregled propisanih razmaka za otpravljanje uzastopnih vozova u blokovnom (odjavnom) razmaku
 
@@ -732,7 +732,7 @@ o redu vožnje
 
 <a id="cl25-st28"></a>8
 
-##### 9
+<a id="cl25-st29"></a>9
 
 ###### Član 26 – Pregled službenih mesta čiji glavni signali nisu u zavisnosti sa putevima vožnje ili ne mogu pokazivati signalni znak 11: „Ograničena brzina”
 
@@ -768,7 +768,7 @@ o redu vožnje
 
 <a id="cl26-st13"></a>4
 
-##### 5
+<a id="cl26-st14"></a>5
 
 ###### Član 27 – Pregled službenih mesta sa posebnim načinom signalisanja pravca vožnje
 
@@ -810,7 +810,7 @@ o redu vožnje
 
 <a id="cl27-st16"></a>5
 
-##### 6
+<a id="cl27-st17"></a>6
 
 ###### Član 28 – Pregled putnih prelaza koji su osigurani automatskim uređajima za obezbeđenje saobraćaja sa kontrolnim signalima ugrađenim sa leve strane koloseka
 
@@ -836,7 +836,7 @@ o redu vožnje
 
 <a id="cl28-st9"></a>2
 
-##### 3
+<a id="cl28-st10"></a>3
 
 ###### Član 29 – Pregled položaja uređaja za javljanje lavina i odrona
 
@@ -859,6 +859,8 @@ o redu vožnje
 <a id="cl29-st7"></a>1
 
 <a id="cl29-st8"></a>2
+
+<a id="cl29-st9"></a>3
 
 ###### Član 30 – Pregled ograničenih brzina preko skretnica pri manevrisanju i zabrane odbacivanja
 
@@ -895,7 +897,7 @@ o redu vožnje
 
 <a id="cl30-st15"></a>4
 
-##### 5
+<a id="cl30-st16"></a>5
 
 ###### Član 31 – Pregled neutralnih sekcija i signala za elektrovuču
 
@@ -1003,7 +1005,7 @@ o redu vožnje
 
 <a id="cl33-st10"></a>3
 
-##### 4
+<a id="cl33-st11"></a>4
 
 ###### Član 34 – Pregled opremljenosti pruga auto-stop uređajima
 
@@ -1029,6 +1031,8 @@ o redu vožnje
 
 <a id="cl34-st11"></a>3
 
+<a id="cl34-st12"></a>4
+
 ###### Član 35 – Pregled radio-kanala radio-dispečerske mreže
 
 <a id="cl35-st1"></a>Pregled radio-kanala radio-dispečerske mreže sadrži naziv pruge odnosno službenog mesta gde se primenjuje radio-kanal, režim i broj radio-kanala i područje njegove primene.
@@ -1050,6 +1054,8 @@ o redu vožnje
 <a id="cl35-st9"></a>2
 
 <a id="cl35-st10"></a>3
+
+<a id="cl35-st11"></a>4
 
 ###### Član 36 – Pregled pružnih telefonskih aparata
 
@@ -1200,9 +1206,7 @@ o redu vožnje
 
 <a id="cl41-st16"></a>6
 
-<a id="cl41-st17"></a>A) Uračunatih u vreme vožnje voza
-
-##### B) Nisu uračunate pri izradi reda vožnje
+##### A) Uračunatih u vreme vožnje voza – B) Nisu uračunate pri izradi reda vožnje
 
 ###### Član 42 – Pregled službenih mesta sa ograničenim radnim vremenom
 
@@ -1265,7 +1269,7 @@ o redu vožnje
 
 <a id="cl42-st25"></a>10
 
-##### 11
+<a id="cl42-st26"></a>11
 
 ###### Član 43 – Pregled službenih mesta sa ograničenim brzinama preko skretnica pri vožnji nepravilnim odnosno susednim kolosekom
 
@@ -1285,7 +1289,7 @@ o redu vožnje
 
 <a id="cl43-st8"></a>2
 
-##### 3
+<a id="cl43-st9"></a>3
 
 ###### Član 44 – Pregled službenih mesta i vozova koje skretničar ne dočekuje kod ulazne skretnice
 
@@ -1310,6 +1314,8 @@ o redu vožnje
 <a id="cl44-st8"></a>1
 
 <a id="cl44-st9"></a>2
+
+<a id="cl44-st10"></a>3
 
 ###### Član 45 – Pregled deonica za održavanje pruge, SS postrojenja, TT postrojenja i kontaktne mreže (KM)
 
@@ -1337,7 +1343,7 @@ o redu vožnje
 
 <a id="cl45-st10"></a>3
 
-##### 4
+<a id="cl45-st11"></a>4
 
 ###### Član 46 – Pregled zatvora koloseka za redovno održavanje pruge i pružnih postrojenja
 
@@ -1375,7 +1381,7 @@ o redu vožnje
 
 <a id="cl46-st14"></a>4
 
-##### 5
+<a id="cl46-st15"></a>5
 
 ###### Član 47 – Pregled reda vožnje vozova
 
@@ -1775,7 +1781,7 @@ o redu vožnje
 
 <a id="cl52-st51"></a>16
 
-##### 17
+<a id="cl52-st52"></a>17
 
 ###### Član 53 – Izvod iz reda vožnje za stanično osoblje
 
@@ -1911,7 +1917,7 @@ o redu vožnje
 
 <a id="cl53-st59"></a>13
 
-##### 14
+<a id="cl53-st60"></a>14
 
 ###### Član 54 – Izvod iz reda vožnje za stajališta, tovarišta i transportna otpremništva
 
@@ -1997,7 +2003,7 @@ o redu vožnje
 
 <a id="cl54-st37"></a>11
 
-##### 12
+<a id="cl54-st38"></a>12
 
 ###### Član 55 – Izvod iz reda vožnje za pružno osoblje
 

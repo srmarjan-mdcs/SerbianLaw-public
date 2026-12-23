@@ -18,7 +18,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl3-st1"></a>Izbacivanjem hemijskih sredstava iz vazduhoplova u niskom letu metodama razbacivanja, prskanja, orošavanja, zaprašivanja, zamagljivanja i granuliranja, izbacivanje hrane za ribe i gašenje šumskih i drugih požara (u daljem tekstu: požara)* smatra se, u smislu ovog pravilnika, kao let aviotretiranja.
 
-###### Član 4 – * „Službeni list SFRJ", broj 52/83
+###### Član 4
 
 <a id="cl4-st1"></a>Vazduhoplovi namenjeni za letove aviotretiranja (u daljem tekstu: vazduhoplovi) mogu biti: vazduhoplovi namenske konstrukcije, posebne kategorije vazduhoplova sa ograničenjem i drugi civilni i vojni vazduhoplovi na kojima su radi vršenja letova aviotretiranja izvršene odgovarajuće adaptacije.
 
@@ -37,7 +37,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 - 3) da ima sposobnost za sletanje i poletanje na kratkim i raskvašenim letilištima, osim vazduhoplova za gašenje požara;*
 - 4) da ima bezbednu preglednost iz pilotske kabine u svakoj fazi leta (vidokrug od 1600).
 
-###### Član 7 – * „Službeni list SFRJ", broj 52/83
+###### Član 7
 
 <a id="cl7-st1"></a>Posebni konstruktivni uslovi koje, pored opštih, mora da ispunjava vazduhoplov su:
 
@@ -64,7 +64,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl8-st3"></a>Za noćne letove aviotretiranja vazduhoplov mora biti opremljen i reflektorom za osvetljavanje radnog zahvata, kao i prednjim reflektorom za osvetljavanje prepreka sa snopom rasturanja svetlosti od 300 u levu i desnu stranu od pravca leta.
 
-###### Član 9 – * „Službeni list SFRJ", broj 52/83
+###### Član 9
 
 <a id="cl9-st1"></a>Za svako letenje radi aviotretiranja određuje se rukovodilac letenja.
 
@@ -78,7 +78,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl9-st6"></a>Rukovodilac letenja određuje zamenika (pilot ili vazduhoplovni mehaničar-tehničar).
 
-###### Član 9a – * „Službeni list SFRJ", broj 52/83
+###### Član 9a
 
 <a id="cl9a-st1"></a>Za gašenje požara iz vazduhoplova, pored rukovodioca letenja, određuju se: rukovodilac aerodroma za hidroavione (hidrodroma) i rukovodilac protivpožarnih snaga na zemlji.
 
@@ -90,7 +90,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl9a-st5"></a>Rukovodilac protivpožarnih snaga na zemlji dužan je da, na pet minuta pre započinjanja gašenja požara iz vazduhoplova, ispaljivanjem zelene rakete, o tome obavesti lica na zemlji.
 
-###### Član 10 – * „Službeni list SFRJ", br. 52/83
+###### Član 10
 
 <a id="cl10-st1"></a>Rukovodilac letenja, pre izvršenja prvog leta aviotretiranja, mora da uspostavi vezu sa najbližom zdravstvenom ustanovom i nadležnim organom unutrašnjih poslova.
 
@@ -98,7 +98,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl10-st3"></a>Rukovodilac letenja daje zdravstvenoj organizaciji sve podatke koji se odnose na vrstu i toksičnost hemijskih sredstava i drugih materijala koji se rasturaju iz vazduhoplova, kao i podatke o količini i vrsti opreme za pružanje prve medicinske pomoći.
 
-###### Član 11 – * „Službeni list SFRJ", broj 52/83
+###### Član 11
 
 <a id="cl11-st1"></a>Pilot koji vrši letove aviotretiranja mora u svom dnevnom izveštaju o radu da upiše vrstu, količinu i način izbacivanja hemijskih sredstava koje je, u određenoj jedinici vremena, izbacivao iz vazduhoplova.
 
@@ -122,7 +122,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl14-st2"></a>Punjenje vazduhoplova gorivom može se vršiti isključivo kroz odgovarajući filter.*
 
-###### Član 15 – * „Službeni list SFRJ", broj 52/83
+###### Član 15
 
 <a id="cl15-st1"></a>Ukrcavanje hemijskih sredstava u vazduhoplov vrši se na mestima određenim za tu svrhu, gde nije dozvoljen pristup neovlašćenim licima.
 
@@ -151,7 +151,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl18-st2"></a>Ispitom iz stava 1. ovog člana utvrđuje se i sposobnost pilota za izvođenje prinudnih sletanja u slučajevima nužde, ako takvi slučajevi nastanu dok se vazduhoplov nalazi na maloj visini.
 
-###### Član 19 – * „Službeni list SFRJ", broj 52/83
+###### Član 19
 
 <a id="cl19-st1"></a>Noćne letove aviotretiranja pilot može vršiti pod uslovom:
 
@@ -164,7 +164,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl20-st1"></a>Letove aviotretiranja nad naseljenim mestima mogu vršiti samo piloti koji imaju najmanje 1000 časova letenja.*
 
-###### Član 21 – * „Službeni list SFRJ", broj 52/83
+###### Član 21
 
 <a id="cl21-st1"></a>Pored standardne, pilot koji vrši letove aviotretiranja mora da koristi i sledeću opremu:
 
@@ -176,7 +176,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl21-st3"></a>Pilot koji vrši letove aviotretiranja mora nositi sa sobom i lični komplet za pružanje prve medicinske pomoći.
 
-###### Član 22 – * „Službeni list SFRJ", broj 52/83
+###### Član 22
 
 <a id="cl22-st1"></a>Ne sme se započeti nijedan let aviotretiranja bez navigacijske karte i skice terena i leta.
 
@@ -276,14 +276,14 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl34a-st1"></a>Izuzetno od odredaba čl. 29, 31. i 33. ovog pravilnika, za vreme gašenja požara iz vazduhoplova nije potrebno obeležavati teren, postavljati signalne zastavice i noću signalizirati svetlosnim uređajima.
 
-###### Član 34b – * „Službeni list SFRJ", broj 52/83
+###### Član 34b
 
 <a id="cl34b-st1"></a>Ako između rukovodioca letenja i rukovodioca protivpožarnih snaga na zemlji ne postoji radio-veza, sporazumevanje se vrši na sledeći način:
 
 - 1) sa zemlje: ispaljivanjem zelene rakete koja označava odobrenje početka aviotretiranja, ispaljivanjem crvene rakete, koja znači trenutni prestanak aviotretiranja, i ispaljivanjem crvene i bele rakete uzastopno, koje označavaju kraj aviotretiranja;
 - 2) iz vazduha: ljuljanjem vazduhoplova oko njegove uzdužne ose, koje označava odlazak vazduhoplova u bazu zbog neispravnosti.
 
-###### Član 35 – * „Službeni list SFRJ", broj 52/83
+###### Član 35
 
 <a id="cl35-st1"></a>Izbacivanje pesticida vrši se letenjem kroz obeležena signalna vrata, širine radnog zahvata, pri čemu se signalisti pomeraju u smeru suprotnom od smera duvanja vetra.
 
@@ -317,7 +317,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl37-st6"></a>Izuzetno od odredbe stava 1. tačka 1. ovog člana, gašenje požara iz vazduhoplova može se vršiti ako u području gašenja požara donja baza oblaka nije niža od 300 metara, a horizontalna vidljivost nije manja od 400 metara.*
 
-###### Član 38 – * „Službeni list SFRJ", broj 52/83
+###### Član 38
 
 <a id="cl38-st1"></a>Noćni letovi aviotretiranja mogu se vršiti pri najmanjoj horizontalnoj vidljivosti od 10 km i brzini vetra od 3 m/s.
 
@@ -345,13 +345,13 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl42-st2"></a>Pre početaka gašenja požara iz vazduhoplova, rukovodilac letenja vrši iz vazduha osmatranje mesta na kome je nastao požar, okoline i svih prepreka koje bi mogle ugroziti let, uspostavlja radio-vezu sa rukovodiocem protivpožarnih snaga na zemlji i, pošto dobije njegovu saglasnost, odlučuje o načinu gašenja požara, kao i pribavlja druge potrebne informacije.*
 
-###### Član 43 – * „Službeni list SFRJ", broj 52/83
+###### Član 43
 
 <a id="cl43-st1"></a>Pripremom za letove aviotretiranja, osim za gašenje požara,* iznad naseljenih mesta i gradova rukovodi šef pilota organizacije koja vrši aviotretiranje.
 
 <a id="cl43-st2"></a>Pripreme iz stava 1. ovog člana vrše se po detaljno razrađenom planu koji se mora izvodno objaviti preko sredstava informisanja. Izvod naročito sadrži: dan i vreme aviotretiranja, rejon nad kojim se izvode letovi i mere predostrožnosti vezane za izvršenje letova aviotretiranja.
 
-###### Član 44 – * „Službeni list SFRJ", broj 52/83
+###### Član 44
 
 <a id="cl44-st1"></a>Manevri u letovima aviotretiranja moraju se vršiti u skladu sa podacima iz skice terena i leta.
 
@@ -379,7 +379,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl46-st5"></a>Sve navedene visine računaju se od vrha prepreka, odnosno poljoprivrednih kultura do najniže tačke vazduhoplova kada se nalazi iznad njih.
 
-###### Član 47 – * „Službeni list SFRJ", broj 52/83
+###### Član 47
 
 <a id="cl47-st1"></a>Kod naleta na radnu površinu koji se vrše paralelno sa ivicom šume, drvoredom i električnim vodom, najmanja udaljenost od ovakvih prepreka mora biti 30 metara.
 
@@ -411,7 +411,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl51-st2"></a>Izuzetno od odredbe stava 1. ovog člana, za vreme gašenja požara iz vazduhoplova pilot može izbaciti sredstva za gašenje požara iznad električnih vodova ako su ti vodovi isključeni i ako ga je o tome obavestio rukovodilac letenja, odnosno rukovodilac protivpožarnih snaga na zemlji.*
 
-###### Član 52 – * „Službeni list SFRJ", broj 52/83
+###### Član 52
 
 <a id="cl52-st1"></a>Novčanom kaznom od 400 do 4.000 novih dinara* kazniće se za vazduhoplovni prekršaj organizacija udruženog rada ili drugo pravno lice koje se bavi poslovima aviotretiranja:
 
@@ -423,7 +423,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl52-st2"></a>Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u organizaciji udruženog rada ili drugom pravnom licu koje se bavi poslovima aviotretiranja, novčanom kaznom do 400 novih dinara.*
 
-###### Član 53 – * „Službeni list SRJ", broj 40/95
+###### Član 53
 
 <a id="cl53-st1"></a>Novčanom kaznom do 2.000 novih dinara* kazniće se za vazduhoplovni prekršaj organizacija udruženog rada ili drugo pravno lice koje se bavi poslovima aviotretiranja:
 
@@ -436,9 +436,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 
 <a id="cl53-st3"></a>Za prekršaj iz stava 1. tač. 1a. i 3. ovog člana kazniće se i rukovodilac letenja novčanom kaznom od** 200 novih dinara.*
 
-#### * „Službeni list SRJ", broj 40/95
-
-###### Član 54 – ** „Službeni list SFRJ", broj 52/83
+###### Član 54
 
 <a id="cl54-st1"></a>Novčanom kaznom do 1.000 novih dinara* kazniće se za vazduhoplovni prekršaj pilot vazduhoplova:
 
@@ -452,7 +450,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 - 8) ako letove aviotretiranja vrši sa preopterećenim vazduhoplovom (član 50);
 - 9) ako za vreme vršenja aviotretiranja proleće ispod električnih vodova ili izbacuje hemijska sredstva na električne vodove (član 51), ili za vreme gašenja požara iz vazduhoplova izbaci sredstva za gašenje požara iznad električnih vodova iako ga je rukovodilac letenja, odnosno rukovodilac protivpožarnih snaga na zemlji obavestio da ti vodovi nisu isključeni.**
 
-###### Član 54a – ** „Službeni list SFRJ", broj 52/83
+###### Član 54a
 
 <a id="cl54a-st1"></a>Novčanom kaznom od* 1.000 novih dinara** kazniće se za vazduhoplovni prekršaj rukovodilac protivpožarnih snaga na zemlji:
 
@@ -460,9 +458,7 @@ O NAČINU IZBACIVANJA HEMIJSKIH SREDSTAVA IZ VAZDUHOPLOVA
 - 2) ako ne da saglasnost za započinjanje gašenja požara, a na zahtev rukovodioca letenja – i saglasnost za način gašenja požara, kad utvrdi da na udaljenosti od najmanje 200 metara od mesta požara nema lica (član 9a. stav 4);
 - 3) ako na pet minuta pre započinjanja gašenja požara iz vazduhoplova ne obavesti lica na zemlji ispaljivanjem zelene rakete (član 9a. stav 5).*
 
-#### * „Službeni list SFRJ", broj 52/83
-
-###### Član 55 – ** „Službeni list SRJ", broj 40/95
+###### Član 55
 
 <a id="cl55-st1"></a>Novčanom kaznom od 2.000 dinara kazniće se za vazduhoplovni prekršaj vazduhoplovni mehaničar-tehničar ako preglede i pripreme vazduhoplova ne vrši u skladu sa odredbama čl. 26, 27. i 28. ovog pravilnika.
 

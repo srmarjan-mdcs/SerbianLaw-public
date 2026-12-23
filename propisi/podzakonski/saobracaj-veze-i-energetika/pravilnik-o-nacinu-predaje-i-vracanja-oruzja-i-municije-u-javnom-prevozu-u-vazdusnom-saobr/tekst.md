@@ -79,8 +79,6 @@ O NAČINU PREDAJE I VRAĆANJA ORUŽJA I MUNICIJE U JAVNOM PREVOZU U VAZDUŠNOM S
 
 <a id="cl12-st1"></a>Vođa vazduhoplova ili član posade koga on odredi, predaje oružje i municiju ovlašćenom licu nadležnog organa unutrašnjih poslova na aerodromu opredeljenja putnika, odmah nakon iskrcavanja oružja i municije iz vazduhoplova.
 
-<a id="cl12-st2"></a>* „Službeni list SFRJ”, broj 14/82.
-
 ###### Član 13
 
 <a id="cl13-st1"></a>Ovlašćeno lice nadležnog organa unutrašnjih poslova vraća putniku oružje i municiju na osnovu potvrde o prijemu oružja i municije radi prevoza, s tim što prethodno proveri identitet putnika.

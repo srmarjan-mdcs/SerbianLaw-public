@@ -420,9 +420,11 @@ o uslovima za nesmetan i bezbedan transport prirodnog gasa gasovodima pritiska v
 
 <a id="cl8-st12"></a>(računajući od spoljne ivice pružnog pojasa)
 
-#### 30
+<a id="cl8-st13"></a>30
 
-###### Član 9 – 30
+<a id="cl8-st14"></a>30
+
+###### Član 9
 
 <a id="cl9-st1"></a>Izgradnja nadzemnih gasovoda preko železničke pruge nije dozvoljena, osim u izuzetnim slučajevima po pribavljenoj saglasnosti upravljača železničke infrastrukture.
 
@@ -803,9 +805,11 @@ o uslovima za nesmetan i bezbedan transport prirodnog gasa gasovodima pritiska v
 
 <a id="cl17-st16"></a>Prečnik gasovoda iznad DN 1000
 
-#### 30
+<a id="cl17-st17"></a>30
 
-###### Član 18 – 100
+<a id="cl17-st18"></a>100
+
+###### Član 18
 
 <a id="cl18-st1"></a>Za gasovode pritiska većeg od 55 bar* minimalno potrebna rastojanja železničkih i autobuskih stanica, aerodroma, luka i pristaništa, mostova sa rasponom većim od 20 m, brana sa akumulacijama, skladišta lakozapaljivih tečnosti zapremine veće od 1000 m3, odvojeno postavljenih objekata sa okupljanjem više od 100 ljudi od gasovoda su:
 
@@ -1509,7 +1513,7 @@ o uslovima za nesmetan i bezbedan transport prirodnog gasa gasovodima pritiska v
 
 <a id="cl37-st23"></a>150
 
-#### 100
+<a id="cl37-st24"></a>100
 
 ###### Član 38 – *primenjuje se samo za terene na kojima je za izradu rova potreban eksploziv
 
@@ -2004,9 +2008,11 @@ o uslovima za nesmetan i bezbedan transport prirodnog gasa gasovodima pritiska v
 
 - 5) za zaštitni pojas stambenih zgrada
 
-#### 40%
+<a id="cl83-st12"></a>40%
 
-###### Član 84 – 30%
+<a id="cl83-st13"></a>30%
+
+###### Član 84
 
 <a id="cl84-st1"></a>Minimalni ispitni pritisak prilikom ispitivanja gasovoda i njegovih sastavnih delova na nepropusnost mora biti jednak maksimalnom radnom pritisku (MOP).
 

@@ -92,8 +92,6 @@ O JEDINSTVENIM PARAMETRIMA ZA KLASIFIKACIJU I NOMENKLATURU LEKOVA
 
 <a id="cl9-st2"></a>Spisak naziva grupa ATC klasifikacije lekova odštampan je uz ovaj pravilnik i čini njegov sastavni deo.*
 
-<a id="cl9-st3"></a>* „Službeni list SRJ”, broj 2/2003.
-
 ###### Član 10
 
 <a id="cl10-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom listu SRJ”.

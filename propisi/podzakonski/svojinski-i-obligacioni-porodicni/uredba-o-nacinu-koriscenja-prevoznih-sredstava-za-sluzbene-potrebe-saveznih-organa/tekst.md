@@ -64,8 +64,6 @@ o načinu korišćenja prevoznih sredstava za službene potrebe saveznih organa
 
 <a id="cl8-st2"></a>Funkcioner koji rukovodi saveznim organom, odnosno starešina Službe stara se o prioritetima korišćenja i određuje šta se smatra hitnim slučajem u smislu stava 1. tačke 4. ovog člana.
 
-<a id="cl8-st3"></a>* „Službeni list SRJ”, broj 53/95.
-
 ###### Član 9
 
 <a id="cl9-st1"></a>Služba, van radnog vremena, organizuje dežurstvo potrebnog broja vozača.

@@ -824,7 +824,7 @@ o utvrđivanju naknade za pružanje usluga iz oblasti meteorološke i hidrološk
 
 <a id="cl2-st401"></a>Pirheliometri (od 0 W/m² do 1200 W/m²)
 
-#### (23)
+<a id="cl2-st402"></a>(23)
 
 ###### Član 3 – Heliografi od (0 W/m² do 1200 W/m²)
 

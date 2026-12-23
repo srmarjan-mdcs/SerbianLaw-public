@@ -1260,9 +1260,11 @@ o tehničkim normativima za električne instalacije niskog napona
 
 <a id="cl195-st19"></a>Iznad 500 V
 
-##### 1.000
+<a id="cl195-st20"></a>1.000
 
-###### Član 196 – ≥ 1,0
+<a id="cl195-st21"></a>≥ 1,0
+
+###### Član 196
 
 <a id="cl196-st1"></a>Električno odvajanje delova pod naponom od drugih strujnih kola proverava se ispitivanjem električne otpornosti izolacije, ali sa priključenim aparatima shodno članu 195. ovog pravilnika.
 

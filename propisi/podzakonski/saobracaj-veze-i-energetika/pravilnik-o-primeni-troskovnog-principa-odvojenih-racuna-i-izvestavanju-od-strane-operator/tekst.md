@@ -434,7 +434,7 @@ o primeni troškovnog principa, odvojenih računa i izveštavanju od strane oper
 
 <a id="cl33-st16"></a>V-D = angažovana ukupna imovina umanjena za dotadašnju amortizaciju (investiciona osnova za primenu stope prinosa, odnosno stope troškova kapitala)
 
-##### r = stopa prinosa na angažovanu imovinu (stopa troškova kapitala)
+<a id="cl33-st17"></a>r = stopa prinosa na angažovanu imovinu (stopa troškova kapitala)
 
 ###### Član 34 – HG/L = kapitalni dobici/gubici
 

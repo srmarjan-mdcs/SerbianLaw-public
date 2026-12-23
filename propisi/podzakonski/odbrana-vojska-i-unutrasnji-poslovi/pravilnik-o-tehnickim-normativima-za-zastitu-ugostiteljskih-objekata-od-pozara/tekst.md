@@ -236,9 +236,11 @@ o tehničkim normativima za zaštitu ugostiteljskih objekata od požara
 
 <a id="cl19-st14"></a>0,3
 
-#### Prostor za sedenje
+<a id="cl19-st15"></a>Prostor za sedenje
 
-###### Član 20 – 1,0
+<a id="cl19-st16"></a>1,0
+
+###### Član 20
 
 <a id="cl20-st1"></a>Utvrđivanje broja potrebnih prvih izlaza na putu evakuacije vrši se na sledeći način:
 
@@ -525,9 +527,11 @@ o tehničkim normativima za zaštitu ugostiteljskih objekata od požara
 
 <a id="cl24-st113"></a>905
 
-#### 970
+<a id="cl24-st114"></a>970
 
-###### Član 25 – 1.035
+<a id="cl24-st115"></a>1.035
+
+###### Član 25
 
 <a id="cl25-st1"></a>U cilju obezbeđivanja efikasne evakuacije lica mogu se predvideti spoljna stepeništa za evakuaciju.
 

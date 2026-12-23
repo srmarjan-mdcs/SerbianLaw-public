@@ -1372,11 +1372,13 @@ o opasnim materijama u vodama
 
 <a id="cl3-st455"></a>0,02
 
-#### 223. Cink
+- 223. Cink
 
-##### 0,2
+<a id="cl3-st456"></a>0,2
 
-###### Član 4 – 1,0
+<a id="cl3-st457"></a>1,0
+
+###### Član 4
 
 <a id="cl4-st1"></a>Pri izračunavanju količine većeg broja opasnih materija, dozvoljene količine u smeši moraju zadovoljavati sledeći odnos:
 

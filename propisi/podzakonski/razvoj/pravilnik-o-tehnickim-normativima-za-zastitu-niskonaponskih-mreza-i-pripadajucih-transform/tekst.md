@@ -230,9 +230,11 @@ o tehničkim normativima za zaštitu niskonaponskih mreža i pripadajućih trans
 
 <a id="cl13-st37"></a>0,34
 
-##### 0,45
+<a id="cl13-st38"></a>0,45
 
-###### Član 14 – 0,34
+<a id="cl13-st39"></a>0,34
+
+###### Član 14
 
 <a id="cl14-st1"></a>Proveru osnovnog uslova za primenu nulovanja treba izvršiti merenjem impendanse petlje (Zk ) na mestu priključenja nulovanih objekata, bez obzira na veličinu procenjene granične dužine (L) niskonaponskog voda proračunate prema uslovu iz člana 13 ovog pravilnika.
 
@@ -758,9 +760,11 @@ o tehničkim normativima za zaštitu niskonaponskih mreža i pripadajućih trans
 
 <a id="cl76-st16"></a>2,8
 
-##### 4,0
+<a id="cl76-st17"></a>4,0
 
-###### Član 77 – 5,5
+<a id="cl76-st18"></a>5,5
+
+###### Član 77
 
 <a id="cl77-st1"></a>Zaštita transformatora snage od preopterećenja treba da upozori na nastanak preopterećenja, i da isključi transformator snage ako preopterećenje po veličini i trajanju prelazi dozvoljenu granicu. Za ovu zaštitu primenjuje se jedan od sledećih zaštitnih uređaja:
 
@@ -928,9 +932,11 @@ o tehničkim normativima za zaštitu niskonaponskih mreža i pripadajućih trans
 
 <a id="cl82-st65"></a>1,22
 
-##### 1,30
+<a id="cl82-st66"></a>1,30
 
-###### Član 83 – 1,41
+<a id="cl82-st67"></a>1,41
+
+###### Član 83
 
 <a id="cl83-st1"></a>Trajno dozvoljeno opterećenje strujom golih provodnika nadzemnih vodova može se povećati za 8% u odnosu na vrednosti iz tabela br. 3 i 4, ako se na osnovu meteoroloških podataka može pouzdano zaključiti da će u vreme najvećeg opterećenja strujom brzina vetra iznositi najmanje 0,6 m/s.
 

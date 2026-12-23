@@ -354,7 +354,7 @@ o metodama za ispitivanje pesticida
 
 <a id="cl11-st19"></a>± 5 %
 
-##### iznad 500
+<a id="cl11-st20"></a>iznad 500
 
 ###### Član 12 – ± 25 g/kg ili g/l
 

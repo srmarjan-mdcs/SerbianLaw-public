@@ -149,8 +149,6 @@ o kvalitetu mesa pernate živine
 
 <a id="cl13-st2"></a>Rasecanje trupova zaklane pernate živine u polutke, četvrti, osnovne i druge delove, kao i otkoštavanje mesa, mora se izvršiti najdocnije 24* časa posle klanja.
 
-<a id="cl13-st3"></a>* „Službeni list SFRJ”, broj 51/88.
-
 #### III. Načini tehnološke obrade i pripreme zaklane pernate živine
 
 ###### Član 14

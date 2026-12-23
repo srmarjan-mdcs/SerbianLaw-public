@@ -3315,7 +3315,15 @@ o tehničkim normativima za električna postrojenja i uređaje u rudnicima sa po
 
 <a id="cl224-st149"></a>18.
 
-#### Uređaji za uzemljenje i priključna mesta uzemljivača (kod trafostanica) – X – X – X – X
+<a id="cl224-st150"></a>Uređaji za uzemljenje i priključna mesta uzemljivača (kod trafostanica)
+
+<a id="cl224-st151"></a>X
+
+<a id="cl224-st152"></a>X
+
+<a id="cl224-st153"></a>X
+
+<a id="cl224-st154"></a>X
 
 ###### Član 225
 

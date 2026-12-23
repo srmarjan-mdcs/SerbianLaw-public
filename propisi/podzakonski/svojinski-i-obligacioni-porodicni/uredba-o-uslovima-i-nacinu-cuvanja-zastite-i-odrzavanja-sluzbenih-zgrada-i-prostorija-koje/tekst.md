@@ -24,7 +24,7 @@ o uslovima i načinu čuvanja, zaštite i održavanja službenih zgrada i prosto
 
 <a id="cl2-st4"></a>Služba može u sporazumu sa organom iz stava 3. ovog člana preuzeti određene poslove u vezi sa investicionim i tekućim održavanjem službenih prostorija koje koriste njegove organizacione jedinice van Beograda.
 
-###### Član 3 – * „Službeni list SFRJ”, broj 77/87
+###### Član 3
 
 <a id="cl3-st1"></a>Savezni organi neposredno su odgovorni za namensko korišćenje službenih prostorija i za sprovođenje mera čuvanja i zaštite tih prostorija utvrđenih ovom uredbom i drugim propisima iz ove oblasti.
 

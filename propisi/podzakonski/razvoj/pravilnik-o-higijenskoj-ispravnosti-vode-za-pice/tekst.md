@@ -254,9 +254,11 @@ o higijenskoj ispravnosti vode za piće
 
 <a id="cl6-st23"></a>2
 
-#### 7
+<a id="cl6-st24"></a>7
 
-###### Član 7 – 8
+<a id="cl6-st25"></a>8
+
+###### Član 7
 
 <a id="cl7-st1"></a>U objektima za snabdevanje vodom obrazovno-vaspitnih organizacija vrše se u toku školske godine četiri osnovna pregleda vode za piće. Za vreme raspusta pregled se vrši na 15 dana pre početka nastave. U objektima za rekreativnu nastavu, odmor dece i omladine i u omladinskim naseljima vrše se četiri osnovna i dva periodična pregleda za vreme korišćenja objekata.
 

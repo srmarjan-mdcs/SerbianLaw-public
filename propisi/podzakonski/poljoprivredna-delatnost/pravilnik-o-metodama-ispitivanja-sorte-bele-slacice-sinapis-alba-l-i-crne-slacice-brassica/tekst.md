@@ -113,7 +113,7 @@ o metodama ispitivanja sorte bele slačice (Sinapis alba L.) i crne slačice (Br
 
 <a id="cl7-st25"></a>1,5 m
 
-#### zaštitni pojas (oko celog ogleda minimum)
+<a id="cl7-st26"></a>zaštitni pojas (oko celog ogleda minimum)
 
 ###### Član 8 – 4 reda
 

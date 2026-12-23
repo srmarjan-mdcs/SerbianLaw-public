@@ -409,9 +409,11 @@ Otehničkim normativima za električna postrojenja, uređaje i instalacije u rud
 
 <a id="cl32-st36"></a>0,1
 
-##### 0,05
+<a id="cl32-st37"></a>0,05
 
-###### Član 33 – 0,03
+<a id="cl32-st38"></a>0,03
+
+###### Član 33
 
 <a id="cl33-st1"></a>Sistemi zaštite zavise od sistema uzemljenja mreže i potrošača i svojstava zaštitnog uređaja.
 
@@ -917,9 +919,11 @@ Otehničkim normativima za električna postrojenja, uređaje i instalacije u rud
 
 <a id="cl71-st48"></a>260
 
-##### 300
+<a id="cl71-st49"></a>300
 
-###### Član 72 – 350
+<a id="cl71-st50"></a>350
+
+###### Član 72
 
 <a id="cl72-st1"></a>Ako je za zaštitu od preopterećenja upotrebljen zaštitni prekidač, releji, odnosno okidači moraju biti podešeni najviše na vrednosti trajnog opterećenja prema tabeli 10 i prema odredbama čl. 225 do 239 ovog pravilnika.
 
@@ -1075,7 +1079,9 @@ Otehničkim normativima za električna postrojenja, uređaje i instalacije u rud
 
 <a id="cl84-st23"></a>-
 
-###### Član 85 – 1,3
+<a id="cl84-st24"></a>1,3
+
+###### Član 85
 
 <a id="cl85-st1"></a>U rudnicima uglja i pogonima ugroženim požarom topljivi osigurači, ako su namenjeni kao zaštita od kratkog spoja, moraju biti odabrani prema tabeli 6. Prilikom upotrebe zaštitnih prekidača, minimalna struja dvopolnog kratkog spoja mora biti 1,5 puta veća od vrednosti na koju su podešeni brzi nadstrujni prekidači, odnosno releji.
 
@@ -1273,9 +1279,11 @@ Otehničkim normativima za električna postrojenja, uređaje i instalacije u rud
 
 <a id="cl86-st94"></a>600
 
-##### 6540
+<a id="cl86-st95"></a>6540
 
-###### Član 87 – 600
+<a id="cl86-st96"></a>600
+
+###### Član 87
 
 <a id="cl87-st1"></a>U rudnicima uglja i pogonima ugroženim požarom struja kratkog spoja mora biti prekinuta najduže za 1 s, s tim da usporenje može iznositi najduže 1,5 sekundi u slučaju selektivnog prekidanja kratkog spoja.
 
@@ -1597,9 +1605,11 @@ Otehničkim normativima za električna postrojenja, uređaje i instalacije u rud
 
 <a id="cl115-st15"></a>90
 
-##### 105
+<a id="cl115-st16"></a>105
 
-###### Član 116 – 120
+<a id="cl115-st17"></a>120
+
+###### Član 116
 
 <a id="cl116-st1"></a>Kod uređaja sa nazivnim naponom od 1000 V i više, kod kojih širina vrata iznosi više od pola zida ormara, vrata moraju imati mrežom zaštićen prozor za posmatranje, ili iza vrata moraju biti druga vrata od metalne mreže, ili se konstrukcijom ormara mora onemogućiti dodir sa delovima u pogonu pod naponom dotle dok se napon prethodno ne isključi.
 
@@ -2553,9 +2563,11 @@ Otehničkim normativima za električna postrojenja, uređaje i instalacije u rud
 
 <a id="cl225-st151"></a>480
 
-##### 551
+<a id="cl225-st152"></a>551
 
-###### Član 226 – 553
+<a id="cl225-st153"></a>553
+
+###### Član 226
 
 <a id="cl226-st1"></a>Za instalacije na površini rudnika dimenzionisanje kabla vrši se prema propisima za izgradnju nadzemnih elektroenergetskih vodova.
 
@@ -2607,9 +2619,11 @@ Otehničkim normativima za električna postrojenja, uređaje i instalacije u rud
 
 <a id="cl226-st25"></a>50
 
-##### 53
+<a id="cl226-st26"></a>53
 
-###### Član 227 – 61
+<a id="cl226-st27"></a>61
+
+###### Član 227
 
 <a id="cl227-st1"></a>Presek kabla prema tabeli 10 mora odgovarati zaštiti od preopterećenja i od kratkog spoja prema tabelama 4 i 5, a kablovi u rudnicima uglja i pogonima ugroženim od požara i prema tabeli 6.*
 
@@ -2715,9 +2729,11 @@ Otehničkim normativima za električna postrojenja, uređaje i instalacije u rud
 
 <a id="cl227-st52"></a>200
 
-##### 125
+<a id="cl227-st53"></a>125
 
-###### Član 228 – 81
+<a id="cl227-st54"></a>81
+
+###### Član 228
 
 <a id="cl228-st1"></a>Određeni presek kabla prema tabeli 10 mora odgovarati padu napona, koji ni za jedno trošilo ne sme iznositi više od 15% u najnepovoljnijem slučaju.
 
@@ -4060,9 +4076,11 @@ Otehničkim normativima za električna postrojenja, uređaje i instalacije u rud
 
 <a id="cl357-st267"></a>x
 
-#### x
+<a id="cl357-st268"></a>x
 
-###### Član 358 – x
+<a id="cl357-st269"></a>x
+
+###### Član 358
 
 <a id="cl358-st1"></a>Novopostavljene, zamenjene, proširene i premeštene električne uređaje i instalacije moraju pre stavljanja u pogon ispitati stručno osposobljena lica. O izvršenom ispitivanju sačinjava se izveštaj.
 

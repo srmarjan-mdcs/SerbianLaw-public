@@ -1044,9 +1044,11 @@ o dodeli bespovratnih sredstava u okviru projekta za konkurentnu poljoprivredu
 
 <a id="cl32-st149"></a>5
 
-#### UKUPAN BROJ BODOVA
+<a id="cl32-st150"></a>UKUPAN BROJ BODOVA
 
-###### Član 33 – 100
+<a id="cl32-st151"></a>100
+
+###### Član 33
 
 <a id="cl33-st1"></a>Pored dokumentacije iz člana 30. ovog pravilnika, kao dokaz da je ispunjen određeni element rangiranja za primarne poljoprivredne proizvođače, dostavlja se i:
 

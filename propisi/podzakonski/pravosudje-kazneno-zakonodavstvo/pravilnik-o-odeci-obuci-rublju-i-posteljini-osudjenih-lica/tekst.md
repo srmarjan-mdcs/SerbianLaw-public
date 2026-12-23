@@ -422,9 +422,11 @@ o odeći, obući, rublju i posteljini osuđenih lica
 
 <a id="cl15-st153"></a>Peškir
 
-#### 4
+<a id="cl15-st154"></a>4
 
-###### Član 16 – 24
+<a id="cl15-st155"></a>24
+
+###### Član 16
 
 <a id="cl16-st1"></a>Zamena odeće, rublja i obuće vrši se po potrebi i pre nego što je istekao rok trajanja po ovom pravilniku, o čemu se sačinjava zapisnik u kome se naznačuje razlog zamene.
 

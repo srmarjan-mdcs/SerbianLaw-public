@@ -235,7 +235,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl8-st72"></a>-
 
-##### do 14
+<a id="cl8-st73"></a>do 14
 
 ###### Član 9 – Kategorija kukuruza
 
@@ -2363,7 +2363,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl22-st46"></a>4
 
-##### 4
+<a id="cl22-st47"></a>4
 
 ###### Član 23 – Kitovo brašno i proizvodi od prerade ribe
 
@@ -2427,7 +2427,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl23-st30"></a>2
 
-##### 10
+<a id="cl23-st31"></a>10
 
 ###### Član 24 – Sporedni proizvodi pri klanju i preradi živine
 
@@ -2501,7 +2501,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl24-st35"></a>15
 
-##### 15
+<a id="cl24-st36"></a>15
 
 ###### Član 25 – Mesno brašno, mesno-koštano brašno i kožno-mesno brašno
 
@@ -2619,7 +2619,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl25-st57"></a>-
 
-##### 4
+<a id="cl25-st58"></a>4
 
 ###### Član 26 – Krvno brašno, jetreno brašno, mast i riblje ulje
 
@@ -3851,7 +3851,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl49-st280"></a>0,30
 
-##### 0,40
+<a id="cl49-st281"></a>0,40
 
 ###### Član 50 – Dopunske smeše za ishranu svinja
 
@@ -4063,7 +4063,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl50-st104"></a>1,0
 
-##### 1,0
+<a id="cl50-st105"></a>1,0
 
 ###### Član 51 – Smeše za ishranu goveda
 
@@ -5046,7 +5046,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl53-st116"></a>0,4
 
-##### 0,3
+<a id="cl53-st117"></a>0,3
 
 ###### Član 54 – Smeše za ishranu ovaca
 
@@ -6433,7 +6433,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl58-st313"></a>11,5
 
-##### 7,6
+<a id="cl58-st314"></a>7,6
 
 ###### Član 59 – Smeše za ishranu živine
 
@@ -7145,7 +7145,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl61-st337"></a>0,65
 
-##### 0,6
+<a id="cl61-st338"></a>0,6
 
 ###### Član 62 – Dopunske smeše za ishranu kokoši
 
@@ -7329,7 +7329,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl62-st90"></a>1,5
 
-##### 1,1
+<a id="cl62-st91"></a>1,1
 
 ###### Član 63 – Smeše za ishranu ćurki
 
@@ -7862,7 +7862,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl64-st259"></a>0,55
 
-##### 0,6
+<a id="cl64-st260"></a>0,6
 
 ###### Član 65 – Smeše za ishranu pataka i gusaka
 
@@ -8151,7 +8151,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl68-st132"></a>60
 
-##### 65
+<a id="cl68-st133"></a>65
 
 ###### Član 69 – Smeše za ishranu riba
 
@@ -8522,7 +8522,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl70-st178"></a>1,8
 
-##### 1,6
+<a id="cl70-st179"></a>1,6
 
 ###### Član 71 – Smeše za ishranu pastrmki
 
@@ -8704,9 +8704,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl75-st71"></a>vitamina A i D
 
-<a id="cl75-st72"></a>Sve vrste ili kategorije životinja
-
-##### Nema ograničenja
+##### Sve vrste ili kategorije životinja – Nema ograničenja
 
 ###### Član 76 – 4.2. Mikroelementi i minerali
 
@@ -11081,7 +11079,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl92-st121"></a>iskoristivosti hrane i otklanjanje
 
-##### neugodnih mirisa
+<a id="cl92-st122"></a>neugodnih mirisa
 
 ###### Član 93 – Emulgatori, stabilizatori i zgušnjivači
 
@@ -11891,7 +11889,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl95-st40"></a>30
 
-##### 30
+<a id="cl95-st41"></a>30
 
 ###### Član 96 – Konzervasi
 
@@ -12311,7 +12309,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl96-st208"></a>C8H7O3 Na
 
-##### kućni ljubimci
+<a id="cl96-st209"></a>kućni ljubimci
 
 ###### Član 97 – Enzimi za poboljšanje probavljivosti hrane
 
@@ -14010,7 +14008,7 @@ o kvalitetu hrane za životinje
 
 <a id="cl103-st8"></a>Žita i smeše od žita
 
-##### 1000
+<a id="cl103-st9"></a>1000
 
 ###### Član 104 – Uslov za upotrebu sirovina koje sadrže štetne materije
 

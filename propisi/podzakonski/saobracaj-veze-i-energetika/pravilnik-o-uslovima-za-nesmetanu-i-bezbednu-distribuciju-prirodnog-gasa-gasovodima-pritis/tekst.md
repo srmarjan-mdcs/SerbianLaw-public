@@ -452,9 +452,11 @@ o uslovima za nesmetanu i bezbednu distribuciju prirodnog gasa gasovodima pritis
 
 <a id="cl8-st10"></a>7,1
 
-#### Na mestima mimoilaženja sa kontaktnom mrežom trolejbusa (od kolovozne trake puta)
+<a id="cl8-st11"></a>Na mestima mimoilaženja sa kontaktnom mrežom trolejbusa (od kolovozne trake puta)
 
-###### Član 9 – 7,3
+<a id="cl8-st12"></a>7,3
+
+###### Član 9
 
 <a id="cl9-st1"></a>Vertikalna svetla rastojanja između nadzemnih gasovoda i drugih cevovoda su:
 
@@ -968,7 +970,7 @@ o uslovima za nesmetanu i bezbednu distribuciju prirodnog gasa gasovodima pritis
 
 <a id="cl30-st22"></a>150
 
-#### 100
+<a id="cl30-st23"></a>100
 
 ###### Član 31 – *primenjuje se samo za terene na kojima je za izradu rova potreban eksploziv
 

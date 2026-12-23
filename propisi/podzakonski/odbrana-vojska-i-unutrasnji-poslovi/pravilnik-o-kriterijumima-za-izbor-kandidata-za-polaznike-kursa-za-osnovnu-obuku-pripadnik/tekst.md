@@ -262,7 +262,7 @@ o kriterijumima za izbor kandidata za polaznike kursa za Osnovnu obuku pripadnik
 
 <a id="cl8-st74"></a>19,01–26,00
 
-#### 4
+<a id="cl8-st75"></a>4
 
 ###### Član 9 – 19,00 i manje
 

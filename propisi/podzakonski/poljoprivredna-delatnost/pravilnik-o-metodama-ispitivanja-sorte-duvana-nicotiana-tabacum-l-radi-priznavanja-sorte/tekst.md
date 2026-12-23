@@ -196,9 +196,11 @@ o metodama ispitivanja sorte duvana (Nicotiana tabacum L.) radi priznavanja sort
 
 <a id="cl5-st73"></a>l m
 
-##### l m
+<a id="cl5-st74"></a>l m
 
-###### Član 6 – l m
+<a id="cl5-st75"></a>l m
+
+###### Član 6
 
 <a id="cl6-st1"></a>Seme sorte koja se ispituje i sorta standard se dezinfikuju i ispituju na kvalitet i zdravstvenu ispravnost.
 

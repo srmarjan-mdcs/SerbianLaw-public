@@ -676,9 +676,11 @@ o standardima i normativima za planiranje, projektovanje, građenje i uslovima z
 
 <a id="cl47-st55"></a>3,35
 
-#### 3,55
+<a id="cl47-st56"></a>3,55
 
-###### Član 48 – 3,75
+<a id="cl47-st57"></a>3,75
+
+###### Član 48
 
 <a id="cl48-st1"></a>Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 

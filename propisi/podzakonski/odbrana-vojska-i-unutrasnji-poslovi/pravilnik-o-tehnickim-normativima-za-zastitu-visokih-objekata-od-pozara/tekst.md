@@ -145,9 +145,11 @@ o tehničkim normativima za zaštitu visokih objekata od požara
 
 <a id="cl13-st13"></a>do 800
 
-#### preko 100
+<a id="cl13-st14"></a>preko 100
 
-###### Član 14 – do 500
+<a id="cl13-st15"></a>do 500
+
+###### Član 14
 
 <a id="cl14-st1"></a>Ako je površina jednog sprata objekta manja od polovine površine predviđene u članu 13. ovog pravilnika i nalazi se na visini do 40m požarni sektor može obuhvatiti najviše dva sprata.
 

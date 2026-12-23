@@ -751,7 +751,9 @@ o tehničkim normativima za bezbednost od požara i eksplozija postrojenja i obj
 
 <a id="cl73-st29"></a>Udaljenost iz stava 3. ovog člana u odnosu na javni put, granice parcele koja ne pripada postrojenju, objekte koji ne pripadaju postrojenju iz člana 3. stav 1. tačka 5) ovog pravilnika, a nalaze se na parceli koja pripada postrojenju može se smanjiti najviše za 50% ako je zid građevinskog objekta bez otvora i otpornosti prema požaru 2 h.
 
-###### Član 74 – <
+<a id="cl73-st30"></a><
+
+###### Član 74
 
 <a id="cl74-st1"></a>Radi pristupa rezervoarima mora se obezbediti slobodan prostor u svim pravcima oko rezervoara najmanje 1 m.
 

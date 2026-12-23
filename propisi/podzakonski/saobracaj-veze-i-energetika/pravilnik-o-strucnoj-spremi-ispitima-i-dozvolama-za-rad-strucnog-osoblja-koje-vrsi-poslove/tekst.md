@@ -536,10 +536,6 @@ O STRUČNOJ SPREMI, ISPITIMA I DOZVOLAMA ZA RAD STRUČNOG OSOBLJA KOJE VRŠI POS
 
 <a id="cl70-st2"></a>U roku iz stava 1. ovog člana stručno osoblje dužno je da položi ispite i stekne dozvole za rad po odredbama ovog pravilnika.*
 
-<a id="cl70-st3"></a>* „Službeni list SFRJ”, broj 63/81.
-
-<a id="cl70-st4"></a>** „Službeni list SFRJ”, broj 77/82.
-
 ###### Član 71
 
 <a id="cl71-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom listu SFRJ”.

@@ -116,7 +116,7 @@ o tehničkim uslovima koje mora ispunjavati podsistem energija
 
 <a id="cl7-st13"></a>Frekvencija napona
 
-#### f= 49 – 51 Hz
+<a id="cl7-st14"></a>f= 49 – 51 Hz
 
 ###### Član 8 – Uslovi za usklađenost sistema napajanja i vozova
 
@@ -412,7 +412,7 @@ o tehničkim uslovima koje mora ispunjavati podsistem energija
 
 <a id="cl25-st8"></a>Minimalna visina (mm)
 
-#### 5020
+<a id="cl25-st9"></a>5020
 
 ###### Član 26 – Sistemska visina kontaktne mreže
 

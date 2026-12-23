@@ -156,9 +156,11 @@ o programu obuke za sticanje osnovnih znanja o ličnoj higijeni i merama zaštit
 
 <a id="cl11-st19"></a>5.
 
-#### Propisi koji regulišu oblast zaštite stanovništva od zaraznih bolesti
+<a id="cl11-st20"></a>Propisi koji regulišu oblast zaštite stanovništva od zaraznih bolesti
 
-###### Član 12 – 2
+<a id="cl11-st21"></a>2
+
+###### Član 12
 
 <a id="cl12-st1"></a>Kandidat je dužan da redovno pohađa obuku.
 

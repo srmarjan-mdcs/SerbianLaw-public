@@ -167,7 +167,7 @@ o malim količinama primarnih proizvoda koje služe za snabdevanje potrošača, 
 
 <a id="cl5-st58"></a>lokalni maloprodajni objekat
 
-#### lokalna pijaca
+<a id="cl5-st59"></a>lokalna pijaca
 
 ###### Član 6 – Uslovi higijene hrane za proizvođača koji direktno snabdeva malim količinama sirovog mleka krajnje potrošače, odnosno lokalne maloprodajne objekte koji direktno snabdevaju krajnje potrošače
 
@@ -231,7 +231,11 @@ o malim količinama primarnih proizvoda koje služe za snabdevanje potrošača, 
 
 <a id="cl8-st18"></a>domaća trpeza
 
-###### Član 9 – lokalni maloprodajni objekat
+<a id="cl8-st19"></a>lokalna pijaca
+
+<a id="cl8-st20"></a>lokalni maloprodajni objekat
+
+###### Član 9
 
 <a id="cl9-st1"></a>U objektu za preradu sirovog mleka u domaćinstvu iz člana 8. ovog pravilnika proizvođač obezbeđuje sledeće uslove, i to:
 
@@ -378,7 +382,7 @@ o malim količinama primarnih proizvoda koje služe za snabdevanje potrošača, 
 
 <a id="cl14-st37"></a>lokalna pijaca
 
-#### lokalni maloprodajni objekat
+<a id="cl14-st38"></a>lokalni maloprodajni objekat
 
 ###### Član 15 – Uslovi higijene za objekat za klanje živine i lagomorfa
 
@@ -451,9 +455,11 @@ o malim količinama primarnih proizvoda koje služe za snabdevanje potrošača, 
 
 <a id="cl17-st18"></a>domaća trpeza
 
-#### lokalna pijaca
+<a id="cl17-st19"></a>lokalna pijaca
 
-###### Član 18 – lokalni maloprodajni objekat
+<a id="cl17-st20"></a>lokalni maloprodajni objekat
+
+###### Član 18
 
 <a id="cl18-st1"></a>U objektu za preradu mesa na gazdinstvu iz člana 17. ovog pravilnika, mali subjekt u poslovanju hranom obezbeđuje sledeće uslove, i to:
 
@@ -561,7 +567,7 @@ o malim količinama primarnih proizvoda koje služe za snabdevanje potrošača, 
 
 <a id="cl19-st44"></a>odobren objekat
 
-#### teritorija Republike Srbije
+<a id="cl19-st45"></a>teritorija Republike Srbije
 
 ###### Član 20 – Uslovi u pogledu izgradnje, uređenja i opremanja objekta za klanje životinja
 
@@ -622,6 +628,8 @@ o malim količinama primarnih proizvoda koje služe za snabdevanje potrošača, 
 
 <a id="cl22-st14"></a>odobren objekat
 
+<a id="cl22-st15"></a>teritorija Republike Srbije
+
 ###### Član 23 – Uslovi u pogledu izgradnje, uređenja i opremanja objekta za preradu sirovog mleka
 
 <a id="cl23-st1"></a>Mali subjekt u poslovanju hranom, u pogledu izgradnje, uređenja i opremanja objekta za preradu sirovog mleka (u daljem tekstu: mala mlekara), obezbeđuje sledeće uslove, i to:
@@ -666,6 +674,8 @@ o malim količinama primarnih proizvoda koje služe za snabdevanje potrošača, 
 <a id="cl24-st13"></a>100.000
 
 <a id="cl24-st14"></a>odobren objekat
+
+<a id="cl24-st15"></a>teritorija Republike Srbije
 
 ###### Član 25 – Odstupanja u pogledu izgradnje, uređenja i opremanja objekta za preradu masa
 

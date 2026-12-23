@@ -32,8 +32,6 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
 
 <a id="cl5-st2"></a>Izuzetno od odredbe stava 1. ovog člana, ako se u eksploataciju uvodi novi uređaj za čije korišćenje nema lica sa odgovarajućom dozvolom, odnosno ovlašćenjem, stručnu obuku može da vrši lice koje ima dozvolu, odnosno ovlašćenje instruktora za uređaj koji je po svojim karakteristikama najbliži uređaju koji se uvodi u eksploataciju.*
 
-<a id="cl5-st3"></a>* „Službeni list SFRJ”, broj 20/92
-
 ### II. OSOBLJE SLUŽBE VEZE KONTROLE LETENJA
 
 ###### Član 6
@@ -61,7 +59,7 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
 - 3) vazduhoplovne procedure u stalnoj vazduhoplovnoj telekomunikacionoj mreži (u daljem tekstu: AFTN);
 - 4) poznavanje engleskog jezika sa frazeologijom i skraćenicama u AFTN.*
 
-###### Član 10 – * „Službeni list SFRJ”, broj 20/92
+###### Član 10
 
 <a id="cl10-st1"></a>U obrazac dozvole lica koje spada u osoblje službe veze kontrole letenja, mogu se upisati ovlašćenja za vršenje sledećih poslova:
 
@@ -88,14 +86,14 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
 - 1) da poseduje važeću dozvolu;
 - 2) da je najmanje dve godine* po sticanju dozvole vršilo poslove korektora saobraćaja službe veze.
 
-###### Član 15 – * „Službeni list SFRJ”, broj 20/92
+###### Član 15
 
 <a id="cl15-st1"></a>Teorijski deo posebnog ispita za sticanje ovlašćenja za vršenje poslova kontrolora saobraćaja službe veze obuhvata:
 
 - 1) karakteristike vrste i tipa sistema uređaja koji se koriste u određenom telekomunikacionom centru;
 - 2) vazduhoplovne procedure u AFTN*.
 
-###### Član 16 – * „Službeni list SFRJ”, broj 20/92
+###### Član 16
 
 <a id="cl16-st1"></a>Na osnovu dozvole i upisanog ovlašćenja za vršenje poslova kontrolora saobraćaja službe veze, lice koje spada u osoblje službe veze kontrole letenja može da vrši sledeće poslove: kontrolu protoka saobraćaja kroz telekomunikacioni računarski sistem; kontrolu stanja veza i perifernih jedinica; kontrolu ispravnosti rutiranja i derutiranja saobraćaja i liste distribucije kolektivnog upućivanja; kontrolu i proveru podataka dobijenih od računarskog sistema; obezbeđivanje neophodnih podataka za nastavak rada na rezervnom računarskom sistemu posle prekida rada osnovnog računarskog sistema; davanje potvrde o prijemu poruke o opasnosti.
 
@@ -106,7 +104,7 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
 - 1) da poseduje važeću dozvolu;
 - 2) da je najmanje tri* godine po sticanju ovlašćenja kontrolora saobraćaja službe veze vršio te poslove.
 
-###### Član 18 – * „Službeni list SFRJ”, broj 20/92
+###### Član 18
 
 <a id="cl18-st1"></a>Teorijski deo posebnog ispita za sticanje ovlašćenja za vršenje poslova instruktora obuhvata:
 
@@ -131,13 +129,11 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
 
 <a id="cl20-st4"></a>Pismenu prijavu kandidat podnosi i kad polaže popravni ispit.
 
-###### Član 21 – * „Službeni list SFRJ”, broj 20/92
+###### Član 21
 
 <a id="cl21-st1"></a>Savezni sekretarijat za saobraćaj i veze* po prijemu prijave za polaganje ispita, utvrđuje da li kandidat ispunjava propisane uslove za polaganje ispita.
 
 <a id="cl21-st2"></a>Ako Savezni sekretarijat za saobraćaj i veze* utvrdi da kandidat ispunjava propisane uslove, u roku od 30 dana od dana prijema prijave donosi rešenje o formiranju Komisije za polaganje ispita (u daljem tekstu: Komisija), u kome se određuje broj članova i sastav Komisije, dan, čas i mesto polaganja ispita. Dan polaganja ispita ne može biti određen u roku kraćem od 15 dana od dana uručenja rešenja kandidatu, osim ako kandidat zatraži da ispit polaže pre tog roka.
-
-<a id="cl21-st3"></a>* „Službeni list SFRJ”, broj 20/92.
 
 ###### Član 22
 
@@ -150,8 +146,6 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
 <a id="cl22-st4"></a>Izuzetno od odredbe stava 3. ovog člana, ako se u eksploataciju uvodi novi uređaj za čije korišćenje nema lica sa odgovarajućom dozvolom, odnosno ovlašćenjem, za člana Komisije za praktični deo ispita kao i za predsednika Komisije može biti imenovano lice koje ima dozvolu, odnosno ovlašćenje za uređaj koji je po svojim karakteristikama najbliži uređaju koji se uvodi u eksploataciju.*
 
 <a id="cl22-st5"></a>Za člana Komisije, po pravilu, imenuje se lice koje nije obučavalo kandidata za praktični deo ispita.
-
-<a id="cl22-st6"></a>* „Službeni list SFRJ”, broj 20/92.
 
 ###### Član 23
 
@@ -169,7 +163,7 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
 
 <a id="cl24-st3"></a>Zapisnik potpisuju predsednik i članovi Komisije, kao i sekretar i dostavljaju ga zajedno sa izveštajem o rezultatu ispita Saveznom sekretarijatu za saobraćaj i veze.*
 
-###### Član 25 – * „Službeni list SFRJ”, broj 20/92
+###### Član 25
 
 <a id="cl25-st1"></a>Ispit se polaže u redovnim i vanrednim ispitnim rokovima, koje utvrđuje Savezni sekretarijat za saobraćaj i veze.*
 
@@ -177,7 +171,7 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
 
 <a id="cl25-st3"></a>Vanredni ispitni rokovi određuju se ako se prijavi više od pet kandidata, odnosno ako se za to ukaže naročita potreba.
 
-###### Član 26 – * „Službeni list SFRJ”, broj 20/92
+###### Član 26
 
 <a id="cl26-st1"></a>Usmeni deo ispita kandidat polaže posle uspešno urađenog pismenog dela ispita.
 
@@ -197,7 +191,7 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
 
 <a id="cl28-st1"></a>Polaganje ispita, odnosno posebnog ispita, kandidat može ponoviti ako vreme između dva polaganja nije kraće od trideset dana.*
 
-###### Član 29 – * „Službeni list SFRJ”, broj 20/92
+###### Član 29
 
 <a id="cl29-st1"></a>Komisija ocenjuje ukupan uspeh kandidata na ispitu, odnosno na posebnom ispitu ocenom „položio” ili „nije položio”.
 
@@ -213,7 +207,7 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
 
 <a id="cl31-st2"></a>Na zahtev lica koje položi poseban ispit za vršenje određenog stručnog posla, Savezni sekretarijat za saobraćaj i veze* u važeću dozvolu upisuje ovlašćenje za samostalno vršenje određenog stručnog posla za koje je položilo poseban ispit.
 
-###### Član 32 – * „Službeni list SFRJ”, broj 20/92
+###### Član 32
 
 <a id="cl32-st1"></a>Zahtev iz člana 31. ovog pravilnika sadrži lične podatke podnosioca zahteva (ime i prezime, datum i mesto rođenja, adresu prebivališta, odnosno boravišta) i naznačenje dozvole koja se traži.
 
@@ -253,7 +247,7 @@ O STRUČNOJ SPREMI, STRUČNOJ OBUCI, ISPITIMA, DOZVOLAMA I OVLAŠĆENJIMA OSOBLJ
   - v) da je iz teorijskog dela ispita za sticanje dozvole položio vazduhoplovne procedure u AFTN*, kao poseban ispit za sticanje ovlašćenja;
 - 3) ako je od dana isteka važenja dozvole prošlo više od 12 meseci - mora ponovo polagati ispit, za sticanje dozvole.
 
-###### Član 36 – * „Službeni list SFRJ”, broj 20/92
+###### Član 36
 
 <a id="cl36-st1"></a>Uz zahtev za produženje roka važenja, odnosno obnavljanja važenja ovlašćenja za vršenje poslova kontrolora saobraćaja službe veze i instruktora imalac dozvole podnosi dokaze propisane u članu 34. odnosno u članu 35. ovog pravilnika.
 

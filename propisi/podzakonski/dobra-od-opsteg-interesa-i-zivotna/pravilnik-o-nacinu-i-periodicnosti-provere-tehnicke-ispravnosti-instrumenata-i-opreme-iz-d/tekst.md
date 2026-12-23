@@ -380,7 +380,7 @@ o načinu i periodičnosti provere tehničke ispravnosti instrumenata i opreme i
 
 <a id="cl11-st149"></a>Transmisiometar
 
-#### 1
+<a id="cl11-st150"></a>1
 
 ###### Član 12 – 10 m – 10000 m
 

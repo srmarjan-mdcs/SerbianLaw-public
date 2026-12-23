@@ -138,7 +138,7 @@ o kvalitetu meda i drugih proizvoda pčela
 
 <a id="cl6-st38"></a>Lucerka (Medicago sativa L.)
 
-#### 30%
+<a id="cl6-st39"></a>30%
 
 ###### Član 7 – * uz karakteristična senzorska svojstva meda za određenu vrstu biljaka (miris, ukus, boja)
 
@@ -224,7 +224,7 @@ o kvalitetu meda i drugih proizvoda pčela
 
 <a id="cl13-st12"></a>Sadržaj vode
 
-#### ne više od 70%
+<a id="cl13-st13"></a>ne više od 70%
 
 ##### v) Preparati na bazi meda i drugih proizvoda pčela
 

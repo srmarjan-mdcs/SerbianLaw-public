@@ -80,9 +80,11 @@ o adekvatnosti kapitala, izloženosti riziku, posebnim rezervama i likvidnosti b
 
 <a id="cl4-st14"></a>60%
 
-#### od 4 do 5 godine
+<a id="cl4-st15"></a>od 4 do 5 godine
 
-###### Član 5 – 80%
+<a id="cl4-st16"></a>80%
+
+###### Član 5
 
 <a id="cl5-st1"></a>Kapital brokersko-dilerskog društva mora uvek biti najmanje jednak iznosu zahteva kapitala potrebnog za pokriće eventualnih gubitaka zbog:
 

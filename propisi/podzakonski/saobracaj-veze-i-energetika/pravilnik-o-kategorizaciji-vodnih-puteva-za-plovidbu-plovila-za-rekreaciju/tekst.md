@@ -93,9 +93,11 @@ o kategorizaciji vodnih puteva za plovidbu plovila za rekreaciju
 
 <a id="cl3-st35"></a>4,00
 
-#### 2,10
+<a id="cl3-st36"></a>2,10
 
-###### Član 4 – 30,00
+<a id="cl3-st37"></a>30,00
+
+###### Član 4
 
 <a id="cl4-st1"></a>Vodni putevi kategorije RA su:
 

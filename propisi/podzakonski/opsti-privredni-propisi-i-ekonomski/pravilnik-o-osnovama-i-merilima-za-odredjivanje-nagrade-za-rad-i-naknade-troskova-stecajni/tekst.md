@@ -93,9 +93,7 @@ o osnovama i merilima za određivanje nagrade za rad i naknade troškova stečaj
 
 <a id="cl4-st28"></a>preko 1.000.001 evra
 
-<a id="cl4-st29"></a>28.100 evra uvećanih za 0,5% * vrednosti preko 1.000.000 evra
-
-#### 5. Uvećana nagrada u slučaju bankrotstva
+#### 28.100 evra uvećanih za 0,5% * vrednosti preko 1.000.000 evra – 5. Uvećana nagrada u slučaju bankrotstva
 
 ###### Član 5
 
@@ -177,9 +175,7 @@ o osnovama i merilima za određivanje nagrade za rad i naknade troškova stečaj
 
 <a id="cl9-st20"></a>preko 1.000.000 evra*
 
-<a id="cl9-st21"></a>27.000 evra uvećanih za 0,5% vrednosti preko 1.000.000 evra*
-
-#### 7. Dodatna nagrada u postupku bankrotstva
+#### 27.000 evra uvećanih za 0,5% vrednosti preko 1.000.000 evra* – 7. Dodatna nagrada u postupku bankrotstva
 
 ###### Član 10
 

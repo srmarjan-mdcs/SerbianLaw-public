@@ -515,9 +515,11 @@ o tehničkim zahtevima za frakcionisani agregat za beton i asfalt
 
 <a id="cl11-st39"></a>Vrlo lako
 
-#### najviše 22
+<a id="cl11-st40"></a>najviše 22
 
-###### Član 12 – najviše 30
+<a id="cl11-st41"></a>najviše 30
+
+###### Član 12
 
 <a id="cl12-st1"></a>Stvarna zapreminska masa i upijanje vode agregata ispituju se u skladu sa SRPS ISO 6783 i SRPS ISO 7033.
 

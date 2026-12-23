@@ -218,7 +218,7 @@ o kategorizaciji državnih puteva
 
 <a id="cl3a-st60"></a>M20
 
-#### veza sa državnim putem 13 – most preko Dunava – veza sa državnim putem M11
+<a id="cl3a-st61"></a>veza sa državnim putem 13 – most preko Dunava – veza sa državnim putem M11
 
 ###### Član 4 – Državni putevi IB reda
 
@@ -2438,7 +2438,7 @@ o kategorizaciji državnih puteva
 
 <a id="cl7-st505"></a>168.
 
-#### 473
+<a id="cl7-st506"></a>473
 
 ###### Član 8 – Lepenica – Urmanica – Gradnja – Vlase (veza sa državnim putem 227)
 

@@ -94,9 +94,11 @@ O METODAMA UZIMANJA UZORAKA I VRŠENJA HEMIJSKIH I FIZIČKIH ANALIZA ALKOHOLNIH 
 
 <a id="cl13-st13"></a>v) broj ambalažnih jedinica
 
-##### za svakih sledećih 500 ambalažnih jedinica
+<a id="cl13-st14"></a>za svakih sledećih 500 ambalažnih jedinica
 
-###### Član 14 – najmanje 2
+<a id="cl13-st15"></a>najmanje 2
+
+###### Član 14
 
 <a id="cl14-st1"></a>Ako ukupno uzeti uzorci alkoholnih pića iznose više od dva pojedinačna primerka – jedinice, obrazuje se jedan uzorak, s tim što svaki primerak može biti izdvojen za uzorak.
 

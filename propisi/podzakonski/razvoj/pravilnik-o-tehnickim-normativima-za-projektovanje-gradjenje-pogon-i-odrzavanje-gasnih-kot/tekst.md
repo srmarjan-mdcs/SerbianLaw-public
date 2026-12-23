@@ -656,9 +656,11 @@ o tehničkim normativima za projektovanje, građenje, pogon i održavanje gasnih
 
 <a id="cl43-st8"></a>50
 
-##### 4
+<a id="cl43-st9"></a>4
 
-###### Član 44 – 40
+<a id="cl43-st10"></a>40
+
+###### Član 44
 
 <a id="cl44-st1"></a>Svi zavareni spojevi moraju biti izvedeni, u pogledu klasa kvaliteta, prema jugoslovenskom standardu JUS S.T3.010.
 

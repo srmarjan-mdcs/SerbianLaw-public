@@ -912,7 +912,7 @@ o kvalitetu žita, mlinskih i pekarskih proizvoda i testenina
 
 <a id="cl26-st16"></a>od 1,1 do 2
 
-##### 5
+<a id="cl26-st17"></a>5
 
 ###### Član 27 – Mlinski proizvodi od kukuruza
 
@@ -951,7 +951,7 @@ o kvalitetu žita, mlinskih i pekarskih proizvoda i testenina
 
 <a id="cl28-st13"></a>3
 
-##### 4
+<a id="cl28-st14"></a>4
 
 ###### Član 29 – Mlinski proizvodi od heljde
 

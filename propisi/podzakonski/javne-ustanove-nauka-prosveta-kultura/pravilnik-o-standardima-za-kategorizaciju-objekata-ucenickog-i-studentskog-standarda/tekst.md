@@ -273,7 +273,7 @@ o standardima za kategorizaciju objekata učeničkog i studentskog standarda
 
 <a id="cl8-st88"></a>*****
 
-#### 110
+<a id="cl8-st89"></a>110
 
 ###### Član 9 – Način sticanja i promene kategorije objekata
 

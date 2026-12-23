@@ -1000,9 +1000,11 @@ o tehničkim normativima pri rukovanju eksplozivnim sredstvima i miniranju u rud
 
 <a id="cl121-st71"></a>iznad
 
-##### 100 000
+<a id="cl121-st72"></a>100 000
 
-###### Član 122 – 3 000
+<a id="cl121-st73"></a>3 000
+
+###### Član 122
 
 <a id="cl122-st1"></a>Provodnici za električno paljenje mina u blizini radio-predajnika i radarskih stanica polažu se po tlu minskog polja.
 

@@ -248,9 +248,11 @@ o merilima za utvrđivanje visine troškova studija na višim školama čiji je 
 
 <a id="cl8-st51"></a>12
 
-#### vežbe
+<a id="cl8-st52"></a>vežbe
 
-###### Član 9 – 5
+<a id="cl8-st53"></a>5
+
+###### Član 9
 
 <a id="cl9-st1"></a>Ako škola na nastavnoj grupi, odnosno smeru prema odluci Vlade Republike Srbije u prvu godinu studija upiše manje od 60% studenata od predviđenog broja studenata za prvu godinu, taj broj priznaje se kao normativno-nastavna grupa za predavanja za tu nastavnu grupu za sve godine studija.
 

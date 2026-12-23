@@ -123,7 +123,7 @@ o metodama ispitivanja sorte lana (Linum usitatissimum L.) radi priznavanja sort
 
 <a id="cl7-st29"></a>30 cm
 
-#### zaštitni pojas (oko celog ogleda, minimum)
+<a id="cl7-st30"></a>zaštitni pojas (oko celog ogleda, minimum)
 
 ###### Član 8 – 90 cm
 

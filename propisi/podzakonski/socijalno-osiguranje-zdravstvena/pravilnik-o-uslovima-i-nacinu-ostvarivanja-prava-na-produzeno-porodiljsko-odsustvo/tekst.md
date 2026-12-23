@@ -1532,9 +1532,11 @@ o uslovima i načinu ostvarivanja prava na produženo porodiljsko odsustvo
 
 <a id="cl2-st738"></a>759.7
 
-#### (18) Druge označene anomalije
+<a id="cl2-st739"></a>(18) Druge označene anomalije
 
-###### Član 3 – 759.8*
+<a id="cl2-st740"></a>759.8*
+
+###### Član 3
 
 <a id="cl3-st1"></a>Postojanje znatnog oštećenja fizičkog i psihičkog zdravlja iz člana 2. ovog pravilnika, kao i ocenu za ostvarivanje* prava* na produženo porodiljsko odsustvo, daju* stručno-medicinski organi obrazovani po propisima o zdravstvenom osiguranju.
 

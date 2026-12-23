@@ -511,7 +511,7 @@ o kategorizaciji autobuskih stanica u Republici Srbiji
 
 <a id="cl4-st222"></a>ne
 
-#### 0
+<a id="cl4-st223"></a>0
 
 ###### Član 5 – Metodologija utvrđivanja kategorije
 

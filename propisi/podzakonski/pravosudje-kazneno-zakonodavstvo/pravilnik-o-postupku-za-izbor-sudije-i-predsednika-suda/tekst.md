@@ -260,7 +260,7 @@ o postupku za izbor sudije i predsednika suda
 
 <a id="cl22-st13"></a>– do 25 bodova
 
-#### ocena 1
+<a id="cl22-st14"></a>ocena 1
 
 ###### Član 23 – Uspeh na pisanom zadatku
 
@@ -460,7 +460,7 @@ o postupku za izbor sudije i predsednika suda
 
 <a id="cl47-st11"></a>– od 1.00 do 1.50
 
-#### ocena 1
+<a id="cl47-st12"></a>ocena 1
 
 ###### Član 48 – Prethodna lista kandidata
 

@@ -70,9 +70,11 @@ o merama za otkrivanje, sprečavanje širenja i suzbijanje štetnog organizma An
 
 <a id="cl4-st7"></a>10% od veličine partije
 
-#### > 4500
+<a id="cl4-st8"></a>> 4500
 
-###### Član 5 – 450
+<a id="cl4-st9"></a>450
+
+###### Član 5
 
 <a id="cl5-st1"></a>Radi otkrivanja štetnog organizma na teritoriji Republike Srbije sprovodi se stalni nadzor nad štetnim organizmom od strane svih subjekata u oblasti zaštite zdravlja bilja.
 

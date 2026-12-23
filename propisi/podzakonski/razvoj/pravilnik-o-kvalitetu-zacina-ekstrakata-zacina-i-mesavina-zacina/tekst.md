@@ -1418,11 +1418,7 @@ o kvalitetu začina, ekstrakata začina i mešavina začina
 
 <a id="cl148-st37"></a>11
 
-<a id="cl148-st38"></a>SRPS EN ISO 7540, prilog A
-
-<a id="cl148-st39"></a>Mlevena paprika (Capsicum annuum L.) – Specifikacija, Prilog A (normativan) – Određivanje sadržaja vlage
-
-### VII. PAKOVANJE I DEKLARISANJE PROIZVODA
+### SRPS EN ISO 7540, prilog A – Mlevena paprika (Capsicum annuum L.) – Specifikacija, Prilog A (normativan) – Određivanje sadržaja vlage – VII. PAKOVANJE I DEKLARISANJE PROIZVODA
 
 ###### Član 149 – Pakovanje proizvoda
 

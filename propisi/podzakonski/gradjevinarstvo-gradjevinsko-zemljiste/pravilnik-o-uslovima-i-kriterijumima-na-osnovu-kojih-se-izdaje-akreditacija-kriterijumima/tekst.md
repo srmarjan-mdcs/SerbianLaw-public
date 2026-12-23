@@ -362,7 +362,7 @@ o uslovima i kriterijumima na osnovu kojih se izdaje akreditacija, kriterijumima
 
 <a id="cl11-st39"></a>6
 
-##### 3
+<a id="cl11-st40"></a>3
 
 ###### Član 12 – Stručno usavršavanje kroz izvedena dela, konkurse i izložbe
 
@@ -406,7 +406,7 @@ o uslovima i kriterijumima na osnovu kojih se izdaje akreditacija, kriterijumima
 
 <a id="cl12-st20"></a>8
 
-##### 4
+<a id="cl12-st21"></a>4
 
 ###### Član 13 – Stručno usavršavanje kroz godišnje nagrade i priznanja iz stručne oblasti
 

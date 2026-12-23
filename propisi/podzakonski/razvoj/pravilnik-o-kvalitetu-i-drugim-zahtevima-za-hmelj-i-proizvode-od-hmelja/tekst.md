@@ -195,15 +195,7 @@ o kvalitetu i drugim zahtevima za hmelj i proizvode od hmelja
 
 <a id="cl16-st31"></a>7
 
-<a id="cl16-st32"></a>Alfa i beta kiseline u hmelju i peletama hmelja
-
-<a id="cl16-st33"></a>Spetrokofotometrija
-
-<a id="cl16-st34"></a>ASBC
-
-<a id="cl16-st35"></a>Hops 6
-
-### II. ZAVRŠNA ODREDBA
+### Alfa i beta kiseline u hmelju i peletama hmelja – Spetrokofotometrija – ASBC – Hops 6 – II. ZAVRŠNA ODREDBA
 
 ###### Član 17
 

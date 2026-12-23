@@ -134,9 +134,11 @@ o visini naknade za izdavanje licenci, dozvola, rešenja, potvrda o evidentiranj
 
 <a id="cl2-st60"></a>16.
 
-#### Izdavanje saglasnosti na projekat mera radijacione sigurnosti i bezbednosti
+<a id="cl2-st61"></a>Izdavanje saglasnosti na projekat mera radijacione sigurnosti i bezbednosti
 
-###### Član 3 – 20 000,00
+<a id="cl2-st62"></a>20 000,00
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj pravilnik, po dobijanju saglasnosti Vlade, objavljuje se u „Službenom glasniku Republike Srbije” i stupa na snagu osmog dana od dana objavljivanja.
 

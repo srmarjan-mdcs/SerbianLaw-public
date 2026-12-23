@@ -652,9 +652,11 @@ o tehničkim uslovima za nesmetan i bezbedan transport naftovodima i produktovod
 
 <a id="cl34-st29"></a>700
 
-#### 800
+<a id="cl34-st30"></a>800
 
-###### Član 35 – 850
+<a id="cl34-st31"></a>850
+
+###### Član 35
 
 <a id="cl35-st1"></a>Zavarivanje čeličnih cevi i čeličnih cevnih elemenata neophodno je izvoditi u skladu sa SRPS EN 14163.
 

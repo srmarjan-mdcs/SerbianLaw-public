@@ -156,9 +156,11 @@ O TEHNIČKIM I EKSPLOATACIONIM USLOVIMA POD KOJIMA SE MOGU KORISTITI BEŽIČNI M
 
 <a id="cl4-st65"></a>43,175
 
-##### 43,575
+<a id="cl4-st66"></a>43,575
 
-###### Član 5 – 43,975
+<a id="cl4-st67"></a>43,975
+
+###### Član 5
 
 <a id="cl5-st1"></a>Bežični mikrofon može da radi emisijom F3.
 
@@ -192,9 +194,11 @@ O TEHNIČKIM I EKSPLOATACIONIM USLOVIMA POD KOJIMA SE MOGU KORISTITI BEŽIČNI M
 
 <a id="cl8-st9"></a>±1
 
-##### 50
+<a id="cl8-st10"></a>50
 
-###### Član 9 – ±1
+<a id="cl8-st11"></a>±1
+
+###### Član 9
 
 <a id="cl9-st1"></a>Sporedna zračenja predajnika moraju da budu manja od 4 h 10-9 W.
 

@@ -531,7 +531,7 @@ o brodskim svetiljkama i sredstvima za davanje optičkih i zvučnih signala na b
 
 <a id="cl62-st6"></a>Središte grla sijalice mora da se nalazi na 8 mm iza središta kruga koji pravi krivina sočiva.
 
-###### Član 63 – * „Službeni list SFRJ”, br. 7/67 (ispr.)
+###### Član 63
 
 <a id="cl63-st1"></a>Sijalica mora da se postavi u vertikalni položaj u kućicu svetiljke.
 
@@ -623,7 +623,7 @@ o brodskim svetiljkama i sredstvima za davanje optičkih i zvučnih signala na b
 
 <a id="cl75-st10"></a>Ribarski brodovi dužine veće od 19,80 m odnosno veličine preko 40 BRT, koji moraju da imaju svetlo za nuždu, ne moraju imati posebnu rezervnu svetiljku za crveno odnosno zeleno jarbolno svetlo, ali moraju imati odgovarajući rezervni obojeni stakleni umetak.
 
-###### Član 76 – * „Službeni list SFRJ”, 7/67 (ispr.)
+###### Član 76
 
 <a id="cl76-st1"></a>Rezervne svetiljke moraju da budu, po pravilu, na petrolej. One po veličini i obliku treba da odgovaraju svetiljkama propisanim za odnosni brod, i da stoje u pripravnosti da bi se lako mogle da postave na mesto svetiljki koje zamenjuju.
 
@@ -850,8 +850,6 @@ o brodskim svetiljkama i sredstvima za davanje optičkih i zvučnih signala na b
 
 <a id="cl100-st4"></a>Ako je brod opremljen zviždaljkom samo na električni pogon, moraju za pogon zviždaljke da postoje dva izvora električne energije. Na putničkom brodu preko 500 BRT jedan od izvora električne energije mora biti pomoćni izvor za nuždu. Mora* da postoji i mogućnost brzog prebacivanja napajanja zviždaljke sa glavnog izvora električne energije na pomoćni izvor električne energije za nuždu.
 
-<a id="cl100-st5"></a>* „Službeni list SFRJ”, 7/67 (ispr.).
-
 #### 2. Brodsko zvono
 
 ###### Član 101
@@ -906,8 +904,6 @@ o brodskim svetiljkama i sredstvima za davanje optičkih i zvučnih signala na b
 - 4) ako ne čuva na određenom mestu na brodu brodske svetiljke ili sredstva za davanje optičkih i zvučnih signala ili ako ih ne drži uvek spremne za upotrebu (član 5);
 - 5) ako na brodu upotrebljava brodske svetiljke ili sredstva za davanje optičkih i zvučnih signala bez odgovarajuće svedodžbe (član 104);
 - 6) ako kao gorivo za petrolejske svetiljke na brodu upotrebljava umesto petroleja neko drugo gorivo (član 30. stav 2).
-
-<a id="cl107-st2"></a>* „Službeni list SFRJ”, 7/67 (ispr.)
 
 ### VII. PRELAZNE I ZAVRŠNE ODREDBE
 

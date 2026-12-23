@@ -327,9 +327,11 @@ o podsticajima programima za diversifikaciju dohotka i unapređenje kvaliteta ž
 
 <a id="cl15-st72"></a>15
 
-#### Ukupno, maksimalan broj bodova na konkursu
+<a id="cl15-st73"></a>Ukupno, maksimalan broj bodova na konkursu
 
-###### Član 16 – 100
+<a id="cl15-st74"></a>100
+
+###### Član 16
 
 <a id="cl16-st1"></a>Uz prijavu na konkurs podnosilac prijave, ukoliko ispunjava određeni element rangiranja, dostavlja:
 

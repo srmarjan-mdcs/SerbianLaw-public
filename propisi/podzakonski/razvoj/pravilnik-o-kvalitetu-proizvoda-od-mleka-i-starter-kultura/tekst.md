@@ -838,9 +838,11 @@ o kvalitetu proizvoda od mleka i starter kultura
 
 <a id="cl35-st13"></a>≥10 i <25*
 
-##### Obrani*
+<a id="cl35-st14"></a>Obrani*
 
-###### Član 36 – <10*
+<a id="cl35-st15"></a><10*
+
+###### Član 36
 
 <a id="cl36-st1"></a>S obzirom na sadržaj vode u bezmasnoj materiji sira, konzistenciju i građu, sirevi se proizvode i stavljaju u promet pod nazivima:
 

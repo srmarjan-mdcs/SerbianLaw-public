@@ -338,9 +338,11 @@ o koeficijentima za obračun i isplatu plata u Upravi za izvršenje krivičnih s
 
 <a id="cl2-st162"></a>2,09
 
-#### 2,18
+<a id="cl2-st163"></a>2,18
 
-###### Član 3 – 2,27
+<a id="cl2-st164"></a>2,27
+
+###### Član 3
 
 <a id="cl3-st1"></a>Koeficijenti za radna mesta nameštenika jesu:
 
@@ -360,9 +362,11 @@ o koeficijentima za obračun i isplatu plata u Upravi za izvršenje krivičnih s
 
 <a id="cl3-st9"></a>1.71
 
-#### V platna grupa
+<a id="cl3-st10"></a>V platna grupa
 
-###### Član 4 – 1.38
+<a id="cl3-st11"></a>1.38
+
+###### Član 4
 
 <a id="cl4-st1"></a>Državnom službeniku koji rukovodi unutrašnjom jedinicom koeficijent se uvećava za dva platna razreda.
 

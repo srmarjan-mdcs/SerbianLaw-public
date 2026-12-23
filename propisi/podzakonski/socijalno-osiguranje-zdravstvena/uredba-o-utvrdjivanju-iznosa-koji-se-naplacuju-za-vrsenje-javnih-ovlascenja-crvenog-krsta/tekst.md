@@ -36,9 +36,11 @@ o utvrđivanju iznosa koji se naplaćuju za vršenje javnih ovlašćenja Crvenog
 
 <a id="cl1-st9"></a>0,20
 
-#### (3) na svaku poštansku pošiljku u unutrašnjem saobraćaju, osim na pošiljke novina i časopisa
+<a id="cl1-st10"></a>(3) na svaku poštansku pošiljku u unutrašnjem saobraćaju, osim na pošiljke novina i časopisa
 
-###### Član 2 – 0,20
+<a id="cl1-st11"></a>0,20
+
+###### Član 2
 
 <a id="cl2-st1"></a>Danom stupanja na snagu ove uredbe prestaje da važi Uredba o utvrđivanju iznosa koji se naplaćuju za vršenje javnih ovlašćenja Crvenog krsta Srbije („Službeni glasnik RS”, broj 8/94).
 

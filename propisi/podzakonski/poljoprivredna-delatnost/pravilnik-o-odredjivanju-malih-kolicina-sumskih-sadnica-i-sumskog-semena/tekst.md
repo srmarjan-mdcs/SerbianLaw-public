@@ -210,7 +210,9 @@ o određivanju malih količina šumskih sadnica i šumskog semena
 
 <a id="cl2-st98"></a>Tilia platyphyllos Scop.
 
-###### Član 3 – 2.500
+<a id="cl2-st99"></a>2.500
+
+###### Član 3
 
 <a id="cl3-st1"></a>Količine sadnica u prometu namenjene pošumljavanju smatraju se malim količinama ako su manje ili jednake sledećim graničnim vrednostima:
 

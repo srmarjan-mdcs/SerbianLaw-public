@@ -265,7 +265,7 @@ o kriterijumima za formiranje cena lekova za upotrebu u humanoj medicini čiji j
 
 <a id="cl19-st12"></a>iznad 8000,01
 
-#### do 960 RSD
+<a id="cl19-st13"></a>do 960 RSD
 
 ###### Član 20 – Podaci po kriterijumima za formiranje cene lekova
 

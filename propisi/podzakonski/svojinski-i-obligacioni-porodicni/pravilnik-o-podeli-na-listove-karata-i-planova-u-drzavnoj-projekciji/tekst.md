@@ -498,9 +498,7 @@ o podeli na listove karata i planova u državnoj projekciji
 
 <a id="cl8-st93"></a>1:500*
 
-<a id="cl8-st94"></a>0.5k*
-
-##### PV0.5*
+##### 0.5k* – PV0.5*
 
 ###### Član 9
 
@@ -898,7 +896,9 @@ o podeli na listove karata i planova u državnoj projekciji
 
 <a id="cl18a-st2"></a>Listovi razmere 1:20 000 dobijaju oznake od 1 do 25 unutar lista razmere 1:100 000 počevši od gornjeg levog lista do donjeg desnog lista po redovima (slika 6a).*
 
-###### Član 18b – *
+<a id="cl18a-st3"></a>*
+
+###### Član 18b
 
 <a id="cl18b-st1"></a>Karakteristike podele na listove topografske karte razmere 1:20 000 pregledno su date u tabeli 6a.*
 

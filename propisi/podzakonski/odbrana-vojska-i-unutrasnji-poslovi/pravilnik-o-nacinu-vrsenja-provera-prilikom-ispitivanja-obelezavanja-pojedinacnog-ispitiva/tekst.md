@@ -376,7 +376,7 @@ o načinu vršenja provera prilikom ispitivanja, obeležavanja, pojedinačnog is
 
 <a id="cl17-st30"></a>32
 
-#### 50
+<a id="cl17-st31"></a>50
 
 ###### Član 18 – Obeležavanje municije
 

@@ -46,9 +46,11 @@ o proceni rizika prevoznika u drumskom saobraćaju
 
 <a id="cl4-st11"></a>N – broj vozila kontrolisanih tokom pojedinačnog nadzora
 
-#### r – ukupan broj nadzora prevoznika
+<a id="cl4-st12"></a>r – ukupan broj nadzora prevoznika
 
-###### Član 5 – g – ponder za upotrebu „smartˮ tahografa
+<a id="cl4-st13"></a>g – ponder za upotrebu „smartˮ tahografa
+
+###### Član 5
 
 <a id="cl5-st1"></a>Formula obuhvata sve prekršaje učinjene u periodu od dve godine.
 

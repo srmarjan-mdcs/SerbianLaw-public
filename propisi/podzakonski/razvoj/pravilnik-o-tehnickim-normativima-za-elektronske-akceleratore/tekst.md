@@ -448,9 +448,11 @@ O TEHNIČKIM NORMATIVIMA ZA ELEKTRONSKE AKCELERATORE
 
 <a id="cl46-st18"></a>3
 
-#### 6,5
+<a id="cl46-st19"></a>6,5
 
-###### Član 47 – 1,10
+<a id="cl46-st20"></a>1,10
+
+###### Član 47
 
 <a id="cl47-st1"></a>Odnos prosečnih vrednosti apsorbovane doze na referentnoj dubini od 1 cm2 na ma kojim dvema tačkama simetričnim prema osi snopa zračenja u izjednačenom polju mora biti ispod 1,03.
 

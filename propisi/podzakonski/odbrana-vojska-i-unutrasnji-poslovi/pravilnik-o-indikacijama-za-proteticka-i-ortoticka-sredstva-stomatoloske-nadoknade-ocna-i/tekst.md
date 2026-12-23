@@ -703,9 +703,11 @@ o indikacijama za protetička i ortopedska sredstva, stomatološke nadoknade, o�
 
 - 29) privremene individu-alne statičke ili dinamičke šine
 
-#### dve godine
+<a id="cl36-st116"></a>dve godine
 
-###### Član 37 – dve godine
+<a id="cl36-st117"></a>dve godine
+
+###### Član 37
 
 <a id="cl37-st1"></a>Rokovi trajanja pomagala bez obzira na grupe iz člana 35. ovog pravilnika iznose, i to za:
 

@@ -207,7 +207,7 @@ o klasifikaciji, pakovanju, obeležavanju i oglašavanju hemikalije i određenog
 
 <a id="cl6-st48"></a>Opasno za po životnu sredinu
 
-#### ≥ 0,1
+<a id="cl6-st49"></a>≥ 0,1
 
 ###### Član 7 – Klasifikacija hemikalije na osnovu fizičkih i hemijskih svojstava
 

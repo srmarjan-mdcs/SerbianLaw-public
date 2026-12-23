@@ -130,9 +130,11 @@ o posebnoj obuci i polaganju stručnog ispita iz oblasti zaštite od požara
 
 <a id="cl6-st29"></a>24
 
-#### Praktičan deo posebne obuke
+<a id="cl6-st30"></a>Praktičan deo posebne obuke
 
-###### Član 7 – 44
+<a id="cl6-st31"></a>44
+
+###### Član 7
 
 <a id="cl7-st1"></a>Na stručnom ispitu vrši se provera stručne osposobljenosti lica koja rade na poslovima zaštite od požara – stečene na posebnoj obuci.
 

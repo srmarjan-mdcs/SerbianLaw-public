@@ -80,10 +80,6 @@ o načinu i kriterijumima za davanje stanova u zakup i dodeljivanje stambenih za
 
 <a id="cl7-st2"></a>Molbe lica iz stava 1. tač. 2. i 3. ovog člana razvrstavaju se u odgovarajuće podgrupe, zavisno od strukture stana koji se koristi i strukture stana koji im pripada.**
 
-<a id="cl7-st3"></a>* „Službeni list SRJ”, broj 56/96.
-
-<a id="cl7-st4"></a>** „Službeni list SRJ”, broj 42/97.
-
 ###### Član 8
 
 <a id="cl8-st1"></a>Za molbe razvrstane u jednu od grupa iz člana 7. ovog pravilnika određuje se staž, i to:
@@ -116,15 +112,11 @@ o načinu i kriterijumima za davanje stanova u zakup i dodeljivanje stambenih za
 
 <a id="cl9-st3"></a>Izuzetno od odredaba stava 2. ovog člana, licu iz člana 5. tačka 2. ovog pravilnika, kao i članovima porodičnog domaćinstva lica iz člana 5. tačka 1. ovog pravilnika koje je umrlo, odnosno poginulo, a čija smrt nije nastupila kao neposredna posledica izvršavanja borbenog zadatka ili profesionalne vojne službe, čekanje na stan smanjuje se za jednu godinu u odnosu na ostala lica.
 
-<a id="cl9-st4"></a>* „Službeni list SRJ”, broj 42/97.
-
 ###### Član 10
 
 <a id="cl10-st1"></a>U skladu sa odlukom iz člana 3. ovog pravilnika o davanju stana u zakup licima čije su molbe iz člana 7. ovog pravilnika razvrstane u II i III grupu u okviru iste podgrupe, prvenstvo imaju lica iz člana 9. stav 1. tač. 1. do 3. ovog pravilnika, zatim lica sa dužim stažom molbe, a ako u tom pogledu imaju iste uslove – lice s većom razlikom površine stana koji im pripada i stana koji koriste.*
 
 <a id="cl10-st2"></a>Pod istim uslovima iz stava 1. ovog člana prioritet imaju lica iz člana 9. stav 2. tačka 1. ovog pravilnika, a zatim lica s većim brojem članova porodičnog domaćinstva ili sa decom različitog pola ili starijeg uzrasta.
-
-<a id="cl10-st3"></a>* „Službeni list SRJ”, broj 42/97.
 
 ###### Član 11
 
@@ -184,8 +176,6 @@ o načinu i kriterijumima za davanje stanova u zakup i dodeljivanje stambenih za
 
 - 1) kao nosilac stanarskog prava ili zakupac stana koristi stan Vojske koji se, prema odluci nadležnog organa, ne može otkupiti;
 - 2) koristi neuslovan stan Vojske ili neuslovan stan u svojini građana.
-
-<a id="cl17-st3"></a>* „Službeni list SRJ”, broj 56/96.
 
 ###### Član 18
 
@@ -420,8 +410,6 @@ o načinu i kriterijumima za davanje stanova u zakup i dodeljivanje stambenih za
 <a id="cl29-st1"></a>Površina stana koja se može dati licu u zakup, a koja služi i kao osnov za izračunavanje najvećeg iznosa zajma i izračunavanje najveće moguće površine druge stambene jedinice, uključujući i redukovanu površinu lođa i balkona, najviše iznosi: za garsonjeru do 35 m?, za jednosoban stan do 45 m?, za jednoiposoban stan do 55 m?, za dvosoban stan do 64 m?, za dvoiposoban stan do 76 m?, za trosoban stan do 85 m?, za troiposoban stan do 96 m?, za četvorosoban stan do 105 m?, za četvoroiposoban stan do 115 m?, kao i za petosoban stan do 138 m? i petoiposoban stan do 150 m?, saglasno odredbama člana 25. st. 2. i 3. ovog pravilnika.*
 
 <a id="cl29-st2"></a>Pod površinom stana koji se koristi za potrebe iz stava 1. ovog člana podrazumeva se stvarna površina stana koji se koristi, uključujući i redukovanu površinu lođa i balkona.
-
-<a id="cl29-st3"></a>* „Službeni list SRJ”, broj 56/96.
 
 ### V. UTVRĐIVANJE IZNOSA ZAJMA
 
@@ -854,8 +842,6 @@ o načinu i kriterijumima za davanje stanova u zakup i dodeljivanje stambenih za
 ###### Član 83a
 
 <a id="cl83a-st1"></a>Načelnik Generalštaba Vojske može nadležnosti i ovlašćenja starešina, organizacionih jedinica odnosno organa propisane ovim pravilnikom da prenese na starešinu ili organizacionu jedinicu Generalštaba Vojske u skladu sa organizacijsko-formacijskim promenama Vojske.
-
-<a id="cl83a-st2"></a>* „Službeni list SRJ”, broj 56/96.
 
 ### VIII. PRELAZNE I ZAVRŠNE ODREDBE
 

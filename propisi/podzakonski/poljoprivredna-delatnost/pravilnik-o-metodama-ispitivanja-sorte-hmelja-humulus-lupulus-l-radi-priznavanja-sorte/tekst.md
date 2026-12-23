@@ -104,7 +104,7 @@ o metodama ispitivanja sorte hmelja (Humulus lupulus L.) radi priznavanja sorte
 
 <a id="cl7-st18"></a>5102
 
-#### zaštitni pojas (oko celog ogleda minimum)
+<a id="cl7-st19"></a>zaštitni pojas (oko celog ogleda minimum)
 
 ###### Član 8 – 2 reda
 

@@ -48,9 +48,11 @@ o prodaji motornog benzina i dizel-goriva i naplati putarine za motorna vozila s
 
 <a id="cl2a-st10"></a>2,80*
 
-#### – D-2*
+<a id="cl2a-st11"></a>– D-2*
 
-###### Član 3 – 2,75*
+<a id="cl2a-st12"></a>2,75*
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ostvareni devizni prihod po osnovu prodaje bonova iz člana 1. stav 1. koristi se za nabavku nafte i naftnih derivata.
 

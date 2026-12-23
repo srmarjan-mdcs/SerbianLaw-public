@@ -356,9 +356,11 @@ o podsticajima za unapređenje ekonomskih aktivnosti na selu kroz podršku nepol
 
 <a id="cl16-st84"></a>0
 
-#### U ruralnom području
+<a id="cl16-st85"></a>U ruralnom području
 
-###### Član 17 – 10
+<a id="cl16-st86"></a>10
+
+###### Član 17
 
 <a id="cl17-st1"></a>Ispunjenost uslova za dodelu podsticaja utvrđuje komisija koju obrazuje ministar nadležan za poslove poljoprivrede.
 

@@ -72,7 +72,7 @@ o kategorizaciji međunarodnih i međudržavnih vodnih puteva
 
 <a id="cl2-st29"></a>od km 0 do km 1 + 700
 
-#### IV
+<a id="cl2-st30"></a>IV
 
 ###### Član 3
 
@@ -87,6 +87,8 @@ o kategorizaciji međunarodnih i međudržavnih vodnih puteva
 <a id="cl3-st5"></a>Tisa
 
 <a id="cl3-st6"></a>od km 0 do km 164
+
+<a id="cl3-st7"></a>IV
 
 ###### Član 4
 

@@ -159,8 +159,6 @@ o uslovima za prevoz žitarica brodovima trgovačke mornarice FNRJ
 
 <a id="cl15-st5"></a>Plan krcanja i proračun stabiliteta mora se podneti Jugoslovenskom registru brodova najmanje u tri primerka, od kojih dva primerka zadržava Jugoslovenski registar brodova, a jedan odobreni primerak mora se nalaziti na brodu.
 
-<a id="cl15-st6"></a>* “Službeni list SFRJ”, broj 15/63 (ispr.).
-
 ###### Član 16
 
 <a id="cl16-st1"></a>Izrada privremenih žitnih pregrada

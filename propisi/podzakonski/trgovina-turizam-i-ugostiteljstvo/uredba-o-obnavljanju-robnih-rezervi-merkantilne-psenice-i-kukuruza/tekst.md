@@ -322,9 +322,11 @@ o obnavljanju robnih rezervi merkantilne pšenice i kukuruza
 
 <a id="cl7-st133"></a>391.464
 
-#### 11.190.900
+<a id="cl7-st134"></a>11.190.900
 
-###### Član 8 – 100,00%
+<a id="cl7-st135"></a>100,00%
+
+###### Član 8
 
 <a id="cl8-st1"></a>Razmena mineralnog đubriva za merkantilnu pšenicu i kukuruz roda 2011. godine i merkantilnu pšenicu roda 2012. godine vrši se na osnovu zahteva koji fizičko lice podnosi Ministarstvu finansija – Upravi za trezor (u daljem tekstu: Uprava za trezor) u najbližoj područnoj jedinici ili u mesnoj kancelariji opštinske uprave, na obrascu – Zahtev za razmenu, koji je odštampan uz ovu uredbu i čini njen sastavni deo.
 

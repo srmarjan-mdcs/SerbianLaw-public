@@ -249,9 +249,11 @@ o metodama ispitivanja sorte kukuruza radi priznavanja sorte
 
 <a id="cl8-st91"></a>24
 
-##### 10,5
+<a id="cl8-st92"></a>10,5
 
-###### Član 9 – 58
+<a id="cl8-st93"></a>58
+
+###### Član 9
 
 <a id="cl9-st1"></a>Na početku i na kraju svakog ogleda seju se dva zaštitna reda.
 

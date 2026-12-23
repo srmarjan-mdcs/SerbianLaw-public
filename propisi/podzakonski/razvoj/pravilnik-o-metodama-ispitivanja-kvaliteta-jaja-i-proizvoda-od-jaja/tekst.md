@@ -112,9 +112,11 @@ O METODAMA ISPITIVANJA KVALITETA JAJA I PROIZVODA OD JAJA
 
 <a id="cl12-st23"></a>3
 
-#### – za svakih daljih 100 kg još po
+<a id="cl12-st24"></a>– za svakih daljih 100 kg još po
 
-###### Član 13 – 1
+<a id="cl12-st25"></a>1
+
+###### Član 13
 
 <a id="cl13-st1"></a>Najmanje količine uzoraka jaja i proizvoda od jaja koji služe za proveru kvaliteta moraju biti: za jaja u ljusci I, II i III kvaliteta najmanje 500 g, za sušene, ohlađene i smrznute proizvode od jaja najmanje 200 g, a za kuvane proizvode od jaja (jaja na metar) najmanje 200 g.
 

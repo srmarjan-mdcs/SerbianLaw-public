@@ -462,9 +462,11 @@ o uslovima koje moraju da ispunjavaju prihvatilišta i pansioni za životinje
 
 <a id="cl33-st59"></a>2
 
-##### 5
+<a id="cl33-st60"></a>5
 
-###### Član 34 – 5
+<a id="cl33-st61"></a>5
+
+###### Član 34
 
 <a id="cl34-st1"></a>U pansionu mačke se smeštaju u kavezima i modulima.
 

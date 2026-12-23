@@ -1327,9 +1327,11 @@ o tehničkim normativima za bezbednost od požara i eksplozija postrojenja za te
 
 <a id="cl45-st408"></a>0,971
 
-#### 0,967
+<a id="cl45-st409"></a>0,967
 
-###### Član 46 – 0,964
+<a id="cl45-st410"></a>0,964
+
+###### Član 46
 
 <a id="cl46-st1"></a>Najveća dozvoljena količina gasa kojom se posuda sme napuniti izračunava se putem sledeće formule:
 
@@ -2554,9 +2556,11 @@ o tehničkim normativima za bezbednost od požara i eksplozija postrojenja za te
 
 <a id="cl158-st12"></a>Srednji pritisak preko 0,05 do 0,5 bar
 
-#### 4
+<a id="cl158-st13"></a>4
 
-###### Član 159 – 1
+<a id="cl158-st14"></a>1
+
+###### Član 159
 
 <a id="cl159-st1"></a>Ispitivanje nepropusnosti cevovoda vrši se vazduhom, ugljen-dioksidom ili drugim inertnim gasom.
 

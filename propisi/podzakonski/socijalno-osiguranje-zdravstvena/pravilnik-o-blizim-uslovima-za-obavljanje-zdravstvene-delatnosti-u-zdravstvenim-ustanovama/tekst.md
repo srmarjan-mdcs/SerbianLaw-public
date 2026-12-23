@@ -491,9 +491,7 @@ o bližim uslovima za obavljanje zdravstvene delatnosti u zdravstvenim ustanovam
 
 <a id="cl31-st16"></a>25
 
-<a id="cl31-st17"></a>G. Zdravstvena delatnost koja se obavlja na više nivoa
-
-#### 1. Zavod za javno zdravlje
+#### G. Zdravstvena delatnost koja se obavlja na više nivoa – 1. Zavod za javno zdravlje
 
 ###### Član 32
 

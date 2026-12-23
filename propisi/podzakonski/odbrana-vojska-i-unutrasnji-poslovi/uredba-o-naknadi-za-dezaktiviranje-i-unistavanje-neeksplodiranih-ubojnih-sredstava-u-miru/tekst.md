@@ -52,9 +52,11 @@ o naknadi za dezaktiviranje i uništavanje neeksplodiranih ubojnih sredstava u m
 
 <a id="cl3-st14"></a>1,5
 
-#### 4) za ubojna sredstva mase preko 250 kg odnosno kalibra preko 300 mm za svaki komad
+- 4) za ubojna sredstva mase preko 250 kg odnosno kalibra preko 300 mm za svaki komad
 
-###### Član 4 – 2,5
+<a id="cl3-st15"></a>2,5
+
+###### Član 4
 
 <a id="cl4-st1"></a>Naknada za uništavanje ubojnih sredstava koja su bila u borbenoj upotrebi, a nalaze se na poligonu ili na prostoru koji ne ugrožava okolinu, pod uslovom da se uništavanje može vršiti na licu mesta, utvrđuje se po komadu na osnovu sledećih koeficijenata:
 
@@ -72,9 +74,11 @@ o naknadi za dezaktiviranje i uništavanje neeksplodiranih ubojnih sredstava u m
 
 <a id="cl4-st5"></a>3
 
-#### 4) za ubojna sredstva mase preko 50 kg odnosno kalibra preko 150 mm
+- 4) za ubojna sredstva mase preko 50 kg odnosno kalibra preko 150 mm
 
-###### Član 5 – 4
+<a id="cl4-st6"></a>4
+
+###### Član 5
 
 <a id="cl5-st1"></a>Za uništavanje ubojnih sredstava koja su bila u borbenoj upotrebi, a nalazi se na prostoru koji ugrožava objekte i stanovništvo, tako da se moraju preduzimati mere za izvlačenje ubojnih sredstava iz opasne zone, naknada se utvrđuje po komadu na osnovu sledećih koeficijenata i to:
 

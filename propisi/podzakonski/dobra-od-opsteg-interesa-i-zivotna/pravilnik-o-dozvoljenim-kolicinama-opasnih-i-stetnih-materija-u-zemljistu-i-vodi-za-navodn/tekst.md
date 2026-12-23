@@ -100,9 +100,11 @@ O DOZVOLJENIM KOLIČINAMA OPASNIH I ŠTETNIH MATERIJA U ZEMLJIŠTU I VODI ZA NAV
 
 <a id="cl2-st43"></a>Bor
 
-#### do 50
+<a id="cl2-st44"></a>do 50
 
-###### Član 3 – do 1,0
+<a id="cl2-st45"></a>do 1,0
+
+###### Član 3
 
 <a id="cl3-st1"></a>Granične vrednosti ostataka simazina i atrazina u srednje teškim zemljištima za proizvodnju poljoprivrednih kultura su:
 
@@ -144,9 +146,11 @@ O DOZVOLJENIM KOLIČINAMA OPASNIH I ŠTETNIH MATERIJA U ZEMLJIŠTU I VODI ZA NAV
 
 <a id="cl3-st20"></a>6.
 
-#### Špargla
+<a id="cl3-st21"></a>Špargla
 
-###### Član 4 – 1
+<a id="cl3-st22"></a>1
+
+###### Član 4
 
 <a id="cl4-st1"></a>Utvrđivanje dozvoljenog sadržaja ukupne količine opasnih i štetnih materija vrši se laboratorijskim metodama; atomskom apsorpcionom spektofotometrijom, gasnom hromatografijom, tečnom hromatografijom i jon selektivnom elektrodom.
 

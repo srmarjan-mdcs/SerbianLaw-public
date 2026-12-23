@@ -24,8 +24,6 @@ o načinu isplate penzija ostvarenih radom u inostranstvu
 
 <a id="cl3-st2"></a>Za radnju iz stava 1. ovog člana kazniće se za privredni prestup novčanom kaznom od 1.000 do 10.000 novih* dinara i odgovorno lice u ovlašćenoj banci.
 
-<a id="cl3-st3"></a>* „Službeni list SRJ”, broj 8/1996.
-
 ###### Član 4
 
 <a id="cl4-st1"></a>Ova uredba stupa na snagu osmog dana od dana objavljivanja u „Službenom listu SRJ”

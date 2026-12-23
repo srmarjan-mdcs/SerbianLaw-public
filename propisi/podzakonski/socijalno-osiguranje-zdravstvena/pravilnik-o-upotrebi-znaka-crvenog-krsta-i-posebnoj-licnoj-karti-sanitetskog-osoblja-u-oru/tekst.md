@@ -28,7 +28,7 @@ o upotrebi znaka Crvenog krsta i posebnoj ličnoj karti sanitetskog osoblja u or
 
 <a id="cl4-st3"></a>Osoblje iz stava 2.* ovog člana ima posebnu ličnu kartu.
 
-###### Član 5 – * „Službeni list SFRJ”, broj 31/1984
+###### Član 5
 
 <a id="cl5-st1"></a>Traka sa manjim znakom crvenog krsta je oblika i veličine kao i traka iz člana 4. stav 1. ovog pravilnika, u kojoj je znak crvenog krsta koji čine kvadrati jednakih veličina (stranice 16 mm), čiji je crtež dat na obrascu br. 2, koji je sastavni deo ovog pravilnika.
 
@@ -36,7 +36,7 @@ o upotrebi znaka Crvenog krsta i posebnoj ličnoj karti sanitetskog osoblja u or
 
 <a id="cl5-st3"></a>Vojna lica iz stava 2.* ovog člana nemaju posebnu ličnu kartu, nego se u njihove vojne knjižice upisuju podaci o završenoj posebnoj obuci za odgovarajuće dužnosti i o pravu da nose traku sa znakom crvenog krsta kad te dužnosti vrše.
 
-###### Član 6 – * „Službeni list SFRJ”, broj 31/1984
+###### Član 6
 
 <a id="cl6-st1"></a>Traku sa većim znakom crvenog krsta nose pripadnici Crvenog krsta Jugoslavije, stranih organizacija crvenog krsta i dugih dobrovoljnih i humanitarnih društava i organizacija.
 

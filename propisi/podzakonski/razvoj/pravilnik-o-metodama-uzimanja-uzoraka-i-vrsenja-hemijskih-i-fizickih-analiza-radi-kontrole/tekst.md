@@ -145,7 +145,7 @@ O METODAMA UZIMANJA UZORAKA I VRŠENJA HEMIJSKIH I FIZIČKIH ANALIZA RADI KONTRO
 
 <a id="cl15-st28"></a>– za svakih daljih 15000 ambalažnih jednicina
 
-##### najmanje
+<a id="cl15-st29"></a>najmanje
 
 ###### Član 16 – 1 uzorak
 

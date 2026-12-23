@@ -90,9 +90,11 @@ O TEHNIČKIM I EKSPLOATACIONIM USLOVIMA POD KOJIMA SE MOGU KORISTITI RADIO-DIFUZ
 
 <a id="cl5-st19"></a>61 do 68
 
-#### 62,25
+<a id="cl5-st20"></a>62,25
 
-###### Član 6 – 67,75
+<a id="cl5-st21"></a>67,75
+
+###### Član 6
 
 <a id="cl6-st1"></a>Televizijski predajnici i pretvrači koji rade u frekvencijskom području VHF (III opseg) koriste frekvencijski opseg od 174 do 230 MHz.
 
@@ -176,9 +178,11 @@ O TEHNIČKIM I EKSPLOATACIONIM USLOVIMA POD KOJIMA SE MOGU KORISTITI RADIO-DIFUZ
 
 <a id="cl7-st39"></a>223 do 230
 
-#### 224,25
+<a id="cl7-st40"></a>224,25
 
-###### Član 8 – 229,75
+<a id="cl7-st41"></a>229,75
+
+###### Član 8
 
 <a id="cl8-st1"></a>Televizijski predajnici i pretvarači koji rade u frekvencijskom području UHF (IV opseg) koriste frekvencijski opseg od 470 do 582 MHz.
 
@@ -310,9 +314,11 @@ O TEHNIČKIM I EKSPLOATACIONIM USLOVIMA POD KOJIMA SE MOGU KORISTITI RADIO-DIFUZ
 
 <a id="cl9-st63"></a>574 do 582
 
-#### 575,25
+<a id="cl9-st64"></a>575,25
 
-###### Član 10 – 580,75
+<a id="cl9-st65"></a>580,75
+
+###### Član 10
 
 <a id="cl10-st1"></a>Televizijski predajnici i pretvarači koji rade u frekvencijskom području UHF (V opseg) koriste frekvencijski opseg od 582 do 862 MHz.
 
@@ -612,9 +618,11 @@ O TEHNIČKIM I EKSPLOATACIONIM USLOVIMA POD KOJIMA SE MOGU KORISTITI RADIO-DIFUZ
 
 <a id="cl11-st147"></a>854 do 862
 
-#### 855,25
+<a id="cl11-st148"></a>855,25
 
-###### Član 12 – 860,75
+<a id="cl11-st149"></a>860,75
+
+###### Član 12
 
 <a id="cl12-st1"></a>Za osnovne televizijske predajnike sa maksimalnom snagom zračenja (E.R.P.) predajnika za sliku višom od 1 kW u području frekvencije VHF, odnosno od 10 kW u području frekvencije UHF podela radio-kanala po lokacijama utvrđena je Završnim dokumentom Evropske VHF/UHF radio-difuzne konferencije, održane u Štokholmu 1961. godine.
 
@@ -756,7 +764,7 @@ O TEHNIČKIM I EKSPLOATACIONIM USLOVIMA POD KOJIMA SE MOGU KORISTITI RADIO-DIFUZ
 
 <a id="cl20-st46"></a>nominalna širina video-opsega (MHz)
 
-#### 5
+<a id="cl20-st47"></a>5
 
 ###### Član 21 – Slika br. 1
 
@@ -1833,9 +1841,11 @@ O TEHNIČKIM I EKSPLOATACIONIM USLOVIMA POD KOJIMA SE MOGU KORISTITI RADIO-DIFUZ
 
 <a id="cl63-st19"></a>5,0
 
-#### 40
+<a id="cl63-st20"></a>40
 
-###### Član 64 – 31
+<a id="cl63-st21"></a>31
+
+###### Član 64
 
 <a id="cl64-st1"></a>Zaštita od smetnji tonskog signala zbog parazitne ugaone modulacije, koje potiču od modulacije kanala za sliku tonskim frekvencijama u opsegu od 40 Hz do 20 kHz sa modulacijom nosioca slike od 10% do 75%, treba da je veća od 40 dB (mereno sa psofometarskim filtrom), uzimajući kao referencu devijacije od ± 50 kHz.
 

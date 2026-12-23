@@ -239,7 +239,7 @@ o metodama ispitivanja sorte soje radi priznavanja sorte
 
 <a id="cl8-st84"></a>1
 
-##### 1
+<a id="cl8-st85"></a>1
 
 ###### Član 9 – Evidencija podataka
 

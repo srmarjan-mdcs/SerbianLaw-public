@@ -457,9 +457,11 @@ o katastarskom klasiranju i bonitiranju zemljišta
 
 <a id="cl29-st54"></a>6
 
-##### 4
+<a id="cl29-st55"></a>4
 
-###### Član 30 – 3
+<a id="cl29-st56"></a>3
+
+###### Član 30
 
 <a id="cl30-st1"></a>Elaborat katastarskog klasiranja zemljišta sadrži:
 

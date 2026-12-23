@@ -453,9 +453,11 @@ o zahtevima za utvrđivanje zaštitnih zona elektronskih komunikacionih mreža i
 
 <a id="cl16-st12"></a>1000
 
-#### iznad 110
+<a id="cl16-st13"></a>iznad 110
 
-###### Član 17 – 2000
+<a id="cl16-st14"></a>2000
+
+###### Član 17
 
 <a id="cl17-st1"></a>Radi zaštite prijemnih radio-centara od smetnji koje prouzrokuju motorna vozila sistemima za paljenje, magistralni putevi ne mogu da se grade na rastojanjima manjim od 1000 m, a regionalni putevi na rastojanjima manjim od 500 m od prijemnog centra.
 

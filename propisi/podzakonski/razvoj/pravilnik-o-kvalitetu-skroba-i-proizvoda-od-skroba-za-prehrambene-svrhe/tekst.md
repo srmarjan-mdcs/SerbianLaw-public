@@ -485,9 +485,11 @@ o kvalitetu skroba i proizvoda od skroba za prehrambene svrhe
 
 <a id="cl20-st31"></a>80
 
-##### 3,5 do 4,5
+<a id="cl20-st32"></a>3,5 do 4,5
 
-###### Član 21 – 3
+<a id="cl20-st33"></a>3
+
+###### Član 21
 
 <a id="cl21-st1"></a>Kristalna fruktoza je proizvod koji se dobija kristalizacijom visoko fruktoznog sirupa.
 

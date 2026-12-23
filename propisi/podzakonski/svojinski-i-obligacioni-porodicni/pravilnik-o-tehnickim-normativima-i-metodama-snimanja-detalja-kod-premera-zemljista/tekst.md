@@ -1656,7 +1656,7 @@ Pravilnik je prestao da važi danom stupanja na snagu Pravilnika o katastarskom 
 
 <a id="cl70-st421"></a>32 0
 
-##### 34 0
+<a id="cl70-st422"></a>34 0
 
 ###### Član 71 – 22) Tahimetrijsko određivanje visinskih razlika
 
@@ -3113,9 +3113,11 @@ Pravilnik je prestao da važi danom stupanja na snagu Pravilnika o katastarskom 
 
 <a id="cl142-st53"></a>800
 
-##### 800
+<a id="cl142-st54"></a>800
 
-###### Član 143 – 1000
+<a id="cl142-st55"></a>1000
+
+###### Član 143
 
 <a id="cl143-st1"></a>Uglovi se mere teodolitom čiji najmanji podatak nije veći od 1'. Pre početka merenja teodolit se ispita da li ispunjava potrebne uslove.
 
@@ -3261,9 +3263,11 @@ Pravilnik je prestao da važi danom stupanja na snagu Pravilnika o katastarskom 
 
 <a id="cl153-st24"></a>0,90
 
-##### stereofotogrametrija
+<a id="cl153-st25"></a>stereofotogrametrija
 
-###### Član 154 – 0,60
+<a id="cl153-st26"></a>0,60
+
+###### Član 154
 
 <a id="cl154-st1"></a>Razmera snimanja zavisi od razmere kartiranja, načina obrade snimka (mono- ili stereofotogrametrija), ispresecanosti terena, vremenskih uslova itd. pa se za svaki zadatak određuje prema konkretnim prilikama.
 

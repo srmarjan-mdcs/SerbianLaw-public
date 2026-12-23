@@ -139,9 +139,11 @@ prestanak mera
 
 <a id="cl10-st2"></a>Određivanje granica zaraženog, ugroženog i područja
 
-#### bez štetnog organizma u slučaju zaraze drugih biljaka
+<a id="cl10-st3"></a>bez štetnog organizma u slučaju zaraze drugih biljaka
 
-###### Član 11 – domaćina
+<a id="cl10-st4"></a>domaćina
+
+###### Član 11
 
 <a id="cl11-st1"></a>Kada se na osnovu rezultata laboratorijskih ispitivanja, sprovedenih na način opisan u Prilogu, potvrdi prisustvo štetnog organizma u usevu drugih biljaka domaćina u područjima gde je ugrožena proizvodnja glavnih biljaka domaćina određuju se granice zaraženog, ugroženog i područja bez štetnog organizma, tako što se:
 

@@ -210,9 +210,11 @@ O TEHNIČKIM I EKSPLOATACIONIM USLOVIMA POD KOJIMA SE MOGU KORISTITI RADIO-DIFUZ
 
 <a id="cl22-st37"></a>60
 
-#### 74–10 log P(W)
+<a id="cl22-st38"></a>74–10 log P(W)
 
-###### Član 23 – + 60
+<a id="cl22-st39"></a>+ 60
+
+###### Član 23
 
 <a id="cl23-st1"></a>Utvrđivanje srednje snage sporednih zračenja može se vršiti i na FM pretvaraču opterećenom veštačkom antenom, impedance od 50 .
 
@@ -304,9 +306,11 @@ O TEHNIČKIM I EKSPLOATACIONIM USLOVIMA POD KOJIMA SE MOGU KORISTITI RADIO-DIFUZ
 
 <a id="cl31-st24"></a>do 3
 
-#### za 1.000
+<a id="cl31-st25"></a>za 1.000
 
-###### Član 32 – do 1
+<a id="cl31-st26"></a>do 1
+
+###### Član 32
 
 <a id="cl32-st1"></a>Ukupni koeficijent harmoničnih izobličenja modulacionog monofonskog ili stereofonskog L i D signala u modulisanom RF signalu na izlazu FM pretvarača ne sme biti veći od:
 

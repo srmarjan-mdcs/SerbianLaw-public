@@ -126,9 +126,11 @@ o ostvarivanju zdravstvene zaštite lica u rezervnom sastavu za vreme službe u 
 
 <a id="cl14-st23"></a>5,4
 
-#### 100%
+<a id="cl14-st24"></a>100%
 
-###### Član 15 – 6
+<a id="cl14-st25"></a>6
+
+###### Član 15
 
 <a id="cl15-st1"></a>Visina jednokratne novčane pomoći za slučaj smrti vojnog obveznika utvrđuje se tako što se osnovica iz člana 13. Uredbe množi sa sledećim koeficijentom, i to:
 

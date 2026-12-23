@@ -233,7 +233,7 @@ o načinu i uslovima za otpočinjanje obavljanja komunalnih delatnosti
 
 <a id="cl9-st39"></a>3
 
-#### 4
+<a id="cl9-st40"></a>4
 
 ###### Član 10 – Minimalni uslovi koje moraju da ispune vršioci komunalnih delatnosti za otpočinjanje obavljanja komunalne delatnosti za pogrebnu delatnost
 
@@ -845,9 +845,11 @@ o načinu i uslovima za otpočinjanje obavljanja komunalnih delatnosti
 
 <a id="cl11d-st99"></a>1
 
-#### 1
+<a id="cl11d-st100"></a>1
 
-###### Član 11đ – 4
+<a id="cl11d-st101"></a>4
+
+###### Član 11đ
 
 <a id="cl11đ-st1"></a>Podnosilac zahteva za proveru ispunjenosti uslova za otpočinjanje obavljanja komunalne delatnosti upravljanje javnim parkiralištima za poslove postavljanje uređaja kojima se po nalogu nadležnog organa sprečava odvoženje vozila mora da ima minimalnu stručnu osposobljenost kadrova i minimalni tehnički kapacitet, i to:
 
@@ -921,9 +923,11 @@ o načinu i uslovima za otpočinjanje obavljanja komunalnih delatnosti
 
 <a id="cl11đ-st36"></a>3
 
-#### 10
+<a id="cl11đ-st37"></a>10
 
-###### Član 11e – 26
+<a id="cl11đ-st38"></a>26
+
+###### Član 11e
 
 <a id="cl11e-st1"></a>Podnosilac zahteva za proveru ispunjenosti uslova za otpočinjanje obavljanja komunalne delatnosti upravljanje javnim parkiralištima za poslove uklanjanje, premeštanje vozila i postavljanje uređaja kojima se sprečava odvoženje vozila u slučajevima predviđenim posebnom odlukom skupštine jedinice lokalne samouprave kojom se uređuje način obavljanja komunalne delatnosti upravljanje javnim parkiralištima mora da ima minimalnu stručnu osposobljenost kadrova i minimalni tehnički kapacitet, i to:
 
@@ -1011,9 +1015,11 @@ o načinu i uslovima za otpočinjanje obavljanja komunalnih delatnosti
 
 <a id="cl11e-st43"></a>1
 
-#### 2
+<a id="cl11e-st44"></a>2
 
-###### Član 11ž – 2
+<a id="cl11e-st45"></a>2
+
+###### Član 11ž
 
 <a id="cl11ž-st1"></a>Podnosilac zahteva za proveru ispunjenosti uslova za otpočinjanje obavljanja komunalne delatnosti upravljanje javnim parkiralištima za poslove vršenje naplate komunalnih usluga (korisnički servis) mora da ima minimalnu stručnu osposobljenost kadrova, i to:
 
@@ -1309,6 +1315,8 @@ o načinu i uslovima za otpočinjanje obavljanja komunalnih delatnosti
 
 <a id="cl14-st70"></a>1
 
+<a id="cl14-st71"></a>2
+
 ###### Član 14a – Minimalni uslovi koje moraju da ispune vršioci komunalnih delatnosti za otpočinjanje obavljanja komunalne delatnosti upravljanje pijacama
 
 <a id="cl14a-st1"></a>Podnosilac zahteva za proveru ispunjenosti uslova za otpočinjanje obavljanja komunalne delatnosti upravljanje pijacama mora da ima minimalnu stručnu osposobljenost kadrova, po površini pijace, i to:
@@ -1427,9 +1435,11 @@ o načinu i uslovima za otpočinjanje obavljanja komunalnih delatnosti
 
 <a id="cl14b-st32"></a>1
 
-#### 1
+<a id="cl14b-st33"></a>1
 
-###### Član 14v – 1
+<a id="cl14b-st34"></a>1
+
+###### Član 14v
 
 <a id="cl14v-st1"></a>Podnosilac zahteva za proveru ispunjenosti uslova za otpočinjanje obavljanja komunalne delatnosti upravljanje pijacama za tehničke kapacitete iz člana 14b ove uredbe dostavlja dokaz o vlasništvu.
 
@@ -1865,7 +1875,7 @@ o načinu i uslovima za otpočinjanje obavljanja komunalnih delatnosti
 
 <a id="cl14đ-st176"></a>1
 
-#### 2
+<a id="cl14đ-st177"></a>2
 
 ###### Član 14e – Minimalni uslovi koje moraju da ispune vršioci komunalnih delatnosti za otpočinjanje obavljanja komunalne delatnosti održavanje čistoće na površinama javne namene
 

@@ -111,7 +111,7 @@ o metodama ispitivanja sorte maka (Papaver somniferum L.) radi priznavanja sorte
 
 <a id="cl6-st25"></a>50 cm
 
-#### razmak između blokova (ponavljanja)
+<a id="cl6-st26"></a>razmak između blokova (ponavljanja)
 
 ###### Član 7 – 50 cm
 

@@ -18,7 +18,7 @@ O NAČINU VRŠENJA VETERINARSKO-SANITARNE KONTROLE STOČNE HRANE I OBJEKATA U KO
 
 <a id="cl2-st2"></a>Veterinarsko-sanitarnom kontrolom obuhvataju se i objekti u kojima se proizvodi stočna hrana, sa stanovišta uslova koji obezbeđuju higijensku ispravnost stočne hrane.
 
-###### Član 3 – * „Službeni list SRJ”, broj 22/1993
+###### Član 3
 
 <a id="cl3-st1"></a>Stočna hrana organoleptički mora biti takva da njena prirodna svojstva (boja, miris, ukus) nisu promenjena, a količine hranjivih sastojaka, ugrađenih u stočnu hranu, uključujući i aditive, moraju odgovarati potrebama pojedinih vrsta i kategorija životinja, odnosno poacima sadržanim u specifikaciji proizvođača, s tim što sadržaj štetnih materija ne sme prelaziti propisane maksimalno dozvoljene količine.*
 

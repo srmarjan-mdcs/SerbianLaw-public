@@ -193,9 +193,11 @@ o usklađivanju visine naknada za pružanje usluga
 
 <a id="cl4-st84"></a>19)
 
-#### SAP/SAB
+<a id="cl4-st85"></a>SAP/SAB
 
-###### Član 5 – 6.345,00
+<a id="cl4-st86"></a>6.345,00
+
+###### Član 5
 
 <a id="cl5-st1"></a>Dinarski iznos propisan članom 5. Pravilnika glasi 127,00 dinara.
 
@@ -422,9 +424,11 @@ o usklađivanju visine naknada za pružanje usluga
 
 <a id="cl7-st107"></a>17.
 
-#### Radio-stanica za fiksni bežični pristup (WLL)
+<a id="cl7-st108"></a>Radio-stanica za fiksni bežični pristup (WLL)
 
-###### Član 8 – 21.357,00
+<a id="cl7-st109"></a>21.357,00
+
+###### Član 8
 
 <a id="cl8-st1"></a>Dinarski iznosi propisani članom 9. Pravilnika glase:
 

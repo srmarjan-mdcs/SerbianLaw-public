@@ -66,10 +66,6 @@ o pravu na akontaciju penzije korisnicima penzija sa stalnim prebivalištem na t
 
 <a id="cl4a-st3"></a>Akontacija porodične penzije iz člana 1. ove uredbe ne može iznositi manje od 70% od iznosa akontacije penzije iz stava 2. ovog člana.***
 
-<a id="cl4a-st4"></a>** „Službeni glasnik RS”, broj 22/1996.
-
-<a id="cl4a-st5"></a>*** „Službeni glasnik RS”, broj 75/1993.
-
 ###### Član 4b
 
 <a id="cl4b-st1"></a>Akontacije penzija iz člana 2. stav 1. ove uredbe, usklađuju se, od 1. juna 1993. godine, sa kretanjem zarada u Republici Srbiji, ukoliko je procenat za usklađivanje penzija utvrđen prema ovoj uredbi, niži od rasta zarada u Republici Srbiji.

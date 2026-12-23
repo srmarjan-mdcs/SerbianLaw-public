@@ -1429,9 +1429,11 @@ o najmanjem broju članova posade za bezbednu plovidbu koje moraju imati brodovi
 
 <a id="cl16-st289"></a>1
 
-#### 1
+<a id="cl16-st290"></a>1
 
-###### Član 17 – 1
+<a id="cl16-st291"></a>1
+
+###### Član 17
 
 <a id="cl17-st1"></a>Najmanji broj članova posade za bezbednu plovidbu za putnički brod sa kabinama je:
 

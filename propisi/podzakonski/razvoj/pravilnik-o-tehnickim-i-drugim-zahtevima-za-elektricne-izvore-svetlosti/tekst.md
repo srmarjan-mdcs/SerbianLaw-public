@@ -269,9 +269,11 @@ o tehničkim i drugim zahtevima za električne izvore svetlosti
 
 <a id="cl23-st27"></a>G 13
 
-#### 1.0
+<a id="cl23-st28"></a>1.0
 
-###### Član 24 – 0.6
+<a id="cl23-st29"></a>0.6
+
+###### Član 24
 
 <a id="cl24-st1"></a>Zahtevom za otpornošću na zatezanje iz člana 10. ovog pravilnika, utvrđuje se da se sijalica ne sme izdvojiti od podnoška pri dejstvu sile zatezanja koja se primenjuje prilikom ugradnje sijalice u grlo, ili vađenjem sijalice iz grla.
 

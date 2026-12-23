@@ -563,7 +563,7 @@ o označavanju železničkih vozila i vozova
 
 <a id="cl8-st190"></a>UZ
 
-##### 29
+<a id="cl8-st191"></a>29
 
 ###### Član 9 – Oznaka imaoca vozila
 
@@ -711,7 +711,7 @@ o označavanju železničkih vozila i vozova
 
 <a id="cl13-st27"></a>Z
 
-##### kola cisterne
+<a id="cl13-st28"></a>kola cisterne
 
 ###### Član 14 – Slovne oznake serija zglobnih i višedelnih teretnih kola
 
@@ -745,7 +745,7 @@ o označavanju železničkih vozila i vozova
 
 <a id="cl14-st15"></a>Z
 
-##### kola cisterne (dve jedinice)
+<a id="cl14-st16"></a>kola cisterne (dve jedinice)
 
 ###### Član 15 – Slovne oznake podserija teretnih kola
 
@@ -948,9 +948,7 @@ o označavanju železničkih vozila i vozova
 
 <a id="cl20-st21"></a>s
 
-<a id="cl20-st22"></a>Središnji prolaz kod prtljažnih kola i putničkih kola sa prtljažnim odeljkom
-
-#### 4. Posebne odredbe za označavanje vučnih vozila, jedinica u sastavu motornih garnitura i vozila za posebne namene
+#### Središnji prolaz kod prtljažnih kola i putničkih kola sa prtljažnim odeljkom – 4. Posebne odredbe za označavanje vučnih vozila, jedinica u sastavu motornih garnitura i vozila za posebne namene
 
 ###### Član 21 – Ispisivanje brojčanih oznaka
 
@@ -1018,7 +1016,7 @@ o označavanju železničkih vozila i vozova
 
 <a id="cl22-st26"></a>9
 
-##### Vozilo za posebne namene
+#### Vozilo za posebne namene
 
 ###### Član 23 – Brojčane oznake serija vučnih vozila i jedinica u sastavu motornih vozova
 

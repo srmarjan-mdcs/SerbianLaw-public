@@ -1198,7 +1198,7 @@ o načinu korišćenja radio-stanica od strane radio-amatera
 
 <a id="cl23-st166"></a>Devet
 
-##### 0
+<a id="cl23-st167"></a>0
 
 ###### Član 24 – Nula
 

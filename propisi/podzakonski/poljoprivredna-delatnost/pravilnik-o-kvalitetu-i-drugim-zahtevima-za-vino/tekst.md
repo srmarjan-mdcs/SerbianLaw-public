@@ -492,9 +492,11 @@ Pravilnik prestaje da važi u delu koji se odnosi na aromatizovana vina, osim od
 
 <a id="cl12-st197"></a>Metanol (za crna vina) mg/L
 
-#### 300
+<a id="cl12-st198"></a>300
 
-###### Član 13 – 300
+<a id="cl12-st199"></a>300
+
+###### Član 13
 
 <a id="cl13-st1"></a>U preradi grožđa i u proizvodnji, čuvanju i doradi vina dozvoljeni su sledeći postupci:
 

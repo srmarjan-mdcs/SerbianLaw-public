@@ -110,9 +110,11 @@ o metodama ispitivanja sorte šafranike (Carthamus tinctorius L.) radi priznavan
 
 <a id="cl6-st27"></a>1,5 m
 
-#### zaštitni pojas (najranija sorta-hibrid)
+<a id="cl6-st28"></a>zaštitni pojas (najranija sorta-hibrid)
 
-###### Član 7 – dva reda
+<a id="cl6-st29"></a>dva reda
+
+###### Član 7
 
 <a id="cl7-st1"></a>U periodu vegetacije sorte na oglednom polju evidentiraju se sledeći podaci:
 

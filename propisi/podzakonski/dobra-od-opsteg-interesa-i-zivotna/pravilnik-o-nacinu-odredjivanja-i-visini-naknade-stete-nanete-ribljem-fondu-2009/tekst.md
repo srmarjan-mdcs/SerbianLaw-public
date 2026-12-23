@@ -60,9 +60,11 @@ o načinu određivanja i visini naknade štete nanete ribljem fondu
 
 <a id="cl2-st23"></a>2.4.
 
-#### kesega Abramis ballerus, crnooka deverika Abramis sapa, krupatica Blicca bjoerkna, grgeč Perca fluviatilis, crvenperka Scardinius erythrophthalmus, bodorka Rutilus rutilus i sve ostale vrste riba
+<a id="cl2-st24"></a>kesega Abramis ballerus, crnooka deverika Abramis sapa, krupatica Blicca bjoerkna, grgeč Perca fluviatilis, crvenperka Scardinius erythrophthalmus, bodorka Rutilus rutilus i sve ostale vrste riba
 
-###### Član 3 – 100
+<a id="cl2-st25"></a>100
+
+###### Član 3
 
 <a id="cl3-st1"></a>Za svaki primerak ribljeg fonda čija je dužina ispod veličine propisane Naredbom o merama za očuvanje i zaštitu ribljeg fonda („Službeni glasnik RS”, br. 104/09 i 49/10), visina naknade štete određuje se u iznosu od 6.500 dinara.*
 

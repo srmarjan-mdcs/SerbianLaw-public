@@ -78,9 +78,11 @@ o ostvarivanju prava na jednokratnu novčanu pomoć, osposobljavanju bračnog dr
 
 <a id="cl6-st19"></a>7,6
 
-##### 100%
+<a id="cl6-st20"></a>100%
 
-###### Član 7 – 9,1
+<a id="cl6-st21"></a>9,1
+
+###### Član 7
 
 <a id="cl7-st1"></a>Članovima porodice vojnog lica iz člana 4. ove uredbe jednokratna novčana pomoć se određuje, zavisno od broja članova porodice, tako što se obračunski osnov iz člana 5. ove uredbe množi sa koeficijentom, i to:
 
@@ -108,9 +110,11 @@ o ostvarivanju prava na jednokratnu novčanu pomoć, osposobljavanju bračnog dr
 
 <a id="cl7-st13"></a>36
 
-##### šest i više članova
+<a id="cl7-st14"></a>šest i više članova
 
-###### Član 8 – 38,8
+<a id="cl7-st15"></a>38,8
+
+###### Član 8
 
 <a id="cl8-st1"></a>Po završenom postupku, starešina na položaju komandanta puka ili višem položaju donosi rešenje o pravu na jednokratnu novčanu pomoć.
 

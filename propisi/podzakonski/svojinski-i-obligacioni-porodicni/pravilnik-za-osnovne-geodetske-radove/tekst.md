@@ -174,7 +174,7 @@ za osnovne geodetske radove
 
 <a id="cl20-st16"></a>0,01
 
-##### pozicioniranje primenom statičke metode
+<a id="cl20-st17"></a>pozicioniranje primenom statičke metode
 
 ###### Član 21 – 1.3. Prostorna referentna mreža Republike Srbije
 
@@ -744,15 +744,7 @@ za osnovne geodetske radove
 
 <a id="cl70-st16"></a>2012
 
-<a id="cl70-st17"></a>Područje primene
-
-<a id="cl70-st18"></a>Republika Srbija
-
-<a id="cl70-st19"></a>Primena
-
-<a id="cl70-st20"></a>Državni premer i kartografija
-
-#### 4. GRAVIMETRIJSKI REFERENTNI SISTEM
+#### Područje primene – Republika Srbija – Primena – Državni premer i kartografija – 4. GRAVIMETRIJSKI REFERENTNI SISTEM
 
 ###### Član 71
 

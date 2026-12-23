@@ -4743,13 +4743,7 @@ o klasifikaciji i kategorizaciji rezervi čvrstih mineralnih sirovina i vođenju
 
 <a id="cl125-st5"></a>po pružanju po padu po pružanju po padu po pružanju po padu
 
-<a id="cl125-st6"></a>I 150 do 300 100 do 200 300 do 600 200 do 400 600 do 900 400 do 800
-
-<a id="cl125-st7"></a>II 100 do 200 50 do 100 200 do 400 100 do 200 400 do 800 200 do 300
-
-<a id="cl125-st8"></a>III – – 50 do 100 25 do 50 100 do 200 50 do 100
-
-##### v) Određivanje kvaliteta rezervi fosfata
+##### I 150 do 300 100 do 200 300 do 600 200 do 400 600 do 900 400 do 800 – II 100 do 200 50 do 100 200 do 400 100 do 200 400 do 800 200 do 300 – III – – 50 do 100 25 do 50 100 do 200 50 do 100 – v) Određivanje kvaliteta rezervi fosfata
 
 ###### Član 126
 
@@ -5241,11 +5235,7 @@ o klasifikaciji i kategorizaciji rezervi čvrstih mineralnih sirovina i vođenju
 
 <a id="cl153-st8"></a>rudarski radovi – – 40 50 80 50
 
-<a id="cl153-st9"></a>II bušenje – – – – 40 50
-
-<a id="cl153-st10"></a>III rudarski radovi – – – – 40 50
-
-##### v) Određivanje kvaliteta rezervi fluorita
+##### II bušenje – – – – 40 50 – III rudarski radovi – – – – 40 50 – v) Određivanje kvaliteta rezervi fluorita
 
 ###### Član 154
 
@@ -5660,13 +5650,7 @@ o klasifikaciji i kategorizaciji rezervi čvrstih mineralnih sirovina i vođenju
 
 <a id="cl170-st17"></a>podtip (a) – (bemitsko-hematitski) podtip (b) – (bemitsko-hematsko-kaolinitski)
 
-<a id="cl170-st18"></a>Al2O3 min. 50% min. 45%
-
-<a id="cl170-st19"></a>SiO2 mah. 15% mah. 15%
-
-<a id="cl170-st20"></a>Fe2O3 mah. 15% mah. 15%
-
-##### g) Kategorizacija rezervi belih boksita
+##### Al2O3 min. 50% min. 45% – SiO2 mah. 15% mah. 15% – Fe2O3 mah. 15% mah. 15% – g) Kategorizacija rezervi belih boksita
 
 ###### Član 171
 

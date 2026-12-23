@@ -182,7 +182,7 @@ o uslovima i normativima za planiranje i projektovanje stambenih zgrada i stanov
 
 <a id="cl12-st21"></a>64–86 m²
 
-#### trosoban, troiposoban ili četvorosoban stan
+<a id="cl12-st22"></a>trosoban, troiposoban ili četvorosoban stan
 
 ###### Član 13 – Opšti uslovi za organizaciju stana
 

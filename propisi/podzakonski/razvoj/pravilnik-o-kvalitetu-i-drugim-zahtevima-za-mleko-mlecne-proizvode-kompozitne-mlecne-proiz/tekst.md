@@ -246,9 +246,11 @@ O KVALITETU I DRUGIM ZAHTEVIMA ZA MLEKO, MLEČNE PROIZVODE, KOMPOZITNE MLEČNE P
 
 <a id="cl7-st84"></a>– 2%
 
-#### preko 500 g ili ml*
+<a id="cl7-st85"></a>preko 500 g ili ml*
 
-###### Član 8 – – 1%
+<a id="cl7-st86"></a>– 1%
+
+###### Član 8
 
 <a id="cl8-st1"></a>Ako ovim pravilnikom nije drukčije određeno, zabranjeno je bojenje, zaslađivanje i aromatizovanje proizvoda sintetičkim sredstvima, konzervisanje proizvoda hemijskim sredstvima i zračenje jonizujućim zracima, kao i dodavanje proizvodima drugih hemijskih sredstava.
 

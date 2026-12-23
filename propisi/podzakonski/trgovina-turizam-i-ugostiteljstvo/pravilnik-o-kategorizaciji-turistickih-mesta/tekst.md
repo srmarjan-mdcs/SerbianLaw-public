@@ -203,7 +203,7 @@ o kategorizaciji turističkih mesta
 
 <a id="cl13-st51"></a>IV
 
-#### IV
+<a id="cl13-st52"></a>IV
 
 ###### Član 14
 

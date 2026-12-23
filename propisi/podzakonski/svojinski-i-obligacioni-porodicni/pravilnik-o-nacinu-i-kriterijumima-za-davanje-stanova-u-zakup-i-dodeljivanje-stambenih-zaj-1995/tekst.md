@@ -89,8 +89,6 @@ o načinu i kriterijumima za davanje stanova u zakup i dodeljivanje stambenih za
 
 <a id="cl10-st2"></a>Ako je zaposleni u Ministarstvu, koji dobije stan ili stambeni zajam, vlasnik stana iz koga se iseljava, dužan je da ugovorom o razmeni vlasništva taj stan prenese u stambeni fond Ministarstva.*
 
-<a id="cl10-st3"></a>* „Službeni list SRJ”, broj 56/96.
-
 #### 2. Posebni kriterijumi za davanje stanova u zakup na određeno vreme za službene potrebe
 
 ###### Član 11

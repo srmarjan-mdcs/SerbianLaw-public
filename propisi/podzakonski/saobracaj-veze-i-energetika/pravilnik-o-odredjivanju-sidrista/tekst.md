@@ -142,9 +142,11 @@ o određivanju sidrišta
 
 <a id="cl2-st64"></a>desna
 
-#### od km 19 + 640 do km 19 + 300
+<a id="cl2-st65"></a>od km 19 + 640 do km 19 + 300
 
-###### Član 3 – leva
+<a id="cl2-st66"></a>leva
+
+###### Član 3
 
 <a id="cl3-st1"></a>Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”.
 

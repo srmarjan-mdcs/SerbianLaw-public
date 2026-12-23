@@ -56,9 +56,11 @@ o nomenklaturi statističkih teritorijalnih jedinica
 
 <a id="cl4-st11"></a>NSTJ 3
 
-#### 150.000
+<a id="cl4-st12"></a>150.000
 
-###### Član 5 – 800.000
+<a id="cl4-st13"></a>800.000
+
+###### Član 5
 
 <a id="cl5-st1"></a>NSTJ polazi od teritorijalne organizacije Republike Srbije utvrđene zakonom. Osnovni princip za uspostavljanje nivoa u nomenklaturi jeste poštovanje postojeće administrativne podele.
 

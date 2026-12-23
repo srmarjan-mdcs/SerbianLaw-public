@@ -189,7 +189,9 @@ o usklađivanju visine taksi za pružanje usluga iz nadležnosti Regulatornog te
 
 <a id="cl4-st82"></a>SAP/SAB (bežične kamere, slušalice, mikrofoni, prenosivi video linkovi i drugi servisi koji se koriste u produkciji programa i za prenos audio i video signala sa različitih događaja-sportskih, muzičkih i dr.)
 
-###### Član 5 – 6.946,00
+<a id="cl4-st83"></a>6.946,00
+
+###### Član 5
 
 <a id="cl5-st1"></a>Dinarski iznos propisan članom 5. Pravilnika glasi 138,00 dinara.
 
@@ -223,7 +225,9 @@ o usklađivanju visine taksi za pružanje usluga iz nadležnosti Regulatornog te
 
 <a id="cl8-st6"></a>Taksa za evidentiranje radio-stanice u radiofrekvencijskim opsezima: 2400-2483.5 MHz, 5470-5725 MHz, 5725-5875 MHz, 59.4-71 GHz i 71-76/81-86 GHz i CB radio-stanice u radiofrekvencijskom opsegu 27 MHz
 
-###### Član 9 – 1.606,00
+<a id="cl8-st7"></a>1.606,00
+
+###### Član 9
 
 <a id="cl9-st1"></a>Dinarski iznos propisan članom 9. Pravilnika glasi 39.452,00 dinara.
 
@@ -351,9 +355,11 @@ o usklađivanju visine taksi za pružanje usluga iz nadležnosti Regulatornog te
 
 <a id="cl12-st57"></a>10)
 
-#### Radiodeterminacijska radio-stanica – radar
+<a id="cl12-st58"></a>Radiodeterminacijska radio-stanica – radar
 
-###### Član 13 – 40.742,00
+<a id="cl12-st59"></a>40.742,00
+
+###### Član 13
 
 <a id="cl13-st1"></a>Dinarski iznosi propisani članom 14. Pravilnika glase:
 

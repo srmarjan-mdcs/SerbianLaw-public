@@ -36,8 +36,6 @@ O MERAMA ZA SUZBIJANJE I ISKORENJIVANJE TUBERKULOZE KOD ŽIVOTINJA
 
 <a id="cl14-st2"></a>Dvorište iz stava 1. ovog člana neće se smatrati zaraženim, ako je u njemu utvrđeno manje od 1% pozitivnih reakcija na avijarnu tuberkulozu svinja.*
 
-<a id="cl14-st3"></a>* „Službeni list SFRJ”, broj 53/90.
-
 ###### Član 15
 
 <a id="cl15-st1"></a>Dvorište se smatra sumnjivim na tuberkulozu svinja ako su:

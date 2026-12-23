@@ -108,7 +108,7 @@ o metodama ispitivanja sorte lanika (Camelina sativa (L) Crantz.) radi priznavan
 
 <a id="cl6-st23"></a>1 m
 
-#### razmak između blokova (ponavljanja)
+<a id="cl6-st24"></a>razmak između blokova (ponavljanja)
 
 ###### Član 7 – 1,5 m
 

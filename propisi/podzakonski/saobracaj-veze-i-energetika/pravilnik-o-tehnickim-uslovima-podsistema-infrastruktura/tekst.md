@@ -136,9 +136,7 @@ o tehničkim uslovima podsistema infrastruktura
 
 <a id="cl6-st24"></a>8,8
 
-<a id="cl6-st25"></a>E5
-
-#### Tabela 1: Kategorije opterećenja
+#### E5 – Tabela 1: Kategorije opterećenja
 
 ###### Član 7 – Nosivost novih železničkih pruga
 

@@ -1934,7 +1934,7 @@ o veterinarsko-sanitarnim uslovima, odnosno opštim i posebnim uslovima za higij
   - (3) se posle obrade iz podtačke (2) ove tačke preduzmu efektivne mere za sprečavanje naknadne kontaminacije;
 - 2) ako se ne mogu čuvati na temperaturi okoline, do otpremanja u skladište, moraju da se čuvaju ohlađeni u prostoru koji je za to namenjen. Proizvodi koji nisu soljeni ili sušeni, moraju da se drže na temperaturi najviše do 3°S.
 
-##### lj) Želatin i kolagen
+<a id="cl156-st2"></a>lj) Želatin i kolagen
 
 ###### Član 157 – Uslovi u pogledu sirovina
 
